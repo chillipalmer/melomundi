@@ -34,6 +34,13 @@ PLACES = {  # qid: (label, lat, lon, country, parent, class)
 
 class FakeNet(pilot.Net):
     def sparql(self, q):
+        rows = self._sparql(q)
+        # mimic VALUES filtering: only return rows for items the query asked about
+        if "VALUES ?item" in q:
+            rows = [r for r in rows if f"wd:{r['item']['value'].rsplit('/', 1)[-1]} " in q + " "]
+        return rows
+
+    def _sparql(self, q):
         if "Q188451" in q:
             if '"choro"' in q:
                 return [{"g": u("Q1"), "label": lit("choro", "en"), "n": lit(3)}]
@@ -42,9 +49,12 @@ class FakeNet(pilot.Net):
             return []
         if "wikibase:sitelinks" in q:
             if "wd:Q1 " in q:
-                return [{"a": u("Q100"), "kind": lit("person"), "sl": lit(30)},
-                        {"a": u("Q101"), "kind": lit("group"), "sl": lit(5)}]
-            return [{"a": u("Q102"), "kind": lit("person"), "sl": lit(40)}]
+                return [{"a": u("Q100"), "type": u("Q5"), "sl": lit(30)},
+                        {"a": u("Q101"), "type": u("Q999"), "sl": lit(5)},
+                        {"a": u("Q103"), "type": u("Q998"), "sl": lit(5)}]   # a record label: excluded
+            return [{"a": u("Q102"), "type": u("Q5"), "sl": lit(40)}]
+        if "?t wdt:P279* ?gc" in q:
+            return [{"t": u("Q999")}] if "wd:Q999" in q else []
         if "skos:altLabel" in q:
             return [{"item": u("Q100"), "l": lit("Pixinguinha", "en"), "t": lit("label")},
                     {"item": u("Q100"), "l": lit("Alfredo da Rocha Vianna Filho", "pt"), "t": lit("legal")},
@@ -164,6 +174,23 @@ class EndToEndTest(unittest.TestCase):
             self.assertTrue({"Pizindin", "Alfredo da Rocha Vianna Filho"} <= names)
             self.assertTrue(os.path.exists(os.path.join(d, "coverage.md")))
             self.assertTrue(q("SELECT COUNT(*) FROM fact_map WHERE lat IS NOT NULL")[0][0] >= 5)
+
+    def test_split_and_merge(self):
+        with tempfile.TemporaryDirectory() as d:
+            pilot.OUT = d
+            os.environ["MB_PER_GENRE"] = "5"
+            os.environ["PILOT_STAGE"] = "harvest"
+            for g in ("choro", "fado"):
+                os.environ["PILOT_GENRES"] = g
+                self.assertIsNone(pilot.main(FakeNet()))
+            os.environ["PILOT_STAGE"] = "build"
+            os.environ["PILOT_GENRES"] = ""
+            db = pilot.main(None)
+            del os.environ["PILOT_STAGE"]
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM artist").fetchone()[0], 3)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM pilot_genre").fetchone()[0], 2)
+            self.assertEqual(db.execute(
+                "SELECT precision FROM place WHERE name='Alfama'").fetchone()[0], "neighbourhood")
 
 
 if __name__ == "__main__":

@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+import pickle
 import re
 import sqlite3
 import sys
@@ -70,6 +71,7 @@ class Net:
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
         last_err = None
+        timeouts = 0
         for attempt in range(tries):
             wait = self.last[host] + self.interval[host] - time.time()
             if wait > 0:
@@ -77,25 +79,37 @@ class Net:
             self.last[host] = time.time()
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
             try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    return json.load(r)
+                t0 = time.time()
+                with urllib.request.urlopen(req, timeout=90) as r:
+                    out = json.load(r)
+                if time.time() - t0 > 20:
+                    log(f"  slow {host} request: {time.time() - t0:.0f}s")
+                return out
             except urllib.error.HTTPError as e:
                 if e.code == 404:
                     return None
-                if e.code in (429, 500, 502, 503, 504):
+                if e.code in (429, 503):          # throttling: back off and keep trying
                     ra = e.headers.get("Retry-After") if e.headers else None
                     delay = float(ra) if ra and ra.strip().isdigit() else min(60, 3 * 2 ** attempt)
                     last_err = f"HTTP {e.code}"
-                    log(f"  {host} {last_err}, retry in {delay:.0f}s")
-                    time.sleep(delay)
-                    continue
-                raise
-            except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
-                last_err = repr(e)
-                delay = min(60, 3 * 2 ** attempt)
+                elif e.code in (500, 502, 504):   # usually a query timeout: retrying rarely helps
+                    timeouts += 1
+                    last_err = f"HTTP {e.code}"
+                    if timeouts >= 2:
+                        break
+                    delay = 5
+                else:
+                    raise
                 log(f"  {host} {last_err}, retry in {delay:.0f}s")
                 time.sleep(delay)
-        raise RuntimeError(f"gave up after {tries} tries ({last_err}): {url[:200]}")
+            except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+                timeouts += 1
+                last_err = repr(e)
+                if timeouts >= 2:
+                    break
+                log(f"  {host} {last_err}, retry in 5s")
+                time.sleep(5)
+        raise RuntimeError(f"gave up ({last_err}): {url[:200]}")
 
     def sparql(self, query: str) -> list[dict]:
         data = urllib.parse.urlencode({"query": query}).encode()
@@ -243,7 +257,7 @@ class Harvest:
         self.places = {}                 # key (QID or mb:place:id) -> dict
         self.labels = {}                 # qid -> en label (genres, instruments, languages)
         self.works = []                  # dicts
-        self.work_counts = defaultdict(lambda: {"composed": 0, "performed": 0})
+        self.work_counts = {}
         self.mb = {}                     # artist qid -> dict
         self.mb_areas = {}               # mb area id -> dict
         self.mb_status = "not run"
@@ -252,7 +266,8 @@ class Harvest:
     # ---------------------------------------------------------------- genres
     def resolve_genres(self):
         for g in self.genres_cfg:
-            labs = " ".join(json.dumps(l) + "@en" for l in g["labels"])
+            variants = {v for l in g["labels"] for v in (l, l.lower(), l[:1].upper() + l[1:])}
+            labs = " ".join(json.dumps(l) + "@en" for l in sorted(variants))
             q = f"""
             SELECT ?g ?label (COUNT(DISTINCT ?a) AS ?n) WHERE {{
               VALUES ?label {{ {labs} }}
@@ -278,33 +293,53 @@ class Harvest:
 
     # ---------------------------------------------------------------- artists per genre
     def collect_artists(self, cap):
+        # Two cheap queries instead of one expensive one: (1) everything tagged with the
+        # genre and its instance-of classes, (2) which of those classes are musical groups.
+        # A single query with ?a wdt:P31/wdt:P279* ?group times out on Wikidata.
+        group_classes = {"Q215380", "Q2088357"}
         for key, g in self.genres.items():
             q = f"""
-            SELECT DISTINCT ?a ?kind ?sl WHERE {{
+            SELECT ?a ?type ?sl WHERE {{
               ?sub wdt:P279* wd:{g['qid']} . ?a wdt:P136 ?sub .
-              {{ ?a wdt:P31 wd:Q5 . BIND("person" AS ?kind) }}
-              UNION
-              {{ VALUES ?gc {{ wd:Q215380 wd:Q2088357 }} ?a wdt:P31/wdt:P279* ?gc . BIND("group" AS ?kind) }}
+              ?a wdt:P31 ?type .
               OPTIONAL {{ ?a wikibase:sitelinks ?sl }}
             }}"""
             try:
                 rows = self.net.sparql(q)
             except Exception as e:
                 self.errors.append(f"artists {key}: {e}")
+                log("  artist query failed", key, e)
                 continue
-            seen = {}
+            types = defaultdict(set)
+            sl = {}
             for r in rows:
-                a = val(r, "a")
-                seen.setdefault(a, (val(r, "kind"), int(val(r, "sl") or 0)))
+                types[val(r, "a")].add(val(r, "type"))
+                sl[val(r, "a")] = int(val(r, "sl") or 0)
+            unknown = {t for ts in types.values() for t in ts} - group_classes - {"Q5"} - self.__dict__.setdefault("_nongroup", set())
+            for batch in chunks(sorted(unknown)):
+                try:
+                    res = self.net.sparql(f"""SELECT ?t WHERE {{ {values_clause('t', batch)}
+                        VALUES ?gc {{ wd:Q215380 wd:Q2088357 }} ?t wdt:P279* ?gc }}""")
+                except Exception as e:
+                    self.errors.append(f"group classes {key}: {e}")
+                    res = []
+                found = {val(r, "t") for r in res}
+                group_classes |= found
+                self._nongroup |= set(batch) - found
+            seen = {}
+            for a, ts in types.items():
+                kind = "person" if "Q5" in ts else "group" if ts & group_classes else None
+                if kind:
+                    seen[a] = (kind, sl[a])
             ranked = sorted(seen.items(), key=lambda kv: -kv[1][1])[:cap]
             g["artists"] = [a for a, _ in ranked]
             g["artists_found"] = len(seen)
-            for a, (kind, sl) in ranked:
-                art = self.artists.setdefault(a, {"kind": kind, "sitelinks": sl, "genres": set(),
+            for a, (kind, s_l) in ranked:
+                art = self.artists.setdefault(a, {"kind": kind, "sitelinks": s_l, "genres": set(),
                                                   "names": set(), "dates": {}, "stmts": defaultdict(list),
                                                   "ids": defaultdict(set)})
                 art["genres"].add(key)
-            log(f"  {key}: {len(seen)} artists (keeping {len(ranked)})")
+            log(f"  {key}: {len(seen)} artists of {len(types)} tagged items (keeping {len(ranked)})")
 
     # ---------------------------------------------------------------- artist details
     ITEM_PROPS = {"P19": "born", "P20": "died", "P740": "formed", "P551": "lived", "P937": "active",
@@ -388,7 +423,7 @@ class Harvest:
                            "role": val(r, "role"), "place": val(r, "loc")})
 
     def _work_counts(self, r):
-        self.work_counts[val(r, "item")][val(r, "role")] = int(val(r, "n") or 0)
+        self.work_counts.setdefault(val(r, "item"), {})[val(r, "role")] = int(val(r, "n") or 0)
 
     # ---------------------------------------------------------------- MusicBrainz sample
     def musicbrainz(self, per_genre):
@@ -554,7 +589,6 @@ class Harvest:
             if key.startswith("mb:place:") and p.get("mb_area"):
                 ar = self.mb_areas.get(p["mb_area"], {})
                 p["parents"] = {ar["wikidata"]} if ar.get("wikidata") else {"mb:area:" + p["mb_area"]}
-        classify_places(self.places)
 
     def _place_row(self, r):
         p = self.places[val(r, "p")]
@@ -979,16 +1013,50 @@ def write_extras(db, out):
         json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
 
 
-# =====================================================================  main
-def main(net: Net | None = None):
-    started = time.time()
-    os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(HERE, "genres.json"), encoding="utf-8") as fh:
-        cfg = json.load(fh)
-    sel = [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
-    if sel:
-        cfg = [g for g in cfg if g["key"] in sel]
-    h = Harvest(net or Net(), cfg)
+# =====================================================================  merge / main
+def merge(harvests: list[Harvest]) -> Harvest:
+    m = Harvest(None, [])
+    statuses = []
+    for h in harvests:
+        m.genres.update(h.genres)
+        for k, a in h.artists.items():
+            if k in m.artists:
+                m.artists[k]["genres"] |= a["genres"]
+            else:
+                m.artists[k] = a
+        for k, p in h.places.items():
+            if k in m.places:
+                for f in ("parents", "classes", "superclasses", "names"):
+                    if f in p:
+                        m.places[k].setdefault(f, set()).update(p[f])
+            else:
+                m.places[k] = p
+        m.labels.update(h.labels)
+        m.works.extend(h.works)
+        m.work_counts.update(h.work_counts)
+        m.mb.update(h.mb)
+        for k, ar in h.mb_areas.items():
+            if k not in m.mb_areas or ar.get("resolved"):
+                m.mb_areas[k] = ar
+        m.errors.extend(h.errors)
+        statuses.append(f"{','.join(h.genres) or '?'}: {h.mb_status}")
+    seen = set()
+    m.works = [w for w in m.works if not ((k := (w["artist"], w["work"], w["role"], w["place"])) in seen or seen.add(k))]
+    m.mb_status = "; ".join(statuses)
+    return m
+
+
+def checkpoint(h: Harvest, path):
+    net, h.net = h.net, None
+    with open(path + ".tmp", "wb") as fh:
+        pickle.dump(h, fh)
+    os.replace(path + ".tmp", path)
+    h.net = net
+
+
+def harvest(net, cfg, tag):
+    h = Harvest(net, cfg)
+    path = os.path.join(OUT, f"harvest_{tag}.pkl")
     stages = [("Resolving genres", h.resolve_genres),
               ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500")))),
               ("Artist details", h.artist_details),
@@ -996,12 +1064,21 @@ def main(net: Net | None = None):
               ("Places", h.harvest_places),
               ("Vocabulary labels", h.vocab_labels)]
     for name, fn in stages:
+        t0 = time.time()
         log(name)
         try:
             fn()
-        except Exception as e:   # keep going: a partial database is still informative
+        except Exception as e:   # keep going: a partial harvest is still informative
             h.errors.append(f"stage '{name}' failed: {e!r}")
             log("STAGE FAILED", name, repr(e))
+        log(f"{name}: {time.time() - t0:.0f}s")
+        checkpoint(h, path)
+    return h
+
+
+def build(h: Harvest, started):
+    log("Classifying places")
+    classify_places(h.places)
     log("Loading database")
     db = Loader(os.path.join(OUT, "melomundi_pilot.sqlite")).load(h)
     md = report(db, h, started)
@@ -1009,6 +1086,35 @@ def main(net: Net | None = None):
         fh.write(md)
     write_extras(db, OUT)
     print(md)
+    return db
+
+
+def main(net: Net | None = None):
+    """PILOT_STAGE=harvest  harvest the selected genres to output/harvest_<tag>.pkl
+       PILOT_STAGE=build    merge every harvest_*.pkl under PILOT_IN (default OUT) and build the database
+       (unset)              both, in one process"""
+    started = time.time()
+    os.makedirs(OUT, exist_ok=True)
+    with open(os.path.join(HERE, "genres.json"), encoding="utf-8") as fh:
+        cfg = json.load(fh)
+    sel = [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
+    if sel:
+        cfg = [g for g in cfg if g["key"] in sel]
+    stage = os.environ.get("PILOT_STAGE", "")
+    if stage == "build":
+        src = os.environ.get("PILOT_IN", OUT)
+        files = sorted(os.path.join(d, f) for d, _, fs in os.walk(src) for f in fs
+                       if f.startswith("harvest_") and f.endswith(".pkl"))
+        log(f"Merging {len(files)} harvests")
+        hs = []
+        for f in files:
+            with open(f, "rb") as fh:
+                hs.append(pickle.load(fh))
+        db = build(merge(hs), started)
+    else:
+        tag = "_".join(g["key"] for g in cfg) if len(cfg) <= 3 else "all"
+        h = harvest(net or Net(), cfg, tag)
+        db = build(h, started) if stage != "harvest" else None
     log("done")
     return db
 

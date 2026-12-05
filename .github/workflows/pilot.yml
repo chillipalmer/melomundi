@@ -15,20 +15,69 @@ on:
     paths: ["pilot/**", "schema/**", ".github/workflows/pilot.yml"]
 
 jobs:
-  harvest:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    outputs:
+      genres: ${{ steps.g.outputs.genres }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline tests
+        run: python3 pilot/test_pilot.py
+      - id: g
+        env:
+          SEL: ${{ github.event.inputs.genres }}
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os
+          keys = [g["key"] for g in json.load(open("pilot/genres.json"))]
+          sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
+          print("genres=" + json.dumps([k for k in keys if not sel or k in sel]))
+          EOF
+
+  harvest:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6          # be polite to Wikidata and MusicBrainz
+      matrix:
+        genre: ${{ fromJson(needs.plan.outputs.genres) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Offline tests
-        run: python pilot/test_pilot.py
-      - name: Harvest
+      - name: Harvest ${{ matrix.genre }}
         env:
-          PILOT_GENRES: ${{ github.event.inputs.genres }}
+          PILOT_STAGE: harvest
+          PILOT_GENRES: ${{ matrix.genre }}
           MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '20' }}
+        run: python pilot/pilot.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: harvest-${{ matrix.genre }}
+          path: output/harvest_*.pkl
+          if-no-files-found: warn
+
+  build:
+    needs: harvest
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: harvest-*
+          path: harvests
+      - name: Build database and report
+        env:
+          PILOT_STAGE: build
+          PILOT_IN: harvests
         run: python pilot/pilot.py
       - name: Summary
         if: always()
