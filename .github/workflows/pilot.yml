@@ -1,0 +1,40 @@
+name: Melomundi pilot harvest
+on:
+  workflow_dispatch:
+    inputs:
+      genres:
+        description: "Comma-separated genre keys from pilot/genres.json (blank = all)"
+        required: false
+        default: ""
+      mb_per_genre:
+        description: "Artists per genre to enrich from MusicBrainz (0 = skip)"
+        required: false
+        default: "20"
+  push:
+    branches: ["pilot/**"]
+    paths: ["pilot/**", "schema/**", ".github/workflows/pilot.yml"]
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: python pilot/test_pilot.py
+      - name: Harvest
+        env:
+          PILOT_GENRES: ${{ github.event.inputs.genres }}
+          MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '20' }}
+        run: python pilot/pilot.py
+      - name: Summary
+        if: always()
+        run: test -f output/coverage.md && cat output/coverage.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pilot-output
+          path: output/
