@@ -158,6 +158,8 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"prison|apartment|address|restaurant|bar|café|cafe|cemetery|castle|manor|villa|"
      r"tenement|hall|casino|university|college|conservatory|park|garden|market|port facility|"
      r"terreiro|quilombo|ranch|hacienda|engenho|sugar mill)\b", "site"),
+    (r"\burban district of (bavaria|north rhine|baden|hesse|lower saxony|saxony|thuringia|"
+     r"rhineland|schleswig|brandenburg|mecklenburg|saarland|germany)", "locality"),   # kreisfreie Stadt
     (r"\b(neighbou?rhood|quarter|suburb|barrio|bairro|favela|slum|ward|borough|arrondissement|"
      r"city district|urban district|district of (a|the) city|subdistrict|colonia|"
      r"frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"

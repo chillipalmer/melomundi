@@ -130,6 +130,8 @@ class ClassifyTest(unittest.TestCase):
         self.assertEqual(c("district of Portugal"), "ambiguous")
         self.assertIsNone(c("taxon"))
         self.assertEqual(c("locality of Mexico"), "locality")
+        self.assertEqual(c("urban district of Bavaria"), "locality")
+        self.assertEqual(c("city district"), "neighbourhood")
 
     def test_city_that_is_also_a_university_town(self):
         places = {"M": {"classes": {"big city", "university town"}, "parents": set()},
