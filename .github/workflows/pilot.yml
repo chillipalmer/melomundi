@@ -7,9 +7,9 @@ on:
         required: false
         default: ""
       mb_per_genre:
-        description: "Artists per genre to enrich from MusicBrainz (0 = skip)"
+        description: "Artists per genre to enrich from MusicBrainz (0 = skip; MusicBrainz blocks GitHub runners with 503s)"
         required: false
-        default: "20"
+        default: "0"
   push:
     branches: ["pilot/**"]
     paths: ["pilot/**", "schema/**", ".github/workflows/pilot.yml"]
@@ -52,7 +52,7 @@ jobs:
         env:
           PILOT_STAGE: harvest
           PILOT_GENRES: ${{ matrix.genre }}
-          MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '20' }}
+          MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
         run: python pilot/pilot.py
       - uses: actions/upload-artifact@v4
         if: always()

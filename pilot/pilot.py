@@ -375,9 +375,7 @@ class Harvest:
                 VALUES (?p ?prop) {{ {idpairs} }} ?item ?p ?v . }}""", self._ids)
             self._run(f"""
               SELECT ?item ?prop ?t ?prec WHERE {{ {vc}
-                {{ ?item p:P569/psv:P569 ?n . BIND("P569" AS ?prop) }} UNION {{ ?item p:P570/psv:P570 ?n . BIND("P570" AS ?prop) }}
-                UNION {{ ?item p:P571/psv:P571 ?n . BIND("P571" AS ?prop) }} UNION {{ ?item p:P576/psv:P576 ?n . BIND("P576" AS ?prop) }}
-                ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec .
+                {{ ?item p:P569/psv:P569 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec . BIND("P569" AS ?prop) }} UNION {{ ?item p:P570/psv:P570 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec . BIND("P570" AS ?prop) }} UNION {{ ?item p:P571/psv:P571 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec . BIND("P571" AS ?prop) }} UNION {{ ?item p:P576/psv:P576 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec . BIND("P576" AS ?prop) }}
               }}""", self._dates)
             self._run(f"""
               SELECT ?item ?w ?wl ?role ?loc WHERE {{ {vc}
