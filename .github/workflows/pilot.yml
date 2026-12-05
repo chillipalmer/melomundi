@@ -65,6 +65,8 @@ jobs:
     needs: harvest
     if: always()
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -87,3 +89,16 @@ jobs:
         with:
           name: pilot-output
           path: output/
+      - name: Publish results to the pilot-results branch
+        if: always()
+        run: |
+          test -f output/coverage.md || exit 0
+          mkdir -p /tmp/res && cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/melomundi_pilot.sqlite /tmp/res/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan results-tmp
+          git rm -rfq .
+          cp /tmp/res/* .
+          git add coverage.md place_classes.csv located_facts.geojson melomundi_pilot.sqlite
+          git commit -qm "Pilot results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
+          git push -f origin HEAD:pilot-results

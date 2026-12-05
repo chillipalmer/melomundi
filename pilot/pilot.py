@@ -160,7 +160,7 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"terreiro|quilombo|ranch|hacienda|engenho|sugar mill)\b", "site"),
     (r"\b(neighbou?rhood|quarter|suburb|barrio|bairro|favela|slum|ward|borough|arrondissement|"
      r"city district|urban district|district of (a|the) city|subdistrict|colonia|"
-     r"localit(y|ies) of|frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"
+     r"frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"
      r"chome|administrative region of rio de janeiro|planning area)\b", "neighbourhood"),
     (r"\b(metropolitan city|metropolitan area|metropolitan region|prefecture-level city|"
      r"sub-provincial city|urban agglomeration|conurbation)\b", "region"),
@@ -211,8 +211,10 @@ def classify_places(places: dict[str, dict]) -> None:
                     found.append((lvl, lab + " (superclass)"))
         definite = [f for f in found if f[0] != "ambiguous"]
         if definite:
-            # finest definite level wins (a place that is both 'neighborhood' and 'human settlement' is a neighbourhood)
-            lvl, lab = min(definite, key=lambda f: PRECISION_RANK[f[0]])
+            # A place that is both 'neighborhood' and 'human settlement' is a neighbourhood; a city
+            # that is also a 'university town' is a city, not a site. Site only if nothing else matched.
+            pref = {"neighbourhood": 0, "locality": 1, "region": 2, "country": 3, "site": 4}
+            lvl, lab = min(definite, key=lambda f: pref[f[0]])
             p["precision"], p["class_used"] = lvl, lab
         elif found:
             p["precision"], p["class_used"] = "ambiguous", found[0][1]
@@ -234,6 +236,8 @@ def classify_places(places: dict[str, dict]) -> None:
         if p["precision"] not in ("ambiguous", "unknown"):
             continue
         anc_levels = [places[a]["precision"] for a, _ in ancestors(key)]
+        if p["precision"] == "unknown":
+            continue   # no class evidence at all: do not guess, leave for review
         if "locality" in anc_levels or "neighbourhood" in anc_levels:
             p["precision"] = "neighbourhood"
             p["class_used"] = (p["class_used"] or "unclassified") + " [inside a locality]"
@@ -285,6 +289,10 @@ class Harvest:
                 self.errors.append(f"genre {g['key']}: no Wikidata music-genre item for {g['labels']}")
                 log("  genre not found", g["key"])
                 continue
+            # earlier labels in genres.json win (e.g. "son cubano" before a generic "son")
+            order = [l.lower() for l in g["labels"]]
+            first = min(order.index(val(r, "label").lower()) for r in rows)
+            rows = [r for r in rows if order.index(val(r, "label").lower()) == first]
             best = max(rows, key=lambda r: int(val(r, "n") or 0))
             self.genres[g["key"]] = {"qid": val(best, "g"), "label": val(best, "label"),
                                      "home": g.get("home"), "candidates": len(rows),
