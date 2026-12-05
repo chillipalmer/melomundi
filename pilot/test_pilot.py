@@ -129,6 +129,16 @@ class ClassifyTest(unittest.TestCase):
         self.assertEqual(c("civil parish"), "ambiguous")
         self.assertEqual(c("district of Portugal"), "ambiguous")
         self.assertIsNone(c("taxon"))
+        self.assertEqual(c("locality of Mexico"), "locality")
+
+    def test_city_that_is_also_a_university_town(self):
+        places = {"M": {"classes": {"big city", "university town"}, "parents": set()},
+                  "H": {"classes": {"hospital"}, "parents": {"M"}},
+                  "X": {"classes": {"some unrecognised class"}, "parents": {"M"}}}
+        pilot.classify_places(places)
+        self.assertEqual(places["M"]["precision"], "locality")
+        self.assertEqual(places["H"]["precision"], "site")
+        self.assertEqual(places["X"]["precision"], "unknown")
 
     def test_ambiguous_by_ancestry(self):
         places = {
