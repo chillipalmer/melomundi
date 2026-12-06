@@ -200,12 +200,18 @@ CREATE TABLE external_id (
 CREATE INDEX external_id_lookup ON external_id(authority, value);
 
 -- ---------------------------------------------------------------- views
--- Current administrative parent of each place (undated or still valid).
+-- Current administrative parent of each place: among undated or still-valid links,
+-- the most specific parent (a state before the country it is also linked to).
 CREATE VIEW place_current_parent AS
-SELECT place_id, MIN(parent_id) AS parent_id
-  FROM place_parent
- WHERE relation = 'admin' AND (date_latest IS NULL OR date_latest >= date('now'))
- GROUP BY place_id;
+SELECT place_id, parent_id FROM (
+    SELECT pp.place_id, pp.parent_id,
+           ROW_NUMBER() OVER (PARTITION BY pp.place_id ORDER BY
+               CASE p.precision WHEN 'site' THEN 0 WHEN 'neighbourhood' THEN 1 WHEN 'locality' THEN 2
+                    WHEN 'region' THEN 3 WHEN 'country' THEN 4 ELSE 5 END,
+               pp.date_earliest DESC, pp.parent_id) AS n
+      FROM place_parent pp JOIN place p ON p.id = pp.parent_id
+     WHERE pp.relation = 'admin' AND (pp.date_latest IS NULL OR pp.date_latest >= date('now'))
+) WHERE n = 1;
 
 -- Facts to draw: accepted or disputed, with a point (own coordinates or the nearest
 -- ancestor's; coord_from_ancestor > 0 means the point is borrowed) and a radius.
