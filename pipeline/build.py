@@ -128,6 +128,11 @@ class Builder:
     def add_fact(self, kind, sid, role, place, date, origin, source, locator="", quote=None,
                  stance="supports", status=None, note=None):
         """Add a claim, or attach the source to an existing compatible claim."""
+        if date and not edtf.valid(date):
+            self.warnings.append(f"{sid} {role}: unusable date {date!r} dropped")
+            date = None
+            if not place:
+                return {"notes": []}
         fid = fact_id(kind, sid, role, place, date)
         if fid not in self.facts:
             # a claim missing its date (or place) joins an existing claim that has it
@@ -427,6 +432,8 @@ class Builder:
         for (pid, par, rel), (d, s) in self.parents.items():
             if par not in self.places:
                 continue
+            if d and not edtf.valid(d):
+                d = None
             lo, hi = edtf.bounds(d) if d else (None, None)
             db.execute("INSERT INTO place_parent VALUES (?,?,?,?,?,?,?)", (pid, par, rel, d, lo, hi, s))
         for a in self.artists.values():

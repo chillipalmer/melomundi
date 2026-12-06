@@ -109,8 +109,10 @@ def from_wikidata(t: str | None, precision: int) -> str | None:
 
 def year_interval(start: str | None, end: str | None) -> str | None:
     """Two Wikidata qualifier timestamps (precision unknown) -> a year interval, conservatively."""
-    a = start[:5].lstrip("+")[:4] if start else None
-    b = end[:5].lstrip("+")[:4] if end else None
+    def year(t):
+        m = re.match(r"\+?(\d{4})-", t or "")     # BCE dates and odd values are dropped
+        return m.group(1) if m else None
+    a, b = year(start), year(end)
     if not a and not b:
         return None
     if a and b:

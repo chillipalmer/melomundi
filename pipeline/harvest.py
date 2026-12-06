@@ -629,8 +629,8 @@ class Harvest:
         p["label"] = p["label"] or val(r, "label")
         if p["lat"] is None and val(r, "lat"):
             p["lat"], p["lon"] = float(val(r, "lat")), float(val(r, "lon"))
-        p["inception"] = p["inception"] or (val(r, "inc") or "")[:5].lstrip("+")[:4] or None
-        p["dissolved"] = p["dissolved"] or (val(r, "dis") or "")[:5].lstrip("+")[:4] or None
+        p["inception"] = p["inception"] or _year(val(r, "inc"))
+        p["dissolved"] = p["dissolved"] or _year(val(r, "dis"))
 
     def _place_parent(self, r):
         p = self.places[val(r, "p")]
@@ -667,6 +667,11 @@ def _width(e: str) -> float:
     if not lo or not hi:
         return float("inf")
     return (datetime.fromisoformat(hi) - datetime.fromisoformat(lo)).days
+
+
+def _year(t):
+    m = re.match(r"\+?(\d{4})-", t or "")     # four-digit CE years only
+    return m.group(1) if m else None
 
 
 def _f(x):
