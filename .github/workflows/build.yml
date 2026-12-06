@@ -36,7 +36,7 @@ jobs:
           import json, os
           keys = [g["key"] for g in json.load(open("pipeline/genres.json"))]
           sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
-          print("genres=" + json.dumps([k for k in keys if not sel or k in sel] + ["@curation"]))
+          print("genres=" + json.dumps([k for k in keys if not sel or k in sel] + ["@curation", "@organisations"]))
           EOF
 
   harvest:
@@ -96,7 +96,7 @@ jobs:
         if: always()
         run: |
           mkdir -p /tmp/res/harvests
-          cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/connections.geojson output/melomundi.sqlite /tmp/res/ 2>/dev/null || true
+          cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/connections.geojson output/organisations.geojson output/melomundi.sqlite /tmp/res/ 2>/dev/null || true
           find harvests -name 'harvest_*.pkl' -exec cp {} /tmp/res/harvests/ \;
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

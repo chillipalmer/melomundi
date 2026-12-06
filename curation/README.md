@@ -10,6 +10,8 @@ curation/
   artists/<name>.toml   one file per artist: extra facts, rejections, names, ids
   places/<name>.toml    one file per place: new places (a bar, a demolished square) or
                         corrections to Wikidata places (precision, coordinates, parents)
+  organisations/<name>.toml  one file per organisation: escola de samba, gharana,
+                        academy, radio station, record label, orchestra, club
 ```
 
 Start from `artists/_template.toml` and `places/_template.toml` (files starting with `_`
@@ -70,6 +72,30 @@ influence and membership statements are harvested automatically, and people they
 to outside the genre lists are fetched as well (one step out). A curated connection that
 matches a harvested one merges with it, filling in place and date. Wrong ones can be
 rejected with `[[reject_connection]]` (type, artist, reason).
+
+## Organisations and affiliations
+
+An organisation has its own facts (`formed`, `based`, `dissolved`, each with a place
+and/or date) and links to other organisations (`part_of`, `successor_of`, `split_from`).
+See `organisations/_template.toml`. Artists link to organisations from their own file:
+
+```toml
+[[affiliation]]
+organisation = "wd:Q…"             # or "mm:…" with a file in organisations/
+role = "composer"
+date = "1935/1950"
+sources = [{ ref = "my-book", locator = "p. 80" }]
+```
+
+Roles: `member`, `founder`, `director`, `president`, `composer`, `puxador`,
+`mestre_de_bateria`, `passista`, `belongs_to` (gharana), `studied_at`, `taught_at`,
+`employee`, `performer`, `signed_to`, `associated`, `other`.
+
+From Wikidata, every escola de samba and gharana is harvested with the people linked to
+them, plus the academies, radio stations, record labels, orchestras and clubs that
+harvested artists are linked to ("member of", "educated at", "employer", "record label",
+"affiliation"). Political parties, companies and honorary academies are ignored. Wrong
+affiliations can be rejected with `[[reject_affiliation]]` (organisation, role, reason).
 
 ## Rejecting a claim
 
