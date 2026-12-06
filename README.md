@@ -6,23 +6,30 @@ or the building.
 
 ## Layout
 
-- `schema/melomundi.sql` — core data model. Every geographic claim is a dated, sourced
-  `located_fact`; every place carries a precision level (site / neighbourhood / locality /
-  region / country) and sits in a time-aware place hierarchy.
-- `pilot/` — multi-genre pilot harvest from Wikidata and MusicBrainz, measuring how much
-  sub-city detail the open data actually holds.
-  - `genres.json` — genres in the pilot
-  - `pilot.py` — harvester, loader and coverage report (standard library only)
-  - `test_pilot.py` — offline tests (`python pilot/test_pilot.py`)
+- `schema/melomundi.sql` — the data model. Stable text ids (`wd:Q…`, `mm:…`); every
+  claim is a `fact` (subject, role, place, EDTF date) with any number of sources and a
+  status (accepted / disputed / rejected); places have a precision level, a radius and a
+  dated position in the administrative hierarchy.
+- `curation/` — permanent hand-made data (see `curation/README.md`).
+- `pipeline/` — builds the database:
+  - `harvest.py` — disposable harvest from Wikidata (+ optional MusicBrainz sample), per genre
+  - `build.py` — merges harvests and curation into `melomundi.sqlite`, writes the coverage report
+  - `curation.py` — loads and checks curation files (`python pipeline/curation.py check`)
+  - `edtf.py` — date parsing; `genres.json` — genres to harvest; `tests/` — offline tests
 
-## Running the pilot
+## Running
 
-GitHub: Actions → *Melomundi pilot harvest* → Run workflow, or push to a `pilot/**` branch.
-The run uploads `pilot-output` (SQLite database, `coverage.md`, `place_classes.csv`,
-`located_facts.geojson`) and shows the report in the run summary.
+GitHub: Actions → *Melomundi build* → Run workflow; or push to `main` or a `pilot/**`
+branch. One job per genre, one for the Wikidata items curation refers to, then a build
+job. Results (database, `coverage.md`, `place_classes.csv`, `located_facts.geojson`) are
+published to the `pilot-results` branch.
 
-Locally: `python pilot/pilot.py` (Python 3.10+, internet access). Options via environment
-variables are documented at the top of `pilot.py`.
+Locally (Python 3.11+, internet access):
+```
+PILOT_GENRES=choro python pipeline/harvest.py
+PILOT_GENRES=@curation python pipeline/harvest.py
+python pipeline/build.py
+```
 
 ## Data sources
 

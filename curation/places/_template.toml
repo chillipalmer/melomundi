@@ -1,0 +1,29 @@
+# Copy to curation/places/<name>.toml and edit. Files starting with "_" are ignored.
+#
+# Two uses:
+#  1. A place that is not in Wikidata (a demolished square, a bar, a recording studio):
+#     place = "mm:<slug>" with name, precision and ideally lat/lon.
+#  2. Corrections to a Wikidata place: place = "wd:Q…" with only the fields to change
+#     (precision, lat/lon, radius_m, extra parents or names).
+
+place = "mm:<slug>"
+name = "<name>"
+precision = "site"            # site | neighbourhood | locality | region | country
+lat = 0.0                     # decimal degrees, WGS84
+lon = 0.0
+radius_m = 100                # rough extent, used to draw the uncertainty circle
+exists = "<edtf>"             # e.g. "1846/1942" for something built in 1846, gone in 1942
+note = "<free text>"
+sources = [{ ref = "<source key>", locator = "<where>" }]
+
+# Historical or other-language names:
+# names = [
+#   { name = "<old name>", lang = "pt", date = "1846/1890" },
+# ]
+
+# Where it sits, optionally over time. relation: admin (inside this unit) | country
+[[parent]]
+place = "wd:Q<number>"
+relation = "admin"
+# date = "<edtf interval>"
+# sources = [{ ref = "<source key>" }]
