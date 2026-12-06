@@ -232,6 +232,7 @@ class UnitTests(unittest.TestCase):
         self.assertEqual(edtf.from_wikidata("+1895-00-00T00:00:00Z", 8), "189X")
         self.assertEqual(edtf.year_interval("1960-01-01T00:00:00Z", "1975-03-15T00:00:00Z"), "1960/1975")
         self.assertFalse(edtf.valid("1930/1920"))
+        self.assertEqual(edtf.year_interval("-0020-01-01T00:00:00Z", "1500-01-01T00:00:00Z"), "../1500")
 
     def test_curation_validation(self):
         with tempfile.TemporaryDirectory() as d:
