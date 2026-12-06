@@ -69,6 +69,9 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.works.extend(h.works)
         m.work_counts.update(h.work_counts)
         m.mb.update(h.mb)
+        for k, o in getattr(h, "orgs", {}).items():
+            if k not in m.orgs or (o["detailed"] and not m.orgs[k]["detailed"]):
+                m.orgs[k] = o
         for k, ar in h.mb_areas.items():
             if k not in m.mb_areas or ar.get("resolved"):
                 m.mb_areas[k] = ar
@@ -97,6 +100,74 @@ def fact_id(kind, sid, role, place, date):
     return "f:" + hashlib.sha1(key.encode()).hexdigest()[:16]
 
 
+class EdgeStore:
+    """Claims that link two entities: connections (artist-artist), affiliations
+    (artist-organisation) and organisation links. Same mechanics as facts: hashed stable
+    ids, many sources, accepted/disputed/rejected. A claim merges into a compatible one
+    (same type and ends; place and date equal, or missing on one side and then filled)."""
+
+    def __init__(self, prefix, symmetric=()):
+        self.prefix, self.symmetric = prefix, set(symmetric)
+        self.items, self.sources, self.by_key = {}, {}, defaultdict(list)
+
+    def order(self, t, frm, to):
+        return (to, frm) if t in self.symmetric and to < frm else (frm, to)
+
+    def add(self, t, frm, to, place, date, origin, source, locator="", quote=None,
+            stance="supports", status=None, note=None):
+        frm, to = self.order(t, frm, to)
+        if date and not edtf.valid(date):
+            date = None
+        c = None
+        for x in self.by_key.get((t, frm, to), ()):
+            if x["status"] == "rejected" and stance == "supports":
+                continue
+            if (not place or not x["place"] or place == x["place"]) and \
+               (not date or not x["date"] or date == x["date"]):
+                c = x
+                break
+        if c is None:
+            cid = self.prefix + hashlib.sha1(f"{t}|{frm}|{to}|{place or ''}|{date or ''}".encode()).hexdigest()[:16]
+            c = self.items[cid] = {"id": cid, "type": t, "from": frm, "to": to, "place": None, "date": None,
+                                   "status": "accepted", "origin": origin, "notes": []}
+            self.by_key[(t, frm, to)].append(c)
+        elif c["origin"] != origin:
+            c["origin"] = "both"
+        c["place"] = c["place"] or place
+        c["date"] = c["date"] or date
+        if status:
+            c["status"] = status
+        if note:
+            c["notes"].append(note)
+        self.sources[(c["id"], source, locator or "")] = (quote, stance)
+        return c
+
+    def reject(self, t, frm, to, reason, refuting, fallback_source):
+        """refuting: list of (source_id, locator, quote)."""
+        frm, to = self.order(t, frm, to)
+        matched = list(self.by_key.get((t, frm, to), ()))
+        if not matched:   # record the circulating claim anyway, as rejected
+            sid, loc, _ = refuting[0] if refuting else (fallback_source, "", None)
+            matched = [self.add(t, frm, to, None, None, "curated", sid, loc, stance="refutes")]
+        for c in matched:
+            c["status"] = "rejected"
+            c["notes"].append("Rejected: " + reason)
+            for sid, loc, quote in refuting:
+                self.sources[(c["id"], sid, loc or "")] = (quote, "refutes")
+
+    def write(self, db, table, places, warnings):
+        for c in self.items.values():
+            if c["place"] and c["place"] not in places:
+                warnings.append(f"{table} {c['id']} refers to unknown place {c['place']}; place dropped")
+                c["place"] = None
+            lo, hi = edtf.bounds(c["date"]) if c["date"] else (None, None)
+            db.execute(f"INSERT INTO {table} VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                       (c["id"], c["type"], c["from"], c["to"], c["place"], c["date"], lo, hi, c["status"],
+                        c["origin"], "; ".join(c["notes"]) or None))
+        for (cid, sid, loc), (quote, stance) in self.sources.items():
+            db.execute(f"INSERT OR REPLACE INTO {table}_source VALUES (?,?,?,?,?)", (cid, sid, loc, quote, stance))
+
+
 class Builder:
     def __init__(self, path):
         if os.path.exists(path):
@@ -115,9 +186,10 @@ class Builder:
         self.artists = {}      # id -> row dict
         self.facts = {}        # id -> dict
         self.fact_sources = {} # (fact, source, locator) -> (quote, stance)
-        self.connections = {}  # id -> dict
-        self.conn_sources = {} # (connection, source, locator) -> (quote, stance)
-        self.conns_by_pair = defaultdict(list)
+        self.conn = EdgeStore("c:", ("played_with", "collaborated", "related"))
+        self.affil = EdgeStore("a:")
+        self.orglinks = EdgeStore("l:")
+        self.orgs = {}         # id -> row dict
         self.warnings = []
 
     # ---------------------------------------------------------------- helpers
@@ -164,40 +236,6 @@ class Builder:
         return f
 
     # ---------------------------------------------------------------- build
-    SYMMETRIC = ("played_with", "collaborated", "related")
-
-    def add_connection(self, ctype, frm, to, place, date, origin, source, locator="", quote=None,
-                       stance="supports", status=None, note=None):
-        """Add a connection, or merge it into a compatible one (same type and ends; place and
-        date equal or missing on one side, in which case the gap is filled)."""
-        if ctype in self.SYMMETRIC and to < frm:
-            frm, to = to, frm
-        if date and not edtf.valid(date):
-            date = None
-        c = None
-        for x in self.conns_by_pair.get((ctype, frm, to), ()):
-            if x["status"] == "rejected" and stance == "supports":
-                continue
-            if (not place or not x["place"] or place == x["place"]) and \
-               (not date or not x["date"] or date == x["date"]):
-                c = x
-                break
-        if c is None:
-            cid = "c:" + hashlib.sha1(f"{ctype}|{frm}|{to}|{place or ''}|{date or ''}".encode()).hexdigest()[:16]
-            c = self.connections[cid] = {"id": cid, "type": ctype, "from": frm, "to": to, "place": None,
-                                         "date": None, "status": "accepted", "origin": origin, "notes": []}
-            self.conns_by_pair[(ctype, frm, to)].append(c)
-        elif c["origin"] != origin:
-            c["origin"] = "both"
-        c["place"] = c["place"] or place
-        c["date"] = c["date"] or date
-        if status:
-            c["status"] = status
-        if note:
-            c["notes"].append(note)
-        self.conn_sources[(c["id"], source, locator or "")] = (quote, stance)
-        return c
-
     WD_CONNECTION = {  # property -> (type, direction): out = item -> value, in = value -> item
         "P527": ("member_of", "in"), "P463": ("member_of", "out"),
         "P1066": ("taught", "in"), "P802": ("taught", "out"), "P737": ("influenced", "in"),
@@ -213,9 +251,8 @@ class Builder:
                     if other not in self.artists or other == aid:
                         continue
                     frm, to = (aid, other) if direction == "out" else (other, aid)
-                    self.add_connection(ctype, frm, to, None,
-                                        edtf.year_interval(s["start"] or s["pit"], s["end"]),
-                                        "harvest", self.wd_source(a["q"]), prop)
+                    self.conn.add(ctype, frm, to, None, edtf.year_interval(s["start"] or s["pit"], s["end"]),
+                                  "harvest", self.wd_source(a["q"]), prop)
         for aid, ca in cur.artists.items():
             for cn in ca.get("connection", []):
                 ctype, direction = curation.CONNECTION_TYPES[cn["type"]]
@@ -225,34 +262,157 @@ class Builder:
                     continue
                 frm, to = (aid, other) if direction in ("out", "sym") else (other, aid)
                 for i, ref in enumerate(cn["sources"]):
-                    self.add_connection(ctype, frm, to, cn.get("place"), cn.get("date"), "curated",
-                                        self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
-                                        status="disputed" if cn.get("status") == "disputed" else None,
-                                        note=cn.get("note") if i == 0 else None)
+                    self.conn.add(ctype, frm, to, cn.get("place"), cn.get("date"), "curated",
+                                  self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                  status="disputed" if cn.get("status") == "disputed" else None,
+                                  note=cn.get("note") if i == 0 else None)
             for r in ca.get("reject_connection", []):
                 ctype, direction = curation.CONNECTION_TYPES[r["type"]]
+                if r["artist"] not in self.artists:
+                    continue
                 frm, to = (aid, r["artist"]) if direction in ("out", "sym") else (r["artist"], aid)
-                if ctype in self.SYMMETRIC and to < frm:
-                    frm, to = to, frm
-                matched = [c for c in self.conns_by_pair.get((ctype, frm, to), ())]
-                if not matched and r["artist"] in self.artists:
-                    srcs = r.get("sources") or []
-                    sid = self._curated_source(srcs[0]) if srcs else self.source("manual", "manual", "Melomundi curation")
-                    matched = [self.add_connection(ctype, frm, to, None, None, "curated", sid, stance="refutes")]
-                for c in matched:
-                    c["status"] = "rejected"
-                    c["notes"].append("Rejected: " + r["reason"])
-                    for ref in r.get("sources") or []:
-                        self.conn_sources[(c["id"], self._curated_source(ref), ref.get("locator", ""))] = \
-                            (ref.get("quote"), "refutes")
+                self.conn.reject(ctype, frm, to, r["reason"], self._refuting(r), self._manual())
+
+    def _refuting(self, r):
+        return [(self._curated_source(ref), ref.get("locator", ""), ref.get("quote")) for ref in r.get("sources") or []]
+
+    def _manual(self):
+        return self.source("manual", "manual", "Melomundi curation")
+
+    # ---------------------------------------------------------------- organisations
+    def _organisations(self, h, cur):
+        for q, o in h.orgs.items():
+            oid = "wd:" + q
+            names = sorted(o["names"], key=lambda n: (n[2] != "label", n[1] != "en", n[0] or ""))
+            name = next((n[0] for n in names if n[2] == "label" and n[1] == "en"),
+                        next((n[0] for n in names if n[2] == "label"), q))
+            src = self.wd_source(q)
+            self.orgs[oid] = {"id": oid, "type": o["type"], "name": name, "note": None, "q": q,
+                              "names": {(n, l, None, src) for n, l, _ in names},
+                              "ids": {(auth, v) for auth, vs in o["ids"].items() for v in vs}}
+            # the organisation's own site (quadra, studio, campus) when Wikidata gives coordinates
+            if o["lat"] is not None and oid not in self.places:
+                self.places[oid] = {"id": oid, "name": name, "precision": "site", "origin": "source",
+                                    "class": "organisation site", "lat": o["lat"], "lon": o["lon"],
+                                    "radius": DEFAULT_RADIUS_M["site"], "exists": None, "src": src, "names": set()}
+                for s_ in o["stmts"].get("P131", []):
+                    self.parents[(oid, "wd:" + s_["v"], "admin")] = (None, src)
+                for s_ in o["stmts"].get("P17", []):
+                    self.parents[(oid, "wd:" + s_["v"], "country")] = (None, src)
+        for oid, co in cur.organisations.items():
+            row = self.orgs.get(oid)
+            if row is None:
+                if oid.startswith("wd:"):
+                    self.warnings.append(f"{co['_file']}: {oid} was not harvested; created from the file alone")
+                row = self.orgs[oid] = {"id": oid, "type": co.get("type", "other"), "name": co.get("name") or oid,
+                                        "note": None, "q": None, "names": set(), "ids": set()}
+            for k in ("type", "name", "note"):
+                if co.get(k):
+                    row[k] = co[k]
+            for n in co.get("names", []):
+                row["names"].add((n["name"], n.get("lang"), n.get("date"), None))
+            for auth, v in (co.get("ids") or {}).items():
+                row["ids"].add((auth, str(v)))
+
+    AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
+
+    def _affiliation_role(self, prop, otype):
+        if prop == "P108" and otype == "academy":
+            return "taught_at"
+        if prop in self.AFFIL_ROLE:
+            return self.AFFIL_ROLE[prop]
+        return "belongs_to" if otype == "gharana" else "member"
+
+    def _organisation_claims(self, h, cur):
+        # facts about organisations
+        for oid, row in self.orgs.items():
+            q = row["q"]
+            if not q:
+                continue
+            o = h.orgs[q]
+            src = self.wd_source(q)
+            formed = [s_["v"] for s_ in o["stmts"].get("P740", [])]
+            if not formed and o["type"] == "gharana":            # a gharana is located in its town of origin
+                formed = [s_["v"] for s_ in o["stmts"].get("P131", [])]
+            for v in formed:
+                pid = self.place_ref(v)
+                if pid:
+                    self.add_fact("organisation", oid, "formed", pid, o["dates"].get("P571"), "harvest", src, "P740")
+            if o["dates"].get("P571") and not formed:
+                self.add_fact("organisation", oid, "formed", None, o["dates"]["P571"], "harvest", src, "P571")
+            if o["dates"].get("P576"):
+                self.add_fact("organisation", oid, "dissolved", None, o["dates"]["P576"], "harvest", src, "P576")
+            based = [(s_["v"], edtf.year_interval(s_["start"] or s_["pit"], s_["end"]), "P159")
+                     for s_ in o["stmts"].get("P159", [])]
+            if oid in self.places:
+                based.append((oid, None, "P625"))
+            if not based and o["type"] != "gharana":
+                based = [(s_["v"], None, "P131") for s_ in o["stmts"].get("P131", [])]
+            for v, d, prop in based:
+                pid = self.place_ref(v)
+                if pid:
+                    self.add_fact("organisation", oid, "based", pid, d, "harvest", src, prop)
+            # people the organisation names (founders, members, significant people)
+            for prop, role in (("P112", "founder"), ("P527", None), ("P3342", "associated")):
+                for s_ in o["stmts"].get(prop, []):
+                    aid = "wd:" + s_["v"]
+                    if aid in self.artists:
+                        self.affil.add(role or self._affiliation_role(prop, row["type"]), aid, oid, None,
+                                       edtf.year_interval(s_["start"] or s_["pit"], s_["end"]), "harvest", src, prop)
+            for prop, t in (("P749", "part_of"), ("P1365", "successor_of")):
+                for s_ in o["stmts"].get(prop, []):
+                    other = "wd:" + s_["v"]
+                    if other in self.orgs and other != oid:
+                        self.orglinks.add(t, oid, other, None,
+                                          edtf.year_interval(s_["start"] or s_["pit"], s_["end"]), "harvest", src, prop)
+        # artists' own statements
+        for aid, a in self.artists.items():
+            if not a["q"]:
+                continue
+            for prop in ("P463", "P69", "P108", "P264", "P1416", "P135"):
+                for s_ in a["stmts"].get(prop, []):
+                    oid = "wd:" + s_["v"]
+                    if oid not in self.orgs:
+                        continue
+                    self.affil.add(self._affiliation_role(prop, self.orgs[oid]["type"]), aid, oid, None,
+                                   edtf.year_interval(s_["start"] or s_["pit"], s_["end"]),
+                                   "harvest", self.wd_source(a["q"]), prop)
+        # curation
+        for oid, co in cur.organisations.items():
+            for f in co.get("fact", []):
+                for ref in f["sources"]:
+                    self.add_fact("organisation", oid, f["role"], f.get("place"), f.get("date"), "curated",
+                                  self._curated_source(ref), ref.get("locator", ""), ref.get("quote"))
+            for ln in co.get("link", []):
+                if ln["organisation"] not in self.orgs:
+                    self.warnings.append(f"{co['_file']}: link to {ln['organisation']}, which was not harvested; skipped")
+                    continue
+                for ref in ln["sources"]:
+                    self.orglinks.add(ln["type"], oid, ln["organisation"], None, ln.get("date"), "curated",
+                                      self._curated_source(ref), ref.get("locator", ""), ref.get("quote"))
+        for aid, ca in cur.artists.items():
+            for af in ca.get("affiliation", []):
+                if af["organisation"] not in self.orgs:
+                    self.warnings.append(f"{ca['_file']}: affiliation with {af['organisation']}, which was not harvested; skipped")
+                    continue
+                for i, ref in enumerate(af["sources"]):
+                    self.affil.add(af["role"], aid, af["organisation"], af.get("place"), af.get("date"), "curated",
+                                   self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                   status="disputed" if af.get("status") == "disputed" else None,
+                                   note=af.get("note") if i == 0 else None)
+            for r in ca.get("reject_affiliation", []):
+                if r["organisation"] in self.orgs:
+                    self.affil.reject(r["role"], aid, r["organisation"], r["reason"], self._refuting(r), self._manual())
 
     def build(self, h: Harvest, cur: curation.Curation):
         self.cur = cur
         self.facts_by_subject = defaultdict(list)
         self._places(h, cur)
         self._vocab_and_artists(h, cur)
+        self._organisations(h, cur)
         self._harvest_facts(h)
         self._curated(cur)
+        self._organisation_claims(h, cur)
         self._dispute()
         self._connections(cur)
         self._write()
@@ -564,16 +724,20 @@ class Builder:
             db.execute("""INSERT INTO fact VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
                        (f["id"], f["kind"], f["sid"], f["role"], f["place"], f["date"], f["lo"], f["hi"],
                         f["status"], f["origin"], "; ".join(f["notes"]) or None))
-        for c in self.connections.values():
-            if c["place"] and c["place"] not in self.places:
-                self.warnings.append(f"connection {c['id']} refers to unknown place {c['place']}; place dropped")
-                c["place"] = None
-            lo, hi = edtf.bounds(c["date"]) if c["date"] else (None, None)
-            db.execute("INSERT INTO connection VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-                       (c["id"], c["type"], c["from"], c["to"], c["place"], c["date"], lo, hi, c["status"],
-                        c["origin"], "; ".join(c["notes"]) or None))
-        for (cid, sid, loc), (quote, stance) in self.conn_sources.items():
-            db.execute("INSERT OR REPLACE INTO connection_source VALUES (?,?,?,?,?)", (cid, sid, loc, quote, stance))
+        for o in self.orgs.values():
+            db.execute("INSERT INTO organisation VALUES (?,?,?,?)", (o["id"], o["type"], o["name"], o["note"]))
+            for n, l, d, src in o["names"]:
+                if n:
+                    db.execute("INSERT OR IGNORE INTO organisation_name VALUES (?,?,?,?,?)", (o["id"], n, l, d, src))
+            if o["q"]:
+                db.execute("INSERT OR IGNORE INTO external_id VALUES ('organisation',?,?,?)", (o["id"], "wikidata", o["q"]))
+            for auth, v in o["ids"]:
+                if auth.startswith("commons_"):
+                    v = urllib.parse.unquote(v.rsplit("/", 1)[-1])
+                db.execute("INSERT OR IGNORE INTO external_id VALUES ('organisation',?,?,?)", (o["id"], auth, v))
+        self.conn.write(db, "connection", self.places, self.warnings)
+        self.affil.write(db, "affiliation", self.places, self.warnings)
+        self.orglinks.write(db, "organisation_link", self.places, self.warnings)
         for (fid, sid, loc), (quote, stance) in self.fact_sources.items():
             db.execute("INSERT OR REPLACE INTO fact_source VALUES (?,?,?,?,?)", (fid, sid, loc, quote, stance))
 
@@ -730,6 +894,39 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
         if sample:
             L += ["", "Sample (taught):", "", "| from | type | to | date |", "|---|---|---|---|"]
             L += ["| " + " | ".join(r) + " |" for r in sample]
+    ot = q("""SELECT o.type, COUNT(*),
+                     SUM(EXISTS (SELECT 1 FROM organisation_anchor a WHERE a.organisation_id = o.id)),
+                     SUM(EXISTS (SELECT 1 FROM organisation_anchor a WHERE a.organisation_id = o.id
+                                 AND a.precision IN ('site','neighbourhood'))),
+                     SUM(EXISTS (SELECT 1 FROM fact f WHERE f.subject_kind='organisation' AND f.subject_id=o.id
+                                 AND f.role='formed' AND f.date_edtf IS NOT NULL)),
+                     (SELECT COUNT(*) FROM affiliation af JOIN organisation o2 ON o2.id = af.organisation_id
+                       WHERE o2.type = o.type AND af.status != 'rejected'),
+                     (SELECT COUNT(DISTINCT af.artist_id) FROM affiliation af JOIN organisation o2 ON o2.id = af.organisation_id
+                       WHERE o2.type = o.type AND af.status != 'rejected')
+              FROM organisation o GROUP BY o.type ORDER BY 2 DESC""")
+    if ot:
+        L += ["\n## Organisations\n",
+              "| type | organisations | with a map point | point at site/neighbourhood | founding date | affiliations | artists affiliated |",
+              "|---|---:|---:|---:|---:|---:|---:|"]
+        L += ["| " + " | ".join(str(x or 0) for x in r) + " |" for r in ot]
+        roles = q("SELECT role, COUNT(*) FROM affiliation WHERE status != 'rejected' GROUP BY 1 ORDER BY 2 DESC")
+        L += ["", "Affiliation roles: " + ", ".join(f"{r} {n}" for r, n in roles) + "."]
+        aff = per_genre("""SELECT g.genre_key, COUNT(DISTINCT g.artist_id) FROM pilot_genre_artist g
+                           JOIN affiliation af ON af.artist_id = g.artist_id AND af.status != 'rejected' GROUP BY 1""")
+        L += ["", "| genre | n | with ≥1 affiliation |", "|---|---:|---:|"]
+        L += [f"| {key} | {tot.get(key, 0)} | {pct(aff.get(key), tot.get(key, 0))} |" for key, *_ in gen]
+        for t, title in (("samba_school", "Escolas de samba"), ("gharana", "Gharanas")):
+            rows = q("""SELECT o.name, COALESCE(a.place_name, ''), COALESCE(a.precision, ''),
+                               COALESCE((SELECT date_edtf FROM fact WHERE subject_kind='organisation' AND subject_id=o.id
+                                         AND role='formed' AND date_edtf IS NOT NULL LIMIT 1), ''),
+                               (SELECT COUNT(DISTINCT artist_id) FROM affiliation WHERE organisation_id=o.id AND status!='rejected') n
+                        FROM organisation o LEFT JOIN organisation_anchor a ON a.organisation_id = o.id
+                        WHERE o.type = ? ORDER BY n DESC, o.name LIMIT 20""", t)
+            if rows:
+                L += ["", f"{title} (top 20 by linked artists):", "",
+                      "| name | map point | precision | founded | artists |", "|---|---|---|---|---:|"]
+                L += ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
     if b.warnings or h.errors:
         L.append("\n## Warnings and errors\n")
         L += [f"- {w}" for w in (b.warnings + h.errors)[:60]]
@@ -774,6 +971,29 @@ def write_extras(db, out):
                                      "status": st}})
     with open(os.path.join(out, "connections.geojson"), "w", encoding="utf-8") as fh:
         json.dump({"type": "FeatureCollection", "features": lines}, fh, ensure_ascii=False)
+    orgs = []
+    for r in db.execute("""SELECT o.id, o.type, o.name, a.role, a.place_name, a.precision, a.lat, a.lon
+                           FROM organisation o JOIN organisation_anchor a ON a.organisation_id = o.id ORDER BY o.id"""):
+        oid, t, name, role, pn, prec, lat, lon = r
+        orgs.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [lon, lat]},
+                     "properties": {"organisation": oid, "name": name, "org_type": t, "point_is": role,
+                                    "place": pn, "precision": prec}})
+    for r in db.execute("""SELECT id, role, artist_id, artist_name, organisation_id, organisation_name,
+                                  organisation_type, date_edtf, status, place_lat, place_lon,
+                                  artist_lat, artist_lon, org_lat, org_lon FROM affiliation_map ORDER BY id"""):
+        (aid_, role, a, an, o, on, ot_, d, st, plat, plon, alat, alon, olat, olon) = r
+        if plat is not None:
+            geom = {"type": "Point", "coordinates": [plon, plat]}
+        elif alat is not None and olat is not None:
+            geom = {"type": "LineString", "coordinates": [[alon, alat], [olon, olat]]}
+        else:
+            continue
+        orgs.append({"type": "Feature", "geometry": geom,
+                     "properties": {"affiliation": aid_, "role": role, "artist": an, "artist_id": a,
+                                    "organisation": on, "organisation_id": o, "org_type": ot_,
+                                    "date": d, "status": st}})
+    with open(os.path.join(out, "organisations.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": orgs}, fh, ensure_ascii=False)
     with open(os.path.join(out, "located_facts.geojson"), "w", encoding="utf-8") as fh:
         json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
 

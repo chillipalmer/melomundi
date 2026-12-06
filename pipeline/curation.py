@@ -7,6 +7,7 @@ Layout
   curation/sources.toml        bibliography: one table per source key
   curation/artists/*.toml      one file per artist (Wikidata 'wd:Q…' or new 'mm:…')
   curation/places/*.toml       one file per place (new 'mm:…' place, or overrides for 'wd:Q…')
+  curation/organisations/*.toml one file per organisation (escola de samba, gharana, academy…)
 Files whose name starts with '_' are templates and are ignored.
 """
 from __future__ import annotations
@@ -37,6 +38,12 @@ CONNECTION_TYPES = {
     "played_with": ("played_with", "sym"), "collaborated": ("collaborated", "sym"),
     "related": ("related", "sym"),
 }
+ORG_TYPES = {"samba_school", "gharana", "academy", "radio_station", "record_label", "orchestra", "club", "other"}
+ORG_ROLES = {"formed", "dissolved", "based"}
+AFFILIATION_ROLES = {"member", "founder", "director", "president", "composer", "puxador", "mestre_de_bateria",
+                     "passista", "belongs_to", "studied_at", "taught_at", "employee", "performer", "signed_to",
+                     "associated", "other"}
+ORG_LINK_TYPES = {"part_of", "successor_of", "split_from"}
 NAME_TYPES = {"primary", "alias", "pseudonym", "nickname", "native", "legal", "sort"}
 
 
@@ -45,28 +52,42 @@ class Curation:
     sources: dict = field(default_factory=dict)     # key -> {kind, citation, note}
     artists: dict = field(default_factory=dict)     # id -> parsed file
     places: dict = field(default_factory=dict)      # id -> parsed file
+    organisations: dict = field(default_factory=dict)  # id -> parsed file
     errors: list = field(default_factory=list)      # "path: message"
     files: int = 0
 
-    def wikidata_refs(self) -> tuple[set, set]:
-        """Wikidata artist and place QIDs (without 'wd:') that curation refers to."""
-        artists, places = set(), set()
+    def wikidata_refs(self) -> tuple[set, set, set]:
+        """Wikidata artist, place and organisation QIDs (without 'wd:') that curation refers to."""
+        artists, places, orgs = set(), set(), set()
+        wd = lambda x: isinstance(x, str) and x.startswith("wd:")
         for aid, a in self.artists.items():
-            if aid.startswith("wd:"):
+            if wd(aid):
                 artists.add(aid[3:])
-            for f in a.get("fact", []) + a.get("reject", []) + a.get("connection", []):
-                if str(f.get("place", "")).startswith("wd:"):
+            for f in a.get("fact", []) + a.get("reject", []) + a.get("connection", []) + a.get("affiliation", []):
+                if wd(f.get("place")):
                     places.add(f["place"][3:])
             for c in a.get("connection", []) + a.get("reject_connection", []):
-                if str(c.get("artist", "")).startswith("wd:"):
+                if wd(c.get("artist")):
                     artists.add(c["artist"][3:])
+            for af in a.get("affiliation", []) + a.get("reject_affiliation", []):
+                if wd(af.get("organisation")):
+                    orgs.add(af["organisation"][3:])
         for pid, p in self.places.items():
-            if pid.startswith("wd:"):
+            if wd(pid):
                 places.add(pid[3:])
             for par in p.get("parent", []):
-                if str(par.get("place", "")).startswith("wd:"):
+                if wd(par.get("place")):
                     places.add(par["place"][3:])
-        return artists, places
+        for oid, o in self.organisations.items():
+            if wd(oid):
+                orgs.add(oid[3:])
+            for f in o.get("fact", []):
+                if wd(f.get("place")):
+                    places.add(f["place"][3:])
+            for ln in o.get("link", []):
+                if wd(ln.get("organisation")):
+                    orgs.add(ln["organisation"][3:])
+        return artists, places, orgs
 
 
 def _toml_files(d):
@@ -162,6 +183,43 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
         p["_file"] = rel(path)
         c.places[pid] = p
 
+    for path in _toml_files(os.path.join(cdir, "organisations")):
+        o = read(path)
+        if o is None:
+            continue
+        oid = o.get("organisation")
+        if not check_id(path, "organisation", oid) or oid.startswith("mb:"):
+            continue
+        if oid in c.organisations:
+            err(path, f"organisation {oid} is defined in two files")
+        if oid.startswith("mm:") and not (o.get("name") and o.get("type")):
+            err(path, f"new organisation {oid} needs 'name' and 'type'")
+        if o.get("type") and o["type"] not in ORG_TYPES:
+            err(path, f"type must be one of {sorted(ORG_TYPES)}")
+        for i, n in enumerate(o.get("names", [])):
+            if not n.get("name"):
+                err(path, f"names {i + 1}: needs name")
+            check_date(path, f"names {i + 1}", n.get("date"))
+        for i, f in enumerate(o.get("fact", [])):
+            w = f"fact {i + 1} ({f.get('role', '?')})"
+            if f.get("role") not in ORG_ROLES:
+                err(path, f"{w}: role must be one of {sorted(ORG_ROLES)}")
+            if not f.get("place") and not f.get("date"):
+                err(path, f"{w}: needs a place, a date, or both")
+            if f.get("place"):
+                check_id(path, w, f["place"])
+            check_date(path, w, f.get("date"))
+            check_sources(path, w, f.get("sources"))
+        for i, ln in enumerate(o.get("link", [])):
+            w = f"link {i + 1} ({ln.get('type', '?')})"
+            if ln.get("type") not in ORG_LINK_TYPES:
+                err(path, f"{w}: type must be one of {sorted(ORG_LINK_TYPES)}")
+            check_id(path, w, ln.get("organisation"))
+            check_date(path, w, ln.get("date"))
+            check_sources(path, w, ln.get("sources"))
+        o["_file"] = rel(path)
+        c.organisations[oid] = o
+
     for path in _toml_files(os.path.join(cdir, "artists")):
         a = read(path)
         if a is None:
@@ -206,6 +264,24 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             if not r.get("reason"):
                 err(path, f"{w}: needs a reason")
             check_sources(path, w, r.get("sources"), required=False)
+        for key in ("affiliation", "reject_affiliation"):
+            for i, af in enumerate(a.get(key, [])):
+                w = f"{key} {i + 1} ({af.get('role', '?')})"
+                if af.get("role") not in AFFILIATION_ROLES:
+                    err(path, f"{w}: role must be one of {sorted(AFFILIATION_ROLES)}")
+                if not check_id(path, w, af.get("organisation")):
+                    continue
+                if key == "affiliation":
+                    if af.get("place"):
+                        check_id(path, w, af["place"])
+                    check_date(path, w, af.get("date"))
+                    if af.get("status", "accepted") not in ("accepted", "disputed"):
+                        err(path, f"{w}: status must be 'accepted' or 'disputed'")
+                    check_sources(path, w, af.get("sources"))
+                else:
+                    if not af.get("reason"):
+                        err(path, f"{w}: needs a reason")
+                    check_sources(path, w, af.get("sources"), required=False)
         for key in ("connection", "reject_connection"):
             for i, cn in enumerate(a.get(key, [])):
                 w = f"{key} {i + 1} ({cn.get('type', '?')})"
@@ -235,10 +311,23 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             o = cn.get("artist")
             if isinstance(o, str) and o.startswith("mm:") and o not in c.artists:
                 c.errors.append(f"{a['_file']}: artist {o} has no file in curation/artists/")
-        for f in a.get("fact", []) + a.get("reject", []) + a.get("connection", []):
+        for af in a.get("affiliation", []) + a.get("reject_affiliation", []):
+            o = af.get("organisation")
+            if isinstance(o, str) and o.startswith("mm:") and o not in c.organisations:
+                c.errors.append(f"{a['_file']}: organisation {o} has no file in curation/organisations/")
+        for f in a.get("fact", []) + a.get("reject", []) + a.get("connection", []) + a.get("affiliation", []):
             pl = f.get("place")
             if isinstance(pl, str) and pl.startswith("mm:") and pl not in c.places:
                 c.errors.append(f"{a['_file']}: place {pl} has no file in curation/places/")
+    for oid, o in c.organisations.items():
+        for f in o.get("fact", []):
+            pl = f.get("place")
+            if isinstance(pl, str) and pl.startswith("mm:") and pl not in c.places:
+                c.errors.append(f"{o['_file']}: place {pl} has no file in curation/places/")
+        for ln in o.get("link", []):
+            x = ln.get("organisation")
+            if isinstance(x, str) and x.startswith("mm:") and x not in c.organisations:
+                c.errors.append(f"{o['_file']}: organisation {x} has no file in curation/organisations/")
     for pid, p in c.places.items():
         for par in p.get("parent", []):
             pl = par.get("place")
@@ -256,9 +345,11 @@ def main(argv):
         print("ERROR", e)
     nf = sum(len(a.get("fact", [])) for a in c.artists.values())
     nc = sum(len(a.get("connection", [])) for a in c.artists.values())
+    na = sum(len(a.get("affiliation", [])) for a in c.artists.values())
     nr = sum(len(a.get("reject", [])) for a in c.artists.values())
     print(f"{c.files} files: {len(c.sources)} sources, {len(c.artists)} artists "
-          f"({nf} facts, {nc} connections, {nr} rejections), {len(c.places)} places; {len(c.errors)} errors")
+          f"({nf} facts, {nc} connections, {na} affiliations, {nr} rejections), "
+          f"{len(c.organisations)} organisations, {len(c.places)} places; {len(c.errors)} errors")
     return 1 if c.errors else 0
 
 

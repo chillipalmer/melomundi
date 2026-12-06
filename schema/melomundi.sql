@@ -13,6 +13,8 @@
 --    rather than silently dropped.
 -- 3. Connections between artists (teacher, influence, membership, played with) are
 --    claims too, with the same sources/status mechanics, and can carry a place and date.
+-- 3a. Organisations (escolas de samba, gharanas, academies, radio stations, labels…)
+--    have their own located facts; artists link to them through dated affiliations.
 -- 3b. Life dates live on facts (born / died / formed / dissolved), not on the artist row.
 -- 4. Every place has a precision level and a radius, and its position in the
 --    administrative hierarchy is dated (place_parent), so the map can show a city's
@@ -173,6 +175,85 @@ CREATE TABLE connection_source (
     PRIMARY KEY (connection_id, source_id, locator)
 );
 
+-- ---------------------------------------------------------------- organisations
+-- Escolas de samba, gharanas, academies and conservatories, radio stations, record
+-- labels, orchestras, clubs (blocos, ranchos, sociedades). Their own located facts use
+-- fact.subject_kind = 'organisation': formed (founding place/date), based (headquarters,
+-- quadra, studio; dated, can move), dissolved. A gharana's 'formed' place is its town
+-- of origin.
+CREATE TABLE organisation (
+    id      TEXT PRIMARY KEY,
+    type    TEXT NOT NULL CHECK (type IN
+              ('samba_school','gharana','academy','radio_station','record_label',
+               'orchestra','club','other')),
+    name    TEXT NOT NULL,
+    note    TEXT
+);
+CREATE TABLE organisation_name (
+    organisation_id TEXT NOT NULL REFERENCES organisation(id),
+    name            TEXT NOT NULL,
+    lang            TEXT,
+    date_edtf       TEXT,
+    source_id       TEXT REFERENCES source(id),
+    UNIQUE (organisation_id, name, lang)
+);
+
+-- Artist <-> organisation, with a role:
+--   member, founder, director, president, composer (e.g. ala de compositores), puxador,
+--   mestre_de_bateria, passista, belongs_to (gharana), studied_at, taught_at,
+--   employee (radio staff, orchestra), performer (radio cast, resident), signed_to
+--   (record label), associated, other
+CREATE TABLE affiliation (
+    id               TEXT PRIMARY KEY,
+    role             TEXT NOT NULL CHECK (role IN
+                       ('member','founder','director','president','composer','puxador',
+                        'mestre_de_bateria','passista','belongs_to','studied_at','taught_at',
+                        'employee','performer','signed_to','associated','other')),
+    artist_id        TEXT NOT NULL REFERENCES artist(id),
+    organisation_id  TEXT NOT NULL REFERENCES organisation(id),
+    place_id         TEXT REFERENCES place(id),
+    date_edtf        TEXT,
+    date_earliest    TEXT,
+    date_latest      TEXT,
+    status           TEXT NOT NULL DEFAULT 'accepted' CHECK (status IN ('accepted','disputed','rejected')),
+    origin           TEXT NOT NULL CHECK (origin IN ('harvest','curated','both')),
+    note             TEXT
+);
+CREATE INDEX affiliation_artist ON affiliation(artist_id);
+CREATE INDEX affiliation_org    ON affiliation(organisation_id);
+CREATE TABLE affiliation_source (
+    affiliation_id TEXT NOT NULL REFERENCES affiliation(id),
+    source_id      TEXT NOT NULL REFERENCES source(id),
+    locator        TEXT NOT NULL DEFAULT '',
+    quote          TEXT,
+    stance         TEXT NOT NULL DEFAULT 'supports' CHECK (stance IN ('supports','refutes')),
+    PRIMARY KEY (affiliation_id, source_id, locator)
+);
+
+-- Organisation -> organisation: part_of (a branch, a sub-gharana, a label imprint),
+-- successor_of (an escola formed from an older bloco or rancho), split_from.
+CREATE TABLE organisation_link (
+    id             TEXT PRIMARY KEY,
+    type           TEXT NOT NULL CHECK (type IN ('part_of','successor_of','split_from')),
+    from_id        TEXT NOT NULL REFERENCES organisation(id),
+    to_id          TEXT NOT NULL REFERENCES organisation(id),
+    place_id       TEXT REFERENCES place(id),
+    date_edtf      TEXT,
+    date_earliest  TEXT,
+    date_latest    TEXT,
+    status         TEXT NOT NULL DEFAULT 'accepted' CHECK (status IN ('accepted','disputed','rejected')),
+    origin         TEXT NOT NULL CHECK (origin IN ('harvest','curated','both')),
+    note           TEXT
+);
+CREATE TABLE organisation_link_source (
+    organisation_link_id TEXT NOT NULL REFERENCES organisation_link(id),
+    source_id            TEXT NOT NULL REFERENCES source(id),
+    locator              TEXT NOT NULL DEFAULT '',
+    quote                TEXT,
+    stance               TEXT NOT NULL DEFAULT 'supports' CHECK (stance IN ('supports','refutes')),
+    PRIMARY KEY (organisation_link_id, source_id, locator)
+);
+
 -- ---------------------------------------------------------------- works and recordings
 CREATE TABLE work      (id TEXT PRIMARY KEY, title TEXT NOT NULL);
 CREATE TABLE recording (id TEXT PRIMARY KEY, title TEXT NOT NULL);
@@ -192,10 +273,10 @@ CREATE TABLE credit (
 -- unrelated birthplaces) are marked 'disputed' automatically at build time.
 CREATE TABLE fact (
     id             TEXT PRIMARY KEY,
-    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','work','recording')),
+    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','organisation','work','recording')),
     subject_id     TEXT NOT NULL,
     role           TEXT NOT NULL CHECK (role IN
-                     ('born','died','formed','dissolved','origin','lived','active',
+                     ('born','died','formed','dissolved','origin','lived','active','based',
                       'studied','performed','recorded','composed','citizenship')),
     place_id       TEXT REFERENCES place(id),      -- NULL = date known, place not
     date_edtf      TEXT,                           -- point or interval
@@ -223,7 +304,7 @@ CREATE TABLE fact_source (
 -- Photos, discographies and listening links come from outside; we store the keys.
 CREATE TABLE external_id (
     entity_kind TEXT NOT NULL CHECK (entity_kind IN
-                  ('artist','place','work','recording','genre','instrument','language')),
+                  ('artist','organisation','place','work','recording','genre','instrument','language')),
     entity_id   TEXT NOT NULL,
     authority   TEXT NOT NULL,   -- wikidata, musicbrainz, discogs, spotify, apple_music, deezer,
                                  -- youtube, commons_image, cravo_albin, ...
@@ -298,3 +379,28 @@ SELECT c.*, a1.display_name AS from_name, a2.display_name AS to_name,
   LEFT JOIN artist_anchor f ON f.artist_id = c.from_id
   LEFT JOIN artist_anchor t ON t.artist_id = c.to_id
  WHERE c.status IN ('accepted','disputed');
+
+-- A point for each organisation: its current base if known, otherwise where it was formed.
+CREATE VIEW organisation_anchor AS
+SELECT subject_id AS organisation_id, role, place_id, place_name, precision, lat, lon FROM (
+    SELECT fm.*, ROW_NUMBER() OVER (PARTITION BY fm.subject_id ORDER BY
+               fm.role != 'based', fm.date_latest IS NOT NULL, fm.date_latest DESC,
+               CASE fm.precision WHEN 'site' THEN 0 WHEN 'neighbourhood' THEN 1 WHEN 'locality' THEN 2
+                    WHEN 'region' THEN 3 WHEN 'country' THEN 4 ELSE 5 END, fm.id) AS n
+      FROM fact_map fm
+     WHERE fm.subject_kind = 'organisation' AND fm.role IN ('based','formed') AND fm.lat IS NOT NULL
+) WHERE n = 1;
+
+-- Affiliations to draw: the affiliation's own place, or a line from the artist's anchor
+-- to the organisation's.
+CREATE VIEW affiliation_map AS
+SELECT af.*, a.display_name AS artist_name, o.name AS organisation_name, o.type AS organisation_type,
+       p.name AS place_name, p.lat AS place_lat, p.lon AS place_lon,
+       aa.lat AS artist_lat, aa.lon AS artist_lon, oa.lat AS org_lat, oa.lon AS org_lon
+  FROM affiliation af
+  JOIN artist a ON a.id = af.artist_id
+  JOIN organisation o ON o.id = af.organisation_id
+  LEFT JOIN place p ON p.id = af.place_id
+  LEFT JOIN artist_anchor aa ON aa.artist_id = af.artist_id
+  LEFT JOIN organisation_anchor oa ON oa.organisation_id = af.organisation_id
+ WHERE af.status IN ('accepted','disputed');

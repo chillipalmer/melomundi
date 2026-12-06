@@ -9,7 +9,8 @@ or the building.
 - `schema/melomundi.sql` — the data model. Stable text ids (`wd:Q…`, `mm:…`); every
   claim is a `fact` (subject, role, place, EDTF date) with any number of sources and a
   status (accepted / disputed / rejected); connections between artists (taught,
-  influenced, member of, played with…) work the same way; places have a precision level, a radius and a
+  influenced, member of, played with…) and affiliations with organisations (escolas de
+  samba, gharanas, academies, radio stations, record labels…) work the same way; places have a precision level, a radius and a
   dated position in the administrative hierarchy.
 - `curation/` — permanent hand-made data (see `curation/README.md`).
 - `pipeline/` — builds the database:
@@ -21,9 +22,9 @@ or the building.
 ## Running
 
 GitHub: Actions → *Melomundi build* → Run workflow; or push to `main` or a `pilot/**`
-branch. One job per genre, one for the Wikidata items curation refers to, then a build
-job. Results (database, `coverage.md`, `place_classes.csv`, `located_facts.geojson`,
-`connections.geojson`) are
+branch. One job per genre, one for the Wikidata items curation refers to, one for all escolas
+de samba and gharanas (`pipeline/organisations.json`), then a build job. Results (database, `coverage.md`, `place_classes.csv`, `located_facts.geojson`,
+`connections.geojson`, `organisations.geojson`) are
 published to the `pilot-results` branch.
 
 Locally (Python 3.11+, internet access):

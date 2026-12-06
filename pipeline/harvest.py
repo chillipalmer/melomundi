@@ -7,8 +7,9 @@ in curation/ and is merged in by build.py.
 Environment variables
   PILOT_OUT              output directory (default ./output)
   PILOT_GENRES           comma-separated genre keys from genres.json (default: all), or
-                         "@curation" to harvest only the Wikidata artists and places that
-                         curation files refer to
+                         "@curation": only the Wikidata items curation files refer to, or
+                         "@organisations": every escola de samba / gharana (organisations.json)
+                         and the people linked to them
   MAX_ARTISTS_PER_GENRE  cap per genre, highest-sitelink artists first (default 1500)
   MB_PER_GENRE           artists per genre to enrich from MusicBrainz (default 0)
 """
@@ -24,7 +25,7 @@ import urllib.parse
 import urllib.request
 
 import edtf
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -245,6 +246,34 @@ def classify_places(places: dict[str, dict]) -> None:
         # unknown with no locality ancestor stays unknown
 
 
+# Organisation types, from Wikidata class labels (own class, then superclass). Rules are
+# tried in order; a rule mapping to None marks classes to ignore (honour academies).
+ORG_RULES = [(re.compile(rx), t) for rx, t in [
+    (r"samba school|escola de samba|gr[eê]mio recreativo", "samba_school"),
+    (r"\bgharana\b", "gharana"),
+    (r"record label|record company|phonograph company|recording company", "record_label"),
+    (r"radio station|radio network|radio broadcaster|broadcaster|broadcasting (company|organi[sz]ation)", "radio_station"),
+    (r"orchestra|philharmonic|symphon", "orchestra"),
+    (r"academy of (sciences?|letters|arts and letters|fine arts|medicine)|national academy|learned society", None),
+    (r"conservator|music school|school of music|music academy|academy of music|music college|"
+     r"college of music|institute of music|music institute|\bacademy\b", "academy"),
+    (r"\bbloco\b|\brancho\b|cord[aã]o|sociedade|social club|music club|samba club|"
+     r"cultural (center|centre|association)|\bclub\b", "club"),
+]]
+
+
+def classify_org(labels) -> str | None:
+    best = None
+    for lab in labels:
+        l = (lab or "").lower()
+        for i, (rx, t) in enumerate(ORG_RULES):
+            if rx.search(l):
+                if t is not None and (best is None or i < best[0]):
+                    best = (i, t)
+                break
+    return best[1] if best else None
+
+
 MB_AREA_LEVEL = {"Country": "country", "Subdivision": "region", "County": "region", "Island": "region",
                  "Municipality": "locality", "City": "locality", "District": "neighbourhood"}
 
@@ -265,6 +294,7 @@ class Harvest:
         self.mb_status = "not run"
         self.errors = []
         self.extra_places = set()        # Wikidata places referenced by curation files
+        self.orgs = {}                   # qid -> organisation dict
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -370,7 +400,11 @@ class Harvest:
     ITEM_PROPS = {"P19": "born", "P20": "died", "P740": "formed", "P551": "lived", "P937": "active",
                   "P27": "citizenship", "P495": "origin", "P136": "genre", "P1303": "instrument",
                   "P1412": "language", "P103": "native_language", "P527": "has_member",
-                  "P463": "member_of", "P1066": "student_of", "P802": "student", "P737": "influenced_by"}
+                  "P463": "member_of", "P1066": "student_of", "P802": "student", "P737": "influenced_by",
+                  "P69": "educated_at", "P108": "employer", "P264": "record_label", "P1416": "affiliation",
+                  "P135": "movement"}
+    AFFIL_PROPS = ("P463", "P69", "P108", "P264", "P1416", "P135")
+    ORG_PROPS = ("P159", "P740", "P131", "P17", "P495", "P112", "P749", "P1365", "P527", "P3342")
     CONNECTION_PROPS = ("P527", "P463", "P1066", "P802", "P737")
     MAX_CONNECTED = 3000
     ID_PROPS = {"P18": "commons_image", "P434": "musicbrainz", "P1953": "discogs", "P1902": "spotify",
@@ -397,6 +431,114 @@ class Harvest:
             self._add_artist(q, kinds[q], 0)["connected_only"] = True
         log(f"  {len(targets)} connected items, {len(new)} of them people or groups")
         self.artist_details(new)
+
+    # ---------------------------------------------------------------- organisations
+    @staticmethod
+    def _new_org(t):
+        return {"type": t, "names": set(), "stmts": defaultdict(list), "dates": {}, "lat": None,
+                "lon": None, "ids": defaultdict(set), "detailed": False}
+
+    def _classify_and_add_orgs(self, qids, fallback=None):
+        """Keep the items whose classes make them one of the organisation types."""
+        classes = defaultdict(set)
+        for batch in chunks(qids):
+            self._run(f"""SELECT ?o ?cl WHERE {{ {values_clause('o', batch)}
+                          ?o wdt:P31 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en") }}""",
+                      lambda r: classes[val(r, "o")].add(val(r, "cl")))
+        unmatched = [q for q in qids if not classify_org(classes[q])]
+        for batch in chunks(unmatched):
+            self._run(f"""SELECT ?o ?cl WHERE {{ {values_clause('o', batch)}
+                          ?o wdt:P31/wdt:P279 ?c . ?c rdfs:label ?cl FILTER(LANG(?cl) = "en") }}""",
+                      lambda r: classes[val(r, "o")].add(val(r, "cl")))
+        added = Counter()
+        for q in qids:
+            t = classify_org(classes[q]) or fallback
+            if t and q not in self.orgs:
+                self.orgs[q] = self._new_org(t)
+                added[t] += 1
+        return added
+
+    def organisations(self):
+        """Organisations the harvested artists are affiliated with."""
+        cand = set()
+        for a in self.artists.values():
+            for p in self.AFFIL_PROPS:
+                cand.update(s["v"] for s in a["stmts"].get(p, []))
+        cand = sorted(cand - set(self.artists) - set(self.orgs))
+        added = self._classify_and_add_orgs(cand)
+        log(f"  {len(cand)} affiliation targets; kept {dict(added)}")
+        self.org_details([q for q, o in self.orgs.items() if not o["detailed"]])
+
+    def discover_organisations(self, cfg, max_people=3000):
+        """Every escola de samba / gharana in Wikidata, and the people linked to them."""
+        for oc in cfg:
+            if not oc.get("discover_all"):
+                continue
+            variants = {v for l in oc["class_labels"] for v in (l, l.lower(), l[:1].upper() + l[1:])}
+            labs = " ".join(json.dumps(l) + "@en" for l in sorted(variants))
+            rows = []
+            self._run(f"""SELECT DISTINCT ?o WHERE {{ VALUES ?l {{ {labs} }} ?c rdfs:label ?l .
+                          ?o wdt:P31/wdt:P279* ?c . }}""", rows.append)
+            for r in rows:
+                self.orgs.setdefault(val(r, "o"), self._new_org(oc["type"]))
+            log(f"  {oc['type']}: {len(rows)} in Wikidata")
+        targets = sorted(q for q, o in self.orgs.items() if o["type"] in {c["type"] for c in cfg})
+        people = set()
+        for batch in chunks(targets):
+            self._run(f"""SELECT DISTINCT ?a WHERE {{ {values_clause('o', batch)}
+                {{ VALUES ?p {{ wdt:P463 wdt:P1416 wdt:P135 wdt:P69 wdt:P108 }} ?a ?p ?o . }}
+                UNION {{ VALUES ?p2 {{ wdt:P527 wdt:P3342 wdt:P112 }} ?o ?p2 ?a . }}
+                ?a wdt:P31 wd:Q5 . }}""", lambda r: people.add(val(r, "a")))
+        new = sorted(people - set(self.artists))[:max_people]
+        for q in new:
+            self._add_artist(q, "person", 0)["connected_only"] = True
+        log(f"  {len(people)} people linked to them ({len(new)} new)")
+        self.artist_details(new)
+
+    def org_details(self, qids):
+        langs = ",".join(json.dumps(l) for l in NAME_LANGS)
+        pairs = " ".join(f"(p:{p} ps:{p} \"{p}\")" for p in self.ORG_PROPS)
+        for i, batch in enumerate(chunks(qids)):
+            log(f"  organisation batch {i + 1}/{(len(qids) + BATCH - 1) // BATCH}")
+            vc = values_clause("o", batch)
+            self._run(f"""SELECT ?o ?l ?t WHERE {{ {vc}
+                {{ ?o rdfs:label ?l BIND("label" AS ?t) }} UNION {{ ?o skos:altLabel ?l BIND("alias" AS ?t) }}
+                FILTER(LANG(?l) IN ({langs})) }}""",
+                      lambda r: self.orgs[val(r, "o")]["names"].add((val(r, "l"), lang_of(r, "l"), val(r, "t"))))
+            self._run(f"""SELECT ?o ?prop ?v ?start ?end ?pit WHERE {{ {vc}
+                VALUES (?p ?ps ?prop) {{ {pairs} }}
+                ?o ?p ?st . ?st ?ps ?v .
+                FILTER NOT EXISTS {{ ?st wikibase:rank wikibase:DeprecatedRank }}
+                OPTIONAL {{ ?st pq:P580 ?start }} OPTIONAL {{ ?st pq:P582 ?end }} OPTIONAL {{ ?st pq:P585 ?pit }}
+                }}""", self._org_stmt)
+            self._run(f"""SELECT ?o ?prop ?t ?prec WHERE {{ {vc}
+                {{ ?o p:P571/psv:P571 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec . BIND("P571" AS ?prop) }}
+                UNION {{ ?o p:P576/psv:P576 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec . BIND("P576" AS ?prop) }}
+                }}""", self._org_date)
+            self._run(f"""SELECT ?o ?lat ?lon WHERE {{ {vc}
+                ?o p:P625/psv:P625 ?c . ?c wikibase:geoLatitude ?lat ; wikibase:geoLongitude ?lon }}""", self._org_coord)
+            self._run(f"""SELECT ?o ?prop ?v WHERE {{ {vc}
+                VALUES (?p ?prop) {{ (wdt:P856 "website") (wdt:P18 "commons_image") (wdt:P154 "commons_logo") }}
+                ?o ?p ?v . }}""", lambda r: self.orgs[val(r, "o")]["ids"][val(r, "prop")].add(val(r, "v")))
+            for q in batch:
+                self.orgs[q]["detailed"] = True
+
+    def _org_stmt(self, r):
+        v = val(r, "v")
+        if v and re.fullmatch(r"Q\d+", v):
+            self.orgs[val(r, "o")]["stmts"][val(r, "prop")].append(
+                {"v": v, "start": val(r, "start"), "end": val(r, "end"), "pit": val(r, "pit")})
+
+    def _org_date(self, r):
+        d = edtf.from_wikidata(val(r, "t"), int(val(r, "prec") or 0))
+        o = self.orgs[val(r, "o")]
+        if d and (val(r, "prop") not in o["dates"] or _width(d) < _width(o["dates"][val(r, "prop")])):
+            o["dates"][val(r, "prop")] = d
+
+    def _org_coord(self, r):
+        o = self.orgs[val(r, "o")]
+        if o["lat"] is None:
+            o["lat"], o["lon"] = float(val(r, "lat")), float(val(r, "lon"))
 
     def artist_details(self, qids=None):
         qids = list(self.artists) if qids is None else list(qids)
@@ -589,6 +731,9 @@ class Harvest:
         wanted.update(w["place"] for w in self.works if w["place"])
         wanted.update(ar["wikidata"] for ar in self.mb_areas.values() if ar.get("wikidata"))
         wanted.update(self.extra_places)
+        for o in self.orgs.values():
+            for prop in ("P159", "P740", "P131", "P17", "P495"):
+                wanted.update(s["v"] for s in o["stmts"].get(prop, []))
         depth = 0
         while wanted and depth < 6:
             new = [q for q in wanted if q not in self.places]
@@ -716,32 +861,51 @@ def checkpoint(h: Harvest, path):
 
 
 def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_dir: str | None = None) -> Harvest:
-    """Harvest the given genres (or '@curation') and write output/harvest_<tag>.pkl."""
+    """Harvest the given genres (or '@curation' / '@organisations'); write output/harvest_<tag>.pkl."""
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(HERE, "genres.json"), encoding="utf-8") as fh:
         cfg = json.load(fh)
     keys = genre_keys if genre_keys is not None else \
         [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
     curated_only = keys == ["@curation"]
-    if keys and not curated_only:
+    orgs_only = keys == ["@organisations"]
+    if keys and not (curated_only or orgs_only):
         cfg = [g for g in cfg if g["key"] in keys]
-    h = Harvest(net or Net(), [] if curated_only else cfg)
+    h = Harvest(net or Net(), [] if (curated_only or orgs_only) else cfg)
+    tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
+            ("Places", h.harvest_places),
+            ("Vocabulary labels", h.vocab_labels)]
     if curated_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
-        artists, places = cur.wikidata_refs()
+        artists, places, orgs = cur.wikidata_refs()
         h.extra_places = places
         tag = "curation"
-        stages = [("Curated artists", lambda: h.collect_listed(sorted(artists)))]
+        typed = {k[3:]: o.get("type") for k, o in cur.organisations.items() if k.startswith("wd:")}
+
+        def curated_orgs():
+            for q in sorted(orgs):
+                if typed.get(q):
+                    h.orgs.setdefault(q, h._new_org(typed[q]))
+            h._classify_and_add_orgs(sorted(set(orgs) - set(h.orgs)), fallback="other")
+            h.org_details([q for q, o in h.orgs.items() if not o["detailed"]])
+        stages = [("Curated artists", lambda: h.collect_listed(sorted(artists))),
+                  ("Artist details", h.artist_details),
+                  ("Curated organisations", curated_orgs)] + tail
+    elif orgs_only:
+        with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
+            ocfg = json.load(fh)
+        tag = "organisations"
+        stages = [("Discover organisations", lambda: h.discover_organisations(ocfg)),
+                  ("Connected artists", h.connected_artists),
+                  ("Organisations", h.organisations)] + tail
     else:
         tag = "_".join(g["key"] for g in cfg) if len(cfg) <= 3 else "all"
         stages = [("Resolving genres", h.resolve_genres),
-                  ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500"))))]
-    stages += [("Artist details", h.artist_details),
-               ("Connected artists", h.connected_artists),
-               ("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
-               ("Places", h.harvest_places),
-               ("Vocabulary labels", h.vocab_labels)]
+                  ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500")))),
+                  ("Artist details", h.artist_details),
+                  ("Connected artists", h.connected_artists),
+                  ("Organisations", h.organisations)] + tail
     path = os.path.join(OUT, f"harvest_{tag}.pkl")
     for name, fn in stages:
         t0 = time.time()

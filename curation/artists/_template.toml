@@ -45,6 +45,21 @@ sources = [
 # date = "<edtf>"
 # sources = [{ ref = "<source key>", locator = "<where>" }]
 
+# Membership of, or another role in, an organisation (escola de samba, gharana, academy,
+# radio station, record label, orchestra, club). Organisations: "wd:Q…" or a curated
+# "mm:…" with its own file in curation/organisations/.
+# role: member founder director president composer puxador mestre_de_bateria passista
+#       belongs_to studied_at taught_at employee performer signed_to associated other
+# [[affiliation]]
+# organisation = "wd:Q<number>"
+# role = "composer"
+# date = "<edtf>"
+# sources = [{ ref = "<source key>", locator = "<where>" }]
+# [[reject_affiliation]]
+# organisation = "wd:Q<number>"
+# role = "signed_to"
+# reason = "<why it is wrong>"
+
 # Reject a connection that circulates elsewhere (kept in the database, marked rejected):
 # [[reject_connection]]
 # type = "influenced_by"
