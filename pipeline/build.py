@@ -450,7 +450,7 @@ class Builder:
             for gk in a["genres"]:
                 db.execute("INSERT OR IGNORE INTO pilot_genre_artist VALUES (?,?)", (gk, a["id"]))
             if a["q"]:
-                src = "wd:" + a["q"]
+                src = self.wd_source(a["q"])
                 for prop, table in (("P136", "genre"), ("P1303", "instrument")):
                     for s in a["stmts"].get(prop, []):
                         db.execute(f"INSERT OR IGNORE INTO artist_{table} VALUES (?,?,?)",

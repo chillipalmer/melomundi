@@ -95,13 +95,15 @@ jobs:
       - name: Publish results to the pilot-results branch
         if: always()
         run: |
-          test -f output/coverage.md || exit 0
-          mkdir -p /tmp/res && cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/melomundi.sqlite /tmp/res/
+          mkdir -p /tmp/res/harvests
+          cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/melomundi.sqlite /tmp/res/ 2>/dev/null || true
+          find harvests -name 'harvest_*.pkl' -exec cp {} /tmp/res/harvests/ \;
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan results-tmp
           git rm -rfq .
-          cp /tmp/res/* .
-          git add coverage.md place_classes.csv located_facts.geojson melomundi.sqlite
+          git clean -fdxq
+          cp -r /tmp/res/* .
+          git add -A
           git commit -qm "Build results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
           git push -f origin HEAD:pilot-results

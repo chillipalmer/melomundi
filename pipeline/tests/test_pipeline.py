@@ -71,7 +71,8 @@ class FakeNet(harvest.Net):
                 return [{"a": u("Q100"), "type": u("Q5"), "sl": lit(30)},
                         {"a": u("Q101"), "type": u("Q999"), "sl": lit(5)},
                         {"a": u("Q103"), "type": u("Q998"), "sl": lit(5)}]   # a record label: excluded
-            return [{"a": u("Q102"), "type": u("Q5"), "sl": lit(40)}]
+            return [{"a": u("Q102"), "type": u("Q5"), "sl": lit(40)},
+                    {"a": u("Q106"), "type": u("Q5"), "sl": lit(1)}]          # no labels, BCE date
         if "?t wdt:P279* ?gc" in q:
             return [{"t": u("Q999")}] if "wd:Q999" in q else []
         if "SELECT ?a ?type WHERE" in q:          # curated artists
@@ -89,7 +90,8 @@ class FakeNet(harvest.Net):
                     {"item": u("Q100"), "prop": lit("P551"), "v": u("Q201"), "start": lit("1920-01-01T00:00:00Z")},
                     {"item": u("Q101"), "prop": lit("P740"), "v": u("Q201")},
                     {"item": u("Q102"), "prop": lit("P19"), "v": u("Q204")},
-                    {"item": u("Q102"), "prop": lit("P19"), "v": u("Q201")}]      # conflicting birthplace
+                    {"item": u("Q102"), "prop": lit("P19"), "v": u("Q201")},      # conflicting birthplace
+                    {"item": u("Q106"), "prop": lit("P1303"), "v": u("Q300")}]
         if "VALUES (?p ?prop)" in q:
             return [{"item": u("Q100"), "prop": lit("P434"), "v": lit("mbid-pix")},
                     {"item": u("Q100"), "prop": lit("P18"),
@@ -97,7 +99,8 @@ class FakeNet(harvest.Net):
         if "wikibase:timePrecision" in q:
             return [{"item": u("Q100"), "prop": lit("P569"), "t": lit("+1898-04-23T00:00:00Z"), "prec": lit(11)},
                     {"item": u("Q101"), "prop": lit("P571"), "t": lit("+1919-01-01T00:00:00Z"), "prec": lit(9)},
-                    {"item": u("Q102"), "prop": lit("P569"), "t": lit("+1920-07-23T00:00:00Z"), "prec": lit(11)}]
+                    {"item": u("Q102"), "prop": lit("P569"), "t": lit("+1920-07-23T00:00:00Z"), "prec": lit(11)},
+                    {"item": u("Q106"), "prop": lit("P569"), "t": lit("-0020-00-00T00:00:00Z"), "prec": lit(9)}]
         if "wdt:P1071" in q:
             return [{"item": u("Q100"), "w": u("Q400"), "wl": lit("Carinhoso", "en"),
                      "role": lit("composed"), "loc": u("Q201")}]
