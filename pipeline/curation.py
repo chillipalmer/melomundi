@@ -27,6 +27,16 @@ ROLES = {"born", "died", "formed", "dissolved", "origin", "lived", "active", "st
          "performed", "recorded", "composed", "citizenship"}
 PRECISIONS = {"site", "neighbourhood", "locality", "region", "country"}
 SOURCE_KINDS = {"manual", "publication", "archive", "interview", "liner_notes", "web", "recording"}
+# connection type as written in an artist's file (from that artist's point of view)
+#   -> (stored type, direction): 'out' = this artist -> other, 'in' = other -> this, 'sym'
+CONNECTION_TYPES = {
+    "teacher_of": ("taught", "out"), "student_of": ("taught", "in"),
+    "influenced": ("influenced", "out"), "influenced_by": ("influenced", "in"),
+    "member_of": ("member_of", "out"), "has_member": ("member_of", "in"),
+    "accompanied": ("accompanied", "out"), "accompanied_by": ("accompanied", "in"),
+    "played_with": ("played_with", "sym"), "collaborated": ("collaborated", "sym"),
+    "related": ("related", "sym"),
+}
 NAME_TYPES = {"primary", "alias", "pseudonym", "nickname", "native", "legal", "sort"}
 
 
@@ -44,9 +54,12 @@ class Curation:
         for aid, a in self.artists.items():
             if aid.startswith("wd:"):
                 artists.add(aid[3:])
-            for f in a.get("fact", []) + a.get("reject", []):
+            for f in a.get("fact", []) + a.get("reject", []) + a.get("connection", []):
                 if str(f.get("place", "")).startswith("wd:"):
                     places.add(f["place"][3:])
+            for c in a.get("connection", []) + a.get("reject_connection", []):
+                if str(c.get("artist", "")).startswith("wd:"):
+                    artists.add(c["artist"][3:])
         for pid, p in self.places.items():
             if pid.startswith("wd:"):
                 places.add(pid[3:])
@@ -193,12 +206,36 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             if not r.get("reason"):
                 err(path, f"{w}: needs a reason")
             check_sources(path, w, r.get("sources"), required=False)
+        for key in ("connection", "reject_connection"):
+            for i, cn in enumerate(a.get(key, [])):
+                w = f"{key} {i + 1} ({cn.get('type', '?')})"
+                if cn.get("type") not in CONNECTION_TYPES:
+                    err(path, f"{w}: type must be one of {sorted(CONNECTION_TYPES)}")
+                if not check_id(path, w, cn.get("artist")):
+                    continue
+                if cn["artist"] == aid:
+                    err(path, f"{w}: an artist cannot be connected to itself")
+                if key == "connection":
+                    if cn.get("place"):
+                        check_id(path, w, cn["place"])
+                    check_date(path, w, cn.get("date"))
+                    if cn.get("status", "accepted") not in ("accepted", "disputed"):
+                        err(path, f"{w}: status must be 'accepted' or 'disputed'")
+                    check_sources(path, w, cn.get("sources"))
+                else:
+                    if not cn.get("reason"):
+                        err(path, f"{w}: needs a reason")
+                    check_sources(path, w, cn.get("sources"), required=False)
         a["_file"] = rel(path)
         c.artists[aid] = a
 
     # cross-references to curated (mm:) entities must exist
     for aid, a in c.artists.items():
-        for f in a.get("fact", []) + a.get("reject", []):
+        for cn in a.get("connection", []) + a.get("reject_connection", []):
+            o = cn.get("artist")
+            if isinstance(o, str) and o.startswith("mm:") and o not in c.artists:
+                c.errors.append(f"{a['_file']}: artist {o} has no file in curation/artists/")
+        for f in a.get("fact", []) + a.get("reject", []) + a.get("connection", []):
             pl = f.get("place")
             if isinstance(pl, str) and pl.startswith("mm:") and pl not in c.places:
                 c.errors.append(f"{a['_file']}: place {pl} has no file in curation/places/")
@@ -218,9 +255,10 @@ def main(argv):
     for e in c.errors:
         print("ERROR", e)
     nf = sum(len(a.get("fact", [])) for a in c.artists.values())
+    nc = sum(len(a.get("connection", [])) for a in c.artists.values())
     nr = sum(len(a.get("reject", [])) for a in c.artists.values())
     print(f"{c.files} files: {len(c.sources)} sources, {len(c.artists)} artists "
-          f"({nf} facts, {nr} rejections), {len(c.places)} places; {len(c.errors)} errors")
+          f"({nf} facts, {nc} connections, {nr} rejections), {len(c.places)} places; {len(c.errors)} errors")
     return 1 if c.errors else 0
 
 

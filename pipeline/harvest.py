@@ -369,12 +369,37 @@ class Harvest:
     # ---------------------------------------------------------------- artist details
     ITEM_PROPS = {"P19": "born", "P20": "died", "P740": "formed", "P551": "lived", "P937": "active",
                   "P27": "citizenship", "P495": "origin", "P136": "genre", "P1303": "instrument",
-                  "P1412": "language", "P103": "native_language", "P527": "has_member"}
+                  "P1412": "language", "P103": "native_language", "P527": "has_member",
+                  "P463": "member_of", "P1066": "student_of", "P802": "student", "P737": "influenced_by"}
+    CONNECTION_PROPS = ("P527", "P463", "P1066", "P802", "P737")
+    MAX_CONNECTED = 3000
     ID_PROPS = {"P18": "commons_image", "P434": "musicbrainz", "P1953": "discogs", "P1902": "spotify",
                 "P2850": "apple_music", "P2722": "deezer", "P2397": "youtube", "P1728": "allmusic"}
 
-    def artist_details(self):
-        qids = list(self.artists)
+    def connected_artists(self):
+        """Artists outside the genre lists that harvested artists are connected to
+        (teachers, students, influences, groups, members): fetch them too, one hop out."""
+        targets = set()
+        for a in list(self.artists.values()):
+            for prop in self.CONNECTION_PROPS:
+                targets.update(s["v"] for s in a["stmts"].get(prop, []))
+        targets -= set(self.artists)
+        targets = sorted(targets)[:self.MAX_CONNECTED]
+        if not targets:
+            return
+        types = defaultdict(set)
+        for batch in chunks(targets):
+            self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                      lambda r: types[val(r, "a")].add(val(r, "type")))
+        kinds = self._kinds(types)       # drops organisations, academies, parties…
+        new = sorted(kinds)
+        for q in new:
+            self._add_artist(q, kinds[q], 0)["connected_only"] = True
+        log(f"  {len(targets)} connected items, {len(new)} of them people or groups")
+        self.artist_details(new)
+
+    def artist_details(self, qids=None):
+        qids = list(self.artists) if qids is None else list(qids)
         for i, batch in enumerate(chunks(qids)):
             log(f"  artist batch {i + 1}/{(len(qids) + BATCH - 1) // BATCH}")
             vc = values_clause("item", batch)
@@ -713,6 +738,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Resolving genres", h.resolve_genres),
                   ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500"))))]
     stages += [("Artist details", h.artist_details),
+               ("Connected artists", h.connected_artists),
                ("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
                ("Places", h.harvest_places),
                ("Vocabulary labels", h.vocab_labels)]

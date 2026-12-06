@@ -52,6 +52,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
         for k, a in h.artists.items():
             if k in m.artists:
                 m.artists[k]["genres"] |= a["genres"]
+                if not a.get("connected_only"):
+                    m.artists[k].pop("connected_only", None)
                 if m.artists[k]["kind"] == "other":
                     m.artists[k]["kind"] = a["kind"]
             else:
@@ -113,6 +115,9 @@ class Builder:
         self.artists = {}      # id -> row dict
         self.facts = {}        # id -> dict
         self.fact_sources = {} # (fact, source, locator) -> (quote, stance)
+        self.connections = {}  # id -> dict
+        self.conn_sources = {} # (connection, source, locator) -> (quote, stance)
+        self.conns_by_pair = defaultdict(list)
         self.warnings = []
 
     # ---------------------------------------------------------------- helpers
@@ -159,6 +164,88 @@ class Builder:
         return f
 
     # ---------------------------------------------------------------- build
+    SYMMETRIC = ("played_with", "collaborated", "related")
+
+    def add_connection(self, ctype, frm, to, place, date, origin, source, locator="", quote=None,
+                       stance="supports", status=None, note=None):
+        """Add a connection, or merge it into a compatible one (same type and ends; place and
+        date equal or missing on one side, in which case the gap is filled)."""
+        if ctype in self.SYMMETRIC and to < frm:
+            frm, to = to, frm
+        if date and not edtf.valid(date):
+            date = None
+        c = None
+        for x in self.conns_by_pair.get((ctype, frm, to), ()):
+            if x["status"] == "rejected" and stance == "supports":
+                continue
+            if (not place or not x["place"] or place == x["place"]) and \
+               (not date or not x["date"] or date == x["date"]):
+                c = x
+                break
+        if c is None:
+            cid = "c:" + hashlib.sha1(f"{ctype}|{frm}|{to}|{place or ''}|{date or ''}".encode()).hexdigest()[:16]
+            c = self.connections[cid] = {"id": cid, "type": ctype, "from": frm, "to": to, "place": None,
+                                         "date": None, "status": "accepted", "origin": origin, "notes": []}
+            self.conns_by_pair[(ctype, frm, to)].append(c)
+        elif c["origin"] != origin:
+            c["origin"] = "both"
+        c["place"] = c["place"] or place
+        c["date"] = c["date"] or date
+        if status:
+            c["status"] = status
+        if note:
+            c["notes"].append(note)
+        self.conn_sources[(c["id"], source, locator or "")] = (quote, stance)
+        return c
+
+    WD_CONNECTION = {  # property -> (type, direction): out = item -> value, in = value -> item
+        "P527": ("member_of", "in"), "P463": ("member_of", "out"),
+        "P1066": ("taught", "in"), "P802": ("taught", "out"), "P737": ("influenced", "in"),
+    }
+
+    def _connections(self, cur):
+        for aid, a in self.artists.items():
+            if not a["q"]:
+                continue
+            for prop, (ctype, direction) in self.WD_CONNECTION.items():
+                for s in a["stmts"].get(prop, []):
+                    other = "wd:" + s["v"]
+                    if other not in self.artists or other == aid:
+                        continue
+                    frm, to = (aid, other) if direction == "out" else (other, aid)
+                    self.add_connection(ctype, frm, to, None,
+                                        edtf.year_interval(s["start"] or s["pit"], s["end"]),
+                                        "harvest", self.wd_source(a["q"]), prop)
+        for aid, ca in cur.artists.items():
+            for cn in ca.get("connection", []):
+                ctype, direction = curation.CONNECTION_TYPES[cn["type"]]
+                other = cn["artist"]
+                if other not in self.artists:
+                    self.warnings.append(f"{ca['_file']}: connection to {other}, which was not harvested; skipped")
+                    continue
+                frm, to = (aid, other) if direction in ("out", "sym") else (other, aid)
+                for i, ref in enumerate(cn["sources"]):
+                    self.add_connection(ctype, frm, to, cn.get("place"), cn.get("date"), "curated",
+                                        self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                        status="disputed" if cn.get("status") == "disputed" else None,
+                                        note=cn.get("note") if i == 0 else None)
+            for r in ca.get("reject_connection", []):
+                ctype, direction = curation.CONNECTION_TYPES[r["type"]]
+                frm, to = (aid, r["artist"]) if direction in ("out", "sym") else (r["artist"], aid)
+                if ctype in self.SYMMETRIC and to < frm:
+                    frm, to = to, frm
+                matched = [c for c in self.conns_by_pair.get((ctype, frm, to), ())]
+                if not matched and r["artist"] in self.artists:
+                    srcs = r.get("sources") or []
+                    sid = self._curated_source(srcs[0]) if srcs else self.source("manual", "manual", "Melomundi curation")
+                    matched = [self.add_connection(ctype, frm, to, None, None, "curated", sid, stance="refutes")]
+                for c in matched:
+                    c["status"] = "rejected"
+                    c["notes"].append("Rejected: " + r["reason"])
+                    for ref in r.get("sources") or []:
+                        self.conn_sources[(c["id"], self._curated_source(ref), ref.get("locator", ""))] = \
+                            (ref.get("quote"), "refutes")
+
     def build(self, h: Harvest, cur: curation.Curation):
         self.cur = cur
         self.facts_by_subject = defaultdict(list)
@@ -167,6 +254,7 @@ class Builder:
         self._harvest_facts(h)
         self._curated(cur)
         self._dispute()
+        self._connections(cur)
         self._write()
         self.db.commit()
         return self.db
@@ -262,7 +350,8 @@ class Builder:
                                                    "alias" if t in ("label", "alias") else t), None, self.wd_source(q))
                                            for n, l, t in names],
                                  "ids": {(auth, v) for auth, vs in a["ids"].items() for v in vs},
-                                 "genres": a["genres"], "q": q, "stmts": a["stmts"]}
+                                 "genres": a["genres"], "q": q, "stmts": a["stmts"],
+                                 "connected_only": bool(a.get("connected_only"))}
         for aid, ca in cur.artists.items():
             row = self.artists.get(aid)
             if row is None:
@@ -475,6 +564,16 @@ class Builder:
             db.execute("""INSERT INTO fact VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
                        (f["id"], f["kind"], f["sid"], f["role"], f["place"], f["date"], f["lo"], f["hi"],
                         f["status"], f["origin"], "; ".join(f["notes"]) or None))
+        for c in self.connections.values():
+            if c["place"] and c["place"] not in self.places:
+                self.warnings.append(f"connection {c['id']} refers to unknown place {c['place']}; place dropped")
+                c["place"] = None
+            lo, hi = edtf.bounds(c["date"]) if c["date"] else (None, None)
+            db.execute("INSERT INTO connection VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                       (c["id"], c["type"], c["from"], c["to"], c["place"], c["date"], lo, hi, c["status"],
+                        c["origin"], "; ".join(c["notes"]) or None))
+        for (cid, sid, loc), (quote, stance) in self.conn_sources.items():
+            db.execute("INSERT OR REPLACE INTO connection_source VALUES (?,?,?,?,?)", (cid, sid, loc, quote, stance))
         for (fid, sid, loc), (quote, stance) in self.fact_sources.items():
             db.execute("INSERT OR REPLACE INTO fact_source VALUES (?,?,?,?,?)", (fid, sid, loc, quote, stance))
 
@@ -608,6 +707,29 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
     L += ["\n## Sample of sub-city facts\n", "| artist | role | place | precision | within | origin |",
           "|---|---|---|---|---|---|"]
     L += ["| " + " | ".join(str(x or "") for x in r) + " |" for r in rows]
+    ct = q("""SELECT type, SUM(status='accepted'), SUM(status='disputed'), SUM(status='rejected'),
+                     SUM(origin != 'harvest'), SUM(date_edtf IS NOT NULL), SUM(place_id IS NOT NULL)
+              FROM connection GROUP BY type ORDER BY 2 DESC""")
+    if ct:
+        drawable = q("""SELECT COUNT(*) FROM connection_map WHERE place_lat IS NOT NULL
+                        OR (from_lat IS NOT NULL AND to_lat IS NOT NULL)""")[0][0]
+        linked = per_genre("""SELECT g.genre_key, COUNT(DISTINCT g.artist_id) FROM pilot_genre_artist g
+                              JOIN connection c ON (c.from_id = g.artist_id OR c.to_id = g.artist_id)
+                              AND c.status != 'rejected' GROUP BY 1""")
+        extra = sum(1 for a in b.artists.values() if a.get("connected_only"))
+        L += ["\n## Connections between artists\n",
+              f"{extra} artists were added because a genre artist is connected to them (one hop out). "
+              f"{drawable} connections can be drawn (a place of their own, or both artists have a birthplace).\n",
+              "| type | accepted | disputed | rejected | from curation | dated | with a place |",
+              "|---|---:|---:|---:|---:|---:|---:|"]
+        L += ["| " + " | ".join(str(x or 0) for x in r) + " |" for r in ct]
+        L += ["", "| genre | n | with ≥1 connection |", "|---|---:|---:|"]
+        L += [f"| {key} | {tot.get(key, 0)} | {pct(linked.get(key), tot.get(key, 0))} |" for key, *_ in gen]
+        sample = q("""SELECT from_name, type, to_name, COALESCE(date_edtf, '') FROM connection_map
+                      WHERE type = 'taught' ORDER BY id LIMIT 15""")
+        if sample:
+            L += ["", "Sample (taught):", "", "| from | type | to | date |", "|---|---|---|---|"]
+            L += ["| " + " | ".join(r) + " |" for r in sample]
     if b.warnings or h.errors:
         L.append("\n## Warnings and errors\n")
         L += [f"- {w}" for w in (b.warnings + h.errors)[:60]]
@@ -635,6 +757,23 @@ def write_extras(db, out):
                                      "place": place, "place_id": pid, "precision": prec, "radius_m": rad,
                                      "point_from_parent": bool(borrowed), "date": d, "earliest": lo,
                                      "latest": hi, "status": status}})
+    lines = []
+    for r in db.execute("""SELECT id, type, from_id, from_name, to_id, to_name, date_edtf, date_earliest,
+                                  date_latest, status, place_name, place_lat, place_lon,
+                                  from_lat, from_lon, to_lat, to_lon FROM connection_map ORDER BY id"""):
+        (cid, t, fid, fn, tid, tn, d, lo, hi, st, pn, plat, plon, flat, flon, tlat, tlon) = r
+        if plat is not None:
+            geom = {"type": "Point", "coordinates": [plon, plat]}
+        elif flat is not None and tlat is not None:
+            geom = {"type": "LineString", "coordinates": [[flon, flat], [tlon, tlat]]}
+        else:
+            continue
+        lines.append({"type": "Feature", "geometry": geom,
+                      "properties": {"connection": cid, "type": t, "from": fn, "from_id": fid, "to": tn,
+                                     "to_id": tid, "place": pn, "date": d, "earliest": lo, "latest": hi,
+                                     "status": st}})
+    with open(os.path.join(out, "connections.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": lines}, fh, ensure_ascii=False)
     with open(os.path.join(out, "located_facts.geojson"), "w", encoding="utf-8") as fh:
         json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
 
