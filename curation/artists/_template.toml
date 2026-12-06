@@ -1,0 +1,43 @@
+# Copy to curation/artists/<name>.toml and edit. Files starting with "_" are ignored.
+# Check your edits with:  python pipeline/curation.py check
+#
+# Values in <angle brackets> are placeholders.
+
+# Wikidata artist: "wd:Q…" (the Q number from the artist's Wikidata page).
+# Someone not in Wikidata: "mm:<lowercase-slug>", plus name and kind below.
+artist = "wd:Q<number>"
+# name = "<display name>"          # required for mm: artists, optional override otherwise
+# kind = "person"                  # person | group; required for mm: artists
+# note = "<free text>"
+
+# Extra names (stage names, nicknames, spellings), optionally dated:
+# names = [
+#   { name = "<name>", lang = "pt", type = "nickname", date = "1915/1930" },
+# ]
+
+# External ids not in Wikidata:
+# [ids]
+# cravo_albin = "<slug>"
+
+# A claim: role + place and/or date + at least one source.
+# role: born died formed dissolved origin lived active studied performed recorded composed
+# date: EDTF — 1897-04-23 | 1897-04 | 1897 | 189X | 1925~ (circa) | 1925? (uncertain)
+#       | 1925/1930 (range) | 1931/.. (open end)
+# place: "wd:Q…" or a curated place "mm:…" (defined in curation/places/)
+[[fact]]
+role = "lived"
+place = "mm:<place-slug>"
+date = "<edtf>"
+sources = [
+  { ref = "<source key>", locator = "<page / timestamp / URL>", quote = "<supporting sentence>" },
+]
+# status = "disputed"             # optional: flag as contested rather than accepted
+# note = "<free text>"
+
+# Reject a claim that circulates elsewhere (e.g. in Wikidata). Matches on role plus
+# place and/or date. The claim is kept in the database, marked rejected, with your reason.
+# [[reject]]
+# role = "born"
+# date = "<the wrong date as it appears>"
+# reason = "<why it is wrong>"
+# sources = [{ ref = "<source key>", locator = "<where the correct value is shown>" }]

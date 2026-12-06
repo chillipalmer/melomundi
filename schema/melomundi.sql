@@ -1,201 +1,235 @@
--- Melomundi core schema (SQLite; ports to Postgres/PostGIS without structural change)
+-- Melomundi core schema, v2 (SQLite; ports to Postgres/PostGIS without structural change)
 --
 -- Design rules
--- 1. Every geographic claim is a row in located_fact, never a column on artist.
---    Born, formed, lived, active, recorded, composed all share one shape:
---    subject + role + place + date range + source + confidence.
--- 2. Every place carries a precision level. A fact is only as precise as its place.
---    Never pin a city-level fact to a street: if the source says "Rio", the fact
---    points at the Rio place row, not at a guessed neighbourhood.
--- 3. Places are hierarchical (parent_id) and time-bound (names, geometry and
---    existence all have validity ranges), so the timescale can show the city
---    as it was.
--- 4. Every fact cites a source row. Manual curation is first-class, not a patch.
--- 5. Dates keep their precision (day/month/year/decade/century) and can be circa.
+-- 1. Stable identifiers. Every entity id is TEXT and survives rebuilds:
+--      wd:Q381843            entity that exists in Wikidata
+--      mb:place:<uuid>       MusicBrainz place / mb:area:<uuid> MusicBrainz area
+--      mm:<slug>             created by Melomundi curation (not in any outside database)
+--    The database is rebuilt from two layers: harvested data (disposable, re-fetched)
+--    and curated files in curation/ (permanent, edited by hand, versioned in git).
+-- 2. Every claim is a row in `fact`: subject + role + place + dates. A fact can have
+--    many sources (fact_source), and a status: accepted, disputed or rejected.
+--    Rejected claims are kept, so a wrong date that circulates is recorded as wrong
+--    rather than silently dropped.
+-- 3. Life dates live on facts (born / died / formed / dissolved), not on the artist row.
+-- 4. Every place has a precision level and a radius, and its position in the
+--    administrative hierarchy is dated (place_parent), so the map can show a city's
+--    state or country as it was at the time.
+-- 5. Dates are EDTF strings (Library of Congress Extended Date/Time Format), e.g.
+--    1897-04-23, 1897, 189X, 1925~, 1925/1930, 1931/.. , with computed earliest/latest
+--    ISO bounds for filtering on the timeline.
 
 PRAGMA foreign_keys = ON;
 
 -- ---------------------------------------------------------------- sources
+-- id: 'wd:Q123' (a Wikidata item), 'mb:artist:<uuid>', 'src:<key>' (curation/sources.toml)
 CREATE TABLE source (
-    id            INTEGER PRIMARY KEY,
+    id            TEXT PRIMARY KEY,
     kind          TEXT NOT NULL CHECK (kind IN
                     ('wikidata','musicbrainz','discogs','manual','publication',
-                     'archive','interview','liner_notes','web')),
-    citation      TEXT NOT NULL,          -- URL, or full bibliographic citation
-    retrieved_at  TEXT,                   -- ISO date
-    note          TEXT,
-    UNIQUE (kind, citation)
+                     'archive','interview','liner_notes','web','recording')),
+    citation      TEXT NOT NULL,
+    retrieved_at  TEXT,
+    note          TEXT
 );
 
 -- ---------------------------------------------------------------- places
 -- precision: site < neighbourhood < locality < region < country
---   site          building, venue, studio, street address, hospital
+--   site          building, venue, studio, street, hospital
 --   neighbourhood sub-city unit: bairro, barrio, quarter, suburb, ward, favela
 --   locality      city, town, village, municipality
 --   region        state, province, county, island
 --   country       sovereign or historical country
 CREATE TABLE place (
-    id            INTEGER PRIMARY KEY,
-    name          TEXT NOT NULL,          -- current/canonical name
-    precision     TEXT NOT NULL CHECK (precision IN
-                    ('site','neighbourhood','locality','region','country','unknown')),
-    place_class   TEXT,                   -- source class, e.g. 'neighborhood of Rio de Janeiro'
-    lat           REAL,                   -- representative point (WGS84)
-    lon           REAL,
-    coord_source_id INTEGER REFERENCES source(id),
-    parent_id     INTEGER REFERENCES place(id),   -- next administrative level up
-    country_id    INTEGER REFERENCES place(id),
-    valid_from    TEXT,                   -- when the place came into existence
-    valid_to      TEXT,                   -- demolished / abolished / merged
-    note          TEXT
+    id               TEXT PRIMARY KEY,
+    name             TEXT NOT NULL,
+    precision        TEXT NOT NULL CHECK (precision IN
+                       ('site','neighbourhood','locality','region','country','unknown')),
+    precision_origin TEXT NOT NULL DEFAULT 'auto' CHECK (precision_origin IN ('auto','curated','source')),
+    place_class      TEXT,            -- source class that drove the classification
+    lat              REAL,            -- representative point (WGS84)
+    lon              REAL,
+    radius_m         REAL,            -- approximate extent, for drawing uncertainty
+    exists_edtf      TEXT,            -- when the place existed, e.g. '1811/1942' for a demolished square
+    exists_earliest  TEXT,
+    exists_latest    TEXT,
+    note             TEXT
 );
-CREATE INDEX place_parent ON place(parent_id);
 
--- Historical and multilingual names ("Praça Onze", "Smyrna"/"İzmir", "Bombay"/"Mumbai")
+-- Dated administrative hierarchy. relation 'admin' = inside this administrative unit;
+-- 'country' = belongs to this country. Several rows per place over time.
+CREATE TABLE place_parent (
+    place_id      TEXT NOT NULL REFERENCES place(id),
+    parent_id     TEXT NOT NULL REFERENCES place(id),
+    relation      TEXT NOT NULL CHECK (relation IN ('admin','country')),
+    date_edtf     TEXT,                -- validity interval, NULL = undated
+    date_earliest TEXT,
+    date_latest   TEXT,
+    source_id     TEXT REFERENCES source(id),
+    PRIMARY KEY (place_id, parent_id, relation)
+);
+CREATE INDEX place_parent_parent ON place_parent(parent_id);
+
 CREATE TABLE place_name (
-    place_id      INTEGER NOT NULL REFERENCES place(id),
+    place_id      TEXT NOT NULL REFERENCES place(id),
     name          TEXT NOT NULL,
     lang          TEXT,
-    valid_from    TEXT,
-    valid_to      TEXT,
-    source_id     INTEGER REFERENCES source(id),
-    UNIQUE (place_id, name, lang, valid_from)
+    date_edtf     TEXT,
+    source_id     TEXT REFERENCES source(id),
+    UNIQUE (place_id, name, lang)
 );
 
--- Boundaries over time (GeoJSON geometry), e.g. a neighbourhood before and after redevelopment
 CREATE TABLE place_geometry (
-    id            INTEGER PRIMARY KEY,
-    place_id      INTEGER NOT NULL REFERENCES place(id),
+    place_id      TEXT NOT NULL REFERENCES place(id),
     geojson       TEXT NOT NULL,
-    valid_from    TEXT,
-    valid_to      TEXT,
-    source_id     INTEGER REFERENCES source(id)
+    date_edtf     TEXT,
+    source_id     TEXT REFERENCES source(id)
 );
 
 -- ---------------------------------------------------------------- artists
 CREATE TABLE artist (
-    id              INTEGER PRIMARY KEY,
-    kind            TEXT NOT NULL CHECK (kind IN ('person','group','other')),
-    display_name    TEXT NOT NULL,
-    sort_name       TEXT,
-    start_date      TEXT,                 -- birth (person) or formation (group)
-    start_precision TEXT CHECK (start_precision IN ('day','month','year','decade','century')),
-    end_date        TEXT,                 -- death or dissolution
-    end_precision   TEXT CHECK (end_precision IN ('day','month','year','decade','century')),
-    note            TEXT
+    id            TEXT PRIMARY KEY,
+    kind          TEXT NOT NULL CHECK (kind IN ('person','group','other')),
+    display_name  TEXT NOT NULL,
+    sort_name     TEXT,
+    note          TEXT
 );
 
 CREATE TABLE artist_name (
-    artist_id     INTEGER NOT NULL REFERENCES artist(id),
+    artist_id     TEXT NOT NULL REFERENCES artist(id),
     name          TEXT NOT NULL,
     lang          TEXT,
     name_type     TEXT NOT NULL CHECK (name_type IN
                     ('primary','alias','pseudonym','nickname','native','legal','sort')),
-    source_id     INTEGER REFERENCES source(id),
+    date_edtf     TEXT,                -- when the name was in use
+    source_id     TEXT REFERENCES source(id),
     UNIQUE (artist_id, name, lang, name_type)
 );
 CREATE INDEX artist_name_name ON artist_name(name);
 
--- Group membership, with dates (who was in the band when, and where)
 CREATE TABLE membership (
-    group_id      INTEGER NOT NULL REFERENCES artist(id),
-    member_id     INTEGER NOT NULL REFERENCES artist(id),
-    start_date    TEXT, end_date TEXT,
-    source_id     INTEGER REFERENCES source(id)
+    group_id      TEXT NOT NULL REFERENCES artist(id),
+    member_id     TEXT NOT NULL REFERENCES artist(id),
+    date_edtf     TEXT,
+    source_id     TEXT REFERENCES source(id),
+    PRIMARY KEY (group_id, member_id)
 );
 
 -- ---------------------------------------------------------------- vocabularies
-CREATE TABLE genre (
-    id INTEGER PRIMARY KEY, name TEXT NOT NULL, parent_id INTEGER REFERENCES genre(id)
-);
-CREATE TABLE instrument (id INTEGER PRIMARY KEY, name TEXT NOT NULL);
-CREATE TABLE language   (id INTEGER PRIMARY KEY, name TEXT NOT NULL, iso639 TEXT);
+CREATE TABLE genre      (id TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE language   (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 
 CREATE TABLE artist_genre (
-    artist_id INTEGER NOT NULL REFERENCES artist(id),
-    genre_id  INTEGER NOT NULL REFERENCES genre(id),
-    source_id INTEGER REFERENCES source(id),
+    artist_id TEXT NOT NULL REFERENCES artist(id),
+    genre_id  TEXT NOT NULL REFERENCES genre(id),
+    source_id TEXT REFERENCES source(id),
     PRIMARY KEY (artist_id, genre_id)
 );
 CREATE TABLE artist_instrument (
-    artist_id     INTEGER NOT NULL REFERENCES artist(id),
-    instrument_id INTEGER NOT NULL REFERENCES instrument(id),
-    source_id     INTEGER REFERENCES source(id),
+    artist_id     TEXT NOT NULL REFERENCES artist(id),
+    instrument_id TEXT NOT NULL REFERENCES instrument(id),
+    source_id     TEXT REFERENCES source(id),
     PRIMARY KEY (artist_id, instrument_id)
 );
 CREATE TABLE artist_language (
-    artist_id   INTEGER NOT NULL REFERENCES artist(id),
-    language_id INTEGER NOT NULL REFERENCES language(id),
+    artist_id   TEXT NOT NULL REFERENCES artist(id),
+    language_id TEXT NOT NULL REFERENCES language(id),
     usage       TEXT NOT NULL DEFAULT 'unknown' CHECK (usage IN ('native','spoken','sung','unknown')),
-    source_id   INTEGER REFERENCES source(id),
+    source_id   TEXT REFERENCES source(id),
     PRIMARY KEY (artist_id, language_id, usage)
 );
 
 -- ---------------------------------------------------------------- works and recordings
-CREATE TABLE work (               -- a composition
-    id INTEGER PRIMARY KEY, title TEXT NOT NULL,
-    date TEXT, date_precision TEXT
-);
-CREATE TABLE recording (          -- a recorded performance (or release, when that is all that is known)
-    id INTEGER PRIMARY KEY, title TEXT NOT NULL,
-    date TEXT, date_precision TEXT
-);
-CREATE TABLE credit (             -- who did what on a work or recording
+CREATE TABLE work      (id TEXT PRIMARY KEY, title TEXT NOT NULL);
+CREATE TABLE recording (id TEXT PRIMARY KEY, title TEXT NOT NULL);
+CREATE TABLE credit (
     subject_kind TEXT NOT NULL CHECK (subject_kind IN ('work','recording')),
-    subject_id   INTEGER NOT NULL,
-    artist_id    INTEGER NOT NULL REFERENCES artist(id),
-    role         TEXT NOT NULL,   -- composer, lyricist, performer, instrument name, producer...
-    source_id    INTEGER REFERENCES source(id)
+    subject_id   TEXT NOT NULL,
+    artist_id    TEXT NOT NULL REFERENCES artist(id),
+    role         TEXT NOT NULL,       -- composer, lyricist, performer, an instrument, producer...
+    source_id    TEXT REFERENCES source(id),
+    PRIMARY KEY (subject_kind, subject_id, artist_id, role)
 );
 
--- ---------------------------------------------------------------- the core: located facts
-CREATE TABLE located_fact (
-    id              INTEGER PRIMARY KEY,
-    subject_kind    TEXT NOT NULL CHECK (subject_kind IN ('artist','work','recording')),
-    subject_id      INTEGER NOT NULL,
-    role            TEXT NOT NULL CHECK (role IN
-                      ('born','died','formed','dissolved','origin','lived','active',
-                       'studied','performed','recorded','composed','citizenship')),
-    place_id        INTEGER NOT NULL REFERENCES place(id),
-    start_date      TEXT,
-    start_precision TEXT,
-    end_date        TEXT,
-    end_precision   TEXT,
-    circa           INTEGER NOT NULL DEFAULT 0,
-    confidence      TEXT NOT NULL DEFAULT 'stated'
-                      CHECK (confidence IN ('stated','probable','possible','disputed')),
-    source_id       INTEGER REFERENCES source(id),
-    note            TEXT
+-- ---------------------------------------------------------------- the core: facts
+-- One row per distinct claim. The id is a hash of (subject, role, place, date), so the
+-- same claim from Wikidata, MusicBrainz and a curated file becomes one fact with three
+-- sources. Conflicting claims about a single-valued role (two birth years, two
+-- unrelated birthplaces) are marked 'disputed' automatically at build time.
+CREATE TABLE fact (
+    id             TEXT PRIMARY KEY,
+    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','work','recording')),
+    subject_id     TEXT NOT NULL,
+    role           TEXT NOT NULL CHECK (role IN
+                     ('born','died','formed','dissolved','origin','lived','active',
+                      'studied','performed','recorded','composed','citizenship')),
+    place_id       TEXT REFERENCES place(id),      -- NULL = date known, place not
+    date_edtf      TEXT,                           -- point or interval
+    date_earliest  TEXT,
+    date_latest    TEXT,
+    status         TEXT NOT NULL DEFAULT 'accepted'
+                     CHECK (status IN ('accepted','disputed','rejected')),
+    origin         TEXT NOT NULL CHECK (origin IN ('harvest','curated','both')),
+    note           TEXT
 );
-CREATE INDEX located_fact_subject ON located_fact(subject_kind, subject_id);
-CREATE INDEX located_fact_place   ON located_fact(place_id);
+CREATE INDEX fact_subject ON fact(subject_kind, subject_id);
+CREATE INDEX fact_place   ON fact(place_id);
+CREATE INDEX fact_time    ON fact(date_earliest, date_latest);
+
+CREATE TABLE fact_source (
+    fact_id    TEXT NOT NULL REFERENCES fact(id),
+    source_id  TEXT NOT NULL REFERENCES source(id),
+    locator    TEXT NOT NULL DEFAULT '',    -- page, timestamp, URL fragment, property id
+    quote      TEXT,                        -- supporting sentence, in the original language
+    stance     TEXT NOT NULL DEFAULT 'supports' CHECK (stance IN ('supports','refutes')),
+    PRIMARY KEY (fact_id, source_id, locator)
+);
 
 -- ---------------------------------------------------------------- external links
 -- Photos, discographies and listening links come from outside; we store the keys.
--- authority: wikidata, musicbrainz, discogs, spotify, apple_music, deezer, youtube,
---            commons_image, cravo_albin, ...
 CREATE TABLE external_id (
     entity_kind TEXT NOT NULL CHECK (entity_kind IN
                   ('artist','place','work','recording','genre','instrument','language')),
-    entity_id   INTEGER NOT NULL,
-    authority   TEXT NOT NULL,
+    entity_id   TEXT NOT NULL,
+    authority   TEXT NOT NULL,   -- wikidata, musicbrainz, discogs, spotify, apple_music, deezer,
+                                 -- youtube, commons_image, cravo_albin, ...
     value       TEXT NOT NULL,
     PRIMARY KEY (entity_kind, entity_id, authority, value)
 );
 CREATE INDEX external_id_lookup ON external_id(authority, value);
 
--- ---------------------------------------------------------------- convenience view
--- One row per located fact with a map point. If the place has no coordinates of its
--- own, the nearest ancestor's are used (coord_from_ancestor > 0) but the fact keeps
--- its true precision, so the UI can draw it as an area rather than a pin.
+-- ---------------------------------------------------------------- views
+-- Current administrative parent of each place (undated or still valid).
+CREATE VIEW place_current_parent AS
+SELECT place_id, MIN(parent_id) AS parent_id
+  FROM place_parent
+ WHERE relation = 'admin' AND (date_latest IS NULL OR date_latest >= date('now'))
+ GROUP BY place_id;
+
+-- Facts to draw: accepted or disputed, with a point (own coordinates or the nearest
+-- ancestor's; coord_from_ancestor > 0 means the point is borrowed) and a radius.
 CREATE VIEW fact_map AS
 SELECT f.*, p.name AS place_name, p.precision,
        COALESCE(p.lat, p1.lat, p2.lat, p3.lat) AS lat,
        COALESCE(p.lon, p1.lon, p2.lon, p3.lon) AS lon,
+       COALESCE(p.radius_m, p1.radius_m, p2.radius_m, p3.radius_m) AS radius_m,
        CASE WHEN p.lat  IS NOT NULL THEN 0 WHEN p1.lat IS NOT NULL THEN 1
             WHEN p2.lat IS NOT NULL THEN 2 WHEN p3.lat IS NOT NULL THEN 3 END AS coord_from_ancestor
-  FROM located_fact f
-  JOIN place p       ON p.id  = f.place_id
-  LEFT JOIN place p1 ON p1.id = p.parent_id
-  LEFT JOIN place p2 ON p2.id = p1.parent_id
-  LEFT JOIN place p3 ON p3.id = p2.parent_id;
+  FROM fact f
+  JOIN place p ON p.id = f.place_id
+  LEFT JOIN place_current_parent c1 ON c1.place_id = p.id   LEFT JOIN place p1 ON p1.id = c1.parent_id
+  LEFT JOIN place_current_parent c2 ON c2.place_id = p1.id  LEFT JOIN place p2 ON p2.id = c2.parent_id
+  LEFT JOIN place_current_parent c3 ON c3.place_id = p2.id  LEFT JOIN place p3 ON p3.id = c3.parent_id
+ WHERE f.status IN ('accepted','disputed');
+
+-- Life dates derived from facts: the most precise non-rejected value, accepted before disputed.
+CREATE VIEW artist_life AS
+SELECT a.id AS artist_id, a.display_name,
+       (SELECT date_edtf FROM fact WHERE subject_kind='artist' AND subject_id=a.id
+          AND role IN ('born','formed') AND date_edtf IS NOT NULL AND status!='rejected'
+        ORDER BY status='disputed', julianday(date_latest)-julianday(date_earliest) LIMIT 1) AS start_edtf,
+       (SELECT date_edtf FROM fact WHERE subject_kind='artist' AND subject_id=a.id
+          AND role IN ('died','dissolved') AND date_edtf IS NOT NULL AND status!='rejected'
+        ORDER BY status='disputed', julianday(date_latest)-julianday(date_earliest) LIMIT 1) AS end_edtf
+  FROM artist a;

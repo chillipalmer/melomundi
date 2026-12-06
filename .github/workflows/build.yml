@@ -1,9 +1,9 @@
-name: Melomundi pilot harvest
+name: Melomundi build
 on:
   workflow_dispatch:
     inputs:
       genres:
-        description: "Comma-separated genre keys from pilot/genres.json (blank = all)"
+        description: "Comma-separated genre keys from pipeline/genres.json (blank = all)"
         required: false
         default: ""
       mb_per_genre:
@@ -11,8 +11,8 @@ on:
         required: false
         default: "0"
   push:
-    branches: ["pilot/**"]
-    paths: ["pilot/**", "schema/**", ".github/workflows/pilot.yml"]
+    branches: ["main", "pilot/**"]
+    paths: ["pipeline/**", "schema/**", "curation/**", ".github/workflows/build.yml"]
 
 jobs:
   plan:
@@ -21,17 +21,22 @@ jobs:
       genres: ${{ steps.g.outputs.genres }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Offline tests
-        run: python3 pilot/test_pilot.py
+        run: python pipeline/tests/test_pipeline.py
+      - name: Check curation files
+        run: python pipeline/curation.py check
       - id: g
         env:
           SEL: ${{ github.event.inputs.genres }}
         run: |
-          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, os
-          keys = [g["key"] for g in json.load(open("pilot/genres.json"))]
+          keys = [g["key"] for g in json.load(open("pipeline/genres.json"))]
           sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
-          print("genres=" + json.dumps([k for k in keys if not sel or k in sel]))
+          print("genres=" + json.dumps([k for k in keys if not sel or k in sel] + ["@curation"]))
           EOF
 
   harvest:
@@ -50,10 +55,9 @@ jobs:
           python-version: "3.12"
       - name: Harvest ${{ matrix.genre }}
         env:
-          PILOT_STAGE: harvest
           PILOT_GENRES: ${{ matrix.genre }}
           MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
-        run: python pilot/pilot.py
+        run: python pipeline/harvest.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -62,8 +66,8 @@ jobs:
           if-no-files-found: warn
 
   build:
-    needs: harvest
-    if: always()
+    needs: [plan, harvest]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -78,9 +82,8 @@ jobs:
           path: harvests
       - name: Build database and report
         env:
-          PILOT_STAGE: build
           PILOT_IN: harvests
-        run: python pilot/pilot.py
+        run: python pipeline/build.py
       - name: Summary
         if: always()
         run: test -f output/coverage.md && cat output/coverage.md >> "$GITHUB_STEP_SUMMARY" || true
@@ -93,12 +96,12 @@ jobs:
         if: always()
         run: |
           test -f output/coverage.md || exit 0
-          mkdir -p /tmp/res && cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/melomundi_pilot.sqlite /tmp/res/
+          mkdir -p /tmp/res && cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/melomundi.sqlite /tmp/res/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan results-tmp
           git rm -rfq .
           cp /tmp/res/* .
-          git add coverage.md place_classes.csv located_facts.geojson melomundi_pilot.sqlite
-          git commit -qm "Pilot results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
+          git add coverage.md place_classes.csv located_facts.geojson melomundi.sqlite
+          git commit -qm "Build results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
           git push -f origin HEAD:pilot-results
