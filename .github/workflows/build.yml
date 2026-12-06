@@ -96,7 +96,7 @@ jobs:
         if: always()
         run: |
           mkdir -p /tmp/res/harvests
-          cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/melomundi.sqlite /tmp/res/ 2>/dev/null || true
+          cp output/coverage.md output/place_classes.csv output/located_facts.geojson output/connections.geojson output/melomundi.sqlite /tmp/res/ 2>/dev/null || true
           find harvests -name 'harvest_*.pkl' -exec cp {} /tmp/res/harvests/ \;
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

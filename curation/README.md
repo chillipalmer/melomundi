@@ -46,6 +46,31 @@ unrelated birthplaces) are marked **disputed** automatically. A curated, accepte
 outranks the harvest: when it conflicts with Wikidata, only the Wikidata claim is
 marked disputed.
 
+## Connections between artists
+
+```toml
+[[connection]]
+type = "student_of"                # from this artist's point of view
+artist = "wd:Q281086"              # the other artist
+place = "mm:some-place"            # optional
+date = "1925/1930"                 # optional
+sources = [{ ref = "my-book", locator = "p. 61" }]
+```
+
+| type | stored as |
+|---|---|
+| `teacher_of` / `student_of` | teacher → student |
+| `influenced` / `influenced_by` | influence → influenced |
+| `member_of` / `has_member` | member → group |
+| `accompanied` / `accompanied_by` | accompanist → accompanied |
+| `played_with`, `collaborated`, `related` | either way round |
+
+Write each connection once, in either artist's file. Wikidata's own teacher, student,
+influence and membership statements are harvested automatically, and people they point
+to outside the genre lists are fetched as well (one step out). A curated connection that
+matches a harvested one merges with it, filling in place and date. Wrong ones can be
+rejected with `[[reject_connection]]` (type, artist, reason).
+
 ## Rejecting a claim
 
 ```toml

@@ -34,6 +34,23 @@ sources = [
 # status = "disputed"             # optional: flag as contested rather than accepted
 # note = "<free text>"
 
+# A connection to another artist, from this artist's point of view.
+# type: teacher_of student_of influenced influenced_by member_of has_member
+#       accompanied accompanied_by played_with collaborated related
+# place and date are optional ("studied with X in Estácio, 1925/1930").
+# [[connection]]
+# type = "student_of"
+# artist = "wd:Q<number>"          # or "mm:<slug>" for someone with their own file
+# place = "mm:<place-slug>"
+# date = "<edtf>"
+# sources = [{ ref = "<source key>", locator = "<where>" }]
+
+# Reject a connection that circulates elsewhere (kept in the database, marked rejected):
+# [[reject_connection]]
+# type = "influenced_by"
+# artist = "wd:Q<number>"
+# reason = "<why it is wrong>"
+
 # Reject a claim that circulates elsewhere (e.g. in Wikidata). Matches on role plus
 # place and/or date. The claim is kept in the database, marked rejected, with your reason.
 # [[reject]]

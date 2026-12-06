@@ -75,14 +75,16 @@ class FakeNet(harvest.Net):
                     {"a": u("Q106"), "type": u("Q5"), "sl": lit(1)}]          # no labels, BCE date
         if "?t wdt:P279* ?gc" in q:
             return [{"t": u("Q999")}] if "wd:Q999" in q else []
-        if "SELECT ?a ?type WHERE" in q:          # curated artists
-            return [{"a": u("Q100"), "type": u("Q5")}, {"a": u("Q105"), "type": u("Q5")}]
+        if "SELECT ?a ?type WHERE" in q:          # curated or connected artists
+            types = {"Q100": "Q5", "Q105": "Q5", "Q500": "Q5", "Q600": "Q43229"}
+            return [{"a": u(k), "type": u(v)} for k, v in types.items()]
         if "skos:altLabel" in q:
             return [{"item": u("Q100"), "l": lit("Pixinguinha", "en"), "t": lit("label")},
                     {"item": u("Q100"), "l": lit("Alfredo da Rocha Vianna Filho", "pt"), "t": lit("legal")},
                     {"item": u("Q101"), "l": lit("Os Oito Batutas", "en"), "t": lit("label")},
                     {"item": u("Q102"), "l": lit("Amália Rodrigues", "en"), "t": lit("label")},
-                    {"item": u("Q105"), "l": lit("Curated-only Artist", "en"), "t": lit("label")}]
+                    {"item": u("Q105"), "l": lit("Curated-only Artist", "en"), "t": lit("label")},
+                    {"item": u("Q500"), "l": lit("Teacher Person", "en"), "t": lit("label")}]
         if "?ps ?prop" in q:
             return [{"item": u("Q100"), "prop": lit("P19"), "v": u("Q200")},
                     {"item": u("Q100"), "prop": lit("P27"), "v": u("Q202")},
@@ -91,7 +93,13 @@ class FakeNet(harvest.Net):
                     {"item": u("Q101"), "prop": lit("P740"), "v": u("Q201")},
                     {"item": u("Q102"), "prop": lit("P19"), "v": u("Q204")},
                     {"item": u("Q102"), "prop": lit("P19"), "v": u("Q201")},      # conflicting birthplace
-                    {"item": u("Q106"), "prop": lit("P1303"), "v": u("Q300")}]
+                    {"item": u("Q106"), "prop": lit("P1303"), "v": u("Q300")},
+                    # connections
+                    {"item": u("Q100"), "prop": lit("P1066"), "v": u("Q500")},        # student of a teacher outside the genres
+                    {"item": u("Q100"), "prop": lit("P463"), "v": u("Q101"), "start": lit("1919-01-01T00:00:00Z")},
+                    {"item": u("Q101"), "prop": lit("P527"), "v": u("Q100")},        # same membership, other side
+                    {"item": u("Q100"), "prop": lit("P737"), "v": u("Q600")},        # an organisation: dropped
+                    {"item": u("Q500"), "prop": lit("P19"), "v": u("Q201")}]
         if "VALUES (?p ?prop)" in q:
             return [{"item": u("Q100"), "prop": lit("P434"), "v": lit("mbid-pix")},
                     {"item": u("Q100"), "prop": lit("P18"),
@@ -178,6 +186,11 @@ def curation_fixture(base):
         date = "1915~/1920"
         sources = [{ ref = "test-book", locator = "p. 40" }]
 
+        [[reject_connection]]
+        type = "influenced_by"
+        artist = "wd:Q105"
+        reason = "Confused with someone else"
+
         [[reject]]
         role = "born"
         date = "1898-04-23"
@@ -186,6 +199,16 @@ def curation_fixture(base):
         """)
     write(base, "artists/curated-only.toml", """
         artist = "wd:Q105"
+        [[connection]]
+        type = "student_of"
+        artist = "wd:Q100"
+        place = "mm:test-square"
+        date = "1930/1935"
+        sources = [{ ref = "test-book", locator = "p. 50" }]
+        [[connection]]
+        type = "played_with"
+        artist = "mm:test-player"
+        sources = [{ ref = "test-book" }]
         [[fact]]
         role = "born"
         place = "wd:Q201"
@@ -253,6 +276,10 @@ class UnitTests(unittest.TestCase):
                 role = "lived"
                 place = "mm:nowhere"
                 sources = [{ ref = "ok" }]
+                [[connection]]
+                type = "pupil_of"
+                artist = "mm:ghost"
+                sources = [{ ref = "ok" }]
                 """)
             c = curation.load(d)
             msgs = "\n".join(c.errors)
@@ -260,6 +287,8 @@ class UnitTests(unittest.TestCase):
             self.assertIn("unknown source 'missing'", msgs)
             self.assertIn("needs a reason", msgs)
             self.assertIn("mm:nowhere has no file", msgs)
+            self.assertIn("type must be one of", msgs)
+            self.assertIn("artist mm:ghost has no file", msgs)
 
 
 class EndToEnd(unittest.TestCase):
@@ -318,11 +347,27 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT precision FROM place WHERE id='wd:Q204'"), [("neighbourhood",)])
             self.assertTrue(os.path.exists(os.path.join(d, "coverage.md")))
             self.assertTrue(q("SELECT COUNT(*) FROM fact_map WHERE lat IS NOT NULL")[0][0] >= 5)
-            ids1 = {r[0] for r in q("SELECT id FROM fact")}
+            ids1 = {r[0] for r in q("SELECT id FROM fact UNION SELECT id FROM connection")}
+
+            # connections
+            conns = {(r[0], r[1], r[2]): r[3:] for r in q(
+                "SELECT type, from_id, to_id, date_edtf, status, origin, place_id FROM connection")}
+            self.assertEqual(conns[("taught", "wd:Q500", "wd:Q100")][1:3], ("accepted", "harvest"))
+            self.assertEqual(conns[("member_of", "wd:Q100", "wd:Q101")][0], "1919/..")   # both sides merged
+            self.assertEqual(sum(1 for k in conns if k[0] == "member_of"), 1)
+            self.assertEqual(conns[("taught", "wd:Q100", "wd:Q105")], ("1930/1935", "accepted", "curated", "mm:test-square"))
+            self.assertIn(("played_with", "mm:test-player", "wd:Q105"), conns)                # symmetric, ordered ids
+            self.assertEqual(conns[("influenced", "wd:Q105", "wd:Q100")][1], "rejected")
+            self.assertFalse(any("Q600" in k[1] for k in conns))                              # organisation dropped
+            self.assertEqual(q("SELECT display_name FROM artist WHERE id='wd:Q500'"), [("Teacher Person",)])
+            self.assertEqual(q("SELECT COUNT(*) FROM pilot_genre_artist WHERE artist_id='wd:Q500'"), [(0,)])
+            self.assertTrue(os.path.exists(os.path.join(d, "connections.geojson")))
+            self.assertEqual(q("SELECT place_name FROM connection_map WHERE from_id='wd:Q100' AND to_id='wd:Q105'"),
+                             [("Test Square",)])
 
             # rebuilding gives identical ids
             db2 = build.main(harvest_dir=d, out=os.path.join(d, "again"), curation_dir=cdir)
-            self.assertEqual(ids1, {r[0] for r in db2.execute("SELECT id FROM fact")})
+            self.assertEqual(ids1, {r[0] for r in db2.execute("SELECT id FROM fact UNION SELECT id FROM connection")})
 
 
 if __name__ == "__main__":

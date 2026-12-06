@@ -11,7 +11,9 @@
 --    many sources (fact_source), and a status: accepted, disputed or rejected.
 --    Rejected claims are kept, so a wrong date that circulates is recorded as wrong
 --    rather than silently dropped.
--- 3. Life dates live on facts (born / died / formed / dissolved), not on the artist row.
+-- 3. Connections between artists (teacher, influence, membership, played with) are
+--    claims too, with the same sources/status mechanics, and can carry a place and date.
+-- 3b. Life dates live on facts (born / died / formed / dissolved), not on the artist row.
 -- 4. Every place has a precision level and a radius, and its position in the
 --    administrative hierarchy is dated (place_parent), so the map can show a city's
 --    state or country as it was at the time.
@@ -107,14 +109,6 @@ CREATE TABLE artist_name (
 );
 CREATE INDEX artist_name_name ON artist_name(name);
 
-CREATE TABLE membership (
-    group_id      TEXT NOT NULL REFERENCES artist(id),
-    member_id     TEXT NOT NULL REFERENCES artist(id),
-    date_edtf     TEXT,
-    source_id     TEXT REFERENCES source(id),
-    PRIMARY KEY (group_id, member_id)
-);
-
 -- ---------------------------------------------------------------- vocabularies
 CREATE TABLE genre      (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
@@ -138,6 +132,45 @@ CREATE TABLE artist_language (
     usage       TEXT NOT NULL DEFAULT 'unknown' CHECK (usage IN ('native','spoken','sung','unknown')),
     source_id   TEXT REFERENCES source(id),
     PRIMARY KEY (artist_id, language_id, usage)
+);
+
+-- ---------------------------------------------------------------- connections between artists
+-- Directed types (from -> to):
+--   taught        teacher -> student
+--   influenced    influence -> influenced artist
+--   member_of     member -> group
+--   accompanied   accompanist -> the artist accompanied
+-- Symmetric types (stored with from_id < to_id):
+--   played_with   performed together (a roda, a band, a session)
+--   collaborated  co-wrote, co-produced
+--   related       family
+-- Same mechanics as facts: hashed stable id, many sources, accepted/disputed/rejected,
+-- optional place and EDTF date ("taught in Estácio, 1925/1930").
+CREATE TABLE connection (
+    id             TEXT PRIMARY KEY,
+    type           TEXT NOT NULL CHECK (type IN
+                     ('taught','influenced','member_of','accompanied','played_with','collaborated','related')),
+    from_id        TEXT NOT NULL REFERENCES artist(id),
+    to_id          TEXT NOT NULL REFERENCES artist(id),
+    place_id       TEXT REFERENCES place(id),
+    date_edtf      TEXT,
+    date_earliest  TEXT,
+    date_latest    TEXT,
+    status         TEXT NOT NULL DEFAULT 'accepted'
+                     CHECK (status IN ('accepted','disputed','rejected')),
+    origin         TEXT NOT NULL CHECK (origin IN ('harvest','curated','both')),
+    note           TEXT
+);
+CREATE INDEX connection_from ON connection(from_id);
+CREATE INDEX connection_to   ON connection(to_id);
+
+CREATE TABLE connection_source (
+    connection_id TEXT NOT NULL REFERENCES connection(id),
+    source_id     TEXT NOT NULL REFERENCES source(id),
+    locator       TEXT NOT NULL DEFAULT '',
+    quote         TEXT,
+    stance        TEXT NOT NULL DEFAULT 'supports' CHECK (stance IN ('supports','refutes')),
+    PRIMARY KEY (connection_id, source_id, locator)
 );
 
 -- ---------------------------------------------------------------- works and recordings
@@ -239,3 +272,29 @@ SELECT a.id AS artist_id, a.display_name,
           AND role IN ('died','dissolved') AND date_edtf IS NOT NULL AND status!='rejected'
         ORDER BY status='disputed', julianday(date_latest)-julianday(date_earliest) LIMIT 1) AS end_edtf
   FROM artist a;
+
+-- An anchor point for each artist: the most precise accepted birth/formation place
+-- that has a point (own or borrowed from a parent).
+CREATE VIEW artist_anchor AS
+SELECT subject_id AS artist_id, place_id, place_name, precision, lat, lon FROM (
+    SELECT fm.*, ROW_NUMBER() OVER (PARTITION BY fm.subject_id ORDER BY
+               CASE fm.precision WHEN 'site' THEN 0 WHEN 'neighbourhood' THEN 1 WHEN 'locality' THEN 2
+                    WHEN 'region' THEN 3 WHEN 'country' THEN 4 ELSE 5 END,
+               fm.status = 'disputed', fm.id) AS n
+      FROM fact_map fm
+     WHERE fm.subject_kind = 'artist' AND fm.role IN ('born','formed') AND fm.lat IS NOT NULL
+) WHERE n = 1;
+
+-- Connections to draw: the connection's own place if it has one, otherwise an arc
+-- between the two artists' anchors.
+CREATE VIEW connection_map AS
+SELECT c.*, a1.display_name AS from_name, a2.display_name AS to_name,
+       p.name AS place_name, p.lat AS place_lat, p.lon AS place_lon,
+       f.lat AS from_lat, f.lon AS from_lon, t.lat AS to_lat, t.lon AS to_lon
+  FROM connection c
+  JOIN artist a1 ON a1.id = c.from_id
+  JOIN artist a2 ON a2.id = c.to_id
+  LEFT JOIN place p ON p.id = c.place_id
+  LEFT JOIN artist_anchor f ON f.artist_id = c.from_id
+  LEFT JOIN artist_anchor t ON t.artist_id = c.to_id
+ WHERE c.status IN ('accepted','disputed');
