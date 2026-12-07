@@ -1,0 +1,38 @@
+# Copy to curation/organisations/<name>.toml and edit. Files starting with "_" are ignored.
+#
+# Two uses:
+#  1. An organisation not in Wikidata: organisation = "mm:<slug>" with name and type.
+#  2. Additions/corrections for a Wikidata organisation: organisation = "wd:Q…" with only
+#     what you want to add or change.
+#
+# type: samba_school gharana academy radio_station record_label orchestra club other
+
+organisation = "mm:<slug>"
+name = "<name>"
+type = "samba_school"
+# note = "<free text>"
+# names = [{ name = "<other or older name>", lang = "pt", date = "1928/1935" }]
+# [ids]
+# website = "<url>"
+
+# Where and when it was formed, where it was based (can change over time), when it ended.
+# role: formed | based | dissolved
+[[fact]]
+role = "formed"
+place = "mm:<place-slug>"            # or "wd:Q…"
+date = "<edtf>"
+sources = [{ ref = "<source key>", locator = "<where>" }]
+
+# [[fact]]
+# role = "based"                     # e.g. the quadra, a studio, a campus
+# place = "mm:<place-slug>"
+# date = "<edtf interval>"
+# sources = [{ ref = "<source key>" }]
+
+# Links to other organisations.
+# type: part_of (a branch, a sub-gharana, an imprint) | successor_of | split_from
+# [[link]]
+# type = "successor_of"
+# organisation = "mm:<older-bloco>"
+# date = "<edtf>"
+# sources = [{ ref = "<source key>" }]

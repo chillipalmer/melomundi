@@ -1,0 +1,213 @@
+name: Melomundi build
+# Two modes:
+#   rebuild  rebuild the database from the stored harvest snapshot (branch `harvests`) plus
+#            curation; only the small "@curation" harvest is fetched. ~2 minutes.
+#            Used for pushes that change curation, schema or build code.
+#   refresh  re-download from Wikidata, store a new dated snapshot on `harvests`
+#            (commit + tag harvest-YYYYMMDD-HHMM), then build. ~15–20 minutes.
+#            Used when harvest code or genre/organisation lists change, monthly on a
+#            schedule, or on request (Actions → Melomundi build → Run workflow → refresh).
+# The latest database, report, change report and build log are published to `pilot-results`.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "rebuild (use the stored harvest) or refresh (download from Wikidata again)"
+        type: choice
+        options: [rebuild, refresh]
+        default: rebuild
+      genres:
+        description: "Refresh only: comma-separated genre keys and/or @organisations (blank = everything)"
+        required: false
+        default: ""
+      mb_per_genre:
+        description: "Artists per genre to enrich from MusicBrainz (0 = skip; MusicBrainz blocks GitHub runners with 503s)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "23 16 1 * *"        # monthly refresh, 1st of the month 16:23 UTC (runs from the default branch)
+  push:
+    branches: ["main", "pilot/**"]
+    paths: ["pipeline/**", "schema/**", "curation/**", ".github/workflows/build.yml"]
+
+concurrency:
+  group: melomundi-build          # builds write shared branches; run one at a time
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+      targets: ${{ steps.targets.outputs.targets }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: python pipeline/tests/test_pipeline.py
+      - name: Check curation files
+        run: python pipeline/curation.py check
+      - id: mode
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          MODE=rebuild
+          WHY="curation/schema/build change"
+          if ! git ls-remote --exit-code --heads origin harvests >/dev/null; then
+            MODE=refresh; WHY="no stored harvest yet"
+          elif [ "$EVENT" = schedule ]; then
+            MODE=refresh; WHY="monthly schedule"
+          elif [ "$EVENT" = workflow_dispatch ]; then
+            MODE="$INPUT_MODE"; WHY="requested"
+          elif [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null \
+               && git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -qE '^pipeline/(harvest\.py|genres\.json|organisations\.json)$'; then
+            MODE=refresh; WHY="harvest code or lists changed"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "### Mode: $MODE ($WHY)" >> "$GITHUB_STEP_SUMMARY"
+      - id: targets
+        env:
+          MODE: ${{ steps.mode.outputs.mode }}
+          SEL: ${{ github.event.inputs.genres }}
+        run: |
+          python - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os
+          if os.environ["MODE"] == "rebuild":
+              targets = ["@curation"]
+          else:
+              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"]
+              sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
+              targets = [k for k in keys if not sel or k in sel] + ["@curation"]
+          print("targets=" + json.dumps(targets))
+          EOF
+
+  harvest:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6            # be polite to Wikidata
+      matrix:
+        target: ${{ fromJson(needs.plan.outputs.targets) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Harvest ${{ matrix.target }}
+        env:
+          PILOT_GENRES: ${{ matrix.target }}
+          MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
+        run: python pipeline/harvest.py
+      - uses: actions/upload-artifact@v4          # only complete harvests: a crashed job uploads nothing
+        with:
+          name: harvest-${{ matrix.target }}
+          path: output/harvest_*.json.gz
+
+  store-harvest:
+    needs: [plan, harvest]
+    if: ${{ !cancelled() && needs.plan.outputs.mode == 'refresh' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: harvest-*
+          path: ${{ runner.temp }}/fresh
+      - name: Commit and tag the snapshot on the harvests branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q origin harvests; then
+            git checkout -q -B harvests FETCH_HEAD
+          else
+            git checkout -q --orphan harvests
+            git rm -rfq .
+          fi
+          git clean -fdxq
+          # genres whose job failed keep their previous snapshot file
+          find "$RUNNER_TEMP/fresh" -name 'harvest_*.json.gz' ! -name 'harvest_curation.json.gz' -exec cp {} . \;
+          NOW=$(date -u +%Y-%m-%dT%H:%MZ)
+          TAG=harvest-$(date -u +%Y%m%d-%H%M)
+          { echo "# Harvest snapshot"
+            echo
+            echo "Downloaded $NOW by run $GITHUB_RUN_ID from code ${GITHUB_SHA::7}."
+            echo
+            echo '| file | bytes |'
+            echo '|---|---:|'
+            for f in harvest_*.json.gz; do echo "| $f | $(stat -c %s "$f") |"; done
+          } > SNAPSHOT.md
+          git add -A
+          if git diff --cached --quiet -- '*.json.gz'; then
+            echo "Wikidata data unchanged since the last snapshot; nothing stored." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git commit -qm "Harvest $NOW (run $GITHUB_RUN_ID, code ${GITHUB_SHA::7})"
+          git tag "$TAG"
+          git push -q origin HEAD:harvests "refs/tags/$TAG"
+          echo "Stored snapshot $TAG" >> "$GITHUB_STEP_SUMMARY"
+
+  build:
+    needs: [plan, harvest, store-harvest]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: harvest-*
+          path: ${{ runner.temp }}/fresh
+      - name: Get the stored snapshot and the previous build
+        run: |
+          if git fetch -q origin harvests; then
+            git worktree add -q "$RUNNER_TEMP/snap" FETCH_HEAD
+            REF="$(git ls-remote --tags origin 'harvest-*' | grep "^$(git -C "$RUNNER_TEMP/snap" rev-parse HEAD)" | sed 's#.*refs/tags/##' | tail -1)"
+            echo "HARVEST_REF=${REF:-$(git -C "$RUNNER_TEMP/snap" log -1 --format='%cs %h')}" >> "$GITHUB_ENV"
+          else
+            mkdir -p "$RUNNER_TEMP/snap"
+          fi
+          if git fetch -q origin pilot-results; then
+            git worktree add -q "$RUNNER_TEMP/prev" FETCH_HEAD
+            echo "PREVIOUS_DB=$RUNNER_TEMP/prev/melomundi.sqlite" >> "$GITHUB_ENV"
+            echo "PREVIOUS_LOG=$RUNNER_TEMP/prev/builds.log" >> "$GITHUB_ENV"
+          fi
+      - name: Build database and report
+        env:
+          PILOT_IN: ${{ runner.temp }}/snap,${{ runner.temp }}/fresh     # fresh files override the snapshot
+        run: python pipeline/build.py
+      - name: Summary
+        if: always()
+        run: |
+          test -f output/changes.md && cat output/changes.md >> "$GITHUB_STEP_SUMMARY" || true
+          test -f output/coverage.md && cat output/coverage.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Publish results to the pilot-results branch
+        run: |
+          mkdir -p /tmp/res
+          for f in coverage.md changes.md manifest.json builds.log place_classes.csv located_facts.geojson \
+                   connections.geojson organisations.geojson melomundi.sqlite; do
+            cp "output/$f" /tmp/res/
+          done
+          git worktree remove --force "$RUNNER_TEMP/prev" 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan results-tmp
+          git rm -rfq .
+          git clean -fdxq
+          cp /tmp/res/* .
+          git add -A
+          git commit -qm "Build results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
+          git push -qf origin HEAD:pilot-results

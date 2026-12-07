@@ -1,0 +1,1144 @@
+#!/usr/bin/env python3
+"""Melomundi build stage: harvested data + curated files -> SQLite database + report.
+
+    python pipeline/build.py
+
+Environment variables
+  PILOT_IN      folder(s), comma-separated, searched for harvest_*.json.gz snapshots
+                (default ./output); for the same harvest, a later folder wins
+  PREVIOUS_DB   previous build's database, to write changes.md (optional)
+  PREVIOUS_LOG  previous build's builds.log, to append to (optional)
+  HARVEST_REF   label of the snapshot used, recorded in manifest.json (optional)
+  PILOT_OUT     output folder (default ./output)
+  CURATION_DIR  curated layer (default ./curation)
+
+The build is deterministic: the same harvest and curation files give the same ids,
+so anything that refers to an artist, place or fact keeps working after a rebuild.
+"""
+from __future__ import annotations
+
+import csv
+import hashlib
+import json
+import os
+import sqlite3
+import time
+import urllib.parse
+from collections import Counter, defaultdict
+from datetime import datetime, timezone
+
+import curation
+import edtf
+import harvest as hv
+from harvest import Harvest, classify_places, log
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+SCHEMA = os.path.join(REPO, "schema", "melomundi.sql")
+TODAY = datetime.now(timezone.utc).date().isoformat()
+
+PRECISIONS = ["site", "neighbourhood", "locality", "region", "country", "unknown"]
+RANK = {p: i for i, p in enumerate(PRECISIONS)}
+DEFAULT_RADIUS_M = {"site": 100, "neighbourhood": 1500, "locality": 8000, "region": 150000,
+                    "country": 800000, "unknown": None}
+SINGLE_VALUED = ("born", "died", "formed", "dissolved")
+WD_ROLE = {"P19": "born", "P20": "died", "P740": "formed", "P551": "lived", "P937": "active",
+           "P27": "citizenship", "P495": "origin"}
+
+
+# =====================================================================  merge harvests
+def merge(harvests: list[Harvest]) -> Harvest:
+    m = Harvest(None, [])
+    statuses = []
+    for h in harvests:
+        m.genres.update(h.genres)
+        for k, a in h.artists.items():
+            if k in m.artists:
+                m.artists[k]["genres"] |= a["genres"]
+                if not a.get("connected_only"):
+                    m.artists[k].pop("connected_only", None)
+                if m.artists[k]["kind"] == "other":
+                    m.artists[k]["kind"] = a["kind"]
+            else:
+                m.artists[k] = a
+        for k, p in h.places.items():
+            if k in m.places:
+                for f in ("parents", "parent_links", "classes", "superclasses", "names"):
+                    if f in p:
+                        m.places[k].setdefault(f, set()).update(p[f])
+            else:
+                m.places[k] = p
+        m.labels.update(h.labels)
+        m.works.extend(h.works)
+        m.work_counts.update(h.work_counts)
+        m.mb.update(h.mb)
+        for k, o in getattr(h, "orgs", {}).items():
+            if k not in m.orgs or (o["detailed"] and not m.orgs[k]["detailed"]):
+                m.orgs[k] = o
+        for k, ar in h.mb_areas.items():
+            if k not in m.mb_areas or ar.get("resolved"):
+                m.mb_areas[k] = ar
+        m.errors.extend(h.errors)
+        statuses.append(f"{','.join(h.genres) or 'curation'}: {h.mb_status}")
+    seen = set()
+    m.works = [w for w in m.works if not ((k := (w["artist"], w["work"], w["role"], w["place"])) in seen or seen.add(k))]
+    m.mb_status = "; ".join(statuses)
+    return m
+
+
+def harvest_files(src: str) -> list[str]:
+    """Snapshot files under one or more comma-separated folders (json.gz, or legacy pkl).
+    A tag found in several folders is taken from the last folder listed."""
+    by_tag = {}
+    for d in [x for x in src.split(",") if x]:
+        for root, _, fs in os.walk(d):
+            for f in sorted(fs):
+                if f.startswith("harvest_") and (f.endswith(".json.gz") or f.endswith(".pkl")):
+                    by_tag[f.split(".")[0]] = os.path.join(root, f)
+    return [by_tag[k] for k in sorted(by_tag)]
+
+
+def load_harvests(src: str) -> Harvest:
+    files = harvest_files(src)
+    log(f"Merging {len(files)} harvest files")
+    return merge([hv.load_snapshot(f) for f in files])
+
+
+# =====================================================================  database
+def stmts(d, prop):
+    """Statements for a property in a stable order (Wikidata returns them in any order)."""
+    return sorted(d.get(prop, []), key=lambda s: (s["v"], s.get("start") or "", s.get("end") or "", s.get("pit") or ""))
+
+
+def fact_id(kind, sid, role, place, date):
+    key = f"{kind}|{sid}|{role}|{place or ''}|{date or ''}"
+    return "f:" + hashlib.sha1(key.encode()).hexdigest()[:16]
+
+
+class EdgeStore:
+    """Claims that link two entities: connections (artist-artist), affiliations
+    (artist-organisation) and organisation links. Same mechanics as facts: hashed stable
+    ids, many sources, accepted/disputed/rejected. A claim merges into a compatible one
+    (same type and ends; place and date equal, or missing on one side and then filled)."""
+
+    def __init__(self, prefix, symmetric=()):
+        self.prefix, self.symmetric = prefix, set(symmetric)
+        self.items, self.sources, self.by_key = {}, {}, defaultdict(list)
+
+    def order(self, t, frm, to):
+        return (to, frm) if t in self.symmetric and to < frm else (frm, to)
+
+    def add(self, t, frm, to, place, date, origin, source, locator="", quote=None,
+            stance="supports", status=None, note=None):
+        frm, to = self.order(t, frm, to)
+        if date and not edtf.valid(date):
+            date = None
+        c = None
+        for x in self.by_key.get((t, frm, to), ()):
+            if x["status"] == "rejected" and stance == "supports":
+                continue
+            if (not place or not x["place"] or place == x["place"]) and \
+               (not date or not x["date"] or date == x["date"]):
+                c = x
+                break
+        if c is None:
+            key = f"{t}|{frm}|{to}" if not self.by_key.get((t, frm, to)) else f"{t}|{frm}|{to}|{place or ''}|{date or ''}"
+            cid = self.prefix + hashlib.sha1(key.encode()).hexdigest()[:16]
+            c = self.items[cid] = {"id": cid, "type": t, "from": frm, "to": to, "place": None, "date": None,
+                                   "status": "accepted", "origin": origin, "notes": []}
+            self.by_key[(t, frm, to)].append(c)
+        elif c["origin"] != origin:
+            c["origin"] = "both"
+        c["place"] = c["place"] or place
+        c["date"] = c["date"] or date
+        if status:
+            c["status"] = status
+        if note:
+            c["notes"].append(note)
+        self.sources[(c["id"], source, locator or "")] = (quote, stance)
+        return c
+
+    def reject(self, t, frm, to, reason, refuting, fallback_source):
+        """refuting: list of (source_id, locator, quote)."""
+        frm, to = self.order(t, frm, to)
+        matched = list(self.by_key.get((t, frm, to), ()))
+        if not matched:   # record the circulating claim anyway, as rejected
+            sid, loc, _ = refuting[0] if refuting else (fallback_source, "", None)
+            matched = [self.add(t, frm, to, None, None, "curated", sid, loc, stance="refutes")]
+        for c in matched:
+            c["status"] = "rejected"
+            c["notes"].append("Rejected: " + reason)
+            for sid, loc, quote in refuting:
+                self.sources[(c["id"], sid, loc or "")] = (quote, "refutes")
+
+    def write(self, db, table, places, warnings):
+        for c in self.items.values():
+            if c["place"] and c["place"] not in places:
+                warnings.append(f"{table} {c['id']} refers to unknown place {c['place']}; place dropped")
+                c["place"] = None
+            lo, hi = edtf.bounds(c["date"]) if c["date"] else (None, None)
+            db.execute(f"INSERT INTO {table} VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                       (c["id"], c["type"], c["from"], c["to"], c["place"], c["date"], lo, hi, c["status"],
+                        c["origin"], "; ".join(c["notes"]) or None))
+        for (cid, sid, loc), (quote, stance) in self.sources.items():
+            db.execute(f"INSERT OR REPLACE INTO {table}_source VALUES (?,?,?,?,?)", (cid, sid, loc, quote, stance))
+
+
+class Builder:
+    def __init__(self, path):
+        if os.path.exists(path):
+            os.remove(path)
+        self.db = sqlite3.connect(path)
+        with open(SCHEMA, encoding="utf-8") as fh:
+            self.db.executescript(fh.read())
+        self.db.executescript("""
+          CREATE TABLE pilot_genre (key TEXT PRIMARY KEY, genre_id TEXT, label TEXT, home TEXT,
+                                    artists_found INTEGER, artists_kept INTEGER);
+          CREATE TABLE pilot_genre_artist (genre_key TEXT, artist_id TEXT, PRIMARY KEY (genre_key, artist_id));
+          CREATE TABLE pilot_counts (artist_id TEXT PRIMARY KEY, wd_works_composed INTEGER, wd_works_performed INTEGER);""")
+        self.sources = set()
+        self.places = {}       # id -> row dict
+        self.parents = {}      # (place, parent, relation) -> (edtf, source)
+        self.artists = {}      # id -> row dict
+        self.facts = {}        # id -> dict
+        self.fact_sources = {} # (fact, source, locator) -> (quote, stance)
+        self.conn = EdgeStore("c:", ("played_with", "collaborated", "related"))
+        self.affil = EdgeStore("a:")
+        self.orglinks = EdgeStore("l:")
+        self.orgs = {}         # id -> row dict
+        self.warnings = []
+
+    # ---------------------------------------------------------------- helpers
+    def source(self, sid, kind, citation, note=None):
+        if sid not in self.sources:
+            self.db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (sid, kind, citation, TODAY, note))
+            self.sources.add(sid)
+        return sid
+
+    def wd_source(self, q):
+        return self.source("wd:" + q, "wikidata", "https://www.wikidata.org/wiki/" + q)
+
+    def add_fact(self, kind, sid, role, place, date, origin, source, locator="", quote=None,
+                 stance="supports", status=None, note=None):
+        """Add a claim, or attach the source to an existing compatible claim."""
+        if date and not edtf.valid(date):
+            self.warnings.append(f"{sid} {role}: unusable date {date!r} dropped")
+            date = None
+            if not place:
+                return {"notes": []}
+        fid = fact_id(kind, sid, role, place, date)
+        if fid not in self.facts:
+            # a claim missing its date (or place) joins an existing claim that has it
+            for f in self.facts_by_subject.get((kind, sid, role), ()):
+                if f["status"] == "rejected":
+                    continue
+                if (not date and f["place"] == place and place) or (not place and f["date"] == date and date):
+                    fid = f["id"]
+                    break
+        f = self.facts.get(fid)
+        if f is None:
+            lo, hi = edtf.bounds(date) if date else (None, None)
+            f = self.facts[fid] = {"id": fid, "kind": kind, "sid": sid, "role": role, "place": place,
+                                   "date": date, "lo": lo, "hi": hi, "status": "accepted",
+                                   "origin": origin, "notes": []}
+            self.facts_by_subject[(kind, sid, role)].append(f)
+        elif f["origin"] != origin:
+            f["origin"] = "both"
+        if status:
+            f["status"] = status
+        if note:
+            f["notes"].append(note)
+        self.fact_sources[(fid, source, locator or "")] = (quote, stance)
+        return f
+
+    # ---------------------------------------------------------------- build
+    WD_CONNECTION = {  # property -> (type, direction): out = item -> value, in = value -> item
+        "P527": ("member_of", "in"), "P463": ("member_of", "out"),
+        "P1066": ("taught", "in"), "P802": ("taught", "out"), "P737": ("influenced", "in"),
+    }
+
+    def _connections(self, cur):
+        for aid, a in sorted(self.artists.items()):
+            if not a["q"]:
+                continue
+            for prop, (ctype, direction) in sorted(self.WD_CONNECTION.items()):
+                for s in stmts(a["stmts"], prop):
+                    other = "wd:" + s["v"]
+                    if other not in self.artists or other == aid:
+                        continue
+                    frm, to = (aid, other) if direction == "out" else (other, aid)
+                    self.conn.add(ctype, frm, to, None, edtf.year_interval(s["start"] or s["pit"], s["end"]),
+                                  "harvest", self.wd_source(a["q"]), prop)
+        for aid, ca in sorted(cur.artists.items()):
+            for cn in ca.get("connection", []):
+                ctype, direction = curation.CONNECTION_TYPES[cn["type"]]
+                other = cn["artist"]
+                if other not in self.artists:
+                    self.warnings.append(f"{ca['_file']}: connection to {other}, which was not harvested; skipped")
+                    continue
+                frm, to = (aid, other) if direction in ("out", "sym") else (other, aid)
+                for i, ref in enumerate(cn["sources"]):
+                    self.conn.add(ctype, frm, to, cn.get("place"), cn.get("date"), "curated",
+                                  self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                  status="disputed" if cn.get("status") == "disputed" else None,
+                                  note=cn.get("note") if i == 0 else None)
+            for r in ca.get("reject_connection", []):
+                ctype, direction = curation.CONNECTION_TYPES[r["type"]]
+                if r["artist"] not in self.artists:
+                    continue
+                frm, to = (aid, r["artist"]) if direction in ("out", "sym") else (r["artist"], aid)
+                self.conn.reject(ctype, frm, to, r["reason"], self._refuting(r), self._manual())
+
+    def _refuting(self, r):
+        return [(self._curated_source(ref), ref.get("locator", ""), ref.get("quote")) for ref in r.get("sources") or []]
+
+    def _manual(self):
+        return self.source("manual", "manual", "Melomundi curation")
+
+    # ---------------------------------------------------------------- organisations
+    def _organisations(self, h, cur):
+        for q, o in h.orgs.items():
+            oid = "wd:" + q
+            names = sorted(o["names"], key=lambda n: (n[2] != "label", n[1] != "en", n[0] or ""))
+            name = next((n[0] for n in names if n[2] == "label" and n[1] == "en"),
+                        next((n[0] for n in names if n[2] == "label"), q))
+            src = self.wd_source(q)
+            self.orgs[oid] = {"id": oid, "type": o["type"], "name": name, "note": None, "q": q,
+                              "names": {(n, l, None, src) for n, l, _ in names},
+                              "ids": {(auth, v) for auth, vs in o["ids"].items() for v in vs}}
+            # the organisation's own site (quadra, studio, campus) when Wikidata gives coordinates
+            if o["lat"] is not None and oid not in self.places:
+                self.places[oid] = {"id": oid, "name": name, "precision": "site", "origin": "source",
+                                    "class": "organisation site", "lat": o["lat"], "lon": o["lon"],
+                                    "radius": DEFAULT_RADIUS_M["site"], "exists": None, "src": src, "names": set()}
+                for s_ in stmts(o["stmts"], "P131"):
+                    self.parents[(oid, "wd:" + s_["v"], "admin")] = (None, src)
+                for s_ in stmts(o["stmts"], "P17"):
+                    self.parents[(oid, "wd:" + s_["v"], "country")] = (None, src)
+        for oid, co in sorted(cur.organisations.items()):
+            row = self.orgs.get(oid)
+            if row is None:
+                if oid.startswith("wd:"):
+                    self.warnings.append(f"{co['_file']}: {oid} was not harvested; created from the file alone")
+                row = self.orgs[oid] = {"id": oid, "type": co.get("type", "other"), "name": co.get("name") or oid,
+                                        "note": None, "q": None, "names": set(), "ids": set()}
+            for k in ("type", "name", "note"):
+                if co.get(k):
+                    row[k] = co[k]
+            for n in co.get("names", []):
+                row["names"].add((n["name"], n.get("lang"), n.get("date"), None))
+            for auth, v in (co.get("ids") or {}).items():
+                row["ids"].add((auth, str(v)))
+
+    AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
+
+    def _affiliation_role(self, prop, otype):
+        if prop == "P108" and otype == "academy":
+            return "taught_at"
+        if prop in self.AFFIL_ROLE:
+            return self.AFFIL_ROLE[prop]
+        return "belongs_to" if otype == "gharana" else "member"
+
+    def _organisation_claims(self, h, cur):
+        # facts about organisations
+        for oid, row in sorted(self.orgs.items()):
+            q = row["q"]
+            if not q:
+                continue
+            o = h.orgs[q]
+            src = self.wd_source(q)
+            formed = [s_["v"] for s_ in stmts(o["stmts"], "P740")]
+            if not formed and o["type"] == "gharana":            # a gharana is located in its town of origin
+                formed = [s_["v"] for s_ in stmts(o["stmts"], "P131")]
+            for v in formed:
+                pid = self.place_ref(v)
+                if pid:
+                    self.add_fact("organisation", oid, "formed", pid, o["dates"].get("P571"), "harvest", src, "P740")
+            if o["dates"].get("P571") and not formed:
+                self.add_fact("organisation", oid, "formed", None, o["dates"]["P571"], "harvest", src, "P571")
+            if o["dates"].get("P576"):
+                self.add_fact("organisation", oid, "dissolved", None, o["dates"]["P576"], "harvest", src, "P576")
+            based = [(s_["v"], edtf.year_interval(s_["start"] or s_["pit"], s_["end"]), "P159")
+                     for s_ in stmts(o["stmts"], "P159")]
+            if oid in self.places:
+                based.append((oid, None, "P625"))
+            if not based and o["type"] != "gharana":
+                based = [(s_["v"], None, "P131") for s_ in stmts(o["stmts"], "P131")]
+            for v, d, prop in based:
+                pid = self.place_ref(v)
+                if pid:
+                    self.add_fact("organisation", oid, "based", pid, d, "harvest", src, prop)
+            # people the organisation names (founders, members, significant people)
+            for prop, role in (("P112", "founder"), ("P527", None), ("P3342", "associated")):
+                for s_ in stmts(o["stmts"], prop):
+                    aid = "wd:" + s_["v"]
+                    if aid in self.artists:
+                        self.affil.add(role or self._affiliation_role(prop, row["type"]), aid, oid, None,
+                                       edtf.year_interval(s_["start"] or s_["pit"], s_["end"]), "harvest", src, prop)
+            for prop, t in (("P749", "part_of"), ("P1365", "successor_of")):
+                for s_ in stmts(o["stmts"], prop):
+                    other = "wd:" + s_["v"]
+                    if other in self.orgs and other != oid:
+                        self.orglinks.add(t, oid, other, None,
+                                          edtf.year_interval(s_["start"] or s_["pit"], s_["end"]), "harvest", src, prop)
+        # artists' own statements
+        for aid, a in sorted(self.artists.items()):
+            if not a["q"]:
+                continue
+            for prop in ("P108", "P1416", "P135", "P264", "P463", "P69"):
+                for s_ in stmts(a["stmts"], prop):
+                    oid = "wd:" + s_["v"]
+                    if oid not in self.orgs:
+                        continue
+                    self.affil.add(self._affiliation_role(prop, self.orgs[oid]["type"]), aid, oid, None,
+                                   edtf.year_interval(s_["start"] or s_["pit"], s_["end"]),
+                                   "harvest", self.wd_source(a["q"]), prop)
+        # curation
+        for oid, co in sorted(cur.organisations.items()):
+            for f in co.get("fact", []):
+                for ref in f["sources"]:
+                    self.add_fact("organisation", oid, f["role"], f.get("place"), f.get("date"), "curated",
+                                  self._curated_source(ref), ref.get("locator", ""), ref.get("quote"))
+            for ln in co.get("link", []):
+                if ln["organisation"] not in self.orgs:
+                    self.warnings.append(f"{co['_file']}: link to {ln['organisation']}, which was not harvested; skipped")
+                    continue
+                for ref in ln["sources"]:
+                    self.orglinks.add(ln["type"], oid, ln["organisation"], None, ln.get("date"), "curated",
+                                      self._curated_source(ref), ref.get("locator", ""), ref.get("quote"))
+        for aid, ca in sorted(cur.artists.items()):
+            for af in ca.get("affiliation", []):
+                if af["organisation"] not in self.orgs:
+                    self.warnings.append(f"{ca['_file']}: affiliation with {af['organisation']}, which was not harvested; skipped")
+                    continue
+                for i, ref in enumerate(af["sources"]):
+                    self.affil.add(af["role"], aid, af["organisation"], af.get("place"), af.get("date"), "curated",
+                                   self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                   status="disputed" if af.get("status") == "disputed" else None,
+                                   note=af.get("note") if i == 0 else None)
+            for r in ca.get("reject_affiliation", []):
+                if r["organisation"] in self.orgs:
+                    self.affil.reject(r["role"], aid, r["organisation"], r["reason"], self._refuting(r), self._manual())
+
+    def build(self, h: Harvest, cur: curation.Curation):
+        self.cur = cur
+        self.facts_by_subject = defaultdict(list)
+        self._places(h, cur)
+        self._vocab_and_artists(h, cur)
+        self._organisations(h, cur)
+        self._harvest_facts(h)
+        self._curated(cur)
+        self._organisation_claims(h, cur)
+        self._dispute()
+        self._connections(cur)
+        self._write()
+        self.db.commit()
+        return self.db
+
+    def _places(self, h, cur):
+        for key, p in h.places.items():
+            pid = key if key.startswith("mb:") else "wd:" + key
+            prec = p["precision"] if p["precision"] in PRECISIONS else "unknown"
+            src = self.wd_source(key) if not key.startswith("mb:") else \
+                self.source(key, "musicbrainz", "https://musicbrainz.org/" + "/".join(key.split(":")[1:]))
+            exists = None
+            if p.get("inception") or p.get("dissolved"):
+                exists = f"{p.get('inception') or ''}/{p.get('dissolved') or '..'}"
+                if not edtf.valid(exists):
+                    exists = None
+            self.places[pid] = {"id": pid, "name": p.get("label") or key, "precision": prec,
+                                "origin": "source" if p.get("precision_fixed") else "auto",
+                                "class": p.get("class_used"), "lat": p.get("lat"), "lon": p.get("lon"),
+                                "radius": DEFAULT_RADIUS_M[prec], "exists": exists, "src": src,
+                                "names": {(n, l, None, src) for n, l in p.get("names", ())}}
+            for par, rel, dates in sorted(p.get("parent_links", ()), key=lambda x: (x[0], x[1], x[2] or "")):
+                parid = par if par.startswith("mb:") else "wd:" + par
+                self.parents.setdefault((pid, parid, rel), (dates, src))   # one row per pair: first in order
+        # MB areas that resolved to Wikidata are represented by the Wikidata place
+        self.mb_area_to_wd = {"mb:area:" + a: "wd:" + ar["wikidata"] for a, ar in h.mb_areas.items() if ar.get("wikidata")}
+        # curated places: create mm:, override wd:
+        for pid, cp in cur.places.items():
+            row = self.places.get(pid)
+            if row is None:
+                if not pid.startswith("mm:"):
+                    self.warnings.append(f"{cp['_file']}: {pid} was not harvested; created from the file alone")
+                row = self.places[pid] = {"id": pid, "name": cp.get("name") or pid, "precision": "unknown",
+                                          "origin": "curated", "class": None, "lat": None, "lon": None,
+                                          "radius": None, "exists": None, "src": None, "names": set()}
+            src = self._curated_source((cp.get("sources") or [{}])[0]) if cp.get("sources") else None
+            if cp.get("name"):
+                row["name"] = cp["name"]
+            if cp.get("precision"):
+                row["precision"], row["origin"] = cp["precision"], "curated"
+                row["class"] = "curated"
+                row["radius"] = DEFAULT_RADIUS_M[cp["precision"]]
+            if "lat" in cp:
+                row["lat"], row["lon"] = cp["lat"], cp["lon"]
+                row["src"] = src or row["src"]
+            if cp.get("radius_m"):
+                row["radius"] = cp["radius_m"]
+            if cp.get("exists"):
+                row["exists"] = cp["exists"]
+            if cp.get("note"):
+                row["note"] = cp["note"]
+            for n in cp.get("names", []):
+                row["names"].add((n["name"], n.get("lang"), n.get("date"), src))
+            for par in cp.get("parent", []):
+                psrc = self._curated_source(par["sources"][0]) if par.get("sources") else src
+                self.parents[(pid, par["place"], par.get("relation", "admin"))] = (par.get("date"), psrc)
+
+    def place_ref(self, key):
+        """Harvest key ('Q123', 'mb:place:…', 'mb:area:…') -> place id, or None."""
+        if not key:
+            return None
+        pid = key if key.startswith(("mb:", "wd:", "mm:")) else "wd:" + key
+        pid = self.mb_area_to_wd.get(pid, pid)
+        return pid if pid in self.places else None
+
+    def _curated_source(self, ref):
+        key = ref["ref"]
+        s = self.cur.sources[key]
+        return self.source("src:" + key, s["kind"], s["citation"], s.get("note"))
+
+    def _vocab_and_artists(self, h, cur):
+        db = self.db
+        self.vocab = set()
+
+        def vocab(table, q):
+            vid = "wd:" + q
+            if (table, vid) not in self.vocab:
+                db.execute(f"INSERT OR IGNORE INTO {table} VALUES (?,?)", (vid, h.labels.get(q) or q))
+                self.vocab.add((table, vid))
+            return vid
+        self._vocab = vocab
+        for gk, g in h.genres.items():
+            gid = vocab("genre", g["qid"])
+            db.execute("INSERT INTO pilot_genre VALUES (?,?,?,?,?,?)",
+                       (gk, gid, g["label"], g.get("home"), g.get("artists_found", 0), len(g["artists"])))
+        for q, a in h.artists.items():
+            aid = "wd:" + q
+            names = sorted(a["names"], key=lambda n: (n[2] != "label", n[1] != "en", n[0]))
+            display = next((n[0] for n in names if n[2] == "label" and n[1] == "en"),
+                           next((n[0] for n in names if n[2] == "label"), q))
+            self.artists[aid] = {"id": aid, "kind": a["kind"] if a["kind"] in ("person", "group") else "other",
+                                 "name": display, "note": None,
+                                 "names": [(n, l, ("primary" if t == "label" and n == display else
+                                                   "alias" if t in ("label", "alias") else t), None, self.wd_source(q))
+                                           for n, l, t in names],
+                                 "ids": {(auth, v) for auth, vs in a["ids"].items() for v in vs},
+                                 "genres": a["genres"], "q": q, "stmts": a["stmts"],
+                                 "connected_only": bool(a.get("connected_only"))}
+        for aid, ca in sorted(cur.artists.items()):
+            row = self.artists.get(aid)
+            if row is None:
+                if aid.startswith("wd:"):
+                    self.warnings.append(f"{ca['_file']}: {aid} was not harvested; created from the file alone")
+                row = self.artists[aid] = {"id": aid, "kind": ca.get("kind", "other"), "name": ca.get("name") or aid,
+                                           "note": None, "names": [], "ids": set(), "genres": set(),
+                                           "q": None, "stmts": {}}
+            if ca.get("name"):
+                row["name"] = ca["name"]
+            if ca.get("kind"):
+                row["kind"] = ca["kind"]
+            if ca.get("note"):
+                row["note"] = ca["note"]
+            for n in ca.get("names", []):
+                row["names"].append((n["name"], n.get("lang"), n.get("type", "alias"), n.get("date"), None))
+            for auth, v in (ca.get("ids") or {}).items():
+                row["ids"].add((auth, str(v)))
+
+    def _harvest_facts(self, h):
+        for aid, a in sorted(self.artists.items()):
+            q = a["q"]
+            if not q:
+                continue
+            ha = h.artists[q]
+            dates = ha["dates"]
+            for prop, role in WD_ROLE.items():
+                for s in stmts(ha["stmts"], prop):
+                    pid = self.place_ref(s["v"])
+                    if not pid:
+                        continue
+                    date = None
+                    if role == "born":
+                        date = dates.get("P569")
+                    elif role == "formed":
+                        date = dates.get("P571")
+                    elif role == "died":
+                        date = dates.get("P570")
+                    elif role in ("lived", "active"):
+                        date = edtf.year_interval(s["start"] or s["pit"], s["end"])
+                    self.add_fact("artist", aid, role, pid, date, "harvest", self.wd_source(q), prop)
+            # dates without a place statement
+            for prop, role in (("P569", "born"), ("P571", "formed"), ("P570", "died"), ("P576", "dissolved")):
+                if dates.get(prop) and not any(f["date"] == dates[prop]
+                                               for f in self.facts_by_subject.get(("artist", aid, role), ())):
+                    self.add_fact("artist", aid, role, None, dates[prop], "harvest", self.wd_source(q), prop)
+        # works and recordings with Wikidata locations
+        self.works, self.recordings, self.credits = {}, {}, set()
+        for w in sorted(h.works, key=lambda w: (w["artist"], w["work"], w["role"], w["place"] or "")):
+            pid = self.place_ref(w["place"])
+            aid = "wd:" + w["artist"]
+            if not pid or aid not in self.artists:
+                continue
+            kind = "work" if w["role"] == "composed" else "recording"
+            wid = "wd:" + w["work"]
+            (self.works if kind == "work" else self.recordings)[wid] = w["title"]
+            src = self.wd_source(w["work"])
+            self.credits.add((kind, wid, aid, "composer" if kind == "work" else "performer", src))
+            self.add_fact(kind, wid, w["role"], pid, None, "harvest", src, "P1071" if kind == "work" else "P483")
+        # MusicBrainz sample
+        for q, m in sorted(h.mb.items()):
+            aid = "wd:" + q
+            src = self.source("mb:artist:" + m["mbid"], "musicbrainz", "https://musicbrainz.org/artist/" + m["mbid"])
+            for name, locale, typ in m["aliases"]:
+                if name:
+                    self.artists[aid]["names"].append(
+                        (name, locale, "legal" if typ == "Legal name" else "alias", None, src))
+            ba = m["areas"].get("begin-area")
+            pid = self.place_ref("mb:area:" + ba) if ba else None
+            if pid:
+                role = "formed" if (m.get("type") or "").lower() in ("group", "orchestra", "choir") else "born"
+                self.add_fact("artist", aid, role, pid, None, "harvest", src, "begin-area")
+            for loc in m["located"]:
+                pid = self.place_ref(loc["place"])
+                if not pid:
+                    continue
+                rid = f"mb:{loc['kind']}:{loc['id']}"
+                self.recordings[rid] = loc["title"] or rid
+                rsrc = self.source(rid, "musicbrainz", f"https://musicbrainz.org/{loc['kind']}/{loc['id']}")
+                self.credits.add(("recording", rid, aid, "performer", rsrc))
+                date = loc["date"] if loc.get("date") and edtf.valid(loc["date"]) else None
+                self.add_fact("recording", rid, "recorded", pid, date, "harvest", rsrc)
+        self.work_counts = h.work_counts
+
+    def _curated(self, cur):
+        for aid, ca in sorted(cur.artists.items()):
+            for f in ca.get("fact", []):
+                srcs = f["sources"]
+                for i, ref in enumerate(srcs):
+                    fact = self.add_fact("artist", aid, f["role"], f.get("place"), f.get("date"), "curated",
+                                         self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                         status="disputed" if f.get("status") == "disputed" else None,
+                                         note=f.get("note") if i == 0 else None)
+                    if f.get("status", "accepted") == "accepted":
+                        fact["curated_accepted"] = True     # curated, accepted claims are authoritative
+            for r in ca.get("reject", []):
+                matched = [f for f in self.facts_by_subject.get(("artist", aid, r["role"]), ())
+                           if (not r.get("place") or f["place"] == r["place"])
+                           and (not r.get("date") or f["date"] == r["date"]
+                                or (f["lo"], f["hi"]) == edtf.bounds(r["date"]))]
+                if not matched:   # record the circulating claim anyway, as rejected
+                    srcs = r.get("sources") or []
+                    sid = self._curated_source(srcs[0]) if srcs else self.source("manual", "manual", "Melomundi curation")
+                    matched = [self.add_fact("artist", aid, r["role"], r.get("place"), r.get("date"), "curated",
+                                             sid, (srcs[0].get("locator", "") if srcs else ""), stance="refutes")]
+                for f in matched:
+                    f["status"] = "rejected"
+                    f["notes"].append("Rejected: " + r["reason"])
+                    # Rejecting only the date (or only the place) of a claim keeps the other half:
+                    # its sources still support it, as a separate claim.
+                    keep = {"place": f["place"], "date": None} if not r.get("place") and f["place"] else \
+                           {"place": None, "date": f["date"]} if not r.get("date") and f["date"] else None
+                    if keep:
+                        for (fid, src, loc), (quote, stance) in list(self.fact_sources.items()):
+                            if fid == f["id"] and stance == "supports":
+                                self.add_fact(f["kind"], f["sid"], f["role"], keep["place"], keep["date"],
+                                              "harvest" if f["origin"] != "curated" else "curated", src, loc, quote)
+                    for ref in r.get("sources") or []:
+                        self.fact_sources[(f["id"], self._curated_source(ref), ref.get("locator", ""))] = \
+                            (ref.get("quote"), "refutes")
+
+    def _ancestors(self, pid, seen=None):
+        seen = seen if seen is not None else set()
+        for (p, par, rel) in self._parent_index.get(pid, ()):
+            if par not in seen:
+                seen.add(par)
+                self._ancestors(par, seen)
+        return seen
+
+    def _dispute(self):
+        """Mark conflicting claims about single-valued roles as disputed."""
+        self._parent_index = defaultdict(list)
+        for k in self.parents:
+            self._parent_index[k[0]].append(k)
+        self.conflicts = 0
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if role not in SINGLE_VALUED:
+                continue
+            live = [f for f in facts if f["status"] != "rejected"]
+            for i, a in enumerate(live):
+                for b in live[i + 1:]:
+                    date_clash = a["lo"] and b["lo"] and a["hi"] and b["hi"] and (a["hi"] < b["lo"] or b["hi"] < a["lo"])
+                    place_clash = a["place"] and b["place"] and a["place"] != b["place"] \
+                        and a["place"] not in self._ancestors(b["place"]) and b["place"] not in self._ancestors(a["place"])
+                    if not (date_clash or place_clash):
+                        continue
+                    self.conflicts += 1
+                    what = "date" if date_clash else "place"
+                    for x, y in ((a, b), (b, a)):
+                        if x.get("curated_accepted") and not y.get("curated_accepted"):
+                            continue          # a curated, accepted claim outranks the harvest
+                        x["status"] = "disputed"
+                        x["notes"].append(f"Conflicting {what} with {y['id']}")
+
+    def _write(self):
+        db = self.db
+        for p in self.places.values():
+            lo, hi = edtf.bounds(p["exists"]) if p["exists"] else (None, None)
+            db.execute("""INSERT INTO place(id, name, precision, precision_origin, place_class, lat, lon, radius_m,
+                          exists_edtf, exists_earliest, exists_latest, note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)""",
+                       (p["id"], p["name"], p["precision"], p["origin"], p["class"], p["lat"], p["lon"],
+                        p["radius"], p["exists"], lo, hi, p.get("note")))
+            for n, l, d, s in p["names"]:
+                db.execute("INSERT OR IGNORE INTO place_name VALUES (?,?,?,?,?)", (p["id"], n, l, d, s))
+            if p["id"].startswith("wd:"):
+                db.execute("INSERT INTO external_id VALUES ('place',?,?,?)", (p["id"], "wikidata", p["id"][3:]))
+        for (pid, par, rel), (d, s) in self.parents.items():
+            if par not in self.places:
+                continue
+            if d and not edtf.valid(d):
+                d = None
+            lo, hi = edtf.bounds(d) if d else (None, None)
+            db.execute("INSERT INTO place_parent VALUES (?,?,?,?,?,?,?)", (pid, par, rel, d, lo, hi, s))
+        for a in self.artists.values():
+            db.execute("INSERT INTO artist(id, kind, display_name, note) VALUES (?,?,?,?)",
+                       (a["id"], a["kind"], a["name"], a["note"]))
+            for n, l, t, d, s in a["names"]:
+                db.execute("INSERT OR IGNORE INTO artist_name VALUES (?,?,?,?,?,?)", (a["id"], n, l, t, d, s))
+            if a["id"].startswith("wd:"):
+                db.execute("INSERT OR IGNORE INTO external_id VALUES ('artist',?,?,?)", (a["id"], "wikidata", a["id"][3:]))
+            for auth, v in a["ids"]:
+                if auth == "commons_image":
+                    v = urllib.parse.unquote(v.rsplit("/", 1)[-1])
+                db.execute("INSERT OR IGNORE INTO external_id VALUES ('artist',?,?,?)", (a["id"], auth, v))
+            for gk in a["genres"]:
+                db.execute("INSERT OR IGNORE INTO pilot_genre_artist VALUES (?,?)", (gk, a["id"]))
+            if a["q"]:
+                src = self.wd_source(a["q"])
+                for prop, table in (("P136", "genre"), ("P1303", "instrument")):
+                    for s in stmts(a["stmts"], prop):
+                        db.execute(f"INSERT OR IGNORE INTO artist_{table} VALUES (?,?,?)",
+                                   (a["id"], self._vocab(table, s["v"]), src))
+                for prop, usage in (("P103", "native"), ("P1412", "unknown")):
+                    for s in stmts(a["stmts"], prop):
+                        db.execute("INSERT OR IGNORE INTO artist_language VALUES (?,?,?,?)",
+                                   (a["id"], self._vocab("language", s["v"]), usage, src))
+                wc = self.work_counts.get(a["q"], {})
+                db.execute("INSERT INTO pilot_counts VALUES (?,?,?)",
+                           (a["id"], wc.get("composed", 0), wc.get("performed", 0)))
+        for wid, t in self.works.items():
+            db.execute("INSERT INTO work VALUES (?,?)", (wid, t))
+        for rid, t in self.recordings.items():
+            db.execute("INSERT INTO recording VALUES (?,?)", (rid, t))
+        for c in self.credits:
+            db.execute("INSERT OR IGNORE INTO credit VALUES (?,?,?,?,?)", c)
+        for f in self.facts.values():
+            if f["place"] and f["place"] not in self.places:
+                self.warnings.append(f"fact {f['id']} refers to unknown place {f['place']}; place dropped")
+                f["place"] = None
+            db.execute("""INSERT INTO fact VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
+                       (f["id"], f["kind"], f["sid"], f["role"], f["place"], f["date"], f["lo"], f["hi"],
+                        f["status"], f["origin"], "; ".join(f["notes"]) or None))
+        for o in self.orgs.values():
+            db.execute("INSERT INTO organisation VALUES (?,?,?,?)", (o["id"], o["type"], o["name"], o["note"]))
+            for n, l, d, src in o["names"]:
+                if n:
+                    db.execute("INSERT OR IGNORE INTO organisation_name VALUES (?,?,?,?,?)", (o["id"], n, l, d, src))
+            if o["q"]:
+                db.execute("INSERT OR IGNORE INTO external_id VALUES ('organisation',?,?,?)", (o["id"], "wikidata", o["q"]))
+            for auth, v in o["ids"]:
+                if auth.startswith("commons_"):
+                    v = urllib.parse.unquote(v.rsplit("/", 1)[-1])
+                db.execute("INSERT OR IGNORE INTO external_id VALUES ('organisation',?,?,?)", (o["id"], auth, v))
+        self.conn.write(db, "connection", self.places, self.warnings)
+        self.affil.write(db, "affiliation", self.places, self.warnings)
+        self.orglinks.write(db, "organisation_link", self.places, self.warnings)
+        for (fid, sid, loc), (quote, stance) in self.fact_sources.items():
+            db.execute("INSERT OR REPLACE INTO fact_source VALUES (?,?,?,?,?)", (fid, sid, loc, quote, stance))
+
+
+# =====================================================================  report
+def pct(n, d):
+    n = n or 0
+    return f"{100 * n / d:.0f}%" if d else "–"
+
+
+def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
+    q = lambda s, *a: db.execute(s, a).fetchall()
+    gen = q("SELECT key, label, genre_id, home, artists_found, artists_kept FROM pilot_genre ORDER BY key")
+    tot = dict(q("SELECT genre_key, COUNT(*) FROM pilot_genre_artist GROUP BY 1"))
+
+    def best(roles, source_kind=None):
+        rows = q(f"""
+            SELECT g.genre_key, f.subject_id, MIN(CASE p.precision WHEN 'site' THEN 0 WHEN 'neighbourhood' THEN 1
+                   WHEN 'locality' THEN 2 WHEN 'region' THEN 3 WHEN 'country' THEN 4 ELSE 5 END)
+              FROM fact f JOIN place p ON p.id = f.place_id
+              JOIN pilot_genre_artist g ON g.artist_id = f.subject_id
+             WHERE f.subject_kind = 'artist' AND f.status != 'rejected'
+               AND f.role IN ({','.join('?' * len(roles))})
+               {"AND EXISTS (SELECT 1 FROM fact_source fs JOIN source s ON s.id = fs.source_id WHERE fs.fact_id = f.id AND s.kind = ?)" if source_kind else ""}
+             GROUP BY 1, 2""", *roles, *([source_kind] if source_kind else []))
+        out = defaultdict(Counter)
+        for g, _, r in rows:
+            out[g][PRECISIONS[r]] += 1
+        return out
+
+    def per_genre(sql):
+        return dict(q(sql))
+
+    def dist(c, n):
+        return pct(sum(c.values()), n), pct(c["site"] + c["neighbourhood"], n), \
+            " / ".join(str(c[k]) for k in PRECISIONS)
+
+    born, lived, active = best(["born", "formed"], "wikidata"), best(["lived"]), best(["active"])
+    life = per_genre("""SELECT g.genre_key, SUM(l.start_edtf IS NOT NULL) FROM pilot_genre_artist g
+                        JOIN artist_life l ON l.artist_id = g.artist_id GROUP BY 1""")
+    day = per_genre("""SELECT g.genre_key, SUM(length(l.start_edtf) = 10) FROM pilot_genre_artist g
+                       JOIN artist_life l ON l.artist_id = g.artist_id GROUP BY 1""")
+
+    def has(table):
+        return per_genre(f"""SELECT g.genre_key, COUNT(DISTINCT g.artist_id) FROM pilot_genre_artist g
+                             JOIN {table} t ON t.artist_id = g.artist_id GROUP BY 1""")
+
+    def ext(auth):
+        return per_genre(f"""SELECT g.genre_key, COUNT(DISTINCT g.artist_id) FROM pilot_genre_artist g
+                             JOIN external_id e ON e.entity_kind='artist' AND e.entity_id=g.artist_id
+                             WHERE e.authority='{auth}' GROUP BY 1""")
+    composed = per_genre("""SELECT g.genre_key, SUM(c.wd_works_composed > 0) FROM pilot_genre_artist g
+                            JOIN pilot_counts c ON c.artist_id = g.artist_id GROUP BY 1""")
+    loc_of = lambda kind: per_genre(f"""SELECT g.genre_key, COUNT(DISTINCT cr.artist_id) FROM pilot_genre_artist g
+        JOIN credit cr ON cr.artist_id = g.artist_id AND cr.subject_kind = '{kind}'
+        JOIN fact f ON f.subject_kind = '{kind}' AND f.subject_id = cr.subject_id GROUP BY 1""")
+    composed_loc, recorded_loc = loc_of("work"), loc_of("recording")
+    names = per_genre("""SELECT genre_key, ROUND(AVG(n), 1) FROM (SELECT g.genre_key,
+                           (SELECT COUNT(DISTINCT name) FROM artist_name n WHERE n.artist_id = g.artist_id) n
+                         FROM pilot_genre_artist g) GROUP BY 1""")
+
+    L = ["# Melomundi coverage report\n",
+         f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} in {(time.time() - started):.0f} s. "
+         f"Harvest: Wikidata; MusicBrainz {h.mb_status if 'ok' in h.mb_status else 'not used'}. "
+         f"Curation: {cur.files} files.\n",
+         "Precision buckets: site / neighbourhood / locality / region / country / unknown. "
+         "\"Sub-city\" = site or neighbourhood. Each artist is counted once, at the most precise "
+         "non-rejected place any claim gives.\n"]
+
+    # curation and data quality
+    st = Counter(r[0] for r in q("SELECT status FROM fact"))
+    org = Counter(r[0] for r in q("SELECT origin FROM fact"))
+    dated_parents = q("SELECT COUNT(*) FROM place_parent WHERE date_edtf IS NOT NULL")[0][0]
+    multi_parent = q("""SELECT COUNT(*) FROM (SELECT place_id FROM place_parent WHERE relation='admin'
+                        GROUP BY place_id HAVING COUNT(*) > 1)""")[0][0]
+    multi_src = q("SELECT COUNT(*) FROM (SELECT fact_id FROM fact_source GROUP BY 1 HAVING COUNT(*) > 1)")[0][0]
+    L += ["## Claims\n", "| | count |", "|---|---:|",
+          f"| facts | {sum(st.values())} |", f"| accepted | {st['accepted']} |",
+          f"| disputed (conflicting claims) | {st['disputed']} |", f"| rejected by curation | {st['rejected']} |",
+          f"| from curation (alone or confirming the harvest) | {org['curated'] + org['both']} |",
+          f"| with more than one source | {multi_src} |",
+          f"| dated place-hierarchy links | {dated_parents} |",
+          f"| places with more than one administrative parent over time | {multi_parent} |", ""]
+
+    L += ["## Genres\n", "| genre | Wikidata item | home | artists found | kept |", "|---|---|---|---:|---:|"]
+    for key, label, gid, home, found, kept in gen:
+        L.append(f"| {key} | {label} ({gid}) | {home} | {found} | {kept} |")
+    L += ["\n## Birth / formation place (Wikidata)\n",
+          "| genre | n | any place | sub-city | site/nbhd/loc/reg/ctry/unk | start date | exact day |",
+          "|---|---:|---:|---:|---|---:|---:|"]
+    for key, *_ in gen:
+        n = tot.get(key, 0)
+        a, f, d = dist(born[key], n)
+        L.append(f"| {key} | {n} | {a} | {f} | {d} | {pct(life.get(key), n)} | {pct(day.get(key), n)} |")
+    L += ["\n## Residence, activity, works\n",
+          "| genre | n | lived | lived sub-city | active | composer of ≥1 WD work | with composition place | with recording place |",
+          "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    for key, *_ in gen:
+        n = tot.get(key, 0)
+        a, f, _ = dist(lived[key], n)
+        a2, _, _ = dist(active[key], n)
+        L.append(f"| {key} | {n} | {a} | {f} | {a2} | {composed.get(key, 0)} | {composed_loc.get(key, 0)} | "
+                 f"{recorded_loc.get(key, 0)} |")
+    E = {k: ext(k) for k in ("commons_image", "musicbrainz", "discogs", "spotify", "apple_music", "youtube")}
+    instr, langs = has("artist_instrument"), has("artist_language")
+    L += ["\n## Other fields\n",
+          "| genre | n | instruments | languages | photo | MusicBrainz | Discogs | Spotify | Apple Music | YouTube | avg names |",
+          "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for key, *_ in gen:
+        n = tot.get(key, 0)
+        L.append(f"| {key} | {n} | {pct(instr.get(key), n)} | {pct(langs.get(key), n)} | "
+                 + " | ".join(pct(E[k].get(key), n) for k in E) + f" | {names.get(key, '–')} |")
+    pc = Counter(r[0] for r in q("SELECT precision FROM place"))
+    nc = Counter(r[0] for r in q("SELECT precision FROM place WHERE lat IS NULL"))
+    L += ["\n## Places\n", "| precision | places | without own coordinates |", "|---|---:|---:|"]
+    L += [f"| {k} | {pc[k]} | {nc[k]} |" for k in PRECISIONS]
+
+    disputed = q("""SELECT a.display_name, f.role, COALESCE(p.name, ''), COALESCE(f.date_edtf, ''), f.note
+                    FROM fact f JOIN artist a ON a.id = f.subject_id LEFT JOIN place p ON p.id = f.place_id
+                    WHERE f.status = 'disputed' AND f.subject_kind = 'artist'
+                    ORDER BY a.display_name, f.role LIMIT 30""")
+    if disputed:
+        L += ["\n## Disputed claims (first 30)\n", "| artist | role | place | date | note |", "|---|---|---|---|---|"]
+        L += ["| " + " | ".join(str(x or "") for x in r) + " |" for r in disputed]
+    rows = q("""SELECT a.display_name, f.role, p.name, p.precision, pp.name, f.origin
+                FROM fact f JOIN artist a ON a.id = f.subject_id AND f.subject_kind = 'artist'
+                JOIN place p ON p.id = f.place_id
+                LEFT JOIN place_current_parent cp ON cp.place_id = p.id LEFT JOIN place pp ON pp.id = cp.parent_id
+                WHERE p.precision IN ('site','neighbourhood') AND f.status != 'rejected'
+                ORDER BY f.id LIMIT 30""")
+    L += ["\n## Sample of sub-city facts\n", "| artist | role | place | precision | within | origin |",
+          "|---|---|---|---|---|---|"]
+    L += ["| " + " | ".join(str(x or "") for x in r) + " |" for r in rows]
+    ct = q("""SELECT type, SUM(status='accepted'), SUM(status='disputed'), SUM(status='rejected'),
+                     SUM(origin != 'harvest'), SUM(date_edtf IS NOT NULL), SUM(place_id IS NOT NULL)
+              FROM connection GROUP BY type ORDER BY 2 DESC""")
+    if ct:
+        drawable = q("""SELECT COUNT(*) FROM connection_map WHERE place_lat IS NOT NULL
+                        OR (from_lat IS NOT NULL AND to_lat IS NOT NULL)""")[0][0]
+        linked = per_genre("""SELECT g.genre_key, COUNT(DISTINCT g.artist_id) FROM pilot_genre_artist g
+                              JOIN connection c ON (c.from_id = g.artist_id OR c.to_id = g.artist_id)
+                              AND c.status != 'rejected' GROUP BY 1""")
+        extra = sum(1 for a in b.artists.values() if a.get("connected_only"))
+        L += ["\n## Connections between artists\n",
+              f"{extra} artists were added because a genre artist is connected to them (one hop out). "
+              f"{drawable} connections can be drawn (a place of their own, or both artists have a birthplace).\n",
+              "| type | accepted | disputed | rejected | from curation | dated | with a place |",
+              "|---|---:|---:|---:|---:|---:|---:|"]
+        L += ["| " + " | ".join(str(x or 0) for x in r) + " |" for r in ct]
+        L += ["", "| genre | n | with ≥1 connection |", "|---|---:|---:|"]
+        L += [f"| {key} | {tot.get(key, 0)} | {pct(linked.get(key), tot.get(key, 0))} |" for key, *_ in gen]
+        sample = q("""SELECT from_name, type, to_name, COALESCE(date_edtf, '') FROM connection_map
+                      WHERE type = 'taught' ORDER BY id LIMIT 15""")
+        if sample:
+            L += ["", "Sample (taught):", "", "| from | type | to | date |", "|---|---|---|---|"]
+            L += ["| " + " | ".join(r) + " |" for r in sample]
+    ot = q("""SELECT o.type, COUNT(*),
+                     SUM(EXISTS (SELECT 1 FROM organisation_anchor a WHERE a.organisation_id = o.id)),
+                     SUM(EXISTS (SELECT 1 FROM organisation_anchor a WHERE a.organisation_id = o.id
+                                 AND a.precision IN ('site','neighbourhood'))),
+                     SUM(EXISTS (SELECT 1 FROM fact f WHERE f.subject_kind='organisation' AND f.subject_id=o.id
+                                 AND f.role='formed' AND f.date_edtf IS NOT NULL)),
+                     (SELECT COUNT(*) FROM affiliation af JOIN organisation o2 ON o2.id = af.organisation_id
+                       WHERE o2.type = o.type AND af.status != 'rejected'),
+                     (SELECT COUNT(DISTINCT af.artist_id) FROM affiliation af JOIN organisation o2 ON o2.id = af.organisation_id
+                       WHERE o2.type = o.type AND af.status != 'rejected')
+              FROM organisation o GROUP BY o.type ORDER BY 2 DESC""")
+    if ot:
+        L += ["\n## Organisations\n",
+              "| type | organisations | with a map point | point at site/neighbourhood | founding date | affiliations | artists affiliated |",
+              "|---|---:|---:|---:|---:|---:|---:|"]
+        L += ["| " + " | ".join(str(x or 0) for x in r) + " |" for r in ot]
+        roles = q("SELECT role, COUNT(*) FROM affiliation WHERE status != 'rejected' GROUP BY 1 ORDER BY 2 DESC")
+        L += ["", "Affiliation roles: " + ", ".join(f"{r} {n}" for r, n in roles) + "."]
+        aff = per_genre("""SELECT g.genre_key, COUNT(DISTINCT g.artist_id) FROM pilot_genre_artist g
+                           JOIN affiliation af ON af.artist_id = g.artist_id AND af.status != 'rejected' GROUP BY 1""")
+        L += ["", "| genre | n | with ≥1 affiliation |", "|---|---:|---:|"]
+        L += [f"| {key} | {tot.get(key, 0)} | {pct(aff.get(key), tot.get(key, 0))} |" for key, *_ in gen]
+        for t, title in (("samba_school", "Escolas de samba"), ("gharana", "Gharanas")):
+            rows = q("""SELECT o.name, COALESCE(a.place_name, ''), COALESCE(a.precision, ''),
+                               COALESCE((SELECT date_edtf FROM fact WHERE subject_kind='organisation' AND subject_id=o.id
+                                         AND role='formed' AND date_edtf IS NOT NULL LIMIT 1), ''),
+                               (SELECT COUNT(DISTINCT artist_id) FROM affiliation WHERE organisation_id=o.id AND status!='rejected') n
+                        FROM organisation o LEFT JOIN organisation_anchor a ON a.organisation_id = o.id
+                        WHERE o.type = ? ORDER BY n DESC, o.name LIMIT 20""", t)
+            if rows:
+                L += ["", f"{title} (top 20 by linked artists):", "",
+                      "| name | map point | precision | founded | artists |", "|---|---|---|---|---:|"]
+                L += ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
+    if b.warnings or h.errors:
+        L.append("\n## Warnings and errors\n")
+        L += [f"- {w}" for w in (b.warnings + h.errors)[:60]]
+    return "\n".join(L) + "\n"
+
+
+def write_extras(db, out):
+    with open(os.path.join(out, "place_classes.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["precision", "precision_origin", "class_used", "places"])
+        for r in db.execute("SELECT precision, precision_origin, place_class, COUNT(*) FROM place GROUP BY 1,2,3 ORDER BY 1, 4 DESC"):
+            w.writerow(r)
+    feats = []
+    for r in db.execute("""
+        SELECT fm.id, fm.subject_kind, fm.subject_id, fm.role, fm.place_id, fm.place_name, fm.precision,
+               fm.lat, fm.lon, fm.radius_m, fm.coord_from_ancestor, fm.date_edtf, fm.date_earliest,
+               fm.date_latest, fm.status,
+               CASE fm.subject_kind WHEN 'artist' THEN (SELECT display_name FROM artist WHERE id = fm.subject_id)
+                    WHEN 'work' THEN (SELECT title FROM work WHERE id = fm.subject_id)
+                    ELSE (SELECT title FROM recording WHERE id = fm.subject_id) END
+        FROM fact_map fm WHERE fm.lat IS NOT NULL ORDER BY fm.id"""):
+        (fid, kind, sid, role, pid, place, prec, lat, lon, rad, borrowed, d, lo, hi, status, name) = r
+        feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [lon, lat]},
+                      "properties": {"fact": fid, "subject": name, "subject_id": sid, "kind": kind, "role": role,
+                                     "place": place, "place_id": pid, "precision": prec, "radius_m": rad,
+                                     "point_from_parent": bool(borrowed), "date": d, "earliest": lo,
+                                     "latest": hi, "status": status}})
+    lines = []
+    for r in db.execute("""SELECT id, type, from_id, from_name, to_id, to_name, date_edtf, date_earliest,
+                                  date_latest, status, place_name, place_lat, place_lon,
+                                  from_lat, from_lon, to_lat, to_lon FROM connection_map ORDER BY id"""):
+        (cid, t, fid, fn, tid, tn, d, lo, hi, st, pn, plat, plon, flat, flon, tlat, tlon) = r
+        if plat is not None:
+            geom = {"type": "Point", "coordinates": [plon, plat]}
+        elif flat is not None and tlat is not None:
+            geom = {"type": "LineString", "coordinates": [[flon, flat], [tlon, tlat]]}
+        else:
+            continue
+        lines.append({"type": "Feature", "geometry": geom,
+                      "properties": {"connection": cid, "type": t, "from": fn, "from_id": fid, "to": tn,
+                                     "to_id": tid, "place": pn, "date": d, "earliest": lo, "latest": hi,
+                                     "status": st}})
+    with open(os.path.join(out, "connections.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": lines}, fh, ensure_ascii=False)
+    orgs = []
+    for r in db.execute("""SELECT o.id, o.type, o.name, a.role, a.place_name, a.precision, a.lat, a.lon
+                           FROM organisation o JOIN organisation_anchor a ON a.organisation_id = o.id ORDER BY o.id"""):
+        oid, t, name, role, pn, prec, lat, lon = r
+        orgs.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [lon, lat]},
+                     "properties": {"organisation": oid, "name": name, "org_type": t, "point_is": role,
+                                    "place": pn, "precision": prec}})
+    for r in db.execute("""SELECT id, role, artist_id, artist_name, organisation_id, organisation_name,
+                                  organisation_type, date_edtf, status, place_lat, place_lon,
+                                  artist_lat, artist_lon, org_lat, org_lon FROM affiliation_map ORDER BY id"""):
+        (aid_, role, a, an, o, on, ot_, d, st, plat, plon, alat, alon, olat, olon) = r
+        if plat is not None:
+            geom = {"type": "Point", "coordinates": [plon, plat]}
+        elif alat is not None and olat is not None:
+            geom = {"type": "LineString", "coordinates": [[alon, alat], [olon, olat]]}
+        else:
+            continue
+        orgs.append({"type": "Feature", "geometry": geom,
+                     "properties": {"affiliation": aid_, "role": role, "artist": an, "artist_id": a,
+                                    "organisation": on, "organisation_id": o, "org_type": ot_,
+                                    "date": d, "status": st}})
+    with open(os.path.join(out, "organisations.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": orgs}, fh, ensure_ascii=False)
+    with open(os.path.join(out, "located_facts.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
+
+
+# =====================================================================  build record
+TRACKED = ("artist", "organisation", "place", "fact", "connection", "affiliation", "organisation_link")
+
+
+def _describe(db, table, row_id):
+    """One readable line for a row of a tracked table."""
+    q = lambda s, *a: db.execute(s, a).fetchone()
+    if table == "fact":
+        r = q("""SELECT f.subject_kind, f.subject_id, f.role, COALESCE(p.name, ''), COALESCE(f.date_edtf, ''), f.status
+                 FROM fact f LEFT JOIN place p ON p.id = f.place_id WHERE f.id = ?""", row_id)
+        if not r:
+            return row_id
+        name = q(f"SELECT {'display_name' if r[0] == 'artist' else 'name' if r[0] == 'organisation' else 'title'} "
+                 f"FROM {r[0]} WHERE id = ?", r[1])
+        return f"{name[0] if name else r[1]} · {r[2]} · {r[3] or '—'} · {r[4] or '—'} ({r[5]})"
+    if table in ("connection", "affiliation", "organisation_link"):
+        cols = {"connection": ("type", "from_id", "to_id", "artist", "artist"),
+                "affiliation": ("role", "artist_id", "organisation_id", "artist", "organisation"),
+                "organisation_link": ("type", "from_id", "to_id", "organisation", "organisation")}[table]
+        r = q(f"SELECT {cols[0]}, {cols[1]}, {cols[2]}, COALESCE(date_edtf, ''), status FROM {table} WHERE id = ?", row_id)
+        if not r:
+            return row_id
+        nm = lambda t, i: (q(f"SELECT {'display_name' if t == 'artist' else 'name'} FROM {t} WHERE id = ?", i) or [i])[0]
+        return f"{nm(cols[3], r[1])} · {r[0]} · {nm(cols[4], r[2])} · {r[3] or '—'} ({r[4]})"
+    col = "display_name" if table == "artist" else "name"
+    r = q(f"SELECT {col} FROM {table} WHERE id = ?", row_id)
+    return f"{r[0]} ({row_id})" if r else row_id
+
+
+def compare(prev_path, db):
+    """What changed since the previous build: added, removed and status-changed rows."""
+    prev = sqlite3.connect(prev_path)
+    out = {}
+    for t in TRACKED:
+        has_status = t in ("fact", "connection", "affiliation", "organisation_link")
+        cols = "id, status" if has_status else "id, NULL"
+        try:
+            old = dict(prev.execute(f"SELECT {cols} FROM {t}"))
+        except sqlite3.Error:
+            old = {}
+        new = dict(db.execute(f"SELECT {cols} FROM {t}"))
+        added = sorted(set(new) - set(old))
+        removed = sorted(set(old) - set(new))
+        restatus = sorted(i for i in set(new) & set(old) if old[i] != new[i])
+        out[t] = {"added": [(i, _describe(db, t, i)) for i in added],
+                  "removed": [(i, _describe(prev, t, i)) for i in removed],
+                  "status": [(i, f"{_describe(db, t, i)} — was {old[i]}") for i in restatus]}
+    return out
+
+
+def changes_markdown(ch, manifest):
+    L = ["# Changes since the previous build\n",
+         f"Built {manifest['built_at']} from code {manifest['code_commit'][:7] or '?'}, "
+         f"harvest snapshot {manifest['harvest_snapshot'] or 'local'}.\n"]
+    if ch is None:
+        return "\n".join(L + ["No previous build to compare with.\n"])
+    L += ["| table | added | removed | status changed |", "|---|---:|---:|---:|"]
+    L += [f"| {t} | {len(c['added'])} | {len(c['removed'])} | {len(c['status'])} |" for t, c in ch.items()]
+    for t, c in ch.items():
+        for kind, title in (("added", "Added"), ("removed", "Removed"), ("status", "Status changed")):
+            if c[kind]:
+                L += [f"\n### {title}: {t} ({len(c[kind])})\n"]
+                L += [f"- {d}" for _, d in c[kind][:40]]
+                if len(c[kind]) > 40:
+                    L.append(f"- … and {len(c[kind]) - 40} more")
+    return "\n".join(L) + "\n"
+
+
+def write_record(db, out, harvest_dir, cur, started):
+    files = harvest_files(harvest_dir)
+    manifest = {
+        "built_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+        "code_commit": os.environ.get("GITHUB_SHA", ""),
+        "harvest_snapshot": os.environ.get("HARVEST_REF", ""),
+        "harvest_files": {os.path.basename(f): hashlib.sha256(open(f, "rb").read()).hexdigest()[:16] for f in files},
+        "curation_files": cur.files,
+        "counts": {t: db.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0] for t in TRACKED},
+        "seconds": round(time.time() - started),
+    }
+    prev = os.environ.get("PREVIOUS_DB")
+    ch = compare(prev, db) if prev and os.path.exists(prev) else None
+    with open(os.path.join(out, "manifest.json"), "w", encoding="utf-8") as fh:
+        json.dump(manifest, fh, indent=2)
+    with open(os.path.join(out, "changes.md"), "w", encoding="utf-8") as fh:
+        fh.write(changes_markdown(ch, manifest))
+    line = (f"{manifest['built_at']}  code {manifest['code_commit'][:7] or 'local'}  "
+            f"harvest {manifest['harvest_snapshot'] or 'local'}  "
+            + "  ".join(f"{t} {n}" + (f" (+{len(ch[t]['added'])} -{len(ch[t]['removed'])} ~{len(ch[t]['status'])})" if ch else "")
+                        for t, n in manifest["counts"].items()))
+    prev_log = os.environ.get("PREVIOUS_LOG")
+    history = open(prev_log, encoding="utf-8").read() if prev_log and os.path.exists(prev_log) else ""
+    with open(os.path.join(out, "builds.log"), "w", encoding="utf-8") as fh:
+        fh.write(history + line + "\n")
+    return manifest, ch
+
+
+# =====================================================================  main
+def main(harvest_dir=None, out=None, curation_dir=None):
+    started = time.time()
+    out = out or os.environ.get("PILOT_OUT", hv.OUT)
+    harvest_dir = harvest_dir or os.environ.get("PILOT_IN", out)
+    curation_dir = curation_dir or os.environ.get("CURATION_DIR", curation.DEFAULT_DIR)
+    os.makedirs(out, exist_ok=True)
+    cur = curation.load(curation_dir)
+    if cur.errors:
+        for e in cur.errors:
+            log("CURATION ERROR", e)
+        raise SystemExit(f"{len(cur.errors)} curation errors; fix them (python pipeline/curation.py check)")
+    h = load_harvests(harvest_dir)
+    log("Classifying places")
+    classify_places(h.places)
+    log("Building database")
+    b = Builder(os.path.join(out, "melomundi.sqlite"))
+    db = b.build(h, cur)
+    md = report(db, h, b, cur, started)
+    with open(os.path.join(out, "coverage.md"), "w", encoding="utf-8") as fh:
+        fh.write(md)
+    write_extras(db, out)
+    _, ch = write_record(db, out, harvest_dir, cur, started)
+    print(md)
+    if ch:
+        log("changes: " + ", ".join(f"{t} +{len(c['added'])} -{len(c['removed'])} ~{len(c['status'])}" for t, c in ch.items()))
+    log("done")
+    return db
+
+
+if __name__ == "__main__":
+    main()

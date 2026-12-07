@@ -1,0 +1,75 @@
+# Copy to curation/artists/<name>.toml and edit. Files starting with "_" are ignored.
+# Check your edits with:  python pipeline/curation.py check
+#
+# Values in <angle brackets> are placeholders.
+
+# Wikidata artist: "wd:Q…" (the Q number from the artist's Wikidata page).
+# Someone not in Wikidata: "mm:<lowercase-slug>", plus name and kind below.
+artist = "wd:Q<number>"
+# name = "<display name>"          # required for mm: artists, optional override otherwise
+# kind = "person"                  # person | group; required for mm: artists
+# note = "<free text>"
+
+# Extra names (stage names, nicknames, spellings), optionally dated:
+# names = [
+#   { name = "<name>", lang = "pt", type = "nickname", date = "1915/1930" },
+# ]
+
+# External ids not in Wikidata:
+# [ids]
+# cravo_albin = "<slug>"
+
+# A claim: role + place and/or date + at least one source.
+# role: born died formed dissolved origin lived active studied performed recorded composed
+# date: EDTF — 1897-04-23 | 1897-04 | 1897 | 189X | 1925~ (circa) | 1925? (uncertain)
+#       | 1925/1930 (range) | 1931/.. (open end)
+# place: "wd:Q…" or a curated place "mm:…" (defined in curation/places/)
+[[fact]]
+role = "lived"
+place = "mm:<place-slug>"
+date = "<edtf>"
+sources = [
+  { ref = "<source key>", locator = "<page / timestamp / URL>", quote = "<supporting sentence>" },
+]
+# status = "disputed"             # optional: flag as contested rather than accepted
+# note = "<free text>"
+
+# A connection to another artist, from this artist's point of view.
+# type: teacher_of student_of influenced influenced_by member_of has_member
+#       accompanied accompanied_by played_with collaborated related
+# place and date are optional ("studied with X in Estácio, 1925/1930").
+# [[connection]]
+# type = "student_of"
+# artist = "wd:Q<number>"          # or "mm:<slug>" for someone with their own file
+# place = "mm:<place-slug>"
+# date = "<edtf>"
+# sources = [{ ref = "<source key>", locator = "<where>" }]
+
+# Membership of, or another role in, an organisation (escola de samba, gharana, academy,
+# radio station, record label, orchestra, club). Organisations: "wd:Q…" or a curated
+# "mm:…" with its own file in curation/organisations/.
+# role: member founder director president composer puxador mestre_de_bateria passista
+#       belongs_to studied_at taught_at employee performer signed_to associated other
+# [[affiliation]]
+# organisation = "wd:Q<number>"
+# role = "composer"
+# date = "<edtf>"
+# sources = [{ ref = "<source key>", locator = "<where>" }]
+# [[reject_affiliation]]
+# organisation = "wd:Q<number>"
+# role = "signed_to"
+# reason = "<why it is wrong>"
+
+# Reject a connection that circulates elsewhere (kept in the database, marked rejected):
+# [[reject_connection]]
+# type = "influenced_by"
+# artist = "wd:Q<number>"
+# reason = "<why it is wrong>"
+
+# Reject a claim that circulates elsewhere (e.g. in Wikidata). Matches on role plus
+# place and/or date. The claim is kept in the database, marked rejected, with your reason.
+# [[reject]]
+# role = "born"
+# date = "<the wrong date as it appears>"
+# reason = "<why it is wrong>"
+# sources = [{ ref = "<source key>", locator = "<where the correct value is shown>" }]

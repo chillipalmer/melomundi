@@ -1,0 +1,124 @@
+# Curation
+
+This folder is Melomundi's permanent, hand-made data. Everything else (the Wikidata and
+MusicBrainz harvest) can be thrown away and re-fetched; these files cannot. Each build
+merges them on top of the harvest.
+
+```
+curation/
+  sources.toml          bibliography: one entry per book, website, archive, interview…
+  artists/<name>.toml   one file per artist: extra facts, rejections, names, ids
+  places/<name>.toml    one file per place: new places (a bar, a demolished square) or
+                        corrections to Wikidata places (precision, coordinates, parents)
+  organisations/<name>.toml  one file per organisation: escola de samba, gharana,
+                        academy, radio station, record label, orchestra, club
+```
+
+Start from `artists/_template.toml` and `places/_template.toml` (files starting with `_`
+are ignored). Check your edits before committing:
+
+```
+python pipeline/curation.py check
+```
+
+Pushing a change to `curation/` rebuilds the database on GitHub Actions in a couple of
+minutes, from the stored Wikidata snapshot (no new download). The result is published to
+the `pilot-results` branch, with `changes.md` listing exactly what your edit changed.
+
+## Identifiers
+
+- `wd:Q381843` — anything in Wikidata (artist, place). Use the Q number from its page.
+- `mm:some-slug` — something Melomundi creates: an artist or place not in Wikidata.
+  Lowercase letters, digits, hyphens. Never rename one once used.
+
+## Facts
+
+A fact is a role, a place and/or a date, and at least one source:
+
+```toml
+[[fact]]
+role = "lived"                     # born died formed dissolved origin lived active
+place = "mm:praca-onze"            # studied performed recorded composed citizenship
+date = "1915~/1920"
+sources = [{ ref = "my-book", locator = "p. 40", quote = "morava na Praça Onze…" }]
+```
+
+The same claim from several sources (Wikidata, a book, an interview) becomes one fact
+with several sources. Two claims that cannot both be true (two birth years, two
+unrelated birthplaces) are marked **disputed** automatically. A curated, accepted fact
+outranks the harvest: when it conflicts with Wikidata, only the Wikidata claim is
+marked disputed.
+
+## Connections between artists
+
+```toml
+[[connection]]
+type = "student_of"                # from this artist's point of view
+artist = "wd:Q281086"              # the other artist
+place = "mm:some-place"            # optional
+date = "1925/1930"                 # optional
+sources = [{ ref = "my-book", locator = "p. 61" }]
+```
+
+| type | stored as |
+|---|---|
+| `teacher_of` / `student_of` | teacher → student |
+| `influenced` / `influenced_by` | influence → influenced |
+| `member_of` / `has_member` | member → group |
+| `accompanied` / `accompanied_by` | accompanist → accompanied |
+| `played_with`, `collaborated`, `related` | either way round |
+
+Write each connection once, in either artist's file. Wikidata's own teacher, student,
+influence and membership statements are harvested automatically, and people they point
+to outside the genre lists are fetched as well (one step out). A curated connection that
+matches a harvested one merges with it, filling in place and date. Wrong ones can be
+rejected with `[[reject_connection]]` (type, artist, reason).
+
+## Organisations and affiliations
+
+An organisation has its own facts (`formed`, `based`, `dissolved`, each with a place
+and/or date) and links to other organisations (`part_of`, `successor_of`, `split_from`).
+See `organisations/_template.toml`. Artists link to organisations from their own file:
+
+```toml
+[[affiliation]]
+organisation = "wd:Q…"             # or "mm:…" with a file in organisations/
+role = "composer"
+date = "1935/1950"
+sources = [{ ref = "my-book", locator = "p. 80" }]
+```
+
+Roles: `member`, `founder`, `director`, `president`, `composer`, `puxador`,
+`mestre_de_bateria`, `passista`, `belongs_to` (gharana), `studied_at`, `taught_at`,
+`employee`, `performer`, `signed_to`, `associated`, `other`.
+
+From Wikidata, every escola de samba and gharana is harvested with the people linked to
+them, plus the academies, radio stations, record labels, orchestras and clubs that
+harvested artists are linked to ("member of", "educated at", "employer", "record label",
+"affiliation"). Political parties, companies and honorary academies are ignored. Wrong
+affiliations can be rejected with `[[reject_affiliation]]` (organisation, role, reason).
+
+## Rejecting a claim
+
+```toml
+[[reject]]
+role = "born"
+date = "1898-04-23"                # the wrong value as it circulates
+reason = "Corrected by the birth record"
+sources = [{ ref = "my-book", locator = "p. 34" }]
+```
+
+The wrong claim stays in the database, marked rejected, with the reason, so it is
+documented rather than lost. Rejecting only a date keeps the place from the same claim
+(and vice versa).
+
+## Dates (EDTF)
+
+| write | means |
+|---|---|
+| `1897-04-23` / `1897-04` / `1897` | day / month / year |
+| `189X` / `18XX` | some year in the 1890s / the 1800s |
+| `1925~` | circa 1925 (treated as 1923–1927) |
+| `1925?` | 1925, but uncertain |
+| `1925/1930` | from 1925 to 1930 |
+| `1931/..` / `../1935` | from 1931 on / until 1935 |
