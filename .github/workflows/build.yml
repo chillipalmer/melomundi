@@ -70,12 +70,10 @@ jobs:
             # what changed: since the previous push, or (first push of a branch) since main
             if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then BASE="$BEFORE"
             else BASE="$(git merge-base origin/main "$GITHUB_SHA" 2>/dev/null || echo)"; fi
+            # Code changes never re-download: refreshes are monthly or requested (Run workflow → mode
+            # refresh; genres "@seed:rematch" re-matches the seed list only). Additions to the seed list
+            # are looked up straight away, since they have nothing stored yet.
             if [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
-                 | grep -qE '^pipeline/(harvest\.py|extract\.py|wikitext\.py|genres\.json|organisations\.json)$'; then
-              MODE=refresh; WHY="harvest code or lists changed"
-            elif [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" | grep -qE '^pipeline/seedmatch\.py$'; then
-              MODE=refresh; SCOPE=seed-rematch; WHY="seed matching rules changed (re-match against the stored snapshot)"
-            elif [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
                  | grep -qE '^curation/seed_musicians\.csv$'; then
               MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
             fi

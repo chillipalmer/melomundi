@@ -44,6 +44,10 @@ Pixinguinha,choro;samba,,
 What a change costs:
 - adding names: only the new names (and any still unresolved) are looked up (a few minutes);
 - editing genres, or `genres.toml`: no download, just a rebuild (~2 minutes);
+- removing names: no download, just a rebuild; the artist leaves the database;
+- everything is re-downloaded from Wikidata and Wikipedia monthly (1st of the month), or when you
+  ask: GitHub → Actions → Melomundi build → Run workflow → mode `refresh`. Changes to the harvest
+  code don't trigger a download on their own.
 
 ## Candidates from Wikipedia
 
