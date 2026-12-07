@@ -66,16 +66,21 @@ class FakeNet(harvest.Net):
             if "Test Escola (escola de samba)" in p["titles"]:
                 pages.append({"title": "Test Escola (escola de samba)",
                               "revisions": [{"revid": 123, "slots": {"main": {"content": ESCOLA_WIKITEXT}}}],
-                              "categories": [{"title": "Categoria:Escolas de samba do Rio de Janeiro"}]})
+                              "categories": [{"title": "Categoria:Escolas de samba da cidade do Rio de Janeiro"}]})
             if "Kirana gharana" in p["titles"]:
                 pages.append({"title": "Kirana gharana",
                               "revisions": [{"revid": 456, "slots": {"main": {"content": GHARANA_WIKITEXT}}}],
-                              "categories": []})
+                              "categories": [{"title": "Category:Hindustani music"}]})
             return {"query": {"pages": pages}}
-        if p.get("prop") == "pageprops":
-            known = {"Catumbi (Rio de Janeiro)": "Q200", "Kirana": "Q790"}
-            return {"query": {"pages": [{"title": t, "pageprops": {"wikibase_item": known[t]}}
-                                        for t in p["titles"].split("|") if t in known]}}
+        if p.get("prop") == "pageprops":       # "Catumbi (Rio de Janeiro)" redirects, as does "Catumbi"
+            known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790"}
+            redirects = {"Catumbi (Rio de Janeiro)": "Catumbi (bairro do Rio de Janeiro)",
+                         "Catumbi": "Catumbi (bairro do Rio de Janeiro)"}
+            asked = p["titles"].split("|")
+            finals = {redirects.get(t, t) for t in asked}
+            return {"query": {"redirects": [{"from": t, "to": redirects[t]} for t in asked if t in redirects],
+                              "pages": [{"title": t, "pageprops": {"wikibase_item": known[t]}}
+                                        for t in finals if t in known]}}
         return {}
 
     def wd_search(self, term, limit=500):
@@ -518,6 +523,10 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual((e["revid"], e["cities"], e["params"]["bairro"]), (123, ["Rio de Janeiro"], "Catumbi"))
             self.assertEqual(e["candidates"]["bairro"], ["Catumbi (Rio de Janeiro)", "Catumbi"])
             self.assertEqual(h.wiki_titles["pt:Catumbi (Rio de Janeiro)"], "Q200")
+            self.assertEqual(h.wiki_titles["pt:Catumbi"], "Q200")          # both redirects resolved
+            # escola: founding date and bairro from the infobox, sourced to the revision
+            self.assertIn(("based", "wd:Q200", "wp:pt:123"), q("""SELECT f.role, f.place_id, fs.source_id FROM fact f
+                JOIN fact_source fs ON fs.fact_id = f.id WHERE f.subject_id = 'wd:Q700'"""))
             self.assertIn("founded by [[Abdul Karim Khan]]", h.wiki["Q711"]["lead"])
             self.assertEqual(h.wiki["Q711"]["candidates"]["_title_town"], ["Kirana"])
 

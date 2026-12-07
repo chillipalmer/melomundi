@@ -21,14 +21,17 @@ import csv
 import hashlib
 import json
 import os
+import re
 import sqlite3
 import time
+import unicodedata
 import urllib.parse
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
 import curation
 import edtf
+import wikitext
 import harvest as hv
 from harvest import Harvest, classify_places, log
 
@@ -72,6 +75,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.works.extend(h.works)
         m.work_counts.update(h.work_counts)
         m.mb.update(h.mb)
+        m.wiki.update(getattr(h, "wiki", {}))
+        m.wiki_titles.update(getattr(h, "wiki_titles", {}))
         for k, o in getattr(h, "orgs", {}).items():
             if k not in m.orgs or (o["detailed"] and not m.orgs[k]["detailed"]):
                 m.orgs[k] = o
@@ -105,6 +110,15 @@ def load_harvests(src: str) -> Harvest:
 
 
 # =====================================================================  database
+def re_sentences(text):
+    return re.split(r"(?<=[.!?])\s+", text or "")
+
+
+def slug(name):
+    s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-") or "item"
+
+
 def stmts(d, prop):
     """Statements for a property in a stable order (Wikidata returns them in any order)."""
     return sorted(d.get(prop, []), key=lambda s: (s["v"], s.get("start") or "", s.get("end") or "", s.get("pit") or ""))
@@ -330,6 +344,70 @@ class Builder:
             for auth, v in (co.get("ids") or {}).items():
                 row["ids"].add((auth, str(v)))
 
+    # ---------------------------------------------------------------- Wikipedia infoboxes
+    def wiki_source(self, e):
+        url = f"https://{e['lang']}.wikipedia.org/w/index.php?oldid={e['revid']}"
+        return self.source(f"wp:{e['lang']}:{e['revid']}", "wikipedia", f"{e['title']} — {url}")
+
+    def _resolved(self, h, e, key):
+        """Wikidata place for an infobox field: links, or 'Name (City)', are trusted; a bare
+        name only if it lands on a neighbourhood or locality."""
+        for t in e["candidates"].get(key, []):
+            q = h.wiki_titles.get(f"{e['lang']}:{t}")
+            pid = self.place_ref(q) if q else None
+            if not pid:
+                continue
+            bare = not wikitext.links(e["params"].get(key, "")) and "(" not in t
+            if bare and self.places[pid]["precision"] not in ("neighbourhood", "locality"):
+                continue
+            return pid
+        return None
+
+    def _wikipedia(self, h):
+        self.candidates = []
+        for q, e in sorted(h.wiki.items()):
+            oid = "wd:" + q
+            if oid not in self.orgs or not e.get("revid"):
+                continue
+            src = self.wiki_source(e)
+            p = e["params"]
+            if self.orgs[oid]["type"] == "samba_school":
+                d = wikitext.date(p.get("fundação", ""))
+                if d:
+                    self.add_fact("organisation", oid, "formed", None, d, "harvest", src, "fundação")
+                for key in ("bairro", "cidade"):
+                    if key in p:
+                        pids = []
+                        if wikitext.links(p[key]):      # every linked place (an escola can span two bairros)
+                            for t in e["candidates"][key]:
+                                pid = self.place_ref(h.wiki_titles.get(f"{e['lang']}:{t}")) if h.wiki_titles.get(f"{e['lang']}:{t}") else None
+                                if pid:
+                                    pids.append(pid)
+                        else:
+                            pid = self._resolved(h, e, key)
+                            pids = [pid] if pid else []
+                        for pid in pids:
+                            self.add_fact("organisation", oid, "based", pid, None, "harvest", src, key)
+                for key, t_ in (("escola-madrinha", "godchild_of"), ("escola-mãe", "offshoot_of"), ("escola-mae", "offshoot_of")):
+                    for t in e["candidates"].get(key, []):
+                        other = h.wiki_titles.get(f"{e['lang']}:{t}")
+                        if other and "wd:" + other in self.orgs and "wd:" + other != oid:
+                            self.orglinks.add(t_, oid, "wd:" + other, None, None, "harvest", src, key)
+            elif self.orgs[oid]["type"] == "gharana":
+                town = (e["candidates"].get("_title_town") or [None])[0]
+                tq = h.wiki_titles.get(f"{e['lang']}:{town}") if town else None
+                pid = self.place_ref(tq) if tq else None
+                if pid and self.places[pid]["precision"] in ("locality", "neighbourhood", "region"):
+                    plain_lead = wikitext.plain(e.get("lead", ""))
+                    names = {town, self.places[pid]["name"]}
+                    quote = next((s_.strip() for s_ in re_sentences(plain_lead) if any(n and n in s_ for n in names)), None)
+                    self.candidates.append({
+                        "file": f"curation/organisations/{slug(self.orgs[oid]['name'])}.toml",
+                        "organisation": oid, "name": self.orgs[oid]["name"], "role": "formed",
+                        "place": pid, "place_name": self.places[pid]["name"],
+                        "url": f"https://{e['lang']}.wikipedia.org/w/index.php?oldid={e['revid']}",
+                        "quote": quote, "why": f"town in the gharana's name ({town})"})
+
     AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
 
     def _affiliation_role(self, prop, otype):
@@ -429,6 +507,7 @@ class Builder:
         self._harvest_facts(h)
         self._curated(cur)
         self._organisation_claims(h, cur)
+        self._wikipedia(h)
         self._dispute()
         self._connections(cur)
         self._write()
@@ -496,6 +575,10 @@ class Builder:
         return pid if pid in self.places else None
 
     def _curated_source(self, ref):
+        if ref.get("url"):
+            url = ref["url"]
+            kind = "wikipedia" if ".wikipedia.org/" in url else "web"
+            return self.source("url:" + url, kind, url)
         key = ref["ref"]
         s = self.cur.sources[key]
         return self.source("src:" + key, s["kind"], s["citation"], s.get("note"))
@@ -949,6 +1032,26 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
     return "\n".join(L) + "\n"
 
 
+def write_candidates(b, out):
+    """Suggested curation entries that need a human decision, ready to paste."""
+    L = ["# Candidates for review\n",
+         "Suggestions that are not in the database. To accept one, paste its block into the file named "
+         "above it (create the file if needed; merge with an existing [[fact]] list), then push. "
+         "Ignore the rest.\n"]
+    for c in b.candidates:
+        L += [f"## {c['name']} — {c['role']} at {c['place_name']}\n",
+              f"Why: {c['why']}." + (f" Article: “{c['quote']}”" if c.get("quote") else " No sentence in the article names the town."),
+              "", f"`{c['file']}`", "", "```toml",
+              f'organisation = "{c["organisation"]}"', "",
+              "[[fact]]", f'role = "{c["role"]}"', f'place = "{c["place"]}"   # {c["place_name"]}',
+              "sources = [{ url = " + json.dumps(c["url"]) + (", quote = " + json.dumps(c["quote"], ensure_ascii=False) if c.get("quote") else "") + " }]",
+              "```", ""]
+    if not b.candidates:
+        L.append("None.")
+    with open(os.path.join(out, "candidates.md"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(L) + "\n")
+
+
 def write_extras(db, out):
     with open(os.path.join(out, "place_classes.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -1132,6 +1235,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     with open(os.path.join(out, "coverage.md"), "w", encoding="utf-8") as fh:
         fh.write(md)
     write_extras(db, out)
+    write_candidates(b, out)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:

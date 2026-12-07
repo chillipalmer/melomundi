@@ -43,7 +43,7 @@ ORG_ROLES = {"formed", "dissolved", "based"}
 AFFILIATION_ROLES = {"member", "founder", "director", "president", "composer", "puxador", "mestre_de_bateria",
                      "passista", "belongs_to", "studied_at", "taught_at", "employee", "performer", "signed_to",
                      "associated", "other"}
-ORG_LINK_TYPES = {"part_of", "successor_of", "split_from"}
+ORG_LINK_TYPES = {"part_of", "successor_of", "split_from", "godchild_of", "offshoot_of"}
 NAME_TYPES = {"primary", "alias", "pseudonym", "nickname", "native", "legal", "sort"}
 
 
@@ -134,8 +134,11 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             err(path, f"{where}: 'sources' must be a list of {{ ref = \"...\" }} tables")
             return
         for r in refs:
-            if not isinstance(r, dict) or not r.get("ref"):
-                err(path, f"{where}: each source needs ref = \"<key from sources.toml>\"")
+            if isinstance(r, dict) and r.get("url"):
+                if not re.match(r"https?://", r["url"]):
+                    err(path, f"{where}: url must start with http:// or https://")
+            elif not isinstance(r, dict) or not r.get("ref"):
+                err(path, f"{where}: each source needs ref = \"<key from sources.toml>\" or url = \"https://…\"")
             elif r["ref"] not in c.sources:
                 err(path, f"{where}: unknown source '{r['ref']}' (add it to curation/sources.toml)")
 
