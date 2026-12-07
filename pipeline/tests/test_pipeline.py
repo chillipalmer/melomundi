@@ -70,9 +70,11 @@ SEED_HITS = {
     "Ambiguous Name": [{"id": "Q910", "label": "Ambiguous Name"}, {"id": "Q911", "label": "Ambiguous Name"}],
     "Newcomer": [{"id": "Q120", "label": "Newcomer"}],
 }
-SEED_HITS_LABEL = {"Q120": "Newcomer", "Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
+SEED_HITS_OTHER = {("Waldir Azevedo", "pt"): [{"id": "Q130", "label": "Waldir Azevedo",
+                                                 "match": {"text": "Waldir Azevedo", "language": "pt"}}]}
+SEED_HITS_LABEL = {"Q130": "Waldir Azevedo", "Q120": "Newcomer", "Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
 SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
-             "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False)}   # sitelinks, human, music, group
+             "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False), "Q130": (12, True, True, False)}   # sitelinks, human, music, group
 PAGEVIEWS = {("pt.wikipedia", "Pixinguinha"): 5000, ("en.wikipedia", "Pixinguinha"): 3000,
              ("pt.wikipedia", "Amália Rodrigues"): 9000, ("pt.wikipedia", "Newcomer"): 70}
 
@@ -82,6 +84,8 @@ class FakeNet(harvest.Net):
 
     def wd_entities(self, name, lang="en", limit=10):
         FakeNet.searched.append(name)
+        if lang != "en":
+            return SEED_HITS_OTHER.get((name, lang), [])
         return SEED_HITS.get(name, [])
 
     def pageviews(self, project, title, start, end):
@@ -398,7 +402,8 @@ def curation_fixture(base):
           "Amália Rodrigues,fado,,\n"
           "Ambiguous Name,choro,,\n"
           "Nobody,samba,,\n"
-          "Teacher Person,choro,Q500,\n")
+          "Teacher Person,choro,Q500,\n"
+          "Waldir Azevedo,choro,,\n")
     write(base, "artists/_template.toml", "this is not valid toml and must be ignored = = =")
 
 
@@ -503,10 +508,9 @@ class EndToEnd(unittest.TestCase):
             try:
                 FakeNet.searched = []
                 harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)
-                self.assertEqual(FakeNet.searched, ["Newcomer"])
-                FakeNet.searched = []
-                harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)      # nothing new: nothing looked up
-                self.assertEqual(FakeNet.searched, [])
+                self.assertIn("Newcomer", FakeNet.searched)
+                self.assertIn("Nobody", FakeNet.searched)                      # unresolved names are retried
+                self.assertNotIn("Pixinguinha", FakeNet.searched)              # resolved ones are not
                 # page views cut short by the time budget are completed by the next run
                 os.environ["HARVEST_DEADLINE"] = "1"
                 harvest.run(FakeNet(), ["@seed:0/2"], curation_dir=cdir)
@@ -670,7 +674,8 @@ class EndToEnd(unittest.TestCase):
             # seed musicians: matched by name, several genres each, ranked by all-time page views
             st = dict(q("SELECT name, status FROM seed_musician"))
             self.assertEqual(st, {"Pixinguinha": "ok", "Amália Rodrigues": "ok", "Ambiguous Name": "ambiguous",
-                                  "Nobody": "unresolved", "Teacher Person": "confirmed"})
+                                  "Nobody": "unresolved", "Teacher Person": "confirmed",
+                                  "Waldir Azevedo": "ok"})       # found by the second-pass (Portuguese) search
             self.assertEqual(sorted(r[0] for r in q("""SELECT genre_id FROM artist_genre
                                                        WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'""")),
                              ["mm:choro", "mm:samba"])

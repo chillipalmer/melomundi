@@ -730,7 +730,7 @@ class Harvest:
             log(f"  {lang}: {len(titles)} articles, {n_sent} statements, {len(places)} linked places")
 
     # ---------------------------------------------------------------- seed musicians
-    MUSIC_OCCUPATIONS = "wd:Q639669 wd:Q177220 wd:Q36834 wd:Q753110 wd:Q488205 wd:Q158852 wd:Q130857 wd:Q183945 wd:Q2252262"
+    MUSIC_OCCUPATIONS = "wd:Q822146 wd:Q639669 wd:Q177220 wd:Q36834 wd:Q753110 wd:Q488205 wd:Q158852 wd:Q130857 wd:Q183945 wd:Q2252262"
 
     @staticmethod
     def _norm(s):
@@ -742,32 +742,70 @@ class Harvest:
     def seed_musicians(self, rows):
         """Resolve seed names to Wikidata items (or take the confirmed id), then fetch them.
         Status: confirmed (id given), ok, ambiguous (another musical item with that exact name
-        is at least half as well known), inexact (no exact name match), unresolved."""
-        cands = {}
-        for r in rows:
-            if r.get("wikidata"):
-                continue
-            hits = []
-            try:
-                hits = self.net.wd_entities(r["name"])
-                if not hits:
-                    hits = [{"id": q} for q in self.net.wd_search(r["name"], limit=10)]
-            except Exception as e:
-                self.errors.append(f"seed search {r['name']!r}: {e}")
-            cands[r["name"]] = hits[:10]
-        ids = sorted({h["id"] for hs in cands.values() for h in hs if re.fullmatch(r"Q\d+", h.get("id", ""))})
+        is at least half as well known), inexact (no exact name match), unresolved.
+        Pass 1 searches English (and 'mul') labels; names left without a musical candidate get
+        pass 2: other-language label search, full-text search and an exact label/alias lookup."""
+        cands = defaultdict(list)
         info = {}
-        for batch in chunks(ids, 150):
-            self._run(f"""SELECT ?c ?l ?d ?sl ?human ?mus ?grp WHERE {{ {values_clause('c', batch)}
-                OPTIONAL {{ ?c rdfs:label ?l FILTER(LANG(?l) = "en") }}
-                OPTIONAL {{ ?c schema:description ?d FILTER(LANG(?d) = "en") }}
-                OPTIONAL {{ ?c wikibase:sitelinks ?sl }}
-                BIND(EXISTS {{ ?c wdt:P31 wd:Q5 }} AS ?human)
-                BIND(EXISTS {{ VALUES ?o {{ {self.MUSIC_OCCUPATIONS} }} ?c wdt:P106/wdt:P279* ?o }} AS ?mus)
-                BIND(EXISTS {{ VALUES ?g {{ wd:Q215380 wd:Q2088357 }} ?c wdt:P31/wdt:P279* ?g }} AS ?grp)
-              }}""", lambda r: info.setdefault(val(r, "c"), {
-                "label": val(r, "l"), "description": val(r, "d"), "sitelinks": int(val(r, "sl") or 0),
-                "human": val(r, "human") == "true", "music": val(r, "mus") == "true", "group": val(r, "grp") == "true"}))
+
+        def add(name, hits):
+            seen = {h.get("id") for h in cands[name]}
+            cands[name] += [h for h in hits if re.fullmatch(r"Q\d+", h.get("id", "")) and h["id"] not in seen]
+
+        def describe(ids):
+            ids = sorted(set(ids) - set(info))
+            for batch in chunks(ids, 150):
+                self._run(f"""SELECT ?c ?l ?d ?sl ?human ?mus ?grp WHERE {{ {values_clause('c', batch)}
+                    OPTIONAL {{ ?c rdfs:label ?le FILTER(LANG(?le) = "en") }}
+                    OPTIONAL {{ ?c rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
+                    BIND(COALESCE(?le, ?lm) AS ?l)
+                    OPTIONAL {{ ?c schema:description ?d FILTER(LANG(?d) = "en") }}
+                    OPTIONAL {{ ?c wikibase:sitelinks ?sl }}
+                    BIND(EXISTS {{ ?c wdt:P31 wd:Q5 }} AS ?human)
+                    BIND((EXISTS {{ VALUES ?o {{ {self.MUSIC_OCCUPATIONS} }} ?c wdt:P106/wdt:P279* ?o }}
+                          || EXISTS {{ ?c wdt:P1303 [] }} || EXISTS {{ ?c wdt:P412 [] }} || EXISTS {{ ?c wdt:P264 [] }}) AS ?mus)
+                    BIND(EXISTS {{ VALUES ?g {{ wd:Q215380 wd:Q2088357 }} ?c wdt:P31/wdt:P279* ?g }} AS ?grp)
+                  }}""", lambda r: info.setdefault(val(r, "c"), {
+                    "label": val(r, "l"), "description": val(r, "d"), "sitelinks": int(val(r, "sl") or 0),
+                    "human": val(r, "human") == "true", "music": val(r, "mus") == "true",
+                    "group": val(r, "grp") == "true"}))
+
+        def musical(name):
+            out = []
+            for h in cands.get(name, []):
+                i = info.get(h["id"])
+                if not i or not ((i["human"] and i["music"]) or i["group"]):
+                    continue
+                texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
+                exact = any(self._norm(t) == self._norm(name) for t in texts if t)
+                out.append((exact, i["sitelinks"], h["id"], i))
+            return sorted(out, key=lambda m: (not m[0], -m[1]))
+
+        todo = [r["name"] for r in rows if not r.get("wikidata")]
+        for name in todo:                                            # pass 1
+            try:
+                add(name, self.net.wd_entities(name))
+            except Exception as e:
+                self.errors.append(f"seed search {name!r}: {e}")
+        describe(h["id"] for hs in cands.values() for h in hs)
+        retry = [n for n in todo if not musical(n)]
+        for name in retry:                                           # pass 2
+            for lang in ("pt", "es", "fr", "de", "it"):
+                try:
+                    add(name, self.net.wd_entities(name, lang=lang))
+                except Exception as e:
+                    self.errors.append(f"seed search {name!r} ({lang}): {e}")
+            try:
+                add(name, [{"id": q} for q in self.net.wd_search(name, limit=20)])
+            except Exception as e:
+                self.errors.append(f"seed full-text search {name!r}: {e}")
+        for batch in chunks(retry, 40):                              # exact label or alias, any harvested language
+            vals = " ".join(f"{json.dumps(n)}@{l}" for n in batch for l in NAME_LANGS)
+            self._run(f"""SELECT ?c ?n WHERE {{ VALUES ?n {{ {vals} }} ?c rdfs:label|skos:altLabel ?n }} LIMIT 2000""",
+                      lambda r: add(val(r, "n"), [{"id": val(r, "c"), "label": val(r, "n")}]))
+        describe(h["id"] for n in retry for h in cands[n])
+        if retry:
+            log(f"  second pass for {len(retry)} names: {sum(1 for n in retry if musical(n))} now have a candidate")
         chosen = {}
         for r in rows:
             name = r["name"]
@@ -776,26 +814,18 @@ class Harvest:
                 self.seed[name] = {"genres": r["genres"], "qid": q, "status": "confirmed"}
                 chosen[q] = None
                 continue
-            musical = []
-            for h in cands.get(name, []):
-                i = info.get(h.get("id"))
-                if not i or not ((i["human"] and i["music"]) or i["group"]):
-                    continue
-                texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
-                exact = any(self._norm(t) == self._norm(name) for t in texts if t)
-                musical.append((exact, i["sitelinks"], h["id"], i))
-            musical.sort(key=lambda m: (not m[0], -m[1]))
-            if not musical:
+            ms = musical(name)
+            if not ms:
                 self.seed[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
                                    "alternatives": [h.get("id") for h in cands.get(name, [])][:5]}
                 continue
-            exact, sl, q, i = musical[0]
-            rivals = [m for m in musical[1:] if m[0] and m[1] >= 0.5 * max(sl, 1)]
+            exact, sl, q, i = ms[0]
+            rivals = [m for m in ms[1:] if m[0] and m[1] >= 0.5 * max(sl, 1)]
             status = "ok" if exact and not rivals else ("ambiguous" if exact else "inexact")
             self.seed[name] = {"genres": r["genres"], "qid": q, "status": status, "label": i["label"],
                                "description": i["description"], "sitelinks": sl,
                                "alternatives": [f"{m[2]} {m[3]['label'] or ''} ({m[3]['description'] or ''}, {m[1]})"
-                                                for m in musical[1:4]]}
+                                                for m in ms[1:4]]}
             chosen[q] = "group" if (i["group"] and not i["human"]) else "person"
         # fetch everything about the chosen items
         need_kind = [q for q, k in chosen.items() if k is None and q not in self.artists]
@@ -1345,11 +1375,12 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
             if added is not None:
                 added.net = h.net
                 h = added
-            rows = [r for r in cur.seed if r["name"] not in known
+            # new names, names whose confirmed id changed, and names still unresolved (matching may improve)
+            rows = [r for r in cur.seed if known.get(r["name"]) is None
                     or (r.get("wikidata") and r["wikidata"][3:] != known[r["name"]])]
             # also artists added earlier whose page views weren't finished (shards are finished by :fill)
             unmeasured = {e["qid"] for e in h.seed.values() if e.get("qid")} - set(h.pageviews) if added else set()
-            log(f"  {len(rows)} seed names not harvested yet; {len(unmeasured)} artists without page views")
+            log(f"  {len(rows)} seed names to look up (new, changed or unresolved); {len(unmeasured)} artists without page views")
             tag = "seed_added"
         else:
             rows = [r for i, r in enumerate(cur.seed) if i % n == k]

@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list) or @seed:new (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list), @seed:new or @seed:fill (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -116,6 +116,9 @@ jobs:
           else:
               keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
+              if "@seed:fill" in sel:            # finish unmeasured page views (started by store-harvest)
+                  print("targets=" + json.dumps([t + ":fill" for t in seed] + ["@seed:new", "@curation"]))
+                  raise SystemExit
               targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)]
               targets += [s for s in sel if s == "@seed:new"] + ["@curation"]
           print("targets=" + json.dumps(targets))
@@ -166,6 +169,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: write             # to start the follow-up run that finishes page views
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -225,6 +229,21 @@ jobs:
           git tag "$TAG"
           git push -q origin HEAD:harvests "refs/tags/$TAG"
           echo "Stored snapshot $TAG" >> "$GITHUB_STEP_SUMMARY"
+      - name: Start a run to finish unmeasured page views
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SEL: ${{ github.event.inputs.genres }}
+        run: |
+          test -f SEED_UNMEASURED.txt || exit 0
+          NOW="$(cat SEED_UNMEASURED.txt)"
+          BEFORE="$(git show HEAD~1:SEED_UNMEASURED.txt 2>/dev/null || true)"
+          # a fill run that measured nothing new would loop: stop and leave it to the next push
+          if [ "$SEL" = "@seed:fill" ] && [ "$NOW" = "$BEFORE" ]; then
+            echo "Page views still unfinished ($NOW) and the last fill made no progress; not starting another." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f mode=refresh -f genres=@seed:fill
+          echo "Started a follow-up run to finish page views ($NOW)." >> "$GITHUB_STEP_SUMMARY"
 
   build:
     needs: [plan, harvest, store-harvest]
