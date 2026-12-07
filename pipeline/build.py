@@ -31,6 +31,7 @@ from datetime import datetime, timezone
 
 import curation
 import edtf
+import extract
 import wikitext
 import harvest as hv
 from harvest import Harvest, classify_places, log
@@ -76,6 +77,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.work_counts.update(h.work_counts)
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
+        for q, langs in getattr(h, "articles", {}).items():
+            m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
         for k, o in getattr(h, "orgs", {}).items():
             if k not in m.orgs or (o["detailed"] and not m.orgs[k]["detailed"]):
@@ -422,6 +425,74 @@ class Builder:
                         "url": f"https://{e['lang']}.wikipedia.org/w/index.php?oldid={e['revid']}",
                         "quote": quote, "why": f"town in the gharana's name ({town})"})
 
+    # ---------------------------------------------------------------- article statements -> candidates
+    RANGE = re.compile(r"\b(de|from|entre|between|desde|von)\s+(\d{4})\s+(a|to|até|and|e|hasta|y|bis|al)\s+(\d{4})\b", re.I)
+
+    def _sentence_date(self, s_):
+        ys = s_.get("years", [])
+        m = self.RANGE.search(s_["text"])
+        if m and len(ys) == 2:
+            return f"{m.group(2)}/{m.group(4)}"
+        return ys[0] if len(ys) == 1 else None
+
+    def _article_candidates(self, h):
+        """Statements from artists' articles that would add something: a place finer than the
+        known birthplace (and inside it), a birthplace where none is known, a residence, or a
+        teacher/student/collaborator who is already in the database."""
+        self.article_candidates = {}
+        known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values() if c["status"] != "rejected"}
+        known_pairs |= {(b_, a_) for a_, b_ in known_pairs}
+        for q, langs in sorted(h.articles.items()):
+            aid = "wd:" + q
+            if aid not in self.artists:
+                continue
+            facts = lambda role: [f for f in self.facts_by_subject.get(("artist", aid, role), ()) if f["status"] != "rejected"]
+            born_places = {f["place"] for f in facts("born") + facts("formed") if f["place"]}
+            all_places = {f["place"] for (k, s, r), fs in self.facts_by_subject.items() if k == "artist" and s == aid
+                          for f in fs if f["place"] and f["status"] != "rejected"}
+            out, seen = [], set()
+            for lang in sorted(langs, key=lambda l: (l == "en", l)):          # home language first
+                art = langs[lang]
+                url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
+                for s_ in art["sentences"]:
+                    for lk in s_["links"]:
+                        tq = h.wiki_titles.get(f"{lang}:{lk['title']}")
+                        if not tq:
+                            continue
+                        kind = lk["kind"]
+                        if kind in extract.PLACE_KINDS:
+                            pid = self.place_ref(tq)
+                            if not pid or not self._usable_place(pid, lk["title"]):
+                                continue
+                            prec = self.places[pid]["precision"]
+                            if kind == "born":
+                                if pid in born_places:
+                                    continue
+                                if prec in ("site", "neighbourhood"):
+                                    if born_places and not any(b_ in self._ancestors(pid) for b_ in born_places):
+                                        continue          # finer place, but not inside the known birthplace
+                                elif not (prec == "locality" and not born_places):
+                                    continue
+                                entry = ("fact", "born", pid, None)
+                            else:
+                                if prec not in ("site", "neighbourhood", "locality") or pid in all_places:
+                                    continue
+                                entry = ("fact", "lived", pid, self._sentence_date(s_))
+                        else:
+                            other = "wd:" + tq
+                            if other not in self.artists or other == aid or (aid, other) in known_pairs:
+                                continue
+                            ctype = "member_of" if kind == "played_with" and self.artists[other]["kind"] == "group" else kind
+                            entry = ("connection", ctype, other, self._sentence_date(s_))
+                        key = entry[:3]
+                        if key in seen:
+                            continue
+                        seen.add(key)
+                        out.append({"kind": entry[0], "role": entry[1], "target": entry[2], "date": entry[3],
+                                    "url": url, "quote": s_["text"], "lang": lang})
+            if out:
+                self.article_candidates[aid] = out
+
     AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
 
     def _affiliation_role(self, prop, otype):
@@ -524,6 +595,7 @@ class Builder:
         self._wikipedia(h)
         self._dispute()
         self._connections(cur)
+        self._article_candidates(h)
         self._write()
         self.db.commit()
         return self.db
@@ -1046,23 +1118,61 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
     return "\n".join(L) + "\n"
 
 
+def _toml(s):
+    return json.dumps(s, ensure_ascii=False)
+
+
 def write_candidates(b, out):
-    """Suggested curation entries that need a human decision, ready to paste."""
+    """Suggestions that need a human decision: one curation-ready TOML file per artist under
+    candidates/artists/, gharana origins, and a summary in candidates.md."""
+    cdir = os.path.join(out, "candidates", "artists")
+    os.makedirs(cdir, exist_ok=True)
+    counts = Counter()
+    examples = []
+    for aid, items in sorted(b.article_candidates.items()):
+        a = b.artists[aid]
+        L = [f"# Candidates for {a['name']} ({aid}), from Wikipedia articles.",
+             "# Review each block against its quote; delete the wrong ones. Then move this file to",
+             "# curation/artists/ (or copy the blocks into an existing file there) and push.", "",
+             f"artist = {_toml(aid)}", ""]
+        for c in items:
+            counts[(c["kind"], c["role"])] += 1
+            if c["kind"] == "fact":
+                p = b.places[c["target"]]
+                L += ["[[fact]]", f"role = {_toml(c['role'])}",
+                      f"place = {_toml(c['target'])}   # {p['name']} ({p['precision']})"]
+                label = f"{c['role']} · {p['name']} ({p['precision']})"
+            else:
+                o = b.artists[c["target"]]
+                L += ["[[connection]]", f"type = {_toml(c['role'])}",
+                      f"artist = {_toml(c['target'])}   # {o['name']}"]
+                label = f"{c['role']} · {o['name']}"
+            if c["date"]:
+                L.append(f"date = {_toml(c['date'])}")
+            L += [f"sources = [{{ url = {_toml(c['url'])}, quote = {_toml(c['quote'])} }}]", ""]
+            if len(examples) < 80:
+                examples.append(f"- **{a['name']}** — {label}{' · ' + c['date'] if c['date'] else ''} — “{c['quote'][:160]}” ({c['lang']})")
+        with open(os.path.join(cdir, f"{slug(a['name'])}--{aid[3:]}.toml"), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(L))
     L = ["# Candidates for review\n",
-         "Suggestions that are not in the database. To accept one, paste its block into the file named "
-         "above it (create the file if needed; merge with an existing [[fact]] list), then push. "
-         "Ignore the rest.\n"]
+         "Nothing here is in the database. Each suggestion is ready to paste into `curation/` and shows "
+         "the source sentence; accept what is right, ignore the rest.\n",
+         "## From artists' Wikipedia articles\n",
+         f"{len(b.article_candidates)} artists have suggestions, one file each in `candidates/artists/`: "
+         "move a reviewed file into `curation/artists/` (or copy its blocks into an existing file there).\n",
+         "| suggestion | count |", "|---|---:|"]
+    L += [f"| {k} {r} | {n} |" for (k, r), n in sorted(counts.items(), key=lambda x: -x[1])]
+    L += ["", "First examples:", ""] + examples + [""]
+    L += ["## Gharana origins\n", "Paste a block into the file named above it (create the file if needed), then push.\n"]
     for c in b.candidates:
-        L += [f"## {c['name']} — {c['role']} at {c['place_name']}\n",
+        L += [f"### {c['name']} — {c['role']} at {c['place_name']}\n",
               f"Why: {c['why']}." + (f" Article: “{c['quote']}”" if c.get("quote") else
                                     " No sentence in the article's introduction names the town outside the gharana's name — check before accepting."),
               "", f"`{c['file']}`", "", "```toml",
               f'organisation = "{c["organisation"]}"', "",
               "[[fact]]", f'role = "{c["role"]}"', f'place = "{c["place"]}"   # {c["place_name"]}',
-              "sources = [{ url = " + json.dumps(c["url"]) + (", quote = " + json.dumps(c["quote"], ensure_ascii=False) if c.get("quote") else "") + " }]",
+              "sources = [{ url = " + _toml(c["url"]) + (", quote = " + _toml(c["quote"]) if c.get("quote") else "") + " }]",
               "```", ""]
-    if not b.candidates:
-        L.append("None.")
     with open(os.path.join(out, "candidates.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
 

@@ -36,8 +36,9 @@ Everything runs on GitHub Actions (*Melomundi build*), in one of two modes:
 Nothing queries Wikidata between refreshes: the database is a snapshot. The latest build
 is published to the `pilot-results` branch: `melomundi.sqlite`, `coverage.md`,
 `changes.md` (what changed since the previous build), `builds.log` (one line per build),
-`manifest.json` (which code, snapshot and curation produced it), `place_classes.csv` and
-the GeoJSON files. Old snapshots stay in the history of `harvests`, so any past database
+`manifest.json` (which code, snapshot and curation produced it), `candidates.md` and
+`candidates/` (suggestions from Wikipedia text, ready to review into `curation/`),
+`place_classes.csv` and the GeoJSON files. Old snapshots stay in the history of `harvests`, so any past database
 can be rebuilt.
 
 Locally (Python 3.11+):

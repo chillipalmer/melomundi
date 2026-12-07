@@ -56,7 +56,11 @@ ESCOLA_WIKITEXT = (
     "| fundação = {{dni|28|4|1928}}<ref>{{citar web|url=http://x|título=y}}</ref>\n"
     "| bairro = Catumbi\n| cores = Verde e rosa\n}}\n"
     "'''Test Escola''' é uma escola de samba.\n== História ==\n")
-GHARANA_WIKITEXT = "'''Kirana gharana''' is a [[gharana]] founded by [[Abdul Karim Khan]] in [[Kairana]]."
+PIXINGUINHA_WIKITEXT = (
+    "'''Pixinguinha''' ([[Rio de Janeiro]], 1897) foi um compositor.\n== Biografia ==\n"
+    "Nasceu no bairro do [[Catumbi]]. Em 1912 mudou-se para [[Lisboa]]. "
+    "Acompanhou [[Amália Rodrigues]] em 1950. Foi aluno de [[Teacher Person]].")
+GHARANA_WIKITEXT ="'''Kirana gharana''' is a [[gharana]] founded by [[Abdul Karim Khan]] in [[Kairana]]."
 
 
 class FakeNet(harvest.Net):
@@ -72,8 +76,12 @@ class FakeNet(harvest.Net):
                               "revisions": [{"revid": 456, "slots": {"main": {"content": GHARANA_WIKITEXT}}}],
                               "categories": [{"title": "Category:Hindustani music"}]})
             return {"query": {"pages": pages}}
+        if p.get("prop") == "revisions":
+            pages = [{"title": "Pixinguinha", "revisions": [{"revid": 789, "slots": {"main": {"content": PIXINGUINHA_WIKITEXT}}}]}]
+            return {"query": {"pages": [x for x in pages if x["title"] in p["titles"].split("|")]}}
         if p.get("prop") == "pageprops":       # "Catumbi (Rio de Janeiro)" redirects, as does "Catumbi"
-            known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790"}
+            known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790", "Lisboa": "Q206",
+                     "Amália Rodrigues": "Q102", "Teacher Person": "Q500"}
             redirects = {"Catumbi (Rio de Janeiro)": "Catumbi (bairro do Rio de Janeiro)",
                          "Catumbi": "Catumbi (bairro do Rio de Janeiro)"}
             asked = p["titles"].split("|")
@@ -102,7 +110,8 @@ class FakeNet(harvest.Net):
     def _sparql(self, q):
         # ---- organisations
         if "schema:about ?o" in q:
-            titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana")}
+            titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana"),
+                      "Q100": ("pt", "Pixinguinha")}
             return [{"o": u(k), "t": lit(v[1], v[0])} for k, v in titles.items()
                     if asked(q, k) and f"{v[0]}.wikipedia" in q]
         if "?o wdt:P31 ?c . ?c rdfs:label ?cl" in q:
@@ -517,6 +526,19 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='mm:test-bloco'"),
                              [("mm:test-square", "1920/1930")])
             self.assertTrue(os.path.exists(os.path.join(d, "organisations.geojson")))
+            # article statements -> candidates: Lisbon residence (dated) and playing with Amália are new;
+            # the birthplace (Catumbi) and the teacher (already linked) are not proposed again
+            cfile = [f for f in os.listdir(os.path.join(d, "candidates", "artists")) if "Q100" in f]
+            self.assertEqual(len(cfile), 1)
+            with open(os.path.join(d, "candidates", "artists", cfile[0]), encoding="utf-8") as fh:
+                ctext = fh.read()
+            self.assertIn('role = "lived"\nplace = "wd:Q206"', ctext)
+            self.assertIn('date = "1912"', ctext)
+            self.assertIn('type = "played_with"\nartist = "wd:Q102"', ctext)
+            self.assertNotIn("wd:Q200", ctext)
+            self.assertNotIn("wd:Q500", ctext)
+            self.assertIn("oldid=789", ctext)
+            self.assertEqual(curation.load(os.path.join(d, "candidates")).errors, [])   # valid curation as-is
             # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
             h = harvest.load_snapshot(os.path.join(d, "harvest_organisations.json.gz"))
             e = h.wiki["Q700"]
