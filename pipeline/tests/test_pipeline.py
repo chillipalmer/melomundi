@@ -79,8 +79,6 @@ SEED_HITS_LABEL = {"Q130": "Waldir Azevedo", "Q140": "Famous Rapper", "Q141": "L
 SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
              "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False), "Q130": (12, True, True, False),
              "Q140": (90, True, True, False), "Q141": (20, False, False, True), "Q150": (7, True, False, False)}   # sitelinks, human, music, group
-PAGEVIEWS = {("pt.wikipedia", "Pixinguinha"): 5000, ("en.wikipedia", "Pixinguinha"): 3000,
-             ("pt.wikipedia", "Amália Rodrigues"): 9000, ("pt.wikipedia", "Newcomer"): 70}
 
 
 class FakeNet(harvest.Net):
@@ -91,10 +89,6 @@ class FakeNet(harvest.Net):
         if lang != "en":
             return SEED_HITS_OTHER.get((name, lang), [])
         return SEED_HITS.get(name, [])
-
-    def pageviews(self, project, title, start, end):
-        assert start == "20150701"
-        return PAGEVIEWS.get((project, title), 0)
 
     def wiki(self, lang, **p):
         if p.get("prop") == "revisions|categories":
@@ -145,11 +139,6 @@ class FakeNet(harvest.Net):
             return [{"c": u(k), "l": lit(SEED_HITS_LABEL.get(k, k), "en"), "sl": lit(v[0]),
                      "human": lit(str(v[1]).lower()), "mus": lit(str(v[2]).lower()), "grp": lit(str(v[3]).lower())}
                     for k, v in SEED_INFO.items() if asked(q, k)]
-        if 'STRENDS(STR(?site), ".wikipedia.org/")' in q:
-            arts = {"Q100": [("pt", "Pixinguinha"), ("en", "Pixinguinha")], "Q102": [("pt", "Amália Rodrigues")],
-                    "Q120": [("pt", "Newcomer")]}
-            return [{"o": u(k), "site": {"type": "uri", "value": f"https://{lg}.wikipedia.org/"}, "t": lit(tt, lg)}
-                    for k, v in arts.items() if asked(q, k) for lg, tt in v]
         # ---- organisations
         if "schema:about ?o" in q:
             titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana"),
@@ -517,21 +506,12 @@ class EndToEnd(unittest.TestCase):
                 self.assertIn("Newcomer", FakeNet.searched)
                 self.assertIn("Nobody", FakeNet.searched)                      # unresolved names are retried
                 self.assertNotIn("Pixinguinha", FakeNet.searched)              # resolved ones are not
-                # page views cut short by the time budget are completed by the next run
-                os.environ["HARVEST_DEADLINE"] = "1"
-                harvest.run(FakeNet(), ["@seed:0/2"], curation_dir=cdir)
-                self.assertNotIn("Q100", harvest.load_snapshot(os.path.join(d, "harvest_seed_0_of_2.json.gz")).pageviews)
-                del os.environ["HARVEST_DEADLINE"]
-                h = harvest.run(FakeNet(), ["@seed:0/2:fill"], curation_dir=cdir)
-                self.assertEqual(sum(v for _, v in h.pageviews["Q100"].values()), 8000)
-                self.assertIn("Pixinguinha", h.seed)                          # the rest of the shard is kept
             finally:
                 del os.environ["PREVIOUS_HARVEST"]
             db = build.main(harvest_dir=d, out=d, curation_dir=cdir)
             q = lambda s, *a: db.execute(s, a).fetchall()
             self.assertEqual(q("SELECT status FROM seed_musician WHERE name='Newcomer'"), [("ok",)])
-            self.assertEqual(q("SELECT total_views FROM artist_fame WHERE artist_id='wd:Q120'"), [(70,)])
-            self.assertEqual(q("SELECT total_views FROM artist_fame WHERE artist_id='wd:Q100'"), [(8000,)])
+            self.assertEqual(q("SELECT COUNT(*) FROM artist WHERE id='wd:Q120'"), [(1,)])
             self.assertEqual(q("""SELECT genre_id FROM artist_genre WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'"""),
                              [("mm:choro",)])
 
@@ -677,7 +657,7 @@ class EndToEnd(unittest.TestCase):
                 self.assertEqual(sorted(q(f"SELECT * FROM {table}"), key=repr),
                                  sorted(db3.execute(f"SELECT * FROM {table}").fetchall(), key=repr), table)
 
-            # seed musicians: matched by name, several genres each, ranked by all-time page views
+            # seed musicians: matched by name, several genres each
             st = dict(q("SELECT name, status FROM seed_musician"))
             self.assertEqual(st, {"Pixinguinha": "ok", "Amália Rodrigues": "ok", "Ambiguous Name": "ambiguous",
                                   "Nobody": "unresolved", "Teacher Person": "confirmed",
@@ -688,18 +668,12 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(sorted(r[0] for r in q("""SELECT genre_id FROM artist_genre
                                                        WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'""")),
                              ["mm:choro", "mm:samba"])
-            self.assertEqual(q("SELECT total_views, main_project, en_views, window_start FROM artist_fame WHERE artist_id='wd:Q100'"),
-                             [(8000, "pt.wikipedia", 3000, "2015-07-01")])
-            self.assertEqual(q("SELECT display_name, rank FROM genre_ranking WHERE genre_id='mm:choro' AND rank=1"),
-                             [("Pixinguinha", 1)])
             self.assertEqual(q("SELECT COUNT(*) FROM artist WHERE id='wd:Q100'"), [(1,)])     # no duplicate artist
             with open(os.path.join(d, "seed_review.csv"), encoding="utf-8") as fh:
                 review = fh.read()
             self.assertIn("Ambiguous Name", review)
             self.assertIn("Nobody", review)
             self.assertNotIn("Pixinguinha,", review)
-            with open(os.path.join(d, "rankings.csv"), encoding="utf-8") as fh:
-                self.assertIn("Choro,1,Pixinguinha,Q100,8000,pt.wikipedia,5000,3000", fh.read())
 
             # rebuilding gives identical ids; the change report compares with the previous build
             os.environ["PREVIOUS_DB"] = os.path.join(d, "melomundi.sqlite")

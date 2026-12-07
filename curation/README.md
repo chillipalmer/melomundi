@@ -42,11 +42,8 @@ Pixinguinha,choro;samba,,
 - Two names that turn out to be the same Wikidata item become one artist with both sets of genres.
 
 What a change costs:
-- adding names: only the new names are looked up and measured (a few minutes);
+- adding names: only the new names (and any still unresolved) are looked up (a few minutes);
 - editing genres, or `genres.toml`: no download, just a rebuild (~2 minutes);
-- fame (all-time page views of the artist's Wikipedia articles in every language, from July 2015)
-  is re-measured for everyone in the monthly refresh. Wikimedia allows about 100 page-view
-  requests a minute per job, so that takes over an hour.
 
 ## Candidates from Wikipedia
 

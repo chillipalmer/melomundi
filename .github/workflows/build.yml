@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list), @seed:new or @seed:fill (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list) or @seed:new (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -78,7 +78,7 @@ jobs:
               MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
             fi
           fi
-          # unfinished seed work in the stored snapshot: a missing shard, or artists without page views
+          # unfinished seed work in the stored snapshot: a shard that was never stored
           if [ "$MODE" = rebuild ] && git fetch -q --depth=1 origin harvests 2>/dev/null; then
             MISSING=""
             for i in 0 1 2 3 4 5; do
@@ -86,8 +86,6 @@ jobs:
             done
             if [ -n "$MISSING" ]; then
               MODE=refresh; SCOPE=seed-missing; WHY="seed shards not stored yet:$MISSING"
-            elif git cat-file -e FETCH_HEAD:SEED_UNMEASURED.txt 2>/dev/null; then
-              MODE=refresh; SCOPE=seed-fill; WHY="finishing page views: $(git show FETCH_HEAD:SEED_UNMEASURED.txt)"
             fi
           fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
@@ -109,16 +107,11 @@ jobs:
               targets = ["@curation"]
           elif os.environ.get("SCOPE") == "seed-new":
               targets = ["@seed:new", "@curation"]
-          elif os.environ.get("SCOPE") == "seed-fill":
-              targets = [t + ":fill" for t in seed] + ["@seed:new", "@curation"]
           elif os.environ.get("SCOPE") == "seed-missing":
               targets = os.environ["MISSING"].split() + ["@curation"]
           else:
               keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
-              if "@seed:fill" in sel:            # finish unmeasured page views (started by store-harvest)
-                  print("targets=" + json.dumps([t + ":fill" for t in seed] + ["@seed:new", "@curation"]))
-                  raise SystemExit
               targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)]
               targets += [s for s in sel if s == "@seed:new"] + ["@curation"]
           print("targets=" + json.dumps(targets))
@@ -127,7 +120,7 @@ jobs:
   harvest:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 6            # be polite to Wikidata
@@ -139,7 +132,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Get the stored seed snapshots (additions only)
-        if: ${{ matrix.target == '@seed:new' || endsWith(matrix.target, ':fill') }}
+        if: ${{ matrix.target == '@seed:new' }}
         run: |
           if git fetch -q origin harvests; then
             git worktree add -q "$RUNNER_TEMP/prev" FETCH_HEAD
@@ -149,11 +142,7 @@ jobs:
         env:
           PILOT_GENRES: ${{ matrix.target }}
           MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
-        run: |
-          # stop fetching page views after 100 minutes so the job saves before its 120-minute limit;
-          # the unfinished ones are completed by the next @seed:new run
-          export HARVEST_DEADLINE=$(( $(date +%s) + 100 * 60 ))
-          python pipeline/harvest.py
+        run: python pipeline/harvest.py
       - id: art                                   # artifact names can't contain ':' or '/'
         env:
           T: ${{ matrix.target }}
@@ -169,7 +158,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      actions: write             # to start the follow-up run that finishes page views
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -196,20 +184,7 @@ jobs:
              && [ -z "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_added.json.gz')" ]; then
             git rm -q --ignore-unmatch harvest_seed_added.json.gz
           fi
-          # note artists whose page views aren't measured yet, so the next push finishes them
-          python3 - <<'EOF'
-          import glob, gzip, json, os
-          qids, measured = set(), set()
-          for f in glob.glob("harvest_seed_*.json.gz"):
-              h = json.load(gzip.open(f))["harvest"]
-              qids |= {e.get("qid") for e in (h.get("seed") or {}).values() if isinstance(e, dict) and e.get("qid")}
-              measured |= set(h.get("pageviews") or {})
-          left = len(qids - measured)
-          if left:
-              open("SEED_UNMEASURED.txt", "w").write(f"{left} artists without page views\n")
-          elif os.path.exists("SEED_UNMEASURED.txt"):
-              os.remove("SEED_UNMEASURED.txt")
-          EOF
+          git rm -q --ignore-unmatch SEED_UNMEASURED.txt       # left over from page-view counting
           NOW=$(date -u +%Y-%m-%dT%H:%MZ)
           TAG=harvest-$(date -u +%Y%m%d-%H%M)
           { echo "# Harvest snapshot"
@@ -229,21 +204,6 @@ jobs:
           git tag "$TAG"
           git push -q origin HEAD:harvests "refs/tags/$TAG"
           echo "Stored snapshot $TAG" >> "$GITHUB_STEP_SUMMARY"
-      - name: Start a run to finish unmeasured page views
-        env:
-          GH_TOKEN: ${{ github.token }}
-          SEL: ${{ github.event.inputs.genres }}
-        run: |
-          test -f SEED_UNMEASURED.txt || exit 0
-          NOW="$(cat SEED_UNMEASURED.txt)"
-          BEFORE="$(git show HEAD~1:SEED_UNMEASURED.txt 2>/dev/null || true)"
-          # a fill run that measured nothing new would loop: stop and leave it to the next push
-          if [ "$SEL" = "@seed:fill" ] && [ "$NOW" = "$BEFORE" ]; then
-            echo "Page views still unfinished ($NOW) and the last fill made no progress; not starting another." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f mode=refresh -f genres=@seed:fill
-          echo "Started a follow-up run to finish page views ($NOW)." >> "$GITHUB_STEP_SUMMARY"
 
   build:
     needs: [plan, harvest, store-harvest]
@@ -290,7 +250,7 @@ jobs:
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
           done
-          for f in seed_review.csv rankings.csv; do            # only when the seed list is in the build
+          for f in seed_review.csv; do                         # only when the seed list is in the build
             if [ -f "output/$f" ]; then cp "output/$f" /tmp/res/; fi
           done
           cp -r output/candidates /tmp/res/

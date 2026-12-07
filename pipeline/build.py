@@ -78,9 +78,6 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
-        m.pageviews.update(getattr(h, "pageviews", {}))
-        m.pageview_window = getattr(h, "pageview_window", None) or m.pageview_window
-        m.pageview_windows.update(getattr(h, "pageview_windows", {}))
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -210,8 +207,8 @@ def _latin(s):
 
 
 def display_name(q, names, h):
-    """English label; else the 'mul' (all-languages) label; else the English Wikipedia title;
-    else a Latin-script label (in NAME_LANGS order); else any label; else the QID."""
+    """English label; else the 'mul' (all-languages) label; else a Latin-script label
+    (in NAME_LANGS order); else any label; else the QID."""
     labels = {}
     for n, lang, kind in names:
         if kind == "label":
@@ -220,9 +217,6 @@ def display_name(q, names, h):
         return labels["en"]
     if "mul" in labels:
         return labels["mul"]
-    enwiki = (getattr(h, "pageviews", {}).get(q) or {}).get("en.wikipedia")
-    if enwiki:
-        return re.sub(r"\s+\([^)]*\)$", "", enwiki[0])
     order = {l: i for i, l in enumerate(hv.NAME_LANGS)}
     for lang in sorted(labels, key=lambda l: (order.get(l, 99), l)):
         if _latin(labels[lang]):
@@ -892,7 +886,7 @@ class Builder:
                         x["notes"].append(f"Conflicting {what} with {y['id']}")
 
     def _write_seed(self):
-        """Melomundi genres, seed musicians with their genres, and page views."""
+        """Melomundi genres, and seed musicians with their genres."""
         db, h, cur = self.db, self.h, self.cur
         for key, g in sorted(cur.genres.items()):
             db.execute("INSERT INTO genre(id, name, scheme, region, origin) VALUES (?,?,?,?,?)",
@@ -916,14 +910,6 @@ class Builder:
             db.execute("INSERT INTO seed_musician VALUES (?,?,?,?,?,?,?,?)",
                        (name, ";".join(row["genres"]), aid, status,
                         e.get("label"), e.get("description"), e.get("sitelinks"), "; ".join(e.get("alternatives") or [])))
-        for q, pv in sorted(h.pageviews.items()):
-            aid = "wd:" + q
-            win = h.pageview_windows.get(q) or h.pageview_window
-            if aid not in self.artists or not win:
-                continue
-            for project, (title, views) in sorted(pv.items()):
-                db.execute("INSERT OR REPLACE INTO artist_pageviews VALUES (?,?,?,?,?,?)",
-                           (aid, project, title, views, win[0], win[1]))
 
     def _write(self):
         db = self.db
@@ -1191,22 +1177,10 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
     if seed:
         n_art = q("SELECT COUNT(DISTINCT artist_id) FROM seed_musician WHERE artist_id IS NOT NULL")[0][0]
         merged = sum(1 for v in b.seed_merges.values() if len(v) > 1)
-        win = q("SELECT MIN(window_start), MAX(window_end) FROM artist_pageviews")[0]
-        seed_aids = {r[0] for r in q("SELECT DISTINCT artist_id FROM seed_musician WHERE artist_id IS NOT NULL")}
-        unmeasured = sum(1 for a in seed_aids if a[3:] not in h.pageviews)
-        nopv = sum(1 for a in seed_aids if h.pageviews.get(a[3:]) == {})
         L += ["\n## Seed musicians\n",
               f"{sum(n for _, n in seed)} names in `curation/seed_musicians.csv` → {n_art} artists "
               f"({merged} matched by more than one name). Name matching: "
-              + ", ".join(f"{s} {n}" for s, n in seed) + ". Names needing a look are in `seed_review.csv`.\n",
-              f"Fame = human page views of the artist's Wikipedia articles in all language editions, "
-              f"{win[0]} to {win[1]} (per-article counts start in July 2015). {nopv} matched artists have no "
-              f"Wikipedia article; {unmeasured} are not measured yet (rank as 0 until the next run). "
-              "Full rankings per genre are in `rankings.csv`.\n",
-              "| musician | views, all editions | most-read edition | views there |", "|---|---:|---|---:|"]
-        L += [f"| {r[0]} | {r[1]:,} | {r[2]} | {r[3]:,} |" for r in q(
-            """SELECT a.display_name, f.total_views, f.main_project, f.main_views FROM artist_fame f
-               JOIN artist a ON a.id = f.artist_id ORDER BY f.total_views DESC LIMIT 15""")]
+              + ", ".join(f"{s} {n}" for s, n in seed) + ". Names needing a look are in `seed_review.csv`.\n"]
     if b.warnings or h.errors:
         L.append("\n## Warnings and errors\n")
         L += [f"- {w}" for w in (b.warnings + h.errors)[:60]]
@@ -1273,8 +1247,7 @@ def write_candidates(b, out):
 
 
 def write_seed_outputs(db, b, out):
-    measured = set(b.h.pageviews)
-    """seed_review.csv (names that need a look) and rankings.csv (genres ranked by page views)."""
+    """seed_review.csv: seed names whose match needs a look, or that matched the same item as another name."""
     rows = db.execute("SELECT name, genres, status, artist_id, label, description, sitelinks, alternatives "
                       "FROM seed_musician ORDER BY status, name").fetchall()
     if not rows:
@@ -1289,17 +1262,6 @@ def write_seed_outputs(db, b, out):
             if status in ("ok", "confirmed") and not others:
                 continue
             w.writerow([name, genres, status, (aid or "")[3:], label, desc, sl, alts, "; ".join(others)])
-    with open(os.path.join(out, "rankings.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
-        w.writerow(["genre", "rank", "musician", "wikidata", "views, all editions", "most-read edition",
-                    "views there", "views, English", "editions", "window"])
-        for r in db.execute("""SELECT r.genre, r.rank, r.display_name, r.artist_id, r.total_views, r.main_project,
-                                      r.main_views, r.en_views, f.editions, f.window_start || '..' || f.window_end
-                               FROM genre_ranking r LEFT JOIN artist_fame f ON f.artist_id = r.artist_id
-                               ORDER BY r.genre_id, r.rank, r.display_name"""):
-            qid = (r[3] or "")[3:]
-            views = r[4] if qid in measured else "not measured yet"
-            w.writerow([r[0], r[1], r[2], qid, views] + list(r[5:]))
 
 
 def write_extras(db, out):

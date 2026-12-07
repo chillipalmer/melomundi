@@ -68,8 +68,8 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "pv": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "pv": 0.55}   # Wikimedia allows ~100 page-view requests a minute per job
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25}
         self.lock = threading.Lock()
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
@@ -137,14 +137,6 @@ class Net:
              "type": "item", "limit": limit, "format": "json"})
         res = self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
         return res.get("search", [])
-
-    def pageviews(self, project: str, title: str, start: str, end: str) -> int:
-        """Human (non-bot) page views of one article, all access methods, start..end (YYYYMMDD)."""
-        t = urllib.parse.quote(title.replace(" ", "_"), safe="")
-        url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{project}/all-access/user/"
-               f"{t}/monthly/{start}00/{end}00")
-        res = self._get_json("pv", url, headers={"Accept": "application/json"})
-        return sum(i.get("views", 0) for i in (res or {}).get("items", []))
 
     def wiki(self, lang: str, **params) -> dict:
         params.update(format="json", formatversion=2)
@@ -336,9 +328,6 @@ class Harvest:
         self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
         self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
-        self.pageviews = {}              # qid -> {project: [title, views]}
-        self.pageview_window = None      # (first day, last day) counted by the latest fame() call
-        self.pageview_windows = {}       # qid -> (first day, last day) its views cover
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -869,55 +858,6 @@ class Harvest:
         log(f"  {len(rows)} seed names: {dict(st)}; {len(new)} artists to fetch")
         self.artist_details(new)
 
-    def fame(self, qids):
-        """All-time human page views of each item's Wikipedia articles, every language edition.
-        Per-article counts exist from July 2015; the window ends with the last complete month."""
-        import datetime as dt
-        today = dt.date.today()
-        end = today.replace(day=1) - dt.timedelta(days=1)
-        start = dt.date(2015, 7, 1)
-        self.pageview_window = (start.isoformat(), end.isoformat())
-        arts = defaultdict(list)
-        for batch in chunks(sorted(qids)):
-            self._run(f"""SELECT ?o ?site ?t WHERE {{ {values_clause('o', batch)}
-                ?a schema:about ?o ; schema:isPartOf ?site ; schema:name ?t .
-                FILTER(STRENDS(STR(?site), ".wikipedia.org/")) }}""",
-                      lambda r: arts[val(r, "o")].append((re.sub(r"^https://|\.org/$", "", val(r, "site")), val(r, "t"))))
-        from concurrent.futures import ThreadPoolExecutor
-        jobs = [(q, project, title) for q in sorted(arts) for project, title in sorted(set(arts[q]))]
-        a, b = start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
-
-        deadline = float(os.environ.get("HARVEST_DEADLINE", "0")) or None    # epoch seconds
-
-        def one(job):
-            q, project, title = job
-            if deadline and time.time() > deadline:
-                return job, None                         # out of time: left for the next run
-            try:
-                return job, self.net.pageviews(project, title, a, b)
-            except Exception as e:
-                return job, e
-        got, unfinished = defaultdict(dict), set()
-        with ThreadPoolExecutor(8) as pool:
-            for (q, project, title), v in pool.map(one, jobs):
-                if v is None:
-                    unfinished.add(q)
-                elif isinstance(v, Exception):
-                    self.errors.append(f"pageviews {project}/{title}: {v}")
-                else:
-                    got[q][project] = [title, v]
-        for q, pv in got.items():
-            if q not in unfinished:                      # only complete counts are stored
-                self.pageviews[q] = pv
-                self.pageview_windows[q] = list(self.pageview_window)
-        for q in qids:                                   # no Wikipedia article at all: measured, zero
-            if q not in arts:
-                self.pageviews[q] = {}
-                self.pageview_windows[q] = list(self.pageview_window)
-        if unfinished:
-            log(f"  ran out of time: page views for {len(unfinished)} items left for the next run")
-        log(f"  page views for {len(arts)} items, {len(jobs)} articles, {self.pageview_window[0]}..{self.pageview_window[1]}")
-
     def _location_candidates(self, e, title_town=None):
         """Titles that may name the places in location-like infobox fields: links first;
         for plain text, 'Name (City)' for the article's city categories, then 'Name'."""
@@ -1348,7 +1288,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cfg = json.load(fh)
     keys = genre_keys if genre_keys is not None else \
         [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
-    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)(:fill)?|:(new))?", keys[0]) if len(keys) == 1 else None
+    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)|:(new))?", keys[0]) if len(keys) == 1 else None
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
     if keys and not (curated_only or orgs_only or seed_shard):
@@ -1378,19 +1318,9 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     elif seed_shard:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
-        k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
-        prev_file = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), f"harvest_seed_{k}_of_{n}.json.gz")
-        if seed_shard.group(3) and os.path.exists(prev_file):
-            # finish a stored shard: page views for its artists that an earlier run didn't measure
-            h = load_snapshot(prev_file)
-            h.net = net or Net()
-            todo = sorted({e["qid"] for e in h.seed.values() if e.get("qid")} - set(h.pageviews))
-            log(f"  {len(todo)} artists in shard {k}/{n} without page views")
-            tag = f"seed_{k}_of_{n}"
-            stages = [("Page views", lambda: h.fame(todo))]
-        elif seed_shard.group(4):
-            # Only names not in the stored seed snapshots (or whose confirmed id changed). The result
-            # accumulates in harvest_seed_added until the next full refresh re-measures everything.
+        if seed_shard.group(3):
+            # Only names not in the stored seed snapshots, whose confirmed id changed, or still unresolved.
+            # The result accumulates in harvest_seed_added until the next full refresh.
             prev_dir = os.environ.get("PREVIOUS_HARVEST", "")
             known, added = {}, None
             for f in sorted(glob.glob(os.path.join(prev_dir, "harvest_seed_*.json.gz"))) if prev_dir else []:
@@ -1401,22 +1331,15 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
             if added is not None:
                 added.net = h.net
                 h = added
-            # new names, names whose confirmed id changed, and names still unresolved (matching may improve)
             rows = [r for r in cur.seed if known.get(r["name"]) is None
                     or (r.get("wikidata") and r["wikidata"][3:] != known[r["name"]])]
-            # also artists added earlier whose page views weren't finished (shards are finished by :fill)
-            unmeasured = {e["qid"] for e in h.seed.values() if e.get("qid")} - set(h.pageviews) if added else set()
-            log(f"  {len(rows)} seed names to look up (new, changed or unresolved); {len(unmeasured)} artists without page views")
+            log(f"  {len(rows)} seed names to look up (new, changed or unresolved)")
             tag = "seed_added"
         else:
+            k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
             rows = [r for i, r in enumerate(cur.seed) if i % n == k]
             tag = f"seed_{k}_of_{n}"
-            unmeasured = set()
-        if not (seed_shard.group(3) and os.path.exists(prev_file)):
-            new_names = {r["name"] for r in rows}
-            stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else []) + [
-                ("Page views", lambda: h.fame(sorted(unmeasured - set(h.pageviews) | {
-                    e["qid"] for nm, e in h.seed.items() if e.get("qid") and nm in new_names})))]
+        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else [])
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)
