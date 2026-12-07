@@ -141,6 +141,8 @@ class FakeNet(harvest.Net):
         # ---- seed musicians and page views
         if "schema:isPartOf <https://en.wikipedia.org/>" in q and "d\\u00e9 Spelling" in q:
             return [{"t": lit("Amédé Spelling", "en"), "c": u("Q170")}]
+        if "BIND(2 AS ?t)" in q:          # exact label/alias lookup: no extra matches in these fixtures
+            return []
         if "VALUES (?t ?site)" in q:
             pages = {"Pinned Page": "Q130", "Some Disambiguation": "Q160"}
             return [{"t": lit(tt, "en"), "site": {"type": "uri", "value": "https://en.wikipedia.org/"}, "c": u(qq)}
@@ -519,6 +521,17 @@ class EndToEnd(unittest.TestCase):
                 self.assertIn("Newcomer", FakeNet.searched)
                 self.assertIn("Nobody", FakeNet.searched)                      # unresolved names are retried
                 self.assertNotIn("Pixinguinha", FakeNet.searched)              # resolved ones are not
+                # re-matching a stored shard re-runs the name lookups but fetches no details it already has
+                class CountingNet(FakeNet):
+                    queries = []
+                    def sparql(self, q):
+                        CountingNet.queries.append(q)
+                        return super().sparql(q)
+                FakeNet.searched = []
+                h = harvest.run(CountingNet(), ["@seed:0/2:rematch"], curation_dir=cdir)
+                self.assertIn("Pixinguinha", FakeNet.searched)
+                self.assertEqual(h.seed["Pixinguinha"]["qid"], "Q100")
+                self.assertFalse(any("wd:Q100" in q and "P569" in q for q in CountingNet.queries))
             finally:
                 del os.environ["PREVIOUS_HARVEST"]
             db = build.main(harvest_dir=d, out=d, curation_dir=cdir)

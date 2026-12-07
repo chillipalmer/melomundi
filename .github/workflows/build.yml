@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list) or @seed:new (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list), @seed:new or @seed:rematch (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -73,6 +73,8 @@ jobs:
             if [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
                  | grep -qE '^pipeline/(harvest\.py|extract\.py|wikitext\.py|genres\.json|organisations\.json)$'; then
               MODE=refresh; WHY="harvest code or lists changed"
+            elif [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" | grep -qE '^pipeline/seedmatch\.py$'; then
+              MODE=refresh; SCOPE=seed-rematch; WHY="seed matching rules changed (re-match against the stored snapshot)"
             elif [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
                  | grep -qE '^curation/seed_musicians\.csv$'; then
               MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
@@ -105,6 +107,8 @@ jobs:
           seed = [f"@seed:{i}/{SEED_SHARDS}" for i in range(SEED_SHARDS)]
           if os.environ["MODE"] == "rebuild":
               targets = ["@curation"]
+          elif os.environ.get("SCOPE") == "seed-rematch":
+              targets = [t + ":rematch" for t in seed] + ["@curation"]
           elif os.environ.get("SCOPE") == "seed-new":
               targets = ["@seed:new", "@curation"]
           elif os.environ.get("SCOPE") == "seed-missing":
@@ -112,6 +116,9 @@ jobs:
           else:
               keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
+              if "@seed:rematch" in sel:
+                  print("targets=" + json.dumps([t + ":rematch" for t in seed] + ["@curation"]))
+                  raise SystemExit
               targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)]
               targets += [s for s in sel if s == "@seed:new"] + ["@curation"]
           print("targets=" + json.dumps(targets))
@@ -132,7 +139,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Get the stored seed snapshots (additions only)
-        if: ${{ matrix.target == '@seed:new' }}
+        if: ${{ matrix.target == '@seed:new' || endsWith(matrix.target, ':rematch') }}
         run: |
           if git fetch -q origin harvests; then
             git worktree add -q "$RUNNER_TEMP/prev" FETCH_HEAD
