@@ -576,6 +576,7 @@ class Harvest:
             o["lat"], o["lon"] = float(val(r, "lat")), float(val(r, "lon"))
 
     # ---------------------------------------------------------------- Wikipedia
+    ORG_KEYS = re.compile(r"^escola-(madrinha|m[ãa]e)$")
     LOCATION_KEYS = re.compile(r"bairro|sede|quadra|local|cidade|munic|endere|estado|zona|comunidade|"
                                r"origem|origin|morro|regi|pa[ií]s|country|city|town|location|headquarters")
 
@@ -601,7 +602,8 @@ class Harvest:
                     break
                 back = _title_map(res, batch)
                 for p in res.get("query", {}).get("pages", []):
-                    q = titles.get(back.get(p.get("title"), p.get("title")))
+                    asked = back.get(p.get("title")) or [p.get("title")]
+                    q = next((titles[a] for a in asked if a in titles), None)
                     if not q:
                         continue
                     e = pages.setdefault(q, {"lang": lang, "title": p["title"], "categories": []})
@@ -619,8 +621,8 @@ class Harvest:
                 e["template"], e["params"] = (box[0], box[1]) if box else (None, {})
                 if keep_lead:
                     e["lead"] = wikitext.lead(text)
-                e["cities"] = sorted({m.group(1) for c in e["categories"]
-                                      for m in [re.match(city_category, c)] if city_category and m})
+                e["cities"] = sorted({re.sub(r"^cidade (?:de|do|da) ", "", m.group(1)) for c in e["categories"]
+                                      for m in [re.match(city_category, c) if city_category else None] if m})
                 e["candidates"] = self._location_candidates(e, title_town)
                 self.wiki[q] = e
         # resolve candidate titles to Wikidata items
@@ -628,7 +630,7 @@ class Harvest:
                          for ts in e["candidates"].values() for t in ts} - {k.split(":", 1)[1] for k in self.wiki_titles})
         for batch in chunks(wanted, 50):
             try:
-                res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item",
+                res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
                                     redirects=1, titles="|".join(batch))
             except Exception as e:
                 self.errors.append(f"{lang}.wikipedia links: {e}")
@@ -637,9 +639,11 @@ class Harvest:
             for p in res.get("query", {}).get("pages", []):
                 item = (p.get("pageprops") or {}).get("wikibase_item")
                 if item and "disambiguation" not in (p.get("pageprops") or {}):
-                    self.wiki_titles[f"{lang}:{back.get(p['title'], p['title'])}"] = item
+                    for a in back.get(p["title"]) or [p["title"]]:
+                        self.wiki_titles[f"{lang}:{a}"] = item
         resolved = {self.wiki_titles[f"{lang}:{t}"] for e in self.wiki.values() if e["lang"] == lang
-                    for ts in e["candidates"].values() for t in ts if f"{lang}:{t}" in self.wiki_titles}
+                    for k, ts in e["candidates"].items() if not self.ORG_KEYS.match(k)
+                    for t in ts if f"{lang}:{t}" in self.wiki_titles}
         self.extra_places |= resolved
         with_box = sum(1 for e in self.wiki.values() if e["lang"] == lang and e["params"])
         log(f"  {with_box} with an infobox; {len(resolved)} linked places resolved")
@@ -649,6 +653,11 @@ class Harvest:
         for plain text, 'Name (City)' for the article's city categories, then 'Name'."""
         out = {}
         for k, v in e["params"].items():
+            if self.ORG_KEYS.match(k):
+                ts = wikitext.links(v)
+                if ts:
+                    out[k] = ts
+                continue
             if not self.LOCATION_KEYS.search(k):
                 continue
             ts = wikitext.links(v)
@@ -977,14 +986,22 @@ def _f(x):
 
 # =====================================================================  stage entry point
 def _title_map(res, asked):
-    """Final page title -> the title we asked for, through normalisation and redirects."""
+    """Final page title -> list of the titles we asked for that lead to it (through
+    normalisation and redirects; several asked titles can redirect to one page)."""
     q = res.get("query", {})
-    back = {t: t for t in asked}
+    step = {}
     for n in q.get("normalized", []):
-        back[n["to"]] = back.get(n["from"], n["from"])
+        step[n["from"]] = n["to"]
     for r in q.get("redirects", []):
-        back[r["to"]] = back.get(r["from"], r["from"])
-    return back
+        step[r["from"]] = r["to"]
+    out = defaultdict(list)
+    for t in asked:
+        final, seen = t, set()
+        while final in step and final not in seen:
+            seen.add(final)
+            final = step[final]
+        out[final].append(t)
+    return out
 
 
 # Harvests are saved as deterministic gzip JSON ("snapshots"): readable, independent of
