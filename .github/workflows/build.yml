@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys, @organisations and/or @seed (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list) or @seed:new (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -73,8 +73,8 @@ jobs:
                  | grep -qE '^pipeline/(harvest\.py|extract\.py|wikitext\.py|genres\.json|organisations\.json)$'; then
               MODE=refresh; WHY="harvest code or lists changed"
             elif [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
-                 | grep -qE '^curation/(seed_musicians\.csv|genres\.toml)$'; then
-              MODE=refresh; SCOPE=seed; WHY="seed musician list changed (seed harvest only)"
+                 | grep -qE '^curation/seed_musicians\.csv$'; then
+              MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
             fi
           fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
@@ -92,12 +92,13 @@ jobs:
           seed = [f"@seed:{i}/{SEED_SHARDS}" for i in range(SEED_SHARDS)]
           if os.environ["MODE"] == "rebuild":
               targets = ["@curation"]
-          elif os.environ.get("SCOPE") == "seed":
-              targets = seed + ["@curation"]
+          elif os.environ.get("SCOPE") == "seed-new":
+              targets = ["@seed:new", "@curation"]
           else:
               keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
-              targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)] + ["@curation"]
+              targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)]
+              targets += [s for s in sel if s == "@seed:new"] + ["@curation"]
           print("targets=" + json.dumps(targets))
           EOF
 
@@ -115,6 +116,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Get the stored seed snapshots (additions only)
+        if: ${{ matrix.target == '@seed:new' }}
+        run: |
+          if git fetch -q origin harvests; then
+            git worktree add -q "$RUNNER_TEMP/prev" FETCH_HEAD
+            echo "PREVIOUS_HARVEST=$RUNNER_TEMP/prev" >> "$GITHUB_ENV"
+          fi
       - name: Harvest ${{ matrix.target }}
         env:
           PILOT_GENRES: ${{ matrix.target }}
@@ -154,6 +162,11 @@ jobs:
           git clean -fdxq
           # genres whose job failed keep their previous snapshot file
           find "$RUNNER_TEMP/fresh" -name 'harvest_*.json.gz' ! -name 'harvest_curation.json.gz' -exec cp {} . \;
+          # a complete re-measure of the seed list supersedes the additions collected since the last one
+          if [ "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_*_of_6.json.gz' | wc -l)" -eq 6 ] \
+             && [ -z "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_added.json.gz')" ]; then
+            git rm -q --ignore-unmatch harvest_seed_added.json.gz
+          fi
           NOW=$(date -u +%Y-%m-%dT%H:%MZ)
           TAG=harvest-$(date -u +%Y%m%d-%H%M)
           { echo "# Harvest snapshot"

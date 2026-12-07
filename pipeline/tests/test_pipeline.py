@@ -68,16 +68,20 @@ SEED_HITS = {
                     {"id": "Q901", "label": "Pixinguinha (film)"}],
     "Amália Rodrigues": [{"id": "Q102", "label": "Amália Rodrigues"}],
     "Ambiguous Name": [{"id": "Q910", "label": "Ambiguous Name"}, {"id": "Q911", "label": "Ambiguous Name"}],
+    "Newcomer": [{"id": "Q120", "label": "Newcomer"}],
 }
-SEED_HITS_LABEL = {"Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
+SEED_HITS_LABEL = {"Q120": "Newcomer", "Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
 SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
-             "Q910": (10, True, True, False), "Q911": (8, True, True, False)}   # sitelinks, human, music, group
+             "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False)}   # sitelinks, human, music, group
 PAGEVIEWS = {("pt.wikipedia", "Pixinguinha"): 5000, ("en.wikipedia", "Pixinguinha"): 3000,
-             ("pt.wikipedia", "Amália Rodrigues"): 9000}
+             ("pt.wikipedia", "Amália Rodrigues"): 9000, ("pt.wikipedia", "Newcomer"): 70}
 
 
 class FakeNet(harvest.Net):
+    searched = []
+
     def wd_entities(self, name, lang="en", limit=10):
+        FakeNet.searched.append(name)
         return SEED_HITS.get(name, [])
 
     def pageviews(self, project, title, start, end):
@@ -134,7 +138,8 @@ class FakeNet(harvest.Net):
                      "human": lit(str(v[1]).lower()), "mus": lit(str(v[2]).lower()), "grp": lit(str(v[3]).lower())}
                     for k, v in SEED_INFO.items() if asked(q, k)]
         if 'STRENDS(STR(?site), ".wikipedia.org/")' in q:
-            arts = {"Q100": [("pt", "Pixinguinha"), ("en", "Pixinguinha")], "Q102": [("pt", "Amália Rodrigues")]}
+            arts = {"Q100": [("pt", "Pixinguinha"), ("en", "Pixinguinha")], "Q102": [("pt", "Amália Rodrigues")],
+                    "Q120": [("pt", "Newcomer")]}
             return [{"o": u(k), "site": {"type": "uri", "value": f"https://{lg}.wikipedia.org/"}, "t": lit(tt, lg)}
                     for k, v in arts.items() if asked(q, k) for lg, tt in v]
         # ---- organisations
@@ -480,6 +485,37 @@ class EndToEnd(unittest.TestCase):
         for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"]):
             harvest.run(FakeNet(), keys, curation_dir=cdir)
         return build.main(harvest_dir=d, out=d, curation_dir=cdir)
+
+    def test_seed_additions_fetch_only_new_names(self):
+        with tempfile.TemporaryDirectory() as d:
+            cdir = os.path.join(d, "curation")
+            curation_fixture(cdir)
+            harvest.OUT = d
+            for keys in (["@curation"], ["@seed:0/2"], ["@seed:1/2"]):
+                harvest.run(FakeNet(), keys, curation_dir=cdir)
+            with open(os.path.join(cdir, "seed_musicians.csv"), encoding="utf-8") as fh:
+                csv_text = fh.read()
+            # a new name, and Pixinguinha's genres edited: only the new name is looked up
+            csv_text = csv_text.replace("Pixinguinha,choro;samba,,", "Pixinguinha,choro,,") + "Newcomer,fado,,\n"
+            with open(os.path.join(cdir, "seed_musicians.csv"), "w", encoding="utf-8") as fh:
+                fh.write(csv_text)
+            os.environ["PREVIOUS_HARVEST"] = d
+            try:
+                FakeNet.searched = []
+                harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)
+                self.assertEqual(FakeNet.searched, ["Newcomer"])
+                FakeNet.searched = []
+                harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)      # nothing new: nothing looked up
+                self.assertEqual(FakeNet.searched, [])
+            finally:
+                del os.environ["PREVIOUS_HARVEST"]
+            db = build.main(harvest_dir=d, out=d, curation_dir=cdir)
+            q = lambda s, *a: db.execute(s, a).fetchall()
+            self.assertEqual(q("SELECT status FROM seed_musician WHERE name='Newcomer'"), [("ok",)])
+            self.assertEqual(q("SELECT total_views FROM artist_fame WHERE artist_id='wd:Q120'"), [(70,)])
+            self.assertEqual(q("SELECT total_views FROM artist_fame WHERE artist_id='wd:Q100'"), [(8000,)])
+            self.assertEqual(q("""SELECT genre_id FROM artist_genre WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'"""),
+                             [("mm:choro",)])
 
     def test_pipeline(self):
         with tempfile.TemporaryDirectory() as d:

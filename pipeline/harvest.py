@@ -15,6 +15,7 @@ Environment variables
 """
 from __future__ import annotations
 
+import glob
 import gzip
 import json
 import os
@@ -336,7 +337,8 @@ class Harvest:
         self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
         self.pageviews = {}              # qid -> {project: [title, views]}
-        self.pageview_window = None      # (first day, last day) counted
+        self.pageview_window = None      # (first day, last day) counted by the latest fame() call
+        self.pageview_windows = {}       # qid -> (first day, last day) its views cover
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -841,6 +843,7 @@ class Harvest:
                     self.errors.append(f"pageviews {project}/{title}: {v}")
                 else:
                     self.pageviews.setdefault(q, {})[project] = [title, v]
+                    self.pageview_windows[q] = list(self.pageview_window)
         log(f"  page views for {len(arts)} items, {len(jobs)} articles, {self.pageview_window[0]}..{self.pageview_window[1]}")
 
     def _location_candidates(self, e, title_town=None):
@@ -1273,7 +1276,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cfg = json.load(fh)
     keys = genre_keys if genre_keys is not None else \
         [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
-    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+))?", keys[0]) if len(keys) == 1 else None
+    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)|:(new))?", keys[0]) if len(keys) == 1 else None
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
     if keys and not (curated_only or orgs_only or seed_shard):
@@ -1302,11 +1305,30 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     elif seed_shard:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
-        k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
-        rows = [r for i, r in enumerate(cur.seed) if i % n == k]
-        tag = f"seed_{k}_of_{n}"
-        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + tail + [
-            ("Page views", lambda: h.fame([e["qid"] for e in h.seed.values() if e.get("qid")]))]
+        if seed_shard.group(3):
+            # Only names not in the stored seed snapshots (or whose confirmed id changed). The result
+            # accumulates in harvest_seed_added until the next full refresh re-measures everything.
+            prev_dir = os.environ.get("PREVIOUS_HARVEST", "")
+            known, added = {}, None
+            for f in sorted(glob.glob(os.path.join(prev_dir, "harvest_seed_*.json.gz"))) if prev_dir else []:
+                p = load_snapshot(f)
+                known.update({nm: e.get("qid") for nm, e in p.seed.items()})
+                if os.path.basename(f) == "harvest_seed_added.json.gz":
+                    added = p
+            if added is not None:
+                added.net = h.net
+                h = added
+            rows = [r for r in cur.seed if r["name"] not in known
+                    or (r.get("wikidata") and r["wikidata"][3:] != known[r["name"]])]
+            log(f"  {len(rows)} seed names not harvested yet")
+            tag = "seed_added"
+        else:
+            k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
+            rows = [r for i, r in enumerate(cur.seed) if i % n == k]
+            tag = f"seed_{k}_of_{n}"
+        new_names = {r["name"] for r in rows}
+        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else []) + [
+            ("Page views", lambda: h.fame([e["qid"] for nm, e in h.seed.items() if e.get("qid") and nm in new_names]))]
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)

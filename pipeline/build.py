@@ -80,6 +80,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.seed.update(getattr(h, "seed", {}))
         m.pageviews.update(getattr(h, "pageviews", {}))
         m.pageview_window = getattr(h, "pageview_window", None) or m.pageview_window
+        m.pageview_windows.update(getattr(h, "pageview_windows", {}))
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -874,21 +875,26 @@ class Builder:
                        ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin")))
         src = self.source("src:melomundi-genres", "manual", "Melomundi genre list (curation/genres.toml, seed_musicians.csv)")
         self.seed_merges = defaultdict(list)
-        for name, e in sorted(h.seed.items()):
+        # genres come from the current list, so editing them needs no new harvest;
+        # the harvest only supplies which Wikidata item each name is
+        for row in sorted(cur.seed, key=lambda r: r["name"]):
+            name, e = row["name"], h.seed.get(row["name"]) or {}
+            if row.get("wikidata") and e.get("qid") != row["wikidata"][3:]:
+                e = {}                                   # confirmed id changed since the harvest
             aid = "wd:" + e["qid"] if e.get("qid") else None
             if aid and aid not in self.artists:
                 aid = None
             if aid:
                 self.seed_merges[aid].append(name)
-                for g in e["genres"]:
-                    if g in cur.genres:
-                        db.execute("INSERT OR IGNORE INTO artist_genre VALUES (?,?,?)", (aid, "mm:" + g, src))
+                for g in row["genres"]:
+                    db.execute("INSERT OR IGNORE INTO artist_genre VALUES (?,?,?)", (aid, "mm:" + g, src))
+            status = e.get("status", "pending") if aid or e.get("status") in (None, "unresolved") else "unresolved"
             db.execute("INSERT INTO seed_musician VALUES (?,?,?,?,?,?,?,?)",
-                       (name, ";".join(e["genres"]), aid, e["status"] if aid or e["status"] == "unresolved" else "unresolved",
+                       (name, ";".join(row["genres"]), aid, status,
                         e.get("label"), e.get("description"), e.get("sitelinks"), "; ".join(e.get("alternatives") or [])))
-        win = h.pageview_window
         for q, pv in sorted(h.pageviews.items()):
             aid = "wd:" + q
+            win = h.pageview_windows.get(q) or h.pageview_window
             if aid not in self.artists or not win:
                 continue
             for project, (title, views) in sorted(pv.items()):
