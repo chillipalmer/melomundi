@@ -54,7 +54,9 @@ WD_ROLE = {"P19": "born", "P20": "died", "P740": "formed", "P551": "lived", "P93
 def merge(harvests: list[Harvest]) -> Harvest:
     m = Harvest(None, [])
     statuses = []
+    seed_harvested, other_harvested = set(), set()
     for h in harvests:
+        (seed_harvested if getattr(h, "seed", None) else other_harvested).update(h.artists)
         m.genres.update(h.genres)
         for k, a in h.artists.items():
             if k in m.artists:
@@ -92,6 +94,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
     seen = set()
     m.works = [w for w in m.works if not ((k := (w["artist"], w["work"], w["role"], w["place"])) in seen or seen.add(k))]
     m.mb_status = "; ".join(statuses)
+    m.seed_only = seed_harvested - other_harvested     # artists harvested only because of the seed list
     return m
 
 
@@ -719,7 +722,14 @@ class Builder:
             gid = vocab("genre", g["qid"])
             db.execute("INSERT INTO pilot_genre VALUES (?,?,?,?,?,?)",
                        (gk, gid, g["label"], g.get("home"), g.get("artists_found", 0), len(g["artists"])))
+        # a name removed from seed_musicians.csv takes its artist out of the database, unless the
+        # artist is also there for another reason (a pilot genre, curation, a connection)
+        listed = {h.seed[r["name"]]["qid"] for r in self.cur.seed if (h.seed.get(r["name"]) or {}).get("qid")}
+        listed |= {r["wikidata"][3:] for r in self.cur.seed if r.get("wikidata")}
+        dropped = set(getattr(h, "seed_only", set())) - listed
         for q, a in h.artists.items():
+            if q in dropped:
+                continue
             aid = "wd:" + q
             names = sorted(a["names"], key=lambda n: (n[2] != "label", n[1] != "en", n[0]))
             display = display_name(q, names, h)
@@ -899,6 +909,8 @@ class Builder:
             name, e = row["name"], h.seed.get(row["name"]) or {}
             if row.get("wikidata") and e.get("qid") != row["wikidata"][3:]:
                 e = {}                                   # confirmed id changed since the harvest
+            elif row.get("article") and e.get("status") not in ("confirmed", "unresolved"):
+                e = {}                                   # newly pinned to an article: not looked up yet
             aid = "wd:" + e["qid"] if e.get("qid") else None
             if aid and aid not in self.artists:
                 aid = None

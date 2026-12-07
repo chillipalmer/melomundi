@@ -788,7 +788,16 @@ class Harvest:
         def musical(name):
             return ranked(name, lambda i: (i["human"] and i["music"]) or i["group"])
 
-        todo = [r["name"] for r in rows if not r.get("wikidata")]
+        todo = [r["name"] for r in rows if not r.get("wikidata") and not r.get("article")]
+        # names pinned to a Wikipedia article: the item that article is about
+        by_article = {}
+        arts = [r for r in rows if r.get("article") and not r.get("wikidata")]
+        for batch in chunks(arts, 100):
+            vals = " ".join(f"({json.dumps(r['article'][1])}@{r['article'][0]} <https://{r['article'][0]}.wikipedia.org/>)"
+                            for r in batch)
+            self._run(f"""SELECT ?t ?site ?c WHERE {{ VALUES (?t ?site) {{ {vals} }}
+                            ?a schema:about ?c ; schema:isPartOf ?site ; schema:name ?t }}""",
+                      lambda r: by_article.__setitem__(val(r, "t"), val(r, "c")))
         for name in todo:                                            # pass 1
             try:
                 add(name, self.net.wd_entities(name))
@@ -811,7 +820,7 @@ class Harvest:
             self._run(f"""SELECT ?c ?n ?t WHERE {{ VALUES ?n {{ {vals} }}
                             {{ ?c rdfs:label ?n BIND(2 AS ?t) }} UNION {{ ?c skos:altLabel ?n BIND(1 AS ?t) }} }} LIMIT 4000""",
                       lambda r: add(val(r, "n"), [{"id": val(r, "c"), "tier": int(val(r, "t"))}]))
-        describe(h["id"] for n in retry for h in cands[n])
+        describe([h["id"] for n in retry for h in cands[n]] + list(by_article.values()))
         if retry:
             log(f"  second pass for {len(retry)} names: {sum(1 for n in retry if musical(n))} now have a candidate")
         chosen = {}
@@ -821,6 +830,17 @@ class Harvest:
                 q = r["wikidata"][3:]
                 self.seed[name] = {"genres": r["genres"], "qid": q, "status": "confirmed"}
                 chosen[q] = None
+                continue
+            if r.get("article"):
+                q = by_article.get(r["article"][1])
+                i = info.get(q) or {}
+                if q and (i.get("human") or i.get("group")):
+                    self.seed[name] = {"genres": r["genres"], "qid": q, "status": "confirmed", "label": i.get("label"),
+                                       "description": i.get("description"), "sitelinks": i.get("sitelinks")}
+                    chosen[q] = "group" if (i.get("group") and not i.get("human")) else "person"
+                else:      # no such article, or it isn't about a person or group (e.g. a disambiguation page)
+                    self.seed[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
+                                       "alternatives": [f"article {r['article'][0]}wiki:{r['article'][1]} → {q or 'not found'}"]}
                 continue
             ms = musical(name)
             unverified = False
@@ -1325,14 +1345,20 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
             known, added = {}, None
             for f in sorted(glob.glob(os.path.join(prev_dir, "harvest_seed_*.json.gz"))) if prev_dir else []:
                 p = load_snapshot(f)
-                known.update({nm: e.get("qid") for nm, e in p.seed.items()})
+                known.update(p.seed)
                 if os.path.basename(f) == "harvest_seed_added.json.gz":
                     added = p
             if added is not None:
                 added.net = h.net
                 h = added
-            rows = [r for r in cur.seed if known.get(r["name"]) is None
-                    or (r.get("wikidata") and r["wikidata"][3:] != known[r["name"]])]
+            def stale(r):
+                e = known.get(r["name"]) or {}
+                if not e.get("qid"):
+                    return True                                  # new, or still unresolved
+                if r.get("wikidata"):
+                    return r["wikidata"][3:] != e["qid"]         # pinned to a different item
+                return bool(r.get("article")) and e.get("status") != "confirmed"   # newly pinned to an article
+            rows = [r for r in cur.seed if stale(r)]
             log(f"  {len(rows)} seed names to look up (new, changed or unresolved)")
             tag = "seed_added"
         else:

@@ -1,4 +1,5 @@
 """Offline tests: python3 pipeline/tests/test_pipeline.py"""
+import json
 import os
 import sys
 import tempfile
@@ -78,7 +79,8 @@ SEED_HITS_OTHER = {("Waldir Azevedo", "pt"): [{"id": "Q130", "label": "Waldir Az
 SEED_HITS_LABEL = {"Q130": "Waldir Azevedo", "Q140": "Famous Rapper", "Q141": "Love", "Q150": "Poet Person", "Q120": "Newcomer", "Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
 SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
              "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False), "Q130": (12, True, True, False),
-             "Q140": (90, True, True, False), "Q141": (20, False, False, True), "Q150": (7, True, False, False)}   # sitelinks, human, music, group
+             "Q140": (90, True, True, False), "Q141": (20, False, False, True), "Q150": (7, True, False, False),
+             "Q160": (0, False, False, False)}   # sitelinks, human, music, group
 
 
 class FakeNet(harvest.Net):
@@ -135,6 +137,10 @@ class FakeNet(harvest.Net):
 
     def _sparql(self, q):
         # ---- seed musicians and page views
+        if "VALUES (?t ?site)" in q:
+            pages = {"Pinned Page": "Q130", "Some Disambiguation": "Q160"}
+            return [{"t": lit(tt, "en"), "site": {"type": "uri", "value": "https://en.wikipedia.org/"}, "c": u(qq)}
+                    for tt, qq in pages.items() if json.dumps(tt) in q]
         if "?human ?mus ?grp" in q:
             return [{"c": u(k), "l": lit(SEED_HITS_LABEL.get(k, k), "en"), "sl": lit(v[0]),
                      "human": lit(str(v[1]).lower()), "mus": lit(str(v[2]).lower()), "grp": lit(str(v[3]).lower())}
@@ -398,7 +404,9 @@ def curation_fixture(base):
           "Teacher Person,choro,Q500,\n"
           "Waldir Azevedo,choro,,\n"
           "Love,samba,,\n"
-          "Poet Person,samba,,\n")
+          "Poet Person,samba,,\n"
+          "By Article,samba,enwiki:Pinned Page,\n"
+          "Bad Pin,samba,enwiki:Some Disambiguation,\n")
     write(base, "artists/_template.toml", "this is not valid toml and must be ignored = = =")
 
 
@@ -514,6 +522,16 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT COUNT(*) FROM artist WHERE id='wd:Q120'"), [(1,)])
             self.assertEqual(q("""SELECT genre_id FROM artist_genre WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'"""),
                              [("mm:choro",)])
+            # a name removed from the list takes its artist out of the database entirely
+            self.assertEqual(q("SELECT COUNT(*) FROM artist WHERE id='wd:Q910'"), [(1,)])
+            with open(os.path.join(cdir, "seed_musicians.csv"), "w", encoding="utf-8") as fh:
+                fh.write(csv_text.replace("Ambiguous Name,choro,,\n", ""))
+            db = build.main(harvest_dir=d, out=os.path.join(d, "removed"), curation_dir=cdir)
+            q = lambda s, *a: db.execute(s, a).fetchall()
+            for table, col in (("artist", "id"), ("artist_genre", "artist_id"), ("artist_name", "artist_id"),
+                               ("fact", "subject_id"), ("external_id", "entity_id")):
+                self.assertEqual(q(f"SELECT COUNT(*) FROM {table} WHERE {col}='wd:Q910'"), [(0,)], table)
+            self.assertEqual(q("SELECT COUNT(*) FROM artist WHERE id='wd:Q100'"), [(1,)])
 
     def test_pipeline(self):
         with tempfile.TemporaryDirectory() as d:
@@ -663,8 +681,11 @@ class EndToEnd(unittest.TestCase):
                                   "Nobody": "unresolved", "Teacher Person": "confirmed",
                                   "Waldir Azevedo": "ok",        # found by the second-pass (Portuguese) search
                                   "Love": "ok",                  # the band whose label is "Love", not the alias
-                                  "Poet Person": "unverified"})  # exact name, not recorded as a musician
+                                  "Poet Person": "unverified",   # exact name, not recorded as a musician
+                                  "By Article": "confirmed",     # pinned to a Wikipedia article
+                                  "Bad Pin": "unresolved"})      # the article isn't about a person or group
             self.assertEqual(q("SELECT artist_id FROM seed_musician WHERE name='Love'"), [("wd:Q141",)])
+            self.assertEqual(q("SELECT artist_id FROM seed_musician WHERE name='By Article'"), [("wd:Q130",)])
             self.assertEqual(sorted(r[0] for r in q("""SELECT genre_id FROM artist_genre
                                                        WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'""")),
                              ["mm:choro", "mm:samba"])

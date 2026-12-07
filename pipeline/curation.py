@@ -11,7 +11,8 @@ Layout
   curation/genres.toml         Melomundi's own genre list
   curation/seed_musicians.csv  musicians to include whatever their Wikidata genre tags:
                                name, genres (keys from genres.toml, ';'-separated),
-                               wikidata (Q-id once confirmed; blank = look it up by name), note
+                               wikidata (Q-id, or a Wikipedia article as <lang>wiki:<title>, once
+                               confirmed; blank = look it up by name), note
 Files whose name starts with '_' are templates and are ignored.
 """
 from __future__ import annotations
@@ -187,9 +188,13 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
                     if g not in c.genres:
                         err(spath, f"line {i}: unknown genre '{g}' (add it to genres.toml)")
                 q = (row.get("wikidata") or "").strip()
-                if q and not re.fullmatch(r"Q\d+", q):
-                    err(spath, f"line {i}: wikidata must be a Q-id like Q1299 (or blank)")
-                c.seed.append({"name": name, "genres": gs, "wikidata": "wd:" + q if q else None,
+                art = re.fullmatch(r"([a-z][a-z_-]*)wiki:(.+)", q)
+                if q and not (re.fullmatch(r"Q\d+", q) or art):
+                    err(spath, f"line {i}: wikidata must be a Q-id like Q1299, a Wikipedia article like "
+                               f"enwiki:Bana (singer), or blank")
+                c.seed.append({"name": name, "genres": gs,
+                               "wikidata": "wd:" + q if q and not art else None,
+                               "article": (art.group(1), art.group(2).strip()) if art else None,
                                "note": (row.get("note") or "").strip() or None})
 
     for path in _toml_files(os.path.join(cdir, "places")):
@@ -391,7 +396,7 @@ def main(argv):
     na = sum(len(a.get("affiliation", [])) for a in c.artists.values())
     nr = sum(len(a.get("reject", [])) for a in c.artists.values())
     print(f"{len(c.genres)} genres, {len(c.seed)} seed musicians "
-          f"({sum(1 for r in c.seed if r['wikidata'])} with a confirmed Wikidata id)")
+          f"({sum(1 for r in c.seed if r['wikidata'] or r.get('article'))} pinned to a Wikidata item or article)")
     print(f"{c.files} files: {len(c.sources)} sources, {len(c.artists)} artists "
           f"({nf} facts, {nc} connections, {na} affiliations, {nr} rejections), "
           f"{len(c.organisations)} organisations, {len(c.places)} places; {len(c.errors)} errors")
