@@ -54,7 +54,9 @@ WD_ROLE = {"P19": "born", "P20": "died", "P740": "formed", "P551": "lived", "P93
 def merge(harvests: list[Harvest]) -> Harvest:
     m = Harvest(None, [])
     statuses = []
+    seed_harvested, other_harvested = set(), set()
     for h in harvests:
+        (seed_harvested if getattr(h, "seed", None) else other_harvested).update(h.artists)
         m.genres.update(h.genres)
         for k, a in h.artists.items():
             if k in m.artists:
@@ -77,6 +79,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.work_counts.update(h.work_counts)
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
+        m.seed.update(getattr(h, "seed", {}))
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -91,6 +94,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
     seen = set()
     m.works = [w for w in m.works if not ((k := (w["artist"], w["work"], w["role"], w["place"])) in seen or seen.add(k))]
     m.mb_status = "; ".join(statuses)
+    m.seed_only = seed_harvested - other_harvested     # artists harvested only because of the seed list
     return m
 
 
@@ -199,6 +203,30 @@ class EdgeStore:
                         c["origin"], "; ".join(c["notes"]) or None))
         for (cid, sid, loc), (quote, stance) in self.sources.items():
             db.execute(f"INSERT OR REPLACE INTO {table}_source VALUES (?,?,?,?,?)", (cid, sid, loc, quote, stance))
+
+
+def _latin(s):
+    return all(not c.isalpha() or ord(c) < 0x250 for c in s)
+
+
+def display_name(q, names, h, listed=None):
+    """English label; else the 'mul' (all-languages) label; else the name in seed_musicians.csv;
+    else a Latin-script label (in NAME_LANGS order); else any label; else the QID."""
+    labels = {}
+    for n, lang, kind in names:
+        if kind == "label":
+            labels.setdefault(lang, n)
+    if "en" in labels:
+        return labels["en"]
+    if "mul" in labels:
+        return labels["mul"]
+    if listed:                                   # the name as given in seed_musicians.csv
+        return listed
+    order = {l: i for i, l in enumerate(hv.NAME_LANGS)}
+    for lang in sorted(labels, key=lambda l: (order.get(l, 99), l)):
+        if _latin(labels[lang]):
+            return labels[lang]
+    return next(iter(sorted(labels.values())), q)
 
 
 class Builder:
@@ -596,6 +624,7 @@ class Builder:
 
     def build(self, h: Harvest, cur: curation.Curation):
         self.cur = cur
+        self.h = h
         self.facts_by_subject = defaultdict(list)
         self._places(h, cur)
         self._vocab_and_artists(h, cur)
@@ -687,7 +716,7 @@ class Builder:
         def vocab(table, q):
             vid = "wd:" + q
             if (table, vid) not in self.vocab:
-                db.execute(f"INSERT OR IGNORE INTO {table} VALUES (?,?)", (vid, h.labels.get(q) or q))
+                db.execute(f"INSERT OR IGNORE INTO {table}(id, name) VALUES (?,?)", (vid, h.labels.get(q) or q))
                 self.vocab.add((table, vid))
             return vid
         self._vocab = vocab
@@ -695,11 +724,22 @@ class Builder:
             gid = vocab("genre", g["qid"])
             db.execute("INSERT INTO pilot_genre VALUES (?,?,?,?,?,?)",
                        (gk, gid, g["label"], g.get("home"), g.get("artists_found", 0), len(g["artists"])))
+        # a name removed from seed_musicians.csv takes its artist out of the database, unless the
+        # artist is also there for another reason (a pilot genre, curation, a connection)
+        listed = {h.seed[r["name"]]["qid"] for r in self.cur.seed if (h.seed.get(r["name"]) or {}).get("qid")}
+        listed |= {r["wikidata"][3:] for r in self.cur.seed if r.get("wikidata")}
+        dropped = set(getattr(h, "seed_only", set())) - listed
+        seed_name = {}
+        for r in self.cur.seed:
+            e = h.seed.get(r["name"]) or {}
+            if e.get("qid"):
+                seed_name.setdefault(e["qid"], r["name"])
         for q, a in h.artists.items():
+            if q in dropped:
+                continue
             aid = "wd:" + q
             names = sorted(a["names"], key=lambda n: (n[2] != "label", n[1] != "en", n[0]))
-            display = next((n[0] for n in names if n[2] == "label" and n[1] == "en"),
-                           next((n[0] for n in names if n[2] == "label"), q))
+            display = display_name(q, names, h, seed_name.get(q))
             self.artists[aid] = {"id": aid, "kind": a["kind"] if a["kind"] in ("person", "group") else "other",
                                  "name": display, "note": None,
                                  "names": [(n, l, ("primary" if t == "label" and n == display else
@@ -862,6 +902,34 @@ class Builder:
                         x["status"] = "disputed"
                         x["notes"].append(f"Conflicting {what} with {y['id']}")
 
+    def _write_seed(self):
+        """Melomundi genres, and seed musicians with their genres."""
+        db, h, cur = self.db, self.h, self.cur
+        for key, g in sorted(cur.genres.items()):
+            db.execute("INSERT INTO genre(id, name, scheme, region, origin) VALUES (?,?,?,?,?)",
+                       ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin")))
+        src = self.source("src:melomundi-genres", "manual", "Melomundi genre list (curation/genres.toml, seed_musicians.csv)")
+        self.seed_merges = defaultdict(list)
+        # genres come from the current list, so editing them needs no new harvest;
+        # the harvest only supplies which Wikidata item each name is
+        for row in sorted(cur.seed, key=lambda r: r["name"]):
+            name, e = row["name"], h.seed.get(row["name"]) or {}
+            if row.get("wikidata") and e.get("qid") != row["wikidata"][3:]:
+                e = {}                                   # confirmed id changed since the harvest
+            elif row.get("article") and e.get("status") not in ("confirmed", "unresolved"):
+                e = {}                                   # newly pinned to an article: not looked up yet
+            aid = "wd:" + e["qid"] if e.get("qid") else None
+            if aid and aid not in self.artists:
+                aid = None
+            if aid:
+                self.seed_merges[aid].append(name)
+                for g in row["genres"]:
+                    db.execute("INSERT OR IGNORE INTO artist_genre VALUES (?,?,?)", (aid, "mm:" + g, src))
+            status = e.get("status", "pending") if aid or e.get("status") in (None, "unresolved") else "unresolved"
+            db.execute("INSERT INTO seed_musician VALUES (?,?,?,?,?,?,?,?)",
+                       (name, ";".join(row["genres"]), aid, status,
+                        e.get("label"), e.get("description"), e.get("sitelinks"), "; ".join(e.get("alternatives") or [])))
+
     def _write(self):
         db = self.db
         for p in self.places.values():
@@ -907,6 +975,7 @@ class Builder:
                 wc = self.work_counts.get(a["q"], {})
                 db.execute("INSERT INTO pilot_counts VALUES (?,?,?)",
                            (a["id"], wc.get("composed", 0), wc.get("performed", 0)))
+        self._write_seed()
         for wid, t in self.works.items():
             db.execute("INSERT INTO work VALUES (?,?)", (wid, t))
         for rid, t in self.recordings.items():
@@ -1123,6 +1192,14 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
                 L += ["", f"{title} (top 20 by linked artists):", "",
                       "| name | map point | precision | founded | artists |", "|---|---|---|---|---:|"]
                 L += ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
+    seed = q("SELECT status, COUNT(*) FROM seed_musician GROUP BY 1 ORDER BY 2 DESC")
+    if seed:
+        n_art = q("SELECT COUNT(DISTINCT artist_id) FROM seed_musician WHERE artist_id IS NOT NULL")[0][0]
+        merged = sum(1 for v in b.seed_merges.values() if len(v) > 1)
+        L += ["\n## Seed musicians\n",
+              f"{sum(n for _, n in seed)} names in `curation/seed_musicians.csv` → {n_art} artists "
+              f"({merged} matched by more than one name). Name matching: "
+              + ", ".join(f"{s} {n}" for s, n in seed) + ". Names needing a look are in `seed_review.csv`.\n"]
     if b.warnings or h.errors:
         L.append("\n## Warnings and errors\n")
         L += [f"- {w}" for w in (b.warnings + h.errors)[:60]]
@@ -1186,6 +1263,24 @@ def write_candidates(b, out):
               "```", ""]
     with open(os.path.join(out, "candidates.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
+
+
+def write_seed_outputs(db, b, out):
+    """seed_review.csv: seed names whose match needs a look, or that matched the same item as another name."""
+    rows = db.execute("SELECT name, genres, status, artist_id, label, description, sitelinks, alternatives "
+                      "FROM seed_musician ORDER BY status, name").fetchall()
+    if not rows:
+        return
+    merged = {aid: names for aid, names in b.seed_merges.items() if len(names) > 1}
+    with open(os.path.join(out, "seed_review.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["name", "genres", "status", "wikidata", "matched label", "matched description",
+                    "sitelinks", "other candidates", "merged with"])
+        for name, genres, status, aid, label, desc, sl, alts in rows:
+            others = [n for n in merged.get(aid, []) if n != name]
+            if status in ("ok", "confirmed") and not others:
+                continue
+            w.writerow([name, genres, status, (aid or "")[3:], label, desc, sl, alts, "; ".join(others)])
 
 
 def write_extras(db, out):
@@ -1372,6 +1467,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
         fh.write(md)
     write_extras(db, out)
     write_candidates(b, out)
+    write_seed_outputs(db, b, out)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:

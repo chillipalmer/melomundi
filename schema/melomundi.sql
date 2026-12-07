@@ -112,7 +112,15 @@ CREATE TABLE artist_name (
 CREATE INDEX artist_name_name ON artist_name(name);
 
 -- ---------------------------------------------------------------- vocabularies
-CREATE TABLE genre      (id TEXT PRIMARY KEY, name TEXT NOT NULL);
+-- Genres from two schemes: 'melomundi' (curation/genres.toml, id mm:<key>) and 'wikidata'
+-- (the artist's own P136 tags, id wd:Q…). An artist can have any number of either.
+CREATE TABLE genre (
+    id      TEXT PRIMARY KEY,
+    name    TEXT NOT NULL,
+    scheme  TEXT NOT NULL DEFAULT 'wikidata' CHECK (scheme IN ('melomundi','wikidata')),
+    region  TEXT,
+    origin  TEXT
+);
 CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE language   (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 
@@ -253,6 +261,22 @@ CREATE TABLE organisation_link_source (
     quote                TEXT,
     stance               TEXT NOT NULL DEFAULT 'supports' CHECK (stance IN ('supports','refutes')),
     PRIMARY KEY (organisation_link_id, source_id, locator)
+);
+
+-- ---------------------------------------------------------------- seed list
+-- Popularity is not stored here: the app counts how often each artist is opened, in its own
+-- store keyed by the stable artist id (wd:Q…, mm:…), so counts survive every rebuild of this database.
+
+-- Musicians listed in curation/seed_musicians.csv and how each name was matched.
+CREATE TABLE seed_musician (
+    name         TEXT PRIMARY KEY,
+    genres       TEXT,                    -- melomundi genre keys, ';'-separated
+    artist_id    TEXT REFERENCES artist(id),
+    status       TEXT NOT NULL,           -- confirmed, ok, ambiguous, inexact, unverified, unresolved, pending (not harvested yet)
+    label        TEXT,
+    description  TEXT,
+    sitelinks    INTEGER,
+    alternatives TEXT
 );
 
 -- ---------------------------------------------------------------- works and recordings

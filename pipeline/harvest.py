@@ -15,17 +15,20 @@ Environment variables
 """
 from __future__ import annotations
 
+import glob
 import gzip
 import json
 import os
 import pickle
 import re
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
 import edtf
+import seedmatch
 import extract
 import wikitext
 from collections import Counter, defaultdict
@@ -40,7 +43,7 @@ WDQS = "https://query.wikidata.org/sparql"
 MBWS = "https://musicbrainz.org/ws/2/"
 WD = "http://www.wikidata.org/entity/"
 BATCH = 200
-NAME_LANGS = ["en", "pt", "es", "fr", "it", "de", "el", "ja", "ar", "ur", "hi", "pa", "yo", "zh", "kea"]
+NAME_LANGS = ["en", "mul", "pt", "es", "fr", "it", "de", "el", "ja", "ar", "ur", "hi", "pa", "yo", "zh", "kea"]
 TODAY = datetime.now(timezone.utc).date().isoformat()
 
 PRECISION_RANK = {"site": 1, "neighbourhood": 2, "locality": 3, "region": 4, "country": 5, "unknown": 9}
@@ -66,17 +69,19 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25}
+        self.lock = threading.Lock()
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
         last_err = None
         timeouts = 0
         for attempt in range(tries):
-            wait = self.last[host] + self.interval[host] - time.time()
-            if wait > 0:
-                time.sleep(wait)
-            self.last[host] = time.time()
+            with self.lock:                       # reserve the next free slot for this host (thread-safe)
+                slot = max(time.time(), self.last[host] + self.interval[host])
+                self.last[host] = slot
+            if slot > time.time():
+                time.sleep(slot - time.time())
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
             try:
                 t0 = time.time()
@@ -125,6 +130,14 @@ class Net:
              "srlimit": min(limit, 500), "format": "json"})
         res = self._get_json("wd", url, headers={"Accept": "application/json"}) or {}
         return [x["title"] for x in res.get("query", {}).get("search", []) if re.fullmatch(r"Q\d+", x["title"])]
+
+    def wd_entities(self, name: str, lang: str = "en", limit: int = 10) -> list[dict]:
+        """Wikidata items whose label or alias matches a name (wbsearchentities)."""
+        url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "wbsearchentities", "search": name, "language": lang, "uselang": lang,
+             "type": "item", "limit": limit, "format": "json"})
+        res = self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
+        return res.get("search", [])
 
     def wiki(self, lang: str, **params) -> dict:
         params.update(format="json", formatversion=2)
@@ -296,7 +309,7 @@ MB_AREA_LEVEL = {"Country": "country", "Subdivision": "region", "County": "regio
 
 
 # =====================================================================  harvest
-class Harvest:
+class Harvest(seedmatch.SeedMatching):
     def __init__(self, net: Net, genres_cfg: list[dict]):
         self.net = net
         self.genres_cfg = genres_cfg
@@ -315,6 +328,7 @@ class Harvest:
         self.wiki = {}                   # qid -> Wikipedia article: title, revid, infobox params, lead…
         self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
         self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
+        self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -1135,14 +1149,16 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cfg = json.load(fh)
     keys = genre_keys if genre_keys is not None else \
         [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
+    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)(:rematch)?|:(new))?", keys[0]) if len(keys) == 1 else None
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
-    if keys and not (curated_only or orgs_only):
+    if keys and not (curated_only or orgs_only or seed_shard):
         cfg = [g for g in cfg if g["key"] in keys]
-    h = Harvest(net or Net(), [] if (curated_only or orgs_only) else cfg)
+    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard) else cfg)
+    # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
-            ("Places", h.harvest_places),
-            ("Vocabulary labels", h.vocab_labels)]
+            ("Places", lambda: h.harvest_places()),
+            ("Vocabulary labels", lambda: h.vocab_labels())]
     if curated_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
@@ -1160,6 +1176,44 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Curated artists", lambda: h.collect_listed(sorted(artists))),
                   ("Artist details", h.artist_details),
                   ("Curated organisations", curated_orgs)] + tail
+    elif seed_shard:
+        import curation
+        cur = curation.load(curation_dir or curation.DEFAULT_DIR)
+        if seed_shard.group(4):
+            # Only names not in the stored seed snapshots, whose confirmed id changed, or still unresolved.
+            # The result accumulates in harvest_seed_added until the next full refresh.
+            prev_dir = os.environ.get("PREVIOUS_HARVEST", "")
+            known, added = {}, None
+            for f in sorted(glob.glob(os.path.join(prev_dir, "harvest_seed_*.json.gz"))) if prev_dir else []:
+                p = load_snapshot(f)
+                known.update(p.seed)
+                if os.path.basename(f) == "harvest_seed_added.json.gz":
+                    added = p
+            if added is not None:
+                added.net = h.net
+                h = added
+            def stale(r):
+                e = known.get(r["name"]) or {}
+                if not e.get("qid"):
+                    return True                                  # new, or still unresolved
+                if r.get("wikidata"):
+                    return r["wikidata"][3:] != e["qid"]         # pinned to a different item
+                return bool(r.get("article")) and e.get("status") != "confirmed"   # newly pinned to an article
+            rows = [r for r in cur.seed if stale(r)]
+            log(f"  {len(rows)} seed names to look up (new, changed or unresolved)")
+            tag = "seed_added"
+        else:
+            k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
+            rows = [r for i, r in enumerate(cur.seed) if i % n == k]
+            tag = f"seed_{k}_of_{n}"
+            prev_file = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), f"harvest_{tag}.json.gz")
+            if seed_shard.group(3) and os.path.exists(prev_file):
+                # matching rules changed: re-match against the stored shard; details and places are
+                # fetched only for items not already in it
+                h = load_snapshot(prev_file)
+                h.net = net or Net()
+                log(f"  re-matching {len(rows)} names against the stored shard ({len(h.artists)} artists)")
+        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else [])
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)

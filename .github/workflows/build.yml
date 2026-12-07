@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys and/or @organisations (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list), @seed:new or @seed:rematch (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -39,6 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       mode: ${{ steps.mode.outputs.mode }}
+      scope: ${{ steps.mode.outputs.scope }}
       targets: ${{ steps.targets.outputs.targets }}
     steps:
       - uses: actions/checkout@v4
@@ -69,26 +70,55 @@ jobs:
             # what changed: since the previous push, or (first push of a branch) since main
             if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then BASE="$BEFORE"
             else BASE="$(git merge-base origin/main "$GITHUB_SHA" 2>/dev/null || echo)"; fi
+            # Code changes never re-download: refreshes are monthly or requested (Run workflow → mode
+            # refresh; genres "@seed:rematch" re-matches the seed list only). Additions to the seed list
+            # are looked up straight away, since they have nothing stored yet.
             if [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
-                 | grep -qE '^pipeline/(harvest\.py|extract\.py|wikitext\.py|genres\.json|organisations\.json)$'; then
-              MODE=refresh; WHY="harvest code or lists changed"
+                 | grep -qE '^curation/seed_musicians\.csv$'; then
+              MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
+            fi
+          fi
+          # unfinished seed work in the stored snapshot: a shard that was never stored
+          if [ "$MODE" = rebuild ] && git fetch -q --depth=1 origin harvests 2>/dev/null; then
+            MISSING=""
+            for i in 0 1 2 3 4 5; do
+              git cat-file -e "FETCH_HEAD:harvest_seed_${i}_of_6.json.gz" 2>/dev/null || MISSING="$MISSING @seed:$i/6"
+            done
+            if [ -n "$MISSING" ]; then
+              MODE=refresh; SCOPE=seed-missing; WHY="seed shards not stored yet:$MISSING"
             fi
           fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "scope=${SCOPE:-all}" >> "$GITHUB_OUTPUT"
+          echo "missing=$MISSING" >> "$GITHUB_OUTPUT"
           echo "### Mode: $MODE ($WHY)" >> "$GITHUB_STEP_SUMMARY"
       - id: targets
         env:
           MODE: ${{ steps.mode.outputs.mode }}
+          SCOPE: ${{ steps.mode.outputs.scope }}
+          MISSING: ${{ steps.mode.outputs.missing }}
           SEL: ${{ github.event.inputs.genres }}
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, os
+          SEED_SHARDS = 6            # fixed: snapshot files are named per shard
+          seed = [f"@seed:{i}/{SEED_SHARDS}" for i in range(SEED_SHARDS)]
           if os.environ["MODE"] == "rebuild":
               targets = ["@curation"]
+          elif os.environ.get("SCOPE") == "seed-rematch":
+              targets = [t + ":rematch" for t in seed] + ["@curation"]
+          elif os.environ.get("SCOPE") == "seed-new":
+              targets = ["@seed:new", "@curation"]
+          elif os.environ.get("SCOPE") == "seed-missing":
+              targets = os.environ["MISSING"].split() + ["@curation"]
           else:
-              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"]
+              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
-              targets = [k for k in keys if not sel or k in sel] + ["@curation"]
+              if "@seed:rematch" in sel:
+                  print("targets=" + json.dumps([t + ":rematch" for t in seed] + ["@curation"]))
+                  raise SystemExit
+              targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)]
+              targets += [s for s in sel if s == "@seed:new"] + ["@curation"]
           print("targets=" + json.dumps(targets))
           EOF
 
@@ -106,14 +136,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Get the stored seed snapshots (additions only)
+        if: ${{ matrix.target == '@seed:new' || endsWith(matrix.target, ':rematch') }}
+        run: |
+          if git fetch -q origin harvests; then
+            git worktree add -q "$RUNNER_TEMP/prev" FETCH_HEAD
+            echo "PREVIOUS_HARVEST=$RUNNER_TEMP/prev" >> "$GITHUB_ENV"
+          fi
       - name: Harvest ${{ matrix.target }}
         env:
           PILOT_GENRES: ${{ matrix.target }}
           MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
         run: python pipeline/harvest.py
+      - id: art                                   # artifact names can't contain ':' or '/'
+        env:
+          T: ${{ matrix.target }}
+        run: echo "name=harvest-$(echo "$T" | tr ':/' '__')" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4          # only complete harvests: a crashed job uploads nothing
         with:
-          name: harvest-${{ matrix.target }}
+          name: ${{ steps.art.outputs.name }}
           path: output/harvest_*.json.gz
 
   store-harvest:
@@ -129,6 +170,8 @@ jobs:
           pattern: harvest-*
           path: ${{ runner.temp }}/fresh
       - name: Commit and tag the snapshot on the harvests branch
+        env:
+          SCOPE: ${{ needs.plan.outputs.scope }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -141,6 +184,12 @@ jobs:
           git clean -fdxq
           # genres whose job failed keep their previous snapshot file
           find "$RUNNER_TEMP/fresh" -name 'harvest_*.json.gz' ! -name 'harvest_curation.json.gz' -exec cp {} . \;
+          # a complete re-measure of the seed list supersedes the additions collected since the last one
+          if [ "$SCOPE" = all ] && [ "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_*_of_6.json.gz' | wc -l)" -eq 6 ] \
+             && [ -z "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_added.json.gz')" ]; then
+            git rm -q --ignore-unmatch harvest_seed_added.json.gz
+          fi
+          git rm -q --ignore-unmatch SEED_UNMEASURED.txt       # left over from page-view counting
           NOW=$(date -u +%Y-%m-%dT%H:%MZ)
           TAG=harvest-$(date -u +%Y%m%d-%H%M)
           { echo "# Harvest snapshot"
@@ -152,7 +201,7 @@ jobs:
             for f in harvest_*.json.gz; do echo "| $f | $(stat -c %s "$f") |"; done
           } > SNAPSHOT.md
           git add -A
-          if git diff --cached --quiet -- '*.json.gz'; then
+          if git diff --cached --quiet -- '*.json.gz' SEED_UNMEASURED.txt; then
             echo "Wikidata data unchanged since the last snapshot; nothing stored." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
@@ -205,6 +254,9 @@ jobs:
           for f in coverage.md changes.md candidates.md manifest.json builds.log place_classes.csv located_facts.geojson \
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
+          done
+          for f in seed_review.csv; do                         # only when the seed list is in the build
+            if [ -f "output/$f" ]; then cp "output/$f" /tmp/res/; fi
           done
           cp -r output/candidates /tmp/res/
           git worktree remove --force "$RUNNER_TEMP/prev" 2>/dev/null || true
