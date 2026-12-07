@@ -35,6 +35,7 @@ PLACES = {  # qid: (label, lat, lon, class)
     "Q204": ("Alfama", 38.71, -9.13, "civil parish"),
     "Q206": ("Lisbon", 38.7, -9.1, "municipality of Portugal"),
     "Q205": ("Portugal", 39, -8, "country"),
+    "Q208": ("Buenos Aires", -34.6, -58.4, "city"),
 }
 PARENTS = [  # place, relation, parent, start, end
     ("Q200", "admin", "Q201", None, None), ("Q200", "country", "Q202", None, None),
@@ -153,7 +154,8 @@ class FakeNet(harvest.Net):
             return [{"g": u("Q900"), "t": lit("1870-01-01T00:00:00Z"), "prec": lit(9)}] if asked(q, "Q900") else []
         if "?crole ?rel ?place" in q:      # songs about places: one tied to the composer's town, one not
             rows = [("Q100", "Q950", "Song of Home", "composer", "P840", "Q201"),
-                    ("Q100", "Q951", "Song of Elsewhere", "composer", "P921", "Q204")]
+                    ("Q100", "Q951", "Song of Elsewhere", "composer", "P921", "Q208"),
+                    ("Q100", "Q952", "Song of Alfama", "composer", "P138", "Q204")]
             return [{"item": u(a), "w": u(w), "wl": lit(t_, "en"), "crole": lit(c), "rel": lit(r_), "place": u(p)}
                     for a, w, t_, c, r_, p in rows if asked(q, a)]
         if "wdt:P424 ?code" in q:          # language codes: Q202 (the fixtures' Brazil) speaks Portuguese
@@ -671,14 +673,17 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='mm:test-bloco'"),
                              [("mm:test-square", "1920/1930")])
             self.assertTrue(os.path.exists(os.path.join(d, "organisations.geojson")))
-            # article statements -> candidates: Lisbon residence (dated) and playing with Amália are new;
-            # the birthplace (Catumbi) and the teacher (already linked) are not proposed again
+            # article statements: the Lisbon residence (dated) goes straight in, marked as from article text;
+            # playing with Amália is a suggestion for review; the birthplace (Catumbi) and the teacher
+            # (already linked) are not proposed again
+            self.assertEqual(q("""SELECT f.date_edtf, f.note, fs.source_id FROM fact f JOIN fact_source fs ON fs.fact_id = f.id
+                                  WHERE f.subject_id='wd:Q100' AND f.role='lived' AND f.place_id='wd:Q206'"""),
+                             [("1912", "From Wikipedia article text", "wp:pt:789")])
             cfile = [f for f in os.listdir(os.path.join(d, "candidates", "artists")) if "Q100" in f]
             self.assertEqual(len(cfile), 1)
             with open(os.path.join(d, "candidates", "artists", cfile[0]), encoding="utf-8") as fh:
                 ctext = fh.read()
-            self.assertIn('role = "lived"\nplace = "wd:Q206"', ctext)
-            self.assertIn('date = "1912"', ctext)
+            self.assertNotIn('role = "lived"', ctext)
             self.assertIn('type = "played_with"\nartist = "wd:Q102"', ctext)
             self.assertNotIn("wd:Q200", ctext)
             self.assertNotIn("wd:Q500", ctext)
@@ -740,7 +745,10 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(dated, sorted(dated))                       # residences in date order
             self.assertEqual(q("SELECT seq FROM artist_route WHERE artist_id='wd:Q100' AND role='born'"), [(1,)])
             # songs about places: kept only where the composer has a tie to the place
-            self.assertEqual(q("SELECT subject_id, place_id FROM fact WHERE role='about'"), [("wd:Q950", "wd:Q201")])
+            self.assertEqual(q("SELECT subject_id, place_id FROM fact WHERE role='about' ORDER BY 1"),
+                             [("wd:Q950", "wd:Q201"), ("wd:Q952", "wd:Q204")])
+            # Alfama is in Lisbon, where the article says he lived: that's the recorded tie
+            self.assertIn("lived in Lisbon", q("SELECT note FROM fact WHERE subject_id='wd:Q952'")[0][0])
             self.assertEqual(q("SELECT title FROM work WHERE id='wd:Q951'"), [])
             self.assertIn(("wd:Q100", "composer"), q("SELECT artist_id, role FROM credit WHERE subject_id='wd:Q950'"))
             # a pilot-genre artist gets the Melomundi genre too

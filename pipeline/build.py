@@ -467,13 +467,22 @@ class Builder:
             return f"{m.group(2)}/{m.group(4)}"
         return ys[0] if len(ys) == 1 else None
 
-    def _article_candidates(self, h):
+    def _article_candidates(self, h, mode="people"):
         """Statements from artists' articles that would add something: a place finer than the
         known birthplace (and inside it), a birthplace where none is known, a residence, or a
-        teacher/student/collaborator who is already in the database."""
-        self.article_candidates = {}
-        known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values() if c["status"] != "rejected"}
-        known_pairs |= {(b_, a_) for a_, b_ in known_pairs}
+        teacher/student/collaborator who is already in the database.
+        mode "places": birth/formation/residence places go straight into the database, marked as from
+        article text (run before disputes are worked out). mode "people": links to other artists
+        become suggestions for review (candidates.md and candidates/)."""
+        if mode == "places":
+            self.article_places = []
+            self._index_parents()
+        else:
+            self.article_candidates = {}
+        known_pairs = set()
+        if mode == "people":
+            known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values() if c["status"] != "rejected"}
+            known_pairs |= {(b_, a_) for a_, b_ in known_pairs}
         for q, langs in sorted(h.articles.items()):
             aid = "wd:" + q
             if aid not in self.artists:
@@ -493,6 +502,8 @@ class Builder:
                         if not tq:
                             continue
                         kind = lk["kind"]
+                        if (kind in extract.PLACE_KINDS) != (mode == "places"):
+                            continue
                         if kind in extract.PLACE_KINDS:
                             pid = self.place_ref(tq)
                             if not pid or not self._usable_place(pid, lk["title"]):
@@ -529,6 +540,18 @@ class Builder:
                         if key in seen:
                             continue
                         seen.add(key)
+                        if mode == "places":
+                            date = entry[3] if entry[3] and edtf.valid(entry[3]) else None
+                            src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
+                                              f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
+                            self.add_fact("artist", aid, entry[1], entry[2], date, "harvest", src, url, s_["text"],
+                                          note="From Wikipedia article text")
+                            self.article_places.append({"artist": aid, "role": entry[1], "place": entry[2],
+                                                        "date": date, "url": url, "quote": s_["text"], "lang": lang})
+                            if entry[1] in ("born", "formed"):
+                                born_places.add(entry[2])
+                            all_places.add(entry[2])
+                            continue
                         out.append({"kind": entry[0], "role": entry[1], "target": entry[2], "date": entry[3],
                                     "url": url, "quote": s_["text"], "lang": lang})
             if out:
@@ -637,6 +660,7 @@ class Builder:
         self._genres(h, cur)
         self._organisation_claims(h, cur)
         self._wikipedia(h)
+        self._article_candidates(h, "places")
         self._dispute()
         self._songs(h)
         self._connections(cur)
@@ -959,11 +983,14 @@ class Builder:
                 self.add_fact("work", wid, "about", pid, None, "harvest", src, rel,
                               note=f"Tie: {aname} ({tie[1]}) {tie[2]} in {fname}")
 
-    def _dispute(self):
-        """Mark conflicting claims about single-valued roles as disputed."""
+    def _index_parents(self):
         self._parent_index = defaultdict(list)
         for k in self.parents:
             self._parent_index[k[0]].append(k)
+
+    def _dispute(self):
+        """Mark conflicting claims about single-valued roles as disputed."""
+        self._index_parents()
         self.conflicts = 0
         for (kind, sid, role), facts in self.facts_by_subject.items():
             if role not in SINGLE_VALUED:
@@ -1291,6 +1318,17 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
               + ", ".join(f"{'4+' if n >= 4 else n} places {c}" for n, c in rt)
               + f". {und} artists also have places without a date, which can't be put in order. "
               "Map layer: `routes.geojson`.\n"]
+    ap = getattr(b, "article_places", [])
+    ac = getattr(b, "article_candidates", {})
+    if ap or ac:
+        by_role = Counter(x["role"] for x in ap)
+        by_type = Counter(c["role"] for cs in ac.values() for c in cs if c["kind"] == "connection")
+        L += ["\n## From article text\n",
+              f"Places included straight away (marked \"From Wikipedia article text\"): {len(ap)} "
+              f"for {len({x['artist'] for x in ap})} artists ("
+              + ", ".join(f"{r} {n}" for r, n in by_role.most_common()) + "). List: `article_places.csv`.\n",
+              f"People links waiting for review: {sum(by_type.values())} for {len(ac)} artists ("
+              + ", ".join(f"{r} {n}" for r, n in by_type.most_common()) + "). See `candidates.md`.\n"]
     if getattr(b, "song_counts", None):
         L += ["\n## Songs about places\n",
               f"{b.song_counts['kept']} song–place links kept, where a composer or lyricist was born, lived, "
@@ -1400,6 +1438,17 @@ def write_seed_outputs(db, b, out):
             if status in ("ok", "confirmed") and not others:
                 continue
             w.writerow([name, genres, status, (aid or "")[3:], label, desc, sl, alts, "; ".join(others)])
+
+
+def write_article_places(b, out):
+    """Every place taken from article text, with its sentence, for spot-checking."""
+    with open(os.path.join(out, "article_places.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["artist", "artist_id", "role", "place", "place_id", "date", "language", "quote", "source"])
+        for x in sorted(getattr(b, "article_places", []), key=lambda x: (x["artist"], x["role"], x["place"])):
+            w.writerow([b.artists[x["artist"]]["name"], x["artist"], x["role"],
+                        (b.places.get(x["place"]) or {}).get("name"), x["place"], x["date"], x["lang"],
+                        x["quote"], x["url"]])
 
 
 def write_extras(db, out):
@@ -1620,6 +1669,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     write_extras(db, out)
     write_candidates(b, out)
     write_seed_outputs(db, b, out)
+    write_article_places(b, out)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:
