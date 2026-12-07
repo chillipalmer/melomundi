@@ -1,4 +1,5 @@
 [
   {"type": "samba_school", "class_labels": ["samba school", "escola de samba"], "discover_all": true},
-  {"type": "gharana",      "class_labels": ["gharana"],                         "discover_all": true}
+  {"type": "gharana",      "class_labels": ["gharana"],                         "discover_all": true,
+   "search": "gharana", "label_pattern": "\\sgharana$"}
 ]

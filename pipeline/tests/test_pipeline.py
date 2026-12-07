@@ -52,6 +52,9 @@ def asked(q, qid):
 
 
 class FakeNet(harvest.Net):
+    def wd_search(self, term, limit=500):
+        return ["Q711", "Q712", "Q710"] if term == "gharana" else []
+
     def sparql(self, q):
         rows = self._sparql(q)
         for var in ("item", "p", "a", "o"):   # mimic VALUES filtering
@@ -62,7 +65,7 @@ class FakeNet(harvest.Net):
     ORGS = {  # qid: (label, class)
         "Q700": ("Test Escola", "samba school"), "Q701": ("Test Conservatory", "conservatory"),
         "Q702": ("Test Records", "record label"), "Q703": ("Some Party", "political party"),
-        "Q710": ("Test Gharana", "gharana"),
+        "Q710": ("Test Gharana", "gharana"), "Q711": ("Kirana gharana", "musical tradition"),
     }
 
     def _sparql(self, q):
@@ -79,6 +82,9 @@ class FakeNet(harvest.Net):
             return []
         if "wdt:P527 wdt:P3342 wdt:P112" in q:
             return [{"a": u("Q720")}]
+        if "SELECT ?o ?l WHERE" in q:             # name-search candidates
+            labels = {"Q711": "Kirana gharana", "Q712": "Gharana Mogudu"}
+            return [{"o": u(k), "l": lit(v, "en")} for k, v in labels.items() if asked(q, k)]
         if "SELECT ?o ?l ?t" in q:
             return [{"o": u(k), "l": lit(v[0], "en"), "t": lit("label")} for k, v in self.ORGS.items() if asked(q, k)]
         if "SELECT ?o ?prop ?v ?start" in q:
@@ -450,7 +456,7 @@ class EndToEnd(unittest.TestCase):
             # organisations
             orgs = dict(q("SELECT id, type FROM organisation"))
             self.assertEqual(orgs, {"wd:Q700": "samba_school", "wd:Q701": "academy", "wd:Q702": "record_label",
-                                    "wd:Q710": "gharana", "mm:test-bloco": "club"})
+                                    "wd:Q710": "gharana", "wd:Q711": "gharana", "mm:test-bloco": "club"})
             aff = {(r[0], r[1], r[2]): r[3:] for r in q(
                 "SELECT role, artist_id, organisation_id, date_edtf, status, origin FROM affiliation")}
             self.assertEqual(aff[("member", "wd:Q100", "wd:Q700")][0], "1930/..")

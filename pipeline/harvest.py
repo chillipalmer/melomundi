@@ -85,11 +85,11 @@ class Net:
             except urllib.error.HTTPError as e:
                 if e.code == 404:
                     return None
-                if e.code in (429, 503):          # throttling: back off and keep trying
+                if e.code in (429, 502, 503):     # throttling / gateway hiccup: back off and keep trying
                     ra = e.headers.get("Retry-After") if e.headers else None
                     delay = float(ra) if ra and ra.strip().isdigit() else min(60, 3 * 2 ** attempt)
                     last_err = f"HTTP {e.code}"
-                elif e.code in (500, 502, 504):   # usually a query timeout: retrying rarely helps
+                elif e.code in (500, 504):        # usually a query timeout: retrying rarely helps
                     timeouts += 1
                     last_err = f"HTTP {e.code}"
                     if timeouts >= 2:
@@ -114,6 +114,14 @@ class Net:
             "Accept": "application/sparql-results+json",
             "Content-Type": "application/x-www-form-urlencoded"})
         return res["results"]["bindings"] if res else []
+
+    def wd_search(self, term: str, limit: int = 500) -> list[str]:
+        """Item ids whose labels/aliases/descriptions match a term (Wikidata's search index)."""
+        url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "list": "search", "srsearch": term, "srnamespace": 0,
+             "srlimit": min(limit, 500), "format": "json"})
+        res = self._get_json("wd", url, headers={"Accept": "application/json"}) or {}
+        return [x["title"] for x in res.get("query", {}).get("search", []) if re.fullmatch(r"Q\d+", x["title"])]
 
     def mb(self, path: str, **params) -> dict | None:
         params["fmt"] = "json"
@@ -481,7 +489,25 @@ class Harvest:
                           ?o wdt:P31/wdt:P279* ?c . }}""", rows.append)
             for r in rows:
                 self.orgs.setdefault(val(r, "o"), self._new_org(oc["type"]))
-            log(f"  {oc['type']}: {len(rows)} in Wikidata")
+            found = len(rows)
+            # Name search for items not typed with the class (e.g. most gharanas): keep those
+            # whose English label matches the pattern, and that are not people.
+            if oc.get("search"):
+                hits = []
+                try:
+                    hits = self.net.wd_search(oc["search"])
+                except Exception as e:
+                    self.errors.append(f"search {oc['search']!r}: {e}")
+                hits = sorted(set(hits) - set(self.orgs))
+                rx = re.compile(oc.get("label_pattern", "."), re.I)
+                for batch in chunks(hits):
+                    self._run(f"""SELECT ?o ?l WHERE {{ {values_clause('o', batch)}
+                        ?o rdfs:label ?l FILTER(LANG(?l) = "en")
+                        FILTER NOT EXISTS {{ VALUES ?no {{ wd:Q5 wd:Q11424 wd:Q5398426 }} ?o wdt:P31 ?no }} }}""",
+                              lambda r: rx.search(val(r, "l") or "") and
+                              self.orgs.setdefault(val(r, "o"), self._new_org(oc["type"])))
+                found = sum(1 for o in self.orgs.values() if o["type"] == oc["type"])
+            log(f"  {oc['type']}: {len(rows)} typed in Wikidata, {found} including name search")
         targets = sorted(q for q, o in self.orgs.items() if o["type"] in {c["type"] for c in cfg})
         people = set()
         for batch in chunks(targets):
