@@ -728,6 +728,20 @@ class Harvest:
         s = re.sub(r"^the\s+", "", s)
         return re.sub(r"[^a-z0-9]+", "", s)
 
+    @classmethod
+    def _close_title(cls, title, name):
+        """A Wikipedia title close enough to a listed name to propose it: the same words with some left
+        out ("Samini" for "Batman Samini"), or a near-identical spelling ("Amédé" for "Amédée")."""
+        import difflib
+        import unicodedata
+        words = lambda s: [w for w in re.split(r"[^a-z0-9]+", unicodedata.normalize("NFKD", s).encode(
+            "ascii", "ignore").decode().lower()) if w and w not in ("and", "the", "e", "y", "et")]
+        t = words(re.sub(r"\s*\([^)]*\)$", "", title))
+        n = words(name)
+        if t and set(t) <= set(n):
+            return True
+        return difflib.SequenceMatcher(None, "".join(t), "".join(n)).ratio() >= 0.85
+
     def seed_musicians(self, rows):
         """Resolve seed names to Wikidata items (or take the confirmed id), then fetch them.
         Status: confirmed (id given), ok, ambiguous (another musical item matching the name equally
@@ -829,7 +843,8 @@ class Harvest:
             try:
                 res = self.net.wiki("en", action="query", list="search", srsearch=name, srlimit=5)
                 for x in (res.get("query") or {}).get("search", []):
-                    found[x["title"]].append(name)
+                    if self._close_title(x["title"], name):
+                        found[x["title"]].append(name)
             except Exception as e:
                 self.errors.append(f"seed Wikipedia search {name!r}: {e}")
         for batch in chunks(sorted(found), 100):

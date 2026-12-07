@@ -209,9 +209,9 @@ def _latin(s):
     return all(not c.isalpha() or ord(c) < 0x250 for c in s)
 
 
-def display_name(q, names, h):
-    """English label; else the 'mul' (all-languages) label; else a Latin-script label
-    (in NAME_LANGS order); else any label; else the QID."""
+def display_name(q, names, h, listed=None):
+    """English label; else the 'mul' (all-languages) label; else the name in seed_musicians.csv;
+    else a Latin-script label (in NAME_LANGS order); else any label; else the QID."""
     labels = {}
     for n, lang, kind in names:
         if kind == "label":
@@ -220,6 +220,8 @@ def display_name(q, names, h):
         return labels["en"]
     if "mul" in labels:
         return labels["mul"]
+    if listed:                                   # the name as given in seed_musicians.csv
+        return listed
     order = {l: i for i, l in enumerate(hv.NAME_LANGS)}
     for lang in sorted(labels, key=lambda l: (order.get(l, 99), l)):
         if _latin(labels[lang]):
@@ -727,12 +729,17 @@ class Builder:
         listed = {h.seed[r["name"]]["qid"] for r in self.cur.seed if (h.seed.get(r["name"]) or {}).get("qid")}
         listed |= {r["wikidata"][3:] for r in self.cur.seed if r.get("wikidata")}
         dropped = set(getattr(h, "seed_only", set())) - listed
+        seed_name = {}
+        for r in self.cur.seed:
+            e = h.seed.get(r["name"]) or {}
+            if e.get("qid"):
+                seed_name.setdefault(e["qid"], r["name"])
         for q, a in h.artists.items():
             if q in dropped:
                 continue
             aid = "wd:" + q
             names = sorted(a["names"], key=lambda n: (n[2] != "label", n[1] != "en", n[0]))
-            display = display_name(q, names, h)
+            display = display_name(q, names, h, seed_name.get(q))
             self.artists[aid] = {"id": aid, "kind": a["kind"] if a["kind"] in ("person", "group") else "other",
                                  "name": display, "note": None,
                                  "names": [(n, l, ("primary" if t == "label" and n == display else
