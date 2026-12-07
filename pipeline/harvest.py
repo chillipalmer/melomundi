@@ -503,7 +503,7 @@ class Harvest:
                 for batch in chunks(hits):
                     self._run(f"""SELECT ?o ?l WHERE {{ {values_clause('o', batch)}
                         ?o rdfs:label ?l FILTER(LANG(?l) = "en")
-                        FILTER NOT EXISTS {{ VALUES ?no {{ wd:Q5 wd:Q11424 wd:Q5398426 }} ?o wdt:P31 ?no }} }}""",
+                        FILTER NOT EXISTS {{ VALUES ?no {{ wd:Q5 wd:Q11424 wd:Q5398426 wd:Q4167836 wd:Q4167410 wd:Q13406463 }} ?o wdt:P31 ?no }} }}""",
                               lambda r: rx.search(val(r, "l") or "") and
                               self.orgs.setdefault(val(r, "o"), self._new_org(oc["type"])))
                 found = sum(1 for o in self.orgs.values() if o["type"] == oc["type"])
