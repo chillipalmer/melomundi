@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Melomundi harvest stage: Wikidata (+ optional MusicBrainz sample) -> harvest_<tag>.pkl
+"""Melomundi harvest stage: Wikidata (+ optional MusicBrainz sample) -> harvest_<tag>.json.gz
 
 The harvest is disposable: it can be re-run at any time. Permanent, hand-made data lives
 in curation/ and is merged in by build.py.
@@ -15,6 +15,7 @@ Environment variables
 """
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import pickle
@@ -878,16 +879,72 @@ def _f(x):
 
 
 # =====================================================================  stage entry point
-def checkpoint(h: Harvest, path):
-    net, h.net = h.net, None
+# Harvests are saved as deterministic gzip JSON ("snapshots"): readable, independent of
+# Python versions and of this code's classes, and identical bytes for identical data,
+# so stored snapshots only change when Wikidata does.
+SNAPSHOT_FORMAT = 1
+
+
+def _enc(o):
+    if isinstance(o, set):
+        items = [_enc(x) for x in o]
+        return {"__set__": sorted(items, key=lambda v: json.dumps(v, sort_keys=True, ensure_ascii=False))}
+    if isinstance(o, tuple):
+        return {"__tuple__": [_enc(x) for x in o]}
+    if isinstance(o, dict):
+        return {str(k): _enc(v) for k, v in sorted(o.items(), key=lambda kv: str(kv[0]))}
+    if isinstance(o, list):
+        return [_enc(x) for x in o]
+    return o
+
+
+def _dec(o):
+    if isinstance(o, dict):
+        if "__set__" in o:
+            return {_dec(x) for x in o["__set__"]}
+        if "__tuple__" in o:
+            return tuple(_dec(x) for x in o["__tuple__"])
+        return {k: _dec(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [_dec(x) for x in o]
+    return o
+
+
+def save_snapshot(h: Harvest, path):
+    data = {"format": SNAPSHOT_FORMAT,
+            "harvest": _enc({k: v for k, v in h.__dict__.items() if k != "net"})}
+    raw = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
     with open(path + ".tmp", "wb") as fh:
-        pickle.dump(h, fh)
+        with gzip.GzipFile(fileobj=fh, mode="wb", mtime=0, filename="") as gz:
+            gz.write(raw)
     os.replace(path + ".tmp", path)
-    h.net = net
+
+
+def load_snapshot(path) -> Harvest:
+    if path.endswith(".pkl"):                 # legacy format
+        import __main__
+        __main__.Harvest = getattr(__main__, "Harvest", Harvest)
+        with open(path, "rb") as fh:
+            return pickle.load(fh)
+    with gzip.open(path, "rb") as fh:
+        data = json.loads(fh.read())
+    if data.get("format") != SNAPSHOT_FORMAT:
+        raise ValueError(f"{path}: unsupported snapshot format {data.get('format')}")
+    h = Harvest(None, [])
+    h.__dict__.update(_dec(data["harvest"]))
+    for coll in (h.artists, h.orgs):
+        for x in coll.values():
+            x["stmts"] = defaultdict(list, x.get("stmts", {}))
+            x["ids"] = defaultdict(set, x.get("ids", {}))
+    return h
+
+
+def checkpoint(h: Harvest, path):
+    save_snapshot(h, path)
 
 
 def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_dir: str | None = None) -> Harvest:
-    """Harvest the given genres (or '@curation' / '@organisations'); write output/harvest_<tag>.pkl."""
+    """Harvest the given genres (or '@curation' / '@organisations'); write output/harvest_<tag>.json.gz."""
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(HERE, "genres.json"), encoding="utf-8") as fh:
         cfg = json.load(fh)
@@ -932,7 +989,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                   ("Artist details", h.artist_details),
                   ("Connected artists", h.connected_artists),
                   ("Organisations", h.organisations)] + tail
-    path = os.path.join(OUT, f"harvest_{tag}.pkl")
+    path = os.path.join(OUT, f"harvest_{tag}.json.gz")
     for name, fn in stages:
         t0 = time.time()
         log(name)

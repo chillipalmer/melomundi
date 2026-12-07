@@ -21,17 +21,29 @@ or the building.
 
 ## Running
 
-GitHub: Actions → *Melomundi build* → Run workflow; or push to `main` or a `pilot/**`
-branch. One job per genre, one for the Wikidata items curation refers to, one for all escolas
-de samba and gharanas (`pipeline/organisations.json`), then a build job. Results (database, `coverage.md`, `place_classes.csv`, `located_facts.geojson`,
-`connections.geojson`, `organisations.geojson`) are
-published to the `pilot-results` branch.
+Everything runs on GitHub Actions (*Melomundi build*), in one of two modes:
 
-Locally (Python 3.11+, internet access):
+- **rebuild** (about 2 minutes): rebuilds the database from the stored harvest snapshot
+  plus `curation/`. Happens automatically when you push changes to curation, the schema or
+  the build code.
+- **refresh** (15–20 minutes): downloads everything from Wikidata again, one job per
+  genre plus one for all escolas de samba and gharanas, stores the result as a dated
+  snapshot on the `harvests` branch (tagged `harvest-YYYYMMDD-HHMM`), then builds.
+  Happens when the harvest code or `genres.json` / `organisations.json` change, on the
+  1st of each month (once this is on the default branch), or on request: Actions →
+  *Melomundi build* → Run workflow → mode `refresh` (optionally for some genres only).
+
+Nothing queries Wikidata between refreshes: the database is a snapshot. The latest build
+is published to the `pilot-results` branch: `melomundi.sqlite`, `coverage.md`,
+`changes.md` (what changed since the previous build), `builds.log` (one line per build),
+`manifest.json` (which code, snapshot and curation produced it), `place_classes.csv` and
+the GeoJSON files. Old snapshots stay in the history of `harvests`, so any past database
+can be rebuilt.
+
+Locally (Python 3.11+):
 ```
-PILOT_GENRES=choro python pipeline/harvest.py
-PILOT_GENRES=@curation python pipeline/harvest.py
-python pipeline/build.py
+PILOT_GENRES=choro python pipeline/harvest.py          # needs internet access
+PILOT_IN=path/to/harvests python pipeline/build.py     # offline, from snapshot files
 ```
 
 ## Data sources

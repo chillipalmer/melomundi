@@ -306,6 +306,10 @@ def curation_fixture(base):
     write(base, "artists/_template.toml", "this is not valid toml and must be ignored = = =")
 
 
+def fact_of(q, subject):
+    return q("SELECT id FROM fact WHERE subject_id = ?", subject)[0][0]
+
+
 class UnitTests(unittest.TestCase):
     def test_labels(self):
         c = harvest.classify_label
@@ -479,10 +483,55 @@ class EndToEnd(unittest.TestCase):
                              [("mm:test-square", "1920/1930")])
             self.assertTrue(os.path.exists(os.path.join(d, "organisations.geojson")))
 
-            # rebuilding gives identical ids
+            # snapshots are deterministic, and the build does not depend on input order
+            snap = os.path.join(d, "harvest_choro.json.gz")
+            with open(snap, "rb") as fh:
+                before = fh.read()
+            h = harvest.load_snapshot(snap)
+            harvest.save_snapshot(h, snap)
+            with open(snap, "rb") as fh:
+                self.assertEqual(before, fh.read())
+            shuffled = os.path.join(d, "shuffled")
+            os.makedirs(shuffled)
+            for f in os.listdir(d):
+                if f.startswith("harvest_"):
+                    h = harvest.load_snapshot(os.path.join(d, f))
+                    h.artists = dict(reversed(list(h.artists.items())))
+                    for a in h.artists.values():
+                        for p in a["stmts"]:
+                            a["stmts"][p] = list(reversed(a["stmts"][p]))
+                    h.works = list(reversed(h.works))
+                    harvest.save_snapshot(h, os.path.join(shuffled, f))
+            db3 = build.main(harvest_dir=shuffled, out=os.path.join(d, "shuffled-out"), curation_dir=cdir)
+            for table in ("fact", "connection", "affiliation", "place_parent"):
+                self.assertEqual(sorted(q(f"SELECT * FROM {table}"), key=repr),
+                                 sorted(db3.execute(f"SELECT * FROM {table}").fetchall(), key=repr), table)
+
+            # rebuilding gives identical ids; the change report compares with the previous build
+            os.environ["PREVIOUS_DB"] = os.path.join(d, "melomundi.sqlite")
+            os.environ["PREVIOUS_LOG"] = os.path.join(d, "builds.log")
+            write(cdir, "artists/new-player.toml", """
+                artist = "mm:test-player"
+                name = "Test Player"
+                kind = "person"
+                [[fact]]
+                role = "active"
+                place = "mm:test-square"
+                date = "1930/1936"
+                sources = [{ ref = "test-book", locator = "p. 99" }]
+                """)
             db2 = build.main(harvest_dir=d, out=os.path.join(d, "again"), curation_dir=cdir)
-            self.assertEqual(ids1, {r[0] for r in db2.execute(
-                "SELECT id FROM fact UNION SELECT id FROM connection UNION SELECT id FROM affiliation")})
+            del os.environ["PREVIOUS_DB"], os.environ["PREVIOUS_LOG"]
+            with open(os.path.join(d, "again", "changes.md"), encoding="utf-8") as fh:
+                changes = fh.read()
+            self.assertIn("| fact | 1 | 1 | 0 |", changes)
+            self.assertIn("Test Player · active · Test Square · 1930/1936 (accepted)", changes)
+            with open(os.path.join(d, "again", "builds.log"), encoding="utf-8") as fh:
+                self.assertEqual(len(fh.read().splitlines()), 2)
+            ids1 = {i for i in ids1 if i != fact_of(q, "mm:test-player")}
+            ids2 = {r[0] for r in db2.execute(
+                "SELECT id FROM fact UNION SELECT id FROM connection UNION SELECT id FROM affiliation")}
+            self.assertEqual(ids1, ids2 - {fact_of(lambda s, *a: db2.execute(s, a).fetchall(), "mm:test-player")})
 
 
 if __name__ == "__main__":
