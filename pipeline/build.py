@@ -625,6 +625,7 @@ class Builder:
     def build(self, h: Harvest, cur: curation.Curation):
         self.cur = cur
         self.h = h
+        self.pilot_mm = set()
         self.facts_by_subject = defaultdict(list)
         self._places(h, cur)
         self._vocab_and_artists(h, cur)
@@ -909,6 +910,11 @@ class Builder:
             db.execute("INSERT INTO genre(id, name, scheme, region, origin) VALUES (?,?,?,?,?)",
                        ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin")))
         src = self.source("src:melomundi-genres", "manual", "Melomundi genre list (curation/genres.toml, seed_musicians.csv)")
+        psrc = self.source("src:melomundi-pilot", "manual",
+                           "Melomundi genre from a pilot genre (artist found through its Wikidata genre)")
+        for aid, key in sorted(self.pilot_mm):
+            if key in cur.genres:
+                db.execute("INSERT OR IGNORE INTO artist_genre VALUES (?,?,?)", (aid, "mm:" + key, psrc))
         self.seed_merges = defaultdict(list)
         # genres come from the current list, so editing them needs no new harvest;
         # the harvest only supplies which Wikidata item each name is
@@ -962,6 +968,7 @@ class Builder:
                 db.execute("INSERT OR IGNORE INTO external_id VALUES ('artist',?,?,?)", (a["id"], auth, v))
             for gk in a["genres"]:
                 db.execute("INSERT OR IGNORE INTO pilot_genre_artist VALUES (?,?)", (gk, a["id"]))
+                self.pilot_mm.add((a["id"], gk.replace("_", "-")))     # same genres as listed artists
             if a["q"]:
                 src = self.wd_source(a["q"])
                 for prop, table in (("P136", "genre"), ("P1303", "instrument")):

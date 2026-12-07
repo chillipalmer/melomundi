@@ -449,6 +449,8 @@ class Harvest(seedmatch.SeedMatching):
         (teachers, students, influences, groups, members): fetch them too, one hop out."""
         targets = set()
         for a in list(self.artists.values()):
+            if a.get("connected_only"):
+                continue                          # one step out from main artists, never two
             for prop in self.CONNECTION_PROPS:
                 targets.update(s["v"] for s in a["stmts"].get(prop, []))
         targets -= set(self.artists)
@@ -664,6 +666,43 @@ class Harvest(seedmatch.SeedMatching):
         self.extra_places |= resolved
         with_box = sum(1 for e in self.wiki.values() if e["lang"] == lang and e["params"])
         log(f"  {with_box} with an infobox; {len(resolved)} linked places resolved")
+
+    # ---------------------------------------------------------------- one process for every artist
+    def enrich(self, qids):
+        """What every main artist goes through, however it entered the harvest (a pilot genre or
+        seed_musicians.csv): the people it's connected to, its organisations, and the text of its
+        Wikipedia articles in its languages (see article_languages). Details are already fetched."""
+        self.connected_artists()
+        self.organisations()
+        by_lang = defaultdict(list)
+        for q, langs in sorted(self.article_languages(qids).items()):
+            for lang in langs:
+                if lang not in (self.articles.get(q) or {}):
+                    by_lang[lang].append(q)
+        for lang in sorted(by_lang):
+            self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
+
+    def article_languages(self, qids):
+        """English, the artist's own languages (spoken, sung, native) and the official languages of
+        its countries (citizenship, origin), limited to the languages the extractor reads."""
+        wanted = defaultdict(set)          # language or country item -> artists
+        for q in qids:
+            a = self.artists.get(q) or {}
+            for p in ("P1412", "P103", "P27", "P495"):
+                for st in (a.get("stmts") or {}).get(p, []):
+                    wanted[st["v"]].add(q)
+        codes = defaultdict(set)
+        items = sorted(wanted)
+        for batch in chunks(items):
+            self._run(f"""SELECT ?x ?code WHERE {{ {values_clause('x', batch)}
+                            {{ ?x wdt:P424 ?code }} UNION {{ ?x wdt:P37 ?l . ?l wdt:P424 ?code }} }}""",
+                      lambda r: codes[val(r, "x")].add(val(r, "code")))
+        out = {q: {"en"} for q in qids}
+        for x, qs in wanted.items():
+            for q in qs:
+                out[q] |= codes.get(x, set())
+        readable = set(extract.PATTERNS)
+        return {q: sorted(ls & readable) for q, ls in out.items()}
 
     def artist_articles(self, langs, qids=None, max_per_lang=2000):
         """Statements about birthplaces, residences, teachers and collaborators in artists'
@@ -1213,7 +1252,10 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                 h = load_snapshot(prev_file)
                 h.net = net or Net()
                 log(f"  re-matching {len(rows)} names against the stored shard ({len(h.artists)} artists)")
-        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else [])
+        listed = lambda: sorted({e["qid"] for n, e in h.seed.items() if e.get("qid")} & set(h.artists))
+        stages = [("Seed musicians", lambda: h.seed_musicians(rows)),
+                  ("Connected people, organisations, Wikipedia articles", lambda: h.enrich(listed()))
+                  ] + (tail if rows else [])
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)
@@ -1232,10 +1274,8 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Resolving genres", h.resolve_genres),
                   ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500")))),
                   ("Artist details", h.artist_details),
-                  ("Connected artists", h.connected_artists),
-                  ("Organisations", h.organisations),
-                  ("Wikipedia articles", lambda: h.artist_articles(
-                      sorted({l for g in cfg for l in g.get("wiki", ["en"])})))] + tail
+                  ("Connected people, organisations, Wikipedia articles", lambda: h.enrich(
+                      sorted(q for q, a in h.artists.items() if a["genres"])))] + tail
     path = os.path.join(OUT, f"harvest_{tag}.json.gz")
     for name, fn in stages:
         t0 = time.time()

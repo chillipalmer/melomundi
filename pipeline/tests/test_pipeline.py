@@ -141,6 +141,8 @@ class FakeNet(harvest.Net):
         # ---- seed musicians and page views
         if "schema:isPartOf <https://en.wikipedia.org/>" in q and "d\\u00e9 Spelling" in q:
             return [{"t": lit("Amédé Spelling", "en"), "c": u("Q170")}]
+        if "wdt:P424 ?code" in q:          # language codes: Q202 (the fixtures' Brazil) speaks Portuguese
+            return [{"x": u("Q202"), "code": lit("pt")}] if asked(q, "Q202") else []
         if "BIND(2 AS ?t)" in q:          # exact label/alias lookup: no extra matches in these fixtures
             return []
         if "VALUES (?t ?site)" in q:
@@ -514,6 +516,11 @@ class EndToEnd(unittest.TestCase):
             csv_text = csv_text.replace("Pixinguinha,choro;samba,,", "Pixinguinha,choro,,") + "Newcomer,fado,,\n"
             with open(os.path.join(cdir, "seed_musicians.csv"), "w", encoding="utf-8") as fh:
                 fh.write(csv_text)
+            # a listed artist goes through the same process as a pilot-genre one: its articles in its
+            # languages (Brazilian → Portuguese) and the people it's connected to
+            shard = harvest.load_snapshot(os.path.join(d, "harvest_seed_0_of_2.json.gz"))
+            self.assertIn("pt", shard.articles.get("Q100", {}))
+            self.assertIn("Q700", shard.orgs)                     # its organisations were collected too
             os.environ["PREVIOUS_HARVEST"] = d
             try:
                 FakeNet.searched = []
@@ -693,6 +700,9 @@ class EndToEnd(unittest.TestCase):
                 self.assertEqual(sorted(q(f"SELECT * FROM {table}"), key=repr),
                                  sorted(db3.execute(f"SELECT * FROM {table}").fetchall(), key=repr), table)
 
+            # a pilot-genre artist gets the Melomundi genre too
+            self.assertIn(("mm:choro", "src:melomundi-pilot"),
+                          q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))
             # seed musicians: matched by name, several genres each
             st = dict(q("SELECT name, status FROM seed_musician"))
             self.assertEqual(st, {"Pixinguinha": "ok", "Amália Rodrigues": "ok", "Ambiguous Name": "ambiguous",
