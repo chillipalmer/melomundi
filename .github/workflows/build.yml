@@ -175,7 +175,7 @@ jobs:
         run: |
           if git fetch -q origin harvests; then
             git worktree add -q "$RUNNER_TEMP/snap" FETCH_HEAD
-            REF="$(git -C "$RUNNER_TEMP/snap" tag --points-at HEAD | tail -1)"
+            REF="$(git ls-remote --tags origin 'harvest-*' | grep "^$(git -C "$RUNNER_TEMP/snap" rev-parse HEAD)" | sed 's#.*refs/tags/##' | tail -1)"
             echo "HARVEST_REF=${REF:-$(git -C "$RUNNER_TEMP/snap" log -1 --format='%cs %h')}" >> "$GITHUB_ENV"
           else
             mkdir -p "$RUNNER_TEMP/snap"

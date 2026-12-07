@@ -21,8 +21,9 @@ are ignored). Check your edits before committing:
 python pipeline/curation.py check
 ```
 
-Pushing a change to `curation/` rebuilds the database on GitHub Actions; the result is
-published to the `pilot-results` branch.
+Pushing a change to `curation/` rebuilds the database on GitHub Actions in a couple of
+minutes, from the stored Wikidata snapshot (no new download). The result is published to
+the `pilot-results` branch, with `changes.md` listing exactly what your edit changed.
 
 ## Identifiers
 
