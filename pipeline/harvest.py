@@ -331,6 +331,7 @@ class Harvest(seedmatch.SeedMatching):
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
         self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
+        self.events = {}                 # concerts, tours, festivals (Wikidata items) our artists performed at
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -684,6 +685,54 @@ class Harvest(seedmatch.SeedMatching):
         for lang in sorted(by_lang):
             self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
         self.songs_about_places(qids)
+        self.wikidata_events(qids)
+
+    EVENT_CLASSES = {"Q182832": "concert", "Q1573906": "tour", "Q868557": "festival", "Q132241": "festival"}
+
+    def wikidata_events(self, qids):
+        """Concerts, concert tours and festivals that Wikidata lists these artists as performers at
+        (P175, or P710 participant), with venue/location, dates, the tour a concert belongs to,
+        and how many Wikipedia articles each has (used to pick landmark gigs)."""
+        n0 = len(self.events)
+        cls = " ".join(f"wd:{c}" for c in self.EVENT_CLASSES)
+        found = defaultdict(set)
+        for batch in chunks(sorted(qids)):
+            self._run(f"""SELECT DISTINCT ?item ?e ?c WHERE {{ {values_clause('item', batch)}
+                            {{ ?e wdt:P175 ?item }} UNION {{ ?e wdt:P710 ?item }}
+                            VALUES ?c {{ {cls} }} ?e wdt:P31/wdt:P279* ?c }}""",
+                      lambda r: found[val(r, "e")].add((val(r, "item"), val(r, "c"))))
+        ids = sorted(found)
+        for e in ids:
+            ev = self.events.setdefault(e, {"kind": None, "title": None, "performers": set(), "venue": None,
+                                            "locations": set(), "date": None, "start": None, "end": None,
+                                            "part_of": None, "sitelinks": 0})
+            for item, c in found[e]:
+                ev["performers"].add(item)
+                ev["kind"] = ev["kind"] or self.EVENT_CLASSES[c]
+        for batch in chunks(ids):
+            vc = values_clause("e", batch)
+            self._run(f"""SELECT ?e ?l ?sl ?loc ?pit ?start ?end ?part WHERE {{ {vc}
+                            OPTIONAL {{ ?e rdfs:label ?le FILTER(LANG(?le) = "en") }}
+                            OPTIONAL {{ ?e rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
+                            BIND(COALESCE(?le, ?lm) AS ?l)
+                            OPTIONAL {{ ?e wikibase:sitelinks ?sl }}
+                            OPTIONAL {{ ?e wdt:P276 ?loc }}
+                            OPTIONAL {{ ?e wdt:P585 ?pit }} OPTIONAL {{ ?e wdt:P580 ?start }} OPTIONAL {{ ?e wdt:P582 ?end }}
+                            OPTIONAL {{ ?e wdt:P361 ?part }} }}""", self._event_row)
+        for ev in self.events.values():
+            self.extra_places.update(ev["locations"])
+        log(f"  {len(self.events) - n0} concerts, tours and festivals from Wikidata")
+
+    def _event_row(self, r):
+        ev = self.events.get(val(r, "e"))
+        if ev is None:
+            return
+        ev["title"] = ev["title"] or val(r, "l")
+        ev["sitelinks"] = max(ev["sitelinks"], int(val(r, "sl") or 0))
+        if val(r, "loc"):
+            ev["locations"].add(val(r, "loc"))
+        for k, v in (("date", "pit"), ("start", "start"), ("end", "end"), ("part_of", "part")):
+            ev[k] = ev[k] or val(r, v)
 
     def songs_about_places(self, qids):
         """Works whose composer or lyricist is one of these artists and that Wikidata says are set in

@@ -158,6 +158,18 @@ class FakeNet(harvest.Net):
                     ("Q100", "Q952", "Song of Alfama", "composer", "P138", "Q204")]
             return [{"item": u(a), "w": u(w), "wl": lit(t_, "en"), "crole": lit(c), "rel": lit(r_), "place": u(p)}
                     for a, w, t_, c, r_, p in rows if asked(q, a)]
+        if "SELECT DISTINCT ?item ?e ?c" in q:     # events Q100 performed at
+            return [{"item": u("Q100"), "e": u(e), "c": u(c)} for e, c in (("Q960", "Q182832"), ("Q961", "Q1573906"))
+                    ] if asked(q, "Q100") else []
+        if "?e ?l ?sl ?loc ?pit" in q:
+            rows = []
+            if asked(q, "Q960"):
+                rows.append({"e": u("Q960"), "l": lit("Famous Night at Catumbi", "en"), "sl": lit(3), "loc": u("Q200"),
+                             "pit": lit("1922-05-01T00:00:00Z"), "part": u("Q961")})
+            if asked(q, "Q961"):
+                rows.append({"e": u("Q961"), "l": lit("Grand Tour", "en"), "sl": lit(0),
+                             "start": lit("1922-01-01T00:00:00Z"), "end": lit("1923-01-01T00:00:00Z")})
+            return rows
         if "wdt:P424 ?code" in q:          # language codes: Q202 (the fixtures' Brazil) speaks Portuguese
             return [{"x": u("Q202"), "code": lit("pt")}] if asked(q, "Q202") else []
         if "BIND(2 AS ?t)" in q:          # exact label/alias lookup: no extra matches in these fixtures
@@ -751,6 +763,13 @@ class EndToEnd(unittest.TestCase):
             self.assertIn("lived in Lisbon", q("SELECT note FROM fact WHERE subject_id='wd:Q952'")[0][0])
             self.assertEqual(q("SELECT title FROM work WHERE id='wd:Q951'"), [])
             self.assertIn(("wd:Q100", "composer"), q("SELECT artist_id, role FROM credit WHERE subject_id='wd:Q950'"))
+            # concerts and tours: the concert with its own article is a landmark gig; the performer gets a fact
+            self.assertEqual(q("SELECT id, kind, venue_place_id, date_edtf, part_of, landmark FROM event ORDER BY id"),
+                             [("wd:Q960", "concert", "wd:Q200", "1922-05-01", "wd:Q961", 1),
+                              ("wd:Q961", "tour", None, "1922/1923", None, 0)])
+            self.assertEqual(q("SELECT title, performers FROM landmark_gigs"), [("Famous Night at Catumbi", "Pixinguinha")])
+            self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='wd:Q100' AND role='performed'"),
+                             [("wd:Q200", "1922-05-01")])
             # a pilot-genre artist gets the Melomundi genre too
             self.assertIn(("mm:choro", "src:melomundi-pilot"),
                           q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))

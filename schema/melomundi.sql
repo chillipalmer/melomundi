@@ -455,3 +455,34 @@ SELECT m.subject_id AS artist_id, m.role, m.place_id, m.place_name, m.precision,
   FROM fact_map m
  WHERE m.subject_kind = 'artist' AND m.lat IS NOT NULL
    AND m.role IN ('born','formed','lived','active','based','studied','died','dissolved');
+
+-- ---------------------------------------------------------------- concerts, tours, festivals
+CREATE TABLE event (
+    id              TEXT PRIMARY KEY,                 -- wd:Q…, or a source's own id (setlist.fm, MusicBrainz)
+    kind            TEXT NOT NULL CHECK (kind IN ('concert','tour','festival','residency','other')),
+    title           TEXT,
+    venue_place_id  TEXT REFERENCES place(id),
+    date_edtf       TEXT,
+    date_earliest   TEXT,
+    date_latest     TEXT,
+    part_of         TEXT,                             -- the tour or festival a concert belongs to
+    landmark        INTEGER NOT NULL DEFAULT 0,       -- 1 = on the landmark gigs list
+    landmark_reason TEXT,
+    source_id       TEXT REFERENCES source(id)
+);
+CREATE INDEX event_time ON event(date_earliest, date_latest);
+CREATE TABLE event_performer (
+    event_id   TEXT NOT NULL REFERENCES event(id),
+    artist_id  TEXT NOT NULL REFERENCES artist(id),
+    source_id  TEXT REFERENCES source(id),
+    PRIMARY KEY (event_id, artist_id)
+);
+
+-- The landmark gigs, with performers and where they happened.
+CREATE VIEW landmark_gigs AS
+SELECT e.id AS event_id, e.kind, e.title, e.date_edtf, e.landmark_reason, e.venue_place_id,
+       p.name AS venue, p.lat, p.lon,
+       (SELECT GROUP_CONCAT(a.display_name, '; ') FROM event_performer ep JOIN artist a ON a.id = ep.artist_id
+         WHERE ep.event_id = e.id) AS performers
+  FROM event e LEFT JOIN place p ON p.id = e.venue_place_id
+ WHERE e.landmark = 1;

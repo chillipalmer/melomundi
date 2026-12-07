@@ -82,6 +82,11 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.seed.update(getattr(h, "seed", {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
         m.song_places.extend(getattr(h, "song_places", []))
+        for k, ev in getattr(h, "events", {}).items():
+            cur_ = m.events.setdefault(k, ev)
+            if cur_ is not ev:
+                cur_["performers"] |= ev["performers"]
+                cur_["locations"] |= ev["locations"]
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -663,6 +668,7 @@ class Builder:
         self._article_candidates(h, "places")
         self._dispute()
         self._songs(h)
+        self._events(h)
         self._connections(cur)
         self._article_candidates(h)
         self._write()
@@ -929,6 +935,38 @@ class Builder:
 
     TIES = ("born", "formed", "lived", "active", "based", "studied")
 
+    @staticmethod
+    def _wd_day(t):
+        """A Wikidata timestamp as EDTF; 1 January at midnight is usually a year-only value."""
+        if not t:
+            return None
+        d = t.lstrip("+")[:10]
+        return d[:4] if d.endswith("-01-01") else d
+
+    def _events(self, h):
+        """Concerts, tours and festivals with their performers. A concert or festival with its own
+        Wikipedia article goes on the landmark gigs list. Each performer gets a 'performed' fact at
+        the venue, so concerts sit on the map and the timeline like everything else."""
+        self.events_out = {}
+        for q, ev in sorted(h.events.items()):
+            performers = sorted(a for a in ("wd:" + p for p in ev["performers"]) if a in self.artists)
+            if not performers:
+                continue
+            venue = next((self.place_ref(l) for l in sorted(ev["locations"]) if self.place_ref(l)), None)
+            date = self._wd_day(ev["date"]) or edtf.year_interval(ev["start"], ev["end"]) or self._wd_day(ev["start"])
+            if date and not edtf.valid(date):
+                date = None
+            src = self.wd_source(q)
+            landmark = ev["kind"] in ("concert", "festival") and ev["sitelinks"] > 0
+            self.events_out["wd:" + q] = {
+                "kind": ev["kind"], "title": ev["title"] or q, "venue": venue, "date": date,
+                "part_of": "wd:" + ev["part_of"] if ev["part_of"] else None, "landmark": landmark,
+                "reason": "has a Wikipedia article" if landmark else None, "source": src, "performers": performers}
+            if ev["kind"] != "tour" and (venue or date):
+                for aid in performers:
+                    self.add_fact("artist", aid, "performed", venue, date, "harvest", src, "P175",
+                                  note=ev["title"])
+
     def _locality(self, pid):
         """The town or city a place is in (itself, if it is one)."""
         if (self.places.get(pid) or {}).get("precision") == "locality":
@@ -1093,6 +1131,14 @@ class Builder:
                 db.execute("INSERT INTO pilot_counts VALUES (?,?,?)",
                            (a["id"], wc.get("composed", 0), wc.get("performed", 0)))
         self._write_seed()
+        for eid, e in sorted(getattr(self, "events_out", {}).items()):
+            lo, hi = edtf.bounds(e["date"]) if e["date"] else (None, None)
+            self.db.execute("INSERT INTO event VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                            (eid, e["kind"], e["title"], e["venue"], e["date"], lo, hi,
+                             e["part_of"] if e["part_of"] in self.events_out else None,
+                             int(e["landmark"]), e["reason"], e["source"]))
+            for aid in e["performers"]:
+                self.db.execute("INSERT OR IGNORE INTO event_performer VALUES (?,?,?)", (eid, aid, e["source"]))
         for wid, t in self.works.items():
             db.execute("INSERT INTO work VALUES (?,?)", (wid, t))
         for rid, t in self.recordings.items():
@@ -1329,6 +1375,11 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
               + ", ".join(f"{r} {n}" for r, n in by_role.most_common()) + "). List: `article_places.csv`.\n",
               f"People links waiting for review: {sum(by_type.values())} for {len(ac)} artists ("
               + ", ".join(f"{r} {n}" for r, n in by_type.most_common()) + "). See `candidates.md`.\n"]
+    ev = q("SELECT kind, COUNT(*), SUM(landmark), SUM(venue_place_id IS NOT NULL) FROM event GROUP BY 1")
+    if ev:
+        L += ["\n## Concerts, tours, festivals\n",
+              "From Wikidata: " + ", ".join(f"{k} {n} ({v} with a venue)" for k, n, _, v in ev)
+              + f". Landmark gigs (own Wikipedia article): {sum(lm or 0 for _, _, lm, _ in ev)}; view `landmark_gigs`.\n"]
     if getattr(b, "song_counts", None):
         L += ["\n## Songs about places\n",
               f"{b.song_counts['kept']} song–place links kept, where a composer or lyricist was born, lived, "
