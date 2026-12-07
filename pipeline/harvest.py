@@ -741,16 +741,19 @@ class Harvest:
 
     def seed_musicians(self, rows):
         """Resolve seed names to Wikidata items (or take the confirmed id), then fetch them.
-        Status: confirmed (id given), ok, ambiguous (another musical item with that exact name
-        is at least half as well known), inexact (no exact name match), unresolved.
+        Status: confirmed (id given), ok, ambiguous (another musical item matching the name equally
+        well is at least half as well known), inexact (no exact name match), unverified (exact name,
+        but not recorded as a musician), unresolved. An item whose label is the name outranks one
+        that only has it as an alias.
         Pass 1 searches English (and 'mul') labels; names left without a musical candidate get
         pass 2: other-language label search, full-text search and an exact label/alias lookup."""
         cands = defaultdict(list)
         info = {}
 
         def add(name, hits):
-            seen = {h.get("id") for h in cands[name]}
-            cands[name] += [h for h in hits if re.fullmatch(r"Q\d+", h.get("id", "")) and h["id"] not in seen]
+            for h in hits:
+                if re.fullmatch(r"Q\d+", h.get("id", "")):
+                    cands[name].append(h)          # the same item may come from several searches
 
         def describe(ids):
             ids = sorted(set(ids) - set(info))
@@ -770,16 +773,31 @@ class Harvest:
                     "human": val(r, "human") == "true", "music": val(r, "mus") == "true",
                     "group": val(r, "grp") == "true"}))
 
-        def musical(name):
-            out = []
+        def tier(name, h, i):
+            """2: the name is the item's label; 1: one of its aliases; 0: neither (a looser match)."""
+            same = lambda t: bool(t) and self._norm(t) == self._norm(name)
+            m = h.get("match") or {}
+            t = h.get("tier", 0)
+            if same(m.get("text")):
+                t = max(t, 2 if m.get("type") == "label" else 1)
+            if same(h.get("label")) or same(i["label"]):
+                t = max(t, 2)
+            if any(same(a) for a in h.get("aliases") or []):
+                t = max(t, 1)
+            return t
+
+        def ranked(name, test):
+            best = {}
             for h in cands.get(name, []):
                 i = info.get(h["id"])
-                if not i or not ((i["human"] and i["music"]) or i["group"]):
-                    continue
-                texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
-                exact = any(self._norm(t) == self._norm(name) for t in texts if t)
-                out.append((exact, i["sitelinks"], h["id"], i))
-            return sorted(out, key=lambda m: (not m[0], -m[1]))
+                if i and test(i):
+                    t = tier(name, h, i)
+                    if t >= best.get(h["id"], (-1,))[0]:
+                        best[h["id"]] = (t, i["sitelinks"], h["id"], i)
+            return sorted(best.values(), key=lambda m: (-m[0], -m[1]))
+
+        def musical(name):
+            return ranked(name, lambda i: (i["human"] and i["music"]) or i["group"])
 
         todo = [r["name"] for r in rows if not r.get("wikidata")]
         for name in todo:                                            # pass 1
@@ -801,8 +819,9 @@ class Harvest:
                 self.errors.append(f"seed full-text search {name!r}: {e}")
         for batch in chunks(retry, 40):                              # exact label or alias, any harvested language
             vals = " ".join(f"{json.dumps(n)}@{l}" for n in batch for l in NAME_LANGS)
-            self._run(f"""SELECT ?c ?n WHERE {{ VALUES ?n {{ {vals} }} ?c rdfs:label|skos:altLabel ?n }} LIMIT 2000""",
-                      lambda r: add(val(r, "n"), [{"id": val(r, "c"), "label": val(r, "n")}]))
+            self._run(f"""SELECT ?c ?n ?t WHERE {{ VALUES ?n {{ {vals} }}
+                            {{ ?c rdfs:label ?n BIND(2 AS ?t) }} UNION {{ ?c skos:altLabel ?n BIND(1 AS ?t) }} }} LIMIT 4000""",
+                      lambda r: add(val(r, "n"), [{"id": val(r, "c"), "tier": int(val(r, "t"))}]))
         describe(h["id"] for n in retry for h in cands[n])
         if retry:
             log(f"  second pass for {len(retry)} names: {sum(1 for n in retry if musical(n))} now have a candidate")
@@ -815,13 +834,20 @@ class Harvest:
                 chosen[q] = None
                 continue
             ms = musical(name)
+            unverified = False
+            if not ms:
+                # a person with exactly this name whom Wikidata doesn't record as a musician (e.g. a lyricist
+                # recorded only as a poet): proposed, but flagged for review
+                ms = [m for m in ranked(name, lambda i: i["human"]) if m[0] >= 1]
+                unverified = bool(ms)
             if not ms:
                 self.seed[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
-                                   "alternatives": [h.get("id") for h in cands.get(name, [])][:5]}
+                                   "alternatives": sorted({h.get("id") for h in cands.get(name, [])})[:5]}
                 continue
-            exact, sl, q, i = ms[0]
-            rivals = [m for m in ms[1:] if m[0] and m[1] >= 0.5 * max(sl, 1)]
-            status = "ok" if exact and not rivals else ("ambiguous" if exact else "inexact")
+            t, sl, q, i = ms[0]
+            rivals = [m for m in ms[1:] if m[0] == t and m[1] >= 0.5 * max(sl, 1)]
+            status = ("unverified" if unverified else "ok" if t >= 1 and not rivals
+                      else "ambiguous" if t >= 1 else "inexact")
             self.seed[name] = {"genres": r["genres"], "qid": q, "status": status, "label": i["label"],
                                "description": i["description"], "sitelinks": sl,
                                "alternatives": [f"{m[2]} {m[3]['label'] or ''} ({m[3]['description'] or ''}, {m[1]})"

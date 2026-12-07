@@ -281,7 +281,7 @@ CREATE TABLE seed_musician (
     name         TEXT PRIMARY KEY,
     genres       TEXT,                    -- melomundi genre keys, ';'-separated
     artist_id    TEXT REFERENCES artist(id),
-    status       TEXT NOT NULL,           -- confirmed, ok, ambiguous, inexact, unresolved, pending (not harvested yet)
+    status       TEXT NOT NULL,           -- confirmed, ok, ambiguous, inexact, unverified, unresolved, pending (not harvested yet)
     label        TEXT,
     description  TEXT,
     sitelinks    INTEGER,

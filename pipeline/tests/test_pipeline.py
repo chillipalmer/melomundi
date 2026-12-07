@@ -69,12 +69,16 @@ SEED_HITS = {
     "Amália Rodrigues": [{"id": "Q102", "label": "Amália Rodrigues"}],
     "Ambiguous Name": [{"id": "Q910", "label": "Ambiguous Name"}, {"id": "Q911", "label": "Ambiguous Name"}],
     "Newcomer": [{"id": "Q120", "label": "Newcomer"}],
+    "Love": [{"id": "Q140", "label": "Famous Rapper", "match": {"type": "alias", "text": "Love"}},
+             {"id": "Q141", "label": "Love", "match": {"type": "label", "text": "Love"}}],
+    "Poet Person": [{"id": "Q150", "label": "Poet Person"}],
 }
 SEED_HITS_OTHER = {("Waldir Azevedo", "pt"): [{"id": "Q130", "label": "Waldir Azevedo",
                                                  "match": {"text": "Waldir Azevedo", "language": "pt"}}]}
-SEED_HITS_LABEL = {"Q130": "Waldir Azevedo", "Q120": "Newcomer", "Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
+SEED_HITS_LABEL = {"Q130": "Waldir Azevedo", "Q140": "Famous Rapper", "Q141": "Love", "Q150": "Poet Person", "Q120": "Newcomer", "Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
 SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
-             "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False), "Q130": (12, True, True, False)}   # sitelinks, human, music, group
+             "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False), "Q130": (12, True, True, False),
+             "Q140": (90, True, True, False), "Q141": (20, False, False, True), "Q150": (7, True, False, False)}   # sitelinks, human, music, group
 PAGEVIEWS = {("pt.wikipedia", "Pixinguinha"): 5000, ("en.wikipedia", "Pixinguinha"): 3000,
              ("pt.wikipedia", "Amália Rodrigues"): 9000, ("pt.wikipedia", "Newcomer"): 70}
 
@@ -403,7 +407,9 @@ def curation_fixture(base):
           "Ambiguous Name,choro,,\n"
           "Nobody,samba,,\n"
           "Teacher Person,choro,Q500,\n"
-          "Waldir Azevedo,choro,,\n")
+          "Waldir Azevedo,choro,,\n"
+          "Love,samba,,\n"
+          "Poet Person,samba,,\n")
     write(base, "artists/_template.toml", "this is not valid toml and must be ignored = = =")
 
 
@@ -675,7 +681,10 @@ class EndToEnd(unittest.TestCase):
             st = dict(q("SELECT name, status FROM seed_musician"))
             self.assertEqual(st, {"Pixinguinha": "ok", "Amália Rodrigues": "ok", "Ambiguous Name": "ambiguous",
                                   "Nobody": "unresolved", "Teacher Person": "confirmed",
-                                  "Waldir Azevedo": "ok"})       # found by the second-pass (Portuguese) search
+                                  "Waldir Azevedo": "ok",        # found by the second-pass (Portuguese) search
+                                  "Love": "ok",                  # the band whose label is "Love", not the alias
+                                  "Poet Person": "unverified"})  # exact name, not recorded as a musician
+            self.assertEqual(q("SELECT artist_id FROM seed_musician WHERE name='Love'"), [("wd:Q141",)])
             self.assertEqual(sorted(r[0] for r in q("""SELECT genre_id FROM artist_genre
                                                        WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'""")),
                              ["mm:choro", "mm:samba"])
