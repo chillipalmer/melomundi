@@ -42,7 +42,7 @@ WDQS = "https://query.wikidata.org/sparql"
 MBWS = "https://musicbrainz.org/ws/2/"
 WD = "http://www.wikidata.org/entity/"
 BATCH = 200
-NAME_LANGS = ["en", "pt", "es", "fr", "it", "de", "el", "ja", "ar", "ur", "hi", "pa", "yo", "zh", "kea"]
+NAME_LANGS = ["en", "mul", "pt", "es", "fr", "it", "de", "el", "ja", "ar", "ur", "hi", "pa", "yo", "zh", "kea"]
 TODAY = datetime.now(timezone.utc).date().isoformat()
 
 PRECISION_RANK = {"site": 1, "neighbourhood": 2, "locality": 3, "region": 4, "country": 5, "unknown": 9}
@@ -1292,15 +1292,16 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cfg = json.load(fh)
     keys = genre_keys if genre_keys is not None else \
         [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
-    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)|:(new))?", keys[0]) if len(keys) == 1 else None
+    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)(:fill)?|:(new))?", keys[0]) if len(keys) == 1 else None
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
     if keys and not (curated_only or orgs_only or seed_shard):
         cfg = [g for g in cfg if g["key"] in keys]
     h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard) else cfg)
+    # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
-            ("Places", h.harvest_places),
-            ("Vocabulary labels", h.vocab_labels)]
+            ("Places", lambda: h.harvest_places()),
+            ("Vocabulary labels", lambda: h.vocab_labels())]
     if curated_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
@@ -1321,15 +1322,24 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     elif seed_shard:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
-        if seed_shard.group(3):
+        k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
+        prev_file = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), f"harvest_seed_{k}_of_{n}.json.gz")
+        if seed_shard.group(3) and os.path.exists(prev_file):
+            # finish a stored shard: page views for its artists that an earlier run didn't measure
+            h = load_snapshot(prev_file)
+            h.net = net or Net()
+            todo = sorted({e["qid"] for e in h.seed.values() if e.get("qid")} - set(h.pageviews))
+            log(f"  {len(todo)} artists in shard {k}/{n} without page views")
+            tag = f"seed_{k}_of_{n}"
+            stages = [("Page views", lambda: h.fame(todo))]
+        elif seed_shard.group(4):
             # Only names not in the stored seed snapshots (or whose confirmed id changed). The result
             # accumulates in harvest_seed_added until the next full refresh re-measures everything.
             prev_dir = os.environ.get("PREVIOUS_HARVEST", "")
-            known, added, measured = {}, None, set()
+            known, added = {}, None
             for f in sorted(glob.glob(os.path.join(prev_dir, "harvest_seed_*.json.gz"))) if prev_dir else []:
                 p = load_snapshot(f)
                 known.update({nm: e.get("qid") for nm, e in p.seed.items()})
-                measured |= set(p.pageviews)
                 if os.path.basename(f) == "harvest_seed_added.json.gz":
                     added = p
             if added is not None:
@@ -1337,19 +1347,19 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                 h = added
             rows = [r for r in cur.seed if r["name"] not in known
                     or (r.get("wikidata") and r["wikidata"][3:] != known[r["name"]])]
-            # also artists whose page views an earlier run didn't finish
-            unmeasured = {e for e in known.values() if e} - measured
+            # also artists added earlier whose page views weren't finished (shards are finished by :fill)
+            unmeasured = {e["qid"] for e in h.seed.values() if e.get("qid")} - set(h.pageviews) if added else set()
             log(f"  {len(rows)} seed names not harvested yet; {len(unmeasured)} artists without page views")
             tag = "seed_added"
         else:
-            k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
             rows = [r for i, r in enumerate(cur.seed) if i % n == k]
             tag = f"seed_{k}_of_{n}"
             unmeasured = set()
-        new_names = {r["name"] for r in rows}
-        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else []) + [
-            ("Page views", lambda: h.fame(sorted(unmeasured - set(h.pageviews) | {
-                e["qid"] for nm, e in h.seed.items() if e.get("qid") and nm in new_names})))]
+        if not (seed_shard.group(3) and os.path.exists(prev_file)):
+            new_names = {r["name"] for r in rows}
+            stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else []) + [
+                ("Page views", lambda: h.fame(sorted(unmeasured - set(h.pageviews) | {
+                    e["qid"] for nm, e in h.seed.items() if e.get("qid") and nm in new_names})))]
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)

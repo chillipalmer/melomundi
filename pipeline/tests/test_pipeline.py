@@ -512,8 +512,9 @@ class EndToEnd(unittest.TestCase):
                 harvest.run(FakeNet(), ["@seed:0/2"], curation_dir=cdir)
                 self.assertNotIn("Q100", harvest.load_snapshot(os.path.join(d, "harvest_seed_0_of_2.json.gz")).pageviews)
                 del os.environ["HARVEST_DEADLINE"]
-                h = harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)
+                h = harvest.run(FakeNet(), ["@seed:0/2:fill"], curation_dir=cdir)
                 self.assertEqual(sum(v for _, v in h.pageviews["Q100"].values()), 8000)
+                self.assertIn("Pixinguinha", h.seed)                          # the rest of the shard is kept
             finally:
                 del os.environ["PREVIOUS_HARVEST"]
             db = build.main(harvest_dir=d, out=d, curation_dir=cdir)

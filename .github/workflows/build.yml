@@ -39,6 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       mode: ${{ steps.mode.outputs.mode }}
+      scope: ${{ steps.mode.outputs.scope }}
       targets: ${{ steps.targets.outputs.targets }}
     steps:
       - uses: actions/checkout@v4
@@ -86,7 +87,7 @@ jobs:
             if [ -n "$MISSING" ]; then
               MODE=refresh; SCOPE=seed-missing; WHY="seed shards not stored yet:$MISSING"
             elif git cat-file -e FETCH_HEAD:SEED_UNMEASURED.txt 2>/dev/null; then
-              MODE=refresh; SCOPE=seed-new; WHY="finishing page views: $(git show FETCH_HEAD:SEED_UNMEASURED.txt)"
+              MODE=refresh; SCOPE=seed-fill; WHY="finishing page views: $(git show FETCH_HEAD:SEED_UNMEASURED.txt)"
             fi
           fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
@@ -108,6 +109,8 @@ jobs:
               targets = ["@curation"]
           elif os.environ.get("SCOPE") == "seed-new":
               targets = ["@seed:new", "@curation"]
+          elif os.environ.get("SCOPE") == "seed-fill":
+              targets = [t + ":fill" for t in seed] + ["@seed:new", "@curation"]
           elif os.environ.get("SCOPE") == "seed-missing":
               targets = os.environ["MISSING"].split() + ["@curation"]
           else:
@@ -133,7 +136,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Get the stored seed snapshots (additions only)
-        if: ${{ matrix.target == '@seed:new' }}
+        if: ${{ matrix.target == '@seed:new' || endsWith(matrix.target, ':fill') }}
         run: |
           if git fetch -q origin harvests; then
             git worktree add -q "$RUNNER_TEMP/prev" FETCH_HEAD
@@ -170,6 +173,8 @@ jobs:
           pattern: harvest-*
           path: ${{ runner.temp }}/fresh
       - name: Commit and tag the snapshot on the harvests branch
+        env:
+          SCOPE: ${{ needs.plan.outputs.scope }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -183,7 +188,7 @@ jobs:
           # genres whose job failed keep their previous snapshot file
           find "$RUNNER_TEMP/fresh" -name 'harvest_*.json.gz' ! -name 'harvest_curation.json.gz' -exec cp {} . \;
           # a complete re-measure of the seed list supersedes the additions collected since the last one
-          if [ "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_*_of_6.json.gz' | wc -l)" -eq 6 ] \
+          if [ "$SCOPE" = all ] && [ "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_*_of_6.json.gz' | wc -l)" -eq 6 ] \
              && [ -z "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_added.json.gz')" ]; then
             git rm -q --ignore-unmatch harvest_seed_added.json.gz
           fi
