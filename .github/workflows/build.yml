@@ -77,13 +77,27 @@ jobs:
               MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
             fi
           fi
+          # unfinished seed work in the stored snapshot: a missing shard, or artists without page views
+          if [ "$MODE" = rebuild ] && git fetch -q --depth=1 origin harvests 2>/dev/null; then
+            MISSING=""
+            for i in 0 1 2 3 4 5; do
+              git cat-file -e "FETCH_HEAD:harvest_seed_${i}_of_6.json.gz" 2>/dev/null || MISSING="$MISSING @seed:$i/6"
+            done
+            if [ -n "$MISSING" ]; then
+              MODE=refresh; SCOPE=seed-missing; WHY="seed shards not stored yet:$MISSING"
+            elif git cat-file -e FETCH_HEAD:SEED_UNMEASURED.txt 2>/dev/null; then
+              MODE=refresh; SCOPE=seed-new; WHY="finishing page views: $(git show FETCH_HEAD:SEED_UNMEASURED.txt)"
+            fi
+          fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
           echo "scope=${SCOPE:-all}" >> "$GITHUB_OUTPUT"
+          echo "missing=$MISSING" >> "$GITHUB_OUTPUT"
           echo "### Mode: $MODE ($WHY)" >> "$GITHUB_STEP_SUMMARY"
       - id: targets
         env:
           MODE: ${{ steps.mode.outputs.mode }}
           SCOPE: ${{ steps.mode.outputs.scope }}
+          MISSING: ${{ steps.mode.outputs.missing }}
           SEL: ${{ github.event.inputs.genres }}
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
@@ -94,6 +108,8 @@ jobs:
               targets = ["@curation"]
           elif os.environ.get("SCOPE") == "seed-new":
               targets = ["@seed:new", "@curation"]
+          elif os.environ.get("SCOPE") == "seed-missing":
+              targets = os.environ["MISSING"].split() + ["@curation"]
           else:
               keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
@@ -171,6 +187,20 @@ jobs:
              && [ -z "$(find "$RUNNER_TEMP/fresh" -name 'harvest_seed_added.json.gz')" ]; then
             git rm -q --ignore-unmatch harvest_seed_added.json.gz
           fi
+          # note artists whose page views aren't measured yet, so the next push finishes them
+          python3 - <<'EOF'
+          import glob, gzip, json, os
+          qids, measured = set(), set()
+          for f in glob.glob("harvest_seed_*.json.gz"):
+              h = json.load(gzip.open(f))["harvest"]
+              qids |= {e.get("qid") for e in (h.get("seed") or {}).values() if isinstance(e, dict) and e.get("qid")}
+              measured |= set(h.get("pageviews") or {})
+          left = len(qids - measured)
+          if left:
+              open("SEED_UNMEASURED.txt", "w").write(f"{left} artists without page views\n")
+          elif os.path.exists("SEED_UNMEASURED.txt"):
+              os.remove("SEED_UNMEASURED.txt")
+          EOF
           NOW=$(date -u +%Y-%m-%dT%H:%MZ)
           TAG=harvest-$(date -u +%Y%m%d-%H%M)
           { echo "# Harvest snapshot"
@@ -182,7 +212,7 @@ jobs:
             for f in harvest_*.json.gz; do echo "| $f | $(stat -c %s "$f") |"; done
           } > SNAPSHOT.md
           git add -A
-          if git diff --cached --quiet -- '*.json.gz'; then
+          if git diff --cached --quiet -- '*.json.gz' SEED_UNMEASURED.txt; then
             echo "Wikidata data unchanged since the last snapshot; nothing stored." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi

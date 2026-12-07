@@ -854,6 +854,10 @@ class Harvest:
             if q not in unfinished:                      # only complete counts are stored
                 self.pageviews[q] = pv
                 self.pageview_windows[q] = list(self.pageview_window)
+        for q in qids:                                   # no Wikipedia article at all: measured, zero
+            if q not in arts:
+                self.pageviews[q] = {}
+                self.pageview_windows[q] = list(self.pageview_window)
         if unfinished:
             log(f"  ran out of time: page views for {len(unfinished)} items left for the next run")
         log(f"  page views for {len(arts)} items, {len(jobs)} articles, {self.pageview_window[0]}..{self.pageview_window[1]}")
