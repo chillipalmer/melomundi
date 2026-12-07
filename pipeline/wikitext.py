@@ -104,6 +104,7 @@ def links(value: str) -> list[str]:
 def plain(value: str) -> str:
     """Markup removed: refs, comments, templates, links -> their text, bold/italic, tags."""
     v = value or ""
+    v = strip_files(v)
     v = re.sub(r"<!--.*?-->", "", v, flags=re.S)
     v = re.sub(r"<ref[^>]*/>", "", v)
     v = re.sub(r"<ref[^>]*>.*?</ref>", "", v, flags=re.S)
@@ -119,6 +120,31 @@ def plain(value: str) -> str:
     v = v.replace("'''", "").replace("''", "")
     v = re.sub(r"\s+", " ", v).strip(" ,;")
     return v
+
+
+def strip_files(v: str) -> str:
+    """Remove [[File:…]] / [[Imagem:…]] links, whose captions can contain links of their own."""
+    out, i = [], 0
+    rx = re.compile(r"\[\[\s*(File|Image|Imagem|Ficheiro|Arquivo|Archivo)\s*:", re.I)
+    while True:
+        m = rx.search(v, i)
+        if not m:
+            out.append(v[i:])
+            return "".join(out)
+        out.append(v[i:m.start()])
+        depth, j = 0, m.start()
+        while j < len(v):
+            if v.startswith("[[", j):
+                depth += 1
+                j += 2
+            elif v.startswith("]]", j):
+                depth -= 1
+                j += 2
+                if depth == 0:
+                    break
+            else:
+                j += 1
+        i = j
 
 
 def lead(text: str, limit=4000) -> str:
