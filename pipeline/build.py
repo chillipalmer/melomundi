@@ -80,6 +80,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
+        m.mm_genres.update(getattr(h, "mm_genres", {}))
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -632,6 +633,7 @@ class Builder:
         self._organisations(h, cur)
         self._harvest_facts(h)
         self._curated(cur)
+        self._genres(h, cur)
         self._organisation_claims(h, cur)
         self._wikipedia(h)
         self._dispute()
@@ -700,6 +702,27 @@ class Builder:
         pid = key if key.startswith(("mb:", "wd:", "mm:")) else "wd:" + key
         pid = self.mb_area_to_wd.get(pid, pid)
         return pid if pid in self.places else None
+
+    def _genres(self, h, cur):
+        """Where and when each Melomundi genre began: Wikidata's location of formation and country of
+        origin (dated by the genre's inception), plus the places curated in genres.toml."""
+        for key, e in sorted(h.mm_genres.items()):
+            if key not in cur.genres or not e.get("qid"):
+                continue
+            date = edtf.from_wikidata(*e["inception"]) if e.get("inception") else None
+            src = self.wd_source(e["qid"])
+            for prop in ("P740", "P495"):
+                for v in (e.get("places") or {}).get(prop, []):
+                    if "wd:" + v in self.places:
+                        self.add_fact("genre", "mm:" + key, "originated", "wd:" + v, date, "harvest", src,
+                                      locator=prop)
+        for key, g in sorted(cur.genres.items()):
+            for f in g.get("fact", []):
+                for i, ref in enumerate(f.get("sources") or []):
+                    fact = self.add_fact("genre", "mm:" + key, f["role"], f["place"], f.get("date"), "curated",
+                                         self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
+                                         note=f.get("note") if i == 0 else None)
+                    fact["curated_accepted"] = True
 
     def _curated_source(self, ref):
         if ref.get("url"):
@@ -907,8 +930,10 @@ class Builder:
         """Melomundi genres, and seed musicians with their genres."""
         db, h, cur = self.db, self.h, self.cur
         for key, g in sorted(cur.genres.items()):
-            db.execute("INSERT INTO genre(id, name, scheme, region, origin) VALUES (?,?,?,?,?)",
-                       ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin")))
+            m = h.mm_genres.get(key) or {}
+            db.execute("INSERT INTO genre(id, name, scheme, region, origin, wikidata, match_status) VALUES (?,?,?,?,?,?,?)",
+                       ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin"),
+                        m.get("qid"), m.get("status", "pending")))
         src = self.source("src:melomundi-genres", "manual", "Melomundi genre list (curation/genres.toml, seed_musicians.csv)")
         psrc = self.source("src:melomundi-pilot", "manual",
                            "Melomundi genre from a pilot genre (artist found through its Wikidata genre)")
@@ -1199,6 +1224,20 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
                 L += ["", f"{title} (top 20 by linked artists):", "",
                       "| name | map point | precision | founded | artists |", "|---|---|---|---|---:|"]
                 L += ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
+    gm = q("SELECT match_status, COUNT(*) FROM genre WHERE scheme = 'melomundi' GROUP BY 1 ORDER BY 2 DESC")
+    if gm:
+        n = sum(c for _, c in gm)
+        by_prec = q("""SELECT best, COUNT(*) FROM (SELECT genre_id, MIN(CASE precision WHEN 'site' THEN 1
+                         WHEN 'neighbourhood' THEN 2 WHEN 'locality' THEN 3 WHEN 'region' THEN 4 WHEN 'country' THEN 5
+                         ELSE 6 END) AS best FROM genre_map WHERE role = 'originated' GROUP BY genre_id) GROUP BY best""")
+        names = {1: "site", 2: "neighbourhood", 3: "town/city", 4: "region", 5: "country", 6: "unknown"}
+        placed = sum(c for _, c in by_prec)
+        L += ["\n## Where genres were born\n",
+              f"{n} Melomundi genres; matched to Wikidata: " + ", ".join(f"{s} {c}" for s, c in gm) + ". "
+              f"{placed} have a place of origin; finest level: "
+              + ", ".join(f"{names[b_]} {c}" for b_, c in sorted(by_prec)) + ". "
+              "Curated places go in `curation/genres.toml` ([[<genre>.fact]], role originated or scene). "
+              "Map layer: `genres.geojson`.\n"]
     seed = q("SELECT status, COUNT(*) FROM seed_musician GROUP BY 1 ORDER BY 2 DESC")
     if seed:
         n_art = q("SELECT COUNT(DISTINCT artist_id) FROM seed_musician WHERE artist_id IS NOT NULL")[0][0]
@@ -1351,6 +1390,16 @@ def write_extras(db, out):
                                     "date": d, "status": st}})
     with open(os.path.join(out, "organisations.geojson"), "w", encoding="utf-8") as fh:
         json.dump({"type": "FeatureCollection", "features": orgs}, fh, ensure_ascii=False)
+    genres = []
+    for r in db.execute("""SELECT genre_id, genre, role, place_id, place_name, precision, lat, lon, radius_m,
+                                  date_edtf, status, origin FROM genre_map WHERE lat IS NOT NULL
+                           ORDER BY genre_id, role, place_id"""):
+        genres.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [r[7], r[6]]},
+                       "properties": {"genre_id": r[0], "genre": r[1], "role": r[2], "place_id": r[3],
+                                      "place": r[4], "precision": r[5], "radius_m": r[8], "date": r[9],
+                                      "status": r[10], "origin": r[11]}})
+    with open(os.path.join(out, "genres.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": genres}, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "located_facts.geojson"), "w", encoding="utf-8") as fh:
         json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False)
 

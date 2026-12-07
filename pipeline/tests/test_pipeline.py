@@ -88,6 +88,8 @@ class FakeNet(harvest.Net):
 
     def wd_entities(self, name, lang="en", limit=10):
         FakeNet.searched.append(name)
+        if name in ("Choro", "Choro music"):
+            return [{"id": "Q900", "label": "choro"}, {"id": "Q901", "label": "Pixinguinha (film)"}]
         if lang != "en":
             return SEED_HITS_OTHER.get((name, lang), [])
         return SEED_HITS.get(name, [])
@@ -141,6 +143,14 @@ class FakeNet(harvest.Net):
         # ---- seed musicians and page views
         if "schema:isPartOf <https://en.wikipedia.org/>" in q and "d\\u00e9 Spelling" in q:
             return [{"t": lit("Amédé Spelling", "en"), "c": u("Q170")}]
+        if "?sl ?genre WHERE" in q:        # Melomundi genre candidates: Q900 is a music genre
+            return [{"c": u(k), "l": lit(l, "en"), "sl": lit(n), "genre": lit(str(gen).lower())}
+                    for k, l, n, gen in (("Q900", "choro", 40, True), ("Q901", "Pixinguinha (film)", 2, False))
+                    if asked(q, k)]
+        if "SELECT ?g ?prop ?v" in q:      # where it began
+            return [{"g": u("Q900"), "prop": lit("P740"), "v": u("Q201")}] if asked(q, "Q900") else []
+        if "SELECT ?g ?t ?prec" in q:      # when
+            return [{"g": u("Q900"), "t": lit("1870-01-01T00:00:00Z"), "prec": lit(9)}] if asked(q, "Q900") else []
         if "wdt:P424 ?code" in q:          # language codes: Q202 (the fixtures' Brazil) speaks Portuguese
             return [{"x": u("Q202"), "code": lit("pt")}] if asked(q, "Q202") else []
         if "BIND(2 AS ?t)" in q:          # exact label/alias lookup: no extra matches in these fixtures
@@ -399,6 +409,11 @@ def curation_fixture(base):
         [samba]
         name = "Samba"
         region = "Brazil"
+        [[samba.fact]]
+        role = "originated"
+        place = "wd:Q200"
+        date = "1910/1920"
+        sources = [{ url = "https://example.org/samba-history" }]
         [fado]
         name = "Fado"
         region = "Europe"
@@ -499,7 +514,8 @@ class UnitTests(unittest.TestCase):
 class EndToEnd(unittest.TestCase):
     def run_pipeline(self, d, cdir):
         harvest.OUT = d
-        for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"]):
+        for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"],
+                     ["@genres"]):
             harvest.run(FakeNet(), keys, curation_dir=cdir)
         return build.main(harvest_dir=d, out=d, curation_dir=cdir)
 
@@ -700,6 +716,15 @@ class EndToEnd(unittest.TestCase):
                 self.assertEqual(sorted(q(f"SELECT * FROM {table}"), key=repr),
                                  sorted(db3.execute(f"SELECT * FROM {table}").fetchall(), key=repr), table)
 
+            # where genres were born: matched to Wikidata (Q900), harvested origin, and a curated place
+            self.assertEqual(q("SELECT wikidata, match_status FROM genre WHERE id='mm:choro'"), [("Q900", "ok")])
+            self.assertEqual(q("SELECT match_status FROM genre WHERE id='mm:fado'"), [("unresolved",)])
+            self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:choro'"),
+                             [("originated", "wd:Q201", "1870", "harvest")])
+            self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:samba'"),
+                             [("originated", "wd:Q200", "1910/1920", "curated")])
+            with open(os.path.join(d, "genres.geojson"), encoding="utf-8") as fh:
+                self.assertEqual(len(json.load(fh)["features"]), 2)
             # a pilot-genre artist gets the Melomundi genre too
             self.assertIn(("mm:choro", "src:melomundi-pilot"),
                           q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))

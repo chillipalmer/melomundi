@@ -73,9 +73,12 @@ jobs:
             # Code changes never re-download: refreshes are monthly or requested (Run workflow → mode
             # refresh; genres "@seed:rematch" re-matches the seed list only). Additions to the seed list
             # are looked up straight away, since they have nothing stored yet.
-            if [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
-                 | grep -qE '^curation/seed_musicians\.csv$'; then
-              MODE=refresh; SCOPE=seed-new; WHY="seed musician list changed (only names not harvested yet)"
+            CHANGED="$( [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" )"
+            if echo "$CHANGED" | grep -qE '^curation/seed_musicians\.csv$'; then
+              MODE=refresh; SCOPE=lists; NEWNAMES=1; WHY="seed musician list changed (only names not harvested yet)"
+            fi
+            if echo "$CHANGED" | grep -qE '^curation/genres\.toml$'; then
+              MODE=refresh; SCOPE=lists; GENRES=1; WHY="${WHY:+$WHY; }genres.toml changed (genres re-matched)"
             fi
           fi
           # unfinished seed work in the stored snapshot: a shard that was never stored
@@ -91,12 +94,16 @@ jobs:
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
           echo "scope=${SCOPE:-all}" >> "$GITHUB_OUTPUT"
           echo "missing=$MISSING" >> "$GITHUB_OUTPUT"
+          echo "newnames=${NEWNAMES:-}" >> "$GITHUB_OUTPUT"
+          echo "genres=${GENRES:-}" >> "$GITHUB_OUTPUT"
           echo "### Mode: $MODE ($WHY)" >> "$GITHUB_STEP_SUMMARY"
       - id: targets
         env:
           MODE: ${{ steps.mode.outputs.mode }}
           SCOPE: ${{ steps.mode.outputs.scope }}
           MISSING: ${{ steps.mode.outputs.missing }}
+          NEWNAMES: ${{ steps.mode.outputs.newnames }}
+          GENRES: ${{ steps.mode.outputs.genres }}
           SEL: ${{ github.event.inputs.genres }}
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
@@ -107,12 +114,13 @@ jobs:
               targets = ["@curation"]
           elif os.environ.get("SCOPE") == "seed-rematch":
               targets = [t + ":rematch" for t in seed] + ["@curation"]
-          elif os.environ.get("SCOPE") == "seed-new":
-              targets = ["@seed:new", "@curation"]
+          elif os.environ.get("SCOPE") == "lists":
+              targets = (["@seed:new"] if os.environ.get("NEWNAMES") else []) + \
+                        (["@genres"] if os.environ.get("GENRES") else []) + ["@curation"]
           elif os.environ.get("SCOPE") == "seed-missing":
               targets = os.environ["MISSING"].split() + ["@curation"]
           else:
-              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
+              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations", "@genres"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
               if "@seed:rematch" in sel:
                   print("targets=" + json.dumps([t + ":rematch" for t in seed] + ["@curation"]))
@@ -255,7 +263,7 @@ jobs:
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
           done
-          for f in seed_review.csv; do                         # only when the seed list is in the build
+          for f in seed_review.csv genres.geojson; do          # only when present in the build
             if [ -f "output/$f" ]; then cp "output/$f" /tmp/res/; fi
           done
           cp -r output/candidates /tmp/res/

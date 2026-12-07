@@ -119,7 +119,9 @@ CREATE TABLE genre (
     name    TEXT NOT NULL,
     scheme  TEXT NOT NULL DEFAULT 'wikidata' CHECK (scheme IN ('melomundi','wikidata')),
     region  TEXT,
-    origin  TEXT
+    origin  TEXT,
+    wikidata TEXT,          -- melomundi genres: the Wikidata item it was matched to
+    match_status TEXT       -- confirmed (pinned in genres.toml), ok, inexact, unresolved
 );
 CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE language   (id TEXT PRIMARY KEY, name TEXT NOT NULL);
@@ -298,11 +300,12 @@ CREATE TABLE credit (
 -- unrelated birthplaces) are marked 'disputed' automatically at build time.
 CREATE TABLE fact (
     id             TEXT PRIMARY KEY,
-    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','organisation','work','recording')),
+    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','organisation','work','recording','genre')),
     subject_id     TEXT NOT NULL,
     role           TEXT NOT NULL CHECK (role IN
                      ('born','died','formed','dissolved','origin','lived','active','based',
-                      'studied','performed','recorded','composed','citizenship')),
+                      'studied','performed','recorded','composed','citizenship',
+                      'originated','scene')),      -- the last two: genres (where born; later key places)
     place_id       TEXT REFERENCES place(id),      -- NULL = date known, place not
     date_edtf      TEXT,                           -- point or interval
     date_earliest  TEXT,
@@ -429,3 +432,11 @@ SELECT af.*, a.display_name AS artist_name, o.name AS organisation_name, o.type 
   LEFT JOIN artist_anchor aa ON aa.artist_id = af.artist_id
   LEFT JOIN organisation_anchor oa ON oa.organisation_id = af.organisation_id
  WHERE af.status IN ('accepted','disputed');
+
+-- Where each Melomundi genre was born, and its later key places, on the map.
+CREATE VIEW genre_map AS
+SELECT g.id AS genre_id, g.name AS genre, m.role, m.date_edtf, m.date_earliest, m.date_latest,
+       m.status, m.origin, m.place_id, m.place_name, m.precision, m.lat, m.lon, m.radius_m
+  FROM fact_map m
+  JOIN genre g ON g.id = m.subject_id
+ WHERE m.subject_kind = 'genre';

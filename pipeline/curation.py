@@ -46,6 +46,7 @@ CONNECTION_TYPES = {
 }
 ORG_TYPES = {"samba_school", "gharana", "academy", "radio_station", "record_label", "orchestra", "club", "other"}
 ORG_ROLES = {"formed", "dissolved", "based"}
+GENRE_ROLES = {"originated", "scene"}     # where a genre was born; later places central to it
 AFFILIATION_ROLES = {"member", "founder", "director", "president", "composer", "puxador", "mestre_de_bateria",
                      "passista", "belongs_to", "studied_at", "taught_at", "employee", "performer", "signed_to",
                      "associated", "other"}
@@ -80,6 +81,10 @@ class Curation:
             for af in a.get("affiliation", []) + a.get("reject_affiliation", []):
                 if wd(af.get("organisation")):
                     orgs.add(af["organisation"][3:])
+        for g in self.genres.values():
+            for f in g.get("fact", []):
+                if wd(f.get("place")):
+                    places.add(f["place"][3:])
         for pid, p in self.places.items():
             if wd(pid):
                 places.add(pid[3:])
@@ -168,8 +173,22 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             if not isinstance(g, dict) or not g.get("name"):
                 err(gpath, f"genre '{key}' needs a name")
                 continue
+            q = g.get("wikidata")
+            if q is not None and not (isinstance(q, str) and re.fullmatch(r"Q\d+", q)):
+                err(gpath, f"genre '{key}': wikidata must be a Q-id like Q9734 (or left out)")
+                q = None
+            for i, f in enumerate(g.get("fact", [])):
+                w = f"genre '{key}' fact {i + 1} ({f.get('role', '?')})"
+                if f.get("role") not in GENRE_ROLES:
+                    err(gpath, f"{w}: role must be one of {sorted(GENRE_ROLES)}")
+                if not f.get("place"):
+                    err(gpath, f"{w}: needs a place")
+                else:
+                    check_id(gpath, w, f["place"])
+                check_date(gpath, w, f.get("date"))
+                check_sources(gpath, w, f.get("sources"))
             c.genres[key] = {"name": g["name"], "region": g.get("region"), "origin": g.get("origin"),
-                             "wikidata": g.get("wikidata")}
+                             "wikidata": q, "fact": g.get("fact", [])}
     spath = os.path.join(cdir, "seed_musicians.csv")
     if os.path.exists(spath):
         c.files += 1
