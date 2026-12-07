@@ -440,3 +440,17 @@ SELECT g.id AS genre_id, g.name AS genre, m.role, m.date_edtf, m.date_earliest, 
   FROM fact_map m
   JOIN genre g ON g.id = m.subject_id
  WHERE m.subject_kind = 'genre';
+
+-- Each artist's places in order, for migration routes: birth/formation first, death/dissolution
+-- last, the rest by date. Undated middle stops have no position in the sequence (seq IS NULL).
+CREATE VIEW artist_route AS
+SELECT m.subject_id AS artist_id, m.role, m.place_id, m.place_name, m.precision, m.lat, m.lon,
+       m.date_edtf, m.date_earliest, m.date_latest, m.status, m.origin,
+       CASE WHEN m.role IN ('born','formed') THEN 0 WHEN m.role IN ('died','dissolved') THEN 2 ELSE 1 END AS phase,
+       CASE WHEN m.role IN ('born','formed','died','dissolved') OR m.date_earliest IS NOT NULL
+            THEN ROW_NUMBER() OVER (PARTITION BY m.subject_id
+                   ORDER BY CASE WHEN m.role IN ('born','formed') THEN 0 WHEN m.role IN ('died','dissolved') THEN 2 ELSE 1 END,
+                            m.date_earliest IS NULL, m.date_earliest, m.place_id) END AS seq
+  FROM fact_map m
+ WHERE m.subject_kind = 'artist' AND m.lat IS NOT NULL
+   AND m.role IN ('born','formed','lived','active','based','studied','died','dissolved');

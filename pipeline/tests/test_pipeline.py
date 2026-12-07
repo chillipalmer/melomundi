@@ -725,6 +725,15 @@ class EndToEnd(unittest.TestCase):
                              [("originated", "wd:Q200", "1910/1920", "curated")])
             with open(os.path.join(d, "genres.geojson"), encoding="utf-8") as fh:
                 self.assertEqual(len(json.load(fh)["features"]), 2)
+            # migration route: birthplace first, then dated residences
+            with open(os.path.join(d, "routes.geojson"), encoding="utf-8") as fh:
+                routes = {f["properties"]["artist_id"]: f for f in json.load(fh)["features"]}
+            stops = routes["wd:Q100"]["properties"]["stops"]
+            self.assertEqual((stops[0]["role"], stops[0]["place_id"]), ("born", "wd:Q200"))
+            self.assertIn("wd:Q201", [s["place_id"] for s in stops])
+            dated = [s["date"][:4] for s in stops[1:] if s["role"] not in ("died", "dissolved")]
+            self.assertEqual(dated, sorted(dated))                       # residences in date order
+            self.assertEqual(q("SELECT seq FROM artist_route WHERE artist_id='wd:Q100' AND role='born'"), [(1,)])
             # a pilot-genre artist gets the Melomundi genre too
             self.assertIn(("mm:choro", "src:melomundi-pilot"),
                           q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))

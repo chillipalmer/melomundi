@@ -1224,6 +1224,15 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
                 L += ["", f"{title} (top 20 by linked artists):", "",
                       "| name | map point | precision | founded | artists |", "|---|---|---|---|---:|"]
                 L += ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
+    rt = q("""SELECT n, COUNT(*) FROM (SELECT artist_id, COUNT(DISTINCT place_id) AS n FROM artist_route
+              WHERE seq IS NOT NULL GROUP BY artist_id) GROUP BY CASE WHEN n >= 4 THEN 4 ELSE n END ORDER BY n""")
+    if rt:
+        und = q("SELECT COUNT(DISTINCT artist_id) FROM artist_route WHERE seq IS NULL")[0][0]
+        L += ["\n## Migration routes\n",
+              "Artists by number of places in their dated route (birth, dated residences/work/studies, death): "
+              + ", ".join(f"{'4+' if n >= 4 else n} places {c}" for n, c in rt)
+              + f". {und} artists also have places without a date, which can't be put in order. "
+              "Map layer: `routes.geojson`.\n"]
     gm = q("SELECT match_status, COUNT(*) FROM genre WHERE scheme = 'melomundi' GROUP BY 1 ORDER BY 2 DESC")
     if gm:
         n = sum(c for _, c in gm)
@@ -1398,6 +1407,29 @@ def write_extras(db, out):
                        "properties": {"genre_id": r[0], "genre": r[1], "role": r[2], "place_id": r[3],
                                       "place": r[4], "precision": r[5], "radius_m": r[8], "date": r[9],
                                       "status": r[10], "origin": r[11]}})
+    routes, stops = [], defaultdict(list)
+    for r in db.execute("""SELECT r.artist_id, a.display_name, r.role, r.place_id, r.place_name, r.lat, r.lon,
+                                  r.date_edtf, r.seq, r.status, r.origin
+                           FROM artist_route r JOIN artist a ON a.id = r.artist_id
+                           ORDER BY r.artist_id, r.seq IS NULL, r.seq, r.place_id"""):
+        stops[(r[0], r[1])].append(r[2:])
+    for (aid, name), ss in sorted(stops.items()):
+        ordered = [s for s in ss if s[6] is not None]
+        path = []
+        for s in ordered:                         # consecutive stops in the same place are one point
+            if not path or path[-1][1] != s[1]:
+                path.append(s)
+        if len({s[1] for s in path}) < 2:
+            continue
+        routes.append({"type": "Feature",
+                       "geometry": {"type": "LineString", "coordinates": [[s[4], s[3]] for s in path]},
+                       "properties": {"artist_id": aid, "artist": name,
+                                      "stops": [{"role": s[0], "place_id": s[1], "place": s[2], "date": s[5],
+                                                 "status": s[7], "origin": s[8]} for s in path],
+                                      "undated": [{"role": s[0], "place_id": s[1], "place": s[2]}
+                                                  for s in ss if s[6] is None]}})
+    with open(os.path.join(out, "routes.geojson"), "w", encoding="utf-8") as fh:
+        json.dump({"type": "FeatureCollection", "features": routes}, fh, ensure_ascii=False)
     with open(os.path.join(out, "genres.geojson"), "w", encoding="utf-8") as fh:
         json.dump({"type": "FeatureCollection", "features": genres}, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "located_facts.geojson"), "w", encoding="utf-8") as fh:
