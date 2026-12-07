@@ -831,19 +831,31 @@ class Harvest:
         jobs = [(q, project, title) for q in sorted(arts) for project, title in sorted(set(arts[q]))]
         a, b = start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
 
+        deadline = float(os.environ.get("HARVEST_DEADLINE", "0")) or None    # epoch seconds
+
         def one(job):
             q, project, title = job
+            if deadline and time.time() > deadline:
+                return job, None                         # out of time: left for the next run
             try:
                 return job, self.net.pageviews(project, title, a, b)
             except Exception as e:
                 return job, e
+        got, unfinished = defaultdict(dict), set()
         with ThreadPoolExecutor(8) as pool:
             for (q, project, title), v in pool.map(one, jobs):
-                if isinstance(v, Exception):
+                if v is None:
+                    unfinished.add(q)
+                elif isinstance(v, Exception):
                     self.errors.append(f"pageviews {project}/{title}: {v}")
                 else:
-                    self.pageviews.setdefault(q, {})[project] = [title, v]
-                    self.pageview_windows[q] = list(self.pageview_window)
+                    got[q][project] = [title, v]
+        for q, pv in got.items():
+            if q not in unfinished:                      # only complete counts are stored
+                self.pageviews[q] = pv
+                self.pageview_windows[q] = list(self.pageview_window)
+        if unfinished:
+            log(f"  ran out of time: page views for {len(unfinished)} items left for the next run")
         log(f"  page views for {len(arts)} items, {len(jobs)} articles, {self.pageview_window[0]}..{self.pageview_window[1]}")
 
     def _location_candidates(self, e, title_town=None):
@@ -1309,10 +1321,11 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
             # Only names not in the stored seed snapshots (or whose confirmed id changed). The result
             # accumulates in harvest_seed_added until the next full refresh re-measures everything.
             prev_dir = os.environ.get("PREVIOUS_HARVEST", "")
-            known, added = {}, None
+            known, added, measured = {}, None, set()
             for f in sorted(glob.glob(os.path.join(prev_dir, "harvest_seed_*.json.gz"))) if prev_dir else []:
                 p = load_snapshot(f)
                 known.update({nm: e.get("qid") for nm, e in p.seed.items()})
+                measured |= set(p.pageviews)
                 if os.path.basename(f) == "harvest_seed_added.json.gz":
                     added = p
             if added is not None:
@@ -1320,15 +1333,19 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                 h = added
             rows = [r for r in cur.seed if r["name"] not in known
                     or (r.get("wikidata") and r["wikidata"][3:] != known[r["name"]])]
-            log(f"  {len(rows)} seed names not harvested yet")
+            # also artists whose page views an earlier run didn't finish
+            unmeasured = {e for e in known.values() if e} - measured
+            log(f"  {len(rows)} seed names not harvested yet; {len(unmeasured)} artists without page views")
             tag = "seed_added"
         else:
             k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
             rows = [r for i, r in enumerate(cur.seed) if i % n == k]
             tag = f"seed_{k}_of_{n}"
+            unmeasured = set()
         new_names = {r["name"] for r in rows}
         stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else []) + [
-            ("Page views", lambda: h.fame([e["qid"] for nm, e in h.seed.items() if e.get("qid") and nm in new_names]))]
+            ("Page views", lambda: h.fame(sorted(unmeasured - set(h.pageviews) | {
+                e["qid"] for nm, e in h.seed.items() if e.get("qid") and nm in new_names})))]
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)

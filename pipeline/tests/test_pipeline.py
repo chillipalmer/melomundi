@@ -507,6 +507,13 @@ class EndToEnd(unittest.TestCase):
                 FakeNet.searched = []
                 harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)      # nothing new: nothing looked up
                 self.assertEqual(FakeNet.searched, [])
+                # page views cut short by the time budget are completed by the next run
+                os.environ["HARVEST_DEADLINE"] = "1"
+                harvest.run(FakeNet(), ["@seed:0/2"], curation_dir=cdir)
+                self.assertNotIn("Q100", harvest.load_snapshot(os.path.join(d, "harvest_seed_0_of_2.json.gz")).pageviews)
+                del os.environ["HARVEST_DEADLINE"]
+                h = harvest.run(FakeNet(), ["@seed:new"], curation_dir=cdir)
+                self.assertEqual(sum(v for _, v in h.pageviews["Q100"].values()), 8000)
             finally:
                 del os.environ["PREVIOUS_HARVEST"]
             db = build.main(harvest_dir=d, out=d, curation_dir=cdir)

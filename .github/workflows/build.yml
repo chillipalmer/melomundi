@@ -127,7 +127,11 @@ jobs:
         env:
           PILOT_GENRES: ${{ matrix.target }}
           MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
-        run: python pipeline/harvest.py
+        run: |
+          # stop fetching page views after 100 minutes so the job saves before its 120-minute limit;
+          # the unfinished ones are completed by the next @seed:new run
+          export HARVEST_DEADLINE=$(( $(date +%s) + 100 * 60 ))
+          python pipeline/harvest.py
       - id: art                                   # artifact names can't contain ':' or '/'
         env:
           T: ${{ matrix.target }}
