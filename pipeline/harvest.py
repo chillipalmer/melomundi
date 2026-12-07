@@ -26,6 +26,7 @@ import urllib.parse
 import urllib.request
 
 import edtf
+import wikitext
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
@@ -64,8 +65,8 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5}
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
         last_err = None
@@ -124,6 +125,11 @@ class Net:
         res = self._get_json("wd", url, headers={"Accept": "application/json"}) or {}
         return [x["title"] for x in res.get("query", {}).get("search", []) if re.fullmatch(r"Q\d+", x["title"])]
 
+    def wiki(self, lang: str, **params) -> dict:
+        params.update(format="json", formatversion=2)
+        url = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)
+        return self._get_json("wiki", url, headers={"Accept": "application/json"}) or {}
+
     def mb(self, path: str, **params) -> dict | None:
         params["fmt"] = "json"
         return self._get_json("mb", MBWS + path + "?" + urllib.parse.urlencode(params),
@@ -170,6 +176,7 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"city district|urban district|district of (a|the) city|subdistrict|colonia|"
      r"frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"
      r"chome|administrative region of rio de janeiro|planning area)\b", "neighbourhood"),
+    (r"\badministrative region of the federal district\b", "locality"),   # Brasília's satellite cities
     (r"\b(metropolitan city|metropolitan area|metropolitan region|prefecture-level city|"
      r"sub-provincial city|urban agglomeration|conurbation)\b", "region"),
     (r"\b(county seat|capital|big city|city|town|village|municipality|commune|comune|"
@@ -304,6 +311,8 @@ class Harvest:
         self.errors = []
         self.extra_places = set()        # Wikidata places referenced by curation files
         self.orgs = {}                   # qid -> organisation dict
+        self.wiki = {}                   # qid -> Wikipedia article: title, revid, infobox params, lead…
+        self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -566,6 +575,104 @@ class Harvest:
         o = self.orgs[val(r, "o")]
         if o["lat"] is None:
             o["lat"], o["lon"] = float(val(r, "lat")), float(val(r, "lon"))
+
+    # ---------------------------------------------------------------- Wikipedia
+    ORG_KEYS = re.compile(r"^escola-(madrinha|m[ãa]e)$")
+    LOCATION_KEYS = re.compile(r"bairro|sede|quadra|local|cidade|munic|endere|estado|zona|comunidade|"
+                               r"origem|origin|morro|regi|pa[ií]s|country|city|town|location|headquarters")
+
+    def wikipedia(self, qids, lang, prefixes=("Info/", "Info ", "Infobox"), keep_lead=False,
+                  city_category=None, title_town=None):
+        """Wikipedia article for each item: revision, infobox parameters, categories,
+        optionally the lead; then resolve the places the infobox links to (or names)."""
+        titles = {}
+        for batch in chunks(sorted(qids)):
+            self._run(f"""SELECT ?o ?t WHERE {{ {values_clause('o', batch)}
+                ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
+                      lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
+        log(f"  {len(titles)} of {len(qids)} have a {lang}.wikipedia article")
+        for batch in chunks(sorted(titles), 50):
+            pages, cont = {}, {}
+            while True:
+                try:
+                    res = self.net.wiki(lang, action="query", prop="revisions|categories", rvprop="ids|content",
+                                        rvslots="main", clshow="!hidden", cllimit="max", redirects=1,
+                                        titles="|".join(batch), **cont)
+                except Exception as e:
+                    self.errors.append(f"{lang}.wikipedia: {e}")
+                    break
+                back = _title_map(res, batch)
+                for p in res.get("query", {}).get("pages", []):
+                    asked = back.get(p.get("title")) or [p.get("title")]
+                    q = next((titles[a] for a in asked if a in titles), None)
+                    if not q:
+                        continue
+                    e = pages.setdefault(q, {"lang": lang, "title": p["title"], "categories": []})
+                    if p.get("revisions"):
+                        rev = p["revisions"][0]
+                        e["revid"] = rev["revid"]
+                        e["text"] = rev["slots"]["main"]["content"]
+                    e["categories"] += [c["title"].split(":", 1)[-1] for c in p.get("categories", [])]
+                if "continue" not in res:
+                    break
+                cont = {k: v for k, v in res["continue"].items()}
+            for q, e in pages.items():
+                text = e.pop("text", "")
+                box = wikitext.infobox(text, prefixes) if text else None
+                e["template"], e["params"] = (box[0], box[1]) if box else (None, {})
+                if keep_lead:
+                    e["lead"] = wikitext.lead(text)
+                e["cities"] = sorted({re.sub(r"^cidade (?:de|do|da) ", "", m.group(1)) for c in e["categories"]
+                                      for m in [re.match(city_category, c) if city_category else None] if m})
+                e["candidates"] = self._location_candidates(e, title_town)
+                self.wiki[q] = e
+        # resolve candidate titles to Wikidata items
+        wanted = sorted({t for e in self.wiki.values() if e["lang"] == lang
+                         for ts in e["candidates"].values() for t in ts} - {k.split(":", 1)[1] for k in self.wiki_titles})
+        for batch in chunks(wanted, 50):
+            try:
+                res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
+                                    redirects=1, titles="|".join(batch))
+            except Exception as e:
+                self.errors.append(f"{lang}.wikipedia links: {e}")
+                continue
+            back = _title_map(res, batch)
+            for p in res.get("query", {}).get("pages", []):
+                item = (p.get("pageprops") or {}).get("wikibase_item")
+                if item and "disambiguation" not in (p.get("pageprops") or {}):
+                    for a in back.get(p["title"]) or [p["title"]]:
+                        self.wiki_titles[f"{lang}:{a}"] = item
+        resolved = {self.wiki_titles[f"{lang}:{t}"] for e in self.wiki.values() if e["lang"] == lang
+                    for k, ts in e["candidates"].items() if not self.ORG_KEYS.match(k)
+                    for t in ts if f"{lang}:{t}" in self.wiki_titles}
+        self.extra_places |= resolved
+        with_box = sum(1 for e in self.wiki.values() if e["lang"] == lang and e["params"])
+        log(f"  {with_box} with an infobox; {len(resolved)} linked places resolved")
+
+    def _location_candidates(self, e, title_town=None):
+        """Titles that may name the places in location-like infobox fields: links first;
+        for plain text, 'Name (City)' for the article's city categories, then 'Name'."""
+        out = {}
+        for k, v in e["params"].items():
+            if self.ORG_KEYS.match(k):
+                ts = wikitext.links(v)
+                if ts:
+                    out[k] = ts
+                continue
+            if not self.LOCATION_KEYS.search(k):
+                continue
+            ts = wikitext.links(v)
+            if not ts:
+                name = wikitext.plain(v).split(",")[0].strip()
+                if name and len(name) < 60:
+                    ts = [f"{name} ({c})" for c in e["cities"]] + [name]
+            if ts:
+                out[k] = ts
+        if title_town:
+            m = re.match(title_town, e["title"])
+            if m:
+                out["_title_town"] = [m.group(1).strip()]
+        return out
 
     def artist_details(self, qids=None):
         qids = list(self.artists) if qids is None else list(qids)
@@ -879,6 +986,25 @@ def _f(x):
 
 
 # =====================================================================  stage entry point
+def _title_map(res, asked):
+    """Final page title -> list of the titles we asked for that lead to it (through
+    normalisation and redirects; several asked titles can redirect to one page)."""
+    q = res.get("query", {})
+    step = {}
+    for n in q.get("normalized", []):
+        step[n["from"]] = n["to"]
+    for r in q.get("redirects", []):
+        step[r["from"]] = r["to"]
+    out = defaultdict(list)
+    for t in asked:
+        final, seen = t, set()
+        while final in step and final not in seen:
+            seen.add(final)
+            final = step[final]
+        out[final].append(t)
+    return out
+
+
 # Harvests are saved as deterministic gzip JSON ("snapshots"): readable, independent of
 # Python versions and of this code's classes, and identical bytes for identical data,
 # so stored snapshots only change when Wikidata does.
@@ -981,7 +1107,13 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         tag = "organisations"
         stages = [("Discover organisations", lambda: h.discover_organisations(ocfg)),
                   ("Connected artists", h.connected_artists),
-                  ("Organisations", h.organisations)] + tail
+                  ("Organisations", h.organisations),
+                  ("Wikipedia: escolas de samba (pt)", lambda: h.wikipedia(
+                      [q for q, o in h.orgs.items() if o["type"] == "samba_school"], "pt",
+                      city_category=r"Escolas de samba (?:de|do|da|dos|das) (.+)$")),
+                  ("Wikipedia: gharanas (en)", lambda: h.wikipedia(
+                      [q for q, o in h.orgs.items() if o["type"] == "gharana"], "en",
+                      keep_lead=True, title_town=r"^(.+?)\s+gharana$"))] + tail
     else:
         tag = "_".join(g["key"] for g in cfg) if len(cfg) <= 3 else "all"
         stages = [("Resolving genres", h.resolve_genres),

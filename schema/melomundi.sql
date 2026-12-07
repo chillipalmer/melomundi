@@ -30,7 +30,7 @@ PRAGMA foreign_keys = ON;
 CREATE TABLE source (
     id            TEXT PRIMARY KEY,
     kind          TEXT NOT NULL CHECK (kind IN
-                    ('wikidata','musicbrainz','discogs','manual','publication',
+                    ('wikidata','wikipedia','musicbrainz','discogs','manual','publication',
                      'archive','interview','liner_notes','web','recording')),
     citation      TEXT NOT NULL,
     retrieved_at  TEXT,
@@ -231,10 +231,11 @@ CREATE TABLE affiliation_source (
 );
 
 -- Organisation -> organisation: part_of (a branch, a sub-gharana, a label imprint),
--- successor_of (an escola formed from an older bloco or rancho), split_from.
+-- successor_of (an escola formed from an older bloco or rancho), split_from,
+-- godchild_of (an escola and its escola-madrinha), offshoot_of (its escola-mãe).
 CREATE TABLE organisation_link (
     id             TEXT PRIMARY KEY,
-    type           TEXT NOT NULL CHECK (type IN ('part_of','successor_of','split_from')),
+    type           TEXT NOT NULL CHECK (type IN ('part_of','successor_of','split_from','godchild_of','offshoot_of')),
     from_id        TEXT NOT NULL REFERENCES organisation(id),
     to_id          TEXT NOT NULL REFERENCES organisation(id),
     place_id       TEXT REFERENCES place(id),
