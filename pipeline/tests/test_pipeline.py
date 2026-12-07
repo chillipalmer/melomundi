@@ -1,5 +1,6 @@
 """Offline tests: python3 pipeline/tests/test_pipeline.py"""
 import json
+import shutil
 import os
 import sys
 import tempfile
@@ -536,7 +537,53 @@ class EndToEnd(unittest.TestCase):
         for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"],
                      ["@genres"]):
             harvest.run(FakeNet(), keys, curation_dir=cdir)
+        import concerts
+        concerts.save_archive(os.path.join(d, "concerts_setlistfm.json.gz"), {"artists": {}, "concerts": {
+            "s9": {"mbid": "mbid-pix", "date": "1960-07-04", "tour": None,
+                   "venue": {"id": "v9", "name": "Teatro Municipal"},
+                   "city": {"id": "c9", "name": "Rio de Janeiro", "country": "Brazil", "lat": -22.9, "lon": -43.2}}}})
         return build.main(harvest_dir=d, out=d, curation_dir=cdir)
+
+    def test_concerts_from_setlistfm(self):
+        import concerts
+        import datetime as dt
+        pages = {("mbid-1", 1): {"total": 3, "itemsPerPage": 2, "setlist": [
+                     {"id": "s1", "eventDate": "21-03-1999", "tour": {"name": "Big Tour"},
+                      "venue": {"id": "v1", "name": "Teatro Municipal",
+                                "city": {"id": "c1", "name": "Rio de Janeiro", "coords": {"lat": -22.9, "long": -43.2},
+                                         "country": {"code": "BR", "name": "Brazil"}}},
+                      "sets": {"set": [{"song": [{"name": "Carinhoso"}]}]}},
+                     {"id": "s2", "eventDate": "20-03-1999", "venue": {"id": "v1", "name": "Teatro Municipal",
+                      "city": {"id": "c1", "name": "Rio de Janeiro", "coords": {"lat": -22.9, "long": -43.2}}}}]},
+                 ("mbid-1", 2): {"total": 3, "itemsPerPage": 2, "setlist": [
+                     {"id": "s3", "eventDate": "01-01-1990", "venue": {"id": "v2", "name": "Olympia",
+                      "city": {"id": "c2", "name": "Paris", "coords": {"lat": 48.86, "long": 2.35}}}}]}}
+
+        class FakeClient:
+            def __init__(self, budget):
+                self.left, self.calls = budget, []
+
+            def get(self, path, p):
+                if self.left <= 0:
+                    raise concerts.Quota("budget")
+                self.left -= 1
+                mbid = path.split("/")[2]
+                self.calls.append((mbid, p))
+                return pages.get((mbid, p))
+
+        archive = {"artists": {}, "concerts": {}}
+        order = [("mbid-0", "Q1"), ("mbid-1", "Q100")]          # mbid-0: unknown to setlist.fm
+        c = FakeClient(2)
+        with self.assertRaises(concerts.Quota):                  # budget runs out mid-artist
+            concerts.collect(c, archive, order, dt.date(2026, 12, 8))
+        self.assertEqual(archive["artists"]["mbid-1"]["next_page"], 2)
+        concerts.collect(FakeClient(10), archive, order, dt.date(2026, 12, 9))   # next day: continues on page 2
+        self.assertEqual(sorted(archive["concerts"]), ["s1", "s2", "s3"])
+        self.assertTrue(archive["artists"]["mbid-1"]["done"])
+        s1 = archive["concerts"]["s1"]
+        self.assertEqual((s1["date"], s1["venue"]["name"], s1["city"]["lat"], s1["tour"]), ("1999-03-21", "Teatro Municipal", -22.9, "Big Tour"))
+        self.assertNotIn("sets", s1)                             # songs are not kept
+        self.assertEqual(c.calls, [("mbid-0", 1), ("mbid-1", 1)])
 
     def test_seed_additions_fetch_only_new_names(self):
         with tempfile.TemporaryDirectory() as d:
@@ -724,6 +771,7 @@ class EndToEnd(unittest.TestCase):
                 self.assertEqual(before, fh.read())
             shuffled = os.path.join(d, "shuffled")
             os.makedirs(shuffled)
+            shutil.copy(os.path.join(d, "concerts_setlistfm.json.gz"), shuffled)
             for f in os.listdir(d):
                 if f.startswith("harvest_"):
                     h = harvest.load_snapshot(os.path.join(d, f))
@@ -764,12 +812,18 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT title FROM work WHERE id='wd:Q951'"), [])
             self.assertIn(("wd:Q100", "composer"), q("SELECT artist_id, role FROM credit WHERE subject_id='wd:Q950'"))
             # concerts and tours: the concert with its own article is a landmark gig; the performer gets a fact
-            self.assertEqual(q("SELECT id, kind, venue_place_id, date_edtf, part_of, landmark FROM event ORDER BY id"),
+            self.assertEqual(q("SELECT id, kind, venue_place_id, date_edtf, part_of, landmark FROM event WHERE id LIKE 'wd:%' ORDER BY id"),
                              [("wd:Q960", "concert", "wd:Q200", "1922-05-01", "wd:Q961", 1),
                               ("wd:Q961", "tour", None, "1922/1923", None, 0)])
             self.assertEqual(q("SELECT title, performers FROM landmark_gigs"), [("Famous Night at Catumbi", "Pixinguinha")])
-            self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='wd:Q100' AND role='performed'"),
+            self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='wd:Q100' AND role='performed' AND place_id LIKE 'wd:%'"),
                              [("wd:Q200", "1922-05-01")])
+            # a setlist.fm concert: an event at a venue inside its city, and a fact for the performer
+            self.assertEqual(q("""SELECT e.kind, e.venue_place_id, e.date_edtf, p.name FROM event e JOIN place p
+                                  ON p.id = e.venue_place_id WHERE e.id = 'sfm:s9'"""),
+                             [("concert", "sfm:venue:v9", "1960-07-04", "Teatro Municipal")])
+            self.assertEqual(q("""SELECT lat, coord_from_ancestor FROM fact_map WHERE subject_id='wd:Q100'
+                                  AND role='performed' AND place_id='sfm:venue:v9'"""), [(-22.9, 1)])
             # a pilot-genre artist gets the Melomundi genre too
             self.assertIn(("mm:choro", "src:melomundi-pilot"),
                           q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))

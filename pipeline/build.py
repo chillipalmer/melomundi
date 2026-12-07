@@ -669,6 +669,7 @@ class Builder:
         self._dispute()
         self._songs(h)
         self._events(h)
+        self._setlistfm(getattr(h, "setlistfm", None))
         self._connections(cur)
         self._article_candidates(h)
         self._write()
@@ -966,6 +967,47 @@ class Builder:
                 for aid in performers:
                     self.add_fact("artist", aid, "performed", venue, date, "harvest", src, "P175",
                                   note=ev["title"])
+
+    def _setlistfm(self, archive):
+        """Concerts from setlist.fm: date and venue only. Cities become places with their
+        coordinates; venues become sites inside their city."""
+        if not archive:
+            return
+        mb_to_artist = {}
+        for aid, a in self.artists.items():
+            for auth, v in a.get("ids", ()):
+                if auth == "musicbrainz":
+                    mb_to_artist.setdefault(v, aid)
+        src = self.source("setlistfm", "web", "setlist.fm (concert dates and venues), via its API", "https://www.setlist.fm")
+        self.setlistfm_count = 0
+        for sid, c in sorted(archive.get("concerts", {}).items()):
+            aid = mb_to_artist.get(c["mbid"])
+            city, venue = c.get("city") or {}, c.get("venue") or {}
+            if not aid or not city.get("id"):
+                continue
+            cpid = "sfm:city:" + city["id"]
+            if cpid not in self.places:
+                name = ", ".join(x for x in (city.get("name"), city.get("state"), city.get("country")) if x)
+                self.places[cpid] = {"id": cpid, "name": name, "precision": "locality", "origin": "source",
+                                     "class": "setlist.fm city", "lat": city.get("lat"), "lon": city.get("lon"),
+                                     "radius": DEFAULT_RADIUS_M["locality"], "exists": None, "src": src,
+                                     "names": set()}
+            pid = cpid
+            if venue.get("id"):
+                pid = "sfm:venue:" + venue["id"]
+                if pid not in self.places:
+                    self.places[pid] = {"id": pid, "name": venue.get("name") or pid, "precision": "site",
+                                        "origin": "source", "class": "setlist.fm venue", "lat": None, "lon": None,
+                                        "radius": DEFAULT_RADIUS_M["site"], "exists": None, "src": src, "names": set()}
+                    self.parents[(pid, cpid, "admin")] = (None, src)
+            date = c.get("date") if c.get("date") and edtf.valid(c["date"]) else None
+            eid = "sfm:" + sid
+            self.events_out[eid] = {"kind": "concert", "title": venue.get("name") or city.get("name"),
+                                    "venue": pid, "date": date, "part_of": None, "landmark": False, "reason": None,
+                                    "source": src, "performers": [aid], "tour": c.get("tour")}
+            self.add_fact("artist", aid, "performed", pid, date, "harvest", src,
+                          "https://www.setlist.fm/setlist/" + sid)
+            self.setlistfm_count += 1
 
     def _locality(self, pid):
         """The town or city a place is in (itself, if it is one)."""
@@ -1378,8 +1420,10 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
     ev = q("SELECT kind, COUNT(*), SUM(landmark), SUM(venue_place_id IS NOT NULL) FROM event GROUP BY 1")
     if ev:
         L += ["\n## Concerts, tours, festivals\n",
-              "From Wikidata: " + ", ".join(f"{k} {n} ({v} with a venue)" for k, n, _, v in ev)
-              + f". Landmark gigs (own Wikipedia article): {sum(lm or 0 for _, _, lm, _ in ev)}; view `landmark_gigs`.\n"]
+              ", ".join(f"{k} {n} ({v} with a venue)" for k, n, _, v in ev)
+              + f". Of these, {getattr(b, 'setlistfm_count', 0)} concerts come from setlist.fm (date and venue only), "
+              "the rest from Wikidata. "
+              f"Landmark gigs (own Wikipedia article): {sum(lm or 0 for _, _, lm, _ in ev)}; view `landmark_gigs`.\n"]
     if getattr(b, "song_counts", None):
         L += ["\n## Songs about places\n",
               f"{b.song_counts['kept']} song–place links kept, where a composer or lyricist was born, lived, "
@@ -1516,7 +1560,9 @@ def write_extras(db, out):
                CASE fm.subject_kind WHEN 'artist' THEN (SELECT display_name FROM artist WHERE id = fm.subject_id)
                     WHEN 'work' THEN (SELECT title FROM work WHERE id = fm.subject_id)
                     ELSE (SELECT title FROM recording WHERE id = fm.subject_id) END
-        FROM fact_map fm WHERE fm.lat IS NOT NULL ORDER BY fm.id"""):
+        FROM fact_map fm WHERE fm.lat IS NOT NULL
+         AND NOT (fm.role = 'performed' AND fm.place_id LIKE 'sfm:%')   -- setlist.fm concerts: too many for this file
+        ORDER BY fm.id"""):
         (fid, kind, sid, role, pid, place, prec, lat, lon, rad, borrowed, d, lo, hi, status, name) = r
         feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [lon, lat]},
                       "properties": {"fact": fid, "subject": name, "subject_id": sid, "kind": kind, "role": role,
@@ -1709,6 +1755,12 @@ def main(harvest_dir=None, out=None, curation_dir=None):
             log("CURATION ERROR", e)
         raise SystemExit(f"{len(cur.errors)} curation errors; fix them (python pipeline/curation.py check)")
     h = load_harvests(harvest_dir)
+    h.setlistfm = None
+    for d in [x for x in harvest_dir.split(",") if x]:           # concert archive, if any (later folder wins)
+        p = os.path.join(d, "concerts_setlistfm.json.gz")
+        if os.path.exists(p):
+            import concerts
+            h.setlistfm = concerts.load_archive(p)
     log("Classifying places")
     classify_places(h.places)
     log("Building database")
