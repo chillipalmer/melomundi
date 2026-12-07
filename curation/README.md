@@ -25,6 +25,29 @@ Pushing a change to `curation/` rebuilds the database on GitHub Actions in a cou
 minutes, from the stored Wikidata snapshot (no new download). The result is published to
 the `pilot-results` branch, with `changes.md` listing exactly what your edit changed.
 
+## Musicians list and genres
+
+`genres.toml` is the Melomundi genre list (key, name, region, origin). `seed_musicians.csv` lists
+musicians and ensembles to include, one row per name:
+
+```
+name,genres,wikidata,note
+Pixinguinha,choro;samba,,
+```
+
+- `genres`: one or more genre keys from `genres.toml`, separated by `;`. A musician can be in any
+  number of genres; list them once, not once per genre.
+- `wikidata`: leave blank and the harvest matches the name to Wikidata. Fill it in (`wd:Q…`) to
+  fix a wrong or ambiguous match; `seed_review.csv` in each build lists the names that need a look.
+- Two names that turn out to be the same Wikidata item become one artist with both sets of genres.
+
+What a change costs:
+- adding names: only the new names are looked up and measured (a few minutes);
+- editing genres, or `genres.toml`: no download, just a rebuild (~2 minutes);
+- fame (all-time page views of the artist's Wikipedia articles in every language, from July 2015)
+  is re-measured for everyone in the monthly refresh. Wikimedia allows about 100 page-view
+  requests a minute per job, so that takes over an hour.
+
 ## Candidates from Wikipedia
 
 Each build also publishes suggestions to the `pilot-results` branch: `candidates.md` (a
