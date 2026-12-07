@@ -271,6 +271,9 @@ jobs:
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
           done
+          for f in seed_review.csv rankings.csv; do            # only when the seed list is in the build
+            if [ -f "output/$f" ]; then cp "output/$f" /tmp/res/; fi
+          done
           cp -r output/candidates /tmp/res/
           git worktree remove --force "$RUNNER_TEMP/prev" 2>/dev/null || true
           git config user.name "github-actions[bot]"
