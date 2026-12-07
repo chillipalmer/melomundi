@@ -51,7 +51,38 @@ def asked(q, qid):
     return f"wd:{qid} " in q + " "
 
 
+ESCOLA_WIKITEXT = (
+    "{{Info/Escola de samba\n| nome = Test Escola\n"
+    "| fundação = {{dni|28|4|1928}}<ref>{{citar web|url=http://x|título=y}}</ref>\n"
+    "| bairro = Catumbi\n| cores = Verde e rosa\n}}\n"
+    "'''Test Escola''' é uma escola de samba.\n== História ==\n")
+GHARANA_WIKITEXT = "'''Kirana gharana''' is a [[gharana]] founded by [[Abdul Karim Khan]] in [[Kairana]]."
+
+
 class FakeNet(harvest.Net):
+    def wiki(self, lang, **p):
+        if p.get("prop") == "revisions|categories":
+            pages = []
+            if "Test Escola (escola de samba)" in p["titles"]:
+                pages.append({"title": "Test Escola (escola de samba)",
+                              "revisions": [{"revid": 123, "slots": {"main": {"content": ESCOLA_WIKITEXT}}}],
+                              "categories": [{"title": "Categoria:Escolas de samba da cidade do Rio de Janeiro"}]})
+            if "Kirana gharana" in p["titles"]:
+                pages.append({"title": "Kirana gharana",
+                              "revisions": [{"revid": 456, "slots": {"main": {"content": GHARANA_WIKITEXT}}}],
+                              "categories": [{"title": "Category:Hindustani music"}]})
+            return {"query": {"pages": pages}}
+        if p.get("prop") == "pageprops":       # "Catumbi (Rio de Janeiro)" redirects, as does "Catumbi"
+            known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790"}
+            redirects = {"Catumbi (Rio de Janeiro)": "Catumbi (bairro do Rio de Janeiro)",
+                         "Catumbi": "Catumbi (bairro do Rio de Janeiro)"}
+            asked = p["titles"].split("|")
+            finals = {redirects.get(t, t) for t in asked}
+            return {"query": {"redirects": [{"from": t, "to": redirects[t]} for t in asked if t in redirects],
+                              "pages": [{"title": t, "pageprops": {"wikibase_item": known[t]}}
+                                        for t in finals if t in known]}}
+        return {}
+
     def wd_search(self, term, limit=500):
         return ["Q711", "Q712", "Q710"] if term == "gharana" else []
 
@@ -70,6 +101,10 @@ class FakeNet(harvest.Net):
 
     def _sparql(self, q):
         # ---- organisations
+        if "schema:about ?o" in q:
+            titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana")}
+            return [{"o": u(k), "t": lit(v[1], v[0])} for k, v in titles.items()
+                    if asked(q, k) and f"{v[0]}.wikipedia" in q]
         if "?o wdt:P31 ?c . ?c rdfs:label ?cl" in q:
             return [{"o": u(k), "cl": lit(v[1], "en")} for k, v in self.ORGS.items() if asked(q, k)]
         if "?o wdt:P31/wdt:P279 ?c" in q:
@@ -482,6 +517,18 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='mm:test-bloco'"),
                              [("mm:test-square", "1920/1930")])
             self.assertTrue(os.path.exists(os.path.join(d, "organisations.geojson")))
+            # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
+            h = harvest.load_snapshot(os.path.join(d, "harvest_organisations.json.gz"))
+            e = h.wiki["Q700"]
+            self.assertEqual((e["revid"], e["cities"], e["params"]["bairro"]), (123, ["Rio de Janeiro"], "Catumbi"))
+            self.assertEqual(e["candidates"]["bairro"], ["Catumbi (Rio de Janeiro)", "Catumbi"])
+            self.assertEqual(h.wiki_titles["pt:Catumbi (Rio de Janeiro)"], "Q200")
+            self.assertEqual(h.wiki_titles["pt:Catumbi"], "Q200")          # both redirects resolved
+            # escola: founding date and bairro from the infobox, sourced to the revision
+            self.assertIn(("based", "wd:Q200", "wp:pt:123"), q("""SELECT f.role, f.place_id, fs.source_id FROM fact f
+                JOIN fact_source fs ON fs.fact_id = f.id WHERE f.subject_id = 'wd:Q700'"""))
+            self.assertIn("founded by [[Abdul Karim Khan]]", h.wiki["Q711"]["lead"])
+            self.assertEqual(h.wiki["Q711"]["candidates"]["_title_town"], ["Kirana"])
 
             # snapshots are deterministic, and the build does not depend on input order
             snap = os.path.join(d, "harvest_choro.json.gz")

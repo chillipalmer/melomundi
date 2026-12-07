@@ -197,7 +197,7 @@ jobs:
       - name: Publish results to the pilot-results branch
         run: |
           mkdir -p /tmp/res
-          for f in coverage.md changes.md manifest.json builds.log place_classes.csv located_facts.geojson \
+          for f in coverage.md changes.md candidates.md manifest.json builds.log place_classes.csv located_facts.geojson \
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
           done
