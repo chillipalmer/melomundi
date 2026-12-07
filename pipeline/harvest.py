@@ -69,7 +69,7 @@ class Net:
 
     def __init__(self):
         self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "pv": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "pv": 0.1}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "pv": 0.55}   # Wikimedia allows ~100 page-view requests a minute per job
         self.lock = threading.Lock()
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
