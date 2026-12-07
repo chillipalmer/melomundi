@@ -305,7 +305,8 @@ CREATE TABLE fact (
     role           TEXT NOT NULL CHECK (role IN
                      ('born','died','formed','dissolved','origin','lived','active','based',
                       'studied','performed','recorded','composed','citizenship',
-                      'originated','scene')),      -- the last two: genres (where born; later key places)
+                      'originated','scene',        -- genres: where born; later key places
+                      'about')),                   -- works: set in, about or named after the place
     place_id       TEXT REFERENCES place(id),      -- NULL = date known, place not
     date_edtf      TEXT,                           -- point or interval
     date_earliest  TEXT,

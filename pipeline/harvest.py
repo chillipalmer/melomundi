@@ -330,6 +330,7 @@ class Harvest(seedmatch.SeedMatching):
         self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
+        self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -682,6 +683,33 @@ class Harvest(seedmatch.SeedMatching):
                     by_lang[lang].append(q)
         for lang in sorted(by_lang):
             self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
+        self.songs_about_places(qids)
+
+    def songs_about_places(self, qids):
+        """Works whose composer or lyricist is one of these artists and that Wikidata says are set in
+        (narrative location), about (main subject) or named after a place with coordinates. Whether
+        the creator has a real tie to that place is decided in the build."""
+        seen = {(x["artist"], x["work"], x["place"], x["rel"]) for x in self.song_places}
+        n = 0
+
+        def add(r):
+            nonlocal n
+            key = (val(r, "item"), val(r, "w"), val(r, "place"), val(r, "rel"))
+            if key in seen:
+                return
+            seen.add(key)
+            self.song_places.append({"artist": key[0], "work": key[1], "place": key[2], "rel": key[3],
+                                     "credit": val(r, "crole"), "title": val(r, "wl") or key[1]})
+            self.extra_places.add(key[2])
+            n += 1
+        for batch in chunks(sorted(qids)):
+            self._run(f"""SELECT ?item ?w ?wl ?crole ?rel ?place WHERE {{ {values_clause('item', batch)}
+                {{ ?w wdt:P86 ?item BIND("composer" AS ?crole) }} UNION {{ ?w wdt:P676 ?item BIND("lyricist" AS ?crole) }}
+                VALUES (?pp ?rel) {{ (wdt:P840 "P840") (wdt:P921 "P921") (wdt:P138 "P138") }}
+                ?w ?pp ?place . ?place wdt:P625 [] .
+                OPTIONAL {{ ?w rdfs:label ?wl FILTER(LANG(?wl) = "en") }}
+              }}""", add)
+        log(f"  {n} work–place links (songs set in, about or named after a place)")
 
     def article_languages(self, qids):
         """English, the artist's own languages (spoken, sung, native) and the official languages of

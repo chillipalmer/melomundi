@@ -151,6 +151,11 @@ class FakeNet(harvest.Net):
             return [{"g": u("Q900"), "prop": lit("P740"), "v": u("Q201")}] if asked(q, "Q900") else []
         if "SELECT ?g ?t ?prec" in q:      # when
             return [{"g": u("Q900"), "t": lit("1870-01-01T00:00:00Z"), "prec": lit(9)}] if asked(q, "Q900") else []
+        if "?crole ?rel ?place" in q:      # songs about places: one tied to the composer's town, one not
+            rows = [("Q100", "Q950", "Song of Home", "composer", "P840", "Q201"),
+                    ("Q100", "Q951", "Song of Elsewhere", "composer", "P921", "Q204")]
+            return [{"item": u(a), "w": u(w), "wl": lit(t_, "en"), "crole": lit(c), "rel": lit(r_), "place": u(p)}
+                    for a, w, t_, c, r_, p in rows if asked(q, a)]
         if "wdt:P424 ?code" in q:          # language codes: Q202 (the fixtures' Brazil) speaks Portuguese
             return [{"x": u("Q202"), "code": lit("pt")}] if asked(q, "Q202") else []
         if "BIND(2 AS ?t)" in q:          # exact label/alias lookup: no extra matches in these fixtures
@@ -734,6 +739,10 @@ class EndToEnd(unittest.TestCase):
             dated = [s["date"][:4] for s in stops[1:] if s["role"] not in ("died", "dissolved")]
             self.assertEqual(dated, sorted(dated))                       # residences in date order
             self.assertEqual(q("SELECT seq FROM artist_route WHERE artist_id='wd:Q100' AND role='born'"), [(1,)])
+            # songs about places: kept only where the composer has a tie to the place
+            self.assertEqual(q("SELECT subject_id, place_id FROM fact WHERE role='about'"), [("wd:Q950", "wd:Q201")])
+            self.assertEqual(q("SELECT title FROM work WHERE id='wd:Q951'"), [])
+            self.assertIn(("wd:Q100", "composer"), q("SELECT artist_id, role FROM credit WHERE subject_id='wd:Q950'"))
             # a pilot-genre artist gets the Melomundi genre too
             self.assertIn(("mm:choro", "src:melomundi-pilot"),
                           q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))

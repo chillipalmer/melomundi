@@ -81,6 +81,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
+        m.song_places.extend(getattr(h, "song_places", []))
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -637,6 +638,7 @@ class Builder:
         self._organisation_claims(h, cur)
         self._wikipedia(h)
         self._dispute()
+        self._songs(h)
         self._connections(cur)
         self._article_candidates(h)
         self._write()
@@ -900,6 +902,62 @@ class Builder:
                 seen.add(par)
                 self._ancestors(par, seen)
         return seen
+
+    TIES = ("born", "formed", "lived", "active", "based", "studied")
+
+    def _locality(self, pid):
+        """The town or city a place is in (itself, if it is one)."""
+        if (self.places.get(pid) or {}).get("precision") == "locality":
+            return pid
+        for a in sorted(self._ancestors(pid)):
+            if (self.places.get(a) or {}).get("precision") == "locality":
+                return a
+        return None
+
+    def _songs(self, h):
+        """Songs set in, about or named after a place, kept only when a composer or lyricist has a tie
+        to it: born, lived, worked, based or studied in that place, inside it, or in the same town."""
+        self.song_counts = Counter()
+        by_work = defaultdict(lambda: {"title": None, "creators": set(), "places": set()})
+        for x in sorted(h.song_places, key=lambda x: (x["work"], x["artist"], x["place"], x["rel"])):
+            w = by_work[x["work"]]
+            w["title"] = w["title"] or x["title"]
+            if "wd:" + x["artist"] in self.artists:
+                w["creators"].add(("wd:" + x["artist"], x["credit"]))
+            w["places"].add((x["place"], x["rel"]))
+        for q, w in sorted(by_work.items()):
+            for place, rel in sorted(w["places"]):
+                pid = self.place_ref(place)
+                if not pid:
+                    continue
+                loc = self._locality(pid)
+                tie = None
+                for aid, credit in sorted(w["creators"]):
+                    for role in self.TIES:
+                        for f in self.facts_by_subject.get(("artist", aid, role), ()):
+                            fp = f["place"]
+                            if not fp or f["status"] == "rejected":
+                                continue
+                            if fp == pid or pid in self._ancestors(fp) or (loc and self._locality(fp) == loc):
+                                tie = (aid, credit, role, fp)
+                                break
+                        if tie:
+                            break
+                    if tie:
+                        break
+                if not tie:
+                    self.song_counts["no tie"] += 1
+                    continue
+                self.song_counts["kept"] += 1
+                wid = "wd:" + q
+                src = self.wd_source(q)
+                self.works[wid] = w["title"]
+                for aid, credit in sorted(w["creators"]):
+                    self.credits.add(("work", wid, aid, credit, src))
+                aname = self.artists[tie[0]].get("name") or tie[0]
+                fname = (self.places.get(tie[3]) or {}).get("name") or tie[3]
+                self.add_fact("work", wid, "about", pid, None, "harvest", src, rel,
+                              note=f"Tie: {aname} ({tie[1]}) {tie[2]} in {fname}")
 
     def _dispute(self):
         """Mark conflicting claims about single-valued roles as disputed."""
@@ -1233,6 +1291,12 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
               + ", ".join(f"{'4+' if n >= 4 else n} places {c}" for n, c in rt)
               + f". {und} artists also have places without a date, which can't be put in order. "
               "Map layer: `routes.geojson`.\n"]
+    if getattr(b, "song_counts", None):
+        L += ["\n## Songs about places\n",
+              f"{b.song_counts['kept']} song–place links kept, where a composer or lyricist was born, lived, "
+              f"worked, was based or studied in that place, inside it, or in the same town; "
+              f"{b.song_counts['no tie']} dropped for lack of such a tie. Sources: Wikidata narrative location (P840), "
+              "main subject (P921), named after (P138).\n"]
     gm = q("SELECT match_status, COUNT(*) FROM genre WHERE scheme = 'melomundi' GROUP BY 1 ORDER BY 2 DESC")
     if gm:
         n = sum(c for _, c in gm)
