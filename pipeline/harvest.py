@@ -176,6 +176,7 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"city district|urban district|district of (a|the) city|subdistrict|colonia|"
      r"frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"
      r"chome|administrative region of rio de janeiro|planning area)\b", "neighbourhood"),
+    (r"\badministrative region of the federal district\b", "locality"),   # Brasília's satellite cities
     (r"\b(metropolitan city|metropolitan area|metropolitan region|prefecture-level city|"
      r"sub-provincial city|urban agglomeration|conurbation)\b", "region"),
     (r"\b(county seat|capital|big city|city|town|village|municipality|commune|comune|"

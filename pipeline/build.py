@@ -357,11 +357,22 @@ class Builder:
             pid = self.place_ref(q) if q else None
             if not pid:
                 continue
+            if not self._usable_place(pid, t):
+                continue
             bare = not wikitext.links(e["params"].get(key, "")) and "(" not in t
             if bare and self.places[pid]["precision"] not in ("neighbourhood", "locality"):
                 continue
             return pid
         return None
+
+    def _usable_place(self, pid, title):
+        """A linked item is used as a place only if it is one: not a list article, and it has
+        coordinates or sits somewhere in the hierarchy (concepts like 'royal manor' have neither)."""
+        p = self.places[pid]
+        listy = re.compile(r"^(lista?|bairros|neighbou?rhoods)\b.*\b(de|of|in)\b", re.I)
+        if listy.match(title) or listy.match(p["name"] or ""):
+            return False
+        return p["lat"] is not None or any(k[0] == pid for k in self.parents)
 
     def _wikipedia(self, h):
         self.candidates = []
@@ -381,7 +392,7 @@ class Builder:
                         if wikitext.links(p[key]):      # every linked place (an escola can span two bairros)
                             for t in e["candidates"][key]:
                                 pid = self.place_ref(h.wiki_titles.get(f"{e['lang']}:{t}")) if h.wiki_titles.get(f"{e['lang']}:{t}") else None
-                                if pid:
+                                if pid and self._usable_place(pid, t):
                                     pids.append(pid)
                         else:
                             pid = self._resolved(h, e, key)
@@ -400,7 +411,10 @@ class Builder:
                 if pid and self.places[pid]["precision"] in ("locality", "neighbourhood", "region"):
                     plain_lead = wikitext.plain(e.get("lead", ""))
                     names = {town, self.places[pid]["name"]}
-                    quote = next((s_.strip() for s_ in re_sentences(plain_lead) if any(n and n in s_ for n in names)), None)
+                    # a sentence that names the town other than as part of the gharana's own name
+                    quote = next((s_.strip() for s_ in re_sentences(plain_lead)
+                                  if any(n and n in re.sub(rf"{re.escape(town)}[- ]?(senia )?gharana", "", s_, flags=re.I)
+                                         for n in names)), None)
                     self.candidates.append({
                         "file": f"curation/organisations/{slug(self.orgs[oid]['name'])}.toml",
                         "organisation": oid, "name": self.orgs[oid]["name"], "role": "formed",
@@ -1040,7 +1054,8 @@ def write_candidates(b, out):
          "Ignore the rest.\n"]
     for c in b.candidates:
         L += [f"## {c['name']} — {c['role']} at {c['place_name']}\n",
-              f"Why: {c['why']}." + (f" Article: “{c['quote']}”" if c.get("quote") else " No sentence in the article names the town."),
+              f"Why: {c['why']}." + (f" Article: “{c['quote']}”" if c.get("quote") else
+                                    " No sentence in the article's introduction names the town outside the gharana's name — check before accepting."),
               "", f"`{c['file']}`", "", "```toml",
               f'organisation = "{c["organisation"]}"', "",
               "[[fact]]", f'role = "{c["role"]}"', f'place = "{c["place"]}"   # {c["place_name"]}',
