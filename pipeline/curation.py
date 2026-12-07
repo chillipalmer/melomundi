@@ -8,10 +8,15 @@ Layout
   curation/artists/*.toml      one file per artist (Wikidata 'wd:Q…' or new 'mm:…')
   curation/places/*.toml       one file per place (new 'mm:…' place, or overrides for 'wd:Q…')
   curation/organisations/*.toml one file per organisation (escola de samba, gharana, academy…)
+  curation/genres.toml         Melomundi's own genre list
+  curation/seed_musicians.csv  musicians to include whatever their Wikidata genre tags:
+                               name, genres (keys from genres.toml, ';'-separated),
+                               wikidata (Q-id once confirmed; blank = look it up by name), note
 Files whose name starts with '_' are templates and are ignored.
 """
 from __future__ import annotations
 
+import csv
 import os
 import re
 import sys
@@ -53,6 +58,8 @@ class Curation:
     artists: dict = field(default_factory=dict)     # id -> parsed file
     places: dict = field(default_factory=dict)      # id -> parsed file
     organisations: dict = field(default_factory=dict)  # id -> parsed file
+    genres: dict = field(default_factory=dict)      # key -> {name, region, origin}
+    seed: list = field(default_factory=list)        # [{name, genres: [keys], wikidata, note}]
     errors: list = field(default_factory=list)      # "path: message"
     files: int = 0
 
@@ -87,7 +94,7 @@ class Curation:
             for ln in o.get("link", []):
                 if wd(ln.get("organisation")):
                     orgs.add(ln["organisation"][3:])
-        return artists, places, orgs
+        return artists, places, orgs     # seed musicians are fetched by the @seed harvest, not here
 
 
 def _toml_files(d):
@@ -151,6 +158,39 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             err(path, f"{where}: '{i}' is not a valid id (wd:Q123, mm:my-slug)")
             return False
         return True
+
+    gpath = os.path.join(cdir, "genres.toml")
+    if os.path.exists(gpath):
+        for key, g in (read(gpath) or {}).items():
+            if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", key):
+                err(gpath, f"genre key '{key}': use lowercase letters, digits and hyphens")
+            if not isinstance(g, dict) or not g.get("name"):
+                err(gpath, f"genre '{key}' needs a name")
+                continue
+            c.genres[key] = {"name": g["name"], "region": g.get("region"), "origin": g.get("origin"),
+                             "wikidata": g.get("wikidata")}
+    spath = os.path.join(cdir, "seed_musicians.csv")
+    if os.path.exists(spath):
+        c.files += 1
+        with open(spath, encoding="utf-8", newline="") as fh:
+            names = set()
+            for i, row in enumerate(csv.DictReader(fh), 2):
+                name = (row.get("name") or "").strip()
+                if not name:
+                    err(spath, f"line {i}: needs a name")
+                    continue
+                if name in names:
+                    err(spath, f"line {i}: '{name}' is listed twice (put both genres on one line)")
+                names.add(name)
+                gs = [g.strip() for g in (row.get("genres") or "").split(";") if g.strip()]
+                for g in gs:
+                    if g not in c.genres:
+                        err(spath, f"line {i}: unknown genre '{g}' (add it to genres.toml)")
+                q = (row.get("wikidata") or "").strip()
+                if q and not re.fullmatch(r"Q\d+", q):
+                    err(spath, f"line {i}: wikidata must be a Q-id like Q1299 (or blank)")
+                c.seed.append({"name": name, "genres": gs, "wikidata": "wd:" + q if q else None,
+                               "note": (row.get("note") or "").strip() or None})
 
     for path in _toml_files(os.path.join(cdir, "places")):
         p = read(path)
@@ -350,6 +390,8 @@ def main(argv):
     nc = sum(len(a.get("connection", [])) for a in c.artists.values())
     na = sum(len(a.get("affiliation", [])) for a in c.artists.values())
     nr = sum(len(a.get("reject", [])) for a in c.artists.values())
+    print(f"{len(c.genres)} genres, {len(c.seed)} seed musicians "
+          f"({sum(1 for r in c.seed if r['wikidata'])} with a confirmed Wikidata id)")
     print(f"{c.files} files: {len(c.sources)} sources, {len(c.artists)} artists "
           f"({nf} facts, {nc} connections, {na} affiliations, {nr} rejections), "
           f"{len(c.organisations)} organisations, {len(c.places)} places; {len(c.errors)} errors")

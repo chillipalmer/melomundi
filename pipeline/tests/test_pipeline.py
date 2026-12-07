@@ -63,7 +63,27 @@ PIXINGUINHA_WIKITEXT = (
 GHARANA_WIKITEXT ="'''Kirana gharana''' is a [[gharana]] founded by [[Abdul Karim Khan]] in [[Kairana]]."
 
 
+SEED_HITS = {
+    "Pixinguinha": [{"id": "Q100", "label": "Pixinguinha", "match": {"text": "Pixinguinha"}},
+                    {"id": "Q901", "label": "Pixinguinha (film)"}],
+    "Amália Rodrigues": [{"id": "Q102", "label": "Amália Rodrigues"}],
+    "Ambiguous Name": [{"id": "Q910", "label": "Ambiguous Name"}, {"id": "Q911", "label": "Ambiguous Name"}],
+}
+SEED_HITS_LABEL = {"Q100": "Pixinguinha", "Q102": "Amália Rodrigues", "Q910": "Ambiguous Name", "Q911": "Ambiguous Name"}
+SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
+             "Q910": (10, True, True, False), "Q911": (8, True, True, False)}   # sitelinks, human, music, group
+PAGEVIEWS = {("pt.wikipedia", "Pixinguinha"): 5000, ("en.wikipedia", "Pixinguinha"): 3000,
+             ("pt.wikipedia", "Amália Rodrigues"): 9000}
+
+
 class FakeNet(harvest.Net):
+    def wd_entities(self, name, lang="en", limit=10):
+        return SEED_HITS.get(name, [])
+
+    def pageviews(self, project, title, start, end):
+        assert start == "20150701"
+        return PAGEVIEWS.get((project, title), 0)
+
     def wiki(self, lang, **p):
         if p.get("prop") == "revisions|categories":
             pages = []
@@ -108,6 +128,15 @@ class FakeNet(harvest.Net):
     }
 
     def _sparql(self, q):
+        # ---- seed musicians and page views
+        if "?human ?mus ?grp" in q:
+            return [{"c": u(k), "l": lit(SEED_HITS_LABEL.get(k, k), "en"), "sl": lit(v[0]),
+                     "human": lit(str(v[1]).lower()), "mus": lit(str(v[2]).lower()), "grp": lit(str(v[3]).lower())}
+                    for k, v in SEED_INFO.items() if asked(q, k)]
+        if 'STRENDS(STR(?site), ".wikipedia.org/")' in q:
+            arts = {"Q100": [("pt", "Pixinguinha"), ("en", "Pixinguinha")], "Q102": [("pt", "Amália Rodrigues")]}
+            return [{"o": u(k), "site": {"type": "uri", "value": f"https://{lg}.wikipedia.org/"}, "t": lit(tt, lg)}
+                    for k, v in arts.items() if asked(q, k) for lg, tt in v]
         # ---- organisations
         if "schema:about ?o" in q:
             titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana"),
@@ -347,6 +376,24 @@ def curation_fixture(base):
         date = "1928"
         sources = [{ ref = "test-book", locator = "p. 71" }]
         """)
+    write(base, "genres.toml", """
+        [choro]
+        name = "Choro"
+        region = "Brazil"
+        [samba]
+        name = "Samba"
+        region = "Brazil"
+        [fado]
+        name = "Fado"
+        region = "Europe"
+        """)
+    write(base, "seed_musicians.csv",
+          "name,genres,wikidata,note\n"
+          "Pixinguinha,choro;samba,,\n"
+          "Amália Rodrigues,fado,,\n"
+          "Ambiguous Name,choro,,\n"
+          "Nobody,samba,,\n"
+          "Teacher Person,choro,Q500,\n")
     write(base, "artists/_template.toml", "this is not valid toml and must be ignored = = =")
 
 
@@ -430,7 +477,7 @@ class UnitTests(unittest.TestCase):
 class EndToEnd(unittest.TestCase):
     def run_pipeline(self, d, cdir):
         harvest.OUT = d
-        for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"]):
+        for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"]):
             harvest.run(FakeNet(), keys, curation_dir=cdir)
         return build.main(harvest_dir=d, out=d, curation_dir=cdir)
 
@@ -575,6 +622,26 @@ class EndToEnd(unittest.TestCase):
             for table in ("fact", "connection", "affiliation", "place_parent"):
                 self.assertEqual(sorted(q(f"SELECT * FROM {table}"), key=repr),
                                  sorted(db3.execute(f"SELECT * FROM {table}").fetchall(), key=repr), table)
+
+            # seed musicians: matched by name, several genres each, ranked by all-time page views
+            st = dict(q("SELECT name, status FROM seed_musician"))
+            self.assertEqual(st, {"Pixinguinha": "ok", "Amália Rodrigues": "ok", "Ambiguous Name": "ambiguous",
+                                  "Nobody": "unresolved", "Teacher Person": "confirmed"})
+            self.assertEqual(sorted(r[0] for r in q("""SELECT genre_id FROM artist_genre
+                                                       WHERE artist_id='wd:Q100' AND genre_id LIKE 'mm:%'""")),
+                             ["mm:choro", "mm:samba"])
+            self.assertEqual(q("SELECT total_views, main_project, en_views, window_start FROM artist_fame WHERE artist_id='wd:Q100'"),
+                             [(8000, "pt.wikipedia", 3000, "2015-07-01")])
+            self.assertEqual(q("SELECT display_name, rank FROM genre_ranking WHERE genre_id='mm:choro' AND rank=1"),
+                             [("Pixinguinha", 1)])
+            self.assertEqual(q("SELECT COUNT(*) FROM artist WHERE id='wd:Q100'"), [(1,)])     # no duplicate artist
+            with open(os.path.join(d, "seed_review.csv"), encoding="utf-8") as fh:
+                review = fh.read()
+            self.assertIn("Ambiguous Name", review)
+            self.assertIn("Nobody", review)
+            self.assertNotIn("Pixinguinha,", review)
+            with open(os.path.join(d, "rankings.csv"), encoding="utf-8") as fh:
+                self.assertIn("Choro,1,Pixinguinha,Q100,8000,pt.wikipedia,5000,3000", fh.read())
 
             # rebuilding gives identical ids; the change report compares with the previous build
             os.environ["PREVIOUS_DB"] = os.path.join(d, "melomundi.sqlite")

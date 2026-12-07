@@ -77,6 +77,9 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.work_counts.update(h.work_counts)
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
+        m.seed.update(getattr(h, "seed", {}))
+        m.pageviews.update(getattr(h, "pageviews", {}))
+        m.pageview_window = getattr(h, "pageview_window", None) or m.pageview_window
         for q, langs in getattr(h, "articles", {}).items():
             m.articles.setdefault(q, {}).update(langs)
         m.wiki_titles.update(getattr(h, "wiki_titles", {}))
@@ -596,6 +599,7 @@ class Builder:
 
     def build(self, h: Harvest, cur: curation.Curation):
         self.cur = cur
+        self.h = h
         self.facts_by_subject = defaultdict(list)
         self._places(h, cur)
         self._vocab_and_artists(h, cur)
@@ -687,7 +691,7 @@ class Builder:
         def vocab(table, q):
             vid = "wd:" + q
             if (table, vid) not in self.vocab:
-                db.execute(f"INSERT OR IGNORE INTO {table} VALUES (?,?)", (vid, h.labels.get(q) or q))
+                db.execute(f"INSERT OR IGNORE INTO {table}(id, name) VALUES (?,?)", (vid, h.labels.get(q) or q))
                 self.vocab.add((table, vid))
             return vid
         self._vocab = vocab
@@ -862,6 +866,35 @@ class Builder:
                         x["status"] = "disputed"
                         x["notes"].append(f"Conflicting {what} with {y['id']}")
 
+    def _write_seed(self):
+        """Melomundi genres, seed musicians with their genres, and page views."""
+        db, h, cur = self.db, self.h, self.cur
+        for key, g in sorted(cur.genres.items()):
+            db.execute("INSERT INTO genre(id, name, scheme, region, origin) VALUES (?,?,?,?,?)",
+                       ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin")))
+        src = self.source("src:melomundi-genres", "manual", "Melomundi genre list (curation/genres.toml, seed_musicians.csv)")
+        self.seed_merges = defaultdict(list)
+        for name, e in sorted(h.seed.items()):
+            aid = "wd:" + e["qid"] if e.get("qid") else None
+            if aid and aid not in self.artists:
+                aid = None
+            if aid:
+                self.seed_merges[aid].append(name)
+                for g in e["genres"]:
+                    if g in cur.genres:
+                        db.execute("INSERT OR IGNORE INTO artist_genre VALUES (?,?,?)", (aid, "mm:" + g, src))
+            db.execute("INSERT INTO seed_musician VALUES (?,?,?,?,?,?,?,?)",
+                       (name, ";".join(e["genres"]), aid, e["status"] if aid or e["status"] == "unresolved" else "unresolved",
+                        e.get("label"), e.get("description"), e.get("sitelinks"), "; ".join(e.get("alternatives") or [])))
+        win = h.pageview_window
+        for q, pv in sorted(h.pageviews.items()):
+            aid = "wd:" + q
+            if aid not in self.artists or not win:
+                continue
+            for project, (title, views) in sorted(pv.items()):
+                db.execute("INSERT OR REPLACE INTO artist_pageviews VALUES (?,?,?,?,?,?)",
+                           (aid, project, title, views, win[0], win[1]))
+
     def _write(self):
         db = self.db
         for p in self.places.values():
@@ -907,6 +940,7 @@ class Builder:
                 wc = self.work_counts.get(a["q"], {})
                 db.execute("INSERT INTO pilot_counts VALUES (?,?,?)",
                            (a["id"], wc.get("composed", 0), wc.get("performed", 0)))
+        self._write_seed()
         for wid, t in self.works.items():
             db.execute("INSERT INTO work VALUES (?,?)", (wid, t))
         for rid, t in self.recordings.items():
@@ -1123,6 +1157,24 @@ def report(db, h: Harvest, b: Builder, cur: curation.Curation, started) -> str:
                 L += ["", f"{title} (top 20 by linked artists):", "",
                       "| name | map point | precision | founded | artists |", "|---|---|---|---|---:|"]
                 L += ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
+    seed = q("SELECT status, COUNT(*) FROM seed_musician GROUP BY 1 ORDER BY 2 DESC")
+    if seed:
+        n_art = q("SELECT COUNT(DISTINCT artist_id) FROM seed_musician WHERE artist_id IS NOT NULL")[0][0]
+        merged = sum(1 for v in b.seed_merges.values() if len(v) > 1)
+        win = q("SELECT MIN(window_start), MAX(window_end) FROM artist_pageviews")[0]
+        nopv = q("""SELECT COUNT(DISTINCT s.artist_id) FROM seed_musician s LEFT JOIN artist_fame f ON f.artist_id = s.artist_id
+                    WHERE s.artist_id IS NOT NULL AND f.artist_id IS NULL""")[0][0]
+        L += ["\n## Seed musicians\n",
+              f"{sum(n for _, n in seed)} names in `curation/seed_musicians.csv` → {n_art} artists "
+              f"({merged} artists matched by more than one name). Name matching: "
+              + ", ".join(f"{s} {n}" for s, n in seed) + ". Names needing a look are in `seed_review.csv`.\n",
+              f"Fame = human page views of the artist's Wikipedia articles in all language editions, "
+              f"{win[0]} to {win[1]} (per-article counts start in July 2015). {nopv} matched artists have no "
+              "Wikipedia article. Full rankings per genre are in `rankings.csv`.\n",
+              "| musician | views, all editions | most-read edition | views there |", "|---|---:|---|---:|"]
+        L += [f"| {r[0]} | {r[1]:,} | {r[2]} | {r[3]:,} |" for r in q(
+            """SELECT a.display_name, f.total_views, f.main_project, f.main_views FROM artist_fame f
+               JOIN artist a ON a.id = f.artist_id ORDER BY f.total_views DESC LIMIT 15""")]
     if b.warnings or h.errors:
         L.append("\n## Warnings and errors\n")
         L += [f"- {w}" for w in (b.warnings + h.errors)[:60]]
@@ -1186,6 +1238,33 @@ def write_candidates(b, out):
               "```", ""]
     with open(os.path.join(out, "candidates.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
+
+
+def write_seed_outputs(db, b, out):
+    """seed_review.csv (names that need a look) and rankings.csv (genres ranked by page views)."""
+    rows = db.execute("SELECT name, genres, status, artist_id, label, description, sitelinks, alternatives "
+                      "FROM seed_musician ORDER BY status, name").fetchall()
+    if not rows:
+        return
+    merged = {aid: names for aid, names in b.seed_merges.items() if len(names) > 1}
+    with open(os.path.join(out, "seed_review.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["name", "genres", "status", "wikidata", "matched label", "matched description",
+                    "sitelinks", "other candidates", "merged with"])
+        for name, genres, status, aid, label, desc, sl, alts in rows:
+            others = [n for n in merged.get(aid, []) if n != name]
+            if status in ("ok", "confirmed") and not others:
+                continue
+            w.writerow([name, genres, status, (aid or "")[3:], label, desc, sl, alts, "; ".join(others)])
+    with open(os.path.join(out, "rankings.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["genre", "rank", "musician", "wikidata", "views, all editions", "most-read edition",
+                    "views there", "views, English", "editions", "window"])
+        for r in db.execute("""SELECT r.genre, r.rank, r.display_name, r.artist_id, r.total_views, r.main_project,
+                                      r.main_views, r.en_views, f.editions, f.window_start || '..' || f.window_end
+                               FROM genre_ranking r LEFT JOIN artist_fame f ON f.artist_id = r.artist_id
+                               ORDER BY r.genre_id, r.rank, r.display_name"""):
+            w.writerow([r[0], r[1], r[2], (r[3] or "")[3:]] + list(r[4:]))
 
 
 def write_extras(db, out):
@@ -1372,6 +1451,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
         fh.write(md)
     write_extras(db, out)
     write_candidates(b, out)
+    write_seed_outputs(db, b, out)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:

@@ -20,6 +20,7 @@ import json
 import os
 import pickle
 import re
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -66,17 +67,19 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "pv": 0.0}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "pv": 0.1}
+        self.lock = threading.Lock()
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
         last_err = None
         timeouts = 0
         for attempt in range(tries):
-            wait = self.last[host] + self.interval[host] - time.time()
-            if wait > 0:
-                time.sleep(wait)
-            self.last[host] = time.time()
+            with self.lock:                       # reserve the next free slot for this host (thread-safe)
+                slot = max(time.time(), self.last[host] + self.interval[host])
+                self.last[host] = slot
+            if slot > time.time():
+                time.sleep(slot - time.time())
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
             try:
                 t0 = time.time()
@@ -125,6 +128,22 @@ class Net:
              "srlimit": min(limit, 500), "format": "json"})
         res = self._get_json("wd", url, headers={"Accept": "application/json"}) or {}
         return [x["title"] for x in res.get("query", {}).get("search", []) if re.fullmatch(r"Q\d+", x["title"])]
+
+    def wd_entities(self, name: str, lang: str = "en", limit: int = 10) -> list[dict]:
+        """Wikidata items whose label or alias matches a name (wbsearchentities)."""
+        url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "wbsearchentities", "search": name, "language": lang, "uselang": lang,
+             "type": "item", "limit": limit, "format": "json"})
+        res = self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
+        return res.get("search", [])
+
+    def pageviews(self, project: str, title: str, start: str, end: str) -> int:
+        """Human (non-bot) page views of one article, all access methods, start..end (YYYYMMDD)."""
+        t = urllib.parse.quote(title.replace(" ", "_"), safe="")
+        url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{project}/all-access/user/"
+               f"{t}/monthly/{start}00/{end}00")
+        res = self._get_json("pv", url, headers={"Accept": "application/json"})
+        return sum(i.get("views", 0) for i in (res or {}).get("items", []))
 
     def wiki(self, lang: str, **params) -> dict:
         params.update(format="json", formatversion=2)
@@ -315,6 +334,9 @@ class Harvest:
         self.wiki = {}                   # qid -> Wikipedia article: title, revid, infobox params, lead…
         self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
         self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
+        self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
+        self.pageviews = {}              # qid -> {project: [title, views]}
+        self.pageview_window = None      # (first day, last day) counted
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -704,6 +726,122 @@ class Harvest:
                       if lk["kind"] in extract.PLACE_KINDS and f"{lang}:{lk['title']}" in self.wiki_titles}
             self.extra_places |= places - set(self.artists) - set(self.orgs)
             log(f"  {lang}: {len(titles)} articles, {n_sent} statements, {len(places)} linked places")
+
+    # ---------------------------------------------------------------- seed musicians
+    MUSIC_OCCUPATIONS = "wd:Q639669 wd:Q177220 wd:Q36834 wd:Q753110 wd:Q488205 wd:Q158852 wd:Q130857 wd:Q183945 wd:Q2252262"
+
+    @staticmethod
+    def _norm(s):
+        import unicodedata
+        s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+        s = re.sub(r"^the\s+", "", s)
+        return re.sub(r"[^a-z0-9]+", "", s)
+
+    def seed_musicians(self, rows):
+        """Resolve seed names to Wikidata items (or take the confirmed id), then fetch them.
+        Status: confirmed (id given), ok, ambiguous (another musical item with that exact name
+        is at least half as well known), inexact (no exact name match), unresolved."""
+        cands = {}
+        for r in rows:
+            if r.get("wikidata"):
+                continue
+            hits = []
+            try:
+                hits = self.net.wd_entities(r["name"])
+                if not hits:
+                    hits = [{"id": q} for q in self.net.wd_search(r["name"], limit=10)]
+            except Exception as e:
+                self.errors.append(f"seed search {r['name']!r}: {e}")
+            cands[r["name"]] = hits[:10]
+        ids = sorted({h["id"] for hs in cands.values() for h in hs if re.fullmatch(r"Q\d+", h.get("id", ""))})
+        info = {}
+        for batch in chunks(ids, 150):
+            self._run(f"""SELECT ?c ?l ?d ?sl ?human ?mus ?grp WHERE {{ {values_clause('c', batch)}
+                OPTIONAL {{ ?c rdfs:label ?l FILTER(LANG(?l) = "en") }}
+                OPTIONAL {{ ?c schema:description ?d FILTER(LANG(?d) = "en") }}
+                OPTIONAL {{ ?c wikibase:sitelinks ?sl }}
+                BIND(EXISTS {{ ?c wdt:P31 wd:Q5 }} AS ?human)
+                BIND(EXISTS {{ VALUES ?o {{ {self.MUSIC_OCCUPATIONS} }} ?c wdt:P106/wdt:P279* ?o }} AS ?mus)
+                BIND(EXISTS {{ VALUES ?g {{ wd:Q215380 wd:Q2088357 }} ?c wdt:P31/wdt:P279* ?g }} AS ?grp)
+              }}""", lambda r: info.setdefault(val(r, "c"), {
+                "label": val(r, "l"), "description": val(r, "d"), "sitelinks": int(val(r, "sl") or 0),
+                "human": val(r, "human") == "true", "music": val(r, "mus") == "true", "group": val(r, "grp") == "true"}))
+        chosen = {}
+        for r in rows:
+            name = r["name"]
+            if r.get("wikidata"):
+                q = r["wikidata"][3:]
+                self.seed[name] = {"genres": r["genres"], "qid": q, "status": "confirmed"}
+                chosen[q] = None
+                continue
+            musical = []
+            for h in cands.get(name, []):
+                i = info.get(h.get("id"))
+                if not i or not ((i["human"] and i["music"]) or i["group"]):
+                    continue
+                texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
+                exact = any(self._norm(t) == self._norm(name) for t in texts if t)
+                musical.append((exact, i["sitelinks"], h["id"], i))
+            musical.sort(key=lambda m: (not m[0], -m[1]))
+            if not musical:
+                self.seed[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
+                                   "alternatives": [h.get("id") for h in cands.get(name, [])][:5]}
+                continue
+            exact, sl, q, i = musical[0]
+            rivals = [m for m in musical[1:] if m[0] and m[1] >= 0.5 * max(sl, 1)]
+            status = "ok" if exact and not rivals else ("ambiguous" if exact else "inexact")
+            self.seed[name] = {"genres": r["genres"], "qid": q, "status": status, "label": i["label"],
+                               "description": i["description"], "sitelinks": sl,
+                               "alternatives": [f"{m[2]} {m[3]['label'] or ''} ({m[3]['description'] or ''}, {m[1]})"
+                                                for m in musical[1:4]]}
+            chosen[q] = "group" if (i["group"] and not i["human"]) else "person"
+        # fetch everything about the chosen items
+        need_kind = [q for q, k in chosen.items() if k is None and q not in self.artists]
+        types = defaultdict(set)
+        for batch in chunks(need_kind):
+            self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                      lambda r: types[val(r, "a")].add(val(r, "type")))
+        kinds = self._kinds(types)
+        new = []
+        for q, k in sorted(chosen.items()):
+            if q not in self.artists:
+                self._add_artist(q, k or kinds.get(q, "other"), 0)
+                new.append(q)
+        st = Counter(e["status"] for e in self.seed.values())
+        log(f"  {len(rows)} seed names: {dict(st)}; {len(new)} artists to fetch")
+        self.artist_details(new)
+
+    def fame(self, qids):
+        """All-time human page views of each item's Wikipedia articles, every language edition.
+        Per-article counts exist from July 2015; the window ends with the last complete month."""
+        import datetime as dt
+        today = dt.date.today()
+        end = today.replace(day=1) - dt.timedelta(days=1)
+        start = dt.date(2015, 7, 1)
+        self.pageview_window = (start.isoformat(), end.isoformat())
+        arts = defaultdict(list)
+        for batch in chunks(sorted(qids)):
+            self._run(f"""SELECT ?o ?site ?t WHERE {{ {values_clause('o', batch)}
+                ?a schema:about ?o ; schema:isPartOf ?site ; schema:name ?t .
+                FILTER(STRENDS(STR(?site), ".wikipedia.org/")) }}""",
+                      lambda r: arts[val(r, "o")].append((re.sub(r"^https://|\.org/$", "", val(r, "site")), val(r, "t"))))
+        from concurrent.futures import ThreadPoolExecutor
+        jobs = [(q, project, title) for q in sorted(arts) for project, title in sorted(set(arts[q]))]
+        a, b = start.strftime("%Y%m%d"), end.strftime("%Y%m%d")
+
+        def one(job):
+            q, project, title = job
+            try:
+                return job, self.net.pageviews(project, title, a, b)
+            except Exception as e:
+                return job, e
+        with ThreadPoolExecutor(8) as pool:
+            for (q, project, title), v in pool.map(one, jobs):
+                if isinstance(v, Exception):
+                    self.errors.append(f"pageviews {project}/{title}: {v}")
+                else:
+                    self.pageviews.setdefault(q, {})[project] = [title, v]
+        log(f"  page views for {len(arts)} items, {len(jobs)} articles, {self.pageview_window[0]}..{self.pageview_window[1]}")
 
     def _location_candidates(self, e, title_town=None):
         """Titles that may name the places in location-like infobox fields: links first;
@@ -1135,11 +1273,12 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cfg = json.load(fh)
     keys = genre_keys if genre_keys is not None else \
         [s.strip() for s in os.environ.get("PILOT_GENRES", "").split(",") if s.strip()]
+    seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+))?", keys[0]) if len(keys) == 1 else None
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
-    if keys and not (curated_only or orgs_only):
+    if keys and not (curated_only or orgs_only or seed_shard):
         cfg = [g for g in cfg if g["key"] in keys]
-    h = Harvest(net or Net(), [] if (curated_only or orgs_only) else cfg)
+    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard) else cfg)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", h.harvest_places),
             ("Vocabulary labels", h.vocab_labels)]
@@ -1160,6 +1299,14 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Curated artists", lambda: h.collect_listed(sorted(artists))),
                   ("Artist details", h.artist_details),
                   ("Curated organisations", curated_orgs)] + tail
+    elif seed_shard:
+        import curation
+        cur = curation.load(curation_dir or curation.DEFAULT_DIR)
+        k, n = int(seed_shard.group(1) or 0), int(seed_shard.group(2) or 1)
+        rows = [r for i, r in enumerate(cur.seed) if i % n == k]
+        tag = f"seed_{k}_of_{n}"
+        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + tail + [
+            ("Page views", lambda: h.fame([e["qid"] for e in h.seed.values() if e.get("qid")]))]
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)

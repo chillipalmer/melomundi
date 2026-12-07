@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys and/or @organisations (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations and/or @seed (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -72,30 +72,39 @@ jobs:
             if [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
                  | grep -qE '^pipeline/(harvest\.py|extract\.py|wikitext\.py|genres\.json|organisations\.json)$'; then
               MODE=refresh; WHY="harvest code or lists changed"
+            elif [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
+                 | grep -qE '^curation/(seed_musicians\.csv|genres\.toml)$'; then
+              MODE=refresh; SCOPE=seed; WHY="seed musician list changed (seed harvest only)"
             fi
           fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "scope=${SCOPE:-all}" >> "$GITHUB_OUTPUT"
           echo "### Mode: $MODE ($WHY)" >> "$GITHUB_STEP_SUMMARY"
       - id: targets
         env:
           MODE: ${{ steps.mode.outputs.mode }}
+          SCOPE: ${{ steps.mode.outputs.scope }}
           SEL: ${{ github.event.inputs.genres }}
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, os
+          SEED_SHARDS = 6            # fixed: snapshot files are named per shard
+          seed = [f"@seed:{i}/{SEED_SHARDS}" for i in range(SEED_SHARDS)]
           if os.environ["MODE"] == "rebuild":
               targets = ["@curation"]
+          elif os.environ.get("SCOPE") == "seed":
+              targets = seed + ["@curation"]
           else:
-              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"]
+              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
-              targets = [k for k in keys if not sel or k in sel] + ["@curation"]
+              targets = [k for k in keys if not sel or any(k == s or k.startswith(s + ":") for s in sel)] + ["@curation"]
           print("targets=" + json.dumps(targets))
           EOF
 
   harvest:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 6            # be polite to Wikidata
@@ -111,9 +120,13 @@ jobs:
           PILOT_GENRES: ${{ matrix.target }}
           MB_PER_GENRE: ${{ github.event.inputs.mb_per_genre || '0' }}
         run: python pipeline/harvest.py
+      - id: art                                   # artifact names can't contain ':' or '/'
+        env:
+          T: ${{ matrix.target }}
+        run: echo "name=harvest-$(echo "$T" | tr ':/' '__')" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4          # only complete harvests: a crashed job uploads nothing
         with:
-          name: harvest-${{ matrix.target }}
+          name: ${{ steps.art.outputs.name }}
           path: output/harvest_*.json.gz
 
   store-harvest:

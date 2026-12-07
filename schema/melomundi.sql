@@ -112,7 +112,15 @@ CREATE TABLE artist_name (
 CREATE INDEX artist_name_name ON artist_name(name);
 
 -- ---------------------------------------------------------------- vocabularies
-CREATE TABLE genre      (id TEXT PRIMARY KEY, name TEXT NOT NULL);
+-- Genres from two schemes: 'melomundi' (curation/genres.toml, id mm:<key>) and 'wikidata'
+-- (the artist's own P136 tags, id wd:Q…). An artist can have any number of either.
+CREATE TABLE genre (
+    id      TEXT PRIMARY KEY,
+    name    TEXT NOT NULL,
+    scheme  TEXT NOT NULL DEFAULT 'wikidata' CHECK (scheme IN ('melomundi','wikidata')),
+    region  TEXT,
+    origin  TEXT
+);
 CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE language   (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 
@@ -253,6 +261,31 @@ CREATE TABLE organisation_link_source (
     quote                TEXT,
     stance               TEXT NOT NULL DEFAULT 'supports' CHECK (stance IN ('supports','refutes')),
     PRIMARY KEY (organisation_link_id, source_id, locator)
+);
+
+-- ---------------------------------------------------------------- fame
+-- Human (non-bot) page views of an artist's Wikipedia article in each language edition,
+-- over [window_start, window_end]. Per-article counts exist from 2015-07-01.
+CREATE TABLE artist_pageviews (
+    artist_id     TEXT NOT NULL REFERENCES artist(id),
+    project       TEXT NOT NULL,          -- e.g. en.wikipedia, pt.wikipedia
+    title         TEXT NOT NULL,
+    views         INTEGER NOT NULL,
+    window_start  TEXT NOT NULL,
+    window_end    TEXT NOT NULL,
+    PRIMARY KEY (artist_id, project)
+);
+
+-- Musicians listed in curation/seed_musicians.csv and how each name was matched.
+CREATE TABLE seed_musician (
+    name         TEXT PRIMARY KEY,
+    genres       TEXT,                    -- melomundi genre keys, ';'-separated
+    artist_id    TEXT REFERENCES artist(id),
+    status       TEXT NOT NULL,           -- confirmed, ok, ambiguous, inexact, unresolved
+    label        TEXT,
+    description  TEXT,
+    sitelinks    INTEGER,
+    alternatives TEXT
 );
 
 -- ---------------------------------------------------------------- works and recordings
@@ -405,3 +438,24 @@ SELECT af.*, a.display_name AS artist_name, o.name AS organisation_name, o.type 
   LEFT JOIN artist_anchor aa ON aa.artist_id = af.artist_id
   LEFT JOIN organisation_anchor oa ON oa.organisation_id = af.organisation_id
  WHERE af.status IN ('accepted','disputed');
+
+-- Fame per artist: all-language total, the most-read edition, and English.
+CREATE VIEW artist_fame AS
+SELECT artist_id,
+       SUM(views) AS total_views,
+       COUNT(*) AS editions,
+       (SELECT project FROM artist_pageviews p2 WHERE p2.artist_id = p.artist_id ORDER BY views DESC, project LIMIT 1) AS main_project,
+       MAX(views) AS main_views,
+       COALESCE(SUM(CASE WHEN project = 'en.wikipedia' THEN views END), 0) AS en_views,
+       MIN(window_start) AS window_start, MAX(window_end) AS window_end
+  FROM artist_pageviews p GROUP BY artist_id;
+
+-- Rank within each Melomundi genre by all-language page views.
+CREATE VIEW genre_ranking AS
+SELECT g.id AS genre_id, g.name AS genre, a.id AS artist_id, a.display_name,
+       COALESCE(f.total_views, 0) AS total_views, f.main_project, f.main_views, f.en_views,
+       RANK() OVER (PARTITION BY g.id ORDER BY COALESCE(f.total_views, 0) DESC) AS rank
+  FROM artist_genre ag
+  JOIN genre g ON g.id = ag.genre_id AND g.scheme = 'melomundi'
+  JOIN artist a ON a.id = ag.artist_id
+  LEFT JOIN artist_fame f ON f.artist_id = a.id;
