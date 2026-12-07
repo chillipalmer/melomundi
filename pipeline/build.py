@@ -426,6 +426,8 @@ class Builder:
                         "quote": quote, "why": f"town in the gharana's name ({town})"})
 
     # ---------------------------------------------------------------- article statements -> candidates
+    HOME_SITE = re.compile(r"street|road|avenue|house|building|tenement|hospital|maternity|favela|farm|"
+                           r"plantation|engenho|square|plaza|residence|apartment|estate|village|hamlet", re.I)
     RANGE = re.compile(r"\b(de|from|entre|between|desde|von)\s+(\d{4})\s+(a|to|até|and|e|hasta|y|bis|al)\s+(\d{4})\b", re.I)
 
     def _sentence_date(self, s_):
@@ -455,6 +457,7 @@ class Builder:
                 art = langs[lang]
                 url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
                 for s_ in art["sentences"]:
+                    proposals = []
                     for lk in s_["links"]:
                         tq = h.wiki_titles.get(f"{lang}:{lk['title']}")
                         if not tq:
@@ -465,7 +468,10 @@ class Builder:
                             if not pid or not self._usable_place(pid, lk["title"]):
                                 continue
                             prec = self.places[pid]["precision"]
-                            if kind == "born":
+                            if prec == "site" and not self.HOME_SITE.search(self.places[pid]["class"] or ""):
+                                continue          # clubs, stadiums, schools, studios are not where someone lived
+                            role = "formed" if (kind == "born" and self.artists[aid]["kind"] == "group") else kind
+                            if role in ("born", "formed"):
                                 if pid in born_places:
                                     continue
                                 if prec in ("site", "neighbourhood"):
@@ -473,17 +479,22 @@ class Builder:
                                         continue          # finer place, but not inside the known birthplace
                                 elif not (prec == "locality" and not born_places):
                                     continue
-                                entry = ("fact", "born", pid, None)
+                                proposals.append(("fact", role, pid, None))
                             else:
                                 if prec not in ("site", "neighbourhood", "locality") or pid in all_places:
                                     continue
-                                entry = ("fact", "lived", pid, self._sentence_date(s_))
+                                proposals.append(("fact", "lived", pid, self._sentence_date(s_)))
                         else:
                             other = "wd:" + tq
                             if other not in self.artists or other == aid or (aid, other) in known_pairs:
                                 continue
                             ctype = "member_of" if kind == "played_with" and self.artists[other]["kind"] == "group" else kind
-                            entry = ("connection", ctype, other, self._sentence_date(s_))
+                            proposals.append(("connection", ctype, other, self._sentence_date(s_)))
+                    # within one sentence, keep the finest place: drop a town when its bairro is also named
+                    placed = {p[2] for p in proposals if p[0] == "fact"}
+                    for entry in proposals:
+                        if entry[0] == "fact" and any(entry[2] in self._ancestors(o) for o in placed if o != entry[2]):
+                            continue
                         key = entry[:3]
                         if key in seen:
                             continue
