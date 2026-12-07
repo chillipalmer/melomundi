@@ -25,6 +25,21 @@ Pushing a change to `curation/` rebuilds the database on GitHub Actions in a cou
 minutes, from the stored Wikidata snapshot (no new download). The result is published to
 the `pilot-results` branch, with `changes.md` listing exactly what your edit changed.
 
+## Candidates from Wikipedia
+
+Each build also publishes suggestions to the `pilot-results` branch: `candidates.md` (a
+summary) and `candidates/artists/*.toml`, one file per artist, already in curation
+format. They come from sentences in the artists' Wikipedia articles (Portuguese, Spanish,
+Greek, Japanese and English) that say where someone was born or lived, or who they
+studied or played with, and only include what the database does not already have: a
+bairro inside the known birth city, a birthplace where none is known, a residence, or a
+teacher, student or collaborator who is already in the database. Every block quotes its
+sentence and links to the article revision.
+
+To accept: open a file, delete the blocks that are wrong, move it into
+`curation/artists/` (or copy its blocks into the artist's existing file), push.
+Accepted suggestions stop being suggested.
+
 ## Identifiers
 
 - `wd:Q381843` — anything in Wikidata (artist, place). Use the Q number from its page.

@@ -65,9 +65,14 @@ jobs:
             MODE=refresh; WHY="monthly schedule"
           elif [ "$EVENT" = workflow_dispatch ]; then
             MODE="$INPUT_MODE"; WHY="requested"
-          elif [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null \
-               && git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -qE '^pipeline/(harvest\.py|genres\.json|organisations\.json)$'; then
-            MODE=refresh; WHY="harvest code or lists changed"
+          else
+            # what changed: since the previous push, or (first push of a branch) since main
+            if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then BASE="$BEFORE"
+            else BASE="$(git merge-base origin/main "$GITHUB_SHA" 2>/dev/null || echo)"; fi
+            if [ -n "$BASE" ] && git diff --name-only "$BASE" "$GITHUB_SHA" \
+                 | grep -qE '^pipeline/(harvest\.py|extract\.py|wikitext\.py|genres\.json|organisations\.json)$'; then
+              MODE=refresh; WHY="harvest code or lists changed"
+            fi
           fi
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
           echo "### Mode: $MODE ($WHY)" >> "$GITHUB_STEP_SUMMARY"
@@ -201,13 +206,14 @@ jobs:
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
           done
+          cp -r output/candidates /tmp/res/
           git worktree remove --force "$RUNNER_TEMP/prev" 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q --orphan results-tmp
           git rm -rfq .
           git clean -fdxq
-          cp /tmp/res/* .
+          cp -r /tmp/res/* .
           git add -A
           git commit -qm "Build results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
           git push -qf origin HEAD:pilot-results

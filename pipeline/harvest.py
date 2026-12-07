@@ -26,6 +26,7 @@ import urllib.parse
 import urllib.request
 
 import edtf
+import extract
 import wikitext
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -313,6 +314,7 @@ class Harvest:
         self.orgs = {}                   # qid -> organisation dict
         self.wiki = {}                   # qid -> Wikipedia article: title, revid, infobox params, lead…
         self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
+        self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -649,6 +651,60 @@ class Harvest:
         with_box = sum(1 for e in self.wiki.values() if e["lang"] == lang and e["params"])
         log(f"  {with_box} with an infobox; {len(resolved)} linked places resolved")
 
+    def artist_articles(self, langs, qids=None, max_per_lang=2000):
+        """Statements about birthplaces, residences, teachers and collaborators in artists'
+        Wikipedia articles (one per language), with the pages they link to resolved."""
+        qids = sorted(qids if qids is not None else
+                      [q for q, a in self.artists.items() if a["genres"]])[:max_per_lang]
+        for lang in langs:
+            titles = {}
+            for batch in chunks(qids):
+                self._run(f"""SELECT ?o ?t WHERE {{ {values_clause('o', batch)}
+                    ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
+                          lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
+            n_sent = 0
+            for batch in chunks(sorted(titles), 50):
+                try:
+                    res = self.net.wiki(lang, action="query", prop="revisions", rvprop="ids|content",
+                                        rvslots="main", redirects=1, titles="|".join(batch))
+                except Exception as e:
+                    self.errors.append(f"{lang}.wikipedia articles: {e}")
+                    continue
+                back = _title_map(res, batch)
+                for p in res.get("query", {}).get("pages", []):
+                    asked = back.get(p.get("title")) or [p.get("title")]
+                    q = next((titles[a] for a in asked if a in titles), None)
+                    if not q or not p.get("revisions"):
+                        continue
+                    rev = p["revisions"][0]
+                    found = extract.extract(rev["slots"]["main"]["content"], lang)
+                    if found:
+                        self.articles.setdefault(q, {})[lang] = {"title": p["title"], "revid": rev["revid"],
+                                                                 "sentences": found}
+                        n_sent += len(found)
+            # resolve the linked pages
+            wanted = sorted({lk["title"] for a in self.articles.values() if lang in a
+                             for s_ in a[lang]["sentences"] for lk in s_["links"]}
+                            - {k.split(":", 1)[1] for k in self.wiki_titles if k.startswith(lang + ":")})
+            for batch in chunks(wanted, 50):
+                try:
+                    res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
+                                        redirects=1, titles="|".join(batch))
+                except Exception as e:
+                    self.errors.append(f"{lang}.wikipedia links: {e}")
+                    continue
+                back = _title_map(res, batch)
+                for p in res.get("query", {}).get("pages", []):
+                    props = p.get("pageprops") or {}
+                    if props.get("wikibase_item") and "disambiguation" not in props:
+                        for a in back.get(p["title"]) or [p["title"]]:
+                            self.wiki_titles[f"{lang}:{a}"] = props["wikibase_item"]
+            places = {self.wiki_titles[f"{lang}:{lk['title']}"] for a in self.articles.values() if lang in a
+                      for s_ in a[lang]["sentences"] for lk in s_["links"]
+                      if lk["kind"] in extract.PLACE_KINDS and f"{lang}:{lk['title']}" in self.wiki_titles}
+            self.extra_places |= places - set(self.artists) - set(self.orgs)
+            log(f"  {lang}: {len(titles)} articles, {n_sent} statements, {len(places)} linked places")
+
     def _location_candidates(self, e, title_town=None):
         """Titles that may name the places in location-like infobox fields: links first;
         for plain text, 'Name (City)' for the article's city categories, then 'Name'."""
@@ -906,6 +962,9 @@ class Harvest:
                         parents.add(self.places[q]["country"])
             wanted = parents
             depth += 1
+        # items linked from "born in"/"lived in" sentences can be people: they are not places
+        for k in [k for k, p in self.places.items() if "human" in p.get("classes", ())]:
+            del self.places[k]
         # superclass labels for places whose own classes matched nothing
         orphans = [k for k, p in self.places.items()
                    if not k.startswith("mb:") and not any(classify_label(c) for c in p["classes"])]
@@ -1120,7 +1179,9 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                   ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500")))),
                   ("Artist details", h.artist_details),
                   ("Connected artists", h.connected_artists),
-                  ("Organisations", h.organisations)] + tail
+                  ("Organisations", h.organisations),
+                  ("Wikipedia articles", lambda: h.artist_articles(
+                      sorted({l for g in cfg for l in g.get("wiki", ["en"])})))] + tail
     path = os.path.join(OUT, f"harvest_{tag}.json.gz")
     for name, fn in stages:
         t0 = time.time()
