@@ -80,7 +80,7 @@ SEED_HITS_LABEL = {"Q130": "Waldir Azevedo", "Q140": "Famous Rapper", "Q141": "L
 SEED_INFO = {"Q100": (30, True, True, False), "Q901": (2, False, False, False), "Q102": (40, True, True, False),
              "Q910": (10, True, True, False), "Q911": (8, True, True, False), "Q120": (5, True, True, False), "Q130": (12, True, True, False),
              "Q140": (90, True, True, False), "Q141": (20, False, False, True), "Q150": (7, True, False, False),
-             "Q160": (0, False, False, False)}   # sitelinks, human, music, group
+             "Q160": (0, False, False, False), "Q170": (9, True, True, False)}   # sitelinks, human, music, group
 
 
 class FakeNet(harvest.Net):
@@ -93,6 +93,8 @@ class FakeNet(harvest.Net):
         return SEED_HITS.get(name, [])
 
     def wiki(self, lang, **p):
+        if p.get("list") == "search":
+            return {"query": {"search": [{"title": "Amédé Spelling"}]}} if p["srsearch"] == "Amédée Spelling" else {}
         if p.get("prop") == "revisions|categories":
             pages = []
             if "Test Escola (escola de samba)" in p["titles"]:
@@ -137,6 +139,8 @@ class FakeNet(harvest.Net):
 
     def _sparql(self, q):
         # ---- seed musicians and page views
+        if "schema:isPartOf <https://en.wikipedia.org/>" in q and "d\\u00e9 Spelling" in q:
+            return [{"t": lit("Amédé Spelling", "en"), "c": u("Q170")}]
         if "VALUES (?t ?site)" in q:
             pages = {"Pinned Page": "Q130", "Some Disambiguation": "Q160"}
             return [{"t": lit(tt, "en"), "site": {"type": "uri", "value": "https://en.wikipedia.org/"}, "c": u(qq)}
@@ -406,7 +410,8 @@ def curation_fixture(base):
           "Love,samba,,\n"
           "Poet Person,samba,,\n"
           "By Article,samba,enwiki:Pinned Page,\n"
-          "Bad Pin,samba,enwiki:Some Disambiguation,\n")
+          "Bad Pin,samba,enwiki:Some Disambiguation,\n"
+          "Amédée Spelling,samba,,\n")
     write(base, "artists/_template.toml", "this is not valid toml and must be ignored = = =")
 
 
@@ -683,7 +688,8 @@ class EndToEnd(unittest.TestCase):
                                   "Love": "ok",                  # the band whose label is "Love", not the alias
                                   "Poet Person": "unverified",   # exact name, not recorded as a musician
                                   "By Article": "confirmed",     # pinned to a Wikipedia article
-                                  "Bad Pin": "unresolved"})      # the article isn't about a person or group
+                                  "Bad Pin": "unresolved",       # the article isn't about a person or group
+                                  "Amédée Spelling": "inexact"}) # found through Wikipedia's search
             self.assertEqual(q("SELECT artist_id FROM seed_musician WHERE name='Love'"), [("wd:Q141",)])
             self.assertEqual(q("SELECT artist_id FROM seed_musician WHERE name='By Article'"), [("wd:Q130",)])
             self.assertEqual(sorted(r[0] for r in q("""SELECT genre_id FROM artist_genre

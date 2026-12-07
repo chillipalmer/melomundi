@@ -821,6 +821,25 @@ class Harvest:
                             {{ ?c rdfs:label ?n BIND(2 AS ?t) }} UNION {{ ?c skos:altLabel ?n BIND(1 AS ?t) }} }} LIMIT 4000""",
                       lambda r: add(val(r, "n"), [{"id": val(r, "c"), "tier": int(val(r, "t"))}]))
         describe([h["id"] for n in retry for h in cands[n]] + list(by_article.values()))
+        # pass 3: English Wikipedia's own search copes with spellings and forms Wikidata labels miss
+        # ("Amédé Ardoin", "Mehr Ali and Sher Ali"); matches found this way are at best "inexact"
+        still = [n for n in retry if not musical(n)]
+        found = defaultdict(list)
+        for name in still:
+            try:
+                res = self.net.wiki("en", action="query", list="search", srsearch=name, srlimit=5)
+                for x in (res.get("query") or {}).get("search", []):
+                    found[x["title"]].append(name)
+            except Exception as e:
+                self.errors.append(f"seed Wikipedia search {name!r}: {e}")
+        for batch in chunks(sorted(found), 100):
+            vals = " ".join(f"{json.dumps(t)}@en" for t in batch)
+            self._run(f"""SELECT ?t ?c WHERE {{ VALUES ?t {{ {vals} }}
+                            ?a schema:about ?c ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?t }}""",
+                      lambda r: [add(n, [{"id": val(r, "c")}]) for n in found.get(val(r, "t"), [])])
+        describe(h["id"] for n in still for h in cands[n])
+        if still:
+            log(f"  Wikipedia search for {len(still)} names: {sum(1 for n in still if musical(n))} now have a candidate")
         if retry:
             log(f"  second pass for {len(retry)} names: {sum(1 for n in retry if musical(n))} now have a candidate")
         chosen = {}
