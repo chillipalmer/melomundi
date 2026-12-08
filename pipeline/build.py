@@ -468,7 +468,7 @@ class Builder:
                         "quote": quote, "why": f"town in the gharana's name ({town})"})
 
     # ---------------------------------------------------------------- article statements -> candidates
-    CONTAINER_GAP = re.compile(r"\s*(de|do|da|dos|das|del|de la|in|in the|of|en|em|no|na|en el|en la)\s*", re.I)
+    CONTAINER_GAP = re.compile(r"\s*,?\s*(de|do|da|dos|das|del|de la|in|in the|of|en|em|no|na|en el|en la)\s*", re.I)
     HOME_SITE = re.compile(r"street|road|avenue|house|building|tenement|hospital|maternity|favela|farm|"
                            r"plantation|engenho|square|plaza|residence|apartment|estate|village|hamlet|\\bhotel\\b|boarding house|"
                            r"pensão|pensión|dormitor", re.I)
@@ -516,7 +516,7 @@ class Builder:
             born_places = {f["place"] for f in facts("born") + facts("formed") if f["place"]}
             all_places = {f["place"] for (k, s, r), fs in self.facts_by_subject.items() if k == "artist" and s == aid
                           for f in fs if f["place"] and f["status"] != "rejected"}
-            out, seen = [], set()
+            out, seen, pending = [], set(), []
             for lang in sorted(langs, key=lambda l: (l == "en", l)):          # home language first
                 art = langs[lang]
                 url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
@@ -584,8 +584,14 @@ class Builder:
                     # within one sentence, keep the finest place: drop a town when its bairro is also named
                     # "Hotel Theresa de Harlem": Harlem only locates the hotel, when the hotel itself is kept
                     kept_titles = {title_of.get(p[2]) for p in proposals if p[0] == "fact"}
-                    proposals = [p for p in proposals if not (p[0] == "fact" and
-                                 containers.get(title_of.get(p[2])) in kept_titles - {None})]
+                    pid_of = {t: pid for pid, t in title_of.items()}
+                    def located_by_previous(p):
+                        a_ = containers.get(title_of.get(p[2]))
+                        if a_ not in kept_titles - {None}:
+                            return False
+                        # unless Wikidata puts it inside the first one ("Portland, in the neighborhood of Lents")
+                        return pid_of.get(a_) not in self._ancestors(p[2])
+                    proposals = [p for p in proposals if not (p[0] == "fact" and located_by_previous(p))]
                     placed = {p[2] for p in proposals if p[0] == "fact"}
                     for entry in proposals:
                         if entry[0] == "fact" and any(entry[2] in self._ancestors(o) for o in placed if o != entry[2]):
@@ -601,15 +607,23 @@ class Builder:
                             near = entry[4] if len(entry) > 4 else None
                             note = "From Wikipedia article text" + (
                                 f"; near this place, not in it (the article: {near}, near …)" if near else "")
-                            self.add_fact("artist", aid, entry[1], entry[2], date, "harvest", src, url, s_["text"], note=note)
-                            self.article_places.append({"artist": aid, "role": entry[1], "place": entry[2], "near": near,
-                                                        "date": date, "url": url, "quote": s_["text"], "lang": lang})
+                            pending.append((entry[1], entry[2], date, src, url, s_["text"], note, near, lang))
                             if entry[1] in ("born", "formed"):
                                 born_places.add(entry[2])
                             all_places.add(entry[2])
                             continue
                         out.append({"kind": entry[0], "role": entry[1], "target": entry[2], "date": entry[3],
                                     "url": url, "quote": s_["text"], "lang": lang})
+            # across all of an artist's sentences and languages, a place another kept place lies inside
+            # adds nothing: "Avenida Atlântica, em Copacabana" (pt) and "in the Copacabana district" (en)
+            lived = [(p_, d_) for r_, p_, d_, *_ in pending if r_ == "lived"]
+            for role, pid, date, src, url_, text, note, near, lang_ in pending:
+                if role == "lived" and not near and any(
+                        o != pid and pid in self._ancestors(o) and (not date or date == od) for o, od in lived):
+                    continue                      # (a dated city stays: "moved to New York City in 1978")
+                self.add_fact("artist", aid, role, pid, date, "harvest", src, url_, text, note=note)
+                self.article_places.append({"artist": aid, "role": role, "place": pid, "near": near,
+                                            "date": date, "url": url_, "quote": text, "lang": lang_})
             if out:
                 self.article_candidates.setdefault(aid, []).extend(out)
         for frm, items in people.items():
