@@ -486,7 +486,8 @@ class Builder:
             self.article_candidates = {}
         known_pairs = set()
         if mode == "people":
-            known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values() if c["status"] != "rejected"}
+            # rejected links count as known too, so a link turned down in review isn't suggested again
+            known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values()}
             known_pairs |= {(b_, a_) for a_, b_ in known_pairs}
         for q, langs in sorted(h.articles.items()):
             aid = "wd:" + q

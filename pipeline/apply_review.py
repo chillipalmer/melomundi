@@ -1,0 +1,73 @@
+"""Write decisions from the link review page into curation/artists/.
+
+  python pipeline/apply_review.py decisions.json items.json
+
+decisions.json: a list of {"id", "decision": "accept"|"reject"} (exported from the review
+page's store). items.json: the suggestions the page showed. Accepted links become
+[[connection]] blocks, rejected ones [[reject_connection]] blocks, so the build never
+suggests them again. Blocks already present in an artist's file are not added twice.
+"""
+import glob
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from build import slug  # noqa: E402
+
+ARTISTS = os.path.join(HERE, "..", "curation", "artists")
+
+
+def q(s):
+    return json.dumps(s, ensure_ascii=False)
+
+
+def block(item, decision):
+    head = "connection" if decision == "accept" else "reject_connection"
+    src = {"url": item["url"], "quote": item["quote"]} if item.get("url") else None
+    lines = [f"[[{head}]]", f"type = {q(item['type'])}", f"artist = {q(item['to'])}   # {item['toName']}"]
+    if decision == "accept" and item.get("date"):
+        lines.append(f"date = {q(item['date'])}")
+    if decision == "reject":
+        lines.append('reason = "Rejected in link review"')
+    if src:
+        lines.append(f"sources = [{{ url = {q(src['url'])}, quote = {q(src['quote'])} }}]")
+    return "\n".join(lines) + "\n"
+
+
+def file_for(aid, name):
+    hits = glob.glob(os.path.join(ARTISTS, f"*--{aid[3:]}.toml"))
+    return hits[0] if hits else os.path.join(ARTISTS, f"{slug(name)}--{aid[3:]}.toml")
+
+
+def main(decisions_path, items_path):
+    items = {x["id"]: x for x in json.load(open(items_path, encoding="utf-8"))}
+    decisions = json.load(open(decisions_path, encoding="utf-8"))
+    by_artist, counts = {}, {"accept": 0, "reject": 0, "already": 0, "unknown": 0}
+    for d in decisions:
+        x = items.get(d["id"])
+        if not x or d.get("decision") not in ("accept", "reject"):
+            counts["unknown"] += 1
+            continue
+        by_artist.setdefault(x["from"], []).append((x, d["decision"]))
+    for aid, rows in by_artist.items():
+        path = file_for(aid, rows[0][0]["fromName"])
+        text = open(path, encoding="utf-8").read() if os.path.exists(path) else \
+            f"# {rows[0][0]['fromName']}\nartist = {q(aid)}\n"
+        for x, dec in rows:
+            head = "connection" if dec == "accept" else "reject_connection"
+            marker = f"[[{head}]]\ntype = {q(x['type'])}\nartist = {q(x['to'])}"
+            if marker in text:
+                counts["already"] += 1
+                continue
+            text = text.rstrip("\n") + "\n\n" + block(x, dec)
+            counts[dec] += 1
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(text)
+    print(f"{counts['accept']} accepted, {counts['reject']} rejected written; "
+          f"{counts['already']} already present; {counts['unknown']} not matched")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])
