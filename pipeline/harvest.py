@@ -782,6 +782,9 @@ class Harvest(seedmatch.SeedMatching):
                 d = self.docs.get(f"wd:{q}")
                 if d and d.get("version") == e["lastrevid"]:
                     reused += 1
+                    if d.get("format") != entities.FORMAT:          # stored in Wikidata's own format: re-encode
+                        d["data"], d["format"] = entities.compact(d["data"]), entities.FORMAT
+                        self.docs.put(d)
                 else:
                     need.append(q)
             if not need:
@@ -795,11 +798,11 @@ class Harvest(seedmatch.SeedMatching):
             for q, e in sorted((res.get("entities") or {}).items()):
                 if "missing" in e or "claims" not in e:
                     continue
-                t = entities.trim(e)
+                t = entities.compact(entities.trim(e))
                 self.docs.put({"id": f"wd:{q}", "source": "wikidata", "lang": "mul",
                                "title": t["labels"].get("en") or t["labels"].get("mul") or q,
                                "url": f"https://www.wikidata.org/wiki/{q}?oldid={e.get('lastrevid')}",
-                               "version": e.get("lastrevid"), "format": "wikibase-json", "license": "CC0 1.0",
+                               "version": e.get("lastrevid"), "format": entities.FORMAT, "license": "CC0 1.0",
                                "text": "", "data": t})
                 fetched += 1
         log(f"  {len(qids)} items: {fetched} downloaded, {reused} unchanged since the stored copy")

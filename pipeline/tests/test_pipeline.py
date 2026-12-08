@@ -1044,4 +1044,7 @@ def test_article_relations_round2():
     assert rel("ja", "美空ひばり", "[[古賀政男]]に師事し、作曲を学んだ。") == {("美空ひばり", "student_of", "古賀政男")}
     assert rel("ja", "北島三郎", "作曲家・[[船村徹]]門下出身で、同門会では名誉相談役を務める。") == {("北島三郎", "student_of", "船村徹")}
     assert rel("ja", "原田悠里", "「二葉組」と称して[[二葉百合子]]門下生で定期的に集まっている。") == {("原田悠里", "student_of", "二葉百合子")}
+    assert rel("en", "Ali Akbar Khan", "He taught [[Grateful Dead]] drummers [[Mickey Hart]] and, by extension, "
+               "[[Bill Kreutzmann]].") == {("Ali Akbar Khan", "teacher_of", "Mickey Hart")}
+    assert rel("en", "Ali Akbar Khan", "He taught [[Grateful Dead]] drummers Mickey Hart and Bill Kreutzmann.") == set()
     assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}

@@ -218,6 +218,9 @@ LIST_GAP = re.compile(r"^\s*(,|;)?\s*((and|e|y|et|&|ou|or|o|και)\s+)?$", re.I
 TEACH_CUE = re.compile(r"\b(lessons?|taught|tutelage|guru|ustad|pandit|gharana|aulas|clases|initiated|talim|"
                        r"ganda|shagird|gurukul|studied|estudou|estudió)\b", re.I)
 FLIP = {"student_of": "teacher_of", "teacher_of": "student_of"}
+MEMBER_OF_BAND = re.compile(r"^\s*(['’]s\s+)?(\w+\s+)?(drummers?|guitarists?|bassists?|singers?|vocalists?|pianists?|"
+                            r"keyboardists?|percussionists?|members?|trumpeters?|saxophonists?|founders?|leaders?|"
+                            r"frontman|frontwoman|violinists?|cellists?|co-?founders?)\s*,?\s*$", re.I)
 # objects that are pieces of music, not people taught: "taught deLucía music by Bach and Villa-Lobos"
 WORKS_BY = re.compile(r"\b(music|works?|pieces?|songs?|compositions?|repertoire|obras?|músicas?|piezas?|canciones|"
                       r"composiciones|repertório|repertorio)\s+(by|of|de|do|da|del)\b", re.I)
@@ -277,11 +280,22 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             k = kind
             if pron and pron.search(gap):
                 k = FLIP.get(kind, kind)                  # "among those who studied with him were …"
-            targets = [after[0]]
-            for prev, nxt in zip(after, after[1:]):
+            # "taught Grateful Dead drummers Mickey Hart": a band named only to say which drummer
+            nxt_of = {id(x): y for x, y in zip(after, after[1:])}
+            def person(t):
+                y = nxt_of.get(id(t))
+                if y and MEMBER_OF_BAND.match(plain[t["end"]:y["pos"]]):
+                    return y
+                if MEMBER_OF_BAND.match(re.split(r"(?<=\w)\s+(?=[A-Z])", plain[t["end"]:t["end"] + 40], maxsplit=1)[0]):
+                    return None                           # the person after the band isn't linked
+                return t
+            first = person(after[0]) or after[0]
+            targets = [person(after[0])]
+            for prev, nxt in zip(after[after.index(first):], after[after.index(first) + 1:]):
                 if not LIST_GAP.match(plain[prev["end"]:nxt["pos"]]):
                     break
-                targets.append(nxt)
+                targets.append(person(nxt))
+            targets = [t for t in targets if t]
             # who acts: someone named just before a role phrase or a relative clause, else the subject
             agent = None
             prior = [s for s in sp if s["end"] <= a]

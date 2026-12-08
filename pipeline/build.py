@@ -1879,12 +1879,7 @@ def rematch_genres(h, cur, harvest_dir):
             d = store.get("wd:" + q)
             if d and d.get("data"):
                 st = entities.statements(d["data"])
-                inc = None
-                for c in d["data"]["claims"].get("P571", []):
-                    dv = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
-                    if c.get("rank") != "deprecated" and isinstance(dv, dict) and "time" in dv:
-                        inc = [dv["time"].lstrip("+"), int(dv.get("precision") or 0)]
-                        break
+                inc = entities.time_value(d["data"], "P571")
                 e["items"][q] = {"places": {p: sorted({x["v"] for x in st.get(p, [])})
                                             for p in hv.Harvest.GENRE_PLACE_PROPS if st.get(p)},
                                  "inception": inc}
@@ -1911,7 +1906,7 @@ def read_entities(h, harvest_dir):
         d = store.get("wd:" + q)
         if not d or not d.get("data"):
             continue
-        e = d["data"]
+        e = entities.compact(d["data"])
         a["stmts"] = defaultdict(list, entities.statements(e))
         a["names"] = entities.names(e)
         a["dates"] = entities.dates(e, hv._width)
@@ -1925,7 +1920,7 @@ def read_entities(h, harvest_dir):
         d = store.get("wd:" + q)
         if not d or not d.get("data"):
             continue
-        e = d["data"]
+        e = entities.compact(d["data"])
         o["stmts"] = defaultdict(list, entities.statements(e))
         o["names"] = entities.names(e, extra=False)
         o["dates"] = {k: v for k, v in entities.dates(e, hv._width).items() if k in ("P571", "P576")}
@@ -1938,7 +1933,7 @@ def read_entities(h, harvest_dir):
         d = store.get("wd:" + q) if q[:1] == "Q" else None
         if not d or not d.get("data"):
             continue
-        e = d["data"]
+        e = entities.compact(d["data"])
         pl["label"] = e["labels"].get("en") or e["labels"].get("mul") or pl.get("label")
         coords = entities.values(e, "P625")
         if coords:
