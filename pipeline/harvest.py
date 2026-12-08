@@ -739,25 +739,36 @@ class Harvest(seedmatch.SeedMatching):
         (narrative location), about (main subject) or named after a place with coordinates. Whether
         the creator has a real tie to that place is decided in the build."""
         seen = {(x["artist"], x["work"], x["place"], x["rel"]) for x in self.song_places}
-        n = 0
-
-        def add(r):
-            nonlocal n
-            key = (val(r, "item"), val(r, "w"), val(r, "place"), val(r, "rel"))
-            if key in seen:
-                return
-            seen.add(key)
-            self.song_places.append({"artist": key[0], "work": key[1], "place": key[2], "rel": key[3],
-                                     "credit": val(r, "crole"), "title": val(r, "wl") or key[1]})
-            self.extra_places.add(key[2])
-            n += 1
-        for batch in chunks(sorted(qids)):
-            self._run(f"""SELECT ?item ?w ?wl ?crole ?rel ?place WHERE {{ {values_clause('item', batch)}
-                {{ ?w wdt:P86 ?item BIND("composer" AS ?crole) }} UNION {{ ?w wdt:P676 ?item BIND("lyricist" AS ?crole) }}
+        # three light lookups instead of one join, which timed out: works by these creators; which of
+        # those works have a place; titles of the ones that do
+        credits = defaultdict(set)                       # work -> {(artist, composer|lyricist)}
+        for batch in chunks(sorted(qids), 50):
+            self._run(f"""SELECT ?item ?w ?crole WHERE {{ {values_clause('item', batch)}
+                {{ ?w wdt:P86 ?item BIND("composer" AS ?crole) }} UNION {{ ?w wdt:P676 ?item BIND("lyricist" AS ?crole) }} }}""",
+                      lambda r: credits[val(r, "w")].add((val(r, "item"), val(r, "crole"))))
+        placed = defaultdict(set)                        # work -> {(place, property)}
+        for batch in chunks(sorted(credits), 200):
+            self._run(f"""SELECT ?w ?rel ?place WHERE {{ {values_clause('w', batch)}
                 VALUES (?pp ?rel) {{ (wdt:P840 "P840") (wdt:P921 "P921") (wdt:P138 "P138") }}
-                ?w ?pp ?place . ?place wdt:P625 [] .
-                OPTIONAL {{ ?w rdfs:label ?wl FILTER(LANG(?wl) = "en") }}
-              }}""", add)
+                ?w ?pp ?place . ?place wdt:P625 [] }}""",
+                      lambda r: placed[val(r, "w")].add((val(r, "place"), val(r, "rel"))))
+        titles = {}
+        for batch in chunks(sorted(placed), 200):
+            self._run(f"""SELECT ?w ?wl WHERE {{ {values_clause('w', batch)}
+                OPTIONAL {{ ?w rdfs:label ?le FILTER(LANG(?le) = "en") }} OPTIONAL {{ ?w rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
+                BIND(COALESCE(?le, ?lm) AS ?wl) }}""", lambda r: titles.__setitem__(val(r, "w"), val(r, "wl")))
+        n = 0
+        for w in sorted(placed):
+            for place, rel in sorted(placed[w]):
+                for artist, crole in sorted(credits[w]):
+                    key = (artist, w, place, rel)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    self.song_places.append({"artist": artist, "work": w, "place": place, "rel": rel,
+                                             "credit": crole, "title": titles.get(w) or w})
+                    self.extra_places.add(place)
+                    n += 1
         log(f"  {n} work–place links (songs set in, about or named after a place)")
 
     def article_languages(self, qids):
@@ -839,53 +850,74 @@ class Harvest(seedmatch.SeedMatching):
     # ---------------------------------------------------------------- Melomundi genres
     GENRE_PLACE_PROPS = {"P740": "location of formation", "P495": "country of origin"}
 
+    @staticmethod
+    def genre_parts(name):
+        """'Cajun & zydeco' -> ['Cajun', 'zydeco']; 'Classical (Western art music)' -> ['Classical',
+        'Western art music']: Wikidata usually has the parts of a combined genre as separate items."""
+        inner = re.findall(r"\(([^)]*)\)", name)
+        outer = re.sub(r"\([^)]*\)", " ", name)
+        parts = []
+        for chunk in [outer] + inner:
+            parts += [p.strip() for p in re.split(r"\s*(?:&|/|,)\s*", chunk) if p.strip()]   # not "and": rhythm and blues
+        return list(dict.fromkeys(parts))
+
     def melomundi_genres(self, genres):
-        """Match each genre in genres.toml to its Wikidata item (or take the pinned one) and fetch
-        where (location of formation, country of origin) and when (inception) it began."""
+        """Match each genre in genres.toml to its Wikidata item(s) (or take the pinned ones) and fetch
+        where (location of formation, country of origin) and when (inception) each began. A combined
+        genre ("Calypso & soca") is matched part by part and keeps every item found."""
         norm = self._norm
-        cands = defaultdict(list)
+        cands = defaultdict(list)                       # (key, part) -> search hits
+        pinned = {}
         for key, g in sorted(genres.items()):
-            if g.get("wikidata"):
+            pin = g.get("wikidata")
+            if pin:
+                pinned[key] = [pin] if isinstance(pin, str) else list(pin)
                 continue
-            for term in (g["name"], g["name"] + " music"):
-                try:
-                    cands[key] += self.net.wd_entities(term)
-                except Exception as e:
-                    self.errors.append(f"genre search {term!r}: {e}")
-        ids = sorted({h["id"] for hs in cands.values() for h in hs} | {g["wikidata"] for g in genres.values() if g.get("wikidata")})
+            for part in self.genre_parts(g["name"]):
+                for term in (part, part + " music"):
+                    try:
+                        cands[(key, part)] += self.net.wd_entities(term)
+                    except Exception as e:
+                        self.errors.append(f"genre search {term!r}: {e}")
+        ids = sorted({h["id"] for hs in cands.values() for h in hs} | {q for qs in pinned.values() for q in qs})
         info = {}
-        for batch in chunks(ids, 150):
+        for batch in chunks(ids, 100):
             self._run(f"""SELECT ?c ?l ?d ?sl ?genre WHERE {{ {values_clause('c', batch)}
                 OPTIONAL {{ ?c rdfs:label ?le FILTER(LANG(?le) = "en") }}
                 OPTIONAL {{ ?c rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
                 BIND(COALESCE(?le, ?lm) AS ?l)
                 OPTIONAL {{ ?c schema:description ?d FILTER(LANG(?d) = "en") }}
                 OPTIONAL {{ ?c wikibase:sitelinks ?sl }}
-                BIND(EXISTS {{ ?c wdt:P31/wdt:P279* wd:Q188451 }} AS ?genre)
+                BIND((EXISTS {{ ?c wdt:P31/wdt:P279* wd:Q188451 }} || EXISTS {{ ?x wdt:P136 ?c }}) AS ?genre)
               }}""", lambda r: info.setdefault(val(r, "c"), {
                 "label": val(r, "l"), "description": val(r, "d"), "sitelinks": int(val(r, "sl") or 0),
                 "genre": val(r, "genre") == "true"}))
         for key, g in sorted(genres.items()):
-            if g.get("wikidata"):
-                i = info.get(g["wikidata"], {})
-                self.mm_genres[key] = {"qid": g["wikidata"], "status": "confirmed", "label": i.get("label")}
+            if key in pinned:
+                self.mm_genres[key] = {"qids": pinned[key], "status": "confirmed", "parts": {}}
                 continue
-            names = {norm(g["name"]), norm(g["name"] + " music")}
-            best = {}
-            for h in cands.get(key, []):
-                i = info.get(h["id"])
-                if not i or not i["genre"]:
-                    continue
-                texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
-                exact = any(norm(t) in names for t in texts if t)
-                best[h["id"]] = max(best.get(h["id"], (False, 0)), (exact, i["sitelinks"]))
-            if not best:
-                self.mm_genres[key] = {"qid": None, "status": "unresolved"}
-                continue
-            q, (exact, sl) = sorted(best.items(), key=lambda kv: (not kv[1][0], -kv[1][1], kv[0]))[0]
-            self.mm_genres[key] = {"qid": q, "status": "ok" if exact else "inexact",
-                                   "label": info[q]["label"], "description": info[q]["description"]}
-        chosen = sorted({e["qid"] for e in self.mm_genres.values() if e["qid"]})
+            parts = {}
+            for part in self.genre_parts(g["name"]):
+                names = {norm(part), norm(part + " music")}
+                best = {}
+                for h in cands.get((key, part), []):
+                    i = info.get(h["id"])
+                    if not i or not i["genre"]:
+                        continue
+                    texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
+                    exact = any(norm(t) in names for t in texts if t)
+                    best[h["id"]] = max(best.get(h["id"], (False, 0)), (exact, i["sitelinks"]))
+                if best:
+                    q, (exact, _) = sorted(best.items(), key=lambda kv: (not kv[1][0], -kv[1][1], kv[0]))[0]
+                    parts[part] = {"qid": q, "status": "ok" if exact else "inexact", "label": info[q]["label"]}
+                else:
+                    parts[part] = {"qid": None, "status": "unresolved"}
+            qids = list(dict.fromkeys(p["qid"] for p in parts.values() if p["qid"]))
+            sts = {p["status"] for p in parts.values()}
+            status = ("unresolved" if not qids else "ok" if sts == {"ok"}
+                      else "partial" if "unresolved" in sts else "inexact")
+            self.mm_genres[key] = {"qids": qids, "status": status, "parts": parts}
+        chosen = sorted({q for e in self.mm_genres.values() for q in e["qids"]})
         facts = defaultdict(lambda: {"places": defaultdict(list), "inception": None})
         pairs = " ".join(f"(p:{p} ps:{p} \"{p}\")" for p in self.GENRE_PLACE_PROPS)
         for batch in chunks(chosen):
@@ -897,14 +929,15 @@ class Harvest(seedmatch.SeedMatching):
                             ?g p:P571/psv:P571 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec }}""",
                       lambda r: facts[val(r, "g")].__setitem__("inception", [val(r, "t"), int(val(r, "prec"))]))
         for key, e in self.mm_genres.items():
-            if e["qid"]:
-                f = facts.get(e["qid"]) or {"places": {}, "inception": None}
-                e["places"] = {p: sorted(set(v)) for p, v in f["places"].items()}
-                e["inception"] = f["inception"]
-                for v in e["places"].values():
+            e["items"] = {}
+            for q in e["qids"]:
+                f = facts.get(q) or {"places": {}, "inception": None}
+                e["items"][q] = {"places": {p: sorted(set(v)) for p, v in f["places"].items()},
+                                 "inception": f["inception"]}
+                for v in e["items"][q]["places"].values():
                     self.extra_places.update(v)
         st = Counter(e["status"] for e in self.mm_genres.values())
-        placed = sum(1 for e in self.mm_genres.values() if e.get("places"))
+        placed = sum(1 for e in self.mm_genres.values() if any(i["places"] for i in e["items"].values()))
         log(f"  {len(genres)} Melomundi genres: {dict(st)}; {placed} with a place of origin")
 
     def _location_candidates(self, e, title_town=None):

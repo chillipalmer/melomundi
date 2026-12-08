@@ -153,12 +153,16 @@ class FakeNet(harvest.Net):
             return [{"g": u("Q900"), "prop": lit("P740"), "v": u("Q201")}] if asked(q, "Q900") else []
         if "SELECT ?g ?t ?prec" in q:      # when
             return [{"g": u("Q900"), "t": lit("1870-01-01T00:00:00Z"), "prec": lit(9)}] if asked(q, "Q900") else []
-        if "?crole ?rel ?place" in q:      # songs about places: one tied to the composer's town, one not
-            rows = [("Q100", "Q950", "Song of Home", "composer", "P840", "Q201"),
-                    ("Q100", "Q951", "Song of Elsewhere", "composer", "P921", "Q208"),
-                    ("Q100", "Q952", "Song of Alfama", "composer", "P138", "Q204")]
-            return [{"item": u(a), "w": u(w), "wl": lit(t_, "en"), "crole": lit(c), "rel": lit(r_), "place": u(p)}
-                    for a, w, t_, c, r_, p in rows if asked(q, a)]
+        songs = [("Q100", "Q950", "Song of Home", "composer", "P840", "Q201"),
+                 ("Q100", "Q951", "Song of Elsewhere", "composer", "P921", "Q208"),
+                 ("Q100", "Q952", "Song of Alfama", "composer", "P138", "Q204"),
+                 ("Q100", "Q953", "Song About Nothing", "composer", None, None)]
+        if "SELECT ?item ?w ?crole" in q:  # works by these creators
+            return [{"item": u(a), "w": u(w), "crole": lit(c)} for a, w, _, c, _, _ in songs if asked(q, a)]
+        if "SELECT ?w ?rel ?place" in q:   # which of them have a place
+            return [{"w": u(w), "rel": lit(r_), "place": u(p)} for _, w, _, _, r_, p in songs if p and asked(q, w)]
+        if "SELECT ?w ?wl" in q:           # their titles
+            return [{"w": u(w), "wl": lit(t_, "en")} for _, w, t_, _, _, _ in songs if asked(q, w)]
         if "SELECT DISTINCT ?item ?e ?c" in q:     # events Q100 performed at
             return [{"item": u("Q100"), "e": u(e), "c": u(c)} for e, c in (("Q960", "Q182832"), ("Q961", "Q1573906"))
                     ] if asked(q, "Q100") else []
@@ -437,6 +441,9 @@ def curation_fixture(base):
         [fado]
         name = "Fado"
         region = "Europe"
+        [choro-and-other]
+        name = "Choro & Something Unknown"
+        region = "Brazil"
         """)
     write(base, "seed_musicians.csv",
           "name,genres,wikidata,note\n"
@@ -789,12 +796,14 @@ class EndToEnd(unittest.TestCase):
             # where genres were born: matched to Wikidata (Q900), harvested origin, and a curated place
             self.assertEqual(q("SELECT wikidata, match_status FROM genre WHERE id='mm:choro'"), [("Q900", "ok")])
             self.assertEqual(q("SELECT match_status FROM genre WHERE id='mm:fado'"), [("unresolved",)])
+            # a combined genre is matched part by part: one part found, one not
+            self.assertEqual(q("SELECT wikidata, match_status FROM genre WHERE id='mm:choro-and-other'"), [("Q900", "partial")])
             self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:choro'"),
                              [("originated", "wd:Q201", "1870", "harvest")])
             self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:samba'"),
                              [("originated", "wd:Q200", "1910/1920", "curated")])
-            with open(os.path.join(d, "genres.geojson"), encoding="utf-8") as fh:
-                self.assertEqual(len(json.load(fh)["features"]), 2)
+            with open(os.path.join(d, "genres.geojson"), encoding="utf-8") as fh:   # choro, samba, and the
+                self.assertEqual(len(json.load(fh)["features"]), 3)              # combined genre via choro
             # migration route: birthplace first, then dated residences
             with open(os.path.join(d, "routes.geojson"), encoding="utf-8") as fh:
                 routes = {f["properties"]["artist_id"]: f for f in json.load(fh)["features"]}

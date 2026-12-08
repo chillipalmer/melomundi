@@ -120,8 +120,8 @@ CREATE TABLE genre (
     scheme  TEXT NOT NULL DEFAULT 'wikidata' CHECK (scheme IN ('melomundi','wikidata')),
     region  TEXT,
     origin  TEXT,
-    wikidata TEXT,          -- melomundi genres: the Wikidata item it was matched to
-    match_status TEXT       -- confirmed (pinned in genres.toml), ok, inexact, unresolved
+    wikidata TEXT,          -- melomundi genres: the Wikidata item(s) matched, ';'-separated
+    match_status TEXT       -- confirmed (pinned), ok, inexact, partial (some parts unmatched), unresolved
 );
 CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE language   (id TEXT PRIMARY KEY, name TEXT NOT NULL);

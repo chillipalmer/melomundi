@@ -738,17 +738,21 @@ class Builder:
 
     def _genres(self, h, cur):
         """Where and when each Melomundi genre began: Wikidata's location of formation and country of
-        origin (dated by the genre's inception), plus the places curated in genres.toml."""
+        origin for each of its items (dated by that item's inception), plus the places curated in
+        genres.toml."""
         for key, e in sorted(h.mm_genres.items()):
-            if key not in cur.genres or not e.get("qid"):
+            if key not in cur.genres:
                 continue
-            date = edtf.from_wikidata(*e["inception"]) if e.get("inception") else None
-            src = self.wd_source(e["qid"])
-            for prop in ("P740", "P495"):
-                for v in (e.get("places") or {}).get(prop, []):
-                    if "wd:" + v in self.places:
-                        self.add_fact("genre", "mm:" + key, "originated", "wd:" + v, date, "harvest", src,
-                                      locator=prop)
+            items = e.get("items") or ({e["qid"]: {"places": e.get("places") or {}, "inception": e.get("inception")}}
+                                       if e.get("qid") else {})          # older snapshots: one item
+            for q, it in sorted(items.items()):
+                date = edtf.from_wikidata(*it["inception"]) if it.get("inception") else None
+                src = self.wd_source(q)
+                for prop in ("P740", "P495"):
+                    for v in (it.get("places") or {}).get(prop, []):
+                        if "wd:" + v in self.places:
+                            self.add_fact("genre", "mm:" + key, "originated", "wd:" + v, date, "harvest", src,
+                                          locator=prop)
         for key, g in sorted(cur.genres.items()):
             for f in g.get("fact", []):
                 for i, ref in enumerate(f.get("sources") or []):
@@ -1096,9 +1100,10 @@ class Builder:
         db, h, cur = self.db, self.h, self.cur
         for key, g in sorted(cur.genres.items()):
             m = h.mm_genres.get(key) or {}
+            qids = m.get("qids") or ([m["qid"]] if m.get("qid") else [])
             db.execute("INSERT INTO genre(id, name, scheme, region, origin, wikidata, match_status) VALUES (?,?,?,?,?,?,?)",
                        ("mm:" + key, g["name"], "melomundi", g.get("region"), g.get("origin"),
-                        m.get("qid"), m.get("status", "pending")))
+                        ";".join(qids) or None, m.get("status", "pending")))
         src = self.source("src:melomundi-genres", "manual", "Melomundi genre list (curation/genres.toml, seed_musicians.csv)")
         psrc = self.source("src:melomundi-pilot", "manual",
                            "Melomundi genre from a pilot genre (artist found through its Wikidata genre)")

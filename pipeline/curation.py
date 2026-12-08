@@ -174,8 +174,9 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
                 err(gpath, f"genre '{key}' needs a name")
                 continue
             q = g.get("wikidata")
-            if q is not None and not (isinstance(q, str) and re.fullmatch(r"Q\d+", q)):
-                err(gpath, f"genre '{key}': wikidata must be a Q-id like Q9734 (or left out)")
+            qs = [q] if isinstance(q, str) else q
+            if q is not None and not (isinstance(qs, list) and qs and all(isinstance(x, str) and re.fullmatch(r"Q\d+", x) for x in qs)):
+                err(gpath, f"genre '{key}': wikidata must be a Q-id like Q9734, or a list of them (or left out)")
                 q = None
             for i, f in enumerate(g.get("fact", [])):
                 w = f"genre '{key}' fact {i + 1} ({f.get('role', '?')})"
