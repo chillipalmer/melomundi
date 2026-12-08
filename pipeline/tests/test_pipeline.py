@@ -1057,6 +1057,12 @@ def test_article_relations_round2():
     assert rel("en", "Lorde", "Lorde joined the surviving members of [[Nirvana (band)|Nirvana]] to perform a song.") == set()
     assert rel("pt", "Sérgio Mendes", "Ele foi acompanhado por Aloísio de Oliveira, um produtor do Rio que havia sido "
                "integrante do [[Bando da Lua]].") == set()
+    assert rel("en", "Hideo Murata", "He studied rōkyoku under one of [[Kumoemon Tochuken]]'s disciples, Kumo Sakai.") == set()
+    assert rel("es", "Horacio Castellanos", "De vuelta al hotel la estudió con [[Rodolfo Biagi]] y [[Domingo Moro]].") == set()
+    assert rel("es", "Augusto Berto", "Lo aprendió con [[José Piazza]].") == {("Augusto Berto", "student_of", "José Piazza")}
+    assert rel("en", "Fanna-Fi-Allah", "Kash Qalandar, a London-based musician and student of [[Tari Khan|Ustad Tari Khan]], "
+               "joined Fanna-Fi-Allah.") == set()
+    assert rel("es", "Alfredo Malerba", "Hizo un espectáculo con el maestro de ceremonia [[Juan José Piñeyro]].") == set()
     assert rel("pt", "Pixinguinha", "Foi integrante dos [[Oito Batutas]].") == {("Pixinguinha", "member_of", "Oito Batutas")}
     assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}
 

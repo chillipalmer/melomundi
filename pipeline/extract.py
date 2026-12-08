@@ -19,7 +19,7 @@ PATTERNS = {
         "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
                       r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b",
         "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
-        "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b",
+        "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b(?! cerimônias?| obras)",
         "played_with": r"\btoc(ou|ava) com\b|\bacompanh(ou|ava)\b",
         "member_of": r"\b(integrante|membro|componente) d[eoa]s?\b|\bintegrou o\b|\bentrou (para|no|na) o?\b|\bfundou o\b",
         "collaborated": r"\bem parceria com\b|\bparceir[oa] d[eoa]s?\b|\bparceria d[eoa]s?\b",
@@ -31,7 +31,7 @@ PATTERNS = {
         "student_of": r"\balumn[oa] de\b|\bestudi(ó|aba) (\w+ )?con\b|\baprendi(ó|a) (\w+ )?(con|de)\b|"
                       r"\bclases (\w+ )?con\b",
         "disciple": r"\bdiscípul[oa]s? de\b",
-        "teacher_of": r"\bmaestro de\b|\bprofesor[a]? de\b|\benseñ(ó|aba) a\b",
+        "teacher_of": r"\bmaestro de\b(?! ceremonias?| capilla| obras)|\bprofesor[a]? de\b|\benseñ(ó|aba) a\b",
         "played_with": r"\btoc(ó|aba) con\b|\bacompañ(ó|aba) a\b",
         "member_of": r"\b(integrante|miembro|componente) de\b|\bintegr(ó|aba)\b|\bingres(ó|a) (a|en)\b|\bfund(ó|a)\b",
         "collaborated": r"\ben colaboración con\b|\bjunto a\b|\bcompuso con\b",
@@ -43,7 +43,7 @@ PATTERNS = {
         "disciple": r"\bdisciples? of\b",
         "student_of": r"\bstudied (\w+ ){0,2}(with|under)\b|\bstudent of\b|\bpupil of\b|\btaught by\b|"
                       r"\blessons (with|from)\b|\btrained (with|under)\b|\bshagird\b|\bmentored by\b",
-        "teacher_of": r"\bteacher of\b|\btaught\b(?! by| at| in)|\bmentor(ed)? (of|to)\b",
+        "teacher_of": r"\bteacher of\b|\btaught\b(?! by| at| in)|\bmentor(ed)? (of|to)\b|\bmaster of\b(?! ceremonies)",
         "played_with": r"\bplayed with\b|\baccompanied\b|\bperformed with\b|\brecorded with\b|\bduo with\b",
         "member_of": r"\b(a |founding |original )?member of\b|\bjoined\b|\bco-?founded\b|\bformed the\b",
         "collaborated": r"\bco-?wrote\b|\bin collaboration with\b|\bcollaborated with\b|\bwith lyricist\b",
@@ -210,6 +210,7 @@ ROLE_NOUN = re.compile(r"\b(student|pupil|disciple|teacher|mentor|member)s? (of|
                        r"maestr|mestre|μαθητ|δάσκαλ|integrante|membro|miembro|componente", re.I)
 # a role phrase right after a comma describes whoever was just named: "Neil Murray, formerly founder-member of",
 # "David Byrne, ex-membro da banda"; without a linked name there, it is not about the subject
+APPOSITIVE_NP = re.compile(r",\s*(a|an|the|um|uma|un|una|el|la|o)\s[^,;()]{0,50}$", re.I)
 APPOSITIVE = re.compile(r",\s*((a|an|the|o|um|uma|el|la|un|una|his|her|its|their|formerly|former|future|later|then|"
                         r"also|longtime|long-time|founding|founder|ex|ex-|antigo|antiga|futuro|futura|exintegrante|"
                         r"mais|tarde|más|then-)[\s-]*)*$", re.I)
@@ -220,7 +221,8 @@ AUX = {"was", "is", "were", "are", "had", "has", "have", "also", "later", "becam
        "then", "often", "briefly", "and", "first", "subsequently", "eventually", "formally", "privately",
        "foi", "era", "se", "tornou", "também", "depois", "mais", "tarde", "e", "o", "a", "um", "uma", "ainda",
        "fue", "era", "es", "se", "convirtió", "también", "luego", "más", "adelante", "y", "el", "la", "un", "una",
-       "después", "posteriormente", "allí", "there", "where", "ali"}
+       "después", "posteriormente", "allí", "there", "where", "ali",
+       "lo", "los", "las", "le", "les", "me", "te", "nos", "os", "lhe", "lhes"}
 SUBJECT_PRON = {"he", "she", "they", "ele", "ela", "eles", "elas", "él", "ella", "ellos", "ellas", "i", "eu", "yo"}
 LIST_GAP = re.compile(r"^\s*(,|;)?\s*((and|e|y|et|&|ou|or|o|και)\s+)?$", re.I)
 TEACH_CUE = re.compile(r"\b(lessons?|taught|tutelage|guru|ustad|pandit|gharana|aulas|clases|initiated|talim|"
@@ -273,6 +275,9 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             a, b = m.span()
             if any(s0 - 2 <= a <= s1 + 2 or s0 <= b <= s1 for s0, s1 in selfs):
                 continue                                  # "taught himself", "self-taught"
+            if kind == "student_of" and re.search(r"\b(la|lo|las|los|a|o|as|os)\s+$", plain[max(0, a - 6):a]) \
+                    and re.match(r"estud", m.group(0), re.I):
+                continue                                  # "la estudió con": worked on a piece with
             win = plain[max(0, a - 35):a]
             if a > 35:
                 win = re.sub(r"^\S*\s?", "", win)        # not the tail of a cut word ("pia|no")
@@ -301,6 +306,8 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             # "taught Grateful Dead drummers Mickey Hart": a band named only to say which drummer
             nxt_of = {id(x): y for x, y in zip(after, after[1:])}
             def person(t):
+                if kind != "collaborated" and re.match(r"\s*['’]s?\b", plain[t["end"]:t["end"] + 3]):
+                    return None                           # "Tochuken's disciples": the person is someone else
                 y = nxt_of.get(id(t))
                 if y and MEMBER_OF_BAND.match(plain[t["end"]:y["pos"]]):
                     return y
@@ -333,7 +340,7 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
                 rel_rx = REL_ANY if kind in ("student_of", "teacher_of", "disciple", "member_of") else REL_CLAUSE
                 if rel_rx.search(pre[-80:]) and not SPEECH.search(pre[-80:]) and k == kind:   # not "those who studied with him"
                     continue                              # about someone in a relative clause, not the subject
-                ap = APPOSITIVE.search(pre[-60:]) if ROLE_NOUN.search(m.group(0)) else None
+                ap = (APPOSITIVE.search(pre[-60:]) or APPOSITIVE_NP.search(pre[-60:])) if ROLE_NOUN.search(m.group(0)) else None
                 if ap:
                     named = re.findall(r"[\w'’-]+", pre[:len(pre) - len(pre[-60:]) + ap.start()])[-1:]
                     if tokens is None or not named or named[0].lower() not in tokens:
