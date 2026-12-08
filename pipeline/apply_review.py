@@ -23,7 +23,27 @@ def q(s):
     return json.dumps(s, ensure_ascii=False)
 
 
+PLACE_ROLES = {"born", "lived", "formed", "died", "active", "studied"}
+
+
+def place_block(item, decision):
+    """A place from article text: confirmed as a curated fact, or rejected (kept, marked rejected)."""
+    src = f'{{ url = {q(item["url"])}, quote = {q(item["quote"])} }}'
+    if decision == "accept":
+        lines = ["[[fact]]", f"role = {q(item['type'])}", f"place = {q(item['to'])}   # {item['toName']}"]
+        if item.get("date"):
+            lines.append(f"date = {q(item['date'])}")
+        lines.append(f"sources = [{src}]")
+        lines.append('note = "Confirmed in link review"')
+    else:
+        lines = ["[[reject]]", f"role = {q(item['type'])}", f"place = {q(item['to'])}   # {item['toName']}",
+                 'reason = "Rejected in link review: the article sentence does not support it"', f"sources = [{src}]"]
+    return "\n".join(lines) + "\n"
+
+
 def block(item, decision):
+    if item["type"] in PLACE_ROLES:
+        return place_block(item, decision)
     head = "connection" if decision == "accept" else "reject_connection"
     src = {"url": item["url"], "quote": item["quote"]} if item.get("url") else None
     lines = [f"[[{head}]]", f"type = {q(item['type'])}", f"artist = {q(item['to'])}   # {item['toName']}"]
@@ -56,8 +76,11 @@ def main(decisions_path, items_path):
         text = open(path, encoding="utf-8").read() if os.path.exists(path) else \
             f"# {rows[0][0]['fromName']}\nartist = {q(aid)}\n"
         for x, dec in rows:
-            head = "connection" if dec == "accept" else "reject_connection"
-            marker = f"[[{head}]]\ntype = {q(x['type'])}\nartist = {q(x['to'])}"
+            if x["type"] in PLACE_ROLES:
+                marker = f"role = {q(x['type'])}\nplace = {q(x['to'])}"
+            else:
+                head = "connection" if dec == "accept" else "reject_connection"
+                marker = f"[[{head}]]\ntype = {q(x['type'])}\nartist = {q(x['to'])}"
             if marker in text:
                 counts["already"] += 1
                 continue

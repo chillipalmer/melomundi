@@ -1563,6 +1563,23 @@ def write_review_links(b, out):
                          "fromName": a["name"], "type": c["role"], "to": c["target"], "toName": o["name"],
                          "toKind": o["kind"], "date": c["date"], "quote": c["quote"], "url": c["url"],
                          "lang": c["lang"], "via": b.artists[c["via"]]["name"] if c.get("via") else None})
+    # places taken from article text: already in the database, listed for spot-checking; a place
+    # confirmed or rejected in curation is not listed again
+    curated = {(f["sid"], f["role"], f["place"]) for fs in b.facts_by_subject.values() for f in fs
+               if f.get("place") and f.get("origin") in ("curated", "both")} if hasattr(b, "facts_by_subject") else set()
+    rejected = {(f["sid"], f["role"], f["place"]) for fs in b.facts_by_subject.values() for f in fs
+                if f.get("place") and f.get("status") == "rejected"} if hasattr(b, "facts_by_subject") else set()
+    for x in getattr(b, "article_places", []):
+        k3 = (x["artist"], x["role"], x["place"])
+        if k3 in curated or k3 in rejected:
+            continue
+        key = f"{x['artist']}|{x['role']}|{x['place']}"
+        pl = b.places.get(x["place"]) or {}
+        rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": x["artist"],
+                     "fromName": b.artists[x["artist"]]["name"], "fromNative": None, "type": x["role"],
+                     "to": x["place"], "toName": pl.get("name") or x["place"], "toNative": None, "toKind": "place",
+                     "place": x["place"], "date": x["date"], "quote": x["quote"], "url": x["url"],
+                     "lang": x["lang"], "via": None})
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:
         json.dump(rows, fh, ensure_ascii=False, indent=0)

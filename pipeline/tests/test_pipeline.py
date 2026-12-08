@@ -770,7 +770,8 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(curation.load(os.path.join(d, "candidates")).errors, [])   # valid curation as-is
             with open(os.path.join(d, "review_links.json"), encoding="utf-8") as fh:
                 links = json.load(fh)
-            self.assertEqual([(x["from"], x["type"], x["to"]) for x in links], [("wd:Q100", "played_with", "wd:Q102")])
+            self.assertEqual([(x["from"], x["type"], x["to"]) for x in links],
+                             [("wd:Q100", "played_with", "wd:Q102"), ("wd:Q100", "lived", "wd:Q206")])
             # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
             h = harvest.load_snapshot(os.path.join(d, "harvest_organisations.json.gz"))
             e = h.wiki["Q700"]
