@@ -1,7 +1,8 @@
 # Curation
 
-This folder is Melomundi's permanent, hand-made data. Everything else (the Wikidata and
-MusicBrainz harvest) can be thrown away and re-fetched; these files cannot. Each build
+This folder is Melomundi's permanent, hand-made data. Everything else (the stored Wikidata
+items and Wikipedia pages) comes from outside and is kept in harvest snapshots; these files
+are the only place your own decisions live. Each build
 merges them on top of the harvest.
 
 ```

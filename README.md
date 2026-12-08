@@ -24,14 +24,31 @@ or the building.
 Everything runs on GitHub Actions (*Melomundi build*), in one of two modes:
 
 - **rebuild** (about 2 minutes): rebuilds the database from the stored harvest snapshot
-  plus `curation/`. Happens automatically when you push changes to curation, the schema or
-  the build code.
-- **refresh** (15–20 minutes): downloads everything from Wikidata again, one job per
-  genre plus one for all escolas de samba and gharanas, stores the result as a dated
-  snapshot on the `harvests` branch (tagged `harvest-YYYYMMDD-HHMM`), then builds.
-  Happens when the harvest code or `genres.json` / `organisations.json` change, on the
-  1st of each month (once this is on the default branch), or on request: Actions →
-  *Melomundi build* → Run workflow → mode `refresh` (optionally for some genres only).
+  plus `curation/`. Happens automatically on every push. Every interpretation rule (article
+  extraction, name and genre matching, place classification) runs here, on stored source
+  data, so changing a rule never needs a download.
+- **refresh**: downloads what changed since the last snapshot, stores it on the `harvests`
+  branch (tagged `harvest-YYYYMMDD-HHMM`), then builds. Only on the 1st of each month or on
+  request: Actions → *Melomundi build* → Run workflow → mode `refresh` (optionally for some
+  targets).
+
+**What a snapshot keeps.** Source data whole, not just what today's rules use:
+- `docs/wp/<lang>/…` the full wikitext of every Wikipedia page read (artists' articles,
+  escola and gharana pages), one file per page, replaced when the page is edited; plus which
+  Wikidata item every link in those pages points to.
+- `docs/wd/…` every Wikidata item in the database (artists, organisations, places, genres,
+  events, works) whole: all statements with qualifiers and their main references, names in
+  ~30 languages, sitelinks. One file per item, replaced when the item is edited.
+- every search result used to match the musicians list and the Melomundi genres.
+
+A refresh asks Wikipedia and Wikidata which pages and items changed (one cheap request per 50)
+and downloads only those. Something never downloaded still needs a refresh: a new genre
+list, or a person or place that no stored page or item links to.
+
+`pipeline/docstore.py` is written for other sources too (books, websites). Texts that may not
+be republished must not go in this public repository: the build also reads a private
+document folder named by `PRIVATE_DOCS`, and only what is extracted (facts, short quotes,
+page references) reaches the database.
 
 Nothing queries Wikidata between refreshes: the database is a snapshot. The latest build
 is published to the `pilot-results` branch: `melomundi.sqlite`, `coverage.md`,
