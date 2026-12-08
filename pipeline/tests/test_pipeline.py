@@ -1103,7 +1103,8 @@ def test_near_places():
     """"Afissos, a fishing village near Volos": the linked place is only a reference point."""
     import extract
     r = extract.analyse("In 1935 they moved to Afissos, a fishing village near [[Volos]].", "en")
-    assert r["links"] == [{"title": "Volos", "kind": "lived", "near": True, "near_of": "Afissos"}]
+    assert [{k: v for k, v in l.items() if k not in ("pos", "end")} for l in r["links"]] == [
+        {"title": "Volos", "kind": "lived", "near": True, "near_of": "Afissos"}]
     r = extract.analyse("The family moved to [[Leith]], a port on the outskirts of [[Edinburgh]].", "en")
     assert [l.get("near") for l in r["links"]] == [None, True]
     r = extract.analyse("He moved to Battersea Rise, near [[Clapham Junction]].", "en")

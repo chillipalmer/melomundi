@@ -173,6 +173,7 @@ def analyse(sentence: str, lang: str):
         if kind:
             lk = {"title": title, "kind": kind}
             if kind in PLACE_KINDS:
+                lk["pos"], lk["end"] = pos, end
                 nw = NEAR_WORD.search(plain[max(0, pos - 40):pos])
                 if nw:
                     lk["near"] = True

@@ -468,8 +468,10 @@ class Builder:
                         "quote": quote, "why": f"town in the gharana's name ({town})"})
 
     # ---------------------------------------------------------------- article statements -> candidates
+    CONTAINER_GAP = re.compile(r"\s*(de|do|da|dos|das|del|de la|in|in the|of|en|em|no|na|en el|en la)\s*", re.I)
     HOME_SITE = re.compile(r"street|road|avenue|house|building|tenement|hospital|maternity|favela|farm|"
-                           r"plantation|engenho|square|plaza|residence|apartment|estate|village|hamlet", re.I)
+                           r"plantation|engenho|square|plaza|residence|apartment|estate|village|hamlet|\\bhotel\\b|boarding house|"
+                           r"pensão|pensión|dormitor", re.I)
     RANGE = re.compile(r"\b(de|from|entre|between|desde|von)\s+(\d{4})\s+(a|to|até|and|e|hasta|y|bis|al)\s+(\d{4})\b", re.I)
 
     def _sentence_date(self, s_):
@@ -524,6 +526,11 @@ class Builder:
                         continue
                     proposals = []
                     plain_places = {l["title"] for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and not l.get("near")}
+                    # "Hotel Theresa de Harlem", "Rua Ceará, Tijuca": the second place only says where the first is
+                    pl = sorted((l for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and "pos" in l), key=lambda l: l["pos"])
+                    containers = {b["title"]: a_["title"] for a_, b in zip(pl, pl[1:])
+                                  if self.CONTAINER_GAP.fullmatch(s_["text"][a_["end"]:b["pos"]])}
+                    title_of = {}
                     for lk in s_["links"]:
                         tq = h.wiki_titles.get(f"{lang}:{lk['title']}")
                         if not tq:
@@ -560,10 +567,12 @@ class Builder:
                                 elif not (prec == "locality" and not born_places):
                                     continue
                                 proposals.append(("fact", role, pid, None, near))
+                                title_of[pid] = lk["title"]
                             else:
                                 if prec not in ("site", "neighbourhood", "locality") or pid in all_places:
                                     continue
                                 proposals.append(("fact", "lived", pid, self._sentence_date(s_), near))
+                                title_of[pid] = lk["title"]
                         else:
                             other = "wd:" + tq
                             if other not in self.artists or other == aid or (aid, other) in known_pairs:
@@ -573,6 +582,10 @@ class Builder:
                                 continue
                             proposals.append(("connection", ctype, other, self._sentence_date(s_)))
                     # within one sentence, keep the finest place: drop a town when its bairro is also named
+                    # "Hotel Theresa de Harlem": Harlem only locates the hotel, when the hotel itself is kept
+                    kept_titles = {title_of.get(p[2]) for p in proposals if p[0] == "fact"}
+                    proposals = [p for p in proposals if not (p[0] == "fact" and
+                                 containers.get(title_of.get(p[2])) in kept_titles - {None})]
                     placed = {p[2] for p in proposals if p[0] == "fact"}
                     for entry in proposals:
                         if entry[0] == "fact" and any(entry[2] in self._ancestors(o) for o in placed if o != entry[2]):
