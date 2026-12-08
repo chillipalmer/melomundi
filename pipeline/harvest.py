@@ -327,7 +327,11 @@ class Harvest(seedmatch.SeedMatching):
         self.orgs = {}                   # qid -> organisation dict
         self.wiki = {}                   # qid -> Wikipedia article: title, revid, infobox params, lead…
         self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
-        self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
+        self.articles = {}               # artist qid -> {lang: {title, revid, doc}}; text in the document store
+        self.unresolved = {}             # lang -> link titles that are no Wikidata item (not asked again)
+        self.docs = None                 # document store (not part of the snapshot)
+        self.docs_reused = 0
+        self._sentences = {}             # (qid, lang) -> extracted sentences, this run only
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
         self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
@@ -612,31 +616,13 @@ class Harvest(seedmatch.SeedMatching):
                 ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
                       lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
         log(f"  {len(titles)} of {len(qids)} have a {lang}.wikipedia article")
-        for batch in chunks(sorted(titles), 50):
-            pages, cont = {}, {}
-            while True:
-                try:
-                    res = self.net.wiki(lang, action="query", prop="revisions|categories", rvprop="ids|content",
-                                        rvslots="main", clshow="!hidden", cllimit="max", redirects=1,
-                                        titles="|".join(batch), **cont)
-                except Exception as e:
-                    self.errors.append(f"{lang}.wikipedia: {e}")
-                    break
-                back = _title_map(res, batch)
-                for p in res.get("query", {}).get("pages", []):
-                    asked = back.get(p.get("title")) or [p.get("title")]
-                    q = next((titles[a] for a in asked if a in titles), None)
-                    if not q:
-                        continue
-                    e = pages.setdefault(q, {"lang": lang, "title": p["title"], "categories": []})
-                    if p.get("revisions"):
-                        rev = p["revisions"][0]
-                        e["revid"] = rev["revid"]
-                        e["text"] = rev["slots"]["main"]["content"]
-                    e["categories"] += [c["title"].split(":", 1)[-1] for c in p.get("categories", [])]
-                if "continue" not in res:
-                    break
-                cont = {k: v for k, v in res["continue"].items()}
+        pages = {}
+        for t, d in self.fetch_docs(lang, titles).items():
+            q = titles.get(t)
+            if q:
+                pages[q] = {"lang": lang, "title": d["title"], "categories": list(d["meta"].get("categories", [])),
+                            "revid": d["version"], "doc": d["id"], "text": d["text"]}
+        if True:
             for q, e in pages.items():
                 text = e.pop("text", "")
                 box = wikitext.infobox(text, prefixes) if text else None
@@ -670,6 +656,95 @@ class Harvest(seedmatch.SeedMatching):
         with_box = sum(1 for e in self.wiki.values() if e["lang"] == lang and e["params"])
         log(f"  {with_box} with an infobox; {len(resolved)} linked places resolved")
 
+    # ---------------------------------------------------------------- full documents
+    def fetch_docs(self, lang, titles):
+        """Full Wikipedia pages for these titles, as documents ({asked title: doc}). A page whose
+        current revision is already in the document store is not downloaded again."""
+        out = {}
+        if self.docs is None:
+            import docstore
+            self.docs = docstore.DocStore()
+        for batch in chunks(sorted(titles), 50):
+            try:
+                res = self.net.wiki(lang, action="query", prop="info", redirects=1, titles="|".join(batch))
+            except Exception as e:
+                self.errors.append(f"{lang}.wikipedia page info: {e}")
+                continue
+            back = _title_map(res, batch)
+            need = {}
+            for p in res.get("query", {}).get("pages", []):
+                if p.get("missing") is not None or not p.get("pageid"):
+                    continue
+                asked = back.get(p["title"]) or [p["title"]]
+                d = self.docs.get(f"wp:{lang}:{p['pageid']}")
+                if d and d.get("version") == p.get("lastrevid"):
+                    self.docs_reused += 1
+                    for a in asked:
+                        out[a] = d
+                else:
+                    need[p["title"]] = asked
+            if not need:
+                continue
+            pages, cont = {}, {}
+            while True:
+                try:
+                    res = self.net.wiki(lang, action="query", prop="revisions|categories", rvprop="ids|content",
+                                        rvslots="main", clshow="!hidden", cllimit="max",
+                                        titles="|".join(sorted(need)), **cont)
+                except Exception as e:
+                    self.errors.append(f"{lang}.wikipedia pages: {e}")
+                    break
+                for p in res.get("query", {}).get("pages", []):
+                    e = pages.setdefault(p["title"], {"pageid": p.get("pageid"), "categories": []})
+                    if p.get("revisions"):
+                        rev = p["revisions"][0]
+                        e["revid"] = rev["revid"]
+                        e["text"] = rev["slots"]["main"]["content"]
+                    e["categories"] += [c["title"].split(":", 1)[-1] for c in p.get("categories", [])]
+                if "continue" not in res:
+                    break
+                cont = dict(res["continue"])
+            for t, e in pages.items():
+                if "text" not in e or not e.get("pageid"):
+                    continue
+                d = self.docs.put({
+                    "id": f"wp:{lang}:{e['pageid']}", "source": "wikipedia", "lang": lang, "title": t,
+                    "url": f"https://{lang}.wikipedia.org/w/index.php?oldid={e['revid']}",
+                    "version": e["revid"], "format": "wikitext", "license": "CC BY-SA 4.0",
+                    "text": e["text"], "meta": {"pageid": e["pageid"], "categories": sorted(set(e["categories"]))}})
+                for a in need.get(t, [t]):
+                    out[a] = d
+        return out
+
+    def resolve_links(self, lang, docs):
+        """Which Wikidata item every link in these documents points to (kept in wiki_titles), so
+        the build can read any statement in them without asking Wikipedia again."""
+        wanted = set()
+        for d in docs:
+            for m in wikitext.LINK.finditer(d["text"]):
+                t = m.group(1).strip().replace("_", " ")
+                if t and ":" not in t:
+                    wanted.add(t[:1].upper() + t[1:])
+        wanted = sorted(wanted - {k.split(":", 1)[1] for k in self.wiki_titles if k.startswith(lang + ":")}
+                        - self.unresolved.get(lang, set()))
+        for batch in chunks(wanted, 50):
+            try:
+                res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
+                                    redirects=1, titles="|".join(batch))
+            except Exception as e:
+                self.errors.append(f"{lang}.wikipedia links: {e}")
+                continue
+            back = _title_map(res, batch)
+            found = set()
+            for p in res.get("query", {}).get("pages", []):
+                props = p.get("pageprops") or {}
+                if props.get("wikibase_item") and "disambiguation" not in props:
+                    for a in back.get(p["title"]) or [p["title"]]:
+                        self.wiki_titles[f"{lang}:{a}"] = props["wikibase_item"]
+                        found.add(a)
+            self.unresolved.setdefault(lang, set()).update(set(batch) - found)
+        return len(wanted)
+
     # ---------------------------------------------------------------- one process for every artist
     def enrich(self, qids):
         """What every main artist goes through, however it entered the harvest (a pilot genre or
@@ -693,12 +768,12 @@ class Harvest(seedmatch.SeedMatching):
         the harvest yet ("Meira, later the teacher of Baden Powell and Raphael Rabello"): fetch them
         like connected artists, so those links can be suggested. One step out, never more."""
         found = set()
-        for q, langs in self.articles.items():
+        for (q, lang), ss in sorted(self._sentences.items()):
             a = self.artists.get(q)
             if not a or a.get("connected_only"):
                 continue
-            for lang, art in langs.items():
-                for s_ in art["sentences"]:
+            if True:
+                for s_ in ss:
                     for r in extract.relations(s_, lang):
                         if r["kind"] not in ("student_of", "teacher_of", "disciple"):
                             continue
@@ -837,48 +912,23 @@ class Harvest(seedmatch.SeedMatching):
                 self._run(f"""SELECT ?o ?t WHERE {{ {values_clause('o', batch)}
                     ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
                           lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
+            docs = self.fetch_docs(lang, titles)
             n_sent = 0
-            for batch in chunks(sorted(titles), 50):
-                try:
-                    res = self.net.wiki(lang, action="query", prop="revisions", rvprop="ids|content",
-                                        rvslots="main", redirects=1, titles="|".join(batch))
-                except Exception as e:
-                    self.errors.append(f"{lang}.wikipedia articles: {e}")
+            for t, d in docs.items():
+                q = titles.get(t)
+                if not q:
                     continue
-                back = _title_map(res, batch)
-                for p in res.get("query", {}).get("pages", []):
-                    asked = back.get(p.get("title")) or [p.get("title")]
-                    q = next((titles[a] for a in asked if a in titles), None)
-                    if not q or not p.get("revisions"):
-                        continue
-                    rev = p["revisions"][0]
-                    found = extract.extract(rev["slots"]["main"]["content"], lang)
-                    if found:
-                        self.articles.setdefault(q, {})[lang] = {"title": p["title"], "revid": rev["revid"],
-                                                                 "sentences": found}
-                        n_sent += len(found)
-            # resolve the linked pages
-            wanted = sorted({lk["title"] for a in self.articles.values() if lang in a
-                             for s_ in a[lang]["sentences"] for lk in s_["links"] + s_.get("spans", [])}
-                            - {k.split(":", 1)[1] for k in self.wiki_titles if k.startswith(lang + ":")})
-            for batch in chunks(wanted, 50):
-                try:
-                    res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
-                                        redirects=1, titles="|".join(batch))
-                except Exception as e:
-                    self.errors.append(f"{lang}.wikipedia links: {e}")
-                    continue
-                back = _title_map(res, batch)
-                for p in res.get("query", {}).get("pages", []):
-                    props = p.get("pageprops") or {}
-                    if props.get("wikibase_item") and "disambiguation" not in props:
-                        for a in back.get(p["title"]) or [p["title"]]:
-                            self.wiki_titles[f"{lang}:{a}"] = props["wikibase_item"]
-            places = {self.wiki_titles[f"{lang}:{lk['title']}"] for a in self.articles.values() if lang in a
-                      for s_ in a[lang]["sentences"] for lk in s_["links"]
+                self.articles.setdefault(q, {})[lang] = {"title": d["title"], "revid": d["version"], "doc": d["id"]}
+                found = extract.extract(d["text"], lang)          # used here only to decide what to fetch
+                self._sentences[(q, lang)] = found
+                n_sent += len(found)
+            n_links = self.resolve_links(lang, docs.values())
+            places = {self.wiki_titles[f"{lang}:{lk['title']}"] for (q, l), ss in self._sentences.items() if l == lang
+                      for s_ in ss for lk in s_["links"]
                       if lk["kind"] in extract.PLACE_KINDS and f"{lang}:{lk['title']}" in self.wiki_titles}
             self.extra_places |= places - set(self.artists) - set(self.orgs)
-            log(f"  {lang}: {len(titles)} articles, {n_sent} statements, {len(places)} linked places")
+            log(f"  {lang}: {len(titles)} articles ({self.docs_reused} unchanged so far), "
+                f"{n_sent} statements, {n_links} new link titles, {len(places)} linked places")
 
     # ---------------------------------------------------------------- Melomundi genres
     GENRE_PLACE_PROPS = {"P740": "location of formation", "P495": "country of origin"}
@@ -1363,9 +1413,12 @@ def _dec(o):
     return o
 
 
+TRANSIENT = {"net", "docs", "_sentences", "docs_reused"}      # not part of a snapshot
+
+
 def save_snapshot(h: Harvest, path):
     data = {"format": SNAPSHOT_FORMAT,
-            "harvest": _enc({k: v for k, v in h.__dict__.items() if k != "net"})}
+            "harvest": _enc({k: v for k, v in h.__dict__.items() if k not in TRANSIENT})}
     raw = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
     with open(path + ".tmp", "wb") as fh:
         with gzip.GzipFile(fileobj=fh, mode="wb", mtime=0, filename="") as gz:
@@ -1385,6 +1438,7 @@ def load_snapshot(path) -> Harvest:
         raise ValueError(f"{path}: unsupported snapshot format {data.get('format')}")
     h = Harvest(None, [])
     h.__dict__.update(_dec(data["harvest"]))
+    h.docs, h._sentences, h.docs_reused = None, {}, 0
     for coll in (h.artists, h.orgs):
         for x in coll.values():
             x["stmts"] = defaultdict(list, x.get("stmts", {}))
@@ -1499,6 +1553,11 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                   ("Connected people, organisations, Wikipedia articles", lambda: h.enrich(
                       sorted(q for q, a in h.artists.items() if a["genres"])))] + tail
     path = os.path.join(OUT, f"harvest_{tag}.json.gz")
+    # full documents: this run writes new and changed ones; unchanged ones are read from the stored snapshot
+    import docstore
+    prev = os.environ.get("PREVIOUS_HARVEST", "")
+    h.docs = docstore.DocStore(read_roots=[os.path.join(prev, "docs")] if prev else [],
+                               write_root=os.path.join(OUT, "docs"))
     for name, fn in stages:
         t0 = time.time()
         log(name)

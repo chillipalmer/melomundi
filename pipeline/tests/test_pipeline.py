@@ -99,20 +99,21 @@ class FakeNet(harvest.Net):
     def wiki(self, lang, **p):
         if p.get("list") == "search":
             return {"query": {"search": [{"title": "Amédé Spelling"}]}} if p["srsearch"] == "Amédée Spelling" else {}
+        pages = {"Test Escola (escola de samba)": (11, 123, ESCOLA_WIKITEXT,
+                                                   ["Categoria:Escolas de samba da cidade do Rio de Janeiro"]),
+                 "Kirana gharana": (12, 456, GHARANA_WIKITEXT, ["Category:Hindustani music"]),
+                 "Pixinguinha": (13, 789, PIXINGUINHA_WIKITEXT, [])}
+        asked = p.get("titles", "").split("|")
+        if p.get("prop") == "info":
+            FakeNet.info_calls = getattr(FakeNet, "info_calls", 0) + 1
+            return {"query": {"pages": [{"title": t, "pageid": pages[t][0], "lastrevid": pages[t][1]}
+                                        for t in asked if t in pages]}}
         if p.get("prop") == "revisions|categories":
-            pages = []
-            if "Test Escola (escola de samba)" in p["titles"]:
-                pages.append({"title": "Test Escola (escola de samba)",
-                              "revisions": [{"revid": 123, "slots": {"main": {"content": ESCOLA_WIKITEXT}}}],
-                              "categories": [{"title": "Categoria:Escolas de samba da cidade do Rio de Janeiro"}]})
-            if "Kirana gharana" in p["titles"]:
-                pages.append({"title": "Kirana gharana",
-                              "revisions": [{"revid": 456, "slots": {"main": {"content": GHARANA_WIKITEXT}}}],
-                              "categories": [{"title": "Category:Hindustani music"}]})
-            return {"query": {"pages": pages}}
-        if p.get("prop") == "revisions":
-            pages = [{"title": "Pixinguinha", "revisions": [{"revid": 789, "slots": {"main": {"content": PIXINGUINHA_WIKITEXT}}}]}]
-            return {"query": {"pages": [x for x in pages if x["title"] in p["titles"].split("|")]}}
+            FakeNet.fetched = getattr(FakeNet, "fetched", []) + [t for t in asked if t in pages]
+            return {"query": {"pages": [{"title": t, "pageid": pages[t][0],
+                                         "revisions": [{"revid": pages[t][1], "slots": {"main": {"content": pages[t][2]}}}],
+                                         "categories": [{"title": c} for c in pages[t][3]]}
+                                        for t in asked if t in pages]}}
         if p.get("prop") == "pageprops":       # "Catumbi (Rio de Janeiro)" redirects, as does "Catumbi"
             known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790", "Lisboa": "Q206",
                      "Amália Rodrigues": "Q102", "Teacher Person": "Q500"}
@@ -782,6 +783,7 @@ class EndToEnd(unittest.TestCase):
             shuffled = os.path.join(d, "shuffled")
             os.makedirs(shuffled)
             shutil.copy(os.path.join(d, "concerts_setlistfm.json.gz"), shuffled)
+            shutil.copytree(os.path.join(d, "docs"), os.path.join(shuffled, "docs"))     # full article texts
             for f in os.listdir(d):
                 if f.startswith("harvest_"):
                     h = harvest.load_snapshot(os.path.join(d, f))
@@ -932,3 +934,28 @@ def test_article_relations():
     assert rel("en", "Bernard Herrmann", "Herrmann, a disciple of [[Richard Wagner|Wagner]], was bound to "
                "lose.") == {("Bernard Herrmann", "disciple", "Richard Wagner")}
     assert rel("es", "George Gershwin", "Se cuenta que intentó ser discípulo de [[Ígor Stravinski]].") == set()
+
+
+def test_documents_are_kept_and_reused():
+    """Full article texts go to the document store; a later harvest downloads only pages whose
+    revision changed, and the build reads the text from the store."""
+    import docstore
+    with tempfile.TemporaryDirectory() as d:
+        h = harvest.Harvest(FakeNet(), [])
+        h.docs = docstore.DocStore(write_root=os.path.join(d, "first", "docs"))
+        FakeNet.fetched = []
+        got = h.fetch_docs("pt", ["Pixinguinha"])
+        assert got["Pixinguinha"]["text"] == PIXINGUINHA_WIKITEXT
+        assert got["Pixinguinha"]["id"] == "wp:pt:13" and got["Pixinguinha"]["version"] == 789
+        assert FakeNet.fetched == ["Pixinguinha"]
+        # next harvest: same revision, so nothing is downloaded and nothing new is written
+        h2 = harvest.Harvest(FakeNet(), [])
+        h2.docs = docstore.DocStore(read_roots=[os.path.join(d, "first", "docs")],
+                                    write_root=os.path.join(d, "second", "docs"))
+        FakeNet.fetched = []
+        got = h2.fetch_docs("pt", ["Pixinguinha"])
+        assert FakeNet.fetched == [] and h2.docs.written == 0 and h2.docs_reused == 1
+        assert got["Pixinguinha"]["text"] == PIXINGUINHA_WIKITEXT
+        # every link in the text is resolved, not only those the current rules use
+        h2.resolve_links("pt", got.values())
+        assert h2.wiki_titles["pt:Teacher Person"] == "Q500" and h2.wiki_titles["pt:Lisboa"] == "Q206"

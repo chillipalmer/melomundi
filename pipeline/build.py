@@ -1819,6 +1819,29 @@ def write_record(db, out, harvest_dir, cur, started):
 
 
 # =====================================================================  main
+def read_documents(h, harvest_dir):
+    """Run the article extraction over the stored full texts. Snapshots from before full texts
+    were kept carry their sentences already and are left as they are."""
+    import docstore
+    dirs = [x for x in harvest_dir.split(",") if x][::-1]          # later folders (fresh downloads) first
+    store = docstore.DocStore(read_roots=docstore.roots_from(dirs))
+    n = missing = 0
+    for q, langs in h.articles.items():
+        for lang, art in langs.items():
+            if "sentences" in art or not art.get("doc"):
+                continue
+            d = store.get(art["doc"])
+            if d is None:
+                missing += 1
+                art["sentences"] = []
+                continue
+            art["sentences"] = extract.extract(d["text"], lang)
+            n += 1
+    log(f"Article text: {n} documents read" + (f", {missing} missing from the document store" if missing else ""))
+    if missing:
+        h.errors.append(f"{missing} article documents missing from the document store")
+
+
 def main(harvest_dir=None, out=None, curation_dir=None):
     started = time.time()
     out = out or os.environ.get("PILOT_OUT", hv.OUT)
@@ -1837,6 +1860,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
         if os.path.exists(p):
             import concerts
             h.setlistfm = concerts.load_archive(p)
+    read_documents(h, harvest_dir)
     log("Classifying places")
     classify_places(h.places)
     log("Building database")
