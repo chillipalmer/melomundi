@@ -80,6 +80,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
+        for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info"):
+            getattr(m, attr).update(getattr(h, attr, {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
         m.song_places.extend(getattr(h, "song_places", []))
         for k, ev in getattr(h, "events", {}).items():
@@ -1842,6 +1844,124 @@ def read_documents(h, harvest_dir):
         h.errors.append(f"{missing} article documents missing from the document store")
 
 
+def rematch_seed(h, cur):
+    """Match the musicians list to Wikidata again from the stored search results, with the
+    current rules (seedmatch.choose). A newly chosen item that was never downloaded is reported;
+    the next refresh fetches it."""
+    import seedmatch
+    if not h.seed_evidence and not h.seed_articles:
+        return
+    entries, _ = seedmatch.choose(cur.seed, h.seed_evidence, h.seed_info, h.seed_articles)
+    missing = sorted({e["qid"] for e in entries.values() if e.get("qid") and e["qid"] not in h.artists})
+    changed = sum(1 for n, e in entries.items() if (h.seed.get(n) or {}).get("qid") != e.get("qid"))
+    h.seed.update(entries)
+    log(f"Musicians list matched from stored search results: {len(entries)} names, {changed} differ from the harvest"
+        + (f", {len(missing)} chosen items not downloaded yet" if missing else ""))
+    if missing:
+        h.errors.append(f"{len(missing)} matched items not downloaded yet (next refresh): {' '.join(missing[:20])}")
+
+
+def rematch_genres(h, cur, harvest_dir):
+    """Match the Melomundi genres to Wikidata again from the stored search results, and read where
+    and when each began from the stored full items."""
+    import docstore
+    import entities
+    import seedmatch
+    if not h.genre_evidence:
+        return
+    store = docstore.DocStore(read_roots=docstore.roots_from([x for x in harvest_dir.split(",") if x][::-1]))
+    entries = seedmatch.choose_genres(cur.genres, h.genre_evidence, h.genre_info)
+    missing = set()
+    for key, e in entries.items():
+        old = (h.mm_genres.get(key) or {}).get("items", {})
+        e["items"] = {}
+        for q in e["qids"]:
+            d = store.get("wd:" + q)
+            if d and d.get("data"):
+                st = entities.statements(d["data"])
+                inc = None
+                for c in d["data"]["claims"].get("P571", []):
+                    dv = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+                    if c.get("rank") != "deprecated" and isinstance(dv, dict) and "time" in dv:
+                        inc = [dv["time"].lstrip("+"), int(dv.get("precision") or 0)]
+                        break
+                e["items"][q] = {"places": {p: sorted({x["v"] for x in st.get(p, [])})
+                                            for p in hv.Harvest.GENRE_PLACE_PROPS if st.get(p)},
+                                 "inception": inc}
+            elif q in old:
+                e["items"][q] = old[q]
+            else:
+                e["items"][q] = {"places": {}, "inception": None}
+                missing.add(q)
+    h.mm_genres.update(entries)
+    log(f"Melomundi genres matched from stored search results: {len(entries)}"
+        + (f"; {len(missing)} chosen items not downloaded yet" if missing else ""))
+
+
+def read_entities(h, harvest_dir):
+    """Where a full Wikidata item is stored, read the artist's or organisation's names, statements
+    (every item-valued property, not only those the harvest asked for), dates and identifiers
+    from it. Items without a stored copy keep what the harvest queries returned."""
+    import docstore
+    import entities
+    from collections import defaultdict
+    store = docstore.DocStore(read_roots=docstore.roots_from([x for x in harvest_dir.split(",") if x][::-1]))
+    n = 0
+    for q, a in h.artists.items():
+        d = store.get("wd:" + q)
+        if not d or not d.get("data"):
+            continue
+        e = d["data"]
+        a["stmts"] = defaultdict(list, entities.statements(e))
+        a["names"] = entities.names(e)
+        a["dates"] = entities.dates(e, hv._width)
+        for p, name in hv.Harvest.ID_PROPS.items():
+            vs = {v for v in entities.values(e, p) if isinstance(v, str)}
+            if vs:
+                a["ids"][name] = set(a["ids"].get(name, set())) | vs
+        n += 1
+    m = 0
+    for q, o in h.orgs.items():
+        d = store.get("wd:" + q)
+        if not d or not d.get("data"):
+            continue
+        e = d["data"]
+        o["stmts"] = defaultdict(list, entities.statements(e))
+        o["names"] = entities.names(e, extra=False)
+        o["dates"] = {k: v for k, v in entities.dates(e, hv._width).items() if k in ("P571", "P576")}
+        coords = entities.values(e, "P625")
+        if o.get("lat") is None and coords:
+            o["lat"], o["lon"] = coords[0]
+        m += 1
+    k = 0
+    for q, pl in h.places.items():
+        d = store.get("wd:" + q) if q[:1] == "Q" else None
+        if not d or not d.get("data"):
+            continue
+        e = d["data"]
+        pl["label"] = e["labels"].get("en") or e["labels"].get("mul") or pl.get("label")
+        coords = entities.values(e, "P625")
+        if coords:
+            pl["lat"], pl["lon"] = coords[0]
+        pl["inception"] = hv._year(next(iter(entities.values(e, "P571")), None)) or pl.get("inception")
+        pl["dissolved"] = hv._year(next(iter(entities.values(e, "P576")), None)) or pl.get("dissolved")
+        pl["names"] = {(v, l) for l, v in e["labels"].items() if l != "en"}
+        st = entities.statements(e)
+        links, parents, country = set(), set(), None
+        for prop, rel in (("P131", "admin"), ("P17", "country")):
+            for x in st.get(prop, []):
+                links.add((x["v"], rel, edtf.year_interval(x["start"], x["end"])))
+                if rel == "admin":
+                    parents.add(x["v"])
+                elif not x["end"] or not country:
+                    country = x["v"]
+        if links:
+            pl["parent_links"], pl["parents"], pl["country"] = links, parents, country
+        k += 1
+    if n or m or k:
+        log(f"Full Wikidata items: {n} artists, {m} organisations, {k} places read from the document store")
+
+
 def main(harvest_dir=None, out=None, curation_dir=None):
     started = time.time()
     out = out or os.environ.get("PILOT_OUT", hv.OUT)
@@ -1861,6 +1981,9 @@ def main(harvest_dir=None, out=None, curation_dir=None):
             import concerts
             h.setlistfm = concerts.load_archive(p)
     read_documents(h, harvest_dir)
+    read_entities(h, harvest_dir)
+    rematch_seed(h, cur)
+    rematch_genres(h, cur, harvest_dir)
     log("Classifying places")
     classify_places(h.places)
     log("Building database")

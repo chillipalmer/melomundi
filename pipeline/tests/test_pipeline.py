@@ -66,6 +66,8 @@ PIXINGUINHA_WIKITEXT = (
 GHARANA_WIKITEXT ="'''Kirana gharana''' is a [[gharana]] founded by [[Abdul Karim Khan]] in [[Kairana]]."
 
 
+WD_ENTITIES = {}         # full items the fake Wikidata API returns (most tests: none)
+
 SEED_HITS = {
     "Pixinguinha": [{"id": "Q100", "label": "Pixinguinha", "match": {"text": "Pixinguinha"}},
                     {"id": "Q901", "label": "Pixinguinha (film)"}],
@@ -95,6 +97,9 @@ class FakeNet(harvest.Net):
         if lang != "en":
             return SEED_HITS_OTHER.get((name, lang), [])
         return SEED_HITS.get(name, [])
+
+    def wd_api(self, **p):
+        return {"entities": {q: (WD_ENTITIES.get(q) or {"id": q, "missing": ""}) for q in p["ids"].split("|")}}
 
     def wiki(self, lang, **p):
         if p.get("list") == "search":
@@ -628,6 +633,13 @@ class EndToEnd(unittest.TestCase):
                 h = harvest.run(CountingNet(), ["@seed:0/2:rematch"], curation_dir=cdir)
                 self.assertIn("Pixinguinha", FakeNet.searched)
                 self.assertEqual(h.seed["Pixinguinha"]["qid"], "Q100")
+                # the search results are kept, and choosing again from them gives the same answer:
+                # matching rules can change with a rebuild
+                import seedmatch
+                self.assertTrue(h.seed_evidence["Pixinguinha"])
+                rows = [r for r in curation.load(cdir).seed if r["name"] in h.seed_evidence]
+                again, _ = seedmatch.choose(rows, h.seed_evidence, h.seed_info, h.seed_articles)
+                self.assertEqual({n: e["qid"] for n, e in again.items()}, {n: h.seed[n]["qid"] for n in again})
                 self.assertFalse(any("wd:Q100" in q and "P569" in q for q in CountingNet.queries))
             finally:
                 del os.environ["PREVIOUS_HARVEST"]
@@ -959,3 +971,50 @@ def test_documents_are_kept_and_reused():
         # every link in the text is resolved, not only those the current rules use
         h2.resolve_links("pt", got.values())
         assert h2.wiki_titles["pt:Teacher Person"] == "Q500" and h2.wiki_titles["pt:Lisboa"] == "Q206"
+
+
+def test_full_wikidata_items():
+    """Whole items are stored once per revision; the build reads every item-valued property from
+    them, including ones no harvest query asks for."""
+    import docstore
+    item = {"id": "Q100", "lastrevid": 55,
+            "labels": {"en": {"language": "en", "value": "Pixinguinha"}, "xx": {"language": "xx", "value": "dropped"}},
+            "aliases": {"pt": [{"language": "pt", "value": "Pizindin"}]},
+            "claims": {
+                "P19": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P19",
+                         "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q200"}}}}],
+                "P101": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P101",
+                          "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q9999"}}},
+                          "qualifiers": {"P580": [{"snaktype": "value", "property": "P580",
+                                                   "datavalue": {"value": {"time": "+1915-00-00T00:00:00Z", "precision": 9}}}]}}],
+                "P27": [{"rank": "deprecated", "mainsnak": {"snaktype": "value", "property": "P27",
+                         "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q1"}}}}],
+                "P569": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P569",
+                          "datavalue": {"value": {"time": "+1897-04-23T00:00:00Z", "precision": 11}}}}],
+                "P434": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P434",
+                          "datavalue": {"value": "mbid-1", "type": "string"}}}]},
+            "sitelinks": {"ptwiki": {"site": "ptwiki", "title": "Pixinguinha", "badges": []}}}
+    WD_ENTITIES["Q100"] = item
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            h = harvest.Harvest(FakeNet(), [])
+            h.docs = docstore.DocStore(write_root=os.path.join(d, "docs"))
+            h._add_artist("Q100", "person", 0)
+            h.store_entities()
+            stored = h.docs.get("wd:Q100")
+            assert stored["version"] == 55 and "xx" not in stored["data"]["labels"]
+            assert stored["data"]["sitelinks"] == {"ptwiki": "Pixinguinha"}
+            h2 = harvest.Harvest(FakeNet(), [])
+            h2.docs = docstore.DocStore(read_roots=[os.path.join(d, "docs")], write_root=os.path.join(d, "new", "docs"))
+            h2._add_artist("Q100", "person", 0)
+            h2.store_entities()
+            assert h2.docs.written == 0                       # unchanged: not downloaded again
+            build.read_entities(h, d)
+            a = h.artists["Q100"]
+            assert a["stmts"]["P101"] == [{"v": "Q9999", "start": "1915-00-00T00:00:00Z", "end": None, "pit": None}]
+            assert a["stmts"]["P19"][0]["v"] == "Q200" and "P27" not in a["stmts"]
+            assert a["dates"]["P569"] == "1897-04-23"
+            assert ("Pizindin", "pt", "alias") in a["names"]
+            assert "mbid-1" in a["ids"]["musicbrainz"]
+    finally:
+        WD_ENTITIES.clear()

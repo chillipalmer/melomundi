@@ -31,7 +31,8 @@ def _path(root, doc_id):
     parts = rest.split(":")
     key = re.sub(r"[^\w.-]", "_", parts[-1])
     sub = parts[:-1]
-    bucket = key[-2:].rjust(2, "0") if key.isdigit() else key[:2].lower()
+    tail = re.sub(r"\D", "", key)
+    bucket = tail[-2:].rjust(2, "0") if tail else key[:2].lower()
     return os.path.join(root, prefix, *sub, bucket, key + ".json.gz")
 
 

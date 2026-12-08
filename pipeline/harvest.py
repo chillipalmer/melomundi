@@ -139,6 +139,12 @@ class Net:
         res = self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
         return res.get("search", [])
 
+    def wd_api(self, **params) -> dict:
+        """The Wikidata action API (wbgetentities and friends)."""
+        params.update(format="json")
+        url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(params)
+        return self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
+
     def wiki(self, lang: str, **params) -> dict:
         params.update(format="json", formatversion=2)
         url = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)
@@ -333,6 +339,11 @@ class Harvest(seedmatch.SeedMatching):
         self.docs_reused = 0
         self._sentences = {}             # (qid, lang) -> extracted sentences, this run only
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
+        self.seed_evidence = {}          # seed name -> every search hit (the build re-runs the choice)
+        self.seed_info = {}              # candidate qid -> label, description, sitelinks, human, music, group
+        self.seed_articles = {}          # pinned Wikipedia title -> qid
+        self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
+        self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
         self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
         self.events = {}                 # concerts, tours, festivals (Wikidata items) our artists performed at
@@ -745,6 +756,54 @@ class Harvest(seedmatch.SeedMatching):
             self.unresolved.setdefault(lang, set()).update(set(batch) - found)
         return len(wanted)
 
+    def store_entities(self, qids=None):
+        """Every item this harvest holds (artists, organisations, places, genres, events, works),
+        whole, in the document store as "wd:Q…". Items not edited since the stored copy are not
+        downloaded again."""
+        import entities
+        if qids is None:
+            qids = set(self.artists) | set(self.orgs) | set(self.places) | set(getattr(self, "events", {}))
+            qids |= {g["qid"] for g in self.genres.values() if g.get("qid")}
+            qids |= {i for g in getattr(self, "mm_genres", {}).values() for i in g.get("qids", [])}
+            qids |= {w["work"] for w in getattr(self, "song_places", [])}
+        qids = sorted(q for q in qids if isinstance(q, str) and q[:1] == "Q" and q[1:].isdigit())
+        fetched = reused = 0
+        for batch in chunks(qids, 50):
+            try:
+                info = self.net.wd_api(action="wbgetentities", ids="|".join(batch), props="info")
+            except Exception as e:
+                self.errors.append(f"wikidata items (info): {e}")
+                continue
+            need = []
+            for q in batch:
+                e = (info.get("entities") or {}).get(q) or {}
+                if "missing" in e or not e.get("lastrevid"):
+                    continue
+                d = self.docs.get(f"wd:{q}")
+                if d and d.get("version") == e["lastrevid"]:
+                    reused += 1
+                else:
+                    need.append(q)
+            if not need:
+                continue
+            try:
+                res = self.net.wd_api(action="wbgetentities", ids="|".join(need),
+                                      props="info|labels|aliases|descriptions|claims|sitelinks")
+            except Exception as e:
+                self.errors.append(f"wikidata items: {e}")
+                continue
+            for q, e in sorted((res.get("entities") or {}).items()):
+                if "missing" in e or "claims" not in e:
+                    continue
+                t = entities.trim(e)
+                self.docs.put({"id": f"wd:{q}", "source": "wikidata", "lang": "mul",
+                               "title": t["labels"].get("en") or t["labels"].get("mul") or q,
+                               "url": f"https://www.wikidata.org/wiki/{q}?oldid={e.get('lastrevid')}",
+                               "version": e.get("lastrevid"), "format": "wikibase-json", "license": "CC0 1.0",
+                               "text": "", "data": t})
+                fetched += 1
+        log(f"  {len(qids)} items: {fetched} downloaded, {reused} unchanged since the stored copy")
+
     # ---------------------------------------------------------------- one process for every artist
     def enrich(self, qids):
         """What every main artist goes through, however it entered the harvest (a pilot genre or
@@ -935,14 +994,8 @@ class Harvest(seedmatch.SeedMatching):
 
     @staticmethod
     def genre_parts(name):
-        """'Cajun & zydeco' -> ['Cajun', 'zydeco']; 'Classical (Western art music)' -> ['Classical',
-        'Western art music']: Wikidata usually has the parts of a combined genre as separate items."""
-        inner = re.findall(r"\(([^)]*)\)", name)
-        outer = re.sub(r"\([^)]*\)", " ", name)
-        parts = []
-        for chunk in [outer] + inner:
-            parts += [p.strip() for p in re.split(r"\s*(?:&|/|,)\s*", chunk) if p.strip()]   # not "and": rhythm and blues
-        return list(dict.fromkeys(parts))
+        import seedmatch
+        return seedmatch.genre_parts(name)
 
     def melomundi_genres(self, genres):
         """Match each genre in genres.toml to its Wikidata item(s) (or take the pinned ones) and fetch
@@ -975,31 +1028,13 @@ class Harvest(seedmatch.SeedMatching):
               }}""", lambda r: info.setdefault(val(r, "c"), {
                 "label": val(r, "l"), "description": val(r, "d"), "sitelinks": int(val(r, "sl") or 0),
                 "genre": val(r, "genre") == "true"}))
-        for key, g in sorted(genres.items()):
-            if key in pinned:
-                self.mm_genres[key] = {"qids": pinned[key], "status": "confirmed", "parts": {}}
-                continue
-            parts = {}
-            for part in self.genre_parts(g["name"]):
-                names = {norm(part), norm(part + " music")}
-                best = {}
-                for h in cands.get((key, part), []):
-                    i = info.get(h["id"])
-                    if not i or not i["genre"]:
-                        continue
-                    texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
-                    exact = any(norm(t) in names for t in texts if t)
-                    best[h["id"]] = max(best.get(h["id"], (False, 0)), (exact, i["sitelinks"]))
-                if best:
-                    q, (exact, _) = sorted(best.items(), key=lambda kv: (not kv[1][0], -kv[1][1], kv[0]))[0]
-                    parts[part] = {"qid": q, "status": "ok" if exact else "inexact", "label": info[q]["label"]}
-                else:
-                    parts[part] = {"qid": None, "status": "unresolved"}
-            qids = list(dict.fromkeys(p["qid"] for p in parts.values() if p["qid"]))
-            sts = {p["status"] for p in parts.values()}
-            status = ("unresolved" if not qids else "ok" if sts == {"ok"}
-                      else "partial" if "unresolved" in sts else "inexact")
-            self.mm_genres[key] = {"qids": qids, "status": status, "parts": parts}
+        # keep the evidence, so the build can choose again when the matching rules change
+        import seedmatch
+        for (key, part), hs in cands.items():
+            self.genre_evidence[f"{key}|{part}"] = [{k: h[k] for k in ("id", "match", "label", "aliases") if k in h}
+                                                     for h in hs]
+        self.genre_info.update(info)
+        self.mm_genres.update(seedmatch.choose_genres(genres, self.genre_evidence, self.genre_info))
         chosen = sorted({q for e in self.mm_genres.values() for q in e["qids"]})
         facts = defaultdict(lambda: {"places": defaultdict(list), "inception": None})
         pairs = " ".join(f"(p:{p} ps:{p} \"{p}\")" for p in self.GENRE_PLACE_PROPS)
@@ -1467,7 +1502,8 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", lambda: h.harvest_places()),
-            ("Vocabulary labels", lambda: h.vocab_labels())]
+            ("Vocabulary labels", lambda: h.vocab_labels()),
+            ("Full Wikidata items", lambda: h.store_entities())]
     if curated_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
@@ -1490,7 +1526,8 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
         tag = "melomundi_genres"
         stages = [("Melomundi genres", lambda: h.melomundi_genres(cur.genres)),
-                  ("Places", lambda: h.harvest_places())]
+                  ("Places", lambda: h.harvest_places()),
+                  ("Full Wikidata items", lambda: h.store_entities())]
     elif seed_shard:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)

@@ -15,15 +15,141 @@ def _harvest_module():
     return m if m is not None and hasattr(m, "chunks") else sys.modules["__main__"]
 
 
+def _norm(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"^the\s+", "", s)
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def tier(name, h, i):
+    """2: the name is the item's label; 1: one of its aliases; 0: neither (a looser match)."""
+    same = lambda t: bool(t) and _norm(t) == _norm(name)
+    m = h.get("match") or {}
+    t = h.get("tier", 0)
+    if same(m.get("text")):
+        t = max(t, 2 if m.get("type") == "label" else 1)
+    if same(h.get("label")) or same(i["label"]):
+        t = max(t, 2)
+    if any(same(a) for a in h.get("aliases") or []):
+        t = max(t, 1)
+    return t
+
+
+def ranked(name, cands, info, test):
+    best = {}
+    for h in cands.get(name, []):
+        i = info.get(h["id"])
+        if i and test(i):
+            t = tier(name, h, i)
+            if t >= best.get(h["id"], (-1,))[0]:
+                best[h["id"]] = (t, i["sitelinks"], h["id"], i)
+    return sorted(best.values(), key=lambda m: (-m[0], -m[1]))
+
+
+def choose(rows, cands, info, by_article):
+    """Which item each listed name is, from the stored search results (cands: name -> hits),
+    candidate facts (info: qid -> label, description, sitelinks, human, music, group) and
+    article pins (by_article: title -> qid). Returns ({name: seed entry}, {qid: kind or None}).
+    Runs in the harvest and again in the build, so matching rules can change without downloads."""
+    entries, chosen = {}, {}
+    musical = lambda name: ranked(name, cands, info, lambda i: (i["human"] and i["music"]) or i["group"])
+    for r in rows:
+        name = r["name"]
+        if r.get("wikidata"):
+            q = r["wikidata"][3:]
+            entries[name] = {"genres": r["genres"], "qid": q, "status": "confirmed"}
+            chosen[q] = None
+            continue
+        if r.get("article"):
+            q = by_article.get(r["article"][1])
+            i = info.get(q) or {}
+            if q and (i.get("human") or i.get("group")):
+                entries[name] = {"genres": r["genres"], "qid": q, "status": "confirmed", "label": i.get("label"),
+                                 "description": i.get("description"), "sitelinks": i.get("sitelinks")}
+                chosen[q] = "group" if (i.get("group") and not i.get("human")) else "person"
+            else:      # no such article, or it isn't about a person or group (e.g. a disambiguation page)
+                entries[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
+                                 "alternatives": [f"article {r['article'][0]}wiki:{r['article'][1]} → {q or 'not found'}"]}
+            continue
+        if name not in cands:
+            continue                       # never searched (the harvest hasn't seen this name yet)
+        ms = musical(name)
+        unverified = False
+        if not ms:
+            # a person with exactly this name whom Wikidata doesn't record as a musician (e.g. a lyricist
+            # recorded only as a poet): proposed, but flagged for review
+            ms = [m for m in ranked(name, cands, info, lambda i: i["human"]) if m[0] >= 1]
+            unverified = bool(ms)
+        if not ms:
+            entries[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
+                             "alternatives": sorted({h.get("id") for h in cands.get(name, [])})[:5]}
+            continue
+        t, sl, q, i = ms[0]
+        rivals = [m for m in ms[1:] if m[0] == t and m[1] >= 0.5 * max(sl, 1)]
+        status = ("unverified" if unverified else "ok" if t >= 1 and not rivals
+                  else "ambiguous" if t >= 1 else "inexact")
+        entries[name] = {"genres": r["genres"], "qid": q, "status": status, "label": i["label"],
+                         "description": i["description"], "sitelinks": sl,
+                         "alternatives": [f"{m[2]} {m[3]['label'] or ''} ({m[3]['description'] or ''}, {m[1]})"
+                                          for m in ms[1:4]]}
+        chosen[q] = "group" if (i["group"] and not i["human"]) else "person"
+    return entries, chosen
+
+
+def genre_parts(name):
+    """'Cajun & zydeco' -> ['Cajun', 'zydeco']; 'Classical (Western art music)' -> ['Classical',
+    'Western art music']: Wikidata usually has the parts of a combined genre as separate items."""
+    inner = re.findall(r"\(([^)]*)\)", name)
+    outer = re.sub(r"\([^)]*\)", " ", name)
+    parts = []
+    for chunk in [outer] + inner:
+        parts += [p.strip() for p in re.split(r"\s*(?:&|/|,)\s*", chunk) if p.strip()]   # not "and": rhythm and blues
+    return list(dict.fromkeys(parts))
+
+
+def choose_genres(genres, cands, info):
+    """Which Wikidata item(s) each Melomundi genre is, from stored search hits (cands: "key|part" ->
+    hits) and candidate facts (info: qid -> label, sitelinks, genre). A combined genre is matched
+    part by part. Runs in the harvest and again in the build."""
+    out = {}
+    for key, g in sorted(genres.items()):
+        pin = g.get("wikidata")
+        if pin:
+            out[key] = {"qids": [pin] if isinstance(pin, str) else list(pin), "status": "confirmed", "parts": {}}
+            continue
+        parts = {}
+        for part in genre_parts(g["name"]):
+            if f"{key}|{part}" not in cands:
+                continue
+            names = {_norm(part), _norm(part + " music")}
+            best = {}
+            for h in cands[f"{key}|{part}"]:
+                i = info.get(h["id"])
+                if not i or not i["genre"]:
+                    continue
+                texts = [h.get("label"), (h.get("match") or {}).get("text"), i["label"]] + (h.get("aliases") or [])
+                exact = any(_norm(t) in names for t in texts if t)
+                best[h["id"]] = max(best.get(h["id"], (False, 0)), (exact, i["sitelinks"]))
+            if best:
+                q, (exact, _) = sorted(best.items(), key=lambda kv: (not kv[1][0], -kv[1][1], kv[0]))[0]
+                parts[part] = {"qid": q, "status": "ok" if exact else "inexact", "label": info[q]["label"]}
+            else:
+                parts[part] = {"qid": None, "status": "unresolved"}
+        if not parts:
+            continue                       # never searched
+        qids = list(dict.fromkeys(p["qid"] for p in parts.values() if p["qid"]))
+        sts = {p["status"] for p in parts.values()}
+        status = ("unresolved" if not qids else "ok" if sts == {"ok"}
+                  else "partial" if "unresolved" in sts else "inexact")
+        out[key] = {"qids": qids, "status": status, "parts": parts}
+    return out
+
+
 class SeedMatching:
     MUSIC_OCCUPATIONS = "wd:Q822146 wd:Q639669 wd:Q177220 wd:Q36834 wd:Q753110 wd:Q488205 wd:Q158852 wd:Q130857 wd:Q183945 wd:Q2252262"
 
-    @staticmethod
-    def _norm(s):
-        import unicodedata
-        s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
-        s = re.sub(r"^the\s+", "", s)
-        return re.sub(r"[^a-z0-9]+", "", s)
+    _norm = staticmethod(_norm)
 
     @classmethod
     def _close_title(cls, title, name):
@@ -51,6 +177,9 @@ class SeedMatching:
         chunks, values_clause, val, log, NAME_LANGS = H.chunks, H.values_clause, H.val, H.log, H.NAME_LANGS
         cands = defaultdict(list)
         info = {}
+        for attr in ("seed_evidence", "seed_info", "seed_articles"):
+            if not hasattr(self, attr):
+                setattr(self, attr, {})
 
         def add(name, hits):
             for h in hits:
@@ -75,31 +204,7 @@ class SeedMatching:
                     "human": val(r, "human") == "true", "music": val(r, "mus") == "true",
                     "group": val(r, "grp") == "true"}))
 
-        def tier(name, h, i):
-            """2: the name is the item's label; 1: one of its aliases; 0: neither (a looser match)."""
-            same = lambda t: bool(t) and self._norm(t) == self._norm(name)
-            m = h.get("match") or {}
-            t = h.get("tier", 0)
-            if same(m.get("text")):
-                t = max(t, 2 if m.get("type") == "label" else 1)
-            if same(h.get("label")) or same(i["label"]):
-                t = max(t, 2)
-            if any(same(a) for a in h.get("aliases") or []):
-                t = max(t, 1)
-            return t
-
-        def ranked(name, test):
-            best = {}
-            for h in cands.get(name, []):
-                i = info.get(h["id"])
-                if i and test(i):
-                    t = tier(name, h, i)
-                    if t >= best.get(h["id"], (-1,))[0]:
-                        best[h["id"]] = (t, i["sitelinks"], h["id"], i)
-            return sorted(best.values(), key=lambda m: (-m[0], -m[1]))
-
-        def musical(name):
-            return ranked(name, lambda i: (i["human"] and i["music"]) or i["group"])
+        musical = lambda name: ranked(name, cands, info, lambda i: (i["human"] and i["music"]) or i["group"])
 
         todo = [r["name"] for r in rows if not r.get("wikidata") and not r.get("article")]
         # names pinned to a Wikipedia article: the item that article is about
@@ -156,45 +261,14 @@ class SeedMatching:
             log(f"  Wikipedia search for {len(still)} names: {sum(1 for n in still if musical(n))} now have a candidate")
         if retry:
             log(f"  second pass for {len(retry)} names: {sum(1 for n in retry if musical(n))} now have a candidate")
-        chosen = {}
-        for r in rows:
-            name = r["name"]
-            if r.get("wikidata"):
-                q = r["wikidata"][3:]
-                self.seed[name] = {"genres": r["genres"], "qid": q, "status": "confirmed"}
-                chosen[q] = None
-                continue
-            if r.get("article"):
-                q = by_article.get(r["article"][1])
-                i = info.get(q) or {}
-                if q and (i.get("human") or i.get("group")):
-                    self.seed[name] = {"genres": r["genres"], "qid": q, "status": "confirmed", "label": i.get("label"),
-                                       "description": i.get("description"), "sitelinks": i.get("sitelinks")}
-                    chosen[q] = "group" if (i.get("group") and not i.get("human")) else "person"
-                else:      # no such article, or it isn't about a person or group (e.g. a disambiguation page)
-                    self.seed[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
-                                       "alternatives": [f"article {r['article'][0]}wiki:{r['article'][1]} → {q or 'not found'}"]}
-                continue
-            ms = musical(name)
-            unverified = False
-            if not ms:
-                # a person with exactly this name whom Wikidata doesn't record as a musician (e.g. a lyricist
-                # recorded only as a poet): proposed, but flagged for review
-                ms = [m for m in ranked(name, lambda i: i["human"]) if m[0] >= 1]
-                unverified = bool(ms)
-            if not ms:
-                self.seed[name] = {"genres": r["genres"], "qid": None, "status": "unresolved",
-                                   "alternatives": sorted({h.get("id") for h in cands.get(name, [])})[:5]}
-                continue
-            t, sl, q, i = ms[0]
-            rivals = [m for m in ms[1:] if m[0] == t and m[1] >= 0.5 * max(sl, 1)]
-            status = ("unverified" if unverified else "ok" if t >= 1 and not rivals
-                      else "ambiguous" if t >= 1 else "inexact")
-            self.seed[name] = {"genres": r["genres"], "qid": q, "status": status, "label": i["label"],
-                               "description": i["description"], "sitelinks": sl,
-                               "alternatives": [f"{m[2]} {m[3]['label'] or ''} ({m[3]['description'] or ''}, {m[1]})"
-                                                for m in ms[1:4]]}
-            chosen[q] = "group" if (i["group"] and not i["human"]) else "person"
+        # keep the evidence, so the build can run the choice again when the matching rules change
+        for name in todo:
+            self.seed_evidence[name] = [{k: h[k] for k in ("id", "match", "label", "aliases", "tier") if k in h}
+                                        for h in cands.get(name, [])]
+        self.seed_info.update(info)
+        self.seed_articles.update(by_article)
+        entries, chosen = choose(rows, self.seed_evidence, self.seed_info, self.seed_articles)
+        self.seed.update(entries)
         # fetch everything about the chosen items
         need_kind = [q for q, k in chosen.items() if k is None and q not in self.artists]
         types = defaultdict(set)
