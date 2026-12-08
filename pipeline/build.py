@@ -489,6 +489,7 @@ class Builder:
             # rejected links count as known too, so a link turned down in review isn't suggested again
             known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values()}
             known_pairs |= {(b_, a_) for a_, b_ in known_pairs}
+        people, seen_people = {}, set()
         for q, langs in sorted(h.articles.items()):
             aid = "wd:" + q
             if aid not in self.artists:
@@ -502,6 +503,9 @@ class Builder:
                 art = langs[lang]
                 url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
                 for s_ in art["sentences"]:
+                    if mode == "people" and "spans" in s_:
+                        self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people)
+                        continue
                     proposals = []
                     for lk in s_["links"]:
                         tq = h.wiki_titles.get(f"{lang}:{lk['title']}")
@@ -561,7 +565,42 @@ class Builder:
                         out.append({"kind": entry[0], "role": entry[1], "target": entry[2], "date": entry[3],
                                     "url": url, "quote": s_["text"], "lang": lang})
             if out:
-                self.article_candidates[aid] = out
+                self.article_candidates.setdefault(aid, []).extend(out)
+        for frm, items in people.items():
+            self.article_candidates.setdefault(frm, []).extend(items)
+
+    # read "disciple of" as studying with someone where the tradition uses the word that way
+    DISCIPLE_TRADITION = re.compile(r"hindustani|carnatic|indian classical|qawwal|ghazal|thumri|khyal|dhrupad|"
+                                    r"raga|sufi|maqam|arab|persian|dastgah|makam|ottoman|gamelan|kirtan|bhajan", re.I)
+
+    def _sentence_people(self, h, aid, lang, url, s_, known_pairs, people, seen):
+        """Teacher/student/collaborator statements in one sentence, worked out by extract.relations:
+        who acts can be the article's subject or someone else it names ("Meira, later the teacher of
+        Baden Powell"), so a suggestion can belong to another artist than the article's."""
+        def artist(title):
+            tq = h.wiki_titles.get(f"{lang}:{title}")
+            return "wd:" + tq if tq and "wd:" + tq in self.artists else None
+        names = [self.artists[aid]["name"]] + [n[0] for n in self.artists[aid]["names"]]
+        for r in extract.relations(s_, lang, names):
+            frm = aid if r["agent"] is None else artist(r["agent"])
+            to = artist(r["target"])
+            if not frm or not to or frm == to or (frm, to) in known_pairs:
+                continue
+            kind = r["kind"]
+            if kind == "disciple":
+                genres = " ".join(h.labels.get(g["v"], "") for x in (frm, to)
+                                  for g in (self.artists[x].get("stmts") or {}).get("P136", []))
+                kind = "student_of" if (extract.TEACH_CUE.search(s_["text"])
+                                        or self.DISCIPLE_TRADITION.search(genres)) else "influenced_by"
+            if kind == "played_with" and self.artists[to]["kind"] == "group":
+                kind = "member_of"
+            if (frm, kind, to) in seen:
+                continue
+            seen.add((frm, kind, to))
+            people.setdefault(frm, []).append({"kind": "connection", "role": kind, "target": to,
+                                               "date": self._sentence_date(s_), "url": url,
+                                               "quote": s_["text"], "lang": lang,
+                                               "via": aid if frm != aid else None})
 
     AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
 
@@ -1468,6 +1507,26 @@ def _toml(s):
     return json.dumps(s, ensure_ascii=False)
 
 
+def write_review_links(b, out):
+    """review_links.json: the suggested links between artists, for the link review page. An id is
+    a hash of from|type|to, so a decision stays attached to its link across builds."""
+    rows = []
+    order = {"student_of": 0, "teacher_of": 0, "influenced_by": 1, "member_of": 2, "played_with": 3, "collaborated": 4}
+    for aid, items in b.article_candidates.items():
+        for c in items:
+            if c["kind"] != "connection":
+                continue
+            key = f"{aid}|{c['role']}|{c['target']}"
+            a, o = b.artists[aid], b.artists[c["target"]]
+            rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": aid,
+                         "fromName": a["name"], "type": c["role"], "to": c["target"], "toName": o["name"],
+                         "toKind": o["kind"], "date": c["date"], "quote": c["quote"], "url": c["url"],
+                         "lang": c["lang"], "via": b.artists[c["via"]]["name"] if c.get("via") else None})
+    rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
+    with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:
+        json.dump(rows, fh, ensure_ascii=False, indent=0)
+
+
 def write_candidates(b, out):
     """Suggestions that need a human decision: one curation-ready TOML file per artist under
     candidates/artists/, gharana origins, and a summary in candidates.md."""
@@ -1777,6 +1836,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
         fh.write(md)
     write_extras(db, out)
     write_candidates(b, out)
+    write_review_links(b, out)
     write_seed_outputs(db, b, out)
     write_article_places(b, out)
     _, ch = write_record(db, out, harvest_dir, cur, started)

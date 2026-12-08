@@ -755,6 +755,9 @@ class EndToEnd(unittest.TestCase):
             self.assertNotIn("wd:Q500", ctext)
             self.assertIn("oldid=789", ctext)
             self.assertEqual(curation.load(os.path.join(d, "candidates")).errors, [])   # valid curation as-is
+            with open(os.path.join(d, "review_links.json"), encoding="utf-8") as fh:
+                links = json.load(fh)
+            self.assertEqual([(x["from"], x["type"], x["to"]) for x in links], [("wd:Q100", "played_with", "wd:Q102")])
             # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
             h = harvest.load_snapshot(os.path.join(d, "harvest_organisations.json.gz"))
             e = h.wiki["Q700"]
@@ -890,3 +893,42 @@ class EndToEnd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_article_relations():
+    """Cases from the first round of link review (Dec 2026): chains of teaching, self-taught,
+    relatives, denials, reversed lists, 'disciple of'."""
+    import extract
+
+    def rel(lang, subj, wt):
+        rec = extract.analyse(wt, lang)
+        return {(r["agent"] or subj, r["kind"], r["target"]) for r in extract.relations(rec, lang, [subj])}
+
+    assert rel("pt", "Benedito Lacerda", "Dentre eles [[Benedito Lacerda]] na flauta e [[Jayme Florence]], o Meira, "
+               "(mais tarde professor de músicos como [[Maurício Carrilho|Mauricio Carrilho]], [[Baden Powell]] "
+               "e [[Raphael Rabello]]) no violão.") == {
+        ("Jayme Florence", "teacher_of", t) for t in ("Maurício Carrilho", "Baden Powell", "Raphael Rabello")}
+    assert rel("en", "Raphael Rabello", "He took guitar lessons with [[Jayme Florence|Jaime Florence]], the famous "
+               "Meira, who had also taught [[Baden Powell]] in the 1940s.") == {
+        ("Raphael Rabello", "student_of", "Jayme Florence"), ("Jayme Florence", "teacher_of", "Baden Powell")}
+    assert rel("en", "Béla Bartók", "Bartók studied piano under [[István Thomán]], a former student of "
+               "[[Franz Liszt]].") == {("Béla Bartók", "student_of", "István Thomán"),
+                                      ("István Thomán", "student_of", "Franz Liszt")}
+    assert rel("pt", "Raphael Rabello", "Ele nunca teve aulas com o violonista [[Dino 7 Cordas]].") == set()
+    assert rel("en", "Joni Mitchell", "She taught herself guitar from a [[Pete Seeger]] songbook.") == set()
+    assert rel("en", "Min Huifen", "Her father Min Jiqian was a student of the erhu master [[Liu Tianhua]].") == set()
+    assert rel("en", "Derrick May", "Atkins taught May and [[Kevin Saunderson]] the essence of DJing.") == set()
+    assert rel("en", "Dmitri Shostakovich", 'Sollertinsky "taught [him] to understand such masters as '
+               '[[Johannes Brahms|Brahms]]".') == set()
+    assert rel("en", "Héctor De Rosas", "Among those who studied with him were [[Juan Carlos Cobos]] and "
+               "[[Rubén Juárez]].") == {("Héctor De Rosas", "teacher_of", "Juan Carlos Cobos"),
+                                        ("Héctor De Rosas", "teacher_of", "Rubén Juárez")}
+    assert rel("es", "Orlando Goñi", "Estudió piano con [[Vincenzo Scaramuzza|Vicente Scaramuzza]], también "
+               "maestro de [[Osvaldo Pugliese]].") == {("Orlando Goñi", "student_of", "Vincenzo Scaramuzza"),
+                                                      ("Vincenzo Scaramuzza", "teacher_of", "Osvaldo Pugliese")}
+    assert rel("es", "Olga Pericet", "Se formó en el Conservatorio y estudió con maestros como [[Matilde Coral]] "
+               "y [[José Granero]].") == {("Olga Pericet", "student_of", "Matilde Coral"),
+                                          ("Olga Pericet", "student_of", "José Granero")}
+    assert rel("en", "Bernard Herrmann", "Herrmann, a disciple of [[Richard Wagner|Wagner]], was bound to "
+               "lose.") == {("Bernard Herrmann", "disciple", "Richard Wagner")}
+    assert rel("es", "George Gershwin", "Se cuenta que intentó ser discípulo de [[Ígor Stravinski]].") == set()

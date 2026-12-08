@@ -16,8 +16,9 @@ PATTERNS = {
         "born": r"\bnasc(eu|ido|ida|imento)\b|\bnatural d[eoa]s?\b",
         "lived": r"\bmor(ou|ava|aram|avam|ador|adora)\b|\bresid(iu|ia|ente|ência)\b|\bcri(ou|ado|ada)-se\b|"
                  r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
-        "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou com\b|\bdiscípul[oa] d[eoa]s?\b|\baprendeu com\b|"
-                      r"\baulas com\b|\borientação d[eoa]\b",
+        "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
+                      r"\baulas (\w+ )?com\b|\borientação d[eoa]\b",
+        "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
         "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b",
         "played_with": r"\btoc(ou|ava) com\b|\bacompanh(ou|ava)\b",
         "collaborated": r"\bem parceria com\b|\bparceir[oa] d[eoa]s?\b|\bparceria d[eoa]s?\b",
@@ -26,8 +27,9 @@ PATTERNS = {
         "born": r"\bnaci(ó|do|da|miento)\b|\boriund[oa] de\b",
         "lived": r"\bvivi(ó|a)\b|\bresidi(ó|a)\b|\bse cri(ó|aron)\b|\bcreci(ó|eron)\b|\bse mud(ó|aron)\b|"
                  r"\bse radic(ó|aron)\b|\bse traslad(ó|aron)\b|\binfancia\b",
-        "student_of": r"\balumn[oa] de\b|\bestudi(ó|aba) con\b|\bdiscípul[oa] de\b|\baprendi(ó|a) (con|de)\b|"
-                      r"\bclases con\b",
+        "student_of": r"\balumn[oa] de\b|\bestudi(ó|aba) (\w+ )?con\b|\baprendi(ó|a) (\w+ )?(con|de)\b|"
+                      r"\bclases (\w+ )?con\b",
+        "disciple": r"\bdiscípul[oa]s? de\b",
         "teacher_of": r"\bmaestro de\b|\bprofesor[a]? de\b|\benseñ(ó|aba) a\b",
         "played_with": r"\btoc(ó|aba) con\b|\bacompañ(ó|aba) a\b",
         "collaborated": r"\ben colaboración con\b|\bjunto a\b|\bcompuso con\b",
@@ -36,7 +38,8 @@ PATTERNS = {
         "born": r"\bborn\b",
         "lived": r"\bgrew up\b|\blived\b|\bmoved to\b|\braised in\b|\bresided\b|\bsettled in\b|\brelocated\b|"
                  r"\bchildhood\b",
-        "student_of": r"\bstudied (with|under)\b|\bstudent of\b|\bpupil of\b|\bdisciple of\b|\btaught by\b|"
+        "disciple": r"\bdisciples? of\b",
+        "student_of": r"\bstudied (\w+ ){0,2}(with|under)\b|\bstudent of\b|\bpupil of\b|\btaught by\b|"
                       r"\blessons (with|from)\b|\btrained (with|under)\b|\bshagird\b|\bmentored by\b",
         "teacher_of": r"\bteacher of\b|\btaught\b(?! by| at| in)|\bmentor(ed)? (of|to)\b",
         "played_with": r"\bplayed with\b|\baccompanied\b|\bperformed with\b|\brecorded with\b|\bduo with\b",
@@ -61,7 +64,7 @@ PATTERNS = {
 }
 PATTERNS = {lang: {k: re.compile(rx, re.I) for k, rx in kinds.items()} for lang, kinds in PATTERNS.items()}
 PLACE_KINDS = {"born", "lived"}
-PERSON_KINDS = {"student_of", "teacher_of", "played_with", "collaborated"}
+PERSON_KINDS = {"student_of", "teacher_of", "played_with", "collaborated", "disciple"}
 NEAR = 120          # a link belongs to a phrase that precedes it within this many characters
 NEAR_JA = 15
 CLAUSE = re.compile(r";|\b(que|which|who|whom|where|onde|donde|cuyo|cuja|cujo|quien|quando|when|while|enquanto)\b", re.I)        # in Japanese the verb follows: 東京生まれ, 古賀政男に師事
@@ -148,7 +151,10 @@ def analyse(sentence: str, lang: str):
     if not found:
         return None
     years = re.findall(r"\b(1[6-9]\d\d|20[0-4]\d)\b", plain)
-    return {"text": plain[:400], "links": found, "years": sorted(set(years))}
+    rec = {"text": plain[:1500], "links": found, "years": sorted(set(years))}
+    if any(k in PERSON_KINDS for _, k in hits):
+        rec["spans"] = spans(sentence, plain)
+    return rec
 
 
 def extract(text: str, lang: str, limit=40000) -> list[dict]:
@@ -159,4 +165,140 @@ def extract(text: str, lang: str, limit=40000) -> list[dict]:
         a = analyse(s, lang)
         if a:
             out.append(a)
+    return out
+
+
+# ------------------------------------------------------------------ who did what to whom
+def spans(sentence: str, plain: str) -> list[dict]:
+    """Every link in a sentence with where it sits in the plain text."""
+    out, pos_from = [], 0
+    for m in wikitext.LINK.finditer(sentence):
+        title = m.group(1).strip().replace("_", " ")
+        if not title or ":" in title:
+            continue
+        shown = wikitext.plain(m.group(0))
+        pos = plain.find(shown, pos_from) if shown else -1
+        if pos < 0:
+            continue
+        pos_from = pos + len(shown)
+        out.append({"title": title[:1].upper() + title[1:], "pos": pos, "end": pos + len(shown)})
+    return out
+
+
+SELF = {"en": r"\b(taught|teaching|teach) (himself|herself|themselves)\b|\bself-taught\b|\bautodidact",
+        "pt": r"\bautodidata\b|\bsozinh[oa]\b|\bensinou a si\b|\bpor conta própria\b",
+        "es": r"\bautodidacta\b|\bpor su cuenta\b|\bpor sí mism[oa]\b",
+        "el": r"αυτοδίδακτ", "ja": r"独学"}
+# a statement that is denied, wished for or hearsay: "never had lessons with", "tried to be a pupil of"
+NEG = {"en": r"\b(never|not|n't|tried to|wanted to|hoped to|legend|rumou?red)\b",
+       "pt": r"\b(nunca|não|nem|tentou|quis|lenda)\b",
+       "es": r"\b(nunca|no|jamás|intentó|quiso|leyenda)\b", "el": r"(ποτέ|δεν)"}
+# the statement is about a relative of the subject: "her father was a student of", "married a pupil of"
+KIN = {"en": r"\b(father|mother|wife|husband|brother|sister|son|daughter|uncle|aunt|grand(father|mother)|"
+             r"parents?|married|whose|cousin|nephew|niece)\b",
+       "pt": r"\b(pai|mãe|esposa|marido|irmã[o]?|filh[oa]|ti[oa]|av[ôó]|casou|cuj[oa]|prim[oa]|sobrinh[oa])\b",
+       "es": r"\b(padre|madre|esposa|esposo|marido|herman[oa]|hij[oa]|tí[oa]|abuel[oa]|cas[óo]|cuy[oa]|prim[oa]|sobrin[oa])\b",
+       "el": r"(πατέρα|μητέρα|σύζυγ|αδελφ|γιος|κόρη)", "ja": r"(父|母|妻|夫|兄|姉|弟|妹|息子|娘)"}
+# "studied with him were …": the people named are the subject's students, not teachers
+PRON_OBJ = {"en": r"\b(him|her|them)\b", "pt": r"\b(ele|ela|eles|elas)\b", "es": r"\b(él|ella|ellos|ellas)\b"}
+# the phrase names a role ("a former student of", "también maestro de"), so it can describe whoever
+# is named just before it: "István Thomán, a former student of Franz Liszt"
+ROLE_NOUN = re.compile(r"\b(student|pupil|disciple|teacher|mentor)s? (of|to)\b|alun|alumn|discípul|professor|profesor|"
+                       r"maestr|mestre|μαθητ|δάσκαλ", re.I)
+CONJ = {"and", "e", "y", "et", "και"}
+RELATIVE = re.compile(r"\b(who|whom|que|quien|quem|qui|which|o qual|a qual|el cual|la cual|οποίος|που)\b", re.I)
+# words that can sit between a subject and the phrase: "Stampone became a pupil of", "También estudió con"
+AUX = {"was", "is", "were", "are", "had", "has", "have", "also", "later", "became", "becomes", "a", "an", "the",
+       "then", "often", "briefly", "and", "first", "subsequently", "eventually", "formally", "privately",
+       "foi", "era", "se", "tornou", "também", "depois", "mais", "tarde", "e", "o", "a", "um", "uma", "ainda",
+       "fue", "era", "es", "se", "convirtió", "también", "luego", "más", "adelante", "y", "el", "la", "un", "una",
+       "después", "posteriormente", "allí", "there", "where", "ali"}
+SUBJECT_PRON = {"he", "she", "they", "ele", "ela", "eles", "elas", "él", "ella", "ellos", "ellas", "i", "eu", "yo"}
+LIST_GAP = re.compile(r"^\s*(,|;)?\s*((and|e|y|et|&|ou|or|o|και)\s+)?$", re.I)
+TEACH_CUE = re.compile(r"\b(lessons?|taught|tutelage|guru|ustad|pandit|gharana|aulas|clases|initiated|talim|"
+                       r"ganda|shagird|gurukul|studied|estudou|estudió)\b", re.I)
+FLIP = {"student_of": "teacher_of", "teacher_of": "student_of"}
+
+
+def _rx(table, lang):
+    return re.compile(table[lang], re.I) if lang in table else None
+
+
+def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
+    """Person statements in one sentence: [{"agent": title or None (the article's subject),
+    "kind", "target": title}]. kind "disciple" is left for the caller to read as student_of or
+    influenced_by. subject_names: the subject's names, to tell "Stampone became a pupil of"
+    from "Atkins taught May"; None skips that test."""
+    plain, sp = rec["text"], rec.get("spans") or []
+    pats = PATTERNS.get(lang)
+    if not pats or not sp:
+        return []
+    selfs = [m.span() for m in _rx(SELF, lang).finditer(plain)] if lang in SELF else []
+    neg, kin, pron = _rx(NEG, lang), _rx(KIN, lang), _rx(PRON_OBJ, lang)
+    tokens = None
+    if subject_names is not None:
+        tokens = {w.lower() for n in subject_names for w in re.findall(r"\w+", n or "") if len(w) > 1}
+    out = []
+    for kind, rx in pats.items():
+        if kind not in PERSON_KINDS:
+            continue
+        for m in rx.finditer(plain):
+            a, b = m.span()
+            if any(s0 - 2 <= a <= s1 + 2 or s0 <= b <= s1 for s0, s1 in selfs):
+                continue                                  # "taught himself", "self-taught"
+            win = plain[max(0, a - 35):a]
+            if a > 35:
+                win = re.sub(r"^\S*\s?", "", win)        # not the tail of a cut word ("pia|no")
+            if neg and neg.search(win):
+                continue
+            if lang == "ja":                              # 古賀政男に師事: the name comes first
+                before = [s for s in sp if s["end"] <= a and a - s["end"] <= NEAR_JA]
+                if before and not (kin and kin.search(plain[max(0, before[-1]["pos"] - 12):before[-1]["pos"]])):
+                    out.append({"agent": None, "kind": kind, "target": before[-1]["title"]})
+                continue
+            # who is acted on: the link right after the phrase, and any list that continues it
+            after = [s for s in sp if s["pos"] >= b]
+            if not after:
+                continue
+            gap = plain[b:after[0]["pos"]]
+            if len(gap) > 30 or re.search(r"[,;:.()\"“”«»]", gap):
+                continue                                  # "taught [him] to understand … Brahms"
+            k = kind
+            if pron and pron.search(gap):
+                k = FLIP.get(kind, kind)                  # "among those who studied with him were …"
+            targets = [after[0]]
+            for prev, nxt in zip(after, after[1:]):
+                if not LIST_GAP.match(plain[prev["end"]:nxt["pos"]]):
+                    break
+                targets.append(nxt)
+            # who acts: someone named just before a role phrase or a relative clause, else the subject
+            agent = None
+            prior = [s for s in sp if s["end"] <= a]
+            if prior:
+                between = plain[prior[-1]["end"]:a]
+                if (len(between) <= 45 and re.match(r"\s*[,(]", between)
+                        and not re.search(r"\b(" + "|".join(SUBJECT_PRON) + r")\b", between, re.I)
+                        and (ROLE_NOUN.search(m.group(0)) or RELATIVE.search(between))
+                        and not (kin and kin.search(between))):
+                    agent = prior[-1]["title"]
+            if agent is None:
+                pre = plain[:a]
+                pre = pre[max(pre.rfind(";"), 0):]
+                if kin and kin.search(pre[-60:]):
+                    continue                              # "her father was a student of"
+                if tokens is not None:
+                    words = [w for w in re.findall(r"[\w'’-]+", pre)][::-1]
+                    first = None
+                    for w in words:
+                        if w.lower() in CONJ:
+                            break                         # "… y estudió con": same subject as before
+                        if w.lower() not in AUX:
+                            first = w
+                            break
+                    if (first and first[0].isupper() and first.lower() not in SUBJECT_PRON
+                            and first.lower() not in tokens and not re.match(r"\d", first)):
+                        continue                          # "Atkins taught May": someone else did it
+            for t in targets:
+                if t["title"] != agent:
+                    out.append({"agent": agent, "kind": k, "target": t["title"]})
     return out

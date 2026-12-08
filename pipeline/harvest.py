@@ -684,8 +684,41 @@ class Harvest(seedmatch.SeedMatching):
                     by_lang[lang].append(q)
         for lang in sorted(by_lang):
             self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
+        self.article_people()
         self.songs_about_places(qids)
         self.wikidata_events(qids)
+
+    def article_people(self):
+        """People that article sentences name as someone's teacher or student but who aren't in
+        the harvest yet ("Meira, later the teacher of Baden Powell and Raphael Rabello"): fetch them
+        like connected artists, so those links can be suggested. One step out, never more."""
+        found = set()
+        for q, langs in self.articles.items():
+            a = self.artists.get(q)
+            if not a or a.get("connected_only"):
+                continue
+            for lang, art in langs.items():
+                for s_ in art["sentences"]:
+                    for r in extract.relations(s_, lang):
+                        if r["kind"] not in ("student_of", "teacher_of", "disciple"):
+                            continue
+                        for t in (r["agent"], r["target"]):
+                            tq = t and self.wiki_titles.get(f"{lang}:{t}")
+                            if tq and tq not in self.artists:
+                                found.add(tq)
+        targets = sorted(found)[:self.MAX_CONNECTED]
+        if not targets:
+            return
+        types = defaultdict(set)
+        for batch in chunks(targets):
+            self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                      lambda r: types[val(r, "a")].add(val(r, "type")))
+        kinds = self._kinds(types)
+        new = sorted(kinds)
+        for q in new:
+            self._add_artist(q, kinds[q], 0)["connected_only"] = True
+        log(f"  {len(targets)} teachers/students named in article text, {len(new)} of them people or groups")
+        self.artist_details(new)
 
     EVENT_CLASSES = {"Q182832": "concert", "Q1573906": "tour", "Q868557": "festival", "Q132241": "festival"}
 
@@ -826,7 +859,7 @@ class Harvest(seedmatch.SeedMatching):
                         n_sent += len(found)
             # resolve the linked pages
             wanted = sorted({lk["title"] for a in self.articles.values() if lang in a
-                             for s_ in a[lang]["sentences"] for lk in s_["links"]}
+                             for s_ in a[lang]["sentences"] for lk in s_["links"] + s_.get("spans", [])}
                             - {k.split(":", 1)[1] for k in self.wiki_titles if k.startswith(lang + ":")})
             for batch in chunks(wanted, 50):
                 try:
