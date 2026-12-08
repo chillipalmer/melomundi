@@ -1374,6 +1374,9 @@ class Harvest(seedmatch.SeedMatching):
         for a in self.artists.values():
             for prop in ("P136", "P1303", "P1412", "P103"):
                 need.update(s["v"] for s in a["stmts"].get(prop, []))
+        asked = getattr(self, "labels_asked", set())
+        need = sorted(need - set(self.labels) - asked)      # labels already known (or asked for) aren't asked again
+        self.labels_asked = asked | set(need)
         for batch in chunks(need):
             self._run(f"""SELECT ?i ?l WHERE {{ {values_clause('i', batch)}
                           ?i rdfs:label ?l FILTER(LANG(?l) = "en") }}""",
@@ -1521,8 +1524,26 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                     h.orgs.setdefault(q, h._new_org(typed[q]))
             h._classify_and_add_orgs(sorted(set(orgs) - set(h.orgs)), fallback="other")
             h.org_details([q for q, o in h.orgs.items() if not o["detailed"]])
+        # incremental: start from the stored curation snapshot and fetch only what the curation files
+        # newly refer to (a rebuild after a curation edit then asks Wikidata for nothing, or a few items)
+        prev = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), "harvest_curation.json.gz")
+        incremental = False
+        if os.environ.get("PREVIOUS_HARVEST") and os.path.exists(prev) and not os.environ.get("CURATION_FULL"):
+            old = load_snapshot(prev)
+            old.net = h.net
+            old.artists = {q: a for q, a in old.artists.items() if q in artists or a.get("connected_only")}
+            old.orgs = {q: o for q, o in old.orgs.items() if q in orgs}
+            old.errors = []
+            h = old
+            known = set(h.artists) | set(h.orgs) | set(h.places)
+            artists, orgs = set(artists) - known, set(orgs) - known
+            h.extra_places = set(places) - known
+            incremental = True
+            log(f"  stored curation snapshot reused; new references: {len(artists)} artists, {len(orgs)} "
+                f"organisations, {len(h.extra_places)} places")
         stages = [("Curated artists", lambda: h.collect_listed(sorted(artists))),
-                  ("Artist details", h.artist_details),
+                  ("Artist details", lambda: h.artist_details([q for q in artists if q in h.artists]
+                                                              if incremental else None)),
                   ("Curated organisations", curated_orgs)] + tail
     elif genres_only:
         import curation

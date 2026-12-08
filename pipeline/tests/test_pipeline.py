@@ -1059,3 +1059,33 @@ def test_article_relations_round2():
                "integrante do [[Bando da Lua]].") == set()
     assert rel("pt", "Pixinguinha", "Foi integrante dos [[Oito Batutas]].") == {("Pixinguinha", "member_of", "Oito Batutas")}
     assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}
+
+
+def test_curation_harvest_is_incremental():
+    """A rebuild after a curation edit that mentions nothing new asks Wikidata nothing: the stored
+    curation snapshot is reused."""
+    with tempfile.TemporaryDirectory() as d:
+        cdir = os.path.join(d, "curation")
+        curation_fixture(cdir)
+        harvest.OUT = d
+        harvest.run(FakeNet(), ["@curation"], curation_dir=cdir)
+        first = harvest.load_snapshot(os.path.join(d, "harvest_curation.json.gz"))
+
+        class CountingNet(FakeNet):
+            queries = []
+
+            def sparql(self, q):
+                CountingNet.queries.append(q)
+                return super().sparql(q)
+        out2 = os.path.join(d, "second")
+        os.makedirs(out2)
+        harvest.OUT = out2
+        os.environ["PREVIOUS_HARVEST"] = d
+        try:
+            harvest.run(CountingNet(), ["@curation"], curation_dir=cdir)
+        finally:
+            del os.environ["PREVIOUS_HARVEST"]
+            harvest.OUT = d
+        second = harvest.load_snapshot(os.path.join(out2, "harvest_curation.json.gz"))
+        assert CountingNet.queries == []
+        assert set(second.artists) == set(first.artists) and set(second.places) == set(first.places)
