@@ -6,3 +6,8 @@ type = "teacher_of"
 artist = "wd:Q380673"   # Osvaldo Pugliese
 reason = "Rejected in link review"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175553353", quote = "Estudió piano con Vicente Scaramuzza, también maestro de Osvaldo Pugliese." }]
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q1981354"   # Vincenzo Scaramuzza
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175553353", quote = "Estudió piano con Vicente Scaramuzza, también maestro de Osvaldo Pugliese." }]

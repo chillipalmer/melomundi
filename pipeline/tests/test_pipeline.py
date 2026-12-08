@@ -1018,3 +1018,30 @@ def test_full_wikidata_items():
             assert "mbid-1" in a["ids"]["musicbrainz"]
     finally:
         WD_ENTITIES.clear()
+
+
+def test_article_relations_round2():
+    """Spot check of 8 Dec 2026: family trees, unlinked people in relative clauses, works by
+    someone, 'orientação' of a government, Japanese particles."""
+    import extract
+
+    def rel(lang, subj, wt):
+        rec = extract.analyse(wt, lang)
+        if rec is None:
+            return set()
+        return {(r["agent"] or subj, r["kind"], r["target"]) for r in extract.relations(rec, lang, [subj])}
+
+    assert rel("en", "Fareed Ayaz", "Their roots can be traced to the family tree of one of the earliest "
+               "disciples of [[Amir Khusrau|Amir Khusro]].") == set()
+    assert rel("ja", "真山一郎", "その他、[[杉良太郎]]、[[横山やすし]]等も初代門下で修業した。") == set()
+    assert rel("pt", "Pixinguinha", "Depois através da orientação do governo de [[Getúlio Vargas]].") == set()
+    assert rel("es", "Juan Carlos Cobián", "Allí estudió con Numa Rossotti, que había sido discípulo de "
+               "[[Vincent d'Indy]], en París.") == set()
+    assert rel("en", "Michael Laucke", "Laucke taught deLucía music by Bach and [[Heitor Villa-Lobos|Villa-Lobos]].") == set()
+    assert rel("ja", "黒川真一朗", "その後作曲家の[[水森英夫]]の内弟子になり、改名した。") == {("黒川真一朗", "student_of", "水森英夫")}
+    assert rel("es", "Astor Piazzolla", "Un húngaro al que Piazzolla le atribuyó la condición de alumno de "
+               "[[Serguéi Rajmáninov]], cuyo nombre era Bela Wilda.") == set()
+    assert rel("ja", "美空ひばり", "[[古賀政男]]に師事し、作曲を学んだ。") == {("美空ひばり", "student_of", "古賀政男")}
+    assert rel("ja", "北島三郎", "作曲家・[[船村徹]]門下出身で、同門会では名誉相談役を務める。") == {("北島三郎", "student_of", "船村徹")}
+    assert rel("ja", "原田悠里", "「二葉組」と称して[[二葉百合子]]門下生で定期的に集まっている。") == {("原田悠里", "student_of", "二葉百合子")}
+    assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}

@@ -5,3 +5,9 @@ artist = "wd:Q172505"
 type = "student_of"
 artist = "wd:Q361762"   # Terig Tucci
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176484410", quote = "También estudió con Terig Tucci." }]
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q131861"   # Sergei Rachmaninoff
+reason = "Rejected in link review"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176484410", quote = "Un día frente a su ventana escuchó de una casa vecina algo que le llamó la atención, alguien en un piano estaba interpretando a Johann Sebastian Bach, se trataba de un húngaro al que Piazzolla le atribuyó la condición de alumno de Serguéi Rajmáninov, cuyo nombre era Bela Wilda: «Charlábamos de jazz, de los canelones, de la amistad, de la necesidad de estudiar seis y hasta ocho horas diarias para lograr la perfección." }]

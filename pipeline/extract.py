@@ -17,7 +17,7 @@ PATTERNS = {
         "lived": r"\bmor(ou|ava|aram|avam|ador|adora)\b|\bresid(iu|ia|ente|ência)\b|\bcri(ou|ado|ada)-se\b|"
                  r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
         "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
-                      r"\baulas (\w+ )?com\b|\borientação d[eoa]\b",
+                      r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b",
         "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
         "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b",
         "played_with": r"\btoc(ou|ava) com\b|\bacompanh(ou|ava)\b",
@@ -56,8 +56,8 @@ PATTERNS = {
     "ja": {
         "born": r"生まれ|出身",
         "lived": r"育ち|育つ|移り住|在住|転居|上京",
-        "student_of": r"師事|弟子入り|門下",
-        "teacher_of": r"弟子に|門下生",
+        "student_of": r"師事|に弟子入り|の(内)?弟子(と|に)な|門下(生)?(と|に|で|出身)",
+        "teacher_of": r"を(内)?弟子(と|に)",
         "played_with": r"共演|伴奏",
         "collaborated": r"共作",
     },
@@ -195,9 +195,9 @@ NEG = {"en": r"\b(never|not|n't|tried to|wanted to|hoped to|legend|rumou?red)\b"
        "es": r"\b(nunca|no|jamás|intentó|quiso|leyenda)\b", "el": r"(ποτέ|δεν)"}
 # the statement is about a relative of the subject: "her father was a student of", "married a pupil of"
 KIN = {"en": r"\b(father|mother|wife|husband|brother|sister|son|daughter|uncle|aunt|grand(father|mother)|"
-             r"parents?|married|whose|cousin|nephew|niece)\b",
-       "pt": r"\b(pai|mãe|esposa|marido|irmã[o]?|filh[oa]|ti[oa]|av[ôó]|casou|cuj[oa]|prim[oa]|sobrinh[oa])\b",
-       "es": r"\b(padre|madre|esposa|esposo|marido|herman[oa]|hij[oa]|tí[oa]|abuel[oa]|cas[óo]|cuy[oa]|prim[oa]|sobrin[oa])\b",
+             r"parents?|married|whose|cousin|nephew|niece|family|roots|lineage|ancestors?|descend\w*)\b",
+       "pt": r"\b(pai|mãe|esposa|marido|irmã[o]?|filh[oa]|ti[oa]|av[ôó]|casou|cuj[oa]|prim[oa]|sobrinh[oa]|família|linhagem|descend\w*)\b",
+       "es": r"\b(padre|madre|esposa|esposo|marido|herman[oa]|hij[oa]|tí[oa]|abuel[oa]|cas[óo]|cuy[oa]|prim[oa]|sobrin[oa]|familia|linaje|descend\w*)\b",
        "el": r"(πατέρα|μητέρα|σύζυγ|αδελφ|γιος|κόρη)", "ja": r"(父|母|妻|夫|兄|姉|弟|妹|息子|娘)"}
 # "studied with him were …": the people named are the subject's students, not teachers
 PRON_OBJ = {"en": r"\b(him|her|them)\b", "pt": r"\b(ele|ela|eles|elas)\b", "es": r"\b(él|ella|ellos|ellas)\b"}
@@ -218,6 +218,12 @@ LIST_GAP = re.compile(r"^\s*(,|;)?\s*((and|e|y|et|&|ou|or|o|και)\s+)?$", re.I
 TEACH_CUE = re.compile(r"\b(lessons?|taught|tutelage|guru|ustad|pandit|gharana|aulas|clases|initiated|talim|"
                        r"ganda|shagird|gurukul|studied|estudou|estudió)\b", re.I)
 FLIP = {"student_of": "teacher_of", "teacher_of": "student_of"}
+# objects that are pieces of music, not people taught: "taught deLucía music by Bach and Villa-Lobos"
+WORKS_BY = re.compile(r"\b(music|works?|pieces?|songs?|compositions?|repertoire|obras?|músicas?|piezas?|canciones|"
+                      r"composiciones|repertório|repertorio)\s+(by|of|de|do|da|del)\b", re.I)
+# a relative clause about someone unnamed or unlinked: "con Numa Rossotti, que había sido discípulo de",
+# "un húngaro al que Piazzolla le atribuyó la condición de alumno de"
+REL_CLAUSE = re.compile(r"(,|\b(al|el|la|lo|o|a))\s*(who|whom|que|quien|quem|qui|which|cuyo|cuja|cujo)\b[^,;]*$", re.I)
 
 
 def _rx(table, lang):
@@ -252,8 +258,13 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             if neg and neg.search(win):
                 continue
             if lang == "ja":                              # 古賀政男に師事: the name comes first
-                before = [s for s in sp if s["end"] <= a and a - s["end"] <= NEAR_JA]
-                if before and not (kin and kin.search(plain[max(0, before[-1]["pos"] - 12):before[-1]["pos"]])):
+                # the name sits right before ("船村徹門下出身", "古賀政男に師事"), or before に and a verb
+                # ("細川たかしに見出され師事"); not when it is the sentence's subject ("横山やすし等も初代門下で")
+                before = [s for s in sp if s["end"] <= a and a - s["end"] <= 8]
+                gap = plain[before[-1]["end"]:a] if before else ""
+                near = len(gap) <= 2 or (m.group(0) == "師事" and gap[:1] == "に" and not re.search(r"[、。]", gap))
+                if before and near and not re.search(r"[もらは等が]", gap) \
+                        and not (kin and kin.search(plain[max(0, before[-1]["pos"] - 12):before[-1]["pos"]])):
                     out.append({"agent": None, "kind": kind, "target": before[-1]["title"]})
                 continue
             # who is acted on: the link right after the phrase, and any list that continues it
@@ -261,7 +272,7 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             if not after:
                 continue
             gap = plain[b:after[0]["pos"]]
-            if len(gap) > 30 or re.search(r"[,;:.()\"“”«»]", gap):
+            if len(gap) > 30 or re.search(r"[,;:.()\"“”«»]", gap) or WORKS_BY.search(gap):
                 continue                                  # "taught [him] to understand … Brahms"
             k = kind
             if pron and pron.search(gap):
@@ -284,6 +295,8 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             if agent is None:
                 pre = plain[:a]
                 pre = pre[max(pre.rfind(";"), 0):]
+                if REL_CLAUSE.search(pre[-80:]):
+                    continue                              # about someone in a relative clause, not the subject
                 if kin and kin.search(pre[-60:]):
                     continue                              # "her father was a student of"
                 if tokens is not None:
