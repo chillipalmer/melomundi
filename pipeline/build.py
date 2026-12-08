@@ -1658,7 +1658,7 @@ def _describe(db, table, row_id):
                  FROM fact f LEFT JOIN place p ON p.id = f.place_id WHERE f.id = ?""", row_id)
         if not r:
             return row_id
-        name = q(f"SELECT {'display_name' if r[0] == 'artist' else 'name' if r[0] == 'organisation' else 'title'} "
+        name = q(f"SELECT {'display_name' if r[0] == 'artist' else 'name' if r[0] in ('organisation', 'genre') else 'title'} "
                  f"FROM {r[0]} WHERE id = ?", r[1])
         return f"{name[0] if name else r[1]} · {r[2]} · {r[3] or '—'} · {r[4] or '—'} ({r[5]})"
     if table in ("connection", "affiliation", "organisation_link"):

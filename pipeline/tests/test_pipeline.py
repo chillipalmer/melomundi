@@ -824,6 +824,9 @@ class EndToEnd(unittest.TestCase):
                              [("concert", "sfm:venue:v9", "1960-07-04", "Teatro Municipal")])
             self.assertEqual(q("""SELECT lat, coord_from_ancestor FROM fact_map WHERE subject_id='wd:Q100'
                                   AND role='performed' AND place_id='sfm:venue:v9'"""), [(-22.9, 1)])
+            # the change report can describe genre facts (a new genre place shows as "Choro · originated · …")
+            gid = q("SELECT id FROM fact WHERE subject_kind='genre' AND subject_id='mm:choro'")[0][0]
+            self.assertTrue(build._describe(db, "fact", gid).startswith("Choro · originated"))
             # a pilot-genre artist gets the Melomundi genre too
             self.assertIn(("mm:choro", "src:melomundi-pilot"),
                           q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))
