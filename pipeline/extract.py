@@ -195,7 +195,8 @@ SELF = {"en": r"\b(taught|teaching|teach) (himself|herself|themselves)\b|\bself-
 # a statement that is denied, wished for or hearsay: "never had lessons with", "tried to be a pupil of"
 NEG = {"en": r"\b(never|not|n't|tried to|wanted to|hoped to|legend|rumou?red|future)\b",
        "pt": r"\b(nunca|não|nem|tentou|quis|lenda)\b",
-       "es": r"\b(nunca|no|jamás|intentó|quiso|leyenda)\b", "el": r"(ποτέ|δεν)"}
+       "es": r"\b(nunca|no|jamás|intentó|quiso|leyenda)\b", "el": r"(ποτέ|δεν)",
+       "ja": r"(懇願|頼み込|志願|断られ|希望し)"}
 # the statement is about a relative of the subject: "her father was a student of", "married a pupil of"
 KIN = {"en": r"\b(father|mother|wife|husband|brother|sister|son|daughter|uncle|aunt|grand(father|mother)|"
              r"parents?|married|whose|cousin|nephew|niece|family|roots|lineage|ancestors?|descend\w*)\b",
@@ -289,7 +290,7 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
                 before = [s for s in sp if s["end"] <= a and a - s["end"] <= 8]
                 gap = plain[before[-1]["end"]:a] if before else ""
                 near = len(gap) <= 2 or (m.group(0) == "師事" and gap[:1] == "に" and not re.search(r"[、。]", gap))
-                if before and near and not re.search(r"[もらは等が]", gap) \
+                if before and near and not re.search(r"[もらは等が]", gap) and not (neg and neg.search(plain[a:a + 12])) \
                         and not (kin and kin.search(plain[max(0, before[-1]["pos"] - 12):before[-1]["pos"]])):
                     out.append({"agent": None, "kind": kind, "target": before[-1]["title"]})
                 continue

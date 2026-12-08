@@ -235,6 +235,11 @@ def display_name(q, names, h, listed=None):
     for lang in sorted(labels, key=lambda l: (order.get(l, 99), l)):
         if _latin(labels[lang]):
             return labels[lang]
+    # no Latin-script name: the name in the artist's own language (its Wikipedia articles), not a third
+    # one ("ヒロコ・アガタ"'s own Japanese name rather than a Russian transcription)
+    own = [l for l in sorted((getattr(h, "articles", {}) or {}).get(q, {})) if l in labels]
+    if own:
+        return labels[own[0]]
     return next(iter(sorted(labels.values())), q)
 
 
@@ -586,6 +591,16 @@ class Builder:
     DISCIPLE_TRADITION = re.compile(r"hindustani|carnatic|indian classical|qawwal|ghazal|thumri|khyal|dhrupad|"
                                     r"raga|sufi|maqam|arab|persian|dastgah|makam|ottoman|gamelan|kirtan|bhajan", re.I)
 
+    @staticmethod
+    def _died_before_born(h, teacher, student):
+        """The teacher died before the student was five: they can't have studied together."""
+        def year(q, p):
+            d = ((h.artists.get(q[3:]) or {}).get("dates") or {}).get(p)
+            lo, hi = edtf.bounds(d) if d else (None, None)
+            return int(lo[:4]) if p == "P569" and lo else int(hi[:4]) if p == "P570" and hi else None
+        died, born = year(teacher, "P570"), year(student, "P569")
+        return died is not None and born is not None and died < born + 5
+
     def _sentence_people(self, h, aid, lang, url, s_, known_pairs, people, seen):
         """Teacher/student/collaborator statements in one sentence, worked out by extract.relations:
         who acts can be the article's subject or someone else it names ("Meira, later the teacher of
@@ -605,8 +620,19 @@ class Builder:
             if kind == "disciple":
                 genres = " ".join(h.labels.get(g["v"], "") for x in (frm, to)
                                   for g in (self.artists[x].get("stmts") or {}).get("P136", []))
-                kind = "student_of" if (extract.TEACH_CUE.search(s_["text"])
+                kind = "student_of" if (extract.TEACH_CUE.search(s_["text"]) or lang in ("es", "pt")
                                         or self.DISCIPLE_TRADITION.search(genres)) else "influenced_by"
+                disciple = True
+            else:
+                disciple = False
+            if kind in ("student_of", "teacher_of"):
+                if self.artists[to]["kind"] == "group" or self.artists[frm]["kind"] == "group":
+                    continue                      # a teacher and a student are people ("the father of … the Kamkars")
+                student, teacher = (frm, to) if kind == "student_of" else (to, frm)
+                if self._died_before_born(h, teacher, student):
+                    if not disciple:
+                        continue                  # no one studies with the dead
+                    kind = "influenced_by"        # "a disciple of Wagner": influence
             if (frm, kind, to) in seen or (frm, kind, to) in self._rejected_links:
                 continue
             seen.add((frm, kind, to))
@@ -1531,7 +1557,9 @@ def write_review_links(b, out):
                 continue
             key = f"{aid}|{c['role']}|{c['target']}"
             a, o = b.artists[aid], b.artists[c["target"]]
-            rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": aid,
+            # each name also as written in the sentence's language, so it can be matched to the quote
+            native = lambda x: next((n[0] for n in x["names"] if n[1] == c["lang"] and n[0] != x["name"]), None)
+            rows.append({"fromNative": native(a), "toNative": native(o),"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": aid,
                          "fromName": a["name"], "type": c["role"], "to": c["target"], "toName": o["name"],
                          "toKind": o["kind"], "date": c["date"], "quote": c["quote"], "url": c["url"],
                          "lang": c["lang"], "via": b.artists[c["via"]]["name"] if c.get("via") else None})

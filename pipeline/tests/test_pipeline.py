@@ -1063,6 +1063,7 @@ def test_article_relations_round2():
     assert rel("en", "Fanna-Fi-Allah", "Kash Qalandar, a London-based musician and student of [[Tari Khan|Ustad Tari Khan]], "
                "joined Fanna-Fi-Allah.") == set()
     assert rel("es", "Alfredo Malerba", "Hizo un espectáculo con el maestro de ceremonia [[Juan José Piñeyro]].") == set()
+    assert rel("ja", "出光仁美", "審査員をしていた[[水森英夫]]に弟子入りを懇願した。") == set()     # only asked
     assert rel("pt", "Pixinguinha", "Foi integrante dos [[Oito Batutas]].") == {("Pixinguinha", "member_of", "Oito Batutas")}
     assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}
 
