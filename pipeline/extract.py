@@ -21,6 +21,7 @@ PATTERNS = {
         "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
         "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b",
         "played_with": r"\btoc(ou|ava) com\b|\bacompanh(ou|ava)\b",
+        "member_of": r"\b(integrante|membro|componente) d[eoa]s?\b|\bintegrou o\b|\bentrou (para|no|na) o?\b|\bfundou o\b",
         "collaborated": r"\bem parceria com\b|\bparceir[oa] d[eoa]s?\b|\bparceria d[eoa]s?\b",
     },
     "es": {
@@ -32,6 +33,7 @@ PATTERNS = {
         "disciple": r"\bdiscípul[oa]s? de\b",
         "teacher_of": r"\bmaestro de\b|\bprofesor[a]? de\b|\benseñ(ó|aba) a\b",
         "played_with": r"\btoc(ó|aba) con\b|\bacompañ(ó|aba) a\b",
+        "member_of": r"\b(integrante|miembro|componente) de\b|\bintegr(ó|aba)\b|\bingres(ó|a) (a|en)\b|\bfund(ó|a)\b",
         "collaborated": r"\ben colaboración con\b|\bjunto a\b|\bcompuso con\b",
     },
     "en": {
@@ -43,6 +45,7 @@ PATTERNS = {
                       r"\blessons (with|from)\b|\btrained (with|under)\b|\bshagird\b|\bmentored by\b",
         "teacher_of": r"\bteacher of\b|\btaught\b(?! by| at| in)|\bmentor(ed)? (of|to)\b",
         "played_with": r"\bplayed with\b|\baccompanied\b|\bperformed with\b|\brecorded with\b|\bduo with\b",
+        "member_of": r"\b(a |founding |original )?member of\b|\bjoined\b|\bco-?founded\b|\bformed the\b",
         "collaborated": r"\bco-?wrote\b|\bin collaboration with\b|\bcollaborated with\b|\bwith lyricist\b",
     },
     "el": {
@@ -64,7 +67,7 @@ PATTERNS = {
 }
 PATTERNS = {lang: {k: re.compile(rx, re.I) for k, rx in kinds.items()} for lang, kinds in PATTERNS.items()}
 PLACE_KINDS = {"born", "lived"}
-PERSON_KINDS = {"student_of", "teacher_of", "played_with", "collaborated", "disciple"}
+PERSON_KINDS = {"student_of", "teacher_of", "played_with", "collaborated", "disciple", "member_of"}
 NEAR = 120          # a link belongs to a phrase that precedes it within this many characters
 NEAR_JA = 15
 CLAUSE = re.compile(r";|\b(que|which|who|whom|where|onde|donde|cuyo|cuja|cujo|quien|quando|when|while|enquanto)\b", re.I)        # in Japanese the verb follows: 東京生まれ, 古賀政男に師事
@@ -190,7 +193,7 @@ SELF = {"en": r"\b(taught|teaching|teach) (himself|herself|themselves)\b|\bself-
         "es": r"\bautodidacta\b|\bpor su cuenta\b|\bpor sí mism[oa]\b",
         "el": r"αυτοδίδακτ", "ja": r"独学"}
 # a statement that is denied, wished for or hearsay: "never had lessons with", "tried to be a pupil of"
-NEG = {"en": r"\b(never|not|n't|tried to|wanted to|hoped to|legend|rumou?red)\b",
+NEG = {"en": r"\b(never|not|n't|tried to|wanted to|hoped to|legend|rumou?red|future)\b",
        "pt": r"\b(nunca|não|nem|tentou|quis|lenda)\b",
        "es": r"\b(nunca|no|jamás|intentó|quiso|leyenda)\b", "el": r"(ποτέ|δεν)"}
 # the statement is about a relative of the subject: "her father was a student of", "married a pupil of"
@@ -203,8 +206,13 @@ KIN = {"en": r"\b(father|mother|wife|husband|brother|sister|son|daughter|uncle|a
 PRON_OBJ = {"en": r"\b(him|her|them)\b", "pt": r"\b(ele|ela|eles|elas)\b", "es": r"\b(él|ella|ellos|ellas)\b"}
 # the phrase names a role ("a former student of", "también maestro de"), so it can describe whoever
 # is named just before it: "István Thomán, a former student of Franz Liszt"
-ROLE_NOUN = re.compile(r"\b(student|pupil|disciple|teacher|mentor)s? (of|to)\b|alun|alumn|discípul|professor|profesor|"
-                       r"maestr|mestre|μαθητ|δάσκαλ", re.I)
+ROLE_NOUN = re.compile(r"\b(student|pupil|disciple|teacher|mentor|member)s? (of|to)\b|alun|alumn|discípul|professor|profesor|"
+                       r"maestr|mestre|μαθητ|δάσκαλ|integrante|membro|miembro|componente", re.I)
+# a role phrase right after a comma describes whoever was just named: "Neil Murray, formerly founder-member of",
+# "David Byrne, ex-membro da banda"; without a linked name there, it is not about the subject
+APPOSITIVE = re.compile(r",\s*((a|an|the|o|um|uma|el|la|un|una|his|her|its|their|formerly|former|future|later|then|"
+                        r"also|longtime|long-time|founding|founder|ex|ex-|antigo|antiga|futuro|futura|exintegrante|"
+                        r"mais|tarde|más|then-)[\s-]*)*$", re.I)
 CONJ = {"and", "e", "y", "et", "και"}
 RELATIVE = re.compile(r"\b(who|whom|que|quien|quem|qui|which|o qual|a qual|el cual|la cual|οποίος|που)\b", re.I)
 # words that can sit between a subject and the phrase: "Stampone became a pupil of", "También estudió con"
@@ -218,6 +226,9 @@ LIST_GAP = re.compile(r"^\s*(,|;)?\s*((and|e|y|et|&|ou|or|o|και)\s+)?$", re.I
 TEACH_CUE = re.compile(r"\b(lessons?|taught|tutelage|guru|ustad|pandit|gharana|aulas|clases|initiated|talim|"
                        r"ganda|shagird|gurukul|studied|estudou|estudió)\b", re.I)
 FLIP = {"student_of": "teacher_of", "teacher_of": "student_of"}
+GUEST = re.compile(r"\b(on ?stage|in concert|live|for (a|the|one|their|his|her) (concert|show|gig|performance|tour|song|"
+                   r"session|recording|album)|as a guest|guests?|to perform|em show|no palco|ao vivo|convidad[oa]s?|"
+                   r"en (el )?escenario|en concierto|en vivo|invitad[oa]s?)\b", re.I)
 MEMBER_OF_BAND = re.compile(r"^\s*(['’]s\s+)?(\w+\s+)?(drummers?|guitarists?|bassists?|singers?|vocalists?|pianists?|"
                             r"keyboardists?|percussionists?|members?|trumpeters?|saxophonists?|founders?|leaders?|"
                             r"frontman|frontwoman|violinists?|cellists?|co-?founders?)\s*,?\s*$", re.I)
@@ -227,6 +238,13 @@ WORKS_BY = re.compile(r"\b(music|works?|pieces?|songs?|compositions?|repertoire|
 # a relative clause about someone unnamed or unlinked: "con Numa Rossotti, que había sido discípulo de",
 # "un húngaro al que Piazzolla le atribuyó la condición de alumno de"
 REL_CLAUSE = re.compile(r"(,|\b(al|el|la|lo|o|a))\s*(who|whom|que|quien|quem|qui|which|cuyo|cuja|cujo)\b[^,;]*$", re.I)
+# for teaching and membership, any relative clause ("um produtor do Rio que havia sido integrante do",
+# "paulista que viveu … e foi aluno de"), except "que" after a verb of saying ("Cuenta X que estudiaba con")
+REL_ANY = re.compile(r"(?<!\bcuenta )(?<!\bdijo )(?<!\bcontó )(?<!\bafirmó )(?<!\brecuerda )(?<!\bdisse )"
+                     r"(?<!\bconta )(?<!\bafirma )(?<!\blembra )(?<!\bsaid )"
+                     r"\b(who|whom|que|quien|quem|qui|which|cuyo|cuja|cujo)\b[^,;.]*$", re.I)
+SPEECH = re.compile(r"\b(cuenta|dijo|contó|afirmó|recuerda|explicó|disse|conta|contou|afirma|lembra|said|says|recalls)\b"
+                    r"[^,;.]{0,40}\bque\b[^,;.]*$", re.I)
 
 
 def _rx(table, lang):
@@ -296,6 +314,9 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
                     break
                 targets.append(person(nxt))
             targets = [t for t in targets if t]
+            if kind == "member_of" and (GUEST.search(plain[targets[-1]["end"]:targets[-1]["end"] + 45] if targets else "")
+                                        or GUEST.search(plain[max(0, a - 80):a])):
+                continue                                  # "joined the Doors on stage": a guest, not a member
             # who acts: someone named just before a role phrase or a relative clause, else the subject
             agent = None
             prior = [s for s in sp if s["end"] <= a]
@@ -309,8 +330,14 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
             if agent is None:
                 pre = plain[:a]
                 pre = pre[max(pre.rfind(";"), 0):]
-                if REL_CLAUSE.search(pre[-80:]):
+                rel_rx = REL_ANY if kind in ("student_of", "teacher_of", "disciple", "member_of") else REL_CLAUSE
+                if rel_rx.search(pre[-80:]) and not SPEECH.search(pre[-80:]) and k == kind:   # not "those who studied with him"
                     continue                              # about someone in a relative clause, not the subject
+                ap = APPOSITIVE.search(pre[-60:]) if ROLE_NOUN.search(m.group(0)) else None
+                if ap:
+                    named = re.findall(r"[\w'’-]+", pre[:len(pre) - len(pre[-60:]) + ap.start()])[-1:]
+                    if tokens is None or not named or named[0].lower() not in tokens:
+                        continue                          # describes someone named just before, not the subject
                 if kin and kin.search(pre[-60:]):
                     continue                              # "her father was a student of"
                 if tokens is not None:

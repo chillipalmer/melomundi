@@ -550,7 +550,7 @@ class Builder:
                             other = "wd:" + tq
                             if other not in self.artists or other == aid or (aid, other) in known_pairs:
                                 continue
-                            ctype = "member_of" if kind == "played_with" and self.artists[other]["kind"] == "group" else kind
+                            ctype = kind          # playing with a band is not membership ("played with the Grateful Dead at …")
                             if (aid, ctype, other) in self._rejected_links:
                                 continue
                             proposals.append(("connection", ctype, other, self._sentence_date(s_)))
@@ -600,13 +600,13 @@ class Builder:
             if not frm or not to or frm == to or (frm, to) in known_pairs:
                 continue
             kind = r["kind"]
+            if kind == "member_of" and (self.artists[to]["kind"] != "group" or self.artists[frm]["kind"] == "group"):
+                continue                          # a person joins a group; in a band's article it's someone else
             if kind == "disciple":
                 genres = " ".join(h.labels.get(g["v"], "") for x in (frm, to)
                                   for g in (self.artists[x].get("stmts") or {}).get("P136", []))
                 kind = "student_of" if (extract.TEACH_CUE.search(s_["text"])
                                         or self.DISCIPLE_TRADITION.search(genres)) else "influenced_by"
-            if kind == "played_with" and self.artists[to]["kind"] == "group":
-                kind = "member_of"
             if (frm, kind, to) in seen or (frm, kind, to) in self._rejected_links:
                 continue
             seen.add((frm, kind, to))

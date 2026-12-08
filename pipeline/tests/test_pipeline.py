@@ -1047,4 +1047,15 @@ def test_article_relations_round2():
     assert rel("en", "Ali Akbar Khan", "He taught [[Grateful Dead]] drummers [[Mickey Hart]] and, by extension, "
                "[[Bill Kreutzmann]].") == {("Ali Akbar Khan", "teacher_of", "Mickey Hart")}
     assert rel("en", "Ali Akbar Khan", "He taught [[Grateful Dead]] drummers Mickey Hart and Bill Kreutzmann.") == set()
+    assert rel("en", "Bo Diddley", "On March 25, 1972, he played with the [[Grateful Dead]] at the Academy of Music.") == {
+        ("Bo Diddley", "played_with", "Grateful Dead")}
+    assert rel("en", "Mickey Hart", "In 1967 he joined the [[Grateful Dead]].") == {("Mickey Hart", "member_of", "Grateful Dead")}
+    assert rel("en", "Albert King", "On June 6, 1970, King joined [[The Doors|the Doors]] on stage at the Pacific Coliseum.") == set()
+    assert rel("en", "Christine Anu", "She sang for the Rainmakers, which included Neil Murray, formerly founder-member of "
+               "[[Warumpi Band]].") == set()
+    assert rel("pt", "Tom Zé", "Foi descoberto por David Byrne, ex-membro da banda [[Talking Heads]].") == set()
+    assert rel("en", "Lorde", "Lorde joined the surviving members of [[Nirvana (band)|Nirvana]] to perform a song.") == set()
+    assert rel("pt", "Sérgio Mendes", "Ele foi acompanhado por Aloísio de Oliveira, um produtor do Rio que havia sido "
+               "integrante do [[Bando da Lua]].") == set()
+    assert rel("pt", "Pixinguinha", "Foi integrante dos [[Oito Batutas]].") == {("Pixinguinha", "member_of", "Oito Batutas")}
     assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}
