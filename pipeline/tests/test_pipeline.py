@@ -1111,3 +1111,14 @@ def test_near_places():
     assert r["links"][0]["near_of"] == "Battersea Rise"
     r = extract.analyse("Nasceu no distrito de São José, perto de [[Campinas]].", "pt")
     assert r["links"][0]["near_of"] == "São José"
+
+
+def test_place_in_place_from_text():
+    """'X em/in/de Y' is a statement about X's location, not a second place for the artist."""
+    import build as B
+    gap = B.Build.CONTAINER_GAP if hasattr(B, "Build") else None
+    cls = [c for c in vars(B).values() if isinstance(c, type) and hasattr(c, "CONTAINER_GAP")][0]
+    for g in [", em ", " de ", " in the ", " en ", ", in "]:
+        assert cls.CONTAINER_GAP.fullmatch(g), g
+    for g in [", ", " and ", ", where she met "]:
+        assert not cls.CONTAINER_GAP.fullmatch(g), g

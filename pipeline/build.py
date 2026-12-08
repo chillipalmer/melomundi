@@ -489,6 +489,8 @@ class Builder:
         article text (run before disputes are worked out). mode "people": links to other artists
         become suggestions for review (candidates.md and candidates/)."""
         self._rejected_links = set()
+        if not hasattr(self, "text_parents"):
+            self.text_parents = []
         if mode == "places":
             self.article_places = []
             self._index_parents()
@@ -527,7 +529,12 @@ class Builder:
                     proposals = []
                     plain_places = {l["title"] for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and not l.get("near")}
                     # "Hotel Theresa de Harlem", "Rua Ceará, Tijuca": the second place only says where the first is
-                    pl = sorted((l for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and "pos" in l), key=lambda l: l["pos"])
+                    def concept(l):           # "the New York City borough of Manhattan", "a favela": a kind of place
+                        tq_ = h.wiki_titles.get(f"{lang}:{l['title']}")
+                        pr = self.places.get("wd:" + tq_, {}) if tq_ else {}
+                        return bool(pr) and (pr.get("name") or "A")[:1].islower() and pr.get("lat") is None
+                    pl = sorted((l for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and "pos" in l
+                                 and not concept(l)), key=lambda l: l["pos"])
                     containers = {b["title"]: a_["title"] for a_, b in zip(pl, pl[1:])
                                   if self.CONTAINER_GAP.fullmatch(s_["text"][a_["end"]:b["pos"]])}
                     title_of = {}
@@ -536,6 +543,8 @@ class Builder:
                         if not tq:
                             continue
                         kind = lk["kind"]
+                        if kind in extract.PLACE_KINDS and concept(lk):
+                            continue
                         near = None
                         if lk.get("near") and mode == "places":
                             # "Afissos, a fishing village near Volos": Volos is only a reference point
@@ -591,7 +600,17 @@ class Builder:
                             return False
                         # unless Wikidata puts it inside the first one ("Portland, in the neighborhood of Lents")
                         return pid_of.get(a_) not in self._ancestors(p[2])
-                    proposals = [p for p in proposals if not (p[0] == "fact" and located_by_previous(p))]
+                    kept = []
+                    for p in proposals:
+                        if p[0] == "fact" and mode == "places" and located_by_previous(p):
+                            # not a second statement about the artist but one about the place: "Avenida
+                            # Atlântica, em Copacabana" says the street is in Copacabana
+                            self._text_parent(pid_of[containers[title_of[p[2]]]], p[2], lang, art, url, s_["text"], q)
+                            continue
+                        if p[0] == "fact" and located_by_previous(p):
+                            continue
+                        kept.append(p)
+                    proposals = kept
                     placed = {p[2] for p in proposals if p[0] == "fact"}
                     for entry in proposals:
                         if entry[0] == "fact" and any(entry[2] in self._ancestors(o) for o in placed if o != entry[2]):
@@ -1050,6 +1069,27 @@ class Builder:
                     for ref in r.get("sources") or []:
                         self.fact_sources[(f["id"], self._curated_source(ref), ref.get("locator", ""))] = \
                             (ref.get("quote"), "refutes")
+
+    PREC_RANK = {"site": 0, "neighbourhood": 1, "locality": 2, "region": 3, "country": 4}
+
+    def _text_parent(self, child, parent, lang, art, url, text, title):
+        """Record from article text that one place lies in another, when Wikidata doesn't already say so
+        and the second is the larger (a street in a neighbourhood, a neighbourhood in a city)."""
+        if child == parent or parent in self._ancestors(child) or child in self._ancestors(parent):
+            return
+        if any((self.places.get(x, {}).get("name") or "A")[:1].islower() and self.places.get(x, {}).get("lat") is None
+               for x in (child, parent)):
+            return                        # a kind of place, not a place: "the New York City borough of Manhattan"
+        rc = self.PREC_RANK.get(self.places.get(child, {}).get("precision"))
+        rp = self.PREC_RANK.get(self.places.get(parent, {}).get("precision"))
+        if rc is None or rp is None or rp < rc or rp == rc == 0:
+            return                        # never a larger place in a smaller one, nor a building in a building
+        src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
+                          f"{lang}.wikipedia, {art.get('title') or title} (revision {art['revid']})", url)
+        key = (child, parent, "admin")
+        self.parents[key] = (None, src)
+        self._parent_index[child].append(key)
+        self.text_parents.append({"place": child, "parent": parent, "quote": text, "url": url})
 
     def _ancestors(self, pid, seen=None):
         seen = seen if seen is not None else set()
@@ -1623,6 +1663,7 @@ def write_review_links(b, out):
                      "place": x["place"], "near": x.get("near"), "date": x["date"], "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
+    log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:
         json.dump(rows, fh, ensure_ascii=False, indent=0)
 
