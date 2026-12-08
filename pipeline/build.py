@@ -479,6 +479,7 @@ class Builder:
         mode "places": birth/formation/residence places go straight into the database, marked as from
         article text (run before disputes are worked out). mode "people": links to other artists
         become suggestions for review (candidates.md and candidates/)."""
+        self._rejected_links = set()
         if mode == "places":
             self.article_places = []
             self._index_parents()
@@ -486,9 +487,17 @@ class Builder:
             self.article_candidates = {}
         known_pairs = set()
         if mode == "people":
-            # rejected links count as known too, so a link turned down in review isn't suggested again
-            known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values()}
+            # a link already there isn't suggested again; a rejected one blocks only the same statement
+            # ("X studied with Y" rejected still allows "X taught Y")
+            known_pairs = {(c["from"], c["to"]) for c in self.conn.items.values() if c["status"] != "rejected"}
             known_pairs |= {(b_, a_) for a_, b_ in known_pairs}
+            flip = {"student_of": "teacher_of", "teacher_of": "student_of", "member_of": "has_member",
+                    "has_member": "member_of", "influenced_by": "influenced", "influenced": "influenced_by"}
+            self._rejected_links = set()
+            for c in self.conn.items.values():
+                if c["status"] == "rejected":
+                    self._rejected_links |= {(c["from"], c["type"], c["to"]),
+                                             (c["to"], flip.get(c["type"], c["type"]), c["from"])}
         people, seen_people = {}, set()
         for q, langs in sorted(h.articles.items()):
             aid = "wd:" + q
@@ -540,6 +549,8 @@ class Builder:
                             if other not in self.artists or other == aid or (aid, other) in known_pairs:
                                 continue
                             ctype = "member_of" if kind == "played_with" and self.artists[other]["kind"] == "group" else kind
+                            if (aid, ctype, other) in self._rejected_links:
+                                continue
                             proposals.append(("connection", ctype, other, self._sentence_date(s_)))
                     # within one sentence, keep the finest place: drop a town when its bairro is also named
                     placed = {p[2] for p in proposals if p[0] == "fact"}
@@ -594,7 +605,7 @@ class Builder:
                                         or self.DISCIPLE_TRADITION.search(genres)) else "influenced_by"
             if kind == "played_with" and self.artists[to]["kind"] == "group":
                 kind = "member_of"
-            if (frm, kind, to) in seen:
+            if (frm, kind, to) in seen or (frm, kind, to) in self._rejected_links:
                 continue
             seen.add((frm, kind, to))
             people.setdefault(frm, []).append({"kind": "connection", "role": kind, "target": to,
