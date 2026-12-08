@@ -113,6 +113,27 @@ def sentences(text: str) -> list[str]:
     return out
 
 
+# "Afissos, a fishing village near Volos": Volos is a reference point, not where it happened
+NEAR_WORD = re.compile(r"\b(near|nearby|close to|outside|just outside|on the outskirts of|not far from|a few (miles|"
+                       r"kilometres|kilometers) from|perto d[eoa]s?|próximo (a|à|ao|de)|próxima (a|à|ao|de)|"
+                       r"nos arredores d[eoa]s?|na periferia d[eoa]s?|cerca de|en las afueras de|a las afueras de|"
+                       r"a pocos kilómetros de|no lejos de|κοντά σ\w*)\s+(the\s+|o\s+|a\s+|el\s+|la\s+)?$", re.I)
+# the place named before it: "Afissos, a fishing village near" -> "Afissos"; "Battersea Rise, near" -> "Battersea Rise"
+_CAPSEQ = re.compile(r"[A-ZÀ-ÝΑ-Ω][\w'’.-]*(?:[ -](?:de |do |da |del |of |la |el )?[A-ZÀ-ÝΑ-Ω][\w'’.-]*){0,3}")
+_NEAR_TAIL = re.compile(r"(?:\s+(?:area|district|neighbourhood|neighborhood|village|quarter|bairro|barrio))?"
+                        r"(?:,[^,;.]{0,45})?,?\s*")
+
+
+def near_of(text):
+    """The name closest before a "near" word: "…in Battersea Rise, near" -> "Battersea Rise"."""
+    for c in reversed(list(_CAPSEQ.finditer(text))):
+        if _NEAR_TAIL.fullmatch(text[c.end():]):
+            return c.group(0)
+        if len(text) - c.end() > 60:
+            break
+    return None
+
+
 def analyse(sentence: str, lang: str):
     """For one sentence: plain text, and each link with the statement kind it belongs to
     (the nearest preceding matching phrase, else the nearest following one)."""
@@ -150,7 +171,15 @@ def analyse(sentence: str, lang: str):
                 if not CLAUSE.search(plain[p:pos]):
                     kind = k
         if kind:
-            found.append({"title": title, "kind": kind})
+            lk = {"title": title, "kind": kind}
+            if kind in PLACE_KINDS:
+                nw = NEAR_WORD.search(plain[max(0, pos - 40):pos])
+                if nw:
+                    lk["near"] = True
+                    x = near_of(plain[max(0, pos - 160):max(0, pos - 40) + nw.start()])
+                    if x and x.lower() not in ("he", "she", "they", "the", "his", "her", "in", "em", "en"):
+                        lk["near_of"] = x
+            found.append(lk)
     if not found:
         return None
     years = re.findall(r"\b(1[6-9]\d\d|20[0-4]\d)\b", plain)

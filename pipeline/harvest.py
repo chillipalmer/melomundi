@@ -344,6 +344,7 @@ class Harvest(seedmatch.SeedMatching):
         self.seed_articles = {}          # pinned Wikipedia title -> qid
         self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
         self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
+        self.near_matches = {}           # "lang|name|reference qid" -> qid of the place named before "near", or None
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
         self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
         self.events = {}                 # concerts, tours, festivals (Wikidata items) our artists performed at
@@ -822,8 +823,57 @@ class Harvest(seedmatch.SeedMatching):
         for lang in sorted(by_lang):
             self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
         self.article_people()
+        self.near_places()
         self.songs_about_places(qids)
         self.wikidata_events(qids)
+
+    def near_places(self):
+        """"Afissos, a fishing village near Volos": when the article links only the reference point, look
+        the named place up on Wikidata and keep a match within 30 km of it (near_matches), so the build
+        can place the statement at Afissos rather than near Volos."""
+        import math
+        wanted = {}
+        for (q, lang), ss in self._sentences.items():
+            for s_ in ss:
+                for lk in s_["links"]:
+                    yq = self.wiki_titles.get(f"{lang}:{lk['title']}")
+                    if lk.get("near") and lk.get("near_of") and yq:
+                        key = f"{lang}|{lk['near_of']}|{yq}"
+                        if key not in self.near_matches:
+                            wanted[key] = (lang, lk["near_of"], yq)
+        if not wanted:
+            return
+        cands = defaultdict(set)
+        for key, (lang, name, yq) in sorted(wanted.items()):
+            for l in dict.fromkeys([lang, "en"]):
+                try:
+                    for h in self.net.wd_entities(name, lang=l):
+                        if self._norm(h.get("label") or (h.get("match") or {}).get("text") or "") == self._norm(name):
+                            cands[key].add(h["id"])
+                except Exception as e:
+                    self.errors.append(f"near place search {name!r}: {e}")
+        coords = {}
+        ids = sorted({q for qs in cands.values() for q in qs} | {yq for _, _, yq in wanted.values()})
+        for batch in chunks(ids, 200):
+            self._run(f"""SELECT ?i ?c WHERE {{ {values_clause('i', batch)} ?i wdt:P625 ?c }}""",
+                      lambda r: coords.setdefault(val(r, "i"), val(r, "c")))
+        def latlon(c):
+            m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", c or "")
+            return (float(m.group(2)), float(m.group(1))) if m else None
+        def km(a, b):
+            (la1, lo1), (la2, lo2) = a, b
+            x = math.radians(lo2 - lo1) * math.cos(math.radians((la1 + la2) / 2))
+            return 6371 * math.hypot(x, math.radians(la2 - la1))
+        found = 0
+        for key, (lang, name, yq) in sorted(wanted.items()):
+            y = latlon(coords.get(yq))
+            best = sorted((km(latlon(coords[c]), y), c) for c in cands.get(key, ())
+                          if y and latlon(coords.get(c)) and c != yq)
+            self.near_matches[key] = best[0][1] if best and best[0][0] <= 30 else None
+            if self.near_matches[key]:
+                self.extra_places.add(self.near_matches[key])
+                found += 1
+        log(f"  places named before 'near': {len(wanted)}, {found} found on Wikidata within 30 km")
 
     def article_people(self):
         """People that article sentences name as someone's teacher or student but who aren't in

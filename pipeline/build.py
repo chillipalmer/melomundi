@@ -80,7 +80,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
-        for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info"):
+        for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info", "near_matches"):
             getattr(m, attr).update(getattr(h, attr, {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
         m.song_places.extend(getattr(h, "song_places", []))
@@ -523,11 +523,24 @@ class Builder:
                         self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people)
                         continue
                     proposals = []
+                    plain_places = {l["title"] for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and not l.get("near")}
                     for lk in s_["links"]:
                         tq = h.wiki_titles.get(f"{lang}:{lk['title']}")
                         if not tq:
                             continue
                         kind = lk["kind"]
+                        near = None
+                        if lk.get("near") and mode == "places":
+                            # "Afissos, a fishing village near Volos": Volos is only a reference point
+                            x = (lk.get("near_of") or "").lower()
+                            if x and any(t.lower().startswith(x) or x.startswith(t.lower().split(",")[0])
+                                         for t in plain_places):
+                                continue                  # the sentence links the place itself ("[[Leith]], … near Edinburgh")
+                            found = (getattr(h, "near_matches", {}) or {}).get(f"{lang}|{lk.get('near_of')}|{tq}")
+                            if found:
+                                tq = found                # the place named before "near", found on Wikidata
+                            else:
+                                near = lk.get("near_of") or "?"
                         if (kind in extract.PLACE_KINDS) != (mode == "places"):
                             continue
                         if kind in extract.PLACE_KINDS:
@@ -546,11 +559,11 @@ class Builder:
                                         continue          # finer place, but not inside the known birthplace
                                 elif not (prec == "locality" and not born_places):
                                     continue
-                                proposals.append(("fact", role, pid, None))
+                                proposals.append(("fact", role, pid, None, near))
                             else:
                                 if prec not in ("site", "neighbourhood", "locality") or pid in all_places:
                                     continue
-                                proposals.append(("fact", "lived", pid, self._sentence_date(s_)))
+                                proposals.append(("fact", "lived", pid, self._sentence_date(s_), near))
                         else:
                             other = "wd:" + tq
                             if other not in self.artists or other == aid or (aid, other) in known_pairs:
@@ -572,9 +585,11 @@ class Builder:
                             date = entry[3] if entry[3] and edtf.valid(entry[3]) else None
                             src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
                                               f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
-                            self.add_fact("artist", aid, entry[1], entry[2], date, "harvest", src, url, s_["text"],
-                                          note="From Wikipedia article text")
-                            self.article_places.append({"artist": aid, "role": entry[1], "place": entry[2],
+                            near = entry[4] if len(entry) > 4 else None
+                            note = "From Wikipedia article text" + (
+                                f"; near this place, not in it (the article: {near}, near …)" if near else "")
+                            self.add_fact("artist", aid, entry[1], entry[2], date, "harvest", src, url, s_["text"], note=note)
+                            self.article_places.append({"artist": aid, "role": entry[1], "place": entry[2], "near": near,
                                                         "date": date, "url": url, "quote": s_["text"], "lang": lang})
                             if entry[1] in ("born", "formed"):
                                 born_places.add(entry[2])
@@ -1578,7 +1593,7 @@ def write_review_links(b, out):
         rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": x["artist"],
                      "fromName": b.artists[x["artist"]]["name"], "fromNative": None, "type": x["role"],
                      "to": x["place"], "toName": pl.get("name") or x["place"], "toNative": None, "toKind": "place",
-                     "place": x["place"], "date": x["date"], "quote": x["quote"], "url": x["url"],
+                     "place": x["place"], "near": x.get("near"), "date": x["date"], "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:

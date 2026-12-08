@@ -1097,3 +1097,16 @@ def test_curation_harvest_is_incremental():
         second = harvest.load_snapshot(os.path.join(out2, "harvest_curation.json.gz"))
         assert CountingNet.queries == []
         assert set(second.artists) == set(first.artists) and set(second.places) == set(first.places)
+
+
+def test_near_places():
+    """"Afissos, a fishing village near Volos": the linked place is only a reference point."""
+    import extract
+    r = extract.analyse("In 1935 they moved to Afissos, a fishing village near [[Volos]].", "en")
+    assert r["links"] == [{"title": "Volos", "kind": "lived", "near": True, "near_of": "Afissos"}]
+    r = extract.analyse("The family moved to [[Leith]], a port on the outskirts of [[Edinburgh]].", "en")
+    assert [l.get("near") for l in r["links"]] == [None, True]
+    r = extract.analyse("He moved to Battersea Rise, near [[Clapham Junction]].", "en")
+    assert r["links"][0]["near_of"] == "Battersea Rise"
+    r = extract.analyse("Nasceu no distrito de São José, perto de [[Campinas]].", "pt")
+    assert r["links"][0]["near_of"] == "São José"
