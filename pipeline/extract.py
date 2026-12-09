@@ -13,7 +13,7 @@ import wikitext
 # played_with (people).
 PATTERNS = {
     "pt": {
-        "born": r"\bnasc(eu|ido|ida|imento)\b|\bnatural d[eoa]s?\b",
+        "born": r"\bnasc(eu|ido|ida|imento)\b|\bnatural d[eoa]s?\b|\bd(ar|eu|ando) à luz\b",
         "lived": r"\bmor(ou|ava|aram|avam|ador|adora)\b|\bresid(iu|ia|ente|ência)\b|\bcri(ou|ado|ada)-se\b|"
                  r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
         "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
@@ -25,7 +25,7 @@ PATTERNS = {
         "collaborated": r"\bem parceria com\b|\bparceir[oa] d[eoa]s?\b|\bparceria d[eoa]s?\b",
     },
     "es": {
-        "born": r"\bnaci(ó|do|da|miento)\b|\boriund[oa] de\b",
+        "born": r"\bnaci(ó|do|da|miento)\b|\boriund[oa] de\b|\bd(ar|io|ió) a luz\b",
         "lived": r"\bvivi(ó|a)\b|\bresidi(ó|a)\b|\bse cri(ó|aron)\b|\bcreci(ó|eron)\b|\bse mud(ó|aron)\b|"
                  r"\bse radic(ó|aron)\b|\bse traslad(ó|aron)\b|\binfancia\b",
         "student_of": r"\balumn[oa] de\b|\bestudi(ó|aba) (\w+ )?con\b|\baprendi(ó|a) (\w+ )?(con|de)\b|"
@@ -37,7 +37,7 @@ PATTERNS = {
         "collaborated": r"\ben colaboración con\b|\bjunto a\b|\bcompuso con\b",
     },
     "en": {
-        "born": r"\bborn\b",
+        "born": r"\bborn\b|\bgave birth\b",
         "lived": r"\bgrew up\b|\blived\b|\bmoved to\b|\braised in\b|\bresided\b|\bsettled in\b|\brelocated\b|"
                  r"\bchildhood\b",
         "disciple": r"\bdisciples? of\b",
@@ -117,6 +117,7 @@ def sentences(text: str) -> list[str]:
 NEAR_WORD = re.compile(r"\b(near|nearby|close to|outside|just outside|on the outskirts of|not far from|a few (miles|"
                        r"kilometres|kilometers) from|perto d[eoa]s?|próximo (a|à|ao|de)|próxima (a|à|ao|de)|"
                        r"nos arredores d[eoa]s?|na periferia d[eoa]s?|cerca de|en las afueras de|a las afueras de|"
+                       r"en las inmediaciones de(l)?|nas imediações d[eoa]s?|in the vicinity of|"
                        r"a pocos kilómetros de|no lejos de|κοντά σ\w*)\s+(the\s+|o\s+|a\s+|el\s+|la\s+)?$", re.I)
 # the place named before it: "Afissos, a fishing village near" -> "Afissos"; "Battersea Rise, near" -> "Battersea Rise"
 _CAPSEQ = re.compile(r"[A-ZÀ-ÝΑ-Ω][\w'’.-]*(?:[ -](?:de |do |da |del |of |la |el )?[A-ZÀ-ÝΑ-Ω][\w'’.-]*){0,3}")

@@ -553,6 +553,9 @@ class Builder:
                         near = None
                         if lk.get("near") and mode == "places":
                             # "Afissos, a fishing village near Volos": Volos is only a reference point
+                            if kind == "born" and any(l["kind"] == "born" and not l.get("near")
+                                                      for l in s_["links"] if l["kind"] in extract.PLACE_KINDS):
+                                continue                  # the birthplace is named; this is only what it was near
                             x = (lk.get("near_of") or "").lower()
                             if x and any(t.lower().startswith(x) or x.startswith(t.lower().split(",")[0])
                                          for t in plain_places):
@@ -880,7 +883,7 @@ class Builder:
         for pid, cp in cur.places.items():
             row = self.places.get(pid)
             if row is None:
-                if not pid.startswith("mm:"):
+                if not pid.startswith(("mm:", "osm:")):
                     self.warnings.append(f"{cp['_file']}: {pid} was not harvested; created from the file alone")
                 row = self.places[pid] = {"id": pid, "name": cp.get("name") or pid, "precision": "unknown",
                                           "origin": "curated", "class": None, "lat": None, "lon": None,
@@ -1739,6 +1742,8 @@ def write_review_links(b, out):
         rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": x["artist"],
                      "fromName": b.artists[x["artist"]]["name"], "fromNative": None, "type": x["role"],
                      "to": x["place"], "toName": pl.get("name") or x["place"], "toNative": None, "toKind": "place",
+                     "toLat": pl.get("lat"), "toLon": pl.get("lon"),
+                     "toParent": next((par for (c_, par, rel) in b.parents if c_ == x["place"] and rel == "admin"), None),
                      "place": x["place"], "near": x.get("near"), "doubt": x.get("doubt"), "address": x.get("address"),
                      "date": x["date"],
                      "quote": x["quote"], "url": x["url"],

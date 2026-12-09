@@ -29,7 +29,7 @@ import edtf
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_DIR = os.path.join(os.path.dirname(HERE), "curation")
 
-ID_RE = re.compile(r"^(wd:Q\d+|mm:[a-z0-9][a-z0-9-]*|mb:(place|area):[0-9a-f-]{36})$")
+ID_RE = re.compile(r"^(wd:Q\d+|mm:[a-z0-9][a-z0-9-]*|mb:(place|area):[0-9a-f-]{36}|osm:(node|way|relation):\d+)$")
 ROLES = {"born", "died", "formed", "dissolved", "origin", "lived", "active", "based", "studied",
          "performed", "recorded", "composed", "citizenship"}
 PRECISIONS = {"site", "neighbourhood", "locality", "region", "country"}
@@ -161,7 +161,7 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
 
     def check_id(path, where, i):
         if not isinstance(i, str) or not ID_RE.match(i):
-            err(path, f"{where}: '{i}' is not a valid id (wd:Q123, mm:my-slug)")
+            err(path, f"{where}: '{i}' is not a valid id (wd:Q123, mm:my-slug, osm:way:123)")
             return False
         return True
 

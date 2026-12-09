@@ -1201,3 +1201,13 @@ def test_house_number_after_street():
     r = extract.analyse("Aníbal Troilo nació en la calle Cabrera 2937, entre Anchorena y Laprida (en pleno barrio del [[Abasto]]).", "es")
     a = r["addresses"][0]
     assert (a["street"], a["number"]) == ("calle Cabrera", "2937")
+
+
+def test_round5_places():
+    import extract
+    r = extract.analyse("Nacido en la esquina de Rosario en [[Caracas]], en las inmediaciones del [[Nuevo Circo de Caracas]].", "es")
+    assert [(l["title"], l["kind"], bool(l.get("near"))) for l in r["links"]] == [
+        ("Caracas", "born", False), ("Nuevo Circo de Caracas", "born", True)]
+    r = extract.analyse("Poderia ter deixado o rapper em [[Madureira]], onde morava o casal, mas dona Paulete preferiu "
+                        "dar à luz num hospital em [[São Cristóvão (Rio de Janeiro)|São Cristovão]].", "pt")
+    assert [(l["title"], l["kind"]) for l in r["links"]][-1] == ("São Cristóvão (Rio de Janeiro)", "born")

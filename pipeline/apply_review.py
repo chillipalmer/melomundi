@@ -61,6 +61,28 @@ def file_for(aid, name):
     return hits[0] if hits else os.path.join(ARTISTS, f"{slug(name)}--{aid[3:]}.toml")
 
 
+PLACES = os.path.join(HERE, "..", "curation", "places")
+
+
+def osm_place_file(item):
+    """A confirmed OpenStreetMap street is kept in curation with its coordinates, so it stays even if
+    OpenStreetMap changes or the street can no longer be found."""
+    pid = item["to"]
+    path = os.path.join(PLACES, pid.replace(":", "-") + ".toml")
+    if os.path.exists(path) or item.get("toLat") is None:
+        return
+    osm = pid[4:].replace(":", "/")
+    lines = [f"# {item['toName']}: present-day street on OpenStreetMap, confirmed in link review",
+             f"place = {q(pid)}", f"name = {q(item['toName'])}", 'precision = "site"',
+             f"lat = {item['toLat']}", f"lon = {item['toLon']}", "radius_m = 150",
+             f'sources = [{{ url = "https://www.openstreetmap.org/{osm}" }}]']
+    if item.get("toParent"):
+        lines += ["", "[[parent]]", f"place = {q(item['toParent'])}", 'relation = "admin"']
+    os.makedirs(PLACES, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
 def main(decisions_path, items_path):
     items = {x["id"]: x for x in json.load(open(items_path, encoding="utf-8"))}
     decisions = json.load(open(decisions_path, encoding="utf-8"))
@@ -86,6 +108,8 @@ def main(decisions_path, items_path):
                 continue
             text = text.rstrip("\n") + "\n\n" + block(x, dec)
             counts[dec] += 1
+            if dec == "accept" and str(x["to"]).startswith("osm:"):
+                osm_place_file(x)
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(text)
     print(f"{counts['accept']} accepted, {counts['reject']} rejected written; "

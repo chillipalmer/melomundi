@@ -6,3 +6,15 @@ role = "born"
 place = "wd:Q3888795"   # Padre Miguel
 reason = "Rejected in link review: the article sentence does not support it"
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73551074", quote = "\"Suburbano de pai e mãe\" (Dark nasceu em Abolição, e Paulete é de Padre Miguel), cresceu em Maria da Graça." }]
+
+[[fact]]
+role = "lived"
+place = "wd:Q3847606"   # Maria da Graça
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73551074", quote = "\"Suburbano de pai e mãe\" (Dark nasceu em Abolição, e Paulete é de Padre Miguel), cresceu em Maria da Graça." }]
+note = "Confirmed in link review"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2408175"   # São Cristóvão
+reason = "Rejected in link review: the article sentence does not support it"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73551074", quote = "A cegonha poderia ter deixado o rapper em Madureira, onde morava o casal, mas dona Paulete preferiu dar à luz num hospital em São Cristovão." }]
