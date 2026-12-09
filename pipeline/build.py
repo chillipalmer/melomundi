@@ -1786,7 +1786,7 @@ def write_review_links(b, out):
                      "date": x["date"],
                      "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
-    # every Melomundi genre with where it was born (or nothing yet), for review: one card per genre
+    # every Melomundi genre with where it originated (or nothing yet), for review: one card per genre
     fsrc = defaultdict(list)
     for (fid, sid, loc), (q, _stance) in sorted(b.fact_sources.items()):
         fsrc[fid].append((sid, loc, q))
@@ -1815,7 +1815,7 @@ def write_review_links(b, out):
         key_ = f"{gid}|originated|{sig}"
         rows.append({"id": hashlib.sha1(key_.encode()).hexdigest()[:16], "key": key_, "from": gid,
                      "fromName": g["name"], "fromNative": None, "type": "genre_origin", "to": None,
-                     "toName": ", ".join(p["name"] for p in places) or "(no birthplace yet)", "toNative": None,
+                     "toName": ", ".join(p["name"] for p in places) or "(no place of origin yet)", "toNative": None,
                      "toKind": "genre", "region": g.get("region"), "origin": g.get("origin"), "items": items,
                      "match": e.get("status"), "places": places, "date": None, "quote": "", "url": None,
                      "lang": "en", "via": None})
