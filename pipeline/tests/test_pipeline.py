@@ -1103,7 +1103,7 @@ def test_near_places():
     """"Afissos, a fishing village near Volos": the linked place is only a reference point."""
     import extract
     r = extract.analyse("In 1935 they moved to Afissos, a fishing village near [[Volos]].", "en")
-    assert [{k: v for k, v in l.items() if k not in ("pos", "end")} for l in r["links"]] == [
+    assert [{k: v for k, v in l.items() if k not in ("pos", "end", "ppos")} for l in r["links"]] == [
         {"title": "Volos", "kind": "lived", "near": True, "near_of": "Afissos"}]
     r = extract.analyse("The family moved to [[Leith]], a port on the outskirts of [[Edinburgh]].", "en")
     assert [l.get("near") for l in r["links"]] == [None, True]
@@ -1163,3 +1163,34 @@ def test_street_addresses():
         {"category": "highway", "osm_type": "way", "osm_id": 2, "lat": "-22.95", "lon": "-43.30", "namedetails": {"name": "Avenida Acre"}},
         {"category": "highway", "osm_type": "way", "osm_id": 3, "lat": "-22.899", "lon": "-43.181", "namedetails": {"name": "Rua do Acre"}}]}
     assert harvest.choose_street("Rua do Acre", entry)["osm"] == "way/3"
+
+
+def test_place_statements_about_the_subject():
+    import extract
+    r = extract.analyse("Nació en el barrio de Abasto y tenía 4 años cuando la familia se muda al de [[La Paternal]].", "es")
+    assert not r or all(l["kind"] != "born" for l in r["links"])
+    r = extract.analyse("Moon grew up in [[Wembley]], and had been drumming since 1961.", "en")
+    assert not extract.about_subject(r["text"], r["links"][0]["ppos"], "en", ["The Who"], "lived")
+    r = extract.analyse("(Dark nasceu em [[Abolição]], e Paulete é de Padre Miguel)", "pt")
+    assert not extract.about_subject(r["text"], r["links"][0]["ppos"], "pt", ["Marcelo D2"], "born")
+    r = extract.analyse("His family moved to [[Rio de Janeiro]] when he was three.", "en")
+    assert extract.about_subject(r["text"], r["links"][0]["ppos"], "en", ["Pixinguinha"], "lived")
+    r = extract.analyse("Pixinguinha nasceu em [[Rio de Janeiro]].", "pt")
+    assert extract.about_subject(r["text"], r["links"][0]["ppos"], "pt", ["Pixinguinha"], "born")
+
+
+def test_place_subject_runs():
+    import extract
+    ok = lambda t, lang, names, kind="lived": extract.about_subject(
+        extract.analyse(t, lang)["text"], extract.analyse(t, lang)["links"][0]["ppos"], lang, names, kind)
+    assert ok("For this reason, Chiquinha and João Batista moved to [[Lisbon]].", "en", ["Chiquinha Gonzaga"])
+    assert ok("Nessa época, Mário Sergio morou em [[Ramos (Rio de Janeiro)|Ramos]].", "pt", ["Mário Sérgio"])
+    assert ok("Born in Beinan, A-Mei moved to [[Taipei]] at age 20.", "en", ["A-Mei"])
+    assert ok("Pronto se trasladó a [[Madrid]].", "es", ["Maruja Garrido"])
+    assert ok("Filho de baianos, Erasmo nasceu no bairro da [[Tijuca]].", "pt", ["Erasmo Carlos"], "born")
+    assert ok("Era hijo de inmigrantes italianos y nació en el barrio del [[Abasto]].", "es", ["Héctor Lagna Fietta"], "born")
+    assert not ok("Novoselic y Cobain se mudaron a [[Tacoma]].", "es", ["Nirvana"])
+    r = extract.analyse("Carpendale was born in [[Hanover]] and grew up in [[Siegen]].", "en")
+    assert extract.about_subject(r["text"], r["links"][1]["ppos"], "en", ["Annemarie Carpendale"], "lived")
+    # a relative with the same surname ("Hendrix and Moore" were Jimi's father and stepmother) is not caught
+    assert ok("Hendrix and Moore relocated to [[Vancouver]].", "en", ["Jimi Hendrix"])

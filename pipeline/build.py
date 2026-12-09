@@ -527,6 +527,7 @@ class Builder:
                     if mode == "people" and "spans" in s_:
                         self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people)
                         continue
+                    subject_names = [self.artists[aid]["name"]] + [n[0] for n in self.artists[aid]["names"]]
                     proposals = []
                     plain_places = {l["title"] for l in s_["links"] if l["kind"] in extract.PLACE_KINDS and not l.get("near")}
                     # "Hotel Theresa de Harlem", "Rua Ceará, Tijuca": the second place only says where the first is
@@ -546,6 +547,9 @@ class Builder:
                         kind = lk["kind"]
                         if kind in extract.PLACE_KINDS and concept(lk):
                             continue
+                        if kind in extract.PLACE_KINDS and mode == "places" and "ppos" in lk and not extract.about_subject(
+                                s_["text"], lk["ppos"], lang, subject_names, kind):
+                            continue              # someone else's birth or home ("Moon grew up in Wembley")
                         near = None
                         if lk.get("near") and mode == "places":
                             # "Afissos, a fishing village near Volos": Volos is only a reference point

@@ -198,10 +198,22 @@ def analyse(sentence: str, lang: str):
                 # a relative clause between the phrase and the link starts a new statement
                 if not CLAUSE.search(plain[p:pos]):
                     kind = k
+        if kind == "born" and lang != "ja":
+            # a birthplace sits right after its phrase: "Nació en el barrio de Abasto y tenía 4 años cuando la
+            # familia se muda al de La Paternal" does not make La Paternal the birthplace
+            p0 = before[-1][0]
+            m0 = next((mm for rx in [pats["born"]] for mm in rx.finditer(plain) if mm.start() == p0), None)
+            gap = plain[(m0.end() if m0 else p0):pos]
+            if re.search(r"\b(when|cuando|quando|while|mientras|enquanto|until|hasta|até)\b", gap, re.I) or any(
+                    (m0 is None or mm.start() >= m0.end()) and mm.start() < pos
+                    for k_, rx in pats.items() if k_ != "born" for mm in rx.finditer(plain)):
+                kind = None
         if kind:
             lk = {"title": title, "kind": kind}
             if kind in PLACE_KINDS:
                 lk["pos"], lk["end"] = pos, end
+                if lang != "ja":
+                    lk["ppos"] = before[-1][0]           # where the phrase starts (whose statement it is)
                 nw = NEAR_WORD.search(plain[max(0, pos - 40):pos])
                 if nw:
                     lk["near"] = True
@@ -315,6 +327,56 @@ SPEECH = re.compile(r"\b(cuenta|dijo|contó|afirmó|recuerda|explicó|disse|cont
 
 def _rx(table, lang):
     return re.compile(table[lang], re.I) if lang in table else None
+
+
+def _fold(w):
+    """Lowercase without accents, keeping every script: 'Sérgio' -> 'sergio', 'Μίκης' -> 'μικης'."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", w) if not unicodedata.combining(c)).lower()
+
+
+def about_subject(plain: str, ppos: int, lang: str, subject_names, kind: str) -> bool:
+    """Is the place statement starting at ppos about the article's subject? Not when someone else is
+    its subject ("Moon grew up in Wembley" in The Who's article; "Dark nasceu em Abolição" in Marcelo D2's,
+    about his father; "su padre nació en"). The subject is the run of names right before the phrase
+    ("Chiquinha and João Batista moved"): it is the article's when any of them is the artist's name."""
+    pre = plain[:ppos]
+    pre = pre[max(pre.rfind(";"), pre.rfind("("), 0):]
+    kin = _rx(KIN, lang)
+    words = list(re.finditer(r"[\w'’-]+", pre))
+    if kind == "born" and kin and any(kin.fullmatch(w.group(0)) for w in words[-2:]) \
+            and not re.search(r"\b(famil\w*|family|descend\w*)\b", " ".join(w.group(0) for w in words[-2:]), re.I):
+        return False                  # "seu pai nasceu", "her mother was born"
+    tokens = {_fold(w) for n in subject_names for w in re.findall(r"\w+", n or "") if len(w) > 1}
+    own = lambda w: any(p_ in tokens or any(p_.startswith(t) for t in tokens if len(t) > 3)
+                        for p_ in (_fold(x) for x in re.findall(r"\w+", w)) if len(p_) > 1)
+    lead = {"having", "after", "before", "since", "while", "when", "once", "later", "there", "then", "soon",
+            "depois", "después", "luego", "pouco", "poco", "tras", "após", "pronto", "entonces", "assim", "así",
+            "however", "sin", "embargo", "contudo", "porém", "in", "en", "em", "at", "no", "na", "el", "la", "the",
+            "durante", "during", "desde", "until", "hasta", "até"}
+    run, i = [], len(words) - 1
+    while i >= 0:
+        w = words[i]
+        lw = w.group(0).lower()
+        gap = pre[w.end():(run[-1].start() if run else len(pre))]
+        if "," in gap or ")" in gap or "–" in gap or "—" in gap:
+            break                     # "Nascido no bairro de Ramos, morou": the subject is left out
+        if lw in CONJ:
+            if not run:
+                return True           # "was born in Hanover and grew up in Siegen": the same subject
+            i -= 1
+            continue
+        if (lw in AUX or lw in lead) and not run:
+            i -= 1
+            continue
+        if w.group(0)[:1].isupper() and not re.match(r"\d", w.group(0)) and lw not in SUBJECT_PRON:
+            run.append(w)
+            i -= 1
+            continue
+        break
+    if not run:
+        return True
+    return any(own(w.group(0)) for w in run) or all(w.group(0).lower() in lead for w in run)
 
 
 def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
