@@ -922,6 +922,7 @@ class Builder:
         """Where and when each Melomundi genre began: Wikidata's location of formation and country of
         origin for each of its items (dated by that item's inception), plus the places curated in
         genres.toml."""
+        self._mm_genres, self._genre_info = h.mm_genres, getattr(h, "genre_info", {})
         for key, e in sorted(h.mm_genres.items()):
             if key not in cur.genres:
                 continue
@@ -1748,6 +1749,24 @@ def write_review_links(b, out):
                      "date": x["date"],
                      "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
+    # every Melomundi genre with where it was born (or nothing yet), for review: one card per genre
+    for key, g in sorted(b.cur.genres.items()):
+        gid = "mm:" + key
+        e = (getattr(b, "_mm_genres", {}) or {}).get(key) or {}
+        facts = [f for f in b.facts_by_subject.get(("genre", gid, "originated"), []) if f.get("status") != "rejected"]
+        places = [{"place": f["place"], "name": (b.places.get(f["place"]) or {}).get("name") or f["place"],
+                   "precision": (b.places.get(f["place"]) or {}).get("precision"), "date": f.get("date"),
+                   "curated": f.get("origin") in ("curated", "both")} for f in facts if f.get("place")]
+        items = [{"qid": q, "label": ((getattr(b, "_genre_info", {}) or {}).get(q) or {}).get("label") or q}
+                 for q in e.get("qids", [])]
+        sig = "|".join(sorted(f"{p['place']}@{p['date'] or ''}" for p in places))
+        key_ = f"{gid}|originated|{sig}"
+        rows.append({"id": hashlib.sha1(key_.encode()).hexdigest()[:16], "key": key_, "from": gid,
+                     "fromName": g["name"], "fromNative": None, "type": "genre_origin", "to": None,
+                     "toName": ", ".join(p["name"] for p in places) or "(no birthplace yet)", "toNative": None,
+                     "toKind": "genre", "region": g.get("region"), "origin": g.get("origin"), "items": items,
+                     "match": e.get("status"), "places": places, "date": None, "quote": "", "url": None,
+                     "lang": "en", "via": None})
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:
