@@ -516,8 +516,9 @@ ORIGIN_FIELD = re.compile(r"^(cultural[_ ]origins?|origens?[_ ]culturais|origem[
                           r"or[ií]gen(es)?[_ ]cultural(es)?|origines?[_ ]culturelles?|起源|発祥|文化的起源)$", re.I)
 ORIGIN_SECTION = re.compile(r"histor|origin|origem|origen|histoire|histór|起源|歴史|発祥|etymolog|beginnings|roots", re.I)
 GENRE_BOX = ("Infobox", "Info/", "Info ", "Ficha de", "Ficha ")
-DECADE = re.compile(r"\b(1[5-9]\d|20[0-2])0s\b|\bdécadas? de (1[5-9]\d|20[0-2])0\b|\baños (1[5-9]\d|20[0-2])0\b|"
-                    r"\b(1[5-9]\d|20[0-2])0年代")
+DECADE = re.compile(r"\b(1[5-9]\d|20[0-2])0s\b|\bdécadas? de (1[5-9]\d|20[0-2])0\b|"
+                    r"\b(?:años|anos|années) (1[5-9]\d|20[0-2])0\b|(1[5-9]\d|20[0-2])0年代|"
+                    r"\b(?:años|anos|années|década de) ([2-9])0\b|\b(?:the )?'?([2-9])0s\b", re.I)
 YEAR = re.compile(r"\b(1[5-9]\d\d|20[0-2]\d)\b|(?<!\d)(1[5-9]\d\d|20[0-2]\d)年")
 CENTURY = re.compile(r"\b(1[5-9]|20)(th|st|nd|rd) century\b|\bséculo (XV|XVI|XVII|XVIII|XIX|XX)\b|"
                      r"\bsiglo (XV|XVI|XVII|XVIII|XIX|XX)\b|\b(XV|XVI|XVII|XVIII|XIX|XX)e siècle\b|(1[5-9]|20)世紀")
@@ -530,6 +531,7 @@ def origin_date(text: str) -> str | None:
     found = []
     for m in DECADE.finditer(text):
         d = next(g for g in m.groups() if g)
+        d = d if len(d) == 3 else "19" + d             # "años 60", "the 60s": the 1960s
         found.append((int(d) * 10, f"{d}X"))
     for m in YEAR.finditer(text):
         y = next(g for g in m.groups() if g)
@@ -558,9 +560,29 @@ def _origin_sections(text: str) -> list[str]:
     return out
 
 
+ORIGIN_GAP = 70        # a place belongs to the origin phrase only if it follows within this many characters
+ETYMOLOGY = re.compile(r"\b(word|term|name|etymolog\w*|palavra|termo|nome|palabra|término|nombre|mot|terme|nom)\b|語源|言葉", re.I)
+SEGMENT = re.compile(r"\s*(?:;|\s[−–-]\s|\.\s)\s*")
+
+
+def _segment_dates(plain: str, links: list[dict]) -> None:
+    """Infobox values can list several origins with their own times ("Années 1920, Ghana ; années 1970,
+    Nigeria"): each link takes the date of its own segment, else of the whole value."""
+    whole = origin_date(plain)
+    start = 0
+    for m in list(SEGMENT.finditer(plain)) + [None]:
+        end = m.start() if m else len(plain)
+        seg = plain[start:end]
+        for lk in links:
+            if start <= lk["pos"] < end:
+                lk["date"] = origin_date(seg) or whole
+        start = m.end() if m else len(plain)
+
+
 def genre_origins(text: str, lang: str, limit=60000) -> list[dict]:
-    """Statements in a genre's article about where it began: {"text", "links": [{title, pos, end}],
-    "date", "where": "infobox" | "text"}. Links in a sentence are kept only after the origin phrase."""
+    """Statements in a genre's article about where it began: {"text", "links": [{title, pos, end, date}],
+    "date", "where": "infobox" | "text"}. Sentences are read from the lead only, without etymology,
+    and a link counts only shortly after the origin phrase."""
     rx = ORIGIN.get(lang)
     if not rx:
         return []
@@ -573,14 +595,20 @@ def genre_origins(text: str, lang: str, limit=60000) -> list[dict]:
                 plain = wikitext.plain(v)
                 lks = spans(v, plain)
                 if lks:
+                    _segment_dates(plain, lks)
                     out.append({"text": plain[:600], "links": lks, "date": origin_date(plain), "where": "infobox"})
-    for part in _origin_sections(text):
-        for s in sentences(clean(part)):
-            plain = wikitext.plain(s)
-            m = rx.search(plain)
-            if not m:
-                continue
-            lks = [lk for lk in spans(s, plain) if lk["pos"] >= m.start()]
-            if lks:
-                out.append({"text": plain[:1000], "links": lks, "date": origin_date(plain[m.start():]), "where": "text"})
+    lead = re.split(r"^=+.*?=+\s*$", text, maxsplit=1, flags=re.M)[0]
+    for s in sentences(clean(lead)):
+        plain = wikitext.plain(s)
+        if ETYMOLOGY.search(plain):
+            continue
+        lks = []
+        for m in rx.finditer(plain):
+            lks += [lk for lk in spans(s, plain) if m.end() <= lk["pos"] <= m.end() + ORIGIN_GAP
+                    and not CLAUSE.search(plain[m.end():lk["pos"]]) and lk not in lks]
+        if lks:
+            date = origin_date(plain)
+            for lk in lks:
+                lk["date"] = date
+            out.append({"text": plain[:1000], "links": lks, "date": date, "where": "text"})
     return out

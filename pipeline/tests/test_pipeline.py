@@ -1240,8 +1240,12 @@ The style emerged in [[Lagos]] around 1968, when [[Fela Kuti]] returned.
 """
     got = [(s["where"], [l["title"] for l in s["links"]], s["date"]) for s in extract.genre_origins(t, "en")]
     assert got == [("infobox", ["Lagos", "Nigeria", "Accra", "Ghana"], "196X"),
-                   ("text", ["Nigeria"], "196X"),
-                   ("text", ["Lagos", "Fela Kuti"], "1968")]          # not the Instruments section
+                   ("text", ["Nigeria"], "196X")]                      # the lead only
+    s = extract.genre_origins("{{Infobox music genre\n| cultural_origins = Années 1920, [[Ghana]] ; années 1970, "
+                              "[[Nigeria]]\n}}\nThe word comes from [[Latin]]. It is said to have originated, "
+                              "according to some sources that were written much later, in [[Spain]].", "fr")
+    assert [(l["title"], l["date"]) for l in s[0]["links"]] == [("Ghana", "192X"), ("Nigeria", "197X")]
+    assert len(s) == 1                    # etymology, and a place far from the phrase, are not origins
     s = extract.genre_origins("O '''choro''' surgiu no [[Rio de Janeiro]] em meados do século XIX.", "pt")
     assert [([l["title"] for l in x["links"]], x["date"]) for x in s] == [(["Rio de Janeiro"], "18XX")]
     assert extract.origin_date("década de 1870") == "187X"

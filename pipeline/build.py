@@ -940,27 +940,38 @@ class Builder:
                 for prop in ("P740", "P495"):
                     for v in (it.get("places") or {}).get(prop, []):
                         if "wd:" + v in self.places:
-                            props.append(("wd:" + v, date, src, prop, None))
+                            props.append(("wd:" + v, date, src, prop, None, 4))
                 for lang, art in sorted((arts.get(q) or {}).items()):
                     src = self.wiki_source({"lang": lang, "revid": art["revid"], "title": art["title"]})
                     for st in art.get("origins") or []:
-                        here = []
+                        here = {}
                         for lk in st["links"]:
                             pid = self.place_ref(h.wiki_titles.get(f"{lang}:{lk['title']}"))
-                            if pid and pid not in here and self._usable_place(pid, lk["title"]):
-                                here.append(pid)
-                        date = st.get("date") if st.get("date") and edtf.valid(st["date"]) else None
-                        for pid in here:
+                            pl = self.places.get(pid) if pid else None
+                            # a place has coordinates, and a genre is not born in a building or a company
+                            # ("Latin", "African Americans", "NHK", "Billboard" are linked from such sentences too)
+                            if not pl or pid in here or pl.get("lat") is None or pl.get("precision") == "site" \
+                                    or not self._usable_place(pid, lk["title"]):
+                                continue
+                            d_ = lk.get("date", st.get("date"))
+                            here[pid] = d_ if d_ and edtf.valid(d_) else None
+                        rank = (0 if lang == "en" else 1) + (0 if st["where"] == "infobox" else 2)
+                        for pid, date in here.items():
                             if any(pid in self._ancestors(o) for o in here if o != pid):
                                 continue          # "Lagos, Nigeria": Nigeria only locates Lagos
-                            props.append((pid, date, src, f"{lang} {st['where']}", st["text"]))
+                            props.append((pid, date, src, f"{lang} {st['where']}", st["text"], rank))
             # several places are several origins; a place that only contains another one named for the
             # same genre (Brazil, when Rio de Janeiro is named) is not kept as a separate origin
+            # one claim per place, dated by its best source (English infobox, other infoboxes, article
+            # text, Wikidata); the other sources support it, their own times stay in their quotes
             named = {p[0] for p in props}
-            for pid, date, src, loc, quote in props:
+            best = {}
+            for p in sorted(props, key=lambda p: (p[5], p[1] is None)):
+                best.setdefault(p[0], p[1])
+            for pid, date, src, loc, quote, _rank in props:
                 if any(pid in self._ancestors(o) for o in named if o != pid):
                     continue
-                self.add_fact("genre", "mm:" + key, "originated", pid, date, "harvest", src, locator=loc,
+                self.add_fact("genre", "mm:" + key, "originated", pid, best[pid], "harvest", src, locator=loc,
                               quote=quote)
         for key, g in sorted(cur.genres.items()):
             for f in g.get("fact", []):
