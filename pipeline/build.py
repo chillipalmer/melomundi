@@ -84,6 +84,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
                      "address_matches"):
             getattr(m, attr).update(getattr(h, attr, {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
+        for q, langs in getattr(h, "genre_articles", {}).items():
+            m.genre_articles.setdefault(q, {}).update(langs)
         m.song_places.extend(getattr(h, "song_places", []))
         for k, ev in getattr(h, "events", {}).items():
             cur_ = m.events.setdefault(k, ev)
@@ -923,19 +925,43 @@ class Builder:
         origin for each of its items (dated by that item's inception), plus the places curated in
         genres.toml."""
         self._mm_genres, self._genre_info = h.mm_genres, getattr(h, "genre_info", {})
+        self._index_parents()
+        arts = getattr(h, "genre_articles", {}) or {}
         for key, e in sorted(h.mm_genres.items()):
             if key not in cur.genres:
                 continue
             items = e.get("items") or ({e["qid"]: {"places": e.get("places") or {}, "inception": e.get("inception")}}
                                        if e.get("qid") else {})          # older snapshots: one item
+            # (place, date, source, locator, quote) from Wikidata and from the genre's own articles
+            props = []
             for q, it in sorted(items.items()):
                 date = edtf.from_wikidata(*it["inception"]) if it.get("inception") else None
                 src = self.wd_source(q)
                 for prop in ("P740", "P495"):
                     for v in (it.get("places") or {}).get(prop, []):
                         if "wd:" + v in self.places:
-                            self.add_fact("genre", "mm:" + key, "originated", "wd:" + v, date, "harvest", src,
-                                          locator=prop)
+                            props.append(("wd:" + v, date, src, prop, None))
+                for lang, art in sorted((arts.get(q) or {}).items()):
+                    src = self.wiki_source({"lang": lang, "revid": art["revid"], "title": art["title"]})
+                    for st in art.get("origins") or []:
+                        here = []
+                        for lk in st["links"]:
+                            pid = self.place_ref(h.wiki_titles.get(f"{lang}:{lk['title']}"))
+                            if pid and pid not in here and self._usable_place(pid, lk["title"]):
+                                here.append(pid)
+                        date = st.get("date") if st.get("date") and edtf.valid(st["date"]) else None
+                        for pid in here:
+                            if any(pid in self._ancestors(o) for o in here if o != pid):
+                                continue          # "Lagos, Nigeria": Nigeria only locates Lagos
+                            props.append((pid, date, src, f"{lang} {st['where']}", st["text"]))
+            # several places are several origins; a place that only contains another one named for the
+            # same genre (Brazil, when Rio de Janeiro is named) is not kept as a separate origin
+            named = {p[0] for p in props}
+            for pid, date, src, loc, quote in props:
+                if any(pid in self._ancestors(o) for o in named if o != pid):
+                    continue
+                self.add_fact("genre", "mm:" + key, "originated", pid, date, "harvest", src, locator=loc,
+                              quote=quote)
         for key, g in sorted(cur.genres.items()):
             for f in g.get("fact", []):
                 for i, ref in enumerate(f.get("sources") or []):
@@ -1750,13 +1776,28 @@ def write_review_links(b, out):
                      "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
     # every Melomundi genre with where it was born (or nothing yet), for review: one card per genre
+    fsrc = defaultdict(list)
+    for (fid, sid, loc), (q, _stance) in sorted(b.fact_sources.items()):
+        fsrc[fid].append((sid, loc, q))
+
+    def _review_source(sid, loc, quote):
+        if sid.startswith("wp:"):
+            _, lang, rev = sid.split(":", 2)
+            return {"kind": "wikipedia", "lang": lang, "where": (loc or "").split(" ")[-1],
+                    "url": f"https://{lang}.wikipedia.org/w/index.php?oldid={rev}", "quote": quote or ""}
+        if sid.startswith("wd:"):
+            return {"kind": "wikidata", "where": {"P740": "location of formation", "P495": "country of origin"}.get(loc, loc),
+                    "url": "https://www.wikidata.org/wiki/" + sid[3:]}
+        return {"kind": "curated", "where": loc or ""}
     for key, g in sorted(b.cur.genres.items()):
         gid = "mm:" + key
         e = (getattr(b, "_mm_genres", {}) or {}).get(key) or {}
         facts = [f for f in b.facts_by_subject.get(("genre", gid, "originated"), []) if f.get("status") != "rejected"]
         places = [{"place": f["place"], "name": (b.places.get(f["place"]) or {}).get("name") or f["place"],
                    "precision": (b.places.get(f["place"]) or {}).get("precision"), "date": f.get("date"),
-                   "curated": f.get("origin") in ("curated", "both")} for f in facts if f.get("place")]
+                   "curated": f.get("origin") in ("curated", "both"),
+                   "sources": [_review_source(sid, loc, q) for (sid, loc, q) in fsrc.get(f["id"], [])]}
+                  for f in facts if f.get("place")]
         items = [{"qid": q, "label": ((getattr(b, "_genre_info", {}) or {}).get(q) or {}).get("label") or q}
                  for q in e.get("qids", [])]
         sig = "|".join(sorted(f"{p['place']}@{p['date'] or ''}" for p in places))
@@ -2077,6 +2118,21 @@ def read_documents(h, harvest_dir):
         h.errors.append(f"{missing} article documents missing from the document store")
 
 
+def read_genre_documents(h, harvest_dir):
+    """Origin statements from the stored articles of the genres' Wikidata items."""
+    import docstore
+    store = docstore.DocStore(read_roots=docstore.roots_from([x for x in harvest_dir.split(",") if x][::-1]))
+    n = st = 0
+    for q, langs in (getattr(h, "genre_articles", {}) or {}).items():
+        for lang, art in langs.items():
+            d = store.get(art["doc"]) if art.get("doc") else None
+            art["origins"] = extract.genre_origins(d["text"], lang) if d else []
+            n += d is not None
+            st += len(art["origins"])
+    if n:
+        log(f"Genre articles: {n} documents read, {st} origin statements")
+
+
 def rematch_seed(h, cur):
     """Match the musicians list to Wikidata again from the stored search results, with the
     current rules (seedmatch.choose). A newly chosen item that was never downloaded is reported;
@@ -2212,6 +2268,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     read_entities(h, harvest_dir)
     rematch_seed(h, cur)
     rematch_genres(h, cur, harvest_dir)
+    read_genre_documents(h, harvest_dir)
     log("Classifying places")
     classify_places(h.places)
     log("Building database")

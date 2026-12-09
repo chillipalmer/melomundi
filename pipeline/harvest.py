@@ -399,6 +399,7 @@ class Harvest(seedmatch.SeedMatching):
         self.seed_articles = {}          # pinned Wikipedia title -> qid
         self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
         self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
+        self.genre_articles = {}         # genre item -> lang -> {title, revid, doc}: where the genre began
         self.near_matches = {}           # "lang|name|reference qid" -> qid of the place named before "near", or None
         self.address_matches = {}        # "lang|street|place qid" -> OpenStreetMap street {osm, lat, lon, name}, or None
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
@@ -1297,6 +1298,38 @@ class Harvest(seedmatch.SeedMatching):
         placed = sum(1 for e in self.mm_genres.values() if any(i["places"] for i in e["items"].values()))
         log(f"  {len(genres)} Melomundi genres: {dict(st)}; {placed} with a place of origin")
 
+    GENRE_LANGS = ("en", "pt", "es", "fr", "ja")
+
+    def genre_articles_read(self, qids=None):
+        """The Wikipedia articles of the genres' items (English and the other languages the origin
+        reader knows), stored whole; the places their origin statements link to are fetched as places."""
+        qids = sorted(qids if qids is not None else {q for e in self.mm_genres.values() for q in e.get("qids", [])})
+        n_docs = n_places = 0
+        for lang in self.GENRE_LANGS:
+            titles = {}
+            for batch in chunks(qids):
+                self._run(f"""SELECT ?o ?t WHERE {{ {values_clause('o', batch)}
+                    ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
+                          lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
+            if not titles:
+                continue
+            docs = self.fetch_docs(lang, titles)
+            for t, d in docs.items():
+                q = titles.get(t)
+                if q:
+                    self.genre_articles.setdefault(q, {})[lang] = {"title": d["title"], "revid": d["version"],
+                                                                   "doc": d["id"]}
+                    n_docs += 1
+            self.resolve_links(lang, docs.values())
+            for d in docs.values():
+                for st in extract.genre_origins(d["text"], lang):
+                    for lk in st["links"]:
+                        q = self.wiki_titles.get(f"{lang}:{lk['title']}")
+                        if q and q not in self.artists and q not in self.orgs:
+                            self.extra_places.add(q)
+                            n_places += 1
+        log(f"  genre articles: {n_docs} documents; {n_places} links in origin statements")
+
     def _location_candidates(self, e, title_town=None):
         """Titles that may name the places in location-like infobox fields: links first;
         for plain text, 'Name (City)' for the article's city categories, then 'Name'."""
@@ -1786,6 +1819,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
         tag = "melomundi_genres"
         stages = [("Melomundi genres", lambda: h.melomundi_genres(cur.genres)),
+                  ("Genre articles", lambda: h.genre_articles_read()),
                   ("Places", lambda: h.harvest_places()),
                   ("Full Wikidata items", lambda: h.store_entities())]
     elif seed_shard:

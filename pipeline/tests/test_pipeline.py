@@ -107,7 +107,9 @@ class FakeNet(harvest.Net):
         pages = {"Test Escola (escola de samba)": (11, 123, ESCOLA_WIKITEXT,
                                                    ["Categoria:Escolas de samba da cidade do Rio de Janeiro"]),
                  "Kirana gharana": (12, 456, GHARANA_WIKITEXT, ["Category:Hindustani music"]),
-                 "Pixinguinha": (13, 789, PIXINGUINHA_WIKITEXT, [])}
+                 "Pixinguinha": (13, 789, PIXINGUINHA_WIKITEXT, []),
+                 "Choro": (14, 999, "O choro surgiu no bairro do [[Catumbi (Rio de Janeiro)|Catumbi]], no "
+                                    "[[Rio de Janeiro]], por volta de 1870. Usa o [[cavaquinho]].", [])}
         asked = p.get("titles", "").split("|")
         if p.get("prop") == "info":
             FakeNet.info_calls = getattr(FakeNet, "info_calls", 0) + 1
@@ -121,7 +123,7 @@ class FakeNet(harvest.Net):
                                         for t in asked if t in pages]}}
         if p.get("prop") == "pageprops":       # "Catumbi (Rio de Janeiro)" redirects, as does "Catumbi"
             known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790", "Lisboa": "Q206",
-                     "Amália Rodrigues": "Q102", "Teacher Person": "Q500"}
+                     "Amália Rodrigues": "Q102", "Teacher Person": "Q500", "Rio de Janeiro": "Q201"}
             redirects = {"Catumbi (Rio de Janeiro)": "Catumbi (bairro do Rio de Janeiro)",
                          "Catumbi": "Catumbi (bairro do Rio de Janeiro)"}
             asked = p["titles"].split("|")
@@ -196,7 +198,7 @@ class FakeNet(harvest.Net):
         # ---- organisations
         if "schema:about ?o" in q:
             titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana"),
-                      "Q100": ("pt", "Pixinguinha")}
+                      "Q100": ("pt", "Pixinguinha"), "Q900": ("pt", "Choro")}
             return [{"o": u(k), "t": lit(v[1], v[0])} for k, v in titles.items()
                     if asked(q, k) and f"{v[0]}.wikipedia" in q]
         if "?o wdt:P31 ?c . ?c rdfs:label ?cl" in q:
@@ -820,7 +822,13 @@ class EndToEnd(unittest.TestCase):
             # a combined genre is matched part by part: one part found, one not
             self.assertEqual(q("SELECT wikidata, match_status FROM genre WHERE id='mm:choro-and-other'"), [("Q900", "partial")])
             self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:choro'"),
-                             [("originated", "wd:Q201", "1870", "harvest")])
+                             [("originated", "wd:Q200", "1870", "harvest")])   # the article names the bairro:
+            # Rio de Janeiro (Wikidata, and the same sentence) only contains it
+            with open(os.path.join(d, "review_links.json"), encoding="utf-8") as fh:
+                card = next(x for x in json.load(fh) if x["from"] == "mm:choro")
+            self.assertEqual([(p["place"], [(s_["kind"], s_.get("where")) for s_ in p["sources"]]) for p in card["places"]],
+                             [("wd:Q200", [("wikipedia", "text")])])
+            self.assertIn("surgiu no bairro", card["places"][0]["sources"][0]["quote"])
             self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:samba'"),
                              [("originated", "wd:Q200", "1910/1920", "curated")])
             with open(os.path.join(d, "genres.geojson"), encoding="utf-8") as fh:   # choro, samba, and the
@@ -1214,3 +1222,26 @@ def test_round5_places():
     r = extract.analyse("Poderia ter deixado o rapper em [[Madureira]], onde morava o casal, mas dona Paulete preferiu "
                         "dar à luz num hospital em [[São Cristóvão (Rio de Janeiro)|São Cristovão]].", "pt")
     assert [(l["title"], l["kind"]) for l in r["links"]][-1] == ("São Cristóvão (Rio de Janeiro)", "born")
+
+
+def test_genre_origins_from_article():
+    import extract
+    t = """{{Infobox music genre
+| name = Afrobeat
+| stylistic_origins = [[Highlife]], [[jazz]]
+| cultural_origins = Late 1960s, [[Lagos]], [[Nigeria]] and [[Accra]], [[Ghana]]
+}}
+'''Afrobeat''' is a genre that originated in [[Nigeria]] in the 1960s. It uses [[conga]]s.
+== Instruments ==
+The drums originated in [[Cuba]].
+== History ==
+=== Beginnings ===
+The style emerged in [[Lagos]] around 1968, when [[Fela Kuti]] returned.
+"""
+    got = [(s["where"], [l["title"] for l in s["links"]], s["date"]) for s in extract.genre_origins(t, "en")]
+    assert got == [("infobox", ["Lagos", "Nigeria", "Accra", "Ghana"], "196X"),
+                   ("text", ["Nigeria"], "196X"),
+                   ("text", ["Lagos", "Fela Kuti"], "1968")]          # not the Instruments section
+    s = extract.genre_origins("O '''choro''' surgiu no [[Rio de Janeiro]] em meados do século XIX.", "pt")
+    assert [([l["title"] for l in x["links"]], x["date"]) for x in s] == [(["Rio de Janeiro"], "18XX")]
+    assert extract.origin_date("década de 1870") == "187X"

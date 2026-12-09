@@ -494,3 +494,93 @@ def relations(rec: dict, lang: str, subject_names=None) -> list[dict]:
                 if t["title"] != agent:
                     out.append({"agent": agent, "kind": k, "target": t["title"]})
     return out
+
+
+# ------------------------------------------------------------------ where a genre began
+# Read from the genre's own article: the infobox's "cultural origins" field, and sentences in the
+# lead and in history/origin sections that say where it originated or emerged. Every place linked
+# after the phrase is a candidate; the build keeps those that are places on Wikidata.
+ORIGIN = {
+    "en": r"\b(originat(ed|es|ing)|origins?|emerg(ed|es|ing)|aros?e|developed|evolved|took shape|was born|"
+          r"birthplace|cradle|roots? (is|are|was|were|lie|lies) in|rooted in|first appeared|was created|came from|"
+          r"comes from)\b",
+    "pt": r"\b(surg(iu|ido|ida|e)|nasc(eu|ido|ida|e)|origin(ou|ário|ária|ada|ado)|origem|berço|"
+          r"desenvolv(eu|ido|ida)(-se)?|cria(do|da) n[oa]s?|apareceu|teve início|tem raízes)\b",
+    "es": r"\b(surgi(ó|do|da)|naci(ó|do|da)|origin(ó|ario|aria|ado|ada)|origen|cuna|"
+          r"desarroll(ó|ado|ada)|cread[oa] en|apareci(ó|do)|tiene (sus )?raíces)\b",
+    "fr": r"\b(né|née|naît|apparu|apparaît|origin(e|aire)|berceau|développ(é|ée)|émerg(é|e))\b",
+    "ja": r"発祥|起源|生まれ|誕生|始ま",
+}
+ORIGIN = {lang: re.compile(rx, re.I) for lang, rx in ORIGIN.items()}
+ORIGIN_FIELD = re.compile(r"^(cultural[_ ]origins?|origens?[_ ]culturais|origem[_ ]cultural|contexto[_ ]cultural|"
+                          r"or[ií]gen(es)?[_ ]cultural(es)?|origines?[_ ]culturelles?|起源|発祥|文化的起源)$", re.I)
+ORIGIN_SECTION = re.compile(r"histor|origin|origem|origen|histoire|histór|起源|歴史|発祥|etymolog|beginnings|roots", re.I)
+GENRE_BOX = ("Infobox", "Info/", "Info ", "Ficha de", "Ficha ")
+DECADE = re.compile(r"\b(1[5-9]\d|20[0-2])0s\b|\bdécadas? de (1[5-9]\d|20[0-2])0\b|\baños (1[5-9]\d|20[0-2])0\b|"
+                    r"\b(1[5-9]\d|20[0-2])0年代")
+YEAR = re.compile(r"\b(1[5-9]\d\d|20[0-2]\d)\b|(?<!\d)(1[5-9]\d\d|20[0-2]\d)年")
+CENTURY = re.compile(r"\b(1[5-9]|20)(th|st|nd|rd) century\b|\bséculo (XV|XVI|XVII|XVIII|XIX|XX)\b|"
+                     r"\bsiglo (XV|XVI|XVII|XVIII|XIX|XX)\b|\b(XV|XVI|XVII|XVIII|XIX|XX)e siècle\b|(1[5-9]|20)世紀")
+ROMAN = {"XV": 15, "XVI": 16, "XVII": 17, "XVIII": 18, "XIX": 19, "XX": 20}
+
+
+def origin_date(text: str) -> str | None:
+    """The earliest time a statement names, as EDTF: a decade ("1960s" -> 196X), a year, or a century
+    ("19th century" -> 18XX)."""
+    found = []
+    for m in DECADE.finditer(text):
+        d = next(g for g in m.groups() if g)
+        found.append((int(d) * 10, f"{d}X"))
+    for m in YEAR.finditer(text):
+        y = next(g for g in m.groups() if g)
+        if not any(int(y) // 10 * 10 == f[0] for f in found):
+            found.append((int(y), y))
+    for m in CENTURY.finditer(text):
+        g = [x for x in m.groups() if x]
+        c = ROMAN[g[0]] if g[0] in ROMAN else int(g[0])
+        found.append(((c - 1) * 100, f"{c - 1:02d}XX"))
+    return min(found)[1] if found else None
+
+
+def _origin_sections(text: str) -> list[str]:
+    """The lead and the sections about the genre's history or origins (headings of any level)."""
+    parts = re.split(r"^(=+)\s*(.*?)\s*=+\s*$", text, flags=re.M)
+    out = [parts[0]]
+    keep_level = None
+    for i in range(1, len(parts) - 2, 3):
+        level, title, body = len(parts[i]), parts[i + 1], parts[i + 2]
+        if keep_level is not None and level > keep_level:
+            out.append(body)                      # a subsection of a history section
+            continue
+        keep_level = level if ORIGIN_SECTION.search(title) else None
+        if keep_level is not None:
+            out.append(body)
+    return out
+
+
+def genre_origins(text: str, lang: str, limit=60000) -> list[dict]:
+    """Statements in a genre's article about where it began: {"text", "links": [{title, pos, end}],
+    "date", "where": "infobox" | "text"}. Links in a sentence are kept only after the origin phrase."""
+    rx = ORIGIN.get(lang)
+    if not rx:
+        return []
+    text = text[:limit]
+    out = []
+    box = wikitext.infobox(text, GENRE_BOX)
+    if box:
+        for k, v in box[1].items():
+            if ORIGIN_FIELD.match(k.replace("-", "_")):
+                plain = wikitext.plain(v)
+                lks = spans(v, plain)
+                if lks:
+                    out.append({"text": plain[:600], "links": lks, "date": origin_date(plain), "where": "infobox"})
+    for part in _origin_sections(text):
+        for s in sentences(clean(part)):
+            plain = wikitext.plain(s)
+            m = rx.search(plain)
+            if not m:
+                continue
+            lks = [lk for lk in spans(s, plain) if lk["pos"] >= m.start()]
+            if lks:
+                out.append({"text": plain[:1000], "links": lks, "date": origin_date(plain[m.start():]), "where": "text"})
+    return out
