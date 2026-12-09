@@ -1153,6 +1153,13 @@ def test_street_addresses():
                        ("Q9", "en", "They lived at 280 Talcahuano Street in [[Buenos Aires]].")]:
         h._sentences[(q, lang)] = [extract.analyse(t, lang)]
     h.place_addresses()
-    assert h.address_matches["en|Bunnerong Road|Q1"]["osm"] == "way/11"
-    assert h.address_matches["pt|Rua Ceará|Q2"]["matched_on"] == "old_name"          # renamed since
-    assert h.address_matches["en|Talcahuano Street|Q3"] is None                        # not guessed
+    pick = lambda k: harvest.choose_street(k.split("|")[1], h.address_matches[k])
+    assert pick("en|Bunnerong Road|Q1")["osm"] == "way/11"
+    assert pick("pt|Rua Ceará|Q2")["matched_on"] == "old_name"          # renamed since
+    assert pick("en|Talcahuano Street|Q3") is None                        # not guessed
+    # an exact name beats a bare-name match, and a closer one beats a farther one
+    entry = {"y": [-22.898, -43.18], "results": [
+        {"category": "highway", "osm_type": "way", "osm_id": 1, "lat": "-22.97", "lon": "-43.33", "namedetails": {"name": "acre"}},
+        {"category": "highway", "osm_type": "way", "osm_id": 2, "lat": "-22.95", "lon": "-43.30", "namedetails": {"name": "Avenida Acre"}},
+        {"category": "highway", "osm_type": "way", "osm_id": 3, "lat": "-22.899", "lon": "-43.181", "namedetails": {"name": "Rua do Acre"}}]}
+    assert harvest.choose_street("Rua do Acre", entry)["osm"] == "way/3"

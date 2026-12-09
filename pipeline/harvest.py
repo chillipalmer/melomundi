@@ -322,6 +322,54 @@ MB_AREA_LEVEL = {"Country": "country", "Subdivision": "region", "County": "regio
 
 
 # =====================================================================  harvest
+STREET_WORDS = re.compile(r"\b(street|st|road|rd|avenue|ave|av|lane|boulevard|blvd|drive|place|square|terrace|crescent|"
+                          r"way|row|rua|rue|calle|avenida|travessa|ladeira|largo|praça|plaza|paseo|jirón|pasaje|"
+                          r"strasse|straße|via|viale|calzada|camino|estrada|beco|alameda|"
+                          r"de|da|do|das|dos|del|la|le|el|the|of)\b\.?", re.I)
+
+
+def _norm_name(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def street_core(name):
+    """'Talcahuano Street' and 'Calle Talcahuano' -> 'talcahuano': the street's own name, not its type."""
+    return _norm_name(STREET_WORDS.sub(" ", name or ""))
+
+
+def choose_street(street, entry):
+    """The OpenStreetMap street an address names, from the stored search results: same name (or a former
+    name) as written beats the same bare name ('Rua do Acre' over a way called 'acre'); then the one closest
+    to the place the sentence gives. Names written all in lowercase on OSM are not trusted."""
+    import math
+    if not entry or "results" not in entry:
+        return entry or None                      # older snapshots stored the chosen street itself
+    full, core = _norm_name(street), street_core(street)
+    y_lat, y_lon = entry["y"]
+    best = None
+    for r in entry["results"]:
+        if r.get("category") not in ("highway", "place") and r.get("type") not in ("square", "pedestrian"):
+            continue
+        names = r.get("namedetails") or {}
+        for field in ["name"] + sorted(k for k in names if k.startswith("name:")) + ["old_name", "alt_name"]:
+            n = names.get(field)
+            if not n or n == n.lower():
+                continue
+            exact = _norm_name(n) == full
+            if not exact and street_core(n) != core:
+                continue
+            lat, lon = float(r["lat"]), float(r["lon"])
+            km = 6371 * math.hypot(math.radians(lon - y_lon) * math.cos(math.radians(lat)), math.radians(lat - y_lat))
+            rank = (not exact, round(km, 1))
+            if best is None or rank < best[0]:
+                best = (rank, {"osm": f"{r['osm_type']}/{r['osm_id']}", "lat": lat, "lon": lon,
+                               "name": names.get("name") or n, "matched_on": field})
+            break
+    return best[1] if best else None
+
+
 class Harvest(seedmatch.SeedMatching):
     def __init__(self, net: Net, genres_cfg: list[dict]):
         self.net = net
@@ -918,8 +966,7 @@ class Harvest(seedmatch.SeedMatching):
                               r"de|da|do|das|dos|del|la|le|el|the|of)\b\.?", re.I)
 
     def _street_core(self, name):
-        """'Talcahuano Street' and 'Calle Talcahuano' -> 'talcahuano'; the street's own name, not its type."""
-        return self._norm(self.STREET_WORDS.sub(" ", name or ""))
+        return street_core(name)
 
     def place_addresses(self):
         """Street addresses named in article sentences ('171 Bunnerong Road, Maroubra'), placed on
@@ -949,7 +996,7 @@ class Harvest(seedmatch.SeedMatching):
             lon, lat = float(m.group(1)), float(m.group(2))
             box = f"{lon - 0.15},{lat + 0.15},{lon + 0.15},{lat - 0.15}"      # about 15 km around the place
             core = self._street_core(street)
-            hit = None
+            results = []
             for query in dict.fromkeys([street, core]):
                 if not query:
                     continue
@@ -958,28 +1005,11 @@ class Harvest(seedmatch.SeedMatching):
                 except Exception as e:
                     self.errors.append(f"OpenStreetMap search {query!r}: {e}")
                     break
-                if self.docs is not None:
-                    import hashlib
-                    h_ = hashlib.sha1(f"{query}|{box}".encode()).hexdigest()[:16]
-                    self.docs.put({"id": f"osm:search:{h_}", "source": "openstreetmap", "lang": "mul",
-                                   "title": query, "url": "https://nominatim.openstreetmap.org/", "version": None,
-                                   "format": "nominatim-json", "license": "ODbL 1.0", "text": "",
-                                   "data": {"query": query, "viewbox": box, "results": res}})
-                for r in res:
-                    if r.get("category") not in ("highway", "place") and r.get("type") not in ("square", "pedestrian"):
-                        continue
-                    names = r.get("namedetails") or {}
-                    for field in ["name"] + sorted(k for k in names if k.startswith("name:")) + ["old_name", "alt_name"]:
-                        if names.get(field) and self._street_core(names[field]) == core:
-                            hit = {"osm": f"{r['osm_type']}/{r['osm_id']}", "lat": float(r["lat"]),
-                                   "lon": float(r["lon"]), "name": names.get("name") or names[field],
-                                   "matched_on": field}
-                            break
-                    if hit:
-                        break
-                if hit:
-                    break
-            self.address_matches[key] = hit
+                results += [{k: r.get(k) for k in ("osm_type", "osm_id", "lat", "lon", "category", "type", "namedetails")}
+                            for r in res]
+            entry = {"y": [lat, lon], "results": results}
+            hit = choose_street(street, entry)
+            self.address_matches[key] = entry        # all candidates: the build chooses (choose_street)
             found += bool(hit)
         log(f"  street addresses in article text: {len(wanted)}, {found} placed on OpenStreetMap")
 

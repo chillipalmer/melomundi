@@ -641,7 +641,7 @@ class Builder:
                             if adr and entry[1] in ("born", "lived", "based"):
                                 akey = f"{lang}|{adr['street']}|{pid[3:]}"
                                 looked = akey in (getattr(h, "address_matches", {}) or {})
-                                hit = h.address_matches.get(akey) if looked else None
+                                hit = hv.choose_street(adr["street"], h.address_matches.get(akey)) if looked else None
                                 if hit:
                                     # the street, as it is on today's map, inside the article's place
                                     spid = self._osm_place(hit, pid, lang, art, url, s_["text"], q)
