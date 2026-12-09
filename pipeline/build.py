@@ -519,7 +519,7 @@ class Builder:
             born_places = {f["place"] for f in facts("born") + facts("formed") if f["place"]}
             all_places = {f["place"] for (k, s, r), fs in self.facts_by_subject.items() if k == "artist" and s == aid
                           for f in fs if f["place"] and f["status"] != "rejected"}
-            out, seen, pending = [], set(), []
+            out, seen, pending, street_doubt = [], set(), [], {}
             for lang in sorted(langs, key=lambda l: (l == "en", l)):          # home language first
                 art = langs[lang]
                 url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
@@ -636,6 +636,9 @@ class Builder:
                             note = "From Wikipedia article text" + (
                                 f"; near this place, not in it (the article: {near}, near …)" if near else "")
                             pid = entry[2]
+                            lk_ = next((l for l in s_["links"] if l["title"] == title_of.get(pid)), None)
+                            if lk_ and self._street_name_link(s_["text"], lk_):
+                                street_doubt[(s_["text"], pid)] = self._street_name_link(s_["text"], lk_)
                             adr = next((a_ for a_ in s_.get("addresses", [])
                                         if a_.get("near_place") == title_of.get(pid)), None)
                             if adr and entry[1] in ("born", "lived", "based"):
@@ -666,8 +669,12 @@ class Builder:
                 if role in ("lived", "based") and not near and any(
                         o != pid and pid in self._ancestors(o) and (not date or date == od) for o, od in lived):
                     continue                      # (a dated city stays: "moved to New York City in 1978")
-                self.add_fact("artist", aid, role, pid, date, "harvest", src, url_, text, note=note)
-                self.article_places.append({"artist": aid, "role": role, "place": pid, "near": near,
+                doubt = street_doubt.get((text, pid))
+                if doubt:
+                    note += f"; {doubt}"
+                self.add_fact("artist", aid, role, pid, date, "harvest", src, url_, text, note=note,
+                              status="disputed" if doubt else None)
+                self.article_places.append({"artist": aid, "role": role, "place": pid, "near": near, "doubt": doubt,
                                             "date": date, "url": url_, "quote": text, "lang": lang_})
             if out:
                 self.article_candidates.setdefault(aid, []).extend(out)
@@ -1104,6 +1111,25 @@ class Builder:
                             (ref.get("quote"), "refutes")
 
     PREC_RANK = {"site": 0, "neighbourhood": 1, "locality": 2, "region": 3, "country": 4}
+
+    def _country(self, pid):
+        for a in [pid] + sorted(self._ancestors(pid)):
+            if self.places.get(a, {}).get("precision") == "country":
+                return a
+        return None
+
+    STREET_AFTER = re.compile(r"^\s*(Street|St\.|Road|Rd\.|Avenue|Ave\.|Lane|Boulevard|Drive|Square|Place)\b")
+    STREET_BEFORE = re.compile(r"\b(Rua|Rue|Calle|Avenida|Av\.|Travessa|Plaza|Praça|Paseo|Jirón|Via|Viale)\s+"
+                               r"(d[aeo]s?\s+|del\s+|de\s+la\s+|de\s+)?$", re.I)
+
+    def _street_name_link(self, text, lk):
+        """'280 [[Talcahuano]] Street': the link is part of a street's name (a street named after the place),
+        so it does not say the person was there. Returns the reason, or None."""
+        if "pos" not in lk:
+            return None
+        if self.STREET_AFTER.match(text[lk["end"]:lk["end"] + 12]) or self.STREET_BEFORE.search(text[max(0, lk["pos"] - 25):lk["pos"]]):
+            return "doubtful: the linked name is part of a street name, not the place itself (possibly a wrong link)"
+        return None
 
     def _osm_place(self, hit, parent, lang, art, url, text, title):
         """A street from OpenStreetMap as a place (osm:way:123), inside the place the article names."""
@@ -1707,7 +1733,8 @@ def write_review_links(b, out):
         rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": x["artist"],
                      "fromName": b.artists[x["artist"]]["name"], "fromNative": None, "type": x["role"],
                      "to": x["place"], "toName": pl.get("name") or x["place"], "toNative": None, "toKind": "place",
-                     "place": x["place"], "near": x.get("near"), "date": x["date"], "quote": x["quote"], "url": x["url"],
+                     "place": x["place"], "near": x.get("near"), "doubt": x.get("doubt"), "date": x["date"],
+                     "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
