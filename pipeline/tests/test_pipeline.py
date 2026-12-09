@@ -770,6 +770,9 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(curation.load(os.path.join(d, "candidates")).errors, [])   # valid curation as-is
             with open(os.path.join(d, "review_links.json"), encoding="utf-8") as fh:
                 links = json.load(fh)
+            genre_cards = [x for x in links if x["type"] == "genre_origin"]
+            self.assertTrue(genre_cards and all(x["from"].startswith("mm:") for x in genre_cards))
+            links = [x for x in links if x["type"] != "genre_origin"]
             self.assertEqual([(x["from"], x["type"], x["to"]) for x in links],
                              [("wd:Q100", "played_with", "wd:Q102"), ("wd:Q100", "lived", "wd:Q206")])
             # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
