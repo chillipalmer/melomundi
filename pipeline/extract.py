@@ -134,6 +134,34 @@ def near_of(text):
     return None
 
 
+# a street address named in the sentence: "171 Bunnerong Road", "Rua Visconde de Pirajá", "la calle de Silva",
+# "11 Fifth Avenue", "rue de la Pompe"; kept as written and placed later from OpenStreetMap
+_STREET_WORDS = (r"Rua|Rue|Calle|Avenida|Avenue|Av\.|Travessa|Ladeira|Largo|Praça|Plaza|Paseo|Jirón|Pasaje|Strasse|Straße|"
+                 r"Via|Viale|Boulevard|Bd|Odos|Οδός|Calzada|Camino|Estrada|Beco|Alameda")
+ADDRESS = re.compile(
+    r"(?:(?P<num>\d+[A-Za-z]?)\s*,?\s+)?(?P<street>(?:(?i:" + _STREET_WORDS + r")\s+(?:d[aeo]s?\s+|del\s+|de\s+la\s+|de\s+)?"
+    r"[A-ZÀ-Ý0-9][\w'’.-]*(?:\s+(?:d[aeo]s?|del|de|la|el|y|e)?\s*[A-ZÀ-Ý0-9][\w'’.-]*){0,4})|"
+    r"(?:(?:[A-Z][\w'’.-]*\s+){1,3}(?:Street|Road|Avenue|Lane|Boulevard|Drive|Place|Square|Terrace|Crescent|Way|Row)\b))"
+    r"(?:,?\s*(?i:n\.?º|nº|no\.?|número|nr\.?)\s*(?P<num2>\d+))?")
+
+
+def addresses(plain, place_links):
+    """Street addresses in a sentence that are not themselves linked: [{street, number, text, pos, end,
+    near_place}] where near_place is the title of the closest place link (the street is looked for in it)."""
+    out = []
+    linked = [(l["pos"], l["end"]) for l in place_links if "pos" in l]
+    for m in ADDRESS.finditer(plain):
+        if any(a <= m.start("street") < b or a < m.end("street") <= b for a, b in linked):
+            continue
+        street = m.group("street").strip().rstrip(".,")
+        if len(street.split()) < 2:
+            continue
+        near = sorted(place_links, key=lambda l: abs(l.get("pos", 10 ** 6) - m.end()))
+        out.append({"street": street, "number": m.group("num") or m.group("num2"), "text": m.group(0).strip(),
+                    "pos": m.start(), "end": m.end(), "near_place": near[0]["title"] if near else None})
+    return out
+
+
 def analyse(sentence: str, lang: str):
     """For one sentence: plain text, and each link with the statement kind it belongs to
     (the nearest preceding matching phrase, else the nearest following one)."""
@@ -185,6 +213,11 @@ def analyse(sentence: str, lang: str):
         return None
     years = re.findall(r"\b(1[6-9]\d\d|20[0-4]\d)\b", plain)
     rec = {"text": plain[:1500], "links": found, "years": sorted(set(years))}
+    places = [l for l in found if l["kind"] in PLACE_KINDS]
+    if places:
+        adr = addresses(plain, places)
+        if adr:
+            rec["addresses"] = adr
     if any(k in PERSON_KINDS for _, k in hits):
         rec["spans"] = spans(sentence, plain)
     return rec

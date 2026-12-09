@@ -1122,3 +1122,37 @@ def test_place_in_place_from_text():
         assert cls.CONTAINER_GAP.fullmatch(g), g
     for g in [", ", " and ", ", where she met "]:
         assert not cls.CONTAINER_GAP.fullmatch(g), g
+
+
+def test_street_addresses():
+    """Streets named in article text are placed on OpenStreetMap's present-day street of that name (or a
+    former name) inside the place the sentence names; one not found there is left as written."""
+    import extract
+
+    class OsmNet(FakeNet):
+        def osm_search(self, **p):
+            if p["q"] in ("Bunnerong Road",):
+                return [{"category": "highway", "type": "residential", "osm_type": "way", "osm_id": 11,
+                         "lat": "-33.95", "lon": "151.24", "namedetails": {"name": "Bunnerong Road"}}]
+            if p["q"] in ("Rua Ceará", "ceara"):
+                return [{"category": "highway", "type": "residential", "osm_type": "way", "osm_id": 22,
+                         "lat": "-22.91", "lon": "-43.24", "namedetails": {"name": "Rua Nova", "old_name": "Rua Ceará"}}]
+            return []
+
+        def sparql(self, q):
+            if "P625" in q:
+                u = lambda q: {"type": "uri", "value": "http://www.wikidata.org/entity/" + q}
+                lit = lambda v: {"type": "literal", "value": v}
+                return [{"i": u("Q1"), "c": lit("Point(151.24 -33.95)")}, {"i": u("Q2"), "c": lit("Point(-43.24 -22.91)")},
+                        {"i": u("Q3"), "c": lit("Point(-58.38 -34.6)")}]
+            return []
+    h = harvest.Harvest(OsmNet(), [])
+    h.wiki_titles.update({"en:Maroubra": "Q1", "pt:Tijuca": "Q2", "en:Buenos Aires": "Q3"})
+    for q, lang, t in [("Q7", "en", "The Gibb family lived at 171 Bunnerong Road, [[Maroubra]], in Sydney."),
+                       ("Q8", "pt", "Morou na Rua Ceará, na [[Tijuca]]."),
+                       ("Q9", "en", "They lived at 280 Talcahuano Street in [[Buenos Aires]].")]:
+        h._sentences[(q, lang)] = [extract.analyse(t, lang)]
+    h.place_addresses()
+    assert h.address_matches["en|Bunnerong Road|Q1"]["osm"] == "way/11"
+    assert h.address_matches["pt|Rua Ceará|Q2"]["matched_on"] == "old_name"          # renamed since
+    assert h.address_matches["en|Talcahuano Street|Q3"] is None                        # not guessed

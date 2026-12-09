@@ -30,8 +30,8 @@ PRAGMA foreign_keys = ON;
 CREATE TABLE source (
     id            TEXT PRIMARY KEY,
     kind          TEXT NOT NULL CHECK (kind IN
-                    ('wikidata','wikipedia','musicbrainz','discogs','manual','publication',
-                     'archive','interview','liner_notes','web','recording')),
+                    ('wikidata','wikipedia','musicbrainz','discogs','openstreetmap','setlistfm','manual',
+                     'publication','archive','interview','liner_notes','web','recording')),
     citation      TEXT NOT NULL,
     retrieved_at  TEXT,
     note          TEXT

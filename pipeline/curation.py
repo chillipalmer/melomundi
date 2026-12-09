@@ -30,7 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_DIR = os.path.join(os.path.dirname(HERE), "curation")
 
 ID_RE = re.compile(r"^(wd:Q\d+|mm:[a-z0-9][a-z0-9-]*|mb:(place|area):[0-9a-f-]{36})$")
-ROLES = {"born", "died", "formed", "dissolved", "origin", "lived", "active", "studied",
+ROLES = {"born", "died", "formed", "dissolved", "origin", "lived", "active", "based", "studied",
          "performed", "recorded", "composed", "citizenship"}
 PRECISIONS = {"site", "neighbourhood", "locality", "region", "country"}
 SOURCE_KINDS = {"manual", "publication", "archive", "interview", "liner_notes", "web", "recording"}

@@ -80,7 +80,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.mb.update(h.mb)
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
-        for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info", "near_matches"):
+        for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info", "near_matches",
+                     "address_matches"):
             getattr(m, attr).update(getattr(h, attr, {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
         m.song_places.extend(getattr(h, "song_places", []))
@@ -566,7 +567,14 @@ class Builder:
                             prec = self.places[pid]["precision"]
                             if prec == "site" and not self.HOME_SITE.search(self.places[pid]["class"] or ""):
                                 continue          # clubs, stadiums, schools, studios are not where someone lived
-                            role = "formed" if (kind == "born" and self.artists[aid]["kind"] == "group") else kind
+                            role = kind
+                            if self.artists[aid]["kind"] == "group":
+                                # a band isn't born and doesn't live anywhere: "born in" in a band's article is
+                                # about a member ("Dama was born in Marolambo"); "the band moved to" is its base
+                                if kind in ("born", "died", "studied"):
+                                    continue
+                                if kind == "lived":
+                                    role = "based"
                             if role in ("born", "formed"):
                                 if pid in born_places:
                                     continue
@@ -580,7 +588,8 @@ class Builder:
                             else:
                                 if prec not in ("site", "neighbourhood", "locality") or pid in all_places:
                                     continue
-                                proposals.append(("fact", "lived", pid, self._sentence_date(s_), near))
+                                proposals.append(("fact", role if role == "based" else "lived", pid,
+                                                  self._sentence_date(s_), near))
                                 title_of[pid] = lk["title"]
                         else:
                             other = "wd:" + tq
@@ -626,7 +635,24 @@ class Builder:
                             near = entry[4] if len(entry) > 4 else None
                             note = "From Wikipedia article text" + (
                                 f"; near this place, not in it (the article: {near}, near …)" if near else "")
-                            pending.append((entry[1], entry[2], date, src, url, s_["text"], note, near, lang))
+                            pid = entry[2]
+                            adr = next((a_ for a_ in s_.get("addresses", [])
+                                        if a_.get("near_place") == title_of.get(pid)), None)
+                            if adr and entry[1] in ("born", "lived", "based"):
+                                akey = f"{lang}|{adr['street']}|{pid[3:]}"
+                                looked = akey in (getattr(h, "address_matches", {}) or {})
+                                hit = h.address_matches.get(akey) if looked else None
+                                if hit:
+                                    # the street, as it is on today's map, inside the article's place
+                                    spid = self._osm_place(hit, pid, lang, art, url, s_["text"], q)
+                                    note += (f"; address as written: {adr['text']} (placed on the present-day "
+                                             f"street on OpenStreetMap; numbering may have changed)")
+                                    pid = spid
+                                elif looked:
+                                    note += f"; address as written: {adr['text']} (not found on today's map)"
+                                else:
+                                    note += f"; address as written: {adr['text']}"
+                            pending.append((entry[1], pid, date, src, url, s_["text"], note, near, lang))
                             if entry[1] in ("born", "formed"):
                                 born_places.add(entry[2])
                             all_places.add(entry[2])
@@ -635,9 +661,9 @@ class Builder:
                                     "url": url, "quote": s_["text"], "lang": lang})
             # across all of an artist's sentences and languages, a place another kept place lies inside
             # adds nothing: "Avenida Atlântica, em Copacabana" (pt) and "in the Copacabana district" (en)
-            lived = [(p_, d_) for r_, p_, d_, *_ in pending if r_ == "lived"]
+            lived = [(p_, d_) for r_, p_, d_, *_ in pending if r_ in ("lived", "based")]
             for role, pid, date, src, url_, text, note, near, lang_ in pending:
-                if role == "lived" and not near and any(
+                if role in ("lived", "based") and not near and any(
                         o != pid and pid in self._ancestors(o) and (not date or date == od) for o, od in lived):
                     continue                      # (a dated city stays: "moved to New York City in 1978")
                 self.add_fact("artist", aid, role, pid, date, "harvest", src, url_, text, note=note)
@@ -976,6 +1002,11 @@ class Builder:
             ha = h.artists[q]
             dates = ha["dates"]
             for prop, role in WD_ROLE.items():
+                if a["kind"] == "group":
+                    if role in ("born", "died", "studied"):
+                        continue                  # a band has no birthplace; P19 on a band item is a mistake
+                    if role == "lived":
+                        role = "based"
                 for s in stmts(ha["stmts"], prop):
                     pid = self.place_ref(s["v"])
                     if not pid:
@@ -992,6 +1023,8 @@ class Builder:
                     self.add_fact("artist", aid, role, pid, date, "harvest", self.wd_source(q), prop)
             # dates without a place statement
             for prop, role in (("P569", "born"), ("P571", "formed"), ("P570", "died"), ("P576", "dissolved")):
+                if a["kind"] == "group" and role in ("born", "died"):
+                    continue                      # a band forms and dissolves; birth and death dates are members'
                 if dates.get(prop) and not any(f["date"] == dates[prop]
                                                for f in self.facts_by_subject.get(("artist", aid, role), ())):
                     self.add_fact("artist", aid, role, None, dates[prop], "harvest", self.wd_source(q), prop)
@@ -1071,6 +1104,20 @@ class Builder:
                             (ref.get("quote"), "refutes")
 
     PREC_RANK = {"site": 0, "neighbourhood": 1, "locality": 2, "region": 3, "country": 4}
+
+    def _osm_place(self, hit, parent, lang, art, url, text, title):
+        """A street from OpenStreetMap as a place (osm:way:123), inside the place the article names."""
+        pid = "osm:" + hit["osm"].replace("/", ":")
+        if pid not in self.places:
+            src = self.source("osm:" + hit["osm"], "openstreetmap",
+                              f"OpenStreetMap {hit['osm']} ({hit['name']}), present-day street",
+                              f"https://www.openstreetmap.org/{hit['osm']}")
+            self.places[pid] = {"id": pid, "name": hit["name"], "precision": "site", "origin": "source",
+                                "class": "street", "lat": hit["lat"], "lon": hit["lon"],
+                                "radius": DEFAULT_RADIUS_M["site"], "exists": None, "src": src, "names": set()}
+        if parent not in self._ancestors(pid):
+            self._text_parent(pid, parent, lang, art, url, text, title)
+        return pid
 
     def _text_parent(self, child, parent, lang, art, url, text, title):
         """Record from article text that one place lies in another, when Wikidata doesn't already say so

@@ -69,8 +69,9 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "osm": 0.0}
+        # OpenStreetMap's public geocoder allows 1 request/s in total; up to six harvest jobs run at once
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0}
         self.lock = threading.Lock()
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
@@ -144,6 +145,12 @@ class Net:
         params.update(format="json")
         url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(params)
         return self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
+
+    def osm_search(self, **params) -> list:
+        """OpenStreetMap Nominatim search (ODbL data; usage policy: ≤1 request/s, identifying user agent)."""
+        params.update(format="jsonv2", namedetails=1, addressdetails=1)
+        url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(params)
+        return self._get_json("osm", url) or []
 
     def wiki(self, lang: str, **params) -> dict:
         params.update(format="json", formatversion=2)
@@ -345,6 +352,7 @@ class Harvest(seedmatch.SeedMatching):
         self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
         self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
         self.near_matches = {}           # "lang|name|reference qid" -> qid of the place named before "near", or None
+        self.address_matches = {}        # "lang|street|place qid" -> OpenStreetMap street {osm, lat, lon, name}, or None
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
         self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
         self.events = {}                 # concerts, tours, festivals (Wikidata items) our artists performed at
@@ -815,6 +823,19 @@ class Harvest(seedmatch.SeedMatching):
         Wikipedia articles in its languages (see article_languages). Details are already fetched."""
         self.connected_artists()
         self.organisations()
+        qids = sorted(set(qids) | set(self.band_members(qids)))
+        self._read_articles(qids)
+        extra = self.infobox_members(qids)            # members named only in a band's infobox
+        if extra:
+            self._read_articles(extra)
+            qids = sorted(set(qids) | set(extra))
+        self.article_people()
+        self.near_places()
+        self.place_addresses()
+        self.songs_about_places(qids)
+        self.wikidata_events(qids)
+
+    def _read_articles(self, qids):
         by_lang = defaultdict(list)
         for q, langs in sorted(self.article_languages(qids).items()):
             for lang in langs:
@@ -822,10 +843,145 @@ class Harvest(seedmatch.SeedMatching):
                     by_lang[lang].append(q)
         for lang in sorted(by_lang):
             self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
-        self.article_people()
-        self.near_places()
-        self.songs_about_places(qids)
-        self.wikidata_events(qids)
+
+    def _promote(self, qids, why):
+        """Make people full artists: their articles are read like any listed artist's."""
+        for q in qids:
+            a = self.artists.get(q)
+            if a is not None and a.get("connected_only"):
+                a["connected_only"] = False
+                a["member_of_listed"] = why
+        return [q for q in qids if q in self.artists]
+
+    def band_members(self, qids):
+        """Members of the bands being processed: biographical facts belong to them, not the band.
+        From the band's 'has part' (P527) and members' 'member of' (P463) on Wikidata."""
+        groups = [q for q in qids if (self.artists.get(q) or {}).get("kind") == "group"]
+        members = {s["v"] for q in groups for s in self.artists[q]["stmts"].get("P527", [])}
+        for batch in chunks(groups, 100):
+            self._run(f"""SELECT DISTINCT ?m WHERE {{ {values_clause('g', batch)} ?m wdt:P463 ?g . ?m wdt:P31 wd:Q5 }}""",
+                      lambda r: members.add(val(r, "m")))
+        new = sorted(members - set(self.artists))
+        if new:
+            types = defaultdict(set)
+            for batch in chunks(new):
+                self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                          lambda r: types[val(r, "a")].add(val(r, "type")))
+            kinds = self._kinds(types)
+            for q in sorted(kinds):
+                self._add_artist(q, kinds[q], 0)
+            self.artist_details(sorted(kinds))
+        out = self._promote(sorted(members), "wikidata")
+        log(f"  band members: {len(out)} people from {len(groups)} bands ({len(new)} new)")
+        return out
+
+    INFOBOX_MEMBERS = re.compile(r"^\s*\|\s*(current[ _]members|past[ _]members|former[ _]members|members|"
+                                 r"integrantes|ex[- ]?integrantes|membros|ex[- ]?membros|miembros|ex[- ]?miembros|"
+                                 r"componentes|membres|anciens[ _]membres|メンバー|旧メンバー|μέλη)\s*=(.*?)(?=^\s*\||^\}\})",
+                                 re.M | re.S | re.I)
+
+    def infobox_members(self, qids):
+        """Members named in a band's Wikipedia infobox when Wikidata lists none."""
+        found = set()
+        for q in qids:
+            a = self.artists.get(q) or {}
+            if a.get("kind") != "group" or a["stmts"].get("P527"):
+                continue
+            for lang, art in (self.articles.get(q) or {}).items():
+                d = self.docs.get(art["doc"]) if self.docs else None
+                if not d:
+                    continue
+                for m in self.INFOBOX_MEMBERS.finditer(d["text"]):
+                    for lk in wikitext.LINK.finditer(m.group(2)):
+                        t = lk.group(1).strip().replace("_", " ")
+                        tq = self.wiki_titles.get(f"{lang}:{t[:1].upper() + t[1:]}")
+                        if tq and tq != q:
+                            found.add(tq)
+        new = sorted(found - set(self.artists))
+        if new:
+            types = defaultdict(set)
+            for batch in chunks(new):
+                self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                          lambda r: types[val(r, "a")].add(val(r, "type")))
+            kinds = {k: v for k, v in self._kinds(types).items() if v == "person"}
+            for k in sorted(kinds):
+                self._add_artist(k, "person", 0)
+            self.artist_details(sorted(kinds))
+        people = [x for x in sorted(found) if (self.artists.get(x) or {}).get("kind") == "person"]
+        out = [x for x in self._promote(people, "infobox") if not self.articles.get(x)]
+        log(f"  members named in band infoboxes: {len(people)} ({len(new)} new)")
+        return out
+
+    STREET_WORDS = re.compile(r"\b(street|st|road|rd|avenue|ave|av|lane|boulevard|blvd|drive|place|square|terrace|crescent|"
+                              r"way|row|rua|rue|calle|avenida|travessa|ladeira|largo|praça|plaza|paseo|jirón|pasaje|"
+                              r"strasse|straße|via|viale|calzada|camino|estrada|beco|alameda|"
+                              r"de|da|do|das|dos|del|la|le|el|the|of)\b\.?", re.I)
+
+    def _street_core(self, name):
+        """'Talcahuano Street' and 'Calle Talcahuano' -> 'talcahuano'; the street's own name, not its type."""
+        return self._norm(self.STREET_WORDS.sub(" ", name or ""))
+
+    def place_addresses(self):
+        """Street addresses named in article sentences ('171 Bunnerong Road, Maroubra'), placed on
+        OpenStreetMap's present-day street of that name, or a former name (old_name), inside the place the
+        sentence attaches it to. Only the street is placed; house numbers stay as written. A street not
+        found there stays unplaced: renamed or demolished streets are not guessed."""
+        wanted = {}
+        for (q, lang), ss in self._sentences.items():
+            for s_ in ss:
+                for a in s_.get("addresses", []):
+                    yq = self.wiki_titles.get(f"{lang}:{a['near_place']}") if a.get("near_place") else None
+                    if yq:
+                        key = f"{lang}|{a['street']}|{yq}"
+                        if key not in self.address_matches:
+                            wanted[key] = (a["street"], yq)
+        if not wanted:
+            return
+        coords = {}
+        for batch in chunks(sorted({yq for _, yq in wanted.values()}), 200):
+            self._run(f"""SELECT ?i ?c WHERE {{ {values_clause('i', batch)} ?i wdt:P625 ?c }}""",
+                      lambda r: coords.setdefault(val(r, "i"), val(r, "c")))
+        found = 0
+        for key, (street, yq) in sorted(wanted.items()):
+            m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", coords.get(yq) or "")
+            if not m:
+                continue
+            lon, lat = float(m.group(1)), float(m.group(2))
+            box = f"{lon - 0.15},{lat + 0.15},{lon + 0.15},{lat - 0.15}"      # about 15 km around the place
+            core = self._street_core(street)
+            hit = None
+            for query in dict.fromkeys([street, core]):
+                if not query:
+                    continue
+                try:
+                    res = self.net.osm_search(q=query, viewbox=box, bounded=1, limit=10)
+                except Exception as e:
+                    self.errors.append(f"OpenStreetMap search {query!r}: {e}")
+                    break
+                if self.docs is not None:
+                    import hashlib
+                    h_ = hashlib.sha1(f"{query}|{box}".encode()).hexdigest()[:16]
+                    self.docs.put({"id": f"osm:search:{h_}", "source": "openstreetmap", "lang": "mul",
+                                   "title": query, "url": "https://nominatim.openstreetmap.org/", "version": None,
+                                   "format": "nominatim-json", "license": "ODbL 1.0", "text": "",
+                                   "data": {"query": query, "viewbox": box, "results": res}})
+                for r in res:
+                    if r.get("category") not in ("highway", "place") and r.get("type") not in ("square", "pedestrian"):
+                        continue
+                    names = r.get("namedetails") or {}
+                    for field in ["name"] + sorted(k for k in names if k.startswith("name:")) + ["old_name", "alt_name"]:
+                        if names.get(field) and self._street_core(names[field]) == core:
+                            hit = {"osm": f"{r['osm_type']}/{r['osm_id']}", "lat": float(r["lat"]),
+                                   "lon": float(r["lon"]), "name": names.get("name") or names[field],
+                                   "matched_on": field}
+                            break
+                    if hit:
+                        break
+                if hit:
+                    break
+            self.address_matches[key] = hit
+            found += bool(hit)
+        log(f"  street addresses in article text: {len(wanted)}, {found} placed on OpenStreetMap")
 
     def near_places(self):
         """"Afissos, a fishing village near Volos": when the article links only the reference point, look
