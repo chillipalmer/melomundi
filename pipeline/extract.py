@@ -154,10 +154,14 @@ def addresses(plain, place_links):
         if any(a <= m.start("street") < b or a < m.end("street") <= b for a, b in linked):
             continue
         street = m.group("street").strip().rstrip(".,")
+        number = m.group("num") or m.group("num2")
+        tail = re.search(r"\s+(\d+[A-Za-z]?)$", street)       # "calle Cabrera 2937": the number comes after
+        if tail:
+            street, number = street[:tail.start()], number or tail.group(1)
         if len(street.split()) < 2:
             continue
         near = sorted(place_links, key=lambda l: abs(l.get("pos", 10 ** 6) - m.end()))
-        out.append({"street": street, "number": m.group("num") or m.group("num2"), "text": m.group(0).strip(),
+        out.append({"street": street, "number": number, "text": m.group(0).strip(),
                     "pos": m.start(), "end": m.end(), "near_place": near[0]["title"] if near else None})
     return out
 

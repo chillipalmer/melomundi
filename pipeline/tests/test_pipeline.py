@@ -1194,3 +1194,10 @@ def test_place_subject_runs():
     assert extract.about_subject(r["text"], r["links"][1]["ppos"], "en", ["Annemarie Carpendale"], "lived")
     # a relative with the same surname ("Hendrix and Moore" were Jimi's father and stepmother) is not caught
     assert ok("Hendrix and Moore relocated to [[Vancouver]].", "en", ["Jimi Hendrix"])
+
+
+def test_house_number_after_street():
+    import extract
+    r = extract.analyse("Aníbal Troilo nació en la calle Cabrera 2937, entre Anchorena y Laprida (en pleno barrio del [[Abasto]]).", "es")
+    a = r["addresses"][0]
+    assert (a["street"], a["number"]) == ("calle Cabrera", "2937")

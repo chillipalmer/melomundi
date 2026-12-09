@@ -678,7 +678,9 @@ class Builder:
                     note += f"; {doubt}"
                 self.add_fact("artist", aid, role, pid, date, "harvest", src, url_, text, note=note,
                               status="disputed" if doubt else None)
+                adr_note = re.search(r"address as written: ([^;]+)", note or "")
                 self.article_places.append({"artist": aid, "role": role, "place": pid, "near": near, "doubt": doubt,
+                                            "address": adr_note.group(1) if adr_note else None,
                                             "date": date, "url": url_, "quote": text, "lang": lang_})
             if out:
                 self.article_candidates.setdefault(aid, []).extend(out)
@@ -1737,7 +1739,8 @@ def write_review_links(b, out):
         rows.append({"id": hashlib.sha1(key.encode()).hexdigest()[:16], "key": key, "from": x["artist"],
                      "fromName": b.artists[x["artist"]]["name"], "fromNative": None, "type": x["role"],
                      "to": x["place"], "toName": pl.get("name") or x["place"], "toNative": None, "toKind": "place",
-                     "place": x["place"], "near": x.get("near"), "doubt": x.get("doubt"), "date": x["date"],
+                     "place": x["place"], "near": x.get("near"), "doubt": x.get("doubt"), "address": x.get("address"),
+                     "date": x["date"],
                      "quote": x["quote"], "url": x["url"],
                      "lang": x["lang"], "via": None})
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
