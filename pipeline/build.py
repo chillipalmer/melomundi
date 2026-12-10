@@ -20,6 +20,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import math
 import os
 import re
 import sqlite3
@@ -1353,6 +1354,65 @@ class Builder:
         for k in self.parents:
             self._parent_index[k[0]].append(k)
 
+    def _coords(self, pid, depth=0):
+        p = self.places.get(pid)
+        if not p or depth > 6:
+            return None
+        if p.get("lat") is not None:
+            return p["lat"], p["lon"]
+        for (_p, q, _rel) in self._parent_index.get(pid, ()):
+            c = self._coords(q, depth + 1)
+            if c:
+                return c
+        return None
+
+    LOOSE_KM = {"neighbourhood": 3, "locality": 20, "unknown": 20}   # how far a finer place may lie
+
+    def _big_cities(self):
+        """Cities with many places inside them (London, Paris, Havana): their suburbs and districts are
+        often given as the city, and the city as its suburbs."""
+        if getattr(self, "_big", None) is None:
+            n = defaultdict(int)
+            for child, keys in self._parent_index.items():
+                for (_c, par, _r) in keys:
+                    n[par] += 1
+            self._big = {p for p, k in n.items() if k >= 25 and (self.places.get(p) or {}).get("precision") == "locality"}
+        return self._big
+
+    @staticmethod
+    def _km(a, b):
+        la1, lo1, la2, lo2 = map(math.radians, (*a, *b))
+        return 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 +
+                                              math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+
+    def _loosely_within(self, a, b):
+        """Two places that do not contradict each other although no link says one contains the other:
+        the same name (Santiago the commune and the city; El Yareyal and Yareyal; Giarre-Riposto and
+        Riposto), a finer place within a city's reach (Brooklyn and New York City, Point Piper and
+        Sydney), a hospital in its neighbourhood, or two overlapping neighbourhoods (Abasto, Balvanera)."""
+        pa, pb = self.places.get(a), self.places.get(b)
+        if not pa or not pb:
+            return False
+        ca, cb = self._coords(a), self._coords(b)
+        d = self._km(ca, cb) if ca and cb else None
+        fold = lambda n: re.sub(r"^(el|la|los|las|le|les|l'|o|a|the|il|lo)\s+", "",
+                                unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower().strip())
+        na, nb = fold(pa["name"]), fold(pb["name"])
+        if na and nb and (na == nb or (d is not None and d <= 20 and
+                                      (re.search(rf"\b{re.escape(na)}\b", nb) or re.search(rf"\b{re.escape(nb)}\b", na)))):
+            return True
+        if d is None:
+            return False
+        ra, rb = RANK.get(pa["precision"], 5), RANK.get(pb["precision"], 5)
+        big = self._big_cities()
+        if (a in big or b in big) and d <= 25 and "country" not in (pa["precision"], pb["precision"]):
+            return True                       # Compton and Los Angeles, Niterói and Rio, Neuilly and Paris
+        if ra == rb:
+            return pa["precision"] == "neighbourhood" and d <= 1.5   # otherwise a real disagreement
+        coarse = pb if ra < rb else pa
+        km = self.LOOSE_KM.get(coarse["precision"])
+        return bool(km) and d <= km
+
     def _dispute(self):
         """Mark conflicting claims about single-valued roles as disputed."""
         self._index_parents()
@@ -1365,7 +1425,8 @@ class Builder:
                 for b in live[i + 1:]:
                     date_clash = a["lo"] and b["lo"] and a["hi"] and b["hi"] and (a["hi"] < b["lo"] or b["hi"] < a["lo"])
                     place_clash = a["place"] and b["place"] and a["place"] != b["place"] \
-                        and a["place"] not in self._ancestors(b["place"]) and b["place"] not in self._ancestors(a["place"])
+                        and a["place"] not in self._ancestors(b["place"]) and b["place"] not in self._ancestors(a["place"]) \
+                        and not self._loosely_within(a["place"], b["place"])
                     if not (date_clash or place_clash):
                         continue
                     self.conflicts += 1
@@ -1797,7 +1858,8 @@ def write_review_links(b, out):
             return {"kind": "wikipedia", "lang": lang, "where": (loc or "").split(" ")[-1],
                     "url": f"https://{lang}.wikipedia.org/w/index.php?oldid={rev}", "quote": quote or ""}
         if sid.startswith("wd:"):
-            return {"kind": "wikidata", "where": {"P740": "location of formation", "P495": "country of origin"}.get(loc, loc),
+            return {"kind": "wikidata", "where": {"P740": "location of formation", "P495": "country of origin",
+                                                  "P19": "place of birth", "P20": "place of death"}.get(loc, loc),
                     "url": "https://www.wikidata.org/wiki/" + sid[3:]}
         return {"kind": "curated", "where": loc or ""}
     for key, g in sorted(b.cur.genres.items()):
@@ -1819,6 +1881,30 @@ def write_review_links(b, out):
                      "toKind": "genre", "region": g.get("region"), "origin": g.get("origin"), "items": items,
                      "match": e.get("status"), "places": places, "date": None, "quote": "", "url": None,
                      "lang": "en", "via": None})
+    # conflicting claims: one card per subject and role, with every live claim to choose from
+    n_disp = 0
+    for (kind, sid, role), facts in sorted(b.facts_by_subject.items()):
+        live = [f for f in facts if f["status"] != "rejected"]
+        if kind == "genre" or not any(f["status"] == "disputed" for f in live):
+            continue
+        subj = b.artists.get(sid) or b.orgs.get(sid) or {}
+        opts = []
+        for f in live:
+            pl = b.places.get(f["place"]) or {}
+            par = [b.places.get(k[1], {}).get("name") for k in b._parent_index.get(f["place"], ())][:1] if f["place"] else []
+            opts.append({"fact": f["id"], "place": f["place"], "name": pl.get("name") or f["place"] or "(no place)",
+                         "precision": pl.get("precision"), "within": par[0] if par else None, "date": f.get("date"),
+                         "lat": pl.get("lat"), "lon": pl.get("lon"), "disputed": f["status"] == "disputed",
+                         "curated": f.get("origin") in ("curated", "both"),
+                         "sources": [_review_source(s_, loc, q) for (s_, loc, q) in fsrc.get(f["id"], [])]})
+        sig = "|".join(sorted(f"{o['place']}@{o['date'] or ''}" for o in opts))
+        key_ = f"{sid}|{role}|{sig}"
+        rows.append({"id": hashlib.sha1(key_.encode()).hexdigest()[:16], "key": key_, "from": sid,
+                     "fromName": subj.get("name") or sid, "fromNative": None, "type": "dispute", "role": role,
+                     "to": None, "toName": " / ".join(o["name"] for o in opts), "toNative": None, "toKind": "place",
+                     "places": opts, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
+        n_disp += 1
+    log(f"Conflicting claims for review: {n_disp} cards")
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:

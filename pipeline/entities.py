@@ -144,14 +144,22 @@ def _value(snak):
     return dv
 
 
+# a person is born and dies in one place: where Wikidata marks one value preferred, the others are
+# alternatives it ranks lower (Billie Holiday: Philadelphia preferred, Baltimore normal)
+BEST_ONLY = {"P19", "P20", "P740"}
+
+
 def statements(e: dict) -> dict:
     """Item-valued statements per property, as the build reads them: [{v, start, end, pit}],
-    deprecated ones left out (as the harvest queries do)."""
+    deprecated ones left out (as the harvest queries do), and for BEST_ONLY properties only the
+    preferred value when there is one."""
     e = compact(e)
     out = {}
     for p in e["claims"]:
-        for v, rank, quals in _rows(e, p):
-            if rank == "d" or not (isinstance(v, str) and v[:1] == "Q" and v[1:].isdigit()):
+        rows = list(_rows(e, p))
+        best = p in BEST_ONLY and any(r == "p" for _, r, _ in rows)
+        for v, rank, quals in rows:
+            if rank == "d" or (best and rank != "p") or not (isinstance(v, str) and v[:1] == "Q" and v[1:].isdigit()):
                 continue
             q = lambda qp: next((x for x in map(_plain, quals.get(qp, [])) if x), None)
             out.setdefault(p, []).append({"v": v, "start": q("P580"), "end": q("P582"), "pit": q("P585")})

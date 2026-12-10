@@ -774,7 +774,9 @@ class EndToEnd(unittest.TestCase):
                 links = json.load(fh)
             genre_cards = [x for x in links if x["type"] == "genre_origin"]
             self.assertTrue(genre_cards and all(x["from"].startswith("mm:") for x in genre_cards))
-            links = [x for x in links if x["type"] != "genre_origin"]
+            disputes = [x for x in links if x["type"] == "dispute"]
+            self.assertEqual([(x["from"], x["role"], len(x["places"])) for x in disputes], [("wd:Q102", "born", 2)])
+            links = [x for x in links if x["type"] not in ("genre_origin", "dispute")]
             self.assertEqual([(x["from"], x["type"], x["to"]) for x in links],
                              [("wd:Q100", "played_with", "wd:Q102"), ("wd:Q100", "lived", "wd:Q206")])
             # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
@@ -1249,3 +1251,13 @@ The style emerged in [[Lagos]] around 1968, when [[Fela Kuti]] returned.
     s = extract.genre_origins("O '''choro''' surgiu no [[Rio de Janeiro]] em meados do século XIX.", "pt")
     assert [([l["title"] for l in x["links"]], x["date"]) for x in s] == [(["Rio de Janeiro"], "18XX")]
     assert extract.origin_date("década de 1870") == "187X"
+
+
+def test_preferred_place_of_birth():
+    import entities
+    e = {"format": entities.FORMAT, "labels": {}, "aliases": {},
+         "claims": {"P19": [["Q1345", "p", {}, []], ["Q5092", "", {}, []]],
+                    "P106": [["Q1", "p", {}, []], ["Q2", "", {}, []]]}}
+    st = entities.statements(e)
+    assert [x["v"] for x in st["P19"]] == ["Q1345"]          # Baltimore is ranked below Philadelphia
+    assert [x["v"] for x in st["P106"]] == ["Q1", "Q2"]      # occupations are all kept
