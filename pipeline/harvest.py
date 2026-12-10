@@ -58,6 +58,13 @@ def qid(uri: str) -> str:
     return uri.rsplit("/", 1)[-1] if uri else uri
 
 
+def _km(a, b):
+    import math
+    la1, lo1, la2, lo2 = map(math.radians, (*a, *b))
+    return 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 +
+                                          math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+
+
 def chunks(seq, n=BATCH):
     seq = list(seq)
     for i in range(0, len(seq), n):
@@ -1035,6 +1042,69 @@ class Harvest(seedmatch.SeedMatching):
                 p["lat"], p["lon"], p["coord_source"] = found[q]
         log(f"  places without Wikidata coordinates: {len(want)}; {len(found)} placed from Wikipedia articles")
 
+    OSM_KINDS = {"neighbourhood": {"suburb", "neighbourhood", "quarter", "city_block", "borough", "residential",
+                                   "administrative", "hamlet", "village", "isolated_dwelling", "locality"},
+                 "locality": {"city", "town", "village", "hamlet", "administrative", "municipality", "locality"},
+                 "site": None}                     # any building, amenity, venue
+    CITY_IN_DESC = re.compile(r"\b(?:bairro|neighbou?rhood|district|distrito|barrio|quartier|suburb|favela|"
+                              r"subdistrict|localidade|locality|village|aldeia|povoado|studio|venue)\b.*?\b"
+                              r"(?:of|in|de|do|da|em|en|na|no|à|a)\s+([A-ZÀ-Ý][^,;()]+)")
+
+    def place_osm_coordinates(self):
+        """Places that neither Wikidata nor Wikipedia locate (most Brazilian bairros, many studios):
+        searched on OpenStreetMap by name inside the city their Wikidata description or parent
+        names ('bairro de Belém'). A result must be the right kind of place and lie within 30 km of
+        the city when the city is known. The OpenStreetMap object is kept as the source."""
+        classify_places(self.places)
+        want = sorted(q for q, p in self.places.items()
+                      if q[:1] == "Q" and p.get("lat") is None and not p.get("osm_checked")
+                      and p.get("precision") in ("site", "neighbourhood", "locality") and p.get("label"))
+        if not want:
+            return
+        desc = {}
+        for batch in chunks(want, 200):
+            self._run(f"""SELECT ?o ?d WHERE {{ {values_clause('o', batch)}
+                ?o schema:description ?d . FILTER(LANG(?d) IN ("pt", "en", "es")) }}""",
+                      lambda r: desc.setdefault(val(r, "o"), []).append(val(r, "d")))
+        found = 0
+        for q in want:
+            p = self.places[q]
+            p["osm_checked"] = True
+            city, cxy = None, None
+            for d in desc.get(q, []):
+                m = self.CITY_IN_DESC.search(d or "")
+                if m:
+                    city = m.group(1).strip()
+                    break
+            for par in sorted(p.get("parents", ())):
+                pp = self.places.get(par) or {}
+                if pp.get("precision") == "locality" and pp.get("lat") is not None:
+                    city = city or pp.get("label")
+                    cxy = (pp["lat"], pp["lon"])
+                    break
+            paren = re.search(r"\(([^)]+)\)\s*$", p["label"])
+            name = re.sub(r"\s*\([^)]*\)\s*$", "", p["label"])
+            city = city or (paren.group(1) if paren else None)
+            if not city and p["precision"] != "locality":
+                continue                          # a bare bairro name could be anywhere
+            try:
+                res = self.net.osm_search(q=f"{name}, {city}" if city else name, limit=5)
+            except Exception as e:
+                self.errors.append(f"OpenStreetMap search {name!r}: {e}")
+                continue
+            kinds = self.OSM_KINDS.get(p["precision"])
+            for r in res:
+                if kinds is not None and r.get("type") not in kinds and r.get("addresstype") not in kinds:
+                    continue
+                lat, lon = float(r["lat"]), float(r["lon"])
+                if cxy and _km((lat, lon), cxy) > 30:
+                    continue
+                p["lat"], p["lon"] = lat, lon
+                p["coord_source"] = f"https://www.openstreetmap.org/{r.get('osm_type')}/{r.get('osm_id')}"
+                found += 1
+                break
+        log(f"  places still without coordinates: {len(want)}; {found} placed from OpenStreetMap")
+
     def casadochoro_cards(self, previous=None):
         """Every 'Autores' card of Casa do Choro's collection: facts only (see casadochoro.py). Cards
         already in the previous snapshot are reused; only new ones are fetched."""
@@ -1897,6 +1967,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", lambda: h.harvest_places()),
             ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+            ("Place coordinates from OpenStreetMap", lambda: h.place_osm_coordinates()),
             ("Vocabulary labels", lambda: h.vocab_labels()),
             ("Full Wikidata items", lambda: h.store_entities())]
     if curated_only:
@@ -1941,6 +2012,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Casa do Choro cards", lambda: h.casadochoro_cards(previous)),
                   ("Places", lambda: h.harvest_places()),
                   ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+                  ("Place coordinates from OpenStreetMap", lambda: h.place_osm_coordinates()),
                   ("Full Wikidata items", lambda: h.store_entities())]
     elif genres_only:
         import curation
@@ -1950,6 +2022,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                   ("Genre articles", lambda: h.genre_articles_read()),
                   ("Places", lambda: h.harvest_places()),
                   ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+                  ("Place coordinates from OpenStreetMap", lambda: h.place_osm_coordinates()),
                   ("Full Wikidata items", lambda: h.store_entities())]
     elif seed_shard:
         import curation

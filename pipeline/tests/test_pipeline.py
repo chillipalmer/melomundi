@@ -1328,3 +1328,27 @@ def test_casadochoro_parsing():
     assert c["born_sentence"].startswith("Nascido no subúrbio de Piedade")
     assert "Tocou em bailes" not in json.dumps(c)          # the biography is not kept
     assert cc.split_natural("Itaocara - RJ") == ("Itaocara", "RJ")
+
+
+def test_place_osm_coordinates():
+    import harvest as hv
+    asked = []
+
+    class Net:
+        def osm_search(self, **p):
+            asked.append(p["q"])
+            if p["q"] == "Jurunas, Belém":
+                return [{"type": "river", "lat": "0", "lon": "0", "osm_type": "way", "osm_id": 1},
+                        {"type": "suburb", "lat": "-1.47", "lon": "-48.49", "osm_type": "relation", "osm_id": 7}]
+            return []
+    h = hv.Harvest(Net(), [])
+    h.places = {"Q1": {"label": "Jurunas", "lat": None, "classes": {"neighborhood of Brazil"}, "parents": {"Q155"}},
+                "Q2": {"label": "Itacibá", "lat": None, "classes": {"neighborhood"}, "parents": {"Q155"}},
+                "Q155": {"label": "Brazil", "lat": -14.0, "lon": -53.0, "classes": {"country"}, "parents": set()}}
+    u = lambda v: {"type": "uri", "value": v}
+    lit = lambda v: {"type": "literal", "value": v}
+    h._run = lambda query, f: [f(r) for r in [{"o": u("http://www.wikidata.org/entity/Q1"), "d": lit("bairro de Belém, Pará")}]]
+    h.place_osm_coordinates()
+    assert (h.places["Q1"]["lat"], h.places["Q1"]["coord_source"]) == (-1.47, "https://www.openstreetmap.org/relation/7")
+    assert asked == ["Jurunas, Belém"]           # Itacibá: no city known, not searched blind
+    assert h.places["Q2"]["lat"] is None
