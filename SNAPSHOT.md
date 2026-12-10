@@ -1,29 +1,29 @@
 # Harvest snapshot
 
-Downloaded 2026-12-10T00:24Z by run 48436099179 from code cab4484.
+Downloaded 2026-12-10T02:07Z by run 48441472438 from code d65e5bf.
 
 | file | bytes |
 |---|---:|
-| harvest_choro.json.gz | 85470 |
-| harvest_curation.json.gz | 306612 |
-| harvest_delta_blues.json.gz | 66155 |
-| harvest_enka.json.gz | 344891 |
-| harvest_fado.json.gz | 134676 |
-| harvest_flamenco.json.gz | 431748 |
-| harvest_highlife.json.gz | 65816 |
-| harvest_melomundi_genres.json.gz | 1363527 |
-| harvest_morna.json.gz | 25138 |
-| harvest_organisations.json.gz | 344771 |
-| harvest_qawwali.json.gz | 73040 |
-| harvest_rebetiko.json.gz | 143540 |
-| harvest_samba.json.gz | 487793 |
-| harvest_seed_0_of_6.json.gz | 2042918 |
-| harvest_seed_1_of_6.json.gz | 1907773 |
-| harvest_seed_2_of_6.json.gz | 1829727 |
-| harvest_seed_3_of_6.json.gz | 1814704 |
-| harvest_seed_4_of_6.json.gz | 1757902 |
-| harvest_seed_5_of_6.json.gz | 1774247 |
-| harvest_son_cubano.json.gz | 66779 |
-| harvest_tango.json.gz | 551597 |
+| harvest_choro.json.gz | 86255 |
+| harvest_curation.json.gz | 307559 |
+| harvest_delta_blues.json.gz | 66304 |
+| harvest_enka.json.gz | 345101 |
+| harvest_fado.json.gz | 136208 |
+| harvest_flamenco.json.gz | 434677 |
+| harvest_highlife.json.gz | 66033 |
+| harvest_melomundi_genres.json.gz | 1364233 |
+| harvest_morna.json.gz | 25313 |
+| harvest_organisations.json.gz | 345093 |
+| harvest_qawwali.json.gz | 73297 |
+| harvest_rebetiko.json.gz | 143501 |
+| harvest_samba.json.gz | 490274 |
+| harvest_seed_0_of_6.json.gz | 2048977 |
+| harvest_seed_1_of_6.json.gz | 1913780 |
+| harvest_seed_2_of_6.json.gz | 1838605 |
+| harvest_seed_3_of_6.json.gz | 1818485 |
+| harvest_seed_4_of_6.json.gz | 1763429 |
+| harvest_seed_5_of_6.json.gz | 1773700 |
+| harvest_son_cubano.json.gz | 66859 |
+| harvest_tango.json.gz | 555284 |
 
-Full documents in docs/: 42617 (249M).
+Full documents in docs/: 42644 (249M).
