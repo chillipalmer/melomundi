@@ -2375,6 +2375,63 @@ def write_article_places(b, out):
                         x["quote"], x["url"]])
 
 
+LOOKUP_FINE = {"site", "neighbourhood", "locality"}
+
+
+def write_lookups(db, out):
+    """Open questions about the artists in the database (seed list and genre members), for a web lookup:
+    one row per artist, listing what is missing or unsettled. died is asked only when something about a
+    death is already known (a date or a place), since a missing death may mean the person is alive."""
+    core = {r[0] for r in db.execute("SELECT artist_id FROM seed_musician WHERE artist_id IS NOT NULL "
+                                      "UNION SELECT artist_id FROM pilot_genre_artist")}
+    artists = {r[0]: r[1:] for r in db.execute("SELECT id, kind, display_name FROM artist")}
+    prec = {r[0]: r[1:] for r in db.execute("SELECT id, precision, name FROM place")}
+    genres = defaultdict(set)
+    for g, a in db.execute("SELECT genre_key, artist_id FROM pilot_genre_artist"):
+        genres[a].add(g)
+    facts = defaultdict(list)
+    for sid, role, pid, d, st in db.execute(
+            "SELECT subject_id, role, place_id, date_edtf, status FROM fact WHERE subject_kind='artist' "
+            "AND role IN ('born','died','formed') AND status != 'rejected'"):
+        facts[(sid, role)].append((pid, d, st))
+    rows, counts = [], Counter()
+    for a in sorted(core):
+        if a not in artists:
+            continue
+        kind, name = artists[a]
+        asks, known = [], []
+        for role in (("born", "died") if kind == "person" else ("formed",)):
+            fs = facts.get((a, role), [])
+            places = sorted({prec[p][1] for p, _, _ in fs if p in prec})
+            dates = sorted({d for _, d, _ in fs if d})
+            if places or dates:
+                known.append(f"{role}: " + "; ".join(places + dates))
+            if any(st == "disputed" for _, _, st in fs):
+                ask = f"{role} conflict"
+            elif role == "died" and not fs:
+                continue
+            elif not places:
+                ask = f"{role} place"
+            elif not any(prec[p][0] in LOOKUP_FINE for p, _, _ in fs if p in prec):
+                ask = f"{role} place (more precise)"
+            else:
+                ask = None
+            if ask:
+                asks.append(ask)
+            if role != "died" and not dates and not ask == f"{role} conflict":
+                asks.append(f"{role} date")
+        for x in asks:
+            counts[x] += 1
+        if asks:
+            rows.append([a, name, kind, "; ".join(sorted(genres.get(a, ()))), "; ".join(asks), " | ".join(known)])
+    with open(os.path.join(out, "lookups.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["artist_id", "name", "kind", "genres", "ask", "known"])
+        w.writerows(rows)
+    log(f"Open questions for web lookup: {len(rows)} artists, {sum(counts.values())} questions ("
+        + ", ".join(f"{k} {n}" for k, n in sorted(counts.items())) + ")")
+
+
 def write_extras(db, out):
     with open(os.path.join(out, "place_classes.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -2761,6 +2818,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     write_review_links(b, out)
     write_seed_outputs(db, b, out)
     write_article_places(b, out)
+    write_lookups(db, out)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:
