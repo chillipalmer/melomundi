@@ -1983,6 +1983,8 @@ def write_review_links(b, out):
                          "lat": pl.get("lat"), "lon": pl.get("lon"), "disputed": f["status"] == "disputed",
                          "curated": f.get("origin") in ("curated", "both"),
                          "sources": [_review_source(s_, loc, q) for (s_, loc, q) in fsrc.get(f["id"], [])]})
+        if len(opts) < 2:
+            continue                  # in conflict only with a curated claim, which wins anyway
         sig = "|".join(sorted(f"{o['place']}@{o['date'] or ''}" for o in opts))
         key_ = f"{sid}|{role}|{sig}"
         rows.append({"id": hashlib.sha1(key_.encode()).hexdigest()[:16], "key": key_, "from": sid,
