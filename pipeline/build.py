@@ -1607,6 +1607,46 @@ class Builder:
                         f["status"] = "rejected"
                         f["notes"].append("The Wikipedia article gives another founding date")
                 self.settled += 1
+        # a date conflict (Casa do Choro: Pixinguinha died 17 February 1973; Wikidata: 7 February): the
+        # infobox dates of the artist's Wikipedia articles vote, and Wikidata's claim is one vote more
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if kind != "artist" or role not in ("born", "died"):
+                continue
+            disputed = [f for f in facts if f["status"] == "disputed" and f.get("date")]
+            dates = {f["date"] for f in disputed}
+            if len(dates) < 2 or any(n.startswith("Conflicting place") for f in disputed for n in f["notes"]):
+                continue
+            said = {l: a.get("infobox_dates", {}).get(role) for l, a in (self.h.articles.get(sid[3:]) or {}).items()}
+            said = {l: d for l, d in said.items() if d}
+            if not said:
+                continue
+            votes = Counter()
+            for l, d in said.items():
+                hit = {x for x in dates if d == x or d.startswith(x + "-")}
+                if len(hit) != 1:
+                    votes = None
+                    break
+                votes[next(iter(hit))] += 1
+            if not votes:
+                continue
+            for f in disputed:
+                if f["date"] in votes and any(k.startswith("wd:") for (_f, k, _l) in self._fact_src_keys.get(f["id"], ())):
+                    votes[f["date"]] += 1
+            ranked = votes.most_common()
+            if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
+                continue
+            win = ranked[0][0]
+            for f in disputed:
+                if f["date"] == win:
+                    f["status"] = "accepted"
+                    f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                    f["notes"].append(f"Date settled by the Wikipedia infobox ({', '.join(sorted(said))})")
+                elif not win.startswith(f["date"]):
+                    f["status"] = "rejected"
+                    f["notes"].append(f"The Wikipedia infobox gives {win}")
+                else:
+                    f["status"] = "accepted"              # a coarser date that agrees ('1897' with 1897-04-23)
+            self.settled += 1
         for (kind, sid, role), facts in self.facts_by_subject.items():
             if kind != "artist" or role not in ("born", "died"):
                 continue
@@ -2475,6 +2515,7 @@ def read_documents(h, harvest_dir):
                 continue
             art["sentences"] = extract.extract(d["text"], lang)
             art["infobox_places"] = extract.infobox_places(d["text"])
+            art["infobox_dates"] = extract.infobox_dates(d["text"])
             n += 1
     log(f"Article text: {n} documents read" + (f", {missing} missing from the document store" if missing else ""))
     if missing:

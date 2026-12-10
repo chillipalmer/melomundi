@@ -1359,3 +1359,9 @@ def test_casadochoro_placeholders():
     assert cc.edtf_of("01.01.1908") == "1908" and cc.edtf_of("31.12.1999") == "1999"
     assert cc.split_natural("Compositor estrangeiro") == (None, None)
     assert cc.split_natural("Local não identificado") == (None, None) and cc.split_natural("-") == (None, None)
+
+
+def test_infobox_dates():
+    import extract
+    t = "{{Info/Música/artista\n| nascimento_data = {{dni|23|4|1897}}\n| morte_data = [[17 de fevereiro]] de [[1973]] (75 anos)\n}}\nX"
+    assert extract.infobox_dates(t) == {"born": "1897-04-23", "died": "1973-02-17"}

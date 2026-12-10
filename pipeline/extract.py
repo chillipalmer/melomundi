@@ -642,3 +642,60 @@ def infobox_places(text: str) -> dict:
             if titles:
                 out[role] = {"titles": titles, "text": plain[:300]}
     return out
+
+
+# ------------------------------------------------------------------ infobox birth and death dates
+INFOBOX_DATE = {
+    "born": re.compile(r"^(birth_?date|data_?(de_)?nascimento|nascimento_data|nascimento|fecha[ _]de[ _]nacimiento|"
+                       r"date[ _]de[ _]naissance|生年月日|生誕)$", re.I),
+    "died": re.compile(r"^(death_?date|data_?(de_)?morte|morte_data|falecimento|morte|fecha[ _]de[ _](fallecimiento|"
+                       r"muerte|defunci[oó]n)|date[ _]de[ _]d[ée]c[èe]s|没年月日|死没)$", re.I),
+}
+MONTHS = {m: i + 1 for i, ms in enumerate([
+    "january janeiro enero janvier", "february fevereiro febrero février", "march março marzo mars",
+    "april abril abril avril", "may maio mayo mai", "june junho junio juin", "july julho julio juillet",
+    "august agosto agosto août", "september setembro septiembre septembre", "october outubro octubre octobre",
+    "november novembro noviembre novembre", "december dezembro diciembre décembre"]) for m in ms.split()}
+
+
+def date_in(value: str, role: str) -> str | None:
+    """The date an infobox field gives, as EDTF: templates ({{birth date|1897|4|23}}, {{dni|23|4|1897}},
+    {{morte|17|2|1973|...}}) or text ('23 de abril de 1897', 'April 23, 1897'). For a death template
+    that also holds the birth date, the first date is the death."""
+    for m in re.finditer(r"\{\{([^{}]*)\}\}", value):
+        nums = [int(x) for x in re.findall(r"\|\s*(\d{1,4})\s*(?=\||$)", m.group(1) + "|")]
+        if len(nums) >= 3:
+            if nums[0] > 31:                       # year first: {{birth date|1897|4|23}}
+                y, mo, d = nums[0], nums[1], nums[2]
+            elif nums[2] > 31:                     # day first: {{dni|23|4|1897}}
+                d, mo, y = nums[0], nums[1], nums[2]
+            else:
+                continue
+            if 1 <= mo <= 12 and 1 <= d <= 31:
+                return f"{y:04d}-{mo:02d}-{d:02d}"
+    plain = wikitext.plain(value).lower()
+    m = re.search(r"\b(\d{1,2})(?:º|°)?\s*(?:de\s+)?([a-zçéû]+)\s*(?:de\s+)?(\d{4})\b", plain)
+    if m and m.group(2) in MONTHS:
+        return f"{int(m.group(3)):04d}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"\b([a-zçéû]+)\s+(\d{1,2}),?\s+(\d{4})\b", plain)
+    if m and m.group(1) in MONTHS:
+        return f"{int(m.group(3)):04d}-{MONTHS[m.group(1)]:02d}-{int(m.group(2)):02d}"
+    m = re.search(r"(\d{4})年(\d{1,2})月(\d{1,2})日", value)
+    if m:
+        return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    return None
+
+
+def infobox_dates(text: str) -> dict:
+    """{"born": "1897-04-23", "died": "1973-02-17"} from an article's infobox."""
+    box = wikitext.infobox(text[:60000], PERSON_BOX)
+    out = {}
+    if not box:
+        return out
+    for k, v in box[1].items():
+        for role, rx in INFOBOX_DATE.items():
+            if role not in out and rx.match(k.strip().replace("-", "_")):
+                d = date_in(v, role)
+                if d:
+                    out[role] = d
+    return out
