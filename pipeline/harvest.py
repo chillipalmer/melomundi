@@ -196,7 +196,9 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"station|avenue|road|hotel|cinema|concert hall|monastery|convent|mosque|temple|shrine|"
      r"prison|apartment|address|restaurant|bar|café|cafe|cemetery|castle|manor|villa|"
      r"tenement|hall|casino|university|college|conservatory|park|garden|market|port facility|"
-     r"terreiro|quilombo|ranch|hacienda|engenho|sugar mill)\b", "site"),
+     r"terreiro|quilombo|ranch|hacienda|engenho|sugar mill|skyscraper|tower|arena|rink|field|"
+     r"cultural cent(er|re)|swimming facility|amphitheat(er|re)|library|logradouro|beach|"
+     r"festival|festival occurrence|festival edition)\b", "site"),
     (r"\burban district of (bavaria|north rhine|baden|hesse|lower saxony|saxony|thuringia|"
      r"rhineland|schleswig|brandenburg|mecklenburg|saarland|germany)", "locality"),   # kreisfreie Stadt
     (r"\b(neighbou?rhood|quarter|suburb|barrio|bairro|favela|slum|ward|borough|arrondissement|"
@@ -213,11 +215,20 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
     (r"\b(province|state|county|prefecture|governorate|department|region|oblast|krai|kray|"
      r"voivodeship|canton|island|archipelago|territory|shire|federal subject|autonomous community|"
      r"emirate|mesoregion|microregion|raion|okrug|division|regency|subprefecture|"
-     r"island group|parish of louisiana|comarca|concelho|land|bundesland)\b", "region"),
+     r"island group|parish of louisiana|comarca|concelho|land|bundesland|peninsula|mountain|"
+     r"mountain range|summit|hill|river delta|delta|sea|adjacent sea|drainage basin|desert|valley|"
+     r"geographical feature|plateau|lake|bay|gulf)\b", "region"),
     (r"\b(district|parish|freguesia|zone|area|subdivision|sector|civil parish|"
      r"administrative territorial entity|census tract|ward)\b", "ambiguous"),
 ]
 RULES = [(re.compile(rx), lvl) for rx, lvl in RULES]
+
+
+# classes of things linked as if they were places but are not: a fact placed at one is dropped
+NOT_PLACE = re.compile(r"\b(record label|record company|business|enterprise|company|organi[sz]ation|"
+                       r"agency|language|family name|given name|ethnic group|human population|people|nationality|"
+                       r"painting|wine|ship|trademark|talent agency|book vendor|postal service|"
+                       r"historiographical concept|toponym|police)\b")
 
 
 def classify_label(label: str) -> str | None:
@@ -262,6 +273,10 @@ def classify_places(places: dict[str, dict]) -> None:
             p["precision"], p["class_used"] = "ambiguous", found[0][1]
         else:
             p["precision"], p["class_used"] = "unknown", None
+            if re.search(r"\bstudios?\b|スタジオ|\bAssociated Independent Recording\b", p.get("label") or ""):
+                p["precision"], p["class_used"] = "site", "studio (by name)"   # a studio filed as a business
+            elif p.get("classes") and all(NOT_PLACE.search(c.lower()) for c in p["classes"]):
+                p["not_place"] = True
 
     # pass 2: ambiguous / unknown resolved by ancestry
     def ancestors(key, depth=0, seen=None):
@@ -968,6 +983,51 @@ class Harvest(seedmatch.SeedMatching):
 
     def _street_core(self, name):
         return street_core(name)
+
+    COORD_LANGS = ("pt", "es", "en", "fr", "it", "de", "ja")
+
+    def place_coordinates(self):
+        """Places without coordinates on Wikidata often have them in their Wikipedia article
+        ({{coord}}, read through the GeoData API, 50 pages a request). The first language in
+        COORD_LANGS that has them wins; the article is kept as the source."""
+        want = sorted(q for q, p in self.places.items()
+                      if q[:1] == "Q" and p.get("lat") is None and not p.get("coord_checked"))
+        if not want:
+            return
+        titles = defaultdict(dict)                       # lang -> title -> qid
+        for batch in chunks(want, 200):
+            self._run(f"""SELECT ?o ?t ?w WHERE {{ {values_clause('o', batch)}
+                ?a schema:about ?o ; schema:isPartOf ?w ; schema:name ?t .
+                ?w wikibase:wikiGroup "wikipedia" }}""",
+                      lambda r: titles[urllib.parse.urlparse(val(r, "w") or "").netloc.split(".")[0]]
+                      .__setitem__(val(r, "t"), val(r, "o")))
+        found = {}
+        langs = [l for l in self.COORD_LANGS if l in titles] + sorted(l for l in titles if l not in self.COORD_LANGS)
+        for lang in langs:
+            todo = {t: q for t, q in titles[lang].items() if q not in found}
+            for batch in chunks(sorted(todo), 50):
+                try:
+                    r = self.net.wiki(lang, action="query", prop="coordinates", titles="|".join(batch),
+                                      coprimary="primary", colimit="max", redirects=1)
+                except Exception as e:
+                    self.errors.append(f"Wikipedia coordinates ({lang}): {e}")
+                    break
+                back = {t: t for t in batch}
+                for k in ("normalized", "redirects"):
+                    for m in (r.get("query") or {}).get(k, []):
+                        back[m["to"]] = back.get(m["from"], m["from"])
+                for pg in (r.get("query") or {}).get("pages", []):
+                    c = (pg.get("coordinates") or [None])[0]
+                    q = todo.get(back.get(pg.get("title"), pg.get("title")))
+                    if c and q and q not in found and c.get("globe", "earth") == "earth":
+                        found[q] = (c["lat"], c["lon"], f"https://{lang}.wikipedia.org/wiki/" +
+                                    urllib.parse.quote(pg["title"].replace(" ", "_")))
+        for q in want:
+            p = self.places[q]
+            p["coord_checked"] = True
+            if q in found:
+                p["lat"], p["lon"], p["coord_source"] = found[q]
+        log(f"  places without Wikidata coordinates: {len(want)}; {len(found)} placed from Wikipedia articles")
 
     def place_addresses(self):
         """Street addresses named in article sentences ('171 Bunnerong Road, Maroubra'), placed on
@@ -1777,6 +1837,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", lambda: h.harvest_places()),
+            ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
             ("Vocabulary labels", lambda: h.vocab_labels()),
             ("Full Wikidata items", lambda: h.store_entities())]
     if curated_only:
@@ -1821,6 +1882,7 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Melomundi genres", lambda: h.melomundi_genres(cur.genres)),
                   ("Genre articles", lambda: h.genre_articles_read()),
                   ("Places", lambda: h.harvest_places()),
+                  ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
                   ("Full Wikidata items", lambda: h.store_entities())]
     elif seed_shard:
         import curation

@@ -1261,3 +1261,25 @@ def test_preferred_place_of_birth():
     st = entities.statements(e)
     assert [x["v"] for x in st["P19"]] == ["Q1345"]          # Baltimore is ranked below Philadelphia
     assert [x["v"] for x in st["P106"]] == ["Q1", "Q2"]      # occupations are all kept
+
+
+def test_place_coordinates_from_wikipedia():
+    import harvest as hv
+
+    class Net:
+        def wiki(self, lang, **p):
+            assert lang == "pt" and p["prop"] == "coordinates"
+            return {"query": {"normalized": [{"from": "Jurunas_x", "to": "Jurunas"}],
+                              "pages": [{"title": "Jurunas", "coordinates": [{"lat": -1.47, "lon": -48.49, "globe": "earth"}]},
+                                        {"title": "Itacibá"}]}}
+    h = hv.Harvest(Net(), [])
+    h.places = {"Q1": {"lat": None}, "Q2": {"lat": None}, "Q3": {"lat": 5.0, "lon": 5.0}}
+    u = lambda v: {"type": "uri", "value": v}
+    lit = lambda v: {"type": "literal", "value": v}
+    rows = [{"o": u("http://www.wikidata.org/entity/Q1"), "t": lit("Jurunas_x"), "w": u("https://pt.wikipedia.org/")},
+            {"o": u("http://www.wikidata.org/entity/Q2"), "t": lit("Itacibá"), "w": u("https://pt.wikipedia.org/")}]
+    h._run = lambda query, f: [f(r) for r in rows]
+    h.place_coordinates()
+    assert (h.places["Q1"]["lat"], h.places["Q1"]["coord_source"]) == (-1.47, "https://pt.wikipedia.org/wiki/Jurunas")
+    assert h.places["Q2"]["lat"] is None and h.places["Q2"]["coord_checked"]
+    h.place_coordinates()                                   # nothing left to ask

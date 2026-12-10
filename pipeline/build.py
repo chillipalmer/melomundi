@@ -73,6 +73,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
                 for f in ("parents", "parent_links", "classes", "superclasses", "names"):
                     if f in p:
                         m.places[k].setdefault(f, set()).update(p[f])
+                if m.places[k].get("lat") is None and p.get("lat") is not None:     # coordinates found by one run
+                    m.places[k].update(lat=p["lat"], lon=p["lon"], coord_source=p.get("coord_source"))
             else:
                 m.places[k] = p
         m.labels.update(h.labels)
@@ -284,6 +286,9 @@ class Builder:
     def add_fact(self, kind, sid, role, place, date, origin, source, locator="", quote=None,
                  stance="supports", status=None, note=None):
         """Add a claim, or attach the source to an existing compatible claim."""
+        if place and origin != "curated" and (self.places.get(place) or {}).get("not_place"):
+            self.not_place_dropped = getattr(self, "not_place_dropped", 0) + 1
+            return {"notes": []}              # a record label or a language linked as if it were a place
         if date and not edtf.valid(date):
             self.warnings.append(f"{sid} {role}: unusable date {date!r} dropped")
             date = None
@@ -876,7 +881,10 @@ class Builder:
                                 "origin": "source" if p.get("precision_fixed") else "auto",
                                 "class": p.get("class_used"), "lat": p.get("lat"), "lon": p.get("lon"),
                                 "radius": DEFAULT_RADIUS_M[prec], "exists": exists, "src": src,
-                                "names": {(n, l, None, src) for n, l in p.get("names", ())}}
+                                "names": {(n, l, None, src) for n, l in p.get("names", ())},
+                                "not_place": bool(p.get("not_place"))}
+            if p.get("coord_source") and p.get("lat") is not None:
+                self.places[pid]["note"] = "Coordinates from " + p["coord_source"]
             for par, rel, dates in sorted(p.get("parent_links", ()), key=lambda x: (x[0], x[1], x[2] or "")):
                 parid = par if par.startswith("mb:") else "wd:" + par
                 self.parents.setdefault((pid, parid, rel), (dates, src))   # one row per pair: first in order
@@ -1904,7 +1912,7 @@ def write_review_links(b, out):
                      "to": None, "toName": " / ".join(o["name"] for o in opts), "toNative": None, "toKind": "place",
                      "places": opts, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
         n_disp += 1
-    log(f"Conflicting claims for review: {n_disp} cards")
+    log(f"Conflicting claims for review: {n_disp} cards; claims at things that are not places dropped: {getattr(b, 'not_place_dropped', 0)}")
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:
