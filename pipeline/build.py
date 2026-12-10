@@ -1490,7 +1490,9 @@ class Builder:
                 if n:
                     by_name[self._fold_name(n)].add(aid)
         year = lambda d: int(d[:4]) if d and d[:4].isdigit() else None
+        yearly = lambda d: d[:4] if d and re.fullmatch(r"\d{4}-(01-01|12-31)", d) else d   # a year written as a day
         for cid, c in sorted(cards.items(), key=lambda x: int(x[0])):
+            c = {**c, "born": yearly(c.get("born")), "died": yearly(c.get("died"))}
             names = [c["name"]]
             if c.get("full_name") and "," in c["full_name"]:
                 last, first = [x.strip() for x in c["full_name"].split(",", 1)]

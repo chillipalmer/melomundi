@@ -50,6 +50,8 @@ def edtf_of(d: str | None) -> str | None:
             return yy
         if dd in ("00", "0"):
             return f"{yy}-{int(mm):02d}"
+        if (dd, mm) in (("01", "01"), ("1", "1"), ("31", "12")):
+            return yy                                   # 1 January / 31 December: a year written as a day
         return f"{yy}-{int(mm):02d}-{int(dd):02d}"
     m = re.fullmatch(r"(\d{4})", d.strip())
     return m.group(1) if m else None
@@ -88,9 +90,12 @@ UF = {"AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "M
       "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"}
 
 
+NOT_A_TOWN = re.compile(r"compositor estrangeiro|estrangeir|desconhecid|ignorad", re.I)
+
+
 def split_natural(nat: str | None):
     """'Rio de Janeiro - RJ' -> ('Rio de Janeiro', 'RJ'); 'Lisboa - Portugal' -> ('Lisboa', 'Portugal')."""
-    if not nat:
+    if not nat or NOT_A_TOWN.search(nat):
         return None, None
     parts = [p.strip() for p in re.split(r"\s+-\s+|\s*∙\s*", nat) if p.strip()]
     if not parts:

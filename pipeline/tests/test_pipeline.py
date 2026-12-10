@@ -1352,3 +1352,9 @@ def test_place_osm_coordinates():
     assert (h.places["Q1"]["lat"], h.places["Q1"]["coord_source"]) == (-1.47, "https://www.openstreetmap.org/relation/7")
     assert asked == ["Jurunas, Belém"]           # Itacibá: no city known, not searched blind
     assert h.places["Q2"]["lat"] is None
+
+
+def test_casadochoro_placeholders():
+    import casadochoro as cc
+    assert cc.edtf_of("01.01.1908") == "1908" and cc.edtf_of("31.12.1999") == "1999"
+    assert cc.split_natural("Compositor estrangeiro") == (None, None)
