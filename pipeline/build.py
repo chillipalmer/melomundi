@@ -1502,7 +1502,7 @@ class Builder:
                     have = [f for f in self.facts_by_subject.get(("artist", aid, role), ())
                             if f["status"] != "rejected" and f["place"]]
                     # a known place of unknown level counts as a town
-                    finest = min((min(RANK.get(self.places[f["place"]]["precision"], 5), RANK["locality"]) for f in have),
+                    finest = min((min(RANK.get((self.places.get(f["place"]) or {}).get("precision"), 5), RANK["locality"]) for f in have),
                                  default=9)
                     if places and self.places[places[0]]["precision"] in ("site", "neighbourhood", "locality", "region") \
                             and RANK.get(self.places[places[0]]["precision"], 5) <= finest:
@@ -1529,6 +1529,23 @@ class Builder:
         birth (or death) place names places that agree with one side only. That side stays, the
         others are rejected with the sentence as the reason (Jobim: Tijuca, not Ipanema)."""
         self.settled = 0
+        # a founding date in conflict: the Wikipedia article's (its infobox's 'fundação') wins over
+        # Wikidata's, as for places
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if kind != "organisation" or role != "formed":
+                continue
+            disputed = [f for f in facts if f["status"] == "disputed" and not f["place"]]
+            wp = [f for f in disputed if any(k.startswith("wp:") for (_f, k, _l) in self._fact_src_keys.get(f["id"], ()))]
+            if len(disputed) >= 2 and len({f["date"] for f in wp}) == 1 and len(wp) < len(disputed):
+                for f in disputed:
+                    if f in wp:
+                        f["status"] = "accepted"
+                        f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                        f["notes"].append("Founding date from the Wikipedia article, preferred to Wikidata's")
+                    elif not any(k.startswith("wp:") for (_f, k, _l) in self._fact_src_keys.get(f["id"], ())):
+                        f["status"] = "rejected"
+                        f["notes"].append("The Wikipedia article gives another founding date")
+                self.settled += 1
         for (kind, sid, role), facts in self.facts_by_subject.items():
             if kind != "artist" or role not in ("born", "died"):
                 continue
@@ -1596,6 +1613,8 @@ class Builder:
                         and not self._loosely_within(a["place"], b["place"])
                     if not (date_clash or place_clash):
                         continue
+                    if a.get("curated_accepted") and b.get("curated_accepted") and not date_clash:
+                        continue              # both confirmed by review: one places the other (Nova Sintra, on Brava)
                     self.conflicts += 1
                     what = "date" if date_clash else "place"
                     for x, y in ((a, b), (b, a)):

@@ -1,0 +1,22 @@
+# Jorge Oñate
+artist = "wd:Q6278435"
+
+[[fact]]
+role = "born"
+place = "wd:Q1442342"   # La Paz, Cesar
+date = "1949-03-31"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176596296", quote = "La Paz, Cesar, Colombia" }]
+note = "Conflict settled from the Wikipedia article (review)"
+
+[[fact]]
+role = "born"
+place = "wd:Q234916"   # Cesar Department
+date = "1949-03-31"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176596296", quote = "La Paz, Cesar, Colombia" }]
+note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q2432181"   # La Paz, Santander
+reason = "The Wikipedia article says otherwise (conflict review)"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176596296", quote = "La Paz, Cesar, Colombia" }]

@@ -1,0 +1,15 @@
+# José Berón
+artist = "wd:Q55458630"
+
+[[fact]]
+role = "born"
+place = "wd:Q1486"   # Buenos Aires
+date = "1918-11-22"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=162020133", quote = "Nació en la ciudad de Buenos Aires donde se hallaban en forma transitoria su madre Antonia Iglesias y su padre, el cantor, compositor y guitarrista criollo Adolfo Manuel Berón trabajando en un espectáculo de música, canto y danzas folklóricas junto a Buenaventura Luna en el Teatro Apolo." }]
+note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q246956"   # Zárate
+reason = "The Wikipedia article says otherwise (conflict review)"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=162020133", quote = "Nació en la ciudad de Buenos Aires donde se hallaban en forma transitoria su madre Antonia Iglesias y su padre, el cantor, compositor y guitarrista criollo Adolfo Manuel Berón trabajando en un espectáculo de música, canto y danzas folklóricas junto a Buenaventura Luna en el Teatro Apolo." }]

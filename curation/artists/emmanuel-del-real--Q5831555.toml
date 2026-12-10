@@ -1,0 +1,15 @@
+# Emmanuel del Real
+artist = "wd:Q5831555"
+
+[[fact]]
+role = "born"
+place = "wd:Q219574"   # Naucalpan
+date = "1969-03-22"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1377456165", quote = "He was born on March 22, 1969, in Echegaray, Naucalpan, Mexico." }]
+note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q1489"   # Mexico City
+reason = "The Wikipedia article says otherwise (conflict review)"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1377456165", quote = "He was born on March 22, 1969, in Echegaray, Naucalpan, Mexico." }]
