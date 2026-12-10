@@ -1,17 +1,17 @@
 # Harvest snapshot
 
-Downloaded 2026-12-09T12:24Z by run 48297298159 from code d7f6b77.
+Downloaded 2026-12-10T00:24Z by run 48436099179 from code cab4484.
 
 | file | bytes |
 |---|---:|
 | harvest_choro.json.gz | 85470 |
-| harvest_curation.json.gz | 292815 |
+| harvest_curation.json.gz | 306612 |
 | harvest_delta_blues.json.gz | 66155 |
 | harvest_enka.json.gz | 344891 |
 | harvest_fado.json.gz | 134676 |
 | harvest_flamenco.json.gz | 431748 |
 | harvest_highlife.json.gz | 65816 |
-| harvest_melomundi_genres.json.gz | 1573012 |
+| harvest_melomundi_genres.json.gz | 1363527 |
 | harvest_morna.json.gz | 25138 |
 | harvest_organisations.json.gz | 344771 |
 | harvest_qawwali.json.gz | 73040 |
