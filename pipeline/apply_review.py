@@ -83,6 +83,48 @@ def osm_place_file(item):
         fh.write("\n".join(lines) + "\n")
 
 
+GENRES = os.path.join(HERE, "..", "curation", "genres.toml")
+
+
+def genre_blocks(item):
+    """An accepted genre card: each place shown becomes a curated [[<genre>.fact]], role originated,
+    with the card's own sources (the Wikipedia revision and quote, or the Wikidata item)."""
+    key = item["from"][3:]
+    out = []
+    for p in item.get("places") or []:
+        if p.get("curated"):
+            continue
+        srcs = []
+        for s_ in p.get("sources") or []:
+            if s_.get("url"):
+                srcs.append(f"{{ url = {q(s_['url'])}" + (f", quote = {q(s_['quote'][:400])}" if s_.get("quote") else "") + " }")
+        if not srcs:
+            continue
+        lines = [f"[[{key}.fact]]", 'role = "originated"', f"place = {q(p['place'])}   # {p['name']}"]
+        if p.get("date"):
+            lines.append(f"date = {q(p['date'])}")
+        lines += [f"sources = [{', '.join(srcs)}]", 'note = "Confirmed in genre review"']
+        out.append((f"[[{key}.fact]]\nrole = \"originated\"\nplace = {q(p['place'])}", "\n".join(lines) + "\n"))
+    return out
+
+
+def apply_genres(rows, counts):
+    text = open(GENRES, encoding="utf-8").read()
+    if "# ---- Confirmed in genre review" not in text:
+        text = text.rstrip("\n") + "\n\n# ---- Confirmed in genre review: where each genre originated\n"
+    for x, dec in rows:
+        if dec != "accept":
+            continue                  # a wrong card is fixed from its note, by hand
+        for marker, blk in genre_blocks(x):
+            if marker in text:
+                counts["already"] += 1
+                continue
+            text = text.rstrip("\n") + "\n\n" + blk
+            counts["accept"] += 1
+    with open(GENRES, "w", encoding="utf-8") as fh:
+        fh.write(text)
+
+
 def main(decisions_path, items_path):
     items = {x["id"]: x for x in json.load(open(items_path, encoding="utf-8"))}
     decisions = json.load(open(decisions_path, encoding="utf-8"))
@@ -93,6 +135,9 @@ def main(decisions_path, items_path):
             counts["unknown"] += 1
             continue
         by_artist.setdefault(x["from"], []).append((x, d["decision"]))
+    genre_rows = [r for k in [k for k in by_artist if k.startswith("mm:")] for r in by_artist.pop(k)]
+    if genre_rows:
+        apply_genres(genre_rows, counts)
     for aid, rows in by_artist.items():
         path = file_for(aid, rows[0][0]["fromName"])
         text = open(path, encoding="utf-8").read() if os.path.exists(path) else \
