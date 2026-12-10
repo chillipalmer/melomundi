@@ -856,6 +856,7 @@ class Builder:
         self._organisation_claims(h, cur)
         self._wikipedia(h)
         self._article_candidates(h, "places")
+        self._infobox_places(h)
         self._dispute()
         self._settle_from_articles()
         self._songs(h)
@@ -1417,7 +1418,8 @@ class Builder:
         if (a in big or b in big) and d <= 25 and "country" not in (pa["precision"], pb["precision"]):
             return True                       # Compton and Los Angeles, Niterói and Rio, Neuilly and Paris
         if ra == rb:
-            return pa["precision"] == "neighbourhood" and d <= 1.5   # otherwise a real disagreement
+            # the same town as two items (Constantinople and Istanbul), or overlapping neighbourhoods
+            return d <= 3 or (pa["precision"] == "neighbourhood" and d <= 1.5)
         coarse = pb if ra < rb else pa
         km = self.LOOSE_KM.get(coarse["precision"])
         return bool(km) and d <= km
@@ -1437,6 +1439,11 @@ class Builder:
         names = [a.get("name")] + [n[0] for n in a.get("names", ())]
         out = {}
         for lang, art in sorted((h.articles.get(q) or {}).items()):
+            box = (art.get("infobox_places") or {}).get(role)
+            places = self._infobox_finest(lang, box["titles"]) if box else []
+            if places:
+                out[lang] = (places, "Infobox: " + box["text"])      # Wikipedia's 'Quick facts' come first
+                continue
             for s_ in sorted(art.get("sentences") or [], key=lambda x: x.get("n", 10 ** 6)):
                 if s_.get("n", 10 ** 6) > self.LEAD_SENTENCES:
                     break
@@ -1462,6 +1469,50 @@ class Builder:
                     break
         return out
 
+    def _infobox_finest(self, lang, titles):
+        """The places an infobox field links, finest first, without those that only locate it
+        ("Sunnyside, Queens, New York City" -> Sunnyside)."""
+        found = []
+        for t in titles:
+            pid = self.place_ref(self.h.wiki_titles.get(f"{lang}:{t}"))
+            pl = self.places.get(pid) or {}
+            if pid and pid not in found and not pl.get("not_place") and self._coords(pid) \
+                    and pl.get("precision") not in ("unknown",):
+                found.append(pid)
+        finest = [p for p in found if not any(p in self._ancestors(o) for o in found if o != p)]
+        if not finest:
+            return []
+        best = min(RANK.get(self.places[p]["precision"], 5) for p in finest)
+        first = next(p for p in finest if RANK.get(self.places[p]["precision"], 5) == best)
+        return [first] + [p for p in found if p in self._ancestors(first)]
+
+    def _infobox_places(self, h):
+        """Birth and death places from the artist's Wikipedia infoboxes ('Quick facts'), as claims with
+        the article revision as source. Wikipedia is usually more detailed than Wikidata (Bix
+        Beiderbecke died in Sunnyside, Queens; Wikidata says New York City and Long Island)."""
+        self.infobox_claims = 0
+        for q, langs in sorted(h.articles.items()):
+            aid = "wd:" + q
+            a = self.artists.get(aid)
+            if not a or a["kind"] == "group":
+                continue
+            for lang, art in sorted(langs.items()):
+                for role, v in (art.get("infobox_places") or {}).items():
+                    places = self._infobox_finest(lang, v["titles"])
+                    have = [f for f in self.facts_by_subject.get(("artist", aid, role), ())
+                            if f["status"] != "rejected" and f["place"]]
+                    # a known place of unknown level counts as a town
+                    finest = min((min(RANK.get(self.places[f["place"]]["precision"], 5), RANK["locality"]) for f in have),
+                                 default=9)
+                    if places and self.places[places[0]]["precision"] in ("site", "neighbourhood", "locality", "region") \
+                            and RANK.get(self.places[places[0]]["precision"], 5) <= finest:
+                        # a coarser place than one already known adds nothing ("Lima" when Wikidata says
+                        # the Chorrillos district): only an equal or finer one is a claim of its own
+                        src = self.wiki_source({"lang": lang, "revid": art["revid"], "title": art["title"]})
+                        self.add_fact("artist", aid, role, places[0], None, "harvest", src, f"{lang} infobox",
+                                      quote=v["text"])
+                        self.infobox_claims += 1
+
     def _coarser_around(self, coarse, fine, km=25):
         """A coarser place close around a finer one (Havana, province or city, around Marianao)."""
         pc, pf = self.places.get(coarse) or {}, self.places.get(fine) or {}
@@ -1471,6 +1522,9 @@ class Builder:
         return bool(a and b_) and self._km(a, b_) <= km
 
     def _settle_from_articles(self):
+        self._fact_src_keys = defaultdict(list)
+        for (fid, sid, loc) in self.fact_sources:
+            self._fact_src_keys[fid].append((fid, sid, loc))
         """A conflict the artist's own Wikipedia article settles: every article's first statement of the
         birth (or death) place names places that agree with one side only. That side stays, the
         others are rejected with the sentence as the reason (Jobim: Tijuca, not Ipanema)."""
@@ -1486,13 +1540,29 @@ class Builder:
                 continue
             # judged against the place the sentence names first: "born in Berclair, in Leflore County" does
             # not support Itta Bena, although Itta Bena is in Leflore County too
-            fits = lambda f, places: (f["place"] == places[0] or f["place"] in self._ancestors(places[0])
-                                      or places[0] in self._ancestors(f["place"]))
+            def fits(f, places):
+                p0, fp = places[0], f["place"]
+                return (fp == p0 or fp in self._ancestors(p0) or p0 in self._ancestors(fp)
+                        or self._loosely_within(fp, p0) or self._coarser_around(fp, p0) or self._coarser_around(p0, fp))
+            # only a town or finer settles anything: "Kingdom of Bulgaria" or "Gujarat" does not say which town
+            said = {l: v for l, v in said.items()
+                    if (self.places.get(v[0][0]) or {}).get("precision") in ("site", "neighbourhood", "locality")}
+            if not said:
+                continue
             verdicts = {lang: frozenset(f["id"] for f in disputed if fits(f, places)) for lang, (places, _) in said.items()}
-            sides = set(verdicts.values())
-            if len(sides) != 1 or not next(iter(sides)):
-                continue                      # the articles disagree, or name a place matching no claim
-            keep = next(iter(sides))
+            if any(not v for v in verdicts.values()):
+                continue                      # an article names a place that matches no claim: ask
+            # each article is a vote; Wikidata's own claim is one more. A side needs more votes than any
+            # other (Sílvio Caldas: Atibaia in Wikidata and pt.wikipedia, São Paulo in en.wikipedia)
+            votes = Counter(verdicts.values())
+            for side in list(votes):
+                if any(f["id"] in side and any(k.startswith("wd:") for (fid, k, _l) in self._fact_src_keys.get(f["id"], ()))
+                       for f in disputed):
+                    votes[side] += 1
+            ranked = votes.most_common()
+            if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
+                continue                      # a tie: ask
+            keep = ranked[0][0]
             if len(keep) == len(disputed):
                 continue
             lang, (places, text) = next((l, v) for l, v in said.items() if verdicts[l] == keep)
@@ -2007,7 +2077,8 @@ def write_review_links(b, out):
                      "to": None, "toName": " / ".join(o["name"] for o in opts), "toNative": None, "toKind": "place",
                      "places": opts, "also": also, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
         n_disp += 1
-    log(f"Conflicts settled by the artist's own Wikipedia article: {getattr(b, 'settled', 0)}")
+    log(f"Birth/death places from Wikipedia infoboxes: {getattr(b, 'infobox_claims', 0)}; conflicts settled by "
+        f"the artist's own Wikipedia article: {getattr(b, 'settled', 0)}")
     log(f"Conflicting claims for review: {n_disp} cards; claims at things that are not places dropped: {getattr(b, 'not_place_dropped', 0)}")
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
@@ -2313,6 +2384,7 @@ def read_documents(h, harvest_dir):
                 art["sentences"] = []
                 continue
             art["sentences"] = extract.extract(d["text"], lang)
+            art["infobox_places"] = extract.infobox_places(d["text"])
             n += 1
     log(f"Article text: {n} documents read" + (f", {missing} missing from the document store" if missing else ""))
     if missing:

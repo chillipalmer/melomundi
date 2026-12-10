@@ -1291,3 +1291,14 @@ def test_near_the_city_of():
                         "[[Leflore County, Mississippi|Leflore County]] near the city of [[Itta Bena, Mississippi|Itta Bena]].", "en")
     assert [(l["title"], bool(l.get("near"))) for l in a["links"]] == [
         ("Berclair, Mississippi", False), ("Leflore County, Mississippi", False), ("Itta Bena, Mississippi", True)]
+
+
+def test_infobox_places():
+    import extract
+    t = ("{{Infobox musical artist\n| name = Bix\n| birth_place = [[Davenport, Iowa]], U.S.\n"
+         "| death_place = [[Sunnyside, Queens|Sunnyside]], [[Queens]], [[New York City]]\n}}\nBix was a cornetist.")
+    got = extract.infobox_places(t)
+    assert got["born"]["titles"] == ["Davenport, Iowa"]
+    assert got["died"]["titles"] == ["Sunnyside, Queens", "Queens", "New York City"]
+    pt = extract.infobox_places("{{Info/Música/artista\n| nascimento_local = [[Tijuca]], [[Rio de Janeiro]]\n}}")
+    assert pt["born"]["titles"] == ["Tijuca", "Rio de Janeiro"]

@@ -614,3 +614,31 @@ def genre_origins(text: str, lang: str, limit=60000) -> list[dict]:
                 lk["date"] = date
             out.append({"text": plain[:1000], "links": lks, "date": date, "where": "text"})
     return out
+
+
+# ------------------------------------------------------------------ infobox birth and death places
+INFOBOX_PLACE = {
+    "born": re.compile(r"^(birth_?place|place_of_birth|nascimento_(local|cidade)|local_(de_)?nascimento|localidaden|"
+                       r"lugar[ _]de[ _]nacimiento|lieu[ _]de[ _]naissance|出生地|出生)$", re.I),
+    "died": re.compile(r"^(death_?place|place_of_death|morte_local|local_(de_)?morte|falecimento_local|"
+                       r"lugar[ _]de[ _](fallecimiento|muerte|defunci[oó]n)|lieu[ _]de[ _]d[ée]c[èe]s|死没地|死没)$", re.I),
+}
+PERSON_BOX = ("Infobox", "Info/", "Info ", "Ficha", "Biografia", "Biografía")
+
+
+def infobox_places(text: str) -> dict:
+    """The places an article's infobox (Wikipedia's 'Quick facts') gives for birth and death, in
+    order, with the field as written: {"born": {"titles": [...], "text": "..."}, ...}."""
+    box = wikitext.infobox(text[:60000], PERSON_BOX)
+    out = {}
+    if not box:
+        return out
+    for k, v in box[1].items():
+        for role, rx in INFOBOX_PLACE.items():
+            if role in out or not rx.match(k.strip().replace("-", "_")):
+                continue
+            plain = wikitext.plain(v)
+            titles = [lk["title"] for lk in spans(v, plain)]
+            if titles:
+                out[role] = {"titles": titles, "text": plain[:300]}
+    return out
