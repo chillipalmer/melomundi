@@ -139,9 +139,19 @@ def dispute_items(x, d):
         out.append(({"type": x["role"], "to": p["place"], "toName": p["name"], "date": p.get("date"),
                      "url": src.get("url") or f"https://www.wikidata.org/wiki/{x['from'][3:]}", "quote": src.get("quote") or ""},
                     "accept" if p["place"] == d["choice"] else "reject"))
-    # a claim that never conflicted (a city containing the chosen bairro) is left alone
+    # a claim that never conflicted (a city containing the chosen bairro) is left alone, and so is a
+    # coarser place right around the chosen one (Istanbul, when Arnavutköy is chosen)
+    import math
+    rank = {"site": 0, "neighbourhood": 1, "locality": 2, "region": 3, "country": 4}
+    chosen = next((p for p in x.get("places") or [] if p.get("place") == d["choice"]), {})
+    def around(p):
+        if None in (p.get("lat"), chosen.get("lat")) or rank.get(p.get("precision"), 5) <= rank.get(chosen.get("precision"), 5):
+            return False
+        la1, lo1, la2, lo2 = map(math.radians, (p["lat"], p["lon"], chosen["lat"], chosen["lon"]))
+        km = 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+        return km <= 25 and p.get("precision") != "country"
     out = [(xi, dec) for (xi, dec), p in zip(out, [p for p in x.get("places") or [] if p.get("place")])
-           if dec == "accept" or p.get("disputed", True)]
+           if dec == "accept" or (p.get("disputed", True) and not around(p))]
     return out
 
 
@@ -151,8 +161,12 @@ def main(decisions_path, items_path):
     by_artist, counts = {}, {"accept": 0, "reject": 0, "already": 0, "unknown": 0}
     for d in decisions:
         x = items.get(d["id"])
-        if not x or d.get("decision") not in ("accept", "reject"):
+        if not x or d.get("decision") not in ("accept", "reject", "open"):
             counts["unknown"] += 1
+            continue
+        if x["type"] == "dispute" and d.get("decision") == "open":
+            by_artist.setdefault(x["from"], []).append(({"type": "open", "role": x["role"], "fromName": x["fromName"],
+                                                         "note": d.get("note") or ""}, "open"))
             continue
         if x["type"] == "dispute":
             for xi, dec in dispute_items(x, d):
@@ -167,6 +181,13 @@ def main(decisions_path, items_path):
         text = open(path, encoding="utf-8").read() if os.path.exists(path) else \
             f"# {rows[0][0]['fromName']}\nartist = {q(aid)}\n"
         for x, dec in rows:
+            if dec == "open":
+                blk = (f'[[open]]\nrole = {q(x["role"])}\n'
+                       f'note = {q(x["note"] or "Sources genuinely disagree (conflict review)")}\n')
+                if blk.split("note")[0] not in text:
+                    text = text.rstrip("\n") + "\n\n" + blk
+                    counts["accept"] += 1
+                continue
             if x["type"] in PLACE_ROLES:
                 marker = f"role = {q(x['type'])}\nplace = {q(x['to'])}"
             else:

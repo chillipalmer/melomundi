@@ -2054,6 +2054,8 @@ def write_review_links(b, out):
         live = [f for f in facts if f["status"] != "rejected"]
         if kind == "genre" or not any(f["status"] == "disputed" for f in live):
             continue
+        if any(o.get("role") == role for o in (b.cur.artists.get(sid) or {}).get("open", [])):
+            continue                  # an open question: the sources genuinely disagree
         subj = b.artists.get(sid) or b.orgs.get(sid) or {}
         opts = []
         # only the claims in conflict are choices; one that agrees with every side (Rio de Janeiro, when
