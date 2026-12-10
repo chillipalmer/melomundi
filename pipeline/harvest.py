@@ -81,6 +81,39 @@ class Net:
         self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0, "cc": 1.5}
         self.lock = threading.Lock()
 
+    # acervo.casadochoro.com.br serves its certificate without the intermediate one. Browsers fetch
+    # the missing intermediate from the address the certificate itself names (Authority
+    # Information Access); this does the same, for this site only. Verification stays fully on:
+    # the intermediate is only usable if it chains to a root this machine already trusts.
+    CHAIN_COMPLETION_HOSTS = {"acervo.casadochoro.com.br"}
+    _ssl_ctx = {}
+
+    @classmethod
+    def completed_chain(cls, hostname):
+        import ssl
+        import tempfile
+        if hostname not in cls.CHAIN_COMPLETION_HOSTS:
+            return None
+        if hostname in cls._ssl_ctx:
+            return cls._ssl_ctx[hostname]
+        ctx = ssl.create_default_context()
+        try:
+            leaf = ssl.get_server_certificate((hostname, 443))
+            with tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False) as fh:
+                fh.write(leaf)
+            info = ssl._ssl._test_decode_cert(fh.name)
+            os.unlink(fh.name)
+            for issuer_url in info.get("caIssuers", ()):
+                if issuer_url.startswith("http"):
+                    with urllib.request.urlopen(issuer_url, timeout=30) as r:
+                        der = r.read()
+                    pem = der.decode() if der.startswith(b"-----") else ssl.DER_cert_to_PEM_cert(der)
+                    ctx.load_verify_locations(cadata=pem)
+        except Exception as e:
+            log(f"  could not complete the certificate chain of {hostname}: {e!r}")
+        cls._ssl_ctx[hostname] = ctx
+        return ctx
+
     def page(self, host, url) -> str | None:
         """An HTML page (rate-limited like the JSON calls); None if it does not exist."""
         return self._get_json(host, url, parse=lambda r: r.read().decode("utf-8", "replace"))
@@ -97,7 +130,8 @@ class Net:
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
             try:
                 t0 = time.time()
-                with urllib.request.urlopen(req, timeout=90) as r:
+                ctx = self.completed_chain(urllib.parse.urlparse(url).hostname) if host == "cc" else None
+                with urllib.request.urlopen(req, timeout=90, context=ctx) as r:
                     out = parse(r)
                 if time.time() - t0 > 20:
                     log(f"  slow {host} request: {time.time() - t0:.0f}s")
