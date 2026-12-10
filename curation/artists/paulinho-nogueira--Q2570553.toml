@@ -1,0 +1,16 @@
+# Paulinho Nogueira
+artist = "wd:Q2570553"
+
+[[fact]]
+role = "born"
+place = "wd:Q171617"   # Campinas
+date = "1929-10-08"
+sources = [{ url = "https://www.wikidata.org/wiki/Q2570553", quote = "" }]
+note = "Confirmed in link review"
+
+[[reject]]
+role = "born"
+place = "wd:Q171617"   # Campinas
+date = "1929-10-10"
+reason = "Rejected in link review"
+sources = [{ url = "https://www.wikidata.org/wiki/Q2570553", quote = "" }]

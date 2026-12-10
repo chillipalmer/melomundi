@@ -37,8 +37,12 @@ def place_block(item, decision):
         lines.append(f"sources = [{src}]")
         lines.append('note = "Confirmed in link review"')
     else:
-        lines = ["[[reject]]", f"role = {q(item['type'])}", f"place = {q(item['to'])}   # {item['toName']}",
-                 'reason = "Rejected in link review"', f"sources = [{src}]"]
+        lines = ["[[reject]]", f"role = {q(item['type'])}"]
+        if item.get("to"):
+            lines.append(f"place = {q(item['to'])}   # {item['toName']}")
+        if item.get("reject_date"):
+            lines.append(f"date = {q(item['reject_date'])}")    # only this date is wrong
+        lines += ['reason = "Rejected in link review"', f"sources = [{src}]"]
     return "\n".join(lines) + "\n"
 
 
@@ -132,13 +136,21 @@ def dispute_items(x, d):
     if d.get("decision") != "accept" or not d.get("choice"):
         return []
     out = []
-    for p in x.get("places") or []:
-        if not p.get("place"):
-            continue
+    opts = x.get("places") or []
+    chosen_i = next((i for i, p in enumerate(opts) if p.get("place") == d["choice"]), None)
+    chosen = opts[chosen_i] if chosen_i is not None else {}
+    for i, p in enumerate(opts):
         src = next((s_ for s_ in p.get("sources") or [] if s_.get("url")), {})
-        out.append(({"type": x["role"], "to": p["place"], "toName": p["name"], "date": p.get("date"),
-                     "url": src.get("url") or f"https://www.wikidata.org/wiki/{x['from'][3:]}", "quote": src.get("quote") or ""},
-                    "accept" if p["place"] == d["choice"] else "reject"))
+        item = {"type": x["role"], "to": p.get("place"), "toName": p["name"], "date": p.get("date"),
+                "url": src.get("url") or f"https://www.wikidata.org/wiki/{x['from'][3:]}", "quote": src.get("quote") or ""}
+        if i == chosen_i:
+            out.append((item, "accept"))
+        elif not p.get("place") or p.get("place") == chosen.get("place"):
+            # the same place (or none) with another date: only that date is wrong
+            if p.get("date") and p.get("date") != chosen.get("date"):
+                out.append(({**item, "to": p.get("place"), "reject_date": p["date"]}, "reject"))
+        else:
+            out.append((item, "reject"))
     # a claim that never conflicted (a city containing the chosen bairro) is left alone, and so is a
     # coarser place right around the chosen one (Istanbul, when Arnavutköy is chosen)
     import math
@@ -150,8 +162,9 @@ def dispute_items(x, d):
         la1, lo1, la2, lo2 = map(math.radians, (p["lat"], p["lon"], chosen["lat"], chosen["lon"]))
         km = 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
         return km <= 25 and p.get("precision") != "country"
-    out = [(xi, dec) for (xi, dec), p in zip(out, [p for p in x.get("places") or [] if p.get("place")])
-           if dec == "accept" or (p.get("disputed", True) and not around(p))]
+    out = [(xi, dec) for (xi, dec) in out
+           if dec == "accept" or xi.get("reject_date") or
+           not around(next(p for p in opts if p.get("place") == xi["to"] and p.get("date") == xi["date"]))]
     return out
 
 
