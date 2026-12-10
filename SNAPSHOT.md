@@ -1,11 +1,12 @@
 # Harvest snapshot
 
-Downloaded 2026-12-10T02:07Z by run 48441472438 from code d65e5bf.
+Downloaded 2026-12-10T03:28Z by run 48462754414 from code 5053dc2.
 
 | file | bytes |
 |---|---:|
+| harvest_casadochoro.json.gz | 471 |
 | harvest_choro.json.gz | 86255 |
-| harvest_curation.json.gz | 307559 |
+| harvest_curation.json.gz | 355894 |
 | harvest_delta_blues.json.gz | 66304 |
 | harvest_enka.json.gz | 345101 |
 | harvest_fado.json.gz | 136208 |
@@ -26,4 +27,4 @@ Downloaded 2026-12-10T02:07Z by run 48441472438 from code d65e5bf.
 | harvest_son_cubano.json.gz | 66859 |
 | harvest_tango.json.gz | 555284 |
 
-Full documents in docs/: 42644 (249M).
+Full documents in docs/: 42647 (250M).
