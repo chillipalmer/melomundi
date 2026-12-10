@@ -1,0 +1,15 @@
+# Antônio Carlos Jobim
+artist = "wd:Q200131"
+
+[[fact]]
+role = "born"
+place = "wd:Q2107829"   # Tijuca
+date = "1927-01-25"
+sources = [{ url = "https://www.wikidata.org/wiki/Q200131", quote = "" }]
+note = "Confirmed in link review"
+
+[[reject]]
+role = "born"
+place = "wd:Q468540"   # Ipanema District
+reason = "Rejected in link review"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388202205", quote = "When Antônio was still an infant, his parents separated and his mother moved with her children (Antônio Carlos and his sister Helena Isaura, born 23 February 1931) to Ipanema, the beachside neighborhood the composer would later celebrate in his songs." }]

@@ -857,6 +857,7 @@ class Builder:
         self._wikipedia(h)
         self._article_candidates(h, "places")
         self._dispute()
+        self._settle_from_articles()
         self._songs(h)
         self._events(h)
         self._setlistfm(getattr(h, "setlistfm", None))
@@ -1421,6 +1422,79 @@ class Builder:
         km = self.LOOSE_KM.get(coarse["precision"])
         return bool(km) and d <= km
 
+    HEDGE = re.compile(r"\b(uncertain|unclear|disputed|some sources|other sources|other evidence|believed|"
+                       r"possibly|probably|incert[oa]|controvers|dúvidas?|dudas?|algunas fuentes|otras fuentes|"
+                       r"según otr|segundo outr|alguns|incierto)\b|不明|諸説", re.I)
+    LEAD_SENTENCES = 25          # "X was born in Y" is in the lead or the first lines of Early life
+
+    def _article_statement(self, aid, role):
+        """Where each Wikipedia article on the artist first says the artist was born (or died): the
+        places linked from the first sentence that makes that statement about the artist, per language."""
+        h = self.h
+        q = aid[3:]
+        a = self.artists.get(aid) or {}
+        names = [a.get("name")] + [n[0] for n in a.get("names", ())]
+        out = {}
+        for lang, art in sorted((h.articles.get(q) or {}).items()):
+            for s_ in sorted(art.get("sentences") or [], key=lambda x: x.get("n", 10 ** 6)):
+                if s_.get("n", 10 ** 6) > self.LEAD_SENTENCES:
+                    break
+                found = []
+                for lk in s_["links"]:
+                    if lk["kind"] != role or lk.get("near"):
+                        continue
+                    if "ppos" in lk and not extract.about_subject(s_["text"], lk["ppos"], lang, names, role):
+                        continue
+                    pid = self.place_ref(h.wiki_titles.get(f"{lang}:{lk['title']}"))
+                    if pid:
+                        found.append(pid)
+                if found and self.HEDGE.search(s_["text"]):
+                    break                     # "his birthplace is unclear: some sources say Kraków, others Lviv"
+                if found:
+                    # the most precise kind of place named comes first ("Portuguese Angola's town of São
+                    # Salvador do Congo" -> the town); then the first place named, at its finest ("Kumamoto, Hondo (now Amakusa)" -> Hondo): later
+                    # places are where the artist grew up, or only locate it ("Tijuca, in Rio de Janeiro")
+                    finest = [p for p in found if not any(p in self._ancestors(o) for o in found if o != p)]
+                    best = min(RANK.get(self.places[p]["precision"], 5) for p in finest)
+                    first = next(p for p in finest if RANK.get(self.places[p]["precision"], 5) == best)
+                    out[lang] = ([first] + [p for p in found if p in self._ancestors(first)], s_["text"])
+                    break
+        return out
+
+    def _settle_from_articles(self):
+        """A conflict the artist's own Wikipedia article settles: every article's first statement of the
+        birth (or death) place names places that agree with one side only. That side stays, the
+        others are rejected with the sentence as the reason (Jobim: Tijuca, not Ipanema)."""
+        self.settled = 0
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if kind != "artist" or role not in ("born", "died"):
+                continue
+            disputed = [f for f in facts if f["status"] == "disputed" and f["place"]]
+            if len(disputed) < 2:
+                continue
+            said = self._article_statement(sid, role)
+            if not said:
+                continue
+            fits = lambda f, places: any(f["place"] == p or f["place"] in self._ancestors(p) or p in self._ancestors(f["place"])
+                                         for p in places)
+            verdicts = {lang: frozenset(f["id"] for f in disputed if fits(f, places)) for lang, (places, _) in said.items()}
+            sides = {v for v in verdicts.values() if v}
+            if len(sides) != 1:
+                continue                      # the articles say nothing usable, or disagree
+            keep = next(iter(sides))
+            if len(keep) == len(disputed):
+                continue
+            lang, (places, text) = next((l, v) for l, v in said.items() if verdicts[l] == keep)
+            for f in disputed:
+                if f["id"] in keep:
+                    f["status"] = "accepted"
+                    f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                    f["notes"].append(f"Settled by the {lang} Wikipedia article: {text[:200]}")
+                else:
+                    f["status"] = "rejected"
+                    f["notes"].append(f"The {lang} Wikipedia article says otherwise: {text[:200]}")
+            self.settled += 1
+
     def _dispute(self):
         """Mark conflicting claims about single-valued roles as disputed."""
         self._index_parents()
@@ -1897,7 +1971,11 @@ def write_review_links(b, out):
             continue
         subj = b.artists.get(sid) or b.orgs.get(sid) or {}
         opts = []
-        for f in live:
+        # only the claims in conflict are choices; one that agrees with every side (Rio de Janeiro, when
+        # Tijuca and Ipanema disagree) is shown as context
+        also = [(b.places.get(f["place"]) or {}).get("name") or f["place"] for f in live
+                if f["status"] != "disputed" and f["place"]]
+        for f in [f for f in live if f["status"] == "disputed"]:
             pl = b.places.get(f["place"]) or {}
             par = [b.places.get(k[1], {}).get("name") for k in b._parent_index.get(f["place"], ())][:1] if f["place"] else []
             opts.append({"fact": f["id"], "place": f["place"], "name": pl.get("name") or f["place"] or "(no place)",
@@ -1910,8 +1988,9 @@ def write_review_links(b, out):
         rows.append({"id": hashlib.sha1(key_.encode()).hexdigest()[:16], "key": key_, "from": sid,
                      "fromName": subj.get("name") or sid, "fromNative": None, "type": "dispute", "role": role,
                      "to": None, "toName": " / ".join(o["name"] for o in opts), "toNative": None, "toKind": "place",
-                     "places": opts, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
+                     "places": opts, "also": also, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
         n_disp += 1
+    log(f"Conflicts settled by the artist's own Wikipedia article: {getattr(b, 'settled', 0)}")
     log(f"Conflicting claims for review: {n_disp} cards; claims at things that are not places dropped: {getattr(b, 'not_place_dropped', 0)}")
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")

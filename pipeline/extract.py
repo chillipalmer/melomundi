@@ -244,9 +244,10 @@ def extract(text: str, lang: str, limit=40000) -> list[dict]:
     """Sentences of an article that make a born/lived/teacher/played-with statement
     and link to something."""
     out = []
-    for s in sentences(clean(text[:limit])):
+    for n, s in enumerate(sentences(clean(text[:limit]))):
         a = analyse(s, lang)
         if a:
+            a["n"] = n                    # the sentence's place in the article: the lead comes first
             out.append(a)
     return out
 

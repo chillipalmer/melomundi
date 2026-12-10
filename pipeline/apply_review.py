@@ -139,6 +139,9 @@ def dispute_items(x, d):
         out.append(({"type": x["role"], "to": p["place"], "toName": p["name"], "date": p.get("date"),
                      "url": src.get("url") or f"https://www.wikidata.org/wiki/{x['from'][3:]}", "quote": src.get("quote") or ""},
                     "accept" if p["place"] == d["choice"] else "reject"))
+    # a claim that never conflicted (a city containing the chosen bairro) is left alone
+    out = [(xi, dec) for (xi, dec), p in zip(out, [p for p in x.get("places") or [] if p.get("place")])
+           if dec == "accept" or p.get("disputed", True)]
     return out
 
 
