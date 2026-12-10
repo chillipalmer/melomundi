@@ -24,6 +24,7 @@ def q(s):
 
 
 PLACE_ROLES = {"born", "lived", "formed", "died", "active", "studied"}
+# decisions carry the chosen place of a conflict card as "choice"
 
 
 def place_block(item, decision):
@@ -37,7 +38,7 @@ def place_block(item, decision):
         lines.append('note = "Confirmed in link review"')
     else:
         lines = ["[[reject]]", f"role = {q(item['type'])}", f"place = {q(item['to'])}   # {item['toName']}",
-                 'reason = "Rejected in link review: the article sentence does not support it"', f"sources = [{src}]"]
+                 'reason = "Rejected in link review"', f"sources = [{src}]"]
     return "\n".join(lines) + "\n"
 
 
@@ -125,6 +126,22 @@ def apply_genres(rows, counts):
         fh.write(text)
 
 
+def dispute_items(x, d):
+    """A conflict card: the chosen claim becomes a curated fact, the others rejections. "None of these"
+    is fixed from its note by hand."""
+    if d.get("decision") != "accept" or not d.get("choice"):
+        return []
+    out = []
+    for p in x.get("places") or []:
+        if not p.get("place"):
+            continue
+        src = next((s_ for s_ in p.get("sources") or [] if s_.get("url")), {})
+        out.append(({"type": x["role"], "to": p["place"], "toName": p["name"], "date": p.get("date"),
+                     "url": src.get("url") or f"https://www.wikidata.org/wiki/{x['from'][3:]}", "quote": src.get("quote") or ""},
+                    "accept" if p["place"] == d["choice"] else "reject"))
+    return out
+
+
 def main(decisions_path, items_path):
     items = {x["id"]: x for x in json.load(open(items_path, encoding="utf-8"))}
     decisions = json.load(open(decisions_path, encoding="utf-8"))
@@ -133,6 +150,10 @@ def main(decisions_path, items_path):
         x = items.get(d["id"])
         if not x or d.get("decision") not in ("accept", "reject"):
             counts["unknown"] += 1
+            continue
+        if x["type"] == "dispute":
+            for xi, dec in dispute_items(x, d):
+                by_artist.setdefault(x["from"], []).append(({**xi, "fromName": x["fromName"]}, dec))
             continue
         by_artist.setdefault(x["from"], []).append((x, d["decision"]))
     genre_rows = [r for k in [k for k in by_artist if k.startswith("mm:")] for r in by_artist.pop(k)]
