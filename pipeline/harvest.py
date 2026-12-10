@@ -1153,8 +1153,12 @@ class Harvest(seedmatch.SeedMatching):
                 for row in cc.parse_index(pg):
                     index[row["id"]] = row
         log(f"  Casa do Choro: {len(index)} cards listed")
-        new = 0
+        new, started = 0, time.time()
+        budget = float(os.environ.get("CC_MINUTES", "110")) * 60     # the job may run 150 minutes in all
         for cid in sorted(index):
+            if time.time() - started > budget:
+                log(f"  Casa do Choro: time budget reached; the remaining cards are fetched next time")
+                break
             if str(cid) in prev:
                 self.casadochoro[str(cid)] = prev[str(cid)]
                 continue
