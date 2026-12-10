@@ -874,6 +874,7 @@ class Builder:
         self._organisation_claims(h, cur)
         self._wikipedia(h)
         self._casadochoro(h)
+        self._web_lookups(cur)
         self._article_candidates(h, "places")
         self._infobox_places(h)
         self._dispute()
@@ -1493,6 +1494,31 @@ class Builder:
         n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
         return re.sub(r"[^a-z0-9]+", " ", n).strip()
 
+    def _web_lookups(self, cur):
+        """Answers found by searching the web for the open questions in lookups.csv: claims like the
+        harvested ones, each with the sentence it was read from and its address."""
+        n = 0
+        self.web_said = defaultdict(dict)     # (artist, role) -> {site: (place, quote)}: votes in conflicts
+        for x in cur.web_lookups:
+            if x.get("answer") in ("none", "conflicting", "unplaced") or x["artist"] not in self.artists:
+                continue
+            place = x.get("place")
+            if place and place not in self.places:
+                self.warnings.append(f"web lookup {x['artist']} {x['role']}: place {place} not harvested yet")
+                place = None
+                if not x.get("date"):
+                    continue
+            url = x["url"]
+            site = urllib.parse.urlsplit(url).netloc.removeprefix("www.")
+            src = self.source("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], "web", f"{site}: {url}",
+                              f"web lookup {x['searched']}")
+            self.add_fact("artist", x["artist"], x["role"], place, x.get("date"), "harvest", src,
+                          url, x["quote"][:300])
+            if place:
+                self.web_said[(x["artist"], x["role"])].setdefault(site, (place, x["quote"][:200]))
+            n += 1
+        log(f"Claims from web lookups: {n}")
+
     def _casadochoro(self, h):
         """Casa do Choro's 'Autores' cards (facts only): matched to an artist by name, and by birth year
         where both have one; they give the birth town, exact dates and sometimes the bairro. Cards
@@ -1728,8 +1754,11 @@ class Builder:
             disputed = [f for f in facts if f["status"] == "disputed" and f["place"]]
             if len(disputed) < 2:
                 continue
-            said = self._article_statement(sid, role)
-            if not said:
+            said = self._article_statement(sid, role) or {}
+            # each site a web lookup read is a vote too (one per site, so a page copied twice counts once)
+            web = {f"web:{site}": ([pl], q) for site, (pl, q) in getattr(self, "web_said", {}).get((sid, role), {}).items()
+                   if not any(site.endswith(f"{l}.wikipedia.org") and l in said for l in list(said))}
+            if not said and not web:
                 continue
             # judged against the place the sentence names first: "born in Berclair, in Leflore County" does
             # not support Itta Bena, although Itta Bena is in Leflore County too
@@ -1740,9 +1769,19 @@ class Builder:
             # only a town or finer settles anything: "Kingdom of Bulgaria" or "Gujarat" does not say which town
             said = {l: v for l, v in said.items()
                     if (self.places.get(v[0][0]) or {}).get("precision") in ("site", "neighbourhood", "locality")}
+            said.update({l: v for l, v in web.items()        # a village a web page names may be unclassified
+                         if (self.places.get(v[0][0]) or {}).get("precision") in ("site", "neighbourhood", "locality", "unknown")})
             if not said:
                 continue
+            def strict(f, places):
+                p0, fp = places[0], f["place"]
+                return fp == p0 or fp in self._ancestors(p0) or p0 in self._ancestors(fp)
             verdicts = {lang: frozenset(f["id"] for f in disputed if fits(f, places)) for lang, (places, _) in said.items()}
+            for lang, (places, _) in said.items():    # a web page's village sits in one of the claims, near the other
+                if lang.startswith("web:"):
+                    inside = frozenset(f["id"] for f in disputed if strict(f, places))
+                    if inside:
+                        verdicts[lang] = inside
             if any(not v for v in verdicts.values()):
                 continue                      # an article names a place that matches no claim: ask
             # each article is a vote; Wikidata's own claim is one more. A side needs more votes than any
@@ -1763,14 +1802,14 @@ class Builder:
                 if f["id"] in keep:
                     f["status"] = "accepted"
                     f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
-                    f["notes"].append(f"Settled by the {lang} Wikipedia article: {text[:200]}")
+                    f["notes"].append(f"Settled by {lang if lang.startswith('web:') else f'the {lang} Wikipedia article'}: {text[:200]}")
                 elif any(self._loosely_within(f["place"], k["place"]) or self._coarser_around(f["place"], k["place"])
                          for k in disputed if k["id"] in keep):
                     f["status"] = "accepted"          # Havana, when the article says Marianao
                     f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
                 else:
                     f["status"] = "rejected"
-                    f["notes"].append(f"The {lang} Wikipedia article says otherwise: {text[:200]}")
+                    f["notes"].append(f"{lang if lang.startswith('web:') else f'The {lang} Wikipedia article'} says otherwise: {text[:200]}")
             self.settled += 1
 
     def _dispute(self):
@@ -2378,7 +2417,7 @@ def write_article_places(b, out):
 LOOKUP_FINE = {"site", "neighbourhood", "locality"}
 
 
-def write_lookups(db, out):
+def write_lookups(db, out, cur=None):
     """Open questions about the artists in the database (seed list and genre members), for a web lookup:
     one row per artist, listing what is missing or unsettled. died is asked only when something about a
     death is already known (a date or a place), since a missing death may mean the person is alive."""
@@ -2390,13 +2429,20 @@ def write_lookups(db, out):
     for g, a in db.execute("SELECT genre_key, artist_id FROM pilot_genre_artist"):
         genres[a].add(g)
     facts = defaultdict(list)
-    for sid, role, pid, d, st in db.execute(
-            "SELECT subject_id, role, place_id, date_edtf, status FROM fact WHERE subject_kind='artist' "
+    settled = set()           # a decision already made: a curated claim, or 'sources genuinely disagree'
+    for sid, role, pid, d, st, orig in db.execute(
+            "SELECT subject_id, role, place_id, date_edtf, status, origin FROM fact WHERE subject_kind='artist' "
             "AND role IN ('born','died','formed') AND status != 'rejected'"):
         facts[(sid, role)].append((pid, d, st))
+        if orig in ("curated", "both") and st == "accepted":
+            settled.add((sid, role))
+    for aid, a in (cur.artists.items() if cur else ()):
+        for o in a.get("open", []):
+            settled.add((aid, o.get("role")))
+    searched = {x["artist"] for x in (cur.web_lookups if cur else [])}   # asked once; answers or not
     rows, counts = [], Counter()
     for a in sorted(core):
-        if a not in artists:
+        if a not in artists or a in searched:
             continue
         kind, name = artists[a]
         asks, known = [], []
@@ -2406,7 +2452,9 @@ def write_lookups(db, out):
             dates = sorted({d for _, d, _ in fs if d})
             if places or dates:
                 known.append(f"{role}: " + "; ".join(places + dates))
-            if any(st == "disputed" for _, _, st in fs):
+            if (a, role) in settled:
+                ask = None
+            elif any(st == "disputed" for _, _, st in fs):
                 ask = f"{role} conflict"
             elif role == "died" and not fs:
                 continue
@@ -2818,7 +2866,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     write_review_links(b, out)
     write_seed_outputs(db, b, out)
     write_article_places(b, out)
-    write_lookups(db, out)
+    write_lookups(db, out, cur)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:

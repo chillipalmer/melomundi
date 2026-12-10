@@ -162,3 +162,23 @@ documented rather than lost. Rejecting only a date keeps the place from the same
 | `1925?` | 1925, but uncertain |
 | `1925/1930` | from 1925 to 1930 |
 | `1931/..` / `../1935` | from 1931 on / until 1935 |
+
+## Web lookups (`web_lookups.jsonl`)
+
+Answers to the open questions the build lists in `lookups.csv` (missing or country/region-level birth,
+death and formation places and dates, unresolved conflicts), found by searching the web. One JSON
+object per line:
+
+    {"artist": "wd:Q963396", "role": "born", "place": "wd:Q20228695", "date": "1979-02-01",
+     "quote": "<the sentence the answer was read from>", "url": "<its address>", "searched": "2026-12-11"}
+
+or, when a search found nothing usable, `{"artist": …, "asks": …, "searched": …, "answer": "none"}`
+(also `"conflicting"`: sources disagree; `"unplaced"`: the place has no Wikidata item yet; with a `note`).
+An artist with any line is not listed in `lookups.csv` again.
+
+These are claims like the harvested ones, not editorial decisions: each site is one vote when claims
+conflict (a Wikipedia page already counted as an article does not vote twice), and a disagreement no
+source settles becomes a conflict card on the review page. Rules for recording an answer:
+- only a statement about this person's birth, death or founding; never a guess from "from X" or "based in X"
+- Japanese 出身(地) is recorded as the birthplace only when nothing more specific is published
+- quotes stay short (one sentence, ≤300 characters)
