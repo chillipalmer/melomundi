@@ -90,7 +90,7 @@ UF = {"AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "M
       "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"}
 
 
-NOT_A_TOWN = re.compile(r"compositor estrangeiro|estrangeir|desconhecid|ignorad", re.I)
+NOT_A_TOWN = re.compile(r"compositor estrangeiro|estrangeir|desconhecid|ignorad|não identificad|^\W*$", re.I)
 
 
 def split_natural(nat: str | None):

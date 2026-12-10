@@ -1358,3 +1358,4 @@ def test_casadochoro_placeholders():
     import casadochoro as cc
     assert cc.edtf_of("01.01.1908") == "1908" and cc.edtf_of("31.12.1999") == "1999"
     assert cc.split_natural("Compositor estrangeiro") == (None, None)
+    assert cc.split_natural("Local não identificado") == (None, None) and cc.split_natural("-") == (None, None)
