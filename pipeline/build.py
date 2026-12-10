@@ -43,6 +43,9 @@ SCHEMA = os.path.join(REPO, "schema", "melomundi.sql")
 TODAY = datetime.now(timezone.utc).date().isoformat()
 
 PRECISIONS = ["site", "neighbourhood", "locality", "region", "country", "unknown"]
+# texts that are not Wikipedia articles, read by the rules of their language: Casa do Choro's biographies
+TEXT_LANG = {"cc": "pt"}
+
 RANK = {p: i for i, p in enumerate(PRECISIONS)}
 DEFAULT_RADIUS_M = {"site": 100, "neighbourhood": 1500, "locality": 8000, "region": 150000,
                     "country": 800000, "unknown": None}
@@ -525,12 +528,13 @@ class Builder:
                 continue
             facts = lambda role: [f for f in self.facts_by_subject.get(("artist", aid, role), ()) if f["status"] != "rejected"]
             born_places = {f["place"] for f in facts("born") + facts("formed") if f["place"]}
+            died_places = {f["place"] for f in facts("died") if f["place"]}
             all_places = {f["place"] for (k, s, r), fs in self.facts_by_subject.items() if k == "artist" and s == aid
                           for f in fs if f["place"] and f["status"] != "rejected"}
             out, seen, pending, street_doubt = [], set(), [], {}
             for lang in sorted(langs, key=lambda l: (l == "en", l)):          # home language first
                 art = langs[lang]
-                url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
+                url = art.get("url") or f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
                 for s_ in art["sentences"]:
                     if mode == "people" and "spans" in s_:
                         self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people)
@@ -556,7 +560,7 @@ class Builder:
                         if kind in extract.PLACE_KINDS and concept(lk):
                             continue
                         if kind in extract.PLACE_KINDS and mode == "places" and "ppos" in lk and not extract.about_subject(
-                                s_["text"], lk["ppos"], lang, subject_names, kind):
+                                s_["text"], lk["ppos"], TEXT_LANG.get(lang, lang), subject_names, kind):
                             continue              # someone else's birth or home ("Moon grew up in Wembley")
                         near = None
                         if lk.get("near") and mode == "places":
@@ -580,7 +584,9 @@ class Builder:
                             if not pid or not self._usable_place(pid, lk["title"]):
                                 continue
                             prec = self.places[pid]["precision"]
-                            if prec == "site" and not self.HOME_SITE.search(self.places[pid]["class"] or ""):
+                            if prec == "site" and not self.HOME_SITE.search(self.places[pid]["class"] or "") and not (
+                                    kind in ("born", "died") and re.search(r"hospital|clinic|maternity|sanatori",
+                                                                          self.places[pid]["class"] or "", re.I)):
                                 continue          # clubs, stadiums, schools, studios are not where someone lived
                             role = kind
                             if self.artists[aid]["kind"] == "group":
@@ -590,13 +596,14 @@ class Builder:
                                     continue
                                 if kind == "lived":
                                     role = "based"
-                            if role in ("born", "formed"):
-                                if pid in born_places:
+                            if role in ("born", "formed", "died"):
+                                known = died_places if role == "died" else born_places
+                                if pid in known:
                                     continue
                                 if prec in ("site", "neighbourhood"):
-                                    if born_places and not any(b_ in self._ancestors(pid) for b_ in born_places):
-                                        continue          # finer place, but not inside the known birthplace
-                                elif not (prec == "locality" and not born_places):
+                                    if known and not any(b_ in self._ancestors(pid) for b_ in known):
+                                        continue          # finer place, but not inside the known birth/death place
+                                elif not (prec == "locality" and not known):
                                     continue
                                 proposals.append(("fact", role, pid, None, near))
                                 title_of[pid] = lk["title"]
@@ -645,8 +652,9 @@ class Builder:
                         seen.add(key)
                         if mode == "places":
                             date = entry[3] if entry[3] and edtf.valid(entry[3]) else None
-                            src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
-                                              f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
+                            src = self.source(*art["source"], url) if art.get("source") else self.source(
+                                f"wp:{lang}:{art['revid']}", "wikipedia",
+                                f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
                             near = entry[4] if len(entry) > 4 else None
                             note = "From Wikipedia article text" + (
                                 f"; near this place, not in it (the article: {near}, near …)" if near else "")
@@ -673,10 +681,12 @@ class Builder:
                             pending.append((entry[1], pid, date, src, url, s_["text"], note, near, lang))
                             if entry[1] in ("born", "formed"):
                                 born_places.add(entry[2])
+                            if entry[1] == "died":
+                                died_places.add(entry[2])
                             all_places.add(entry[2])
                             continue
                         out.append({"kind": entry[0], "role": entry[1], "target": entry[2], "date": entry[3],
-                                    "url": url, "quote": s_["text"], "lang": lang})
+                                    "url": url, "quote": s_["text"], "lang": TEXT_LANG.get(lang, lang)})
             # across all of an artist's sentences and languages, a place another kept place lies inside
             # adds nothing: "Avenida Atlântica, em Copacabana" (pt) and "in the Copacabana district" (en)
             lived = [(p_, d_) for r_, p_, d_, *_ in pending if r_ in ("lived", "based")]
@@ -692,7 +702,7 @@ class Builder:
                 adr_note = re.search(r"address as written: ([^;]+)", note or "")
                 self.article_places.append({"artist": aid, "role": role, "place": pid, "near": near, "doubt": doubt,
                                             "address": adr_note.group(1) if adr_note else None,
-                                            "date": date, "url": url_, "quote": text, "lang": lang_})
+                                            "date": date, "url": url_, "quote": text, "lang": TEXT_LANG.get(lang_, lang_)})
             if out:
                 self.article_candidates.setdefault(aid, []).extend(out)
         for frm, items in people.items():
@@ -720,7 +730,7 @@ class Builder:
             tq = h.wiki_titles.get(f"{lang}:{title}")
             return "wd:" + tq if tq and "wd:" + tq in self.artists else None
         names = [self.artists[aid]["name"]] + [n[0] for n in self.artists[aid]["names"]]
-        for r in extract.relations(s_, lang, names):
+        for r in extract.relations(s_, TEXT_LANG.get(lang, lang), names):
             frm = aid if r["agent"] is None else artist(r["agent"])
             to = artist(r["target"])
             if not frm or not to or frm == to or (frm, to) in known_pairs:
@@ -749,7 +759,7 @@ class Builder:
             seen.add((frm, kind, to))
             people.setdefault(frm, []).append({"kind": "connection", "role": kind, "target": to,
                                                "date": self._sentence_date(s_), "url": url,
-                                               "quote": s_["text"], "lang": lang,
+                                               "quote": s_["text"], "lang": TEXT_LANG.get(lang, lang),
                                                "via": aid if frm != aid else None})
 
     AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
@@ -855,9 +865,9 @@ class Builder:
         self._genres(h, cur)
         self._organisation_claims(h, cur)
         self._wikipedia(h)
+        self._casadochoro(h)
         self._article_candidates(h, "places")
         self._infobox_places(h)
-        self._casadochoro(h)
         self._dispute()
         self._settle_from_articles()
         self._songs(h)
@@ -1216,8 +1226,8 @@ class Builder:
         rp = self.PREC_RANK.get(self.places.get(parent, {}).get("precision"))
         if rc is None or rp is None or rp < rc or rp == rc == 0:
             return                        # never a larger place in a smaller one, nor a building in a building
-        src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
-                          f"{lang}.wikipedia, {art.get('title') or title} (revision {art['revid']})", url)
+        src = self.source(*art["source"], url) if art.get("source") else self.source(
+            f"wp:{lang}:{art['revid']}", "wikipedia", f"{lang}.wikipedia, {art.get('title') or title} (revision {art['revid']})", url)
         key = (child, parent, "admin")
         self.parents[key] = (None, src)
         self._parent_index[child].append(key)
@@ -1452,7 +1462,7 @@ class Builder:
                 for lk in s_["links"]:
                     if lk["kind"] != role or lk.get("near"):
                         continue
-                    if "ppos" in lk and not extract.about_subject(s_["text"], lk["ppos"], lang, names, role):
+                    if "ppos" in lk and not extract.about_subject(s_["text"], lk["ppos"], TEXT_LANG.get(lang, lang), names, role):
                         continue
                     pid = self.place_ref(h.wiki_titles.get(f"{lang}:{lk['title']}"))
                     if pid:
@@ -1529,6 +1539,63 @@ class Builder:
                               "Natural" if not bairro else "biography", quote=(sent[:200] if bairro else c.get("natural")))
             if c.get("died"):
                 self.add_fact("artist", aid, "died", None, c["died"], "harvest", src, "Data de falecimento")
+            if c.get("statements"):
+                self._cc_text(h, aid, cid, c, pid)
+
+    NAME_SPAN = re.compile(r"[A-ZÀ-Ý][\wÀ-ÿ'’.-]*(?:\s+(?:(?:de|do|da|dos|das|e|del|y)\s+)?[A-ZÀ-Ý][\wÀ-ÿ'’.-]*){0,5}")
+
+    def _cc_gazetteer(self):
+        """Names in plain Portuguese text that can be linked: artists by any of their names (a name
+        two or more artists share is left out), and Brazilian bairros, towns and venues."""
+        if getattr(self, "_cc_gaz", None) is not None:
+            return self._cc_gaz
+        people, places = defaultdict(set), defaultdict(set)
+        for aid, a in self.artists.items():
+            for n in {a["name"]} | {x[0] for x in a.get("names", ())}:
+                if n and (" " in n.strip() or len(n) >= 8):
+                    people[self._fold_name(n)].add(aid)
+        for pid, pl in self.places.items():
+            if pl.get("precision") in ("site", "neighbourhood", "locality") and pl.get("name") \
+                    and "wd:Q155" in self._ancestors(pid) and not pl.get("not_place"):
+                places[self._fold_name(pl["name"])].add(pid)
+        self._cc_gaz = ({k: next(iter(v)) for k, v in people.items() if len(v) == 1}, places)
+        return self._cc_gaz
+
+    def _cc_text(self, h, aid, cid, c, town):
+        """A card's statement sentences as an 'article' of the artist (key "cc", read as Portuguese):
+        names are linked to artists and places first (a place inside the card's birth town wins
+        over one elsewhere with the same name), then the article-text rules read them as they read
+        Wikipedia."""
+        people, places = self._cc_gazetteer()
+        out = []
+        for sent in c["statements"]:
+            pieces, last = [], 0
+            for m in self.NAME_SPAN.finditer(sent):
+                words = m.group(0).split()
+                hit = None
+                for k in range(len(words), 0, -1):         # the longest known name at this point
+                    cand = " ".join(words[:k])
+                    key = self._fold_name(cand)
+                    if key in people and people[key] != aid:
+                        hit = (cand, people[key][3:])
+                    elif key in places:
+                        opts = places[key]
+                        inside = [p for p in opts if town and (p == town or town in self._ancestors(p))]
+                        pick = inside[0] if len(inside) == 1 else (next(iter(opts)) if len(opts) == 1 else None)
+                        if pick:
+                            hit = (cand, pick[3:])
+                    if hit:
+                        break
+                if hit and len(hit[0]) >= 4:
+                    title = f"CC§{hit[1]}"
+                    h.wiki_titles[f"cc:{title}"] = hit[1]
+                    pieces.append(sent[last:m.start()] + f"[[{title}|{hit[0]}]]")
+                    last = m.start() + len(hit[0])
+            out.append("".join(pieces) + sent[last:])
+        h.articles.setdefault(aid[3:], {})["cc"] = {
+            "title": c["name"], "revid": cid, "url": c["url"],
+            "source": (f"cc:{cid}", "web", f"Casa do Choro, Enciclopédia Ilustrada do Choro: {c['name']} — {c['url']}"),
+            "sentences": extract.extract(" ".join(out), "pt")}
 
     def _infobox_finest(self, lang, titles):
         """The places an infobox field links, finest first, without those that only locate it

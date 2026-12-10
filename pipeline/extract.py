@@ -14,10 +14,11 @@ import wikitext
 PATTERNS = {
     "pt": {
         "born": r"\bnasc(eu|ido|ida|imento)\b|\bnatural d[eoa]s?\b|\bd(ar|eu|ando) à luz\b",
+        "died": r"\bmorreu\b|\bfaleceu\b|\bfalecid[oa]\b|\bfalecimento\b|\bveio a falecer\b",
         "lived": r"\bmor(ou|ava|aram|avam|ador|adora)\b|\bresid(iu|ia|ente|ência)\b|\bcri(ou|ado|ada)-se\b|"
                  r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
         "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
-                      r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b",
+                      r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b|\b(seu|sua) (professor|professora|mestre)\b",
         "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
         "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b(?! cerimônias?| obras)",
         "played_with": r"\btoc(ou|ava) com\b|\bacompanh(ou|ava)\b",
@@ -26,6 +27,7 @@ PATTERNS = {
     },
     "es": {
         "born": r"\bnaci(ó|do|da|miento)\b|\boriund[oa] de\b|\bd(ar|io|ió) a luz\b",
+        "died": r"\bmuri(ó|endo)\b|\bfalleci(ó|do|da|miento)\b",
         "lived": r"\bvivi(ó|a)\b|\bresidi(ó|a)\b|\bse cri(ó|aron)\b|\bcreci(ó|eron)\b|\bse mud(ó|aron)\b|"
                  r"\bse radic(ó|aron)\b|\bse traslad(ó|aron)\b|\binfancia\b",
         "student_of": r"\balumn[oa] de\b|\bestudi(ó|aba) (\w+ )?con\b|\baprendi(ó|a) (\w+ )?(con|de)\b|"
@@ -38,6 +40,7 @@ PATTERNS = {
     },
     "en": {
         "born": r"\bborn\b|\bgave birth\b",
+        "died": r"\bdied\b|\bpassed away\b",
         "lived": r"\bgrew up\b|\blived\b|\bmoved to\b|\braised in\b|\bresided\b|\bsettled in\b|\brelocated\b|"
                  r"\bchildhood\b",
         "disciple": r"\bdisciples? of\b",
@@ -66,7 +69,7 @@ PATTERNS = {
     },
 }
 PATTERNS = {lang: {k: re.compile(rx, re.I) for k, rx in kinds.items()} for lang, kinds in PATTERNS.items()}
-PLACE_KINDS = {"born", "lived"}
+PLACE_KINDS = {"born", "lived", "died"}
 PERSON_KINDS = {"student_of", "teacher_of", "played_with", "collaborated", "disciple", "member_of"}
 NEAR = 120          # a link belongs to a phrase that precedes it within this many characters
 NEAR_JA = 15

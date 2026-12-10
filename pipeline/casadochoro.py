@@ -3,8 +3,9 @@ Enciclopédia Ilustrada do Choro — name, full name, activities, exact birth an
 birth town ("Natural") and a biography.
 
 The cards are © Instituto Casa do Choro. Melomundi keeps facts only: the fields above, and from
-the biography the one sentence that says where the person was born, as a short quote. The
-biography itself is not stored.
+the biography the sentences that state something the build reads (where someone was born,
+lived or died, whom they studied with or taught, which groups they played in), each as a short
+quote of at most 300 characters and at most 15 per card. The biography itself is not stored.
 """
 import html as _html
 import re
@@ -57,6 +58,7 @@ def edtf_of(d: str | None) -> str | None:
     return m.group(1) if m else None
 
 
+MAX_STATEMENTS, MAX_QUOTE = 15, 300
 BORN = re.compile(r"\b(nascid[oa]|nasceu|natural d[eoa]|veio ao mundo)\b", re.I)
 
 
@@ -68,12 +70,15 @@ def parse_card(page: str) -> dict | None:
     full = re.search(r"</h2>\s*<h5>(.*?)</h5>", page, re.S)
     acts = re.search(r'<ul class="list_activities">(.*?)</ul>', page, re.S)
     bio = re.search(r'<div class="content_txt">(.*?)</div>', page, re.S)
-    born_sentence = None
+    born_sentence, statements = None, []
     if bio:
+        import extract
+        cues = [re.compile(rx) if isinstance(rx, str) else rx for rx in extract.PATTERNS["pt"].values()]
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý])", _text(bio.group(1))):
-            if BORN.search(s):
+            if BORN.search(s) and born_sentence is None:
                 born_sentence = s[:250]
-                break
+            if len(statements) < MAX_STATEMENTS and any(c.search(s) for c in cues):
+                statements.append(s[:MAX_QUOTE])
     return {
         "name": _text(m.group(1)),
         "full_name": _text(full.group(1)) if full else None,
@@ -82,6 +87,7 @@ def parse_card(page: str) -> dict | None:
         "died": edtf_of(_section(page, "Data detalhada de falecimento")),
         "natural": _section(page, "Natural"),
         "born_sentence": born_sentence,
+        "statements": statements,
         "has_bio": bool(bio and _text(bio.group(1))),
     }
 

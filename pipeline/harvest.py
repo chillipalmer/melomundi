@@ -1159,9 +1159,9 @@ class Harvest(seedmatch.SeedMatching):
             if time.time() - started > budget:
                 log(f"  Casa do Choro: time budget reached; the remaining cards are fetched next time")
                 break
-            if str(cid) in prev:
+            if str(cid) in prev and ("statements" in prev[str(cid)] or not prev[str(cid)].get("has_bio")):
                 self.casadochoro[str(cid)] = prev[str(cid)]
-                continue
+                continue                  # (cards read before statements were kept are read again)
             try:
                 card = cc.parse_card(self.net.page("cc", f"{cc.BASE}/cards/view/{cid}") or "")
             except Exception as e:
