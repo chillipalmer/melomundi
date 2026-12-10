@@ -16,7 +16,7 @@ PATTERNS = {
         "born": r"\bnasc(eu|ido|ida|imento)\b|\bnatural d[eoa]s?\b|\bd(ar|eu|ando) à luz\b",
         "died": r"\bmorreu\b|\bfaleceu\b|\bfalecid[oa]\b|\bfalecimento\b|\bveio a falecer\b",
         "lived": r"\bmor(ou|ava|aram|avam|ador|adora)\b|\bresid(iu|ia|ente|ência)\b|\bcri(ou|ado|ada)-se\b|"
-                 r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
+                 r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b(?! (o|a|os|as|um|uma|momentos?|dias?|anos de) )|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
         "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
                       r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b|\b(seu|sua) (professor|professora|mestre)\b",
         "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
