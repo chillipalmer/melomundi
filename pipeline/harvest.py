@@ -1272,19 +1272,22 @@ class Harvest(seedmatch.SeedMatching):
                     ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
                           lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
             docs = self.fetch_docs(lang, titles)
-            n_sent = 0
+            n_sent, box_titles = 0, set()
             for t, d in docs.items():
                 q = titles.get(t)
                 if not q:
                     continue
                 self.articles.setdefault(q, {})[lang] = {"title": d["title"], "revid": d["version"], "doc": d["id"]}
                 found = extract.extract(d["text"], lang)          # used here only to decide what to fetch
+                # the infobox's birth and death places are fetched as places too (Bix Beiderbecke: Sunnyside)
+                box_titles |= {t for v in extract.infobox_places(d["text"]).values() for t in v["titles"]}
                 self._sentences[(q, lang)] = found
                 n_sent += len(found)
             n_links = self.resolve_links(lang, docs.values())
             places = {self.wiki_titles[f"{lang}:{lk['title']}"] for (q, l), ss in self._sentences.items() if l == lang
                       for s_ in ss for lk in s_["links"]
                       if lk["kind"] in extract.PLACE_KINDS and f"{lang}:{lk['title']}" in self.wiki_titles}
+            places |= {self.wiki_titles[f"{lang}:{t}"] for t in box_titles if f"{lang}:{t}" in self.wiki_titles}
             self.extra_places |= places - set(self.artists) - set(self.orgs)
             log(f"  {lang}: {len(titles)} articles ({self.docs_reused} unchanged so far), "
                 f"{n_sent} statements, {n_links} new link titles, {len(places)} linked places")
