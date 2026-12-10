@@ -1,10 +1,10 @@
 # Harvest snapshot
 
-Downloaded 2026-12-10T07:42Z by run 48472295030 from code 0d8430a.
+Downloaded 2026-12-10T11:53Z by run 48517629419 from code c06f633.
 
 | file | bytes |
 |---|---:|
-| harvest_casadochoro.json.gz | 107217 |
+| harvest_casadochoro.json.gz | 161342 |
 | harvest_choro.json.gz | 88117 |
 | harvest_curation.json.gz | 355553 |
 | harvest_delta_blues.json.gz | 68854 |
