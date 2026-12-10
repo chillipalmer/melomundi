@@ -1283,3 +1283,11 @@ def test_place_coordinates_from_wikipedia():
     assert (h.places["Q1"]["lat"], h.places["Q1"]["coord_source"]) == (-1.47, "https://pt.wikipedia.org/wiki/Jurunas")
     assert h.places["Q2"]["lat"] is None and h.places["Q2"]["coord_checked"]
     h.place_coordinates()                                   # nothing left to ask
+
+
+def test_near_the_city_of():
+    import extract
+    a = extract.analyse("Riley B. King was born on a plantation in [[Berclair, Mississippi|Berclair]] in "
+                        "[[Leflore County, Mississippi|Leflore County]] near the city of [[Itta Bena, Mississippi|Itta Bena]].", "en")
+    assert [(l["title"], bool(l.get("near"))) for l in a["links"]] == [
+        ("Berclair, Mississippi", False), ("Leflore County, Mississippi", False), ("Itta Bena, Mississippi", True)]

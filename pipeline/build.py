@@ -1425,6 +1425,7 @@ class Builder:
     HEDGE = re.compile(r"\b(uncertain|unclear|disputed|some sources|other sources|other evidence|believed|"
                        r"possibly|probably|incert[oa]|controvers|dúvidas?|dudas?|algunas fuentes|otras fuentes|"
                        r"según otr|segundo outr|alguns|incierto)\b|不明|諸説", re.I)
+    BETWEEN = re.compile(r"\b(between|entre)\b", re.I)     # "between Itta Bena and Berclair": no single place
     LEAD_SENTENCES = 25          # "X was born in Y" is in the lead or the first lines of Early life
 
     def _article_statement(self, aid, role):
@@ -1448,7 +1449,7 @@ class Builder:
                     pid = self.place_ref(h.wiki_titles.get(f"{lang}:{lk['title']}"))
                     if pid:
                         found.append(pid)
-                if found and self.HEDGE.search(s_["text"]):
+                if found and (self.HEDGE.search(s_["text"]) or self.BETWEEN.search(s_["text"])):
                     break                     # "his birthplace is unclear: some sources say Kraków, others Lviv"
                 if found:
                     # the most precise kind of place named comes first ("Portuguese Angola's town of São
@@ -1460,6 +1461,14 @@ class Builder:
                     out[lang] = ([first] + [p for p in found if p in self._ancestors(first)], s_["text"])
                     break
         return out
+
+    def _coarser_around(self, coarse, fine, km=25):
+        """A coarser place close around a finer one (Havana, province or city, around Marianao)."""
+        pc, pf = self.places.get(coarse) or {}, self.places.get(fine) or {}
+        if RANK.get(pc.get("precision"), 5) <= RANK.get(pf.get("precision"), 5) or pc.get("precision") == "country":
+            return False
+        a, b_ = self._coords(coarse), self._coords(fine)
+        return bool(a and b_) and self._km(a, b_) <= km
 
     def _settle_from_articles(self):
         """A conflict the artist's own Wikipedia article settles: every article's first statement of the
@@ -1475,12 +1484,14 @@ class Builder:
             said = self._article_statement(sid, role)
             if not said:
                 continue
-            fits = lambda f, places: any(f["place"] == p or f["place"] in self._ancestors(p) or p in self._ancestors(f["place"])
-                                         for p in places)
+            # judged against the place the sentence names first: "born in Berclair, in Leflore County" does
+            # not support Itta Bena, although Itta Bena is in Leflore County too
+            fits = lambda f, places: (f["place"] == places[0] or f["place"] in self._ancestors(places[0])
+                                      or places[0] in self._ancestors(f["place"]))
             verdicts = {lang: frozenset(f["id"] for f in disputed if fits(f, places)) for lang, (places, _) in said.items()}
-            sides = {v for v in verdicts.values() if v}
-            if len(sides) != 1:
-                continue                      # the articles say nothing usable, or disagree
+            sides = set(verdicts.values())
+            if len(sides) != 1 or not next(iter(sides)):
+                continue                      # the articles disagree, or name a place matching no claim
             keep = next(iter(sides))
             if len(keep) == len(disputed):
                 continue
@@ -1490,6 +1501,10 @@ class Builder:
                     f["status"] = "accepted"
                     f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
                     f["notes"].append(f"Settled by the {lang} Wikipedia article: {text[:200]}")
+                elif any(self._loosely_within(f["place"], k["place"]) or self._coarser_around(f["place"], k["place"])
+                         for k in disputed if k["id"] in keep):
+                    f["status"] = "accepted"          # Havana, when the article says Marianao
+                    f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
                 else:
                     f["status"] = "rejected"
                     f["notes"].append(f"The {lang} Wikipedia article says otherwise: {text[:200]}")

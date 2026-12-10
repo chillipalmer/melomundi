@@ -118,7 +118,8 @@ NEAR_WORD = re.compile(r"\b(near|nearby|close to|outside|just outside|on the out
                        r"kilometres|kilometers) from|perto d[eoa]s?|próximo (a|à|ao|de)|próxima (a|à|ao|de)|"
                        r"nos arredores d[eoa]s?|na periferia d[eoa]s?|cerca de|en las afueras de|a las afueras de|"
                        r"en las inmediaciones de(l)?|nas imediações d[eoa]s?|in the vicinity of|"
-                       r"a pocos kilómetros de|no lejos de|κοντά σ\w*)\s+(the\s+|o\s+|a\s+|el\s+|la\s+)?$", re.I)
+                       r"a pocos kilómetros de|no lejos de|κοντά σ\w*)\s+(the\s+|o\s+|a\s+|el\s+|la\s+)?"
+                       r"((city|town|village|hamlet|ciudad|cidade|vila|pueblo|localidad) (of|de|da|do)\s+)?$", re.I)
 # the place named before it: "Afissos, a fishing village near" -> "Afissos"; "Battersea Rise, near" -> "Battersea Rise"
 _CAPSEQ = re.compile(r"[A-ZÀ-ÝΑ-Ω][\w'’.-]*(?:[ -](?:de |do |da |del |of |la |el )?[A-ZÀ-ÝΑ-Ω][\w'’.-]*){0,3}")
 _NEAR_TAIL = re.compile(r"(?:\s+(?:area|district|neighbourhood|neighborhood|village|quarter|bairro|barrio))?"
