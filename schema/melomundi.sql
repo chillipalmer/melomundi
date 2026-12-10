@@ -30,8 +30,8 @@ PRAGMA foreign_keys = ON;
 CREATE TABLE source (
     id            TEXT PRIMARY KEY,
     kind          TEXT NOT NULL CHECK (kind IN
-                    ('wikidata','wikipedia','musicbrainz','discogs','manual','publication',
-                     'archive','interview','liner_notes','web','recording')),
+                    ('wikidata','wikipedia','musicbrainz','discogs','openstreetmap','setlistfm','manual',
+                     'publication','archive','interview','liner_notes','web','recording')),
     citation      TEXT NOT NULL,
     retrieved_at  TEXT,
     note          TEXT
@@ -119,7 +119,9 @@ CREATE TABLE genre (
     name    TEXT NOT NULL,
     scheme  TEXT NOT NULL DEFAULT 'wikidata' CHECK (scheme IN ('melomundi','wikidata')),
     region  TEXT,
-    origin  TEXT
+    origin  TEXT,
+    wikidata TEXT,          -- melomundi genres: the Wikidata item(s) matched, ';'-separated
+    match_status TEXT       -- confirmed (pinned), ok, inexact, partial (some parts unmatched), unresolved
 );
 CREATE TABLE instrument (id TEXT PRIMARY KEY, name TEXT NOT NULL);
 CREATE TABLE language   (id TEXT PRIMARY KEY, name TEXT NOT NULL);
@@ -298,11 +300,13 @@ CREATE TABLE credit (
 -- unrelated birthplaces) are marked 'disputed' automatically at build time.
 CREATE TABLE fact (
     id             TEXT PRIMARY KEY,
-    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','organisation','work','recording')),
+    subject_kind   TEXT NOT NULL CHECK (subject_kind IN ('artist','organisation','work','recording','genre')),
     subject_id     TEXT NOT NULL,
     role           TEXT NOT NULL CHECK (role IN
                      ('born','died','formed','dissolved','origin','lived','active','based',
-                      'studied','performed','recorded','composed','citizenship')),
+                      'studied','performed','recorded','composed','citizenship',
+                      'originated','scene',        -- genres: where born; later key places
+                      'about')),                   -- works: set in, about or named after the place
     place_id       TEXT REFERENCES place(id),      -- NULL = date known, place not
     date_edtf      TEXT,                           -- point or interval
     date_earliest  TEXT,
@@ -429,3 +433,56 @@ SELECT af.*, a.display_name AS artist_name, o.name AS organisation_name, o.type 
   LEFT JOIN artist_anchor aa ON aa.artist_id = af.artist_id
   LEFT JOIN organisation_anchor oa ON oa.organisation_id = af.organisation_id
  WHERE af.status IN ('accepted','disputed');
+
+-- Where each Melomundi genre was born, and its later key places, on the map.
+CREATE VIEW genre_map AS
+SELECT g.id AS genre_id, g.name AS genre, m.role, m.date_edtf, m.date_earliest, m.date_latest,
+       m.status, m.origin, m.place_id, m.place_name, m.precision, m.lat, m.lon, m.radius_m
+  FROM fact_map m
+  JOIN genre g ON g.id = m.subject_id
+ WHERE m.subject_kind = 'genre';
+
+-- Each artist's places in order, for migration routes: birth/formation first, death/dissolution
+-- last, the rest by date. Undated middle stops have no position in the sequence (seq IS NULL).
+CREATE VIEW artist_route AS
+SELECT m.subject_id AS artist_id, m.role, m.place_id, m.place_name, m.precision, m.lat, m.lon,
+       m.date_edtf, m.date_earliest, m.date_latest, m.status, m.origin,
+       CASE WHEN m.role IN ('born','formed') THEN 0 WHEN m.role IN ('died','dissolved') THEN 2 ELSE 1 END AS phase,
+       CASE WHEN m.role IN ('born','formed','died','dissolved') OR m.date_earliest IS NOT NULL
+            THEN ROW_NUMBER() OVER (PARTITION BY m.subject_id
+                   ORDER BY CASE WHEN m.role IN ('born','formed') THEN 0 WHEN m.role IN ('died','dissolved') THEN 2 ELSE 1 END,
+                            m.date_earliest IS NULL, m.date_earliest, m.place_id) END AS seq
+  FROM fact_map m
+ WHERE m.subject_kind = 'artist' AND m.lat IS NOT NULL
+   AND m.role IN ('born','formed','lived','active','based','studied','died','dissolved');
+
+-- ---------------------------------------------------------------- concerts, tours, festivals
+CREATE TABLE event (
+    id              TEXT PRIMARY KEY,                 -- wd:Q…, or a source's own id (setlist.fm, MusicBrainz)
+    kind            TEXT NOT NULL CHECK (kind IN ('concert','tour','festival','residency','other')),
+    title           TEXT,
+    venue_place_id  TEXT REFERENCES place(id),
+    date_edtf       TEXT,
+    date_earliest   TEXT,
+    date_latest     TEXT,
+    part_of         TEXT,                             -- the tour or festival a concert belongs to
+    landmark        INTEGER NOT NULL DEFAULT 0,       -- 1 = on the landmark gigs list
+    landmark_reason TEXT,
+    source_id       TEXT REFERENCES source(id)
+);
+CREATE INDEX event_time ON event(date_earliest, date_latest);
+CREATE TABLE event_performer (
+    event_id   TEXT NOT NULL REFERENCES event(id),
+    artist_id  TEXT NOT NULL REFERENCES artist(id),
+    source_id  TEXT REFERENCES source(id),
+    PRIMARY KEY (event_id, artist_id)
+);
+
+-- The landmark gigs, with performers and where they happened.
+CREATE VIEW landmark_gigs AS
+SELECT e.id AS event_id, e.kind, e.title, e.date_edtf, e.landmark_reason, e.venue_place_id,
+       p.name AS venue, p.lat, p.lon,
+       (SELECT GROUP_CONCAT(a.display_name, '; ') FROM event_performer ep JOIN artist a ON a.id = ep.artist_id
+         WHERE ep.event_id = e.id) AS performers
+  FROM event e LEFT JOIN place p ON p.id = e.venue_place_id
+ WHERE e.landmark = 1;

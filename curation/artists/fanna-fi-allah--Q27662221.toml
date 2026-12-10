@@ -1,0 +1,19 @@
+# Fanna-Fi-Allah
+artist = "wd:Q27662221"
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q691490"   # Rahat Fateh Ali Khan
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1367136411", quote = "At 17, he converted to Islam and studied under qawwali masters Rahat Fateh Ali Khan, Pashupatinath Mishra, Sher Ali Khan and Muazzam Mujahid Ali Khan in Pakistan." }]
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q299073"   # Nusrat Fateh Ali Khan
+reason = "Rejected in link review"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1367136411", quote = "She is a student of renowned musicians Rahat Fateh Ali Khan, successor to Nusrat Fateh Ali Khan, and Ustad Dildar Hussain, who played with Nusrat for over 28 years." }]
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7686002"   # Josh David Tabla
+reason = "Rejected in link review"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1367136411", quote = "Following this separation, Kash Qalandar (born Parkash Pal), a London-based musician and student of Ustad Tari Khan, joined Fanna-Fi-Allah as the new tabla nawaz." }]

@@ -1,0 +1,14 @@
+# José García
+artist = "wd:Q28355846"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q255"   # Ludwig van Beethoven
+reason = "Rejected in link review"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156422663", quote = "Cursó en el Conservatorio Nacional, en el que enseñaban las figuras musicales más prestigiosas de la época y egresó como profesor de violín, Sus compositores favoritos eran Schubert, Beethoven y Gounod, y pensaba su futuro como concertista de música clásica." }]
+
+[[fact]]
+role = "born"
+place = "wd:Q680964"   # Barracas
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156422663", quote = "Jose García nació y se crio en Buenos Aires, en el barrio de Barracas, y la afición de su madre por la música lo llevó a aprender a tocar varios instrumentos, entre ellos el piano, violín y bandoneón." }]
+note = "Confirmed in link review"

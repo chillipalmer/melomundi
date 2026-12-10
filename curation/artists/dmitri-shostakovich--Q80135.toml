@@ -1,0 +1,8 @@
+# Dmitri Shostakovich
+artist = "wd:Q80135"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q7294"   # Johannes Brahms
+reason = "Rejected in link review"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1384015880", quote = "Shostakovich later said that Sollertinsky \"taught [him] to understand and love such great masters as Brahms, Mahler, and Bruckner\" and that he instilled in him \"an interest in music ..." }]

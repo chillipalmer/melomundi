@@ -69,8 +69,9 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0}
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "osm": 0.0}
+        # OpenStreetMap's public geocoder allows 1 request/s in total; up to six harvest jobs run at once
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0}
         self.lock = threading.Lock()
 
     def _get_json(self, host, url, data=None, headers=None, tries=6):
@@ -138,6 +139,18 @@ class Net:
              "type": "item", "limit": limit, "format": "json"})
         res = self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
         return res.get("search", [])
+
+    def wd_api(self, **params) -> dict:
+        """The Wikidata action API (wbgetentities and friends)."""
+        params.update(format="json")
+        url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(params)
+        return self._get_json("wdapi", url, headers={"Accept": "application/json"}) or {}
+
+    def osm_search(self, **params) -> list:
+        """OpenStreetMap Nominatim search (ODbL data; usage policy: ≤1 request/s, identifying user agent)."""
+        params.update(format="jsonv2", namedetails=1, addressdetails=1)
+        url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(params)
+        return self._get_json("osm", url) or []
 
     def wiki(self, lang: str, **params) -> dict:
         params.update(format="json", formatversion=2)
@@ -309,6 +322,54 @@ MB_AREA_LEVEL = {"Country": "country", "Subdivision": "region", "County": "regio
 
 
 # =====================================================================  harvest
+STREET_WORDS = re.compile(r"\b(street|st|road|rd|avenue|ave|av|lane|boulevard|blvd|drive|place|square|terrace|crescent|"
+                          r"way|row|rua|rue|calle|avenida|travessa|ladeira|largo|praça|plaza|paseo|jirón|pasaje|"
+                          r"strasse|straße|via|viale|calzada|camino|estrada|beco|alameda|"
+                          r"de|da|do|das|dos|del|la|le|el|the|of)\b\.?", re.I)
+
+
+def _norm_name(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def street_core(name):
+    """'Talcahuano Street' and 'Calle Talcahuano' -> 'talcahuano': the street's own name, not its type."""
+    return _norm_name(STREET_WORDS.sub(" ", name or ""))
+
+
+def choose_street(street, entry):
+    """The OpenStreetMap street an address names, from the stored search results: same name (or a former
+    name) as written beats the same bare name ('Rua do Acre' over a way called 'acre'); then the one closest
+    to the place the sentence gives. Names written all in lowercase on OSM are not trusted."""
+    import math
+    if not entry or "results" not in entry:
+        return entry or None                      # older snapshots stored the chosen street itself
+    full, core = _norm_name(street), street_core(street)
+    y_lat, y_lon = entry["y"]
+    best = None
+    for r in entry["results"]:
+        if r.get("category") not in ("highway", "place") and r.get("type") not in ("square", "pedestrian"):
+            continue
+        names = r.get("namedetails") or {}
+        for field in ["name"] + sorted(k for k in names if k.startswith("name:")) + ["old_name", "alt_name"]:
+            n = names.get(field)
+            if not n or n == n.lower():
+                continue
+            exact = _norm_name(n) == full
+            if not exact and street_core(n) != core:
+                continue
+            lat, lon = float(r["lat"]), float(r["lon"])
+            km = 6371 * math.hypot(math.radians(lon - y_lon) * math.cos(math.radians(lat)), math.radians(lat - y_lat))
+            rank = (not exact, round(km, 1))
+            if best is None or rank < best[0]:
+                best = (rank, {"osm": f"{r['osm_type']}/{r['osm_id']}", "lat": lat, "lon": lon,
+                               "name": names.get("name") or n, "matched_on": field})
+            break
+    return best[1] if best else None
+
+
 class Harvest(seedmatch.SeedMatching):
     def __init__(self, net: Net, genres_cfg: list[dict]):
         self.net = net
@@ -327,8 +388,23 @@ class Harvest(seedmatch.SeedMatching):
         self.orgs = {}                   # qid -> organisation dict
         self.wiki = {}                   # qid -> Wikipedia article: title, revid, infobox params, lead…
         self.wiki_titles = {}            # "lang:Title" -> qid, for links found in articles
-        self.articles = {}               # artist qid -> {lang: {title, revid, sentences}}
+        self.articles = {}               # artist qid -> {lang: {title, revid, doc}}; text in the document store
+        self.unresolved = {}             # lang -> link titles that are no Wikidata item (not asked again)
+        self.docs = None                 # document store (not part of the snapshot)
+        self.docs_reused = 0
+        self._sentences = {}             # (qid, lang) -> extracted sentences, this run only
         self.seed = {}                   # seed name -> how it was resolved to a Wikidata item
+        self.seed_evidence = {}          # seed name -> every search hit (the build re-runs the choice)
+        self.seed_info = {}              # candidate qid -> label, description, sitelinks, human, music, group
+        self.seed_articles = {}          # pinned Wikipedia title -> qid
+        self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
+        self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
+        self.genre_articles = {}         # genre item -> lang -> {title, revid, doc}: where the genre began
+        self.near_matches = {}           # "lang|name|reference qid" -> qid of the place named before "near", or None
+        self.address_matches = {}        # "lang|street|place qid" -> OpenStreetMap street {osm, lat, lon, name}, or None
+        self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
+        self.song_places = []            # works by our composers/lyricists that are set in, about or named after a place
+        self.events = {}                 # concerts, tours, festivals (Wikidata items) our artists performed at
         self._nongroup = set()
         self.group_classes = {"Q215380", "Q2088357"}
 
@@ -449,6 +525,8 @@ class Harvest(seedmatch.SeedMatching):
         (teachers, students, influences, groups, members): fetch them too, one hop out."""
         targets = set()
         for a in list(self.artists.values()):
+            if a.get("connected_only"):
+                continue                          # one step out from main artists, never two
             for prop in self.CONNECTION_PROPS:
                 targets.update(s["v"] for s in a["stmts"].get(prop, []))
         targets -= set(self.artists)
@@ -607,31 +685,13 @@ class Harvest(seedmatch.SeedMatching):
                 ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
                       lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
         log(f"  {len(titles)} of {len(qids)} have a {lang}.wikipedia article")
-        for batch in chunks(sorted(titles), 50):
-            pages, cont = {}, {}
-            while True:
-                try:
-                    res = self.net.wiki(lang, action="query", prop="revisions|categories", rvprop="ids|content",
-                                        rvslots="main", clshow="!hidden", cllimit="max", redirects=1,
-                                        titles="|".join(batch), **cont)
-                except Exception as e:
-                    self.errors.append(f"{lang}.wikipedia: {e}")
-                    break
-                back = _title_map(res, batch)
-                for p in res.get("query", {}).get("pages", []):
-                    asked = back.get(p.get("title")) or [p.get("title")]
-                    q = next((titles[a] for a in asked if a in titles), None)
-                    if not q:
-                        continue
-                    e = pages.setdefault(q, {"lang": lang, "title": p["title"], "categories": []})
-                    if p.get("revisions"):
-                        rev = p["revisions"][0]
-                        e["revid"] = rev["revid"]
-                        e["text"] = rev["slots"]["main"]["content"]
-                    e["categories"] += [c["title"].split(":", 1)[-1] for c in p.get("categories", [])]
-                if "continue" not in res:
-                    break
-                cont = {k: v for k, v in res["continue"].items()}
+        pages = {}
+        for t, d in self.fetch_docs(lang, titles).items():
+            q = titles.get(t)
+            if q:
+                pages[q] = {"lang": lang, "title": d["title"], "categories": list(d["meta"].get("categories", [])),
+                            "revid": d["version"], "doc": d["id"], "text": d["text"]}
+        if True:
             for q, e in pages.items():
                 text = e.pop("text", "")
                 box = wikitext.infobox(text, prefixes) if text else None
@@ -665,6 +725,481 @@ class Harvest(seedmatch.SeedMatching):
         with_box = sum(1 for e in self.wiki.values() if e["lang"] == lang and e["params"])
         log(f"  {with_box} with an infobox; {len(resolved)} linked places resolved")
 
+    # ---------------------------------------------------------------- full documents
+    def fetch_docs(self, lang, titles):
+        """Full Wikipedia pages for these titles, as documents ({asked title: doc}). A page whose
+        current revision is already in the document store is not downloaded again."""
+        out = {}
+        if self.docs is None:
+            import docstore
+            self.docs = docstore.DocStore()
+        for batch in chunks(sorted(titles), 50):
+            try:
+                res = self.net.wiki(lang, action="query", prop="info", redirects=1, titles="|".join(batch))
+            except Exception as e:
+                self.errors.append(f"{lang}.wikipedia page info: {e}")
+                continue
+            back = _title_map(res, batch)
+            need = {}
+            for p in res.get("query", {}).get("pages", []):
+                if p.get("missing") is not None or not p.get("pageid"):
+                    continue
+                asked = back.get(p["title"]) or [p["title"]]
+                d = self.docs.get(f"wp:{lang}:{p['pageid']}")
+                if d and d.get("version") == p.get("lastrevid"):
+                    self.docs_reused += 1
+                    for a in asked:
+                        out[a] = d
+                else:
+                    need[p["title"]] = asked
+            if not need:
+                continue
+            pages, cont = {}, {}
+            while True:
+                try:
+                    res = self.net.wiki(lang, action="query", prop="revisions|categories", rvprop="ids|content",
+                                        rvslots="main", clshow="!hidden", cllimit="max",
+                                        titles="|".join(sorted(need)), **cont)
+                except Exception as e:
+                    self.errors.append(f"{lang}.wikipedia pages: {e}")
+                    break
+                for p in res.get("query", {}).get("pages", []):
+                    e = pages.setdefault(p["title"], {"pageid": p.get("pageid"), "categories": []})
+                    if p.get("revisions"):
+                        rev = p["revisions"][0]
+                        e["revid"] = rev["revid"]
+                        e["text"] = rev["slots"]["main"]["content"]
+                    e["categories"] += [c["title"].split(":", 1)[-1] for c in p.get("categories", [])]
+                if "continue" not in res:
+                    break
+                cont = dict(res["continue"])
+            for t, e in pages.items():
+                if "text" not in e or not e.get("pageid"):
+                    continue
+                d = self.docs.put({
+                    "id": f"wp:{lang}:{e['pageid']}", "source": "wikipedia", "lang": lang, "title": t,
+                    "url": f"https://{lang}.wikipedia.org/w/index.php?oldid={e['revid']}",
+                    "version": e["revid"], "format": "wikitext", "license": "CC BY-SA 4.0",
+                    "text": e["text"], "meta": {"pageid": e["pageid"], "categories": sorted(set(e["categories"]))}})
+                for a in need.get(t, [t]):
+                    out[a] = d
+        return out
+
+    def resolve_links(self, lang, docs):
+        """Which Wikidata item every link in these documents points to (kept in wiki_titles), so
+        the build can read any statement in them without asking Wikipedia again."""
+        wanted = set()
+        for d in docs:
+            for m in wikitext.LINK.finditer(d["text"]):
+                t = m.group(1).strip().replace("_", " ")
+                if t and ":" not in t:
+                    wanted.add(t[:1].upper() + t[1:])
+        wanted = sorted(wanted - {k.split(":", 1)[1] for k in self.wiki_titles if k.startswith(lang + ":")}
+                        - self.unresolved.get(lang, set()))
+        for batch in chunks(wanted, 50):
+            try:
+                res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
+                                    redirects=1, titles="|".join(batch))
+            except Exception as e:
+                self.errors.append(f"{lang}.wikipedia links: {e}")
+                continue
+            back = _title_map(res, batch)
+            found = set()
+            for p in res.get("query", {}).get("pages", []):
+                props = p.get("pageprops") or {}
+                if props.get("wikibase_item") and "disambiguation" not in props:
+                    for a in back.get(p["title"]) or [p["title"]]:
+                        self.wiki_titles[f"{lang}:{a}"] = props["wikibase_item"]
+                        found.add(a)
+            self.unresolved.setdefault(lang, set()).update(set(batch) - found)
+        return len(wanted)
+
+    def store_entities(self, qids=None):
+        """Every item this harvest holds (artists, organisations, places, genres, events, works),
+        whole, in the document store as "wd:Q…". Items not edited since the stored copy are not
+        downloaded again."""
+        import entities
+        if qids is None:
+            qids = set(self.artists) | set(self.orgs) | set(self.places) | set(getattr(self, "events", {}))
+            qids |= {g["qid"] for g in self.genres.values() if g.get("qid")}
+            qids |= {i for g in getattr(self, "mm_genres", {}).values() for i in g.get("qids", [])}
+            qids |= {w["work"] for w in getattr(self, "song_places", [])}
+        qids = sorted(q for q in qids if isinstance(q, str) and q[:1] == "Q" and q[1:].isdigit())
+        fetched = reused = 0
+        for batch in chunks(qids, 50):
+            try:
+                info = self.net.wd_api(action="wbgetentities", ids="|".join(batch), props="info")
+            except Exception as e:
+                self.errors.append(f"wikidata items (info): {e}")
+                continue
+            need = []
+            for q in batch:
+                e = (info.get("entities") or {}).get(q) or {}
+                if "missing" in e or not e.get("lastrevid"):
+                    continue
+                d = self.docs.get(f"wd:{q}")
+                if d and d.get("version") == e["lastrevid"]:
+                    reused += 1
+                    if d.get("format") != entities.FORMAT:          # stored in Wikidata's own format: re-encode
+                        d["data"], d["format"] = entities.compact(d["data"]), entities.FORMAT
+                        self.docs.put(d)
+                else:
+                    need.append(q)
+            if not need:
+                continue
+            try:
+                res = self.net.wd_api(action="wbgetentities", ids="|".join(need),
+                                      props="info|labels|aliases|descriptions|claims|sitelinks")
+            except Exception as e:
+                self.errors.append(f"wikidata items: {e}")
+                continue
+            for q, e in sorted((res.get("entities") or {}).items()):
+                if "missing" in e or "claims" not in e:
+                    continue
+                t = entities.compact(entities.trim(e))
+                self.docs.put({"id": f"wd:{q}", "source": "wikidata", "lang": "mul",
+                               "title": t["labels"].get("en") or t["labels"].get("mul") or q,
+                               "url": f"https://www.wikidata.org/wiki/{q}?oldid={e.get('lastrevid')}",
+                               "version": e.get("lastrevid"), "format": entities.FORMAT, "license": "CC0 1.0",
+                               "text": "", "data": t})
+                fetched += 1
+        log(f"  {len(qids)} items: {fetched} downloaded, {reused} unchanged since the stored copy")
+
+    # ---------------------------------------------------------------- one process for every artist
+    def enrich(self, qids):
+        """What every main artist goes through, however it entered the harvest (a pilot genre or
+        seed_musicians.csv): the people it's connected to, its organisations, and the text of its
+        Wikipedia articles in its languages (see article_languages). Details are already fetched."""
+        self.connected_artists()
+        self.organisations()
+        qids = sorted(set(qids) | set(self.band_members(qids)))
+        self._read_articles(qids)
+        extra = self.infobox_members(qids)            # members named only in a band's infobox
+        if extra:
+            self._read_articles(extra)
+            qids = sorted(set(qids) | set(extra))
+        self.article_people()
+        self.near_places()
+        self.place_addresses()
+        self.songs_about_places(qids)
+        self.wikidata_events(qids)
+
+    def _read_articles(self, qids):
+        by_lang = defaultdict(list)
+        for q, langs in sorted(self.article_languages(qids).items()):
+            for lang in langs:
+                if lang not in (self.articles.get(q) or {}):
+                    by_lang[lang].append(q)
+        for lang in sorted(by_lang):
+            self.artist_articles([lang], by_lang[lang], max_per_lang=len(by_lang[lang]))
+
+    def _promote(self, qids, why):
+        """Make people full artists: their articles are read like any listed artist's."""
+        for q in qids:
+            a = self.artists.get(q)
+            if a is not None and a.get("connected_only"):
+                a["connected_only"] = False
+                a["member_of_listed"] = why
+        return [q for q in qids if q in self.artists]
+
+    def band_members(self, qids):
+        """Members of the bands being processed: biographical facts belong to them, not the band.
+        From the band's 'has part' (P527) and members' 'member of' (P463) on Wikidata."""
+        groups = [q for q in qids if (self.artists.get(q) or {}).get("kind") == "group"]
+        members = {s["v"] for q in groups for s in self.artists[q]["stmts"].get("P527", [])}
+        for batch in chunks(groups, 100):
+            self._run(f"""SELECT DISTINCT ?m WHERE {{ {values_clause('g', batch)} ?m wdt:P463 ?g . ?m wdt:P31 wd:Q5 }}""",
+                      lambda r: members.add(val(r, "m")))
+        new = sorted(members - set(self.artists))
+        if new:
+            types = defaultdict(set)
+            for batch in chunks(new):
+                self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                          lambda r: types[val(r, "a")].add(val(r, "type")))
+            kinds = self._kinds(types)
+            for q in sorted(kinds):
+                self._add_artist(q, kinds[q], 0)
+            self.artist_details(sorted(kinds))
+        out = self._promote(sorted(members), "wikidata")
+        log(f"  band members: {len(out)} people from {len(groups)} bands ({len(new)} new)")
+        return out
+
+    INFOBOX_MEMBERS = re.compile(r"^\s*\|\s*(current[ _]members|past[ _]members|former[ _]members|members|"
+                                 r"integrantes|ex[- ]?integrantes|membros|ex[- ]?membros|miembros|ex[- ]?miembros|"
+                                 r"componentes|membres|anciens[ _]membres|メンバー|旧メンバー|μέλη)\s*=(.*?)(?=^\s*\||^\}\})",
+                                 re.M | re.S | re.I)
+
+    def infobox_members(self, qids):
+        """Members named in a band's Wikipedia infobox when Wikidata lists none."""
+        found = set()
+        for q in qids:
+            a = self.artists.get(q) or {}
+            if a.get("kind") != "group" or a["stmts"].get("P527"):
+                continue
+            for lang, art in (self.articles.get(q) or {}).items():
+                d = self.docs.get(art["doc"]) if self.docs else None
+                if not d:
+                    continue
+                for m in self.INFOBOX_MEMBERS.finditer(d["text"]):
+                    for lk in wikitext.LINK.finditer(m.group(2)):
+                        t = lk.group(1).strip().replace("_", " ")
+                        tq = self.wiki_titles.get(f"{lang}:{t[:1].upper() + t[1:]}")
+                        if tq and tq != q:
+                            found.add(tq)
+        new = sorted(found - set(self.artists))
+        if new:
+            types = defaultdict(set)
+            for batch in chunks(new):
+                self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                          lambda r: types[val(r, "a")].add(val(r, "type")))
+            kinds = {k: v for k, v in self._kinds(types).items() if v == "person"}
+            for k in sorted(kinds):
+                self._add_artist(k, "person", 0)
+            self.artist_details(sorted(kinds))
+        people = [x for x in sorted(found) if (self.artists.get(x) or {}).get("kind") == "person"]
+        out = [x for x in self._promote(people, "infobox") if not self.articles.get(x)]
+        log(f"  members named in band infoboxes: {len(people)} ({len(new)} new)")
+        return out
+
+    STREET_WORDS = re.compile(r"\b(street|st|road|rd|avenue|ave|av|lane|boulevard|blvd|drive|place|square|terrace|crescent|"
+                              r"way|row|rua|rue|calle|avenida|travessa|ladeira|largo|praça|plaza|paseo|jirón|pasaje|"
+                              r"strasse|straße|via|viale|calzada|camino|estrada|beco|alameda|"
+                              r"de|da|do|das|dos|del|la|le|el|the|of)\b\.?", re.I)
+
+    def _street_core(self, name):
+        return street_core(name)
+
+    def place_addresses(self):
+        """Street addresses named in article sentences ('171 Bunnerong Road, Maroubra'), placed on
+        OpenStreetMap's present-day street of that name, or a former name (old_name), inside the place the
+        sentence attaches it to. Only the street is placed; house numbers stay as written. A street not
+        found there stays unplaced: renamed or demolished streets are not guessed."""
+        wanted = {}
+        for (q, lang), ss in self._sentences.items():
+            for s_ in ss:
+                for a in s_.get("addresses", []):
+                    yq = self.wiki_titles.get(f"{lang}:{a['near_place']}") if a.get("near_place") else None
+                    if yq:
+                        key = f"{lang}|{a['street']}|{yq}"
+                        if key not in self.address_matches:
+                            wanted[key] = (a["street"], yq)
+        if not wanted:
+            return
+        coords = {}
+        for batch in chunks(sorted({yq for _, yq in wanted.values()}), 200):
+            self._run(f"""SELECT ?i ?c WHERE {{ {values_clause('i', batch)} ?i wdt:P625 ?c }}""",
+                      lambda r: coords.setdefault(val(r, "i"), val(r, "c")))
+        found = 0
+        for key, (street, yq) in sorted(wanted.items()):
+            m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", coords.get(yq) or "")
+            if not m:
+                continue
+            lon, lat = float(m.group(1)), float(m.group(2))
+            box = f"{lon - 0.15},{lat + 0.15},{lon + 0.15},{lat - 0.15}"      # about 15 km around the place
+            core = self._street_core(street)
+            results = []
+            for query in dict.fromkeys([street, core]):
+                if not query:
+                    continue
+                try:
+                    res = self.net.osm_search(q=query, viewbox=box, bounded=1, limit=10)
+                except Exception as e:
+                    self.errors.append(f"OpenStreetMap search {query!r}: {e}")
+                    break
+                results += [{k: r.get(k) for k in ("osm_type", "osm_id", "lat", "lon", "category", "type", "namedetails")}
+                            for r in res]
+            entry = {"y": [lat, lon], "results": results}
+            hit = choose_street(street, entry)
+            self.address_matches[key] = entry        # all candidates: the build chooses (choose_street)
+            found += bool(hit)
+        log(f"  street addresses in article text: {len(wanted)}, {found} placed on OpenStreetMap")
+
+    def near_places(self):
+        """"Afissos, a fishing village near Volos": when the article links only the reference point, look
+        the named place up on Wikidata and keep a match within 30 km of it (near_matches), so the build
+        can place the statement at Afissos rather than near Volos."""
+        import math
+        wanted = {}
+        for (q, lang), ss in self._sentences.items():
+            for s_ in ss:
+                for lk in s_["links"]:
+                    yq = self.wiki_titles.get(f"{lang}:{lk['title']}")
+                    if lk.get("near") and lk.get("near_of") and yq:
+                        key = f"{lang}|{lk['near_of']}|{yq}"
+                        if key not in self.near_matches:
+                            wanted[key] = (lang, lk["near_of"], yq)
+        if not wanted:
+            return
+        cands = defaultdict(set)
+        for key, (lang, name, yq) in sorted(wanted.items()):
+            for l in dict.fromkeys([lang, "en"]):
+                try:
+                    for h in self.net.wd_entities(name, lang=l):
+                        if self._norm(h.get("label") or (h.get("match") or {}).get("text") or "") == self._norm(name):
+                            cands[key].add(h["id"])
+                except Exception as e:
+                    self.errors.append(f"near place search {name!r}: {e}")
+        coords = {}
+        ids = sorted({q for qs in cands.values() for q in qs} | {yq for _, _, yq in wanted.values()})
+        for batch in chunks(ids, 200):
+            self._run(f"""SELECT ?i ?c WHERE {{ {values_clause('i', batch)} ?i wdt:P625 ?c }}""",
+                      lambda r: coords.setdefault(val(r, "i"), val(r, "c")))
+        def latlon(c):
+            m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", c or "")
+            return (float(m.group(2)), float(m.group(1))) if m else None
+        def km(a, b):
+            (la1, lo1), (la2, lo2) = a, b
+            x = math.radians(lo2 - lo1) * math.cos(math.radians((la1 + la2) / 2))
+            return 6371 * math.hypot(x, math.radians(la2 - la1))
+        found = 0
+        for key, (lang, name, yq) in sorted(wanted.items()):
+            y = latlon(coords.get(yq))
+            best = sorted((km(latlon(coords[c]), y), c) for c in cands.get(key, ())
+                          if y and latlon(coords.get(c)) and c != yq)
+            self.near_matches[key] = best[0][1] if best and best[0][0] <= 30 else None
+            if self.near_matches[key]:
+                self.extra_places.add(self.near_matches[key])
+                found += 1
+        log(f"  places named before 'near': {len(wanted)}, {found} found on Wikidata within 30 km")
+
+    def article_people(self):
+        """People that article sentences name as someone's teacher or student but who aren't in
+        the harvest yet ("Meira, later the teacher of Baden Powell and Raphael Rabello"): fetch them
+        like connected artists, so those links can be suggested. One step out, never more."""
+        found = set()
+        for (q, lang), ss in sorted(self._sentences.items()):
+            a = self.artists.get(q)
+            if not a or a.get("connected_only"):
+                continue
+            if True:
+                for s_ in ss:
+                    for r in extract.relations(s_, lang):
+                        if r["kind"] not in ("student_of", "teacher_of", "disciple"):
+                            continue
+                        for t in (r["agent"], r["target"]):
+                            tq = t and self.wiki_titles.get(f"{lang}:{t}")
+                            if tq and tq not in self.artists:
+                                found.add(tq)
+        targets = sorted(found)[:self.MAX_CONNECTED]
+        if not targets:
+            return
+        types = defaultdict(set)
+        for batch in chunks(targets):
+            self._run(f"""SELECT ?a ?type WHERE {{ {values_clause('a', batch)} ?a wdt:P31 ?type }}""",
+                      lambda r: types[val(r, "a")].add(val(r, "type")))
+        kinds = self._kinds(types)
+        new = sorted(kinds)
+        for q in new:
+            self._add_artist(q, kinds[q], 0)["connected_only"] = True
+        log(f"  {len(targets)} teachers/students named in article text, {len(new)} of them people or groups")
+        self.artist_details(new)
+
+    EVENT_CLASSES = {"Q182832": "concert", "Q1573906": "tour", "Q868557": "festival", "Q132241": "festival"}
+
+    def wikidata_events(self, qids):
+        """Concerts, concert tours and festivals that Wikidata lists these artists as performers at
+        (P175, or P710 participant), with venue/location, dates, the tour a concert belongs to,
+        and how many Wikipedia articles each has (used to pick landmark gigs)."""
+        n0 = len(self.events)
+        cls = " ".join(f"wd:{c}" for c in self.EVENT_CLASSES)
+        found = defaultdict(set)
+        for batch in chunks(sorted(qids)):
+            self._run(f"""SELECT DISTINCT ?item ?e ?c WHERE {{ {values_clause('item', batch)}
+                            {{ ?e wdt:P175 ?item }} UNION {{ ?e wdt:P710 ?item }}
+                            VALUES ?c {{ {cls} }} ?e wdt:P31/wdt:P279* ?c }}""",
+                      lambda r: found[val(r, "e")].add((val(r, "item"), val(r, "c"))))
+        ids = sorted(found)
+        for e in ids:
+            ev = self.events.setdefault(e, {"kind": None, "title": None, "performers": set(), "venue": None,
+                                            "locations": set(), "date": None, "start": None, "end": None,
+                                            "part_of": None, "sitelinks": 0})
+            for item, c in found[e]:
+                ev["performers"].add(item)
+                ev["kind"] = ev["kind"] or self.EVENT_CLASSES[c]
+        for batch in chunks(ids):
+            vc = values_clause("e", batch)
+            self._run(f"""SELECT ?e ?l ?sl ?loc ?pit ?start ?end ?part WHERE {{ {vc}
+                            OPTIONAL {{ ?e rdfs:label ?le FILTER(LANG(?le) = "en") }}
+                            OPTIONAL {{ ?e rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
+                            BIND(COALESCE(?le, ?lm) AS ?l)
+                            OPTIONAL {{ ?e wikibase:sitelinks ?sl }}
+                            OPTIONAL {{ ?e wdt:P276 ?loc }}
+                            OPTIONAL {{ ?e wdt:P585 ?pit }} OPTIONAL {{ ?e wdt:P580 ?start }} OPTIONAL {{ ?e wdt:P582 ?end }}
+                            OPTIONAL {{ ?e wdt:P361 ?part }} }}""", self._event_row)
+        for ev in self.events.values():
+            self.extra_places.update(ev["locations"])
+        log(f"  {len(self.events) - n0} concerts, tours and festivals from Wikidata")
+
+    def _event_row(self, r):
+        ev = self.events.get(val(r, "e"))
+        if ev is None:
+            return
+        ev["title"] = ev["title"] or val(r, "l")
+        ev["sitelinks"] = max(ev["sitelinks"], int(val(r, "sl") or 0))
+        if val(r, "loc"):
+            ev["locations"].add(val(r, "loc"))
+        for k, v in (("date", "pit"), ("start", "start"), ("end", "end"), ("part_of", "part")):
+            ev[k] = ev[k] or val(r, v)
+
+    def songs_about_places(self, qids):
+        """Works whose composer or lyricist is one of these artists and that Wikidata says are set in
+        (narrative location), about (main subject) or named after a place with coordinates. Whether
+        the creator has a real tie to that place is decided in the build."""
+        seen = {(x["artist"], x["work"], x["place"], x["rel"]) for x in self.song_places}
+        # three light lookups instead of one join, which timed out: works by these creators; which of
+        # those works have a place; titles of the ones that do
+        credits = defaultdict(set)                       # work -> {(artist, composer|lyricist)}
+        for batch in chunks(sorted(qids), 50):
+            self._run(f"""SELECT ?item ?w ?crole WHERE {{ {values_clause('item', batch)}
+                {{ ?w wdt:P86 ?item BIND("composer" AS ?crole) }} UNION {{ ?w wdt:P676 ?item BIND("lyricist" AS ?crole) }} }}""",
+                      lambda r: credits[val(r, "w")].add((val(r, "item"), val(r, "crole"))))
+        placed = defaultdict(set)                        # work -> {(place, property)}
+        for batch in chunks(sorted(credits), 200):
+            self._run(f"""SELECT ?w ?rel ?place WHERE {{ {values_clause('w', batch)}
+                VALUES (?pp ?rel) {{ (wdt:P840 "P840") (wdt:P921 "P921") (wdt:P138 "P138") }}
+                ?w ?pp ?place . ?place wdt:P625 [] }}""",
+                      lambda r: placed[val(r, "w")].add((val(r, "place"), val(r, "rel"))))
+        titles = {}
+        for batch in chunks(sorted(placed), 200):
+            self._run(f"""SELECT ?w ?wl WHERE {{ {values_clause('w', batch)}
+                OPTIONAL {{ ?w rdfs:label ?le FILTER(LANG(?le) = "en") }} OPTIONAL {{ ?w rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
+                BIND(COALESCE(?le, ?lm) AS ?wl) }}""", lambda r: titles.__setitem__(val(r, "w"), val(r, "wl")))
+        n = 0
+        for w in sorted(placed):
+            for place, rel in sorted(placed[w]):
+                for artist, crole in sorted(credits[w]):
+                    key = (artist, w, place, rel)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    self.song_places.append({"artist": artist, "work": w, "place": place, "rel": rel,
+                                             "credit": crole, "title": titles.get(w) or w})
+                    self.extra_places.add(place)
+                    n += 1
+        log(f"  {n} work–place links (songs set in, about or named after a place)")
+
+    def article_languages(self, qids):
+        """English, the artist's own languages (spoken, sung, native) and the official languages of
+        its countries (citizenship, origin), limited to the languages the extractor reads."""
+        wanted = defaultdict(set)          # language or country item -> artists
+        for q in qids:
+            a = self.artists.get(q) or {}
+            for p in ("P1412", "P103", "P27", "P495"):
+                for st in (a.get("stmts") or {}).get(p, []):
+                    wanted[st["v"]].add(q)
+        codes = defaultdict(set)
+        items = sorted(wanted)
+        for batch in chunks(items):
+            self._run(f"""SELECT ?x ?code WHERE {{ {values_clause('x', batch)}
+                            {{ ?x wdt:P424 ?code }} UNION {{ ?x wdt:P37 ?l . ?l wdt:P424 ?code }} }}""",
+                      lambda r: codes[val(r, "x")].add(val(r, "code")))
+        out = {q: {"en"} for q in qids}
+        for x, qs in wanted.items():
+            for q in qs:
+                out[q] |= codes.get(x, set())
+        readable = set(extract.PATTERNS)
+        return {q: sorted(ls & readable) for q, ls in out.items()}
+
     def artist_articles(self, langs, qids=None, max_per_lang=2000):
         """Statements about birthplaces, residences, teachers and collaborators in artists'
         Wikipedia articles (one per language), with the pages they link to resolved."""
@@ -676,48 +1211,124 @@ class Harvest(seedmatch.SeedMatching):
                 self._run(f"""SELECT ?o ?t WHERE {{ {values_clause('o', batch)}
                     ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
                           lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
+            docs = self.fetch_docs(lang, titles)
             n_sent = 0
-            for batch in chunks(sorted(titles), 50):
-                try:
-                    res = self.net.wiki(lang, action="query", prop="revisions", rvprop="ids|content",
-                                        rvslots="main", redirects=1, titles="|".join(batch))
-                except Exception as e:
-                    self.errors.append(f"{lang}.wikipedia articles: {e}")
+            for t, d in docs.items():
+                q = titles.get(t)
+                if not q:
                     continue
-                back = _title_map(res, batch)
-                for p in res.get("query", {}).get("pages", []):
-                    asked = back.get(p.get("title")) or [p.get("title")]
-                    q = next((titles[a] for a in asked if a in titles), None)
-                    if not q or not p.get("revisions"):
-                        continue
-                    rev = p["revisions"][0]
-                    found = extract.extract(rev["slots"]["main"]["content"], lang)
-                    if found:
-                        self.articles.setdefault(q, {})[lang] = {"title": p["title"], "revid": rev["revid"],
-                                                                 "sentences": found}
-                        n_sent += len(found)
-            # resolve the linked pages
-            wanted = sorted({lk["title"] for a in self.articles.values() if lang in a
-                             for s_ in a[lang]["sentences"] for lk in s_["links"]}
-                            - {k.split(":", 1)[1] for k in self.wiki_titles if k.startswith(lang + ":")})
-            for batch in chunks(wanted, 50):
-                try:
-                    res = self.net.wiki(lang, action="query", prop="pageprops", ppprop="wikibase_item|disambiguation",
-                                        redirects=1, titles="|".join(batch))
-                except Exception as e:
-                    self.errors.append(f"{lang}.wikipedia links: {e}")
-                    continue
-                back = _title_map(res, batch)
-                for p in res.get("query", {}).get("pages", []):
-                    props = p.get("pageprops") or {}
-                    if props.get("wikibase_item") and "disambiguation" not in props:
-                        for a in back.get(p["title"]) or [p["title"]]:
-                            self.wiki_titles[f"{lang}:{a}"] = props["wikibase_item"]
-            places = {self.wiki_titles[f"{lang}:{lk['title']}"] for a in self.articles.values() if lang in a
-                      for s_ in a[lang]["sentences"] for lk in s_["links"]
+                self.articles.setdefault(q, {})[lang] = {"title": d["title"], "revid": d["version"], "doc": d["id"]}
+                found = extract.extract(d["text"], lang)          # used here only to decide what to fetch
+                self._sentences[(q, lang)] = found
+                n_sent += len(found)
+            n_links = self.resolve_links(lang, docs.values())
+            places = {self.wiki_titles[f"{lang}:{lk['title']}"] for (q, l), ss in self._sentences.items() if l == lang
+                      for s_ in ss for lk in s_["links"]
                       if lk["kind"] in extract.PLACE_KINDS and f"{lang}:{lk['title']}" in self.wiki_titles}
             self.extra_places |= places - set(self.artists) - set(self.orgs)
-            log(f"  {lang}: {len(titles)} articles, {n_sent} statements, {len(places)} linked places")
+            log(f"  {lang}: {len(titles)} articles ({self.docs_reused} unchanged so far), "
+                f"{n_sent} statements, {n_links} new link titles, {len(places)} linked places")
+
+    # ---------------------------------------------------------------- Melomundi genres
+    GENRE_PLACE_PROPS = {"P740": "location of formation", "P495": "country of origin"}
+
+    @staticmethod
+    def genre_parts(name):
+        import seedmatch
+        return seedmatch.genre_parts(name)
+
+    def melomundi_genres(self, genres):
+        """Match each genre in genres.toml to its Wikidata item(s) (or take the pinned ones) and fetch
+        where (location of formation, country of origin) and when (inception) each began. A combined
+        genre ("Calypso & soca") is matched part by part and keeps every item found."""
+        norm = self._norm
+        cands = defaultdict(list)                       # (key, part) -> search hits
+        pinned = {}
+        for key, g in sorted(genres.items()):
+            pin = g.get("wikidata")
+            if pin:
+                pinned[key] = [pin] if isinstance(pin, str) else list(pin)
+                continue
+            for part in self.genre_parts(g["name"]):
+                for term in (part, part + " music"):
+                    try:
+                        cands[(key, part)] += self.net.wd_entities(term)
+                    except Exception as e:
+                        self.errors.append(f"genre search {term!r}: {e}")
+        ids = sorted({h["id"] for hs in cands.values() for h in hs} | {q for qs in pinned.values() for q in qs})
+        info = {}
+        for batch in chunks(ids, 100):
+            self._run(f"""SELECT ?c ?l ?d ?sl ?genre WHERE {{ {values_clause('c', batch)}
+                OPTIONAL {{ ?c rdfs:label ?le FILTER(LANG(?le) = "en") }}
+                OPTIONAL {{ ?c rdfs:label ?lm FILTER(LANG(?lm) = "mul") }}
+                BIND(COALESCE(?le, ?lm) AS ?l)
+                OPTIONAL {{ ?c schema:description ?d FILTER(LANG(?d) = "en") }}
+                OPTIONAL {{ ?c wikibase:sitelinks ?sl }}
+                BIND((EXISTS {{ ?c wdt:P31/wdt:P279* wd:Q188451 }} || EXISTS {{ ?x wdt:P136 ?c }}) AS ?genre)
+              }}""", lambda r: info.setdefault(val(r, "c"), {
+                "label": val(r, "l"), "description": val(r, "d"), "sitelinks": int(val(r, "sl") or 0),
+                "genre": val(r, "genre") == "true"}))
+        # keep the evidence, so the build can choose again when the matching rules change
+        import seedmatch
+        for (key, part), hs in cands.items():
+            self.genre_evidence[f"{key}|{part}"] = [{k: h[k] for k in ("id", "match", "label", "aliases") if k in h}
+                                                     for h in hs]
+        self.genre_info.update(info)
+        self.mm_genres.update(seedmatch.choose_genres(genres, self.genre_evidence, self.genre_info))
+        chosen = sorted({q for e in self.mm_genres.values() for q in e["qids"]})
+        facts = defaultdict(lambda: {"places": defaultdict(list), "inception": None})
+        pairs = " ".join(f"(p:{p} ps:{p} \"{p}\")" for p in self.GENRE_PLACE_PROPS)
+        for batch in chunks(chosen):
+            vc = values_clause("g", batch)
+            self._run(f"""SELECT ?g ?prop ?v WHERE {{ {vc} VALUES (?p ?ps ?prop) {{ {pairs} }}
+                            ?g ?p ?st . ?st ?ps ?v . FILTER NOT EXISTS {{ ?st wikibase:rank wikibase:DeprecatedRank }} }}""",
+                      lambda r: facts[val(r, "g")]["places"][val(r, "prop")].append(val(r, "v")))
+            self._run(f"""SELECT ?g ?t ?prec WHERE {{ {vc}
+                            ?g p:P571/psv:P571 ?n . ?n wikibase:timeValue ?t ; wikibase:timePrecision ?prec }}""",
+                      lambda r: facts[val(r, "g")].__setitem__("inception", [val(r, "t"), int(val(r, "prec"))]))
+        for key, e in self.mm_genres.items():
+            e["items"] = {}
+            for q in e["qids"]:
+                f = facts.get(q) or {"places": {}, "inception": None}
+                e["items"][q] = {"places": {p: sorted(set(v)) for p, v in f["places"].items()},
+                                 "inception": f["inception"]}
+                for v in e["items"][q]["places"].values():
+                    self.extra_places.update(v)
+        st = Counter(e["status"] for e in self.mm_genres.values())
+        placed = sum(1 for e in self.mm_genres.values() if any(i["places"] for i in e["items"].values()))
+        log(f"  {len(genres)} Melomundi genres: {dict(st)}; {placed} with a place of origin")
+
+    GENRE_LANGS = ("en", "pt", "es", "fr", "ja")
+
+    def genre_articles_read(self, qids=None):
+        """The Wikipedia articles of the genres' items (English and the other languages the origin
+        reader knows), stored whole; the places their origin statements link to are fetched as places."""
+        qids = sorted(qids if qids is not None else {q for e in self.mm_genres.values() for q in e.get("qids", [])})
+        n_docs = n_places = 0
+        for lang in self.GENRE_LANGS:
+            titles = {}
+            for batch in chunks(qids):
+                self._run(f"""SELECT ?o ?t WHERE {{ {values_clause('o', batch)}
+                    ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
+                          lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
+            if not titles:
+                continue
+            docs = self.fetch_docs(lang, titles)
+            for t, d in docs.items():
+                q = titles.get(t)
+                if q:
+                    self.genre_articles.setdefault(q, {})[lang] = {"title": d["title"], "revid": d["version"],
+                                                                   "doc": d["id"]}
+                    n_docs += 1
+            self.resolve_links(lang, docs.values())
+            for d in docs.values():
+                for st in extract.genre_origins(d["text"], lang):
+                    for lk in st["links"]:
+                        q = self.wiki_titles.get(f"{lang}:{lk['title']}")
+                        if q and q not in self.artists and q not in self.orgs:
+                            self.extra_places.add(q)
+                            n_places += 1
+        log(f"  genre articles: {n_docs} documents; {n_places} links in origin statements")
 
     def _location_candidates(self, e, title_town=None):
         """Titles that may name the places in location-like infobox fields: links first;
@@ -1032,6 +1643,9 @@ class Harvest(seedmatch.SeedMatching):
         for a in self.artists.values():
             for prop in ("P136", "P1303", "P1412", "P103"):
                 need.update(s["v"] for s in a["stmts"].get(prop, []))
+        asked = getattr(self, "labels_asked", set())
+        need = sorted(need - set(self.labels) - asked)      # labels already known (or asked for) aren't asked again
+        self.labels_asked = asked | set(need)
         for batch in chunks(need):
             self._run(f"""SELECT ?i ?l WHERE {{ {values_clause('i', batch)}
                           ?i rdfs:label ?l FILTER(LANG(?l) = "en") }}""",
@@ -1109,9 +1723,12 @@ def _dec(o):
     return o
 
 
+TRANSIENT = {"net", "docs", "_sentences", "docs_reused"}      # not part of a snapshot
+
+
 def save_snapshot(h: Harvest, path):
     data = {"format": SNAPSHOT_FORMAT,
-            "harvest": _enc({k: v for k, v in h.__dict__.items() if k != "net"})}
+            "harvest": _enc({k: v for k, v in h.__dict__.items() if k not in TRANSIENT})}
     raw = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
     with open(path + ".tmp", "wb") as fh:
         with gzip.GzipFile(fileobj=fh, mode="wb", mtime=0, filename="") as gz:
@@ -1131,6 +1748,7 @@ def load_snapshot(path) -> Harvest:
         raise ValueError(f"{path}: unsupported snapshot format {data.get('format')}")
     h = Harvest(None, [])
     h.__dict__.update(_dec(data["harvest"]))
+    h.docs, h._sentences, h.docs_reused = None, {}, 0
     for coll in (h.artists, h.orgs):
         for x in coll.values():
             x["stmts"] = defaultdict(list, x.get("stmts", {}))
@@ -1152,13 +1770,15 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     seed_shard = re.fullmatch(r"@seed(?::(\d+)/(\d+)(:rematch)?|:(new))?", keys[0]) if len(keys) == 1 else None
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
-    if keys and not (curated_only or orgs_only or seed_shard):
+    genres_only = keys == ["@genres"]
+    if keys and not (curated_only or orgs_only or seed_shard or genres_only):
         cfg = [g for g in cfg if g["key"] in keys]
-    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard) else cfg)
+    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard or genres_only) else cfg)
     # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", lambda: h.harvest_places()),
-            ("Vocabulary labels", lambda: h.vocab_labels())]
+            ("Vocabulary labels", lambda: h.vocab_labels()),
+            ("Full Wikidata items", lambda: h.store_entities())]
     if curated_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
@@ -1173,9 +1793,35 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                     h.orgs.setdefault(q, h._new_org(typed[q]))
             h._classify_and_add_orgs(sorted(set(orgs) - set(h.orgs)), fallback="other")
             h.org_details([q for q, o in h.orgs.items() if not o["detailed"]])
+        # incremental: start from the stored curation snapshot and fetch only what the curation files
+        # newly refer to (a rebuild after a curation edit then asks Wikidata for nothing, or a few items)
+        prev = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), "harvest_curation.json.gz")
+        incremental = False
+        if os.environ.get("PREVIOUS_HARVEST") and os.path.exists(prev) and not os.environ.get("CURATION_FULL"):
+            old = load_snapshot(prev)
+            old.net = h.net
+            old.artists = {q: a for q, a in old.artists.items() if q in artists or a.get("connected_only")}
+            old.orgs = {q: o for q, o in old.orgs.items() if q in orgs}
+            old.errors = []
+            h = old
+            known = set(h.artists) | set(h.orgs) | set(h.places)
+            artists, orgs = set(artists) - known, set(orgs) - known
+            h.extra_places = set(places) - known
+            incremental = True
+            log(f"  stored curation snapshot reused; new references: {len(artists)} artists, {len(orgs)} "
+                f"organisations, {len(h.extra_places)} places")
         stages = [("Curated artists", lambda: h.collect_listed(sorted(artists))),
-                  ("Artist details", h.artist_details),
+                  ("Artist details", lambda: h.artist_details([q for q in artists if q in h.artists]
+                                                              if incremental else None)),
                   ("Curated organisations", curated_orgs)] + tail
+    elif genres_only:
+        import curation
+        cur = curation.load(curation_dir or curation.DEFAULT_DIR)
+        tag = "melomundi_genres"
+        stages = [("Melomundi genres", lambda: h.melomundi_genres(cur.genres)),
+                  ("Genre articles", lambda: h.genre_articles_read()),
+                  ("Places", lambda: h.harvest_places()),
+                  ("Full Wikidata items", lambda: h.store_entities())]
     elif seed_shard:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
@@ -1213,7 +1859,10 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                 h = load_snapshot(prev_file)
                 h.net = net or Net()
                 log(f"  re-matching {len(rows)} names against the stored shard ({len(h.artists)} artists)")
-        stages = [("Seed musicians", lambda: h.seed_musicians(rows))] + (tail if rows else [])
+        listed = lambda: sorted({e["qid"] for n, e in h.seed.items() if e.get("qid")} & set(h.artists))
+        stages = [("Seed musicians", lambda: h.seed_musicians(rows)),
+                  ("Connected people, organisations, Wikipedia articles", lambda: h.enrich(listed()))
+                  ] + (tail if rows else [])
     elif orgs_only:
         with open(os.path.join(HERE, "organisations.json"), encoding="utf-8") as fh:
             ocfg = json.load(fh)
@@ -1232,11 +1881,14 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Resolving genres", h.resolve_genres),
                   ("Collecting artists", lambda: h.collect_artists(int(os.environ.get("MAX_ARTISTS_PER_GENRE", "1500")))),
                   ("Artist details", h.artist_details),
-                  ("Connected artists", h.connected_artists),
-                  ("Organisations", h.organisations),
-                  ("Wikipedia articles", lambda: h.artist_articles(
-                      sorted({l for g in cfg for l in g.get("wiki", ["en"])})))] + tail
+                  ("Connected people, organisations, Wikipedia articles", lambda: h.enrich(
+                      sorted(q for q, a in h.artists.items() if a["genres"])))] + tail
     path = os.path.join(OUT, f"harvest_{tag}.json.gz")
+    # full documents: this run writes new and changed ones; unchanged ones are read from the stored snapshot
+    import docstore
+    prev = os.environ.get("PREVIOUS_HARVEST", "")
+    h.docs = docstore.DocStore(read_roots=[os.path.join(prev, "docs")] if prev else [],
+                               write_root=os.path.join(OUT, "docs"))
     for name, fn in stages:
         t0 = time.time()
         log(name)

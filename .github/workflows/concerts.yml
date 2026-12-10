@@ -1,0 +1,63 @@
+name: Melomundi concerts (setlist.fm)
+
+# Collects concert dates and venues from setlist.fm, a daily quota at a time (standard keys allow
+# 1,440 requests a day), into concerts_setlistfm.json.gz on the harvests branch, then rebuilds.
+# Needs the repository secret SETLISTFM_API_KEY; without it the job does nothing.
+
+on:
+  schedule:
+    - cron: "17 18 * * *"          # daily, 05:17 in Sydney (summer time)
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: "setlist.fm requests to spend this run (daily limit is 1,440)"
+        default: "1400"
+
+concurrency:
+  group: melomundi-concerts
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+      actions: write                # to start the rebuild
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Get the stored snapshot
+        run: |
+          git fetch -q origin harvests
+          git worktree add -q "$RUNNER_TEMP/snap" FETCH_HEAD
+      - name: Collect concerts
+        env:
+          SETLISTFM_API_KEY: ${{ secrets.SETLISTFM_API_KEY }}
+          SNAPSHOT_DIR: ${{ runner.temp }}/snap
+          MAX_REQUESTS: ${{ github.event.inputs.max_requests || '1400' }}
+        run: python pipeline/concerts.py
+      - name: Store the archive on the harvests branch
+        id: store
+        working-directory: ${{ runner.temp }}/snap
+        run: |
+          test -f concerts_setlistfm.json.gz || { echo "changed=" >> "$GITHUB_OUTPUT"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add concerts_setlistfm.json.gz
+          if git diff --cached --quiet; then echo "changed=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Concerts from setlist.fm: $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do                # a harvest may have stored a snapshot meanwhile
+            git push -q origin HEAD:harvests && break
+            git pull -q --rebase origin harvests
+          done
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+      - name: Rebuild the database with the new concerts
+        if: ${{ steps.store.outputs.changed }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f mode=rebuild -f genres=

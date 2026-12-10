@@ -1,5 +1,6 @@
 """Offline tests: python3 pipeline/tests/test_pipeline.py"""
 import json
+import shutil
 import os
 import sys
 import tempfile
@@ -35,6 +36,7 @@ PLACES = {  # qid: (label, lat, lon, class)
     "Q204": ("Alfama", 38.71, -9.13, "civil parish"),
     "Q206": ("Lisbon", 38.7, -9.1, "municipality of Portugal"),
     "Q205": ("Portugal", 39, -8, "country"),
+    "Q208": ("Buenos Aires", -34.6, -58.4, "city"),
 }
 PARENTS = [  # place, relation, parent, start, end
     ("Q200", "admin", "Q201", None, None), ("Q200", "country", "Q202", None, None),
@@ -64,6 +66,8 @@ PIXINGUINHA_WIKITEXT = (
 GHARANA_WIKITEXT ="'''Kirana gharana''' is a [[gharana]] founded by [[Abdul Karim Khan]] in [[Kairana]]."
 
 
+WD_ENTITIES = {}         # full items the fake Wikidata API returns (most tests: none)
+
 SEED_HITS = {
     "Pixinguinha": [{"id": "Q100", "label": "Pixinguinha", "match": {"text": "Pixinguinha"}},
                     {"id": "Q901", "label": "Pixinguinha (film)"}],
@@ -88,30 +92,38 @@ class FakeNet(harvest.Net):
 
     def wd_entities(self, name, lang="en", limit=10):
         FakeNet.searched.append(name)
+        if name in ("Choro", "Choro music"):
+            return [{"id": "Q900", "label": "choro"}, {"id": "Q901", "label": "Pixinguinha (film)"}]
         if lang != "en":
             return SEED_HITS_OTHER.get((name, lang), [])
         return SEED_HITS.get(name, [])
 
+    def wd_api(self, **p):
+        return {"entities": {q: (WD_ENTITIES.get(q) or {"id": q, "missing": ""}) for q in p["ids"].split("|")}}
+
     def wiki(self, lang, **p):
         if p.get("list") == "search":
             return {"query": {"search": [{"title": "Amédé Spelling"}]}} if p["srsearch"] == "Amédée Spelling" else {}
+        pages = {"Test Escola (escola de samba)": (11, 123, ESCOLA_WIKITEXT,
+                                                   ["Categoria:Escolas de samba da cidade do Rio de Janeiro"]),
+                 "Kirana gharana": (12, 456, GHARANA_WIKITEXT, ["Category:Hindustani music"]),
+                 "Pixinguinha": (13, 789, PIXINGUINHA_WIKITEXT, []),
+                 "Choro": (14, 999, "O choro surgiu no bairro do [[Catumbi (Rio de Janeiro)|Catumbi]], no "
+                                    "[[Rio de Janeiro]], por volta de 1870. Usa o [[cavaquinho]].", [])}
+        asked = p.get("titles", "").split("|")
+        if p.get("prop") == "info":
+            FakeNet.info_calls = getattr(FakeNet, "info_calls", 0) + 1
+            return {"query": {"pages": [{"title": t, "pageid": pages[t][0], "lastrevid": pages[t][1]}
+                                        for t in asked if t in pages]}}
         if p.get("prop") == "revisions|categories":
-            pages = []
-            if "Test Escola (escola de samba)" in p["titles"]:
-                pages.append({"title": "Test Escola (escola de samba)",
-                              "revisions": [{"revid": 123, "slots": {"main": {"content": ESCOLA_WIKITEXT}}}],
-                              "categories": [{"title": "Categoria:Escolas de samba da cidade do Rio de Janeiro"}]})
-            if "Kirana gharana" in p["titles"]:
-                pages.append({"title": "Kirana gharana",
-                              "revisions": [{"revid": 456, "slots": {"main": {"content": GHARANA_WIKITEXT}}}],
-                              "categories": [{"title": "Category:Hindustani music"}]})
-            return {"query": {"pages": pages}}
-        if p.get("prop") == "revisions":
-            pages = [{"title": "Pixinguinha", "revisions": [{"revid": 789, "slots": {"main": {"content": PIXINGUINHA_WIKITEXT}}}]}]
-            return {"query": {"pages": [x for x in pages if x["title"] in p["titles"].split("|")]}}
+            FakeNet.fetched = getattr(FakeNet, "fetched", []) + [t for t in asked if t in pages]
+            return {"query": {"pages": [{"title": t, "pageid": pages[t][0],
+                                         "revisions": [{"revid": pages[t][1], "slots": {"main": {"content": pages[t][2]}}}],
+                                         "categories": [{"title": c} for c in pages[t][3]]}
+                                        for t in asked if t in pages]}}
         if p.get("prop") == "pageprops":       # "Catumbi (Rio de Janeiro)" redirects, as does "Catumbi"
             known = {"Catumbi (bairro do Rio de Janeiro)": "Q200", "Kirana": "Q790", "Lisboa": "Q206",
-                     "Amália Rodrigues": "Q102", "Teacher Person": "Q500"}
+                     "Amália Rodrigues": "Q102", "Teacher Person": "Q500", "Rio de Janeiro": "Q201"}
             redirects = {"Catumbi (Rio de Janeiro)": "Catumbi (bairro do Rio de Janeiro)",
                          "Catumbi": "Catumbi (bairro do Rio de Janeiro)"}
             asked = p["titles"].split("|")
@@ -141,6 +153,38 @@ class FakeNet(harvest.Net):
         # ---- seed musicians and page views
         if "schema:isPartOf <https://en.wikipedia.org/>" in q and "d\\u00e9 Spelling" in q:
             return [{"t": lit("Amédé Spelling", "en"), "c": u("Q170")}]
+        if "?sl ?genre WHERE" in q:        # Melomundi genre candidates: Q900 is a music genre
+            return [{"c": u(k), "l": lit(l, "en"), "sl": lit(n), "genre": lit(str(gen).lower())}
+                    for k, l, n, gen in (("Q900", "choro", 40, True), ("Q901", "Pixinguinha (film)", 2, False))
+                    if asked(q, k)]
+        if "SELECT ?g ?prop ?v" in q:      # where it began
+            return [{"g": u("Q900"), "prop": lit("P740"), "v": u("Q201")}] if asked(q, "Q900") else []
+        if "SELECT ?g ?t ?prec" in q:      # when
+            return [{"g": u("Q900"), "t": lit("1870-01-01T00:00:00Z"), "prec": lit(9)}] if asked(q, "Q900") else []
+        songs = [("Q100", "Q950", "Song of Home", "composer", "P840", "Q201"),
+                 ("Q100", "Q951", "Song of Elsewhere", "composer", "P921", "Q208"),
+                 ("Q100", "Q952", "Song of Alfama", "composer", "P138", "Q204"),
+                 ("Q100", "Q953", "Song About Nothing", "composer", None, None)]
+        if "SELECT ?item ?w ?crole" in q:  # works by these creators
+            return [{"item": u(a), "w": u(w), "crole": lit(c)} for a, w, _, c, _, _ in songs if asked(q, a)]
+        if "SELECT ?w ?rel ?place" in q:   # which of them have a place
+            return [{"w": u(w), "rel": lit(r_), "place": u(p)} for _, w, _, _, r_, p in songs if p and asked(q, w)]
+        if "SELECT ?w ?wl" in q:           # their titles
+            return [{"w": u(w), "wl": lit(t_, "en")} for _, w, t_, _, _, _ in songs if asked(q, w)]
+        if "SELECT DISTINCT ?item ?e ?c" in q:     # events Q100 performed at
+            return [{"item": u("Q100"), "e": u(e), "c": u(c)} for e, c in (("Q960", "Q182832"), ("Q961", "Q1573906"))
+                    ] if asked(q, "Q100") else []
+        if "?e ?l ?sl ?loc ?pit" in q:
+            rows = []
+            if asked(q, "Q960"):
+                rows.append({"e": u("Q960"), "l": lit("Famous Night at Catumbi", "en"), "sl": lit(3), "loc": u("Q200"),
+                             "pit": lit("1922-05-01T00:00:00Z"), "part": u("Q961")})
+            if asked(q, "Q961"):
+                rows.append({"e": u("Q961"), "l": lit("Grand Tour", "en"), "sl": lit(0),
+                             "start": lit("1922-01-01T00:00:00Z"), "end": lit("1923-01-01T00:00:00Z")})
+            return rows
+        if "wdt:P424 ?code" in q:          # language codes: Q202 (the fixtures' Brazil) speaks Portuguese
+            return [{"x": u("Q202"), "code": lit("pt")}] if asked(q, "Q202") else []
         if "BIND(2 AS ?t)" in q:          # exact label/alias lookup: no extra matches in these fixtures
             return []
         if "VALUES (?t ?site)" in q:
@@ -154,7 +198,7 @@ class FakeNet(harvest.Net):
         # ---- organisations
         if "schema:about ?o" in q:
             titles = {"Q700": ("pt", "Test Escola (escola de samba)"), "Q711": ("en", "Kirana gharana"),
-                      "Q100": ("pt", "Pixinguinha")}
+                      "Q100": ("pt", "Pixinguinha"), "Q900": ("pt", "Choro")}
             return [{"o": u(k), "t": lit(v[1], v[0])} for k, v in titles.items()
                     if asked(q, k) and f"{v[0]}.wikipedia" in q]
         if "?o wdt:P31 ?c . ?c rdfs:label ?cl" in q:
@@ -397,9 +441,17 @@ def curation_fixture(base):
         [samba]
         name = "Samba"
         region = "Brazil"
+        [[samba.fact]]
+        role = "originated"
+        place = "wd:Q200"
+        date = "1910/1920"
+        sources = [{ url = "https://example.org/samba-history" }]
         [fado]
         name = "Fado"
         region = "Europe"
+        [choro-and-other]
+        name = "Choro & Something Unknown"
+        region = "Brazil"
         """)
     write(base, "seed_musicians.csv",
           "name,genres,wikidata,note\n"
@@ -497,9 +549,56 @@ class UnitTests(unittest.TestCase):
 class EndToEnd(unittest.TestCase):
     def run_pipeline(self, d, cdir):
         harvest.OUT = d
-        for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"]):
+        for keys in (["choro"], ["fado"], ["@curation"], ["@organisations"], ["@seed:0/2"], ["@seed:1/2"],
+                     ["@genres"]):
             harvest.run(FakeNet(), keys, curation_dir=cdir)
+        import concerts
+        concerts.save_archive(os.path.join(d, "concerts_setlistfm.json.gz"), {"artists": {}, "concerts": {
+            "s9": {"mbid": "mbid-pix", "date": "1960-07-04", "tour": None,
+                   "venue": {"id": "v9", "name": "Teatro Municipal"},
+                   "city": {"id": "c9", "name": "Rio de Janeiro", "country": "Brazil", "lat": -22.9, "lon": -43.2}}}})
         return build.main(harvest_dir=d, out=d, curation_dir=cdir)
+
+    def test_concerts_from_setlistfm(self):
+        import concerts
+        import datetime as dt
+        pages = {("mbid-1", 1): {"total": 3, "itemsPerPage": 2, "setlist": [
+                     {"id": "s1", "eventDate": "21-03-1999", "tour": {"name": "Big Tour"},
+                      "venue": {"id": "v1", "name": "Teatro Municipal",
+                                "city": {"id": "c1", "name": "Rio de Janeiro", "coords": {"lat": -22.9, "long": -43.2},
+                                         "country": {"code": "BR", "name": "Brazil"}}},
+                      "sets": {"set": [{"song": [{"name": "Carinhoso"}]}]}},
+                     {"id": "s2", "eventDate": "20-03-1999", "venue": {"id": "v1", "name": "Teatro Municipal",
+                      "city": {"id": "c1", "name": "Rio de Janeiro", "coords": {"lat": -22.9, "long": -43.2}}}}]},
+                 ("mbid-1", 2): {"total": 3, "itemsPerPage": 2, "setlist": [
+                     {"id": "s3", "eventDate": "01-01-1990", "venue": {"id": "v2", "name": "Olympia",
+                      "city": {"id": "c2", "name": "Paris", "coords": {"lat": 48.86, "long": 2.35}}}}]}}
+
+        class FakeClient:
+            def __init__(self, budget):
+                self.left, self.calls = budget, []
+
+            def get(self, path, p):
+                if self.left <= 0:
+                    raise concerts.Quota("budget")
+                self.left -= 1
+                mbid = path.split("/")[2]
+                self.calls.append((mbid, p))
+                return pages.get((mbid, p))
+
+        archive = {"artists": {}, "concerts": {}}
+        order = [("mbid-0", "Q1"), ("mbid-1", "Q100")]          # mbid-0: unknown to setlist.fm
+        c = FakeClient(2)
+        with self.assertRaises(concerts.Quota):                  # budget runs out mid-artist
+            concerts.collect(c, archive, order, dt.date(2026, 12, 8))
+        self.assertEqual(archive["artists"]["mbid-1"]["next_page"], 2)
+        concerts.collect(FakeClient(10), archive, order, dt.date(2026, 12, 9))   # next day: continues on page 2
+        self.assertEqual(sorted(archive["concerts"]), ["s1", "s2", "s3"])
+        self.assertTrue(archive["artists"]["mbid-1"]["done"])
+        s1 = archive["concerts"]["s1"]
+        self.assertEqual((s1["date"], s1["venue"]["name"], s1["city"]["lat"], s1["tour"]), ("1999-03-21", "Teatro Municipal", -22.9, "Big Tour"))
+        self.assertNotIn("sets", s1)                             # songs are not kept
+        self.assertEqual(c.calls, [("mbid-0", 1), ("mbid-1", 1)])
 
     def test_seed_additions_fetch_only_new_names(self):
         with tempfile.TemporaryDirectory() as d:
@@ -514,6 +613,11 @@ class EndToEnd(unittest.TestCase):
             csv_text = csv_text.replace("Pixinguinha,choro;samba,,", "Pixinguinha,choro,,") + "Newcomer,fado,,\n"
             with open(os.path.join(cdir, "seed_musicians.csv"), "w", encoding="utf-8") as fh:
                 fh.write(csv_text)
+            # a listed artist goes through the same process as a pilot-genre one: its articles in its
+            # languages (Brazilian → Portuguese) and the people it's connected to
+            shard = harvest.load_snapshot(os.path.join(d, "harvest_seed_0_of_2.json.gz"))
+            self.assertIn("pt", shard.articles.get("Q100", {}))
+            self.assertIn("Q700", shard.orgs)                     # its organisations were collected too
             os.environ["PREVIOUS_HARVEST"] = d
             try:
                 FakeNet.searched = []
@@ -531,6 +635,13 @@ class EndToEnd(unittest.TestCase):
                 h = harvest.run(CountingNet(), ["@seed:0/2:rematch"], curation_dir=cdir)
                 self.assertIn("Pixinguinha", FakeNet.searched)
                 self.assertEqual(h.seed["Pixinguinha"]["qid"], "Q100")
+                # the search results are kept, and choosing again from them gives the same answer:
+                # matching rules can change with a rebuild
+                import seedmatch
+                self.assertTrue(h.seed_evidence["Pixinguinha"])
+                rows = [r for r in curation.load(cdir).seed if r["name"] in h.seed_evidence]
+                again, _ = seedmatch.choose(rows, h.seed_evidence, h.seed_info, h.seed_articles)
+                self.assertEqual({n: e["qid"] for n, e in again.items()}, {n: h.seed[n]["qid"] for n in again})
                 self.assertFalse(any("wd:Q100" in q and "P569" in q for q in CountingNet.queries))
             finally:
                 del os.environ["PREVIOUS_HARVEST"]
@@ -643,19 +754,31 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='mm:test-bloco'"),
                              [("mm:test-square", "1920/1930")])
             self.assertTrue(os.path.exists(os.path.join(d, "organisations.geojson")))
-            # article statements -> candidates: Lisbon residence (dated) and playing with Amália are new;
-            # the birthplace (Catumbi) and the teacher (already linked) are not proposed again
+            # article statements: the Lisbon residence (dated) goes straight in, marked as from article text;
+            # playing with Amália is a suggestion for review; the birthplace (Catumbi) and the teacher
+            # (already linked) are not proposed again
+            self.assertEqual(q("""SELECT f.date_edtf, f.note, fs.source_id FROM fact f JOIN fact_source fs ON fs.fact_id = f.id
+                                  WHERE f.subject_id='wd:Q100' AND f.role='lived' AND f.place_id='wd:Q206'"""),
+                             [("1912", "From Wikipedia article text", "wp:pt:789")])
             cfile = [f for f in os.listdir(os.path.join(d, "candidates", "artists")) if "Q100" in f]
             self.assertEqual(len(cfile), 1)
             with open(os.path.join(d, "candidates", "artists", cfile[0]), encoding="utf-8") as fh:
                 ctext = fh.read()
-            self.assertIn('role = "lived"\nplace = "wd:Q206"', ctext)
-            self.assertIn('date = "1912"', ctext)
+            self.assertNotIn('role = "lived"', ctext)
             self.assertIn('type = "played_with"\nartist = "wd:Q102"', ctext)
             self.assertNotIn("wd:Q200", ctext)
             self.assertNotIn("wd:Q500", ctext)
             self.assertIn("oldid=789", ctext)
             self.assertEqual(curation.load(os.path.join(d, "candidates")).errors, [])   # valid curation as-is
+            with open(os.path.join(d, "review_links.json"), encoding="utf-8") as fh:
+                links = json.load(fh)
+            genre_cards = [x for x in links if x["type"] == "genre_origin"]
+            self.assertTrue(genre_cards and all(x["from"].startswith("mm:") for x in genre_cards))
+            disputes = [x for x in links if x["type"] == "dispute"]
+            self.assertEqual([(x["from"], x["role"], len(x["places"])) for x in disputes], [("wd:Q102", "born", 2)])
+            links = [x for x in links if x["type"] not in ("genre_origin", "dispute")]
+            self.assertEqual([(x["from"], x["type"], x["to"]) for x in links],
+                             [("wd:Q100", "played_with", "wd:Q102"), ("wd:Q100", "lived", "wd:Q206")])
             # Wikipedia: infobox parameters, revision, city from categories, resolved bairro, gharana lead
             h = harvest.load_snapshot(os.path.join(d, "harvest_organisations.json.gz"))
             e = h.wiki["Q700"]
@@ -679,6 +802,8 @@ class EndToEnd(unittest.TestCase):
                 self.assertEqual(before, fh.read())
             shuffled = os.path.join(d, "shuffled")
             os.makedirs(shuffled)
+            shutil.copy(os.path.join(d, "concerts_setlistfm.json.gz"), shuffled)
+            shutil.copytree(os.path.join(d, "docs"), os.path.join(shuffled, "docs"))     # full article texts
             for f in os.listdir(d):
                 if f.startswith("harvest_"):
                     h = harvest.load_snapshot(os.path.join(d, f))
@@ -693,6 +818,58 @@ class EndToEnd(unittest.TestCase):
                 self.assertEqual(sorted(q(f"SELECT * FROM {table}"), key=repr),
                                  sorted(db3.execute(f"SELECT * FROM {table}").fetchall(), key=repr), table)
 
+            # where genres were born: matched to Wikidata (Q900), harvested origin, and a curated place
+            self.assertEqual(q("SELECT wikidata, match_status FROM genre WHERE id='mm:choro'"), [("Q900", "ok")])
+            self.assertEqual(q("SELECT match_status FROM genre WHERE id='mm:fado'"), [("unresolved",)])
+            # a combined genre is matched part by part: one part found, one not
+            self.assertEqual(q("SELECT wikidata, match_status FROM genre WHERE id='mm:choro-and-other'"), [("Q900", "partial")])
+            self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:choro'"),
+                             [("originated", "wd:Q200", "1870", "harvest")])   # the article names the bairro:
+            # Rio de Janeiro (Wikidata, and the same sentence) only contains it
+            with open(os.path.join(d, "review_links.json"), encoding="utf-8") as fh:
+                card = next(x for x in json.load(fh) if x["from"] == "mm:choro")
+            self.assertEqual([(p["place"], [(s_["kind"], s_.get("where")) for s_ in p["sources"]]) for p in card["places"]],
+                             [("wd:Q200", [("wikipedia", "text")])])
+            self.assertIn("surgiu no bairro", card["places"][0]["sources"][0]["quote"])
+            self.assertEqual(q("SELECT role, place_id, date_edtf, origin FROM genre_map WHERE genre_id='mm:samba'"),
+                             [("originated", "wd:Q200", "1910/1920", "curated")])
+            with open(os.path.join(d, "genres.geojson"), encoding="utf-8") as fh:   # choro, samba, and the
+                self.assertEqual(len(json.load(fh)["features"]), 3)              # combined genre via choro
+            # migration route: birthplace first, then dated residences
+            with open(os.path.join(d, "routes.geojson"), encoding="utf-8") as fh:
+                routes = {f["properties"]["artist_id"]: f for f in json.load(fh)["features"]}
+            stops = routes["wd:Q100"]["properties"]["stops"]
+            self.assertEqual((stops[0]["role"], stops[0]["place_id"]), ("born", "wd:Q200"))
+            self.assertIn("wd:Q201", [s["place_id"] for s in stops])
+            dated = [s["date"][:4] for s in stops[1:] if s["role"] not in ("died", "dissolved")]
+            self.assertEqual(dated, sorted(dated))                       # residences in date order
+            self.assertEqual(q("SELECT seq FROM artist_route WHERE artist_id='wd:Q100' AND role='born'"), [(1,)])
+            # songs about places: kept only where the composer has a tie to the place
+            self.assertEqual(q("SELECT subject_id, place_id FROM fact WHERE role='about' ORDER BY 1"),
+                             [("wd:Q950", "wd:Q201"), ("wd:Q952", "wd:Q204")])
+            # Alfama is in Lisbon, where the article says he lived: that's the recorded tie
+            self.assertIn("lived in Lisbon", q("SELECT note FROM fact WHERE subject_id='wd:Q952'")[0][0])
+            self.assertEqual(q("SELECT title FROM work WHERE id='wd:Q951'"), [])
+            self.assertIn(("wd:Q100", "composer"), q("SELECT artist_id, role FROM credit WHERE subject_id='wd:Q950'"))
+            # concerts and tours: the concert with its own article is a landmark gig; the performer gets a fact
+            self.assertEqual(q("SELECT id, kind, venue_place_id, date_edtf, part_of, landmark FROM event WHERE id LIKE 'wd:%' ORDER BY id"),
+                             [("wd:Q960", "concert", "wd:Q200", "1922-05-01", "wd:Q961", 1),
+                              ("wd:Q961", "tour", None, "1922/1923", None, 0)])
+            self.assertEqual(q("SELECT title, performers FROM landmark_gigs"), [("Famous Night at Catumbi", "Pixinguinha")])
+            self.assertEqual(q("SELECT place_id, date_edtf FROM fact WHERE subject_id='wd:Q100' AND role='performed' AND place_id LIKE 'wd:%'"),
+                             [("wd:Q200", "1922-05-01")])
+            # a setlist.fm concert: an event at a venue inside its city, and a fact for the performer
+            self.assertEqual(q("""SELECT e.kind, e.venue_place_id, e.date_edtf, p.name FROM event e JOIN place p
+                                  ON p.id = e.venue_place_id WHERE e.id = 'sfm:s9'"""),
+                             [("concert", "sfm:venue:v9", "1960-07-04", "Teatro Municipal")])
+            self.assertEqual(q("""SELECT lat, coord_from_ancestor FROM fact_map WHERE subject_id='wd:Q100'
+                                  AND role='performed' AND place_id='sfm:venue:v9'"""), [(-22.9, 1)])
+            # the change report can describe genre facts (a new genre place shows as "Choro · originated · …")
+            gid = q("SELECT id FROM fact WHERE subject_kind='genre' AND subject_id='mm:choro'")[0][0]
+            self.assertTrue(build._describe(db, "fact", gid).startswith("Choro · originated"))
+            # a pilot-genre artist gets the Melomundi genre too
+            self.assertIn(("mm:choro", "src:melomundi-pilot"),
+                          q("SELECT genre_id, source_id FROM artist_genre WHERE artist_id='wd:Q101'"))
             # seed musicians: matched by name, several genres each
             st = dict(q("SELECT name, status FROM seed_musician"))
             self.assertEqual(st, {"Pixinguinha": "ok", "Amália Rodrigues": "ok", "Ambiguous Name": "ambiguous",
@@ -744,3 +921,343 @@ class EndToEnd(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_article_relations():
+    """Cases from the first round of link review (Dec 2026): chains of teaching, self-taught,
+    relatives, denials, reversed lists, 'disciple of'."""
+    import extract
+
+    def rel(lang, subj, wt):
+        rec = extract.analyse(wt, lang)
+        return {(r["agent"] or subj, r["kind"], r["target"]) for r in extract.relations(rec, lang, [subj])}
+
+    assert rel("pt", "Benedito Lacerda", "Dentre eles [[Benedito Lacerda]] na flauta e [[Jayme Florence]], o Meira, "
+               "(mais tarde professor de músicos como [[Maurício Carrilho|Mauricio Carrilho]], [[Baden Powell]] "
+               "e [[Raphael Rabello]]) no violão.") == {
+        ("Jayme Florence", "teacher_of", t) for t in ("Maurício Carrilho", "Baden Powell", "Raphael Rabello")}
+    assert rel("en", "Raphael Rabello", "He took guitar lessons with [[Jayme Florence|Jaime Florence]], the famous "
+               "Meira, who had also taught [[Baden Powell]] in the 1940s.") == {
+        ("Raphael Rabello", "student_of", "Jayme Florence"), ("Jayme Florence", "teacher_of", "Baden Powell")}
+    assert rel("en", "Béla Bartók", "Bartók studied piano under [[István Thomán]], a former student of "
+               "[[Franz Liszt]].") == {("Béla Bartók", "student_of", "István Thomán"),
+                                      ("István Thomán", "student_of", "Franz Liszt")}
+    assert rel("pt", "Raphael Rabello", "Ele nunca teve aulas com o violonista [[Dino 7 Cordas]].") == set()
+    assert rel("en", "Joni Mitchell", "She taught herself guitar from a [[Pete Seeger]] songbook.") == set()
+    assert rel("en", "Min Huifen", "Her father Min Jiqian was a student of the erhu master [[Liu Tianhua]].") == set()
+    assert rel("en", "Derrick May", "Atkins taught May and [[Kevin Saunderson]] the essence of DJing.") == set()
+    assert rel("en", "Dmitri Shostakovich", 'Sollertinsky "taught [him] to understand such masters as '
+               '[[Johannes Brahms|Brahms]]".') == set()
+    assert rel("en", "Héctor De Rosas", "Among those who studied with him were [[Juan Carlos Cobos]] and "
+               "[[Rubén Juárez]].") == {("Héctor De Rosas", "teacher_of", "Juan Carlos Cobos"),
+                                        ("Héctor De Rosas", "teacher_of", "Rubén Juárez")}
+    assert rel("es", "Orlando Goñi", "Estudió piano con [[Vincenzo Scaramuzza|Vicente Scaramuzza]], también "
+               "maestro de [[Osvaldo Pugliese]].") == {("Orlando Goñi", "student_of", "Vincenzo Scaramuzza"),
+                                                      ("Vincenzo Scaramuzza", "teacher_of", "Osvaldo Pugliese")}
+    assert rel("es", "Olga Pericet", "Se formó en el Conservatorio y estudió con maestros como [[Matilde Coral]] "
+               "y [[José Granero]].") == {("Olga Pericet", "student_of", "Matilde Coral"),
+                                          ("Olga Pericet", "student_of", "José Granero")}
+    assert rel("en", "Bernard Herrmann", "Herrmann, a disciple of [[Richard Wagner|Wagner]], was bound to "
+               "lose.") == {("Bernard Herrmann", "disciple", "Richard Wagner")}
+    assert rel("es", "George Gershwin", "Se cuenta que intentó ser discípulo de [[Ígor Stravinski]].") == set()
+
+
+def test_documents_are_kept_and_reused():
+    """Full article texts go to the document store; a later harvest downloads only pages whose
+    revision changed, and the build reads the text from the store."""
+    import docstore
+    with tempfile.TemporaryDirectory() as d:
+        h = harvest.Harvest(FakeNet(), [])
+        h.docs = docstore.DocStore(write_root=os.path.join(d, "first", "docs"))
+        FakeNet.fetched = []
+        got = h.fetch_docs("pt", ["Pixinguinha"])
+        assert got["Pixinguinha"]["text"] == PIXINGUINHA_WIKITEXT
+        assert got["Pixinguinha"]["id"] == "wp:pt:13" and got["Pixinguinha"]["version"] == 789
+        assert FakeNet.fetched == ["Pixinguinha"]
+        # next harvest: same revision, so nothing is downloaded and nothing new is written
+        h2 = harvest.Harvest(FakeNet(), [])
+        h2.docs = docstore.DocStore(read_roots=[os.path.join(d, "first", "docs")],
+                                    write_root=os.path.join(d, "second", "docs"))
+        FakeNet.fetched = []
+        got = h2.fetch_docs("pt", ["Pixinguinha"])
+        assert FakeNet.fetched == [] and h2.docs.written == 0 and h2.docs_reused == 1
+        assert got["Pixinguinha"]["text"] == PIXINGUINHA_WIKITEXT
+        # every link in the text is resolved, not only those the current rules use
+        h2.resolve_links("pt", got.values())
+        assert h2.wiki_titles["pt:Teacher Person"] == "Q500" and h2.wiki_titles["pt:Lisboa"] == "Q206"
+
+
+def test_full_wikidata_items():
+    """Whole items are stored once per revision; the build reads every item-valued property from
+    them, including ones no harvest query asks for."""
+    import docstore
+    item = {"id": "Q100", "lastrevid": 55,
+            "labels": {"en": {"language": "en", "value": "Pixinguinha"}, "xx": {"language": "xx", "value": "dropped"}},
+            "aliases": {"pt": [{"language": "pt", "value": "Pizindin"}]},
+            "claims": {
+                "P19": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P19",
+                         "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q200"}}}}],
+                "P101": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P101",
+                          "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q9999"}}},
+                          "qualifiers": {"P580": [{"snaktype": "value", "property": "P580",
+                                                   "datavalue": {"value": {"time": "+1915-00-00T00:00:00Z", "precision": 9}}}]}}],
+                "P27": [{"rank": "deprecated", "mainsnak": {"snaktype": "value", "property": "P27",
+                         "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q1"}}}}],
+                "P569": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P569",
+                          "datavalue": {"value": {"time": "+1897-04-23T00:00:00Z", "precision": 11}}}}],
+                "P434": [{"rank": "normal", "mainsnak": {"snaktype": "value", "property": "P434",
+                          "datavalue": {"value": "mbid-1", "type": "string"}}}]},
+            "sitelinks": {"ptwiki": {"site": "ptwiki", "title": "Pixinguinha", "badges": []}}}
+    WD_ENTITIES["Q100"] = item
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            h = harvest.Harvest(FakeNet(), [])
+            h.docs = docstore.DocStore(write_root=os.path.join(d, "docs"))
+            h._add_artist("Q100", "person", 0)
+            h.store_entities()
+            stored = h.docs.get("wd:Q100")
+            assert stored["version"] == 55 and "xx" not in stored["data"]["labels"]
+            assert stored["data"]["sitelinks"] == {"ptwiki": "Pixinguinha"}
+            h2 = harvest.Harvest(FakeNet(), [])
+            h2.docs = docstore.DocStore(read_roots=[os.path.join(d, "docs")], write_root=os.path.join(d, "new", "docs"))
+            h2._add_artist("Q100", "person", 0)
+            h2.store_entities()
+            assert h2.docs.written == 0                       # unchanged: not downloaded again
+            build.read_entities(h, d)
+            a = h.artists["Q100"]
+            assert a["stmts"]["P101"] == [{"v": "Q9999", "start": "1915-00-00T00:00:00Z", "end": None, "pit": None}]
+            assert a["stmts"]["P19"][0]["v"] == "Q200" and "P27" not in a["stmts"]
+            assert a["dates"]["P569"] == "1897-04-23"
+            assert ("Pizindin", "pt", "alias") in a["names"]
+            assert "mbid-1" in a["ids"]["musicbrainz"]
+    finally:
+        WD_ENTITIES.clear()
+
+
+def test_article_relations_round2():
+    """Spot check of 8 Dec 2026: family trees, unlinked people in relative clauses, works by
+    someone, 'orientação' of a government, Japanese particles."""
+    import extract
+
+    def rel(lang, subj, wt):
+        rec = extract.analyse(wt, lang)
+        if rec is None:
+            return set()
+        return {(r["agent"] or subj, r["kind"], r["target"]) for r in extract.relations(rec, lang, [subj])}
+
+    assert rel("en", "Fareed Ayaz", "Their roots can be traced to the family tree of one of the earliest "
+               "disciples of [[Amir Khusrau|Amir Khusro]].") == set()
+    assert rel("ja", "真山一郎", "その他、[[杉良太郎]]、[[横山やすし]]等も初代門下で修業した。") == set()
+    assert rel("pt", "Pixinguinha", "Depois através da orientação do governo de [[Getúlio Vargas]].") == set()
+    assert rel("es", "Juan Carlos Cobián", "Allí estudió con Numa Rossotti, que había sido discípulo de "
+               "[[Vincent d'Indy]], en París.") == set()
+    assert rel("en", "Michael Laucke", "Laucke taught deLucía music by Bach and [[Heitor Villa-Lobos|Villa-Lobos]].") == set()
+    assert rel("ja", "黒川真一朗", "その後作曲家の[[水森英夫]]の内弟子になり、改名した。") == {("黒川真一朗", "student_of", "水森英夫")}
+    assert rel("es", "Astor Piazzolla", "Un húngaro al que Piazzolla le atribuyó la condición de alumno de "
+               "[[Serguéi Rajmáninov]], cuyo nombre era Bela Wilda.") == set()
+    assert rel("ja", "美空ひばり", "[[古賀政男]]に師事し、作曲を学んだ。") == {("美空ひばり", "student_of", "古賀政男")}
+    assert rel("ja", "北島三郎", "作曲家・[[船村徹]]門下出身で、同門会では名誉相談役を務める。") == {("北島三郎", "student_of", "船村徹")}
+    assert rel("ja", "原田悠里", "「二葉組」と称して[[二葉百合子]]門下生で定期的に集まっている。") == {("原田悠里", "student_of", "二葉百合子")}
+    assert rel("en", "Ali Akbar Khan", "He taught [[Grateful Dead]] drummers [[Mickey Hart]] and, by extension, "
+               "[[Bill Kreutzmann]].") == {("Ali Akbar Khan", "teacher_of", "Mickey Hart")}
+    assert rel("en", "Ali Akbar Khan", "He taught [[Grateful Dead]] drummers Mickey Hart and Bill Kreutzmann.") == set()
+    assert rel("en", "Bo Diddley", "On March 25, 1972, he played with the [[Grateful Dead]] at the Academy of Music.") == {
+        ("Bo Diddley", "played_with", "Grateful Dead")}
+    assert rel("en", "Mickey Hart", "In 1967 he joined the [[Grateful Dead]].") == {("Mickey Hart", "member_of", "Grateful Dead")}
+    assert rel("en", "Albert King", "On June 6, 1970, King joined [[The Doors|the Doors]] on stage at the Pacific Coliseum.") == set()
+    assert rel("en", "Christine Anu", "She sang for the Rainmakers, which included Neil Murray, formerly founder-member of "
+               "[[Warumpi Band]].") == set()
+    assert rel("pt", "Tom Zé", "Foi descoberto por David Byrne, ex-membro da banda [[Talking Heads]].") == set()
+    assert rel("en", "Lorde", "Lorde joined the surviving members of [[Nirvana (band)|Nirvana]] to perform a song.") == set()
+    assert rel("pt", "Sérgio Mendes", "Ele foi acompanhado por Aloísio de Oliveira, um produtor do Rio que havia sido "
+               "integrante do [[Bando da Lua]].") == set()
+    assert rel("en", "Hideo Murata", "He studied rōkyoku under one of [[Kumoemon Tochuken]]'s disciples, Kumo Sakai.") == set()
+    assert rel("es", "Horacio Castellanos", "De vuelta al hotel la estudió con [[Rodolfo Biagi]] y [[Domingo Moro]].") == set()
+    assert rel("es", "Augusto Berto", "Lo aprendió con [[José Piazza]].") == {("Augusto Berto", "student_of", "José Piazza")}
+    assert rel("en", "Fanna-Fi-Allah", "Kash Qalandar, a London-based musician and student of [[Tari Khan|Ustad Tari Khan]], "
+               "joined Fanna-Fi-Allah.") == set()
+    assert rel("es", "Alfredo Malerba", "Hizo un espectáculo con el maestro de ceremonia [[Juan José Piñeyro]].") == set()
+    assert rel("ja", "出光仁美", "審査員をしていた[[水森英夫]]に弟子入りを懇願した。") == set()     # only asked
+    assert rel("pt", "Pixinguinha", "Foi integrante dos [[Oito Batutas]].") == {("Pixinguinha", "member_of", "Oito Batutas")}
+    assert rel("ja", "森こうこ", "2007年、[[細川たかし]]に見出され師事。") == {("森こうこ", "student_of", "細川たかし")}
+
+
+def test_curation_harvest_is_incremental():
+    """A rebuild after a curation edit that mentions nothing new asks Wikidata nothing: the stored
+    curation snapshot is reused."""
+    with tempfile.TemporaryDirectory() as d:
+        cdir = os.path.join(d, "curation")
+        curation_fixture(cdir)
+        harvest.OUT = d
+        harvest.run(FakeNet(), ["@curation"], curation_dir=cdir)
+        first = harvest.load_snapshot(os.path.join(d, "harvest_curation.json.gz"))
+
+        class CountingNet(FakeNet):
+            queries = []
+
+            def sparql(self, q):
+                CountingNet.queries.append(q)
+                return super().sparql(q)
+        out2 = os.path.join(d, "second")
+        os.makedirs(out2)
+        harvest.OUT = out2
+        os.environ["PREVIOUS_HARVEST"] = d
+        try:
+            harvest.run(CountingNet(), ["@curation"], curation_dir=cdir)
+        finally:
+            del os.environ["PREVIOUS_HARVEST"]
+            harvest.OUT = d
+        second = harvest.load_snapshot(os.path.join(out2, "harvest_curation.json.gz"))
+        assert CountingNet.queries == []
+        assert set(second.artists) == set(first.artists) and set(second.places) == set(first.places)
+
+
+def test_near_places():
+    """"Afissos, a fishing village near Volos": the linked place is only a reference point."""
+    import extract
+    r = extract.analyse("In 1935 they moved to Afissos, a fishing village near [[Volos]].", "en")
+    assert [{k: v for k, v in l.items() if k not in ("pos", "end", "ppos")} for l in r["links"]] == [
+        {"title": "Volos", "kind": "lived", "near": True, "near_of": "Afissos"}]
+    r = extract.analyse("The family moved to [[Leith]], a port on the outskirts of [[Edinburgh]].", "en")
+    assert [l.get("near") for l in r["links"]] == [None, True]
+    r = extract.analyse("He moved to Battersea Rise, near [[Clapham Junction]].", "en")
+    assert r["links"][0]["near_of"] == "Battersea Rise"
+    r = extract.analyse("Nasceu no distrito de São José, perto de [[Campinas]].", "pt")
+    assert r["links"][0]["near_of"] == "São José"
+
+
+def test_place_in_place_from_text():
+    """'X em/in/de Y' is a statement about X's location, not a second place for the artist."""
+    import build as B
+    gap = B.Build.CONTAINER_GAP if hasattr(B, "Build") else None
+    cls = [c for c in vars(B).values() if isinstance(c, type) and hasattr(c, "CONTAINER_GAP")][0]
+    for g in [", em ", " de ", " in the ", " en ", ", in "]:
+        assert cls.CONTAINER_GAP.fullmatch(g), g
+    for g in [", ", " and ", ", where she met "]:
+        assert not cls.CONTAINER_GAP.fullmatch(g), g
+
+
+def test_street_addresses():
+    """Streets named in article text are placed on OpenStreetMap's present-day street of that name (or a
+    former name) inside the place the sentence names; one not found there is left as written."""
+    import extract
+
+    class OsmNet(FakeNet):
+        def osm_search(self, **p):
+            if p["q"] in ("Bunnerong Road",):
+                return [{"category": "highway", "type": "residential", "osm_type": "way", "osm_id": 11,
+                         "lat": "-33.95", "lon": "151.24", "namedetails": {"name": "Bunnerong Road"}}]
+            if p["q"] in ("Rua Ceará", "ceara"):
+                return [{"category": "highway", "type": "residential", "osm_type": "way", "osm_id": 22,
+                         "lat": "-22.91", "lon": "-43.24", "namedetails": {"name": "Rua Nova", "old_name": "Rua Ceará"}}]
+            return []
+
+        def sparql(self, q):
+            if "P625" in q:
+                u = lambda q: {"type": "uri", "value": "http://www.wikidata.org/entity/" + q}
+                lit = lambda v: {"type": "literal", "value": v}
+                return [{"i": u("Q1"), "c": lit("Point(151.24 -33.95)")}, {"i": u("Q2"), "c": lit("Point(-43.24 -22.91)")},
+                        {"i": u("Q3"), "c": lit("Point(-58.38 -34.6)")}]
+            return []
+    h = harvest.Harvest(OsmNet(), [])
+    h.wiki_titles.update({"en:Maroubra": "Q1", "pt:Tijuca": "Q2", "en:Buenos Aires": "Q3"})
+    for q, lang, t in [("Q7", "en", "The Gibb family lived at 171 Bunnerong Road, [[Maroubra]], in Sydney."),
+                       ("Q8", "pt", "Morou na Rua Ceará, na [[Tijuca]]."),
+                       ("Q9", "en", "They lived at 280 Talcahuano Street in [[Buenos Aires]].")]:
+        h._sentences[(q, lang)] = [extract.analyse(t, lang)]
+    h.place_addresses()
+    pick = lambda k: harvest.choose_street(k.split("|")[1], h.address_matches[k])
+    assert pick("en|Bunnerong Road|Q1")["osm"] == "way/11"
+    assert pick("pt|Rua Ceará|Q2")["matched_on"] == "old_name"          # renamed since
+    assert pick("en|Talcahuano Street|Q3") is None                        # not guessed
+    # an exact name beats a bare-name match, and a closer one beats a farther one
+    entry = {"y": [-22.898, -43.18], "results": [
+        {"category": "highway", "osm_type": "way", "osm_id": 1, "lat": "-22.97", "lon": "-43.33", "namedetails": {"name": "acre"}},
+        {"category": "highway", "osm_type": "way", "osm_id": 2, "lat": "-22.95", "lon": "-43.30", "namedetails": {"name": "Avenida Acre"}},
+        {"category": "highway", "osm_type": "way", "osm_id": 3, "lat": "-22.899", "lon": "-43.181", "namedetails": {"name": "Rua do Acre"}}]}
+    assert harvest.choose_street("Rua do Acre", entry)["osm"] == "way/3"
+
+
+def test_place_statements_about_the_subject():
+    import extract
+    r = extract.analyse("Nació en el barrio de Abasto y tenía 4 años cuando la familia se muda al de [[La Paternal]].", "es")
+    assert not r or all(l["kind"] != "born" for l in r["links"])
+    r = extract.analyse("Moon grew up in [[Wembley]], and had been drumming since 1961.", "en")
+    assert not extract.about_subject(r["text"], r["links"][0]["ppos"], "en", ["The Who"], "lived")
+    r = extract.analyse("(Dark nasceu em [[Abolição]], e Paulete é de Padre Miguel)", "pt")
+    assert not extract.about_subject(r["text"], r["links"][0]["ppos"], "pt", ["Marcelo D2"], "born")
+    r = extract.analyse("His family moved to [[Rio de Janeiro]] when he was three.", "en")
+    assert extract.about_subject(r["text"], r["links"][0]["ppos"], "en", ["Pixinguinha"], "lived")
+    r = extract.analyse("Pixinguinha nasceu em [[Rio de Janeiro]].", "pt")
+    assert extract.about_subject(r["text"], r["links"][0]["ppos"], "pt", ["Pixinguinha"], "born")
+
+
+def test_place_subject_runs():
+    import extract
+    ok = lambda t, lang, names, kind="lived": extract.about_subject(
+        extract.analyse(t, lang)["text"], extract.analyse(t, lang)["links"][0]["ppos"], lang, names, kind)
+    assert ok("For this reason, Chiquinha and João Batista moved to [[Lisbon]].", "en", ["Chiquinha Gonzaga"])
+    assert ok("Nessa época, Mário Sergio morou em [[Ramos (Rio de Janeiro)|Ramos]].", "pt", ["Mário Sérgio"])
+    assert ok("Born in Beinan, A-Mei moved to [[Taipei]] at age 20.", "en", ["A-Mei"])
+    assert ok("Pronto se trasladó a [[Madrid]].", "es", ["Maruja Garrido"])
+    assert ok("Filho de baianos, Erasmo nasceu no bairro da [[Tijuca]].", "pt", ["Erasmo Carlos"], "born")
+    assert ok("Era hijo de inmigrantes italianos y nació en el barrio del [[Abasto]].", "es", ["Héctor Lagna Fietta"], "born")
+    assert not ok("Novoselic y Cobain se mudaron a [[Tacoma]].", "es", ["Nirvana"])
+    r = extract.analyse("Carpendale was born in [[Hanover]] and grew up in [[Siegen]].", "en")
+    assert extract.about_subject(r["text"], r["links"][1]["ppos"], "en", ["Annemarie Carpendale"], "lived")
+    # a relative with the same surname ("Hendrix and Moore" were Jimi's father and stepmother) is not caught
+    assert ok("Hendrix and Moore relocated to [[Vancouver]].", "en", ["Jimi Hendrix"])
+
+
+def test_house_number_after_street():
+    import extract
+    r = extract.analyse("Aníbal Troilo nació en la calle Cabrera 2937, entre Anchorena y Laprida (en pleno barrio del [[Abasto]]).", "es")
+    a = r["addresses"][0]
+    assert (a["street"], a["number"]) == ("calle Cabrera", "2937")
+
+
+def test_round5_places():
+    import extract
+    r = extract.analyse("Nacido en la esquina de Rosario en [[Caracas]], en las inmediaciones del [[Nuevo Circo de Caracas]].", "es")
+    assert [(l["title"], l["kind"], bool(l.get("near"))) for l in r["links"]] == [
+        ("Caracas", "born", False), ("Nuevo Circo de Caracas", "born", True)]
+    r = extract.analyse("Poderia ter deixado o rapper em [[Madureira]], onde morava o casal, mas dona Paulete preferiu "
+                        "dar à luz num hospital em [[São Cristóvão (Rio de Janeiro)|São Cristovão]].", "pt")
+    assert [(l["title"], l["kind"]) for l in r["links"]][-1] == ("São Cristóvão (Rio de Janeiro)", "born")
+
+
+def test_genre_origins_from_article():
+    import extract
+    t = """{{Infobox music genre
+| name = Afrobeat
+| stylistic_origins = [[Highlife]], [[jazz]]
+| cultural_origins = Late 1960s, [[Lagos]], [[Nigeria]] and [[Accra]], [[Ghana]]
+}}
+'''Afrobeat''' is a genre that originated in [[Nigeria]] in the 1960s. It uses [[conga]]s.
+== Instruments ==
+The drums originated in [[Cuba]].
+== History ==
+=== Beginnings ===
+The style emerged in [[Lagos]] around 1968, when [[Fela Kuti]] returned.
+"""
+    got = [(s["where"], [l["title"] for l in s["links"]], s["date"]) for s in extract.genre_origins(t, "en")]
+    assert got == [("infobox", ["Lagos", "Nigeria", "Accra", "Ghana"], "196X"),
+                   ("text", ["Nigeria"], "196X")]                      # the lead only
+    s = extract.genre_origins("{{Infobox music genre\n| cultural_origins = Années 1920, [[Ghana]] ; années 1970, "
+                              "[[Nigeria]]\n}}\nThe word comes from [[Latin]]. It is said to have originated, "
+                              "according to some sources that were written much later, in [[Spain]].", "fr")
+    assert [(l["title"], l["date"]) for l in s[0]["links"]] == [("Ghana", "192X"), ("Nigeria", "197X")]
+    assert len(s) == 1                    # etymology, and a place far from the phrase, are not origins
+    s = extract.genre_origins("O '''choro''' surgiu no [[Rio de Janeiro]] em meados do século XIX.", "pt")
+    assert [([l["title"] for l in x["links"]], x["date"]) for x in s] == [(["Rio de Janeiro"], "18XX")]
+    assert extract.origin_date("década de 1870") == "187X"
+
+
+def test_preferred_place_of_birth():
+    import entities
+    e = {"format": entities.FORMAT, "labels": {}, "aliases": {},
+         "claims": {"P19": [["Q1345", "p", {}, []], ["Q5092", "", {}, []]],
+                    "P106": [["Q1", "p", {}, []], ["Q2", "", {}, []]]}}
+    st = entities.statements(e)
+    assert [x["v"] for x in st["P19"]] == ["Q1345"]          # Baltimore is ranked below Philadelphia
+    assert [x["v"] for x in st["P106"]] == ["Q1", "Q2"]      # occupations are all kept
