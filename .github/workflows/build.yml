@@ -17,7 +17,7 @@ on:
         options: [rebuild, refresh]
         default: rebuild
       genres:
-        description: "Refresh only: comma-separated genre keys, @organisations, @seed (whole list), @seed:new or @seed:rematch (blank = everything)"
+        description: "Refresh only: comma-separated genre keys, @organisations, @casadochoro, @seed (whole list), @seed:new or @seed:rematch (blank = everything)"
         required: false
         default: ""
       mb_per_genre:
@@ -120,7 +120,7 @@ jobs:
           elif os.environ.get("SCOPE") == "seed-missing":
               targets = os.environ["MISSING"].split() + ["@curation"]
           else:
-              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations", "@genres"] + seed
+              keys = [g["key"] for g in json.load(open("pipeline/genres.json"))] + ["@organisations", "@genres", "@casadochoro"] + seed
               sel = [s.strip() for s in os.environ.get("SEL", "").split(",") if s.strip()]
               if "@seed:rematch" in sel:
                   print("targets=" + json.dumps([t + ":rematch" for t in seed] + ["@curation"]))

@@ -1302,3 +1302,29 @@ def test_infobox_places():
     assert got["died"]["titles"] == ["Sunnyside, Queens", "Queens", "New York City"]
     pt = extract.infobox_places("{{Info/Música/artista\n| nascimento_local = [[Tijuca]], [[Rio de Janeiro]]\n}}")
     assert pt["born"]["titles"] == ["Tijuca", "Rio de Janeiro"]
+
+
+CC_INDEX = '''<ul class="listing"><li><a href="/cards/view/964" class="transition">Pixinguinha<ul>
+<li>Rio de Janeiro</li><li>∙ RJ</li><li>∙</li></ul></a></li>
+<li><a href="/cards/view/42" class="transition">P. Bailão<ul><li></li><li></li></ul></a></li></ul>
+<a href="/Cards/index/page:2?letra=P">2</a><a href="/Cards/index/page:7?letra=P">7</a>'''
+CC_CARD = '''<h2 class="font-special-bold">Fulano de Tal  </h2>
+<h5>Tal, Fulano de  </h5>
+<ul class="list_activities"><li>Compositor</li><li>∙ Flautista</li></ul>
+<div class="content_txt"><p>Nascido no subúrbio de Piedade, Fulano estudou flauta. Tocou em bailes.</p></div>
+<h3>Data detalhada de nascimento</h3> <span>23.04.1897</span>
+<h3>Data detalhada de falecimento</h3> <span>00.00.1973</span>
+<h3>Natural</h3> <span>Rio de Janeiro - RJ</span>'''
+
+
+def test_casadochoro_parsing():
+    import casadochoro as cc
+    assert cc.parse_index(CC_INDEX) == [{"id": 964, "name": "Pixinguinha", "natural": "Rio de Janeiro - RJ"},
+                                        {"id": 42, "name": "P. Bailão", "natural": None}]
+    assert cc.last_page(CC_INDEX, "P") == 7
+    c = cc.parse_card(CC_CARD)
+    assert (c["name"], c["full_name"], c["roles"], c["born"], c["died"], c["natural"]) == (
+        "Fulano de Tal", "Tal, Fulano de", ["Compositor", "Flautista"], "1897-04-23", "1973", "Rio de Janeiro - RJ")
+    assert c["born_sentence"].startswith("Nascido no subúrbio de Piedade")
+    assert "Tocou em bailes" not in json.dumps(c)          # the biography is not kept
+    assert cc.split_natural("Itaocara - RJ") == ("Itaocara", "RJ")

@@ -84,7 +84,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
         for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info", "near_matches",
-                     "address_matches"):
+                     "address_matches", "casadochoro", "cc_towns"):
             getattr(m, attr).update(getattr(h, attr, {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
         for q, langs in getattr(h, "genre_articles", {}).items():
@@ -857,6 +857,7 @@ class Builder:
         self._wikipedia(h)
         self._article_candidates(h, "places")
         self._infobox_places(h)
+        self._casadochoro(h)
         self._dispute()
         self._settle_from_articles()
         self._songs(h)
@@ -1468,6 +1469,64 @@ class Builder:
                     out[lang] = ([first] + [p for p in found if p in self._ancestors(first)], s_["text"])
                     break
         return out
+
+    @staticmethod
+    def _fold_name(n):
+        n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z0-9]+", " ", n).strip()
+
+    def _casadochoro(self, h):
+        """Casa do Choro's 'Autores' cards (facts only): matched to an artist by name, and by birth year
+        where both have one; they give the birth town, exact dates and sometimes the bairro. Cards
+        that match no artist are listed for review (casadochoro_unmatched.csv)."""
+        import casadochoro as cc
+        cards = getattr(h, "casadochoro", {}) or {}
+        self.cc_unmatched, self.cc_matched = [], 0
+        if not cards:
+            return
+        by_name = defaultdict(set)
+        for aid, a in self.artists.items():
+            for n in [a["name"]] + [x[0] for x in a.get("names", ())]:
+                if n:
+                    by_name[self._fold_name(n)].add(aid)
+        year = lambda d: int(d[:4]) if d and d[:4].isdigit() else None
+        for cid, c in sorted(cards.items(), key=lambda x: int(x[0])):
+            names = [c["name"]]
+            if c.get("full_name") and "," in c["full_name"]:
+                last, first = [x.strip() for x in c["full_name"].split(",", 1)]
+                names.append(f"{first} {last}")
+            elif c.get("full_name"):
+                names.append(c["full_name"])
+            cands = set().union(*(by_name.get(self._fold_name(n), set()) for n in names))
+            if c.get("born"):
+                cands = {aid for aid in cands
+                         if not any(year(f.get("date")) and abs(year(f["date"]) - year(c["born"])) > 2
+                                    for f in self.facts_by_subject.get(("artist", aid, "born"), ()))}
+            if len(cands) != 1:
+                self.cc_unmatched.append({**c, "id": cid, "candidates": ";".join(sorted(cands))})
+                continue
+            aid = next(iter(cands))
+            self.cc_matched += 1
+            src = self.source(f"cc:{cid}", "web", f"Casa do Choro, Enciclopédia Ilustrada do Choro: {c['name']} — {c['url']}")
+            town, region = cc.split_natural(c.get("natural"))
+            tq = (getattr(h, "cc_towns", {}) or {}).get(f"{town}|{region or ''}") if town else None
+            pid = self.place_ref(tq)
+            # the bairro, when the biography's birth sentence names one inside the birth town
+            bairro = None
+            sent = c.get("born_sentence") or ""
+            m = re.search(r"\b(?:bairro|subúrbio|suburbio|freguesia|morro|distrito)\s+(?:de|do|da|dos|das)\s+"
+                          r"([A-ZÀ-Ý][\wÀ-ÿ'’-]*(?:\s+(?:de|do|da|dos|das)?\s*[A-ZÀ-Ý][\wÀ-ÿ'’-]*){0,3})", sent)
+            if m and pid:
+                want = self._fold_name(m.group(1))
+                hits = [p for p, pl in self.places.items() if self._fold_name(pl.get("name")) == want
+                        and pid in self._ancestors(p)]
+                if len(hits) == 1:
+                    bairro = hits[0]
+            if pid or bairro or c.get("born"):
+                self.add_fact("artist", aid, "born", bairro or pid, c.get("born"), "harvest", src,
+                              "Natural" if not bairro else "biography", quote=(sent[:200] if bairro else c.get("natural")))
+            if c.get("died"):
+                self.add_fact("artist", aid, "died", None, c["died"], "harvest", src, "Data de falecimento")
 
     def _infobox_finest(self, lang, titles):
         """The places an infobox field links, finest first, without those that only locate it
@@ -2098,6 +2157,14 @@ def write_review_links(b, out):
                      "to": None, "toName": " / ".join(o["name"] for o in opts), "toNative": None, "toKind": "place",
                      "places": opts, "also": also, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
         n_disp += 1
+    log(f"Casa do Choro cards matched to artists: {getattr(b, 'cc_matched', 0)}; unmatched: {len(getattr(b, 'cc_unmatched', []))}")
+    if getattr(b, "cc_unmatched", None):
+        with open(os.path.join(out, "casadochoro_unmatched.csv"), "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["card", "name", "full_name", "natural", "born", "died", "roles", "candidates", "url"])
+            for c in b.cc_unmatched:
+                w.writerow([c["id"], c["name"], c.get("full_name"), c.get("natural"), c.get("born"), c.get("died"),
+                            "; ".join(c.get("roles") or []), c.get("candidates"), c.get("url")])
     log(f"Birth/death places from Wikipedia infoboxes: {getattr(b, 'infobox_claims', 0)}; conflicts settled by "
         f"the artist's own Wikipedia article: {getattr(b, 'settled', 0)}")
     log(f"Conflicting claims for review: {n_disp} cards; claims at things that are not places dropped: {getattr(b, 'not_place_dropped', 0)}")

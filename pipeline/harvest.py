@@ -69,12 +69,16 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "osm": 0.0}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "osm": 0.0, "cc": 0.0}
         # OpenStreetMap's public geocoder allows 1 request/s in total; up to six harvest jobs run at once
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0, "cc": 1.5}
         self.lock = threading.Lock()
 
-    def _get_json(self, host, url, data=None, headers=None, tries=6):
+    def page(self, host, url) -> str | None:
+        """An HTML page (rate-limited like the JSON calls); None if it does not exist."""
+        return self._get_json(host, url, parse=lambda r: r.read().decode("utf-8", "replace"))
+
+    def _get_json(self, host, url, data=None, headers=None, tries=6, parse=json.load):
         last_err = None
         timeouts = 0
         for attempt in range(tries):
@@ -87,7 +91,7 @@ class Net:
             try:
                 t0 = time.time()
                 with urllib.request.urlopen(req, timeout=90) as r:
-                    out = json.load(r)
+                    out = parse(r)
                 if time.time() - t0 > 20:
                     log(f"  slow {host} request: {time.time() - t0:.0f}s")
                 return out
@@ -415,6 +419,8 @@ class Harvest(seedmatch.SeedMatching):
         self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
         self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
         self.genre_articles = {}         # genre item -> lang -> {title, revid, doc}: where the genre began
+        self.casadochoro = {}            # Casa do Choro card id -> facts (casadochoro.py)
+        self.cc_towns = {}               # (town, state or country) -> Wikidata item
         self.near_matches = {}           # "lang|name|reference qid" -> qid of the place named before "near", or None
         self.address_matches = {}        # "lang|street|place qid" -> OpenStreetMap street {osm, lat, lon, name}, or None
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
@@ -1028,6 +1034,55 @@ class Harvest(seedmatch.SeedMatching):
             if q in found:
                 p["lat"], p["lon"], p["coord_source"] = found[q]
         log(f"  places without Wikidata coordinates: {len(want)}; {len(found)} placed from Wikipedia articles")
+
+    def casadochoro_cards(self, previous=None):
+        """Every 'Autores' card of Casa do Choro's collection: facts only (see casadochoro.py). Cards
+        already in the previous snapshot are reused; only new ones are fetched."""
+        import casadochoro as cc
+        prev = previous or {}
+        index = {}
+        for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            first = self.net.page("cc", f"{cc.BASE}/Cards/index?letra={letter}") or ""
+            pages = [first] + [self.net.page("cc", f"{cc.BASE}/Cards/index/page:{n}?letra={letter}") or ""
+                               for n in range(2, cc.last_page(first, letter) + 1)]
+            for pg in pages:
+                for row in cc.parse_index(pg):
+                    index[row["id"]] = row
+        log(f"  Casa do Choro: {len(index)} cards listed")
+        new = 0
+        for cid in sorted(index):
+            if str(cid) in prev:
+                self.casadochoro[str(cid)] = prev[str(cid)]
+                continue
+            try:
+                card = cc.parse_card(self.net.page("cc", f"{cc.BASE}/cards/view/{cid}") or "")
+            except Exception as e:
+                self.errors.append(f"Casa do Choro card {cid}: {e}")
+                continue
+            if card:
+                card["url"] = f"{cc.BASE}/cards/view/{cid}"
+                self.casadochoro[str(cid)] = card
+                new += 1
+        # birth towns: Brazilian municipalities by name and state; others by name and country
+        towns = {}
+        for c in self.casadochoro.values():
+            town, region = cc.split_natural(c.get("natural"))
+            if town and f"{town}|{region or ''}" not in self.cc_towns:
+                towns[(town, region)] = None
+        for (town, region) in sorted(towns, key=lambda t: (t[0], t[1] or "")):
+            if region in cc.UF:
+                qs = []
+                self._run(f"""SELECT DISTINCT ?c WHERE {{ ?c rdfs:label "{town.replace('"', '')}"@pt ;
+                    wdt:P31/wdt:P279* wd:Q3184121 ; wdt:P131+ ?s . ?s wdt:P300 "BR-{region}" }} LIMIT 3""",
+                          lambda r: qs.append(val(r, "c")))
+            else:
+                hits = self.net.wd_entities(town, "pt", 5)
+                qs = [x["id"] for x in hits if region is None or region.lower() in (x.get("description") or "").lower()][:1]
+            self.cc_towns[f"{town}|{region or ''}"] = qs[0] if len(qs) == 1 else None
+        placed = [q for q in self.cc_towns.values() if q]
+        self.extra_places |= set(placed)
+        log(f"  Casa do Choro: {new} new cards ({len(self.casadochoro)} in all); birth towns {len(placed)} of "
+            f"{len(self.cc_towns)} matched to Wikidata")
 
     def place_addresses(self):
         """Street addresses named in article sentences ('171 Bunnerong Road, Maroubra'), placed on
@@ -1834,9 +1889,10 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
     genres_only = keys == ["@genres"]
-    if keys and not (curated_only or orgs_only or seed_shard or genres_only):
+    cc_only = keys == ["@casadochoro"]
+    if keys and not (curated_only or orgs_only or seed_shard or genres_only or cc_only):
         cfg = [g for g in cfg if g["key"] in keys]
-    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard or genres_only) else cfg)
+    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard or genres_only or cc_only) else cfg)
     # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", lambda: h.harvest_places()),
@@ -1878,6 +1934,14 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                   ("Artist details", lambda: h.artist_details([q for q in artists if q in h.artists]
                                                               if incremental else None)),
                   ("Curated organisations", curated_orgs)] + tail
+    elif cc_only:
+        tag = "casadochoro"
+        prev_file = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), "harvest_casadochoro.json.gz")
+        previous = load_snapshot(prev_file).casadochoro if os.path.exists(prev_file) else {}
+        stages = [("Casa do Choro cards", lambda: h.casadochoro_cards(previous)),
+                  ("Places", lambda: h.harvest_places()),
+                  ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+                  ("Full Wikidata items", lambda: h.store_entities())]
     elif genres_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
