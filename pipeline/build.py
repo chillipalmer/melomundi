@@ -481,6 +481,10 @@ class Builder:
 
     # ---------------------------------------------------------------- article statements -> candidates
     CONTAINER_GAP = re.compile(r"\s*,?\s*(de|do|da|dos|das|del|de la|in|in the|of|en|em|no|na|en el|en la)\s*", re.I)
+    KIN_DEATH = re.compile(r"\b(father|mother|husband|wife|son|daughter|brother|sister|parents|partner|"
+                           r"pai|mãe|marido|esposa|mulher|filh[oa]|irm[ãa]o?|pais|companheir[oa]|"
+                           r"padre|madre|espos[oa]|hij[oa]|herman[oa]|novi[oa])\b", re.I)
+    BURIAL = re.compile(r"\b(buried|interred|enterrad[oa]|sepultad[oa]|velad[oa]|cemit[ée]rio|cementerio|cemetery)\b", re.I)
     HOME_SITE = re.compile(r"street|road|avenue|house|building|tenement|hospital|maternity|favela|farm|"
                            r"plantation|engenho|square|plaza|residence|apartment|estate|village|hamlet|\\bhotel\\b|boarding house|"
                            r"pensão|pensión|dormitor", re.I)
@@ -562,6 +566,10 @@ class Builder:
                         if kind in extract.PLACE_KINDS and mode == "places" and "ppos" in lk and not extract.about_subject(
                                 s_["text"], lk["ppos"], TEXT_LANG.get(lang, lang), subject_names, kind):
                             continue              # someone else's birth or home ("Moon grew up in Wembley")
+                        if kind == "died" and mode == "places" and "ppos" in lk and (
+                                self.KIN_DEATH.search(s_["text"][:lk["ppos"]]) or
+                                self.BURIAL.search(s_["text"][:lk["ppos"]][-80:])):
+                            continue              # a relative's death ("her husband… died"), or the grave ("buried in the Bronx")
                         near = None
                         if lk.get("near") and mode == "places":
                             # "Afissos, a fishing village near Volos": Volos is only a reference point
