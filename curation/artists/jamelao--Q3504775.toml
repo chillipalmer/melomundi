@@ -1,0 +1,14 @@
+# Jamelão
+artist = "wd:Q3504775"
+
+[[fact]]
+role = "born"
+place = "wd:Q2408175"   # São Cristóvão
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72982980", quote = "Nasceu no bairro de São Cristóvão e passou a maior parte da juventude no Engenho Novo, para onde se mudou com seus pais." }]
+note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q3725343"   # Engenho Novo
+reason = "The Wikipedia article says otherwise (conflict review)"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72982980", quote = "Nasceu no bairro de São Cristóvão e passou a maior parte da juventude no Engenho Novo, para onde se mudou com seus pais." }]

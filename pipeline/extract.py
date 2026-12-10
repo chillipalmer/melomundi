@@ -14,10 +14,11 @@ import wikitext
 PATTERNS = {
     "pt": {
         "born": r"\bnasc(eu|ido|ida|imento)\b|\bnatural d[eoa]s?\b|\bd(ar|eu|ando) à luz\b",
+        "died": r"\bmorreu\b|\bfaleceu\b|\bfalecid[oa]\b|\bfalecimento\b|\bveio a falecer\b",
         "lived": r"\bmor(ou|ava|aram|avam|ador|adora)\b|\bresid(iu|ia|ente|ência)\b|\bcri(ou|ado|ada)-se\b|"
-                 r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
+                 r"\bfoi criad[oa]\b|\bcresceu\b|\bviveu\b(?! (o|a|os|as|um|uma|momentos?|dias?|anos de) )|\bmud(ou|aram)-se\b|\binfância\b|\bradic(ou|ado)\b",
         "student_of": r"\balun[oa]s? d[eoa]s?\b|\bestudou (\w+ )?com\b|\baprendeu (\w+ )?com\b|"
-                      r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b",
+                      r"\baulas (\w+ )?com\b|\bsob (a )?orientação d[eoa]\b|\b(seu|sua) (professor|professora|mestre)\b",
         "disciple": r"\bdiscípul[oa]s? d[eoa]s?\b",
         "teacher_of": r"\bprofessor[a]? d[eoa]s?\b|\bensinou\b|\bfoi mestre d[eoa]\b(?! cerimônias?| obras)",
         "played_with": r"\btoc(ou|ava) com\b|\bacompanh(ou|ava)\b",
@@ -26,6 +27,7 @@ PATTERNS = {
     },
     "es": {
         "born": r"\bnaci(ó|do|da|miento)\b|\boriund[oa] de\b|\bd(ar|io|ió) a luz\b",
+        "died": r"\bmuri(ó|endo)\b|\bfalleci(ó|do|da|miento)\b",
         "lived": r"\bvivi(ó|a)\b|\bresidi(ó|a)\b|\bse cri(ó|aron)\b|\bcreci(ó|eron)\b|\bse mud(ó|aron)\b|"
                  r"\bse radic(ó|aron)\b|\bse traslad(ó|aron)\b|\binfancia\b",
         "student_of": r"\balumn[oa] de\b|\bestudi(ó|aba) (\w+ )?con\b|\baprendi(ó|a) (\w+ )?(con|de)\b|"
@@ -38,6 +40,7 @@ PATTERNS = {
     },
     "en": {
         "born": r"\bborn\b|\bgave birth\b",
+        "died": r"\bdied\b|\bpassed away\b",
         "lived": r"\bgrew up\b|\blived\b|\bmoved to\b|\braised in\b|\bresided\b|\bsettled in\b|\brelocated\b|"
                  r"\bchildhood\b",
         "disciple": r"\bdisciples? of\b",
@@ -66,7 +69,7 @@ PATTERNS = {
     },
 }
 PATTERNS = {lang: {k: re.compile(rx, re.I) for k, rx in kinds.items()} for lang, kinds in PATTERNS.items()}
-PLACE_KINDS = {"born", "lived"}
+PLACE_KINDS = {"born", "lived", "died"}
 PERSON_KINDS = {"student_of", "teacher_of", "played_with", "collaborated", "disciple", "member_of"}
 NEAR = 120          # a link belongs to a phrase that precedes it within this many characters
 NEAR_JA = 15
@@ -118,7 +121,8 @@ NEAR_WORD = re.compile(r"\b(near|nearby|close to|outside|just outside|on the out
                        r"kilometres|kilometers) from|perto d[eoa]s?|próximo (a|à|ao|de)|próxima (a|à|ao|de)|"
                        r"nos arredores d[eoa]s?|na periferia d[eoa]s?|cerca de|en las afueras de|a las afueras de|"
                        r"en las inmediaciones de(l)?|nas imediações d[eoa]s?|in the vicinity of|"
-                       r"a pocos kilómetros de|no lejos de|κοντά σ\w*)\s+(the\s+|o\s+|a\s+|el\s+|la\s+)?$", re.I)
+                       r"a pocos kilómetros de|no lejos de|κοντά σ\w*)\s+(the\s+|o\s+|a\s+|el\s+|la\s+)?"
+                       r"((city|town|village|hamlet|ciudad|cidade|vila|pueblo|localidad) (of|de|da|do)\s+)?$", re.I)
 # the place named before it: "Afissos, a fishing village near" -> "Afissos"; "Battersea Rise, near" -> "Battersea Rise"
 _CAPSEQ = re.compile(r"[A-ZÀ-ÝΑ-Ω][\w'’.-]*(?:[ -](?:de |do |da |del |of |la |el )?[A-ZÀ-ÝΑ-Ω][\w'’.-]*){0,3}")
 _NEAR_TAIL = re.compile(r"(?:\s+(?:area|district|neighbourhood|neighborhood|village|quarter|bairro|barrio))?"
@@ -244,9 +248,10 @@ def extract(text: str, lang: str, limit=40000) -> list[dict]:
     """Sentences of an article that make a born/lived/teacher/played-with statement
     and link to something."""
     out = []
-    for s in sentences(clean(text[:limit])):
+    for n, s in enumerate(sentences(clean(text[:limit]))):
         a = analyse(s, lang)
         if a:
+            a["n"] = n                    # the sentence's place in the article: the lead comes first
             out.append(a)
     return out
 
@@ -611,4 +616,89 @@ def genre_origins(text: str, lang: str, limit=60000) -> list[dict]:
             for lk in lks:
                 lk["date"] = date
             out.append({"text": plain[:1000], "links": lks, "date": date, "where": "text"})
+    return out
+
+
+# ------------------------------------------------------------------ infobox birth and death places
+INFOBOX_PLACE = {
+    "born": re.compile(r"^(birth_?place|place_of_birth|nascimento_(local|cidade)|local_(de_)?nascimento|localidaden|"
+                       r"lugar[ _]de[ _]nacimiento|lieu[ _]de[ _]naissance|出生地|出生)$", re.I),
+    "died": re.compile(r"^(death_?place|place_of_death|morte_local|local_(de_)?morte|falecimento_local|"
+                       r"lugar[ _]de[ _](fallecimiento|muerte|defunci[oó]n)|lieu[ _]de[ _]d[ée]c[èe]s|死没地|死没)$", re.I),
+}
+PERSON_BOX = ("Infobox", "Info/", "Info ", "Ficha", "Biografia", "Biografía")
+
+
+def infobox_places(text: str) -> dict:
+    """The places an article's infobox (Wikipedia's 'Quick facts') gives for birth and death, in
+    order, with the field as written: {"born": {"titles": [...], "text": "..."}, ...}."""
+    box = wikitext.infobox(text[:60000], PERSON_BOX)
+    out = {}
+    if not box:
+        return out
+    for k, v in box[1].items():
+        for role, rx in INFOBOX_PLACE.items():
+            if role in out or not rx.match(k.strip().replace("-", "_")):
+                continue
+            plain = wikitext.plain(v)
+            titles = [lk["title"] for lk in spans(v, plain)]
+            if titles:
+                out[role] = {"titles": titles, "text": plain[:300]}
+    return out
+
+
+# ------------------------------------------------------------------ infobox birth and death dates
+INFOBOX_DATE = {
+    "born": re.compile(r"^(birth_?date|data_?(de_)?nascimento|nascimento_data|nascimento|fecha[ _]de[ _]nacimiento|"
+                       r"date[ _]de[ _]naissance|生年月日|生誕)$", re.I),
+    "died": re.compile(r"^(death_?date|data_?(de_)?morte|morte_data|falecimento|morte|fecha[ _]de[ _](fallecimiento|"
+                       r"muerte|defunci[oó]n)|date[ _]de[ _]d[ée]c[èe]s|没年月日|死没)$", re.I),
+}
+MONTHS = {m: i + 1 for i, ms in enumerate([
+    "january janeiro enero janvier", "february fevereiro febrero février", "march março marzo mars",
+    "april abril abril avril", "may maio mayo mai", "june junho junio juin", "july julho julio juillet",
+    "august agosto agosto août", "september setembro septiembre septembre", "october outubro octubre octobre",
+    "november novembro noviembre novembre", "december dezembro diciembre décembre"]) for m in ms.split()}
+
+
+def date_in(value: str, role: str) -> str | None:
+    """The date an infobox field gives, as EDTF: templates ({{birth date|1897|4|23}}, {{dni|23|4|1897}},
+    {{morte|17|2|1973|...}}) or text ('23 de abril de 1897', 'April 23, 1897'). For a death template
+    that also holds the birth date, the first date is the death."""
+    for m in re.finditer(r"\{\{([^{}]*)\}\}", value):
+        nums = [int(x) for x in re.findall(r"\|\s*(\d{1,4})\s*(?=\||$)", m.group(1) + "|")]
+        if len(nums) >= 3:
+            if nums[0] > 31:                       # year first: {{birth date|1897|4|23}}
+                y, mo, d = nums[0], nums[1], nums[2]
+            elif nums[2] > 31:                     # day first: {{dni|23|4|1897}}
+                d, mo, y = nums[0], nums[1], nums[2]
+            else:
+                continue
+            if 1 <= mo <= 12 and 1 <= d <= 31:
+                return f"{y:04d}-{mo:02d}-{d:02d}"
+    plain = wikitext.plain(value).lower()
+    m = re.search(r"\b(\d{1,2})(?:º|°)?\s*(?:de\s+)?([a-zçéû]+)\s*(?:de\s+)?(\d{4})\b", plain)
+    if m and m.group(2) in MONTHS:
+        return f"{int(m.group(3)):04d}-{MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"\b([a-zçéû]+)\s+(\d{1,2}),?\s+(\d{4})\b", plain)
+    if m and m.group(1) in MONTHS:
+        return f"{int(m.group(3)):04d}-{MONTHS[m.group(1)]:02d}-{int(m.group(2)):02d}"
+    m = re.search(r"(\d{4})年(\d{1,2})月(\d{1,2})日", value)
+    if m:
+        return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    return None
+
+
+def infobox_dates(text: str) -> dict:
+    """{"born": "1897-04-23", "died": "1973-02-17"} from an article's infobox."""
+    box = wikitext.infobox(text[:60000], PERSON_BOX)
+    out = {}
+    if not box:
+        return out
+    for k, v in box[1].items():
+        for role, rx in INFOBOX_DATE.items():
+            if role not in out and rx.match(k.strip().replace("-", "_")):
+                d = date_in(v, role)
+                if d:
+                    out[role] = d
     return out

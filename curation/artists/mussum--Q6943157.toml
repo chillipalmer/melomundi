@@ -1,0 +1,14 @@
+# Mussum
+artist = "wd:Q6943157"
+
+[[fact]]
+role = "born"
+place = "wd:Q3833125"   # Lins de Vasconcelos
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73429331", quote = "Mussum nasceu no Morro da Cachoeirinha, no Lins de Vasconcelos, zona norte do Rio de Janeiro." }]
+note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q3844583"   # Mangueira
+reason = "The Wikipedia article says otherwise (conflict review)"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73429331", quote = "Mussum nasceu no Morro da Cachoeirinha, no Lins de Vasconcelos, zona norte do Rio de Janeiro." }]

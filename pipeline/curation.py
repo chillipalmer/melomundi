@@ -320,6 +320,10 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             if f.get("status", "accepted") not in ("accepted", "disputed"):
                 err(path, f"{w}: status must be 'accepted' or 'disputed' (use [[reject]] to reject)")
             check_sources(path, w, f.get("sources"))
+        for i, o in enumerate(a.get("open", [])):        # sources genuinely disagree: keep every claim, ask no more
+            if o.get("role") not in ROLES:
+                err(path, f"open {i + 1}: role must be one of {sorted(ROLES)}")
+            check_sources(path, f"open {i + 1}", o.get("sources"), required=False)
         for i, r in enumerate(a.get("reject", [])):
             w = f"reject {i + 1} ({r.get('role', '?')})"
             if r.get("role") not in ROLES:

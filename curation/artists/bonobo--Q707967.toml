@@ -1,0 +1,21 @@
+# Bonobo
+artist = "wd:Q707967"
+
+[[fact]]
+role = "born"
+place = "wd:Q23204"   # Hampshire (rural)
+date = "1976-03-30"
+sources = [{ ref = "melomundi-review", locator = "conflict review, 10 Dec 2026" }]
+note = "Born in rural Hampshire (conflict review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q131491"   # Brighton
+reason = "Rejected in conflict review"
+sources = [{ ref = "melomundi-review", locator = "conflict review, 10 Dec 2026" }]
+
+[[reject]]
+role = "born"
+place = "wd:Q39121"   # Leeds
+reason = "Rejected in conflict review"
+sources = [{ ref = "melomundi-review", locator = "conflict review, 10 Dec 2026" }]

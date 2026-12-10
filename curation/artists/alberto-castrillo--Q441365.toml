@@ -1,0 +1,14 @@
+# Alberto Castrillo
+artist = "wd:Q441365"
+
+[[fact]]
+role = "born"
+place = "wd:Q597824"   # Parque Avellaneda
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176437881", quote = "Alberto Salvador De Luca o De Lucca nació en el barrio porteño de Parque Avellaneda, Buenos Aires, hijo de los inmigrantes italianos Salvador De Luca y Lucia Di Paola; tenía una hermana Aída." }]
+note = "Confirmed in link review"
+
+[[reject]]
+role = "born"
+place = "wd:Q1301660"   # Mataderos
+reason = "Rejected in link review"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1340969445", quote = "He was born Alberto Salvador De Lucca in the Mataderos district of Buenos Aires, the son of Italian immigrants Salvatore De Luca and Lucia De Paola (from Teggiano, near Salerno)." }]

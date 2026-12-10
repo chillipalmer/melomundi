@@ -58,6 +58,13 @@ def qid(uri: str) -> str:
     return uri.rsplit("/", 1)[-1] if uri else uri
 
 
+def _km(a, b):
+    import math
+    la1, lo1, la2, lo2 = map(math.radians, (*a, *b))
+    return 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 +
+                                          math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+
+
 def chunks(seq, n=BATCH):
     seq = list(seq)
     for i in range(0, len(seq), n):
@@ -69,12 +76,49 @@ class Net:
     """HTTP access with polite rate limiting and retry/backoff. Tests subclass this."""
 
     def __init__(self):
-        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "osm": 0.0}
+        self.last = {"wd": 0.0, "mb": 0.0, "wiki": 0.0, "wdapi": 0.0, "osm": 0.0, "cc": 0.0}
         # OpenStreetMap's public geocoder allows 1 request/s in total; up to six harvest jobs run at once
-        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0}
+        self.interval = {"wd": 1.0, "mb": 1.15, "wiki": 0.5, "wdapi": 0.25, "osm": 6.0, "cc": 1.5}
         self.lock = threading.Lock()
 
-    def _get_json(self, host, url, data=None, headers=None, tries=6):
+    # acervo.casadochoro.com.br serves its certificate without the intermediate one. Browsers fetch
+    # the missing intermediate from the address the certificate itself names (Authority
+    # Information Access); this does the same, for this site only. Verification stays fully on:
+    # the intermediate is only usable if it chains to a root this machine already trusts.
+    CHAIN_COMPLETION_HOSTS = {"acervo.casadochoro.com.br"}
+    _ssl_ctx = {}
+
+    @classmethod
+    def completed_chain(cls, hostname):
+        import ssl
+        import tempfile
+        if hostname not in cls.CHAIN_COMPLETION_HOSTS:
+            return None
+        if hostname in cls._ssl_ctx:
+            return cls._ssl_ctx[hostname]
+        ctx = ssl.create_default_context()
+        try:
+            leaf = ssl.get_server_certificate((hostname, 443))
+            with tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False) as fh:
+                fh.write(leaf)
+            info = ssl._ssl._test_decode_cert(fh.name)
+            os.unlink(fh.name)
+            for issuer_url in info.get("caIssuers", ()):
+                if issuer_url.startswith("http"):
+                    with urllib.request.urlopen(issuer_url, timeout=30) as r:
+                        der = r.read()
+                    pem = der.decode() if der.startswith(b"-----") else ssl.DER_cert_to_PEM_cert(der)
+                    ctx.load_verify_locations(cadata=pem)
+        except Exception as e:
+            log(f"  could not complete the certificate chain of {hostname}: {e!r}")
+        cls._ssl_ctx[hostname] = ctx
+        return ctx
+
+    def page(self, host, url) -> str | None:
+        """An HTML page (rate-limited like the JSON calls); None if it does not exist."""
+        return self._get_json(host, url, parse=lambda r: r.read().decode("utf-8", "replace"))
+
+    def _get_json(self, host, url, data=None, headers=None, tries=6, parse=json.load):
         last_err = None
         timeouts = 0
         for attempt in range(tries):
@@ -86,8 +130,9 @@ class Net:
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
             try:
                 t0 = time.time()
-                with urllib.request.urlopen(req, timeout=90) as r:
-                    out = json.load(r)
+                ctx = self.completed_chain(urllib.parse.urlparse(url).hostname) if host == "cc" else None
+                with urllib.request.urlopen(req, timeout=90, context=ctx) as r:
+                    out = parse(r)
                 if time.time() - t0 > 20:
                     log(f"  slow {host} request: {time.time() - t0:.0f}s")
                 return out
@@ -196,7 +241,9 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"station|avenue|road|hotel|cinema|concert hall|monastery|convent|mosque|temple|shrine|"
      r"prison|apartment|address|restaurant|bar|café|cafe|cemetery|castle|manor|villa|"
      r"tenement|hall|casino|university|college|conservatory|park|garden|market|port facility|"
-     r"terreiro|quilombo|ranch|hacienda|engenho|sugar mill)\b", "site"),
+     r"terreiro|quilombo|ranch|hacienda|engenho|sugar mill|skyscraper|tower|arena|rink|field|"
+     r"cultural cent(er|re)|swimming facility|amphitheat(er|re)|library|logradouro|beach|"
+     r"festival|festival occurrence|festival edition)\b", "site"),
     (r"\burban district of (bavaria|north rhine|baden|hesse|lower saxony|saxony|thuringia|"
      r"rhineland|schleswig|brandenburg|mecklenburg|saarland|germany)", "locality"),   # kreisfreie Stadt
     (r"\b(neighbou?rhood|quarter|suburb|barrio|bairro|favela|slum|ward|borough|arrondissement|"
@@ -213,11 +260,20 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
     (r"\b(province|state|county|prefecture|governorate|department|region|oblast|krai|kray|"
      r"voivodeship|canton|island|archipelago|territory|shire|federal subject|autonomous community|"
      r"emirate|mesoregion|microregion|raion|okrug|division|regency|subprefecture|"
-     r"island group|parish of louisiana|comarca|concelho|land|bundesland)\b", "region"),
+     r"island group|parish of louisiana|comarca|concelho|land|bundesland|peninsula|mountain|"
+     r"mountain range|summit|hill|river delta|delta|sea|adjacent sea|drainage basin|desert|valley|"
+     r"geographical feature|plateau|lake|bay|gulf)\b", "region"),
     (r"\b(district|parish|freguesia|zone|area|subdivision|sector|civil parish|"
      r"administrative territorial entity|census tract|ward)\b", "ambiguous"),
 ]
 RULES = [(re.compile(rx), lvl) for rx, lvl in RULES]
+
+
+# classes of things linked as if they were places but are not: a fact placed at one is dropped
+NOT_PLACE = re.compile(r"\b(record label|record company|business|enterprise|company|organi[sz]ation|"
+                       r"agency|language|family name|given name|ethnic group|human population|people|nationality|"
+                       r"painting|wine|ship|trademark|talent agency|book vendor|postal service|"
+                       r"historiographical concept|toponym|police)\b")
 
 
 def classify_label(label: str) -> str | None:
@@ -262,6 +318,10 @@ def classify_places(places: dict[str, dict]) -> None:
             p["precision"], p["class_used"] = "ambiguous", found[0][1]
         else:
             p["precision"], p["class_used"] = "unknown", None
+            if re.search(r"\bstudios?\b|スタジオ|\bAssociated Independent Recording\b", p.get("label") or ""):
+                p["precision"], p["class_used"] = "site", "studio (by name)"   # a studio filed as a business
+            elif p.get("classes") and all(NOT_PLACE.search(c.lower()) for c in p["classes"]):
+                p["not_place"] = True
 
     # pass 2: ambiguous / unknown resolved by ancestry
     def ancestors(key, depth=0, seen=None):
@@ -400,6 +460,8 @@ class Harvest(seedmatch.SeedMatching):
         self.genre_evidence = {}         # "genre key|part" -> search hits (the build re-runs the choice)
         self.genre_info = {}             # candidate qid -> label, description, sitelinks, genre
         self.genre_articles = {}         # genre item -> lang -> {title, revid, doc}: where the genre began
+        self.casadochoro = {}            # Casa do Choro card id -> facts (casadochoro.py)
+        self.cc_towns = {}               # (town, state or country) -> Wikidata item
         self.near_matches = {}           # "lang|name|reference qid" -> qid of the place named before "near", or None
         self.address_matches = {}        # "lang|street|place qid" -> OpenStreetMap street {osm, lat, lon, name}, or None
         self.mm_genres = {}              # Melomundi genre key -> its Wikidata item and where/when it began
@@ -969,6 +1031,167 @@ class Harvest(seedmatch.SeedMatching):
     def _street_core(self, name):
         return street_core(name)
 
+    COORD_LANGS = ("pt", "es", "en", "fr", "it", "de", "ja")
+
+    def place_coordinates(self):
+        """Places without coordinates on Wikidata often have them in their Wikipedia article
+        ({{coord}}, read through the GeoData API, 50 pages a request). The first language in
+        COORD_LANGS that has them wins; the article is kept as the source."""
+        want = sorted(q for q, p in self.places.items()
+                      if q[:1] == "Q" and p.get("lat") is None and not p.get("coord_checked"))
+        if not want:
+            return
+        titles = defaultdict(dict)                       # lang -> title -> qid
+        for batch in chunks(want, 200):
+            self._run(f"""SELECT ?o ?t ?w WHERE {{ {values_clause('o', batch)}
+                ?a schema:about ?o ; schema:isPartOf ?w ; schema:name ?t .
+                ?w wikibase:wikiGroup "wikipedia" }}""",
+                      lambda r: titles[urllib.parse.urlparse(val(r, "w") or "").netloc.split(".")[0]]
+                      .__setitem__(val(r, "t"), val(r, "o")))
+        found = {}
+        langs = [l for l in self.COORD_LANGS if l in titles] + sorted(l for l in titles if l not in self.COORD_LANGS)
+        for lang in langs:
+            todo = {t: q for t, q in titles[lang].items() if q not in found}
+            for batch in chunks(sorted(todo), 50):
+                try:
+                    r = self.net.wiki(lang, action="query", prop="coordinates", titles="|".join(batch),
+                                      coprimary="primary", colimit="max", redirects=1)
+                except Exception as e:
+                    self.errors.append(f"Wikipedia coordinates ({lang}): {e}")
+                    break
+                back = {t: t for t in batch}
+                for k in ("normalized", "redirects"):
+                    for m in (r.get("query") or {}).get(k, []):
+                        back[m["to"]] = back.get(m["from"], m["from"])
+                for pg in (r.get("query") or {}).get("pages", []):
+                    c = (pg.get("coordinates") or [None])[0]
+                    q = todo.get(back.get(pg.get("title"), pg.get("title")))
+                    if c and q and q not in found and c.get("globe", "earth") == "earth":
+                        found[q] = (c["lat"], c["lon"], f"https://{lang}.wikipedia.org/wiki/" +
+                                    urllib.parse.quote(pg["title"].replace(" ", "_")))
+        for q in want:
+            p = self.places[q]
+            p["coord_checked"] = True
+            if q in found:
+                p["lat"], p["lon"], p["coord_source"] = found[q]
+        log(f"  places without Wikidata coordinates: {len(want)}; {len(found)} placed from Wikipedia articles")
+
+    OSM_KINDS = {"neighbourhood": {"suburb", "neighbourhood", "quarter", "city_block", "borough", "residential",
+                                   "administrative", "hamlet", "village", "isolated_dwelling", "locality"},
+                 "locality": {"city", "town", "village", "hamlet", "administrative", "municipality", "locality"},
+                 "site": None}                     # any building, amenity, venue
+    CITY_IN_DESC = re.compile(r"\b(?:bairro|neighbou?rhood|district|distrito|barrio|quartier|suburb|favela|"
+                              r"subdistrict|localidade|locality|village|aldeia|povoado|studio|venue)\b.*?\b"
+                              r"(?:of|in|de|do|da|em|en|na|no|à|a)\s+([A-ZÀ-Ý][^,;()]+)")
+
+    def place_osm_coordinates(self):
+        """Places that neither Wikidata nor Wikipedia locate (most Brazilian bairros, many studios):
+        searched on OpenStreetMap by name inside the city their Wikidata description or parent
+        names ('bairro de Belém'). A result must be the right kind of place and lie within 30 km of
+        the city when the city is known. The OpenStreetMap object is kept as the source."""
+        classify_places(self.places)
+        want = sorted(q for q, p in self.places.items()
+                      if q[:1] == "Q" and p.get("lat") is None and not p.get("osm_checked")
+                      and p.get("precision") in ("site", "neighbourhood", "locality") and p.get("label"))
+        if not want:
+            return
+        desc = {}
+        for batch in chunks(want, 200):
+            self._run(f"""SELECT ?o ?d WHERE {{ {values_clause('o', batch)}
+                ?o schema:description ?d . FILTER(LANG(?d) IN ("pt", "en", "es")) }}""",
+                      lambda r: desc.setdefault(val(r, "o"), []).append(val(r, "d")))
+        found = 0
+        for q in want:
+            p = self.places[q]
+            p["osm_checked"] = True
+            city, cxy = None, None
+            for d in desc.get(q, []):
+                m = self.CITY_IN_DESC.search(d or "")
+                if m:
+                    city = m.group(1).strip()
+                    break
+            for par in sorted(p.get("parents", ())):
+                pp = self.places.get(par) or {}
+                if pp.get("precision") == "locality" and pp.get("lat") is not None:
+                    city = city or pp.get("label")
+                    cxy = (pp["lat"], pp["lon"])
+                    break
+            paren = re.search(r"\(([^)]+)\)\s*$", p["label"])
+            name = re.sub(r"\s*\([^)]*\)\s*$", "", p["label"])
+            city = city or (paren.group(1) if paren else None)
+            if not city and p["precision"] != "locality":
+                continue                          # a bare bairro name could be anywhere
+            try:
+                res = self.net.osm_search(q=f"{name}, {city}" if city else name, limit=5)
+            except Exception as e:
+                self.errors.append(f"OpenStreetMap search {name!r}: {e}")
+                continue
+            kinds = self.OSM_KINDS.get(p["precision"])
+            for r in res:
+                if kinds is not None and r.get("type") not in kinds and r.get("addresstype") not in kinds:
+                    continue
+                lat, lon = float(r["lat"]), float(r["lon"])
+                if cxy and _km((lat, lon), cxy) > 30:
+                    continue
+                p["lat"], p["lon"] = lat, lon
+                p["coord_source"] = f"https://www.openstreetmap.org/{r.get('osm_type')}/{r.get('osm_id')}"
+                found += 1
+                break
+        log(f"  places still without coordinates: {len(want)}; {found} placed from OpenStreetMap")
+
+    def casadochoro_cards(self, previous=None):
+        """Every 'Autores' card of Casa do Choro's collection: facts only (see casadochoro.py). Cards
+        already in the previous snapshot are reused; only new ones are fetched."""
+        import casadochoro as cc
+        prev = previous or {}
+        index = {}
+        for letter in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+            first = self.net.page("cc", f"{cc.BASE}/Cards/index?letra={letter}") or ""
+            pages = [first] + [self.net.page("cc", f"{cc.BASE}/Cards/index/page:{n}?letra={letter}") or ""
+                               for n in range(2, cc.last_page(first, letter) + 1)]
+            for pg in pages:
+                for row in cc.parse_index(pg):
+                    index[row["id"]] = row
+        log(f"  Casa do Choro: {len(index)} cards listed")
+        new, started = 0, time.time()
+        budget = float(os.environ.get("CC_MINUTES", "110")) * 60     # the job may run 150 minutes in all
+        for cid in sorted(index):
+            if time.time() - started > budget:
+                log(f"  Casa do Choro: time budget reached; the remaining cards are fetched next time")
+                break
+            if str(cid) in prev and ("statements" in prev[str(cid)] or not prev[str(cid)].get("has_bio")):
+                self.casadochoro[str(cid)] = prev[str(cid)]
+                continue                  # (cards read before statements were kept are read again)
+            try:
+                card = cc.parse_card(self.net.page("cc", f"{cc.BASE}/cards/view/{cid}") or "")
+            except Exception as e:
+                self.errors.append(f"Casa do Choro card {cid}: {e}")
+                continue
+            if card:
+                card["url"] = f"{cc.BASE}/cards/view/{cid}"
+                self.casadochoro[str(cid)] = card
+                new += 1
+        # birth towns: Brazilian municipalities by name and state; others by name and country
+        towns = {}
+        for c in self.casadochoro.values():
+            town, region = cc.split_natural(c.get("natural"))
+            if town and f"{town}|{region or ''}" not in self.cc_towns:
+                towns[(town, region)] = None
+        for (town, region) in sorted(towns, key=lambda t: (t[0], t[1] or "")):
+            if region in cc.UF:
+                qs = []
+                self._run(f"""SELECT DISTINCT ?c WHERE {{ ?c rdfs:label "{town.replace('"', '')}"@pt ;
+                    wdt:P31/wdt:P279* wd:Q3184121 ; wdt:P131+ ?s . ?s wdt:P300 "BR-{region}" }} LIMIT 3""",
+                          lambda r: qs.append(val(r, "c")))
+            else:
+                hits = self.net.wd_entities(town, "pt", 5)
+                qs = [x["id"] for x in hits if region is None or region.lower() in (x.get("description") or "").lower()][:1]
+            self.cc_towns[f"{town}|{region or ''}"] = qs[0] if len(qs) == 1 else None
+        placed = [q for q in self.cc_towns.values() if q]
+        self.extra_places |= set(placed)
+        log(f"  Casa do Choro: {new} new cards ({len(self.casadochoro)} in all); birth towns {len(placed)} of "
+            f"{len(self.cc_towns)} matched to Wikidata")
+
     def place_addresses(self):
         """Street addresses named in article sentences ('171 Bunnerong Road, Maroubra'), placed on
         OpenStreetMap's present-day street of that name, or a former name (old_name), inside the place the
@@ -1212,19 +1435,22 @@ class Harvest(seedmatch.SeedMatching):
                     ?a schema:about ?o ; schema:isPartOf <https://{lang}.wikipedia.org/> ; schema:name ?t }}""",
                           lambda r: titles.__setitem__(val(r, "t"), val(r, "o")))
             docs = self.fetch_docs(lang, titles)
-            n_sent = 0
+            n_sent, box_titles = 0, set()
             for t, d in docs.items():
                 q = titles.get(t)
                 if not q:
                     continue
                 self.articles.setdefault(q, {})[lang] = {"title": d["title"], "revid": d["version"], "doc": d["id"]}
                 found = extract.extract(d["text"], lang)          # used here only to decide what to fetch
+                # the infobox's birth and death places are fetched as places too (Bix Beiderbecke: Sunnyside)
+                box_titles |= {t for v in extract.infobox_places(d["text"]).values() for t in v["titles"]}
                 self._sentences[(q, lang)] = found
                 n_sent += len(found)
             n_links = self.resolve_links(lang, docs.values())
             places = {self.wiki_titles[f"{lang}:{lk['title']}"] for (q, l), ss in self._sentences.items() if l == lang
                       for s_ in ss for lk in s_["links"]
                       if lk["kind"] in extract.PLACE_KINDS and f"{lang}:{lk['title']}" in self.wiki_titles}
+            places |= {self.wiki_titles[f"{lang}:{t}"] for t in box_titles if f"{lang}:{t}" in self.wiki_titles}
             self.extra_places |= places - set(self.artists) - set(self.orgs)
             log(f"  {lang}: {len(titles)} articles ({self.docs_reused} unchanged so far), "
                 f"{n_sent} statements, {n_links} new link titles, {len(places)} linked places")
@@ -1771,12 +1997,15 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
     curated_only = keys == ["@curation"]
     orgs_only = keys == ["@organisations"]
     genres_only = keys == ["@genres"]
-    if keys and not (curated_only or orgs_only or seed_shard or genres_only):
+    cc_only = keys == ["@casadochoro"]
+    if keys and not (curated_only or orgs_only or seed_shard or genres_only or cc_only):
         cfg = [g for g in cfg if g["key"] in keys]
-    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard or genres_only) else cfg)
+    h = Harvest(net or Net(), [] if (curated_only or orgs_only or seed_shard or genres_only or cc_only) else cfg)
     # lambdas, so they act on whichever harvest object `h` is when they run (@seed:new swaps it)
     tail = [("MusicBrainz sample", lambda: h.musicbrainz(int(os.environ.get("MB_PER_GENRE", "0")))),
             ("Places", lambda: h.harvest_places()),
+            ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+            ("Place coordinates from OpenStreetMap", lambda: h.place_osm_coordinates()),
             ("Vocabulary labels", lambda: h.vocab_labels()),
             ("Full Wikidata items", lambda: h.store_entities())]
     if curated_only:
@@ -1814,6 +2043,15 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
                   ("Artist details", lambda: h.artist_details([q for q in artists if q in h.artists]
                                                               if incremental else None)),
                   ("Curated organisations", curated_orgs)] + tail
+    elif cc_only:
+        tag = "casadochoro"
+        prev_file = os.path.join(os.environ.get("PREVIOUS_HARVEST", ""), "harvest_casadochoro.json.gz")
+        previous = load_snapshot(prev_file).casadochoro if os.path.exists(prev_file) else {}
+        stages = [("Casa do Choro cards", lambda: h.casadochoro_cards(previous)),
+                  ("Places", lambda: h.harvest_places()),
+                  ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+                  ("Place coordinates from OpenStreetMap", lambda: h.place_osm_coordinates()),
+                  ("Full Wikidata items", lambda: h.store_entities())]
     elif genres_only:
         import curation
         cur = curation.load(curation_dir or curation.DEFAULT_DIR)
@@ -1821,6 +2059,8 @@ def run(net: Net | None = None, genre_keys: list[str] | None = None, curation_di
         stages = [("Melomundi genres", lambda: h.melomundi_genres(cur.genres)),
                   ("Genre articles", lambda: h.genre_articles_read()),
                   ("Places", lambda: h.harvest_places()),
+                  ("Place coordinates from Wikipedia", lambda: h.place_coordinates()),
+                  ("Place coordinates from OpenStreetMap", lambda: h.place_osm_coordinates()),
                   ("Full Wikidata items", lambda: h.store_entities())]
     elif seed_shard:
         import curation

@@ -1261,3 +1261,107 @@ def test_preferred_place_of_birth():
     st = entities.statements(e)
     assert [x["v"] for x in st["P19"]] == ["Q1345"]          # Baltimore is ranked below Philadelphia
     assert [x["v"] for x in st["P106"]] == ["Q1", "Q2"]      # occupations are all kept
+
+
+def test_place_coordinates_from_wikipedia():
+    import harvest as hv
+
+    class Net:
+        def wiki(self, lang, **p):
+            assert lang == "pt" and p["prop"] == "coordinates"
+            return {"query": {"normalized": [{"from": "Jurunas_x", "to": "Jurunas"}],
+                              "pages": [{"title": "Jurunas", "coordinates": [{"lat": -1.47, "lon": -48.49, "globe": "earth"}]},
+                                        {"title": "Itacibá"}]}}
+    h = hv.Harvest(Net(), [])
+    h.places = {"Q1": {"lat": None}, "Q2": {"lat": None}, "Q3": {"lat": 5.0, "lon": 5.0}}
+    u = lambda v: {"type": "uri", "value": v}
+    lit = lambda v: {"type": "literal", "value": v}
+    rows = [{"o": u("http://www.wikidata.org/entity/Q1"), "t": lit("Jurunas_x"), "w": u("https://pt.wikipedia.org/")},
+            {"o": u("http://www.wikidata.org/entity/Q2"), "t": lit("Itacibá"), "w": u("https://pt.wikipedia.org/")}]
+    h._run = lambda query, f: [f(r) for r in rows]
+    h.place_coordinates()
+    assert (h.places["Q1"]["lat"], h.places["Q1"]["coord_source"]) == (-1.47, "https://pt.wikipedia.org/wiki/Jurunas")
+    assert h.places["Q2"]["lat"] is None and h.places["Q2"]["coord_checked"]
+    h.place_coordinates()                                   # nothing left to ask
+
+
+def test_near_the_city_of():
+    import extract
+    a = extract.analyse("Riley B. King was born on a plantation in [[Berclair, Mississippi|Berclair]] in "
+                        "[[Leflore County, Mississippi|Leflore County]] near the city of [[Itta Bena, Mississippi|Itta Bena]].", "en")
+    assert [(l["title"], bool(l.get("near"))) for l in a["links"]] == [
+        ("Berclair, Mississippi", False), ("Leflore County, Mississippi", False), ("Itta Bena, Mississippi", True)]
+
+
+def test_infobox_places():
+    import extract
+    t = ("{{Infobox musical artist\n| name = Bix\n| birth_place = [[Davenport, Iowa]], U.S.\n"
+         "| death_place = [[Sunnyside, Queens|Sunnyside]], [[Queens]], [[New York City]]\n}}\nBix was a cornetist.")
+    got = extract.infobox_places(t)
+    assert got["born"]["titles"] == ["Davenport, Iowa"]
+    assert got["died"]["titles"] == ["Sunnyside, Queens", "Queens", "New York City"]
+    pt = extract.infobox_places("{{Info/Música/artista\n| nascimento_local = [[Tijuca]], [[Rio de Janeiro]]\n}}")
+    assert pt["born"]["titles"] == ["Tijuca", "Rio de Janeiro"]
+
+
+CC_INDEX = '''<ul class="listing"><li><a href="/cards/view/964" class="transition">Pixinguinha<ul>
+<li>Rio de Janeiro</li><li>∙ RJ</li><li>∙</li></ul></a></li>
+<li><a href="/cards/view/42" class="transition">P. Bailão<ul><li></li><li></li></ul></a></li></ul>
+<a href="/Cards/index/page:2?letra=P">2</a><a href="/Cards/index/page:7?letra=P">7</a>'''
+CC_CARD = '''<h2 class="font-special-bold">Fulano de Tal  </h2>
+<h5>Tal, Fulano de  </h5>
+<ul class="list_activities"><li>Compositor</li><li>∙ Flautista</li></ul>
+<div class="content_txt"><p>Nascido no subúrbio de Piedade, Fulano estudou flauta. Tocou em bailes.</p></div>
+<h3>Data detalhada de nascimento</h3> <span>23.04.1897</span>
+<h3>Data detalhada de falecimento</h3> <span>00.00.1973</span>
+<h3>Natural</h3> <span>Rio de Janeiro - RJ</span>'''
+
+
+def test_casadochoro_parsing():
+    import casadochoro as cc
+    assert cc.parse_index(CC_INDEX) == [{"id": 964, "name": "Pixinguinha", "natural": "Rio de Janeiro - RJ"},
+                                        {"id": 42, "name": "P. Bailão", "natural": None}]
+    assert cc.last_page(CC_INDEX, "P") == 7
+    c = cc.parse_card(CC_CARD)
+    assert (c["name"], c["full_name"], c["roles"], c["born"], c["died"], c["natural"]) == (
+        "Fulano de Tal", "Tal, Fulano de", ["Compositor", "Flautista"], "1897-04-23", "1973", "Rio de Janeiro - RJ")
+    assert c["born_sentence"].startswith("Nascido no subúrbio de Piedade")
+    assert "Tocou em bailes" not in json.dumps(c)          # the biography is not kept
+    assert cc.split_natural("Itaocara - RJ") == ("Itaocara", "RJ")
+
+
+def test_place_osm_coordinates():
+    import harvest as hv
+    asked = []
+
+    class Net:
+        def osm_search(self, **p):
+            asked.append(p["q"])
+            if p["q"] == "Jurunas, Belém":
+                return [{"type": "river", "lat": "0", "lon": "0", "osm_type": "way", "osm_id": 1},
+                        {"type": "suburb", "lat": "-1.47", "lon": "-48.49", "osm_type": "relation", "osm_id": 7}]
+            return []
+    h = hv.Harvest(Net(), [])
+    h.places = {"Q1": {"label": "Jurunas", "lat": None, "classes": {"neighborhood of Brazil"}, "parents": {"Q155"}},
+                "Q2": {"label": "Itacibá", "lat": None, "classes": {"neighborhood"}, "parents": {"Q155"}},
+                "Q155": {"label": "Brazil", "lat": -14.0, "lon": -53.0, "classes": {"country"}, "parents": set()}}
+    u = lambda v: {"type": "uri", "value": v}
+    lit = lambda v: {"type": "literal", "value": v}
+    h._run = lambda query, f: [f(r) for r in [{"o": u("http://www.wikidata.org/entity/Q1"), "d": lit("bairro de Belém, Pará")}]]
+    h.place_osm_coordinates()
+    assert (h.places["Q1"]["lat"], h.places["Q1"]["coord_source"]) == (-1.47, "https://www.openstreetmap.org/relation/7")
+    assert asked == ["Jurunas, Belém"]           # Itacibá: no city known, not searched blind
+    assert h.places["Q2"]["lat"] is None
+
+
+def test_casadochoro_placeholders():
+    import casadochoro as cc
+    assert cc.edtf_of("01.01.1908") == "1908" and cc.edtf_of("31.12.1999") == "1999"
+    assert cc.split_natural("Compositor estrangeiro") == (None, None)
+    assert cc.split_natural("Local não identificado") == (None, None) and cc.split_natural("-") == (None, None)
+
+
+def test_infobox_dates():
+    import extract
+    t = "{{Info/Música/artista\n| nascimento_data = {{dni|23|4|1897}}\n| morte_data = [[17 de fevereiro]] de [[1973]] (75 anos)\n}}\nX"
+    assert extract.infobox_dates(t) == {"born": "1897-04-23", "died": "1973-02-17"}

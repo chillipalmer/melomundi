@@ -43,6 +43,9 @@ SCHEMA = os.path.join(REPO, "schema", "melomundi.sql")
 TODAY = datetime.now(timezone.utc).date().isoformat()
 
 PRECISIONS = ["site", "neighbourhood", "locality", "region", "country", "unknown"]
+# texts that are not Wikipedia articles, read by the rules of their language: Casa do Choro's biographies
+TEXT_LANG = {"cc": "pt"}
+
 RANK = {p: i for i, p in enumerate(PRECISIONS)}
 DEFAULT_RADIUS_M = {"site": 100, "neighbourhood": 1500, "locality": 8000, "region": 150000,
                     "country": 800000, "unknown": None}
@@ -73,6 +76,8 @@ def merge(harvests: list[Harvest]) -> Harvest:
                 for f in ("parents", "parent_links", "classes", "superclasses", "names"):
                     if f in p:
                         m.places[k].setdefault(f, set()).update(p[f])
+                if m.places[k].get("lat") is None and p.get("lat") is not None:     # coordinates found by one run
+                    m.places[k].update(lat=p["lat"], lon=p["lon"], coord_source=p.get("coord_source"))
             else:
                 m.places[k] = p
         m.labels.update(h.labels)
@@ -82,7 +87,7 @@ def merge(harvests: list[Harvest]) -> Harvest:
         m.wiki.update(getattr(h, "wiki", {}))
         m.seed.update(getattr(h, "seed", {}))
         for attr in ("seed_evidence", "seed_info", "seed_articles", "genre_evidence", "genre_info", "near_matches",
-                     "address_matches"):
+                     "address_matches", "casadochoro", "cc_towns"):
             getattr(m, attr).update(getattr(h, attr, {}))
         m.mm_genres.update(getattr(h, "mm_genres", {}))
         for q, langs in getattr(h, "genre_articles", {}).items():
@@ -284,6 +289,9 @@ class Builder:
     def add_fact(self, kind, sid, role, place, date, origin, source, locator="", quote=None,
                  stance="supports", status=None, note=None):
         """Add a claim, or attach the source to an existing compatible claim."""
+        if place and origin != "curated" and (self.places.get(place) or {}).get("not_place"):
+            self.not_place_dropped = getattr(self, "not_place_dropped", 0) + 1
+            return {"notes": []}              # a record label or a language linked as if it were a place
         if date and not edtf.valid(date):
             self.warnings.append(f"{sid} {role}: unusable date {date!r} dropped")
             date = None
@@ -473,6 +481,10 @@ class Builder:
 
     # ---------------------------------------------------------------- article statements -> candidates
     CONTAINER_GAP = re.compile(r"\s*,?\s*(de|do|da|dos|das|del|de la|in|in the|of|en|em|no|na|en el|en la)\s*", re.I)
+    KIN_DEATH = re.compile(r"\b(father|mother|husband|wife|son|daughter|brother|sister|parents|partner|"
+                           r"pai|mãe|marido|esposa|mulher|filh[oa]|irm[ãa]o?|pais|companheir[oa]|"
+                           r"padre|madre|espos[oa]|hij[oa]|herman[oa]|novi[oa])\b", re.I)
+    BURIAL = re.compile(r"\b(buried|interred|enterrad[oa]|sepultad[oa]|velad[oa]|cemit[ée]rio|cementerio|cemetery)\b", re.I)
     HOME_SITE = re.compile(r"street|road|avenue|house|building|tenement|hospital|maternity|favela|farm|"
                            r"plantation|engenho|square|plaza|residence|apartment|estate|village|hamlet|\\bhotel\\b|boarding house|"
                            r"pensão|pensión|dormitor", re.I)
@@ -520,12 +532,13 @@ class Builder:
                 continue
             facts = lambda role: [f for f in self.facts_by_subject.get(("artist", aid, role), ()) if f["status"] != "rejected"]
             born_places = {f["place"] for f in facts("born") + facts("formed") if f["place"]}
+            died_places = {f["place"] for f in facts("died") if f["place"]}
             all_places = {f["place"] for (k, s, r), fs in self.facts_by_subject.items() if k == "artist" and s == aid
                           for f in fs if f["place"] and f["status"] != "rejected"}
             out, seen, pending, street_doubt = [], set(), [], {}
             for lang in sorted(langs, key=lambda l: (l == "en", l)):          # home language first
                 art = langs[lang]
-                url = f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
+                url = art.get("url") or f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
                 for s_ in art["sentences"]:
                     if mode == "people" and "spans" in s_:
                         self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people)
@@ -551,8 +564,12 @@ class Builder:
                         if kind in extract.PLACE_KINDS and concept(lk):
                             continue
                         if kind in extract.PLACE_KINDS and mode == "places" and "ppos" in lk and not extract.about_subject(
-                                s_["text"], lk["ppos"], lang, subject_names, kind):
+                                s_["text"], lk["ppos"], TEXT_LANG.get(lang, lang), subject_names, kind):
                             continue              # someone else's birth or home ("Moon grew up in Wembley")
+                        if kind == "died" and mode == "places" and "ppos" in lk and (
+                                self.KIN_DEATH.search(s_["text"][:lk["ppos"]]) or
+                                self.BURIAL.search(s_["text"][:lk["ppos"]][-80:])):
+                            continue              # a relative's death ("her husband… died"), or the grave ("buried in the Bronx")
                         near = None
                         if lk.get("near") and mode == "places":
                             # "Afissos, a fishing village near Volos": Volos is only a reference point
@@ -575,7 +592,9 @@ class Builder:
                             if not pid or not self._usable_place(pid, lk["title"]):
                                 continue
                             prec = self.places[pid]["precision"]
-                            if prec == "site" and not self.HOME_SITE.search(self.places[pid]["class"] or ""):
+                            if prec == "site" and not self.HOME_SITE.search(self.places[pid]["class"] or "") and not (
+                                    kind in ("born", "died") and re.search(r"hospital|clinic|maternity|sanatori",
+                                                                          self.places[pid]["class"] or "", re.I)):
                                 continue          # clubs, stadiums, schools, studios are not where someone lived
                             role = kind
                             if self.artists[aid]["kind"] == "group":
@@ -585,13 +604,14 @@ class Builder:
                                     continue
                                 if kind == "lived":
                                     role = "based"
-                            if role in ("born", "formed"):
-                                if pid in born_places:
+                            if role in ("born", "formed", "died"):
+                                known = died_places if role == "died" else born_places
+                                if pid in known:
                                     continue
                                 if prec in ("site", "neighbourhood"):
-                                    if born_places and not any(b_ in self._ancestors(pid) for b_ in born_places):
-                                        continue          # finer place, but not inside the known birthplace
-                                elif not (prec == "locality" and not born_places):
+                                    if known and not any(b_ in self._ancestors(pid) for b_ in known):
+                                        continue          # finer place, but not inside the known birth/death place
+                                elif not (prec == "locality" and not known):
                                     continue
                                 proposals.append(("fact", role, pid, None, near))
                                 title_of[pid] = lk["title"]
@@ -640,8 +660,9 @@ class Builder:
                         seen.add(key)
                         if mode == "places":
                             date = entry[3] if entry[3] and edtf.valid(entry[3]) else None
-                            src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
-                                              f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
+                            src = self.source(*art["source"], url) if art.get("source") else self.source(
+                                f"wp:{lang}:{art['revid']}", "wikipedia",
+                                f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
                             near = entry[4] if len(entry) > 4 else None
                             note = "From Wikipedia article text" + (
                                 f"; near this place, not in it (the article: {near}, near …)" if near else "")
@@ -668,10 +689,12 @@ class Builder:
                             pending.append((entry[1], pid, date, src, url, s_["text"], note, near, lang))
                             if entry[1] in ("born", "formed"):
                                 born_places.add(entry[2])
+                            if entry[1] == "died":
+                                died_places.add(entry[2])
                             all_places.add(entry[2])
                             continue
                         out.append({"kind": entry[0], "role": entry[1], "target": entry[2], "date": entry[3],
-                                    "url": url, "quote": s_["text"], "lang": lang})
+                                    "url": url, "quote": s_["text"], "lang": TEXT_LANG.get(lang, lang)})
             # across all of an artist's sentences and languages, a place another kept place lies inside
             # adds nothing: "Avenida Atlântica, em Copacabana" (pt) and "in the Copacabana district" (en)
             lived = [(p_, d_) for r_, p_, d_, *_ in pending if r_ in ("lived", "based")]
@@ -687,7 +710,7 @@ class Builder:
                 adr_note = re.search(r"address as written: ([^;]+)", note or "")
                 self.article_places.append({"artist": aid, "role": role, "place": pid, "near": near, "doubt": doubt,
                                             "address": adr_note.group(1) if adr_note else None,
-                                            "date": date, "url": url_, "quote": text, "lang": lang_})
+                                            "date": date, "url": url_, "quote": text, "lang": TEXT_LANG.get(lang_, lang_)})
             if out:
                 self.article_candidates.setdefault(aid, []).extend(out)
         for frm, items in people.items():
@@ -715,7 +738,7 @@ class Builder:
             tq = h.wiki_titles.get(f"{lang}:{title}")
             return "wd:" + tq if tq and "wd:" + tq in self.artists else None
         names = [self.artists[aid]["name"]] + [n[0] for n in self.artists[aid]["names"]]
-        for r in extract.relations(s_, lang, names):
+        for r in extract.relations(s_, TEXT_LANG.get(lang, lang), names):
             frm = aid if r["agent"] is None else artist(r["agent"])
             to = artist(r["target"])
             if not frm or not to or frm == to or (frm, to) in known_pairs:
@@ -744,7 +767,7 @@ class Builder:
             seen.add((frm, kind, to))
             people.setdefault(frm, []).append({"kind": "connection", "role": kind, "target": to,
                                                "date": self._sentence_date(s_), "url": url,
-                                               "quote": s_["text"], "lang": lang,
+                                               "quote": s_["text"], "lang": TEXT_LANG.get(lang, lang),
                                                "via": aid if frm != aid else None})
 
     AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
@@ -850,8 +873,11 @@ class Builder:
         self._genres(h, cur)
         self._organisation_claims(h, cur)
         self._wikipedia(h)
+        self._casadochoro(h)
         self._article_candidates(h, "places")
+        self._infobox_places(h)
         self._dispute()
+        self._settle_from_articles()
         self._songs(h)
         self._events(h)
         self._setlistfm(getattr(h, "setlistfm", None))
@@ -876,7 +902,10 @@ class Builder:
                                 "origin": "source" if p.get("precision_fixed") else "auto",
                                 "class": p.get("class_used"), "lat": p.get("lat"), "lon": p.get("lon"),
                                 "radius": DEFAULT_RADIUS_M[prec], "exists": exists, "src": src,
-                                "names": {(n, l, None, src) for n, l in p.get("names", ())}}
+                                "names": {(n, l, None, src) for n, l in p.get("names", ())},
+                                "not_place": bool(p.get("not_place"))}
+            if p.get("coord_source") and p.get("lat") is not None:
+                self.places[pid]["note"] = "Coordinates from " + p["coord_source"]
             for par, rel, dates in sorted(p.get("parent_links", ()), key=lambda x: (x[0], x[1], x[2] or "")):
                 parid = par if par.startswith("mb:") else "wd:" + par
                 self.parents.setdefault((pid, parid, rel), (dates, src))   # one row per pair: first in order
@@ -1205,8 +1234,8 @@ class Builder:
         rp = self.PREC_RANK.get(self.places.get(parent, {}).get("precision"))
         if rc is None or rp is None or rp < rc or rp == rc == 0:
             return                        # never a larger place in a smaller one, nor a building in a building
-        src = self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
-                          f"{lang}.wikipedia, {art.get('title') or title} (revision {art['revid']})", url)
+        src = self.source(*art["source"], url) if art.get("source") else self.source(
+            f"wp:{lang}:{art['revid']}", "wikipedia", f"{lang}.wikipedia, {art.get('title') or title} (revision {art['revid']})", url)
         key = (child, parent, "admin")
         self.parents[key] = (None, src)
         self._parent_index[child].append(key)
@@ -1408,10 +1437,341 @@ class Builder:
         if (a in big or b in big) and d <= 25 and "country" not in (pa["precision"], pb["precision"]):
             return True                       # Compton and Los Angeles, Niterói and Rio, Neuilly and Paris
         if ra == rb:
-            return pa["precision"] == "neighbourhood" and d <= 1.5   # otherwise a real disagreement
+            # the same town as two items (Constantinople and Istanbul), or overlapping neighbourhoods
+            return d <= 3 or (pa["precision"] == "neighbourhood" and d <= 1.5)
         coarse = pb if ra < rb else pa
         km = self.LOOSE_KM.get(coarse["precision"])
         return bool(km) and d <= km
+
+    HEDGE = re.compile(r"\b(uncertain|unclear|disputed|some sources|other sources|other evidence|believed|"
+                       r"possibly|probably|incert[oa]|controvers|dúvidas?|dudas?|algunas fuentes|otras fuentes|"
+                       r"según otr|segundo outr|alguns|incierto)\b|不明|諸説", re.I)
+    BETWEEN = re.compile(r"\b(between|entre)\b", re.I)     # "between Itta Bena and Berclair": no single place
+    LEAD_SENTENCES = 25          # "X was born in Y" is in the lead or the first lines of Early life
+
+    def _article_statement(self, aid, role):
+        """Where each Wikipedia article on the artist first says the artist was born (or died): the
+        places linked from the first sentence that makes that statement about the artist, per language."""
+        h = self.h
+        q = aid[3:]
+        a = self.artists.get(aid) or {}
+        names = [a.get("name")] + [n[0] for n in a.get("names", ())]
+        out = {}
+        for lang, art in sorted((h.articles.get(q) or {}).items()):
+            box = (art.get("infobox_places") or {}).get(role)
+            places = self._infobox_finest(lang, box["titles"]) if box else []
+            if places:
+                out[lang] = (places, "Infobox: " + box["text"])      # Wikipedia's 'Quick facts' come first
+                continue
+            for s_ in sorted(art.get("sentences") or [], key=lambda x: x.get("n", 10 ** 6)):
+                if s_.get("n", 10 ** 6) > self.LEAD_SENTENCES:
+                    break
+                found = []
+                for lk in s_["links"]:
+                    if lk["kind"] != role or lk.get("near"):
+                        continue
+                    if "ppos" in lk and not extract.about_subject(s_["text"], lk["ppos"], TEXT_LANG.get(lang, lang), names, role):
+                        continue
+                    pid = self.place_ref(h.wiki_titles.get(f"{lang}:{lk['title']}"))
+                    if pid:
+                        found.append(pid)
+                if found and (self.HEDGE.search(s_["text"]) or self.BETWEEN.search(s_["text"])):
+                    break                     # "his birthplace is unclear: some sources say Kraków, others Lviv"
+                if found:
+                    # the most precise kind of place named comes first ("Portuguese Angola's town of São
+                    # Salvador do Congo" -> the town); then the first place named, at its finest ("Kumamoto, Hondo (now Amakusa)" -> Hondo): later
+                    # places are where the artist grew up, or only locate it ("Tijuca, in Rio de Janeiro")
+                    finest = [p for p in found if not any(p in self._ancestors(o) for o in found if o != p)]
+                    best = min(RANK.get(self.places[p]["precision"], 5) for p in finest)
+                    first = next(p for p in finest if RANK.get(self.places[p]["precision"], 5) == best)
+                    out[lang] = ([first] + [p for p in found if p in self._ancestors(first)], s_["text"])
+                    break
+        return out
+
+    @staticmethod
+    def _fold_name(n):
+        n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z0-9]+", " ", n).strip()
+
+    def _casadochoro(self, h):
+        """Casa do Choro's 'Autores' cards (facts only): matched to an artist by name, and by birth year
+        where both have one; they give the birth town, exact dates and sometimes the bairro. Cards
+        that match no artist are listed for review (casadochoro_unmatched.csv)."""
+        import casadochoro as cc
+        cards = getattr(h, "casadochoro", {}) or {}
+        self.cc_unmatched, self.cc_matched = [], 0
+        if not cards:
+            return
+        by_name = defaultdict(set)
+        for aid, a in self.artists.items():
+            for n in [a["name"]] + [x[0] for x in a.get("names", ())]:
+                if n:
+                    by_name[self._fold_name(n)].add(aid)
+        year = lambda d: int(d[:4]) if d and d[:4].isdigit() else None
+        yearly = lambda d: d[:4] if d and re.fullmatch(r"\d{4}-(01-01|12-31)", d) else d   # a year written as a day
+        for cid, c in sorted(cards.items(), key=lambda x: int(x[0])):
+            c = {**c, "born": yearly(c.get("born")), "died": yearly(c.get("died"))}
+            names = [c["name"]]
+            if c.get("full_name") and "," in c["full_name"]:
+                last, first = [x.strip() for x in c["full_name"].split(",", 1)]
+                names.append(f"{first} {last}")
+            elif c.get("full_name"):
+                names.append(c["full_name"])
+            cands = set().union(*(by_name.get(self._fold_name(n), set()) for n in names))
+            if c.get("born"):
+                cands = {aid for aid in cands
+                         if not any(year(f.get("date")) and abs(year(f["date"]) - year(c["born"])) > 2
+                                    for f in self.facts_by_subject.get(("artist", aid, "born"), ()))}
+            if len(cands) != 1:
+                self.cc_unmatched.append({**c, "id": cid, "candidates": ";".join(sorted(cands))})
+                continue
+            aid = next(iter(cands))
+            self.cc_matched += 1
+            src = self.source(f"cc:{cid}", "web", f"Casa do Choro, Enciclopédia Ilustrada do Choro: {c['name']} — {c['url']}")
+            town, region = cc.split_natural(c.get("natural"))
+            tq = (getattr(h, "cc_towns", {}) or {}).get(f"{town}|{region or ''}") if town else None
+            pid = self.place_ref(tq)
+            # the bairro, when the biography's birth sentence names one inside the birth town
+            bairro = None
+            sent = c.get("born_sentence") or ""
+            m = re.search(r"\b(?:bairro|subúrbio|suburbio|freguesia|morro|distrito)\s+(?:de|do|da|dos|das)\s+"
+                          r"([A-ZÀ-Ý][\wÀ-ÿ'’-]*(?:\s+(?:de|do|da|dos|das)?\s*[A-ZÀ-Ý][\wÀ-ÿ'’-]*){0,3})", sent)
+            if m and pid:
+                want = self._fold_name(m.group(1))
+                hits = [p for p, pl in self.places.items() if self._fold_name(pl.get("name")) == want
+                        and pid in self._ancestors(p)]
+                if len(hits) == 1:
+                    bairro = hits[0]
+            if pid or bairro or c.get("born"):
+                self.add_fact("artist", aid, "born", bairro or pid, c.get("born"), "harvest", src,
+                              "Natural" if not bairro else "biography", quote=(sent[:200] if bairro else c.get("natural")))
+            if c.get("died"):
+                self.add_fact("artist", aid, "died", None, c["died"], "harvest", src, "Data de falecimento")
+            if c.get("statements"):
+                self._cc_text(h, aid, cid, c, pid)
+
+    NAME_SPAN = re.compile(r"[A-ZÀ-Ý][\wÀ-ÿ'’.-]*(?:\s+(?:(?:de|do|da|dos|das|e|del|y)\s+)?[A-ZÀ-Ý][\wÀ-ÿ'’.-]*){0,5}")
+
+    def _cc_gazetteer(self):
+        """Names in plain Portuguese text that can be linked: artists by any of their names (a name
+        two or more artists share is left out), and Brazilian bairros, towns and venues."""
+        if getattr(self, "_cc_gaz", None) is not None:
+            return self._cc_gaz
+        people, places = defaultdict(set), defaultdict(set)
+        for aid, a in self.artists.items():
+            for n in {a["name"]} | {x[0] for x in a.get("names", ())}:
+                if n and (" " in n.strip() or len(n) >= 8):
+                    people[self._fold_name(n)].add(aid)
+        for pid, pl in self.places.items():
+            if pl.get("precision") in ("site", "neighbourhood", "locality") and pl.get("name") \
+                    and "wd:Q155" in self._ancestors(pid) and not pl.get("not_place"):
+                places[self._fold_name(pl["name"])].add(pid)
+        self._cc_gaz = ({k: next(iter(v)) for k, v in people.items() if len(v) == 1}, places)
+        return self._cc_gaz
+
+    def _cc_text(self, h, aid, cid, c, town):
+        """A card's statement sentences as an 'article' of the artist (key "cc", read as Portuguese):
+        names are linked to artists and places first (a place inside the card's birth town wins
+        over one elsewhere with the same name), then the article-text rules read them as they read
+        Wikipedia."""
+        people, places = self._cc_gazetteer()
+        out = []
+        for sent in c["statements"]:
+            pieces, last = [], 0
+            for m in self.NAME_SPAN.finditer(sent):
+                words = m.group(0).split()
+                hit = None
+                for k in range(len(words), 0, -1):         # the longest known name at this point
+                    cand = " ".join(words[:k])
+                    key = self._fold_name(cand)
+                    if key in people and people[key] != aid:
+                        hit = (cand, people[key][3:])
+                    elif key in places:
+                        opts = places[key]
+                        inside = [p for p in opts if town and (p == town or town in self._ancestors(p))]
+                        pick = inside[0] if len(inside) == 1 else (next(iter(opts)) if len(opts) == 1 else None)
+                        if pick:
+                            hit = (cand, pick[3:])
+                    if hit:
+                        break
+                if hit and len(hit[0]) >= 4:
+                    title = f"CC§{hit[1]}"
+                    h.wiki_titles[f"cc:{title}"] = hit[1]
+                    pieces.append(sent[last:m.start()] + f"[[{title}|{hit[0]}]]")
+                    last = m.start() + len(hit[0])
+            out.append("".join(pieces) + sent[last:])
+        h.articles.setdefault(aid[3:], {})["cc"] = {
+            "title": c["name"], "revid": cid, "url": c["url"],
+            "source": (f"cc:{cid}", "web", f"Casa do Choro, Enciclopédia Ilustrada do Choro: {c['name']} — {c['url']}"),
+            "sentences": extract.extract(" ".join(out), "pt")}
+
+    def _infobox_finest(self, lang, titles):
+        """The places an infobox field links, finest first, without those that only locate it
+        ("Sunnyside, Queens, New York City" -> Sunnyside)."""
+        found = []
+        for t in titles:
+            pid = self.place_ref(self.h.wiki_titles.get(f"{lang}:{t}"))
+            pl = self.places.get(pid) or {}
+            if pid and pid not in found and not pl.get("not_place") and self._coords(pid) \
+                    and pl.get("precision") not in ("unknown",):
+                found.append(pid)
+        finest = [p for p in found if not any(p in self._ancestors(o) for o in found if o != p)]
+        if not finest:
+            return []
+        best = min(RANK.get(self.places[p]["precision"], 5) for p in finest)
+        first = next(p for p in finest if RANK.get(self.places[p]["precision"], 5) == best)
+        return [first] + [p for p in found if p in self._ancestors(first)]
+
+    def _infobox_places(self, h):
+        """Birth and death places from the artist's Wikipedia infoboxes ('Quick facts'), as claims with
+        the article revision as source. Wikipedia is usually more detailed than Wikidata (Bix
+        Beiderbecke died in Sunnyside, Queens; Wikidata says New York City and Long Island)."""
+        self.infobox_claims = 0
+        for q, langs in sorted(h.articles.items()):
+            aid = "wd:" + q
+            a = self.artists.get(aid)
+            if not a or a["kind"] == "group":
+                continue
+            for lang, art in sorted(langs.items()):
+                for role, v in (art.get("infobox_places") or {}).items():
+                    places = self._infobox_finest(lang, v["titles"])
+                    have = [f for f in self.facts_by_subject.get(("artist", aid, role), ())
+                            if f["status"] != "rejected" and f["place"]]
+                    # a known place of unknown level counts as a town
+                    finest = min((min(RANK.get((self.places.get(f["place"]) or {}).get("precision"), 5), RANK["locality"]) for f in have),
+                                 default=9)
+                    if places and self.places[places[0]]["precision"] in ("site", "neighbourhood", "locality", "region") \
+                            and RANK.get(self.places[places[0]]["precision"], 5) <= finest:
+                        # a coarser place than one already known adds nothing ("Lima" when Wikidata says
+                        # the Chorrillos district): only an equal or finer one is a claim of its own
+                        src = self.wiki_source({"lang": lang, "revid": art["revid"], "title": art["title"]})
+                        self.add_fact("artist", aid, role, places[0], None, "harvest", src, f"{lang} infobox",
+                                      quote=v["text"])
+                        self.infobox_claims += 1
+
+    def _coarser_around(self, coarse, fine, km=25):
+        """A coarser place close around a finer one (Havana, province or city, around Marianao)."""
+        pc, pf = self.places.get(coarse) or {}, self.places.get(fine) or {}
+        if RANK.get(pc.get("precision"), 5) <= RANK.get(pf.get("precision"), 5) or pc.get("precision") == "country":
+            return False
+        a, b_ = self._coords(coarse), self._coords(fine)
+        return bool(a and b_) and self._km(a, b_) <= km
+
+    def _settle_from_articles(self):
+        self._fact_src_keys = defaultdict(list)
+        for (fid, sid, loc) in self.fact_sources:
+            self._fact_src_keys[fid].append((fid, sid, loc))
+        """A conflict the artist's own Wikipedia article settles: every article's first statement of the
+        birth (or death) place names places that agree with one side only. That side stays, the
+        others are rejected with the sentence as the reason (Jobim: Tijuca, not Ipanema)."""
+        self.settled = 0
+        # a founding date in conflict: the Wikipedia article's (its infobox's 'fundação') wins over
+        # Wikidata's, as for places
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if kind != "organisation" or role != "formed":
+                continue
+            disputed = [f for f in facts if f["status"] == "disputed" and not f["place"]]
+            wp = [f for f in disputed if any(k.startswith("wp:") for (_f, k, _l) in self._fact_src_keys.get(f["id"], ()))]
+            if len(disputed) >= 2 and len({f["date"] for f in wp}) == 1 and len(wp) < len(disputed):
+                for f in disputed:
+                    if f in wp:
+                        f["status"] = "accepted"
+                        f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                        f["notes"].append("Founding date from the Wikipedia article, preferred to Wikidata's")
+                    elif not any(k.startswith("wp:") for (_f, k, _l) in self._fact_src_keys.get(f["id"], ())):
+                        f["status"] = "rejected"
+                        f["notes"].append("The Wikipedia article gives another founding date")
+                self.settled += 1
+        # a date conflict (Casa do Choro: Pixinguinha died 17 February 1973; Wikidata: 7 February): the
+        # infobox dates of the artist's Wikipedia articles vote, and Wikidata's claim is one vote more
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if kind != "artist" or role not in ("born", "died"):
+                continue
+            disputed = [f for f in facts if f["status"] == "disputed" and f.get("date")]
+            dates = {f["date"] for f in disputed}
+            if len(dates) < 2 or any(n.startswith("Conflicting place") for f in disputed for n in f["notes"]):
+                continue
+            said = {l: a.get("infobox_dates", {}).get(role) for l, a in (self.h.articles.get(sid[3:]) or {}).items()}
+            said = {l: d for l, d in said.items() if d}
+            if not said:
+                continue
+            votes = Counter()
+            for l, d in said.items():
+                hit = {x for x in dates if d == x or d.startswith(x + "-")}
+                if len(hit) != 1:
+                    votes = None
+                    break
+                votes[next(iter(hit))] += 1
+            if not votes:
+                continue
+            for f in disputed:
+                if f["date"] in votes and any(k.startswith("wd:") for (_f, k, _l) in self._fact_src_keys.get(f["id"], ())):
+                    votes[f["date"]] += 1
+            ranked = votes.most_common()
+            if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
+                continue
+            win = ranked[0][0]
+            for f in disputed:
+                if f["date"] == win:
+                    f["status"] = "accepted"
+                    f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                    f["notes"].append(f"Date settled by the Wikipedia infobox ({', '.join(sorted(said))})")
+                elif not win.startswith(f["date"]):
+                    f["status"] = "rejected"
+                    f["notes"].append(f"The Wikipedia infobox gives {win}")
+                else:
+                    f["status"] = "accepted"              # a coarser date that agrees ('1897' with 1897-04-23)
+            self.settled += 1
+        for (kind, sid, role), facts in self.facts_by_subject.items():
+            if kind != "artist" or role not in ("born", "died"):
+                continue
+            disputed = [f for f in facts if f["status"] == "disputed" and f["place"]]
+            if len(disputed) < 2:
+                continue
+            said = self._article_statement(sid, role)
+            if not said:
+                continue
+            # judged against the place the sentence names first: "born in Berclair, in Leflore County" does
+            # not support Itta Bena, although Itta Bena is in Leflore County too
+            def fits(f, places):
+                p0, fp = places[0], f["place"]
+                return (fp == p0 or fp in self._ancestors(p0) or p0 in self._ancestors(fp)
+                        or self._loosely_within(fp, p0) or self._coarser_around(fp, p0) or self._coarser_around(p0, fp))
+            # only a town or finer settles anything: "Kingdom of Bulgaria" or "Gujarat" does not say which town
+            said = {l: v for l, v in said.items()
+                    if (self.places.get(v[0][0]) or {}).get("precision") in ("site", "neighbourhood", "locality")}
+            if not said:
+                continue
+            verdicts = {lang: frozenset(f["id"] for f in disputed if fits(f, places)) for lang, (places, _) in said.items()}
+            if any(not v for v in verdicts.values()):
+                continue                      # an article names a place that matches no claim: ask
+            # each article is a vote; Wikidata's own claim is one more. A side needs more votes than any
+            # other (Sílvio Caldas: Atibaia in Wikidata and pt.wikipedia, São Paulo in en.wikipedia)
+            votes = Counter(verdicts.values())
+            for side in list(votes):
+                if any(f["id"] in side and any(k.startswith("wd:") for (fid, k, _l) in self._fact_src_keys.get(f["id"], ()))
+                       for f in disputed):
+                    votes[side] += 1
+            ranked = votes.most_common()
+            if len(ranked) > 1 and ranked[0][1] == ranked[1][1]:
+                continue                      # a tie: ask
+            keep = ranked[0][0]
+            if len(keep) == len(disputed):
+                continue
+            lang, (places, text) = next((l, v) for l, v in said.items() if verdicts[l] == keep)
+            for f in disputed:
+                if f["id"] in keep:
+                    f["status"] = "accepted"
+                    f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                    f["notes"].append(f"Settled by the {lang} Wikipedia article: {text[:200]}")
+                elif any(self._loosely_within(f["place"], k["place"]) or self._coarser_around(f["place"], k["place"])
+                         for k in disputed if k["id"] in keep):
+                    f["status"] = "accepted"          # Havana, when the article says Marianao
+                    f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
+                else:
+                    f["status"] = "rejected"
+                    f["notes"].append(f"The {lang} Wikipedia article says otherwise: {text[:200]}")
+            self.settled += 1
 
     def _dispute(self):
         """Mark conflicting claims about single-valued roles as disputed."""
@@ -1429,6 +1789,8 @@ class Builder:
                         and not self._loosely_within(a["place"], b["place"])
                     if not (date_clash or place_clash):
                         continue
+                    if a.get("curated_accepted") and b.get("curated_accepted") and not date_clash:
+                        continue              # both confirmed by review: one places the other (Nova Sintra, on Brava)
                     self.conflicts += 1
                     what = "date" if date_clash else "place"
                     for x, y in ((a, b), (b, a)):
@@ -1887,9 +2249,15 @@ def write_review_links(b, out):
         live = [f for f in facts if f["status"] != "rejected"]
         if kind == "genre" or not any(f["status"] == "disputed" for f in live):
             continue
+        if any(o.get("role") == role for o in (b.cur.artists.get(sid) or {}).get("open", [])):
+            continue                  # an open question: the sources genuinely disagree
         subj = b.artists.get(sid) or b.orgs.get(sid) or {}
         opts = []
-        for f in live:
+        # only the claims in conflict are choices; one that agrees with every side (Rio de Janeiro, when
+        # Tijuca and Ipanema disagree) is shown as context
+        also = [(b.places.get(f["place"]) or {}).get("name") or f["place"] for f in live
+                if f["status"] != "disputed" and f["place"]]
+        for f in [f for f in live if f["status"] == "disputed"]:
             pl = b.places.get(f["place"]) or {}
             par = [b.places.get(k[1], {}).get("name") for k in b._parent_index.get(f["place"], ())][:1] if f["place"] else []
             opts.append({"fact": f["id"], "place": f["place"], "name": pl.get("name") or f["place"] or "(no place)",
@@ -1897,14 +2265,26 @@ def write_review_links(b, out):
                          "lat": pl.get("lat"), "lon": pl.get("lon"), "disputed": f["status"] == "disputed",
                          "curated": f.get("origin") in ("curated", "both"),
                          "sources": [_review_source(s_, loc, q) for (s_, loc, q) in fsrc.get(f["id"], [])]})
+        if len(opts) < 2:
+            continue                  # in conflict only with a curated claim, which wins anyway
         sig = "|".join(sorted(f"{o['place']}@{o['date'] or ''}" for o in opts))
         key_ = f"{sid}|{role}|{sig}"
         rows.append({"id": hashlib.sha1(key_.encode()).hexdigest()[:16], "key": key_, "from": sid,
                      "fromName": subj.get("name") or sid, "fromNative": None, "type": "dispute", "role": role,
                      "to": None, "toName": " / ".join(o["name"] for o in opts), "toNative": None, "toKind": "place",
-                     "places": opts, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
+                     "places": opts, "also": also, "date": None, "quote": "", "url": None, "lang": "en", "via": None})
         n_disp += 1
-    log(f"Conflicting claims for review: {n_disp} cards")
+    log(f"Casa do Choro cards matched to artists: {getattr(b, 'cc_matched', 0)}; unmatched: {len(getattr(b, 'cc_unmatched', []))}")
+    if getattr(b, "cc_unmatched", None):
+        with open(os.path.join(out, "casadochoro_unmatched.csv"), "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["card", "name", "full_name", "natural", "born", "died", "roles", "candidates", "url"])
+            for c in b.cc_unmatched:
+                w.writerow([c["id"], c["name"], c.get("full_name"), c.get("natural"), c.get("born"), c.get("died"),
+                            "; ".join(c.get("roles") or []), c.get("candidates"), c.get("url")])
+    log(f"Birth/death places from Wikipedia infoboxes: {getattr(b, 'infobox_claims', 0)}; conflicts settled by "
+        f"the artist's own Wikipedia article: {getattr(b, 'settled', 0)}")
+    log(f"Conflicting claims for review: {n_disp} cards; claims at things that are not places dropped: {getattr(b, 'not_place_dropped', 0)}")
     rows.sort(key=lambda r: (order.get(r["type"], 9), r["fromName"], r["toName"]))
     log(f"Places located by article text (X in Y): {len(getattr(b, 'text_parents', []))}")
     with open(os.path.join(out, "review_links.json"), "w", encoding="utf-8") as fh:
@@ -2209,6 +2589,8 @@ def read_documents(h, harvest_dir):
                 art["sentences"] = []
                 continue
             art["sentences"] = extract.extract(d["text"], lang)
+            art["infobox_places"] = extract.infobox_places(d["text"])
+            art["infobox_dates"] = extract.infobox_dates(d["text"])
             n += 1
     log(f"Article text: {n} documents read" + (f", {missing} missing from the document store" if missing else ""))
     if missing:
