@@ -99,6 +99,7 @@ def main(db_path, out):
 
     core = {
         "built": os.environ.get("BUILD_DATE", ""),
+        "built_at": os.environ.get("BUILD_COMMIT_TIME", ""),   # the built commit's time: edits saved before it are in
         "places": [[p, n, pr, round(la, 5), round(lo, 5)] for p, (p_, n, pr, la, lo) in sorted(places.items()) if p in used_places],
         "artists": [[a, k, n, sorted(artist_genres.get(a, ())), images.get(a)]
                     for a, (a_, k, n) in sorted(artists.items()) if a in used_artists],

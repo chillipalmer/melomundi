@@ -22,6 +22,7 @@ const S = Object.assign({
 }, store.get("mm.view", {}));
 S.dev = store.get("mm.dev", null);          // {email} when developer mode is on (logged in through Cloudflare Access)
 S.edits = store.get("mm.edits", []);
+S.saved = store.get("mm.saved", []);        // edits written to GitHub but not yet in a build of the map
 const saveView = () => store.set("mm.view", { on: S.on, sub: S.sub, genre: S.genre, y0: S.y0, y1: S.y1, undated: S.undated });
 
 // ---------------------------------------------------------------- data
@@ -300,6 +301,10 @@ function fmt(edtf) {
 }
 function factRow(f, withSubject) {
   const c = ROLE_COLOR[f.role] || "--dim";
+  const pe = f.id && pendingFor(f.id);
+  if (pe) return `<div class="item pending"><div class="l"><span class="role" style="--c:var(${c})">${esc(f.role)}</span>
+      <s>${placeLink(f.pid)} <span class="date">${esc(fmt(f.edtf))}</span></s></div>
+      <div class="src">${pe.fix ? "corrected" : "marked wrong"}: ${esc(pe.st)}</div></div>`;
   const subj = withSubject ? (f.k === "a" ? go("artist", f.sid) : f.k === "o" ? go("org", f.sid) : f.k === "w" ? go("work", f.sid) : go("genre", f.sid)) : placeLink(f.pid);
   return `<div class="item"><div class="l"><span class="role" style="--c:var(${c})">${esc(f.role)}</span>${subj}
       ${f.disputed ? `<span class="flag" title="Sources disagree">disputed</span>` : ""}<span class="date">${esc(fmt(f.edtf))}</span></div>
@@ -328,7 +333,9 @@ function viewArtist(id) {
     <div class="tags">${a.genres.map(g => `<button class="tag" data-genre="${esc(g)}" title="Show this genre">${esc(nameOf(g))}</button>`).join("")}</div>
     <div class="sect"><h3>Places <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(id)}">Add fact</button>
       <button class="mini" data-dev="conn" data-id="${esc(id)}">Add connection</button><button class="mini" data-dev="note" data-id="${esc(id)}">Note</button></span></h3>
-      ${fs.length ? fs.map(f => factRow(f)).join("") : `<p class="empty">No places yet.</p>`}</div>
+      ${pendingAdds(id).map(e => `<div class="item pending"><div class="l"><span class="role" style="--c:var(${ROLE_COLOR[e.add.role] || "--dim"})">${esc(e.add.role)}</span>
+        ${e.add.pname ? esc(e.add.pname) : ""}<span class="date">${esc(fmt(e.add.edtf))}</span></div><div class="src">added: ${esc(e.st)}</div></div>`).join("")}
+      ${fs.length ? fs.map(f => factRow(f)).join("") : pendingAdds(id).length ? "" : `<p class="empty">No places yet.</p>`}</div>
     ${cs.length ? `<div class="sect"><h3>Connections</h3>${cs.map(c => { const out = c.from === id, [o, i, col] = CONN[c.type] || [c.type, c.type, "--dim"];
       return `<div class="item"><div class="l"><span class="role" style="--c:var(${col})">${out ? o : i}</span>${go("artist", out ? c.to : c.from)}<span class="date">${esc(fmt(c.edtf))}</span></div>
       <button class="srcbtn" data-src="${esc(c.id)}">sources</button>
@@ -515,7 +522,7 @@ function devAction(kind, ds) {
         if (kind === "wrong" && !reason) { $("#quote").focus(); return false; }
         // exactly this claim: "active in Leipzig" (undated) must not reject "active in Leipzig 1723–1750"
         const rej1 = `\n[[reject]]\nrole = ${tq(f.role)}\n${f.pid ? `place = ${tq(f.pid)}   # ${nameOf(f.pid)}\n` : ""}${f.edtf ? `date = ${tq(f.edtf)}\n` : ""}exact = true\nreason = ${tq(reason)}\n`;
-        if (kind === "wrong") return queue(f.sid, isOrg, rej1, `wrong: ${nameOf(f.sid)} ${what}`);
+        if (kind === "wrong") return queue(f.sid, isOrg, rej1, `wrong: ${nameOf(f.sid)} ${what}`, { fid: f.id });
         const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
         if (!pl && !dt) return false;
         if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
@@ -524,7 +531,8 @@ function devAction(kind, ds) {
         // leaves it (the app then shows only the dated one)
         const rej = (role !== f.role || (f.pid && pl !== f.pid) || (f.edtf && dt !== f.edtf)) ? rej1 : "";
         const add = `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`;
-        queue(f.sid, isOrg, rej + add, `fix: ${nameOf(f.sid)} ${role} ${pl ? $("#pl").value : ""} ${dt}`);
+        queue(f.sid, isOrg, rej + add, `fix: ${nameOf(f.sid)} ${role} ${pl ? $("#pl").value : ""} ${dt}`,
+          { fid: rej ? f.id : null, fix: true, add: { role, pname: pl ? $("#pl").value : "", edtf: dt } });
       });
     if (kind === "fix") wirePicker("pl");
     return;
@@ -537,7 +545,7 @@ function devAction(kind, ds) {
         const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
         if (!pl && !dt) return false; if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
         queue(ds.id, isOrg, `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`,
-          `add: ${nameOf(ds.id)} ${role} ${pl ? $("#pl").value : ""} ${dt}`);
+          `add: ${nameOf(ds.id)} ${role} ${pl ? $("#pl").value : ""} ${dt}`, { add: { role, pname: pl ? $("#pl").value : "", edtf: dt } });
       });
     wirePicker("pl");
   }
@@ -572,8 +580,16 @@ function devAction(kind, ds) {
   }
 }
 const key = () => Math.random().toString(36).slice(2, 10);
-function queue(id, isOrg, toml, summary) { S.edits.push({ key: key(), id, org: isOrg, name: nameOf(id), toml, summary }); saveEdits(); }
-function saveEdits() { store.set("mm.edits", S.edits); tray(); }
+function queue(id, isOrg, toml, summary, card = {}) {
+  S.edits.push({ key: key(), id, org: isOrg, name: nameOf(id), toml, summary, ...card }); saveEdits();
+}
+function saveEdits() { store.set("mm.edits", S.edits); store.set("mm.saved", S.saved); tray(); redraw(); }
+function redraw() { const v = hist[hist.length - 1]; if (v && !$("#info").hidden) { const y = $("#body").scrollTop; open(v, false); $("#body").scrollTop = y; } }
+// what the card shows for an edit before the map has it: "unsaved", or "saved" until a build newer than the save
+const pendingEdits = () => [...S.edits.map(e => ({ ...e, st: "not saved yet" })),
+  ...S.saved.map(e => ({ ...e, st: "saved; on the map after the next build" }))];
+function pendingFor(fid) { return pendingEdits().find(e => e.fid === fid); }
+function pendingAdds(sid) { return pendingEdits().filter(e => e.add && e.id === sid); }
 function tray() { $("#tray").hidden = !S.dev || !S.edits.length; $("#traytext").textContent = `${S.edits.length} edit${S.edits.length === 1 ? "" : "s"} not saved yet`; }
 $("#traylist").addEventListener("click", () => dialog(`<h3>Edits to save</h3>${S.edits.map((e, i) => `<div class="item"><div class="l">${esc(e.summary)}
   <button class="mini" value="del${i}" style="margin-left:auto">Remove</button></div></div>`).join("")}
@@ -584,6 +600,7 @@ $("#traylist").addEventListener("click", () => dialog(`<h3>Edits to save</h3>${S
 $("#traysave").addEventListener("click", async () => {
   const btn = $("#traysave"); btn.disabled = true;
   for (const e of S.edits) e.key = e.key || key();
+  const at = new Date().toISOString();        // before the commits, so any build of them is later
   let res, err = null;
   try {
     const r = await fetch("api/edit", { method: "POST", credentials: "same-origin", redirect: "manual",
@@ -594,6 +611,7 @@ $("#traysave").addEventListener("click", async () => {
   btn.disabled = false;
   if (err) return dialog(`<h3>Not saved</h3><p class="flag">${esc(err)}</p><p>Your edits are kept here; try again.</p><div class="acts"><button class="chip strong" value="cancel">OK</button></div>`);
   const ok = new Set(res.saved);
+  S.saved.push(...S.edits.filter(e => ok.has(e.key)).map(e => ({ ...e, at })));
   S.edits = S.edits.filter(e => !ok.has(e.key)); saveEdits();
   dialog(`<h3>${res.failed.length ? "Some edits were not saved" : "Saved"}</h3>
     <p>${ok.size} edit${ok.size === 1 ? "" : "s"} written to the repository.${ok.size ? " The map updates after the next build, in about ten minutes." : ""}</p>
@@ -605,6 +623,8 @@ $("#traysave").addEventListener("click", async () => {
 renderLayers(); $("#y0").value = S.y0; $("#y1").value = S.y1; $("#undated").checked = S.undated; years(); setDevUI();
 getJSON("data/core.json", n => $("#loadbytes").textContent = `${(n / 1048576).toFixed(1)} MB`).then(core => {
   index(core); $("#loading").remove();
+  // saved edits the map now has: drop them (a build that started after the save includes it)
+  if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }
   if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
   const start = () => { addLayers(); stats(); route(); };
   if (map.isStyleLoaded()) start(); else map.once("load", start);
