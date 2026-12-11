@@ -260,6 +260,8 @@ jobs:
         env:
           PILOT_IN: ${{ runner.temp }}/snap,${{ runner.temp }}/fresh     # fresh files override the snapshot
         run: python pipeline/build.py
+      - name: Export data for the web app
+        run: BUILD_DATE="$(date -u +%F)" python pipeline/export_app.py output/melomundi.sqlite output/app-data
       - name: Summary
         if: always()
         run: |
@@ -276,6 +278,7 @@ jobs:
             if [ -f "output/$f" ]; then cp "output/$f" /tmp/res/; fi
           done
           cp -r output/candidates /tmp/res/
+          cp -r output/app-data /tmp/res/
           git worktree remove --force "$RUNNER_TEMP/prev" 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
