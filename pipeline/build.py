@@ -875,6 +875,7 @@ class Builder:
         self._wikipedia(h)
         self._casadochoro(h)
         self._web_lookups(cur)
+        self._article_careers(h)
         self._article_candidates(h, "places")
         self._infobox_places(h)
         self._dispute()
@@ -1518,6 +1519,43 @@ class Builder:
                 self.web_said[(x["artist"], x["role"])].setdefault(site, (place, x["quote"][:200]))
             n += 1
         log(f"Claims from web lookups: {n}")
+
+    CAREER_ROLE = {"active": "active", "lived": "lived", "studied": "studied", "performed": "performed"}
+
+    def _article_careers(self, h):
+        """Places and years from the whole English article (extract.careers): posts, moves, studies,
+        premieres. Each claim carries its sentence or section heading. A title that is not a town is
+        tried for a town inside it ("the Moscow Conservatory" -> Moscow)."""
+        n = 0
+        for q, langs in h.articles.items():
+            art = langs.get("en") or {}
+            aid = "wd:" + q
+            if not art.get("careers") or aid not in self.artists:
+                continue
+            url = art.get("url") or f"https://en.wikipedia.org/w/index.php?oldid={art['revid']}"
+            src = self.source(f"wp:en:{art['revid']}", "wikipedia",
+                              f"en.wikipedia, {art.get('title') or q} (revision {art['revid']})", url)
+            for c in art["careers"]:
+                pid = None
+                words = re.findall(r"[A-Z][\w'’-]+(?: [A-Z][\w'’-]+)*", c["title"])
+                for t in [c["title"]] + c.get("alt", []) + [w for w in words if w != c["title"]]:
+                    tq = h.wiki_titles.get(f"en:{t}")
+                    cand = self.place_ref(tq) if tq else None
+                    if cand and self.places[cand]["precision"] in ("locality", "neighbourhood", "site") \
+                            and self.places[cand].get("lat") is not None:
+                        pid = cand
+                        break
+                if not pid or re.search(r"^Christian Church$|denomination|religious organi", self.places[pid]["class"] or ""):
+                    continue              # "studying for the Catholic priesthood": a church, not a place
+                date = c["date"] if c["date"] and edtf.valid(c["date"]) else None
+                role = self.CAREER_ROLE[c["kind"]]
+                if role == "lived" and self.places[pid]["precision"] == "site" and not self.HOME_SITE.search(
+                        self.places[pid]["class"] or ""):
+                    role = "active"       # "returned to the Moscow Conservatory": worked there
+                self.add_fact("artist", aid, role, pid, date, "harvest", src, url, c["quote"][:300],
+                              note="From the Wikipedia article's account of the career")
+                n += 1
+        log(f"Career places from whole articles: {n}")
 
     def _casadochoro(self, h):
         """Casa do Choro's 'Autores' cards (facts only): matched to an artist by name, and by birth year
@@ -2695,6 +2733,15 @@ def write_record(db, out, harvest_dir, cur, started):
 
 
 # =====================================================================  main
+# Artists whose whole English article is read for their career (posts, moves, studies, premieres with
+# years): the reading is new, so it runs for a checked list first. MELOMUNDI_CAREERS=all reads everyone.
+CAREER_ARTISTS = {
+    "wd:Q254", "wd:Q255", "wd:Q1339", "wd:Q1268", "wd:Q7315",       # Mozart, Beethoven, Bach, Chopin, Tchaikovsky
+    "wd:Q1340", "wd:Q7314", "wd:Q7302", "wd:Q7294", "wd:Q4700",     # Vivaldi, Stravinsky, Handel, Brahms, Debussy
+}
+CAREER_ALL = os.environ.get("MELOMUNDI_CAREERS") == "all"
+
+
 def read_documents(h, harvest_dir):
     """Run the article extraction over the stored full texts. Snapshots from before full texts
     were kept carry their sentences already and are left as they are."""
@@ -2712,6 +2759,8 @@ def read_documents(h, harvest_dir):
                 art["sentences"] = []
                 continue
             art["sentences"] = extract.extract(d["text"], lang)
+            if lang == "en" and (CAREER_ALL or "wd:" + q in CAREER_ARTISTS):
+                art["careers"] = extract.careers(d["text"], art.get("title") or "", lang)
             art["infobox_places"] = extract.infobox_places(d["text"])
             art["infobox_dates"] = extract.infobox_dates(d["text"])
             n += 1
