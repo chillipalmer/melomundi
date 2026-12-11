@@ -1,6 +1,5 @@
 /* Melomundi: the atlas. Data: data/core.json (built by pipeline/export_app.py), data/sources.json on demand. */
 {
-const REPO = "chillipalmer/melomundi";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -21,7 +20,7 @@ const S = Object.assign({
   sub: { born: true, died: false, lived: true, performed: false, taught: true, member_of: true, influenced: false },
   genre: null, y0: 1400, y1: 2030, undated: true,
 }, store.get("mm.view", {}));
-S.dev = store.get("mm.dev", null);          // {token, branch} when developer mode is on
+S.dev = store.get("mm.dev", null);          // {email} when developer mode is on (logged in through Cloudflare Access)
 S.edits = store.get("mm.edits", []);
 const saveView = () => store.set("mm.view", { on: S.on, sub: S.sub, genre: S.genre, y0: S.y0, y1: S.y1, undated: S.undated });
 
@@ -125,6 +124,7 @@ function arc(a, b, n = 40) {        // great circle, longitudes kept continuous
 }
 
 // ---------------------------------------------------------------- map
+maplibregl.setWorkerUrl("vendor/maplibre-gl-csp-worker.js");
 const map = new maplibregl.Map({
   container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
   center: [-30, 12], zoom: 1.6, attributionControl: { compact: true }, maxPitch: 70,
@@ -309,7 +309,8 @@ function factRow(f, withSubject) {
 const lifespan = id => { const fs = D.bySubj.get(id) || [];
   const b = fs.find(f => (f.role === "born" || f.role === "formed") && f.edtf), d = fs.find(f => (f.role === "died" || f.role === "dissolved") && f.edtf);
   return b || d ? `${b ? fmt(b.edtf) : "?"} – ${d ? fmt(d.edtf) : ""}` : ""; };
-const img = file => file ? `<img class="portrait" alt="" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=480" onerror="this.remove()">` : "";
+const img = file => file ? `<img class="portrait" alt="" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=480">` : "";
+document.addEventListener("error", e => { if (e.target.classList?.contains("portrait")) e.target.remove(); }, true);
 const wd = id => id.startsWith("wd:") ? ` · <a href="https://www.wikidata.org/wiki/${id.slice(3)}" target="_blank" rel="noopener">Wikidata</a>` : "";
 const order = { born: 0, formed: 0, origin: 1, lived: 2, based: 2, active: 3, studied: 3, performed: 4, recorded: 5, composed: 5, died: 9, dissolved: 9 };
 const byDate = (a, b) => (order[a.role] ?? 6) - (order[b.role] ?? 6) || (a.lo ?? 9999) - (b.lo ?? 9999);
@@ -440,21 +441,23 @@ const EDTF = /^(-?\d{4}(-\d\d(-\d\d)?)?|\d{3}X|\d{2}XX)[~?]?(\/(-?\d{4}(-\d\d(-\
 const tq = s => JSON.stringify(String(s));          // a TOML basic string
 
 function setDevUI() { document.body.classList.toggle("dev", !!S.dev); $("#devbtn").textContent = S.dev ? "Developer: on" : "Developer"; tray(); }
-$("#devbtn").addEventListener("click", () => dialog(`
-  <h3>Developer mode</h3>
-  <p>Edits you make here are written into the curation files in the repository (<code>curation/artists/</code>, <code>curation/organisations/</code>),
-     the same files the build reads. The map updates after the next build, about ten minutes after you save.</p>
-  <label for="tok">GitHub token</label>
-  <input id="tok" type="password" value="${esc(S.dev?.token || "")}" placeholder="github_pat_…" autocomplete="off">
-  <p class="note">A fine-grained personal access token for ${REPO} only, with “Contents: read and write”. It stays in this browser and is sent only to api.github.com.</p>
-  <label for="br">Branch</label><input id="br" type="text" value="${esc(S.dev?.branch || "main")}">
-  <div class="acts">${S.dev ? `<button class="chip" value="off">Turn off</button>` : ""}<button class="chip" value="cancel">Cancel</button><button class="chip strong" value="on">Turn on</button></div>`,
-  v => {
-    if (v === "off") { S.dev = null; store.set("mm.dev", null); }
-    if (v === "on") { const token = $("#tok").value.trim(); if (!token) return false;
-      S.dev = { token, branch: $("#br").value.trim() || "main" }; store.set("mm.dev", S.dev); }
-    setDevUI(); const cur = hist[hist.length - 1]; if (cur) open(cur, false);
-  }));
+$("#devbtn").addEventListener("click", async () => {
+  let me = null;
+  try { const r = await fetch("api/me", { credentials: "same-origin", redirect: "manual" }); if (r.ok) me = (await r.json()).email; } catch {}
+  dialog(`<h3>Developer mode</h3>
+    <p>Edits you make here are written into the curation files in the repository, the same files the build reads.
+       The map updates after the next build, about ten minutes after you save.</p>
+    ${me ? `<p>Logged in as <b>${esc(me)}</b>.</p>` : `<p>Log in first. Editing goes through Melomundi's server, which holds the GitHub key; your browser never sees it.</p>`}
+    <div class="acts">${S.dev ? `<button class="chip" value="off">Turn off</button>` : ""}<button class="chip" value="cancel">Cancel</button>
+      ${me ? `<button class="chip strong" value="on">Turn on</button>` : `<button class="chip strong" value="login">Log in</button>`}</div>`,
+    v => {
+      if (v === "login") { location.href = "api/login"; return; }
+      if (v === "off") { S.dev = null; store.set("mm.dev", null); }
+      if (v === "on") { S.dev = { email: me }; store.set("mm.dev", S.dev); }
+      setDevUI(); const cur = hist[hist.length - 1]; if (cur) open(cur, false);
+    });
+});
+if (location.hash === "#developer") { history.replaceState(null, "", location.pathname); setTimeout(() => $("#devbtn").click(), 300); }
 
 function dialog(html, onClose) {
   const d = $("#dlg"); $("#dlgform").innerHTML = html;
@@ -557,11 +560,12 @@ function devAction(kind, ds) {
     dialog(`<h3>Note on ${esc(nameOf(ds.id))}</h3><p class="note">Saved to curation/app_notes.md for a later editing session.</p>
       <textarea id="quote" rows="4"></textarea><div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
         const t = $("#quote").value.trim(); if (!t) return false;
-        S.edits.push({ note: true, id: ds.id, text: `- ${today()} · ${nameOf(ds.id)} (${ds.id}): ${t.replace(/\n+/g, " ")}\n`, summary: `note: ${nameOf(ds.id)}` }); saveEdits();
+        S.edits.push({ key: key(), note: true, id: ds.id, text: `- ${today()} · ${nameOf(ds.id)} (${ds.id}): ${t.replace(/\n+/g, " ")}\n`, summary: `note: ${nameOf(ds.id)}` }); saveEdits();
       });
   }
 }
-function queue(id, isOrg, toml, summary) { S.edits.push({ id, org: isOrg, name: nameOf(id), toml, summary }); saveEdits(); }
+const key = () => Math.random().toString(36).slice(2, 10);
+function queue(id, isOrg, toml, summary) { S.edits.push({ key: key(), id, org: isOrg, name: nameOf(id), toml, summary }); saveEdits(); }
 function saveEdits() { store.set("mm.edits", S.edits); tray(); }
 function tray() { $("#tray").hidden = !S.dev || !S.edits.length; $("#traytext").textContent = `${S.edits.length} edit${S.edits.length === 1 ? "" : "s"} not saved yet`; }
 $("#traylist").addEventListener("click", () => dialog(`<h3>Edits to save</h3>${S.edits.map((e, i) => `<div class="item"><div class="l">${esc(e.summary)}
@@ -570,51 +574,24 @@ $("#traylist").addEventListener("click", () => dialog(`<h3>Edits to save</h3>${S
     if (v === "clear") S.edits = []; else if (v.startsWith("del")) S.edits.splice(+v.slice(3), 1); saveEdits();
   }));
 
-const b64 = s => { const b = new TextEncoder().encode(s); let x = ""; for (let i = 0; i < b.length; i += 0x8000) x += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(x); };
-const unb64 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), c => c.charCodeAt(0)));
-async function gh(path, opt = {}) {
-  const r = await fetch(`https://api.github.com/repos/${REPO}/${path}`, { ...opt, headers: { Accept: "application/vnd.github+json",
-    Authorization: `Bearer ${S.dev.token}`, "X-GitHub-Api-Version": "2022-11-28", ...(opt.headers || {}) } });
-  if (r.status === 404) return null;
-  if (!r.ok) throw new Error(`${r.status} ${(await r.json().catch(() => ({}))).message || ""}`);
-  return r.json();
-}
-const slug = s => fold(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "item";
 $("#traysave").addEventListener("click", async () => {
   const btn = $("#traysave"); btn.disabled = true;
-  const groups = new Map();
-  for (const e of S.edits) { const k = e.note ? "notes" : (e.org ? "o:" : "a:") + e.id; (groups.get(k) || groups.set(k, []).get(k)).push(e); }
-  const done = [], failed = [];
+  for (const e of S.edits) e.key = e.key || key();
+  let res, err = null;
   try {
-    const dirs = {};
-    for (const [k, es] of groups) {
-      try {
-        let path, head;
-        if (k === "notes") { path = "curation/app_notes.md"; head = "# Notes made in the Melomundi app\n\nFor a later editing session; the build does not read this file.\n\n"; }
-        else {
-          const isOrg = k.startsWith("o:"), id = es[0].id, dir = isOrg ? "curation/organisations" : "curation/artists";
-          if (!/^(wd:Q\d+|mm:[a-z0-9-]+)$/.test(id)) throw new Error(`cannot edit ${id} here`);
-          dirs[dir] = dirs[dir] || await gh(`contents/${dir}?ref=${encodeURIComponent(S.dev.branch)}`) || [];
-          const tail = id.startsWith("wd:") ? `--${id.slice(3)}.toml` : `--${id.slice(3)}.toml`;
-          const hit = dirs[dir].find(f => f.name.endsWith(tail));
-          path = hit ? hit.path : `${dir}/${slug(es[0].name)}${tail}`;
-          head = `# ${es[0].name}\n${isOrg ? "organisation" : "artist"} = ${tq(id)}\n`;
-        }
-        const cur = await gh(`contents/${path}?ref=${encodeURIComponent(S.dev.branch)}`);
-        const text = (cur ? unb64(cur.content) : head).replace(/\n*$/, "\n") + es.map(e => e.note ? e.text : e.toml).join("");
-        await gh(`contents/${path}`, { method: "PUT", body: JSON.stringify({
-          message: es.length === 1 ? `App edit: ${es[0].summary}` : `App edits: ${es.length} for ${es[0].name || "notes"}`,
-          content: b64(text), branch: S.dev.branch, ...(cur ? { sha: cur.sha } : {}) }) });
-        done.push(...es);
-      } catch (err) { failed.push([es, err.message]); }
-    }
-  } finally {
-    S.edits = S.edits.filter(e => !done.includes(e)); saveEdits(); btn.disabled = false;
-    dialog(`<h3>${failed.length ? "Some edits were not saved" : "Saved"}</h3>
-      <p>${done.length} edit${done.length === 1 ? "" : "s"} written to the repository.${done.length ? " The map updates after the next build, in about ten minutes." : ""}</p>
-      ${failed.map(([es, m]) => `<p class="flag">${esc(es[0].summary)}: ${esc(m)}</p>`).join("")}
-      <div class="acts"><button class="chip strong" value="cancel">OK</button></div>`);
-  }
+    const r = await fetch("api/edit", { method: "POST", credentials: "same-origin", redirect: "manual",
+      headers: { "content-type": "application/json" }, body: JSON.stringify({ edits: S.edits }) });
+    if (r.status === 401 || r.type === "opaqueredirect") throw new Error("your login has expired: open Developer and log in again");
+    res = await r.json(); if (!r.ok) throw new Error(res.error || r.status);
+  } catch (x) { err = x.message; }
+  btn.disabled = false;
+  if (err) return dialog(`<h3>Not saved</h3><p class="flag">${esc(err)}</p><p>Your edits are kept here; try again.</p><div class="acts"><button class="chip strong" value="cancel">OK</button></div>`);
+  const ok = new Set(res.saved);
+  S.edits = S.edits.filter(e => !ok.has(e.key)); saveEdits();
+  dialog(`<h3>${res.failed.length ? "Some edits were not saved" : "Saved"}</h3>
+    <p>${ok.size} edit${ok.size === 1 ? "" : "s"} written to the repository.${ok.size ? " The map updates after the next build, in about ten minutes." : ""}</p>
+    ${res.failed.map(f => `<p class="flag">${esc(f.error)}</p>`).join("")}
+    <div class="acts"><button class="chip strong" value="cancel">OK</button></div>`);
 });
 
 // ---------------------------------------------------------------- start

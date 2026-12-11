@@ -1,17 +1,19 @@
 name: Melomundi site
 # Publishes the web app (app/) with the latest built data (app-data/ on the pilot-results branch)
-# to GitHub Pages: after every build, when app/ changes on main, or by hand.
+# to Cloudflare as the Worker "melomundi" (worker/): after every build, when app/ or worker/
+# changes on main, or by hand. Needs the repository secrets CLOUDFLARE_API_TOKEN and
+# CLOUDFLARE_ACCOUNT_ID.
 on:
   workflow_run:
     workflows: ["Melomundi build"]
     types: [completed]
   push:
     branches: ["main"]
-    paths: ["app/**", ".github/workflows/pages.yml"]
+    paths: ["app/**", "worker/**", ".github/workflows/site.yml"]
   workflow_dispatch:
 
 concurrency:
-  group: melomundi-pages
+  group: melomundi-site
   cancel-in-progress: true
 
 jobs:
@@ -20,11 +22,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,9 +32,9 @@ jobs:
           mkdir -p app/data
           git archive FETCH_HEAD app-data | tar -x -C app/data --strip-components=1
           ls -la app/data
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: cloudflare/wrangler-action@v3
         with:
-          path: app
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          command: deploy

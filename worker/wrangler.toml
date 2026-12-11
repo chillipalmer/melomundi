@@ -1,0 +1,13 @@
+# Melomundi on Cloudflare Workers: the app as static assets, plus the developer API (src/index.js).
+# Deployed by .github/workflows/site.yml after each build; the data files are copied into
+# app/data/ first. Settings (secrets and variables) are kept in the Cloudflare dashboard.
+name = "melomundi"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+keep_vars = true
+workers_dev = true
+
+[assets]
+directory = "../app"
+binding = "ASSETS"
+run_worker_first = true
