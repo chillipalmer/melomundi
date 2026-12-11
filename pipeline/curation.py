@@ -196,8 +196,19 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
                     check_id(gpath, w, f["place"])
                 check_date(gpath, w, f.get("date"))
                 check_sources(gpath, w, f.get("sources"))
+            for i, r in enumerate(g.get("reject", [])):
+                w = f"genre '{key}' reject {i + 1} ({r.get('role', '?')})"
+                if r.get("role") not in GENRE_ROLES:
+                    err(gpath, f"{w}: role must be one of {sorted(GENRE_ROLES)}")
+                if not r.get("place") and not r.get("date"):
+                    err(gpath, f"{w}: say which claim to reject with place and/or date")
+                if r.get("place"):
+                    check_id(gpath, w, r["place"])
+                check_date(gpath, w, r.get("date"))
+                if not r.get("reason"):
+                    err(gpath, f"{w}: needs a reason")
             c.genres[key] = {"name": g["name"], "region": g.get("region"), "origin": g.get("origin"),
-                             "wikidata": q, "fact": g.get("fact", [])}
+                             "wikidata": q, "fact": g.get("fact", []), "reject": g.get("reject", [])}
     spath = os.path.join(cdir, "seed_musicians.csv")
     if os.path.exists(spath):
         c.files += 1

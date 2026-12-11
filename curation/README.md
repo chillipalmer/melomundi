@@ -157,6 +157,9 @@ rejects Leipzig at any date. Add `exact = true` to reject one claim only: a plac
 date then means the undated claim, and the other half is not kept. The app's Wrong and Fix
 buttons always write `exact = true`.
 
+A genre's origin is rejected in `genres.toml` with `[[<key>.reject]]` (role `originated` or
+`scene`, place and/or date, `exact`, reason), after the genre's own table.
+
 An undated claim is not shown in the app when a dated claim with the same role and place is
 (Bach "active in Leipzig" next to "active in Leipzig 1723–1750"); it stays in the database.
 
