@@ -41,6 +41,9 @@ const edits = [
 ];
 const r = await worker.fetch(req("/api/edit", good, { method: "POST", body: JSON.stringify({ edits }), headers: { Origin: "https://mm.example.workers.dev" } }), env);
 console.log(r.status, await r.text());
+const noAud = { ...env, ACCESS_AUD: "" };
+console.log("no ACCESS_AUD: good", (await worker.fetch(req("/api/me", good), noAud)).status, "wrong aud", (await worker.fetch(req("/api/me", wrongAud), noAud)).status,
+  "other email", (await worker.fetch(req("/api/me", other), noAud)).status, "forged", (await worker.fetch(req("/api/me", forged), noAud)).status);
 const r2 = await worker.fetch(req("/api/edit", good, { method: "POST", body: JSON.stringify({ edits }), headers: { Origin: "https://evil.example" } }), env);
 console.log("cross-origin", r2.status);
 for (const [p, b] of puts) console.log("PUT", p, b.sha || "(new)", JSON.stringify(Buffer.from(b.content, "base64").toString()).slice(0, 160));

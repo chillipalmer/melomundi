@@ -7,7 +7,8 @@
 // Settings (Workers & Pages -> melomundi -> Settings -> Variables and secrets):
 //   GITHUB_TOKEN        secret: fine-grained token for the repo, Contents read and write
 //   ACCESS_TEAM_DOMAIN  e.g. "yourteam.cloudflareaccess.com"
-//   ACCESS_AUD          the Application Audience (AUD) tag of the Access application for /api
+//   ACCESS_AUD          optional: the Application Audience (AUD) tag of the Access application; when set,
+//                       only logins for that application are accepted (useful with several applications)
 //   ALLOWED_EMAILS      comma-separated emails allowed to edit
 //   GITHUB_REPO         optional, default "chillipalmer/melomundi"
 //   GITHUB_BRANCH       optional, default "main"
@@ -59,7 +60,7 @@ const b64url = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")
 async function identity(request, env) {
   const team = String(env.ACCESS_TEAM_DOMAIN || "").trim().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
   const audTag = String(env.ACCESS_AUD || "").trim();
-  const missing = [["ACCESS_TEAM_DOMAIN", team], ["ACCESS_AUD", audTag], ["ALLOWED_EMAILS", env.ALLOWED_EMAILS], ["GITHUB_TOKEN", env.GITHUB_TOKEN]]
+  const missing = [["ACCESS_TEAM_DOMAIN", team], ["ALLOWED_EMAILS", env.ALLOWED_EMAILS], ["GITHUB_TOKEN", env.GITHUB_TOKEN]]
     .filter(([, v]) => !v).map(([k]) => k);
   if (missing.length) return { reason: `the Worker setting${missing.length > 1 ? "s" : ""} ${missing.join(", ")} ${missing.length > 1 ? "are" : "is"} missing` };
   const cookie = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)CF_Authorization=([^;]+)/);
@@ -72,7 +73,7 @@ async function identity(request, env) {
   if (header.alg !== "RS256") return { reason: "the Access token is not RS256" };
   if (claims.iss !== `https://${team}`) return { reason: `the login comes from ${claims.iss}, but ACCESS_TEAM_DOMAIN is ${team}` };
   const aud = [].concat(claims.aud || []);
-  if (!aud.includes(audTag)) return { reason: `ACCESS_AUD does not match this Access application (its tag starts ${String(aud[0] || "").slice(0, 8)}…)` };
+  if (audTag && !aud.includes(audTag)) return { reason: `ACCESS_AUD does not match this Access application (its tag starts ${String(aud[0] || "").slice(0, 8)}…)` };
   if (Date.now() - JWKS_AT > 3600e3 || !JWKS) {
     const r = await fetch(`https://${team}/cdn-cgi/access/certs`);
     if (!r.ok) return { reason: `could not read the signing keys from ${team} (${r.status})` };
