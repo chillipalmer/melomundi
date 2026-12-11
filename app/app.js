@@ -442,12 +442,15 @@ const tq = s => JSON.stringify(String(s));          // a TOML basic string
 
 function setDevUI() { document.body.classList.toggle("dev", !!S.dev); $("#devbtn").textContent = S.dev ? "Developer: on" : "Developer"; tray(); }
 $("#devbtn").addEventListener("click", async () => {
-  let me = null;
-  try { const r = await fetch("api/me", { credentials: "same-origin", redirect: "manual" }); if (r.ok) me = (await r.json()).email; } catch {}
+  let me = null, why = "";
+  try { const r = await fetch("api/me", { credentials: "same-origin", redirect: "manual" });
+        const j = await r.json().catch(() => ({})); if (r.ok) me = j.email; else why = j.reason || `the server answered ${r.status}`; }
+  catch (x) { why = "the server could not be reached"; }
   dialog(`<h3>Developer mode</h3>
     <p>Edits you make here are written into the curation files in the repository, the same files the build reads.
        The map updates after the next build, about ten minutes after you save.</p>
-    ${me ? `<p>Logged in as <b>${esc(me)}</b>.</p>` : `<p>Log in first. Editing goes through Melomundi's server, which holds the GitHub key; your browser never sees it.</p>`}
+    ${me ? `<p>Logged in as <b>${esc(me)}</b>.</p>` : `<p>Log in first. Editing goes through Melomundi's server, which holds the GitHub key; your browser never sees it.</p>
+      <p class="flag">Not logged in for editing: ${esc(why)}</p>`}
     <div class="acts">${S.dev ? `<button class="chip" value="off">Turn off</button>` : ""}<button class="chip" value="cancel">Cancel</button>
       ${me ? `<button class="chip strong" value="on">Turn on</button>` : `<button class="chip strong" value="login">Log in</button>`}</div>`,
     v => {
@@ -457,7 +460,7 @@ $("#devbtn").addEventListener("click", async () => {
       setDevUI(); const cur = hist[hist.length - 1]; if (cur) open(cur, false);
     });
 });
-if (location.hash === "#developer") { history.replaceState(null, "", location.pathname); setTimeout(() => $("#devbtn").click(), 300); }
+if (location.hash === "#developer") { history.replaceState(null, "", location.pathname); setTimeout(() => $("#devbtn").click(), 300); }   // back from a login
 
 function dialog(html, onClose) {
   const d = $("#dlg"); $("#dlgform").innerHTML = html;

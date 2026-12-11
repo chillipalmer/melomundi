@@ -9,7 +9,7 @@ async function jwt(claims, key = kp.privateKey) {
   const s = await subtle.sign("RSASSA-PKCS1-v1_5", key, new TextEncoder().encode(`${h}.${p}`));
   return `${h}.${p}.${b64u(new Uint8Array(s))}`;
 }
-const env = { ACCESS_TEAM_DOMAIN: "team.cloudflareaccess.com", ACCESS_AUD: "aud1", ALLOWED_EMAILS: "noah@example.com", GITHUB_TOKEN: "x",
+const env = { ACCESS_TEAM_DOMAIN: "https://team.cloudflareaccess.com/", ACCESS_AUD: "aud1", ALLOWED_EMAILS: "noah@example.com", GITHUB_TOKEN: "x",
   ASSETS: { fetch: () => new Response("asset") } };
 const files = { "curation/artists/pixinguinha--Q281086.toml": '# Pixinguinha\nartist = "wd:Q281086"\n' };
 const puts = [];
