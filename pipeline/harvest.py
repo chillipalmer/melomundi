@@ -1389,11 +1389,14 @@ class Harvest(seedmatch.SeedMatching):
             self._run(f"""SELECT ?item ?w ?crole WHERE {{ {values_clause('item', batch)}
                 {{ ?w wdt:P86 ?item BIND("composer" AS ?crole) }} UNION {{ ?w wdt:P676 ?item BIND("lyricist" AS ?crole) }} }}""",
                       lambda r: credits[val(r, "w")].add((val(r, "item"), val(r, "crole"))))
+        # only musical works (Q2188189 and its subclasses: songs, compositions, operas, ballets): Wikidata's
+        # composer (P86) also credits film and TV scores, which were 9 in 10 of the works found
         placed = defaultdict(set)                        # work -> {(place, property)}
         for batch in chunks(sorted(credits), 200):
             self._run(f"""SELECT ?w ?rel ?place WHERE {{ {values_clause('w', batch)}
                 VALUES (?pp ?rel) {{ (wdt:P840 "P840") (wdt:P921 "P921") (wdt:P138 "P138") }}
-                ?w ?pp ?place . ?place wdt:P625 [] }}""",
+                ?w ?pp ?place . ?place wdt:P625 []
+                FILTER EXISTS {{ ?w wdt:P31/wdt:P279* wd:Q2188189 }} }}""",
                       lambda r: placed[val(r, "w")].add((val(r, "place"), val(r, "rel"))))
         titles = {}
         for batch in chunks(sorted(placed), 200):
@@ -1409,7 +1412,7 @@ class Harvest(seedmatch.SeedMatching):
                         continue
                     seen.add(key)
                     self.song_places.append({"artist": artist, "work": w, "place": place, "rel": rel,
-                                             "credit": crole, "title": titles.get(w) or w})
+                                             "credit": crole, "title": titles.get(w) or w, "musical": True})
                     self.extra_places.add(place)
                     n += 1
         log(f"  {n} work–place links (songs set in, about or named after a place)")

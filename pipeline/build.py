@@ -1354,6 +1354,9 @@ class Builder:
         self.song_counts = Counter()
         by_work = defaultdict(lambda: {"title": None, "creators": set(), "places": set()})
         for x in sorted(h.song_places, key=lambda x: (x["work"], x["artist"], x["place"], x["rel"])):
+            if not x.get("musical"):
+                self.song_counts["not a musical work (or harvested before the check)"] += 1
+                continue                  # films and TV series scored by a composer are not songs
             w = by_work[x["work"]]
             w["title"] = w["title"] or x["title"]
             if "wd:" + x["artist"] in self.artists:
