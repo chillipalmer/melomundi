@@ -246,6 +246,11 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
      r"festival|festival occurrence|festival edition)\b", "site"),
     (r"\burban district of (bavaria|north rhine|baden|hesse|lower saxony|saxony|thuringia|"
      r"rhineland|schleswig|brandenburg|mecklenburg|saarland|germany)", "locality"),   # kreisfreie Stadt
+    # divisions named after, and standing for, their seat town; settlements filed under an odd class
+    # (inside a city they are parts of it: see SEAT_DIVISION in classify_places)
+    (r"\b(local government area of nigeria|district of turkey|amphoe|district of thailand|kecamatan|"
+     r"district of indonesia|district of cambodia|district of mongolia|sum of mongolia|"
+     r"district of costa rica|municipal unit of greece|urban okrug|unincorporated community)\b", "locality"),
     (r"\b(neighbou?rhood|quarter|suburb|barrio|bairro|favela|slum|ward|borough|arrondissement|"
      r"city district|urban district|district of (a|the) city|subdistrict|colonia|"
      r"frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"
@@ -266,6 +271,7 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
     (r"\b(district|parish|freguesia|zone|area|subdivision|sector|civil parish|"
      r"administrative territorial entity|census tract|ward)\b", "ambiguous"),
 ]
+SEAT_DIVISION = re.compile(RULES[2][0])
 RULES = [(re.compile(rx), lvl) for rx, lvl in RULES]
 
 
@@ -335,6 +341,11 @@ def classify_places(places: dict[str, dict]) -> None:
                 yield from ancestors(par, depth + 1, seen)
 
     for key, p in places.items():
+        if p["precision"] == "locality" and SEAT_DIVISION.search((p.get("class_used") or "").lower()):
+            if any(places[a]["precision"] in ("locality", "neighbourhood") for a, _ in ancestors(key)):
+                p["precision"] = "neighbourhood"          # a kecamatan of Jakarta is a part of the city
+                p["class_used"] += " [inside a locality]"
+            continue
         if p["precision"] not in ("ambiguous", "unknown"):
             continue
         anc_levels = [places[a]["precision"] for a, _ in ancestors(key)]

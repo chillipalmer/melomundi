@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melomundi</title>
+<meta name="description" content="An atlas of music: where musicians were born, lived and died, where genres began, who taught whom, and the places songs are about, on a globe with a timeline.">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="map" aria-label="Globe"></div>
+
+<aside id="side" aria-label="Layers and filters">
+  <header class="brand">
+    <h1>Melomundi</h1>
+    <button id="collapse" class="icon" aria-label="Hide panel" title="Hide panel">‹</button>
+  </header>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search musicians, genres, places…" autocomplete="off" aria-label="Search">
+    <ul id="hits" role="listbox"></ul>
+  </div>
+
+  <section class="group">
+    <h2>Layers</h2>
+    <div id="layers"></div>
+  </section>
+
+  <section class="group">
+    <h2>Genre</h2>
+    <div class="genre-pick">
+      <input id="genreq" type="search" placeholder="All genres" autocomplete="off" aria-label="Filter by genre">
+      <button id="genreclear" class="icon" aria-label="All genres" hidden>×</button>
+      <ul id="genrehits" role="listbox"></ul>
+    </div>
+  </section>
+
+  <section class="group">
+    <h2>Time <span id="yrs" class="dim"></span></h2>
+    <div class="range">
+      <input id="y0" type="range" min="1400" max="2030" step="1" value="1400" aria-label="From year">
+      <input id="y1" type="range" min="1400" max="2030" step="1" value="2030" aria-label="To year">
+    </div>
+    <div class="row">
+      <button id="play" class="chip">▶ Play</button>
+      <label class="check"><input id="undated" type="checkbox" checked> Show undated</label>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span id="stats" class="dim"></span>
+    <button id="devbtn" class="chip quiet">Developer</button>
+  </footer>
+</aside>
+<button id="expand" class="icon floating" aria-label="Show panel" hidden>›</button>
+
+<aside id="info" aria-label="Details" hidden>
+  <div class="infobar">
+    <button id="back" class="icon" aria-label="Back" title="Back">←</button>
+    <span class="dim" id="crumb"></span>
+    <button id="close" class="icon" aria-label="Close">×</button>
+  </div>
+  <div id="body"></div>
+</aside>
+
+<div id="tray" hidden>
+  <span id="traytext"></span>
+  <button id="traysave" class="chip strong">Save to GitHub</button>
+  <button id="traylist" class="chip">Review</button>
+</div>
+
+<dialog id="dlg"><form method="dialog" id="dlgform"></form></dialog>
+<div id="loading">Loading the atlas… <span id="loadbytes"></span></div>
+
+<script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

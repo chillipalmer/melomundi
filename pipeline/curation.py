@@ -9,6 +9,10 @@ Layout
   curation/places/*.toml       one file per place (new 'mm:…' place, or overrides for 'wd:Q…')
   curation/organisations/*.toml one file per organisation (escola de samba, gharana, academy…)
   curation/genres.toml         Melomundi's own genre list
+  curation/web_lookups.jsonl   answers from web searches for open questions (lookups.csv), one JSON object
+                               per line: {artist, role, place?, date?, quote, url, searched} or, when a search
+                               found nothing, {artist, asks, searched, answer: "none"}. These are claims like
+                               the harvested ones (they vote and can conflict), not editorial decisions.
   curation/seed_musicians.csv  musicians to include whatever their Wikidata genre tags:
                                name, genres (keys from genres.toml, ';'-separated),
                                wikidata (Q-id, or a Wikipedia article as <lang>wiki:<title>, once
@@ -62,6 +66,7 @@ class Curation:
     organisations: dict = field(default_factory=dict)  # id -> parsed file
     genres: dict = field(default_factory=dict)      # key -> {name, region, origin}
     seed: list = field(default_factory=list)        # [{name, genres: [keys], wikidata, note}]
+    web_lookups: list = field(default_factory=list) # answers from web searches (web_lookups.jsonl)
     errors: list = field(default_factory=list)      # "path: message"
     files: int = 0
 
@@ -91,6 +96,9 @@ class Curation:
             for par in p.get("parent", []):
                 if wd(par.get("place")):
                     places.add(par["place"][3:])
+        for x in self.web_lookups:
+            if wd(x.get("place")):
+                places.add(x["place"][3:])
         for oid, o in self.organisations.items():
             if wd(oid):
                 orgs.add(oid[3:])
@@ -405,6 +413,30 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
             pl = par.get("place")
             if isinstance(pl, str) and pl.startswith("mm:") and pl not in c.places:
                 c.errors.append(f"{p['_file']}: parent {pl} has no file in curation/places/")
+    wpath = os.path.join(cdir, "web_lookups.jsonl")
+    if os.path.exists(wpath):
+        import json
+        with open(wpath, encoding="utf-8") as fh:
+            for i, line in enumerate(fh, 1):
+                if not line.strip():
+                    continue
+                try:
+                    x = json.loads(line)
+                except json.JSONDecodeError as e:
+                    err(wpath, f"line {i}: not valid JSON ({e})")
+                    continue
+                if not str(x.get("artist", "")).startswith(("wd:", "mm:")) or not x.get("searched"):
+                    err(wpath, f"line {i}: needs artist (wd:Q… or mm:…) and searched (date)")
+                elif x.get("answer") in ("none", "conflicting", "unplaced"):
+                    c.web_lookups.append(x)
+                elif x.get("role") not in ("born", "died", "formed") or not (x.get("place") or x.get("date")):
+                    err(wpath, f"line {i}: needs role born/died/formed and a place or a date")
+                elif not x.get("url") or not x.get("quote"):
+                    err(wpath, f"line {i}: needs the url and quote it was read from")
+                elif x.get("date") and not edtf.valid(x["date"]):
+                    err(wpath, f"line {i}: date {x['date']!r} is not EDTF")
+                else:
+                    c.web_lookups.append(x)
     return c
 
 

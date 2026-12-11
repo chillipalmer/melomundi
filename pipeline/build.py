@@ -874,6 +874,7 @@ class Builder:
         self._organisation_claims(h, cur)
         self._wikipedia(h)
         self._casadochoro(h)
+        self._web_lookups(cur)
         self._article_candidates(h, "places")
         self._infobox_places(h)
         self._dispute()
@@ -1493,6 +1494,31 @@ class Builder:
         n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
         return re.sub(r"[^a-z0-9]+", " ", n).strip()
 
+    def _web_lookups(self, cur):
+        """Answers found by searching the web for the open questions in lookups.csv: claims like the
+        harvested ones, each with the sentence it was read from and its address."""
+        n = 0
+        self.web_said = defaultdict(dict)     # (artist, role) -> {site: (place, quote)}: votes in conflicts
+        for x in cur.web_lookups:
+            if x.get("answer") in ("none", "conflicting", "unplaced") or x["artist"] not in self.artists:
+                continue
+            place = x.get("place")
+            if place and place not in self.places:
+                self.warnings.append(f"web lookup {x['artist']} {x['role']}: place {place} not harvested yet")
+                place = None
+                if not x.get("date"):
+                    continue
+            url = x["url"]
+            site = urllib.parse.urlsplit(url).netloc.removeprefix("www.")
+            src = self.source("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], "web", f"{site}: {url}",
+                              f"web lookup {x['searched']}")
+            self.add_fact("artist", x["artist"], x["role"], place, x.get("date"), "harvest", src,
+                          url, x["quote"][:300])
+            if place:
+                self.web_said[(x["artist"], x["role"])].setdefault(site, (place, x["quote"][:200]))
+            n += 1
+        log(f"Claims from web lookups: {n}")
+
     def _casadochoro(self, h):
         """Casa do Choro's 'Autores' cards (facts only): matched to an artist by name, and by birth year
         where both have one; they give the birth town, exact dates and sometimes the bairro. Cards
@@ -1728,8 +1754,11 @@ class Builder:
             disputed = [f for f in facts if f["status"] == "disputed" and f["place"]]
             if len(disputed) < 2:
                 continue
-            said = self._article_statement(sid, role)
-            if not said:
+            said = self._article_statement(sid, role) or {}
+            # each site a web lookup read is a vote too (one per site, so a page copied twice counts once)
+            web = {f"web:{site}": ([pl], q) for site, (pl, q) in getattr(self, "web_said", {}).get((sid, role), {}).items()
+                   if not any(site.endswith(f"{l}.wikipedia.org") and l in said for l in list(said))}
+            if not said and not web:
                 continue
             # judged against the place the sentence names first: "born in Berclair, in Leflore County" does
             # not support Itta Bena, although Itta Bena is in Leflore County too
@@ -1740,9 +1769,19 @@ class Builder:
             # only a town or finer settles anything: "Kingdom of Bulgaria" or "Gujarat" does not say which town
             said = {l: v for l, v in said.items()
                     if (self.places.get(v[0][0]) or {}).get("precision") in ("site", "neighbourhood", "locality")}
+            said.update({l: v for l, v in web.items()        # a village a web page names may be unclassified
+                         if (self.places.get(v[0][0]) or {}).get("precision") in ("site", "neighbourhood", "locality", "unknown")})
             if not said:
                 continue
+            def strict(f, places):
+                p0, fp = places[0], f["place"]
+                return fp == p0 or fp in self._ancestors(p0) or p0 in self._ancestors(fp)
             verdicts = {lang: frozenset(f["id"] for f in disputed if fits(f, places)) for lang, (places, _) in said.items()}
+            for lang, (places, _) in said.items():    # a web page's village sits in one of the claims, near the other
+                if lang.startswith("web:"):
+                    inside = frozenset(f["id"] for f in disputed if strict(f, places))
+                    if inside:
+                        verdicts[lang] = inside
             if any(not v for v in verdicts.values()):
                 continue                      # an article names a place that matches no claim: ask
             # each article is a vote; Wikidata's own claim is one more. A side needs more votes than any
@@ -1763,15 +1802,26 @@ class Builder:
                 if f["id"] in keep:
                     f["status"] = "accepted"
                     f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
-                    f["notes"].append(f"Settled by the {lang} Wikipedia article: {text[:200]}")
+                    f["notes"].append(f"Settled by {lang if lang.startswith('web:') else f'the {lang} Wikipedia article'}: {text[:200]}")
                 elif any(self._loosely_within(f["place"], k["place"]) or self._coarser_around(f["place"], k["place"])
                          for k in disputed if k["id"] in keep):
                     f["status"] = "accepted"          # Havana, when the article says Marianao
                     f["notes"] = [n for n in f["notes"] if not n.startswith("Conflicting")]
                 else:
                     f["status"] = "rejected"
-                    f["notes"].append(f"The {lang} Wikipedia article says otherwise: {text[:200]}")
+                    f["notes"].append(f"{lang if lang.startswith('web:') else f'The {lang} Wikipedia article'} says otherwise: {text[:200]}")
+                    self._keep_date(f, [k for k in disputed if k["id"] in keep])
             self.settled += 1
+
+    def _keep_date(self, loser, winners):
+        """A claim rejected for its place keeps its date: Wikidata's 'born 1957-06-07 in Villa Juana'
+        loses the place to the article's Santo Domingo, not the date."""
+        if not loser["date"] or any(w["date"] for w in winners):
+            return
+        for (fid, src, loc), (quote, stance) in list(self.fact_sources.items()):
+            if fid == loser["id"]:
+                self.add_fact(loser["kind"], loser["sid"], loser["role"], None, loser["date"], loser["origin"],
+                              src, loc, quote, stance)
 
     def _dispute(self):
         """Mark conflicting claims about single-valued roles as disputed."""
@@ -2375,6 +2425,79 @@ def write_article_places(b, out):
                         x["quote"], x["url"]])
 
 
+LOOKUP_FINE = {"site", "neighbourhood", "locality"}
+
+
+def write_lookups(db, out, cur=None):
+    """Open questions about the artists in the database (seed list and genre members), for a web lookup:
+    one row per artist, listing what is missing or unsettled. died is asked only when something about a
+    death is already known (a date or a place), since a missing death may mean the person is alive."""
+    core = {r[0] for r in db.execute("SELECT artist_id FROM seed_musician WHERE artist_id IS NOT NULL "
+                                      "UNION SELECT artist_id FROM pilot_genre_artist")}
+    artists = {r[0]: r[1:] for r in db.execute("SELECT id, kind, display_name FROM artist")}
+    prec = {r[0]: r[1:] for r in db.execute("SELECT id, precision, name FROM place")}
+    genres = defaultdict(set)
+    for g, a in db.execute("SELECT genre_key, artist_id FROM pilot_genre_artist"):
+        genres[a].add(g)
+    facts = defaultdict(list)
+    settled = set()           # a decision already made: a curated claim, or 'sources genuinely disagree'
+    for sid, role, pid, d, st, orig in db.execute(
+            "SELECT subject_id, role, place_id, date_edtf, status, origin FROM fact WHERE subject_kind='artist' "
+            "AND role IN ('born','died','formed') AND status != 'rejected'"):
+        facts[(sid, role)].append((pid, d, st))
+        if orig in ("curated", "both") and st == "accepted":
+            settled.add((sid, role))
+    for aid, a in (cur.artists.items() if cur else ()):
+        for o in a.get("open", []):
+            settled.add((aid, o.get("role")))
+    searched = {x["artist"] for x in (cur.web_lookups if cur else [])}   # asked once; answers or not
+    rows, counts = [], Counter()
+    for a in sorted(core):
+        if a not in artists or a in searched:
+            continue
+        kind, name = artists[a]
+        asks, known = [], []
+        for role in (("born", "died") if kind == "person" else ("formed",)):
+            fs = facts.get((a, role), [])
+            places = sorted({prec[p][1] for p, _, _ in fs if p in prec})
+            dates = sorted({d for _, d, _ in fs if d})
+            if places or dates:
+                known.append(f"{role}: " + "; ".join(places + dates))
+            if (a, role) in settled:
+                ask = None
+            elif any(st == "disputed" for _, _, st in fs):
+                ask = f"{role} conflict"
+            elif role == "died" and not fs:
+                continue
+            elif not places:
+                ask = f"{role} place"
+            elif not any(prec[p][0] in LOOKUP_FINE for p, _, _ in fs if p in prec):
+                ask = f"{role} place (more precise)"
+            else:
+                ask = None
+            if ask:
+                asks.append(ask)
+            if role != "died" and not dates and not ask == f"{role} conflict":
+                asks.append(f"{role} date")
+        for x in asks:
+            counts[x] += 1
+        if asks:
+            rows.append([a, name, kind, "; ".join(sorted(genres.get(a, ()))), "; ".join(asks), " | ".join(known)])
+    # findable first: a Wikipedia article read for the artist, then how many catalogues know them
+    wiki = {r[0] for r in db.execute("SELECT DISTINCT f.subject_id FROM fact f JOIN fact_source s ON s.fact_id = f.id "
+                                     "JOIN source so ON so.id = s.source_id WHERE so.kind = 'wikipedia'")}
+    ids = dict(db.execute("SELECT entity_id, COUNT(DISTINCT authority) FROM external_id "
+                          "WHERE entity_kind = 'artist' GROUP BY entity_id"))
+    rows = [[("wikipedia" if r[0] in wiki else "") , ids.get(r[0], 0)] + r for r in rows]
+    rows.sort(key=lambda r: (r[0] != "wikipedia", -r[1], r[3]))
+    with open(os.path.join(out, "lookups.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["article", "catalogues", "artist_id", "name", "kind", "genres", "ask", "known"])
+        w.writerows(rows)
+    log(f"Open questions for web lookup: {len(rows)} artists, {sum(counts.values())} questions ("
+        + ", ".join(f"{k} {n}" for k, n in sorted(counts.items())) + ")")
+
+
 def write_extras(db, out):
     with open(os.path.join(out, "place_classes.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -2661,6 +2784,31 @@ def rematch_genres(h, cur, harvest_dir):
         + (f"; {len(missing)} chosen items not downloaded yet" if missing else ""))
 
 
+# Wikidata classes of settlements, for places the harvest holds no class labels for
+SETTLEMENT_CLASSES = {"Q486972", "Q3257686", "Q532", "Q3957", "Q515", "Q1549591", "Q5119", "Q7930989",
+                      "Q17343829", "Q15127012", "Q1637706", "Q1093829"}
+
+
+def classify_from_items(h, harvest_dir):
+    """A place with no class labels (fetched for a curated or infobox claim) is a town when its stored
+    Wikidata item says it is a settlement."""
+    import docstore
+    import entities
+    store = docstore.DocStore(read_roots=docstore.roots_from([x for x in harvest_dir.split(",") if x][::-1]))
+    n = 0
+    for q, p in h.places.items():
+        if p.get("precision") != "unknown" or p.get("classes"):
+            continue
+        d = store.get("wd:" + q)
+        if not d or not d.get("data"):
+            continue
+        cls = set(entities.values(entities.compact(d["data"]), "P31"))
+        if cls & SETTLEMENT_CLASSES:
+            p["precision"], p["class_used"] = "locality", "settlement (from the stored item)"
+            n += 1
+    log(f"Places classified from their stored items: {n}")
+
+
 def read_entities(h, harvest_dir):
     """Where a full Wikidata item is stored, read the artist's or organisation's names, statements
     (every item-valued property, not only those the harvest asked for), dates and identifiers
@@ -2750,6 +2898,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     read_genre_documents(h, harvest_dir)
     log("Classifying places")
     classify_places(h.places)
+    classify_from_items(h, harvest_dir)
     log("Building database")
     b = Builder(os.path.join(out, "melomundi.sqlite"))
     db = b.build(h, cur)
@@ -2761,6 +2910,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     write_review_links(b, out)
     write_seed_outputs(db, b, out)
     write_article_places(b, out)
+    write_lookups(db, out, cur)
     _, ch = write_record(db, out, harvest_dir, cur, started)
     print(md)
     if ch:

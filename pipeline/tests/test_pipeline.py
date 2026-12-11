@@ -1365,3 +1365,17 @@ def test_infobox_dates():
     import extract
     t = "{{Info/Música/artista\n| nascimento_data = {{dni|23|4|1897}}\n| morte_data = [[17 de fevereiro]] de [[1973]] (75 anos)\n}}\nX"
     assert extract.infobox_dates(t) == {"born": "1897-04-23", "died": "1973-02-17"}
+
+
+def test_divisions_named_after_their_seat():
+    import harvest
+    places = {
+        "Q1": {"classes": {"city"}, "parents": set()},
+        "Q2": {"classes": {"local government area of Nigeria"}, "parents": set()},   # Mushin
+        "Q3": {"classes": {"kecamatan"}, "parents": {"Q1"}},                         # a district of a city
+        "Q4": {"classes": {"district of Japan"}, "parents": set()},                  # a gun: a region
+    }
+    harvest.classify_places(places)
+    assert places["Q2"]["precision"] == "locality"
+    assert places["Q3"]["precision"] == "neighbourhood"
+    assert places["Q4"]["precision"] == "region"

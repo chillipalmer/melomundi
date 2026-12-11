@@ -1,0 +1,630 @@
+/* Melomundi: the atlas. Data: data/core.json (built by pipeline/export_app.py), data/sources.json on demand. */
+{
+const REPO = "chillipalmer/melomundi";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+// ---------------------------------------------------------------- state
+const LAYERS = [
+  { k: "mus", label: "Musicians", c: "--born", subs: [["born", "born", "--born"], ["died", "died", "--died"], ["lived", "lived", "--lived"], ["performed", "performed", "--performed"]] },
+  { k: "genre", label: "Genre origins", c: "--genre" },
+  { k: "conn", label: "Connections", c: "--taught", subs: [["taught", "teachers", "--taught"], ["member_of", "members", "--member"], ["influenced", "influences", "--influenced"]] },
+  { k: "org", label: "Schools, clubs, labels", c: "--org" },
+  { k: "event", label: "Landmark gigs", c: "--event" },
+  { k: "song", label: "Songs about places", c: "--song" },
+];
+const S = Object.assign({
+  on: { mus: true, genre: true, conn: true, org: false, event: false, song: false },
+  sub: { born: true, died: false, lived: true, performed: false, taught: true, member_of: true, influenced: false },
+  genre: null, y0: 1400, y1: 2030, undated: true,
+}, store.get("mm.view", {}));
+S.dev = store.get("mm.dev", null);          // {token, branch} when developer mode is on
+S.edits = store.get("mm.edits", []);
+const saveView = () => store.set("mm.view", { on: S.on, sub: S.sub, genre: S.genre, y0: S.y0, y1: S.y1, undated: S.undated });
+
+// ---------------------------------------------------------------- data
+const D = {};
+async function getJSON(url, onBytes) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  if (!onBytes || !r.body) return r.json();
+  const reader = r.body.getReader(); const parts = []; let n = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); n += value.length; onBytes(n); }
+  const all = new Uint8Array(n); let o = 0; for (const p of parts) { all.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(all));
+}
+function index(core) {
+  D.built = core.built;
+  D.P = new Map(core.places.map(([id, name, prec, lat, lon]) => [id, { id, name, prec, lat, lon }]));
+  D.A = new Map(core.artists.map(([id, kind, name, genres, img]) => [id, { id, kind, name, genres, img }]));
+  D.G = new Map(core.genres.map(([id, name, region, origin]) => [id, { id, name, region, origin, n: 0 }]));
+  D.O = new Map(core.orgs.map(([id, type, name]) => [id, { id, type, name }]));
+  D.W = new Map(core.works.map(([id, title, credits]) => [id, { id, title, credits }]));
+  D.F = core.facts.map(([id, k, sid, role, pid, edtf, lo, hi, disputed]) => ({ id, k, sid, role, pid, edtf, lo, hi, disputed }));
+  D.C = core.conns.map(([id, type, from, to, edtf, lo, hi]) => ({ id, type, from, to, edtf, lo, hi }));
+  D.AF = core.affs.map(([id, role, aid, oid, edtf, lo, hi]) => ({ id, role, aid, oid, edtf, lo, hi }));
+  D.E = core.events.map(([id, kind, title, pid, edtf, lo, hi, landmark, performers]) => ({ id, kind, title, pid, edtf, lo, hi, landmark, performers }));
+  D.bySubj = new Map();
+  for (const f of D.F) (D.bySubj.get(f.sid) || D.bySubj.set(f.sid, []).get(f.sid)).push(f);
+  for (const a of D.A.values()) for (const g of a.genres) if (D.G.has(g)) D.G.get(g).n++;
+  D.loc = new Map();                    // where an artist is drawn for connections: birthplace, else any place
+  for (const [sid, fs] of D.bySubj) {
+    const b = fs.find(f => f.role === "born" && f.pid) || fs.find(f => f.role === "formed" && f.pid) || fs.find(f => f.pid);
+    if (b) D.loc.set(sid, b.pid);
+  }
+  D.names = [];
+  for (const a of D.A.values()) D.names.push([a.name, "artist", a.id]);
+  for (const g of D.G.values()) D.names.push([g.name, "genre", g.id]);
+  for (const o of D.O.values()) D.names.push([o.name, "org", o.id]);
+  for (const p of D.P.values()) D.names.push([p.name, "place", p.id]);
+  for (const n of D.names) n.push(fold(n[0]));
+}
+const fold = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const nameOf = id => (D.A.get(id) || D.O.get(id) || D.G.get(id) || D.P.get(id) || {}).name || (D.W.get(id) || {}).title || id;
+
+// ---------------------------------------------------------------- filters
+const inTime = (lo, hi) => (lo == null && hi == null) ? S.undated : (hi ?? lo) >= S.y0 && (lo ?? hi) <= S.y1;
+const inGenre = id => !S.genre || (D.A.get(id)?.genres || []).includes(S.genre);
+const ROLE_COLOR = { born: "--born", died: "--died", lived: "--lived", performed: "--performed", formed: "--born", based: "--lived",
+                     originated: "--genre", about: "--song", origin: "--lived", active: "--lived", dissolved: "--died" };
+const CONN = { taught: ["teacher of", "student of", "--taught"], member_of: ["member of", "has member", "--member"],
+               influenced: ["influenced", "influenced by", "--influenced"] };
+
+function pointFC(groups) {   // groups: Map pid -> [items]
+  const feats = [];
+  for (const [pid, items] of groups) {
+    const p = D.P.get(pid); if (!p) continue;
+    feats.push({ type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] }, properties: { pid, n: items.length, name: p.name } });
+  }
+  return { type: "FeatureCollection", features: feats };
+}
+const push = (m, k, v) => (m.get(k) || m.set(k, []).get(k)).push(v);
+const KM = { site: 2, neighbourhood: 4, locality: 18, region: 250, country: 600, unknown: 30 };
+
+function layerData() {
+  const mus = new Map(), org = new Map(), song = new Map(), gen = [], ev = new Map();
+  for (const f of D.F) {
+    if (!f.pid || !inTime(f.lo, f.hi)) continue;
+    if (f.k === "a" && S.sub[f.role] && inGenre(f.sid)) push(mus, f.pid, f);
+    else if (f.k === "o" && (f.role === "formed" || f.role === "based")) push(org, f.pid, f);
+    else if (f.k === "w" && f.role === "about" && (!S.genre || D.W.get(f.sid)?.credits.some(([a]) => inGenre(a)))) push(song, f.pid, f);
+    else if (f.k === "g" && (!S.genre || f.sid === S.genre)) gen.push(f);
+  }
+  for (const e of D.E) if (e.landmark && inTime(e.lo, e.hi) && (!S.genre || e.performers.some(inGenre))) push(ev, e.pid, e);
+  const genre = { type: "FeatureCollection", features: gen.map(f => { const p = D.P.get(f.pid); return p && {
+    type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] },
+    properties: { pid: f.pid, gid: f.sid, name: nameOf(f.sid), km: KM[p.prec] || 30 } }; }).filter(Boolean) };
+  const lines = [];
+  for (const c of D.C) {
+    if (!S.sub[c.type] || !inTime(c.lo, c.hi) || !(inGenre(c.from) || inGenre(c.to))) continue;
+    const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
+    if (!a || !b || a === b) continue;
+    lines.push({ type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: { cid: c.id, type: c.type } });
+  }
+  return { mus: pointFC(mus), org: pointFC(org), song: pointFC(song), event: pointFC(ev), genre, conn: { type: "FeatureCollection", features: lines },
+           groups: { mus, org, song, event: ev } };
+}
+function arc(a, b, n = 40) {        // great circle, longitudes kept continuous
+  const r = Math.PI / 180, [la1, lo1, la2, lo2] = [a.lat * r, a.lon * r, b.lat * r, b.lon * r];
+  const d = 2 * Math.asin(Math.sqrt(Math.sin((la2 - la1) / 2) ** 2 + Math.cos(la1) * Math.cos(la2) * Math.sin((lo2 - lo1) / 2) ** 2));
+  if (d < 1e-6) return [[a.lon, a.lat], [b.lon, b.lat]];
+  const pts = []; let prev = null;
+  for (let i = 0; i <= n; i++) {
+    const t = i / n, A = Math.sin((1 - t) * d) / Math.sin(d), B = Math.sin(t * d) / Math.sin(d);
+    const x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2);
+    const y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2);
+    const z = A * Math.sin(la1) + B * Math.sin(la2);
+    let lon = Math.atan2(y, x) / r; const lat = Math.atan2(z, Math.sqrt(x * x + y * y)) / r;
+    if (prev != null) while (lon - prev > 180) lon -= 360; while (prev != null && prev - lon > 180) lon += 360;
+    pts.push([lon, lat]); prev = lon;
+  }
+  return pts;
+}
+
+// ---------------------------------------------------------------- map
+const map = new maplibregl.Map({
+  container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
+  center: [-30, 12], zoom: 1.6, attributionControl: { compact: true }, maxPitch: 70,
+});
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
+let current = null;
+const radiusByZoom = (base) => ["interpolate", ["linear"], ["zoom"], 1, ["+", base, ["*", 1.6, ["sqrt", ["get", "n"]]]], 8, ["+", base * 2, ["*", 2.6, ["sqrt", ["get", "n"]]]]];
+function addLayers() {
+  map.setProjection({ type: "globe" });
+  map.setSky({ "sky-color": "#0a1630", "horizon-color": "#203a6b", "fog-color": "#0b1222", "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 6, 0] });
+  const d = current = layerData();
+  for (const k of ["genre", "conn", "org", "song", "event", "mus"]) map.addSource(k, { type: "geojson", data: d[k] });
+  map.addSource("hl", { type: "geojson", data: empty() });
+  map.addSource("hlpath", { type: "geojson", data: empty() });
+  const m = 78271.517;     // metres per pixel at zoom 0 (512-px tiles), at the equator
+  map.addLayer({ id: "genre-area", type: "circle", source: "genre", paint: {
+    "circle-color": css("--genre"), "circle-opacity": ["interpolate", ["linear"], ["zoom"], 2, .14, 6, .05],
+    "circle-stroke-color": css("--genre"), "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"], 2, .55, 6, .25], "circle-stroke-width": 1,
+    "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 0, ["max", 6, ["/", ["*", ["get", "km"], 1000], m]], 22, ["/", ["*", ["get", "km"], 1000 * 4194304], m]],
+    "circle-pitch-alignment": "map" } });
+  map.addLayer({ id: "conn", type: "line", source: "conn", layout: { "line-cap": "round" }, paint: {
+    "line-color": ["match", ["get", "type"], "taught", css("--taught"), "member_of", css("--member"), css("--influenced")],
+    "line-width": ["interpolate", ["linear"], ["zoom"], 1, 1, 8, 2.4], "line-opacity": .55 } });
+  const circle = (id, src, color, base) => map.addLayer({ id, type: "circle", source: src, paint: {
+    "circle-color": color, "circle-radius": radiusByZoom(base), "circle-opacity": .82,
+    "circle-stroke-color": "#070a12", "circle-stroke-width": .8, "circle-blur": .15 } });
+  circle("org", "org", css("--org"), 2.5);
+  circle("song", "song", css("--song"), 2.5);
+  circle("event", "event", css("--event"), 2.5);
+  circle("mus", "mus", css("--born"), 2.2);
+  map.addLayer({ id: "genre-label", type: "symbol", source: "genre", minzoom: 2.2, layout: {
+    "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": 13, "text-offset": [0, 1.1], "text-optional": true },
+    paint: { "text-color": "#ffd0e4", "text-halo-color": "#070a12", "text-halo-width": 1.4 } });
+  map.addLayer({ id: "hlpath", type: "line", source: "hlpath", paint: { "line-color": "#ffffff", "line-width": 2.2, "line-dasharray": [1.5, 1.2], "line-opacity": .85 } });
+  map.addLayer({ id: "hl", type: "circle", source: "hl", paint: {
+    "circle-color": ["get", "color"], "circle-radius": 8, "circle-stroke-color": "#ffffff", "circle-stroke-width": 2 } });
+  map.addLayer({ id: "hl-label", type: "symbol", source: "hl", layout: {
+    "text-field": ["get", "label"], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-offset": [0, 1.4], "text-allow-overlap": false },
+    paint: { "text-color": "#ffffff", "text-halo-color": "#070a12", "text-halo-width": 1.5 } });
+  applyVisibility();
+  for (const id of ["mus", "org", "song", "event", "genre-area", "conn"]) {
+    map.on("mouseenter", id, () => map.getCanvas().style.cursor = "pointer");
+    map.on("mouseleave", id, () => map.getCanvas().style.cursor = "");
+  }
+  const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10 });
+  map.on("mousemove", e => {
+    const f = map.queryRenderedFeatures(e.point, { layers: ["hl", "mus", "org", "song", "event", "genre-area"].filter(l => map.getLayer(l)) })[0];
+    if (!f) return tip.remove();
+    const p = f.properties, L = f.layer.id;
+    const t = L === "genre-area" ? `${p.name} <span class="dim">originated in ${esc(nameOf(p.pid))}</span>`
+      : L === "hl" ? esc(p.label) : `${esc(p.name)} <span class="dim">· ${p.n} ${({ mus: "musician facts", org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
+    tip.setLngLat(e.lngLat).setHTML(t).addTo(map);
+  });
+  map.on("click", e => {
+    const fs = map.queryRenderedFeatures([[e.point.x - 4, e.point.y - 4], [e.point.x + 4, e.point.y + 4]],
+      { layers: ["mus", "org", "song", "event", "genre-area", "conn"] });
+    if (!fs.length) return;
+    const f = fs.find(f => f.layer.id !== "conn" && f.layer.id !== "genre-area") || fs[0];
+    if (f.layer.id === "conn") return open({ t: "conn", id: f.properties.cid });
+    if (f.layer.id === "genre-area") return open({ t: "genre", id: f.properties.gid });
+    open({ t: "place", id: f.properties.pid });
+  });
+}
+const empty = () => ({ type: "FeatureCollection", features: [] });
+function refresh() {
+  if (!map.getSource("mus")) return;
+  current = layerData();
+  for (const k of ["genre", "conn", "org", "song", "event", "mus"]) map.getSource(k).setData(current[k]);
+  applyVisibility(); stats(); saveView();
+}
+function applyVisibility() {
+  const vis = { mus: ["mus"], genre: ["genre-area", "genre-label"], conn: ["conn"], org: ["org"], event: ["event"], song: ["song"] };
+  for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] ? "visible" : "none");
+}
+function stats() {
+  const n = [...current.groups.mus.values()].reduce((s, a) => s + a.length, 0);
+  $("#stats").textContent = `${D.A.size.toLocaleString()} artists · ${n.toLocaleString()} on the map` + (D.built ? ` · ${D.built}` : "");
+}
+
+// ---------------------------------------------------------------- side panel
+function renderLayers() {
+  $("#layers").innerHTML = LAYERS.map(L => `
+    <label class="layer ${S.on[L.k] ? "" : "off"}" style="--c:var(${L.c})">
+      <input type="checkbox" data-layer="${L.k}" ${S.on[L.k] ? "checked" : ""}><span class="dot"></span><span>${L.label}</span>
+    </label>
+    ${L.subs && S.on[L.k] ? `<div class="subs">${L.subs.map(([k, lab, c]) =>
+      `<button class="chip ${S.sub[k] ? "on" : "off"}" style="--c:var(${c})" data-sub="${k}">${lab}</button>`).join("")}</div>` : ""}`).join("");
+}
+$("#layers").addEventListener("change", e => { const k = e.target.dataset.layer; if (k) { S.on[k] = e.target.checked; renderLayers(); refresh(); } });
+$("#layers").addEventListener("click", e => { const k = e.target.dataset.sub; if (k) { S.sub[k] = !S.sub[k]; renderLayers(); refresh(); } });
+
+function years() {
+  let a = +$("#y0").value, b = +$("#y1").value; if (a > b) [a, b] = [b, a];
+  S.y0 = a; S.y1 = b; $("#yrs").textContent = `${a} – ${b}`;
+}
+for (const id of ["#y0", "#y1"]) $(id).addEventListener("input", () => { years(); refreshSoon(); });
+let rt = null; const refreshSoon = () => { clearTimeout(rt); rt = setTimeout(refresh, 60); };
+$("#undated").addEventListener("change", e => { S.undated = e.target.checked; refresh(); });
+let playing = null;
+$("#play").addEventListener("click", () => {
+  if (playing) { clearInterval(playing); playing = null; $("#play").textContent = "▶ Play"; return; }
+  const span = Math.max(10, Math.min(40, S.y1 - S.y0)); let y = Math.max(1400, S.y0);
+  $("#undated").checked = S.undated = false; $("#play").textContent = "❚❚ Pause";
+  playing = setInterval(() => {
+    if (y + span > 2030) { clearInterval(playing); playing = null; $("#play").textContent = "▶ Play"; return; }
+    $("#y0").value = y; $("#y1").value = y + span; years(); refresh(); y += 2;
+  }, 120);
+});
+
+function hitsFor(q, types, n = 12) {
+  q = fold(q.trim()); if (q.length < 2) return [];
+  const starts = [], inside = [];
+  for (const x of D.names) { if (types && !types.includes(x[1])) continue;
+    const i = x[3].indexOf(q); if (i === 0) starts.push(x); else if (i > 0) inside.push(x);
+    if (starts.length > 200) break; }
+  return [...starts.sort((a, b) => a[0].length - b[0].length), ...inside].slice(0, n);
+}
+const TYPE = { artist: "musician", genre: "genre", org: "organisation", place: "place" };
+$("#q").addEventListener("input", e => {
+  $("#hits").innerHTML = hitsFor(e.target.value).map(([n, t, id]) => `<li data-t="${t}" data-id="${esc(id)}">${esc(n)} <small>${TYPE[t]}</small></li>`).join("");
+});
+$("#hits").addEventListener("click", e => { const li = e.target.closest("li"); if (!li) return;
+  $("#hits").innerHTML = ""; $("#q").value = ""; open({ t: li.dataset.t, id: li.dataset.id }); });
+$("#q").addEventListener("keydown", e => { if (e.key === "Enter") $("#hits li")?.click(); if (e.key === "Escape") $("#hits").innerHTML = ""; });
+
+$("#genreq").addEventListener("input", e => {
+  const q = fold(e.target.value);
+  const list = [...D.G.values()].filter(g => !q || fold(g.name).includes(q) || fold(g.region || "").includes(q)).sort((a, b) => b.n - a.n).slice(0, 40);
+  $("#genrehits").innerHTML = list.map(g => `<li data-id="${esc(g.id)}">${esc(g.name)} <small>${g.n}</small></li>`).join("");
+});
+$("#genreq").addEventListener("focus", e => e.target.dispatchEvent(new Event("input")));
+$("#genrehits").addEventListener("click", e => { const li = e.target.closest("li"); if (li) setGenre(li.dataset.id); });
+document.addEventListener("click", e => { if (!e.target.closest(".genre-pick")) $("#genrehits").innerHTML = ""; if (!e.target.closest(".search")) $("#hits").innerHTML = ""; });
+$("#genreclear").addEventListener("click", () => setGenre(null));
+function setGenre(id) {
+  S.genre = id; $("#genreq").value = id ? nameOf(id) : ""; $("#genreclear").hidden = !id; $("#genrehits").innerHTML = ""; refresh();
+}
+$("#collapse").addEventListener("click", () => { $("#side").hidden = true; $("#expand").hidden = false; });
+$("#expand").addEventListener("click", () => { $("#side").hidden = false; $("#expand").hidden = true; });
+
+// ---------------------------------------------------------------- details
+const hist = [];
+function open(v, push = true) {
+  if (push) hist.push(v);
+  $("#info").hidden = false; $("#back").hidden = hist.length < 2;
+  const r = { artist: viewArtist, place: viewPlace, genre: viewGenre, org: viewOrg, conn: viewConn, work: viewWork }[v.t];
+  $("#body").innerHTML = r ? r(v.id) : `<p class="empty">Nothing here.</p>`;
+  $("#crumb").textContent = TYPE[v.t] || v.t;
+  $("#body").scrollTop = 0;
+  if (location.hash !== "#" + v.t + ":" + v.id) history.replaceState(null, "", "#" + v.t + ":" + v.id);
+}
+$("#back").addEventListener("click", () => { hist.pop(); const v = hist[hist.length - 1]; if (v) open(v, false); });
+$("#close").addEventListener("click", () => { $("#info").hidden = true; hist.length = 0; highlight(null); history.replaceState(null, "", location.pathname); });
+$("#body").addEventListener("click", e => {
+  const b = e.target.closest("[data-go]");
+  if (b) { const [t, ...id] = b.dataset.go.split(":"); return open({ t, id: id.join(":") }); }
+  const g = e.target.closest("[data-genre]"); if (g) return setGenre(g.dataset.genre);
+  const s = e.target.closest("[data-src]"); if (s) return showSources(s);
+  const fly = e.target.closest("[data-fly]"); if (fly) return flyTo(fly.dataset.fly);
+  const d = e.target.closest("[data-dev]"); if (d) return devAction(d.dataset.dev, d.dataset);
+});
+const go = (t, id, label) => `<button class="link" data-go="${t}:${esc(id)}">${esc(label ?? nameOf(id))}</button>`;
+const placeLink = pid => pid ? go("place", pid, D.P.get(pid)?.name || pid) : `<span class="dim">place unknown</span>`;
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+function fmt(edtf) {
+  if (!edtf) return "";
+  let s = String(edtf), m;
+  if ((m = s.match(/^(-?\d{4})-(\d\d)-(\d\d)$/))) return `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}`;
+  if ((m = s.match(/^(-?\d{4})-(\d\d)$/))) return `${MONTHS[+m[2] - 1]} ${m[1]}`;
+  if ((m = s.match(/^(\d{3})X$/))) return `${m[1]}0s`;
+  if ((m = s.match(/^(\d{2})XX$/))) return `${+m[1] + 1}th century`;
+  return s.replace("/..", "–").replace("/", "–").replace("~", " (circa)").replace("?", " (uncertain)");
+}
+function factRow(f, withSubject) {
+  const c = ROLE_COLOR[f.role] || "--dim";
+  const subj = withSubject ? (f.k === "a" ? go("artist", f.sid) : f.k === "o" ? go("org", f.sid) : f.k === "w" ? go("work", f.sid) : go("genre", f.sid)) : placeLink(f.pid);
+  return `<div class="item"><div class="l"><span class="role" style="--c:var(${c})">${esc(f.role)}</span>${subj}
+      ${f.disputed ? `<span class="flag" title="Sources disagree">disputed</span>` : ""}<span class="date">${esc(fmt(f.edtf))}</span></div>
+    <button class="srcbtn" data-src="${esc(f.id)}">sources</button>
+    <span class="dev-only"><button class="mini" data-dev="wrong" data-fid="${esc(f.id)}">Wrong</button><button class="mini" data-dev="fix" data-fid="${esc(f.id)}">Fix</button></span></div>`;
+}
+const lifespan = id => { const fs = D.bySubj.get(id) || [];
+  const b = fs.find(f => (f.role === "born" || f.role === "formed") && f.edtf), d = fs.find(f => (f.role === "died" || f.role === "dissolved") && f.edtf);
+  return b || d ? `${b ? fmt(b.edtf) : "?"} – ${d ? fmt(d.edtf) : ""}` : ""; };
+const img = file => file ? `<img class="portrait" alt="" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=480" onerror="this.remove()">` : "";
+const wd = id => id.startsWith("wd:") ? ` · <a href="https://www.wikidata.org/wiki/${id.slice(3)}" target="_blank" rel="noopener">Wikidata</a>` : "";
+const order = { born: 0, formed: 0, origin: 1, lived: 2, based: 2, active: 3, studied: 3, performed: 4, recorded: 5, composed: 5, died: 9, dissolved: 9 };
+const byDate = (a, b) => (order[a.role] ?? 6) - (order[b.role] ?? 6) || (a.lo ?? 9999) - (b.lo ?? 9999);
+
+function viewArtist(id) {
+  const a = D.A.get(id); if (!a) return `<p class="empty">Unknown artist ${esc(id)}</p>`;
+  const fs = (D.bySubj.get(id) || []).slice().sort(byDate);
+  const cs = D.C.filter(c => c.from === id || c.to === id);
+  const af = D.AF.filter(x => x.aid === id);
+  const ev = D.E.filter(e => e.performers.includes(id));
+  const ws = [...D.W.values()].filter(w => w.credits.some(([x]) => x === id));
+  highlight(id);
+  return `${img(a.img)}<h2 class="title">${esc(a.name)}</h2>
+    <div class="kicker">${a.kind === "group" ? "Group" : "Musician"}${lifespan(id) ? " · " + esc(lifespan(id)) : ""}${wd(id)}</div>
+    <div class="tags">${a.genres.map(g => `<button class="tag" data-genre="${esc(g)}" title="Show this genre">${esc(nameOf(g))}</button>`).join("")}</div>
+    <div class="sect"><h3>Places <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(id)}">Add fact</button>
+      <button class="mini" data-dev="conn" data-id="${esc(id)}">Add connection</button><button class="mini" data-dev="note" data-id="${esc(id)}">Note</button></span></h3>
+      ${fs.length ? fs.map(f => factRow(f)).join("") : `<p class="empty">No places yet.</p>`}</div>
+    ${cs.length ? `<div class="sect"><h3>Connections</h3>${cs.map(c => { const out = c.from === id, [o, i, col] = CONN[c.type] || [c.type, c.type, "--dim"];
+      return `<div class="item"><div class="l"><span class="role" style="--c:var(${col})">${out ? o : i}</span>${go("artist", out ? c.to : c.from)}<span class="date">${esc(fmt(c.edtf))}</span></div>
+      <button class="srcbtn" data-src="${esc(c.id)}">sources</button>
+      <span class="dev-only"><button class="mini" data-dev="wrongconn" data-cid="${esc(c.id)}" data-id="${esc(id)}">Wrong</button></span></div>`; }).join("")}</div>` : ""}
+    ${af.length ? `<div class="sect"><h3>Organisations</h3>${af.map(x => `<div class="item"><div class="l"><span class="role">${esc(x.role.replace("_", " "))}</span>${go("org", x.oid)}<span class="date">${esc(fmt(x.edtf))}</span></div></div>`).join("")}</div>` : ""}
+    ${ws.length ? `<div class="sect"><h3>Songs about places</h3>${ws.map(w => `<div class="item"><div class="l">${go("work", w.id, w.title)}</div></div>`).join("")}</div>` : ""}
+    ${ev.length ? `<div class="sect"><h3>Gigs</h3>${ev.slice(0, 40).map(e => `<div class="item"><div class="l">${esc(e.title)} · ${placeLink(e.pid)}<span class="date">${esc(fmt(e.edtf))}</span></div></div>`).join("")}</div>` : ""}`;
+}
+function viewPlace(pid) {
+  const p = D.P.get(pid); if (!p) return `<p class="empty">Unknown place.</p>`;
+  const here = D.F.filter(f => f.pid === pid);
+  const mus = here.filter(f => f.k === "a").sort((a, b) => (a.lo ?? 9999) - (b.lo ?? 9999));
+  const gen = here.filter(f => f.k === "g"), org = here.filter(f => f.k === "o"), songs = here.filter(f => f.k === "w");
+  const ev = D.E.filter(e => e.pid === pid);
+  highlightPlace(p);
+  const shown = mus.filter(f => inGenre(f.sid));
+  return `<h2 class="title">${esc(p.name)}</h2><div class="kicker">${esc(p.prec)}${wd(pid)} · <button class="link" data-fly="${esc(pid)}">fly here</button></div>
+    ${gen.length ? `<div class="sect"><h3>Genres that originated here</h3>${gen.map(f => factRow(f, true)).join("")}</div>` : ""}
+    <div class="sect"><h3>Musicians ${S.genre ? `<span class="dim">in ${esc(nameOf(S.genre))}: ${shown.length} of ${mus.length}</span>` : `<span class="dim">${mus.length}</span>`}</h3>
+      ${shown.length ? shown.slice(0, 400).map(f => factRow(f, true)).join("") : `<p class="empty">None.</p>`}</div>
+    ${org.length ? `<div class="sect"><h3>Organisations</h3>${org.map(f => factRow(f, true)).join("")}</div>` : ""}
+    ${songs.length ? `<div class="sect"><h3>Songs about ${esc(p.name)}</h3>${songs.map(f => factRow(f, true)).join("")}</div>` : ""}
+    ${ev.length ? `<div class="sect"><h3>Gigs</h3>${ev.map(e => `<div class="item"><div class="l">${esc(e.title)}${e.landmark ? ` <span class="flag" style="color:var(--event)">landmark</span>` : ""}<span class="date">${esc(fmt(e.edtf))}</span></div>
+      <div class="src">${e.performers.map(a => go("artist", a)).join(", ")}</div></div>`).join("")}</div>` : ""}`;
+}
+function viewGenre(gid) {
+  const g = D.G.get(gid); if (!g) return `<p class="empty">Unknown genre.</p>`;
+  const fs = (D.bySubj.get(gid) || []);
+  const people = [...D.A.values()].filter(a => a.genres.includes(gid));
+  highlightFacts(fs);
+  return `<h2 class="title">${esc(g.name)}</h2><div class="kicker">${esc(g.region || "")}${wd("")}</div>
+    <div class="row" style="justify-content:flex-start"><button class="chip ${S.genre === gid ? "on" : ""}" data-genre="${esc(gid)}">${S.genre === gid ? "Shown on the map" : "Show only this genre"}</button>
+      <span class="dev-only"><button class="mini" data-dev="note" data-id="${esc(gid)}">Note</button></span></div>
+    <div class="sect"><h3>Originated in</h3>${fs.length ? fs.map(f => factRow(f)).join("") : `<p class="empty">Not known yet.</p>`}</div>
+    <div class="sect"><h3>Musicians <span class="dim">${people.length}</span></h3>${people.sort((a, b) => a.name.localeCompare(b.name)).slice(0, 300)
+      .map(a => `<div class="item"><div class="l">${go("artist", a.id)}<span class="date">${esc(lifespan(a.id))}</span></div></div>`).join("")}</div>`;
+}
+function viewOrg(oid) {
+  const o = D.O.get(oid); if (!o) return `<p class="empty">Unknown organisation.</p>`;
+  const fs = (D.bySubj.get(oid) || []).slice().sort(byDate);
+  const members = D.AF.filter(x => x.oid === oid);
+  highlightFacts(fs);
+  return `<h2 class="title">${esc(o.name)}</h2><div class="kicker">${esc((o.type || "").replace("_", " "))}${wd(oid)}</div>
+    <div class="sect"><h3>Places <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(oid)}" data-org="1">Add fact</button><button class="mini" data-dev="note" data-id="${esc(oid)}">Note</button></span></h3>
+      ${fs.length ? fs.map(f => factRow(f)).join("") : `<p class="empty">No places yet.</p>`}</div>
+    ${members.length ? `<div class="sect"><h3>People</h3>${members.map(x => `<div class="item"><div class="l"><span class="role">${esc(x.role.replace("_", " "))}</span>${go("artist", x.aid)}<span class="date">${esc(fmt(x.edtf))}</span></div></div>`).join("")}</div>` : ""}`;
+}
+function viewWork(wid) {
+  const w = D.W.get(wid); if (!w) return `<p class="empty">Unknown work.</p>`;
+  const fs = D.bySubj.get(wid) || []; highlightFacts(fs);
+  return `<h2 class="title">${esc(w.title)}</h2><div class="kicker">Song${wd(wid)}</div>
+    <div class="sect"><h3>About</h3>${fs.map(f => factRow(f)).join("")}</div>
+    <div class="sect"><h3>By</h3>${w.credits.map(([a, r]) => `<div class="item"><div class="l"><span class="role">${esc(r)}</span>${go("artist", a)}</div></div>`).join("")}</div>`;
+}
+function viewConn(cid) {
+  const c = D.C.find(x => x.id === cid); if (!c) return "";
+  const [o, , col] = CONN[c.type] || [c.type, "", "--dim"];
+  return `<h2 class="title">${go("artist", c.from)}</h2><div class="kicker" style="color:var(${col})">${esc(o)}</div><h2 class="title">${go("artist", c.to)}</h2>
+    <div class="kicker">${esc(fmt(c.edtf))}</div><button class="srcbtn" style="padding-left:0" data-src="${esc(c.id)}">sources</button>`;
+}
+
+let SRC = null;
+async function showSources(btn) {
+  const id = btn.dataset.src;
+  btn.textContent = "loading sources…";
+  try { SRC = SRC || await getJSON("data/sources.json"); } catch { btn.textContent = "sources could not be loaded"; return; }
+  const list = SRC[id] || [];
+  const html = list.length ? list.map(([cit, kind, quote, stance]) => {
+    const url = /^https?:/.test(cit) ? cit : null;
+    return `<div class="src">${stance === "refutes" ? "<b>against:</b> " : ""}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(kind)}</a>` : esc(cit)}${quote ? ` — <q>${esc(quote)}</q>` : ""}</div>`;
+  }).join("") : `<div class="src">No source recorded.</div>`;
+  btn.insertAdjacentHTML("afterend", html); btn.remove();
+}
+
+// ---------------------------------------------------------------- highlight
+const ptFeat = (pid, label, color) => { const p = D.P.get(pid); return p && { type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] }, properties: { label, color } }; };
+function highlight(id) {
+  if (!map.getSource("hl")) return;
+  if (!id) { map.getSource("hl").setData(empty()); map.getSource("hlpath").setData(empty()); return; }
+  const fs = (D.bySubj.get(id) || []).filter(f => f.pid).sort(byDate);
+  highlightFacts(fs, true);
+  const lines = D.C.filter(c => c.from === id || c.to === id).map(c => { const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
+    return a && b && a !== b && { type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: {} }; }).filter(Boolean);
+  const path = []; for (const f of fs) { const p = D.P.get(f.pid); if (p && (!path.length || path[path.length - 1].id !== p.id)) path.push(p); }
+  for (let i = 1; i < path.length; i++) lines.push({ type: "Feature", geometry: { type: "LineString", coordinates: arc(path[i - 1], path[i]) }, properties: {} });
+  map.getSource("hlpath").setData({ type: "FeatureCollection", features: lines });
+}
+function highlightFacts(fs, keepPath) {
+  const feats = fs.filter(f => f.pid).map(f => ptFeat(f.pid, `${f.role} · ${D.P.get(f.pid)?.name}`, css(ROLE_COLOR[f.role] || "--brass"))).filter(Boolean);
+  map.getSource("hl")?.setData({ type: "FeatureCollection", features: feats });
+  if (!keepPath) map.getSource("hlpath")?.setData(empty());
+  fit(feats.map(f => f.geometry.coordinates));
+}
+function highlightPlace(p) { map.getSource("hl")?.setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--brass"))] }); map.getSource("hlpath")?.setData(empty()); }
+function fit(coords) {
+  if (!coords.length) return;
+  if (coords.length === 1) return map.flyTo({ center: coords[0], zoom: Math.max(map.getZoom(), 4), essential: true });
+  const b = coords.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
+  map.fitBounds(b, { padding: { top: 80, bottom: 80, left: $("#side").hidden ? 60 : 340, right: 420 }, maxZoom: 7, duration: 1200 });
+}
+function flyTo(pid) { const p = D.P.get(pid); if (p) map.flyTo({ center: [p.lon, p.lat], zoom: p.prec === "country" ? 4 : p.prec === "region" ? 6 : 11, essential: true }); }
+
+// ---------------------------------------------------------------- developer mode
+const ROLES_A = ["born", "died", "lived", "formed", "dissolved", "origin", "active", "studied", "performed", "recorded", "composed"];
+const ROLES_O = ["formed", "based", "dissolved"];
+const CONN_T = { student_of: "student of", teacher_of: "teacher of", member_of: "member of", has_member: "has member",
+                 influenced_by: "influenced by", influenced: "influenced", played_with: "played with", accompanied: "accompanied", collaborated: "collaborated with" };
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const EDTF = /^(-?\d{4}(-\d\d(-\d\d)?)?|\d{3}X|\d{2}XX)[~?]?(\/(-?\d{4}(-\d\d(-\d\d)?)?|\.\.))?$/;
+const tq = s => JSON.stringify(String(s));          // a TOML basic string
+
+function setDevUI() { document.body.classList.toggle("dev", !!S.dev); $("#devbtn").textContent = S.dev ? "Developer: on" : "Developer"; tray(); }
+$("#devbtn").addEventListener("click", () => dialog(`
+  <h3>Developer mode</h3>
+  <p>Edits you make here are written into the curation files in the repository (<code>curation/artists/</code>, <code>curation/organisations/</code>),
+     the same files the build reads. The map updates after the next build, about ten minutes after you save.</p>
+  <label for="tok">GitHub token</label>
+  <input id="tok" type="password" value="${esc(S.dev?.token || "")}" placeholder="github_pat_…" autocomplete="off">
+  <p class="note">A fine-grained personal access token for ${REPO} only, with “Contents: read and write”. It stays in this browser and is sent only to api.github.com.</p>
+  <label for="br">Branch</label><input id="br" type="text" value="${esc(S.dev?.branch || "main")}">
+  <div class="acts">${S.dev ? `<button class="chip" value="off">Turn off</button>` : ""}<button class="chip" value="cancel">Cancel</button><button class="chip strong" value="on">Turn on</button></div>`,
+  v => {
+    if (v === "off") { S.dev = null; store.set("mm.dev", null); }
+    if (v === "on") { const token = $("#tok").value.trim(); if (!token) return false;
+      S.dev = { token, branch: $("#br").value.trim() || "main" }; store.set("mm.dev", S.dev); }
+    setDevUI(); const cur = hist[hist.length - 1]; if (cur) open(cur, false);
+  }));
+
+function dialog(html, onClose) {
+  const d = $("#dlg"); $("#dlgform").innerHTML = html;
+  d.onclose = null; if (d.open) d.close(); d.showModal();
+  $("#dlgform").onsubmit = e => {
+    const v = e.submitter?.value;
+    if (v && v !== "cancel" && onClose && onClose(v) === false) { e.preventDefault(); return; }
+  };
+}
+function placePicker(id, value) {
+  return `<div class="picker"><input id="${id}" type="text" autocomplete="off" placeholder="Type a place name" value="${esc(value ? nameOf(value) : "")}" data-val="${esc(value || "")}">
+    <ul id="${id}-hits"></ul></div><p class="note" id="${id}-note">${value ? esc(value) : "Places already on the map come first; others are looked up on Wikidata."}</p>`;
+}
+function wirePicker(id, kind = "place") {
+  const inp = $("#" + id), ul = $("#" + id + "-hits"), note = $("#" + id + "-note"); let t = null;
+  inp.addEventListener("input", () => {
+    inp.dataset.val = ""; note.textContent = "Not chosen yet."; clearTimeout(t);
+    const local = hitsFor(inp.value, [kind], 6).map(([n, , qid]) => `<li data-v="${esc(qid)}">${esc(n)} <small>${kind === "place" ? esc(D.P.get(qid)?.prec || "") : "in Melomundi"}</small></li>`);
+    ul.innerHTML = local.join("");
+    if (inp.value.trim().length < 2) return;
+    t = setTimeout(async () => {
+      try {
+        const r = await fetch(`https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&origin=*&limit=8&language=en&uselang=en&search=${encodeURIComponent(inp.value)}`);
+        const j = await r.json();
+        ul.innerHTML = local.join("") + (j.search || []).filter(s => !local.some(l => l.includes(`"wd:${s.id}"`)))
+          .map(s => `<li data-v="wd:${esc(s.id)}" data-label="${esc(s.label || s.id)}">${esc(s.label || s.id)} <small>${esc((s.description || "").slice(0, 48))}</small></li>`).join("");
+      } catch {}
+    }, 300);
+  });
+  ul.addEventListener("click", e => { const li = e.target.closest("li"); if (!li) return;
+    inp.dataset.val = li.dataset.v; inp.value = li.dataset.label || li.firstChild.textContent.trim(); ul.innerHTML = "";
+    note.textContent = li.dataset.v + (li.querySelector("small") ? " · " + li.querySelector("small").textContent : ""); });
+}
+const sourceFields = (why) => `
+  <label for="srcurl">Source (address, book, or “my own knowledge”)</label><input id="srcurl" type="text" placeholder="https://…">
+  <label for="quote">${why}</label><textarea id="quote" rows="2"></textarea>`;
+const srcToml = () => { const u = $("#srcurl").value.trim(), q = $("#quote").value.trim();
+  return `sources = [{ ref = "melomundi-review", locator = ${tq(u || `Melomundi app, ${today()}`)}${q ? `, quote = ${tq(q)}` : ""} }]`; };
+
+function devAction(kind, ds) {
+  if (kind === "wrong" || kind === "fix") {
+    const f = D.F.find(x => x.id === ds.fid); if (!f) return;
+    const isOrg = f.k === "o", roles = isOrg ? ROLES_O : ROLES_A;
+    const what = `${f.role}${f.pid ? " in " + nameOf(f.pid) : ""}${f.edtf ? " " + fmt(f.edtf) : ""}`;
+    if (f.k !== "a" && f.k !== "o") return dialog(`<h3>Not editable here yet</h3><p>Genre and song claims are edited in curation/genres.toml for now. Use Note instead.</p><div class="acts"><button class="chip" value="cancel">Close</button></div>`);
+    dialog(`<h3>${kind === "wrong" ? "Mark as wrong" : "Correct"}: ${esc(nameOf(f.sid))}</h3><p class="dim">${esc(what)}</p>
+      ${kind === "fix" ? `<label for="role">Role</label><select id="role">${roles.map(r => `<option ${r === f.role ? "selected" : ""}>${r}</option>`).join("")}</select>
+      <label for="pl">Place</label>${placePicker("pl", f.pid)}<label for="dt">Date (EDTF: 1927-01-25, 1927, 192X, 1925/1930, 1925~)</label><input id="dt" type="text" value="${esc(f.edtf || "")}">` : ""}
+      ${sourceFields(kind === "wrong" ? "Why it is wrong" : "Supporting sentence (optional)")}
+      <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, v => {
+        const reason = $("#quote").value.trim() || (kind === "fix" ? "corrected in the Melomundi app" : "");
+        if (kind === "wrong" && !reason) { $("#quote").focus(); return false; }
+        const rej = `\n[[reject]]\nrole = ${tq(f.role)}\n${f.pid ? `place = ${tq(f.pid)}   # ${nameOf(f.pid)}\n` : ""}${f.edtf ? `date = ${tq(f.edtf)}\n` : ""}reason = ${tq(reason)}\n`;
+        if (kind === "wrong") return queue(f.sid, isOrg, rej, `wrong: ${nameOf(f.sid)} ${what}`);
+        const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
+        if (!pl && !dt) return false;
+        if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
+        if (pl === f.pid && dt === (f.edtf || "") && role === f.role) return;
+        const add = `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`;
+        queue(f.sid, isOrg, rej + add, `fix: ${nameOf(f.sid)} ${role} ${pl ? $("#pl").value : ""} ${dt}`);
+      });
+    if (kind === "fix") wirePicker("pl");
+    return;
+  }
+  if (kind === "add") {
+    const isOrg = !!ds.org, roles = isOrg ? ROLES_O : ROLES_A;
+    dialog(`<h3>Add a fact: ${esc(nameOf(ds.id))}</h3><label for="role">Role</label><select id="role">${roles.map(r => `<option>${r}</option>`).join("")}</select>
+      <label for="pl">Place</label>${placePicker("pl")}<label for="dt">Date (EDTF, optional)</label><input id="dt" type="text" placeholder="1927-01-25">
+      ${sourceFields("Supporting sentence (optional)")}<div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
+        const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
+        if (!pl && !dt) return false; if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
+        queue(ds.id, isOrg, `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`,
+          `add: ${nameOf(ds.id)} ${role} ${pl ? $("#pl").value : ""} ${dt}`);
+      });
+    wirePicker("pl");
+  }
+  if (kind === "conn") {
+    dialog(`<h3>Add a connection: ${esc(nameOf(ds.id))}</h3><label for="ct">${esc(nameOf(ds.id))} is…</label>
+      <select id="ct">${Object.entries(CONN_T).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select>
+      <label for="ar">…this artist</label>${placePicker("ar").replace("Type a place name", "Type a name").replace(/Places already[^<]*/, "Artists in Melomundi first, then Wikidata.")}
+      <label for="dt">Date (optional)</label><input id="dt" type="text" placeholder="1925/1930">
+      ${sourceFields("Supporting sentence (optional)")}<div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
+        const other = $("#ar").dataset.val, dt = $("#dt").value.trim(); if (!other) return false; if (dt && !EDTF.test(dt)) return false;
+        queue(ds.id, false, `\n[[connection]]\ntype = ${tq($("#ct").value)}\nartist = ${tq(other)}   # ${$("#ar").value}\n${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`,
+          `connection: ${nameOf(ds.id)} ${CONN_T[$("#ct").value]} ${$("#ar").value}`);
+      });
+    wirePicker("ar", "artist");
+  }
+  if (kind === "wrongconn") {
+    const c = D.C.find(x => x.id === ds.cid); if (!c) return;
+    const me = ds.id, other = c.from === me ? c.to : c.from;
+    const type = { taught: c.from === me ? "teacher_of" : "student_of", member_of: c.from === me ? "member_of" : "has_member", influenced: c.from === me ? "influenced" : "influenced_by" }[c.type];
+    dialog(`<h3>Mark as wrong</h3><p>${esc(nameOf(me))} ${esc(CONN_T[type] || type)} ${esc(nameOf(other))}</p>${sourceFields("Why it is wrong")}
+      <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
+        const reason = $("#quote").value.trim(); if (!reason) return false;
+        queue(me, false, `\n[[reject_connection]]\ntype = ${tq(type)}\nartist = ${tq(other)}   # ${nameOf(other)}\nreason = ${tq(reason)}\n`, `wrong connection: ${nameOf(me)} – ${nameOf(other)}`);
+      });
+  }
+  if (kind === "note") {
+    dialog(`<h3>Note on ${esc(nameOf(ds.id))}</h3><p class="note">Saved to curation/app_notes.md for a later editing session.</p>
+      <textarea id="quote" rows="4"></textarea><div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
+        const t = $("#quote").value.trim(); if (!t) return false;
+        S.edits.push({ note: true, id: ds.id, text: `- ${today()} · ${nameOf(ds.id)} (${ds.id}): ${t.replace(/\n+/g, " ")}\n`, summary: `note: ${nameOf(ds.id)}` }); saveEdits();
+      });
+  }
+}
+function queue(id, isOrg, toml, summary) { S.edits.push({ id, org: isOrg, name: nameOf(id), toml, summary }); saveEdits(); }
+function saveEdits() { store.set("mm.edits", S.edits); tray(); }
+function tray() { $("#tray").hidden = !S.dev || !S.edits.length; $("#traytext").textContent = `${S.edits.length} edit${S.edits.length === 1 ? "" : "s"} not saved yet`; }
+$("#traylist").addEventListener("click", () => dialog(`<h3>Edits to save</h3>${S.edits.map((e, i) => `<div class="item"><div class="l">${esc(e.summary)}
+  <button class="mini" value="del${i}" style="margin-left:auto">Remove</button></div></div>`).join("")}
+  <div class="acts"><button class="chip" value="cancel">Close</button><button class="chip" value="clear">Discard all</button></div>`, v => {
+    if (v === "clear") S.edits = []; else if (v.startsWith("del")) S.edits.splice(+v.slice(3), 1); saveEdits();
+  }));
+
+const b64 = s => { const b = new TextEncoder().encode(s); let x = ""; for (let i = 0; i < b.length; i += 0x8000) x += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(x); };
+const unb64 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, "")), c => c.charCodeAt(0)));
+async function gh(path, opt = {}) {
+  const r = await fetch(`https://api.github.com/repos/${REPO}/${path}`, { ...opt, headers: { Accept: "application/vnd.github+json",
+    Authorization: `Bearer ${S.dev.token}`, "X-GitHub-Api-Version": "2022-11-28", ...(opt.headers || {}) } });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`${r.status} ${(await r.json().catch(() => ({}))).message || ""}`);
+  return r.json();
+}
+const slug = s => fold(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "item";
+$("#traysave").addEventListener("click", async () => {
+  const btn = $("#traysave"); btn.disabled = true;
+  const groups = new Map();
+  for (const e of S.edits) { const k = e.note ? "notes" : (e.org ? "o:" : "a:") + e.id; (groups.get(k) || groups.set(k, []).get(k)).push(e); }
+  const done = [], failed = [];
+  try {
+    const dirs = {};
+    for (const [k, es] of groups) {
+      try {
+        let path, head;
+        if (k === "notes") { path = "curation/app_notes.md"; head = "# Notes made in the Melomundi app\n\nFor a later editing session; the build does not read this file.\n\n"; }
+        else {
+          const isOrg = k.startsWith("o:"), id = es[0].id, dir = isOrg ? "curation/organisations" : "curation/artists";
+          if (!/^(wd:Q\d+|mm:[a-z0-9-]+)$/.test(id)) throw new Error(`cannot edit ${id} here`);
+          dirs[dir] = dirs[dir] || await gh(`contents/${dir}?ref=${encodeURIComponent(S.dev.branch)}`) || [];
+          const tail = id.startsWith("wd:") ? `--${id.slice(3)}.toml` : `--${id.slice(3)}.toml`;
+          const hit = dirs[dir].find(f => f.name.endsWith(tail));
+          path = hit ? hit.path : `${dir}/${slug(es[0].name)}${tail}`;
+          head = `# ${es[0].name}\n${isOrg ? "organisation" : "artist"} = ${tq(id)}\n`;
+        }
+        const cur = await gh(`contents/${path}?ref=${encodeURIComponent(S.dev.branch)}`);
+        const text = (cur ? unb64(cur.content) : head).replace(/\n*$/, "\n") + es.map(e => e.note ? e.text : e.toml).join("");
+        await gh(`contents/${path}`, { method: "PUT", body: JSON.stringify({
+          message: es.length === 1 ? `App edit: ${es[0].summary}` : `App edits: ${es.length} for ${es[0].name || "notes"}`,
+          content: b64(text), branch: S.dev.branch, ...(cur ? { sha: cur.sha } : {}) }) });
+        done.push(...es);
+      } catch (err) { failed.push([es, err.message]); }
+    }
+  } finally {
+    S.edits = S.edits.filter(e => !done.includes(e)); saveEdits(); btn.disabled = false;
+    dialog(`<h3>${failed.length ? "Some edits were not saved" : "Saved"}</h3>
+      <p>${done.length} edit${done.length === 1 ? "" : "s"} written to the repository.${done.length ? " The map updates after the next build, in about ten minutes." : ""}</p>
+      ${failed.map(([es, m]) => `<p class="flag">${esc(es[0].summary)}: ${esc(m)}</p>`).join("")}
+      <div class="acts"><button class="chip strong" value="cancel">OK</button></div>`);
+  }
+});
+
+// ---------------------------------------------------------------- start
+renderLayers(); $("#y0").value = S.y0; $("#y1").value = S.y1; $("#undated").checked = S.undated; years(); setDevUI();
+getJSON("data/core.json", n => $("#loadbytes").textContent = `${(n / 1048576).toFixed(1)} MB`).then(core => {
+  index(core); $("#loading").remove();
+  if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
+  const start = () => { addLayers(); stats(); route(); };
+  if (map.isStyleLoaded()) start(); else map.once("load", start);
+}).catch(err => { $("#loading").textContent = "The atlas could not load: " + err.message; });
+function route() { const m = location.hash.match(/^#(artist|genre|org|place|work|conn):(.+)$/); if (m) open({ t: m[1], id: decodeURIComponent(m[2]) }); }
+window.addEventListener("hashchange", () => { const v = hist[hist.length - 1]; if (!v || location.hash !== "#" + v.t + ":" + v.id) route(); });
+}

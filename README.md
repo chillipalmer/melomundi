@@ -70,3 +70,17 @@ Wikidata (CC0) and MusicBrainz (core data CC0). Photos are referenced as Wikimed
 file names; each image's own licence and attribution must be shown where it is displayed.
 
 The earlier `audit.py` connectivity test and its workflow are kept for reference.
+
+## The web app (`app/`)
+
+A globe (MapLibre GL with OpenFreeMap tiles) showing musicians' births, deaths and homes, genre
+origins, teacher and band connections, schools and clubs, landmark gigs and songs about places,
+with a genre filter, a timeline and search. Each build exports its data with
+`pipeline/export_app.py` (`app-data/` on `pilot-results`); `.github/workflows/pages.yml` publishes
+`app/` with that data to GitHub Pages after every build.
+
+**Developer mode** (button at the bottom of the side panel) takes a fine-grained GitHub token for
+this repository with *Contents: read and write*, kept in the browser. Edits made in the app are
+appended to the curation files (`curation/artists/…`, `curation/organisations/…`) as `[[fact]]`,
+`[[reject]]`, `[[connection]]` and `[[reject_connection]]` blocks, one commit per file; notes go
+to `curation/app_notes.md`. The push starts a build, and the site updates when it finishes.
