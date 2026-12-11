@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Melomundi</title>
 <meta name="description" content="An atlas of music: where musicians were born, lived and died, where genres began, who taught whom, and the places songs are about, on a globe with a timeline.">
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
 <dialog id="dlg"><form method="dialog" id="dlgform"></form></dialog>
 <div id="loading">Loading the atlas… <span id="loadbytes"></span></div>
 
-<script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+<script src="vendor/maplibre-gl-csp.js"></script>  <!-- MapLibre GL JS 5.24.1, CSP build -->
 <script src="app.js"></script>
 </body>
 </html>
