@@ -19,9 +19,12 @@ export default {
     const url = new URL(request.url);
     if (!url.pathname.startsWith("/api/")) return secure(await env.ASSETS.fetch(request));
     try {
-      const who = await identity(request, env);
-      if (url.pathname === "/api/login") return Response.redirect(new URL("/#developer", url).toString(), 302);
-      if (!who) return json({ error: "not logged in" }, 401);
+      const { email: who, reason } = await identity(request, env);
+      if (url.pathname === "/api/login") {
+        if (who) return Response.redirect(new URL("/#developer", url).toString(), 302);
+        return new Response(`Not logged in for editing: ${reason}`, { status: 401, headers: { "content-type": "text/plain; charset=utf-8" } });
+      }
+      if (!who) return json({ error: "not logged in", reason }, 401);
       if (url.pathname === "/api/me") return json({ email: who });
       if (url.pathname === "/api/edit" && request.method === "POST") {
         if (request.headers.get("Origin") !== url.origin) return json({ error: "wrong origin" }, 403);
@@ -52,29 +55,39 @@ const json = (x, status = 200) => new Response(JSON.stringify(x), { status, head
 let JWKS = null, JWKS_AT = 0;
 const b64url = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), c => c.charCodeAt(0));
 
+// {email} when the request carries a valid Access token for an allowed email, else {reason}
 async function identity(request, env) {
-  if (!env.ACCESS_TEAM_DOMAIN || !env.ACCESS_AUD || !env.ALLOWED_EMAILS) return null;
+  const team = String(env.ACCESS_TEAM_DOMAIN || "").trim().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
+  const audTag = String(env.ACCESS_AUD || "").trim();
+  const missing = [["ACCESS_TEAM_DOMAIN", team], ["ACCESS_AUD", audTag], ["ALLOWED_EMAILS", env.ALLOWED_EMAILS], ["GITHUB_TOKEN", env.GITHUB_TOKEN]]
+    .filter(([, v]) => !v).map(([k]) => k);
+  if (missing.length) return { reason: `the Worker setting${missing.length > 1 ? "s" : ""} ${missing.join(", ")} ${missing.length > 1 ? "are" : "is"} missing` };
   const cookie = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)CF_Authorization=([^;]+)/);
   const token = request.headers.get("Cf-Access-Jwt-Assertion") || (cookie && cookie[1]);
-  if (!token) return null;
+  if (!token) return { reason: "no Cloudflare Access login reached the Worker (is Access turned on for it?)" };
   const [h, p, sig] = token.split(".");
-  if (!sig) return null;
+  if (!sig) return { reason: "the Access token is malformed" };
   const header = JSON.parse(new TextDecoder().decode(b64url(h)));
   const claims = JSON.parse(new TextDecoder().decode(b64url(p)));
-  if (header.alg !== "RS256") return null;
+  if (header.alg !== "RS256") return { reason: "the Access token is not RS256" };
+  if (claims.iss !== `https://${team}`) return { reason: `the login comes from ${claims.iss}, but ACCESS_TEAM_DOMAIN is ${team}` };
+  const aud = [].concat(claims.aud || []);
+  if (!aud.includes(audTag)) return { reason: `ACCESS_AUD does not match this Access application (its tag starts ${String(aud[0] || "").slice(0, 8)}…)` };
   if (Date.now() - JWKS_AT > 3600e3 || !JWKS) {
-    JWKS = (await (await fetch(`https://${env.ACCESS_TEAM_DOMAIN}/cdn-cgi/access/certs`)).json()).keys;
-    JWKS_AT = Date.now();
+    const r = await fetch(`https://${team}/cdn-cgi/access/certs`);
+    if (!r.ok) return { reason: `could not read the signing keys from ${team} (${r.status})` };
+    JWKS = (await r.json()).keys; JWKS_AT = Date.now();
   }
   const jwk = JWKS.find(k => k.kid === header.kid);
-  if (!jwk) return null;
+  if (!jwk) return { reason: "the Access token was signed with an unknown key" };
   const key = await crypto.subtle.importKey("jwk", jwk, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]);
   const ok = await crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, b64url(sig), new TextEncoder().encode(`${h}.${p}`));
-  const aud = [].concat(claims.aud || []);
-  if (!ok || !aud.includes(env.ACCESS_AUD) || claims.iss !== `https://${env.ACCESS_TEAM_DOMAIN}` || claims.exp * 1000 < Date.now()) return null;
-  const allowed = env.ALLOWED_EMAILS.split(",").map(s => s.trim().toLowerCase());
+  if (!ok) return { reason: "the Access token's signature is not valid" };
+  if (claims.exp * 1000 < Date.now()) return { reason: "the login has expired; reload the page" };
+  const allowed = String(env.ALLOWED_EMAILS).split(",").map(s => s.trim().toLowerCase());
   const email = String(claims.email || "").toLowerCase();
-  return allowed.includes(email) ? email : null;
+  if (!email) return { reason: "the login carries no email address" };
+  return allowed.includes(email) ? { email } : { reason: `${email} is not in ALLOWED_EMAILS` };
 }
 
 // ---------------------------------------------------------------- GitHub
