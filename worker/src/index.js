@@ -72,7 +72,7 @@ async function identity(request, env) {
   if (header.alg !== "RS256") return { reason: "the Access token is not RS256" };
   if (claims.iss !== `https://${team}`) return { reason: `the login comes from ${claims.iss}, but ACCESS_TEAM_DOMAIN is ${team}` };
   const aud = [].concat(claims.aud || []);
-  if (!aud.includes(audTag)) return { reason: `ACCESS_AUD does not match this Access application (its tag starts ${String(aud[0] || "").slice(0, 8)}…)` };
+  if (!aud.includes(audTag)) return { reason: `ACCESS_AUD does not match the Access application protecting this site. Set ACCESS_AUD to: ${String(aud[0] || "")}` };
   if (Date.now() - JWKS_AT > 3600e3 || !JWKS) {
     const r = await fetch(`https://${team}/cdn-cgi/access/certs`);
     if (!r.ok) return { reason: `could not read the signing keys from ${team} (${r.status})` };
