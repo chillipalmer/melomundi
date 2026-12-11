@@ -1400,3 +1400,4 @@ Bach lived in [[Berlin]] in 1740.
     assert not any(t == "Mühlhausen" and d for _, t, d in got)      # the year may be Arnstadt's only
     assert not any(t in ("Stockholm", "Halle", "Berlin") for _, t, _ in got)
     assert not any(t == "Arnstadt" and d == "1703/1708" for _, t, d in got)
+

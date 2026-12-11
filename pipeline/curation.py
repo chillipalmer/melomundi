@@ -338,6 +338,8 @@ def load(cdir: str = DEFAULT_DIR) -> Curation:
                 err(path, f"{w}: role must be one of {sorted(ROLES)}")
             if not r.get("place") and not r.get("date"):
                 err(path, f"{w}: say which claim to reject with place and/or date")
+            if "exact" in r and not isinstance(r["exact"], bool):
+                err(path, f"{w}: exact must be true or false")
             if r.get("place"):
                 check_id(path, w, r["place"])
             check_date(path, w, r.get("date"))

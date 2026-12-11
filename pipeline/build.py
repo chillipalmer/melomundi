@@ -1164,10 +1164,14 @@ class Builder:
                     if f.get("status", "accepted") == "accepted":
                         fact["curated_accepted"] = True     # curated, accepted claims are authoritative
             for r in ca.get("reject", []):
+                # exact = true: this claim only. A place without a date then means the undated claim
+                # ("active in Leipzig", not "active in Leipzig 1723-1750"), and a date without a place the placeless one.
+                ex = bool(r.get("exact"))
                 matched = [f for f in self.facts_by_subject.get(("artist", aid, r["role"]), ())
-                           if (not r.get("place") or f["place"] == r["place"])
-                           and (not r.get("date") or f["date"] == r["date"]
-                                or (f["lo"], f["hi"]) == edtf.bounds(r["date"]))]
+                           if ((f["place"] == r.get("place")) if ex else (not r.get("place") or f["place"] == r["place"]))
+                           and ((not f["date"]) if ex and not r.get("date") else
+                                (not r.get("date") or f["date"] == r["date"]
+                                 or (f["lo"], f["hi"]) == edtf.bounds(r["date"])))]
                 if not matched:   # record the circulating claim anyway, as rejected
                     srcs = r.get("sources") or []
                     sid = self._curated_source(srcs[0]) if srcs else self.source("manual", "manual", "Melomundi curation")
@@ -1178,7 +1182,8 @@ class Builder:
                     f["notes"].append("Rejected: " + r["reason"])
                     # Rejecting only the date (or only the place) of a claim keeps the other half:
                     # its sources still support it, as a separate claim.
-                    keep = {"place": f["place"], "date": None} if not r.get("place") and f["place"] else \
+                    keep = None if ex else \
+                           {"place": f["place"], "date": None} if not r.get("place") and f["place"] else \
                            {"place": None, "date": f["date"]} if not r.get("date") and f["date"] else None
                     if keep:
                         for (fid, src, loc), (quote, stance) in list(self.fact_sources.items()):

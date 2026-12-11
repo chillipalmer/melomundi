@@ -61,7 +61,11 @@ def main(db_path, out):
 
     used_places, used_artists, used_orgs, used_works = set(), set(), set(), set()
     F = []
+    # "active in Leipzig" says nothing that "active in Leipzig 1723–1750" doesn't: draw only the dated one
+    dated = {(sk, sid, role, pid) for _, sk, sid, role, pid, edtf, *_ in facts if pid and edtf}
     for fid, sk, sid, role, pid, edtf, lo, hi, st in facts:
+        if pid and not edtf and (sk, sid, role, pid) in dated:
+            continue
         if pid and pid not in places:
             pid = None
         if sk == "work":
