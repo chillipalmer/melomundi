@@ -1,0 +1,13 @@
+# Melody
+artist = "wd:Q466111"
+
+[[reject]]
+role = "born"
+place = "wd:Q489205"   # Dos Hermanas
+reason = "corrected in the Melomundi app"
+
+[[fact]]
+role = "born"
+place = "wd:Q489205"   # Dos Hermanas
+date = "1990-10-12"
+sources = [{ ref = "melomundi-review", locator = "https://en.wikipedia.org/wiki/Melody_(Spanish_singer)" }]
