@@ -166,30 +166,40 @@ function addLayers() {
     "text-field": ["get", "label"], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-offset": [0, 1.4], "text-allow-overlap": false },
     paint: { "text-color": "#ffffff", "text-halo-color": "#070a12", "text-halo-width": 1.5 } });
   applyVisibility();
-  for (const id of ["mus", "org", "song", "event", "genre-area", "conn"]) {
+  for (const id of ["mus", "org", "song", "event", "genre-area", "genre-label", "conn"]) {
     map.on("mouseenter", id, () => map.getCanvas().style.cursor = "pointer");
     map.on("mouseleave", id, () => map.getCanvas().style.cursor = "");
   }
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10 });
   map.on("mousemove", e => {
-    const f = map.queryRenderedFeatures(e.point, { layers: ["hl", "mus", "org", "song", "event", "genre-area"].filter(l => map.getLayer(l)) })[0];
+    const f = map.queryRenderedFeatures(e.point, { layers: ["genre-label"] })[0] ||
+      pickArea(map.queryRenderedFeatures(e.point, { layers: ["hl", "mus", "org", "song", "event", "genre-area"].filter(l => map.getLayer(l)) }));
     if (!f) return tip.remove();
     const p = f.properties, L = f.layer.id;
-    const t = L === "genre-area" ? `${p.name} <span class="dim">originated in ${esc(nameOf(p.pid))}</span>`
+    const t = L === "genre-area" || L === "genre-label" ? `${p.name} <span class="dim">originated in ${esc(nameOf(p.pid))}</span>`
       : L === "hl" ? esc(p.label) : `${esc(p.name)} <span class="dim">· ${p.n} ${({ mus: "musician facts", org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
     tip.setLngLat(e.lngLat).setHTML(t).addTo(map);
   });
   map.on("click", e => {
+    // a genre's name always opens that genre, whatever lies under it
+    const lab = map.queryRenderedFeatures([[e.point.x - 2, e.point.y - 2], [e.point.x + 2, e.point.y + 2]], { layers: ["genre-label"] })[0];
+    if (lab) return open({ t: "genre", id: lab.properties.gid });
     const fs = map.queryRenderedFeatures([[e.point.x - 4, e.point.y - 4], [e.point.x + 4, e.point.y + 4]],
       { layers: ["mus", "org", "song", "event", "genre-area", "conn"] });
     if (!fs.length) return;
-    const f = fs.find(f => f.layer.id !== "conn" && f.layer.id !== "genre-area") || fs[0];
+    const f = fs.find(f => f.layer.id !== "conn" && f.layer.id !== "genre-area") || pickArea(fs);
     if (f.layer.id === "conn") return open({ t: "conn", id: f.properties.cid });
     if (f.layer.id === "genre-area") return open({ t: "genre", id: f.properties.gid });
     open({ t: "place", id: f.properties.pid });
   });
 }
 const empty = () => ({ type: "FeatureCollection", features: [] });
+// of overlapping genre areas, the smallest: a city's genre inside a country's is otherwise unreachable
+function pickArea(fs) {
+  const areas = fs.filter(f => f.layer.id === "genre-area");
+  if (!areas.length || fs[0].layer.id !== "genre-area") return fs[0];
+  return areas.reduce((a, b) => (+b.properties.km < +a.properties.km ? b : a));
+}
 function refresh() {
   if (!map.getSource("mus")) return;
   current = layerData();
