@@ -513,19 +513,16 @@ function devAction(kind, ds) {
       <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, v => {
         const reason = $("#quote").value.trim() || (kind === "fix" ? "corrected in the Melomundi app" : "");
         if (kind === "wrong" && !reason) { $("#quote").focus(); return false; }
-        const rejOf = (place, date) => `\n[[reject]]\nrole = ${tq(f.role)}\n${place ? `place = ${tq(place)}   # ${nameOf(place)}\n` : ""}${date ? `date = ${tq(date)}\n` : ""}reason = ${tq(reason)}\n`;
-        if (kind === "wrong") return queue(f.sid, isOrg, rejOf(f.pid, f.edtf), `wrong: ${nameOf(f.sid)} ${what}`);
+        // exactly this claim: "active in Leipzig" (undated) must not reject "active in Leipzig 1723–1750"
+        const rej1 = `\n[[reject]]\nrole = ${tq(f.role)}\n${f.pid ? `place = ${tq(f.pid)}   # ${nameOf(f.pid)}\n` : ""}${f.edtf ? `date = ${tq(f.edtf)}\n` : ""}exact = true\nreason = ${tq(reason)}\n`;
+        if (kind === "wrong") return queue(f.sid, isOrg, rej1, `wrong: ${nameOf(f.sid)} ${what}`);
         const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
         if (!pl && !dt) return false;
         if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
         if (pl === f.pid && dt === (f.edtf || "") && role === f.role) return;
-        // reject only what is replaced: a place kept and a date only added must not reject the claim itself
-        let rej = "";
-        if (role !== f.role) rej = rejOf(f.pid, f.edtf);
-        else {
-          if (f.pid && pl !== f.pid) rej += rejOf(f.pid, null);
-          if (f.edtf && dt !== f.edtf) rej += rejOf(null, f.edtf);
-        }
+        // reject the claim only when something in it is replaced; a date added to an undated claim
+        // leaves it (the app then shows only the dated one)
+        const rej = (role !== f.role || (f.pid && pl !== f.pid) || (f.edtf && dt !== f.edtf)) ? rej1 : "";
         const add = `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`;
         queue(f.sid, isOrg, rej + add, `fix: ${nameOf(f.sid)} ${role} ${pl ? $("#pl").value : ""} ${dt}`);
       });

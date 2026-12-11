@@ -152,6 +152,14 @@ The wrong claim stays in the database, marked rejected, with the reason, so it i
 documented rather than lost. Rejecting only a date keeps the place from the same claim
 (and vice versa).
 
+A reject matches every claim with that role, place and/or date: `place = "wd:Q2079"` alone
+rejects Leipzig at any date. Add `exact = true` to reject one claim only: a place with no
+date then means the undated claim, and the other half is not kept. The app's Wrong and Fix
+buttons always write `exact = true`.
+
+An undated claim is not shown in the app when a dated claim with the same role and place is
+(Bach "active in Leipzig" next to "active in Leipzig 1723–1750"); it stays in the database.
+
 ## Dates (EDTF)
 
 | write | means |
