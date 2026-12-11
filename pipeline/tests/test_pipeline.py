@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import build      # noqa: E402
 import curation   # noqa: E402
 import edtf       # noqa: E402
+import extract    # noqa: E402
 import harvest    # noqa: E402
 
 E = harvest.WD
@@ -1379,3 +1380,23 @@ def test_divisions_named_after_their_seat():
     assert places["Q2"]["precision"] == "locality"
     assert places["Q3"]["precision"] == "neighbourhood"
     assert places["Q4"]["precision"] == "region"
+
+
+def test_careers_from_article_text():
+    text = """Intro.
+== Köthen (1717–1723) ==
+In 1717, [[Johann Sebastian Bach|Bach]] was hired by [[Leopold, Prince of Anhalt-Köthen]] as director in [[Köthen]].
+== Arnstadt and Mühlhausen (1703–1708) ==
+In 1703, he worked as a musician for churches in [[Arnstadt]] and [[Mühlhausen]].
+His brother [[Johann Jacob Bach]] (1682–1722) moved to [[Stockholm]].
+He declined an offer to work in [[Halle]].
+The ballet Pulcinella was written with Bach; it premiered in [[Paris]] in May 1720.
+== References ==
+Bach lived in [[Berlin]] in 1740.
+"""
+    got = {(c["kind"], c["title"], c["date"]) for c in extract.careers(text, "Johann Sebastian Bach")}
+    assert ("active", "Köthen", "1717/1723") in got
+    assert ("active", "Arnstadt", "1703") in got
+    assert not any(t == "Mühlhausen" and d for _, t, d in got)      # the year may be Arnstadt's only
+    assert not any(t in ("Stockholm", "Halle", "Berlin") for _, t, _ in got)
+    assert not any(t == "Arnstadt" and d == "1703/1708" for _, t, d in got)

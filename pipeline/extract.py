@@ -702,3 +702,176 @@ def infobox_dates(text: str) -> dict:
                 if d:
                     out[role] = d
     return out
+
+
+# ------------------------------------------------------------------ careers: where and when, from the whole article
+# Sentences in the biography sections that put the subject in a place in a year: posts, moves, studies.
+# "In 1723 Bach was appointed Thomaskantor in Leipzig" -> active, Leipzig, 1723.
+END_SECTIONS = re.compile(r"^(legacy|works?|compositions?|music|style|musical style|reception|influence|"
+                          r"recordings?|discography|bibliography|filmography|references|notes|sources|citations|"
+                          r"further reading|external links|see also|honou?rs|awards|memorials?|commemoration|"
+                          r"portraits?|in popular culture|editions?|catalogues?|list of works|posthumous|"
+                          r"personality|personal life|family|descendants|religion|selected works)\b", re.I)
+CAREER_VERBS = [
+    ("active", r"\b(appointed|hired|engaged|employed|became|took up|accepted (a|the|an)|was (made|named)|worked|working|"
+               r"served|serving|held the post|succeeded|entered the service|was organist|was kapellmeister|"
+               r"was director|took (a|the) (post|position|job)|taught|teaching|was (a )?professor|lectured)\b"),
+    ("lived", r"\b(moved|moving|settled|settling|returned|returning|relocated|lived|living|resided|residing|"
+              r"spent (his|her|their) (last|final|remaining|early|childhood|youth)|took up residence|emigrated|fled|"
+              r"arrived|arriving|came to|went to|headed to|left for|stayed|staying|"
+              r"spent (the )?(summers?|winters?|years?|months?))\b"),
+    ("studied", r"\b(studied|studying|enrolled|attended (the )?([A-Z]\w+ )*(school|university|conservatory|conservatoire|"
+                r"gymnasium|academy|college|lyceum|seminary)|entered the|matriculated|was educated|went to school|"
+                r"took lessons|was sent to|graduated|was admitted|admitted to)\b"),
+    ("performed", r"\b(premiered|led the premiere|conducted|performed|gave (a|his|her|their|the)( \w+)? (concert|recital|debut|premiere)|"
+                  r"debut\w*|toured)\b"),
+]
+CAREER_NOT = re.compile(r"\b(honorary|declined|refused|rejected|turned down|offered|applied|apply|hoped|hoping|planned|"
+                        r"intended|considered|failed|unsuccessful|would have|never|not|wanted|tried|sought|"
+                        r"invitation|invited|proposed|rumou?r|legend|allegedly|said to have|may have|might have|"
+                        r"possibly|perhaps|probably|unclear|uncertain)\b", re.I)
+AFTER_DEATH = re.compile(r"\b(remains|buried|burial|grave|exhumed|reburied|funeral|tomb|posthumous\w*|memorial)\b", re.I)
+LEFT = re.compile(r"\b(left|leaving|leave|departed|from|away from|out of)\s+(the\s+)?$", re.I)
+YEAR_RANGE = re.compile(r"\b(1[0-9]{3})\s*(?:–|-|—|to|until|till)\s*(1[0-9]{3}|[0-9]{2})\b")
+FROM_TO = re.compile(r"\bfrom (1[0-9]{3}) (?:to|until|till) (1[0-9]{3})\b|\bbetween (1[0-9]{3}) and (1[0-9]{3})\b")
+UNTIL = re.compile(r"\b(?:until|till|up to) (1[0-9]{3})\b")
+YEAR = re.compile(r"\b(1[0-9]{3})\b")
+# the words just before the place: "in", "at", "to", "near", "the city of", "court of"
+AT_PLACE = re.compile(r"\b(in|at|to|near|of|for)( the( (city|town|court|village|church|cathedral|abbey|university|conservatory|school) of)?)?\s*$", re.I)
+
+
+def _career_date(plain):
+    """The years a sentence gives for the subject, leaving out years in brackets (lifespans of
+    others: "Johann Christoph Bach (1671–1721)")."""
+    p = re.sub(r"\([^()]*\)", " ", plain)
+    m = FROM_TO.search(p)
+    if m:
+        a, b = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+        return f"{a}/{b}" if int(b) >= int(a) else a
+    m = YEAR_RANGE.search(p)
+    if m:
+        a, b = m.group(1), m.group(2)
+        b = a[:2] + b if len(b) == 2 else b
+        return f"{a}/{b}" if int(b) >= int(a) else a
+    years = YEAR.findall(p)
+    if not years:
+        return None
+    u = UNTIL.search(p)
+    if u and int(u.group(1)) > int(years[0]):
+        return f"{years[0]}/{u.group(1)}"
+    return years[0]
+
+
+def careers(text: str, subject: str, lang: str = "en") -> list[dict]:
+    """Career statements in the biography part of an English article: [{kind, title, date, quote, n}].
+    `subject` is the article's title. Two sources:
+    - section headings that name a place and years: "Return to Weimar (1708–1717)" -> active, Weimar, 1708/1717;
+    - sentences about the subject (their surname, not preceded by another first name, or opening with
+      he/she/they) where a career verb comes before a place ("in", "at", "to" … right before it), with no
+      negation, offer or hearsay. A place counts when it is linked there or linked anywhere in the article
+      (Wikipedia links a place only the first time: "returned to Weimar" later is plain text).
+    Titles are not checked to be places here; the build keeps those that are."""
+    if lang != "en":
+        return []
+    names = [w for w in re.sub(r"\(.*?\)", "", subject).split() if w[:1].isupper()]
+    if not names:
+        return []
+    surname, given = names[-1], set(names[:-1])
+    local, shown_as = {}, {}                     # a name as written -> the linked title, from the whole article
+    for m in wikitext.LINK.finditer(text):
+        title = m.group(1).strip().replace("_", " ")
+        if not title or ":" in title:
+            continue
+        title = title[:1].upper() + title[1:]
+        base = re.sub(r"\s*\(.*?\)$", "", title)
+        if len(base) >= 4:
+            local[base] = title if base not in local or local[base] != base else local[base]   # "Köthen" -> Köthen (Anhalt)
+        shown = wikitext.plain(m.group(0)).strip()
+        shown_as.setdefault(shown, title)
+    for nm, title in shown_as.items():             # "Weimar" shown for a link to Saxe-Weimar counts only if no
+        if len(nm) >= 4 and nm[:1].isupper():      # page is itself called Weimar
+            local.setdefault(nm, title)
+    name_rx = re.compile(r"\b(" + "|".join(sorted(map(re.escape, local), key=len, reverse=True)) + r")\b") if local else None
+
+    def mentions(plain):
+        found = []
+        for m in name_rx.finditer(plain) if name_rx else ():
+            found.append({"title": local[m.group(1)], "pos": m.start(), "end": m.end()})
+        return found
+
+    out, n = [], 0
+    for title, body in _sections(text):
+        if title and END_SECTIONS.match(title):
+            continue
+        if title:                                   # the heading itself: "Köthen (1717–1723)"
+            ht = wikitext.plain(title)
+            date = _career_date(ht.replace("(", " ").replace(")", " "))
+            hm = mentions(ht)
+            if date and len({mm["title"] for mm in hm}) == 1:     # "Arnstadt and Mühlhausen (1703–1708)": whose years?
+                for mm in hm:
+                    out.append({"kind": "active", "title": mm["title"], "date": date, "quote": f"Section: {ht}", "n": n})
+        for s in sentences(clean(body)):
+            n += 1
+            plain = wikitext.plain(s)
+            if len(plain) > 400 or CAREER_NOT.search(plain) or AFTER_DEATH.search(plain):
+                continue
+            about = bool(re.match(r"^([A-Z][^,]{1,50}, )?([Hh]e|[Ss]he|[Tt]hey)\b", plain))     # "By 1723, he was hired"
+            sent = re.search(rf"\b(sent|took|brought)\s+({re.escape(surname)}|him|her)\b", plain)   # "they sent Tchaikovsky to"
+            about = about or bool(sent)
+            for m in re.finditer(rf"\b{re.escape(surname)}\b", plain):
+                prev = re.findall(r"(\w+)\W*$", plain[:m.start()])
+                if not prev or not prev[0][:1].isupper() or prev[0] in given or prev[0] in ("In", "By", "After", "When", "Then"):
+                    about = True
+                    break
+            if not about:
+                continue
+            places = sorted({(x["pos"], x["end"], x["title"]) for x in spans(s, plain) + mentions(plain)})
+            date = _career_date(plain)
+            verbs = [(kind, vm) for kind, rx in CAREER_VERBS for vm in re.finditer(rx, plain, re.I)]
+            if sent:
+                verbs.append(("lived", sent))
+            for kind, vm in verbs:
+                if True:
+                    if re.search(KIN["en"], plain[:vm.start()], re.I) and not re.search(r"\b(he|she)\s+\S*\s*$", plain[:vm.start()]):
+                        continue                    # "the grandson of …, a musician from Mechelen who moved to Bonn"
+                    last = None
+                    for pos, end, t in places:
+                        if pos < vm.start() or (pos < vm.end() and end > vm.end()):
+                            continue
+                        if pos < vm.end():          # "attended the Warsaw Lyceum": the place is inside the verb phrase
+                            inner = [local[nm] for nm in local if nm in plain[pos:end] and len(nm) < end - pos]
+                            out.append({"kind": kind, "title": t, "alt": inner, "date": date, "quote": plain[:300], "n": n})
+                            continue
+                        gap = plain[vm.end():pos]
+                        chained = last is not None and re.fullmatch(r"\s*(,|and|,\s*and|or)\s*", plain[last:pos])
+                        at = AT_PLACE.search(gap) or (re.search(r"\b(to|in|at)$", vm.group(0)) and re.fullmatch(r"\s*(the\s+)?", gap))
+                        if not chained and (len(gap) > 90 or LEFT.search(gap) or re.search(r"[;:]", gap) or not at):
+                            continue
+                        # "the Moscow Conservatory": if the title is not a place, the town named inside it may be
+                        inner = [local[nm] for nm in local if nm in plain[pos:end] and len(nm) < end - pos and nm[:1].isupper()]
+                        # the years of the clause the place is in ("…; Pulcinella, which premiered in Paris in May 1920");
+                        # the second of "in Arnstadt and Mühlhausen" in 1703 gets none: the year may be the first's only
+                        a_ = max(plain.rfind(";", 0, pos), plain.rfind(":", 0, pos)) + 1
+                        b_ = min([i for i in (plain.find(";", end), plain.find(":", end)) if i >= 0] or [len(plain)])
+                        d_ = _career_date(plain[a_:b_]) or (date if a_ == 0 and b_ == len(plain) else None)
+                        if chained and not re.match(r"\s*(in|from|between)\s+1[0-9]{3}", plain[end:]):
+                            d_ = None
+                        out.append({"kind": kind, "title": t, "alt": inner, "date": d_, "quote": plain[:300], "n": n})
+                        last = end
+    studied = {(c["title"], c["n"]) for c in out if c["kind"] == "studied"}
+    seen, uniq = set(), []
+    for c in out:
+        if c["kind"] == "active" and (c["title"], c["n"]) in studied:
+            continue                                # "admitted to the Conservatoire": a student, not a post
+        k = (c["kind"], c["title"], c["date"], c["n"])
+        if k not in seen:
+            seen.add(k)
+            uniq.append(c)
+    return uniq
+
+
+def _sections(text):
+    parts = re.split(r"^==+\s*(.*?)\s*==+\s*$", text, flags=re.M)
+    yield None, parts[0]
+    for i in range(1, len(parts) - 1, 2):
+        yield parts[i], parts[i + 1]

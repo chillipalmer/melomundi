@@ -250,7 +250,9 @@ RULES = [  # (regex on lowercased class label, level) — first match wins
     # (inside a city they are parts of it: see SEAT_DIVISION in classify_places)
     (r"\b(local government area of nigeria|district of turkey|amphoe|district of thailand|kecamatan|"
      r"district of indonesia|district of cambodia|district of mongolia|sum of mongolia|"
-     r"district of costa rica|municipal unit of greece|urban okrug|unincorporated community)\b", "locality"),
+     r"district of costa rica|municipal unit of greece|urban okrug|unincorporated community|"
+     r"urban district (of|in) (baden|bavaria|brandenburg|hesse|lower saxony|mecklenburg|north rhine|rhineland|saarland|"
+     r"saxony|schleswig|thuringia|hamburg|bremen|berlin))", "locality"),   # a German kreisfreie Stadt: Leipzig
     (r"\b(neighbou?rhood|quarter|suburb|barrio|bairro|favela|slum|ward|borough|arrondissement|"
      r"city district|urban district|district of (a|the) city|subdistrict|colonia|"
      r"frazione|mahalle|mahalla|kampung|sub-?locality|historic district|"
