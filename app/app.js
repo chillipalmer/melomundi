@@ -405,6 +405,7 @@ function viewWork(wid) {
 function viewConn(cid) {
   const c = D.C.find(x => x.id === cid); if (!c) return "";
   const [o, , col] = CONN[c.type] || [c.type, "", "--dim"];
+  highlightConn(c, col);
   return `<h2 class="title">${go("artist", c.from)}</h2><div class="kicker" style="color:var(${col})">${esc(o)}</div><h2 class="title">${go("artist", c.to)}</h2>
     <div class="kicker">${esc(fmt(c.edtf))}</div><button class="srcbtn" style="padding-left:0" data-src="${esc(c.id)}">sources</button>`;
 }
@@ -439,6 +440,15 @@ function highlightFacts(fs, keepPath) {
   const feats = fs.filter(f => f.pid).map(f => ptFeat(f.pid, `${f.role} · ${D.P.get(f.pid)?.name}`, css(ROLE_COLOR[f.role] || "--brass"))).filter(Boolean);
   map.getSource("hl")?.setData({ type: "FeatureCollection", features: feats });
   if (!keepPath) map.getSource("hlpath")?.setData(empty());
+  fit(feats.map(f => f.geometry.coordinates));
+}
+// both musicians of a connection, at the places the connection arcs join, with the arc between them
+function highlightConn(c, col) {
+  const feats = [c.from, c.to].map(a => D.loc.get(a) && ptFeat(D.loc.get(a), nameOf(a), css(col))).filter(Boolean);
+  map.getSource("hl")?.setData({ type: "FeatureCollection", features: feats });
+  const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
+  map.getSource("hlpath")?.setData(a && b && a !== b ? { type: "FeatureCollection",
+    features: [{ type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: {} }] } : empty());
   fit(feats.map(f => f.geometry.coordinates));
 }
 function highlightPlace(p) { map.getSource("hl")?.setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--brass"))] }); map.getSource("hlpath")?.setData(empty()); }
