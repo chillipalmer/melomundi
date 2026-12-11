@@ -119,17 +119,27 @@ async function saveEdits(body, who, env) {
   const edits = Array.isArray(body.edits) ? body.edits.slice(0, 50) : [];
   const groups = new Map();
   for (const e of edits) {
-    const k = e.note ? "notes" : `${e.org ? "o" : "a"}:${e.id}`;
+    const k = e.note ? "notes" : `${e.genre ? "g" : e.org ? "o" : "a"}:${e.id}`;
     (groups.get(k) || groups.set(k, []).get(k)).push(e);
   }
   const dirs = {}, saved = [], failed = [];
   for (const [k, es] of groups) {
     try {
-      let path, head;
+      let path, head, gkey = null;
       if (k === "notes") {
         path = "curation/app_notes.md";
         head = "# Notes made in the Melomundi app\n\nFor a later editing session; the build does not read this file.\n\n";
         for (const e of es) if (typeof e.text !== "string" || e.text.length > 2000 || !e.text.startsWith("- ")) throw new Error("bad note");
+      } else if (k.startsWith("g:")) {
+        // a genre's facts live in curation/genres.toml as [[<key>.fact]] / [[<key>.reject]]
+        const gk = es[0].id.slice(3);
+        if (!es[0].id.startsWith("mm:") || !/^[a-z0-9-]+$/.test(gk)) throw new Error(`cannot edit ${es[0].id}`);
+        for (const e of es) {
+          checkToml(e.toml);
+          if (/^\s*\[\[(connection|reject_connection)\]\]/m.test(e.toml)) throw new Error("genres have no connections");
+          e.toml = e.toml.replace(/^(\s*)\[\[(fact|reject)\]\]/gm, `$1[[${gk}.$2]]`);
+        }
+        path = "curation/genres.toml"; head = null; gkey = gk;
       } else {
         const id = es[0].id, isOrg = k.startsWith("o:"), dir = isOrg ? "curation/organisations" : "curation/artists";
         if (!ID.test(id)) throw new Error(`cannot edit ${id}`);
@@ -143,7 +153,9 @@ async function saveEdits(body, who, env) {
         head = `# ${String(es[0].name || id).replace(/\n/g, " ")}\n${isOrg ? "organisation" : "artist"} = ${JSON.stringify(id)}\n`;
       }
       const cur = await gh(`contents/${path}?ref=${branch}`);
+      if (!cur && head === null) throw new Error(`${path} not found`);
       const old = cur ? new TextDecoder().decode(Uint8Array.from(atob(cur.content.replace(/\n/g, "")), c => c.charCodeAt(0))) : head;
+      if (gkey && !new RegExp(`(^|\\n)\\[${gkey}\\]\\s*\\n`).test(old)) throw new Error(`genre ${gkey} is not in genres.toml`);
       const text = old.replace(/\n*$/, "\n") + es.map(e => e.note ? e.text : e.toml).join("");
       const bytes = new TextEncoder().encode(text);
       let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));

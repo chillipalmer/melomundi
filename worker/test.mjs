@@ -11,7 +11,8 @@ async function jwt(claims, key = kp.privateKey) {
 }
 const env = { ACCESS_TEAM_DOMAIN: "https://team.cloudflareaccess.com/", ACCESS_AUD: "aud1", ALLOWED_EMAILS: "noah@example.com", GITHUB_TOKEN: "x",
   ASSETS: { fetch: () => new Response("asset") } };
-const files = { "curation/artists/pixinguinha--Q281086.toml": '# Pixinguinha\nartist = "wd:Q281086"\n' };
+const files = { "curation/artists/pixinguinha--Q281086.toml": '# Pixinguinha\nartist = "wd:Q281086"\n',
+  "curation/genres.toml": '[afrobeat]\nname = "Afrobeat"\n' };
 const puts = [];
 globalThis.fetch = async (url, opt = {}) => {
   url = String(url);
@@ -38,6 +39,8 @@ const edits = [
   { key: "c", id: "../../etc", name: "x", toml: '\n[[fact]]\nrole = "born"\n', summary: "bad id" },
   { key: "d", id: "wd:Q5", name: "y", toml: '\n[[fact]]\n[ids]\n', summary: "bad toml" },
   { key: "e", note: true, id: "mm:samba", text: "- 2026-12-11 · Samba: check origins\n", summary: "note" },
+  { key: "f", genre: true, id: "mm:afrobeat", name: "Afrobeat", toml: '\n[[reject]]\nrole = "originated"\nplace = "wd:Q117"\nexact = true\nreason = "no"\n', summary: "genre rej" },
+  { key: "g", genre: true, id: "mm:nosuch", name: "x", toml: '\n[[reject]]\nrole = "originated"\ndate = "1900"\nreason = "no"\n', summary: "unknown genre" },
 ];
 const r = await worker.fetch(req("/api/edit", good, { method: "POST", body: JSON.stringify({ edits }), headers: { Origin: "https://mm.example.workers.dev" } }), env);
 console.log(r.status, await r.text());

@@ -369,7 +369,9 @@ function viewGenre(gid) {
   return `<h2 class="title">${esc(g.name)}</h2><div class="kicker">${esc(g.region || "")}${wd("")}</div>
     <div class="row" style="justify-content:flex-start"><button class="chip ${S.genre === gid ? "on" : ""}" data-genre="${esc(gid)}">${S.genre === gid ? "Shown on the map" : "Show only this genre"}</button>
       <span class="dev-only"><button class="mini" data-dev="note" data-id="${esc(gid)}">Note</button></span></div>
-    <div class="sect"><h3>Originated in</h3>${fs.length ? fs.map(f => factRow(f)).join("") : `<p class="empty">Not known yet.</p>`}</div>
+    <div class="sect"><h3>Originated in <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(gid)}" data-g="1">Add place</button></span></h3>
+      ${pendingAdds(gid).map(e => `<div class="item pending"><div class="l"><span class="role">${esc(e.add.role)}</span>${esc(e.add.pname || "")}<span class="date">${esc(fmt(e.add.edtf))}</span></div><div class="src">added: ${esc(e.st)}</div></div>`).join("")}
+      ${fs.length ? fs.map(f => factRow(f)).join("") : pendingAdds(gid).length ? "" : `<p class="empty">Not known yet.</p>`}</div>
     <div class="sect"><h3>Musicians <span class="dim">${people.length}</span></h3>${people.sort((a, b) => a.name.localeCompare(b.name)).slice(0, 300)
       .map(a => `<div class="item"><div class="l">${go("artist", a.id)}<span class="date">${esc(lifespan(a.id))}</span></div></div>`).join("")}</div>`;
 }
@@ -441,6 +443,7 @@ function flyTo(pid) { const p = D.P.get(pid); if (p) map.flyTo({ center: [p.lon,
 // ---------------------------------------------------------------- developer mode
 const ROLES_A = ["born", "died", "lived", "formed", "dissolved", "origin", "active", "studied", "performed", "recorded", "composed"];
 const ROLES_O = ["formed", "based", "dissolved"];
+const ROLES_G = ["originated", "scene"];
 const CONN_T = { student_of: "student of", teacher_of: "teacher of", member_of: "member of", has_member: "has member",
                  influenced_by: "influenced by", influenced: "influenced", played_with: "played with", accompanied: "accompanied", collaborated: "collaborated with" };
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -510,9 +513,9 @@ const srcToml = () => { const u = $("#srcurl").value.trim(), q = $("#quote").val
 function devAction(kind, ds) {
   if (kind === "wrong" || kind === "fix") {
     const f = D.F.find(x => x.id === ds.fid); if (!f) return;
-    const isOrg = f.k === "o", roles = isOrg ? ROLES_O : ROLES_A;
+    const isOrg = f.k === "o", isGenre = f.k === "g", roles = isOrg ? ROLES_O : isGenre ? ROLES_G : ROLES_A;
     const what = `${f.role}${f.pid ? " in " + nameOf(f.pid) : ""}${f.edtf ? " " + fmt(f.edtf) : ""}`;
-    if (f.k !== "a" && f.k !== "o") return dialog(`<h3>Not editable here yet</h3><p>Genre and song claims are edited in curation/genres.toml for now. Use Note instead.</p><div class="acts"><button class="chip" value="cancel">Close</button></div>`);
+    if (f.k !== "a" && f.k !== "o" && f.k !== "g") return dialog(`<h3>Not editable here yet</h3><p>Song claims are edited in the curation files for now. Use Note instead.</p><div class="acts"><button class="chip" value="cancel">Close</button></div>`);
     dialog(`<h3>${kind === "wrong" ? "Mark as wrong" : "Correct"}: ${esc(nameOf(f.sid))}</h3><p class="dim">${esc(what)}</p>
       ${kind === "fix" ? `<label for="role">Role</label><select id="role">${roles.map(r => `<option ${r === f.role ? "selected" : ""}>${r}</option>`).join("")}</select>
       <label for="pl">Place</label>${placePicker("pl", f.pid)}<label for="dt">Date (EDTF: 1927-01-25, 1927, 192X, 1925/1930, 1925~)</label><input id="dt" type="text" value="${esc(f.edtf || "")}">` : ""}
@@ -522,7 +525,7 @@ function devAction(kind, ds) {
         if (kind === "wrong" && !reason) { $("#quote").focus(); return false; }
         // exactly this claim: "active in Leipzig" (undated) must not reject "active in Leipzig 1723–1750"
         const rej1 = `\n[[reject]]\nrole = ${tq(f.role)}\n${f.pid ? `place = ${tq(f.pid)}   # ${nameOf(f.pid)}\n` : ""}${f.edtf ? `date = ${tq(f.edtf)}\n` : ""}exact = true\nreason = ${tq(reason)}\n`;
-        if (kind === "wrong") return queue(f.sid, isOrg, rej1, `wrong: ${nameOf(f.sid)} ${what}`, { fid: f.id });
+        if (kind === "wrong") return queue(f.sid, isOrg, rej1, `wrong: ${nameOf(f.sid)} ${what}`, { fid: f.id, genre: isGenre });
         const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
         if (!pl && !dt) return false;
         if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
@@ -532,20 +535,20 @@ function devAction(kind, ds) {
         const rej = (role !== f.role || (f.pid && pl !== f.pid) || (f.edtf && dt !== f.edtf)) ? rej1 : "";
         const add = `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`;
         queue(f.sid, isOrg, rej + add, `fix: ${nameOf(f.sid)} ${role} ${pl ? $("#pl").value : ""} ${dt}`,
-          { fid: rej ? f.id : null, fix: true, add: { role, pname: pl ? $("#pl").value : "", edtf: dt } });
+          { fid: rej ? f.id : null, fix: true, genre: isGenre, add: { role, pname: pl ? $("#pl").value : "", edtf: dt } });
       });
     if (kind === "fix") wirePicker("pl");
     return;
   }
   if (kind === "add") {
-    const isOrg = !!ds.org, roles = isOrg ? ROLES_O : ROLES_A;
+    const isOrg = !!ds.org, isGenre = !!ds.g, roles = isOrg ? ROLES_O : isGenre ? ROLES_G : ROLES_A;
     dialog(`<h3>Add a fact: ${esc(nameOf(ds.id))}</h3><label for="role">Role</label><select id="role">${roles.map(r => `<option>${r}</option>`).join("")}</select>
       <label for="pl">Place</label>${placePicker("pl")}<label for="dt">Date (EDTF, optional)</label><input id="dt" type="text" placeholder="1927-01-25">
       ${sourceFields("Supporting sentence (optional)")}<div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
         const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
         if (!pl && !dt) return false; if (dt && !EDTF.test(dt)) { $("#dt").focus(); return false; }
         queue(ds.id, isOrg, `\n[[fact]]\nrole = ${tq(role)}\n${pl ? `place = ${tq(pl)}   # ${$("#pl").value}\n` : ""}${dt ? `date = ${tq(dt)}\n` : ""}${srcToml()}\n`,
-          `add: ${nameOf(ds.id)} ${role} ${pl ? $("#pl").value : ""} ${dt}`, { add: { role, pname: pl ? $("#pl").value : "", edtf: dt } });
+          `add: ${nameOf(ds.id)} ${role} ${pl ? $("#pl").value : ""} ${dt}`, { genre: isGenre, add: { role, pname: pl ? $("#pl").value : "", edtf: dt } });
       });
     wirePicker("pl");
   }

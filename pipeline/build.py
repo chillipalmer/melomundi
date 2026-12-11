@@ -1012,6 +1012,14 @@ class Builder:
                                          self._curated_source(ref), ref.get("locator", ""), ref.get("quote"),
                                          note=f.get("note") if i == 0 else None)
                     fact["curated_accepted"] = True
+            for r in g.get("reject", []):      # [[<key>.reject]]: same matching as an artist's [[reject]]
+                ex = bool(r.get("exact"))
+                for f in self.facts_by_subject.get(("genre", "mm:" + key, r["role"]), ()):
+                    if ((f["place"] == r.get("place")) if ex else (not r.get("place") or f["place"] == r["place"])) and \
+                            ((not f["date"]) if ex and not r.get("date") else
+                             (not r.get("date") or f["date"] == r["date"] or (f["lo"], f["hi"]) == edtf.bounds(r["date"]))):
+                        f["status"] = "rejected"
+                        f["notes"].append("Rejected: " + r["reason"])
 
     def _curated_source(self, ref):
         if ref.get("url"):
