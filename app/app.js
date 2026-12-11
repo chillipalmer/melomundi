@@ -97,15 +97,20 @@ function layerData() {
   const genre = { type: "FeatureCollection", features: gen.map(f => { const p = D.P.get(f.pid); return p && {
     type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] },
     properties: { pid: f.pid, gid: f.sid, name: nameOf(f.sid), km: KM[p.prec] || 30 } }; }).filter(Boolean) };
-  const lines = [];
+  const lines = [], ends = new Map(), seen = new Set();
   for (const c of D.C) {
     if (!S.sub[c.type] || !inTime(c.lo, c.hi) || !(inGenre(c.from) || inGenre(c.to))) continue;
     const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
+    // every musician in a shown connection gets a dot, also when both are in one place (no arc)
+    for (const [x, p] of [[c.from, a], [c.to, b]]) if (p && !seen.has(x)) { seen.add(x); push(ends, p.id, x); }
     if (!a || !b || a === b) continue;
     lines.push({ type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: { cid: c.id, type: c.type } });
   }
+  const connpt = pointFC(ends);
+  for (const f of connpt.features) { const xs = ends.get(f.properties.pid);
+    f.properties.aid = xs.length === 1 ? xs[0] : ""; f.properties.who = xs.slice(0, 3).map(nameOf).join(", ") + (xs.length > 3 ? ` +${xs.length - 3}` : ""); }
   return { mus: pointFC(mus), org: pointFC(org), song: pointFC(song), event: pointFC(ev), genre, conn: { type: "FeatureCollection", features: lines },
-           groups: { mus, org, song, event: ev } };
+           connpt, groups: { mus, org, song, event: ev } };
 }
 function arc(a, b, n = 40) {        // great circle, longitudes kept continuous
   const r = Math.PI / 180, [la1, lo1, la2, lo2] = [a.lat * r, a.lon * r, b.lat * r, b.lon * r];
@@ -137,7 +142,7 @@ function addLayers() {
   map.setProjection({ type: "globe" });
   map.setSky({ "sky-color": "#0a1630", "horizon-color": "#203a6b", "fog-color": "#0b1222", "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 6, 0] });
   const d = current = layerData();
-  for (const k of ["genre", "conn", "org", "song", "event", "mus"]) map.addSource(k, { type: "geojson", data: d[k] });
+  for (const k of ["genre", "conn", "connpt", "org", "song", "event", "mus"]) map.addSource(k, { type: "geojson", data: d[k] });
   map.addSource("hl", { type: "geojson", data: empty() });
   map.addSource("hlpath", { type: "geojson", data: empty() });
   const m = 78271.517;     // metres per pixel at zoom 0 (512-px tiles), at the equator
@@ -156,6 +161,7 @@ function addLayers() {
   circle("song", "song", css("--song"), 2.5);
   circle("event", "event", css("--event"), 2.5);
   circle("mus", "mus", css("--born"), 2.2);
+  circle("connpt", "connpt", css("--taught"), 2.6);       // musicians in the connections shown
   map.addLayer({ id: "genre-label", type: "symbol", source: "genre", minzoom: 2.2, layout: {
     "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": 13, "text-offset": [0, 1.1], "text-optional": true },
     paint: { "text-color": "#ffd0e4", "text-halo-color": "#070a12", "text-halo-width": 1.4 } });
@@ -166,18 +172,18 @@ function addLayers() {
     "text-field": ["get", "label"], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-offset": [0, 1.4], "text-allow-overlap": false },
     paint: { "text-color": "#ffffff", "text-halo-color": "#070a12", "text-halo-width": 1.5 } });
   applyVisibility();
-  for (const id of ["mus", "org", "song", "event", "genre-area", "genre-label", "conn"]) {
+  for (const id of ["mus", "connpt", "org", "song", "event", "genre-area", "genre-label", "conn"]) {
     map.on("mouseenter", id, () => map.getCanvas().style.cursor = "pointer");
     map.on("mouseleave", id, () => map.getCanvas().style.cursor = "");
   }
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10 });
   map.on("mousemove", e => {
     const f = map.queryRenderedFeatures(e.point, { layers: ["genre-label"] })[0] ||
-      pickArea(map.queryRenderedFeatures(e.point, { layers: ["hl", "mus", "org", "song", "event", "genre-area"].filter(l => map.getLayer(l)) }));
+      pickArea(map.queryRenderedFeatures(e.point, { layers: ["hl", "mus", "connpt", "org", "song", "event", "genre-area"].filter(l => map.getLayer(l)) }));
     if (!f) return tip.remove();
     const p = f.properties, L = f.layer.id;
     const t = L === "genre-area" || L === "genre-label" ? `${p.name} <span class="dim">originated in ${esc(nameOf(p.pid))}</span>`
-      : L === "hl" ? esc(p.label) : `${esc(p.name)} <span class="dim">· ${p.n} ${({ mus: "musician facts", org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
+      : L === "hl" ? esc(p.label) : L === "connpt" ? `${esc(p.who)} <span class="dim">· ${esc(p.name)}</span>` : `${esc(p.name)} <span class="dim">· ${p.n} ${({ mus: "musician facts", org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
     tip.setLngLat(e.lngLat).setHTML(t).addTo(map);
   });
   map.on("click", e => {
@@ -185,11 +191,12 @@ function addLayers() {
     const lab = map.queryRenderedFeatures([[e.point.x - 2, e.point.y - 2], [e.point.x + 2, e.point.y + 2]], { layers: ["genre-label"] })[0];
     if (lab) return open({ t: "genre", id: lab.properties.gid });
     const fs = map.queryRenderedFeatures([[e.point.x - 4, e.point.y - 4], [e.point.x + 4, e.point.y + 4]],
-      { layers: ["mus", "org", "song", "event", "genre-area", "conn"] });
+      { layers: ["mus", "connpt", "org", "song", "event", "genre-area", "conn"] });
     if (!fs.length) return;
     const f = fs.find(f => f.layer.id !== "conn" && f.layer.id !== "genre-area") || pickArea(fs);
     if (f.layer.id === "conn") return open({ t: "conn", id: f.properties.cid });
     if (f.layer.id === "genre-area") return open({ t: "genre", id: f.properties.gid });
+    if (f.layer.id === "connpt" && f.properties.aid) return open({ t: "artist", id: f.properties.aid });
     open({ t: "place", id: f.properties.pid });
   });
 }
@@ -203,11 +210,11 @@ function pickArea(fs) {
 function refresh() {
   if (!map.getSource("mus")) return;
   current = layerData();
-  for (const k of ["genre", "conn", "org", "song", "event", "mus"]) map.getSource(k).setData(current[k]);
+  for (const k of ["genre", "conn", "connpt", "org", "song", "event", "mus"]) map.getSource(k).setData(current[k]);
   applyVisibility(); stats(); saveView();
 }
 function applyVisibility() {
-  const vis = { mus: ["mus"], genre: ["genre-area", "genre-label"], conn: ["conn"], org: ["org"], event: ["event"], song: ["song"] };
+  const vis = { mus: ["mus"], genre: ["genre-area", "genre-label"], conn: ["conn", "connpt"], org: ["org"], event: ["event"], song: ["song"] };
   for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] ? "visible" : "none");
 }
 function stats() {
