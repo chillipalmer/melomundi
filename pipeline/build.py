@@ -1810,7 +1810,18 @@ class Builder:
                 else:
                     f["status"] = "rejected"
                     f["notes"].append(f"{lang if lang.startswith('web:') else f'The {lang} Wikipedia article'} says otherwise: {text[:200]}")
+                    self._keep_date(f, [k for k in disputed if k["id"] in keep])
             self.settled += 1
+
+    def _keep_date(self, loser, winners):
+        """A claim rejected for its place keeps its date: Wikidata's 'born 1957-06-07 in Villa Juana'
+        loses the place to the article's Santo Domingo, not the date."""
+        if not loser["date"] or any(w["date"] for w in winners):
+            return
+        for (fid, src, loc), (quote, stance) in list(self.fact_sources.items()):
+            if fid == loser["id"]:
+                self.add_fact(loser["kind"], loser["sid"], loser["role"], None, loser["date"], loser["origin"],
+                              src, loc, quote, stance)
 
     def _dispute(self):
         """Mark conflicting claims about single-valued roles as disputed."""
@@ -2472,9 +2483,16 @@ def write_lookups(db, out, cur=None):
             counts[x] += 1
         if asks:
             rows.append([a, name, kind, "; ".join(sorted(genres.get(a, ()))), "; ".join(asks), " | ".join(known)])
+    # findable first: a Wikipedia article read for the artist, then how many catalogues know them
+    wiki = {r[0] for r in db.execute("SELECT DISTINCT f.subject_id FROM fact f JOIN fact_source s ON s.fact_id = f.id "
+                                     "JOIN source so ON so.id = s.source_id WHERE so.kind = 'wikipedia'")}
+    ids = dict(db.execute("SELECT entity_id, COUNT(DISTINCT authority) FROM external_id "
+                          "WHERE entity_kind = 'artist' GROUP BY entity_id"))
+    rows = [[("wikipedia" if r[0] in wiki else "") , ids.get(r[0], 0)] + r for r in rows]
+    rows.sort(key=lambda r: (r[0] != "wikipedia", -r[1], r[3]))
     with open(os.path.join(out, "lookups.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["artist_id", "name", "kind", "genres", "ask", "known"])
+        w.writerow(["article", "catalogues", "artist_id", "name", "kind", "genres", "ask", "known"])
         w.writerows(rows)
     log(f"Open questions for web lookup: {len(rows)} artists, {sum(counts.values())} questions ("
         + ", ".join(f"{k} {n}" for k, n in sorted(counts.items())) + ")")
@@ -2766,6 +2784,31 @@ def rematch_genres(h, cur, harvest_dir):
         + (f"; {len(missing)} chosen items not downloaded yet" if missing else ""))
 
 
+# Wikidata classes of settlements, for places the harvest holds no class labels for
+SETTLEMENT_CLASSES = {"Q486972", "Q3257686", "Q532", "Q3957", "Q515", "Q1549591", "Q5119", "Q7930989",
+                      "Q17343829", "Q15127012", "Q1637706", "Q1093829"}
+
+
+def classify_from_items(h, harvest_dir):
+    """A place with no class labels (fetched for a curated or infobox claim) is a town when its stored
+    Wikidata item says it is a settlement."""
+    import docstore
+    import entities
+    store = docstore.DocStore(read_roots=docstore.roots_from([x for x in harvest_dir.split(",") if x][::-1]))
+    n = 0
+    for q, p in h.places.items():
+        if p.get("precision") != "unknown" or p.get("classes"):
+            continue
+        d = store.get("wd:" + q)
+        if not d or not d.get("data"):
+            continue
+        cls = set(entities.values(entities.compact(d["data"]), "P31"))
+        if cls & SETTLEMENT_CLASSES:
+            p["precision"], p["class_used"] = "locality", "settlement (from the stored item)"
+            n += 1
+    log(f"Places classified from their stored items: {n}")
+
+
 def read_entities(h, harvest_dir):
     """Where a full Wikidata item is stored, read the artist's or organisation's names, statements
     (every item-valued property, not only those the harvest asked for), dates and identifiers
@@ -2855,6 +2898,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     read_genre_documents(h, harvest_dir)
     log("Classifying places")
     classify_places(h.places)
+    classify_from_items(h, harvest_dir)
     log("Building database")
     b = Builder(os.path.join(out, "melomundi.sqlite"))
     db = b.build(h, cur)
