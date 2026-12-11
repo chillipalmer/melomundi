@@ -261,7 +261,9 @@ jobs:
           PILOT_IN: ${{ runner.temp }}/snap,${{ runner.temp }}/fresh     # fresh files override the snapshot
         run: python pipeline/build.py
       - name: Export data for the web app
-        run: BUILD_DATE="$(date -u +%F)" python pipeline/export_app.py output/melomundi.sqlite output/app-data
+        run: |
+          BUILD_DATE="$(date -u +%F)" BUILD_COMMIT_TIME="$(TZ=UTC git log -1 --date=format-local:%Y-%m-%dT%H:%M:%SZ --format=%cd)" \
+            python pipeline/export_app.py output/melomundi.sqlite output/app-data
       - name: Summary
         if: always()
         run: |

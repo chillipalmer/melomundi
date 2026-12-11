@@ -118,3 +118,5 @@ dialog p { margin: 6px 0; font-size: 14px; }
   #side { width: auto; right: 12px; bottom: auto; max-height: 46vh; }
   #info { left: 12px; width: auto; top: auto; height: 52vh; }
 }
+.item.pending { opacity: .75; }
+.item.pending .src { color: #ffb74d; font-size: 12px; }
