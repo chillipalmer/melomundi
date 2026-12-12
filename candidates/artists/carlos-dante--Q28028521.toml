@@ -1,0 +1,17 @@
+# Candidates for Carlos Dante (wd:Q28028521), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q28028521"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q23705279"   # Reinaldo Yiso
+date = "1994"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=163769243", quote = "* Por eso te quiero (1994) en colaboración con Reinaldo Yiso" }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q9006205"   # Héctor Gagliardi
+date = "1940"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=163769243", quote = "* Primer beso (1940) en colaboración con Pedro Hipólito Noda y Héctor Francisco Gagliardi" }]

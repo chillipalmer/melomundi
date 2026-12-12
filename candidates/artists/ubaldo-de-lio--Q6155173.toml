@@ -1,0 +1,21 @@
+# Candidates for Ubaldo de Lío (wd:Q6155173), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q6155173"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q1287147"   # Edmundo Rivero
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176658205", quote = "Con ellos acompañó a los cantores Edmundo Rivero (1911-1986), Alfredo Bermúdez (19) y Alberto Serna." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5836775"   # Ernesto Baffa
+date = "1984"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176658205", quote = "* 1984: Cuarteto 2 × 4, junto a Ernesto Baffa; CBS" }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2887955"   # Ciriaco Ortiz
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176658205", quote = "* 1999: Grabaciones inéditas 1965, junto a Ciriaco Ortiz; Discos Melopea" }]

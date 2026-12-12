@@ -1,0 +1,10 @@
+# Candidates for Regis Danese (wd:Q10358661), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q10358661"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q3306109"   # Alexandre Pires
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73103858", quote = "Além de compor músicas em parceria com músicos renomados como Peninha, Luiz Cláudio e Alexandre Pires, Regis compôs e também produziu muitos sucessos para outros cantores, como Daniel, Leandro & Leonardo, Gian & Giovani, Chrystian & Ralf, Belo, Vavá, Elymar Santos, Alcione entre outros." }]

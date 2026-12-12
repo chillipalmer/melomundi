@@ -1,0 +1,16 @@
+# Candidates for Milva (wd:Q241835), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q241835"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q231156"   # Mina
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=163447205", quote = "También conocida como 'La Rossa', por el color de su cabello y como La pantera de Goro, fue una de las grandes voces femeninas italianas desde los años 60, junto a Mina, Iva Zanicchi y Ornella Vanoni." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q172505"   # Astor Piazzolla
+date = "1984"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=163447205", quote = "En 1984, junto a Astor Piazzolla, actuó en el teatro Les Bouffes du Nord de París." }]

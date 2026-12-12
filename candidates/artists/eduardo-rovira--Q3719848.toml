@@ -1,0 +1,21 @@
+# Candidates for Eduardo Rovira (wd:Q3719848), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3719848"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q172505"   # Astor Piazzolla
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168992992", quote = "Es considerado uno de los principales exponentes del tango moderno, junto a Astor Piazzolla y Horacio Salgán." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q629788"   # Horacio Salgán
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168992992", quote = "Es considerado uno de los principales exponentes del tango moderno, junto a Astor Piazzolla y Horacio Salgán." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q441365"   # Alberto Castrillo
+date = "1949"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168992992", quote = "En su faceta como director, en 1949, estuvo a cargo de la orquesta que acompañaba a Alberto Castillo." }]

@@ -1,0 +1,10 @@
+# Candidates for B. B. King (wd:Q188969), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q188969"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q44809"   # Albert King
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176490129", quote = "Es ampliamente considerado uno de los músicos de blues más influyentes de todos los tiempos, recibiendo el apodo de «Rey del Blues» y el sobrenombre de «uno de los tres reyes (kings) de la guitarra blues» junto a Albert King y Freddie King." }]

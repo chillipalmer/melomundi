@@ -1,0 +1,16 @@
+# Candidates for C. Tangana (wd:Q24960702), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q24960702"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5698007"   # Antonio Carmona
+date = "2021"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176174952", quote = "En abril de 2021 lanza «Me maten» junto a Antonio Carmona como parte de la serie Tiny Desk Concert, los conciertos creados por la radio pública estadounidense NPR." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q237997"   # Omara Portuondo
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1379181691", quote = "The reissue La Sobremesa includes the song Te Venero which Tangana composed as an hommage to and recorded with the legendary Cuban singer Omara Portuondo." }]

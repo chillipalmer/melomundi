@@ -1,0 +1,16 @@
+# Candidates for Horacio Ferrer (wd:Q3390376), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3390376"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q172505"   # Astor Piazzolla
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=166257333", quote = "Cobra fama por los tangos que compuso con Astor Piazzolla, como Balada para un loco -incluida entre las 100 mejores canciones latinas de la historia-, Chiquilín de Bachín y de la operita María de Buenos Aires." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q629788"   # Horacio Salgán
+date = "1990"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=166257333", quote = "También en 1990 compuso con Horacio Salgán el Oratorio Carlos Gardel, grabado por NM ese mismo año en LP con Simón Blech como director de la Orquesta Sinfónica Nacional y el Coro Polifónico Nacional y la participación como solistas de Leopoldo Federico en bandoneón, Ubaldo de Lío en guitarra, Horacio Salgan, en el piano y Ferrer en el recitado." }]

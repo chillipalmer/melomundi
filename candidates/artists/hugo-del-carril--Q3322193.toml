@@ -1,0 +1,21 @@
+# Candidates for Hugo del Carril (wd:Q3322193), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3322193"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q236026"   # Libertad Lamarque
+date = "1945"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175558979", quote = "En 1945 estrenó junto a Libertad Lamarque La cabalgata del circo, que contó con la participación de la futura primera dama Eva Duarte." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q6116524"   # Sabina Olmos
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175558979", quote = "Tras su regreso filmó Pobre mi madre querida, junto a Emma Gramatica y Aída Luz, e Historia del 900 junto a Sabina Olmos." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1209692"   # Tita Merello
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175558979", quote = "En 1962 protagonizó junto a Tita Merello Amorina y Esta tierra es mía y en 1963 grabó La calesita, La sentencia y Buenas noches, Buenos Aires, el primer musical en color argentino." }]

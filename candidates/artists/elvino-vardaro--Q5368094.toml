@@ -1,0 +1,16 @@
+# Candidates for Elvino Vardaro (wd:Q5368094), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5368094"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5865795"   # Francisco García Jiménez
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=167885552", quote = "* Imaginación (vals en colaboración con Oscar Arona y letra de Francisco García Jiménez)" }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q11689767"   # Lucio Demare
+date = "1938"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389929197", quote = "In 1938 he played with Lucio Demare in an ensemble which included the singer Juan Carlos Miranda and two pianos." }]

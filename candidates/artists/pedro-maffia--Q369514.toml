@@ -1,0 +1,15 @@
+# Candidates for Pedro Maffia (wd:Q369514), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q369514"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q360386"   # Pedro Laurenz
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175574405", quote = "* Amurado (compuesto junto a Pedro Laurenz)." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5992263"   # Ignacio Corsini
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390008479", quote = "In 1923, he created his own orchestra, accompanied by Ignacio Corsini at the Apolo Theater; in 1926, he consolidated his own group, the Pedro Maffia Sextet, with Osvaldo Pugliese as the pianist." }]

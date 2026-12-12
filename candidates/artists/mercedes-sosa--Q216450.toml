@@ -1,0 +1,10 @@
+# Candidates for Mercedes Sosa (wd:Q216450), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q216450"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q356552"   # Ariel Ramírez
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176276356", quote = "Sobre el cambio de década publicó tres discos conceptuales en colaboración con el compositor Ariel Ramírez y el letrista Félix Luna: Mujeres argentinas (1969), Navidad con Mercedes Sosa (1970) y Cantata sudamericana (1971), incluyendo en el primero la zamba «Alfonsina y el mar» y «Juana Azurduy»." }]

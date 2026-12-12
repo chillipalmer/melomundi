@@ -1,0 +1,10 @@
+# Candidates for Barrosinho (wd:Q10309079), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q10309079"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q1262590"   # Tim Maia
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73512777", quote = "Iniciou a sua carreira nos anos 70 e acompanhou artistas como Gerson King Combo e Tim Maia." }]

@@ -1,0 +1,15 @@
+# Candidates for Carolina Cardoso de Menezes (wd:Q9697648), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q9697648"
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q465902"   # Chiquinha Gonzaga
+sources = [{ url = "https://acervo.casadochoro.com.br/cards/view/1542", quote = "Aos 13 anos passou a ter aulas com uma série de professores, tendo sido por curto tempo aluna da maestrina e pianista Chiquinha Gonzaga. Essencialmente solista, a pianista também acompanhou cantores como Francisco Alves, Josephine Baker, Pedro Vargas e Charles Trenet." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q10284562"   # Francisco Alves
+sources = [{ url = "https://acervo.casadochoro.com.br/cards/view/1542", quote = "Aos 13 anos passou a ter aulas com uma série de professores, tendo sido por curto tempo aluna da maestrina e pianista Chiquinha Gonzaga. Essencialmente solista, a pianista também acompanhou cantores como Francisco Alves, Josephine Baker, Pedro Vargas e Charles Trenet." }]

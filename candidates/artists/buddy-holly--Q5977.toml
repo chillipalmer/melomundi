@@ -1,0 +1,11 @@
+# Candidates for Buddy Holly (wd:Q5977), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5977"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1226925"   # Dion and the Belmonts
+date = "1958"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176660366", quote = "Para finales de 1958 Buddy Holly se encontraba con problemas económicos, y ya separado de The Crickets, decidió unirse a la gira Winter Dance Party, que consistía en una serie de conciertos alrededor de veinticuatro ciudades, durante sólo tres semanas, junto a Ritchie Valens, Dion and the Belmonts y The Big Bopper." }]

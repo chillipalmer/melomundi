@@ -1,0 +1,21 @@
+# Candidates for Tony Allen (wd:Q1371393), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1371393"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q982678"   # King Sunny Adé
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1382970826", quote = "Later moving to Paris, Allen recorded with King Sunny Adé, Ray Lema and Manu Dibango." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q445829"   # Manu Dibango
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1382970826", quote = "Later moving to Paris, Allen recorded with King Sunny Adé, Ray Lema and Manu Dibango." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q467094"   # Oumou Sangaré
+date = "2017"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1382970826", quote = "In 2017, Allen collaborated with Malian singer Oumou Sangaré for the track \"Yere faga\" from her album Mogoya." }]

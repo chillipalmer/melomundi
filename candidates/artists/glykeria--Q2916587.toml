@@ -1,0 +1,11 @@
+# Candidates for Glykeria (wd:Q2916587), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q2916587"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q151976"   # Mikis Theodorakis
+date = "2008"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1376301202", quote = "Glykeria collaborated with composer Mikis Theodorakis on a two-disc album composed of songs written by the famed composer in 2008." }]

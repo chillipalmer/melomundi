@@ -1,0 +1,10 @@
+# Candidates for Louis Armstrong (wd:Q1779), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1779"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1768"   # Ella Fitzgerald
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389713684", quote = "He collaborated with Ella Fitzgerald, producing three records together: Ella and Louis (1956), Ella and Louis Again (1957), and Porgy and Bess (1959)." }]

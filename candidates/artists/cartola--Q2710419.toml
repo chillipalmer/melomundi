@@ -1,0 +1,15 @@
+# Candidates for Cartola (wd:Q2710419), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q2710419"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q10376356"   # Sílvio Caldas
+sources = [{ url = "https://acervo.casadochoro.com.br/cards/view/2155", quote = "Cartola nasceu no bairro do Catete, no Rio de Janeiro. Do mesmo ano é a gravação do samba Na floresta, em parceria com Sílvio Caldas, lançado por este último, e a primeira composição em parceria com Carlos Cachaça, o samba Pudesse meu ideal, com o qual a Mangueira foi campeã do desfile promovido pelo jornal “O Mundo Esportivo”." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q9696929"   # Carlos Cachaça
+sources = [{ url = "https://acervo.casadochoro.com.br/cards/view/2155", quote = "Cartola nasceu no bairro do Catete, no Rio de Janeiro. Do mesmo ano é a gravação do samba Na floresta, em parceria com Sílvio Caldas, lançado por este último, e a primeira composição em parceria com Carlos Cachaça, o samba Pudesse meu ideal, com o qual a Mangueira foi campeã do desfile promovido pelo jornal “O Mundo Esportivo”." }]

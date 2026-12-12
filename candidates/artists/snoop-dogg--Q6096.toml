@@ -1,0 +1,17 @@
+# Candidates for Snoop Dogg (wd:Q6096), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q6096"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q179157"   # The Notorious B.I.G.
+date = "1971"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176553351", quote = "Calvin Cordozar Broadus Jr. (Long Beach, California; 20 de octubre de 1971), conocido artísticamente como Snoop Dogg,es un rapero, empresario, productor y actor estadounidense.Es uno de los artistas de hip-hop con más éxito en el gangsta rap, del cual se lo apunta como precursor junto a colegas de su época como The Notorious B.I.G., Tupac Shakur, Eazy-E, Ice Cube, entre otros." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q6107"   # Tupac Shakur
+date = "1971"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176553351", quote = "Calvin Cordozar Broadus Jr. (Long Beach, California; 20 de octubre de 1971), conocido artísticamente como Snoop Dogg,es un rapero, empresario, productor y actor estadounidense.Es uno de los artistas de hip-hop con más éxito en el gangsta rap, del cual se lo apunta como precursor junto a colegas de su época como The Notorious B.I.G., Tupac Shakur, Eazy-E, Ice Cube, entre otros." }]

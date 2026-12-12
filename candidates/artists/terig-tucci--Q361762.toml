@@ -1,0 +1,15 @@
+# Candidates for Terig Tucci (wd:Q361762), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q361762"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q229613"   # Carlos Gardel
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=170089305", quote = "Es mundialmente conocido por haber sido el director de la orquesta que acompañó a Carlos Gardel en las películas que este último filmó en Estados Unidos." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q229613"   # Carlos Gardel
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1380399760", quote = "He was a leading advocate of music for the tango in the United States who collaborated with the singer Carlos Gardel." }]

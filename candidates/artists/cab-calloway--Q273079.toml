@@ -1,0 +1,15 @@
+# Candidates for Cab Calloway (wd:Q273079), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q273079"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1779"   # Louis Armstrong
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176223528", quote = "En el Sunset Cafe conoció y tocó junto a Louis Armstrong, quien lo convenció para cantar en el estilo scat." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q1779"   # Louis Armstrong
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390882705", quote = "There, he met and performed with Louis Armstrong, who taught him to sing in the scat style." }]

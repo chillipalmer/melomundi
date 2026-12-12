@@ -1,0 +1,10 @@
+# Candidates for Alberto Amor (wd:Q43264263), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q43264263"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q380673"   # Osvaldo Pugliese
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=173118740", quote = "En 1939 pasó fugazmente por la orquesta de Carlos Di Sarli, luego cantó junto a Alberto Lago en la de Osvaldo Pugliese, en 1941 trabajó en el conjunto de Francisco Grillo ante los micrófonos de Radio Splendid y, ya en 1942, en la de Antonio Rodio, sin haber grabado con ninguna de ellas." }]

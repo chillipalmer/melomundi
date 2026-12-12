@@ -1,0 +1,15 @@
+# Candidates for José González Castillo (wd:Q5940098), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5940098"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2918588"   # Alberto Weisbach
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176410855", quote = "*Gracia plena en colaboración con Alberto T. Weisbach." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q4712225"   # Alberto Vaccarezza
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176410855", quote = "*Mañana será otro día en colaboración con Alberto Vacarezza y Alejandro Berruti." }]

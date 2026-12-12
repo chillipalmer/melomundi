@@ -1,0 +1,10 @@
+# Candidates for Frank London (wd:Q505370), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q505370"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q11687266"   # Klezmer Conservatory Band
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1351113925", quote = "He was a co-founder of Les Misérables Brass Band and original member of the Klezmer Conservatory Band." }]

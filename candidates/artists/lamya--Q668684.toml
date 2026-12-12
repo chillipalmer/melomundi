@@ -1,0 +1,20 @@
+# Candidates for Lamya (wd:Q668684), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q668684"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5383"   # David Bowie
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389435774", quote = "Throughout the years, she also performed with David Bowie, Prince, and James Brown." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q7542"   # Prince
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389435774", quote = "Throughout the years, she also performed with David Bowie, Prince, and James Brown." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5950"   # James Brown
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389435774", quote = "Throughout the years, she also performed with David Bowie, Prince, and James Brown." }]

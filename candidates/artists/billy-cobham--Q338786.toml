@@ -1,0 +1,16 @@
+# Candidates for Billy Cobham (wd:Q338786), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q338786"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q93341"   # Miles Davis
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387984246", quote = "He moved further into jazz fusion when he recorded with Miles Davis, appearing on Davis's albums A Tribute to Jack Johnson and Big Fun." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q212533"   # Grateful Dead
+date = "1980"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387984246", quote = "Cobham said this kit adapted to fit the music, and the music adapted to fit the kit&nbsp;– \"a continual chicken–egg–chicken scenario.\" On October 30, 1980, he joined the Grateful Dead during the band's concert at Radio City Music Hall." }]

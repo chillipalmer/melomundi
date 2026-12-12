@@ -1,0 +1,10 @@
+# Candidates for Camarón de la Isla (wd:Q312093), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q312093"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q15993508"   # Dolores Vargas “La Terremoto”
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176673756", quote = "A partir de entonces cantó junto a Dolores Vargas y La Singla, entre otros, e hizo diversas giras por todo el país en la compañía de Juanito Valderrama." }]

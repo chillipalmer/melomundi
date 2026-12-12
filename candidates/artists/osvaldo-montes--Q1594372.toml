@@ -1,0 +1,20 @@
+# Candidates for Osvaldo Montes (wd:Q1594372), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1594372"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5663265"   # Alberto Marino
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156294471", quote = "Trabajó con las orquestas de Enrique Alessio, Miguel Caló, Ángel Domínguez, Enrique Mario Francini y Armando Lacava y acompañó a los cantantes Alberto Marino y Siro San Roman." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1373194"   # Néstor Marconi
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156294471", quote = "En este país también actuó junto a Néstor Marconi y Antonio Agri." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q542573"   # Antonio Agri
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156294471", quote = "En este país también actuó junto a Néstor Marconi y Antonio Agri." }]

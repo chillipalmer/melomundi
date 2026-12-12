@@ -1,0 +1,10 @@
+# Candidates for Los Tucanes de Tijuana (wd:Q6683325), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q6683325"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1467310"   # Los Tigres del Norte
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176247142", quote = "Ellos, junto a Los Tigres del Norte, fueron pioneros en tocar su música de manera más tosca en comparación a la música norteña tradicional del noreste de México; subsecuentemente influenciando muchos otros artistas norteños del pacífico del país y dándole a esa región de México su sonido característico de música norteña." }]

@@ -1,0 +1,15 @@
+# Candidates for Horacio Romo (wd:Q1528365), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1528365"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q122003"   # Julio Iglesias
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=170916863", quote = "Participa en actuaciones junto a Julio Iglesias en España y Francia." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q558709"   # Roberto Goyeneche
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=170916863", quote = "Trabajó con el maestro y director Lalo Schifrin y acompañó a Roberto Goyeneche y Hugo Marcel, entre otros." }]

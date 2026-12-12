@@ -1,0 +1,15 @@
+# Candidates for Maria Bethânia (wd:Q235980), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q235980"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q221479"   # Gilberto Gil
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176107405", quote = "En el mismo año, conoció junto a su hermano a los cantantes Gilberto Gil y Gal Costa y fueron invitados a participar en un concierto de música popular para inaugurar el teatro Vila Velha." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q236361"   # Gal Costa
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176107405", quote = "En el mismo año, conoció junto a su hermano a los cantantes Gilberto Gil y Gal Costa y fueron invitados a participar en un concierto de música popular para inaugurar el teatro Vila Velha." }]

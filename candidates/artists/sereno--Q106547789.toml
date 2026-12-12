@@ -1,0 +1,11 @@
+# Candidates for Sereno (wd:Q106547789), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q106547789"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q1320656"   # Grupo Fundo de Quintal
+date = "1974"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=65812991", quote = "André Renato de Oliveira (Rio de Janeiro, 28 de agosto de 1974) é um músico e compositor brasileiro, filho do também músico Sereno, membro do grupo Fundo de Quintal." }]

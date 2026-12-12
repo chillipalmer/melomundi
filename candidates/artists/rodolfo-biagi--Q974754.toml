@@ -1,0 +1,16 @@
+# Candidates for Rodolfo Biagi (wd:Q974754), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q974754"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q23705196"   # Francisco Gorrindo
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168412059", quote = "Entre varias obras compuso el tango Cruz diablo; los valses Amor y vals, Como en un cuento y el tango Humillación todos con letra de Carlos Bahr; los tangos Gólgota, Magdala y Por tener un corazón en colaboración con Francisco Gorrindo; las milongas Campo afuera y Por la güeya con letra de Homero Manzi; el tango Dejá el mundo como está junto a Rodolfo Sciammarella; el tango Oh, mama mía con Carlos Marín y el tango Indiferencia con Juan Carlos Thorry." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q229613"   # Carlos Gardel
+date = "1930"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1310726516", quote = "In 1930, alongside violinist Antonio Rodio and guitarists José María Aguilar, Guillermo Barbieri, and Domingo Riverol, he accompanied Carlos Gardel in a recording session for the Odeon label, recording the tangos Viejo smoking, Buenos Aires, and Aquellas farras, the foxtrot Yo nací para ti, tú serás para mí, and the waltz Aromas de El Cairo." }]

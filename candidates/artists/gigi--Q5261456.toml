@@ -1,0 +1,10 @@
+# Candidates for Gigi (wd:Q5261456), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5261456"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q605011"   # Antonio Sánchez
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1369845855", quote = "He also collaborated with grammy winning Vinnie Colaiuta and Antonio Sanchez, also world known musicians such as Peter Erskine, Jimmy Johnson, Joe Locke, Gary Husband, Jack DeJohnette, Tony Levin, Bob Mintzer and Guthrie Govan." }]

@@ -1,0 +1,16 @@
+# Candidates for Gaby Moreno (wd:Q511537), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q511537"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q719841"   # Ricardo Arjona
+date = "2012"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176381099", quote = "En febrero de 2012 Moreno realizó varios conciertos en Francia, también dio conciertos junto a Ricardo Arjona durante su gira Metamorfosis World Tour." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q719841"   # Ricardo Arjona
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1351407349", quote = "Later that spring, she performed with Ricardo Arjona during his \"Metamorfosis World Tour.\" In June, Moreno performed on The Tonight Show with Jay Leno to commemorate 50 years of Amnesty International, together with Kris Kristofferson and others." }]

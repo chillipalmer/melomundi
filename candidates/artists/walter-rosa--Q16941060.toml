@@ -1,0 +1,15 @@
+# Candidates for Walter Rosa (wd:Q16941060), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q16941060"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2936235"   # Antônio Candeia Filho
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=71858968", quote = "Foi um grande parceiro dos sambistas e compositores Candeia e Silas de Oliveira." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q10371463"   # Silas de Oliveira
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=71858968", quote = "Foi um grande parceiro dos sambistas e compositores Candeia e Silas de Oliveira." }]

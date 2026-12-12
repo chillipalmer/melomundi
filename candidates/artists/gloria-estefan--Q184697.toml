@@ -1,0 +1,10 @@
+# Candidates for Gloria Estefan (wd:Q184697), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q184697"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q130853"   # Plácido Domingo
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176591893", quote = "A principios de ese mismo año surgió un proyecto en colaboración con el cantante Plácido Domingo en el del musical «Goya... A Life In Song»." }]

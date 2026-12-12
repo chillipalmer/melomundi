@@ -1,0 +1,10 @@
+# Candidates for Mestre Marçal (wd:Q10329026), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q10329026"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q16501263"   # Alcebíades Barcelos
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=71859703", quote = "Mestre Marçal era filho do consagrado compositor Armando Vieira Marçal, um dos fundadores da escola de samba Recreio de Ramos (que originaria a atual Imperatriz Leopoldinense) e parceiro de Bide em sambas marcantes como \"Agora é Cinza\" e \"A Primeira Vez\"." }]

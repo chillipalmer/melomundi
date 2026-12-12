@@ -1,0 +1,10 @@
+# Candidates for Canhotinho (wd:Q16939629), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q16939629"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q5256439"   # Demônios da Garoa
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=66569124", quote = "Ao retornar para o Brasil, criou, em conjunto com outro ex-integrante do Demônios da Garoa, Cláudio Rosa (irmão do fundador do conjunto Arnaldo Rosa), pandeirista, o conjunto Caras & Coroas, que contava também com a participação, dentre outros, do maestro Marco Bernardo (sobrinho de outro ex-fundador dos Demônios da Garoa, Arthur Bernardo), ao teclado." }]

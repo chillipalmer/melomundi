@@ -1,0 +1,17 @@
+# Candidates for José Razzano (wd:Q929828), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q929828"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q229613"   # Carlos Gardel
+date = "1930"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175666622", quote = "Desde la primera hora estuvo comprometido en la lucha por sus derechos y de todos los artistas, junto a Carlos Gardel formó parte de las primeras asociaciones de músicos organizados de la Argentina y en 1930 fue presidente de la Asociación Argentina de autores y compositores, predecesora de Sadaic." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5942795"   # José María Contursi
+date = "1944"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175666622", quote = "Viaja a Brasil en 1944 para participar del congreso panamericano de autores y compositores junto a Mario Bernard y José María Contursi en representación de Argentina, ese año tanto Agadu (sociedad autores uruguayos) como Sbat (sociedad brasilera de autores teatrales) lo hacen socio honorario de sus respectivas instituciones." }]

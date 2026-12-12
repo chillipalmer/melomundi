@@ -1,0 +1,17 @@
+# Candidates for Willie Colón (wd:Q1388336), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1388336"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q474045"   # Celia Cruz
+date = "1977"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176689318", quote = "Ese mismo año, junto a Celia Cruz grabaron Only they could have made this album (1977), donde la cantante en manos del productor musical mostró un repertorio y un sonido donde fue posible lograr el éxito sin la necesidad de apelar al formato de la Sonora Matancera." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q474980"   # Rubén Blades
+date = "1981"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176689318", quote = "En 1981, produjo junto a Rubén Blades el álbum Canciones del solar de los aburridos cuyo estilo de trombones y la letra de algunas canciones rememoró su época con el cantante Héctor Lavoe." }]

@@ -1,0 +1,15 @@
+# Candidates for Ale Möller (wd:Q3364013), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3364013"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q151976"   # Mikis Theodorakis
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1338780971", quote = "He lived for a while in Greece where he learned to play the bouzouki and played with composer Mikis Theodorakis." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q3360393"   # Frifot
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1338780971", quote = "Möller has been a member of Frifot, Stockholm Folk Big Band, Enteli, Filarfolket, Ale Möller's Lyckliga Enmansorkester, and Neo Minore." }]

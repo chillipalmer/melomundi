@@ -1,0 +1,16 @@
+# Candidates for Don Cherry (wd:Q456180), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q456180"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q457125"   # Albert Ayler
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176654127", quote = "Tocó con Albert Ayler y grabó un disco con John Coltrane." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q208797"   # Ornette Coleman
+date = "1958"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1379610384", quote = "Cherry became well known in 1958 when he performed and recorded with Ornette Coleman, first in a quintet with pianist Paul Bley and later in the quartet which recorded for Atlantic Records." }]

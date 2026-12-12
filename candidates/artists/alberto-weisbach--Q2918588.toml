@@ -1,0 +1,17 @@
+# Candidates for Alberto Weisbach (wd:Q2918588), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q2918588"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5940098"   # José González Castillo
+date = "1918"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156248103", quote = "El 20 de abril de 1918 estrenó el sainete Los dientes del perro escrito en colaboración con José González Castillo que fue fundamental en su carrera." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q6118161"   # Samuel Linnig
+date = "1920"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156248103", quote = "El 12 de mayo de 1920 fue estrenado en el teatro Ópera de Buenos Aires el sainete Delikatessen Haus (Bar alemán) que escribió en colaboración con Samuel Linnig por la compañía de Luis Vittone y Segundo Pomar en el cual la esposa de este último María Esther Podestá, interpretaba el papel de Blanca, quien dirigía una orquesta de señoritas." }]

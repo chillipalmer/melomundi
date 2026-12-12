@@ -1,0 +1,21 @@
+# Candidates for Caetano Veloso (wd:Q309983), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q309983"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q235980"   # Maria Bethânia
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175984601", quote = "Cuando llegó el momento de los estudios universitarios, junto a su hermana Maria Bethânia, se trasladó a Salvador de Bahía, donde pasó su juventud y estudió arte en la universidad." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q221479"   # Gilberto Gil
+date = "1968"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175984601", quote = "En 1968, junto a Gilberto Gil, fue uno de los primeros emprendedores del llamado tropicalismo, movimiento cultural cuyo objetivo era la revaluación de la música tradicional brasileña." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q235980"   # Maria Bethânia
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73676653", quote = "Embora desde cedo tivesse aprendido a tocar violão em Salvador, escrito entre os anos de 1960 e 1962 críticas de cinema para o Diário de Notícias e conhecido o trabalho dos cantores de rádios e dos músicos de bossa nova (notavelmente João Gilberto, seu \"mestre supremo\" e com quem dividiria o palco anos mais tarde), Caetano iniciou seu trabalho profissionalmente apenas em 1965, com o compacto \"Cavaleiro/Samba em Paz\", enquanto acompanhava a irmã mais nova Maria Bethânia por suas apresentações nacionais do espetáculo Opinião, no Rio de Janeiro." }]

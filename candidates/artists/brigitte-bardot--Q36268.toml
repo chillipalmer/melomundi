@@ -1,0 +1,10 @@
+# Candidates for Brigitte Bardot (wd:Q36268), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q36268"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1698"   # Serge Gainsbourg
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388464493", quote = "Bardot participated in several musical shows and recorded many popular songs in the 1960s and 1970s, mostly in collaboration with Serge Gainsbourg, Bob Zagury, and Sacha Distel, including \"Harley Davidson\"; \"Je me donne à qui me plaît\"; \"Bubble gum\"; \"Contact\"; \"Je reviendrai toujours vers toi\"; \"L'Appareil à sous\"; \"La Madrague\"; \"On déménage\"; \"Sidonie\"; \"Tu veux, ou tu veux pas?\"; \"Le Soleil de ma vie\" (a cover of Stevie Wonder's \"You Are the Sunshine of My Life\"); and \"Je t'aime... moi non plus\"." }]

@@ -1,0 +1,20 @@
+# Candidates for Orlando Goñi (wd:Q9053147), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q9053147"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1932618"   # Miguel Caló
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175553353", quote = "En sus primeros años actuó junto a Miguel Caló, Manuel Buzón y Anselmo Aieta." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q6752465"   # Manuel Buzón
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175553353", quote = "En sus primeros años actuó junto a Miguel Caló, Manuel Buzón y Anselmo Aieta." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5696611"   # Anselmo Aieta
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175553353", quote = "En sus primeros años actuó junto a Miguel Caló, Manuel Buzón y Anselmo Aieta." }]

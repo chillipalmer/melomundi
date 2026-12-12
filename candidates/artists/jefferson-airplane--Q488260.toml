@@ -1,0 +1,17 @@
+# Candidates for Jefferson Airplane (wd:Q488260), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q488260"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1514"   # Janis Joplin
+date = "1960"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175010040", quote = "Kantner había comenzado a tocar en el Área de la Bahía en el popular circuito de principios del decenio de 1960, junto a compañeros como Jerry García, David Crosby y Janis Joplin." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q45354"   # The Doors
+date = "1968"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175010040", quote = "La banda realizó su primera gira por Europa entre mediados y fines de 1968, tocando junto a The Doors en Holanda, Inglaterra, Bélgica, Alemania y Suecia." }]

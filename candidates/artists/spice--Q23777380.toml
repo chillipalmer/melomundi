@@ -1,0 +1,16 @@
+# Candidates for Spice (wd:Q23777380), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q23777380"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1357035"   # Vybz Kartel
+date = "2008"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387542350", quote = "In late 2008, Spice collaborated with fellow dancehall artist Vybz Kartel on the single \"Romping Shop\", which samples \"Miss Independent\" by Ne-Yo." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q18016138"   # Yemi Alade
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387542350", quote = "In September, she collaborated with Yemi Alade on the single \"Bubble It\"." }]

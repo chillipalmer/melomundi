@@ -1,0 +1,20 @@
+# Candidates for Alan Bern (wd:Q4706172), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q4706172"
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q180727"   # John Cage
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1361255875", quote = "At the Creative Music Studio in Woodstock, New York, he studied contemporary music with John Cage, Frederic Rzewski, Anthony Braxton, the Art Ensemble of Chicago, Carla Bley and Karl Berger, among many others." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q11687266"   # Klezmer Conservatory Band
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1361255875", quote = "He has also performed and recorded with the Klezmer Conservatory Band, Andy Statman, Bern, Brody & Rodach, Guy Klucevsek, the Accordion Tribe, The Klezmatics, Itzhak Perlman, Alpen Klezmer and Voices of Ashkenaz, among many others." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q3616567"   # Andy Statman
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1361255875", quote = "He has also performed and recorded with the Klezmer Conservatory Band, Andy Statman, Bern, Brody & Rodach, Guy Klucevsek, the Accordion Tribe, The Klezmatics, Itzhak Perlman, Alpen Klezmer and Voices of Ashkenaz, among many others." }]

@@ -1,0 +1,17 @@
+# Candidates for Mariah Carey (wd:Q41076), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q41076"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q311306"   # Luther Vandross
+date = "1994"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176507541", quote = "En 1994, Carey grabó junto a Luther Vandross una versión de la canción «Endless Love», originalmente interpretada por Lionel Richie y Diana Ross; teniendo un éxito notable en el mundo." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q34389"   # Whitney Houston
+date = "1998"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176507541", quote = "En 1998, Carey contribuyó a la banda sonora de la película animada El príncipe de Egipto, interpretando junto a la cantante Whitney Houston la canción «When You Believe», que le hizo ganar al compositor Stephen Schwartz el premio Óscar a la mejor canción original." }]

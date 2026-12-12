@@ -1,0 +1,10 @@
+# Candidates for Mina (wd:Q231156), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q231156"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q469154"   # Lucio Battisti
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=174306888", quote = "En esta misma década se convirtió, junto a Lucio Battisti, en una de las voces más populares de Italia." }]

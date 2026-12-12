@@ -1,0 +1,15 @@
+# Candidates for Olga Guillot (wd:Q953117), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q953117"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q40912"   # Frank Sinatra
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175175178", quote = "Nombrada «la reina del bolero», cantó junto a Frank Sinatra y Édith Piaf." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1631"   # Édith Piaf
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175175178", quote = "Nombrada «la reina del bolero», cantó junto a Frank Sinatra y Édith Piaf." }]

@@ -1,0 +1,11 @@
+# Candidates for Peret (wd:Q1388730), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1388730"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q3442087"   # Rosa Morena
+date = "1975"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176162896", quote = "En 1975, actuó en un festival musical que tuvo lugar en el El Aaiún, capital del Sahara, en honor de las tropas españolas, durante la marcha verde, junto a Rosa Morena, Karina, Lolita Sevilla, Arena Caliente y el humorista Chicho Gordillo." }]

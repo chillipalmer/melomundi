@@ -1,0 +1,10 @@
+# Candidates for Stevie Wonder (wd:Q714), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q714"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2831"   # Michael Jackson
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176560424", quote = "Efectúa colaboraciones importantes como \"Ebony and ivory\", junto a Paul McCartney, \"Can't Help Loving that Man of Mine\", junto a Barbra Streisand o \"Just good friends\", junto a Michael Jackson, y recibe un nuevo Grammy por \"We are the world\"." }]

@@ -1,0 +1,11 @@
+# Candidates for Sorriso Maroto (wd:Q2801238), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q2801238"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q17490043"   # Dilsinho
+date = "2022"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72946393", quote = "No início de 2022, o Sorriso lança em parceria com o cantor Dilsinho o projeto \"Juntos\", com um álbum de 12 faixas inéditas e uma turnê feita durante o mês de abril do mesmo ano, terminada no Rio de Janeiro com a gravação do DVD do projeto, lançado no segundo semestre." }]

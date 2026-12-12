@@ -1,0 +1,22 @@
+# Candidates for Diana Ross (wd:Q36290), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q36290"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q189758"   # Marvin Gaye
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176622448", quote = "A finales de ese año, Ross lanzó un exitoso álbum de duetos junto a Marvin Gaye titulado Diana & Marvin." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q130853"   # Plácido Domingo
+date = "1993"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176622448", quote = "* Christmas in Vienna (1993) (junto a Plácido Domingo y José Carreras)" }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q485165"   # José Carreras
+date = "1993"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176622448", quote = "* Christmas in Vienna (1993) (junto a Plácido Domingo y José Carreras)" }]

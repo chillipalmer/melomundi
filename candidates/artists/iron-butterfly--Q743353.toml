@@ -1,0 +1,16 @@
+# Candidates for Iron Butterfly (wd:Q743353), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q743353"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q488260"   # Jefferson Airplane
+date = "1968"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176068153", quote = "Iron Butterfly realizó su primera gira nacional en el verano de 1968 junto a Jefferson Airplane." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2331"   # Led Zeppelin
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176068153", quote = "En diciembre de 1987 la \"formación clásica\" de Ingle, Brann, Dorman y Bushy se reunió en el The Roxy Theatre para preparar una gira de treinta fechas por la Costa Este en el invierno y la primavera de 1988 que culminó con una aparición en la celebración del Atlantic Records 40th Anniversary en el Madison Square Garden el 14 de mayo de 1988, junto a Led Zeppelin y muchos otros." }]

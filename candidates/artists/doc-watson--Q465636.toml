@@ -1,0 +1,10 @@
+# Candidates for Doc Watson (wd:Q465636), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q465636"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q170042"   # Bill Monroe
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=162535169", quote = "A la edad de 13 años compra su primera guitarra y apenas unos meses más tarde comienza a tocar por las esquinas junto a su hermano Linny temas de The Delmore Brothers, The Louvin Brothers y The Monroe Brothers." }]

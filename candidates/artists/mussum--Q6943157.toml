@@ -1,0 +1,10 @@
+# Candidates for Mussum (wd:Q6943157), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q6943157"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q10342046"   # Os Originais do Samba
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1359380015", quote = "He co-founded the samba group Os Originais do Samba, where his percussion skills, particularly on the reco-reco, earned him widespread recognition and the nicknames \"Carlinhos da Mangueira\" and \"Carlinhos do Reco-Reco.\" His transition to television led him to become the third permanent member of the legendary comedy troupe Os Trapalhões, working alongside Renato Aragão, Dedé Santana, and Zacarias." }]

@@ -1,0 +1,15 @@
+# Candidates for Banda El Recodo (wd:Q4854311), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q4854311"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q1352007"   # José Alfredo Jiménez
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1362314403", quote = "Banda El Recodo has recorded with popular artists such as José Alfredo Jiménez and Juan Gabriel." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q738404"   # Juan Gabriel
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1362314403", quote = "Banda El Recodo has recorded with popular artists such as José Alfredo Jiménez and Juan Gabriel." }]

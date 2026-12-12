@@ -1,0 +1,10 @@
+# Candidates for Raul Garello (wd:Q2134419), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q2134419"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q3390376"   # Horacio Ferrer
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=167776960", quote = "Entre su amplia labor discográfica, se destaca el disco de homenaje a Woody Allen realizado junto a Horacio Ferrer." }]

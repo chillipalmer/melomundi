@@ -1,0 +1,15 @@
+# Candidates for Ketama (wd:Q637380), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q637380"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q974970"   # Ruben Rada
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=172901301", quote = "El disco suponía un resumen de su discografía, en el que se incluían también una selección de duetos y colaboraciones (grabaciones inéditas junto a Rubén Rada e Ivete Sangalo o ya conocidas con Antonio Flores, Diego Torres y Antonio Vega)." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q235940"   # Ivete Sangalo
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=172901301", quote = "El disco suponía un resumen de su discografía, en el que se incluían también una selección de duetos y colaboraciones (grabaciones inéditas junto a Rubén Rada e Ivete Sangalo o ya conocidas con Antonio Flores, Diego Torres y Antonio Vega)." }]

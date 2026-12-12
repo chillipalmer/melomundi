@@ -1,0 +1,23 @@
+# Candidates for Luperce Miranda (wd:Q1877588), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1877588"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q10334522"   # Mário Reis
+date = "1930"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72907506", quote = "Na década de 1930 acompanhou Mário Reis, Carmen Miranda e Francisco Alves." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q121655"   # Carmen Miranda
+date = "1930"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72907506", quote = "Na década de 1930 acompanhou Mário Reis, Carmen Miranda e Francisco Alves." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q10284562"   # Francisco Alves
+date = "1930"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72907506", quote = "Na década de 1930 acompanhou Mário Reis, Carmen Miranda e Francisco Alves." }]

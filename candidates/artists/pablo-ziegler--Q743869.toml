@@ -1,0 +1,26 @@
+# Candidates for Pablo Ziegler (wd:Q743869), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q743869"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q172505"   # Astor Piazzolla
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156371832", quote = "Reconocido mundialmente no solo por su trayectoria como pianista, solista o junto a Astor Piazzolla, sino también por la prolífera carrera que continuó a su período con el astro del bandoneón." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q241835"   # Milva
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1337212449", quote = "During their collaboration, they performed with Milva, Placido Domingo, Gary Burton among others." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q130853"   # Plácido Domingo
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1337212449", quote = "During their collaboration, they performed with Milva, Placido Domingo, Gary Burton among others." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5161184"   # Conjunto 9
+date = "1983"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1337212449", quote = "He played with Piazzolla's re-formed Conjunto 9 in 1983 for his Teatro Colón concert with the Buenos Aires Philharmonic." }]

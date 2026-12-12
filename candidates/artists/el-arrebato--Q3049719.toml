@@ -1,0 +1,15 @@
+# Candidates for El Arrebato (wd:Q3049719), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3049719"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q4809698"   # Antonio José
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175577145", quote = "En Abrazos canta junto a artistas como Antonio José, Miguel Poveda o India Martínez entre otros; así como 2 canciones inéditas: En el último minuto (sacada como single en solitario) y Primaveras en el pelo (una colaboración con Miguel Poveda)." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1156342"   # Miguel Poveda
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175577145", quote = "En Abrazos canta junto a artistas como Antonio José, Miguel Poveda o India Martínez entre otros; así como 2 canciones inéditas: En el último minuto (sacada como single en solitario) y Primaveras en el pelo (una colaboración con Miguel Poveda)." }]

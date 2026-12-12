@@ -1,0 +1,11 @@
+# Candidates for Fletcher Henderson (wd:Q505559), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q505559"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q93349"   # Bessie Smith
+date = "1921"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=157446558", quote = "Realizó una gira con la cantante Ethel Waters en el verano de 1921 y a la vuelta grabó al piano junto a Bessie Smith." }]

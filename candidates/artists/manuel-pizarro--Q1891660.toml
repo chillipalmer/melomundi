@@ -1,0 +1,16 @@
+# Candidates for Manuel Pizarro (wd:Q1891660), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1891660"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q18203097"   # Carlos César Lenzi
+date = "1942"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=167052049", quote = "* Noches de Montmartre (1942) en colaboración con Carlos César Lenzi" }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q266305"   # Enrique Cadícamo
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=167052049", quote = "* París bullicioso en colaboración con Julio Fernández Falcón y Enrique Domingo Cadícamo" }]

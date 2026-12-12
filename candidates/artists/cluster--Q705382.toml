@@ -1,0 +1,11 @@
+# Candidates for Cluster (wd:Q705382), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q705382"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q569003"   # Brian Eno
+date = "1971"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1368128829", quote = "Originating from the earlier Berlin-based group Kluster, the duo relocated in 1971 to the countryside village of Forst, Lower Saxony, where they built a studio and collaborated with musicians such as Conny Plank, Brian Eno, and Michael Rother." }]

@@ -1,0 +1,10 @@
+# Candidates for Billie Holiday (wd:Q104358), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q104358"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q46755"   # Benny Goodman
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175823211", quote = "El famoso productor dispuso varias sesiones para ella junto a Benny Goodman." }]

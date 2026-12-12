@@ -1,0 +1,11 @@
+# Candidates for Patti Smith (wd:Q557), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q557"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q392"   # Bob Dylan
+date = "1995"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176571578", quote = "Al cumplir su hijo 14 años, Smith decidió volver a Nueva York, donde sus amigos Michael Stipe de R.E.M. y Allen Ginsberg —a quien había conocido en sus primeros años en Nueva York— la instaron a volver a hacer giras para recuperarse del impacto de los últimos acontecimientos, por lo cual se embarcó en una pequeña gira junto a Bob Dylan en diciembre de 1995 —captada en un libro fotográfico de Michael Stipe—." }]

@@ -1,0 +1,21 @@
+# Candidates for José Tinelli (wd:Q20016629), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q20016629"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q274585"   # Ada Falcón
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175639568", quote = "Participó en las grabaciones de las orquestas de Juan Maglio (Pacho), Juan Canaro, Carlos Marcucci, Minotto Di Cicco, y acompañó a los solistas Ada Falcón, Ernesto Famá, Tania, Roberto Maida y Amanda Ledesma." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5671683"   # Amanda Ledesma
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175639568", quote = "Participó en las grabaciones de las orquestas de Juan Maglio (Pacho), Juan Canaro, Carlos Marcucci, Minotto Di Cicco, y acompañó a los solistas Ada Falcón, Ernesto Famá, Tania, Roberto Maida y Amanda Ledesma." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5796452"   # César Zagnoli
+date = "1951"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175639568", quote = "En 1951, la compañía RCA Víctor lo invita a grabar a dúo de piano, junto a su colega uruguayo César Zagnoli." }]

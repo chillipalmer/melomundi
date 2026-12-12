@@ -1,0 +1,16 @@
+# Candidates for Eduardo Makaroff (wd:Q3048351), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3048351"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q17285701"   # Plaza Francia
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387890694", quote = "He is currently a founding and active member of Plaza Francia Orchestra and Müller & Makaroff, both with long time collaborator Christoph H. Müller." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q449077"   # Catherine Ringer
+date = "2014"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387890694", quote = "In 2014, Makaroff teamed up again with Christoph H. Müller who together collaborated with vocalist Catherine Ringer to form a new band called Plaza Francia." }]

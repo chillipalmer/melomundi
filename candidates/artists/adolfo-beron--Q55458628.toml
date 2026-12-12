@@ -1,0 +1,10 @@
+# Candidates for Adolfo Berón (wd:Q55458628), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q55458628"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q45901003"   # Vicente Demarco
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175186055", quote = "Compuso principalmente obras de tango y de folklore, la mayoría de ellas en colaboración con el pianista Vicente Demarco, y se recuerdan especialmente las milongas A Don Manuel, Barullo, Paciencia será otra vez y Paso a paso”; la zamba Mi lazo; los valses Bendito amor y Estrellita feliz y los tangos Cuatro notas a Gardel y Tango es azul." }]
