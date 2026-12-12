@@ -42,32 +42,46 @@ KINDS = ("student_of", "teacher_of")
 
 INSTRUCTIONS = """You read one sentence from a biography and say what it states about two musicians, A and B.
 
-Answer with the relation of A to B that the sentence itself states:
-- "student_of": A studied with, took lessons from, was taught or trained by B, or was B's pupil or apprentice.
-- "teacher_of": A taught, gave lessons to, trained or mentored B as a student.
-- "influenced_by": A admired, was inspired by, imitated or followed B's style, without the sentence saying B taught A.
-- "other": the sentence links A and B some other way (played together, same band, family, recorded, met, shared a teacher), or it is about someone else teaching them.
-- "none": the sentence does not connect A and B at all, or denies a link.
+First, in "reason", say in a few words who did what to whom, naming the people.
+Then:
+- "link": what the sentence states between A and B themselves:
+  - "teaching": one of them studied with, took lessons from, was taught, trained or mentored by the other.
+  - "influence": A admired, was inspired by, imitated or followed B's style, without the sentence saying B taught A.
+  - "other": A and B are linked some other way (played together, same band, family, recorded, met, performed B's music).
+  - "none": the sentence does not link A and B themselves, or denies a link.
+- "teacher" and "learner": for teaching, who taught and who learned: "A", "B", "someone else" or "unclear".
 
 Rules:
 - Only what the sentence states. Do not use what you know about these people.
-- Check who does what. In "C, who also taught B, ..." or "A learned from C, who also taught B", the teacher of B is C, not A.
-- "Disciple of" or "follower of" alone means influenced_by. It means student_of only with a teaching word nearby (lessons, studied, taught), or for traditions where discipleship is formal study (Indian classical gharanas, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo").
-- Self-taught, negation ("never studied with") and wishes ("hoped to study with") are "none" for that pair.
+- Check who does what. In "A learned from C, who also taught B", C is the teacher of both: A and B have no teaching link with each other, so link is "none".
+- "Disciple of" or "follower of" alone means influence. It means teaching only with a teaching word nearby (lessons, studied, taught), or for traditions where discipleship is formal study (Indian classical gharanas, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo").
+- Self-taught, negation ("never studied with") and wishes or requests ("hoped to", "asked to become a pupil of") are "none".
 - Nobody studies with someone who was already dead when the student was a child.
 - A name may appear in the sentence in another script or spelling, or as a pronoun.
 
-Reply in JSON only: {"relation": "...", "confidence": 0.0-1.0, "reason": "a few words"}"""
+Reply in JSON only, fields in this order: {"reason": "...", "link": "...", "teacher": "...", "learner": "...", "confidence": 0.0-1.0}"""
 
+WHO = ["A", "B", "someone else", "unclear"]
 SCHEMA = {
     "type": "object",
     "properties": {
-        "relation": {"type": "string", "enum": ["student_of", "teacher_of", "influenced_by", "other", "none"]},
-        "confidence": {"type": "number"},
         "reason": {"type": "string"},
+        "link": {"type": "string", "enum": ["teaching", "influence", "other", "none"]},
+        "teacher": {"type": "string", "enum": WHO},
+        "learner": {"type": "string", "enum": WHO},
+        "confidence": {"type": "number"},
     },
-    "required": ["relation", "confidence", "reason"],
+    "required": ["reason", "link", "teacher", "learner", "confidence"],
 }
+
+
+def relation(ans):
+    """The model names the teacher and the learner; the direction is worked out here, not by the model."""
+    link = ans.get("link")
+    if link == "teaching":
+        who = (ans.get("teacher"), ans.get("learner"))
+        return {("B", "A"): "student_of", ("A", "B"): "teacher_of"}.get(who, "none")
+    return {"influence": "influenced_by"}.get(link, link or "none")
 
 
 def cases():
@@ -136,9 +150,11 @@ def ask(model, card, labels):
     with urllib.request.urlopen(req, timeout=600) as r:
         msg = json.load(r)["message"]["content"]
     try:
-        return json.loads(msg)
+        ans = json.loads(msg)
     except json.JSONDecodeError:
-        return {"relation": "none", "confidence": 0, "reason": f"unreadable reply: {msg[:80]}"}
+        ans = {"link": "none", "confidence": 0, "reason": f"unreadable reply: {msg[:80]}"}
+    ans["relation"] = relation(ans)
+    return ans
 
 
 def right(card, ans):
@@ -216,7 +232,8 @@ def main():
             said = "accepted" if c["verdict"] == "accept" else "rejected"
             fh.write(f"## {c['a_name']} → {c['b_name']}\n\n"
                      f"- You {said}: **{c['type']}**\n"
-                     f"- Model: **{ans.get('relation')}** ({ans.get('confidence')}): {ans.get('reason')}\n"
+                     f"- Model: **{ans.get('relation')}** (link {ans.get('link')}, teacher {ans.get('teacher')}, "
+                     f"learner {ans.get('learner')}, {ans.get('confidence')}): {ans.get('reason')}\n"
                      f"- Sentence ({c['lang']}): {c['quote']}\n- {c['url']}\n\n")
     print(f"Disagreements written to {os.path.relpath(report, ROOT)}")
 
