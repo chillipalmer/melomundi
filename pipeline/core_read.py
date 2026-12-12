@@ -119,7 +119,7 @@ def get_json(url, tries=6):
             if i == tries - 1:
                 raise
             wait = 5 * 2 ** i
-        print(f"  (Wikipedia busy; trying again in {wait} s)")
+        print(f"  (Wikipedia busy; trying again in {wait} s)", flush=True)
         time.sleep(wait)
 
 

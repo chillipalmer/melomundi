@@ -31,6 +31,7 @@ CACHE = os.path.join(C.OUT, "core_identify_cache.json")
 GROUP_CLASSES = {"Q215380", "Q2088357", "Q5741069", "Q281643", "Q9212979", "Q1344",  # band, ensemble, rock band, choir, orchestra…
                  "Q42998", "Q16887380", "Q207338", "Q4438121", "Q105543609"}
 HUMAN = "Q5"
+ALL = "--all" in sys.argv
 
 
 def load_cache():
@@ -53,12 +54,15 @@ def titles_to_items(cache, lang, titles):
 
 
 def search(cache, lang, name):
+    """Candidate Wikidata items for a name: the top results of that language's Wikipedia search,
+    one request (Wikidata's own search is throttled for long runs)."""
     k = f"{lang}:{name}"
     if k not in cache["search"]:
-        r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
-            {"action": "wbsearchentities", "search": name, "language": lang, "uselang": lang, "limit": 5,
-             "format": "json"}))
-        cache["search"][k] = [x["id"] for x in r.get("search", [])]
+        r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "generator": "search", "gsrsearch": name, "gsrlimit": 5, "gsrnamespace": 0,
+             "prop": "pageprops", "ppprop": "wikibase_item", "format": "json", "formatversion": 2}))
+        pages = sorted((r.get("query") or {}).get("pages", []), key=lambda p: p.get("index", 99))
+        cache["search"][k] = [p["pageprops"]["wikibase_item"] for p in pages if (p.get("pageprops") or {}).get("wikibase_item")]
     return cache["search"][k]
 
 
@@ -116,6 +120,11 @@ def main():
         if f["how"] == "link":                   # a link to the wrong kind of thing: not this fact
             f["drop"] = "the linked article is not a " + ("place" if f["kind"] == "place" else "person or group")
     need = [f for f in need if not f.get("drop")]
+    if not ALL:                                   # facts only one model found wait for a later pass (--all)
+        for f in need:
+            if f["status"] != "settled":
+                f["how"] = "not looked up"
+        need = [f for f in need if f["status"] == "settled"]
     # every distinct name searched once, in the sentence's language and in English
     keys = list(dict.fromkeys((lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])))
     print(f"Searching Wikidata for {len(keys)} names…", flush=True)
@@ -124,12 +133,13 @@ def main():
             search(cache, lang, name)
         except OSError:
             cache["search"][f"{lang}:{name}"] = []
-        if n % 200 == 0:
+        for flag in ("STOP", "RESTART"):
+            if os.path.exists(os.path.join(C.OUT, flag)):
+                json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+                sys.exit(f"{flag} file found: stopping (searches so far are kept).")
+        if n % 50 == 0:
             json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
             print(f"  {n}/{len(keys)}", flush=True)
-            for flag in ("STOP", "RESTART"):
-                if os.path.exists(os.path.join(C.OUT, flag)):
-                    sys.exit(f"{flag} file found: stopping (searches so far are kept).")
     items(cache, [q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     for f in need:
