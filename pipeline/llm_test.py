@@ -40,48 +40,54 @@ LABEL_CACHE = os.path.join(OUT, "llm_test_labels.json")
 OLLAMA = os.environ.get("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
 KINDS = ("student_of", "teacher_of")
 
-INSTRUCTIONS = """You read one sentence from a biography and say what it states about two musicians, A and B.
+INSTRUCTIONS = """You read one sentence from a biography of musician A and say what it states about A and another musician, B.
+
+The article is about A: "he", "she" or a sentence with no named subject usually means A.
+A name may appear in another script or spelling.
 
 First, in "reason", say in a few words who did what to whom, naming the people.
-Then:
-- "link": what the sentence states between A and B themselves:
-  - "teaching": one of them studied with, took lessons from, was taught, trained or mentored by the other.
-  - "influence": A admired, was inspired by, imitated or followed B's style, without the sentence saying B taught A.
-  - "other": A and B are linked some other way (played together, same band, family, recorded, met, performed B's music).
-  - "none": the sentence does not link A and B themselves, or denies a link.
-- "teacher" and "learner": for teaching, who taught and who learned: "A", "B", "someone else" or "unclear".
+Then list in "teaching" every teacher-learner pair the sentence states, whoever they are. Write each person as "A", "B", or their name if they are someone else.
+Teaching means: studied with, took lessons from, trained under, was taught, coached, guided or mentored by, was a pupil, apprentice or student (門下生, 弟子) of.
+A sentence may list several teachers; list each pair. "C, who also taught D" adds the pair C taught D.
 
-Rules:
-- Only what the sentence states. Do not use what you know about these people.
-- Check who does what. In "A learned from C, who also taught B", C is the teacher of both: A and B have no teaching link with each other, so link is "none".
-- "Disciple of" or "follower of" alone means influence. It means teaching only with a teaching word nearby (lessons, studied, taught), or for traditions where discipleship is formal study (Indian classical gharanas, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo").
-- Self-taught, negation ("never studied with") and wishes or requests ("hoped to", "asked to become a pupil of") are "none".
-- Nobody studies with someone who was already dead when the student was a child.
-- A name may appear in the sentence in another script or spelling, or as a pronoun.
+Not teaching:
+- "Disciple of" or "follower of" with no teaching word nearby (that is influence), except Japanese 弟子/門下/師事, Indian gharana discipleship and Portuguese or Spanish "discípulo", which are teaching.
+- Studying, rehearsing or playing a piece of music together with someone.
+- Wishes and requests ("hoped to", "asked to become a pupil"), negation, self-taught.
+- Performing or teaching someone's compositions.
 
-Reply in JSON only, fields in this order: {"reason": "...", "link": "...", "teacher": "...", "learner": "...", "confidence": 0.0-1.0}"""
+Then "influence": true if the sentence says A was influenced by, admired, imitated or followed B, without B teaching A.
+Then "other": true if A and B are linked some other way (played together, same band, recorded, family).
+Use only what the sentence states, not what you know about these people.
 
-WHO = ["A", "B", "someone else", "unclear"]
+Reply in JSON only, fields in this order: {"reason": "...", "teaching": [{"teacher": "...", "learner": "..."}], "influence": false, "other": false, "confidence": 0.0-1.0}"""
+
 SCHEMA = {
     "type": "object",
     "properties": {
         "reason": {"type": "string"},
-        "link": {"type": "string", "enum": ["teaching", "influence", "other", "none"]},
-        "teacher": {"type": "string", "enum": WHO},
-        "learner": {"type": "string", "enum": WHO},
+        "teaching": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"teacher": {"type": "string"}, "learner": {"type": "string"}},
+            "required": ["teacher", "learner"]}},
+        "influence": {"type": "boolean"},
+        "other": {"type": "boolean"},
         "confidence": {"type": "number"},
     },
-    "required": ["reason", "link", "teacher", "learner", "confidence"],
+    "required": ["reason", "teaching", "influence", "other", "confidence"],
 }
 
 
 def relation(ans):
-    """The model names the teacher and the learner; the direction is worked out here, not by the model."""
-    link = ans.get("link")
-    if link == "teaching":
-        who = (ans.get("teacher"), ans.get("learner"))
-        return {("B", "A"): "student_of", ("A", "B"): "teacher_of"}.get(who, "none")
-    return {"influence": "influenced_by"}.get(link, link or "none")
+    """The model lists teacher-learner pairs; the A-B direction is worked out here, not by the model."""
+    pairs = {(str(p.get("teacher", "")).strip(), str(p.get("learner", "")).strip()) for p in ans.get("teaching") or []}
+    if ("B", "A") in pairs:
+        return "student_of"
+    if ("A", "B") in pairs:
+        return "teacher_of"
+    if ans.get("influence"):
+        return "influenced_by"
+    return "other" if ans.get("other") else "none"
 
 
 def cases():
@@ -152,7 +158,7 @@ def ask(model, card, labels):
     try:
         ans = json.loads(msg)
     except json.JSONDecodeError:
-        ans = {"link": "none", "confidence": 0, "reason": f"unreadable reply: {msg[:80]}"}
+        ans = {"teaching": [], "confidence": 0, "reason": f"unreadable reply: {msg[:80]}"}
     ans["relation"] = relation(ans)
     return ans
 
@@ -207,7 +213,7 @@ def main():
     print(f"  so the cards you'd see would be {pct(kept_good, kept)} right")
     print(f"\nCompare: the rules' cards were {pct(len(acc), len(results))} right when proposed,")
     print("and 87% right in the latest review round (fresh cards).")
-    print("The rules were later tuned on these same cards; the model sees them fresh.")
+    print("Both the rules and the model's instructions have now been tuned on these cards.")
     dumb_good = sum(r[0]["type"] == "student_of" for r in acc)
     dumb_all = dumb_good + sum(r[0]["type"] == "student_of" for r in rej)
     print(f"A model that always answered student_of would score {pct(dumb_good, dumb_all)}: "
@@ -232,8 +238,8 @@ def main():
             said = "accepted" if c["verdict"] == "accept" else "rejected"
             fh.write(f"## {c['a_name']} → {c['b_name']}\n\n"
                      f"- You {said}: **{c['type']}**\n"
-                     f"- Model: **{ans.get('relation')}** (link {ans.get('link')}, teacher {ans.get('teacher')}, "
-                     f"learner {ans.get('learner')}, {ans.get('confidence')}): {ans.get('reason')}\n"
+                     f"- Model: **{ans.get('relation')}** (pairs {', '.join(p.get('teacher', '?') + '→' + p.get('learner', '?') for p in ans.get('teaching') or []) or 'none'}, "
+                     f"{ans.get('confidence')}): {ans.get('reason')}\n"
                      f"- Sentence ({c['lang']}): {c['quote']}\n- {c['url']}\n\n")
     print(f"Disagreements written to {os.path.relpath(report, ROOT)}")
 
