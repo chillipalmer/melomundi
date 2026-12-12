@@ -108,7 +108,9 @@ def who(x, card, labels):
             if latin:
                 # "Scaramuzza" or "Kalyanji" may shorten the full name; a different person who only
                 # shares a surname ("Rahat Fateh Ali Khan", "Hassan Kamkar") must not match
-                if tx and tx <= _tokens(n):
+                if tx and tx == _tokens(n):
+                    best = max(best, 100)          # the exact name beats a shortening of another
+                elif tx and tx <= _tokens(n):
                     best = max(best, len(tx))
             else:
                 fx, fn = _fold(x).replace(" ", ""), _fold(n).replace(" ", "")
