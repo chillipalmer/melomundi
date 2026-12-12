@@ -43,7 +43,21 @@ UA = {"User-Agent": "melomundi-core-read/1.0 (github.com/chillipalmer/melomundi)
 FIRST, SECOND = "qwen3:30b", "qwen3:14b"
 
 PLACE_ROLES = ["born", "died", "lived", "studied", "active", "performed", "recorded", "composed", "formed", "based"]
-PAIR_RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member_of", "performed_work_of",
+LINKS = {
+    "S studied with them, or was taught, trained or mentored by them": "student_of",
+    "S taught, trained or mentored them": "teacher_of",
+    "S was influenced by them, or admired or imitated them": "influenced_by",
+    "they were influenced by S": "influenced",
+    "S and they are both credited on the same work": "collaborated",
+    "S performed with them, without a shared credit": "played_with",
+    "S was a member of them (a group)": "member_of",
+    "they were a member of S (S is a group)": "has_member",
+    "S performed, conducted or recorded a work written by them": "performed_work_by",
+    "they performed, conducted or recorded a work written by S": "work_performed_by",
+    "they are S's family (blood or marriage)": "family",
+    "other: friend, met, rival, lover, patron, employer, dedicatee, critic, or any other link": None,
+}
+RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member_of", "performed_work_of",
                   "related_to", "other"]
 RELATIONS = ["student_of", "teacher_of", "influenced_by", "influenced", "collaborated", "played_with",
              "member_of", "has_member", "performed_work_by", "work_performed_by", "family"]
@@ -59,15 +73,14 @@ Places: every geographic place the sentence puts S in, as {"place", "role", "dat
 - role: "born", "died" (only S's own death), "lived" (lived, grew up, moved to, settled, spent a period there), "studied" (studied at or in), "active" (worked, held a post, taught, directed there), "performed" (a concert, tour or residency there), "recorded", "composed", and for a group "formed" or "based".
 - date: as written, or "".
 
-People: every link the sentence states between S and another person or group, as {"from", "relation", "to", "date"}. "from" and "to" are "S" or the other's name as written.
-- "taught": from taught, coached or trained to as a student ("Czerny taught Liszt": from Czerny, to S). Studying with, taking lessons from, or being the pupil of someone is that someone teaching S. "Disciple of" means taught only with a teaching word nearby or in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo"); otherwise it is "influenced".
-- "influenced": from influenced to, or to admired, imitated or followed from's style, without teaching.
-- "collaborated_with": both are credited on the same work: wrote or composed it together, lyricist and composer, arranged or produced it, a duet or shared album, a credited featured artist.
-- "played_with": performed together without a shared credit: on stage, on tour, in the same band or orchestra, accompanied, session work.
-- "member_of": from was a member of the group to.
-- "performed_work_of": from performed, conducted, recorded or arranged a work written by to, without writing it together.
-- "related_to": family, by blood or marriage.
-- "other": any other link: met, friend, rival, lover, patron, employer, dedicated a work to, reviewed, attended a performance by, wrote about, corresponded with. Use "other" whenever none of the above is stated.
+People: every person or group the sentence links S to, as {"name", "link", "date"}.
+- name: as written in the sentence.
+- link: the one option that says what the sentence states, read from S's side. Examples: "received lessons from Czerny" is "S studied with them, or was taught, trained or mentored by them"; "his pupils included Bülow" is "S taught, trained or mentored them"; "a friend of Chopin" or "met Beethoven" is "other: …"; "her husband" is family.
+  Teaching: studying with, taking lessons from, or being the pupil, apprentice or student of someone. "Disciple of" means teaching only with a teaching word nearby or in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo"); otherwise it is influence.
+  Credited on the same work: wrote or composed it together, lyricist and composer, arranged or produced it, a duet or shared album, a credited featured artist.
+  Performed without a shared credit: on stage, on tour, in the same band or orchestra, accompanied, session work.
+  When unsure, choose "other: …".
+- Only people S is linked to: not people linked only to S's relatives, teachers or friends.
 - date: as written, or "".
 
 Not a fact: wishes, requests, plans, rumours, negations ("never studied with"), self-taught.
@@ -83,8 +96,8 @@ SCHEMA = {
             "place": {"type": "string"}, "role": {"type": "string", "enum": PLACE_ROLES},
             "date": {"type": "string"}}, "required": ["place", "role", "date"]}},
         "people": {"type": "array", "items": {"type": "object", "properties": {
-            "from": {"type": "string"}, "relation": {"type": "string", "enum": PAIR_RELATIONS},
-            "to": {"type": "string"}, "date": {"type": "string"}}, "required": ["from", "relation", "to", "date"]}},
+            "name": {"type": "string"}, "link": {"type": "string", "enum": list(LINKS)},
+            "date": {"type": "string"}}, "required": ["name", "link", "date"]}},
     },
     "required": ["reason", "places", "people"],
 }
@@ -182,29 +195,12 @@ def key(name, links):
 UNNAMED = re.compile(r"^(a|an|the|his|her|their|its|this|that)\b", re.I)
 
 
-def is_s(name, subject):
-    """"S", or a shortening of the subject's own name ("Liszt" for Franz Liszt)."""
-    f = fold(name)
-    if f in ("s", "he", "she", "they", "him", "her", "them"):
-        return True
-    t, st = set(f.split()), set(fold(subject).split())
-    return bool(t) and t <= st
-
-
 def person_fact(p, subject):
-    """A pair from the reading as S's link: (relation of S to the other, the other's name), or None."""
-    rel, a, b = p.get("relation"), str(p.get("from", "")).strip(), str(p.get("to", "")).strip()
-    sa, sb = is_s(a, subject), is_s(b, subject)
-    if rel not in PAIR_RELATIONS or rel == "other" or sa == sb or not (a and b):
+    """(relation of S to the other, the other's name), or None."""
+    rel, name = LINKS.get(p.get("link")), str(p.get("name", "")).strip()
+    if not rel or not name or fold(name) in ("s", fold(subject)):
         return None
-    other = b if sa else a
-    return {
-        "taught": "teacher_of" if sa else "student_of",
-        "influenced": "influenced" if sa else "influenced_by",
-        "collaborated_with": "collaborated", "played_with": "played_with", "related_to": "family",
-        "member_of": "member_of" if sa else "has_member",
-        "performed_work_of": "performed_work_by" if sa else "work_performed_by",
-    }[rel], other
+    return rel, name
 
 
 def facts(ans, s, subject):
