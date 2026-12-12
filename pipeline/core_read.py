@@ -46,16 +46,16 @@ PLACE_ROLES = ["born", "died", "lived", "studied", "active", "performed", "recor
 LINKS = {
     "S studied with them, or was taught, trained or mentored by them": "student_of",
     "S taught, trained or mentored them": "teacher_of",
-    "S was influenced by them, or admired or imitated them": "influenced_by",
-    "they were influenced by S": "influenced",
+    "S's music was influenced by theirs, or S admired or imitated their music": "influenced_by",
+    "their music was influenced by S's": "influenced",
     "S and they are both credited on the same work": "collaborated",
     "S performed with them, without a shared credit": "played_with",
-    "S was a member of them (a group)": "member_of",
-    "they were a member of S (S is a group)": "has_member",
+    "S was a member of the band, orchestra, choir or ensemble they name": "member_of",
+    "they were a member of S, where S is a band or ensemble": "has_member",
     "S performed, conducted or recorded a work written by them": "performed_work_by",
     "they performed, conducted or recorded a work written by S": "work_performed_by",
-    "they are S's family (blood or marriage)": "family",
-    "other: friend, met, rival, lover, patron, employer, dedicatee, critic, or any other link": None,
+    "they are S's family: parent, child, sibling, spouse, or other relative": "family",
+    "other: friend, met, rival, lover, patron, employer, official, dedicatee, critic, or any other link": None,
 }
 RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member_of", "performed_work_of",
                   "related_to", "other"]
@@ -70,7 +70,7 @@ First, in "reason", say in a few words who did what in the sentence.
 
 Places: every geographic place the sentence puts S in, as {"place", "role", "date"}.
 - place: a named country, region, city, town, neighbourhood, street, or a building or venue (a concert hall, church, club, conservatory, studio, house). As written, the most specific one. Never a person, an event, a work, a newspaper, an organisation without a building, or an unnamed thing ("a monastery", "his cell", "the concert platform").
-- role: "born", "died" (only S's own death), "lived" (lived, grew up, moved to, settled, spent a period there), "studied" (studied at or in), "active" (worked, held a post, taught, directed there), "performed" (a concert, tour or residency there), "recorded", "composed", and for a group "formed" or "based".
+- role: "born" (only S's own birth, not a child's), "died" (only S's own death), "lived" (lived, grew up, moved to, settled, spent a period there), "studied" (studied at or in), "active" (worked, held a post, taught, directed there), "performed" (a concert, tour or residency there), "recorded", "composed", and for a group "formed" or "based".
 - date: as written, or "".
 
 People: every person or group the sentence links S to, as {"name", "link", "date"}.
@@ -79,6 +79,7 @@ People: every person or group the sentence links S to, as {"name", "link", "date
   Teaching: studying with, taking lessons from, or being the pupil, apprentice or student of someone. "Disciple of" means teaching only with a teaching word nearby or in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo"); otherwise it is influence.
   Credited on the same work: wrote or composed it together, lyricist and composer, arranged or produced it, a duet or shared album, a credited featured artist.
   Performed without a shared credit: on stage, on tour, in the same band or orchestra, accompanied, session work.
+  A parent, child or spouse is always family, never a membership. A patron, employer, court or official is "other", never influence.
   When unsure, choose "other: …".
 - Only people S is linked to: not people linked only to S's relatives, teachers or friends.
 - date: as written, or "".
@@ -192,7 +193,13 @@ def key(name, links):
     return "name:" + f
 
 
-UNNAMED = re.compile(r"^(a|an|the|his|her|their|its|this|that)\b", re.I)
+UNNAMED = re.compile(r"^(a|an|the|his|her|their|its|this|that)\b|^\W*\d|^(january|february|march|april|may|june|july|"
+                     r"august|september|october|november|december|winter|summer|spring|autumn)\b", re.I)
+
+
+def unnamed(name):
+    """"the court", "a monastery", "April 1832", "theatre": not a named place."""
+    return bool(UNNAMED.match(name)) or (name[:1].isalpha() and name[:1].islower() and name[:1].upper() != name[:1].lower())
 
 
 def person_fact(p, subject):
@@ -208,7 +215,7 @@ def facts(ans, s, subject):
     out = {}
     for p in ans.get("places") or []:
         name = str(p.get("place", "")).strip()
-        if p.get("role") in PLACE_ROLES and name and not UNNAMED.match(name):
+        if p.get("role") in PLACE_ROLES and name and not unnamed(name):
             k = ("place", p["role"], key(name, s["links"]))
             out[k] = {"kind": "place", "role": p["role"], "name": name, "date": p.get("date", "")}
     for p in ans.get("people") or []:
