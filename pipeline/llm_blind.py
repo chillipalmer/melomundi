@@ -24,6 +24,7 @@ sys.path.insert(0, HERE)
 import llm_test as T  # noqa: E402
 
 CARDS = os.path.join(HERE, "blind_cards.json")
+TRUTH = os.path.join(HERE, "blind_truth.json")
 
 
 def as_case(x):
@@ -55,7 +56,34 @@ def main():
             fh.write(json.dumps({"card": c, "answer": ans}, ensure_ascii=False) + "\n")
             print(f"\r  {i}/{len(cards)}", end="", flush=True)
     print(f"\n\nDone in {(time.time() - t0) / 60:.1f} min. Answers saved to {os.path.relpath(out, T.ROOT)}")
-    print("Don't open that file: judge the cards under \"Blind test\" in the review page first.")
+    if not os.path.exists(TRUTH):
+        print("Don't open that file: judge the cards under \"Blind test\" in the review page first.")
+        return
+    score(out, cards, labels)
+
+
+def score(path, cards, labels):
+    """Compare the model with the judged labels: for each card, the link type the model reads
+    against the one Noah settled on (none = the card is wrong)."""
+    truth = json.load(open(TRUTH, encoding="utf-8"))["labels"]
+    rows = [json.loads(line) for line in open(path, encoding="utf-8")]
+    right, wrong = 0, []
+    for r in rows:
+        c = r["card"]
+        want = truth[c["id"]]["label"]
+        got = T.relation(r["answer"], c, labels)
+        got = got if got in ("student_of", "teacher_of", "collaborated", "played_with") else "none"
+        if got == want:
+            right += 1
+        else:
+            wrong.append((c, want, got, r["answer"].get("reason", "")))
+    bad = [c for c in cards if truth[c["id"]]["label"] == "none"]
+    through = sum(1 for c, want, got, _ in wrong if want == "none" and got == c["type"])
+    print(f"\nModel gives the right link type on {right} of {len(rows)} cards; "
+          f"confirms {through} of the {len(bad)} cards that are wrong.")
+    print("Rules: right on " + str(sum(truth[c['id']]['label'] == c['type'] for c in cards)) + f" of {len(cards)}.")
+    for c, want, got, why in wrong:
+        print(f"  {c['a_name']} / {c['b_name']}: should be {want}, model {got}. {why[:100]}")
 
 
 if __name__ == "__main__":

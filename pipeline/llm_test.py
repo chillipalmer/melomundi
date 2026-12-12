@@ -58,11 +58,13 @@ Not teaching:
 - Performing or teaching someone's compositions.
 
 Then "influence": true if the sentence says A was influenced by, admired, imitated or followed B, without B teaching A.
-Then "collaborated": true if A and B created music together as partners: co-wrote or composed a work together, lyricist and composer of the same songs, co-produced, or made a record as a named partnership. Performing, touring or recording in the same group or on the same stage is not collaboration.
-Then "other": true if A and B are linked some other way (played or performed together, same band, accompanied, family).
+Then "collaborated": true if A and B are both credited on the same work: they composed or wrote it together (including lyricist and composer), one arranged or produced the other's record, or they released it jointly (a duet, a shared album, a credited featured or guest artist). A sentence that just says A "collaborated with" B counts, unless it says how and that is something else.
+Then "played_with": true if A and B performed together without a shared credit: on stage, on tour, in the same band or orchestra, as accompanist, or as a session musician on the other's record.
+Then "performed": every pair where one person performed or recorded a work written by the other, without working on it together, as {"performer": ..., "author": ...}. Singers who recorded a songwriter's song belong here.
+Then "other": true if A and B are linked some other way (family, met, same generation or movement, listed together).
 Use only what the sentence states, not what you know about these people.
 
-Reply in JSON only, fields in this order: {"reason": "...", "teaching": [{"teacher": "...", "learner": "..."}], "influence": false, "collaborated": false, "other": false, "confidence": 0.0-1.0}"""
+Reply in JSON only, fields in this order: {"reason": "...", "teaching": [{"teacher": "...", "learner": "..."}], "influence": false, "collaborated": false, "played_with": false, "performed": [{"performer": "...", "author": "..."}], "other": false, "confidence": 0.0-1.0}"""
 
 SCHEMA = {
     "type": "object",
@@ -74,10 +76,15 @@ SCHEMA = {
             "required": ["teacher", "learner"]}},
         "influence": {"type": "boolean"},
         "collaborated": {"type": "boolean"},
+        "played_with": {"type": "boolean"},
+        "performed": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"performer": {"type": "string"}, "author": {"type": "string"}},
+            "required": ["performer", "author"]}},
         "other": {"type": "boolean"},
         "confidence": {"type": "number"},
     },
-    "required": ["reason", "teaching", "influence", "collaborated", "other", "confidence"],
+    "required": ["reason", "teaching", "influence", "collaborated", "played_with", "performed", "other", "confidence"],
 }
 
 
@@ -135,10 +142,22 @@ def relation(ans, card=None, labels=None):
         return "student_of"
     if ("A", "B") in pairs:
         return "teacher_of"
-    if ans.get("influence"):
-        return "influenced_by"
     if ans.get("collaborated"):
         return "collaborated"
+    if ans.get("played_with"):
+        return "played_with"
+    works = set()
+    for p in ans.get("performed") or []:
+        w, a = p.get("performer", ""), p.get("author", "")
+        if card is not None:
+            w, a = who(w, card, labels or {}), who(a, card, labels or {})
+        works.add((w, a))
+    if ("A", "B") in works:
+        return "performed_work_by"
+    if ("B", "A") in works:
+        return "work_performed_by"
+    if ans.get("influence"):
+        return "influenced_by"
     return "other" if ans.get("other") else "none"
 
 
