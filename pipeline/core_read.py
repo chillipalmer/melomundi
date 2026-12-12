@@ -254,6 +254,9 @@ def run_pass(tag, model, sents, subjects, think=False):
     t0 = time.time()
     with open(path, "a", encoding="utf-8") as fh:
         for i, s in enumerate(todo, 1):
+            for flag in ("STOP", "RESTART"):         # left by Claude to stop or reload the run remotely
+                if os.path.exists(os.path.join(OUT, flag)):
+                    sys.exit(f"\n{flag} file found: stopping.")
             try:
                 ans = ask(model, s, subjects[s["qid"]], think)
             except OSError as e:
@@ -261,6 +264,8 @@ def run_pass(tag, model, sents, subjects, think=False):
             fh.write(json.dumps({"id": s["id"], "answer": ans}, ensure_ascii=False) + "\n")
             fh.flush()
             done[s["id"]] = ans
+            if i % 10 == 0:
+                open(os.path.join(OUT, "status.txt"), "w").write(f"{tag}: {i}/{len(todo)} at {time.strftime('%H:%M')}\n")
             print(f"\r  {i}/{len(todo)}  about {(time.time() - t0) / i * (len(todo) - i) / 60:.0f} min left   ",
                   end="", flush=True)
     return done
