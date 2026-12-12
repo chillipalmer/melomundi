@@ -291,3 +291,14 @@ jobs:
           git add -A
           git commit -qm "Build results from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
           git push -qf origin HEAD:pilot-results
+      - name: Publish the web app's data (main only)
+        # The site deploys from site-data, so a build of a working branch never reaches the live app.
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git checkout -q --orphan site-data-tmp
+          git rm -rfq . 2>/dev/null || true
+          git clean -fdxq
+          cp -r /tmp/res/app-data .
+          git add -A
+          git commit -qm "Web app data from ${GITHUB_SHA::7} (run ${GITHUB_RUN_ID})"
+          git push -qf origin HEAD:site-data
