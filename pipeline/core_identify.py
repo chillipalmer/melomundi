@@ -127,6 +127,9 @@ def main():
         if n % 200 == 0:
             json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
             print(f"  {n}/{len(keys)}", flush=True)
+            for flag in ("STOP", "RESTART"):
+                if os.path.exists(os.path.join(C.OUT, flag)):
+                    sys.exit(f"{flag} file found: stopping (searches so far are kept).")
     items(cache, [q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     for f in need:
