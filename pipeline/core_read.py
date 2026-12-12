@@ -25,6 +25,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -86,9 +87,23 @@ SCHEMA = {
 VERSION = hashlib.sha1((INSTRUCTIONS + json.dumps(SCHEMA)).encode()).hexdigest()[:10]
 
 
-def get_json(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
-        return json.load(r)
+def get_json(url, tries=6):
+    """Wikimedia asks for a pause between requests and refuses bursts (429): wait and retry."""
+    for i in range(tries):
+        time.sleep(1)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1:
+                raise
+            wait = int(e.headers.get("Retry-After") or 0) or 5 * 2 ** i
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i == tries - 1:
+                raise
+            wait = 5 * 2 ** i
+        print(f"  (Wikipedia busy; trying again in {wait} s)")
+        time.sleep(wait)
 
 
 def article(qid, lang):
@@ -121,11 +136,14 @@ def label(qid):
     return qid
 
 
+FAILED = []
+
+
 def sentences_of(qid, lang):
     try:
         a = article(qid, lang)
     except (OSError, KeyError, IndexError) as e:
-        print(f"  ({qid} {lang}: couldn't download the article: {e})")
+        FAILED.append(f"{qid} {lang}: {e}")
         return []
     if not a:
         return []
@@ -239,6 +257,9 @@ def main():
                 got.append(f"{lang} {len(ss)}")
         subjects[qid] = label(qid)
         print(f"  {subjects[qid]}: " + (", ".join(got) or "no articles"))
+    if FAILED:
+        sys.exit("Some articles couldn't be downloaded, so nothing was read:\n  " + "\n  ".join(FAILED) +
+                 "\nRun the command again in a few minutes; articles already downloaded are kept.")
     print(f"{len(sents)} sentences in all.")
 
     a = run_pass(FIRST, FIRST, sents, subjects)
