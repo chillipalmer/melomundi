@@ -58,10 +58,11 @@ Not teaching:
 - Performing or teaching someone's compositions.
 
 Then "influence": true if the sentence says A was influenced by, admired, imitated or followed B, without B teaching A.
-Then "other": true if A and B are linked some other way (played together, same band, recorded, family).
+Then "collaborated": true if A and B created music together as partners: co-wrote or composed a work together, lyricist and composer of the same songs, co-produced, or made a record as a named partnership. Performing, touring or recording in the same group or on the same stage is not collaboration.
+Then "other": true if A and B are linked some other way (played or performed together, same band, accompanied, family).
 Use only what the sentence states, not what you know about these people.
 
-Reply in JSON only, fields in this order: {"reason": "...", "teaching": [{"teacher": "...", "learner": "..."}], "influence": false, "other": false, "confidence": 0.0-1.0}"""
+Reply in JSON only, fields in this order: {"reason": "...", "teaching": [{"teacher": "...", "learner": "..."}], "influence": false, "collaborated": false, "other": false, "confidence": 0.0-1.0}"""
 
 SCHEMA = {
     "type": "object",
@@ -72,10 +73,11 @@ SCHEMA = {
             "properties": {"teacher": {"type": "string"}, "learner": {"type": "string"}},
             "required": ["teacher", "learner"]}},
         "influence": {"type": "boolean"},
+        "collaborated": {"type": "boolean"},
         "other": {"type": "boolean"},
         "confidence": {"type": "number"},
     },
-    "required": ["reason", "teaching", "influence", "other", "confidence"],
+    "required": ["reason", "teaching", "influence", "collaborated", "other", "confidence"],
 }
 
 
@@ -135,6 +137,8 @@ def relation(ans, card=None, labels=None):
         return "teacher_of"
     if ans.get("influence"):
         return "influenced_by"
+    if ans.get("collaborated"):
+        return "collaborated"
     return "other" if ans.get("other") else "none"
 
 
