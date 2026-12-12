@@ -29,6 +29,7 @@ import re
 import sys
 import time
 import tomllib
+import unicodedata
 import urllib.parse
 import urllib.request
 
@@ -78,9 +79,48 @@ SCHEMA = {
 }
 
 
-def relation(ans):
+STOP = {"de", "da", "do", "dos", "das", "del", "la", "el", "los", "van", "von", "der", "the", "and", "y", "e", "di", "le"}
+SELF = {"a", "he", "she", "him", "her", "they", "subject", "él", "ella", "ele"}
+
+
+def _fold(x):
+    x = unicodedata.normalize("NFKD", str(x)).lower()
+    return "".join(ch for ch in x if not unicodedata.combining(ch))
+
+
+def _tokens(x):
+    return {w for w in re.findall(r"\w+", _fold(x)) if len(w) > 2 and w not in STOP}
+
+
+def who(x, card, labels):
+    """Which of A and B a name the model wrote refers to: the model often writes names, not letters."""
+    x = str(x or "").strip()
+    if x in ("A", "B"):
+        return x
+    if _fold(x) in SELF:
+        return "A"
+    score = {}
+    for key in ("a", "b"):
+        names = [card[f"{key}_name"], *(labels.get(card[key][3:]) or {}).values()]
+        tx, best = _tokens(x), 0
+        for n in names:
+            fx, fn = _fold(x).replace(" ", ""), _fold(n).replace(" ", "")
+            if len(fx) >= 2 and len(fn) >= 2 and (fx in fn or fn in fx):
+                best = max(best, 2)
+            best = max(best, len(tx & _tokens(n)))
+        score[key.upper()] = best
+    top = max(score, key=score.get)
+    return top if score[top] and score["A"] != score["B"] else None
+
+
+def relation(ans, card=None, labels=None):
     """The model lists teacher-learner pairs; the A-B direction is worked out here, not by the model."""
-    pairs = {(str(p.get("teacher", "")).strip(), str(p.get("learner", "")).strip()) for p in ans.get("teaching") or []}
+    pairs = set()
+    for p in ans.get("teaching") or []:
+        t, l = p.get("teacher", ""), p.get("learner", "")
+        if card is not None:
+            t, l = who(t, card, labels or {}), who(l, card, labels or {})
+        pairs.add((t, l))
     if ("B", "A") in pairs:
         return "student_of"
     if ("A", "B") in pairs:
@@ -159,7 +199,7 @@ def ask(model, card, labels):
         ans = json.loads(msg)
     except json.JSONDecodeError:
         ans = {"teaching": [], "confidence": 0, "reason": f"unreadable reply: {msg[:80]}"}
-    ans["relation"] = relation(ans)
+    ans["relation"] = relation(ans, card, labels)
     return ans
 
 
@@ -201,47 +241,57 @@ def main():
         print(f"\r  {i}/{len(cards)}", end="", flush=True)
     secs = time.time() - t0
 
+    summary = []
+
+    def say(*xs):
+        line = " ".join(str(x) for x in xs)
+        print(line)
+        summary.append(line.strip("\n"))
+
     # The model as a filter on the rules' proposals: it keeps a card when it gives the card's relation.
     acc = [r for r in results if r[0]["verdict"] == "accept"]
     rej = [r for r in results if r[0]["verdict"] == "reject"]
     kept_good = sum(r[1].get("relation") == r[0]["type"] for r in acc)
     kept_bad = sum(r[1].get("relation") == r[0]["type"] for r in rej)
     kept = kept_good + kept_bad
-    print(f"\n\nIf the model had checked the rules' cards before you saw them:")
-    print(f"  good links kept:     {kept_good} of {len(acc)}  ({100 * kept_good / max(len(acc), 1):.0f}%)")
-    print(f"  bad links let through: {kept_bad} of {len(rej)}")
-    print(f"  so the cards you'd see would be {pct(kept_good, kept)} right")
-    print(f"\nCompare: the rules' cards were {pct(len(acc), len(results))} right when proposed,")
-    print("and 87% right in the latest review round (fresh cards).")
-    print("Both the rules and the model's instructions have now been tuned on these cards.")
+    say(f"\n\nIf the model had checked the rules' cards before you saw them:")
+    say(f"  good links kept:     {kept_good} of {len(acc)}  ({100 * kept_good / max(len(acc), 1):.0f}%)")
+    say(f"  bad links let through: {kept_bad} of {len(rej)}")
+    say(f"  so the cards you'd see would be {pct(kept_good, kept)} right")
+    say(f"\nCompare: the rules' cards were {pct(len(acc), len(results))} right when proposed,")
+    say("and 87% right in the latest review round (fresh cards).")
+    say("Both the rules and the model's instructions have now been tuned on these cards.")
     dumb_good = sum(r[0]["type"] == "student_of" for r in acc)
     dumb_all = dumb_good + sum(r[0]["type"] == "student_of" for r in rej)
-    print(f"A model that always answered student_of would score {pct(dumb_good, dumb_all)}: "
+    say(f"A model that always answered student_of would score {pct(dumb_good, dumb_all)}: "
           "the bar to beat is above that.")
     by_lang = {}
     for c, ans, _ in results:
         by_lang.setdefault(c["lang"], []).append(c["verdict"] == "accept" and ans.get("relation") == c["type"]
                                                  or c["verdict"] == "reject" and ans.get("relation") != c["type"])
-    print("Agreement with you by language: " + ", ".join(f"{k} {pct(sum(v), len(v))}" for k, v in sorted(by_lang.items())))
+    say("Agreement with you by language: " + ", ".join(f"{k} {pct(sum(v), len(v))}" for k, v in sorted(by_lang.items())))
     sure = [r for r in results if r[1].get("relation") == r[0]["type"] and r[1].get("confidence", 0) >= 0.8]
     if sure:
-        print(f"Kept with confidence >= 0.8: {len(sure)} cards, {pct(sum(r[0]['verdict'] == 'accept' for r in sure), len(sure))} right")
-    print(f"Time: {secs / 60:.1f} min ({secs / max(len(results), 1):.1f} s a card)")
+        say(f"Kept with confidence >= 0.8: {len(sure)} cards, {pct(sum(r[0]['verdict'] == 'accept' for r in sure), len(sure))} right")
+    say(f"Time: {secs / 60:.1f} min ({secs / max(len(results), 1):.1f} s a card)")
 
     os.makedirs(OUT, exist_ok=True)
     report = os.path.join(OUT, f"llm_test_{re.sub(r'[^A-Za-z0-9._-]', '_', args.model)}.md")
     with open(report, "w", encoding="utf-8") as fh:
-        fh.write(f"# Model {args.model}: disagreements with link review\n\n")
+        fh.write(f"# Model {args.model}: test against link review\n\n```\n" + "\n".join(summary) + "\n```\n\n## Disagreements\n\n")
         for c, ans, ok in results:
             if ok:
                 continue
             said = "accepted" if c["verdict"] == "accept" else "rejected"
-            fh.write(f"## {c['a_name']} → {c['b_name']}\n\n"
+            fh.write(f"### {c['a_name']} → {c['b_name']}\n\n"
                      f"- You {said}: **{c['type']}**\n"
                      f"- Model: **{ans.get('relation')}** (pairs {', '.join(p.get('teacher', '?') + '→' + p.get('learner', '?') for p in ans.get('teaching') or []) or 'none'}, "
                      f"{ans.get('confidence')}): {ans.get('reason')}\n"
                      f"- Sentence ({c['lang']}): {c['quote']}\n- {c['url']}\n\n")
-    print(f"Disagreements written to {os.path.relpath(report, ROOT)}")
+    with open(report[:-3] + ".jsonl", "w", encoding="utf-8") as fh:
+        for c, ans, ok in results:
+            fh.write(json.dumps({"card": c, "answer": ans, "agrees": ok}, ensure_ascii=False) + "\n")
+    print(f"Summary and disagreements written to {os.path.relpath(report, ROOT)}")
 
 
 if __name__ == "__main__":
