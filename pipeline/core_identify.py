@@ -21,6 +21,7 @@ the identified item's label and coordinates.
 import json
 import os
 import sys
+import time
 import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -129,6 +130,8 @@ def main():
     keys = list(dict.fromkeys((lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])))
     print(f"Searching Wikidata for {len(keys)} names…", flush=True)
     for n, (lang, name) in enumerate(keys, 1):
+        if f"{lang}:{name}" not in cache["search"]:
+            time.sleep(1.5)                       # a steady pace: bursts get throttled for a minute at a time
         try:
             search(cache, lang, name)
         except OSError:
