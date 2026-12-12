@@ -1,12 +1,14 @@
 name: Melomundi site
-# Publishes the web app (app/) with the latest built data (app-data/ on the pilot-results branch)
-# to Cloudflare as the Worker "melomundi" (worker/): after every build, when app/ or worker/
-# changes on main, or by hand. Needs the repository secrets CLOUDFLARE_API_TOKEN and
+# Publishes the web app (app/) with the data of the latest build of main (app-data/ on the
+# site-data branch) to Cloudflare as the Worker "melomundi" (worker/): after a build of main, when
+# app/ or worker/ changes on main, or by hand. Builds of working branches never reach the site.
+# Needs the repository secrets CLOUDFLARE_API_TOKEN and
 # CLOUDFLARE_ACCOUNT_ID.
 on:
   workflow_run:
     workflows: ["Melomundi build"]
     types: [completed]
+    branches: ["main"]
   push:
     branches: ["main"]
     paths: ["app/**", "worker/**", ".github/workflows/site.yml"]
@@ -28,7 +30,8 @@ jobs:
           ref: main
       - name: Add the latest data
         run: |
-          git fetch -q --depth 1 origin pilot-results
+          # (pilot-results only until the first build of main has written site-data)
+          git fetch -q --depth 1 origin site-data || git fetch -q --depth 1 origin pilot-results
           mkdir -p app/data
           git archive FETCH_HEAD app-data | tar -x -C app/data --strip-components=1
           ls -la app/data

@@ -277,8 +277,14 @@ $("#genreq").addEventListener("focus", e => e.target.dispatchEvent(new Event("in
 $("#genrehits").addEventListener("click", e => { const li = e.target.closest("li"); if (li) setGenre(li.dataset.id); });
 document.addEventListener("click", e => { if (!e.target.closest(".genre-pick")) $("#genrehits").innerHTML = ""; if (!e.target.closest(".search")) $("#hits").innerHTML = ""; });
 $("#genreclear").addEventListener("click", () => setGenre(null));
-function setGenre(id) {
+function setGenre(id, toggle = false) {
+  if (toggle && S.genre === id) id = null;            // the card's button turns the filter off again
   S.genre = id; $("#genreq").value = id ? nameOf(id) : ""; $("#genreclear").hidden = !id; $("#genrehits").innerHTML = ""; refresh();
+  redraw();                                           // the open card's button shows the new state
+  if (id) {                                           // and the map goes to where the genre's musicians are
+    if (!S.on.mus) { S.on.mus = true; renderLayers(); applyVisibility(); }
+    fit([...current.groups.mus.keys()].map(pid => D.P.get(pid)).filter(Boolean).map(p => [p.lon, p.lat]));
+  }
 }
 $("#collapse").addEventListener("click", () => { $("#side").hidden = true; $("#expand").hidden = false; });
 $("#expand").addEventListener("click", () => { $("#side").hidden = false; $("#expand").hidden = true; });
@@ -299,7 +305,7 @@ $("#close").addEventListener("click", () => { $("#info").hidden = true; hist.len
 $("#body").addEventListener("click", e => {
   const b = e.target.closest("[data-go]");
   if (b) { const [t, ...id] = b.dataset.go.split(":"); return open({ t, id: id.join(":") }); }
-  const g = e.target.closest("[data-genre]"); if (g) return setGenre(g.dataset.genre);
+  const g = e.target.closest("[data-genre]"); if (g) return setGenre(g.dataset.genre, g.classList.contains("chip"));
   const s = e.target.closest("[data-src]"); if (s) return showSources(s);
   const fly = e.target.closest("[data-fly]"); if (fly) return flyTo(fly.dataset.fly);
   const d = e.target.closest("[data-dev]"); if (d) return devAction(d.dataset.dev, d.dataset);
@@ -384,7 +390,7 @@ function viewGenre(gid) {
   const people = [...D.A.values()].filter(a => a.genres.includes(gid));
   highlightFacts(fs);
   return `<h2 class="title">${esc(g.name)}</h2><div class="kicker">${esc(g.region || "")}${wd("")}</div>
-    <div class="row" style="justify-content:flex-start"><button class="chip ${S.genre === gid ? "on" : ""}" data-genre="${esc(gid)}">${S.genre === gid ? "Shown on the map" : "Show only this genre"}</button>
+    <div class="row" style="justify-content:flex-start"><button class="chip ${S.genre === gid ? "on" : ""}" data-genre="${esc(gid)}">${S.genre === gid ? "Showing only this genre · show all" : "Show only this genre"}</button>
       <span class="dev-only"><button class="mini" data-dev="note" data-id="${esc(gid)}">Note</button></span></div>
     <div class="sect"><h3>Originated in <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(gid)}" data-g="1">Add place</button></span></h3>
       ${pendingAdds(gid).map(e => `<div class="item pending"><div class="l"><span class="role">${esc(e.add.role)}</span>${esc(e.add.pname || "")}<span class="date">${esc(fmt(e.add.edtf))}</span></div><div class="src">added: ${esc(e.st)}</div></div>`).join("")}
