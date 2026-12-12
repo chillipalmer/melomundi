@@ -43,44 +43,48 @@ UA = {"User-Agent": "melomundi-core-read/1.0 (github.com/chillipalmer/melomundi)
 FIRST, SECOND = "qwen3:30b", "qwen3:14b"
 
 PLACE_ROLES = ["born", "died", "lived", "studied", "active", "performed", "recorded", "composed", "formed", "based"]
+PAIR_RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member_of", "performed_work_of",
+                  "related_to", "other"]
 RELATIONS = ["student_of", "teacher_of", "influenced_by", "influenced", "collaborated", "played_with",
              "member_of", "has_member", "performed_work_by", "work_performed_by", "family"]
 
 INSTRUCTIONS = """You read one sentence from the Wikipedia article about a musician or group, S, and list what the sentence states about S.
 
-The article is about S: "he", "she", "they", a surname alone, or a sentence with no named subject usually means S. The sentence before is given only to tell who "he" or "she" is; list only what the given sentence states.
+The article is about S: "he", "she", "they", a surname alone, or a sentence with no named subject usually means S. The sentence before is given only to tell who "he" or "she" is; list only what the given sentence states, and only about S. Something a relative, teacher or friend of S did is not about S.
 
-Places: every place the sentence puts S in, as {"role", "place", "date"}:
-- role: "born", "died", "lived" (lived, grew up, moved to, settled, was based as a person), "studied" (school, conservatory, university, or studied music in a city), "active" (worked, held a post, taught, ran a venue or school there), "performed" (a named concert, tour stop, residency or venue), "recorded", "composed", and for a group "formed" or "based".
-- place: as written in the sentence, the most specific one (a venue, street or neighbourhood rather than the city). Not a country or city mentioned only as a nationality, a language, a name of something, or where someone else did something.
-- date: the date or years as written, or "".
+First, in "reason", say in a few words who did what in the sentence.
 
-People: every person or group the sentence links S to, as {"name", "relation", "date"}:
-- "student_of": S studied with, took lessons from, trained under, was coached or mentored by them, or was their pupil or apprentice. "Disciple of" alone means influenced_by, except in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo").
-- "teacher_of": S taught, coached or mentored them as a student.
-- "influenced_by" / "influenced": S was influenced by, admired or followed them / they were influenced by S, without teaching.
-- "collaborated": S and they are credited on the same work: co-wrote or composed it together, lyricist and composer, arranged or produced, a duet, a shared album, a credited featured artist.
+Places: every geographic place the sentence puts S in, as {"place", "role", "date"}.
+- place: a named country, region, city, town, neighbourhood, street, or a building or venue (a concert hall, church, club, conservatory, studio, house). As written, the most specific one. Never a person, an event, a work, a newspaper, an organisation without a building, or an unnamed thing ("a monastery", "his cell", "the concert platform").
+- role: "born", "died" (only S's own death), "lived" (lived, grew up, moved to, settled, spent a period there), "studied" (studied at or in), "active" (worked, held a post, taught, directed there), "performed" (a concert, tour or residency there), "recorded", "composed", and for a group "formed" or "based".
+- date: as written, or "".
+
+People: every link the sentence states between S and another person or group, as {"from", "relation", "to", "date"}. "from" and "to" are "S" or the other's name as written.
+- "taught": from taught, coached or trained to as a student ("Czerny taught Liszt": from Czerny, to S). Studying with, taking lessons from, or being the pupil of someone is that someone teaching S. "Disciple of" means taught only with a teaching word nearby or in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese and Spanish "discípulo"); otherwise it is "influenced".
+- "influenced": from influenced to, or to admired, imitated or followed from's style, without teaching.
+- "collaborated_with": both are credited on the same work: wrote or composed it together, lyricist and composer, arranged or produced it, a duet or shared album, a credited featured artist.
 - "played_with": performed together without a shared credit: on stage, on tour, in the same band or orchestra, accompanied, session work.
-- "member_of" / "has_member": S was a member of the group / they were a member of S (a group).
-- "performed_work_by" / "work_performed_by": S performed or recorded their work without working on it together / they performed or recorded S's work.
-- "family": a relative.
-- name: as written in the sentence. date: as written, or "".
+- "member_of": from was a member of the group to.
+- "performed_work_of": from performed, conducted, recorded or arranged a work written by to, without writing it together.
+- "related_to": family, by blood or marriage.
+- "other": any other link: met, friend, rival, lover, patron, employer, dedicated a work to, reviewed, attended a performance by, wrote about, corresponded with. Use "other" whenever none of the above is stated.
+- date: as written, or "".
 
-Not a fact: wishes, requests, rumours, negations ("never studied with"), self-taught, and statements about other people that don't involve S.
+Not a fact: wishes, requests, plans, rumours, negations ("never studied with"), self-taught.
 Use only what the sentence states, not what you know.
 
-Reply in JSON only: {"reason": "a few words", "places": [...], "people": [...]}"""
+Reply in JSON only: {"reason": "...", "places": [...], "people": [...]}"""
 
 SCHEMA = {
     "type": "object",
     "properties": {
         "reason": {"type": "string"},
         "places": {"type": "array", "items": {"type": "object", "properties": {
-            "role": {"type": "string", "enum": PLACE_ROLES}, "place": {"type": "string"},
-            "date": {"type": "string"}}, "required": ["role", "place", "date"]}},
+            "place": {"type": "string"}, "role": {"type": "string", "enum": PLACE_ROLES},
+            "date": {"type": "string"}}, "required": ["place", "role", "date"]}},
         "people": {"type": "array", "items": {"type": "object", "properties": {
-            "name": {"type": "string"}, "relation": {"type": "string", "enum": RELATIONS},
-            "date": {"type": "string"}}, "required": ["name", "relation", "date"]}},
+            "from": {"type": "string"}, "relation": {"type": "string", "enum": PAIR_RELATIONS},
+            "to": {"type": "string"}, "date": {"type": "string"}}, "required": ["from", "relation", "to", "date"]}},
     },
     "required": ["reason", "places", "people"],
 }
@@ -175,23 +179,55 @@ def key(name, links):
     return "name:" + f
 
 
-def facts(ans, s):
+UNNAMED = re.compile(r"^(a|an|the|his|her|their|its|this|that)\b", re.I)
+
+
+def is_s(name, subject):
+    """"S", or a shortening of the subject's own name ("Liszt" for Franz Liszt)."""
+    f = fold(name)
+    if f in ("s", "he", "she", "they", "him", "her", "them"):
+        return True
+    t, st = set(f.split()), set(fold(subject).split())
+    return bool(t) and t <= st
+
+
+def person_fact(p, subject):
+    """A pair from the reading as S's link: (relation of S to the other, the other's name), or None."""
+    rel, a, b = p.get("relation"), str(p.get("from", "")).strip(), str(p.get("to", "")).strip()
+    sa, sb = is_s(a, subject), is_s(b, subject)
+    if rel not in PAIR_RELATIONS or rel == "other" or sa == sb or not (a and b):
+        return None
+    other = b if sa else a
+    return {
+        "taught": "teacher_of" if sa else "student_of",
+        "influenced": "influenced" if sa else "influenced_by",
+        "collaborated_with": "collaborated", "played_with": "played_with", "related_to": "family",
+        "member_of": "member_of" if sa else "has_member",
+        "performed_work_of": "performed_work_by" if sa else "work_performed_by",
+    }[rel], other
+
+
+def facts(ans, s, subject):
     """The facts in one reading, as {key: fact}."""
     out = {}
     for p in ans.get("places") or []:
-        if p.get("role") in PLACE_ROLES and str(p.get("place", "")).strip():
-            k = ("place", p["role"], key(p["place"], s["links"]))
-            out[k] = {"kind": "place", "role": p["role"], "name": p["place"].strip(), "date": p.get("date", "")}
+        name = str(p.get("place", "")).strip()
+        if p.get("role") in PLACE_ROLES and name and not UNNAMED.match(name):
+            k = ("place", p["role"], key(name, s["links"]))
+            out[k] = {"kind": "place", "role": p["role"], "name": name, "date": p.get("date", "")}
     for p in ans.get("people") or []:
-        if p.get("relation") in RELATIONS and str(p.get("name", "")).strip():
-            k = ("person", p["relation"], key(p["name"], s["links"]))
-            out[k] = {"kind": "person", "role": p["relation"], "name": p["name"].strip(), "date": p.get("date", "")}
+        pf = person_fact(p, subject)
+        if pf:
+            rel, name = pf
+            k = ("person", rel, key(name, s["links"]))
+            out[k] = {"kind": "person", "role": rel, "name": name, "date": p.get("date", "")}
     return out
 
 
 def ask(model, s, subject, think=False):
+    names = "; ".join(dict.fromkeys(lk["shown"] for lk in s["links"]))
     prompt = (f"S: {subject}\nLanguage: {s['lang']}\n" + (f"Sentence before: {s['before']}\n" if s["before"] else "") +
-              f"Sentence: {s['text']}")
+              f"Sentence: {s['text']}" + (f"\nLinked names in the sentence: {names}" if names else ""))
     body = {"model": model, "stream": False, "format": SCHEMA, "think": think, "options": {"temperature": 0},
             "messages": [{"role": "system", "content": INSTRUCTIONS}, {"role": "user", "content": prompt}]}
     req = urllib.request.Request(f"{OLLAMA}/api/chat", data=json.dumps(body).encode(),
@@ -233,6 +269,8 @@ def run_pass(tag, model, sents, subjects, think=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="one Wikidata item, e.g. Q1631 (a trial)")
+    ap.add_argument("--lang", help="with --only: one language edition")
+    ap.add_argument("--limit", type=int, default=0, help="read only the first N sentences (a trial)")
     args = ap.parse_args()
     try:
         with urllib.request.urlopen(f"{OLLAMA}/api/tags", timeout=5) as r:
@@ -245,7 +283,7 @@ def main():
 
     core = {k: v for k, v in json.load(open(CORE, encoding="utf-8")).items() if not k.startswith("_")}
     if args.only:
-        core = {args.only: core[args.only]}
+        core = {args.only: [args.lang] if args.lang else core[args.only]}
     print("Downloading the articles…")
     sents, subjects = [], {}
     for qid, langs in core.items():
@@ -260,17 +298,21 @@ def main():
     if FAILED:
         sys.exit("Some articles couldn't be downloaded, so nothing was read:\n  " + "\n  ".join(FAILED) +
                  "\nRun the command again in a few minutes; articles already downloaded are kept.")
+    if args.limit:
+        sents = sents[:args.limit]
     print(f"{len(sents)} sentences in all.")
 
     a = run_pass(FIRST, FIRST, sents, subjects)
     b = run_pass(SECOND, SECOND, sents, subjects)
-    split = [s for s in sents if set(facts(a[s["id"]], s)) != set(facts(b[s["id"]], s))]
+    sub = lambda s: subjects[s["qid"]]
+    split = [s for s in sents if set(facts(a[s["id"]], s, sub(s))) != set(facts(b[s["id"]], s, sub(s)))]
     c = run_pass(FIRST + "+think", FIRST, split, subjects, think=True) if split else {}
 
     counts = {"settled": 0, "uncertain": 0}
     with open(os.path.join(OUT, "core_facts.jsonl"), "w", encoding="utf-8") as fh:
         for s in sents:
-            readings = [facts(a[s["id"]], s), facts(b[s["id"]], s)] + ([facts(c[s["id"]], s)] if s["id"] in c else [])
+            readings = [facts(a[s["id"]], s, sub(s)), facts(b[s["id"]], s, sub(s))] + (
+                [facts(c[s["id"]], s, sub(s))] if s["id"] in c else [])
             for k in sorted({k for r in readings for k in r}):
                 n = sum(k in r for r in readings)
                 f = next(r[k] for r in readings if k in r)
