@@ -100,14 +100,20 @@ def who(x, card, labels):
     if _fold(x) in SELF:
         return "A"
     score = {}
+    latin = bool(re.search(r"[A-Za-z]", x))
     for key in ("a", "b"):
         names = [card[f"{key}_name"], *(labels.get(card[key][3:]) or {}).values()]
         tx, best = _tokens(x), 0
         for n in names:
-            fx, fn = _fold(x).replace(" ", ""), _fold(n).replace(" ", "")
-            if len(fx) >= 2 and len(fn) >= 2 and (fx in fn or fn in fx):
-                best = max(best, 2)
-            best = max(best, len(tx & _tokens(n)))
+            if latin:
+                # "Scaramuzza" or "Kalyanji" may shorten the full name; a different person who only
+                # shares a surname ("Rahat Fateh Ali Khan", "Hassan Kamkar") must not match
+                if tx and tx <= _tokens(n):
+                    best = max(best, len(tx))
+            else:
+                fx, fn = _fold(x).replace(" ", ""), _fold(n).replace(" ", "")
+                if len(fx) >= 2 and len(fn) >= 2 and not re.search(r"[a-z]", fn) and (fx in fn or fn in fx):
+                    best = max(best, 2)
         score[key.upper()] = best
     top = max(score, key=score.get)
     return top if score[top] and score["A"] != score["B"] else None
