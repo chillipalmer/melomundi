@@ -152,16 +152,19 @@ CREATE TABLE artist_language (
 --   influenced    influence -> influenced artist
 --   member_of     member -> group
 --   accompanied   accompanist -> the artist accompanied
+--   performed_work performer -> the author whose work they performed or recorded
 -- Symmetric types (stored with from_id < to_id):
---   played_with   performed together (a roda, a band, a session)
---   collaborated  co-wrote, co-produced
+--   played_with   performed together without a shared credit (stage, tour, band, orchestra, session)
+--   collaborated  both credited on the same work (co-wrote, lyricist and composer, arranged,
+--                 produced, a duet or credited featured artist)
 --   related       family
 -- Same mechanics as facts: hashed stable id, many sources, accepted/disputed/rejected,
 -- optional place and EDTF date ("taught in Estácio, 1925/1930").
 CREATE TABLE connection (
     id             TEXT PRIMARY KEY,
     type           TEXT NOT NULL CHECK (type IN
-                     ('taught','influenced','member_of','accompanied','played_with','collaborated','related')),
+                     ('taught','influenced','member_of','accompanied','performed_work','played_with',
+                      'collaborated','related')),
     from_id        TEXT NOT NULL REFERENCES artist(id),
     to_id          TEXT NOT NULL REFERENCES artist(id),
     place_id       TEXT REFERENCES place(id),

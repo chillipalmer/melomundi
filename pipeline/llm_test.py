@@ -216,15 +216,15 @@ def names(card, key, labels):
     return f"{eng} ({nat})" if nat and nat != eng else (eng or nat or card[key])
 
 
-def ask(model, card, labels):
+def ask(model, card, labels, think=False):
     prompt = (f"Sentence ({card['lang']}): {card['quote']}\n\n"
               f"A: {names(card, 'a', labels)}\nB: {names(card, 'b', labels)}")
-    body = {"model": model, "stream": False, "format": SCHEMA, "think": False,
+    body = {"model": model, "stream": False, "format": SCHEMA, "think": think,
             "options": {"temperature": 0},
             "messages": [{"role": "system", "content": INSTRUCTIONS}, {"role": "user", "content": prompt}]}
     req = urllib.request.Request(f"{OLLAMA}/api/chat", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=600) as r:
+    with urllib.request.urlopen(req, timeout=1800 if think else 600) as r:
         msg = json.load(r)["message"]["content"]
     try:
         ans = json.loads(msg)

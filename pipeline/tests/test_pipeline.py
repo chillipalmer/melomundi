@@ -1401,3 +1401,21 @@ Bach lived in [[Berlin]] in 1740.
     assert not any(t in ("Stockholm", "Halle", "Berlin") for _, t, _ in got)
     assert not any(t == "Arnstadt" and d == "1703/1708" for _, t, d in got)
 
+
+
+def test_language_model_readings():
+    """Readings from llm_read.py: two readings that agree win; a third settles a split; with no
+    majority the weaker link is kept as uncertain; a reading becomes a link the right way round."""
+    import readings
+    import llm_read
+    assert llm_read.settle("collaborated", "collaborated", None) == ("collaborated", "agreed")
+    assert llm_read.settle("collaborated", "played_with", "played_with") == ("played_with", "tiebreak")
+    assert llm_read.settle("collaborated", "played_with", "none") == ("played_with", "uncertain")
+    assert llm_read.settle("student_of", "none", "influenced_by")[1] == "uncertain"
+    assert llm_read.settle("none", "none", None) == ("none", "agreed")
+    r = {"a": "wd:Q1", "b": "wd:Q2", "relation": "student_of", "status": "settled"}
+    assert readings.as_link(r) == ("taught", "wd:Q2", "wd:Q1", None)
+    assert readings.as_link({**r, "relation": "performed_work_by"}) == ("performed_work", "wd:Q1", "wd:Q2", None)
+    assert readings.as_link({**r, "relation": "played_with", "status": "uncertain"})[3] == "disputed"
+    assert readings.as_link({**r, "relation": "none"}) is None
+    assert readings.candidate_id("wd:Q1", "wd:Q2", "x") == readings.candidate_id("wd:Q2", "wd:Q1", "x")

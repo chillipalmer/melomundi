@@ -33,6 +33,7 @@ from datetime import datetime, timezone
 import curation
 import edtf
 import extract
+import readings
 import wikitext
 import harvest as hv
 from harvest import Harvest, classify_places, log
@@ -526,6 +527,10 @@ class Builder:
                     self._rejected_links |= {(c["from"], c["type"], c["to"]),
                                              (c["to"], flip.get(c["type"], c["type"]), c["from"])}
         people, seen_people = {}, set()
+        if mode == "people":
+            self.llm_candidates = {}               # sentences for the language models (llm_read.py)
+            self.readings = readings.load()
+            self.readings_used = {"accepted": 0, "disputed": 0, "no link": 0, "blocked": 0}
         for q, langs in sorted(h.articles.items()):
             aid = "wd:" + q
             if aid not in self.artists:
@@ -541,7 +546,10 @@ class Builder:
                 url = art.get("url") or f"https://{lang}.wikipedia.org/w/index.php?oldid={art['revid']}"
                 for s_ in art["sentences"]:
                     if mode == "people" and "spans" in s_:
-                        self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people)
+                        src = (lambda: self.source(*art["source"], url)) if art.get("source") else (
+                            lambda: self.source(f"wp:{lang}:{art['revid']}", "wikipedia",
+                                                f"{lang}.wikipedia, {art.get('title') or q} (revision {art['revid']})", url))
+                        self._sentence_people(h, aid, lang, url, s_, known_pairs, people, seen_people, src)
                         continue
                     subject_names = [self.artists[aid]["name"]] + [n[0] for n in self.artists[aid]["names"]]
                     proposals = []
@@ -730,7 +738,7 @@ class Builder:
         died, born = year(teacher, "P570"), year(student, "P569")
         return died is not None and born is not None and died < born + 5
 
-    def _sentence_people(self, h, aid, lang, url, s_, known_pairs, people, seen):
+    def _sentence_people(self, h, aid, lang, url, s_, known_pairs, people, seen, src=None):
         """Teacher/student/collaborator statements in one sentence, worked out by extract.relations:
         who acts can be the article's subject or someone else it names ("Meira, later the teacher of
         Baden Powell"), so a suggestion can belong to another artist than the article's."""
@@ -738,11 +746,47 @@ class Builder:
             tq = h.wiki_titles.get(f"{lang}:{title}")
             return "wd:" + tq if tq and "wd:" + tq in self.artists else None
         names = [self.artists[aid]["name"]] + [n[0] for n in self.artists[aid]["names"]]
-        for r in extract.relations(s_, TEXT_LANG.get(lang, lang), names):
+        rels = extract.relations(s_, TEXT_LANG.get(lang, lang), names)
+        # every pair the language models should read: the article's artist with each artist linked
+        # in the sentence, and any pair the rules find a statement about ("Meira, later the teacher of
+        # Baden Powell")
+        pairs = []
+        for sp in s_.get("spans") or []:
+            x = artist(sp["title"])
+            if x and x != aid:
+                pairs.append((aid, x, None))
+        for r in rels:
+            frm, to = (aid if r["agent"] is None else artist(r["agent"])), artist(r["target"])
+            if frm and to:
+                pairs.append((frm, to, r["kind"]))
+        read = set()                              # unordered pairs settled by a reading in this sentence
+        for a_, b_, rule in pairs:
+            if a_ == b_ or (a_, b_) in known_pairs:
+                continue
+            cid = readings.candidate_id(a_, b_, s_["text"])
+            c = self.llm_candidates.get(cid)
+            if c is None:
+                native = lambda x: next((n[0] for n in self.artists[x]["names"] if n[1] == TEXT_LANG.get(lang, lang)
+                                         and n[0] != self.artists[x]["name"]), None)
+                c = self.llm_candidates[cid] = {
+                    "id": cid, "a": a_, "a_name": self.artists[a_]["name"], "a_native": native(a_),
+                    "b": b_, "b_name": self.artists[b_]["name"], "b_native": native(b_),
+                    "lang": TEXT_LANG.get(lang, lang), "quote": s_["text"], "url": url,
+                    "via": aid if aid not in (a_, b_) else None, "rule": rule}
+                r_ = self.readings.get(cid)
+                if r_:
+                    self._apply_reading(r_, c, src, s_)
+            elif rule and not c["rule"]:
+                c["rule"] = rule
+            if cid in self.readings:
+                read.add(frozenset((a_, b_)))
+        for r in rels:
             frm = aid if r["agent"] is None else artist(r["agent"])
             to = artist(r["target"])
             if not frm or not to or frm == to or (frm, to) in known_pairs:
                 continue
+            if frozenset((frm, to)) in read:
+                continue                          # the models have read this sentence: no card
             kind = r["kind"]
             if kind == "member_of" and (self.artists[to]["kind"] != "group" or self.artists[frm]["kind"] == "group"):
                 continue                          # a person joins a group; in a band's article it's someone else
@@ -769,6 +813,25 @@ class Builder:
                                                "date": self._sentence_date(s_), "url": url,
                                                "quote": s_["text"], "lang": TEXT_LANG.get(lang, lang),
                                                "via": aid if frm != aid else None})
+
+    def _apply_reading(self, r, c, src, s_):
+        """A sentence the language models have read: store the link they settled on."""
+        link = readings.as_link(r)
+        if not link:
+            self.readings_used["no link"] += 1
+            return
+        ctype, frm, to, status = link
+        groups = [x for x in (frm, to) if self.artists[x]["kind"] == "group"]
+        if (ctype == "taught" and groups) or (frm, ctype, to) in self._rejected_links \
+                or (ctype in self.conn.symmetric and (to, ctype, frm) in self._rejected_links):
+            self.readings_used["blocked"] += 1   # a band can't teach; curation rejected this link
+            return
+        votes = ", ".join(f"{m}: {v}" for m, v in (r.get("votes") or {}).items())
+        note = ("Read from Wikipedia text by language models" + (f" ({votes})" if votes else "") +
+                ("; the models disagree" if status == "disputed" else ""))
+        self.conn.add(ctype, frm, to, None, self._sentence_date(s_), "harvest", src() if src else self._manual(),
+                      "article text", s_["text"], status=status, note=note)
+        self.readings_used["disputed" if status else "accepted"] += 1
 
     AFFIL_ROLE = {"P69": "studied_at", "P108": "employee", "P264": "signed_to"}
 
@@ -2275,6 +2338,18 @@ def _toml(s):
     return json.dumps(s, ensure_ascii=False)
 
 
+def write_llm_candidates(b, out):
+    """llm_candidates.jsonl: every sentence the language models should read (pipeline/llm_read.py
+    reads the ones it hasn't read yet)."""
+    cands = getattr(b, "llm_candidates", {})
+    with open(os.path.join(out, "llm_candidates.jsonl"), "w", encoding="utf-8") as fh:
+        for c in sorted(cands.values(), key=lambda c: c["id"]):
+            fh.write(json.dumps(c, ensure_ascii=False) + "\n")
+    have = sum(1 for cid in cands if cid in b.readings)
+    log(f"Sentences for the language models: {len(cands)} ({have} read, {len(cands) - have} not yet); "
+        "readings used: " + ", ".join(f"{k} {v}" for k, v in b.readings_used.items()))
+
+
 def write_review_links(b, out):
     """review_links.json: the suggested links between artists, for the link review page. An id is
     a hash of from|type|to, so a decision stays attached to its link across builds."""
@@ -2973,6 +3048,7 @@ def main(harvest_dir=None, out=None, curation_dir=None):
     write_extras(db, out)
     write_candidates(b, out)
     write_review_links(b, out)
+    write_llm_candidates(b, out)
     write_seed_outputs(db, b, out)
     write_article_places(b, out)
     write_lookups(db, out, cur)
