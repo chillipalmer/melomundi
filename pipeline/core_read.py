@@ -279,6 +279,7 @@ def main():
     ap.add_argument("--only", help="one Wikidata item, e.g. Q1631 (a trial)")
     ap.add_argument("--lang", help="with --only: one language edition")
     ap.add_argument("--limit", type=int, default=0, help="read only the first N sentences (a trial)")
+    ap.add_argument("--tiebreak", action="store_true", help="read sentences the two models disagree on a third time")
     args = ap.parse_args()
     try:
         with urllib.request.urlopen(f"{OLLAMA}/api/tags", timeout=5) as r:
@@ -314,7 +315,8 @@ def main():
     b = run_pass(SECOND, SECOND, sents, subjects)
     sub = lambda s: subjects[s["qid"]]
     split = [s for s in sents if set(facts(a[s["id"]], s, sub(s))) != set(facts(b[s["id"]], s, sub(s)))]
-    c = run_pass(FIRST + "+think", FIRST, split, subjects, think=True) if split else {}
+    # the careful third reading is slow (about 20 s a sentence): only on request (--tiebreak)
+    c = run_pass(FIRST + "+think", FIRST, split, subjects, think=True) if split and args.tiebreak else {}
 
     counts = {"settled": 0, "uncertain": 0}
     with open(os.path.join(OUT, "core_facts.jsonl"), "w", encoding="utf-8") as fh:
@@ -332,7 +334,8 @@ def main():
                                      "n": s["n"], "sentence": s["text"], **f, "link": link, "status": status,
                                      "found_by": n, "readings": len(readings), "version": VERSION},
                                     ensure_ascii=False) + "\n")
-    lines = [f"# Core reading ({VERSION})", "", f"{len(sents)} sentences, {len(split)} read a third time.",
+    lines = [f"# Core reading ({VERSION})", "", f"{len(sents)} sentences; the models disagree on {len(split)}" +
+             (f", read a third time" if c else "") + ".",
              f"Facts: {counts['settled']} settled (found by two of the readings), {counts['uncertain']} uncertain.", ""]
     print("\n\n" + "\n".join(lines))
     open(os.path.join(OUT, "core_summary.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
