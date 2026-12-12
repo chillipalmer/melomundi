@@ -1,0 +1,165 @@
+"""Identify the places and people in output/core_facts.jsonl and merge them into one list per musician.
+
+  python3 pipeline/core_identify.py      (core_read.py runs it at the end; needs the internet)
+
+For each fact:
+- a name that is a link in the sentence: the link's Wikipedia article gives its Wikidata item;
+- otherwise Wikidata's search, in the sentence's language then in English; the first result of the
+  right kind is taken (a place has coordinates; a person is a human; a band is a group), and the
+  fact is marked "searched" so the check page can show it was a guess;
+- no match: kept with its name as written, marked "unidentified".
+
+Then the checks that need the identity:
+- a place must have coordinates (a person, an event or an organisation without a site is dropped);
+- "member of" needs a group on one side (a parent or a teacher is not a band);
+- people links need a person or a group.
+
+Writes output/core_identified.json: per musician, each distinct fact once (merged across sentences
+and language editions), with every sentence it came from, whether both models found it there, and
+the identified item's label and coordinates.
+"""
+import json
+import os
+import sys
+import urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import core_read as C  # noqa: E402
+
+CACHE = os.path.join(C.OUT, "core_identify_cache.json")
+GROUP_CLASSES = {"Q215380", "Q2088357", "Q5741069", "Q281643", "Q9212979", "Q1344",  # band, ensemble, rock band, choir, orchestra…
+                 "Q42998", "Q16887380", "Q207338", "Q4438121", "Q105543609"}
+HUMAN = "Q5"
+
+
+def load_cache():
+    return json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+
+
+def titles_to_items(cache, lang, titles):
+    todo = [t for t in titles if f"{lang}:{t}" not in cache["titles"]]
+    for i in range(0, len(todo), 50):
+        batch = todo[i:i + 50]
+        r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item", "redirects": 1,
+             "titles": "|".join(batch), "format": "json", "formatversion": 2}))["query"]
+        norm = {n["from"]: n["to"] for n in r.get("normalized", [])}
+        redir = {n["from"]: n["to"] for n in r.get("redirects", [])}
+        found = {p["title"]: (p.get("pageprops") or {}).get("wikibase_item") for p in r.get("pages", [])}
+        for t in batch:
+            t2 = redir.get(norm.get(t, t), norm.get(t, t))
+            cache["titles"][f"{lang}:{t}"] = found.get(t2)
+
+
+def search(cache, lang, name):
+    k = f"{lang}:{name}"
+    if k not in cache["search"]:
+        r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "wbsearchentities", "search": name, "language": lang, "uselang": lang, "limit": 5,
+             "format": "json"}))
+        cache["search"][k] = [x["id"] for x in r.get("search", [])]
+    return cache["search"][k]
+
+
+def items(cache, qids):
+    todo = sorted({q for q in qids if q and q not in cache["items"]})
+    for i in range(0, len(todo), 50):
+        r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "wbgetentities", "ids": "|".join(todo[i:i + 50]), "props": "labels|claims",
+             "languages": "en", "format": "json"}))
+        for q, e in r.get("entities", {}).items():
+            claims = e.get("claims") or {}
+            coord = None
+            for c in claims.get("P625", []):
+                v = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+                if v:
+                    coord = [round(v["latitude"], 5), round(v["longitude"], 5)]
+                    break
+            p31 = [((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
+                   for c in claims.get("P31", [])]
+            cache["items"][q] = {"label": ((e.get("labels") or {}).get("en") or {}).get("value") or q,
+                                 "coord": coord, "p31": [x for x in p31 if x]}
+
+
+def kind_ok(fact, it):
+    if fact["kind"] == "place":
+        return bool(it.get("coord"))
+    human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
+    if fact["role"] in ("member_of", "has_member"):
+        return group
+    return human or group
+
+
+def main():
+    path = os.path.join(C.OUT, "core_facts.jsonl")
+    facts = [json.loads(line) for line in open(path, encoding="utf-8")]
+    for f in facts:
+        f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
+    cache = load_cache()
+    print(f"Identifying {len(facts)} facts…")
+    by_lang = {}
+    for f in facts:
+        if f.get("link"):
+            by_lang.setdefault(f["lang"], set()).add(f["link"])
+    for lang, ts in by_lang.items():
+        titles_to_items(cache, lang, sorted(ts))
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+
+    # linked names first; then a search for the rest (a fact's first fitting search result)
+    for f in facts:
+        f["qid"] = cache["titles"].get(f"{f['lang']}:{f['link']}") if f.get("link") else None
+        f["how"] = "link" if f["qid"] else None
+    items(cache, [f["qid"] for f in facts])
+    for n, f in enumerate(facts):
+        if f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})):
+            continue
+        if f["how"] == "link":                   # a link to the wrong kind of thing: not this fact
+            f["drop"] = "the linked article is not a " + ("place" if f["kind"] == "place" else "person or group")
+            continue
+        cands = []
+        for lang in dict.fromkeys([f["lang"], "en"]):
+            cands += [q for q in search(cache, lang, f["name"]) if q not in cands]
+        items(cache, cands)
+        hit = next((q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))), None)
+        f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+        if n % 200 == 0:
+            json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+            print(f"  {n}/{len(facts)}")
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+
+    # one entry per distinct fact and musician
+    out = {}
+    for f in facts:
+        if f.get("drop") or (f["kind"] == "place" and not f["qid"]):
+            continue                             # a place we can't put on a map is no place fact
+        if f["kind"] == "person" and f["role"] in ("member_of", "has_member") and not f["qid"]:
+            continue
+        target = f["qid"] or "name:" + C.fold(f["name"])
+        key = f"{f['kind']}|{f['role']}|{target}"
+        m = out.setdefault(f["_s"], {})
+        it = cache["items"].get(f["qid"]) if f["qid"] else None
+        e = m.setdefault(key, {"kind": f["kind"], "role": f["role"], "qid": f["qid"], "how": f["how"],
+                               "label": it["label"] if it else f["name"], "coord": it["coord"] if it else None,
+                               "names": [], "dates": [], "sources": [], "settled": False})
+        if f["name"] not in e["names"]:
+            e["names"].append(f["name"])
+        if f["date"] and f["date"] not in e["dates"]:
+            e["dates"].append(f["date"])
+        e["sources"].append({"lang": f["lang"], "url": f["url"], "n": f["n"], "sentence": f["sentence"],
+                             "status": f["status"]})
+        e["settled"] = e["settled"] or f["status"] == "settled"
+        if e["how"] != "link" and f["how"] == "link":
+            e["how"] = "link"
+    result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
+                  "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
+              for q, m in out.items()}
+    json.dump(result, open(os.path.join(C.OUT, "core_identified.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for q, r in result.items():
+        s = sum(e["settled"] for e in r["facts"])
+        print(f"  {r['subject']}: {len(r['facts'])} distinct facts ({s} found by both models somewhere)")
+    print("Written to output/core_identified.json.")
+
+
+if __name__ == "__main__":
+    main()

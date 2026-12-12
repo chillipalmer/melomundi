@@ -340,6 +340,11 @@ def main():
     print("\n\n" + "\n".join(lines))
     open(os.path.join(OUT, "core_summary.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("Facts written to output/core_facts.jsonl.")
+    try:
+        import core_identify
+        core_identify.main()
+    except Exception as e:                        # the facts are kept; identification can be run again alone
+        print(f"Identification stopped: {e}\nRun  python3 pipeline/core_identify.py  to try again.")
 
 
 if __name__ == "__main__":
