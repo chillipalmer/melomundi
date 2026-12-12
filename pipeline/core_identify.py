@@ -97,7 +97,7 @@ def main():
     for f in facts:
         f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
     cache = load_cache()
-    print(f"Identifying {len(facts)} facts…")
+    print(f"Identifying {len(facts)} facts…", flush=True)
     by_lang = {}
     for f in facts:
         if f.get("link"):
@@ -111,22 +111,30 @@ def main():
         f["qid"] = cache["titles"].get(f"{f['lang']}:{f['link']}") if f.get("link") else None
         f["how"] = "link" if f["qid"] else None
     items(cache, [f["qid"] for f in facts])
-    for n, f in enumerate(facts):
-        if f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})):
-            continue
+    need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
+    for f in need:
         if f["how"] == "link":                   # a link to the wrong kind of thing: not this fact
             f["drop"] = "the linked article is not a " + ("place" if f["kind"] == "place" else "person or group")
-            continue
-        cands = []
-        for lang in dict.fromkeys([f["lang"], "en"]):
-            cands += [q for q in search(cache, lang, f["name"]) if q not in cands]
-        items(cache, cands)
-        hit = next((q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))), None)
-        f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+    need = [f for f in need if not f.get("drop")]
+    # every distinct name searched once, in the sentence's language and in English
+    keys = list(dict.fromkeys((lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])))
+    print(f"Searching Wikidata for {len(keys)} names…", flush=True)
+    for n, (lang, name) in enumerate(keys, 1):
+        try:
+            search(cache, lang, name)
+        except OSError:
+            cache["search"][f"{lang}:{name}"] = []
         if n % 200 == 0:
             json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
-            print(f"  {n}/{len(facts)}")
+            print(f"  {n}/{len(keys)}", flush=True)
+    items(cache, [q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    for f in need:
+        cands = []
+        for lang in dict.fromkeys([f["lang"], "en"]):
+            cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands]
+        hit = next((q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))), None)
+        f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
 
     # one entry per distinct fact and musician
     out = {}

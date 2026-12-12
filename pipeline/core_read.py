@@ -108,7 +108,6 @@ VERSION = hashlib.sha1((INSTRUCTIONS + json.dumps(SCHEMA)).encode()).hexdigest()
 def get_json(url, tries=6):
     """Wikimedia asks for a pause between requests and refuses bursts (429): wait and retry."""
     for i in range(tries):
-        time.sleep(1)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
                 return json.load(r)
