@@ -217,13 +217,15 @@ def main():
         for role in {e["role"] for e in m.values() if e["kind"] == "place"}:
             ps = {e["qid"]: k for k, e in m.items() if e["kind"] == "place" and e["role"] == role and e["qid"]}
             up = {p: anc.get(p, set()) for p in ps}
-            for p, k in ps.items():
-                if any(p in up[o] for o in ps if o != p):
-                    inner = [m[ps[o]] for o in ps if o != p and p in up[o]]
-                    for e in inner:                  # keep the containing place's sentences with the finer place
-                        e["sources"] += [s_ for s_ in m[k]["sources"] if s_ not in e["sources"]]
-                        e["settled"] = e["settled"] or m[k]["settled"]
-                    m.pop(k)
+            drop = {p for p in ps if any(p in up[o] for o in ps if o != p)}
+            for p in drop:                       # its sentences go with the finer places inside it
+                for o in ps:
+                    if o not in drop and p in up[o]:
+                        e = m[ps[o]]
+                        e["sources"] += [s_ for s_ in m[ps[p]]["sources"] if s_ not in e["sources"]]
+                        e["settled"] = e["settled"] or m[ps[p]]["settled"]
+            for p in drop:
+                m.pop(ps[p])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
                   "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
