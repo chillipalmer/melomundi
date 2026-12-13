@@ -87,25 +87,36 @@ def items(cache, qids):
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17")}
 
 
-def ancestors(cache, qid, depth=6):
-    """Every place qid lies in (located in the administrative unit, country), looked up as needed."""
-    seen, frontier = set(), [qid]
+def check_flags(cache):
+    for flag in ("STOP", "RESTART"):
+        if os.path.exists(os.path.join(C.OUT, flag)):
+            json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+            sys.exit(f"{flag} file found: stopping (lookups so far are kept).")
+
+
+def all_ancestors(cache, qids, depth=6):
+    """qid -> every place it lies in (administrative unit, country), fetched level by level in batches."""
+    for q in qids:                                # items cached before "up" was recorded are fetched again
+        if q in cache["items"] and "up" not in cache["items"][q]:
+            cache["items"].pop(q)
+    frontier = set(qids)
     for _ in range(depth):
-        missing = [q for q in frontier if q not in cache["items"] or "up" not in cache["items"][q]]
-        if missing:
-            for q in missing:
-                cache["items"].pop(q, None)
-            items(cache, missing)
-        nxt = []
-        for q in frontier:
-            for u in cache["items"].get(q, {}).get("up", []):
-                if u not in seen:
-                    seen.add(u)
-                    nxt.append(u)
-        frontier = nxt
+        check_flags(cache)
+        items(cache, [q for q in frontier if q not in cache["items"]])
+        frontier = {u for q in frontier for u in cache["items"].get(q, {}).get("up", [])} - set(cache["items"])
         if not frontier:
             break
-    return seen
+    items(cache, list(frontier))
+    out = {}
+    for q in qids:
+        seen, todo = set(), [q]
+        while todo:
+            for u in cache["items"].get(todo.pop(), {}).get("up", []):
+                if u not in seen:
+                    seen.add(u)
+                    todo.append(u)
+        out[q] = seen
+    return out
 
 
 def kind_ok(fact, it):
@@ -157,10 +168,7 @@ def main():
             search(cache, lang, name)
         except OSError:
             cache["search"][f"{lang}:{name}"] = []
-        for flag in ("STOP", "RESTART"):
-            if os.path.exists(os.path.join(C.OUT, flag)):
-                json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
-                sys.exit(f"{flag} file found: stopping (searches so far are kept).")
+        check_flags(cache)
         if n % 50 == 0:
             json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
             print(f"  {n}/{len(keys)}", flush=True)
@@ -204,10 +212,11 @@ def main():
     # a place that contains another place of the same role for the same musician says nothing more:
     # Texas beside Houston, Ecuador beside Quito, Rochester beside the Eastman School
     print("Checking which places lie inside which…", flush=True)
+    anc = all_ancestors(cache, sorted({e["qid"] for m in out.values() for e in m.values() if e["kind"] == "place" and e["qid"]}))
     for q, m in out.items():
         for role in {e["role"] for e in m.values() if e["kind"] == "place"}:
             ps = {e["qid"]: k for k, e in m.items() if e["kind"] == "place" and e["role"] == role and e["qid"]}
-            up = {p: ancestors(cache, p) for p in ps}
+            up = {p: anc.get(p, set()) for p in ps}
             for p, k in ps.items():
                 if any(p in up[o] for o in ps if o != p):
                     inner = [m[ps[o]] for o in ps if o != p and p in up[o]]
