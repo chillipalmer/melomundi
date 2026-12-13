@@ -32,6 +32,14 @@ CACHE = os.path.join(C.OUT, "core_identify_cache.json")
 GROUP_CLASSES = {"Q215380", "Q2088357", "Q5741069", "Q281643", "Q9212979", "Q1344",  # band, ensemble, rock band, choir, orchestra…
                  "Q42998", "Q16887380", "Q207338", "Q4438121", "Q105543609"}
 HUMAN = "Q5"
+# occupations that make someone a musician, for "influenced by" (Wikidata P106)
+MUSICIAN = {"Q639669", "Q36834", "Q177220", "Q486748", "Q855091", "Q753110", "Q158852", "Q1415090", "Q1259917",
+            "Q1955150", "Q12800682", "Q584301", "Q2643890", "Q1075651", "Q806349", "Q1198887", "Q3089940",
+            "Q16145150", "Q19723482", "Q1278335", "Q2340668", "Q2865819", "Q55960555", "Q130857", "Q15981151",
+            "Q3922505", "Q8341", "Q2252262", "Q488111", "Q1327329", "Q5371902", "Q20669622", "Q1028181",
+            "Q3282637", "Q183945", "Q2405480", "Q1350157", "Q9648008", "Q11774202", "Q765778", "Q20198542",
+            "Q2526255", "Q4351403", "Q18814623", "Q6168364", "Q13219637", "Q20826540", "Q12377274"}
+ROLE_ORDER = ["born", "died", "studied", "active", "lived", "recorded", "performed", "composed", "formed", "based"]
 ALL = "--all" in sys.argv
 
 
@@ -84,7 +92,8 @@ def items(cache, qids):
             ids = lambda p: [x for x in (((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
                                          for c in claims.get(p, [])) if x]
             cache["items"][q] = {"label": ((e.get("labels") or {}).get("en") or {}).get("value") or q,
-                                 "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17")}
+                                 "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
+                                 "p106": ids("P106")}
 
 
 def check_flags(cache):
@@ -125,6 +134,8 @@ def kind_ok(fact, it):
     human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
     if fact["role"] in ("member_of", "has_member"):
         return group
+    if fact["role"] in ("influenced_by", "influenced"):
+        return group or (human and bool(MUSICIAN & set(it.get("p106", []))))
     return human or group
 
 
@@ -147,6 +158,9 @@ def main():
     for f in facts:
         f["qid"] = cache["titles"].get(f"{f['lang']}:{f['link']}") if f.get("link") else None
         f["how"] = "link" if f["qid"] else None
+    for f in facts:                                 # people cached before occupations were recorded
+        if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
+            cache["items"].pop(f["qid"], None)
     items(cache, [f["qid"] for f in facts])
     need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
@@ -185,6 +199,17 @@ def main():
         fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+
+    # one role per place in each sentence: Expo '70 is not both worked at and performed at
+    best = {}
+    for f in facts:
+        if f["kind"] == "place" and f["qid"] and not f.get("drop"):
+            k = (f["_s"], f["lang"], f["n"], f["qid"])
+            if k not in best or ROLE_ORDER.index(f["role"]) < ROLE_ORDER.index(best[k]["role"]):
+                best[k] = f
+    for f in facts:
+        if f["kind"] == "place" and f["qid"] and not f.get("drop") and best[(f["_s"], f["lang"], f["n"], f["qid"])] is not f:
+            f["drop"] = "another role for this place in the same sentence"
 
     # one entry per distinct fact and musician
     out = {}
