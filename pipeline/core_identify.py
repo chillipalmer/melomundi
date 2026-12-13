@@ -92,6 +92,7 @@ def items(cache, qids):
             cache["items"][q] = {"label": (labels.get("en") or next(iter(labels.values()), {})).get("value") or q,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
                                  "p106": ids("P106"), "p279": ids("P279"),
+                                 "p19": ids("P19"), "p20": ids("P20"),
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
@@ -186,7 +187,7 @@ def main():
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:
-        if q in cache["items"] and "kin" not in cache["items"][q]:
+        if q in cache["items"] and "p20" not in cache["items"][q]:
             cache["items"].pop(q)
     items(cache, subjects)
     kin = {q: set(cache["items"].get(q, {}).get("kin", [])) for q in subjects}
@@ -256,6 +257,18 @@ def main():
         if f["qid"] and cache["items"].get(f["qid"], {}).get("label") == f["qid"]:
             cache["items"].pop(f["qid"])
     items(cache, [f["qid"] for f in facts if f["qid"]])
+
+    # born and died: only the musician's own places, as Wikidata records them (the models attach a
+    # father's or a friend's death to the musician). A place inside or containing that place stays.
+    own = {"born": "p19", "died": "p20"}
+    pl = sorted({f["qid"] for f in facts if f["kind"] == "place" and f["role"] in own and f["qid"]} |
+                {p for q in subjects for k in own.values() for p in cache["items"].get(q, {}).get(k, [])})
+    anc0 = all_ancestors(cache, pl)
+    for f in facts:
+        if f["kind"] == "place" and f["role"] in own and f["qid"] and not f.get("drop"):
+            ref = cache["items"].get(f["_s"], {}).get(own[f["role"]], [])
+            if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
+                f["drop"] = f"not where Wikidata says they were {f['role']}"
 
     # one role per place in each sentence: Expo '70 is not both worked at and performed at
     best = {}
