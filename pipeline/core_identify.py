@@ -81,10 +81,31 @@ def items(cache, qids):
                 if v:
                     coord = [round(v["latitude"], 5), round(v["longitude"], 5)]
                     break
-            p31 = [((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
-                   for c in claims.get("P31", [])]
+            ids = lambda p: [x for x in (((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
+                                         for c in claims.get(p, [])) if x]
             cache["items"][q] = {"label": ((e.get("labels") or {}).get("en") or {}).get("value") or q,
-                                 "coord": coord, "p31": [x for x in p31 if x]}
+                                 "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17")}
+
+
+def ancestors(cache, qid, depth=6):
+    """Every place qid lies in (located in the administrative unit, country), looked up as needed."""
+    seen, frontier = set(), [qid]
+    for _ in range(depth):
+        missing = [q for q in frontier if q not in cache["items"] or "up" not in cache["items"][q]]
+        if missing:
+            for q in missing:
+                cache["items"].pop(q, None)
+            items(cache, missing)
+        nxt = []
+        for q in frontier:
+            for u in cache["items"].get(q, {}).get("up", []):
+                if u not in seen:
+                    seen.add(u)
+                    nxt.append(u)
+        frontier = nxt
+        if not frontier:
+            break
+    return seen
 
 
 def kind_ok(fact, it):
@@ -145,11 +166,16 @@ def main():
             print(f"  {n}/{len(keys)}", flush=True)
     items(cache, [q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    linked = {}                                   # per musician: items its sentences identify by link
+    for f in facts:
+        if f["how"] == "link" and f["qid"]:
+            linked.setdefault(f["_s"], set()).add(f["qid"])
     for f in need:
         cands = []
         for lang in dict.fromkeys([f["lang"], "en"]):
             cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands]
-        hit = next((q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))), None)
+        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))]
+        hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
 
     # one entry per distinct fact and musician
@@ -175,6 +201,21 @@ def main():
         e["settled"] = e["settled"] or f["status"] == "settled"
         if e["how"] != "link" and f["how"] == "link":
             e["how"] = "link"
+    # a place that contains another place of the same role for the same musician says nothing more:
+    # Texas beside Houston, Ecuador beside Quito, Rochester beside the Eastman School
+    print("Checking which places lie inside which…", flush=True)
+    for q, m in out.items():
+        for role in {e["role"] for e in m.values() if e["kind"] == "place"}:
+            ps = {e["qid"]: k for k, e in m.items() if e["kind"] == "place" and e["role"] == role and e["qid"]}
+            up = {p: ancestors(cache, p) for p in ps}
+            for p, k in ps.items():
+                if any(p in up[o] for o in ps if o != p):
+                    inner = [m[ps[o]] for o in ps if o != p and p in up[o]]
+                    for e in inner:                  # keep the containing place's sentences with the finer place
+                        e["sources"] += [s_ for s_ in m[k]["sources"] if s_ not in e["sources"]]
+                        e["settled"] = e["settled"] or m[k]["settled"]
+                    m.pop(k)
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
                   "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
               for q, m in out.items()}
