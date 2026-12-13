@@ -135,7 +135,7 @@ def kind_ok(fact, it):
     human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
     if fact["role"] in ("member_of", "has_member"):
         return group
-    if fact["role"] in ("influenced_by", "influenced"):
+    if fact["role"] in ("influenced_by", "influenced", "played_with"):     # performing for a pope is not playing with him
         return group or (human and bool(MUSICIAN & set(it.get("p106", []))))
     return human or group
 
@@ -220,6 +220,10 @@ def main():
         fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+
+    for f in facts:                                # the musician linked to themselves
+        if f["kind"] == "person" and f["qid"] == f["_s"]:
+            f["drop"] = "the musician themselves"
 
     # one role per place in each sentence: Expo '70 is not both worked at and performed at
     best = {}
