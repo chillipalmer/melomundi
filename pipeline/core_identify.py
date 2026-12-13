@@ -186,7 +186,11 @@ def main():
         if n % 50 == 0:
             json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
             print(f"  {n}/{len(keys)}", flush=True)
-    items(cache, [q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])])
+    cand_ids = {q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])}
+    for q in cand_ids:                            # cached before occupations were recorded
+        if q in cache["items"] and "p106" not in cache["items"][q]:
+            cache["items"].pop(q)
+    items(cache, list(cand_ids))
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     linked = {}                                   # per musician: items its sentences identify by link
     for f in facts:
