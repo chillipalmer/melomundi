@@ -163,6 +163,18 @@ def main():
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
     items(cache, [f["qid"] for f in facts])
+    # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
+    subjects = sorted({f["_s"] for f in facts})
+    for q in subjects:
+        if q in cache["items"] and "kin" not in cache["items"][q]:
+            cache["items"].pop(q)
+    items(cache, subjects)
+    kin = {q: set(cache["items"].get(q, {}).get("kin", [])) for q in subjects}
+    for f in facts:
+        if f["kind"] == "person" and f["qid"] and f["qid"] in kin.get(f["_s"], ()):
+            f["role"] = "family"
+            f.pop("drop", None)
+
     need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
         if f["how"] == "link":                   # a link to the wrong kind of thing: not this fact
@@ -201,21 +213,13 @@ def main():
         cands = []
         for lang in dict.fromkeys([f["lang"], "en"]):
             cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands]
+        relative = next((q for q in cands if q in kin.get(f["_s"], ())), None) if f["kind"] == "person" else None
+        if relative:                              # a relative of the musician, whatever link the models chose
+            f["qid"], f["how"], f["role"] = relative, "searched", "family"
+            continue
         fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
-
-    # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
-    subjects = sorted({f["_s"] for f in facts})
-    for q in subjects:
-        if q in cache["items"] and "kin" not in cache["items"][q]:
-            cache["items"].pop(q)
-    items(cache, subjects)
-    kin = {q: set(cache["items"].get(q, {}).get("kin", [])) for q in subjects}
-    for f in facts:
-        if f["kind"] == "person" and f["qid"] and f["qid"] in kin.get(f["_s"], ()):
-            f["role"] = "family"
-            f.pop("drop", None)
 
     # one role per place in each sentence: Expo '70 is not both worked at and performed at
     best = {}
