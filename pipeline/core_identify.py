@@ -30,7 +30,7 @@ import core_read as C  # noqa: E402
 
 CACHE = os.path.join(C.OUT, "core_identify_cache.json")
 GROUP_CLASSES = {"Q215380", "Q2088357", "Q5741069", "Q281643", "Q9212979", "Q1344",  # band, ensemble, rock band, choir, orchestra…
-                 "Q42998", "Q16887380", "Q207338", "Q4438121", "Q105543609"}
+                 "Q16887380"}
 HUMAN = "Q5"
 # occupations that make someone a musician, for "influenced by" (Wikidata P106)
 MUSICIAN = {"Q639669", "Q36834", "Q177220", "Q486748", "Q855091", "Q753110", "Q158852", "Q1415090", "Q1259917",
@@ -93,7 +93,8 @@ def items(cache, qids):
                                          for c in claims.get(p, [])) if x]
             cache["items"][q] = {"label": ((e.get("labels") or {}).get("en") or {}).get("value") or q,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
-                                 "p106": ids("P106")}
+                                 "p106": ids("P106"),
+                                 "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
 def check_flags(cache):
@@ -203,6 +204,18 @@ def main():
         fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+
+    # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
+    subjects = sorted({f["_s"] for f in facts})
+    for q in subjects:
+        if q in cache["items"] and "kin" not in cache["items"][q]:
+            cache["items"].pop(q)
+    items(cache, subjects)
+    kin = {q: set(cache["items"].get(q, {}).get("kin", [])) for q in subjects}
+    for f in facts:
+        if f["kind"] == "person" and f["qid"] and f["qid"] in kin.get(f["_s"], ()):
+            f["role"] = "family"
+            f.pop("drop", None)
 
     # one role per place in each sentence: Expo '70 is not both worked at and performed at
     best = {}
