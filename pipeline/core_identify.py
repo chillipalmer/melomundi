@@ -32,13 +32,9 @@ CACHE = os.path.join(C.OUT, "core_identify_cache.json")
 GROUP_CLASSES = {"Q215380", "Q2088357", "Q5741069", "Q281643", "Q9212979", "Q1344",  # band, ensemble, rock band, choir, orchestra…
                  "Q16887380"}
 HUMAN = "Q5"
-# occupations that make someone a musician, for "influenced by" (Wikidata P106)
-MUSICIAN = {"Q639669", "Q36834", "Q177220", "Q486748", "Q855091", "Q753110", "Q158852", "Q1415090", "Q1259917",
-            "Q1955150", "Q12800682", "Q584301", "Q2643890", "Q1075651", "Q806349", "Q1198887", "Q3089940",
-            "Q16145150", "Q19723482", "Q1278335", "Q2340668", "Q2865819", "Q55960555", "Q130857", "Q15981151",
-            "Q3922505", "Q8341", "Q2252262", "Q488111", "Q1327329", "Q5371902", "Q20669622", "Q1028181",
-            "Q3282637", "Q183945", "Q2405480", "Q1350157", "Q9648008", "Q11774202", "Q765778", "Q20198542",
-            "Q2526255", "Q4351403", "Q18814623", "Q6168364", "Q13219637", "Q20826540", "Q12377274"}
+# an occupation is a musician's when Wikidata files it under one of these (subclass of, P279)
+MUSIC_ROOTS = {"Q639669", "Q36834", "Q177220", "Q158852", "Q183945"}   # musician, composer, singer, conductor, producer
+MUSICIAN = set()                                  # filled by musical_occupations()
 ROLE_ORDER = ["born", "died", "studied", "active", "lived", "recorded", "performed", "composed", "formed", "based"]
 ALL = "--all" in sys.argv
 
@@ -93,8 +89,30 @@ def items(cache, qids):
                                          for c in claims.get(p, [])) if x]
             cache["items"][q] = {"label": ((e.get("labels") or {}).get("en") or {}).get("value") or q,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
-                                 "p106": ids("P106"),
+                                 "p106": ids("P106"), "p279": ids("P279"),
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
+
+
+def musical_occupations(cache, occs, depth=5):
+    """The occupations among occs that Wikidata files under a musical root, following subclass of."""
+    known = {}
+    frontier = set(occs)
+    for _ in range(depth):
+        for q in frontier:
+            if q in cache["items"] and "p279" not in cache["items"][q]:
+                cache["items"].pop(q)
+        items(cache, [q for q in frontier if q not in cache["items"]])
+        frontier = {u for q in frontier for u in cache["items"].get(q, {}).get("p279", [])} - set(cache["items"])
+        if not frontier:
+            break
+    def up(q, seen):
+        if q in MUSIC_ROOTS:
+            return True
+        if q in seen:
+            return False
+        seen.add(q)
+        return any(up(u, seen) for u in cache["items"].get(q, {}).get("p279", []))
+    return {q for q in occs if up(q, set())}
 
 
 def check_flags(cache):
@@ -175,6 +193,8 @@ def main():
             f["role"] = "family"
             f.pop("drop", None)
 
+    MUSICIAN.update(musical_occupations(cache, {o for f in facts if f["kind"] == "person" and f["qid"]
+                                                 for o in cache["items"].get(f["qid"], {}).get("p106", [])}))
     need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
         if f["how"] == "link":                   # a link to the wrong kind of thing: not this fact
@@ -204,6 +224,7 @@ def main():
         if q in cache["items"] and "p106" not in cache["items"][q]:
             cache["items"].pop(q)
     items(cache, list(cand_ids))
+    MUSICIAN.update(musical_occupations(cache, {o for q in cand_ids for o in cache["items"].get(q, {}).get("p106", [])}))
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     linked = {}                                   # per musician: items its sentences identify by link
     for f in facts:
