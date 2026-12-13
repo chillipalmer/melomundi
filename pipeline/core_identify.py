@@ -35,6 +35,7 @@ HUMAN = "Q5"
 # an occupation is a musician's when Wikidata files it under one of these (subclass of, P279)
 MUSIC_ROOTS = {"Q639669", "Q36834", "Q177220", "Q158852", "Q183945"}   # musician, composer, singer, conductor, producer
 MUSICIAN = set()                                  # filled by musical_occupations()
+BURIAL = {"Q39614", "Q1056719", "Q381885", "Q1569779"}      # cemetery, mausoleum… a burial place is not a place of death
 ROLE_ORDER = ["born", "died", "studied", "active", "lived", "recorded", "performed", "composed", "formed", "based"]
 ALL = "--all" in sys.argv
 
@@ -76,7 +77,7 @@ def items(cache, qids):
     for i in range(0, len(todo), 50):
         r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
             {"action": "wbgetentities", "ids": "|".join(todo[i:i + 50]), "props": "labels|claims",
-             "languages": "en", "format": "json"}))
+             "languages": "en|fr|de|es|pt|it|hu|ja|ar|hi|bn|yo|ga", "format": "json"}))
         for q, e in r.get("entities", {}).items():
             claims = e.get("claims") or {}
             coord = None
@@ -87,7 +88,8 @@ def items(cache, qids):
                     break
             ids = lambda p: [x for x in (((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
                                          for c in claims.get(p, [])) if x]
-            cache["items"][q] = {"label": ((e.get("labels") or {}).get("en") or {}).get("value") or q,
+            labels = e.get("labels") or {}
+            cache["items"][q] = {"label": (labels.get("en") or next(iter(labels.values()), {})).get("value") or q,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
                                  "p106": ids("P106"), "p279": ids("P279"),
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
@@ -245,6 +247,15 @@ def main():
     for f in facts:                                # the musician linked to themselves
         if f["kind"] == "person" and f["qid"] == f["_s"]:
             f["drop"] = "the musician themselves"
+
+    for f in facts:
+        if f["kind"] == "place" and f["role"] == "died" and f["qid"] and \
+                BURIAL & set(cache["items"].get(f["qid"], {}).get("p31", [])):
+            f["drop"] = "a burial place, not where they died"
+    for f in facts:                                # items cached with no English label: fetch other languages
+        if f["qid"] and cache["items"].get(f["qid"], {}).get("label") == f["qid"]:
+            cache["items"].pop(f["qid"])
+    items(cache, [f["qid"] for f in facts if f["qid"]])
 
     # one role per place in each sentence: Expo '70 is not both worked at and performed at
     best = {}
