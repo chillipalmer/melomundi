@@ -1,0 +1,10 @@
+# Candidates for Eliades Ochoa (wd:Q988845), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q988845"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q842415"   # Buena Vista Social Club
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176174952", quote = "El álbum contaría además con la participación de un gran número de estrellas invitadas, entre ellas los artistas sudamericanos Jorge Drexler y Andrés Calamaro, el cantautor mexicano Ed Maverick, el músico español Kiko Veneno, la banda franco-española Gipsy Kings o el reconocido guitarrista y vocalista Eliades Ochoa, antiguo integrante de la agrupación cubana Buena Vista Social Club, entre muchos otros." }]

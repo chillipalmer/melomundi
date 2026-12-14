@@ -1,0 +1,10 @@
+# Candidates for Yukio Hashi (wd:Q3124805), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3124805"
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q11262755"   # Tadashi Yoshida
+sources = [{ url = "https://ja.wikipedia.org/w/index.php?oldid=111991147", quote = "のちにビクターの吉田正の弟子となり、1960年7月5日に「潮来笠」で日本ビクター（現・JVCケンウッド）の音楽レコード事業部のビクターレコード（現：ビクターエンタテインメント〈二代目〉）からデビュー、同曲で第2回日本レコード大賞新人賞を受賞し、『第11回NHK紅白歌合戦』にも初出場を果たす。" }]

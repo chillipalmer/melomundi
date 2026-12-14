@@ -1,0 +1,15 @@
+# Candidates for Robert Lockwood Jr. (wd:Q1351212), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1351212"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q44780"   # Howlin' Wolf
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=171731277", quote = "También tocó con Howlin' Wolf y otros en el área de Tennessee por ese mismo año." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q220707"   # Muddy Waters
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388325630", quote = "Lockwood also performed or recorded with Sunnyland Slim, Eddie Boyd, Roosevelt Sykes, J. B. Lenoir, and Muddy Waters, among others." }]

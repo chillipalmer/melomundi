@@ -1,0 +1,16 @@
+# Candidates for Cold Chisel (wd:Q1107765), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1107765"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q489801"   # INXS
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388009738", quote = "He has recorded with INXS, Tina Turner, Joe Cocker and John Farnham to become one of the country's most popular male rock singers." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q174817"   # Soundgarden
+date = "2012"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388009738", quote = "The Australians Stephen Fitzpatrick rated it as four-and-a-half out of five and found its lead track, \"All for You\", \"speaks of redemption; of a man's ability to make something of himself through love.\" The track \"I Got Things to Do\" was written and sung by Prestwich, which Fitzpatrick described as \"the bittersweet finale\", a song that had \"a vocal track the other band members did not know existed until after [Prestwich's] death.\" Midway through 2012 they embarked on a short UK tour and played with Soundgarden and Mars Volta at Hard Rock Calling at London's Hyde Park." }]

@@ -1,0 +1,17 @@
+# Candidates for Nelson Sargento (wd:Q10336113), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q10336113"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q10342166"   # A Voz do Morro
+date = "1960"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72985313", quote = "Ganhou notabilidade como cantor no Zicartola e, pouco depois, como integrante dos conjuntos A Voz do Morro e Os Cinco Crioulos na década de 1960." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q10341905"   # Os Cinco Crioulos
+date = "1960"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72985313", quote = "Ganhou notabilidade como cantor no Zicartola e, pouco depois, como integrante dos conjuntos A Voz do Morro e Os Cinco Crioulos na década de 1960." }]

@@ -1,0 +1,16 @@
+# Candidates for Humberto Clayber (wd:Q5940000), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5940000"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q6748561"   # Manfredo Fest
+date = "1963"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72910897", quote = "Primeiramente, em 1963, tocou com o trio Manfredo Fest, como contrabaixista, e gravou o disco de estreia do pianista: Bossa nova, nova bossa." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q7408988"   # Sambalanço Trio
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1372516060", quote = "One year later, he joined Sambalanço Trio, with Cesar Camargo Mariano and Airto Moreira." }]

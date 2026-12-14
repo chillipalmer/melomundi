@@ -1,0 +1,11 @@
+# Candidates for Marinella (wd:Q434106), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q434106"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q343627"   # Giorgos Dalaras
+date = "2002"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1380479612", quote = "In November 2002, she collaborated with George Dalaras." }]

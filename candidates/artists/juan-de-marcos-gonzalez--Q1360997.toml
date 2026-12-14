@@ -1,0 +1,21 @@
+# Candidates for Juan de Marcos González (wd:Q1360997), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1360997"
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q16590241"   # Leopoldina Núñez Lacret
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=172316911", quote = "Estudió guitarra en el conservatorio de La Habana y tuvo clases particulares con Vicente González y Leopoldina Núñez, además de armonía contemporánea y dirección de orquesta." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q704705"   # Arsenio Rodríguez
+date = "1990"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1378802329", quote = "His father, Marcos González Mauriz (d March 1990), was a vocalist who performed with prominent bandleader Arsenio Rodríguez." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q842415"   # Buena Vista Social Club
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1378802329", quote = "González became a key member of the Buena Vista Social Club, using his contacts in the Cuban music world to locate musicians." }]

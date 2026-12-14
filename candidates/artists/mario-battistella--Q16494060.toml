@@ -1,0 +1,16 @@
+# Candidates for Mario Battistella (wd:Q16494060), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q16494060"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q3311629"   # Alfredo Le Pera
+date = "1929"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=154941903", quote = "En 1929 viajó a Francia donde trabajó como traductor de las leyendas de películas del cine mudo y escribió junto a Alfredo Le Pera el guion de la película Esperame." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q468806"   # Imperio Argentina
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=154941903", quote = "En ella Battistela tuvo una pequeña participación actoral junto a la actriz Imperio Argentina, haciendo el personaje de secretario." }]

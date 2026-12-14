@@ -1,0 +1,10 @@
+# Candidates for Frank Sinatra (wd:Q40912), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q40912"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q107008"   # Count Basie
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390546259", quote = "He collaborated with Count Basie on Sinatra-Basie: An Historic Musical First (1962) and It Might as Well Be Swing (1964)." }]

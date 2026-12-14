@@ -1,0 +1,17 @@
+# Candidates for Soleá Morente (wd:Q19792068), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q19792068"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1156342"   # Miguel Poveda
+date = "2021"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=171925651", quote = "En la primavera de 2021, grabó junto a Miguel Poveda la serie de documentales de TVE \"Caminos del flamenco\" dedicada al mundo de arte jondo, en la que por primera vez participa como presentadora." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q293773"   # Estrella Morente
+date = "2018"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=171925651", quote = "* \"Todo el mundo tiene duende\" (2018) junto a Carlos Saura y Estrella Morente participó en el Congreso del Bienestar y la Música de Cadena Ser celebrado en el Teatro del Mar de Punta Umbría, reflexionaron sobre los orígenes del flamenco, el arte y el duende." }]

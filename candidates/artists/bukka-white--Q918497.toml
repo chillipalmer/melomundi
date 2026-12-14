@@ -1,0 +1,11 @@
+# Candidates for Bukka White (wd:Q918497), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q918497"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q352999"   # Son House
+date = "1960"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=158677733", quote = "En los años 1960, unos guitarristas jóvenes investigaron su paradero y consiguieron localizarlo, relanzando su carrera, ya en grandes escenarios, especialmente en el American Folk Blues Festival, donde tocó con Son House, Sonny Terry, Brownie McGhee y Hound Dog Taylor, entre otros, grabando un buen número de nuevos discos." }]

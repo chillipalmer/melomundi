@@ -1,0 +1,16 @@
+# Candidates for Alfredo Gobbi (wd:Q5557433), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5557433"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q6109988"   # Roberto Rufino
+date = "1944"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=162077365", quote = "Más adelante pasó por las orquestas de Osmar Maderna, de Orlando Goñi en 1944, de Osvaldo Pugliese, de Mariano Mores, de Alfredo Gobbi, de la que acompañó a Roberto Rufino cuando se independizó y, finalmente, en la de Enrique Alessio." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q380673"   # Osvaldo Pugliese
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1308374408", quote = "Later Gobbi would join a duo with Osvaldo Pugliese, the Pedro Laurenz orchestra in which he was first violin, and the orchestras of Joaquín Do Reyes, Balliot and in Montevideo that of Pintín Castellanos." }]
