@@ -35,7 +35,8 @@ HUMAN = "Q5"
 # an occupation is a musician's when Wikidata files it under one of these (subclass of, P279)
 MUSIC_ROOTS = {"Q639669", "Q36834", "Q177220", "Q158852", "Q183945"}   # musician, composer, singer, conductor, producer
 MUSICIAN = set()                                  # filled by musical_occupations()
-BURIAL = {"Q39614", "Q1056719", "Q381885", "Q1569779"}      # cemetery, mausoleum… a burial place is not a place of death
+BURIAL = {"Q39614", "Q1056719", "Q381885", "Q1569779", "Q2066414"}
+NOT_PLACE = {"Q34770", "Q1288568", "Q33742", "Q231002", "Q41710", "Q33384"}   # languages, dialects, nationalities, peoples      # cemetery, mausoleum… a burial place is not a place of death
 ROLE_ORDER = ["born", "died", "studied", "active", "lived", "recorded", "performed", "composed", "formed", "based"]
 ALL = "--all" in sys.argv
 
@@ -250,9 +251,11 @@ def main():
             f["drop"] = "the musician themselves"
 
     for f in facts:
-        if f["kind"] == "place" and f["role"] == "died" and f["qid"] and \
-                BURIAL & set(cache["items"].get(f["qid"], {}).get("p31", [])):
-            f["drop"] = "a burial place, not where they died"
+        p31 = set(cache["items"].get(f["qid"], {}).get("p31", [])) if f["qid"] else set()
+        if f["kind"] == "place" and f["role"] in ("died", "lived") and BURIAL & p31:
+            f["drop"] = "a burial place"
+        if f["kind"] == "place" and NOT_PLACE & p31:
+            f["drop"] = "a language or people, not a place"
     for f in facts:                                # items cached with no English label: fetch other languages
         if f["qid"] and cache["items"].get(f["qid"], {}).get("label") == f["qid"]:
             cache["items"].pop(f["qid"])

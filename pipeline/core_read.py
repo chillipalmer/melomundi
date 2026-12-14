@@ -44,6 +44,7 @@ FIRST, SECOND = "qwen3:30b", "qwen3:14b"
 
 PLACE_ROLES = ["born", "died", "lived", "studied", "active", "performed", "recorded", "composed", "formed", "based"]
 LINKS = {
+    "family member of S (parent, child, sibling, spouse, other relative)": "family",
     "S studied with them, or was taught, trained or mentored by them": "student_of",
     "S taught, trained or mentored them": "teacher_of",
     "S's music was influenced by theirs, or S admired or imitated their music": "influenced_by",
@@ -54,7 +55,6 @@ LINKS = {
     "they were a member of S, where S is a band or ensemble": "has_member",
     "S performed, conducted or recorded a work written by them": "performed_work_by",
     "they performed, conducted or recorded a work written by S": "work_performed_by",
-    "they are S's family: parent, child, sibling, spouse, or other relative": "family",
     "other: friend, met, rival, lover, patron, employer, official, dedicatee, critic, or any other link": None,
 }
 RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member_of", "performed_work_of",
@@ -70,7 +70,8 @@ First, in "reason", say in a few words who did what in the sentence.
 
 Places: every geographic place the sentence puts S in, as {"place", "role", "date"}.
 - place: a named country, region, city, town, neighbourhood, street, or a building or venue (a concert hall, church, club, conservatory, studio, house). As written, the most specific one. Never a person, an event, a work, a newspaper, an organisation without a building, or an unnamed thing ("a monastery", "his cell", "the concert platform").
-- role: "born" (only S's own birth, not a child's), "died" (only S's own death), "lived" (lived, grew up, moved to, settled, spent a period there), "studied" (studied at or in), "active" (worked, held a post, taught, directed there), "performed" (a concert, tour or residency there), "recorded", "composed", and for a group "formed" or "based".
+- role: "born" (only S's own birth, not a child's), "died" (only S's own death, not a burial), "lived" (lived, grew up, moved to, settled, spent a period there), "studied" (studied at or in), "active" (held a job, post or residency there, taught or directed there), "performed" (S was there in person: a concert, tour stop or residency), "recorded", "composed", and for a group "formed" or "based".
+- Not place facts: being successful, famous, popular or known somewhere; a work of S performed, premiered, broadcast or published somewhere without S being there; a language, nationality or people ("Egyptian Arabic", "French"); a cemetery or burial.
 - date: as written, or "".
 
 People: every person or group the sentence links S to, as {"name", "link", "date"}.
@@ -82,6 +83,8 @@ People: every person or group the sentence links S to, as {"name", "link", "date
   A parent, child or spouse is always family, never a membership. A patron, employer, court or official is "other", never influence.
   When unsure, choose "other: …".
 - Only people S is linked to: not people linked only to S's relatives, teachers or friends.
+- For a group S, people named as its members, founders or line-up ("the band consisted of Paddy Moloney, …") are "they were a member of S, where S is a band or ensemble".
+- A joint album, duet or recording with someone is both "credited on the same work" and "performed with them": list the name twice, once with each.
 - date: as written, or "".
 
 Not a fact: wishes, requests, plans, rumours, negations ("never studied with"), self-taught.
