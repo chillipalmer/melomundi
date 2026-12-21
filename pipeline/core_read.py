@@ -288,6 +288,11 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="read only the first N sentences (a trial)")
     ap.add_argument("--tiebreak", action="store_true", help="read sentences the two models disagree on a third time")
     args = ap.parse_args()
+    mode = os.path.join(OUT, "MODE")
+    if os.path.exists(mode) and open(mode).read().strip() == "claude":   # set remotely: use Claude's readings
+        import core_claude
+        core_claude.main()
+        return
     try:
         with urllib.request.urlopen(f"{OLLAMA}/api/tags", timeout=5) as r:
             have = {m["name"] for m in json.load(r).get("models", [])}

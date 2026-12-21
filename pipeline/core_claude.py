@@ -1,0 +1,56 @@
+"""Turn Claude's readings of the core articles (curation/core_claude/<Q>_<lang>.jsonl) into
+output/core_facts.jsonl, then identify them with core_identify.
+
+Each reading line is {"n": sentence number, "kind": "place"|"person", "role", "name", "date"}, with the
+same sentence numbering as core_read.sentences_of. Every fact counts as settled (one careful reader).
+"""
+import glob
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+import core_read as C
+
+DIR = os.path.join(C.ROOT, "curation", "core_claude")
+VERSION = "claude-sonnet-1"
+
+
+def main():
+    core = {k: v for k, v in json.load(open(C.CORE, encoding="utf-8")).items() if not k.startswith("_")}
+    subjects = {q: C.label(q) for q in core}
+    out, bad = [], 0
+    for path in sorted(glob.glob(os.path.join(DIR, "*.jsonl"))):
+        q, lang = os.path.basename(path)[:-6].split("_")
+        sents = {s["n"]: s for s in C.sentences_of(q, lang)}
+        seen = set()
+        for line in open(path, encoding="utf-8"):
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            s = sents.get(r.get("n"))
+            name = str(r.get("name", "")).strip()
+            ok_role = r.get("role") in (C.PLACE_ROLES if r.get("kind") == "place" else C.RELATIONS)
+            if not s or not name or not ok_role or name.lower() in ("s", subjects[q].lower()):
+                bad += 1
+                continue
+            k = (s["n"], r["kind"], r["role"], C.key(name, s["links"]))
+            if k in seen:
+                continue
+            seen.add(k)
+            link = k[3][5:] if k[3].startswith("link:") else None
+            out.append({"qid": q, "subject": subjects[q], "lang": lang,
+                        "url": f"https://{lang}.wikipedia.org/w/index.php?oldid={s['revid']}",
+                        "n": s["n"], "sentence": s["text"], "kind": r["kind"], "role": r["role"], "name": name,
+                        "date": r.get("date", ""), "link": link, "status": "settled", "found_by": 1,
+                        "readings": 1, "version": VERSION})
+    with open(os.path.join(C.OUT, "core_facts.jsonl"), "w", encoding="utf-8") as fh:
+        for f in out:
+            fh.write(json.dumps(f, ensure_ascii=False) + "\n")
+    print(f"{len(out)} facts from Claude's readings ({bad} unusable lines skipped).", flush=True)
+    import core_identify
+    core_identify.main()
+
+
+if __name__ == "__main__":
+    main()

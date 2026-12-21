@@ -73,12 +73,16 @@ def search(cache, lang, name):
     return cache["search"][k]
 
 
+# English first, then the multilingual name Wikidata now keeps for people, then Latin-script languages
+LABEL_ORDER = ["en", "mul", "fr", "de", "es", "pt", "it", "hu", "ga", "yo", "ja", "ar", "hi", "bn"]
+
+
 def items(cache, qids):
-    todo = sorted({q for q in qids if q and q not in cache["items"]})
+    todo = sorted({q for q in qids if q and "labels" not in cache["items"].get(q, {})})
     for i in range(0, len(todo), 50):
         r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
             {"action": "wbgetentities", "ids": "|".join(todo[i:i + 50]), "props": "labels|claims",
-             "languages": "en|fr|de|es|pt|it|hu|ja|ar|hi|bn|yo|ga", "format": "json"}))
+             "languages": "|".join(LABEL_ORDER), "format": "json"}))
         for q, e in r.get("entities", {}).items():
             claims = e.get("claims") or {}
             coord = None
@@ -90,7 +94,8 @@ def items(cache, qids):
             ids = lambda p: [x for x in (((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
                                          for c in claims.get(p, [])) if x]
             labels = e.get("labels") or {}
-            cache["items"][q] = {"label": (labels.get("en") or next(iter(labels.values()), {})).get("value") or q,
+            labels = {k: v["value"] for k, v in labels.items()}
+            cache["items"][q] = {"label": next((labels[k] for k in LABEL_ORDER if k in labels), q), "labels": labels,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
                                  "p106": ids("P106"), "p279": ids("P279"),
                                  "p19": ids("P19"), "p20": ids("P20"),
