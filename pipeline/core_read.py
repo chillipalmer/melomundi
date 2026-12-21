@@ -262,10 +262,16 @@ def run_pass(tag, model, sents, subjects, think=False):
             for flag in ("STOP", "RESTART"):         # left by Claude to stop or reload the run remotely
                 if os.path.exists(os.path.join(OUT, flag)):
                     sys.exit(f"\n{flag} file found: stopping.")
-            try:
-                ans = ask(model, s, subjects[s["qid"]], think)
-            except OSError as e:
-                sys.exit(f"\nOllama stopped answering ({e}). Run the command again to carry on.")
+            for attempt in range(6):              # Ollama sometimes stalls (a model reload, a busy Mac): wait and retry
+                try:
+                    ans = ask(model, s, subjects[s["qid"]], think)
+                    break
+                except OSError as e:
+                    if attempt == 5:
+                        sys.exit(f"\nOllama stopped answering ({e}) six times. Run the command again to carry on.")
+                    wait = 60 * (attempt + 1)
+                    print(f"\n  (Ollama didn't answer: {e}; trying again in {wait // 60} min)", flush=True)
+                    time.sleep(wait)
             fh.write(json.dumps({"id": s["id"], "answer": ans}, ensure_ascii=False) + "\n")
             fh.flush()
             done[s["id"]] = ans
