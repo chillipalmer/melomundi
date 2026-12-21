@@ -73,6 +73,33 @@ def search(cache, lang, name):
     return cache["search"][k]
 
 
+def exact(cache, lang, names):
+    """Names that are an article title (or a redirect to one) in that language: 50 per request, far cheaper
+    than a search, which Wikipedia throttles. A hit is stored as that name's search result."""
+    todo = [n for n in names if f"{lang}:{n}" not in cache["search"] and f"{lang}:{n}" not in cache.setdefault("exact", {})]
+    for i in range(0, len(todo), 50):
+        batch = todo[i:i + 50]
+        r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "titles": "|".join(batch), "redirects": 1, "prop": "pageprops",
+             "ppprop": "wikibase_item|disambiguation", "format": "json", "formatversion": 2}))
+        q = r.get("query") or {}
+        to = {}
+        for m in (q.get("normalized") or []) + (q.get("redirects") or []):
+            to[m["from"]] = m["to"]
+        page = {p["title"]: p for p in q.get("pages", [])}
+        for n in batch:
+            t = n
+            for _ in range(3):
+                t = to.get(t, t)
+            pp = (page.get(t) or {}).get("pageprops") or {}
+            hit = pp.get("wikibase_item") if "disambiguation" not in pp else None
+            cache["exact"][f"{lang}:{n}"] = hit
+            if hit:
+                cache["search"][f"{lang}:{n}"] = [hit]
+        check_flags(cache)
+        time.sleep(0.5)
+
+
 # English first, then the multilingual name Wikidata now keeps for people, then Latin-script languages
 LABEL_ORDER = ["en", "mul", "fr", "de", "es", "pt", "it", "hu", "ga", "yo", "ja", "ar", "hi", "bn"]
 
@@ -216,6 +243,11 @@ def main():
         need = [f for f in need if f["status"] == "settled"]
     # every distinct name searched once, in the sentence's language and in English
     keys = list(dict.fromkeys((lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])))
+    for lang in sorted({k[0] for k in keys}):
+        exact(cache, lang, [k[1] for k in keys if k[0] == lang])
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    hits = {k[1] for k in keys if cache["exact"].get(f"{k[0]}:{k[1]}")}
+    keys = [k for k in keys if f"{k[0]}:{k[1]}" in cache["search"] or k[1] not in hits]   # a title found: no search
     print(f"Searching Wikidata for {len(keys)} names…", flush=True)
     for n, (lang, name) in enumerate(keys, 1):
         if f"{lang}:{name}" not in cache["search"]:
