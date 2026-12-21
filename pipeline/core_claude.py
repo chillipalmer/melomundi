@@ -34,7 +34,11 @@ def main():
             if not s or not name or not ok_role or name.lower() in ("s", subjects[q].lower()):
                 bad += 1
                 continue
-            k = (s["n"], r["kind"], r["role"], C.key(name, s["links"]))
+            # a place must be the whole link ("Bayreuth" is not the link "Bayreuth Festival");
+            # a person may be part of one ("Czerny" in "Carl Czerny")
+            links = s["links"] if r["kind"] == "person" else [
+                lk for lk in s["links"] if C.fold(name) in (C.fold(lk["shown"]), C.fold(lk["title"]))]
+            k = (s["n"], r["kind"], r["role"], C.key(name, links))
             if k in seen:
                 continue
             seen.add(k)

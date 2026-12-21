@@ -183,6 +183,23 @@ def all_ancestors(cache, qids, depth=6):
     return out
 
 
+def name_ok(fact, it):
+    """A search hit must carry the name: a person's name within one of its labels ("Czerny" in
+    "Carl Czerny"); a place's name and a label nearly the same words ("Escuela Superior de Música de
+    Colonia" fits "Escuela Superior de Música y Danza de Colonia"; "National Conservatory" does not fit
+    the one in New York, nor "Rua Conde de Bonfim" a metro station)."""
+    words = set(C.fold(fact["name"]).split())
+    if not words:
+        return False
+    for label in (it.get("labels") or {"x": it.get("label", "")}).values():
+        lw = set(C.fold(label).split())
+        if fact["kind"] == "person" and words <= lw:
+            return True
+        if fact["kind"] == "place" and lw and len(words & lw) / len(words | lw) >= 0.6:
+            return True
+    return False
+
+
 def kind_ok(fact, it):
     if fact["kind"] == "place":
         return bool(it.get("coord"))
@@ -285,7 +302,9 @@ def main():
         if relative:                              # a relative of the musician, whatever link the models chose
             f["qid"], f["how"], f["role"] = relative, "searched", "family"
             continue
-        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}))]
+        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []})) and
+                (cache.get("exact", {}).get(f"{f['lang']}:{f['name']}") == q or
+                 cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
 
