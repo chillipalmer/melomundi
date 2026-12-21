@@ -129,8 +129,8 @@ def items(cache, qids):
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
-def musical_occupations(cache, occs, depth=5):
-    """The occupations among occs that Wikidata files under a musical root, following subclass of."""
+def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
+    """The occupations (or classes) among occs that Wikidata files under one of roots, following subclass of."""
     known = {}
     frontier = set(occs)
     for _ in range(depth):
@@ -142,7 +142,7 @@ def musical_occupations(cache, occs, depth=5):
         if not frontier:
             break
     def up(q, seen):
-        if q in MUSIC_ROOTS:
+        if q in roots:
             return True
         if q in seen:
             return False
@@ -187,8 +187,10 @@ def kind_ok(fact, it):
     if fact["kind"] == "place":
         return bool(it.get("coord"))
     human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
-    if fact["role"] in ("member_of", "has_member"):
+    if fact["role"] == "member_of":              # S was in a band: the other is the group
         return group
+    if fact["role"] == "has_member":             # S is the band: the other is a person (or a group within it)
+        return human or group
     if fact["role"] in ("influenced_by", "influenced", "played_with"):     # performing for a pope is not playing with him
         return group or (human and bool(MUSICIAN & set(it.get("p106", []))))
     return human or group
@@ -229,13 +231,15 @@ def main():
             f["role"] = "family"
             f.pop("drop", None)
 
+    GROUP_CLASSES.update(musical_occupations(cache, {c for f in facts if f["kind"] == "person" and f["qid"]
+                                                     for c in cache["items"].get(f["qid"], {}).get("p31", [])},
+                                             roots={"Q2088357", "Q215380"}))   # orchestras, choirs, bands of every kind
     MUSICIAN.update(musical_occupations(cache, {o for f in facts if f["kind"] == "person" and f["qid"]
                                                  for o in cache["items"].get(f["qid"], {}).get("p106", [])}))
     need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
-        if f["how"] == "link":                   # a link to the wrong kind of thing: not this fact
-            f["drop"] = "the linked article is not a " + ("place" if f["kind"] == "place" else "person or group")
-    need = [f for f in need if not f.get("drop")]
+        if f["how"] == "link":                   # the name sits inside a link to something else (an album
+            f["qid"], f["how"] = None, None      # titled after two artists): look the name itself up instead
     if not ALL:                                   # facts only one model found wait for a later pass (--all)
         for f in need:
             if f["status"] != "settled":
@@ -265,6 +269,8 @@ def main():
         if q in cache["items"] and "p106" not in cache["items"][q]:
             cache["items"].pop(q)
     items(cache, list(cand_ids))
+    GROUP_CLASSES.update(musical_occupations(cache, {c for q in cand_ids for c in cache["items"].get(q, {}).get("p31", [])},
+                                             roots={"Q2088357", "Q215380"}))
     MUSICIAN.update(musical_occupations(cache, {o for q in cand_ids for o in cache["items"].get(q, {}).get("p106", [])}))
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     linked = {}                                   # per musician: items its sentences identify by link
@@ -274,7 +280,7 @@ def main():
     for f in need:
         cands = []
         for lang in dict.fromkeys([f["lang"], "en"]):
-            cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands]
+            cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands and q != f["_s"]]
         relative = next((q for q in cands if q in kin.get(f["_s"], ())), None) if f["kind"] == "person" else None
         if relative:                              # a relative of the musician, whatever link the models chose
             f["qid"], f["how"], f["role"] = relative, "searched", "family"
@@ -310,16 +316,13 @@ def main():
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
                 f["drop"] = f"not where Wikidata says they were {f['role']}"
 
-    # one role per place in each sentence: Expo '70 is not both worked at and performed at
-    best = {}
+    # worked at and performed at the same place in one sentence: performed (Expo '70). Other pairs
+    # (lived and performed in Paris, studied and later taught at a conservatory) are both kept.
+    perf = {(f["_s"], f["lang"], f["n"], f["qid"]) for f in facts
+            if f["kind"] == "place" and f["qid"] and not f.get("drop") and f["role"] == "performed"}
     for f in facts:
-        if f["kind"] == "place" and f["qid"] and not f.get("drop"):
-            k = (f["_s"], f["lang"], f["n"], f["qid"])
-            if k not in best or ROLE_ORDER.index(f["role"]) < ROLE_ORDER.index(best[k]["role"]):
-                best[k] = f
-    for f in facts:
-        if f["kind"] == "place" and f["qid"] and not f.get("drop") and best[(f["_s"], f["lang"], f["n"], f["qid"])] is not f:
-            f["drop"] = "another role for this place in the same sentence"
+        if f["kind"] == "place" and f["role"] == "active" and not f.get("drop") and (f["_s"], f["lang"], f["n"], f["qid"]) in perf:
+            f["drop"] = "performed there in the same sentence"
 
     # one entry per distinct fact and musician
     out = {}
@@ -365,6 +368,12 @@ def main():
     result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
                   "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
               for q, m in out.items()}
+    with open(os.path.join(C.OUT, "core_dropped.jsonl"), "w", encoding="utf-8") as fh:   # why facts went
+        for f in facts:
+            why = f.get("drop") or ("not identified" if (f["kind"] == "place" or f["role"] in ("member_of", "has_member")) and not f["qid"] else None)
+            if why:
+                fh.write(json.dumps({k: f[k] for k in ("_s", "lang", "n", "kind", "role", "name", "qid", "how")} |
+                                    {"why": why}, ensure_ascii=False) + "\n")
     json.dump(result, open(os.path.join(C.OUT, "core_identified.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for q, r in result.items():
         s = sum(e["settled"] for e in r["facts"])
