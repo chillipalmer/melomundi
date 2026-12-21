@@ -233,11 +233,11 @@ def ask(model, s, subject, think=False):
     names = "; ".join(dict.fromkeys(lk["shown"] for lk in s["links"]))
     prompt = (f"S: {subject}\nLanguage: {s['lang']}\n" + (f"Sentence before: {s['before']}\n" if s["before"] else "") +
               f"Sentence: {s['text']}" + (f"\nLinked names in the sentence: {names}" if names else ""))
-    body = {"model": model, "stream": False, "format": SCHEMA, "think": think, "options": {"temperature": 0},
+    body = {"model": model, "stream": False, "format": SCHEMA, "think": think, "options": {"temperature": 0, "num_predict": 1000},   # a looping answer is cut off, not waited for
             "messages": [{"role": "system", "content": INSTRUCTIONS}, {"role": "user", "content": prompt}]}
     req = urllib.request.Request(f"{OLLAMA}/api/chat", data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=1800 if think else 600) as r:
+    with urllib.request.urlopen(req, timeout=1800 if think else 300) as r:
         msg = json.load(r)["message"]["content"]
     try:
         return json.loads(msg)
@@ -262,16 +262,15 @@ def run_pass(tag, model, sents, subjects, think=False):
             for flag in ("STOP", "RESTART"):         # left by Claude to stop or reload the run remotely
                 if os.path.exists(os.path.join(OUT, flag)):
                     sys.exit(f"\n{flag} file found: stopping.")
-            for attempt in range(6):              # Ollama sometimes stalls (a model reload, a busy Mac): wait and retry
+            for attempt in range(2):              # a sentence that fails twice is skipped, not waited on
                 try:
                     ans = ask(model, s, subjects[s["qid"]], think)
                     break
                 except OSError as e:
-                    if attempt == 5:
-                        sys.exit(f"\nOllama stopped answering ({e}) six times. Run the command again to carry on.")
-                    wait = 60 * (attempt + 1)
-                    print(f"\n  (Ollama didn't answer: {e}; trying again in {wait // 60} min)", flush=True)
-                    time.sleep(wait)
+                    print(f"\n  (no answer for {s['qid']} {s['lang']} sentence {s['n']}: {e})", flush=True)
+                    time.sleep(30)
+            else:
+                ans = {"reason": "skipped: no answer", "places": [], "people": []}
             fh.write(json.dumps({"id": s["id"], "answer": ans}, ensure_ascii=False) + "\n")
             fh.flush()
             done[s["id"]] = ans
