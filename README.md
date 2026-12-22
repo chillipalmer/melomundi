@@ -7,3 +7,7 @@ with the title, the revision id and its full wikitext. Each is the exact revisio
 
 Files are added by the reading workflow and never refreshed on their own. Re-reading an article at a
 newer revision replaces its file, its pin and its reading together.
+
+Wikipedia text is licensed CC BY-SA 4.0: each file names its article and revision, which is the
+attribution (https://<lang>.wikipedia.org/w/index.php?oldid=<revid>). Copyrighted text, such as
+books, never goes on this branch or anywhere in this public repository.
