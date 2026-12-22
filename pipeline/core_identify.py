@@ -19,6 +19,7 @@ and language editions), with every sentence it came from, whether both models fo
 the identified item's label and coordinates.
 """
 import json
+import re
 import os
 import sys
 import time
@@ -357,23 +358,38 @@ def main(path=None, prefix="core"):
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
                 f["drop"] = f"not where Wikidata says they were {f['role']}"
 
-    # a searched place must lie where the sentence's other places are: "the ABC in Paris" is not the
-    # American Broadcasting Company, "the German Pavilion at Expo '70 in Osaka" not the one in Barcelona.
-    # Countries and other top-level places are exempt ("toured the United States and Canada").
+    # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
+    # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
+    # in Paris is not the American Broadcasting Company. Lists ("Dresden, Zürich", "Carnegie Hall, São Paulo,
+    # London") name unrelated places and are not checked.
     placed = [f for f in facts if f["kind"] == "place" and f["qid"] and not f.get("drop")]
     anc = all_ancestors(cache, sorted({f["qid"] for f in placed}))
     by_sent = {}
     for f in placed:
         by_sent.setdefault((f["_s"], f["lang"], f["n"]), []).append(f)
+    BREAK = re.compile(r"[,;:()\[\]、・，]|\b(and|et|y|e|und|en|og|och|ve|és|و|to|towards|nach|vers|para|hacia|naar|till)\b|ও|এবং|और", re.I)
+
+    def countries(q):                             # a country is its own country (P17 points to itself)
+        return {a for a in anc.get(q, set()) | {q} if a in cache["items"].get(a, {}).get("up", [])}
+
     for f in placed:
-        if f["how"] != "searched" or not (anc.get(f["qid"], set()) - {f["qid"]}):
-            continue                              # a country lies in nothing but itself
-        others = [o["qid"] for o in by_sent[(f["_s"], f["lang"], f["n"])] if o["qid"] != f["qid"]]
-        if not others:
+        if f["how"] != "searched" or f["qid"] in countries(f["qid"]):
+            continue                              # a country is never "in" a city
+        s = f.get("sentence", "")
+        i = s.find(f["name"])
+        if i < 0:
             continue
-        mine = anc[f["qid"]] | {f["qid"]}
-        if not any(mine & (anc.get(o, set()) | {o}) for o in others):
-            f["drop"] = "not where the sentence's other places are"
+        after = s[i + len(f["name"]): i + len(f["name"]) + 60]
+        for o in by_sent[(f["_s"], f["lang"], f["n"])]:
+            if o is f or o["qid"] == f["qid"]:
+                continue
+            j = after.find(o["name"])
+            if j < 0 or BREAK.search(after[:j]):
+                continue
+            cf, co = countries(f["qid"]), countries(o["qid"])
+            if cf and co and not (cf & co):       # another country altogether: a namesake
+                f["drop"] = f"not in {o['name']}, which the sentence places it in"
+            break
 
     # worked at and performed at the same place in one sentence: performed (Expo '70). Other pairs
     # (lived and performed in Paris, studied and later taught at a conservatory) are both kept.
