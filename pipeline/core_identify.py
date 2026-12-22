@@ -279,7 +279,7 @@ def main(path=None, prefix="core"):
         if f["kind"] == "person" and len(w) == 1 and not f["qid"]:
             cand = full.get((f["_s"], w[0]), set())
             if len(cand) == 1:
-                f["name"] = cand.pop()
+                f["name"] = next(iter(cand))
     need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
         if f["how"] == "link":                   # the name sits inside a link to something else (an album
