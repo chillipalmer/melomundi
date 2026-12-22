@@ -391,7 +391,10 @@ def main(path=None, prefix="core"):
         if (d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or \
            (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or \
            (y and ((d1 and y > d1) or (d2 and y > d2))):
-            f["drop"] = "not alive at the same time"
+            if f["how"] == "searched":           # the person is real, the match is not (Shankar's teacher
+                f["qid"], f["how"] = None, "unidentified"   # "Khan" is not Genghis Khan): keep the name
+            else:
+                f["drop"] = "not alive at the same time"
 
     # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
     # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
