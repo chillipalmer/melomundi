@@ -366,23 +366,21 @@ def main():
         e["settled"] = e["settled"] or f["status"] == "settled"
         if e["how"] != "link" and f["how"] == "link":
             e["how"] = "link"
-    # a place that contains another place of the same role for the same musician says nothing more:
-    # Texas beside Houston, Ecuador beside Quito, Rochester beside the Eastman School
+    # a sentence that names a place and a place inside it, for the same role, says it once: "Houston,
+    # Texas" keeps Houston. The wider place keeps the sentences that name it alone.
     print("Checking which places lie inside which…", flush=True)
     anc = all_ancestors(cache, sorted({e["qid"] for m in out.values() for e in m.values() if e["kind"] == "place" and e["qid"]}))
     for q, m in out.items():
         for role in {e["role"] for e in m.values() if e["kind"] == "place"}:
             ps = {e["qid"]: k for k, e in m.items() if e["kind"] == "place" and e["role"] == role and e["qid"]}
-            up = {p: anc.get(p, set()) for p in ps}
-            drop = {p for p in ps if any(p in up[o] for o in ps if o != p)}
-            for p in drop:                       # its sentences go with the finer places inside it
-                for o in ps:
-                    if o not in drop and p in up[o]:
-                        e = m[ps[o]]
-                        e["sources"] += [s_ for s_ in m[ps[p]]["sources"] if s_ not in e["sources"]]
-                        e["settled"] = e["settled"] or m[ps[p]]["settled"]
-            for p in drop:
-                m.pop(ps[p])
+            for p in ps:
+                inner = {(s_["lang"], s_["n"]) for o in ps if o != p and p in anc.get(o, set())
+                         for s_ in m[ps[o]]["sources"]}
+                if inner:
+                    m[ps[p]]["sources"] = [s_ for s_ in m[ps[p]]["sources"] if (s_["lang"], s_["n"]) not in inner]
+            for p in ps:
+                if not m[ps[p]]["sources"]:
+                    m.pop(ps[p])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
                   "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
