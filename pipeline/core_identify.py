@@ -268,6 +268,18 @@ def main(path=None, prefix="core"):
                                              roots={"Q2088357", "Q215380"}))   # orchestras, choirs, bands of every kind
     MUSICIAN.update(musical_occupations(cache, {o for f in facts if f["kind"] == "person" and f["qid"]
                                                  for o in cache["items"].get(f["qid"], {}).get("p106", [])}))
+    # a surname alone is the person the same article names in full ("Mulligan" -> "Gerry Mulligan",
+    # "Czerny" -> "Carl Czerny"), when only one full name fits; it is looked up as that full name
+    full = {}
+    for f in facts:
+        if f["kind"] == "person" and len(C.fold(f["name"]).split()) > 1:
+            full.setdefault((f["_s"], C.fold(f["name"]).split()[-1]), set()).add(f["name"])
+    for f in facts:
+        w = C.fold(f["name"]).split()
+        if f["kind"] == "person" and len(w) == 1 and not f["qid"]:
+            cand = full.get((f["_s"], w[0]), set())
+            if len(cand) == 1:
+                f["name"] = cand.pop()
     need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
         if f["how"] == "link":                   # the name sits inside a link to something else (an album
