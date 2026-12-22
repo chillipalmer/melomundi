@@ -57,7 +57,7 @@ def geocode(cache, address, near):
     """An address (street, house number) with OpenStreetMap, inside the place it is near (a city's
     Wikidata item); returns (lat, lon, OSM id) or None. One request a second, as OpenStreetMap asks."""
     city = cache["items"].get(near, {})
-    k = f"{address}|{near}"
+    k = f"v2|{address}|{near}"   # v2: bounded to the city
     geo = cache.setdefault("geo", {})
     if k not in geo:
         q = f"{address}, {city.get('labels', {}).get('en') or city.get('label', '')}"
