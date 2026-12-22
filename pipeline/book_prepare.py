@@ -83,6 +83,12 @@ ABBR = r"(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Sra|Jr|Sta|Sto|Dom|Dona|Mme|Mlle|Fr|Pe|No|Nr
 END = re.compile(r"(?<=[.!?…»”\"')\]])\s+(?=[\"“‘«(¿¡]?[A-ZÀ-ÖØ-ÞĀ-Ž0-9])|(?<=[。！？])")
 
 
+SKIP = re.compile(r"^\s*(notes?|endnotes|index|bibliography|select(ed)? bibliography|sources|references|"
+                  r"acknowledge?ments?|contents|table of contents|copyright|about the author|also by|"
+                  r"permissions|credits|picture credits|illustrations?|list of illustrations|further reading)\b", re.I)
+INDEX_LINE = re.compile(r"^[^.]{2,80},\s*[\divxl]+(?:[-–]\d+)?(?:,\s*[\divxl]+(?:[-–]\d+)?)*\.?$")
+
+
 def sentences(text):
     out = []
     for para in re.split(r"\n\s*\n|\n", text):
@@ -156,7 +162,11 @@ def main(root):
                 chapters = [("", open(os.path.join(d, "book.txt"), encoding="utf-8").read())]
             rows, n = [], 0
             for i, (title, text) in enumerate(chapters, 1):
+                if SKIP.search(title or ""):
+                    continue                               # notes, index, bibliography: nothing to read
                 for s in sentences(text):
+                    if INDEX_LINE.match(s):
+                        continue
                     rows.append({"n": n, "chapter": title or f"part {i}", "text": s})
                     n += 1
             with open(sp, "w", encoding="utf-8") as fh:
