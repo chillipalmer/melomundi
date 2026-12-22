@@ -10,7 +10,7 @@ name: Claude reads articles
 on:
   push:
     branches: [pilot/llm-readings]
-    paths: [reading/next, curation/corrections.json]
+    paths: [reading/next, curation/corrections.json, curation/genres.toml, curation/artists/**, pipeline/build_v2.py]
 
 concurrency:
   group: claude-reads
@@ -122,6 +122,11 @@ jobs:
       - name: Identify in Wikidata
         run: python pipeline/core_claude.py
 
+      - name: Build the database and the web app's data
+        run: |
+          python pipeline/build_v2.py output/build
+          python pipeline/export_app.py output/build/melomundi.sqlite output/build/app-data
+
       - name: Keep the results on branch identified
         run: |
           mkdir -p /tmp/res && cd /tmp/res
@@ -129,8 +134,22 @@ jobs:
           git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
             fetch -q --depth 1 origin identified && git checkout -q FETCH_HEAD || git checkout -q --orphan identified
           for f in core_identified.json core_dropped.jsonl core_facts.jsonl; do gzip -9 -c "$GITHUB_WORKSPACE/output/$f" > "$f.gz"; done
+          gzip -9 -c "$GITHUB_WORKSPACE/output/build/melomundi.sqlite" > melomundi.sqlite.gz
+          rm -rf app-data && cp -r "$GITHUB_WORKSPACE/output/build/app-data" app-data
           git config user.name "chillipalmer"
           git config user.email "chillipalmer@users.noreply.github.com"
           git add -A && git commit -qm "Identified facts ($(date -u +%F))" || exit 0
           git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
             push -q origin HEAD:identified
+
+      - name: Publish the web app's data (main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          cd /tmp/res
+          git checkout -q --orphan site-data-tmp
+          git rm -rfq . 2>/dev/null || true
+          git clean -fdxq -e app-data
+          mv app-data/* . && rmdir app-data
+          git add -A && git commit -qm "Web app data from ${GITHUB_SHA::7} (readings)"
+          git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
+            push -qf origin HEAD:site-data
