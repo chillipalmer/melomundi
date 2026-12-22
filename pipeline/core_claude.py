@@ -7,6 +7,7 @@ same sentence numbering as core_read.sentences_of. Every fact counts as settled 
 import glob
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -36,6 +37,8 @@ def main():
             r = json.loads(line)
             s = sents.get(r.get("n"))
             name = str(r.get("base") or r.get("name", "")).strip()
+            if r.get("kind") == "place" and re.search(r"\d", str(r.get("name", ""))) and not re.search(r"\d", name):
+                name = str(r["name"]).strip()        # an address keeps its house number
             if name in base.get(lang, {}):
                 if not base[lang][name]:
                     bad += 1

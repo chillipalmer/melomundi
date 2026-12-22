@@ -61,17 +61,19 @@ def geocode(cache, address, near):
     geo = cache.setdefault("geo", {})
     if k not in geo:
         q = f"{address}, {city.get('labels', {}).get('en') or city.get('label', '')}"
+        la, lo = (city.get("coord") or [0, 0])
         time.sleep(1.1)
-        try:
+        try:                                      # only inside a box of about 20 km around the city
             r = C.get_json("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
-                {"q": q, "format": "jsonv2", "limit": 1, "addressdetails": 0}), tries=3)
+                {"q": q, "format": "jsonv2", "limit": 1, "addressdetails": 0, "bounded": 1,
+                 "viewbox": f"{lo - 0.2},{la + 0.2},{lo + 0.2},{la - 0.2}"}), tries=3)
         except Exception:
             r = []
         geo[k] = [float(r[0]["lat"]), float(r[0]["lon"]), f"osm:{r[0]['osm_type']}:{r[0]['osm_id']}"] \
             if isinstance(r, list) and r else None
         if geo[k] and city.get("coord"):          # far from the city it should be in: not this address
             la, lo = geo[k][0] - city["coord"][0], geo[k][1] - city["coord"][1]
-            if (la * la + lo * lo) ** 0.5 > 0.5:
+            if (la * la + lo * lo) ** 0.5 > 0.25:
                 geo[k] = None
     return geo[k]
 
@@ -410,14 +412,16 @@ def main(path=None, prefix="core"):
     # finds them inside a city the sentence names, or else the city of the musician's other facts there
     cities = {}
     for f in facts:
-        if f["kind"] == "place" and f["qid"] and not f.get("drop") and cache["items"].get(f["qid"], {}).get("coord"):
-            cities.setdefault(f["_s"], collections.Counter())[f["qid"]] += 1
+        it = cache["items"].get(f["qid"] or "", {})
+        if f["kind"] == "place" and f["qid"] and not f.get("drop") and it.get("coord") and f["qid"] not in it.get("up", []):
+            cities.setdefault(f["_s"], collections.Counter())[f["qid"]] += 1      # (not countries)
     for f in facts:
         if f["kind"] != "place" or f["qid"] or f.get("drop") or not STREET.search(f["name"]):
             continue
         same = [o["qid"] for o in facts if o is not f and o["kind"] == "place" and o["qid"] and o["_s"] == f["_s"]
                 and o["lang"] == f["lang"] and o["n"] == f["n"]]
-        near = same or [q for q, _ in cities.get(f["_s"], collections.Counter()).most_common(3)]
+        near = [q for q in same if q not in cache["items"].get(q, {}).get("up", [])] or \
+            [q for q, _ in cities.get(f["_s"], collections.Counter()).most_common(3)]
         for q in near:
             g = geocode(cache, f["name"], q)
             if g:
@@ -510,7 +514,8 @@ def main(path=None, prefix="core"):
         m = out.setdefault(f["_s"], {})
         it = cache["items"].get(f["qid"]) if f["qid"] else None
         e = m.setdefault(key, {"kind": f["kind"], "role": f["role"], "qid": f["qid"], "how": f["how"],
-                               "label": it["label"] if it else (f.get("latin") or f["name"]), "coord": it["coord"] if it else None,
+                               "label": f["name"] if f["kind"] == "place" and STREET.search(f["name"]) and re.search(r"\d", f["name"])
+                               else it["label"] if it else (f.get("latin") or f["name"]), "coord": it["coord"] if it else None,
                                "names": [], "dates": [], "sources": [], "settled": False})
         if f["name"] not in e["names"]:
             e["names"].append(f["name"])
