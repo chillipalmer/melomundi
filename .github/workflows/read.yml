@@ -59,24 +59,25 @@ jobs:
           git push -q origin HEAD:articles
 
       - name: Claude reads
-        id: read
         continue-on-error: true          # a usage limit mid-batch: keep what was read
         if: hashFiles('reading/in/*.txt') != ''
-        uses: anthropics/claude-code-action@v1
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          prompt: |
-            Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
-            For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
-            file with the Read tool, in chunks of about 200 lines; never use scripts or keyword searches
-            to find facts. You may hand files to subagents (Task tool) to read several articles at once;
-            give each one the instructions file and its file names. When all files are done, check each
-            output parses as JSON lines with python3 and stop.
-          claude_args: |
-            --model sonnet
-            --max-turns 600
-            --allowedTools "Read,Write,Edit,Glob,Task,Bash(python3:*),Bash(ls:*),Bash(mkdir:*),Bash(wc:*),Bash(cat:*)"
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          mkdir -p reading/out
+          cat > /tmp/prompt.txt <<'PROMPT'
+          Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
+          For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
+          file with the Read tool, in chunks of about 200 lines; never use scripts or keyword searches
+          to find facts. You may hand files to subagents (Task tool) to read several articles at once;
+          give each one the instructions file and its file names. When all files are done, check each
+          output parses as JSON lines with python3 and stop.
+          PROMPT
+          claude -p "$(cat /tmp/prompt.txt)" --model sonnet --max-turns 600 \
+            --allowedTools "Read,Write,Edit,Glob,Task,Bash(python3:*),Bash(ls:*),Bash(mkdir:*),Bash(wc:*),Bash(cat:*)" \
+            | tail -20
+          ls reading/out | wc -l
 
       - name: Keep the readings
         run: |
