@@ -39,7 +39,7 @@ def main():
             name = str(r.get("base") or r.get("name", "")).strip()
             if r.get("kind") == "place" and re.search(r"\d", str(r.get("name", ""))) and not re.search(r"\d", name):
                 name = str(r["name"]).strip()        # an address keeps its house number
-            if name in base.get(lang, {}):
+            if name in base.get(lang, {}) and not (re.search(r"\d", name) and r.get("kind") == "place"):
                 if not base[lang][name]:
                     bad += 1
                     continue

@@ -57,7 +57,7 @@ def geocode(cache, address, near):
     """An address (street, house number) with OpenStreetMap, inside the place it is near (a city's
     Wikidata item); returns (lat, lon, OSM id) or None. One request a second, as OpenStreetMap asks."""
     city = cache["items"].get(near, {})
-    k = f"v2|{address}|{near}"   # v2: bounded to the city
+    k = f"v3|{address}|{near}"   # v3: bounded to the city, nearest of five
     geo = cache.setdefault("geo", {})
     if k not in geo:
         q = f"{address}, {city.get('labels', {}).get('en') or city.get('label', '')}"
@@ -65,12 +65,15 @@ def geocode(cache, address, near):
         time.sleep(1.1)
         try:                                      # only inside a box of about 20 km around the city
             r = C.get_json("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
-                {"q": q, "format": "jsonv2", "limit": 1, "addressdetails": 0, "bounded": 1,
+                {"q": q, "format": "jsonv2", "limit": 5, "addressdetails": 0, "bounded": 1,
                  "viewbox": f"{lo - 0.2},{la + 0.2},{lo + 0.2},{la - 0.2}"}), tries=3)
         except Exception:
             r = []
-        geo[k] = [float(r[0]["lat"]), float(r[0]["lon"]), f"osm:{r[0]['osm_type']}:{r[0]['osm_id']}"] \
-            if isinstance(r, list) and r else None
+        if isinstance(r, list) and r:             # many towns have a calle Tucumán: the one nearest the city
+            r.sort(key=lambda x: (float(x["lat"]) - la) ** 2 + (float(x["lon"]) - lo) ** 2)
+            geo[k] = [float(r[0]["lat"]), float(r[0]["lon"]), f"osm:{r[0]['osm_type']}:{r[0]['osm_id']}"]
+        else:
+            geo[k] = None
         if geo[k] and city.get("coord"):          # far from the city it should be in: not this address
             la, lo = geo[k][0] - city["coord"][0], geo[k][1] - city["coord"][1]
             if (la * la + lo * lo) ** 0.5 > 0.25:
