@@ -45,6 +45,8 @@ CONNECTION_TYPES = {
     "influenced": ("influenced", "out"), "influenced_by": ("influenced", "in"),
     "member_of": ("member_of", "out"), "has_member": ("member_of", "in"),
     "accompanied": ("accompanied", "out"), "accompanied_by": ("accompanied", "in"),
+    "performed_work_by": ("performed_work", "out"), "work_performed_by": ("performed_work", "in"),
+    "arranged_work_by": ("arranged_work", "out"), "work_arranged_by": ("arranged_work", "in"),
     "played_with": ("played_with", "sym"), "collaborated": ("collaborated", "sym"),
     "related": ("related", "sym"),
 }

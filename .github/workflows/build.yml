@@ -1,5 +1,7 @@
-name: Melomundi build
+name: Melomundi build (old rule-based pipeline, retired 23 Dec 2026)
 # Two modes:
+# Retired: the database is now built from Claude's readings (read.yml, pipeline/build_v2.py). This
+# workflow only runs by hand; its last build is kept on branch archive/old-build-2026-12-23.
 #   rebuild  rebuild the database from the stored harvest snapshot (branch `harvests`) plus
 #            curation; only the small "@curation" harvest is fetched. ~2 minutes.
 #            Used for pushes that change curation, schema or build code.
@@ -24,11 +26,6 @@ on:
         description: "Artists per genre to enrich from MusicBrainz (0 = skip; MusicBrainz blocks GitHub runners with 503s)"
         required: false
         default: "0"
-  schedule:
-    - cron: "23 16 1 * *"        # monthly refresh, 1st of the month 16:23 UTC (runs from the default branch)
-  push:
-    branches: ["main", "pilot/**"]
-    paths: ["pipeline/**", "schema/**", "curation/**", ".github/workflows/build.yml"]
 
 concurrency:
   group: melomundi-build          # builds write shared branches; run one at a time
@@ -276,7 +273,7 @@ jobs:
                    connections.geojson organisations.geojson melomundi.sqlite; do
             cp "output/$f" /tmp/res/
           done
-          for f in seed_review.csv genres.geojson routes.geojson article_places.csv review_links.json casadochoro_unmatched.csv lookups.csv; do   # when present
+          for f in seed_review.csv genres.geojson routes.geojson article_places.csv review_links.json casadochoro_unmatched.csv lookups.csv llm_candidates.jsonl; do   # when present
             if [ -f "output/$f" ]; then cp "output/$f" /tmp/res/; fi
           done
           cp -r output/candidates /tmp/res/

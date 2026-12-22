@@ -1,0 +1,565 @@
+"""Identify the places and people in output/core_facts.jsonl and merge them into one list per musician.
+
+  python3 pipeline/core_identify.py      (core_read.py runs it at the end; needs the internet)
+
+For each fact:
+- a name that is a link in the sentence: the link's Wikipedia article gives its Wikidata item;
+- otherwise Wikidata's search, in the sentence's language then in English; the first result of the
+  right kind is taken (a place has coordinates; a person is a human; a band is a group), and the
+  fact is marked "searched" so the check page can show it was a guess;
+- no match: kept with its name as written, marked "unidentified".
+
+Then the checks that need the identity:
+- a place must have coordinates (a person, an event or an organisation without a site is dropped);
+- "member of" needs a group on one side (a parent or a teacher is not a band);
+- people links need a person or a group.
+
+Writes output/core_identified.json: per musician, each distinct fact once (merged across sentences
+and language editions), with every sentence it came from, whether both models found it there, and
+the identified item's label and coordinates.
+"""
+import collections
+import json
+import re
+import os
+import sys
+import time
+import urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import core_read as C  # noqa: E402
+
+CACHE = os.path.join(C.OUT, "core_identify_cache.json")
+GROUP_CLASSES = {"Q215380", "Q2088357", "Q5741069", "Q281643", "Q9212979", "Q1344",  # band, ensemble, rock band, choir, orchestra…
+                 "Q16887380"}
+HUMAN = "Q5"
+# an occupation is a musician's when Wikidata files it under one of these (subclass of, P279)
+MUSIC_ROOTS = {"Q639669", "Q36834", "Q177220", "Q158852", "Q183945"}   # musician, composer, singer, conductor, producer
+MUSICIAN = set()                                  # filled by musical_occupations()
+BURIAL = {"Q39614", "Q1056719", "Q381885", "Q1569779", "Q2066414"}
+NOT_PLACE = {"Q34770", "Q1288568", "Q33742", "Q231002", "Q41710", "Q33384"}   # languages, dialects, nationalities, peoples      # cemetery, mausoleum… a burial place is not a place of death
+ROLE_ORDER = ["born", "died", "studied", "active", "lived", "recorded", "performed", "composed", "formed", "based"]
+ALL = "--all" in sys.argv
+
+
+def load_cache():
+    return json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+
+
+STREET = re.compile(r"(?i)\b(rua|rue|calle|avenida|avda|av\.|street|st\.|avenue|ave\.|road|rd\.|lane|square|terrace|"
+                    r"straße|strasse|str\.|gasse|allee|platz|utca|út|tér|via|viale|piazza|corso|praça|praca|travessa|"
+                    r"plaza|paseo|boulevard|bd|bld|place|quai|impasse|chaussée|ulica|ul\.)\b|(strasse|straße|gasse|platz|"
+                    r"utca|tér)\b")
+
+
+def geocode(cache, address, near):
+    """An address (street, house number) with OpenStreetMap, inside the place it is near (a city's
+    Wikidata item); returns (lat, lon, OSM id) or None. One request a second, as OpenStreetMap asks."""
+    city = cache["items"].get(near, {})
+    k = f"v4|{address}|{near}"   # v3: bounded to the city, nearest of five
+    geo = cache.setdefault("geo", {})
+    if k not in geo:
+        q = f"{address}, {city.get('labels', {}).get('en') or city.get('label', '')}"
+        la, lo = (city.get("coord") or [0, 0])
+        time.sleep(1.1)
+        try:                                      # only inside a box of about 20 km around the city
+            r = C.get_json("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+                {"q": q, "format": "jsonv2", "limit": 5, "addressdetails": 0, "bounded": 1,
+                 "viewbox": f"{lo - 0.2},{la + 0.2},{lo + 0.2},{la - 0.2}"}), tries=3)
+        except Exception:
+            r = []
+        if isinstance(r, list) and r:             # many towns have a calle Tucumán: the one nearest the city
+            r.sort(key=lambda x: (float(x["lat"]) - la) ** 2 + (float(x["lon"]) - lo) ** 2)
+            geo[k] = [float(r[0]["lat"]), float(r[0]["lon"]), f"osm:{r[0]['osm_type']}:{r[0]['osm_id']}"]
+        else:
+            geo[k] = None
+        if geo[k] and city.get("coord"):          # far from the city it should be in: not this address
+            la, lo = geo[k][0] - city["coord"][0], geo[k][1] - city["coord"][1]
+            if (la * la + lo * lo) ** 0.5 > 0.15:
+                geo[k] = None
+    return geo[k]
+
+
+def titles_to_items(cache, lang, titles):
+    todo = [t for t in titles if f"{lang}:{t}" not in cache["titles"]]
+    for i in range(0, len(todo), 50):
+        batch = todo[i:i + 50]
+        r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item", "redirects": 1,
+             "titles": "|".join(batch), "format": "json", "formatversion": 2}))["query"]
+        norm = {n["from"]: n["to"] for n in r.get("normalized", [])}
+        redir = {n["from"]: n["to"] for n in r.get("redirects", [])}
+        found = {p["title"]: (p.get("pageprops") or {}).get("wikibase_item") for p in r.get("pages", [])}
+        for t in batch:
+            t2 = redir.get(norm.get(t, t), norm.get(t, t))
+            cache["titles"][f"{lang}:{t}"] = found.get(t2)
+
+
+def search(cache, lang, name):
+    """Candidate Wikidata items for a name: the top results of that language's Wikipedia search,
+    one request (Wikidata's own search is throttled for long runs)."""
+    k = f"{lang}:{name}"
+    if k not in cache["search"]:
+        r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "generator": "search", "gsrsearch": name, "gsrlimit": 5, "gsrnamespace": 0,
+             "prop": "pageprops", "ppprop": "wikibase_item", "format": "json", "formatversion": 2}))
+        pages = sorted((r.get("query") or {}).get("pages", []), key=lambda p: p.get("index", 99))
+        cache["search"][k] = [p["pageprops"]["wikibase_item"] for p in pages if (p.get("pageprops") or {}).get("wikibase_item")]
+    return cache["search"][k]
+
+
+def exact(cache, lang, names):
+    """Names that are an article title (or a redirect to one) in that language: 50 per request, far cheaper
+    than a search, which Wikipedia throttles. A hit is stored as that name's search result."""
+    todo = [n for n in names if f"{lang}:{n}" not in cache["search"] and f"{lang}:{n}" not in cache.setdefault("exact", {})]
+    for i in range(0, len(todo), 50):
+        batch = todo[i:i + 50]
+        r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "titles": "|".join(batch), "redirects": 1, "prop": "pageprops",
+             "ppprop": "wikibase_item|disambiguation", "format": "json", "formatversion": 2}))
+        q = r.get("query") or {}
+        to = {}
+        for m in (q.get("normalized") or []) + (q.get("redirects") or []):
+            to[m["from"]] = m["to"]
+        page = {p["title"]: p for p in q.get("pages", [])}
+        for n in batch:
+            t = n
+            for _ in range(3):
+                t = to.get(t, t)
+            pp = (page.get(t) or {}).get("pageprops") or {}
+            hit = pp.get("wikibase_item") if "disambiguation" not in pp else None
+            cache["exact"][f"{lang}:{n}"] = hit
+            if hit:
+                cache["search"][f"{lang}:{n}"] = [hit]
+        check_flags(cache)
+        time.sleep(0.5)
+
+
+# English first, then the multilingual name Wikidata now keeps for people, then Latin-script languages
+LABEL_ORDER = ["en", "mul", "fr", "de", "es", "pt", "it", "hu", "ga", "yo", "ja", "ar", "hi", "bn"]
+
+
+def items(cache, qids):
+    todo = sorted({q for q in qids if q and "life" not in cache["items"].get(q, {})})
+    for i in range(0, len(todo), 50):
+        r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "wbgetentities", "ids": "|".join(todo[i:i + 50]), "props": "labels|claims",
+             "languages": "|".join(LABEL_ORDER), "format": "json"}))
+        for q, e in r.get("entities", {}).items():
+            claims = e.get("claims") or {}
+            coord = None
+            for c in claims.get("P625", []):
+                v = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+                if v:
+                    coord = [round(v["latitude"], 5), round(v["longitude"], 5)]
+                    break
+            ids = lambda p: [x for x in (((c.get("mainsnak") or {}).get("datavalue") or {}).get("value", {}).get("id")
+                                         for c in claims.get(p, [])) if x]
+            labels = e.get("labels") or {}
+            labels = {k: v["value"] for k, v in labels.items()}
+
+            def year(p):                          # earliest year given for birth (P569) or death (P570)
+                ys = [int(m.group(1)) * (-1 if m.group(0).startswith("-") else 1) for c in claims.get(p, [])
+                      for m in [re.match(r"[+-](\d{1,4})-", str((((c.get("mainsnak") or {}).get("datavalue") or {})
+                                                             .get("value") or {}).get("time", "")))] if m]
+                return min(ys) if ys else None
+            cache["items"][q] = {"label": next((labels[k] for k in LABEL_ORDER if k in labels), q), "labels": labels,
+                                 "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
+                                 "p106": ids("P106"), "p279": ids("P279"),
+                                 "p19": ids("P19"), "p20": ids("P20"), "life": [year("P569"), year("P570")],
+                                 "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
+
+
+def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
+    """The occupations (or classes) among occs that Wikidata files under one of roots, following subclass of."""
+    known = {}
+    frontier = set(occs)
+    for _ in range(depth):
+        for q in frontier:
+            if q in cache["items"] and "p279" not in cache["items"][q]:
+                cache["items"].pop(q)
+        items(cache, [q for q in frontier if q not in cache["items"]])
+        frontier = {u for q in frontier for u in cache["items"].get(q, {}).get("p279", [])} - set(cache["items"])
+        if not frontier:
+            break
+    def up(q, seen):
+        if q in roots:
+            return True
+        if q in seen:
+            return False
+        seen.add(q)
+        return any(up(u, seen) for u in cache["items"].get(q, {}).get("p279", []))
+    return {q for q in occs if up(q, set())}
+
+
+def check_flags(cache):
+    for flag in ("STOP", "RESTART"):
+        if os.path.exists(os.path.join(C.OUT, flag)):
+            json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+            sys.exit(f"{flag} file found: stopping (lookups so far are kept).")
+
+
+def all_ancestors(cache, qids, depth=6):
+    """qid -> every place it lies in (administrative unit, country), fetched level by level in batches."""
+    for q in qids:                                # items cached before "up" was recorded are fetched again
+        if q in cache["items"] and "up" not in cache["items"][q]:
+            cache["items"].pop(q)
+    frontier = set(qids)
+    for _ in range(depth):
+        check_flags(cache)
+        items(cache, [q for q in frontier if q not in cache["items"]])
+        frontier = {u for q in frontier for u in cache["items"].get(q, {}).get("up", [])} - set(cache["items"])
+        if not frontier:
+            break
+    items(cache, list(frontier))
+    out = {}
+    for q in qids:
+        seen, todo = set(), [q]
+        while todo:
+            for u in cache["items"].get(todo.pop(), {}).get("up", []):
+                if u not in seen:
+                    seen.add(u)
+                    todo.append(u)
+        out[q] = seen
+    return out
+
+
+def name_ok(fact, it):
+    """A search hit must carry the name: a person's name within one of its labels ("Czerny" in
+    "Carl Czerny"); a place's name and a label nearly the same words ("Escuela Superior de Música de
+    Colonia" fits "Escuela Superior de Música y Danza de Colonia"; "National Conservatory" does not fit
+    the one in New York, nor "Rua Conde de Bonfim" a metro station)."""
+    words = set(C.fold(fact["name"]).split())
+    if not words:
+        return False
+    for label in (it.get("labels") or {"x": it.get("label", "")}).values():
+        lw = set(C.fold(label).split())
+        if fact["kind"] == "person" and words <= lw:
+            return True
+        if fact["kind"] == "place" and lw and len(words & lw) / len(words | lw) >= 0.6:
+            return True
+    return False
+
+
+def kind_ok(fact, it):
+    if fact["kind"] == "place":
+        return bool(it.get("coord"))
+    human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
+    if fact["role"] == "member_of":              # S was in a band: the other is the group
+        return group
+    if fact["role"] == "has_member":             # S is the band: the other is a person (or a group within it)
+        return human or group
+    if fact["role"] in ("influenced_by", "influenced", "played_with", "family"):     # performing for a pope is not
+        # playing with him; a relative belongs here only as a musician
+        return group or (human and bool(MUSICIAN & set(it.get("p106", []))))
+    return human or group
+
+
+def main(path=None, prefix="core"):
+    """prefix names the outputs: <prefix>_identified.json and <prefix>_dropped.jsonl (books: "book")."""
+    path = path or os.path.join(C.OUT, "core_facts.jsonl")
+    facts = [json.loads(line) for line in open(path, encoding="utf-8")]
+    for f in facts:
+        f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
+    cache = load_cache()
+    print(f"Identifying {len(facts)} facts…", flush=True)
+    # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", or null (not a place
+    # or person to keep)
+    corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
+    corr = json.load(open(corr_path, encoding="utf-8")).get("items", {}) if os.path.exists(corr_path) else {}
+    for f in facts:
+        k = f"{f['_s']}|{f['name']}"
+        if k in corr:
+            if corr[k] is None:
+                f["drop"] = "corrected by hand: not kept"
+            else:
+                f["link_lang"], f["link"] = corr[k].split(":", 1)
+                f["corrected"] = True
+    by_lang = {}
+    for f in facts:
+        if f.get("link"):
+            by_lang.setdefault(f.get("link_lang", f["lang"]), set()).add(f["link"])
+    for lang, ts in by_lang.items():
+        titles_to_items(cache, lang, sorted(ts))
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+
+    # linked names first; then a search for the rest (a fact's first fitting search result)
+    for f in facts:
+        f["qid"] = cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None
+        f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else None
+    for f in facts:                                 # people cached before occupations were recorded
+        if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
+            cache["items"].pop(f["qid"], None)
+    items(cache, [f["qid"] for f in facts])
+    # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
+    subjects = sorted({f["_s"] for f in facts})
+    for q in subjects:
+        if q in cache["items"] and "p20" not in cache["items"][q]:
+            cache["items"].pop(q)
+    items(cache, subjects)
+    kin = {q: set(cache["items"].get(q, {}).get("kin", [])) for q in subjects}
+    for f in facts:
+        if f["kind"] == "person" and f["qid"] and f["qid"] in kin.get(f["_s"], ()):
+            f["role"] = "family"
+            f.pop("drop", None)
+
+    GROUP_CLASSES.update(musical_occupations(cache, {c for f in facts if f["kind"] == "person" and f["qid"]
+                                                     for c in cache["items"].get(f["qid"], {}).get("p31", [])},
+                                             roots={"Q2088357", "Q215380"}))   # orchestras, choirs, bands of every kind
+    MUSICIAN.update(musical_occupations(cache, {o for f in facts if f["kind"] == "person" and f["qid"]
+                                                 for o in cache["items"].get(f["qid"], {}).get("p106", [])}))
+    # a surname alone is the person the same article names in full ("Mulligan" -> "Gerry Mulligan",
+    # "Czerny" -> "Carl Czerny"), when only one full name fits; it is looked up as that full name
+    full = {}
+    for f in facts:
+        if f["kind"] == "person" and len(C.fold(f["name"]).split()) > 1:
+            full.setdefault((f["_s"], C.fold(f["name"]).split()[-1]), set()).add(f["name"])
+    for f in facts:
+        w = C.fold(f["name"]).split()
+        if f["kind"] == "person" and len(w) == 1 and not f["qid"]:
+            cand = full.get((f["_s"], w[0]), set())
+            if len(cand) == 1:
+                f["name"] = next(iter(cand))
+    need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
+    for f in need:
+        if f["how"] == "link":                   # the name sits inside a link to something else (an album
+            f["qid"], f["how"] = None, None      # titled after two artists): look the name itself up instead
+    if not ALL:                                   # facts only one model found wait for a later pass (--all)
+        for f in need:
+            if f["status"] != "settled":
+                f["how"] = "not looked up"
+        need = [f for f in need if f["status"] == "settled"]
+    # every distinct name searched once, in the sentence's language and in English
+    keys = list(dict.fromkeys([(lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])] +
+                              [("en", f["latin"]) for f in need if f.get("latin")]))   # 美空ひばり -> Hibari Misora
+    for lang in sorted({k[0] for k in keys}):
+        exact(cache, lang, [k[1] for k in keys if k[0] == lang])
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    hits = {k[1] for k in keys if cache["exact"].get(f"{k[0]}:{k[1]}")}
+    keys = [k for k in keys if f"{k[0]}:{k[1]}" in cache["search"] or k[1] not in hits]   # a title found: no search
+    print(f"Searching Wikidata for {len(keys)} names…", flush=True)
+    for n, (lang, name) in enumerate(keys, 1):
+        if f"{lang}:{name}" not in cache["search"]:
+            time.sleep(1.5)                       # a steady pace: bursts get throttled for a minute at a time
+        try:
+            search(cache, lang, name)
+        except OSError:
+            cache["search"][f"{lang}:{name}"] = []
+        check_flags(cache)
+        if n % 50 == 0:
+            json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+            print(f"  {n}/{len(keys)}", flush=True)
+    cand_ids = {q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])}
+    for q in cand_ids:                            # cached before occupations were recorded
+        if q in cache["items"] and "p106" not in cache["items"][q]:
+            cache["items"].pop(q)
+    items(cache, list(cand_ids))
+    GROUP_CLASSES.update(musical_occupations(cache, {c for q in cand_ids for c in cache["items"].get(q, {}).get("p31", [])},
+                                             roots={"Q2088357", "Q215380"}))
+    MUSICIAN.update(musical_occupations(cache, {o for q in cand_ids for o in cache["items"].get(q, {}).get("p106", [])}))
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    linked = {}                                   # per musician: items its sentences identify by link
+    for f in facts:
+        if f["how"] == "link" and f["qid"]:
+            linked.setdefault(f["_s"], set()).add(f["qid"])
+    for f in need:
+        cands = []
+        for lang in dict.fromkeys([f["lang"], "en"]):
+            cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands and q != f["_s"]]
+        if f.get("latin"):
+            cands += [q for q in cache["search"].get(f"en:{f['latin']}", []) if q not in cands and q != f["_s"]]
+        relative = next((q for q in cands if q in kin.get(f["_s"], ())), None) if f["kind"] == "person" else None
+        if relative:                              # a relative of the musician, whatever link the models chose
+            f["qid"], f["how"], f["role"] = relative, "searched", "family"
+            continue
+        if f["role"] == "family":                 # most relatives have no item: a namesake found by search is
+            f["qid"], f["how"] = None, "unidentified"     # someone else (Piaf's cousin Cécile Bernier)
+            continue
+        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []})) and
+                (cache.get("exact", {}).get(f"{f['lang']}:{f['name']}") == q or
+                 cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})) or
+                 (f.get("latin") and (cache.get("exact", {}).get(f"en:{f['latin']}") == q or
+                                      name_ok(dict(f, name=f["latin"]), cache["items"].get(q, {})))))]
+        hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
+        f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+
+    for f in facts:                                # the musician linked to themselves
+        if f["kind"] == "person" and f["qid"] == f["_s"]:
+            f["drop"] = "the musician themselves"
+
+    for f in facts:
+        p31 = set(cache["items"].get(f["qid"], {}).get("p31", [])) if f["qid"] else set()
+        if f["kind"] == "place" and f["role"] in ("died", "lived") and BURIAL & p31:
+            f["drop"] = "a burial place"
+        if f["kind"] == "place" and NOT_PLACE & p31:
+            f["drop"] = "a language or people, not a place"
+    for f in facts:                                # items cached with no English label: fetch other languages
+        if f["qid"] and cache["items"].get(f["qid"], {}).get("label") == f["qid"]:
+            cache["items"].pop(f["qid"])
+    items(cache, [f["qid"] for f in facts if f["qid"]])
+
+    # born and died: only the musician's own places, as Wikidata records them (the models attach a
+    # father's or a friend's death to the musician). A place inside or containing that place stays.
+    own = {"born": "p19", "died": "p20"}
+    pl = sorted({f["qid"] for f in facts if f["kind"] == "place" and f["role"] in own and f["qid"]} |
+                {p for q in subjects for k in own.values() for p in cache["items"].get(q, {}).get(k, [])})
+    anc0 = all_ancestors(cache, pl)
+    for f in facts:
+        if f["kind"] == "place" and f["role"] in own and f["qid"] and not f.get("drop"):
+            ref = cache["items"].get(f["_s"], {}).get(own[f["role"]], [])
+            if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
+                f["drop"] = f"not where Wikidata says they were {f['role']}"
+
+    # street addresses ("Rua Conde de Bonfim, 634", "105 rue Orfila") have no Wikidata item: OpenStreetMap
+    # finds them inside a city the sentence names, or else the city of the musician's other facts there
+    cities = {}
+    for f in facts:
+        it = cache["items"].get(f["qid"] or "", {})
+        if f["kind"] == "place" and f["qid"] and not f.get("drop") and it.get("coord") and f["qid"] not in it.get("up", []):
+            cities.setdefault(f["_s"], collections.Counter())[f["qid"]] += 1      # (not countries)
+    for f in facts:
+        if f["kind"] != "place" or f["qid"] or f.get("drop") or not STREET.search(f["name"]):
+            continue
+        same = [o["qid"] for o in facts if o is not f and o["kind"] == "place" and o["qid"] and o["_s"] == f["_s"]
+                and o["lang"] == f["lang"] and o["n"] == f["n"]]
+        near = [q for q in same if q not in cache["items"].get(q, {}).get("up", [])] or \
+            [q for q, _ in cities.get(f["_s"], collections.Counter()).most_common(3)]
+        for q in near:
+            g = geocode(cache, f["name"], q)
+            if g:
+                cache["items"][g[2]] = {"label": f["name"], "labels": {}, "coord": [g[0], g[1]], "p31": [],
+                                        "up": [q], "p106": [], "p279": [], "life": [None, None]}
+                f["qid"], f["how"] = g[2], "address"
+                break
+
+    # working or playing together, or teaching, needs both alive at the same time: Tsunku setting Hibari
+    # Misora's words in 2002, thirteen years after her death, is not a collaboration; nobody studies with
+    # a teacher who died before they were five
+    TOGETHER = {"collaborated", "played_with", "teacher_of", "student_of", "member_of", "has_member"}
+    items(cache, sorted({f["_s"] for f in facts} | {f["qid"] for f in facts if f["qid"] and f["kind"] == "person"}))
+    for f in facts:
+        if f["kind"] != "person" or f["role"] not in TOGETHER or not f["qid"] or f.get("drop"):
+            continue
+        b1, d1 = (cache["items"].get(f["_s"], {}).get("life") or [None, None])
+        b2, d2 = (cache["items"].get(f["qid"], {}).get("life") or [None, None])
+        y = re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", f.get("date") or "")
+        y = int(y.group(1)) if y else None
+        if (d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or \
+           (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or \
+           (y and ((d1 and y > d1) or (d2 and y > d2))):
+            if f["how"] == "searched":           # the person is real, the match is not (Shankar's teacher
+                f["qid"], f["how"] = None, "unidentified"   # "Khan" is not Genghis Khan): keep the name
+            else:
+                f["drop"] = "not alive at the same time"
+
+    # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
+    # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
+    # in Paris is not the American Broadcasting Company. Lists ("Dresden, Zürich", "Carnegie Hall, São Paulo,
+    # London") name unrelated places and are not checked.
+    placed = [f for f in facts if f["kind"] == "place" and f["qid"] and not f.get("drop")]
+    anc = all_ancestors(cache, sorted({f["qid"] for f in placed}))
+    by_sent = {}
+    for f in placed:
+        by_sent.setdefault((f["_s"], f["lang"], f["n"]), []).append(f)
+    BREAK = re.compile(r"[,;:()\[\]、・，]|\b(and|et|y|e|und|en|og|och|ve|és|و|to|towards|nach|vers|para|hacia|naar|till)\b|ও|এবং|और", re.I)
+
+    def countries(q):                             # a country is its own country (P17 points to itself)
+        return {a for a in anc.get(q, set()) | {q} if a in cache["items"].get(a, {}).get("up", [])}
+
+    for f in placed:
+        if f["how"] != "searched" or f["qid"] in countries(f["qid"]):
+            continue                              # a country is never "in" a city
+        s = f.get("sentence", "")
+        i = s.find(f["name"])
+        if i < 0:
+            continue
+        after = s[i + len(f["name"]): i + len(f["name"]) + 60]
+        for o in by_sent[(f["_s"], f["lang"], f["n"])]:
+            if o is f or o["qid"] == f["qid"]:
+                continue
+            j = after.find(o["name"])
+            if j < 0 or BREAK.search(after[:j]):
+                continue
+            cf, co = countries(f["qid"]), countries(o["qid"])
+            if cf and co and not (cf & co):       # another country altogether: a namesake
+                f["drop"] = f"not in {o['name']}, which the sentence places it in"
+            break
+
+    # worked at and performed at the same place in one sentence: performed (Expo '70). Other pairs
+    # (lived and performed in Paris, studied and later taught at a conservatory) are both kept.
+    perf = {(f["_s"], f["lang"], f["n"], f["qid"]) for f in facts
+            if f["kind"] == "place" and f["qid"] and not f.get("drop") and f["role"] == "performed"}
+    for f in facts:
+        if f["kind"] == "place" and f["role"] == "active" and not f.get("drop") and (f["_s"], f["lang"], f["n"], f["qid"]) in perf:
+            f["drop"] = "performed there in the same sentence"
+
+    # facts Noah marked wrong are never kept (curation/core_claude/rejections.json)
+    rej_path = os.path.join(C.ROOT, "curation", "core_claude", "rejections.json")
+    rejected = {(r["musician"], r["kind"], r["role"], r["target"]) for r in
+                (json.load(open(rej_path, encoding="utf-8"))["rejected"] if os.path.exists(rej_path) else [])}
+    # one entry per distinct fact and musician
+    out = {}
+    for f in facts:
+        if f.get("drop") or (f["kind"] == "place" and not f["qid"]):
+            continue                             # a place we can't put on a map is no place fact
+        if f["kind"] == "person" and f["role"] in ("member_of", "has_member") and not f["qid"]:
+            continue
+        if f["role"] == "family" and (not kind_ok(f, cache["items"].get(f["qid"], {"p31": []})) if f["qid"]
+                                      else not f.get("musician")):
+            continue                             # Melomundi is about musicians: a relative only if a musician
+            # (an unmatched one only if the reader says the article calls them one)
+        target = f["qid"] or "name:" + C.fold(f.get("latin") or f["name"])
+        if (f["_s"], f["kind"], f["role"], target) in rejected:
+            f["drop"] = "marked wrong by hand"
+            continue
+        key = f"{f['kind']}|{f['role']}|{target}"
+        m = out.setdefault(f["_s"], {})
+        it = cache["items"].get(f["qid"]) if f["qid"] else None
+        e = m.setdefault(key, {"kind": f["kind"], "role": f["role"], "qid": f["qid"], "how": f["how"],
+                               "label": f["name"] if f["kind"] == "place" and STREET.search(f["name"]) and re.search(r"\d", f["name"])
+                               else it["label"] if it else (f.get("latin") or f["name"]), "coord": it["coord"] if it else None,
+                               "names": [], "dates": [], "sources": [], "settled": False})
+        if f["name"] not in e["names"]:
+            e["names"].append(f["name"])
+        if f["date"] and f["date"] not in e["dates"]:
+            e["dates"].append(f["date"])
+        e["sources"].append({"lang": f["lang"], "url": f["url"], "n": f["n"], "sentence": f["sentence"],
+                             "status": f["status"]})
+        e["settled"] = e["settled"] or f["status"] == "settled"
+        if e["how"] != "link" and f["how"] == "link":
+            e["how"] = "link"
+    # a sentence that names a place and a place inside it, for the same role, says it once: "Houston,
+    # Texas" keeps Houston. The wider place keeps the sentences that name it alone.
+    print("Checking which places lie inside which…", flush=True)
+    anc = all_ancestors(cache, sorted({e["qid"] for m in out.values() for e in m.values() if e["kind"] == "place" and e["qid"]}))
+    for q, m in out.items():
+        for role in {e["role"] for e in m.values() if e["kind"] == "place"}:
+            ps = {e["qid"]: k for k, e in m.items() if e["kind"] == "place" and e["role"] == role and e["qid"]}
+            for p in ps:
+                inner = {(s_["lang"], s_["n"]) for o in ps if o != p and p in anc.get(o, set())
+                         for s_ in m[ps[o]]["sources"]}
+                if inner:
+                    m[ps[p]]["sources"] = [s_ for s_ in m[ps[p]]["sources"] if (s_["lang"], s_["n"]) not in inner]
+            for p in ps:
+                if not m[ps[p]]["sources"]:
+                    m.pop(ps[p])
+    json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
+                  "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
+              for q, m in out.items()}
+    with open(os.path.join(C.OUT, f"{prefix}_dropped.jsonl"), "w", encoding="utf-8") as fh:   # why facts went
+        for f in facts:
+            why = f.get("drop") or ("not identified" if (f["kind"] == "place" or f["role"] in ("member_of", "has_member")) and not f["qid"] else None)
+            if why:
+                fh.write(json.dumps({k: f[k] for k in ("_s", "lang", "n", "kind", "role", "name", "qid", "how")} |
+                                    {"why": why}, ensure_ascii=False) + "\n")
+    json.dump(result, open(os.path.join(C.OUT, f"{prefix}_identified.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for q, r in result.items():
+        s = sum(e["settled"] for e in r["facts"])
+        print(f"  {r['subject']}: {len(r['facts'])} distinct facts ({s} found by both models somewhere)")
+    print(f"Written to output/{prefix}_identified.json.")
+
+
+if __name__ == "__main__":
+    main()

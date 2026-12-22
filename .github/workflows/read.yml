@@ -1,0 +1,153 @@
+name: Claude reads articles
+
+# Reads the next batch of musicians from curation/reading_queue.json with Claude (on Noah's Claude
+# subscription, CLAUDE_CODE_OAUTH_TOKEN), commits the readings to curation/core_claude/, then identifies
+# every reading in Wikidata and commits the result (gzipped) to branch identified. Articles are kept on
+# branch articles at the exact revision read, so nothing is downloaded twice.
+# Start a batch by changing reading/next (its number is how many musicians to take; 0: identify again).
+# Changing curation/corrections.json identifies again too.
+
+on:
+  push:
+    branches: [pilot/llm-readings]
+    paths: [reading/next, curation/corrections.json, curation/genres.toml, curation/artists/**, pipeline/build_v2.py]
+
+concurrency:
+  group: claude-reads
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Articles already downloaded (branch articles)
+        uses: actions/checkout@v6
+        with:
+          ref: articles
+          path: output/core_docs
+          fetch-depth: 1
+
+      - name: Wikidata lookups from earlier runs
+        uses: actions/cache@v4
+        with:
+          path: output/core_identify_cache.json
+          key: reads-${{ github.run_id }}
+          restore-keys: reads-
+
+      - name: Prepare the batch
+        run: |
+          n="$(head -1 reading/next | tr -dc 0-9)"
+          if ! git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^reading/next$'; then n=0; fi
+          python pipeline/read_prepare.py "${n:-0}"
+
+      - name: Store the new articles
+        working-directory: output/core_docs
+        run: |
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git add -A
+          git commit -qm "Articles for the next reading batch" || exit 0
+          git push -q origin HEAD:articles
+
+      - name: Claude reads
+        continue-on-error: true          # a usage limit mid-batch: keep what was read
+        if: hashFiles('reading/in/*.txt') != ''
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          mkdir -p reading/out
+          cat > /tmp/prompt.txt <<'PROMPT'
+          Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
+          For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
+          file with the Read tool, in chunks of about 200 lines; never use scripts or keyword searches
+          to find facts. You may hand files to subagents (Task tool) to read several articles at once;
+          give each one the instructions file and its file names. When all files are done, check each
+          output parses as JSON lines with python3 and stop.
+          PROMPT
+          claude -p "$(cat /tmp/prompt.txt)" --model sonnet --max-turns 600 \
+            --allowedTools "Read,Write,Edit,Glob,Task,Bash(python3:*),Bash(ls:*),Bash(mkdir:*),Bash(wc:*),Bash(cat:*)" \
+            | tail -20
+          ls reading/out | wc -l
+
+      - name: Keep the readings
+        run: |
+          python - <<'EOF'
+          import glob, json, os, shutil
+          rp = "curation/core_claude/revisions.json"
+          rev = json.load(open(rp))
+          kept = 0
+          for src in glob.glob("reading/in/*.txt"):
+              name = os.path.basename(src)[:-4]
+              out = f"reading/out/{name}.jsonl"
+              try:
+                  rows = [json.loads(l) for l in open(out, encoding="utf-8") if l.strip()]
+                  assert all(isinstance(r.get("n"), int) and r.get("kind") in ("place", "person") for r in rows)
+              except Exception as e:
+                  if os.path.exists("reading/again"):
+                      print(f"{name}: not read again ({e.__class__.__name__}); the earlier reading stays")
+                  else:
+                      print(f"{name}: not read ({e.__class__.__name__}); it goes back in the queue")
+                      rev.pop(name, None)
+                  continue
+              shutil.copy(out, f"curation/core_claude/{name}.jsonl")
+              kept += 1
+          json.dump(rev, open(rp, "w"), indent=0, sort_keys=True)
+          print(f"{kept} articles read")
+          EOF
+
+      - name: Commit the readings
+        run: |
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git add curation/core_claude
+          if [ -f reading/again ]; then git rm -q reading/again; fi
+          git commit -m "Claude's readings: next batch" || exit 0
+          git pull --rebase -q origin pilot/llm-readings
+          git push -q origin HEAD:pilot/llm-readings
+
+      - name: Identify in Wikidata
+        run: python pipeline/core_claude.py
+
+      - name: Build the database and the web app's data
+        run: |
+          python pipeline/build_v2.py output/build
+          python pipeline/export_app.py output/build/melomundi.sqlite output/build/app-data
+
+      - name: Keep the results on branch identified
+        run: |
+          mkdir -p /tmp/res && cd /tmp/res
+          git init -q && git remote add origin "$(git -C "$GITHUB_WORKSPACE" remote get-url origin)"
+          git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
+            fetch -q --depth 1 origin identified && git checkout -q FETCH_HEAD || git checkout -q --orphan identified
+          for f in core_identified.json core_dropped.jsonl core_facts.jsonl; do gzip -9 -c "$GITHUB_WORKSPACE/output/$f" > "$f.gz"; done
+          gzip -9 -c "$GITHUB_WORKSPACE/output/build/melomundi.sqlite" > melomundi.sqlite.gz
+          rm -rf app-data && cp -r "$GITHUB_WORKSPACE/output/build/app-data" app-data
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git add -A && git commit -qm "Identified facts ($(date -u +%F))" || exit 0
+          git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
+            push -q origin HEAD:identified
+
+      - name: Publish the web app's data (the site deploys it)
+        run: |
+          cd /tmp/res
+          git checkout -q --orphan site-data-tmp
+          git rm -rfq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name app-data -exec rm -rf {} +
+          git add -A && git commit -qm "Web app data from ${GITHUB_SHA::7} (readings)"
+          git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
+            push -qf origin HEAD:site-data

@@ -31,7 +31,9 @@ def main(db_path, out):
     live = "status IN ('accepted', 'disputed')"
     facts = q(f"SELECT id, subject_kind, subject_id, role, place_id, date_edtf, date_earliest, date_latest, status "
               f"FROM fact WHERE {live} AND role != 'citizenship'")
-    conns = q(f"SELECT id, type, from_id, to_id, date_edtf, date_earliest, date_latest FROM connection WHERE {live}")
+    # a link the language models couldn't agree on (disputed, from the harvest) stays out of the app
+    conns = q("SELECT id, type, from_id, to_id, date_edtf, date_earliest, date_latest FROM connection "
+              "WHERE status = 'accepted' OR (status = 'disputed' AND origin != 'harvest')")
     affs = q(f"SELECT id, role, artist_id, organisation_id, date_edtf, date_earliest, date_latest FROM affiliation "
              f"WHERE {live} AND role != 'signed_to'")
     events = q("SELECT e.id, e.kind, e.title, e.venue_place_id, e.date_edtf, e.date_earliest, e.date_latest, e.landmark "
