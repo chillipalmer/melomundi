@@ -213,8 +213,9 @@ def kind_ok(fact, it):
     return human or group
 
 
-def main():
-    path = os.path.join(C.OUT, "core_facts.jsonl")
+def main(path=None, prefix="core"):
+    """prefix names the outputs: <prefix>_identified.json and <prefix>_dropped.jsonl (books: "book")."""
+    path = path or os.path.join(C.OUT, "core_facts.jsonl")
     facts = [json.loads(line) for line in open(path, encoding="utf-8")]
     for f in facts:
         f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
@@ -385,17 +386,17 @@ def main():
     result = {q: {"subject": next(f["subject"] for f in facts if f["_s"] == q),
                   "facts": sorted(m.values(), key=lambda e: (e["kind"], e["role"], -len(e["sources"])))}
               for q, m in out.items()}
-    with open(os.path.join(C.OUT, "core_dropped.jsonl"), "w", encoding="utf-8") as fh:   # why facts went
+    with open(os.path.join(C.OUT, f"{prefix}_dropped.jsonl"), "w", encoding="utf-8") as fh:   # why facts went
         for f in facts:
             why = f.get("drop") or ("not identified" if (f["kind"] == "place" or f["role"] in ("member_of", "has_member")) and not f["qid"] else None)
             if why:
                 fh.write(json.dumps({k: f[k] for k in ("_s", "lang", "n", "kind", "role", "name", "qid", "how")} |
                                     {"why": why}, ensure_ascii=False) + "\n")
-    json.dump(result, open(os.path.join(C.OUT, "core_identified.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(result, open(os.path.join(C.OUT, f"{prefix}_identified.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for q, r in result.items():
         s = sum(e["settled"] for e in r["facts"])
         print(f"  {r['subject']}: {len(r['facts'])} distinct facts ({s} found by both models somewhere)")
-    print("Written to output/core_identified.json.")
+    print(f"Written to output/{prefix}_identified.json.")
 
 
 if __name__ == "__main__":
