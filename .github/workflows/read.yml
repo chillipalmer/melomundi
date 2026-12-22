@@ -2,7 +2,8 @@ name: Claude reads articles
 
 # Reads the next batch of musicians from curation/reading_queue.json with Claude (on Noah's Claude
 # subscription, CLAUDE_CODE_OAUTH_TOKEN), commits the readings to curation/core_claude/, then identifies
-# every reading in Wikidata and attaches the result to the run as "identified".
+# every reading in Wikidata and attaches the result to the run as "identified". Articles are kept on
+# branch articles at the exact revision read, so nothing is downloaded twice.
 # Start a batch by changing reading/next (its number is how many musicians to take).
 
 on:
@@ -30,17 +31,31 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Downloaded articles and Wikidata lookups from earlier runs
+      - name: Articles already downloaded (branch articles)
+        uses: actions/checkout@v6
+        with:
+          ref: articles
+          path: output/core_docs
+          fetch-depth: 1
+
+      - name: Wikidata lookups from earlier runs
         uses: actions/cache@v4
         with:
-          path: |
-            output/core_docs
-            output/core_identify_cache.json
+          path: output/core_identify_cache.json
           key: reads-${{ github.run_id }}
           restore-keys: reads-
 
       - name: Prepare the batch
         run: python pipeline/read_prepare.py "$(head -1 reading/next | tr -dc 0-9)"
+
+      - name: Store the new articles
+        working-directory: output/core_docs
+        run: |
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git add -A
+          git commit -qm "Articles for the next reading batch" || exit 0
+          git push -q origin HEAD:articles
 
       - name: Claude reads
         id: read
