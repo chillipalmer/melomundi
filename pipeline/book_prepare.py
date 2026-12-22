@@ -106,6 +106,8 @@ def main(root):
     os.makedirs(rin, exist_ok=True)
     for slug in sorted(os.listdir(os.path.join(root, "books"))):
         d = os.path.join(root, "books", slug)
+        if not os.path.isfile(os.path.join(d, "meta.json")):
+            continue
         meta = json.load(open(os.path.join(d, "meta.json"), encoding="utf-8"))
         sp = os.path.join(d, "sentences.jsonl")
         if not os.path.exists(sp):
