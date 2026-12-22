@@ -38,7 +38,9 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
 ## People (kind "person") — read from S's side
 
 - `family` — parent, child, sibling, spouse, partner, other relative, only if that relative is a musician
-  too (says the article, or is plainly so). Relatives who are not musicians are left out.
+  (singer, instrumentalist, composer, conductor…) as the article says or plainly shows. Add
+  `"musician": true` to every family line. Relatives who are not musicians (dancers, actors, writers,
+  everyone else) are left out.
 - `student_of` — S studied with them, took lessons from them, was trained or mentored by them. "Disciple of" counts only with a teaching cue, or in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese/Spanish "discípulo").
 - `teacher_of` — S taught, trained or mentored them.
 - `influenced_by` — S's music was influenced by theirs (stated), or S admired/imitated their music. Musicians only; not patrons, writers, relatives.

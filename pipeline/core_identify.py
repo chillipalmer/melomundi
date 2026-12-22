@@ -390,8 +390,10 @@ def main(path=None, prefix="core"):
             continue                             # a place we can't put on a map is no place fact
         if f["kind"] == "person" and f["role"] in ("member_of", "has_member") and not f["qid"]:
             continue
-        if f["role"] == "family" and not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []}))):
+        if f["role"] == "family" and (not kind_ok(f, cache["items"].get(f["qid"], {"p31": []})) if f["qid"]
+                                      else not f.get("musician")):
             continue                             # Melomundi is about musicians: a relative only if a musician
+            # (an unmatched one only if the reader says the article calls them one)
         target = f["qid"] or "name:" + C.fold(f.get("latin") or f["name"])
         key = f"{f['kind']}|{f['role']}|{target}"
         m = out.setdefault(f["_s"], {})

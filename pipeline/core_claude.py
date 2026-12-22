@@ -57,7 +57,7 @@ def main():
             out.append({"qid": q, "subject": subjects[q], "lang": lang,
                         "url": f"https://{lang}.wikipedia.org/w/index.php?oldid={s['revid']}",
                         "n": s["n"], "sentence": s["text"], "kind": r["kind"], "role": r["role"], "name": name,
-                        "date": r.get("date", ""), "link": link, "latin": str(r.get("latin") or "").strip() or None, "status": "settled", "found_by": 1,
+                        "date": r.get("date", ""), "link": link, "latin": str(r.get("latin") or "").strip() or None, "musician": r.get("musician") is True, "status": "settled", "found_by": 1,
                         "readings": 1, "version": VERSION})
     os.makedirs(C.OUT, exist_ok=True)
     with open(os.path.join(C.OUT, "core_facts.jsonl"), "w", encoding="utf-8") as fh:
