@@ -18,6 +18,7 @@ Writes output/core_identified.json: per musician, each distinct fact once (merge
 and language editions), with every sentence it came from, whether both models found it there, and
 the identified item's label and coordinates.
 """
+import collections
 import json
 import re
 import os
@@ -44,6 +45,35 @@ ALL = "--all" in sys.argv
 
 def load_cache():
     return json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+
+
+STREET = re.compile(r"(?i)\b(rua|rue|calle|avenida|avda|av\.|street|st\.|avenue|ave\.|road|rd\.|lane|square|terrace|"
+                    r"straße|strasse|str\.|gasse|allee|platz|utca|út|tér|via|viale|piazza|corso|praça|praca|travessa|"
+                    r"plaza|paseo|boulevard|bd|bld|place|quai|impasse|chaussée|ulica|ul\.)\b|(strasse|straße|gasse|platz|"
+                    r"utca|tér)\b")
+
+
+def geocode(cache, address, near):
+    """An address (street, house number) with OpenStreetMap, inside the place it is near (a city's
+    Wikidata item); returns (lat, lon, OSM id) or None. One request a second, as OpenStreetMap asks."""
+    city = cache["items"].get(near, {})
+    k = f"{address}|{near}"
+    geo = cache.setdefault("geo", {})
+    if k not in geo:
+        q = f"{address}, {city.get('labels', {}).get('en') or city.get('label', '')}"
+        time.sleep(1.1)
+        try:
+            r = C.get_json("https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+                {"q": q, "format": "jsonv2", "limit": 1, "addressdetails": 0}), tries=3)
+        except Exception:
+            r = []
+        geo[k] = [float(r[0]["lat"]), float(r[0]["lon"]), f"osm:{r[0]['osm_type']}:{r[0]['osm_id']}"] \
+            if isinstance(r, list) and r else None
+        if geo[k] and city.get("coord"):          # far from the city it should be in: not this address
+            la, lo = geo[k][0] - city["coord"][0], geo[k][1] - city["coord"][1]
+            if (la * la + lo * lo) ** 0.5 > 0.5:
+                geo[k] = None
+    return geo[k]
 
 
 def titles_to_items(cache, lang, titles):
@@ -376,6 +406,26 @@ def main(path=None, prefix="core"):
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
                 f["drop"] = f"not where Wikidata says they were {f['role']}"
 
+    # street addresses ("Rua Conde de Bonfim, 634", "105 rue Orfila") have no Wikidata item: OpenStreetMap
+    # finds them inside a city the sentence names, or else the city of the musician's other facts there
+    cities = {}
+    for f in facts:
+        if f["kind"] == "place" and f["qid"] and not f.get("drop") and cache["items"].get(f["qid"], {}).get("coord"):
+            cities.setdefault(f["_s"], collections.Counter())[f["qid"]] += 1
+    for f in facts:
+        if f["kind"] != "place" or f["qid"] or f.get("drop") or not STREET.search(f["name"]):
+            continue
+        same = [o["qid"] for o in facts if o is not f and o["kind"] == "place" and o["qid"] and o["_s"] == f["_s"]
+                and o["lang"] == f["lang"] and o["n"] == f["n"]]
+        near = same or [q for q, _ in cities.get(f["_s"], collections.Counter()).most_common(3)]
+        for q in near:
+            g = geocode(cache, f["name"], q)
+            if g:
+                cache["items"][g[2]] = {"label": f["name"], "labels": {}, "coord": [g[0], g[1]], "p31": [],
+                                        "up": [q], "p106": [], "p279": [], "life": [None, None]}
+                f["qid"], f["how"] = g[2], "address"
+                break
+
     # working or playing together, or teaching, needs both alive at the same time: Tsunku setting Hibari
     # Misora's words in 2002, thirteen years after her death, is not a collaboration; nobody studies with
     # a teacher who died before they were five
@@ -437,6 +487,10 @@ def main(path=None, prefix="core"):
         if f["kind"] == "place" and f["role"] == "active" and not f.get("drop") and (f["_s"], f["lang"], f["n"], f["qid"]) in perf:
             f["drop"] = "performed there in the same sentence"
 
+    # facts Noah marked wrong are never kept (curation/core_claude/rejections.json)
+    rej_path = os.path.join(C.ROOT, "curation", "core_claude", "rejections.json")
+    rejected = {(r["musician"], r["kind"], r["role"], r["target"]) for r in
+                (json.load(open(rej_path, encoding="utf-8"))["rejected"] if os.path.exists(rej_path) else [])}
     # one entry per distinct fact and musician
     out = {}
     for f in facts:
@@ -449,6 +503,9 @@ def main(path=None, prefix="core"):
             continue                             # Melomundi is about musicians: a relative only if a musician
             # (an unmatched one only if the reader says the article calls them one)
         target = f["qid"] or "name:" + C.fold(f.get("latin") or f["name"])
+        if (f["_s"], f["kind"], f["role"], target) in rejected:
+            f["drop"] = "marked wrong by hand"
+            continue
         key = f"{f['kind']}|{f['role']}|{target}"
         m = out.setdefault(f["_s"], {})
         it = cache["items"].get(f["qid"]) if f["qid"] else None
