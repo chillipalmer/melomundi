@@ -14,6 +14,7 @@ import os
 import posixpath
 import re
 import sys
+import unicodedata
 import zipfile
 
 PART = 500
@@ -101,7 +102,45 @@ def sentences(text):
     return [s for s in out if (len(s) >= 15 or (cjk.search(s) and len(s) >= 6)) and re.search(r"\w{3}", s)]
 
 
+def slugify(name):
+    s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60] or "book"
+
+
+def file_loose_books(root):
+    """An .epub or .txt dropped straight into books/ gets its own folder and a meta.json read from the
+    epub's own details (title, author, language)."""
+    books = os.path.join(root, "books")
+    for f in sorted(os.listdir(books)):
+        src = os.path.join(books, f)
+        ext = os.path.splitext(f)[1].lower()
+        if not os.path.isfile(src) or ext not in (".epub", ".txt"):
+            continue
+        slug = slugify(os.path.splitext(f)[0])
+        d = os.path.join(books, slug)
+        os.makedirs(d, exist_ok=True)
+        os.replace(src, os.path.join(d, "book" + ext))
+        meta = {"title": os.path.splitext(f)[0], "author": "", "year": None, "lang": "en",
+                "subject": None, "subject_name": None}
+        if ext == ".epub":
+            try:
+                z = zipfile.ZipFile(os.path.join(d, "book.epub"))
+                opf = re.search(r'full-path="([^"]+)"', z.read("META-INF/container.xml").decode("utf-8", "replace")).group(1)
+                o = z.read(opf).decode("utf-8", "replace")
+                get = lambda tag: (re.search(rf"<dc:{tag}[^>]*>([^<]+)</dc:{tag}>", o) or [None, None])[1]
+                meta["title"] = (get("title") or meta["title"]).strip()
+                meta["author"] = (get("creator") or "").strip()
+                meta["lang"] = (get("language") or "en").strip().split("-")[0].lower()
+                y = re.search(r"\d{4}", get("date") or "")
+                meta["year"] = int(y.group()) if y else None
+            except Exception as e:
+                print(f"{f}: could not read its details ({e}); check {slug}/meta.json", flush=True)
+        json.dump(meta, open(os.path.join(d, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{f} -> books/{slug}/ ({meta['title']}, {meta['author']}, {meta['lang']})", flush=True)
+
+
 def main(root):
+    file_loose_books(root)
     rin = os.path.join(root, "reading", "in")
     os.makedirs(rin, exist_ok=True)
     for slug in sorted(os.listdir(os.path.join(root, "books"))):
@@ -125,7 +164,7 @@ def main(root):
                     fh.write(json.dumps(r, ensure_ascii=False) + "\n")
             print(f"{slug}: {len(rows)} sentences in {len(chapters)} chapters", flush=True)
         rows = [json.loads(l) for l in open(sp, encoding="utf-8")]
-        about = f"a biography of {meta['subject_name']}" if meta.get("subject") else "a book about music"
+        about = f"a biography of {meta['subject_name']}" if meta.get("subject_name") else "a book about music"
         for k in range(0, len(rows), PART):
             name = f"{slug}__{k // PART + 1:03d}"
             if os.path.exists(os.path.join(root, "readings", name + ".jsonl")):
