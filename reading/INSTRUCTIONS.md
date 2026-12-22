@@ -50,7 +50,8 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
   credited featured artist. Arranging or orchestrating someone's work is not this (see below).
 - `played_with` — S performed music with them without a shared credit: same stage, tour, band or
   orchestra, accompanied, session work, a duet sung live. A joint album or recording is BOTH `collaborated`
-  and `played_with` (two lines). Acting together in a play or film is not this.
+  and `played_with` (two lines). Acting together in a play or film counts only if the text says they sang or played music
+  together in it (a musical, a film in which both sing).
 - `member_of` — S was a member of that band, orchestra, choir or ensemble.
 - `has_member` — (S is a group) they were a member of S: founders, line-ups, "the band consisted of …", former and later members.
 - `performed_work_by` — S performed, conducted or recorded a work written by them, without working on it together. A singer's song whose words or music someone else wrote (Japanese 作詞/作曲 credits included) is this, not collaborated.
