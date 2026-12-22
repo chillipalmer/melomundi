@@ -1,0 +1,106 @@
+name: Claude reads articles
+
+# Reads the next batch of musicians from curation/reading_queue.json with Claude (on Noah's Claude
+# subscription, CLAUDE_CODE_OAUTH_TOKEN), commits the readings to curation/core_claude/, then identifies
+# every reading in Wikidata and attaches the result to the run as "identified".
+# Start a batch by changing reading/next (its number is how many musicians to take).
+
+on:
+  push:
+    branches: [pilot/llm-readings]
+    paths: [reading/next]
+
+concurrency:
+  group: claude-reads
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Downloaded articles and Wikidata lookups from earlier runs
+        uses: actions/cache@v4
+        with:
+          path: |
+            output/core_docs
+            output/core_identify_cache.json
+          key: reads-${{ github.run_id }}
+          restore-keys: reads-
+
+      - name: Prepare the batch
+        run: python pipeline/read_prepare.py "$(head -1 reading/next | tr -dc 0-9)"
+
+      - name: Claude reads
+        id: read
+        continue-on-error: true          # a usage limit mid-batch: keep what was read
+        if: hashFiles('reading/in/*.txt') != ''
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
+            For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
+            file with the Read tool, in chunks of about 200 lines; never use scripts or keyword searches
+            to find facts. You may hand files to subagents (Task tool) to read several articles at once;
+            give each one the instructions file and its file names. When all files are done, check each
+            output parses as JSON lines with python3 and stop.
+          claude_args: |
+            --model sonnet
+            --max-turns 600
+            --allowedTools "Read,Write,Edit,Glob,Task,Bash(python3:*),Bash(ls:*),Bash(mkdir:*),Bash(wc:*),Bash(cat:*)"
+
+      - name: Keep the readings
+        run: |
+          python - <<'EOF'
+          import glob, json, os, shutil
+          rp = "curation/core_claude/revisions.json"
+          rev = json.load(open(rp))
+          kept = 0
+          for src in glob.glob("reading/in/*.txt"):
+              name = os.path.basename(src)[:-4]
+              out = f"reading/out/{name}.jsonl"
+              try:
+                  rows = [json.loads(l) for l in open(out, encoding="utf-8") if l.strip()]
+                  assert all(isinstance(r.get("n"), int) and r.get("kind") in ("place", "person") for r in rows)
+              except Exception as e:
+                  print(f"{name}: not read ({e.__class__.__name__}); it goes back in the queue")
+                  rev.pop(name, None)
+                  continue
+              shutil.copy(out, f"curation/core_claude/{name}.jsonl")
+              kept += 1
+          json.dump(rev, open(rp, "w"), indent=0, sort_keys=True)
+          print(f"{kept} articles read")
+          EOF
+
+      - name: Commit the readings
+        run: |
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git add curation/core_claude
+          git commit -m "Claude's readings: next batch" || exit 0
+          git pull --rebase -q origin pilot/llm-readings
+          git push -q origin HEAD:pilot/llm-readings
+
+      - name: Identify in Wikidata
+        run: python pipeline/core_claude.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identified
+          path: |
+            output/core_identified.json
+            output/core_dropped.jsonl
+            output/core_facts.jsonl

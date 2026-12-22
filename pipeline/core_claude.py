@@ -18,13 +18,16 @@ VERSION = "claude-sonnet-1"
 
 def main():
     core = {k: v for k, v in json.load(open(C.CORE, encoding="utf-8")).items() if not k.startswith("_")}
-    subjects = {q: C.label(q) for q in core}
+    queue = json.load(open(os.path.join(C.ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
+    subjects = {q: C.label(q) for q in core} | {m["qid"]: m["label"] for m in queue}
     # names as written with grammatical endings ("Bécsben", "in Vienna") -> the form an article title has;
     # null: not a specific place or person ("színházban", "in a theatre")
     base = json.load(open(os.path.join(DIR, "base_names.json"), encoding="utf-8"))
     out, bad = [], 0
     for path in sorted(glob.glob(os.path.join(DIR, "*.jsonl"))):
         q, lang = os.path.basename(path)[:-6].split("_")
+        if q not in subjects:
+            continue
         sents = {s["n"]: s for s in C.sentences_of(q, lang)}
         seen = set()
         for line in open(path, encoding="utf-8"):
@@ -32,7 +35,7 @@ def main():
                 continue
             r = json.loads(line)
             s = sents.get(r.get("n"))
-            name = str(r.get("name", "")).strip()
+            name = str(r.get("base") or r.get("name", "")).strip()
             if name in base.get(lang, {}):
                 if not base[lang][name]:
                     bad += 1
@@ -56,6 +59,7 @@ def main():
                         "n": s["n"], "sentence": s["text"], "kind": r["kind"], "role": r["role"], "name": name,
                         "date": r.get("date", ""), "link": link, "status": "settled", "found_by": 1,
                         "readings": 1, "version": VERSION})
+    os.makedirs(C.OUT, exist_ok=True)
     with open(os.path.join(C.OUT, "core_facts.jsonl"), "w", encoding="utf-8") as fh:
         for f in out:
             fh.write(json.dumps(f, ensure_ascii=False) + "\n")

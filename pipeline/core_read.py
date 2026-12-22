@@ -126,25 +126,35 @@ def get_json(url, tries=6):
         time.sleep(wait)
 
 
-def article(qid, lang):
-    """(title, revision id, wikitext) of the musician's article in one language, cached."""
+def pinned():
+    """Revisions Claude's readings were made from: sentence numbers refer to these."""
+    path = os.path.join(ROOT, "curation", "core_claude", "revisions.json")
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+
+
+def article(qid, lang, revid=None):
+    """(title, revision id, wikitext) of the musician's article in one language, cached. With revid
+    (or a pinned revision), that exact revision."""
+    revid = revid or pinned().get(f"{qid}_{lang}")
     path = os.path.join(DOCS, f"{qid}_{lang}.json")
     if os.path.exists(path):
         d = json.load(open(path, encoding="utf-8"))
-        return d["title"], d["revid"], d["text"]
+        if not revid or d["revid"] == revid:
+            return d["title"], d["revid"], d["text"]
     ent = get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
         {"action": "wbgetentities", "ids": qid, "props": "sitelinks|labels", "format": "json"}))["entities"][qid]
     site = (ent.get("sitelinks") or {}).get(f"{lang}wiki")
     if not site:
         return None
     title = site["title"]
-    pages = get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
-        {"action": "query", "prop": "revisions", "rvprop": "ids|content", "rvslots": "main", "titles": title,
-         "format": "json", "formatversion": 2, "redirects": 1}))["query"]["pages"]
+    q = {"action": "query", "prop": "revisions", "rvprop": "ids|content", "rvslots": "main",
+         "format": "json", "formatversion": 2}
+    q.update({"revids": revid} if revid else {"titles": title, "redirects": 1})
+    pages = get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(q))["query"]["pages"]
     rev = pages[0]["revisions"][0]
     os.makedirs(DOCS, exist_ok=True)
     d = {"qid": qid, "lang": lang, "title": title, "revid": rev["revid"], "text": rev["slots"]["main"]["content"],
-         "label": (ent.get("labels", {}).get("en") or {}).get("value") or title}
+         "label": (ent.get("labels", {}).get("en") or ent.get("labels", {}).get("mul") or {}).get("value") or title}
     json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False)
     return d["title"], d["revid"], d["text"]
 

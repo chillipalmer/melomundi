@@ -1,0 +1,55 @@
+# Reading musicians' Wikipedia articles for Melomundi
+
+Each input file (`reading/in/<Q>_<lang>.txt`) is one Wikipedia article about a musician or group, S, split into numbered sentences: `[n] text`. Read the whole article in order, as a careful human reader would, using the surrounding sentences to work out who "he", "she", "they" or a surname refers to, and who the members of a group are.
+
+List **every fact the article states about S** of the kinds below, one JSON object per line, in `reading/out/<Q>_<lang>.jsonl`:
+
+```
+{"n": 12, "kind": "place", "role": "born", "name": "Raiding", "date": "22 October 1811"}
+{"n": 40, "kind": "person", "role": "student_of", "name": "Carl Czerny", "date": "1822"}
+```
+
+- `n`: the number of the sentence that states the fact (the one sentence that best supports it). If several sentences state the same fact, give one line per sentence.
+- `name`: exactly as written in that sentence (keep the article's language and spelling). Never translate or normalise.
+- `base`: only when the written name carries a grammatical ending, postposition or particle, or is an adjective (Hungarian "Bécsben" → "Bécs", "párizsi" → "Párizs"; Bengali "কলকাতায়" → "কলকাতা"; "Viennese" → "Vienna"): the form its Wikipedia article title would have, in the same language. Leave it out otherwise.
+- `date`: as written in or near that sentence, or "".
+- Only what the article states. Do not add what you know from elsewhere. When unsure, leave it out: a missing fact costs less than a wrong one.
+
+## Places (kind "place")
+
+Only named geographic places where **S** was: a country, region, city, town, neighbourhood, street or address, or a building or venue (concert hall, theatre, club, church, school, conservatory, studio, hospital, house). Give the most specific place the sentence names, and if it names both a venue and its city, give both as separate lines.
+
+Roles:
+- `born` — S's own birth (not a child's or a parent's).
+- `died` — S's own death. Not a burial, funeral or grave.
+- `lived` — lived, grew up, moved to, settled, spent a period there. Not a short trip, a visit or a hospital stay.
+- `studied` — studied at or in (a school, conservatory, university, or a city where S studied music).
+- `active` — held a job, post or residency there; taught or directed there. Not merely being successful, famous or popular there.
+- `performed` — S was there in person: a concert, tour stop, residency, festival appearance.
+- `recorded` — S recorded there (a studio, a city).
+- `composed` — S wrote a work there.
+- `formed`, `based` — for a group: where it was founded / based.
+
+Not place facts: success, fame or popularity in a place; a work of S performed, premiered, broadcast or published somewhere without S being there; a language, nationality or people ("Egyptian Arabic", "French"); cemeteries and burials; places in titles of works.
+
+## People (kind "person") — read from S's side
+
+- `family` — parent, child, sibling, spouse, partner, other relative.
+- `student_of` — S studied with them, took lessons from them, was trained or mentored by them. "Disciple of" counts only with a teaching cue, or in traditions where discipleship is formal study (Indian classical, Japanese 弟子/門下/師事, Portuguese/Spanish "discípulo").
+- `teacher_of` — S taught, trained or mentored them.
+- `influenced_by` — S's music was influenced by theirs (stated), or S admired/imitated their music. Musicians only; not patrons, writers, relatives.
+- `influenced` — their music was influenced by S's.
+- `collaborated` — S and they are both credited on the same work: co-wrote or composed it, lyricist and composer, arranged or produced it, a duet, a shared album, a credited featured artist.
+- `played_with` — S performed with them without a shared credit: same stage, tour, band or orchestra, accompanied, session work. A joint album or recording is BOTH `collaborated` and `played_with` (two lines).
+- `member_of` — S was a member of that band, orchestra, choir or ensemble.
+- `has_member` — (S is a group) they were a member of S: founders, line-ups, "the band consisted of …", former and later members.
+- `performed_work_by` — S performed, conducted or recorded a work written by them, without working on it together. A singer's song whose words or music someone else wrote (Japanese 作詞/作曲 credits included) is this, not collaborated.
+- `work_performed_by` — they performed or recorded a work written by S.
+
+Not people links: actors who only appeared in a film with S, film directors S scored for, friends, acquaintances, meetings, rivals, lovers (unless spouse/partner — then family), patrons, employers, officials, dedicatees, critics, people S played FOR (a pope, a president), people only linked to S's relatives or teachers, and S themself.
+
+## Output
+
+Do not use scripts or keyword searches to find facts: read every sentence. If a file yields no facts, still create its output file, empty.
+
+Write only the JSONL file (UTF-8, one object per line, no other text). When done, reply with one line: the file name and the number of facts written.

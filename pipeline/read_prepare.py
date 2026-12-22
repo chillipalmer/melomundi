@@ -1,0 +1,54 @@
+"""Prepare the next batch of articles for Claude to read (.github/workflows/read.yml).
+
+Takes musicians from curation/reading_queue.json that have no reading yet, downloads each article
+(English plus the languages they were mentioned in), pins its revision in
+curation/core_claude/revisions.json, and writes it as numbered sentences to reading/in/<Q>_<lang>.txt.
+Usage: python pipeline/read_prepare.py [number of musicians, default 15]
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+import core_read as C
+
+READ = os.path.join(C.ROOT, "curation", "core_claude")
+IN = os.path.join(C.ROOT, "reading", "in")
+
+
+def main(n=15):
+    queue = json.load(open(os.path.join(C.ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
+    revpath = os.path.join(READ, "revisions.json")
+    rev = json.load(open(revpath, encoding="utf-8"))
+    os.makedirs(IN, exist_ok=True)
+    taken = 0
+    for m in queue:
+        todo = [l for l in m["langs"] if f"{m['qid']}_{l}" not in rev]
+        if not todo:
+            continue
+        for lang in todo:
+            name = f"{m['qid']}_{lang}"
+            try:
+                sents = C.sentences_of(m["qid"], lang)
+            except Exception as e:                       # keep going; this one is tried next time
+                print(f"  {name}: {e}", flush=True)
+                continue
+            if not sents:
+                rev[name] = None                         # no article in that language
+                continue
+            rev[name] = sents[0]["revid"]
+            with open(os.path.join(IN, name + ".txt"), "w", encoding="utf-8") as fh:
+                fh.write(f"# {m['label']} — {lang}.wikipedia\n\n")
+                for s in sents:
+                    fh.write(f"[{s['n']}] {s['text']}\n")
+            print(f"  {name}: {len(sents)} sentences", flush=True)
+        json.dump(rev, open(revpath, "w", encoding="utf-8"), indent=0, sort_keys=True)
+        taken += 1
+        if taken >= n:
+            break
+    left = sum(1 for m in queue if any(f"{m['qid']}_{l}" not in rev for l in m["langs"]))
+    print(f"{taken} musicians prepared; {left} still to go.", flush=True)
+
+
+if __name__ == "__main__":
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 15)
