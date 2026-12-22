@@ -142,14 +142,12 @@ jobs:
           git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
             push -q origin HEAD:identified
 
-      - name: Publish the web app's data (main only)
-        if: github.ref == 'refs/heads/main'
+      - name: Publish the web app's data (the site deploys it)
         run: |
           cd /tmp/res
           git checkout -q --orphan site-data-tmp
-          git rm -rfq . 2>/dev/null || true
-          git clean -fdxq -e app-data
-          mv app-data/* . && rmdir app-data
+          git rm -rfq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name app-data -exec rm -rf {} +
           git add -A && git commit -qm "Web app data from ${GITHUB_SHA::7} (readings)"
           git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
             push -qf origin HEAD:site-data

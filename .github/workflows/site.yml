@@ -1,14 +1,13 @@
 name: Melomundi site
-# Publishes the web app (app/) with the data of the latest build of main (app-data/ on the
-# site-data branch) to Cloudflare as the Worker "melomundi" (worker/): after a build of main, when
+# Publishes the web app (app/ on main) with the data of the latest build from the readings (app-data/
+# on the site-data branch) to Cloudflare as the Worker "melomundi" (worker/): after a build of main, when
 # app/ or worker/ changes on main, or by hand. Builds of working branches never reach the site.
 # Needs the repository secrets CLOUDFLARE_API_TOKEN and
 # CLOUDFLARE_ACCOUNT_ID.
 on:
   workflow_run:
-    workflows: ["Melomundi build"]
+    workflows: ["Claude reads articles"]     # the database is built from the readings (pilot/llm-readings)
     types: [completed]
-    branches: ["main"]
   push:
     branches: ["main"]
     paths: ["app/**", "worker/**", ".github/workflows/site.yml"]
