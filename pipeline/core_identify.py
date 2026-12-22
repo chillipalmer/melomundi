@@ -276,7 +276,8 @@ def main(path=None, prefix="core"):
                 f["how"] = "not looked up"
         need = [f for f in need if f["status"] == "settled"]
     # every distinct name searched once, in the sentence's language and in English
-    keys = list(dict.fromkeys((lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])))
+    keys = list(dict.fromkeys([(lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])] +
+                              [("en", f["latin"]) for f in need if f.get("latin")]))   # 美空ひばり -> Hibari Misora
     for lang in sorted({k[0] for k in keys}):
         exact(cache, lang, [k[1] for k in keys if k[0] == lang])
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
@@ -311,13 +312,17 @@ def main(path=None, prefix="core"):
         cands = []
         for lang in dict.fromkeys([f["lang"], "en"]):
             cands += [q for q in cache["search"].get(f"{lang}:{f['name']}", []) if q not in cands and q != f["_s"]]
+        if f.get("latin"):
+            cands += [q for q in cache["search"].get(f"en:{f['latin']}", []) if q not in cands and q != f["_s"]]
         relative = next((q for q in cands if q in kin.get(f["_s"], ())), None) if f["kind"] == "person" else None
         if relative:                              # a relative of the musician, whatever link the models chose
             f["qid"], f["how"], f["role"] = relative, "searched", "family"
             continue
         fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []})) and
                 (cache.get("exact", {}).get(f"{f['lang']}:{f['name']}") == q or
-                 cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})))]
+                 cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})) or
+                 (f.get("latin") and (cache.get("exact", {}).get(f"en:{f['latin']}") == q or
+                                      name_ok(dict(f, name=f["latin"]), cache["items"].get(q, {})))))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
 
@@ -381,12 +386,12 @@ def main(path=None, prefix="core"):
             continue                             # a place we can't put on a map is no place fact
         if f["kind"] == "person" and f["role"] in ("member_of", "has_member") and not f["qid"]:
             continue
-        target = f["qid"] or "name:" + C.fold(f["name"])
+        target = f["qid"] or "name:" + C.fold(f.get("latin") or f["name"])
         key = f"{f['kind']}|{f['role']}|{target}"
         m = out.setdefault(f["_s"], {})
         it = cache["items"].get(f["qid"]) if f["qid"] else None
         e = m.setdefault(key, {"kind": f["kind"], "role": f["role"], "qid": f["qid"], "how": f["how"],
-                               "label": it["label"] if it else f["name"], "coord": it["coord"] if it else None,
+                               "label": it["label"] if it else (f.get("latin") or f["name"]), "coord": it["coord"] if it else None,
                                "names": [], "dates": [], "sources": [], "settled": False})
         if f["name"] not in e["names"]:
             e["names"].append(f["name"])

@@ -73,7 +73,7 @@ def main(root):
             facts.append({"qid": q, "subject": w, "lang": lang,
                           "url": f"book:{slug}#{s['n']} ({meta['title']}, {s['chapter']})",
                           "n": s["n"], "sentence": s["text"], "kind": r["kind"], "role": r["role"], "name": name,
-                          "date": r.get("date", ""), "link": None, "status": "settled", "found_by": 1,
+                          "date": r.get("date", ""), "link": None, "latin": str(r.get("latin") or "").strip() or None, "status": "settled", "found_by": 1,
                           "readings": 1, "version": "claude-book-1"})
     os.makedirs(C.OUT, exist_ok=True)
     path = os.path.join(C.OUT, "book_facts.jsonl")

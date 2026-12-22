@@ -12,6 +12,9 @@ List **every fact the article states about S** of the kinds below, one JSON obje
 - `n`: the number of the sentence that states the fact (the one sentence that best supports it). If several sentences state the same fact, give one line per sentence.
 - `name`: exactly as written in that sentence (keep the article's language and spelling). Never translate or normalise.
 - `base`: only when the written name carries a grammatical ending, postposition or particle, or is an adjective (Hungarian "Bécsben" → "Bécs", "párizsi" → "Párizs"; Bengali "কলকাতায়" → "কলকাতা"; "Viennese" → "Vienna"): the form its Wikipedia article title would have, in the same language. Leave it out otherwise.
+- `latin`: only when the name is not in Latin script (Japanese, Arabic, Bengali, Hindi, Russian…): the
+  name as usually spelled in English ("ইহুদি মেনুহিনের" → "Yehudi Menuhin", "美空ひばり" → "Hibari Misora",
+  "أحمد رامي" → "Ahmed Rami"). Leave it out if you don't know how it is usually spelled.
 - `date`: as written in or near that sentence, or "".
 - Only what the article states. Do not add what you know from elsewhere. When unsure, leave it out: a missing fact costs less than a wrong one.
 
