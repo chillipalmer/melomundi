@@ -17,6 +17,9 @@ IN = os.path.join(C.ROOT, "reading", "in")
 
 
 def main(n=15):
+    if n <= 0:                                           # identify again without reading anything new
+        print("No new musicians this run.", flush=True)
+        return
     queue = json.load(open(os.path.join(C.ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
     revpath = os.path.join(READ, "revisions.json")
     rev = json.load(open(revpath, encoding="utf-8"))

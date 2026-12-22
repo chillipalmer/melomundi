@@ -221,18 +221,30 @@ def main(path=None, prefix="core"):
         f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
     cache = load_cache()
     print(f"Identifying {len(facts)} facts…", flush=True)
+    # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", or null (not a place
+    # or person to keep)
+    corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
+    corr = json.load(open(corr_path, encoding="utf-8")).get("items", {}) if os.path.exists(corr_path) else {}
+    for f in facts:
+        k = f"{f['_s']}|{f['name']}"
+        if k in corr:
+            if corr[k] is None:
+                f["drop"] = "corrected by hand: not kept"
+            else:
+                f["link_lang"], f["link"] = corr[k].split(":", 1)
+                f["corrected"] = True
     by_lang = {}
     for f in facts:
         if f.get("link"):
-            by_lang.setdefault(f["lang"], set()).add(f["link"])
+            by_lang.setdefault(f.get("link_lang", f["lang"]), set()).add(f["link"])
     for lang, ts in by_lang.items():
         titles_to_items(cache, lang, sorted(ts))
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
 
     # linked names first; then a search for the rest (a fact's first fitting search result)
     for f in facts:
-        f["qid"] = cache["titles"].get(f"{f['lang']}:{f['link']}") if f.get("link") else None
-        f["how"] = "link" if f["qid"] else None
+        f["qid"] = cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None
+        f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else None
     for f in facts:                                 # people cached before occupations were recorded
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
@@ -335,6 +347,24 @@ def main(path=None, prefix="core"):
             ref = cache["items"].get(f["_s"], {}).get(own[f["role"]], [])
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
                 f["drop"] = f"not where Wikidata says they were {f['role']}"
+
+    # a searched place must lie where the sentence's other places are: "the ABC in Paris" is not the
+    # American Broadcasting Company, "the German Pavilion at Expo '70 in Osaka" not the one in Barcelona.
+    # Countries and other top-level places are exempt ("toured the United States and Canada").
+    placed = [f for f in facts if f["kind"] == "place" and f["qid"] and not f.get("drop")]
+    anc = all_ancestors(cache, sorted({f["qid"] for f in placed}))
+    by_sent = {}
+    for f in placed:
+        by_sent.setdefault((f["_s"], f["lang"], f["n"]), []).append(f)
+    for f in placed:
+        if f["how"] != "searched" or not (anc.get(f["qid"], set()) - {f["qid"]}):
+            continue                              # a country lies in nothing but itself
+        others = [o["qid"] for o in by_sent[(f["_s"], f["lang"], f["n"])] if o["qid"] != f["qid"]]
+        if not others:
+            continue
+        mine = anc[f["qid"]] | {f["qid"]}
+        if not any(mine & (anc.get(o, set()) | {o}) for o in others):
+            f["drop"] = "not where the sentence's other places are"
 
     # worked at and performed at the same place in one sentence: performed (Expo '70). Other pairs
     # (lived and performed in Paris, studied and later taught at a conservatory) are both kept.

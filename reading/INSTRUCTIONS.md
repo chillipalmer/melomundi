@@ -22,10 +22,10 @@ Only named geographic places where **S** was: a country, region, city, town, nei
 Roles:
 - `born` — S's own birth (not a child's or a parent's).
 - `died` — S's own death. Not a burial, funeral or grave.
-- `lived` — lived, grew up, moved to, settled, spent a period there. Not a short trip, a visit or a hospital stay.
+- `lived` — S made a home there: lived, grew up, moved to, settled, kept a residence, spent months or more there. Not a stay, stop, trip, visit, holiday, tour stop or hospital stay ("after stays in Como and Milan they settled in Venice": only Venice is lived).
 - `studied` — studied at or in (a school, conservatory, university, or a city where S studied music).
 - `active` — held a job, post or residency there; taught or directed there. Not merely being successful, famous or popular there.
-- `performed` — S was there in person: a concert, tour stop, residency, festival appearance.
+- `performed` — S performed there in person: a concert, recital, tour stop, residency, festival appearance. Only when the sentence says or plainly implies S performed; visiting or passing through is not performing.
 - `recorded` — S recorded there (a studio, a city).
 - `composed` — S wrote a work there.
 - `formed`, `based` — for a group: where it was founded / based.
