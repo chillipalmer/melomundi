@@ -1,0 +1,23 @@
+# Candidates for Chuck Berry (wd:Q5921), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5921"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2831"   # Michael Jackson
+date = "1993"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176209229", quote = "En enero de 1993 participó junto a músicos como Fleetwood Mac, Michael Jackson, Barbra Streisand, Aretha Franklin y Little Richard en la gala de la investidura presidencial de Bill Clinton." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q125121"   # Aretha Franklin
+date = "1993"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176209229", quote = "En enero de 1993 participó junto a músicos como Fleetwood Mac, Michael Jackson, Barbra Streisand, Aretha Franklin y Little Richard en la gala de la investidura presidencial de Bill Clinton." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q82222"   # Little Richard
+date = "1993"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176209229", quote = "En enero de 1993 participó junto a músicos como Fleetwood Mac, Michael Jackson, Barbra Streisand, Aretha Franklin y Little Richard en la gala de la investidura presidencial de Bill Clinton." }]

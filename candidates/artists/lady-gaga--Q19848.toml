@@ -1,0 +1,11 @@
+# Candidates for Lady Gaga (wd:Q19848), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q19848"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q296729"   # Tony Bennett
+date = "2014"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176605521", quote = "Su cuarto álbum de estudio fue Cheek to Cheek (2014), un álbum de jazz en colaboración con Tony Bennett que se convirtió en su tercer álbum número uno en Estados Unidos." }]

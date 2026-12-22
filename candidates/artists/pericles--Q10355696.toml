@@ -1,0 +1,10 @@
+# Candidates for Péricles (wd:Q10355696), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q10355696"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q1383367"   # Exaltasamba
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73385600", quote = "Péricles é ex-integrante do grupo Exaltasamba." }]

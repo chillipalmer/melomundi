@@ -1,0 +1,21 @@
+# Candidates for Arlindo Cruz (wd:Q2194161), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q2194161"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q10373233"   # Sombrinha
+date = "1996/2002"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73612530", quote = "Entre 1996 e 2002, em parceria com o músico Sombrinha, lançou cinco álbuns, e o primeiro, Da Música (1996), vendeu sessenta mil cópias." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q1320656"   # Grupo Fundo de Quintal
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73612530", quote = "Em trinta e seis anos de carreira lançou vinte e três álbuns, sendo nove enquanto integrante do Fundo de Quintal, cinco em parceria com o sambista Sombrinha e nove em carreira solo." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q221479"   # Gilberto Gil
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73612530", quote = "Contribuiu também compondo a música tema do programa, em parceria com Gilberto Gil." }]

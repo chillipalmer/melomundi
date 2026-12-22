@@ -1,0 +1,17 @@
+# Candidates for Enrique Mario Francini (wd:Q5379752), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5379752"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5906442"   # Héctor Stamponi
+date = "1933"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=170806461", quote = "En 1933 en ocasión de que Carlos Gardel hiciera una presentación en Campana le entregó junto a su amigo Héctor Stamponi —que tenía su misma edad— un tango que habían compuesto en colaboración." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q7076856"   # Octeto Buenos Aires
+date = "1956"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=170806461", quote = "En 1956 integró el Octeto Buenos Aires, con los bandoneones de Astor Piazzolla y Roberto Pansera, el violín de Hugo Baralis, el violoncelo de José Bragato, el bajo de Aldo Nicolini, la guitarra de Horacio Malvicino y el piano de Atilio Stampone a los que a veces a agregaban colaboraciones de Elvino Vardaro y de Leopoldo Federico." }]

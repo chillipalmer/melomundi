@@ -1,0 +1,25 @@
+# Candidates for Tomatito (wd:Q729964), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q729964"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q312093"   # Camarón de la Isla
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175798981", quote = "Sin duda, lo más destacable dentro de su carrera es que Tomatito acompañó a Camarón de la Isla durante los últimos 18 años de su vida." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q40912"   # Frank Sinatra
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175798981", quote = "Ha actuado junto a Frank Sinatra y Elton John en sus conciertos en España." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2808"   # Elton John
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175798981", quote = "Ha actuado junto a Frank Sinatra y Elton John en sus conciertos en España." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2426821"   # Raimundo Amador
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175798981", quote = "Clausuró el Em Bebbi sy Jazz (Festival Internacional de Jazz de Basilea) (Suiza) y el verano siguiente realizó una gira junto a Raimundo Amador." }]

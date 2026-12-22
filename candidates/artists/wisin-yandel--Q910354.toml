@@ -1,0 +1,10 @@
+# Candidates for Wisin & Yandel (wd:Q910354), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q910354"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1374560"   # Nicky Jam
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175703240", quote = "Los primeros temas publicados incluyen «Como antes», «Hacerte el amor» en colaboración con Nicky Jam, «Todo comienza en la disco», tema en el que también participó Daddy Yankee." }]

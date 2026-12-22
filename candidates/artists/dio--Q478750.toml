@@ -1,0 +1,11 @@
+# Candidates for Dio (wd:Q478750), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q478750"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q19697"   # Motörhead
+date = "2003"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176350426", quote = "Goldy volvió una vez más en el verano del 2003 y Dio se unió como invitados especiales junto a Motörhead a Iron Maiden para una gira en los EE.UU.." }]

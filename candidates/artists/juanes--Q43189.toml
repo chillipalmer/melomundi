@@ -1,0 +1,15 @@
+# Candidates for Juanes (wd:Q43189), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q43189"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q158753"   # Juan Luis Guerra
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176274739", quote = "Juanes posee el mayor récord logrado de Premios Grammy Latinos logrados por un cantante colombiano y el artista solista con más Grammy Latinos ganados, junto a Juan Luis Guerra y Residente." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q474045"   # Celia Cruz
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176274739", quote = "El colombiano es el más joven de la lista realizada por CNN y la revista \"Songlines\", y junto a Celia Cruz son los dos únicos hispanos seleccionados lo que muestra un gran éxito musical alrededor del mundo." }]

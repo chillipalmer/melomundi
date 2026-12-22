@@ -1,0 +1,21 @@
+# Candidates for Orlando "Cachaíto" López (wd:Q1388405), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1388405"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q18207278"   # Peruchín
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1224514110", quote = "Cachaíto also collaborated with renowned pianists Peruchín, Frank Emilio Flynn and Chucho Valdés, as well as percussionists Tata Güines and Angá Díaz." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q918872"   # Chucho Valdés
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1224514110", quote = "Cachaíto also collaborated with renowned pianists Peruchín, Frank Emilio Flynn and Chucho Valdés, as well as percussionists Tata Güines and Angá Díaz." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q842415"   # Buena Vista Social Club
+date = "1996"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1224514110", quote = "In 1996 López was hired by Juan de Marcos González for his Afro-Cuban All Stars, signing to World Circuit, and at the same time becoming a member of the resulting Buena Vista Social Club project and appearing in Wim Wenders' documentary Buena Vista Social Club." }]

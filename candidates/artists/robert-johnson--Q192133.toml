@@ -1,0 +1,10 @@
+# Candidates for Robert Johnson (wd:Q192133), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q192133"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q712586"   # Blind Willie Johnson
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=174313259", quote = "Puede considerarse a Robert Johnson, junto a Blind Willie Johnson, como el gran maestro de la guitarra slide, técnica consistente en deslizar sobre las cuerdas un tubo metálico (antiguamente con un cuello de botella, en inglés bottleneck), obteniendo un sonido punzante y sinuoso típico de la música afroamericana primitiva." }]

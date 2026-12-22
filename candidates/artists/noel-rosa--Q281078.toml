@@ -1,0 +1,10 @@
+# Candidates for Noel Rosa (wd:Q281078), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q281078"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q10342397"   # Oswaldo Gogliano
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72985324", quote = "No mesmo ano, compôs seis canções, em parceria com Vadico, para o filme Cidade-Mulher, de Humberto Mauro (produção Brasil-Vita): a canção-título do filme (interpretada por Orlando Silva), Dama do Cabaré, Tarzan, O Filho do Alfaiate, Morena Sereia, Numa Noite à Beira-Mar e Na Bahia." }]

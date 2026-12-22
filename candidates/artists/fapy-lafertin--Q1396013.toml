@@ -1,0 +1,10 @@
+# Candidates for Fapy Lafertin (wd:Q1396013), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1396013"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q206244"   # Stéphane Grappelli
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1312284700", quote = "Briefly he performed with Stéphane Grappelli." }]

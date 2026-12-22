@@ -1,0 +1,16 @@
+# Candidates for Thiaguinho (wd:Q10382110), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q10382110"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q1383367"   # Exaltasamba
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73521068", quote = "Tornou-se conhecido após participar do talent show Fama, em 2002, e ganhou notoriedade na música por ter sido integrante do grupo de samba e pagode Exaltasamba, no qual permaneceu de 2003 a 2012." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q25446793"   # Rodriguinho
+date = "2010"
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73521068", quote = "Em 2010 a música \"Valeu\", de sua autoria em parceria com Rodriguinho, conquistou o Prêmio de Música Digital na categoria \"Música Mais Vendida\"." }]
