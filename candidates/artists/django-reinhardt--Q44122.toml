@@ -1,0 +1,10 @@
+# Candidates for Django Reinhardt (wd:Q44122), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q44122"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q49575"   # Dizzy Gillespie
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389041826", quote = "Later in his career, Reinhardt played with Dizzy Gillespie in France." }]

@@ -1,0 +1,20 @@
+# Candidates for Willie Brown (wd:Q1712347), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1712347"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q354519"   # Charley Patton
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1371000001", quote = "He played with such notables as Charley Patton, Son House and Robert Johnson." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q352999"   # Son House
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1371000001", quote = "He played with such notables as Charley Patton, Son House and Robert Johnson." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q192133"   # Robert Johnson
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1371000001", quote = "He played with such notables as Charley Patton, Son House and Robert Johnson." }]

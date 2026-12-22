@@ -1,0 +1,10 @@
+# Candidates for Talking Heads (wd:Q205001), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q205001"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q569003"   # Brian Eno
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390672728", quote = "They collaborated with the British producer Brian Eno on the acclaimed albums More Songs About Buildings and Food (1978), Fear of Music (1979), and Remain in Light (1980), which blended their artistic sensibilities with influence from artists such as Parliament-Funkadelic and Fela Kuti." }]

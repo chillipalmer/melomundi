@@ -1,0 +1,10 @@
+# Candidates for Papa Wemba (wd:Q736274), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q736274"
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q1411146"   # Zaïko Langa Langa
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390522426", quote = "He made his public debut in Kinshasa in the late 1960s and first rose to prominence as a founding member of Zaïko Langa Langa." }]

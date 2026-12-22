@@ -1,0 +1,10 @@
+# Candidates for Junco (wd:Q6108186), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q6108186"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1587117"   # Manzanita
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175801129", quote = "Tras éste y sucesivos exitosos discos, Junco finalizaría la década de los ochenta como uno de los mayores representantes de la balada gitana junto a artistas de la talla de Manzanita y Parrita." }]

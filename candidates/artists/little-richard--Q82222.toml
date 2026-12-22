@@ -1,0 +1,17 @@
+# Candidates for Little Richard (wd:Q82222), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q82222"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q1744"   # Madonna
+date = "2005"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=174547442", quote = "También en 2005 apareció, junto a estrellas como Madonna, Iggy Pop, Bootsy Collins, y The Roots, en un anuncio comercial para la televisión norteamericana, promocionando el teléfono Motorola ROKR." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q452411"   # Bootsy Collins
+date = "2005"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=174547442", quote = "También en 2005 apareció, junto a estrellas como Madonna, Iggy Pop, Bootsy Collins, y The Roots, en un anuncio comercial para la televisión norteamericana, promocionando el teléfono Motorola ROKR." }]

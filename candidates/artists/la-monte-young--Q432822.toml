@@ -1,0 +1,20 @@
+# Candidates for La Monte Young (wd:Q432822), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q432822"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q208797"   # Ornette Coleman
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390905609", quote = "In the jazz milieu of Los Angeles, Young played with notable musicians including Ornette Coleman, Don Cherry, Billy Higgins, and Eric Dolphy." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q456180"   # Don Cherry
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390905609", quote = "In the jazz milieu of Los Angeles, Young played with notable musicians including Ornette Coleman, Don Cherry, Billy Higgins, and Eric Dolphy." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q367508"   # Eric Dolphy
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390905609", quote = "In the jazz milieu of Los Angeles, Young played with notable musicians including Ornette Coleman, Don Cherry, Billy Higgins, and Eric Dolphy." }]

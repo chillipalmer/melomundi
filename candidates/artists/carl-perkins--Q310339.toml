@@ -1,0 +1,11 @@
+# Candidates for Carl Perkins (wd:Q310339), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q310339"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q834621"   # Bono
+date = "1996"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175121817", quote = "Su último álbum, Go Cat Go!, fue lanzado en 1996 y en el mismo colaboraron muchos de los artistas ya nombrados junto a otros nuevos como Paul Simon, John Fogerty, Tom Petty y Bono." }]

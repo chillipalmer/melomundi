@@ -1,0 +1,10 @@
+# Candidates for Carl Nielsen (wd:Q205139), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q205139"
+
+[[connection]]
+type = "student_of"
+artist = "wd:Q154632"   # Niels Gade
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387928915", quote = "He also studied composition under Gade, whom he liked as a friend but not for his music." }]

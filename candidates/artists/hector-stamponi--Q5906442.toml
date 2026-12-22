@@ -1,0 +1,21 @@
+# Candidates for Héctor Stamponi (wd:Q5906442), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5906442"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5379752"   # Enrique Mario Francini
+date = "1953"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176214818", quote = "En 1953, como muchos años antes lo hicieran Roberto Firpo y Cayetano Puglisi, Enrique Delfino y Agesilao Ferrazzano y Carlos Vicente Geroni Flores también con Ferrazzano, actúa junto a Enrique Mario Francini formando dueto de piano y violín." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q5379752"   # Enrique Mario Francini
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1363025864", quote = "For several seasons, he also formed a highly successful duo with Enrique Mario Francini at the same location." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q558709"   # Roberto Goyeneche
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1363025864", quote = "He directed the groups that accompanied Roberto Goyeneche, Alberto Marino, Nelly Vázquez, Hugo Marcel, Alba Solís, Jorge Sobral, María Graña, Rubén Juárez, and Raúl Lavié, among others." }]

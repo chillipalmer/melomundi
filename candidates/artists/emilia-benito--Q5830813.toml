@@ -1,0 +1,11 @@
+# Candidates for Emilia Benito (wd:Q5830813), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q5830813"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q3742020"   # Pastora Imperio
+date = "1920"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=172718469", quote = "Junto a contemporáneas como Pastora Imperio, Emilia Benito representó una temprana reacción castiza a la moda del afrancesado cuplé, género que dominaría la escena de las variedades madrileñas hasta la década de los años 1920." }]

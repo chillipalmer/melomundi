@@ -1,0 +1,21 @@
+# Candidates for Alberto Vila (wd:Q8193645), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q8193645"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q8210913"   # Azucena Maizani
+date = "1939"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156300277", quote = "En 1939 junto a Azucena Maizani hizo En la tranquera, con Oscar Alonso." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q441365"   # Alberto Castrillo
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156300277", quote = "En Adios pampa mía actuó junto a Alberto Castillo, en Mañana me suicido junto a Amanda Ledesma y en La casa del recuerdo cantó a dúo con Libertad Lamarque." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5671683"   # Amanda Ledesma
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=156300277", quote = "En Adios pampa mía actuó junto a Alberto Castillo, en Mañana me suicido junto a Amanda Ledesma y en La casa del recuerdo cantó a dúo con Libertad Lamarque." }]

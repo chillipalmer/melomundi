@@ -1,0 +1,11 @@
+# Candidates for Rockin' Dopsie (wd:Q3437970), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3437970"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q392"   # Bob Dylan
+date = "1992"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1370992992", quote = "Dopsie also recorded with Bob Dylan and Cyndi Lauper, and in 1992 appeared in the film Delta Heat." }]

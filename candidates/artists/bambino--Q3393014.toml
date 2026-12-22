@@ -1,0 +1,17 @@
+# Candidates for Bambino (wd:Q3393014), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3393014"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q3742020"   # Pastora Imperio
+date = "1961"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=173996959", quote = "A mediados de 1961 ya formaba parte del elenco de La Venta de Antequera (Sevilla) y en el otoño de ese año fue contratado por el torero Gitanillo de Triana para debutar en Madrid en el tablao El Duende, del que era dueño junto a su suegra Pastora Imperio." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q153300"   # Paco de Lucía
+date = "1967"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=173996959", quote = "En marzo de 1967 participó junto a Paco de Lucía, Flor de Córdoba, Carmen Jara y los Beduinos de Cádiz en el espectáculo Pregón gitano, de Rafael Farina, en el Circo Price de Madrid." }]

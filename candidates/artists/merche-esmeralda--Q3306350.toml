@@ -1,0 +1,17 @@
+# Candidates for Merche Esmeralda (wd:Q3306350), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3306350"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q560978"   # Joaquín Cortés
+date = "1989"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=173702879", quote = "Funda en 1989 el Ballet de Murcia, destacando entre sus creaciones El cielo protector, obra de teatro-danza que dirige y protagoniza junto a Joaquín Cortés y Antonio Márquez." }]
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q5699179"   # Antonio Márquez
+date = "1989"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=173702879", quote = "Funda en 1989 el Ballet de Murcia, destacando entre sus creaciones El cielo protector, obra de teatro-danza que dirige y protagoniza junto a Joaquín Cortés y Antonio Márquez." }]

@@ -1,0 +1,11 @@
+# Candidates for A-Mei (wd:Q713461), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q713461"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q16781"   # Jacky Cheung
+date = "1999"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389444041", quote = "In December 1999, she performed with Jacky Cheung at the 36th Golden Horse Awards." }]

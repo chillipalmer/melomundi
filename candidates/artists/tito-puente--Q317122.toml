@@ -1,0 +1,11 @@
+# Candidates for Tito Puente (wd:Q317122), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q317122"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q474045"   # Celia Cruz
+date = "1992"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176002643", quote = "En 1992 ganó el Premio Bicentenario de James Smithson y participó en la película Los reyes del mambo junto a Celia Cruz y Antonio Banderas." }]

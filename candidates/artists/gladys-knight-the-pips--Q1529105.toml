@@ -1,0 +1,11 @@
+# Candidates for Gladys Knight & the Pips (wd:Q1529105), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q1529105"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q43267"   # The Jackson 5
+date = "1968"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176248623", quote = "En 1968, mientras estaban en Motown, el grupo actuó junto a unos todavía desconocidos Jackson Five en Gary (Indiana), tras lo cual Gladys Knight recomendó a Gordy que los contratara para su sello." }]

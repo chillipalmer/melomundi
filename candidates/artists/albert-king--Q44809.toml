@@ -1,0 +1,16 @@
+# Candidates for Albert King (wd:Q44809), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q44809"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q188969"   # B. B. King
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168167361", quote = "Considerado uno de los Tres Reyes del Blues a la guitarra (junto a B.B. King y Freddie King), su altura de 1,95&nbsp;m y sus 118&nbsp;kg de peso le valieron el sobrenombre de The Velvet Bulldozer (la aplanadora de terciopelo)." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q45354"   # The Doors
+date = "1970"
+sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168167361", quote = "En junio de 1970 acompañó a The Doors en su concierto de Vancouver en el Pacific Coliseum en uno de los mejores conciertos de la gira." }]

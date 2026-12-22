@@ -1,0 +1,16 @@
+# Candidates for Thione Seck (wd:Q3524673), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q3524673"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q263471"   # Orchestra Baobab
+date = "2021"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1249880940", quote = "He first performed with Orchestre Baobab, but he later formed his own band, Raam Daan, of which he was a member until his death in 2021." }]
+
+[[connection]]
+type = "member_of"
+artist = "wd:Q263471"   # Orchestra Baobab
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1249880940", quote = "He first joined Orchestra Baobab in the 1970s." }]

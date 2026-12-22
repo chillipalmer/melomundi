@@ -1,0 +1,10 @@
+# Candidates for Carlos Cachaça (wd:Q9696929), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q9696929"
+
+[[connection]]
+type = "collaborated"
+artist = "wd:Q2710419"   # Cartola
+sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73585794", quote = "Autor de mais de 500 composições, Carlos Cachaça foi o principal parceiro de Cartola, outro mestre do samba e da Mangueira." }]

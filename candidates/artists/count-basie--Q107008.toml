@@ -1,0 +1,25 @@
+# Candidates for Count Basie (wd:Q107008), from Wikipedia articles.
+# Review each block against its quote; delete the wrong ones. Then move this file to
+# curation/artists/ (or copy the blocks into an existing file there) and push.
+
+artist = "wd:Q107008"
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q296729"   # Tony Bennett
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387634591", quote = "Basie also recorded with Tony Bennett in the late 1950s." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q297816"   # Sammy Davis Jr.
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387634591", quote = "He also recorded with Sammy Davis Jr., Bing Crosby, and Sarah Vaughan." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q72984"   # Bing Crosby
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387634591", quote = "He also recorded with Sammy Davis Jr., Bing Crosby, and Sarah Vaughan." }]
+
+[[connection]]
+type = "played_with"
+artist = "wd:Q229513"   # Sarah Vaughan
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387634591", quote = "He also recorded with Sammy Davis Jr., Bing Crosby, and Sarah Vaughan." }]
