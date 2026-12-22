@@ -16,7 +16,29 @@ READ = os.path.join(C.ROOT, "curation", "core_claude")
 IN = os.path.join(C.ROOT, "reading", "in")
 
 
+def reread(names):
+    """Read again articles already read (new reading rules): same pinned revisions, readings replaced."""
+    os.makedirs(IN, exist_ok=True)
+    rev = json.load(open(os.path.join(READ, "revisions.json"), encoding="utf-8"))
+    queue = {m["qid"]: m["label"] for m in json.load(open(os.path.join(C.ROOT, "curation", "reading_queue.json"),
+                                                            encoding="utf-8"))["queue"]}
+    for name in names:
+        if not rev.get(name):
+            continue
+        qid, lang = name.split("_")
+        sents = C.sentences_of(qid, lang)
+        with open(os.path.join(IN, name + ".txt"), "w", encoding="utf-8") as fh:
+            fh.write(f"# {queue.get(qid) or C.label(qid)} — {lang}.wikipedia\n\n")
+            for s in sents:
+                fh.write(f"[{s['n']}] {s['text']}\n")
+        print(f"  {name}: {len(sents)} sentences, read again", flush=True)
+
+
 def main(n=15):
+    again = os.path.join(C.ROOT, "reading", "again")
+    if os.path.exists(again):                            # one line per <Q>_<lang> to read again
+        reread([l.strip() for l in open(again, encoding="utf-8") if l.strip() and not l.startswith("#")])
+        return
     if n <= 0:                                           # identify again without reading anything new
         print("No new musicians this run.", flush=True)
         return

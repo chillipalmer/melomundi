@@ -97,8 +97,11 @@ jobs:
                   rows = [json.loads(l) for l in open(out, encoding="utf-8") if l.strip()]
                   assert all(isinstance(r.get("n"), int) and r.get("kind") in ("place", "person") for r in rows)
               except Exception as e:
-                  print(f"{name}: not read ({e.__class__.__name__}); it goes back in the queue")
-                  rev.pop(name, None)
+                  if os.path.exists("reading/again"):
+                      print(f"{name}: not read again ({e.__class__.__name__}); the earlier reading stays")
+                  else:
+                      print(f"{name}: not read ({e.__class__.__name__}); it goes back in the queue")
+                      rev.pop(name, None)
                   continue
               shutil.copy(out, f"curation/core_claude/{name}.jsonl")
               kept += 1
@@ -111,6 +114,7 @@ jobs:
           git config user.name "chillipalmer"
           git config user.email "chillipalmer@users.noreply.github.com"
           git add curation/core_claude
+          if [ -f reading/again ]; then git rm -q reading/again; fi
           git commit -m "Claude's readings: next batch" || exit 0
           git pull --rebase -q origin pilot/llm-readings
           git push -q origin HEAD:pilot/llm-readings
