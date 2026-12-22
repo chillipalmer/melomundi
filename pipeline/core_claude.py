@@ -19,6 +19,9 @@ VERSION = "claude-sonnet-1"
 def main():
     core = {k: v for k, v in json.load(open(C.CORE, encoding="utf-8")).items() if not k.startswith("_")}
     subjects = {q: C.label(q) for q in core}
+    # names as written with grammatical endings ("Bécsben", "in Vienna") -> the form an article title has;
+    # null: not a specific place or person ("színházban", "in a theatre")
+    base = json.load(open(os.path.join(DIR, "base_names.json"), encoding="utf-8"))
     out, bad = [], 0
     for path in sorted(glob.glob(os.path.join(DIR, "*.jsonl"))):
         q, lang = os.path.basename(path)[:-6].split("_")
@@ -30,6 +33,11 @@ def main():
             r = json.loads(line)
             s = sents.get(r.get("n"))
             name = str(r.get("name", "")).strip()
+            if name in base.get(lang, {}):
+                if not base[lang][name]:
+                    bad += 1
+                    continue
+                name = base[lang][name]
             ok_role = r.get("role") in (C.PLACE_ROLES if r.get("kind") == "place" else C.RELATIONS)
             if not s or not name or not ok_role or name.lower() in ("s", subjects[q].lower()):
                 bad += 1
