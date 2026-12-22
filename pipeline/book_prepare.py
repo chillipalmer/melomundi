@@ -1,7 +1,7 @@
 """Turn the books in a private texts folder into numbered sentences for Claude to read.
 
 Layout of the texts folder (the private repository chillipalmer/melomundi-texts, never this public one):
-  books/<slug>/book.epub  (or book.txt; removed once split: only the sentences are kept)
+  books/<slug>/book.epub  (or book.txt; .azw3/.azw/.mobi are unpacked to epub; removed once split: only the sentences are kept)
   books/<slug>/meta.json   {"title", "author", "year", "lang", "subject": "Q…" for a biography, else null}
 Writes, in the same folder:
   books/<slug>/sentences.jsonl   {"n", "chapter", "text"} for every sentence
@@ -113,6 +113,25 @@ def slugify(name):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60] or "book"
 
 
+KINDLE = (".azw3", ".azw", ".mobi")
+
+
+def kindle_to_epub(path):
+    """Unpack a Kindle file (without DRM) with the mobi package; returns the path of an epub. An old
+    Kindle format that unpacks only to html is wrapped as a one-chapter epub."""
+    import mobi                                            # pip install mobi
+    tmp, out = mobi.extract(path)
+    os.remove(path)
+    if out.endswith(".epub"):
+        return out
+    epub = os.path.join(tmp, "book.epub")
+    with zipfile.ZipFile(epub, "w") as z:
+        z.writestr("META-INF/container.xml", '<container><rootfiles><rootfile full-path="content.opf"/></rootfiles></container>')
+        z.writestr("content.opf", '<package><manifest><item id="b" href="book.html"/></manifest><spine><itemref idref="b"/></spine></package>')
+        z.write(out, "book.html")
+    return epub
+
+
 def file_loose_books(root):
     """An .epub or .txt dropped straight into books/ gets its own folder and a meta.json read from the
     epub's own details (title, author, language)."""
@@ -120,11 +139,18 @@ def file_loose_books(root):
     for f in sorted(os.listdir(books)):
         src = os.path.join(books, f)
         ext = os.path.splitext(f)[1].lower()
-        if not os.path.isfile(src) or ext not in (".epub", ".txt"):
+        if not os.path.isfile(src) or ext not in (".epub", ".txt") + KINDLE:
             continue
         slug = slugify(os.path.splitext(f)[0])
         d = os.path.join(books, slug)
         os.makedirs(d, exist_ok=True)
+        if ext in KINDLE:                                  # Kindle: unpack to epub (or html) first
+            try:
+                src, ext = kindle_to_epub(src), ".epub"
+            except Exception as e:
+                print(f"{f}: could not be unpacked ({e}); a Kindle book with DRM can't be read", flush=True)
+                os.rmdir(d)
+                continue
         os.replace(src, os.path.join(d, "book" + ext))
         meta = {"title": os.path.splitext(f)[0], "author": "", "year": None, "lang": "en",
                 "subject": None, "subject_name": None}
