@@ -47,7 +47,9 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
 - `influenced` — their music was influenced by S's.
 - `collaborated` — S and they worked on the same work together and are both credited: co-wrote or
   co-composed it, lyricist and composer, produced it, a recorded or released duet, a shared album, a
-  credited featured artist. Arranging or orchestrating someone's work is not this (see below).
+  credited featured artist. Arranging or orchestrating someone's work is not this (see below), nor is
+  setting someone's words to music, or finishing their work, after their death (that is
+  `work_arranged_by` / `arranged_work_by`).
 - `played_with` — S performed music with them without a shared credit: same stage, tour, band or
   orchestra, accompanied, session work, a duet sung live. A joint album or recording is BOTH `collaborated`
   and `played_with` (two lines). Acting together in a play or film counts only if the text says they sang or played music

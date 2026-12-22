@@ -106,7 +106,7 @@ LABEL_ORDER = ["en", "mul", "fr", "de", "es", "pt", "it", "hu", "ga", "yo", "ja"
 
 
 def items(cache, qids):
-    todo = sorted({q for q in qids if q and "labels" not in cache["items"].get(q, {})})
+    todo = sorted({q for q in qids if q and "life" not in cache["items"].get(q, {})})
     for i in range(0, len(todo), 50):
         r = C.get_json("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(
             {"action": "wbgetentities", "ids": "|".join(todo[i:i + 50]), "props": "labels|claims",
@@ -123,10 +123,16 @@ def items(cache, qids):
                                          for c in claims.get(p, [])) if x]
             labels = e.get("labels") or {}
             labels = {k: v["value"] for k, v in labels.items()}
+
+            def year(p):                          # earliest year given for birth (P569) or death (P570)
+                ys = [int(m.group(1)) * (-1 if m.group(0).startswith("-") else 1) for c in claims.get(p, [])
+                      for m in [re.match(r"[+-](\d{1,4})-", str((((c.get("mainsnak") or {}).get("datavalue") or {})
+                                                             .get("value") or {}).get("time", "")))] if m]
+                return min(ys) if ys else None
             cache["items"][q] = {"label": next((labels[k] for k in LABEL_ORDER if k in labels), q), "labels": labels,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
                                  "p106": ids("P106"), "p279": ids("P279"),
-                                 "p19": ids("P19"), "p20": ids("P20"),
+                                 "p19": ids("P19"), "p20": ids("P20"), "life": [year("P569"), year("P570")],
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
@@ -369,6 +375,23 @@ def main(path=None, prefix="core"):
             ref = cache["items"].get(f["_s"], {}).get(own[f["role"]], [])
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
                 f["drop"] = f"not where Wikidata says they were {f['role']}"
+
+    # working or playing together, or teaching, needs both alive at the same time: Tsunku setting Hibari
+    # Misora's words in 2002, thirteen years after her death, is not a collaboration; nobody studies with
+    # a teacher who died before they were five
+    TOGETHER = {"collaborated", "played_with", "teacher_of", "student_of", "member_of", "has_member"}
+    items(cache, sorted({f["_s"] for f in facts} | {f["qid"] for f in facts if f["qid"] and f["kind"] == "person"}))
+    for f in facts:
+        if f["kind"] != "person" or f["role"] not in TOGETHER or not f["qid"] or f.get("drop"):
+            continue
+        b1, d1 = (cache["items"].get(f["_s"], {}).get("life") or [None, None])
+        b2, d2 = (cache["items"].get(f["qid"], {}).get("life") or [None, None])
+        y = re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", f.get("date") or "")
+        y = int(y.group(1)) if y else None
+        if (d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or \
+           (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or \
+           (y and ((d1 and y > d1) or (d2 and y > d2))):
+            f["drop"] = "not alive at the same time"
 
     # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
     # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
