@@ -208,7 +208,8 @@ def kind_ok(fact, it):
         return group
     if fact["role"] == "has_member":             # S is the band: the other is a person (or a group within it)
         return human or group
-    if fact["role"] in ("influenced_by", "influenced", "played_with"):     # performing for a pope is not playing with him
+    if fact["role"] in ("influenced_by", "influenced", "played_with", "family"):     # performing for a pope is not
+        # playing with him; a relative belongs here only as a musician
         return group or (human and bool(MUSICIAN & set(it.get("p106", []))))
     return human or group
 
@@ -318,6 +319,9 @@ def main(path=None, prefix="core"):
         if relative:                              # a relative of the musician, whatever link the models chose
             f["qid"], f["how"], f["role"] = relative, "searched", "family"
             continue
+        if f["role"] == "family":                 # most relatives have no item: a namesake found by search is
+            f["qid"], f["how"] = None, "unidentified"     # someone else (Piaf's cousin Cécile Bernier)
+            continue
         fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []})) and
                 (cache.get("exact", {}).get(f"{f['lang']}:{f['name']}") == q or
                  cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})) or
@@ -386,6 +390,8 @@ def main(path=None, prefix="core"):
             continue                             # a place we can't put on a map is no place fact
         if f["kind"] == "person" and f["role"] in ("member_of", "has_member") and not f["qid"]:
             continue
+        if f["role"] == "family" and not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []}))):
+            continue                             # Melomundi is about musicians: a relative only if a musician
         target = f["qid"] or "name:" + C.fold(f.get("latin") or f["name"])
         key = f"{f['kind']}|{f['role']}|{target}"
         m = out.setdefault(f["_s"], {})
