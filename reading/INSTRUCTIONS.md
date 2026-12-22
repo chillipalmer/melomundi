@@ -45,11 +45,18 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
 - `teacher_of` — S taught, trained or mentored them.
 - `influenced_by` — S's music was influenced by theirs (stated), or S admired/imitated their music. Musicians only; not patrons, writers, relatives.
 - `influenced` — their music was influenced by S's.
-- `collaborated` — S and they are both credited on the same work: co-wrote or composed it, lyricist and composer, arranged or produced it, a duet, a shared album, a credited featured artist.
-- `played_with` — S performed with them without a shared credit: same stage, tour, band or orchestra, accompanied, session work. A joint album or recording is BOTH `collaborated` and `played_with` (two lines).
+- `collaborated` — S and they worked on the same work together and are both credited: co-wrote or
+  co-composed it, lyricist and composer, produced it, a recorded or released duet, a shared album, a
+  credited featured artist. Arranging or orchestrating someone's work is not this (see below).
+- `played_with` — S performed music with them without a shared credit: same stage, tour, band or
+  orchestra, accompanied, session work, a duet sung live. A joint album or recording is BOTH `collaborated`
+  and `played_with` (two lines). Acting together in a play or film is not this.
 - `member_of` — S was a member of that band, orchestra, choir or ensemble.
 - `has_member` — (S is a group) they were a member of S: founders, line-ups, "the band consisted of …", former and later members.
 - `performed_work_by` — S performed, conducted or recorded a work written by them, without working on it together. A singer's song whose words or music someone else wrote (Japanese 作詞/作曲 credits included) is this, not collaborated.
+- `arranged_work_by` — S arranged or orchestrated a work written by them (this can be long after the
+  author's death, so it is never `collaborated` on its own).
+- `work_arranged_by` — they arranged or orchestrated a work written by S.
 - `work_performed_by` — they performed or recorded a work written by S.
 
 Not people links: actors who only appeared in a film with S, film directors S scored for, friends, acquaintances, meetings, rivals, lovers (unless spouse/partner — then family), patrons, employers, officials, dedicatees, critics, people S played FOR (a pope, a president), people only linked to S's relatives or teachers, and S themself.

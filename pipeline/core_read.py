@@ -60,7 +60,8 @@ LINKS = {
 RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member_of", "performed_work_of",
                   "related_to", "other"]
 RELATIONS = ["student_of", "teacher_of", "influenced_by", "influenced", "collaborated", "played_with",
-             "member_of", "has_member", "performed_work_by", "work_performed_by", "family"]
+             "member_of", "has_member", "performed_work_by", "work_performed_by", "arranged_work_by",
+             "work_arranged_by", "family"]
 
 INSTRUCTIONS = """You read one sentence from the Wikipedia article about a musician or group, S, and list what the sentence states about S.
 
