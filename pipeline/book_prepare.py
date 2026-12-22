@@ -1,7 +1,7 @@
 """Turn the books in a private texts folder into numbered sentences for Claude to read.
 
 Layout of the texts folder (the private repository chillipalmer/melomundi-texts, never this public one):
-  books/<slug>/book.epub  (or book.txt)
+  books/<slug>/book.epub  (or book.txt; removed once split: only the sentences are kept)
   books/<slug>/meta.json   {"title", "author", "year", "lang", "subject": "Q…" for a biography, else null}
 Writes, in the same folder:
   books/<slug>/sentences.jsonl   {"n", "chapter", "text"} for every sentence
@@ -163,6 +163,9 @@ def main(root):
                 for r in rows:
                     fh.write(json.dumps(r, ensure_ascii=False) + "\n")
             print(f"{slug}: {len(rows)} sentences in {len(chapters)} chapters", flush=True)
+            for f in ("book.epub", "book.txt"):            # the text is all that is needed: drop the
+                if os.path.exists(os.path.join(d, f)):     # file with its pictures and layout
+                    os.remove(os.path.join(d, f))
         rows = [json.loads(l) for l in open(sp, encoding="utf-8")]
         about = f"a biography of {meta['subject_name']}" if meta.get("subject_name") else "a book about music"
         for k in range(0, len(rows), PART):
