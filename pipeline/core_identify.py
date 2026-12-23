@@ -19,6 +19,7 @@ and language editions), with every sentence it came from, whether both models fo
 the identified item's label and coordinates.
 """
 import collections
+import math
 import json
 import re
 import os
@@ -225,6 +226,22 @@ def all_ancestors(cache, qids, depth=6):
     return out
 
 
+def km(a, b):
+    """Great-circle distance in km between two [lat, lon] points."""
+    p = math.pi / 180
+    x = math.sin((b[0] - a[0]) * p / 2) ** 2 + math.cos(a[0] * p) * math.cos(b[0] * p) * math.sin((b[1] - a[1]) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(min(1.0, x)))
+
+
+# a building or institution rather than a town: many share a name ("St Michael's School", "Teatro Ópera",
+# "Symphony Hall"), so one found by search must lie where the article puts the musician
+VENUE = re.compile(r"church|iglesia|igreja|kirche|église|eglise|chiesa|cathedral|catedral|kathedrale|\bdom\b|abbey|"
+                   r"abbaye|kloster|school|escuela|escola|schule|école|ecole|gymnasium|colegio|college|collège|lycée|"
+                   r"universi|conservato|konservator|academ|akadem|theat|teatr|théâtre|\bcine|kino|cabaret|club|\bhall\b|"
+                   r"saal|palac|palais|palazzo|opera|\boper\b|casino|hotel|museum|museo|stadium|estadio|arena|studio|"
+                   r"教会|学校|大学|劇場|ホール|كنيسة|مدرسة|جامعة|مسرح", re.I)
+
+
 def name_ok(fact, it):
     """A search hit must carry the name: a person's name within one of its labels ("Czerny" in
     "Carl Czerny"); a place's name and a label nearly the same words ("Escuela Superior de Música de
@@ -372,6 +389,16 @@ def main(path=None, prefix="core"):
     for f in facts:
         if f["how"] == "link" and f["qid"]:
             linked.setdefault(f["_s"], set()).add(f["qid"])
+    anchors = {}                                  # per musician: where its linked places are
+    for f in facts:
+        c = cache["items"].get(f["qid"] or "", {}).get("coord") if f["kind"] == "place" and f["how"] == "link" else None
+        if c:
+            anchors.setdefault(f["_s"], []).append(c)
+
+    def far(s, q):                                # km from the musician's nearest linked place
+        c, a = cache["items"].get(q, {}).get("coord"), anchors.get(s)
+        return min(km(c, x) for x in a) if c and a else None
+
     for f in need:
         cands = []
         for lang in dict.fromkeys([f["lang"], "en"]):
@@ -391,6 +418,10 @@ def main(path=None, prefix="core"):
                  (f.get("latin") and (cache.get("exact", {}).get(f"en:{f['latin']}") == q or
                                       name_ok(dict(f, name=f["latin"]), cache["items"].get(q, {})))))]
         hit = next((q for q in fits if q in linked.get(f["_s"], ())), None) or (fits[0] if fits else None)
+        if f["kind"] == "place" and hit and hit not in linked.get(f["_s"], ()) and (far(f["_s"], hit) or 0) > 300:
+            near = [q for q in fits[:6] if (far(f["_s"], q) if far(f["_s"], q) is not None else 1e9) <= 300]
+            if near:                              # several namesakes: the one near the musician's other places
+                hit = min(near, key=lambda q: far(f["_s"], q))
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
 
     for f in facts:                                # the musician linked to themselves
@@ -484,6 +515,9 @@ def main(path=None, prefix="core"):
         if i < 0:
             continue
         after = s[i + len(f["name"]): i + len(f["name"]) + 60]
+        venue = bool(VENUE.search(f["name"]))
+        if venue:                                 # "iglesia de San Blas (Divi-Blasii-Kirche) de Mühlhausen"
+            after = re.sub(r"\([^)]*\)", "", after)
         for o in by_sent[(f["_s"], f["lang"], f["n"])]:
             if o is f or o["qid"] == f["qid"]:
                 continue
@@ -491,9 +525,23 @@ def main(path=None, prefix="core"):
             if j < 0 or BREAK.search(after[:j]):
                 continue
             cf, co = countries(f["qid"]), countries(o["qid"])
+            a, b = cache["items"].get(f["qid"], {}).get("coord"), cache["items"].get(o["qid"], {}).get("coord")
             if cf and co and not (cf & co):       # another country altogether: a namesake
                 f["drop"] = f"not in {o['name']}, which the sentence places it in"
+            elif venue and o["qid"] not in co and a and b and km(a, b) > 50:
+                f["drop"] = f"not in {o['name']}, which the sentence places it in"   # a building elsewhere
             break
+
+    # a building or school found by search, far (over 1,500 km) from every place the musician's article
+    # links and with no place of its own sentence near it, is a namesake: Bach's St Michael's School is in
+    # Lüneburg, not Toronto
+    for f in placed:
+        if f["how"] != "searched" or f.get("drop") or not VENUE.search(f["name"]) or (far(f["_s"], f["qid"]) or 0) <= 1500:
+            continue
+        a = cache["items"].get(f["qid"], {}).get("coord")
+        others = [cache["items"].get(o["qid"], {}).get("coord") for o in by_sent[(f["_s"], f["lang"], f["n"])] if o is not f]
+        if not any(b and km(a, b) <= 300 for b in others):
+            f["drop"] = "a building or school of that name far from the musician's places"
 
     # worked at and performed at the same place in one sentence: performed (Expo '70). Other pairs
     # (lived and performed in Paris, studied and later taught at a conservatory) are both kept.
