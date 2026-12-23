@@ -45,11 +45,12 @@ def main():
                     continue
                 name = base[lang][name]
             # the reader sometimes gives a neighbouring sentence's number (long articles, lists): when the
-            # name is not in that sentence, the nearest sentence within four that has it holds the fact;
+            # name is not in that sentence, the nearest sentence within twelve that has it holds the fact (long
+            # discography lists drift furthest);
             # the one just before also keeps the sentence given ("He worked there from 1971 to 1979.")
             shown = ""
             if s and not any(C.fold(x) in C.fold(s["text"]) for x in {name, str(r.get("name", "")).strip()} if x):
-                for d in (-1, 1, -2, 2, -3, 3, -4, 4):
+                for d in [x for i in range(1, 13) for x in (-i, i)]:
                     t = sents.get(r["n"] + d)
                     if t and any(C.fold(x) in C.fold(t["text"]) for x in {name, str(r.get("name", "")).strip()} if x):
                         shown = t["text"] + " " + s["text"] if d == -1 else ""
