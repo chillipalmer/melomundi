@@ -26,12 +26,12 @@ G fetch -q --depth 1 origin identified && git checkout -q FETCH_HEAD || git chec
 for f in core_identified.json core_dropped.jsonl core_facts.jsonl; do gzip -9 -c "$SNAP/w/output/$f" > "$f.gz"; done
 gzip -9 -c "$SNAP/w/output/build/melomundi.sqlite" > melomundi.sqlite.gz
 rm -rf app-data && cp -r "$SNAP/w/output/build/app-data" app-data
-git add -A && { git commit -qm "Identified facts ($(date -u +%F %H:%M))" && G push -q origin HEAD:identified; } || true
+git add -A && { git commit -qm "Identified facts ($(date -u "+%F %H:%M"))" && G push -q origin HEAD:identified; } || true
 
 git checkout -q --orphan site-data-tmp
 git rm -rfq --cached . 2>/dev/null || true
 find . -mindepth 1 -maxdepth 1 ! -name .git ! -name app-data -exec rm -rf {} +
-git add -A && git commit -qm "Web app data (readings, $(date -u +%F %H:%M))" && G push -qf origin HEAD:site-data
+git add -A && git commit -qm "Web app data (readings, $(date -u "+%F %H:%M"))" && G push -qf origin HEAD:site-data
 
 if [ -n "${CLOUDFLARE_API_TOKEN:-}" ]; then                    # deploy: the app from main, this data
   cd "$SNAP"; G fetch -q --depth 1 origin main 2>/dev/null || true
