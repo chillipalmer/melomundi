@@ -338,8 +338,17 @@ def main(path=None, prefix="core"):
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     hits = {k[1] for k in keys if cache["exact"].get(f"{k[0]}:{k[1]}")}
     keys = [k for k in keys if f"{k[0]}:{k[1]}" in cache["search"] or k[1] not in hits]   # a title found: no search
+    # the sentence's own language first; English only for a name that search found nothing for there
+    keys.sort(key=lambda k: k[0] == "en")
+    latin = {f["latin"] for f in need if f.get("latin")}
+    other = {}
+    for k in keys:
+        if k[0] != "en":
+            other.setdefault(k[1], []).append(k[0])
     print(f"Searching Wikidata for {len(keys)} names…", flush=True)
     for n, (lang, name) in enumerate(keys, 1):
+        if lang == "en" and name not in latin and any(cache["search"].get(f"{o}:{name}") for o in other.get(name, [])):
+            continue                              # found in the sentence's language: no second search
         if f"{lang}:{name}" not in cache["search"]:
             time.sleep(1.5)                       # a steady pace: bursts get throttled for a minute at a time
         try:

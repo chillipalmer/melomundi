@@ -43,7 +43,7 @@ jobs:
           fetch-depth: 1
 
       - name: Wikidata lookups from earlier runs
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: output/core_identify_cache.json
           key: reads-${{ github.run_id }}
@@ -181,3 +181,10 @@ jobs:
           git add -A && git commit -qm "Web app data from ${GITHUB_SHA::7} (readings)"
           git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
             push -qf origin HEAD:site-data
+
+      - name: Keep the Wikidata lookups, even when the run stops early or times out
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: output/core_identify_cache.json
+          key: reads-${{ github.run_id }}
