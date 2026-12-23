@@ -109,11 +109,20 @@ SCHEMA = {
 VERSION = hashlib.sha1((INSTRUCTIONS + json.dumps(SCHEMA)).encode()).hexdigest()[:10]
 
 
+WIKIMEDIA = re.compile(r"^https://([a-z0-9-]+\.)*(wikipedia|wikidata|wikimedia)\.org/")
+
+
+def headers(url):
+    """The Wikimedia token (if set) goes only to Wikimedia's own sites, never to OpenStreetMap or others."""
+    token = os.environ.get("WIKIMEDIA_TOKEN", "").strip()
+    return {**UA, "Authorization": f"Bearer {token}"} if token and WIKIMEDIA.match(url) else UA
+
+
 def get_json(url, tries=6):
     """Wikimedia asks for a pause between requests and refuses bursts (429): wait and retry."""
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers(url)), timeout=120) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or i == tries - 1:

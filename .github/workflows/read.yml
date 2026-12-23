@@ -26,6 +26,9 @@ jobs:
   read:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    env:
+      # optional: a Wikimedia OAuth 2.0 access token raises Wikipedia's limit from hundreds to thousands of requests an hour
+      WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
     steps:
       - uses: actions/checkout@v6
         with:
