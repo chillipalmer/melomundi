@@ -6,3 +6,10 @@ role = "active"
 place = "wd:Q3920"   # Lüneburg
 date = "1700/1702"
 sources = [{ ref = "melomundi-review", locator = "Melomundi app, 2026-12-11" }]
+
+[[reject]]
+role = "studied"
+place = "wd:Q672458"   # San Miguel
+date = "1703"
+exact = true
+reason = "-"
