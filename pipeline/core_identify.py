@@ -177,7 +177,7 @@ def items(cache, qids):
             cache["items"][q] = {"label": next((labels[k] for k in LABEL_ORDER if k in labels), q), "labels": labels,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
                                  "p106": ids("P106"), "p279": ids("P279"),
-                                 "p19": ids("P19"), "p20": ids("P20"), "life": [year("P569"), year("P570")],
+                                 "p19": ids("P19"), "p20": ids("P20"), "p27": ids("P27"), "life": [year("P569"), year("P570")],
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
@@ -365,6 +365,9 @@ def main(path=None, prefix="core"):
     for q in subjects:
         if q in cache["items"] and "p20" not in cache["items"][q]:
             cache["items"].pop(q)
+    for q in subjects:                            # musicians cached before citizenship (P27) was kept
+        if q in cache["items"] and "p27" not in cache["items"][q]:
+            cache["items"].pop(q)
     items(cache, subjects)
     # only musicians (and groups, and lyricists) are read in full: an actor, a poet or a namesake item in
     # the queue gives no facts (curation/core_claude/skipped.json lists them)
@@ -500,6 +503,8 @@ def main(path=None, prefix="core"):
             if near:                              # several namesakes: the one near the musician's other places
                 hit = min(near, key=lambda q: far(f["_s"], q))
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+        if f["kind"] == "place" and hit:
+            f["_fits"] = [q for q in fits[:6] if q not in linked.get(f["_s"], ())]
 
     for f in facts:                                # the musician linked to themselves
         if f["kind"] == "person" and f["qid"] == f["_s"]:
@@ -583,6 +588,33 @@ def main(path=None, prefix="core"):
 
     def countries(q):                             # a country is its own country (P17 points to itself)
         return {a for a in anc.get(q, set()) | {q} if a in cache["items"].get(a, {}).get("up", [])}
+
+    # a town of a common name found by search, in none of the musician's countries (citizenship, birth and
+    # death places, linked places), gives way to a namesake that is: Roaring Lion's San Fernando is in
+    # Trinidad, not California
+    home = {}
+    for q in {f["_s"] for f in placed}:
+        it = cache["items"].get(q, {})
+        home[q] = set(it.get("p27", []))
+    births = sorted({b for q in home for b in cache["items"].get(q, {}).get("p19", []) + cache["items"].get(q, {}).get("p20", [])})
+    anc.update(all_ancestors(cache, births))
+    for q in home:
+        it = cache["items"].get(q, {})
+        for b in it.get("p19", []) + it.get("p20", []):
+            home[q] |= countries(b)
+    for f in placed:
+        if f["how"] == "link":
+            home[f["_s"]] |= countries(f["qid"])
+    alts = sorted({a for f in placed if f["how"] == "searched" and len(f.get("_fits", [])) > 1 for a in f["_fits"]})
+    anc.update(all_ancestors(cache, alts))
+    for f in placed:
+        h = home.get(f["_s"])
+        if f["how"] != "searched" or not h or countries(f["qid"]) & h or f["qid"] in h:
+            continue
+        better = next((a for a in f.get("_fits", []) if a != f["qid"] and countries(a) & h and
+                       cache["items"].get(a, {}).get("coord")), None)
+        if better:
+            f["qid"] = better
 
     for f in placed:
         if f["how"] != "searched" or f["qid"] in countries(f["qid"]):
