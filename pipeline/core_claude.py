@@ -17,6 +17,16 @@ DIR = os.path.join(C.ROOT, "curation", "core_claude")
 VERSION = "claude-sonnet-1"
 
 
+def named(x, text):
+    """The name is in the sentence, allowing for case endings (Θεοδωράκης / Θεοδωράκη, Москва / в Москве):
+    every word of four letters or more must appear with at most its last two letters changed."""
+    t = C.fold(text)
+    if C.fold(x) in t:
+        return True
+    words = [w for w in re.findall(r"\w+", C.fold(x)) if len(w) >= 4]
+    return bool(words) and all(w[:max(3, len(w) - 2)] in t for w in words)
+
+
 def main():
     core = {k: v for k, v in json.load(open(C.CORE, encoding="utf-8")).items() if not k.startswith("_")}
     queue = json.load(open(os.path.join(C.ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
@@ -49,7 +59,7 @@ def main():
             # discography lists drift furthest);
             # the one just before also keeps the sentence given ("He worked there from 1971 to 1979.")
             shown = ""
-            if s and not any(C.fold(x) in C.fold(s["text"]) for x in {name, str(r.get("name", "")).strip()} if x):
+            if s and not any(named(x, s["text"]) for x in {name, str(r.get("name", "")).strip()} if x):
                 for d in [x for i in range(1, 13) for x in (-i, i)]:
                     t = sents.get(r["n"] + d)
                     if t and any(C.fold(x) in C.fold(t["text"]) for x in {name, str(r.get("name", "")).strip()} if x):
