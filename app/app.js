@@ -15,11 +15,16 @@ const LAYERS = [
   { k: "event", label: "Landmark gigs", c: "--event" },
   { k: "song", label: "Songs about places", c: "--song" },
 ];
-const S = Object.assign({
+// the view saved on this device, laid over the defaults key by key: a view saved by an older version
+// (missing layers or sub-layers) must not hide the map
+const DEF = {
   on: { mus: true, genre: true, conn: true, org: false, event: false, song: false },
   sub: { born: true, died: false, lived: true, performed: false, taught: true, member_of: true, influenced: false },
   genre: null, y0: 1400, y1: 2030, undated: true,
-}, store.get("mm.view", {}));
+};
+const SAVED = (v => v && typeof v === "object" ? v : {})(store.get("mm.view", {}));
+const S = { ...DEF, ...SAVED, on: { ...DEF.on, ...(SAVED.on || {}) }, sub: { ...DEF.sub, ...(SAVED.sub || {}) } };
+if (!Number.isFinite(S.y0) || !Number.isFinite(S.y1) || S.y0 > S.y1) { S.y0 = DEF.y0; S.y1 = DEF.y1; }
 S.dev = store.get("mm.dev", null);          // {email} when developer mode is on (logged in through Cloudflare Access)
 S.edits = store.get("mm.edits", []);
 S.saved = store.get("mm.saved", []);        // edits written to GitHub but not yet in a build of the map
@@ -215,7 +220,7 @@ function pickArea(fs) {
   return areas.reduce((a, b) => (+b.properties.km < +a.properties.km ? b : a));
 }
 function refresh() {
-  if (!map.getSource("mus")) return;
+  if (!current || !map.getSource("mus")) return;     // before the map's layers exist: they start from S
   current = layerData();
   for (const k of ["genre", "conn", "connpt", "org", "song", "event", "mus"]) map.getSource(k).setData(current[k]);
   applyVisibility(); stats(); saveView();
@@ -225,6 +230,7 @@ function applyVisibility() {
   for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] ? "visible" : "none");
 }
 function stats() {
+  if (!current) return;
   const n = [...current.groups.mus.values()].reduce((s, a) => s + a.length, 0);
   $("#stats").textContent = `${D.A.size.toLocaleString()} artists · ${n.toLocaleString()} on the map` + (D.built ? ` · ${D.built}` : "");
 }
