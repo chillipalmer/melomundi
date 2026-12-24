@@ -352,6 +352,9 @@ def main(path=None, prefix="core"):
                     MUSICIAN & set(cache["items"].get(f["qid"], {}).get("p106", []))}
         if len(partners) >= 2:
             notm.pop(q)
+    keep = os.path.join(C.ROOT, "curation", "core_claude", "keep_subjects.json")   # Noah's calls
+    for q in (json.load(open(keep, encoding="utf-8")).get("keep", {}) if os.path.exists(keep) else {}):
+        notm.pop(q, None)
     if notm:
         skp = os.path.join(C.ROOT, "curation", "core_claude", "skipped.json")
         sk = json.load(open(skp, encoding="utf-8")) if os.path.exists(skp) else {}
