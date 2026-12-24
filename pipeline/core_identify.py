@@ -314,6 +314,8 @@ def main(path=None, prefix="core"):
         if k in corr:
             if corr[k] is None:
                 f["drop"] = "corrected by hand: not kept"
+            elif corr[k].startswith("wd:"):         # a Wikidata item, found by Claude's review of a Wrong mark
+                f["wd_fix"], f["corrected"] = corr[k][3:], True
             else:
                 f["link_lang"], f["link"] = corr[k].split(":", 1)
                 f["corrected"] = True
@@ -327,7 +329,7 @@ def main(path=None, prefix="core"):
 
     # linked names first; then a search for the rest (a fact's first fitting search result)
     for f in facts:
-        f["qid"] = cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None
+        f["qid"] = f.get("wd_fix") or (cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None)
         f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else None
     for f in facts:                                 # people cached before occupations were recorded
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
