@@ -23,6 +23,16 @@ def year(iso):
     return y
 
 
+SHARDS = 64
+
+
+def shard(cid):
+    h = 0
+    for ch in str(cid):
+        h = (h * 31 + ord(ch)) & 0xFFFFFFFF
+    return h % SHARDS
+
+
 def main(db_path, out):
     db = sqlite3.connect(db_path)
     q = lambda sql, *a: db.execute(sql, a).fetchall()
@@ -120,8 +130,18 @@ def main(db_path, out):
         for cid, cit, kind, quote, stance in q(
                 f"SELECT t.{key}, s.citation, s.kind, t.quote, t.stance FROM {table} t JOIN source s ON s.id = t.source_id"):
             S.setdefault(cid, []).append([cit, kind, (quote or "")[:300], stance])
-    with open(os.path.join(out, "sources.json"), "w", encoding="utf-8") as fh:
-        json.dump(S, fh, ensure_ascii=False, separators=(",", ":"))
+    # in 64 shards (a Cloudflare asset may be at most 25 MiB; one file grew past that), by a hash of the
+    # claim id that app.js computes the same way
+    sd = os.path.join(out, "sources")
+    os.makedirs(sd, exist_ok=True)
+    shards = [{} for _ in range(SHARDS)]
+    for cid, v in S.items():
+        shards[shard(cid)][cid] = v
+    for i, d in enumerate(shards):
+        with open(os.path.join(sd, f"{i}.json"), "w", encoding="utf-8") as fh:
+            json.dump(d, fh, ensure_ascii=False, separators=(",", ":"))
+    if os.path.exists(os.path.join(out, "sources.json")):
+        os.remove(os.path.join(out, "sources.json"))
     print(f"app data: {len(core['places'])} places, {len(core['artists'])} artists, {len(F)} facts, "
           f"{len(C)} connections, {len(A)} affiliations, {len(E)} events, {len(core['works'])} works")
 
