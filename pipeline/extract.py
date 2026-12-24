@@ -76,6 +76,22 @@ NEAR_JA = 15
 CLAUSE = re.compile(r";|\b(que|which|who|whom|where|onde|donde|cuyo|cuja|cujo|quien|quando|when|while|enquanto)\b", re.I)        # in Japanese the verb follows: 東京生まれ, 古賀政男に師事
 
 ABBREV = re.compile(r"(\b(Dr|Dra|Sr|Sra|St|Sta|Av|Mr|Mrs|Ms|Jr|Prof|Profa|Vol|nº|ca|c|Rev|Gen|Cel|Pe|Fr)\.|\b[A-Z]\.)$")
+# version 2 (articles read from 24 Dec 2026): also "Nr. 15", "Op. 37", "Nos. 4 & 5", German dates ("am 27. Februar"),
+# a lowercase word after the full stop, and the Indic full stop "।"
+ABBREV2 = re.compile(r"(\b(Dr|Dra|Sr|Sra|St|Sta|Sto|Ste|Av|Mr|Mrs|Ms|Mme|Mlle|MM|Jr|Prof|Profa|Vol|Vols|vol|nº|ca|c|Rev|Gen|"
+                     r"Cel|Pe|Fr|Nr|nr|No|no|Nos|nos|Op|op|Opp|pp|p|Hrsg|hrsg|bzw|vgl|geb|gest|verh|Jh|Jhs|Bd|Bde|Mt|Ft|"
+                     r"núm|Núm|Abb|usw|Ing|Dipl|Pfr|Hl|hl|Sp|Anm|Sig|Sgra|Dott|Avv|Arq|Dña|Lic|Mons|Mgr)\.|\b[A-Z]\.)$")
+_DAY = re.compile(r"\b\d{1,2}\.$")
+_MONTH = re.compile(r"(Jänner|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b")
+
+
+def _joins(cur: str, nxt: str) -> bool:
+    """Version 2: the full stop ending cur does not end the sentence."""
+    if ABBREV2.search(cur):
+        return True
+    if _DAY.search(cur) and (_MONTH.match(nxt) or nxt[:1].islower()):
+        return True                               # "am 27. Februar 1854"
+    return cur.endswith(".") and nxt[:1].islower() and "|" not in nxt[:40]
 
 
 def clean(text: str) -> str:
@@ -95,25 +111,32 @@ def clean(text: str) -> str:
     return v
 
 
-def sentences(text: str) -> list[str]:
+def sentences(text: str, v: int = 1) -> list[str]:
     """Split cleaned wikitext into sentences, not breaking inside [[links]] or after
-    common abbreviations."""
+    common abbreviations. Version 1 is kept for articles read with it: sentence numbers refer to it."""
     out = []
     for para in re.split(r"\n\s*\n|\n(?=[*#:;])", text):
         para = para.strip()
         if not para:
             continue
-        pieces = re.split(r"(?<=[.!?])\s+(?=\S)|(?<=。)", para)
+        pieces = re.split(r"(?<=[.!?])\s+(?=\S)|(?<=。)", para) if v == 1 else \
+            re.split(r"(?<=[.!?])\s+(?=\S)|(?<=[。।॥])", para)
         cur = ""
-        for p in pieces:
-            cur = f"{cur} {p}".strip() if cur else p
-            if cur.count("[[") > cur.count("]]") or ABBREV.search(cur):
+        for k, p in enumerate(pieces):
+            cur = cur + p if not cur or (v == 2 and cur.endswith(("।", "॥", "。"))) else f"{cur} {p}".strip()
+            if cur.count("[[") > cur.count("]]") or (ABBREV.search(cur) if v == 1 else
+                                                      pieces[k + 1:k + 2] and _joins(cur, pieces[k + 1])):
                 continue
             out.append(cur)
             cur = ""
         if cur:
             out.append(cur)
     return out
+
+
+def fragment(s: str, nxt: str) -> bool:
+    """A version-1 sentence cut short at an abbreviation ("… (heute Nr.") or before a lowercase word."""
+    return _joins(s.rstrip(), nxt)
 
 
 # "Afissos, a fishing village near Volos": Volos is a reference point, not where it happened

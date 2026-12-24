@@ -177,6 +177,16 @@ def label(qid):
 
 
 FAILED = []
+_V1 = None
+
+
+def split_v1():
+    """Articles read with the first sentence splitter (curation/core_claude/splitter_v1.json)."""
+    global _V1
+    if _V1 is None:
+        p = os.path.join(ROOT, "curation", "core_claude", "splitter_v1.json")
+        _V1 = set(json.load(open(p, encoding="utf-8"))["articles"]) if os.path.exists(p) else set()
+    return _V1
 
 
 def sentences_of(qid, lang):
@@ -189,7 +199,14 @@ def sentences_of(qid, lang):
         return []
     title, revid, text = a
     out, prev = [], ""
-    for n, s in enumerate(extract.sentences(extract.clean(text))):
+    v = 1 if f"{qid}_{lang}" in split_v1() else 2
+    raw = extract.sentences(extract.clean(text), v)
+    for n, s in enumerate(raw):
+        if v == 1:                                # a sentence cut short at "Nr." shows its rest too
+            k = n
+            while k + 1 < len(raw) and k - n < 2 and extract.fragment(wikitext.plain(raw[k]), wikitext.plain(raw[k + 1]).strip()):
+                k += 1
+            s = " ".join(raw[n:k + 1])
         plain = re.sub(r"\s+", " ", wikitext.plain(s)).strip()
         if len(plain) < 20 or not re.search(r"\w{3}", plain):
             continue

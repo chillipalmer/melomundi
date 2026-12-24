@@ -194,6 +194,30 @@ def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
     return {q for q in occs if up(q, set())}
 
 
+# who is read in full: musicians, groups, and lyricists or songwriters who write words with musicians.
+# A poet whose poems others set to music is not (they still appear as a link: texts set by)
+READ_ROOTS = MUSIC_ROOTS | {"Q822146", "Q753110"}       # lyricist, songwriter
+
+
+def not_musician(cache, qid):
+    """Why the queue's Wikidata item is not someone to read, or None: a namesake item for a surname
+    ("Schumann" Q65558563), a poet, an actor."""
+    items(cache, [qid])
+    it = cache["items"].get(qid)
+    if not it:
+        return "no Wikidata item"
+    p31, occ = set(it.get("p31", [])), set(it.get("p106", []))
+    if p31 & GROUP_CLASSES or musical_occupations(cache, p31, roots={"Q2088357", "Q215380"}):
+        return None
+    if HUMAN not in p31:
+        return "not a person or group"
+    if not occ:
+        return "no occupation in Wikidata"
+    if not musical_occupations(cache, occ, roots=READ_ROOTS):
+        return "not a musician (" + ", ".join(cache["items"].get(o, {}).get("label", o) for o in sorted(occ)[:3]) + ")"
+    return None
+
+
 def check_flags(cache):
     for flag in ("STOP", "RESTART"):
         if os.path.exists(os.path.join(C.OUT, flag)):
@@ -315,6 +339,20 @@ def main(path=None, prefix="core"):
         if q in cache["items"] and "p20" not in cache["items"][q]:
             cache["items"].pop(q)
     items(cache, subjects)
+    # only musicians (and groups, and lyricists) are read in full: an actor, a poet or a namesake item in
+    # the queue gives no facts (curation/core_claude/skipped.json lists them)
+    core = set(json.load(open(os.path.join(C.ROOT, "curation", "core.json"), encoding="utf-8")))
+    notm = {q: w for q in subjects if q not in core for w in [not_musician(cache, q)] if w}
+    if notm:
+        skp = os.path.join(C.ROOT, "curation", "core_claude", "skipped.json")
+        sk = json.load(open(skp, encoding="utf-8")) if os.path.exists(skp) else {}
+        for q, w in notm.items():
+            sk.setdefault(q, {"label": cache["items"].get(q, {}).get("label", q), "why": w})
+        json.dump(sk, open(skp, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+        print(f"{len(notm)} read but not musicians: their facts are not kept", flush=True)
+    for f in facts:
+        if f["_s"] in notm:
+            f["drop"] = "the article is not about a musician"
     kin = {q: set(cache["items"].get(q, {}).get("kin", [])) for q in subjects}
     for f in facts:
         if f["kind"] == "person" and f["qid"] and f["qid"] in kin.get(f["_s"], ()):
