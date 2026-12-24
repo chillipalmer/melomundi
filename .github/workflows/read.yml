@@ -102,7 +102,8 @@ jobs:
             git config user.email "chillipalmer@users.noreply.github.com"
             git add curation/core_claude/reviews.json curation/corrections.json
             git commit -qm "Claude's review of Wrong marks" || true
-            git pull --rebase -q origin pilot/llm-readings && git push -q origin HEAD:pilot/llm-readings || true
+            if git pull --rebase -q origin pilot/llm-readings; then git push -q origin HEAD:pilot/llm-readings || true
+            else git rebase --abort; git reset -q --hard origin/pilot/llm-readings; fi   # reviewed meanwhile by another run
           fi
 
       - name: Store the new articles
