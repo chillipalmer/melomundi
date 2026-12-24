@@ -427,12 +427,13 @@ function viewConn(cid) {
     <div class="kicker">${esc(fmt(c.edtf))}</div><button class="srcbtn" style="padding-left:0" data-src="${esc(c.id)}">sources</button>`;
 }
 
-let SRC = null;
+const SRC = {};                                  // sources come in 64 shards (pipeline/export_app.py)
+const shardOf = id => { let h = 0; for (const ch of String(id)) h = (Math.imul(h, 31) + ch.codePointAt(0)) >>> 0; return h % 64; };
 async function showSources(btn) {
-  const id = btn.dataset.src;
+  const id = btn.dataset.src, k = shardOf(id);
   btn.textContent = "loading sources…";
-  try { SRC = SRC || await getJSON("data/sources.json"); } catch { btn.textContent = "sources could not be loaded"; return; }
-  const list = SRC[id] || [];
+  try { SRC[k] = SRC[k] || await getJSON(`data/sources/${k}.json`); } catch { btn.textContent = "sources could not be loaded"; return; }
+  const list = SRC[k][id] || [];
   const html = list.length ? list.map(([cit, kind, quote, stance]) => {
     const url = /^https?:/.test(cit) ? cit : null;
     return `<div class="src">${stance === "refutes" ? "<b>against:</b> " : ""}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(kind)}</a>` : esc(cit)}${quote ? ` — <q>${esc(quote)}</q>` : ""}</div>`;

@@ -17,6 +17,7 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FAILED = []
 BRANCH = os.environ.get("READ_BRANCH", "pilot/llm-readings")
 PROMPT = """Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
 For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
@@ -96,6 +97,8 @@ def main(size=30, most=99):
                     git("push", "-q", "origin", f"HEAD:{BRANCH}").returncode == 0:
                 break
             time.sleep(10)
+        if publisher and publisher.poll() not in (None, 0):
+            FAILED.append(publisher.returncode)
         if publisher and publisher.poll() is None:
             pending = True                       # one is running: another follows it
         else:
@@ -104,10 +107,53 @@ def main(size=30, most=99):
         if kept == 0:
             print("nothing read in this batch (usage limit?): stopping", flush=True)
             break
-    if publisher:
-        publisher.wait()
+    if publisher and publisher.wait():
+        FAILED.append(publisher.returncode)
     if pending or not publisher:
-        subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT)
+        FAILED.append(subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT).returncode)
+    if check_stages():                           # Claude's check of a finished stage, its Wrong marks reviewed
+        FAILED.append(subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT).returncode)
+    if any(FAILED):                              # the readings are kept; the run shows red so it is seen
+        raise SystemExit(f"site update failed {sum(1 for x in FAILED if x)} time(s): see the log above")
+
+
+def check_stages():
+    """Every stage of the queue read to the end and not yet checked: Claude checks it (auto_check.py),
+    reviews the facts it finds wrong (review_wrong.py), and the marks and the report are committed."""
+    q = json.load(open(os.path.join(ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
+    rev = json.load(open(os.path.join(ROOT, "curation", "core_claude", "revisions.json"), encoding="utf-8"))
+    skp = os.path.join(ROOT, "curation", "core_claude", "skipped.json")
+    skipped = json.load(open(skp, encoding="utf-8")) if os.path.exists(skp) else {}
+    stages = {}
+    for m in q:
+        if m.get("stage"):
+            done = m["qid"] in skipped or all(f"{m['qid']}_{l}" in rev for l in m["langs"])
+            n, k = stages.get(m["stage"], (0, 0))
+            stages[m["stage"]] = (n + 1, k + done)
+    # a stage is finished when 97% of it is read: a few articles the reader keeps failing on stay behind
+    todo = [s for s, (n, k) in sorted(stages.items()) if k >= 0.97 * n and
+            not os.path.exists(os.path.join(ROOT, "reports", f"stage-{s}-check.md"))]
+    if not todo:
+        return False
+    git("fetch", "-q", "origin", "identified")
+    for s in todo:
+        print(f"== Claude checks stage {s}", flush=True)
+        sh(f"python pipeline/auto_check.py run {s}", check=False)
+    sh("python pipeline/review_wrong.py prepare", check=False)
+    if os.listdir(os.path.join(ROOT, "reading", "review", "in")) if os.path.isdir(os.path.join(ROOT, "reading", "review", "in")) else []:
+        sh('claude -p "Read reading/REVIEW.md and follow it exactly for every file in reading/review/in/. Write one '
+           'reading/review/out/<n>.json for each. When all are done, check each output parses as JSON with python3 '
+           'and stop." --model sonnet --max-turns 300 --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)"', check=False)
+        sh("python pipeline/review_wrong.py apply", check=False)
+    sh("git add curation/artists curation/core_claude/checked.json curation/core_claude/reviews.json "
+       "curation/corrections.json reports && (git commit -qm \"Claude's check of stage " + ", ".join(map(str, todo)) +
+       "\" || true)")
+    for _ in range(5):
+        if git("pull", "-q", "--rebase", "origin", BRANCH).returncode == 0 and \
+                git("push", "-q", "origin", f"HEAD:{BRANCH}").returncode == 0:
+            break
+        time.sleep(10)
+    return True
 
 
 if __name__ == "__main__":

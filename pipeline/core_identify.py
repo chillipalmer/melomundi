@@ -177,7 +177,7 @@ def items(cache, qids):
             cache["items"][q] = {"label": next((labels[k] for k in LABEL_ORDER if k in labels), q), "labels": labels,
                                  "coord": coord, "p31": ids("P31"), "up": ids("P131") + ids("P17"),
                                  "p106": ids("P106"), "p279": ids("P279"),
-                                 "p19": ids("P19"), "p20": ids("P20"), "life": [year("P569"), year("P570")],
+                                 "p19": ids("P19"), "p20": ids("P20"), "p27": ids("P27"), "life": [year("P569"), year("P570")],
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
@@ -292,10 +292,15 @@ def name_ok(fact, it):
     return False
 
 
-def kind_ok(fact, it):
+def kind_ok(fact, it, searched=False):
     if fact["kind"] == "place":
         return bool(it.get("coord"))
     human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
+    if searched and fact["role"] not in ("student_of", "teacher_of", "influenced_by", "influenced", "set_text_by", "text_set_by"):
+        # a name found by search must be a musician (or a group): De Dannan's Brian McGrath is not the
+        # army officer, Hedningarna's Tollin not the film director, Savall's Diego Ortiz not the historian
+        return group if fact["role"] == "member_of" else \
+            (group or (human and bool(MUSICIAN & set(it.get("p106", [])))))
     if fact["role"] == "member_of":              # S was in a band: the other is the group
         return group
     if fact["role"] == "has_member":             # S is the band: the other is a person (or a group within it)
@@ -327,7 +332,9 @@ def main(path=None, prefix="core"):
             if corr[k] is None:
                 f["drop"] = "corrected by hand: not kept"
             elif corr[k].startswith("wd:"):         # a Wikidata item, found by Claude's review of a Wrong mark
-                f["wd_fix"], f["corrected"] = corr[k][3:], True
+                f["wd_fix"], f["corrected"] = corr[k][3:].split("@")[0], True
+                if "@" in corr[k]:                  # and the town it is in, for one without coordinates
+                    f["wd_town"] = corr[k].split("@")[1]
             else:
                 f["link_lang"], f["link"] = corr[k].split(":", 1)
                 f["corrected"] = True
@@ -351,19 +358,27 @@ def main(path=None, prefix="core"):
     # of the town it is in
     for f in facts:
         it = cache["items"].get(f.get("wd_fix") or "", {})
+        if it and it.get("coord") and any(cache["items"].get(u, {}).get("coord") == it["coord"] and
+                                          u in cache["items"].get(u, {}).get("up", []) for u in it.get("up", [])):
+            it.pop("coord")                       # a country's middle, given by an earlier version of this
         if f["kind"] == "place" and it and not it.get("coord"):
-            up = list(it.get("up", []))
+            up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
             for _ in range(3):
                 items(cache, up)
-                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")), None)
+                # a town's coordinates, never a country's middle (P17 lists a country as its own)
+                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")
+                          and u not in cache["items"][u].get("up", [])), None)
                 if c:
                     it["coord"] = c
                     break
-                up = [x for u in up for x in cache["items"].get(u, {}).get("up", [])]
+                up = [x for u in up for x in cache["items"].get(u, {}).get("up", []) if x not in cache["items"].get(x, {}).get("up", [x])]
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:
         if q in cache["items"] and "p20" not in cache["items"][q]:
+            cache["items"].pop(q)
+    for q in subjects:                            # musicians cached before citizenship (P27) was kept
+        if q in cache["items"] and "p27" not in cache["items"][q]:
             cache["items"].pop(q)
     items(cache, subjects)
     # only musicians (and groups, and lyricists) are read in full: an actor, a poet or a namesake item in
@@ -489,7 +504,7 @@ def main(path=None, prefix="core"):
         if f["role"] == "family":                 # most relatives have no item: a namesake found by search is
             f["qid"], f["how"] = None, "unidentified"     # someone else (Piaf's cousin Cécile Bernier)
             continue
-        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []})) and
+        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}), searched=True) and
                 (cache.get("exact", {}).get(f"{f['lang']}:{f['name']}") == q or
                  cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})) or
                  (f.get("latin") and (cache.get("exact", {}).get(f"en:{f['latin']}") == q or
@@ -500,6 +515,8 @@ def main(path=None, prefix="core"):
             if near:                              # several namesakes: the one near the musician's other places
                 hit = min(near, key=lambda q: far(f["_s"], q))
         f["qid"], f["how"] = (hit, "searched") if hit else (None, "unidentified")
+        if f["kind"] == "place" and hit:
+            f["_fits"] = [q for q in fits[:6] if q not in linked.get(f["_s"], ())]
 
     for f in facts:                                # the musician linked to themselves
         if f["kind"] == "person" and f["qid"] == f["_s"]:
@@ -583,6 +600,33 @@ def main(path=None, prefix="core"):
 
     def countries(q):                             # a country is its own country (P17 points to itself)
         return {a for a in anc.get(q, set()) | {q} if a in cache["items"].get(a, {}).get("up", [])}
+
+    # a town of a common name found by search, in none of the musician's countries (citizenship, birth and
+    # death places, linked places), gives way to a namesake that is: Roaring Lion's San Fernando is in
+    # Trinidad, not California
+    home = {}
+    for q in {f["_s"] for f in placed}:
+        it = cache["items"].get(q, {})
+        home[q] = set(it.get("p27", []))
+    births = sorted({b for q in home for b in cache["items"].get(q, {}).get("p19", []) + cache["items"].get(q, {}).get("p20", [])})
+    anc.update(all_ancestors(cache, births))
+    for q in home:
+        it = cache["items"].get(q, {})
+        for b in it.get("p19", []) + it.get("p20", []):
+            home[q] |= countries(b)
+    for f in placed:
+        if f["how"] == "link":
+            home[f["_s"]] |= countries(f["qid"])
+    alts = sorted({a for f in placed if f["how"] == "searched" and len(f.get("_fits", [])) > 1 for a in f["_fits"]})
+    anc.update(all_ancestors(cache, alts))
+    for f in placed:
+        h = home.get(f["_s"])
+        if f["how"] != "searched" or not h or countries(f["qid"]) & h or f["qid"] in h:
+            continue
+        better = next((a for a in f.get("_fits", []) if a != f["qid"] and countries(a) & h and
+                       cache["items"].get(a, {}).get("coord")), None)
+        if better:
+            f["qid"] = better
 
     for f in placed:
         if f["how"] != "searched" or f["qid"] in countries(f["qid"]):

@@ -103,9 +103,10 @@ def apply():
         done[k] = {"musician": case["musician"], "verdict": v["verdict"], "why": v.get("why", ""),
                    "right_item": v.get("qid"), "date": datetime.date.today().isoformat()}
         if v["verdict"] == "wrong_match" and v.get("qid") and re.fullmatch(r"Q\d+", str(v["qid"])):
+            town = f"@{v['town']}" if re.fullmatch(r"Q\d+", str(v.get("town") or "")) else ""
             for f in case["facts"]:                  # every name this was read as goes to the right item
                 for name in f.get("names_as_read") or []:
-                    corr["items"][f"{case['musician_qid']}|{name}"] = f"wd:{v['qid']}"
+                    corr["items"][f"{case['musician_qid']}|{name}"] = f"wd:{v['qid']}{town}"
             fixed += 1
         print(f"  {case['musician']}: {v['verdict']} — {v.get('why', '')[:120]}", flush=True)
     json.dump(done, open(REVIEWS, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

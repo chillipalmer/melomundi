@@ -55,6 +55,9 @@ jobs:
           key: reads-${{ github.run_id }}
           restore-keys: reads-
 
+      - name: Wikidata lookups kept on the branch lookups
+        run: python pipeline/lookups.py get
+
       - name: Mode
         id: mode
         run: |
@@ -99,7 +102,8 @@ jobs:
             git config user.email "chillipalmer@users.noreply.github.com"
             git add curation/core_claude/reviews.json curation/corrections.json
             git commit -qm "Claude's review of Wrong marks" || true
-            git pull --rebase -q origin pilot/llm-readings && git push -q origin HEAD:pilot/llm-readings || true
+            if git pull --rebase -q origin pilot/llm-readings; then git push -q origin HEAD:pilot/llm-readings || true
+            else git rebase --abort; git reset -q --hard origin/pilot/llm-readings; fi   # reviewed meanwhile by another run
           fi
 
       - name: Store the new articles
@@ -216,3 +220,7 @@ jobs:
             output/core_identify_cache.json
             output/core_identify_cache.publish.json
           key: reads-${{ github.run_id }}
+
+      - name: Keep the Wikidata lookups on the branch lookups too
+        if: always()
+        run: python pipeline/lookups.py put
