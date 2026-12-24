@@ -55,6 +55,9 @@ jobs:
           key: reads-${{ github.run_id }}
           restore-keys: reads-
 
+      - name: Wikidata lookups kept on the branch lookups
+        run: python pipeline/lookups.py get
+
       - name: Mode
         id: mode
         run: |
@@ -216,3 +219,7 @@ jobs:
             output/core_identify_cache.json
             output/core_identify_cache.publish.json
           key: reads-${{ github.run_id }}
+
+      - name: Keep the Wikidata lookups on the branch lookups too
+        if: always()
+        run: python pipeline/lookups.py put
