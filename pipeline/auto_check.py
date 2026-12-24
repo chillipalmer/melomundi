@@ -122,7 +122,7 @@ def mark(case, why):
                if (r.get("place") or r.get("artist")) == ref and (r.get("role") or r.get("type")) == case["role"]]
         if dup:
             return False
-    open(p, "a", encoding="utf-8").write(("" if os.path.exists(p) else f"# {case['musician']}\n") + body)
+    open(p, "a", encoding="utf-8").write(("" if os.path.exists(p) else f"# {case['musician']}\nartist = \"wd:{q}\"\n") + body)
     return True
 
 
