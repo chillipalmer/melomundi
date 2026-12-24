@@ -17,6 +17,10 @@ Verdicts:
 - `wrong_match` — the sentence does say it, but about a different place or person of the same name
   than the Wikidata item it was matched to (Bach's "St Michael's School" is the one in Lüneburg, not
   Toronto). Find the right Wikidata item and give it as `qid`. If none exists, give `"qid": null`.
+  For a place, if `wd_lookup.py` shows the right item has no coordinates (many schools and churches),
+  also give `"town"`: the Wikidata item of the town it is in, which has them.
+  When the fact names a wider place than the sentence states ("Trinidad" where the sentence says
+  "Mt. Lambert, Trinidad"), it is a `wrong_match` too: give the narrower place as `qid`.
 - `wrong_reading` — the sentence does not say what the fact says: wrong role, wrong person, a visit
   read as "lived", a list misread, a different sentence's content.
 - `right` — the sentence says it and the match is the right item. Say why, briefly: Noah looks at these

@@ -327,7 +327,9 @@ def main(path=None, prefix="core"):
             if corr[k] is None:
                 f["drop"] = "corrected by hand: not kept"
             elif corr[k].startswith("wd:"):         # a Wikidata item, found by Claude's review of a Wrong mark
-                f["wd_fix"], f["corrected"] = corr[k][3:], True
+                f["wd_fix"], f["corrected"] = corr[k][3:].split("@")[0], True
+                if "@" in corr[k]:                  # and the town it is in, for one without coordinates
+                    f["wd_town"] = corr[k].split("@")[1]
             else:
                 f["link_lang"], f["link"] = corr[k].split(":", 1)
                 f["corrected"] = True
@@ -352,14 +354,16 @@ def main(path=None, prefix="core"):
     for f in facts:
         it = cache["items"].get(f.get("wd_fix") or "", {})
         if f["kind"] == "place" and it and not it.get("coord"):
-            up = list(it.get("up", []))
+            up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
             for _ in range(3):
                 items(cache, up)
-                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")), None)
+                # a town's coordinates, never a country's middle (P17 lists a country as its own)
+                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")
+                          and u not in cache["items"][u].get("up", [])), None)
                 if c:
                     it["coord"] = c
                     break
-                up = [x for u in up for x in cache["items"].get(u, {}).get("up", [])]
+                up = [x for u in up for x in cache["items"].get(u, {}).get("up", []) if x not in cache["items"].get(x, {}).get("up", [x])]
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:
