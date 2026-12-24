@@ -45,7 +45,16 @@ ALL = "--all" in sys.argv
 
 
 def load_cache():
-    return json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+    c = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+    side = CACHE.replace(".json", ".publish.json")    # lookups of a site update that was stopped part-way
+    if os.path.exists(side):
+        try:
+            for k, v in json.load(open(side, encoding="utf-8")).items():
+                if isinstance(v, dict):
+                    c.setdefault(k, {}).update({x: y for x, y in v.items() if x not in c[k]})
+        except ValueError:
+            pass
+    return c
 
 
 STREET = re.compile(r"(?i)\b(rua|rue|calle|avenida|avda|av\.|street|st\.|avenue|ave\.|road|rd\.|lane|square|terrace|"

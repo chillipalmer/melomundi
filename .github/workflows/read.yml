@@ -49,7 +49,9 @@ jobs:
       - name: Wikidata lookups from earlier runs
         uses: actions/cache/restore@v4
         with:
-          path: output/core_identify_cache.json
+          path: |
+            output/core_identify_cache.json
+            output/core_identify_cache.publish.json
           key: reads-${{ github.run_id }}
           restore-keys: reads-
 
@@ -210,5 +212,7 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: output/core_identify_cache.json
+          path: |
+            output/core_identify_cache.json
+            output/core_identify_cache.publish.json
           key: reads-${{ github.run_id }}
