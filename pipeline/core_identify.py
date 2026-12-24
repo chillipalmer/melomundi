@@ -314,6 +314,9 @@ def main(path=None, prefix="core"):
         f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
     cache = load_cache()
     print(f"Identifying {len(facts)} facts…", flush=True)
+    for f in facts:                               # "Mt. Lambert" is found as "Mount Lambert"
+        if f["kind"] == "place" and not f.get("latin") and re.search(r"\b(Mt|Ft|Pt)\.", f["name"]):
+            f["latin"] = re.sub(r"\bMt\.\s*", "Mount ", re.sub(r"\bFt\.\s*", "Fort ", re.sub(r"\bPt\.\s*", "Point ", f["name"])))
     # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", or null (not a place
     # or person to keep)
     corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
