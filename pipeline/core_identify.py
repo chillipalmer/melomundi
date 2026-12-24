@@ -343,6 +343,15 @@ def main(path=None, prefix="core"):
     # the queue gives no facts (curation/core_claude/skipped.json lists them)
     core = set(json.load(open(os.path.join(C.ROOT, "curation", "core.json"), encoding="utf-8")))
     notm = {q: w for q in subjects if q not in core for w in [not_musician(cache, q)] if w}
+    # a poet who wrote words with musicians is a lyricist, whatever Wikidata calls them (Ahmed Rami with
+    # Umm Kulthum): two or more credited collaborations with linked musicians keep the article
+    MUSICIAN.update(musical_occupations(cache, {o for f in facts if f["_s"] in notm and f["qid"]
+                                                for o in cache["items"].get(f["qid"], {}).get("p106", [])}))
+    for q in list(notm):
+        partners = {f["qid"] for f in facts if f["_s"] == q and f["role"] == "collaborated" and f["qid"] and
+                    MUSICIAN & set(cache["items"].get(f["qid"], {}).get("p106", []))}
+        if len(partners) >= 2:
+            notm.pop(q)
     if notm:
         skp = os.path.join(C.ROOT, "curation", "core_claude", "skipped.json")
         sk = json.load(open(skp, encoding="utf-8")) if os.path.exists(skp) else {}
