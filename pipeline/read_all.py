@@ -108,6 +108,45 @@ def main(size=30, most=99):
         publisher.wait()
     if pending or not publisher:
         subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT)
+    if check_stages():                           # Claude's check of a finished stage, its Wrong marks reviewed
+        subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT)
+
+
+def check_stages():
+    """Every stage of the queue read to the end and not yet checked: Claude checks it (auto_check.py),
+    reviews the facts it finds wrong (review_wrong.py), and the marks and the report are committed."""
+    q = json.load(open(os.path.join(ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
+    rev = json.load(open(os.path.join(ROOT, "curation", "core_claude", "revisions.json"), encoding="utf-8"))
+    skp = os.path.join(ROOT, "curation", "core_claude", "skipped.json")
+    skipped = json.load(open(skp, encoding="utf-8")) if os.path.exists(skp) else {}
+    stages = {}
+    for m in q:
+        if m.get("stage"):
+            done = m["qid"] in skipped or all(f"{m['qid']}_{l}" in rev for l in m["langs"])
+            stages[m["stage"]] = stages.get(m["stage"], True) and done
+    todo = [s for s, done in sorted(stages.items()) if done and
+            not os.path.exists(os.path.join(ROOT, "reports", f"stage-{s}-check.md"))]
+    if not todo:
+        return False
+    git("fetch", "-q", "origin", "identified")
+    for s in todo:
+        print(f"== Claude checks stage {s}", flush=True)
+        sh(f"python pipeline/auto_check.py run {s}", check=False)
+    sh("python pipeline/review_wrong.py prepare", check=False)
+    if os.listdir(os.path.join(ROOT, "reading", "review", "in")) if os.path.isdir(os.path.join(ROOT, "reading", "review", "in")) else []:
+        sh('claude -p "Read reading/REVIEW.md and follow it exactly for every file in reading/review/in/. Write one '
+           'reading/review/out/<n>.json for each. When all are done, check each output parses as JSON with python3 '
+           'and stop." --model sonnet --max-turns 300 --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)"', check=False)
+        sh("python pipeline/review_wrong.py apply", check=False)
+    sh("git add curation/artists curation/core_claude/checked.json curation/core_claude/reviews.json "
+       "curation/corrections.json reports && (git commit -qm \"Claude's check of stage " + ", ".join(map(str, todo)) +
+       "\" || true)")
+    for _ in range(5):
+        if git("pull", "-q", "--rebase", "origin", BRANCH).returncode == 0 and \
+                git("push", "-q", "origin", f"HEAD:{BRANCH}").returncode == 0:
+            break
+        time.sleep(10)
+    return True
 
 
 if __name__ == "__main__":
