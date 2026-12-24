@@ -32,7 +32,8 @@ async function getJSON(url, onBytes) {
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   if (!onBytes || !r.body) return r.json();
   const reader = r.body.getReader(); const parts = []; let n = 0;
-  for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); n += value.length; onBytes(n); }
+  const total = +r.headers.get("content-length") || 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); n += value.length; onBytes(n, total); }
   const all = new Uint8Array(n); let o = 0; for (const p of parts) { all.set(p, o); o += p.length; }
   return JSON.parse(new TextDecoder().decode(all));
 }
@@ -140,6 +141,8 @@ const map = new maplibregl.Map({
   center: [-30, 12], zoom: 1.6, attributionControl: { compact: true }, maxPitch: 70,
 });
 map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
+let mapLoaded = false;                          // "load" fires once; isStyleLoaded() can be false again later
+map.once("load", () => { mapLoaded = true; });
 let current = null;
 const radiusByZoom = (base) => ["interpolate", ["linear"], ["zoom"], 1, ["+", base, ["*", 1.6, ["sqrt", ["get", "n"]]]], 8, ["+", base * 2, ["*", 2.6, ["sqrt", ["get", "n"]]]]];
 function addLayers() {
@@ -670,14 +673,22 @@ $("#traysave").addEventListener("click", async () => {
 
 // ---------------------------------------------------------------- start
 renderLayers(); $("#y0").value = S.y0; $("#y1").value = S.y1; $("#undated").checked = S.undated; years(); setDevUI();
-getJSON("data/core.json", n => $("#loadbytes").textContent = `${(n / 1048576).toFixed(1)} MB`).then(core => {
+// progress and any failure show under Play as well, where they are seen on a phone with the panel open
+const status = (t, frac) => { $("#stats").innerHTML = frac == null ? esc(t) :
+  `${esc(t)}<span class="bar"><span style="width:${Math.round(frac * 100)}%"></span></span>`; };
+status("Loading the atlas…", 0);
+getJSON("data/core.json", (n, total) => {
+  $("#loadbytes").textContent = `${(n / 1048576).toFixed(1)} MB`;
+  status(`Loading the atlas… ${(n / 1048576).toFixed(1)}${total && n <= total ? " of " + (total / 1048576).toFixed(1) : ""} MB`, total && n <= total ? n / total : null);
+}).then(core => {
+  status("Drawing the map…");
   index(core); $("#loading").remove();
   // saved edits the map now has: drop them (a build that started after the save includes it)
   if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }
   if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
-  const start = () => { addLayers(); stats(); route(); };
-  if (map.isStyleLoaded()) start(); else map.once("load", start);
-}).catch(err => { $("#loading").textContent = "The atlas could not load: " + err.message; });
+  const start = () => { try { addLayers(); stats(); route(); } catch (e) { status("The map could not be drawn: " + e.message); } };
+  if (mapLoaded) start(); else map.once("load", start);
+}).catch(err => { const m = "The atlas could not load: " + err.message; status(m); const l = $("#loading"); if (l) l.textContent = m; });
 function route() { const m = location.hash.match(/^#(artist|genre|org|place|work|conn):(.+)$/); if (m) open({ t: m[1], id: decodeURIComponent(m[2]) }); }
 window.addEventListener("hashchange", () => { const v = hist[hist.length - 1]; if (!v || location.hash !== "#" + v.t + ":" + v.id) route(); });
 }
