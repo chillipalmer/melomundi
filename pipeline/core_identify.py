@@ -344,6 +344,19 @@ def main(path=None, prefix="core"):
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
     items(cache, [f["qid"] for f in facts])
+    # a place put right by hand or by review may have no coordinates of its own (a school): it takes those
+    # of the town it is in
+    for f in facts:
+        it = cache["items"].get(f.get("wd_fix") or "", {})
+        if f["kind"] == "place" and it and not it.get("coord"):
+            up = list(it.get("up", []))
+            for _ in range(3):
+                items(cache, up)
+                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")), None)
+                if c:
+                    it["coord"] = c
+                    break
+                up = [x for u in up for x in cache["items"].get(u, {}).get("up", [])]
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:
