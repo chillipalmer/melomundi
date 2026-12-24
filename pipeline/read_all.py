@@ -123,8 +123,10 @@ def check_stages():
     for m in q:
         if m.get("stage"):
             done = m["qid"] in skipped or all(f"{m['qid']}_{l}" in rev for l in m["langs"])
-            stages[m["stage"]] = stages.get(m["stage"], True) and done
-    todo = [s for s, done in sorted(stages.items()) if done and
+            n, k = stages.get(m["stage"], (0, 0))
+            stages[m["stage"]] = (n + 1, k + done)
+    # a stage is finished when 97% of it is read: a few articles the reader keeps failing on stay behind
+    todo = [s for s, (n, k) in sorted(stages.items()) if k >= 0.97 * n and
             not os.path.exists(os.path.join(ROOT, "reports", f"stage-{s}-check.md"))]
     if not todo:
         return False

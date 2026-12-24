@@ -353,6 +353,9 @@ def main(path=None, prefix="core"):
     # of the town it is in
     for f in facts:
         it = cache["items"].get(f.get("wd_fix") or "", {})
+        if it and it.get("coord") and any(cache["items"].get(u, {}).get("coord") == it["coord"] and
+                                          u in cache["items"].get(u, {}).get("up", []) for u in it.get("up", [])):
+            it.pop("coord")                       # a country's middle, given by an earlier version of this
         if f["kind"] == "place" and it and not it.get("coord"):
             up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
             for _ in range(3):
