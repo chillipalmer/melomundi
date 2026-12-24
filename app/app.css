@@ -120,3 +120,6 @@ dialog p { margin: 6px 0; font-size: 14px; }
 }
 .item.pending { opacity: .75; }
 .item.pending .src { color: #ffb74d; font-size: 12px; }
+
+#stats .bar { display: block; height: 3px; margin-top: 6px; border-radius: 2px; background: rgba(255,255,255,.12); overflow: hidden; }
+#stats .bar > span { display: block; height: 100%; background: var(--accent, #f0b94a); transition: width .2s; }
