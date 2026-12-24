@@ -1,0 +1,27 @@
+# Edits made in the app (developer mode) are saved on main; the readings pipeline runs on
+# pilot/llm-readings. This brings them over, and that push rebuilds the database and the site.
+name: Bring app edits to the pipeline
+on:
+  push:
+    branches: [main]
+    paths: ["curation/**"]
+permissions:
+  contents: write
+concurrency:
+  group: sync-edits
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: pilot/llm-readings
+          fetch-depth: 0
+      - name: Merge main into the pipeline branch
+        run: |
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git fetch -q origin main
+          git merge -q --no-edit origin/main -m "App edits from main"
+          git push -q origin HEAD:pilot/llm-readings
