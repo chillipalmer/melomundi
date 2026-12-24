@@ -13,6 +13,7 @@ on:
   push:
     branches: [pilot/llm-readings]
     paths: [reading/next, curation/corrections.json, curation/genres.toml, curation/artists/**, pipeline/build_v2.py]
+  workflow_dispatch:                # app edits brought over from main (sync-edits.yml): match and publish
 
 concurrency:
   group: claude-reads

@@ -7,6 +7,7 @@ on:
     paths: ["curation/**"]
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: sync-edits
   cancel-in-progress: false
@@ -25,3 +26,7 @@ jobs:
           git fetch -q origin main
           git merge -q --no-edit origin/main -m "App edits from main"
           git push -q origin HEAD:pilot/llm-readings
+      - name: Rebuild the database and the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run read.yml --ref pilot/llm-readings   # a push by this job starts no workflow itself
