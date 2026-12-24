@@ -49,7 +49,9 @@ jobs:
       - name: Wikidata lookups from earlier runs
         uses: actions/cache/restore@v4
         with:
-          path: output/core_identify_cache.json
+          path: |
+            output/core_identify_cache.json
+            output/core_identify_cache.publish.json
           key: reads-${{ github.run_id }}
           restore-keys: reads-
 
@@ -79,6 +81,26 @@ jobs:
           n="$(head -1 reading/next | tr -dc 0-9)"
           if ! git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^reading/next$'; then n=0; fi
           python pipeline/read_prepare.py "${n:-0}"
+
+      - name: Claude looks into Wrong marks from the app
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          git fetch -q origin identified || true
+          python pipeline/review_wrong.py prepare
+          if ls reading/review/in/*.json >/dev/null 2>&1; then
+            npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+            claude -p "Read reading/REVIEW.md and follow it exactly for every file in reading/review/in/. Write one reading/review/out/<n>.json for each. When all are done, check each output parses as JSON with python3 and stop." \
+              --model sonnet --max-turns 200 \
+              --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*),Bash(cat:*)" | tail -5
+            python pipeline/review_wrong.py apply
+            git config user.name "chillipalmer"
+            git config user.email "chillipalmer@users.noreply.github.com"
+            git add curation/core_claude/reviews.json curation/corrections.json
+            git commit -qm "Claude's review of Wrong marks" || true
+            git pull --rebase -q origin pilot/llm-readings && git push -q origin HEAD:pilot/llm-readings || true
+          fi
 
       - name: Store the new articles
         if: steps.mode.outputs.all != 'true'
@@ -190,5 +212,7 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: output/core_identify_cache.json
+          path: |
+            output/core_identify_cache.json
+            output/core_identify_cache.publish.json
           key: reads-${{ github.run_id }}

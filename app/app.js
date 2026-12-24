@@ -559,12 +559,12 @@ function devAction(kind, ds) {
     dialog(`<h3>${kind === "wrong" ? "Mark as wrong" : "Correct"}: ${esc(nameOf(f.sid))}</h3><p class="dim">${esc(what)}</p>
       ${kind === "fix" ? `<label for="role">Role</label><select id="role">${roles.map(r => `<option ${r === f.role ? "selected" : ""}>${r}</option>`).join("")}</select>
       <label for="pl">Place</label>${placePicker("pl", f.pid)}<label for="dt">Date (EDTF: 1927-01-25, 1927, 192X, 1925/1930, 1925~)</label><input id="dt" type="text" value="${esc(f.edtf || "")}">` : ""}
-      ${sourceFields(kind === "wrong" ? "Why it is wrong" : "Supporting sentence (optional)")}
-      <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, v => {
-        const reason = $("#quote").value.trim() || (kind === "fix" ? "corrected in the Melomundi app" : "");
-        if (kind === "wrong" && !reason) { $("#quote").focus(); return false; }
+      ${kind === "wrong" ? `<p class="dim">It leaves the map at the next update, and Claude looks into why it is wrong (a wrong match is put right).</p>
+      <label for="quote">Why it is wrong (optional)</label><textarea id="quote" rows="2"></textarea>` : sourceFields("Supporting sentence (optional)")}
+      <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">${kind === "wrong" ? "Wrong" : "Add to edits"}</button></div>`, v => {
+        const reason = $("#quote").value.trim() || (kind === "fix" ? "corrected in the Melomundi app" : "marked wrong in the app");
         // exactly this claim: "active in Leipzig" (undated) must not reject "active in Leipzig 1723–1750"
-        const rej1 = `\n[[reject]]\nrole = ${tq(f.role)}\n${f.pid ? `place = ${tq(f.pid)}   # ${nameOf(f.pid)}\n` : ""}${f.edtf ? `date = ${tq(f.edtf)}\n` : ""}exact = true\nreason = ${tq(reason)}\n`;
+        const rej1 = `\n[[reject]]\nrole = ${tq(f.role)}\n${f.pid ? `place = ${tq(f.pid)}   # ${nameOf(f.pid)}\n` : ""}${f.edtf ? `date = ${tq(f.edtf)}\n` : ""}exact = true\nreason = ${tq(reason)}\n${kind === "wrong" ? "review = true\n" : ""}`;
         if (kind === "wrong") return queue(f.sid, isOrg, rej1, `wrong: ${nameOf(f.sid)} ${what}`, { fid: f.id, genre: isGenre });
         const role = $("#role").value, pl = $("#pl").dataset.val, dt = $("#dt").value.trim();
         if (!pl && !dt) return false;
@@ -611,10 +611,12 @@ function devAction(kind, ds) {
                    performed_work: c.from === me ? "performed_work_by" : "work_performed_by",
                    arranged_work: c.from === me ? "arranged_work_by" : "work_arranged_by",
                    text_setting: c.from === me ? "set_text_by" : "text_set_by" }[c.type] || c.type;
-    dialog(`<h3>Mark as wrong</h3><p>${esc(nameOf(me))} ${esc(CONN_T[type] || type)} ${esc(nameOf(other))}</p>${sourceFields("Why it is wrong")}
-      <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
-        const reason = $("#quote").value.trim(); if (!reason) return false;
-        queue(me, false, `\n[[reject_connection]]\ntype = ${tq(type)}\nartist = ${tq(other)}   # ${nameOf(other)}\nreason = ${tq(reason)}\n`, `wrong connection: ${nameOf(me)} – ${nameOf(other)}`);
+    dialog(`<h3>Mark as wrong</h3><p>${esc(nameOf(me))} ${esc(CONN_T[type] || type)} ${esc(nameOf(other))}</p>
+      <p class="dim">It leaves the map at the next update, and Claude looks into why it is wrong.</p>
+      <label for="quote">Why it is wrong (optional)</label><textarea id="quote" rows="2"></textarea>
+      <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Wrong</button></div>`, () => {
+        const reason = $("#quote").value.trim() || "marked wrong in the app";
+        queue(me, false, `\n[[reject_connection]]\ntype = ${tq(type)}\nartist = ${tq(other)}   # ${nameOf(other)}\nreason = ${tq(reason)}\nreview = true\n`, `wrong connection: ${nameOf(me)} – ${nameOf(other)}`);
       });
   }
   if (kind === "note") {

@@ -1,0 +1,117 @@
+"""Wrong marks from the app, looked into by Claude (.github/workflows/read.yml).
+
+A Wrong mark in the app writes a [[reject]] (a place fact) or [[reject_connection]] (a link) with
+review = true to curation/artists/<slug>--<Q>.toml. The fact leaves the map at once; this finds out why
+it was wrong and puts right what can be put right:
+
+  python pipeline/review_wrong.py prepare   marks not yet reviewed -> reading/review/in/<key>.json, with the
+                                            fact's sentences and the Wikidata item it was matched to
+  (Claude reads them, following reading/REVIEW.md, and writes reading/review/out/<key>.json)
+  python pipeline/review_wrong.py apply     verdicts -> curation/core_claude/reviews.json; a wrong match
+                                            with the right item found -> curation/corrections.json
+
+Verdicts: "wrong_match" (the sentence is right, the Wikidata item is not: "qid" is the right one, or null
+when none exists), "wrong_reading" (the sentence does not say it), "right" (the sentence and the match
+both hold up: the mark stays, and the review says so for Noah to look at again).
+"""
+import datetime
+import glob
+import gzip
+import json
+import os
+import re
+import subprocess
+import sys
+import tomllib
+
+sys.path.insert(0, os.path.dirname(__file__))
+import core_read as C
+
+ROOT = C.ROOT
+REVIEWS = os.path.join(ROOT, "curation", "core_claude", "reviews.json")
+CORR = os.path.join(ROOT, "curation", "corrections.json")
+IN = os.path.join(ROOT, "reading", "review", "in")
+OUT = os.path.join(ROOT, "reading", "review", "out")
+
+
+def wants_review(r):
+    """Marked in the app with review = true, or with no real reason given ("-")."""
+    return bool(r.get("review")) or str(r.get("reason", "")).strip() in ("", "-", "marked wrong in the app")
+
+
+def marks():
+    """Every Wrong mark waiting for a review: (key, musician, mark)."""
+    for p in sorted(glob.glob(os.path.join(ROOT, "curation", "artists", "*--Q*.toml"))):
+        q = re.search(r"--(Q\d+)\.toml$", p).group(1)
+        t = tomllib.load(open(p, "rb"))
+        for r in t.get("reject", []):
+            if wants_review(r):
+                yield f"{q}|fact|{r.get('role')}|{r.get('place', '')}|{r.get('date', '')}", q, dict(r, kind="fact")
+        for r in t.get("reject_connection", []):
+            if wants_review(r):
+                yield f"{q}|link|{r.get('type')}|{r.get('artist', '')}", q, dict(r, kind="link")
+
+
+def identified():
+    """The last matching run's facts: output/core_identified.json, else the branch identified."""
+    p = os.path.join(C.OUT, "core_identified.json")
+    if os.path.exists(p):
+        return json.load(open(p, encoding="utf-8"))
+    raw = subprocess.run(["git", "show", "origin/identified:core_identified.json.gz"], cwd=ROOT,
+                         capture_output=True).stdout
+    return json.loads(gzip.decompress(raw)) if raw else {}
+
+
+def prepare():
+    done = json.load(open(REVIEWS, encoding="utf-8")) if os.path.exists(REVIEWS) else {}
+    todo = [(k, q, m) for k, q, m in marks() if k not in done]
+    if not todo:
+        print("no Wrong marks to review", flush=True)
+        return
+    ident = identified()
+    os.makedirs(IN, exist_ok=True)
+    os.makedirs(OUT, exist_ok=True)
+    for n, (k, q, m) in enumerate(todo):
+        r = ident.get(q, {})
+        target = (m.get("place") or m.get("artist") or "").replace("wd:", "")
+        kind = "place" if m["kind"] == "fact" else "person"
+        facts = [f for f in r.get("facts", []) if f["kind"] == kind and f.get("qid") == target and
+                 (m["kind"] == "link" or f["role"] == m.get("role"))]
+        case = {"key": k, "musician": r.get("subject", q), "musician_qid": q, "mark": m,
+                "matched_to": target, "facts": [{"role": f["role"], "names_as_read": f.get("names"),
+                                                 "matched_label": f.get("label"), "how": f.get("how"),
+                                                 "dates": f.get("dates"), "sentences": f["sources"][:6]}
+                                                for f in facts]}
+        json.dump(case, open(os.path.join(IN, f"{n:03d}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(todo)} Wrong marks to review", flush=True)
+
+
+def apply():
+    done = json.load(open(REVIEWS, encoding="utf-8")) if os.path.exists(REVIEWS) else {}
+    corr = json.load(open(CORR, encoding="utf-8"))
+    fixed = 0
+    for p in sorted(glob.glob(os.path.join(OUT, "*.json"))):
+        try:
+            v = json.load(open(p, encoding="utf-8"))
+            case = json.load(open(os.path.join(IN, os.path.basename(p)), encoding="utf-8"))
+        except (ValueError, OSError) as e:
+            print(f"  {os.path.basename(p)}: not usable ({e.__class__.__name__})", flush=True)
+            continue
+        if v.get("verdict") not in ("wrong_match", "wrong_reading", "right"):
+            continue
+        k = case["key"]
+        done[k] = {"musician": case["musician"], "verdict": v["verdict"], "why": v.get("why", ""),
+                   "right_item": v.get("qid"), "date": datetime.date.today().isoformat()}
+        if v["verdict"] == "wrong_match" and v.get("qid") and re.fullmatch(r"Q\d+", str(v["qid"])):
+            for f in case["facts"]:                  # every name this was read as goes to the right item
+                for name in f.get("names_as_read") or []:
+                    corr["items"][f"{case['musician_qid']}|{name}"] = f"wd:{v['qid']}"
+            fixed += 1
+        print(f"  {case['musician']}: {v['verdict']} — {v.get('why', '')[:120]}", flush=True)
+    json.dump(done, open(REVIEWS, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    json.dump(corr, open(CORR, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{fixed} wrong matches put right", flush=True)
+
+
+if __name__ == "__main__":
+    {"prepare": prepare, "apply": apply}[sys.argv[1]]()

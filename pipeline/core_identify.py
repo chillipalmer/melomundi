@@ -45,7 +45,16 @@ ALL = "--all" in sys.argv
 
 
 def load_cache():
-    return json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+    c = json.load(open(CACHE, encoding="utf-8")) if os.path.exists(CACHE) else {"titles": {}, "search": {}, "items": {}}
+    side = CACHE.replace(".json", ".publish.json")    # lookups of a site update that was stopped part-way
+    if os.path.exists(side):
+        try:
+            for k, v in json.load(open(side, encoding="utf-8")).items():
+                if isinstance(v, dict):
+                    c.setdefault(k, {}).update({x: y for x, y in v.items() if x not in c[k]})
+        except ValueError:
+            pass
+    return c
 
 
 STREET = re.compile(r"(?i)\b(rua|rue|calle|avenida|avda|av\.|street|st\.|avenue|ave\.|road|rd\.|lane|square|terrace|"
@@ -305,6 +314,9 @@ def main(path=None, prefix="core"):
         f["_s"] = f.pop("qid")                    # the musician; "qid" becomes the place or person found
     cache = load_cache()
     print(f"Identifying {len(facts)} facts…", flush=True)
+    for f in facts:                               # "Mt. Lambert" is found as "Mount Lambert"
+        if f["kind"] == "place" and not f.get("latin") and re.search(r"\b(Mt|Ft|Pt)\.", f["name"]):
+            f["latin"] = re.sub(r"\bMt\.\s*", "Mount ", re.sub(r"\bFt\.\s*", "Fort ", re.sub(r"\bPt\.\s*", "Point ", f["name"])))
     # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", or null (not a place
     # or person to keep)
     corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
@@ -314,6 +326,8 @@ def main(path=None, prefix="core"):
         if k in corr:
             if corr[k] is None:
                 f["drop"] = "corrected by hand: not kept"
+            elif corr[k].startswith("wd:"):         # a Wikidata item, found by Claude's review of a Wrong mark
+                f["wd_fix"], f["corrected"] = corr[k][3:], True
             else:
                 f["link_lang"], f["link"] = corr[k].split(":", 1)
                 f["corrected"] = True
@@ -327,12 +341,25 @@ def main(path=None, prefix="core"):
 
     # linked names first; then a search for the rest (a fact's first fitting search result)
     for f in facts:
-        f["qid"] = cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None
+        f["qid"] = f.get("wd_fix") or (cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None)
         f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else None
     for f in facts:                                 # people cached before occupations were recorded
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
     items(cache, [f["qid"] for f in facts])
+    # a place put right by hand or by review may have no coordinates of its own (a school): it takes those
+    # of the town it is in
+    for f in facts:
+        it = cache["items"].get(f.get("wd_fix") or "", {})
+        if f["kind"] == "place" and it and not it.get("coord"):
+            up = list(it.get("up", []))
+            for _ in range(3):
+                items(cache, up)
+                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")), None)
+                if c:
+                    it["coord"] = c
+                    break
+                up = [x for u in up for x in cache["items"].get(u, {}).get("up", [])]
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:

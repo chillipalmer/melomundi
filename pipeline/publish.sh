@@ -14,8 +14,13 @@ ln -s "$WS/output/core_docs" "$SNAP/w/output/core_docs"
 [ -f "$WS/output/core_identify_cache.json" ] && cp "$WS/output/core_identify_cache.json" "$SNAP/w/output/"
 cd "$SNAP/w"
 echo "== identify $(git log -1 --format=%h) at $(date -u +%H:%M)"
-python pipeline/core_claude.py | tail -3
+# lookups so far, copied out every two minutes: a run stopped mid-matching keeps them (read.yml saves both files)
+( while sleep 120; do cp -f output/core_identify_cache.json "$WS/output/core_identify_cache.publish.json" 2>/dev/null; done ) &
+COPIER=$!
+python -u pipeline/core_claude.py 2>&1 | grep --line-buffered -E "^  [0-9]+/[0-9]+$|Searching|names done|not musicians|facts from|busy|identified|Traceback|Error" | sed -u 's/^/   /'
+kill $COPIER 2>/dev/null || true
 cp output/core_identify_cache.json "$WS/output/core_identify_cache.json"     # lookups kept for the next run
+rm -f "$WS/output/core_identify_cache.publish.json"
 python pipeline/build_v2.py output/build
 python pipeline/export_app.py output/build/melomundi.sqlite output/build/app-data
 
