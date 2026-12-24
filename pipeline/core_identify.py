@@ -292,10 +292,15 @@ def name_ok(fact, it):
     return False
 
 
-def kind_ok(fact, it):
+def kind_ok(fact, it, searched=False):
     if fact["kind"] == "place":
         return bool(it.get("coord"))
     human, group = HUMAN in it["p31"], bool(GROUP_CLASSES & set(it["p31"]))
+    if searched and fact["role"] not in ("student_of", "teacher_of", "influenced_by", "influenced", "set_text_by", "text_set_by"):
+        # a name found by search must be a musician (or a group): De Dannan's Brian McGrath is not the
+        # army officer, Hedningarna's Tollin not the film director, Savall's Diego Ortiz not the historian
+        return group if fact["role"] == "member_of" else \
+            (group or (human and bool(MUSICIAN & set(it.get("p106", [])))))
     if fact["role"] == "member_of":              # S was in a band: the other is the group
         return group
     if fact["role"] == "has_member":             # S is the band: the other is a person (or a group within it)
@@ -499,7 +504,7 @@ def main(path=None, prefix="core"):
         if f["role"] == "family":                 # most relatives have no item: a namesake found by search is
             f["qid"], f["how"] = None, "unidentified"     # someone else (Piaf's cousin Cécile Bernier)
             continue
-        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []})) and
+        fits = [q for q in cands if kind_ok(f, cache["items"].get(q, {"p31": []}), searched=True) and
                 (cache.get("exact", {}).get(f"{f['lang']}:{f['name']}") == q or
                  cache.get("exact", {}).get(f"en:{f['name']}") == q or name_ok(f, cache["items"].get(q, {})) or
                  (f.get("latin") and (cache.get("exact", {}).get(f"en:{f['latin']}") == q or

@@ -17,6 +17,7 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FAILED = []
 BRANCH = os.environ.get("READ_BRANCH", "pilot/llm-readings")
 PROMPT = """Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
 For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
@@ -96,6 +97,8 @@ def main(size=30, most=99):
                     git("push", "-q", "origin", f"HEAD:{BRANCH}").returncode == 0:
                 break
             time.sleep(10)
+        if publisher and publisher.poll() not in (None, 0):
+            FAILED.append(publisher.returncode)
         if publisher and publisher.poll() is None:
             pending = True                       # one is running: another follows it
         else:
@@ -104,12 +107,14 @@ def main(size=30, most=99):
         if kept == 0:
             print("nothing read in this batch (usage limit?): stopping", flush=True)
             break
-    if publisher:
-        publisher.wait()
+    if publisher and publisher.wait():
+        FAILED.append(publisher.returncode)
     if pending or not publisher:
-        subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT)
+        FAILED.append(subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT).returncode)
     if check_stages():                           # Claude's check of a finished stage, its Wrong marks reviewed
-        subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT)
+        FAILED.append(subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT).returncode)
+    if any(FAILED):                              # the readings are kept; the run shows red so it is seen
+        raise SystemExit(f"site update failed {sum(1 for x in FAILED if x)} time(s): see the log above")
 
 
 def check_stages():
