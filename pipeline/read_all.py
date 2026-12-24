@@ -1,0 +1,114 @@
+"""Read the queue batch after batch in one run, while Wikidata matching and the site update run alongside.
+
+    python pipeline/read_all.py [batch size, default 30] [max batches, default 99]
+
+Each batch: download and pin the articles (read_prepare.py), store them on branch articles, have Claude
+read them (claude -p, on the Claude plan token), keep and commit the readings. After each commit,
+pipeline/publish.sh (identify, build, publish, deploy) starts in the background unless one is already
+running; one more runs at the end. Stops when the queue is empty, when a batch reads nothing (a usage
+limit), or when reading/stop is on the branch (pushed by hand to stop the run after the current batch).
+"""
+import glob
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BRANCH = os.environ.get("READ_BRANCH", "pilot/llm-readings")
+PROMPT = """Read reading/INSTRUCTIONS.md and follow it exactly for every file in reading/in/.
+For each reading/in/<name>.txt write reading/out/<name>.jsonl. Read every sentence of every
+file with the Read tool, in chunks of about 200 lines; never use scripts or keyword searches
+to find facts. You may hand files to subagents (Task tool) to read several articles at once;
+give each one the instructions file and its file names. When all files are done, check each
+output parses as JSON lines with python3 and stop."""
+TOOLS = "Read,Write,Edit,Glob,Task,Bash(python3:*),Bash(ls:*),Bash(mkdir:*),Bash(wc:*),Bash(cat:*)"
+
+
+def sh(cmd, cwd=ROOT, check=True):
+    print("$", cmd, flush=True)
+    return subprocess.run(cmd, shell=True, cwd=cwd, check=check, text=True)
+
+
+def git(*a, cwd=ROOT):
+    auth = subprocess.run(["git", "config", "--get", "http.https://github.com/.extraheader"], cwd=ROOT,
+                          capture_output=True, text=True).stdout.strip()
+    return subprocess.run(["git", "-c", f"http.extraheader={auth}", *a], cwd=cwd, text=True)
+
+
+def stop_requested():
+    git("fetch", "-q", "origin", BRANCH)
+    return subprocess.run(["git", "cat-file", "-e", f"FETCH_HEAD:reading/stop"], cwd=ROOT,
+                          capture_output=True).returncode == 0
+
+
+def keep():
+    """Readings that parse go to curation/core_claude; articles not read go back in the queue."""
+    rp = os.path.join(ROOT, "curation", "core_claude", "revisions.json")
+    rev = json.load(open(rp, encoding="utf-8"))
+    kept = 0
+    for src in glob.glob(os.path.join(ROOT, "reading", "in", "*.txt")):
+        name = os.path.basename(src)[:-4]
+        out = os.path.join(ROOT, "reading", "out", name + ".jsonl")
+        try:
+            rows = [json.loads(l) for l in open(out, encoding="utf-8") if l.strip()]
+            assert all(isinstance(r.get("n"), int) and r.get("kind") in ("place", "person") for r in rows)
+        except Exception as e:
+            print(f"  {name}: not read ({e.__class__.__name__}); back in the queue", flush=True)
+            rev.pop(name, None)
+            continue
+        shutil.copy(out, os.path.join(ROOT, "curation", "core_claude", name + ".jsonl"))
+        kept += 1
+    tmp = rp + ".tmp"
+    json.dump(rev, open(tmp, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    os.replace(tmp, rp)
+    return kept
+
+
+def main(size=30, most=99):
+    publisher = None
+    pending = False
+    for b in range(1, most + 1):
+        if stop_requested():
+            print("reading/stop is on the branch: stopping", flush=True)
+            break
+        shutil.rmtree(os.path.join(ROOT, "reading", "in"), ignore_errors=True)
+        shutil.rmtree(os.path.join(ROOT, "reading", "out"), ignore_errors=True)
+        os.makedirs(os.path.join(ROOT, "reading", "out"))
+        sh(f"python pipeline/read_prepare.py {size}")
+        files = glob.glob(os.path.join(ROOT, "reading", "in", "*.txt"))
+        if not files:
+            print("the queue is empty", flush=True)
+            break
+        docs = os.path.join(ROOT, "output", "core_docs")
+        sh("git add -A && (git commit -qm 'Articles for the next reading batch' || true)", cwd=docs)
+        git("push", "-q", "origin", "HEAD:articles", cwd=docs)
+        t = time.time()
+        sh(f'claude -p "$(cat <<\'EOF\'\n{PROMPT}\nEOF\n)" --model sonnet --max-turns 600 --allowedTools "{TOOLS}" '
+           f'| tail -5', check=False)
+        kept = keep()
+        print(f"batch {b}: {kept} of {len(files)} articles read in {int(time.time() - t)} s", flush=True)
+        sh("git add curation/core_claude && (git commit -qm 'Readings: next batch' || true)")
+        for _ in range(3):
+            if git("pull", "-q", "--rebase", "origin", BRANCH).returncode == 0 and \
+                    git("push", "-q", "origin", f"HEAD:{BRANCH}").returncode == 0:
+                break
+            time.sleep(10)
+        if publisher and publisher.poll() is None:
+            pending = True                       # one is running: another follows it
+        else:
+            publisher = subprocess.Popen(["bash", "pipeline/publish.sh"], cwd=ROOT)
+            pending = False
+        if kept == 0:
+            print("nothing read in this batch (usage limit?): stopping", flush=True)
+            break
+    if publisher:
+        publisher.wait()
+    if pending or not publisher:
+        subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT)
+
+
+if __name__ == "__main__":
+    main(*(int(x) for x in sys.argv[1:3]))

@@ -74,7 +74,8 @@ const CONN = { taught: ["teacher of", "student of", "--taught"], member_of: ["me
                influenced: ["influenced", "influenced by", "--influenced"],
                collaborated: ["collaborated with", "collaborated with", "--dim"], played_with: ["played with", "played with", "--dim"],
                performed_work: ["performed works by", "works performed by", "--dim"],
-               arranged_work: ["arranged works by", "works arranged by", "--dim"] };
+               arranged_work: ["arranged works by", "works arranged by", "--dim"],
+               text_setting: ["set texts by", "texts set by", "--dim"] };
 
 function pointFC(groups) {   // groups: Map pid -> [items]
   const feats = [];
@@ -483,7 +484,8 @@ const ROLES_G = ["originated", "scene"];
 const CONN_T = { student_of: "student of", teacher_of: "teacher of", member_of: "member of", has_member: "has member",
                  influenced_by: "influenced by", influenced: "influenced", played_with: "played with", accompanied: "accompanied", collaborated: "collaborated with",
                  performed_work_by: "performed works by", work_performed_by: "works performed by",
-                 arranged_work_by: "arranged works by", work_arranged_by: "works arranged by" };
+                 arranged_work_by: "arranged works by", work_arranged_by: "works arranged by",
+                 set_text_by: "set texts by", text_set_by: "texts set by" };
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const EDTF = /^(-?\d{4}(-\d\d(-\d\d)?)?|\d{3}X|\d{2}XX)[~?]?(\/(-?\d{4}(-\d\d(-\d\d)?)?|\.\.))?$/;
 const tq = s => JSON.stringify(String(s));          // a TOML basic string
@@ -607,7 +609,8 @@ function devAction(kind, ds) {
     const me = ds.id, other = c.from === me ? c.to : c.from;
     const type = { taught: c.from === me ? "teacher_of" : "student_of", member_of: c.from === me ? "member_of" : "has_member", influenced: c.from === me ? "influenced" : "influenced_by",
                    performed_work: c.from === me ? "performed_work_by" : "work_performed_by",
-                   arranged_work: c.from === me ? "arranged_work_by" : "work_arranged_by" }[c.type] || c.type;
+                   arranged_work: c.from === me ? "arranged_work_by" : "work_arranged_by",
+                   text_setting: c.from === me ? "set_text_by" : "text_set_by" }[c.type] || c.type;
     dialog(`<h3>Mark as wrong</h3><p>${esc(nameOf(me))} ${esc(CONN_T[type] || type)} ${esc(nameOf(other))}</p>${sourceFields("Why it is wrong")}
       <div class="acts"><button class="chip" value="cancel">Cancel</button><button class="chip strong" value="ok">Add to edits</button></div>`, () => {
         const reason = $("#quote").value.trim(); if (!reason) return false;

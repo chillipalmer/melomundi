@@ -5,12 +5,15 @@ name: Claude reads articles
 # every reading in Wikidata and commits the result (gzipped) to branch identified. Articles are kept on
 # branch articles at the exact revision read, so nothing is downloaded twice.
 # Start a batch by changing reading/next (its number is how many musicians to take; 0: identify again).
+# "all 30" on its first line reads the whole queue in batches of 30 in one run (pipeline/read_all.py);
+# pushing a file reading/stop stops that run after the batch it is reading.
 # Changing curation/corrections.json identifies again too.
 
 on:
   push:
     branches: [pilot/llm-readings]
     paths: [reading/next, curation/corrections.json, curation/genres.toml, curation/artists/**, pipeline/build_v2.py]
+  workflow_dispatch:                # app edits brought over from main (sync-edits.yml): match and publish
 
 concurrency:
   group: claude-reads
@@ -24,6 +27,9 @@ jobs:
   read:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    env:
+      # optional: a Wikimedia OAuth 2.0 access token raises Wikipedia's limit from hundreds to thousands of requests an hour
+      WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -41,19 +47,41 @@ jobs:
           fetch-depth: 1
 
       - name: Wikidata lookups from earlier runs
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: output/core_identify_cache.json
           key: reads-${{ github.run_id }}
           restore-keys: reads-
 
+      - name: Mode
+        id: mode
+        run: |
+          if head -1 reading/next | grep -qi '^all' && git diff --name-only HEAD~1 HEAD | grep -q '^reading/next$'; then
+            echo "all=true" >> "$GITHUB_OUTPUT"; else echo "all=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Read the whole queue, batch after batch (matching and the site update alongside)
+        if: steps.mode.outputs.all == 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          git config user.name "chillipalmer"
+          git config user.email "chillipalmer@users.noreply.github.com"
+          git -C output/core_docs config user.name "chillipalmer"
+          git -C output/core_docs config user.email "chillipalmer@users.noreply.github.com"
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          python pipeline/read_all.py "$(head -1 reading/next | tr -dc 0-9 | sed 's/^$/30/')"
+
       - name: Prepare the batch
+        if: steps.mode.outputs.all != 'true'
         run: |
           n="$(head -1 reading/next | tr -dc 0-9)"
           if ! git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^reading/next$'; then n=0; fi
           python pipeline/read_prepare.py "${n:-0}"
 
       - name: Store the new articles
+        if: steps.mode.outputs.all != 'true'
         working-directory: output/core_docs
         run: |
           git config user.name "chillipalmer"
@@ -64,7 +92,7 @@ jobs:
 
       - name: Claude reads
         continue-on-error: true          # a usage limit mid-batch: keep what was read
-        if: hashFiles('reading/in/*.txt') != ''
+        if: steps.mode.outputs.all != 'true' && hashFiles('reading/in/*.txt') != ''
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
@@ -84,6 +112,7 @@ jobs:
           ls reading/out | wc -l
 
       - name: Keep the readings
+        if: steps.mode.outputs.all != 'true'
         run: |
           python - <<'EOF'
           import glob, json, os, shutil
@@ -110,6 +139,7 @@ jobs:
           EOF
 
       - name: Commit the readings
+        if: steps.mode.outputs.all != 'true'
         run: |
           git config user.name "chillipalmer"
           git config user.email "chillipalmer@users.noreply.github.com"
@@ -120,14 +150,17 @@ jobs:
           git push -q origin HEAD:pilot/llm-readings
 
       - name: Identify in Wikidata
+        if: steps.mode.outputs.all != 'true'
         run: python pipeline/core_claude.py
 
       - name: Build the database and the web app's data
+        if: steps.mode.outputs.all != 'true'
         run: |
           python pipeline/build_v2.py output/build
           python pipeline/export_app.py output/build/melomundi.sqlite output/build/app-data
 
       - name: Keep the results on branch identified
+        if: steps.mode.outputs.all != 'true'
         run: |
           mkdir -p /tmp/res && cd /tmp/res
           git init -q && git remote add origin "$(git -C "$GITHUB_WORKSPACE" remote get-url origin)"
@@ -143,6 +176,7 @@ jobs:
             push -q origin HEAD:identified
 
       - name: Publish the web app's data (the site deploys it)
+        if: steps.mode.outputs.all != 'true'
         run: |
           cd /tmp/res
           git checkout -q --orphan site-data-tmp
@@ -151,3 +185,10 @@ jobs:
           git add -A && git commit -qm "Web app data from ${GITHUB_SHA::7} (readings)"
           git -c http.extraheader="$(git -C "$GITHUB_WORKSPACE" config --get http.https://github.com/.extraheader)" \
             push -qf origin HEAD:site-data
+
+      - name: Keep the Wikidata lookups, even when the run stops early or times out
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: output/core_identify_cache.json
+          key: reads-${{ github.run_id }}

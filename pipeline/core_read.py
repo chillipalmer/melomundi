@@ -61,7 +61,7 @@ RELATIONS = ["taught", "influenced", "collaborated_with", "played_with", "member
                   "related_to", "other"]
 RELATIONS = ["student_of", "teacher_of", "influenced_by", "influenced", "collaborated", "played_with",
              "member_of", "has_member", "performed_work_by", "work_performed_by", "arranged_work_by",
-             "work_arranged_by", "family"]
+             "work_arranged_by", "set_text_by", "text_set_by", "family"]
 
 INSTRUCTIONS = """You read one sentence from the Wikipedia article about a musician or group, S, and list what the sentence states about S.
 
@@ -109,11 +109,20 @@ SCHEMA = {
 VERSION = hashlib.sha1((INSTRUCTIONS + json.dumps(SCHEMA)).encode()).hexdigest()[:10]
 
 
+WIKIMEDIA = re.compile(r"^https://([a-z0-9-]+\.)*(wikipedia|wikidata|wikimedia)\.org/")
+
+
+def headers(url):
+    """The Wikimedia token (if set) goes only to Wikimedia's own sites, never to OpenStreetMap or others."""
+    token = os.environ.get("WIKIMEDIA_TOKEN", "").strip()
+    return {**UA, "Authorization": f"Bearer {token}"} if token and WIKIMEDIA.match(url) else UA
+
+
 def get_json(url, tries=6):
     """Wikimedia asks for a pause between requests and refuses bursts (429): wait and retry."""
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers(url)), timeout=120) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or i == tries - 1:
@@ -168,6 +177,16 @@ def label(qid):
 
 
 FAILED = []
+_V1 = None
+
+
+def split_v1():
+    """Articles read with the first sentence splitter (curation/core_claude/splitter_v1.json)."""
+    global _V1
+    if _V1 is None:
+        p = os.path.join(ROOT, "curation", "core_claude", "splitter_v1.json")
+        _V1 = set(json.load(open(p, encoding="utf-8"))["articles"]) if os.path.exists(p) else set()
+    return _V1
 
 
 def sentences_of(qid, lang):
@@ -180,7 +199,14 @@ def sentences_of(qid, lang):
         return []
     title, revid, text = a
     out, prev = [], ""
-    for n, s in enumerate(extract.sentences(extract.clean(text))):
+    v = 1 if f"{qid}_{lang}" in split_v1() else 2
+    raw = extract.sentences(extract.clean(text), v)
+    for n, s in enumerate(raw):
+        if v == 1:                                # a sentence cut short at "Nr." shows its rest too
+            k = n
+            while k + 1 < len(raw) and k - n < 2 and extract.fragment(wikitext.plain(raw[k]), wikitext.plain(raw[k + 1]).strip()):
+                k += 1
+            s = " ".join(raw[n:k + 1])
         plain = re.sub(r"\s+", " ", wikitext.plain(s)).strip()
         if len(plain) < 20 or not re.search(r"\w{3}", plain):
             continue

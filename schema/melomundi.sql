@@ -155,6 +155,8 @@ CREATE TABLE artist_language (
 --   performed_work performer -> the author whose work they performed or recorded
 --   arranged_work  arranger or orchestrator -> the author whose work they arranged (may be long after
 --                  the author's death, so not a collaboration)
+--   text_setting   composer -> the poet or writer whose text they set to music without the writer
+--                  taking part (a lyricist working with the composer is collaborated)
 -- Symmetric types (stored with from_id < to_id):
 --   played_with   performed together without a shared credit (stage, tour, band, orchestra, session)
 --   collaborated  worked on the same work together, both credited (co-wrote, lyricist and composer,
@@ -165,7 +167,7 @@ CREATE TABLE artist_language (
 CREATE TABLE connection (
     id             TEXT PRIMARY KEY,
     type           TEXT NOT NULL CHECK (type IN
-                     ('taught','influenced','member_of','accompanied','performed_work','arranged_work','played_with',
+                     ('taught','influenced','member_of','accompanied','performed_work','arranged_work','text_setting','played_with',
                       'collaborated','related')),
     from_id        TEXT NOT NULL REFERENCES artist(id),
     to_id          TEXT NOT NULL REFERENCES artist(id),

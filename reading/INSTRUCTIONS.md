@@ -48,8 +48,9 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
 - `collaborated` — S and they worked on the same work together and are both credited: co-wrote or
   co-composed it, lyricist and composer, produced it, a recorded or released duet, a shared album, a
   credited featured artist. Arranging or orchestrating someone's work is not this (see below), nor is
-  setting someone's words to music, or finishing their work, after their death (that is
-  `work_arranged_by` / `arranged_work_by`).
+  finishing their work after their death (that is `work_arranged_by` / `arranged_work_by`), nor
+  setting a poem or text to music without its author taking part (`set_text_by` / `text_set_by`). A
+  poet who wrote the words with or for the musician — a lyricist working with them — is `collaborated`.
 - `played_with` — S performed music with them without a shared credit: same stage, tour, band or
   orchestra, accompanied, session work, a duet sung live. A joint album or recording is BOTH `collaborated`
   and `played_with` (two lines). Acting together in a play or film counts only if the text says they sang or played music
@@ -60,6 +61,9 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
 - `arranged_work_by` — S arranged or orchestrated a work written by them (this can be long after the
   author's death, so it is never `collaborated` on its own).
 - `work_arranged_by` — they arranged or orchestrated a work written by S.
+- `set_text_by` — S set to music a poem or text by them, without them taking part (often years after
+  it was written or after their death): a song or setting of their poem, "musicalizó", "vertonte".
+- `text_set_by` — they set to music a poem or text by S, without S taking part.
 - `work_performed_by` — they performed or recorded a work written by S.
 
 Not people links: actors who only appeared in a film with S, film directors S scored for, friends, acquaintances, meetings, rivals, lovers (unless spouse/partner — then family), patrons, employers, officials, dedicatees, critics, people S played FOR (a pope, a president), people only linked to S's relatives or teachers, and S themself.

@@ -27,6 +27,7 @@ TYPES = {
     "collaborated": ("collaborated", "sym"), "played_with": ("played_with", "sym"),
     "performed_work_by": ("performed_work", "out"), "work_performed_by": ("performed_work", "in"),
     "arranged_work_by": ("arranged_work", "out"), "work_arranged_by": ("arranged_work", "in"),
+    "set_text_by": ("text_setting", "out"), "text_set_by": ("text_setting", "in"),
 }
 
 

@@ -11,6 +11,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import core_read as C
+import core_identify as I
 
 READ = os.path.join(C.ROOT, "curation", "core_claude")
 IN = os.path.join(C.ROOT, "reading", "in")
@@ -46,10 +47,19 @@ def main(n=15):
     revpath = os.path.join(READ, "revisions.json")
     rev = json.load(open(revpath, encoding="utf-8"))
     os.makedirs(IN, exist_ok=True)
+    skpath = os.path.join(READ, "skipped.json")
+    skipped = json.load(open(skpath, encoding="utf-8")) if os.path.exists(skpath) else {}
+    cache = I.load_cache()
     taken = 0
     for m in queue:
         todo = [l for l in m["langs"] if f"{m['qid']}_{l}" not in rev]
-        if not todo:
+        if not todo or m["qid"] in skipped:
+            continue
+        why = I.not_musician(cache, m["qid"])
+        if why:                                          # never read; listed so it can be checked
+            skipped[m["qid"]] = {"label": m["label"], "why": why}
+            json.dump(skipped, open(skpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+            print(f"  {m['qid']} {m['label']}: skipped, {why}", flush=True)
             continue
         for lang in todo:
             name = f"{m['qid']}_{lang}"
@@ -71,7 +81,8 @@ def main(n=15):
         taken += 1
         if taken >= n:
             break
-    left = sum(1 for m in queue if any(f"{m['qid']}_{l}" not in rev for l in m["langs"]))
+    json.dump(cache, open(I.CACHE, "w", encoding="utf-8"), ensure_ascii=False)
+    left = sum(1 for m in queue if m["qid"] not in skipped and any(f"{m['qid']}_{l}" not in rev for l in m["langs"]))
     print(f"{taken} musicians prepared; {left} still to go.", flush=True)
 
 
