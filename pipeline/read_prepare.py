@@ -50,12 +50,15 @@ def main(n=15):
     skpath = os.path.join(READ, "skipped.json")
     skipped = json.load(open(skpath, encoding="utf-8")) if os.path.exists(skpath) else {}
     cache = I.load_cache()
+    kp = os.path.join(READ, "keep_subjects.json")      # kept by hand although Wikidata disagrees
+    keep = json.load(open(kp, encoding="utf-8")).get("keep", {}) if os.path.exists(kp) else {}
+    skipped = {q: v for q, v in skipped.items() if q not in keep}
     taken = 0
     for m in queue:
         todo = [l for l in m["langs"] if f"{m['qid']}_{l}" not in rev]
         if not todo or m["qid"] in skipped:
             continue
-        why = I.not_musician(cache, m["qid"])
+        why = None if m["qid"] in keep else I.not_musician(cache, m["qid"])
         if why:                                          # never read; listed so it can be checked
             skipped[m["qid"]] = {"label": m["label"], "why": why}
             json.dump(skipped, open(skpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
