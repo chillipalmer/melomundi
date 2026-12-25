@@ -1,0 +1,12 @@
+# Georg Solti
+artist = "wd:Q128085"
+
+[[reject]]
+role = "born"
+place = "osm:node:4633050288"   # Maros utca
+reason = "Birthplace: wider than Maros utca 29 (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "born"
+place = "osm:node:601608313"   # Vérmező utca
+reason = "Birthplace: one sentence against two for Maros utca 29 (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"

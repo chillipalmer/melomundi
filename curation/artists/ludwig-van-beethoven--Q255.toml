@@ -1,0 +1,12 @@
+# Ludwig van Beethoven
+artist = "wd:Q255"
+
+[[reject]]
+role = "born"
+place = "wd:Q892807"   # Bonngasse
+reason = "Birthplace: wider than Beethoven House (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "born"
+place = "osm:way:123651444"   # Bonngasse 20
+reason = "Birthplace: same house as Beethoven House, kept (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
