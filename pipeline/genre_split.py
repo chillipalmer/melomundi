@@ -216,7 +216,7 @@ def texts(inp, out):
     d = json.load(open(inp, encoding="utf-8"))
     res = {"musicians": {}, "search": {}}
     for n in d["names"]:
-        s = q(WD, action="wbsearchentities", search=n, language="en", limit=5, type="item")
+        s = q(WD, action="wbsearchentities", search=n, language="en", limit=30, type="item")
         res["search"][n] = [[x["id"], x.get("label"), x.get("description")] for x in s.get("search", [])]
     ids = d["qids"]
     for i in range(0, len(ids), 50):
