@@ -111,7 +111,8 @@ def main(size=30, most=99):
         FAILED.append(publisher.returncode)
     if pending or not publisher:
         FAILED.append(subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT).returncode)
-    if check_stages():                           # Claude's check of a finished stage, its Wrong marks reviewed
+    # Claude's check of a finished stage, its Wrong marks reviewed — only on a fresh build of the stage
+    if not (FAILED and FAILED[-1]) and check_stages():
         FAILED.append(subprocess.run(["bash", "pipeline/publish.sh"], cwd=ROOT).returncode)
     if any(FAILED):                              # the readings are kept; the run shows red so it is seen
         raise SystemExit(f"site update failed {sum(1 for x in FAILED if x)} time(s): see the log above")

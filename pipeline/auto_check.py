@@ -160,8 +160,8 @@ def apply(stage):
 
 
 def run(stage):
-    if not prepare(stage):
-        return
+    if not prepare(stage):                       # nothing matched for this stage yet: no report, so it is
+        return                                   # checked on the next run instead of passed as empty
     cmd = ["claude", "-p", PROMPT, "--model", "opus", "--max-turns", "400", "--allowedTools", TOOLS]
     subprocess.run(cmd, cwd=ROOT)
     apply(stage)
