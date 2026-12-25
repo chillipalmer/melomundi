@@ -6,3 +6,33 @@ role = "lived"
 place = "wd:Q124739"   # Tijuana
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1383067694", quote = "He then moved to Tijuana, where he worked as a \"coyote\", smuggling undocumented immigrants into the United States." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q742713"   # Los Arcos
+reason = "Claude's stage check: database check: The sentence means a restaurant bar in Coachella, California, but the item is a town in Navarre, Spain."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q889872"   # Coachella Valley Music and Arts Festival
+reason = "Claude's stage check: database check: He performed in the city of Coachella, California, not at the Coachella festival."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q55610652"   # El Quijote
+reason = "Claude's stage check: database check: The venue was in Los Angeles, while the item is a restaurant in New York."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2067789"   # San Ángel
+reason = "Claude's stage check: database check: The sentence means the recording studio Estudios San Ángel, but the item is a Mexico City neighbourhood."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q948219"   # Coachella
+reason = "Claude's stage check: database check: The sentence says he worked in the fields of Coachella, not that he lived there."
+review = false

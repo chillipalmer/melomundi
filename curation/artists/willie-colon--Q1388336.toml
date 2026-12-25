@@ -1,0 +1,32 @@
+# Willie Colón
+artist = "wd:Q1388336"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q344822"   # Herb Alpert
+reason = "Claude's stage check: database check: The sentence names the band Tijuana Brass, but the item is the person Herb Alpert."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q474980"   # Rubén Blades
+reason = "Claude's stage check: database check: The sentence says he produced Siembra with Blades, not that he arranged a work by him."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q212692"   # Arthur Sullivan
+reason = "Claude's stage check: database check: Songwriter is the Brazilian Michael Sullivan (Sullivan-Massadas), not Arthur Sullivan."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5906171"   # Héctor Garrido
+reason = "Claude's stage check: database check: The item is a Spanish photographer born in 1969, not the arranger of the 1980 album."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q51103"   # Cali
+reason = "Claude's stage check: database check: The sentence is about his death in hospital and says nothing of a performance in Cali."
+review = false

@@ -1,0 +1,26 @@
+# Joan Baez
+artist = "wd:Q131725"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q19361343"   # Hotel Manhattan
+reason = "Claude's stage check: database check: The item is the Hotel Manhattan in Midtown, a different building from the Manhattan Towers Hotel."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q2150893"   # Carmel Valley Village
+reason = "Claude's stage check: database check: Baez co-founded and funded the institute, but Sandperl ran it and no post of Baez's there is stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q311232"   # Tyrese Gibson
+reason = "Claude's stage check: database check: Gibson is the folk singer Bob Gibson at Newport in 1959, not Tyrese Gibson."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q350"   # Cambridge
+reason = "Claude's stage check: database check: Club 47 was in Cambridge, Massachusetts, not Cambridge, England."
+review = false

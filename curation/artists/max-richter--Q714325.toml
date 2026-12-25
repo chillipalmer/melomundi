@@ -6,3 +6,27 @@ role = "lived"
 place = "wd:Q208257"   # Bedford
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389266041", quote = "He grew up in Bedford, England, United Kingdom, and his education was at Bedford Modern School and Mander College of Further Education." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q30686985"   # yMusic
+reason = "Claude's stage check: database check: The name read is cellist Clarice Jensen of the American Contemporary Music Ensemble, not yMusic."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1867854"   # Concertgebouw
+reason = "Claude's stage check: database check: The sentence means the Concertgebouw in Amsterdam, not the one in Bruges."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q65"   # Los Angeles
+reason = "Claude's stage check: database check: The sentence says his work Sleep was performed there, not that he performed."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says Islington, London, so London alone is less specific than stated."
+review = false

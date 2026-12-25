@@ -1,0 +1,26 @@
+# Manic Street Preachers
+artist = "wd:Q217025"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q247259"   # Dexys Midnight Runners
+reason = "Claude's stage check: database check: The sentence names the musician Sean Read, not the band Dexys Midnight Runners."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q64"   # Berlin
+reason = "Claude's stage check: database check: The sentence only says Berlin was inspirational, not that they recorded there."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q909119"   # Caerphilly
+reason = "Claude's stage check: database check: The sentence names Blackwood as the place of formation, while the fact gives only Caerphilly."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4682339"   # Adequate Seven
+reason = "Claude's stage check: database check: The sentence names Gavin Fitzjohn, a person, but the item is the band Adequate Seven."
+review = false

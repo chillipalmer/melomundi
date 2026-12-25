@@ -1,0 +1,14 @@
+# Esma Redžepova
+artist = "wd:Q466531"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7525"   # Sevastopol
+reason = "Claude's stage check: database check: The sentence means Sebastopol, California, not the Crimean city."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q620990"   # Alexandrov Ensemble
+reason = "Claude's stage check: database check: The ensemble meant is that of the man who persuaded her parents, not the Russian army choir."
+review = false

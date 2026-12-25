@@ -1,0 +1,14 @@
+# Skepta
+artist = "wd:Q164446"
+
+[[reject]]
+role = "lived"
+place = "wd:Q734547"   # North London
+reason = "Claude's stage check: database check: The sentence gives the more specific place, Winchmore Hill, and the fact has only North London."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q977067"   # Trombone Shorty
+reason = "Claude's stage check: database check: The sentence means the grime MC Shorty, but the item is the trombonist Trombone Shorty."
+review = false

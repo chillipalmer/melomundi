@@ -1,0 +1,14 @@
+# Aurelio Martínez
+artist = "wd:Q775629"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5220625"   # Danny Michel
+reason = "Claude's stage check: database check: The sentence names The Garifuna Collective, not the Canadian musician Danny Michel."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q278024"   # Andy Palacio
+reason = "Claude's stage check: database check: The sentence credits the album only to Palacio and the Garifuna Collective, with no shared credit for Martínez."
+review = false

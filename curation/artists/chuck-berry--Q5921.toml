@@ -1,0 +1,26 @@
+# Chuck Berry
+artist = "wd:Q5921"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5448849"   # Fillmore Auditorium
+reason = "Claude's stage check: database check: The item is the Fillmore in Denver; the album means the Fillmore in San Francisco."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7761298"   # The Rocking Horse Winner
+reason = "Claude's stage check: database check: The sentence means the 1972 backing band Rocking Horse, not the indie band The Rocking Horse Winner."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q5448849"   # Fillmore Auditorium
+reason = "Claude's stage check: database check: The item is the Fillmore in Denver, not the San Francisco hall where the album was recorded."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q21917948"   # Berry Park
+reason = "Claude's stage check: database check: The sentence means Berry's home near Wentzville, Missouri, but the item is a locality in Australia."
+review = false

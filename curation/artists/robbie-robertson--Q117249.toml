@@ -1,0 +1,32 @@
+# Robbie Robertson
+artist = "wd:Q117249"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q539944"   # Rick Danko
+reason = "Claude's stage check: database check: Danko only appeared as a contributing player on Robertson's albums, which is played_with, not shared credit."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6820731"   # Merton Street
+reason = "Claude's stage check: database check: The sentence means Merton Street in Toronto, but the item is the street in Oxford, England."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q766930"   # Ronnie Hawkins
+reason = "Claude's stage check: database check: The sentence only says he played the songs for Hawkins, not that Hawkins performed them."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q164815"   # Woodstock Festival
+reason = "Claude's stage check: database check: He moved to a house in the Woodstock area; the match is the Woodstock Festival."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q164815"   # Woodstock Festival
+reason = "Claude's stage check: database check: The sentences mean the town of Woodstock, New York, not the Woodstock Festival."
+review = false

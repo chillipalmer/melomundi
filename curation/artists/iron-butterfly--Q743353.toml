@@ -1,0 +1,20 @@
+# Iron Butterfly
+artist = "wd:Q743353"
+
+[[reject]]
+role = "performed"
+place = "wd:Q183"   # Germany
+reason = "Claude's stage check: database check: The sentence only says Ellis died in Darmstadt during the tour, not that the band performed in Germany."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q164815"   # Woodstock Festival
+reason = "Claude's stage check: database check: The band played Woodstock '89, a later event, but the item is the 1969 festival."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1060344"   # Luke Grimes
+reason = "Claude's stage check: database check: The sentence means a percussionist called only Luke, but the item is the American actor Luke Grimes."
+review = false

@@ -5,3 +5,27 @@ artist = "wd:Q254"
 role = "born"
 place = "wd:Q688477"   # Getreidegasse
 reason = "Birthplace: wider than Mozart's birthplace (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "performed"
+place = "wd:Q38"   # Italy
+reason = "Claude's stage check: database check: The sentence only says he set off for Italy and does not mention performing."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12971"   # Leopold I of Belgium
+reason = "Claude's stage check: database check: Léopold is Mozart's father Leopold Mozart, not King Leopold I of Belgium."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q34713"   # Salzburg
+reason = "Claude's stage check: database check: The caption only says Salzburg was his horizon, not that he composed there."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q490381"   # Michael Haydn
+reason = "Claude's stage check: database check: The Haydn who visited Vienna and played chamber music with Mozart was Joseph, not Michael."
+review = false

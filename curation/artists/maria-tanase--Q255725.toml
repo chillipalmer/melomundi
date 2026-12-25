@@ -1,0 +1,26 @@
+# Maria Tănase
+artist = "wd:Q255725"
+
+[[reject]]
+role = "studied"
+place = "wd:Q2716867"   # Podgoria
+reason = "Claude's stage check: database check: The school was in Tăbăcari in Bucharest, not the commune of Podgoria in Buzău County."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q19660"   # Bucharest
+reason = "Claude's stage check: database check: The sentence states the Cărămidarilor neighbourhood of Bucharest, but the fact gives only the city."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q12721824"   # Cărămidarii de Jos Church
+reason = "Claude's stage check: database check: She was born in the suburb Cărămidarii de Jos, but the item is a church of that name."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q12721824"   # Cărămidarii de Jos Church
+reason = "Claude's stage check: database check: She made her debut at a high school in the Cărămidarii de Jos area, not at the church."
+review = false

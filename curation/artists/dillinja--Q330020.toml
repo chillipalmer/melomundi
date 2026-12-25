@@ -1,0 +1,26 @@
+# Dillinja
+artist = "wd:Q330020"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q51143"   # Adam F
+reason = "Claude's stage check: database check: The sentence credits Adam F with a remix of Dillinja's track, not with performing his work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7306054"   # Redlight
+reason = "Claude's stage check: database check: The sentence credits Clipz with a remix, which is reworking the track, not performing Dillinja's work."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6928518"   # Mr. Capone-E
+reason = "Claude's stage check: database check: Mr E on a 1994 Dillinja single is not the American rapper Mr. Capone-E."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q941738"   # DJ Fresh
+reason = "Claude's stage check: database check: A remix by Adam F and DJ Fresh is not a performance of the work by DJ Fresh."
+review = false

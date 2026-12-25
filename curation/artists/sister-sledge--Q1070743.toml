@@ -1,0 +1,20 @@
+# Sister Sledge
+artist = "wd:Q1070743"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5755728"   # High Inergy
+reason = "Claude's stage check: database check: The sentence means the singer Linda Howard, but the item is the group High Inergy."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q178882"   # Kristen Bell
+reason = "Claude's stage check: database check: Kristen is a daughter of one of the sisters, not the actress Kristen Bell."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q161819"   # Julie Andrews
+reason = "Claude's stage check: database check: Julie is the daughter of Kathy or Kim Sledge, not the actress Julie Andrews."
+review = false

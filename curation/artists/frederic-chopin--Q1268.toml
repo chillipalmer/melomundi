@@ -1,0 +1,56 @@
+# Frédéric Chopin
+artist = "wd:Q1268"
+
+[[reject]]
+role = "composed"
+place = "wd:Q1067900"   # Chartreuse Mountains
+reason = "Claude's stage check: database check: The chartreuse is the charterhouse at Valldemossa in Mallorca, not the Chartreuse Mountains in France."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1187508"   # National Theatre
+reason = "Claude's stage check: database check: The sentence means the National Theatre in Warsaw, not the one in Budapest."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q447133"   # Emil von Sauer
+reason = "Claude's stage check: database check: The sentence says only that Sauer was a pupil of Liszt, not that he played Chopin."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q25093926"   # HEMU – Haute École de Musique
+reason = "Claude's stage check: database check: Chopin's school was in Warsaw, but the item is a school in Lausanne, Switzerland."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q163993"   # Josef Slavík
+reason = "Claude's stage check: database check: The sentence only says Chopin played with Slavík, not that they shared credit on a work."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1581237"   # Comédie-Italienne
+reason = "Claude's stage check: database check: The item is the Comédie-Italienne, located at a theatre in Montparnasse, not the Théâtre-Italien opera house of Chopin's Paris."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q671682"   # Arthur De Greef
+reason = "Claude's stage check: database check: The sentence only says who De Greef studied with, not that he played Chopin's works."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q2720541"   # 12 de la place Vendôme
+reason = "Claude's stage check: database check: The matched item is the whole Place-Vendôme quarter, not the house at number 12."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q35495997"   # Krzysztof Książek
+reason = "Claude's stage check: database check: The sentence is only a bare name in a list and does not say he performed a work by Chopin."
+review = false

@@ -1,0 +1,20 @@
+# Snoop Dogg
+artist = "wd:Q6096"
+
+[[reject]]
+role = "performed"
+place = "wd:Q408"   # Australia
+reason = "Claude's stage check: database check: The sentence is about a visa decision and past behaviour in Australia, not a performance."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q79728"   # Auburn
+reason = "Claude's stage check: database check: The item is Auburn, Alabama, not Auburn, Washington."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q34"   # Sweden
+reason = "Claude's stage check: database check: The sentence only describes his police stop in Sweden and states no performance."
+review = false

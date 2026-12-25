@@ -1,0 +1,38 @@
+# Melvins
+artist = "wd:Q385618"
+
+[[reject]]
+role = "performed"
+place = "wd:Q43421"   # Richmond
+reason = "Claude's stage check: database check: The Richmond meant is in Melbourne, Australia; the item is Richmond, Virginia."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3739231"   # Fang
+reason = "Claude's stage check: database check: The sentence names Tom Flynn as bassist, but the matched item is the band Fang."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3141"   # Melbourne
+reason = "Claude's stage check: database check: The sentence states Richmond, Melbourne, but the fact gives only Melbourne."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q36405"   # Aberdeen
+reason = "Claude's stage check: database check: The band rehearsed in Aberdeen, Washington, but the item is Aberdeen in Scotland."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q43421"   # Richmond
+reason = "Claude's stage check: database check: The sentence means Richmond in Melbourne, Australia, not Richmond, Virginia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence gives the venue Spaceland, and the fact says only California."
+review = false

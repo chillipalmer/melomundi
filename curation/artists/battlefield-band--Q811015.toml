@@ -1,0 +1,14 @@
+# Battlefield Band
+artist = "wd:Q811015"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3610674"   # Alex Gray
+reason = "Claude's stage check: database check: The sentence names Sandra Lang, but the match is the writer Alex Gray."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q844000"   # Sandra Lang
+reason = "Claude's stage check: database check: The item is a Hong Kong singer and actress, not the Strathclyde student who became the author Alex Gray."
+review = false

@@ -1,0 +1,20 @@
+# Arsenio Rodríguez
+artist = "wd:Q704705"
+
+[[reject]]
+role = "lived"
+place = "wd:Q222213"   # Longwood
+reason = "Claude's stage check: database check: The sentence means Longwood in the Bronx and only a street renaming; the item is on Saint Helena."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q272471"   # Matanzas
+reason = "Claude's stage check: database check: The birthplace is Güira de Macurijes in Matanzas province, but the item is the city of Matanzas."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7290570"   # Ramón Gómez valdes
+reason = "Claude's stage check: database check: The item is a Mexican comic actor, not the singer Valdés who sang the song."
+review = false

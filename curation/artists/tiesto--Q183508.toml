@@ -1,0 +1,20 @@
+# Tiësto
+artist = "wd:Q183508"
+
+[[reject]]
+role = "performed"
+place = "wd:Q81734"   # Macedonia
+reason = "Claude's stage check: database check: The country Macedonia is meant, but the match is the region of Greece."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q14045"   # Moby
+reason = "Claude's stage check: database check: He remixed Moby's songs, which is reworking them, not performing them."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q505476"   # Avicii
+reason = "Claude's stage check: database check: Tiësto remixed Avicii's track, which is reworking it, not performing a work by him."
+review = false

@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q126269"   # Wolverhampton
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1377687654", quote = "Born in Walsall, England, but raised in Wolverhampton, Price is of Jamaican and Scottish heritage." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q81228387"   # Danny J Lewis
+reason = "Claude's stage check: database check: The sentence says only Danny J, and nothing in it supports the match to Danny J Lewis."
+review = false

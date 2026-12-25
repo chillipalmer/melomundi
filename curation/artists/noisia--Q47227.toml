@@ -1,0 +1,14 @@
+# Noisia
+artist = "wd:Q47227"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q485116"   # Mayhem
+reason = "Claude's stage check: database check: The item is the Norwegian black metal band, not the drum and bass producer Mayhem."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4113633"   # Henk de Vlieger
+reason = "Claude's stage check: database check: The member de Vlieger is Noisia's producer, not the Dutch musician Henk de Vlieger."
+review = false

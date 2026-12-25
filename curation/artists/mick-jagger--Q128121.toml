@@ -1,0 +1,26 @@
+# Mick Jagger
+artist = "wd:Q128121"
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, held near Pilton, but the item is the town of Glastonbury."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3048859"   # Eel Pie Island
+reason = "Claude's stage check: database check: The sentence names the Eel Pie Island Hotel, but the match is only the island."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q193645"   # Quincy Jones
+reason = "Claude's stage check: database check: The sentences mean Brian Jones, and in one John Paul Jones or another bassist, not Quincy Jones."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q455236"   # Alexis Korner
+reason = "Claude's stage check: database check: The sentence is about Brian Jones and Korner's band and does not mention Jagger playing with Korner."
+review = false

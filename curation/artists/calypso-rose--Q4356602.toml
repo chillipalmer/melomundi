@@ -1,0 +1,14 @@
+# Calypso Rose
+artist = "wd:Q4356602"
+
+[[reject]]
+role = "born"
+place = "wd:Q185111"   # Tobago
+reason = "Claude's stage check: database check: The sentence gives Bethel Village, Tobago, but the fact says only Tobago."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q185111"   # Tobago
+reason = "Claude's stage check: database check: The sentence says she grew up in the village of Bethel on Tobago, and the fact says only Tobago."
+review = false

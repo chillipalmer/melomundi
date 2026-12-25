@@ -1,0 +1,26 @@
+# Earl Scruggs
+artist = "wd:Q74032"
+
+[[reject]]
+role = "lived"
+place = "wd:Q12058057"   # Franklin Road Academy
+reason = "Claude's stage check: database check: The match is a school called Franklin Road Academy, not his home on Franklin Road."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q312081"   # Gary Busey
+reason = "Claude's stage check: database check: The Gary meant is Scruggs's son Gary Scruggs, not Gary Busey."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q465862"   # Steppenwolf
+reason = "Claude's stage check: database check: Appearing on the same bill as Steppenwolf is not making music together."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3771949"   # Glen Duncan
+reason = "Claude's stage check: database check: The Glen Duncan featured on the recording is the bluegrass musician, not the British writer."
+review = false

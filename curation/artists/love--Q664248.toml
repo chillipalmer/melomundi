@@ -1,0 +1,20 @@
+# Love
+artist = "wd:Q664248"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q517217"   # Michael Stuart
+reason = "Claude's stage check: database check: The item is an American actor-musician, not Love's drummer Michael Stuart-Ware."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q55635429"   # The Nooney Rickett 4
+reason = "Claude's stage check: database check: The member is the guitarist Nooney Rickett himself, not his group The Nooney Rickett 4."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q10313914"   # Karol Conká
+reason = "Claude's stage check: database check: The sentence means Love's 1960s drummer Conka, not the Brazilian rapper Karol Conká."
+review = false

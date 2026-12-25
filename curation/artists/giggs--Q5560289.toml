@@ -1,0 +1,20 @@
+# Giggs
+artist = "wd:Q5560289"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1140107"   # N-Dubz
+reason = "Claude's stage check: database check: Dubz is an individual rapper, not the group N-Dubz."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says Drake headlined in London, not that Giggs performed."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q56129924"   # Dave Dave
+reason = "Claude's stage check: database check: The sentence means the British rapper Dave, not the American artist and burn survivor Dave Dave."
+review = false

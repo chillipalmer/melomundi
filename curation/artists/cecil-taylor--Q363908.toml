@@ -1,0 +1,14 @@
+# Cecil Taylor
+artist = "wd:Q363908"
+
+[[reject]]
+role = "lived"
+place = "wd:Q494707"   # Corona
+reason = "Claude's stage check: database check: The match is Corona in California, not Corona in Queens, New York."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56733980"   # Steve Lacy
+reason = "Claude's stage check: database check: The item is a singer-songwriter born in 1998, not the jazz saxophonist."
+review = false

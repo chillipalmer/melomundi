@@ -1,0 +1,14 @@
+# Selena
+artist = "wd:Q23543"
+
+[[reject]]
+role = "performed"
+place = "wd:Q549437"   # Veterans Memorial Coliseum
+reason = "Claude's stage check: database check: The concert was at the Memorial Coliseum in Corpus Christi, Texas, not the arena in Portland, Oregon."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q549437"   # Veterans Memorial Coliseum
+reason = "Claude's stage check: database check: The item is the arena in Portland, Oregon, not the one in Corpus Christi."
+review = false

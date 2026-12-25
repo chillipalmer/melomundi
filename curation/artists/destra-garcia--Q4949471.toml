@@ -1,0 +1,20 @@
+# Destra Garcia
+artist = "wd:Q4949471"
+
+[[reject]]
+role = "born"
+place = "wd:Q39178"   # Port of Spain
+reason = "Claude's stage check: database check: The sentence gives Desperlie Crescent, Laventille, and the fact says only Port of Spain."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q229781"   # 3rd Bass
+reason = "Claude's stage check: database check: Third Bass on a Trinidadian soca single does not fit the American hip hop group 3rd Bass."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q8565218"   # Fox School of Business and Management
+reason = "Claude's stage check: database check: The sentence names no Temple University or Philadelphia; the Fox School is only a similar name."
+review = false

@@ -1,0 +1,14 @@
+# Four Tops
+artist = "wd:Q653480"
+
+[[reject]]
+role = "studied"
+place = "wd:Q7170168"   # Pershing High School
+reason = "Claude's stage check: database check: Only two of the four members are said to be Pershing High students, not the group."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q12439"   # Detroit
+reason = "Claude's stage check: database check: They were merely high-school students in Detroit, with no school named or music study stated."
+review = false

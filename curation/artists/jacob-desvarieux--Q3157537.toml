@@ -1,0 +1,14 @@
+# Jacob Desvarieux
+artist = "wd:Q3157537"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1318954"   # Kassav'
+reason = "Claude's stage check: database check: The name read is Pierre-Edouard Décimus, a person, but the item is the band Kassav'."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q17012"   # Guadeloupe
+reason = "Claude's stage check: database check: The sentence gives the more specific Abymes hospital in Guadeloupe."
+review = false

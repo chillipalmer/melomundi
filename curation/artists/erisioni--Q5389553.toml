@@ -1,0 +1,14 @@
+# Erisioni
+artist = "wd:Q5389553"
+
+[[reject]]
+role = "performed"
+place = "wd:Q644431"   # Palais des Sports Pierre Mendès France
+reason = "Claude's stage check: database check: The sentence means the Palais des Sports in Paris, but the item is the arena in Grenoble."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q994"   # Tbilisi
+reason = "Claude's stage check: database check: The sentences say the ensemble was working in Tbilisi in 1999, not that it is based there."
+review = false

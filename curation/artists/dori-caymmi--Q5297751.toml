@@ -1,0 +1,14 @@
+# Dori Caymmi
+artist = "wd:Q5297751"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q10389779"   # Vera Lúcia Castelo Branco
+reason = "Claude's stage check: database check: The item is a Brazilian lawyer, not the piano teacher Lúcia Branco."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q236361"   # Gal Costa
+reason = "Claude's stage check: database check: He arranged albums by the singer Gal Costa, and the sentences do not say she wrote the works."
+review = false

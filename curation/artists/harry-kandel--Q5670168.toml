@@ -4,3 +4,9 @@ artist = "wd:Q5670168"
 [[open]]
 role = "born"
 note = "Sources genuinely disagree: Kandel's birthplace is also unclear, as some sources say he was born in Kraków, Galicia whereas others say it was Lviv or just Galicia more generally."
+
+[[reject]]
+role = "active"
+place = "wd:Q223000"   # South Street Seaport
+reason = "Claude's stage check: database check: The sentence means a shop on a street called South Street, not the South Street Seaport district."
+review = false

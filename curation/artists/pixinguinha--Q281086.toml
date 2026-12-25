@@ -6,3 +6,45 @@ type = "student_of"
 artist = "wd:Q156844"   # Getúlio Vargas
 reason = "Rejected in link review"
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73197387", quote = "Essa renovação era desejada inclusive por parte influente da oficialidade, primeiro através de intelectuais ligados ao modernismo, e depois através da orientação do governo de Getúlio Vargas." }]
+
+[[reject]]
+role = "active"
+place = "wd:Q786899"   # João Alfredo
+reason = "Claude's stage check: database check: João Alfredo is a school where he taught, not the municipality in Pernambuco."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16930311"   # Alberto Ribeiro
+reason = "Claude's stage check: database check: Pixinguinha's co-writer is the Brazilian lyricist Alberto Ribeiro, but the item is a Portuguese singer born in 1920."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q41137"   # Assyrian Empire
+reason = "Claude's stage check: database check: Assírio is a cabaret in Rio de Janeiro, not the Assyrian Empire."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q174"   # São Paulo
+reason = "Claude's stage check: database check: The tour sentence means the state of São Paulo, listed with other states, while the item is the city."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q9645885"   # Banda Municipal de Porto Alegre
+reason = "Claude's stage check: database check: The sentence means Rio's Banda Municipal, not the one of Porto Alegre."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q234912"   # Córdoba Department
+reason = "Claude's stage check: database check: The sentence means the city of Córdoba in Argentina, not the department in Colombia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q46"   # Europe
+reason = "Claude's stage check: database check: The sentence speaks only of success in Europe, not of performing there."
+review = false

@@ -6,3 +6,15 @@ type = "teacher_of"
 artist = "wd:Q923090"   # Kevin Saunderson
 reason = "Rejected in link review"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1381886132", quote = "Atkins taught May and Kevin Saunderson the essence of DJing as well, formed a trio, Deep Space Soundworks, collectively existing to present their favorite music at parties and clubs." }]
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7787408"   # Thomas Barnett
+reason = "Claude's stage check: database check: The item is a hardcore punk singer, not the Detroit techno producer who wrote Nude Photo."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q23416892"   # Michael James Scott
+reason = "Claude's stage check: database check: The item is an American actor and singer, not the Michael James who worked on Strings of Life."
+review = false

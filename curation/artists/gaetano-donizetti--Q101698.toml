@@ -1,0 +1,14 @@
+# Gaetano Donizetti
+artist = "wd:Q101698"
+
+[[reject]]
+role = "performed"
+place = "wd:Q186282"   # Santa Maria Maggiore
+reason = "Claude's stage check: database check: The church is in Bergamo, but the item is the basilica in Rome."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q924544"   # Teatro Comunale Ponchielli
+reason = "Claude's stage check: database check: The young Donizetti sang at the Teatro della Società in Bergamo, not the theatre in Cremona."
+review = false

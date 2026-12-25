@@ -1,0 +1,14 @@
+# Queen Ida
+artist = "wd:Q3147762"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1970201"   # Al Lewis
+reason = "Claude's stage check: database check: The sentence means her brother, later Al Rapone; the item is the American actor Al Lewis."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5525642"   # Gary Myrick
+reason = "Claude's stage check: database check: The sentence means her son Myrick, not the unrelated musician Gary Myrick."
+review = false

@@ -10,3 +10,15 @@ note = "Somewhere in Hinds County, near Edwards and Bolton (conflict review)"
 [[open]]
 role = "born"
 note = "Born in Hinds County, somewhere near Edwards and Bolton; the town is not known (conflict review)"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q44780"   # Howlin' Wolf
+reason = "Claude's stage check: database check: The sentence only says Burnett lived and performed in the area, not that Patton taught him."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q85767012"   # Holly Ridge
+reason = "Claude's stage check: database check: The item is Holly Ridge in Louisiana, not Patton's Holly Ridge in Mississippi."
+review = false

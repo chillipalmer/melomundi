@@ -1,0 +1,26 @@
+# Daft Punk
+artist = "wd:Q185828"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5084390"   # Charli XCX
+reason = "Claude's stage check: database check: Interpolating Technologic in a new song is not performing or recording the Daft Punk work."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3441108"   # Romanthony
+reason = "Claude's stage check: database check: The sentence states a collaboration with Romanthony, not an influence."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: Returning to Paris to work on new material is not a job, post or residency there."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q185140"   # Joaquin Phoenix
+reason = "Claude's stage check: database check: Phoenix is the French band, not the actor Joaquin Phoenix."
+review = false

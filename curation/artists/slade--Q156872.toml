@@ -1,0 +1,20 @@
+# Slade
+artist = "wd:Q156872"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1077577"   # Chris Montez
+reason = "Claude's stage check: database check: The sentence only calls it a Chris Montez song, a cover of his recording; Montez did not write it."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q40912"   # Frank Sinatra
+reason = "Claude's stage check: database check: Frank is Jim Lea's brother, who stood in on drums, not Frank Sinatra."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6467756"   # John Berry
+reason = "Claude's stage check: database check: The item is the American guitarist John Berry (1963-2016), not Slade's bassist and singer."
+review = false

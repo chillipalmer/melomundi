@@ -1,0 +1,20 @@
+# Sting
+artist = "wd:Q483203"
+
+[[reject]]
+role = "lived"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence says Galway, Ireland, but the fact gives only Ireland."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6417410"   # Kit Carson Park
+reason = "Claude's stage check: database check: The sentence means the park in Taos, New Mexico, but the item lies in Escondido, California."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q200959"   # Carnegie Hall
+reason = "Claude's stage check: database check: The sentence says a benefit concert he supports is held there and names other performers, not that Sting performed."
+review = false

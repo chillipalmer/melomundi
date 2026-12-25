@@ -5,3 +5,15 @@ artist = "wd:Q443023"
 role = "born"
 place = "wd:Q11361329"   # Shitaya
 reason = "Birthplace: the sentence names Shitaya-ku, kept (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q138823003"   # 谷崎歳子
+reason = "Claude's stage check: database check: The sentence calls her mother an actress from a revue troupe, not a musician."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q11566711"   # Seta
+reason = "Claude's stage check: database check: The home was in Seta in Setagaya, Tokyo, but the item is Seta in Takatsu-ku, Kawasaki."
+review = false

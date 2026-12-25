@@ -4,3 +4,9 @@ artist = "wd:Q220707"
 [[open]]
 role = "born"
 note = "Sources genuinely disagree: Muddy Waters' place and date of birth are not conclusively known."
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q203736"   # Cream
+reason = "Claude's stage check: database check: The sentence does not say Waters wrote Rollin' and Tumblin', an older blues first recorded by Hambone Willie Newbern."
+review = false

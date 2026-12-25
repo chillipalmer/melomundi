@@ -1,0 +1,32 @@
+# Judas Priest
+artist = "wd:Q83468"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7092516"   # One Capital Center
+reason = "Claude's stage check: database check: The concert was at the Capital Center in Landover, Maryland, but the item is a building in Boise, Idaho."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q23109"   # Norfolk
+reason = "Claude's stage check: database check: The sentence means Norfolk, Virginia, but the item is the county in England."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1124292"   # Royal Oak
+reason = "Claude's stage check: database check: The sentence means the city of Royal Oak, Michigan, but the item is an oak tree in England."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q454634"   # John Partridge
+reason = "Claude's stage check: database check: The item is an English actor and television presenter, not the original Judas Priest drummer."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3097804"   # John Bennett Perry
+reason = "Claude's stage check: database check: The item is an American actor, not Judas Priest's original guitarist John Perry."
+review = false

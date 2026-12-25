@@ -1,0 +1,32 @@
+# Steel Pulse
+artist = "wd:Q1542680"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q172035"   # Colin Farrell
+reason = "Claude's stage check: database check: The member is Basil Gabbidon's brother Colin, not the actor Colin Farrell."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q2256"   # Birmingham
+reason = "Claude's stage check: database check: The sentence states the more specific Handsworth area, not just Birmingham."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q909746"   # Brent Hinds
+reason = "Claude's stage check: database check: The member is Steel Pulse's David Hinds, not Mastodon's Brent Hinds."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6670524"   # London Irish Centre
+reason = "Claude's stage check: database check: The Irish Centre for this Birmingham band's local memorial concert is most likely Birmingham's, and nothing points to London."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16247210"   # Bleachers
+reason = "Claude's stage check: database check: The item is the band Bleachers, not the saxophonist Zem Audu."
+review = false

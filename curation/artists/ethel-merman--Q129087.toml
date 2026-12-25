@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q123829"   # George Gershwin
 reason = "Claude's stage check: The sentence says only that she was invited to audition for the Gershwin musical, not that she performed it."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q140782565"   # Les Ambassadeurs Club
+reason = "Claude's stage check: database check: The item is a casino club in Mayfair, London, while Merman sang with Durante at the New York nightclub."
+review = false

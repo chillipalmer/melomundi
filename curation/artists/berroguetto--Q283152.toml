@@ -1,0 +1,8 @@
+# Berrogüetto
+artist = "wd:Q283152"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5888542"   # Guillermo Fernández
+reason = "Claude's stage check: database check: The item is an Argentine singer, not the guitarist of the Galician band Berrogüetto."
+review = false

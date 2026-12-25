@@ -1,0 +1,8 @@
+# Elastica
+artist = "wd:Q1060797"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q190243"   # John Paul Jones
+reason = "Claude's stage check: database check: The sentence means Paul Jones of Linoleum, not John Paul Jones of Led Zeppelin."
+review = false

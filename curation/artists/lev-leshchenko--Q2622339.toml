@@ -1,0 +1,38 @@
+# Lev Leshchenko
+artist = "wd:Q2622339"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q22044898"   # Sofi Tukker
+reason = "Claude's stage check: database check: The sentence means the singer Sofi (Sofia Kalcheva), but the item is the American duo Sofi Tukker."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q407110"   # Sopot
+reason = "Claude's stage check: database check: The sentence says Sopot in Poland, but the match is Sopot in Bulgaria."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1144475"   # Ostankino Palace
+reason = "Claude's stage check: database check: The item is the Ostankino Palace, but the sentence means the Ostankino television centre and its concerts."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5206"   # Stavropol
+reason = "Claude's stage check: database check: The sentence only says a festival took place in Stavropol, not that Leshchenko performed there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q22044898"   # Sofi Tukker
+reason = "Claude's stage check: database check: The sentence means the singer Sofia Kalcheva, not the duo Sofi Tukker."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q36"   # Poland
+reason = "Claude's stage check: database check: The sentence places the festival in Sopot, Poland, but the fact gives only Poland."
+review = false

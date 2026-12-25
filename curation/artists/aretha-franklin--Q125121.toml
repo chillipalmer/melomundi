@@ -1,0 +1,20 @@
+# Aretha Franklin
+artist = "wd:Q125121"
+
+[[reject]]
+role = "born"
+place = "wd:Q1509"   # Tennessee
+reason = "Claude's stage check: database check: The sentence gives Memphis, Tennessee, so the state alone is less specific."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q85805427"   # Ted White
+reason = "Claude's stage check: database check: The name read is her son Ted White Jr., but the match is her husband Ted White."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q12439"   # Detroit
+reason = "Claude's stage check: database check: The sentence says only that she was gravely ill at her Detroit home, not that she died there."
+review = false

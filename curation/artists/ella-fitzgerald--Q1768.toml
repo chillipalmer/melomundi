@@ -1,0 +1,32 @@
+# Ella Fitzgerald
+artist = "wd:Q1768"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2248839"   # School Street
+reason = "Claude's stage check: database check: The sentence means School Street in Yonkers, but the item is the street in Boston."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q4888641"   # Benjamin Franklin High School
+reason = "Claude's stage check: database check: The item is a high school in New Orleans, not the junior high school she attended in New York."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7825282"   # Tor di Nona
+reason = "Claude's stage check: database check: The sentence means the Apollo Theater in Harlem, not a neighbourhood of Rome."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q833332"   # Maxïmo Park
+reason = "Claude's stage check: database check: Paul Smith here is the jazz pianist, not the band Maxïmo Park."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q547132"   # Connee Boswell
+reason = "Claude's stage check: database check: The sentence links \"Judy\" to Boswell as its singer, parallel to the Boswell Sisters, not as its writer."
+review = false

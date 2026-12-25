@@ -1,0 +1,14 @@
+# Gregory Isaacs
+artist = "wd:Q440898"
+
+[[reject]]
+role = "died"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says Harrow Weald, London, but the fact gives only London."
+review = false
+
+[[reject]]
+role = "active"
+place = "osm:way:4360035"   # 118 Orange Street
+reason = "Claude's stage check: database check: The shop was on Orange Street in Kingston, Jamaica, but the coordinates are in London."
+review = false

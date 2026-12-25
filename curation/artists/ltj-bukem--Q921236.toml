@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q323187"   # Above & Beyond
 reason = "Claude's stage check: The sentence states a remix, which reworks their track; it does not say he performed a work of theirs."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16954728"   # Mystic Moods Orchestra
+reason = "Claude's stage check: database check: The 1996 track is with a drum and bass act called Mystic Moods, not the 1960s-70s easy-listening Mystic Moods Orchestra."
+review = false

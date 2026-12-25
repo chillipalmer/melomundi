@@ -1,0 +1,14 @@
+# Ozuna
+artist = "wd:Q28739901"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5193184"   # Cultura Profética
+reason = "Claude's stage check: database check: The sentence names the singer Willy Rodríguez, but the item is the whole band Cultura Profética."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5193184"   # Cultura Profética
+reason = "Claude's stage check: database check: The sentence names the singer Willy Rodríguez, but the match is his band Cultura Profética."
+review = false

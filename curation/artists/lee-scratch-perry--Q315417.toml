@@ -1,0 +1,20 @@
+# Lee "Scratch" Perry
+artist = "wd:Q315417"
+
+[[reject]]
+role = "performed"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence says Indio, California, but the fact says only California."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q766"   # Jamaica
+reason = "Claude's stage check: database check: The sentence names Kendal in Hanover parish, so Jamaica alone is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1246237"   # Freddie Gibbs
+reason = "Claude's stage check: database check: Gibbs is a producer from early in Perry's career, not the rapper Freddie Gibbs."
+review = false

@@ -1,0 +1,14 @@
+# Phase II Pan Groove
+artist = "wd:Q7180927"
+
+[[reject]]
+role = "based"
+place = "wd:Q85848056"   # Woodbrook railway station
+reason = "Claude's stage check: database check: The sentence means Woodbrook in Port of Spain, Trinidad, not a railway station in Ireland."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q124249814"   # Hamilton Street
+reason = "Claude's stage check: database check: The sentence means Hamilton Street in Woodbrook, Trinidad, not the one in Allentown, Pennsylvania."
+review = false

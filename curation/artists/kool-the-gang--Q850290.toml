@@ -1,0 +1,26 @@
+# Kool & The Gang
+artist = "wd:Q850290"
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The set was at the Glastonbury Festival, held at Pilton, not in the town of Glastonbury."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q40890697"   # Trippie Redd
+reason = "Claude's stage check: database check: Redd is the 1969 producer Gene Redd, not the rapper Trippie Redd."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11997788"   # Ricky West
+reason = "Claude's stage check: database check: The item is a British singer, not Kool & the Gang's keyboardist."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q26339"   # Jersey City
+reason = "Claude's stage check: database check: The sentence says only 'Jersey' and does not name Jersey City."
+review = false

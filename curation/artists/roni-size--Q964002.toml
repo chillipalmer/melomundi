@@ -1,0 +1,32 @@
+# Roni Size
+artist = "wd:Q964002"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q973818"   # Soul Coughing
+reason = "Claude's stage check: database check: The sentence names Yuval Gabay, a person; the match is his other band, Soul Coughing."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q121306325"   # Tali Golergant
+reason = "Claude's stage check: database check: Tali is the singer from New Zealand, not the Israeli-Luxembourgish Tali Golergant born in 2000."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q23154"   # Bristol
+reason = "Claude's stage check: database check: The sentence is about a charity football match, not a musical performance in Bristol."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7314192"   # Reprazent
+reason = "Claude's stage check: database check: The sentence names the band member Pete Josef, not the band Reprazent."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4959395"   # Breakbeat Era
+reason = "Claude's stage check: database check: The name read is the singer Leonie Laws, but the item is the group Breakbeat Era."
+review = false

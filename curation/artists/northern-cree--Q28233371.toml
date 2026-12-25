@@ -1,0 +1,8 @@
+# Northern Cree
+artist = "wd:Q28233371"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7292525"   # Randy Wood
+reason = "Claude's stage check: database check: The item is an American record producer (1917-2011), not the Cree singer who founded the group."
+review = false

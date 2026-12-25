@@ -1,0 +1,14 @@
+# T-Bone Walker
+artist = "wd:Q358538"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5060392"   # Central Avenue
+reason = "Claude's stage check: database check: The sentence means Central Avenue in Los Angeles, not the one in Albuquerque."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q887993"   # Bob Hite
+reason = "Claude's stage check: database check: Hite in 1940 is the bandleader Les Hite, not Bob Hite of Canned Heat."
+review = false

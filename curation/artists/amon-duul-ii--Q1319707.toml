@@ -1,0 +1,8 @@
+# Amon Düül II
+artist = "wd:Q1319707"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q62888298"   # Toby Fichelscher
+reason = "Claude's stage check: database check: The band's member was Daniel Fichelscher, and the item is a different musician, Toby Fichelscher."
+review = false

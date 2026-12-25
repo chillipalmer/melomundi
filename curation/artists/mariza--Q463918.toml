@@ -1,0 +1,26 @@
+# Mariza
+artist = "wd:Q463918"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The match is Olympia in Washington State, not the Paris concert hall."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1148023"   # Bela Vista
+reason = "Claude's stage check: database check: The sentence means Bela Vista in Lisbon, not the municipality in Mato Grosso do Sul, Brazil."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q13582076"   # Macau Scientific and Cultural Centre
+reason = "Claude's stage check: database check: The sentence means the Macao Cultural Centre in Macau, but the item is an institute in Lisbon."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q987548"   # Mouraria
+reason = "Claude's stage check: database check: The sentence gives the address Travessa dos Lagares 22, and the fact says only Mouraria."
+review = false

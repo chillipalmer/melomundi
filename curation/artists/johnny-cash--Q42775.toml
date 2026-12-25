@@ -1,0 +1,14 @@
+# Johnny Cash
+artist = "wd:Q42775"
+
+[[reject]]
+role = "studied"
+place = "wd:Q6048734"   # International Bible College
+reason = "Claude's stage check: database check: The item is International Bible College in San Antonio, a different school from Christian International Bible College."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q503366"   # Bristol
+reason = "Claude's stage check: database check: The shows were at the Carter Family Fold outside Bristol, not in Bristol."
+review = false

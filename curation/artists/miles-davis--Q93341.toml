@@ -1,0 +1,50 @@
+# Miles Davis
+artist = "wd:Q93341"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q236318"   # Faith Evans
+reason = "Claude's stage check: database check: Evans here is Gil Evans, the arranger of Sketches of Spain, not the singer Faith Evans."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q236318"   # Faith Evans
+reason = "Claude's stage check: database check: The sentence means the pianist Bill Evans, not the singer Faith Evans."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q311715"   # Art Blakey
+reason = "Claude's stage check: database check: The sentence only says Blakey was in Eckstine's visiting band, not that Davis played with them."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q128746"   # Irving Berlin
+reason = "Claude's stage check: database check: Irving is a member of Davis's 1980s band, not the songwriter Irving Berlin."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q236318"   # Faith Evans
+reason = "Claude's stage check: database check: Evans is the arranger Gil Evans, not the singer Faith Evans."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q230523"   # Juliette Lewis
+reason = "Claude's stage check: database check: The item is the actress Juliette Lewis, not the pianist John Lewis who recorded with Davis."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q80012"   # Pine Bluff
+reason = "Claude's stage check: database check: The sentence only tells of fishing, hunting and riding there, not of a home or a long stay."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q236318"   # Faith Evans
+reason = "Claude's stage check: database check: The Evans meant is Gil Evans (and Bill Evans the saxophonist), not the singer Faith Evans."
+review = false

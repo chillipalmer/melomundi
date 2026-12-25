@@ -6,3 +6,21 @@ type = "has_member"
 artist = "wd:Q538062"   # Patrick Williams
 reason = "Claude's stage check: The sentence means the MC known as MC Rage, but the item is an American film and television composer (1938-2018)."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1881282"   # MC Rage
+reason = "Claude's stage check: database check: The item is the hardcore techno MC Rage, not the drum and bass MC who works with Chase & Status."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q17319010"   # Trigga tha Gambler
+reason = "Claude's stage check: database check: The Trigga meant is the British MC on their track with Bou, not the American rapper Trigga tha Gambler."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1881282"   # MC Rage
+reason = "Claude's stage check: database check: The item is the hardcore techno emcee MC Rage, not the MC of Chase & Status."
+review = false

@@ -1,0 +1,26 @@
+# Biréli Lagrène
+artist = "wd:Q502307"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1741"   # Vienna
+reason = "Claude's stage check: database check: Jazz à Vienne takes place in Vienne, France, not Vienna."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2084377"   # Mike Peters
+reason = "Claude's stage check: database check: The jazz guitarist Mike Peters is meant, but the item is the Welsh singer of The Alarm."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q235"   # Monaco
+reason = "Claude's stage check: database check: Monaco appears only in an album title, and no performance there is stated."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2084377"   # Mike Peters
+reason = "Claude's stage check: database check: The Mike Peters on Django's Music is a jazz guitarist; the item is the Welsh singer of The Alarm."
+review = false

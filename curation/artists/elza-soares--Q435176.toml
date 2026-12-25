@@ -5,3 +5,21 @@ artist = "wd:Q435176"
 role = "born"
 place = "wd:Q5402090"   # Estádio Proletário Guilherme da Silveira
 reason = "Birthplace: Moça Bonita is the favela, not the stadium; Padre Miguel kept (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "active"
+place = "wd:Q690649"   # La Boca
+reason = "Claude's stage check: database check: La Boca was the name of her own restaurant and show venue, but the item is a neighbourhood of Buenos Aires."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q3888795"   # Padre Miguel
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace, the favela Moça Bonita (Vila Vintém) in Padre Miguel."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10333178"   # Mundo Livre S/A
+reason = "Claude's stage check: database check: The sentence names Fred 04 as an individual, but the item is the band Mundo Livre S/A."
+review = false

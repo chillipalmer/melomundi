@@ -1,0 +1,32 @@
+# Pedro Laurenz
+artist = "wd:Q360386"
+
+[[reject]]
+role = "performed"
+place = "wd:Q151030"   # Moulin Rouge
+reason = "Claude's stage check: database check: The sentence means a cabaret called Moulin Rouge in Montevideo, not the one in Paris."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1350410"   # Réal
+reason = "Claude's stage check: database check: The sentence means the Cine Real in Buenos Aires, not a village in France."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7312367"   # Renacimiento
+reason = "Claude's stage check: database check: Renacimiento here is a Buenos Aires cinema, not a place in the Dominican Republic."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q9065784"   # Rafael Ferro
+reason = "Claude's stage check: database check: The item is an Argentine actor, not the violinist of the Quinteto Real."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5963583"   # La Gloria
+reason = "Claude's stage check: database check: The sentence means La Glorieta on Las Heras street in Buenos Aires, but the item lies in Spain."
+review = false

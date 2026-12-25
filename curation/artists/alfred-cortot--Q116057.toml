@@ -1,0 +1,20 @@
+# Alfred Cortot
+artist = "wd:Q116057"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1991154"   # Angleterre Hotel
+reason = "Claude's stage check: database check: Angleterre here means England, not the Angleterre Hotel in Saint Petersburg."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q93351"   # Vichy
+reason = "Claude's stage check: database check: The sentence only says he went to Vichy, not that he held a post there."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q190602"   # Annette Bening
+reason = "Claude's stage check: database check: The sentence means Cortot's sister Annette, not the actress Annette Bening."
+review = false

@@ -1,0 +1,14 @@
+# Danny Elfman
+artist = "wd:Q193338"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q151973"   # Richard Burton
+reason = "Claude's stage check: database check: The sentence means the film-maker Tim Burton, but the item is the actor Richard Burton."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q155124"   # Michael Giacchino
+reason = "Claude's stage check: database check: The sentence says Elfman used Giacchino's theme in his own score, not that he arranged a work by him."
+review = false

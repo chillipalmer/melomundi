@@ -1,0 +1,20 @@
+# Pendulum
+artist = "wd:Q20672"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42314"   # Channel Islands
+reason = "Claude's stage check: database check: The sentence says Jersey, Channel Islands, so the fact is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6789518"   # Matt White
+reason = "Claude's stage check: database check: The item is an American singer-songwriter, not Pendulum's guitarist Matt White."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q692219"   # Paul Harding
+reason = "Claude's stage check: database check: The item is an American musician and author, not Pendulum's Australian DJ (Q64154148)."
+review = false

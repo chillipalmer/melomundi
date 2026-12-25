@@ -1,0 +1,26 @@
+# Dizzy Gillespie
+artist = "wd:Q49575"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q472644"   # Mongo Santamaría
+reason = "Claude's stage check: database check: The sentence names only an album title and does not mention Mongo Santamaría."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q358350"   # Big Joe Turner
+reason = "Claude's stage check: database check: The sentence only names the album Vocalese and does not mention Joe Turner."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q105349"   # Oscar Peterson
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Oscar Peterson."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q107432"   # Charles Mingus
+reason = "Claude's stage check: database check: The sentence names only Gene Krupa and Buddy Rich, not Charles Mingus."
+review = false

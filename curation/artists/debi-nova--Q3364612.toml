@@ -5,3 +5,33 @@ artist = "wd:Q3364612"
 role = "born"
 place = "wd:Q3070"   # San José
 reason = "Birthplace: wider than Escazú (San José Province) (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2631462"   # La Libertad
+reason = "Claude's stage check: database check: The park La Libertad is in San José, Costa Rica, but the item is a district in El Salvador."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q184478"   # University of California
+reason = "Claude's stage check: database check: The sentence means UCLA in Los Angeles, but the item is the whole University of California system, placed in Oakland."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q16553"   # San Jose
+reason = "Claude's stage check: database check: The sentence means San José, Costa Rica, but the item is San Jose, California."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q16553"   # San Jose
+reason = "Claude's stage check: database check: The sentence means San José in Costa Rica, not San Jose in California."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4355015"   # Jean Shepherd
+reason = "Claude's stage check: database check: The sentence means a musician of the band Navegante, but the item is the radio host Jean Shepherd (1921-1999)."
+review = false

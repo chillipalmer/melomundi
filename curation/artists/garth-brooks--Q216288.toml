@@ -1,0 +1,20 @@
+# Garth Brooks
+artist = "wd:Q216288"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q135185424"   # Mark Miller
+reason = "Claude's stage check: database check: The item is a composer of Methodist hymns, not Brooks's sound engineer and producer."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q254385"   # Mike Chapman
+reason = "Claude's stage check: database check: The sentence means the session bassist Mike Chapman, not the Australian record producer."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2009"   # Yukon
+reason = "Claude's stage check: database check: The home was in Yukon, Oklahoma, not the Canadian territory."
+review = false

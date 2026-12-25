@@ -1,0 +1,44 @@
+# Mariano Mores
+artist = "wd:Q2590062"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2980493"   # Claudia Leitte
+reason = "Claude's stage check: database check: Claudia here is his daughter-in-law, not the Brazilian singer Claudia Leitte."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: The sentence means Germany, not the historical territory of Alamannia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence only says they travelled to and visited Puerto Rico, not that he performed."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q25411107"   # Luis Enrique Martínez Argote
+reason = "Claude's stage check: database check: The sentence means Mores's brother Enrique Martínez (Enrique Lucero), not the Colombian vallenato composer."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5662763"   # Alberto Arenas
+reason = "Claude's stage check: database check: The item is an economist and politician, not the tango singer who made the recording."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q786"   # Dominican Republic
+reason = "Claude's stage check: database check: The sentence says only that they travelled to and visited the country, not that he performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: Holanda here means the country, the Netherlands, not the region of Holland."
+review = false

@@ -1,0 +1,26 @@
+# Arcade Fire
+artist = "wd:Q58608"
+
+[[reject]]
+role = "performed"
+place = "wd:Q16559"   # Austin
+reason = "Claude's stage check: database check: The sentence says the performance was outside of Austin, not in the city."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7748538"   # The Lost Bayou Ramblers
+reason = "Claude's stage check: database check: The sentence names Eric Heigle, not the band Lost Bayou Ramblers."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q40096"   # Will Smith
+reason = "Claude's stage check: database check: \"Will\" is band member Will Butler, not the actor Will Smith."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q826561"   # Halifax
+reason = "Claude's stage check: database check: The Halifax Pop Explosion is in Halifax, Nova Scotia, not Halifax in England."
+review = false

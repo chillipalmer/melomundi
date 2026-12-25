@@ -1,0 +1,20 @@
+# Misfits
+artist = "wd:Q311785"
+
+[[reject]]
+role = "formed"
+place = "wd:Q852647"   # Lodi
+reason = "Claude's stage check: database check: The sentence says Lodi, New Jersey, but the item is Lodi, California."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q852647"   # Lodi
+reason = "Claude's stage check: database check: The item is Lodi, California, but the Misfits' Lodi is the borough in New Jersey."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q1408"   # New Jersey
+reason = "Claude's stage check: database check: The sentences say Lodi, New Jersey, and the fact gives only the state."
+review = false

@@ -1,0 +1,20 @@
+# France Gall
+artist = "wd:Q208258"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1289"   # Grenoble
+reason = "Claude's stage check: database check: The sentence only mentions her passing through Grenoble, not performing there."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q20631171"   # Raphael Hamburger
+reason = "Claude's stage check: database check: The sentence is about her mother Cécile Berthier, not Raphael Hamburger."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: Bercy here means the concert arena, while the item is the administrative quarter."
+review = false

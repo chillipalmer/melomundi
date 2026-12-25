@@ -1,0 +1,14 @@
+# Sergio Bruni
+artist = "wd:Q1054527"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4015482"   # Vittorio Parisi
+reason = "Claude's stage check: database check: The item is a conductor born in 1957, who could not have taught Bruni in the 1940s."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1375404"   # Royal Shakespeare Theatre
+reason = "Claude's stage check: database check: The sentence means the Royal Theatre in Naples, not the theatre in Stratford-upon-Avon."
+review = false

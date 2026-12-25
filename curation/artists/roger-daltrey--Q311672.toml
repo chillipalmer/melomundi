@@ -1,0 +1,20 @@
+# Roger Daltrey
+artist = "wd:Q311672"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1334885"   # Simon Townshend
+reason = "Claude's stage check: database check: Townshend here is Pete Townshend of the Who, not his brother Simon."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q123738"   # Hyde Park
+reason = "Claude's stage check: database check: The sentence only says Townshend was approached to produce the concert, not that Daltrey performed."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1334885"   # Simon Townshend
+reason = "Claude's stage check: database check: The co-writer in the Who is Pete Townshend, but the item is his brother Simon."
+review = false

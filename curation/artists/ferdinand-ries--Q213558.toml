@@ -1,0 +1,14 @@
+# Ferdinand Ries
+artist = "wd:Q213558"
+
+[[reject]]
+role = "composed"
+place = "wd:Q38"   # Italy
+reason = "Claude's stage check: database check: The sentences describe a journey and concerts in Italy, not composing there."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q6877935"   # Baden
+reason = "Claude's stage check: database check: The Baden meant is most likely the town near Vienna, not the historical territory in Germany."
+review = false

@@ -6,3 +6,15 @@ type = "teacher_of"
 artist = "wd:Q244441"   # Pete Seeger
 reason = "Rejected in link review"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389285511", quote = "Eventually she taught herself guitar from a Pete Seeger songbook." }]
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q203871"   # Rush
+reason = "Claude's stage check: database check: The \"Rush\" who recorded \"Urge for Going\" is the folk singer Tom Rush, not the Canadian rock band."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2396842"   # Mariposa
+reason = "Claude's stage check: database check: Mariposa here is the Canadian folk festival, not the town in California."
+review = false

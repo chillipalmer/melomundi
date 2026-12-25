@@ -1,0 +1,20 @@
+# Chiquinha Gonzaga
+artist = "wd:Q465902"
+
+[[reject]]
+role = "lived"
+place = "wd:Q10364966"   # Rua da Aurora
+reason = "Claude's stage check: database check: The street is in São Cristóvão, Rio de Janeiro, not the Rua da Aurora in Recife."
+review = false
+
+[[reject]]
+role = "composed"
+place = "osm:way:48646808"   # rua Formosa
+reason = "Claude's stage check: database check: The street is today's General Caldwell in central Rio, but the coordinates are on a different street in the north of the city."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q9638022"   # Augusto de Castro Sampaio Corte-Real
+reason = "Claude's stage check: database check: The sentence means an established librettist in 1885, but the item is a man born in 1883."
+review = false

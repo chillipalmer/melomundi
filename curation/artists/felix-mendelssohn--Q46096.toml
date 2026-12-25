@@ -1,0 +1,26 @@
+# Felix Mendelssohn
+artist = "wd:Q46096"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1669723"   # Königstraße
+reason = "Claude's stage check: database check: The sentence means the Königstraße in Leipzig, but the item is the street in Stuttgart."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q41370"   # David
+reason = "Claude's stage check: database check: The violinist Ferdinand David is meant, but the item is the biblical King David."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q219551"   # Ferruccio Busoni
+reason = "Claude's stage check: database check: The sentence gives only Busoni's opinion of Mendelssohn, not a performance of his work."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4131483"   # Axel Gade
+reason = "Claude's stage check: database check: The Gade whose new music Mendelssohn conducted is Niels Gade, not Axel Gade, born in 1860."
+review = false

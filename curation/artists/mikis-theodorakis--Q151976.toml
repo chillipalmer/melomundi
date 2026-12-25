@@ -5,3 +5,21 @@ role = "performed"
 place = "wd:Q168954"   # Tripoli
 reason = "Claude's stage check: The item is Tripoli in Lebanon, but the sentence means Tripoli in the Peloponnese."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q248059"   # Zülfü Livaneli
+reason = "Claude's stage check: database check: The source sentence only lists Canto Olympico and does not mention Livaneli."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q248059"   # Zülfü Livaneli
+reason = "Claude's stage check: database check: The sentence only names the oratorio Canto Olympico and does not mention Livaneli."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q193409"   # Tripoli
+reason = "Claude's stage check: database check: The lessons were in Patras and Pyrgos; in Tripoli he gave his first concert."
+review = false

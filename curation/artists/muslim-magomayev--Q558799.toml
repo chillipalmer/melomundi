@@ -5,3 +5,9 @@ role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: The item is Olympia in Washington State, but the sentence means the Olympia hall in Paris."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q82048096"   # Fikret Amirov street
+reason = "Claude's stage check: database check: The sentence gives house No. 1 on the street, and the fact keeps only the street."
+review = false

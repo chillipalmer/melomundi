@@ -5,3 +5,9 @@ type = "work_performed_by"
 artist = "wd:Q3919607"   # Chaif
 reason = "Claude's stage check: The sentence only says Chaif took part in something, not that they performed a work by Nautilus Pompilius."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4534625"   # Yunost Stadium
+reason = "Claude's stage check: database check: The sentence means the Yunost stadium in Yekaterinburg, but the item is in Belarus."
+review = false

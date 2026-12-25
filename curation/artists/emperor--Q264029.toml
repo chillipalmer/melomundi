@@ -5,3 +5,21 @@ type = "has_member"
 artist = "wd:Q1547803"   # Leprous
 reason = "Claude's stage check: The sentence names the person Einar Solberg, but the item is the band Leprous."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q121765"   # Astoria
+reason = "Claude's stage check: database check: The item is the Queens neighbourhood, while the gig was at the Astoria venue in London."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2326"   # Notodden Municipality
+reason = "Claude's stage check: database check: The sentence means the town of Notodden, but the item is the wider municipality, and the town has its own item."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: The sentence only announces planned concerts, not that they were performed."
+review = false

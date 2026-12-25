@@ -1,0 +1,20 @@
+# Junior H
+artist = "wd:Q109569656"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
+reason = "Claude's stage check: database check: Ovi is a Cuban artist, but the item is a Romanian-Norwegian singer."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
+reason = "Claude's stage check: database check: The sentence means the Cuban artist Ovi, but the item is a Romanian-Norwegian singer."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q22176"   # Cerano
+reason = "Claude's stage check: database check: The item is Cerano in Italy, not the Mexican town where he grew up."
+review = false

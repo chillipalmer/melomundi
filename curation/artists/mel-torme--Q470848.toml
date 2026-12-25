@@ -1,0 +1,8 @@
+# Mel Tormé
+artist = "wd:Q470848"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q972398"   # The Andrews Sisters
+reason = "Claude's stage check: database check: The sentence names the singer Patty Andrews, but the item is the whole group."
+review = false

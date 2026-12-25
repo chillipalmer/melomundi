@@ -1,0 +1,50 @@
+# Louis Armstrong
+artist = "wd:Q1779"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q72911"   # Oliver Hardy
+reason = "Claude's stage check: database check: Oliver is the bandleader King Oliver, not the comedian Oliver Hardy."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q43421"   # Richmond
+reason = "Claude's stage check: database check: The sentence means Richmond, Indiana, but the item is Richmond, Virginia."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q494707"   # Corona
+reason = "Claude's stage check: database check: Corona in Queens, New York is meant; the item is Corona in California."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q367653"   # Gregory Hines
+reason = "Claude's stage check: database check: The sentence means the pianist Earl Hines, not the dancer Gregory Hines."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q214575"   # Vendôme
+reason = "Claude's stage check: database check: The Vendome is a Chicago theatre, not the town of Vendôme in France."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q14118"   # Savoy
+reason = "Claude's stage check: database check: The sentence means the Savoy, a dance venue, not the historical region of Savoy in the Alps."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1415"   # Indiana
+reason = "Claude's stage check: database check: The sentence says Richmond, Indiana, and the fact says only Indiana."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1065206"   # New York City Hall
+reason = "Claude's stage check: database check: The sentence means the Town Hall concert venue, not New York City Hall."
+review = false

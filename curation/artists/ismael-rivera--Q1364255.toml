@@ -1,0 +1,14 @@
+# Ismael Rivera
+artist = "wd:Q1364255"
+
+[[reject]]
+role = "lived"
+place = "wd:Q929667"   # Lexington
+reason = "Claude's stage check: database check: The sentence says Lexington, Kentucky, and the match is Lexington, Massachusetts."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q769803"   # Fania All-Stars
+reason = "Claude's stage check: database check: The sentence is only a song title and says nothing about the Fania All-Stars."
+review = false

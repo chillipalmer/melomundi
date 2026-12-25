@@ -1,0 +1,8 @@
+# Jim Hall
+artist = "wd:Q433054"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q41142"   # Jane Fonda
+reason = "Claude's stage check: database check: Jane here is a psychoanalyst and occasional composer, not the actress Jane Fonda."
+review = false

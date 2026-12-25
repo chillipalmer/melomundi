@@ -1,0 +1,20 @@
+# Susana Seivane
+artist = "wd:Q3089577"
+
+[[reject]]
+role = "performed"
+place = "wd:Q327"   # Brittany
+reason = "Claude's stage check: database check: The sentence names the festival at Lorient, so Brittany is less specific than stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q44198"   # Brampton
+reason = "Claude's stage check: database check: The sentence places the Brampton Festival in England, but the item is Brampton in Ontario, Canada."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: The sentence means the country Germany, but the item is the historical territory of the Alemanni."
+review = false

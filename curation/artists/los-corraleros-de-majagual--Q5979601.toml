@@ -1,0 +1,26 @@
+# Los Corraleros de Majagual
+artist = "wd:Q5979601"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q121214817"   # Julián Martínez Díaz
+reason = "Claude's stage check: database check: The item is a Spanish composer, not the alto saxophonist Julián Díaz of this Colombian band."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16186861"   # Walfredo Reyes, Jr.
+reason = "Claude's stage check: database check: The Walfredo meant is a son of Alfredo Gutiérrez, not the drummer Walfredo Reyes Jr."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q120970519"   # Jaime Zapata
+reason = "Claude's stage check: database check: The item is a Chilean footballer, not the Colombian musician."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16257941"   # Aniceto Molina
+reason = "Claude's stage check: database check: The sentence credits a joint album, Molina and Los Corraleros, and does not say he was a member."
+review = false

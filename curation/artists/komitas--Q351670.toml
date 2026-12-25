@@ -1,0 +1,14 @@
+# Komitas
+artist = "wd:Q351670"
+
+[[reject]]
+role = "died"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says he died in a clinic in Villejuif; the fact gives only Paris."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1696606"   # Richard Schmidt
+reason = "Claude's stage check: database check: The item is a German indologist born in 1866, not the Berlin music teacher."
+review = false

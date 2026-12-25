@@ -1,0 +1,14 @@
+# Sly and the Family Stone
+artist = "wd:Q1133807"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1052139"   # The Roots
+reason = "Claude's stage check: database check: The Roots' Star only samples Everybody Is a Star; sampling is not performing the work."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6651945"   # Little Sister
+reason = "Claude's stage check: database check: The name read is the singer Elva Mouton, but the item is the group Little Sister."
+review = false

@@ -1,0 +1,56 @@
+# Bobby Tench
+artist = "wd:Q4935625"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence gives Roundwood House in County Leix, so Ireland alone is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q709509"   # Arthur Godfrey
+reason = "Claude's stage check: database check: The Godfrey who formed the Gass with Tench is a different person from the American broadcaster Arthur Godfrey."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q272203"   # Van Morrison
+reason = "Claude's stage check: database check: The sentence only mentions Morrison's album sales and shows no work with Tench."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3522729"   # The Singing Senators
+reason = "Claude's stage check: database check: The Senators were a band of his teenage years, not the American quartet The Singing Senators."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1359589"   # West End theatre
+reason = "Claude's stage check: database check: The sentence means the West End area and its clubs, but the item is the term for West End theatre."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q5582164"   # Gonzalez
+reason = "Claude's stage check: database check: The sentence only says he appeared with Gonzalez, not that he was a member."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3147331"   # Ian Thomas
+reason = "Claude's stage check: database check: The item is a Canadian singer-songwriter, not the Ian Thomas who joined the Gass with Tench in 1965."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2734390"   # West London
+reason = "Claude's stage check: database check: The sentence says South West London, but the item is West London, centred elsewhere."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1509"   # Tennessee
+reason = "Claude's stage check: database check: The sentence says Memphis, Tennessee, so the state alone is less specific than stated."
+review = false

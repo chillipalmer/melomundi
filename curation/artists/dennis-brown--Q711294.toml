@@ -7,3 +7,33 @@ place = "wd:Q66410306"   # Battersea Rise
 date = "1978"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1335179314", quote = "In 1978, Brown moved to live in London, and set up premises in Battersea Rise, near Clapham Junction to relaunch the DEB Music label with Castro Brown, with artists featured on the label including Junior Delgado, 15.16.17, Bob Andy, Lennox Brown, and later, Gregory Isaacs." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "lived"
+place = "wd:Q956501"   # Pembroke College
+reason = "Claude's stage check: database check: Pembroke Hall is a neighbourhood in Kingston, Jamaica, but the item is Pembroke College in Cambridge."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q619114"   # North Street
+reason = "Claude's stage check: database check: The sentence means North Street in Kingston, Jamaica, not a sports venue in England."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q202973"   # Kingston
+reason = "Claude's stage check: database check: The sentence means Kingston in Jamaica, not Kingston in Ontario, Canada."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1246237"   # Freddie Gibbs
+reason = "Claude's stage check: database check: The Gibbs meant is the reggae producer Joe Gibbs, not the rapper Freddie Gibbs."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q7628209"   # Studio One
+reason = "Claude's stage check: database check: The item is an American studio near Atlanta, not Coxsone Dodd's Studio One in Kingston, Jamaica."
+review = false

@@ -1,0 +1,32 @@
+# Amelita Baltar
+artist = "wd:Q461770"
+
+[[reject]]
+role = "performed"
+place = "wd:Q897768"   # Cocoanut Grove fire
+reason = "Claude's stage check: database check: The venue is the Cocoanut Grove in Los Angeles, but the item is a 1942 nightclub fire in Boston."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5054209"   # Catupecu Machu
+reason = "Claude's stage check: database check: The featured singer is Fernando Ruiz Díaz himself, not his band Catupecu Machu."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5054209"   # Catupecu Machu
+reason = "Claude's stage check: database check: The sentence means the singer Fernando Ruiz Díaz, but the item is his band Catupecu Machu."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The item is Olympia in Washington state, but the sentence means the Olympia hall in Paris."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q175"   # São Paulo
+reason = "Claude's stage check: database check: The show was at the municipal theatre of the city of São Paulo, but the item is the state."
+review = false

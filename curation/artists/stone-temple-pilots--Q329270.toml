@@ -1,0 +1,14 @@
+# Stone Temple Pilots
+artist = "wd:Q329270"
+
+[[reject]]
+role = "performed"
+place = "wd:Q62"   # San Francisco
+reason = "Claude's stage check: database check: The festival was near San Francisco, not in the city itself."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q108106738"   # Olivia Dean
+reason = "Claude's stage check: database check: The member is the guitarist Dean DeLeo, not the singer Olivia Dean."
+review = false

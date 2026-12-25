@@ -1,0 +1,26 @@
+# Nirvana
+artist = "wd:Q11649"
+
+[[reject]]
+role = "formed"
+place = "wd:Q36405"   # Aberdeen
+reason = "Claude's stage check: database check: The sentence means Aberdeen, Washington, not Aberdeen in Scotland."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q5083"   # Seattle
+reason = "Claude's stage check: database check: Being part of the Seattle grunge scene does not state that the band was based in Seattle."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1668512"   # Lush
+reason = "Claude's stage check: database check: The sentence means a local band on a 1988 Tacoma bill, but the item is the English group Lush."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q124040370"   # Dave Foster
+reason = "Claude's stage check: database check: The item is an English guitarist born in 1971, not Nirvana's 1988 drummer Dave Foster."
+review = false

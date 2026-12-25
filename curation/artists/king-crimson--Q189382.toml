@@ -1,0 +1,26 @@
+# King Crimson
+artist = "wd:Q189382"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q255355"   # Kenny Burrell
+reason = "Claude's stage check: database check: Burrell here is King Crimson's singer and bassist Boz Burrell, not the guitarist Kenny Burrell."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q334648"   # Roxy Music
+reason = "Claude's stage check: database check: The bands co-headlined with separate sets and are not said to have played together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q362332"   # David Cross
+reason = "Claude's stage check: database check: The sentence means the violinist David Cross, but the item is the American comedian."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q362332"   # David Cross
+reason = "Claude's stage check: database check: The sentence means the King Crimson violinist, but the item is the American comedian David Cross."
+review = false

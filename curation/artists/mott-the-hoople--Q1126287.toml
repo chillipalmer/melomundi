@@ -1,0 +1,14 @@
+# Mott the Hoople
+artist = "wd:Q1126287"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q354867"   # Alan Watts
+reason = "Claude's stage check: database check: Watts here is the band's bassist Overend Watts, not the author and lecturer Alan Watts."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3862968"   # Morgan
+reason = "Claude's stage check: database check: The item is the band Morgan, not the keyboardist Morgan Fisher."
+review = false

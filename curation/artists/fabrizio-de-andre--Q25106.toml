@@ -1,0 +1,14 @@
+# Fabrizio De André
+artist = "wd:Q25106"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20688186"   # Mina Myoi
+reason = "Claude's stage check: database check: The sentence means the Italian singer Mina, not Mina Myoi of Twice."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20688186"   # Mina Myoi
+reason = "Claude's stage check: database check: The sentence means the Italian singer Mina, but the item is Mina Myoi of Twice."
+review = false

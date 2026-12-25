@@ -1,0 +1,20 @@
+# Usher
+artist = "wd:Q165911"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q920966"   # Puffy AmiYumi
+reason = "Claude's stage check: database check: The sentence means Puff Daddy, not the Japanese duo Puffy AmiYumi."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q265107"   # Barclays Arena
+reason = "Claude's stage check: database check: The item is the arena in Hamburg, but the sentence means the Brooklyn venue."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2831"   # Michael Jackson
+reason = "Claude's stage check: database check: The sentence only says Usher danced with Jackson during the song, not that they made music together."
+review = false

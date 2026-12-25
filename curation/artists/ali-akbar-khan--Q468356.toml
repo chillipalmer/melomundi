@@ -1,0 +1,14 @@
+# Ali Akbar Khan
+artist = "wd:Q468356"
+
+[[reject]]
+role = "studied"
+place = "wd:Q7496073"   # Shibpur
+reason = "Claude's stage check: database check: The uncle's Shibpur is the Khan family village in Bangladesh, not the Howrah neighbourhood in India."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16987871"   # Bindu Subramaniam
+reason = "Claude's stage check: database check: The duets were with the violinist L. Subramaniam, but the item is Bindu Subramaniam."
+review = false

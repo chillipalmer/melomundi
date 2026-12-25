@@ -1,0 +1,14 @@
+# Gladys Moreno
+artist = "wd:Q5880658"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1503304"   # Los Planetas
+reason = "Claude's stage check: database check: The item is the Spanish indie band, not the Bolivian group that accompanied her."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1478566"   # Santa Cruz River
+reason = "Claude's stage check: database check: The sentence means the city of Santa Cruz in Bolivia, not a river in Argentina."
+review = false

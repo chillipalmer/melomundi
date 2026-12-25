@@ -13,3 +13,9 @@ role = "born"
 place = "wd:Q8851"   # Málaga
 reason = "Rejected in link review"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1356895100", quote = "Málaga, Spain" }]
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q298388"   # Noël Coward
+reason = "Claude's stage check: database check: The sentence means Molina's own child Noel, not Noël Coward."
+review = false

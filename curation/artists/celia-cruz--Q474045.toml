@@ -1,0 +1,26 @@
+# Celia Cruz
+artist = "wd:Q474045"
+
+[[reject]]
+role = "studied"
+place = "wd:Q4314842"   # National Conservatory of Music of America
+reason = "Claude's stage check: database check: The sentence means Havana's National Conservatory, not the one in New York."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q4314843"   # National Conservatory of Music of Mexico
+reason = "Claude's stage check: database check: The item is the conservatory in Mexico, but the sentence means the one in Cuba."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q96"   # Mexico
+reason = "Claude's stage check: database check: She made her first recordings in Venezuela; Mexico is named only for performances."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q41057"   # Topeka
+reason = "Claude's stage check: database check: The sentence means a cabaret called Topeka in Havana, not the city in Kansas."
+review = false

@@ -1,0 +1,20 @@
+# The Clash
+artist = "wd:Q125603"
+
+[[reject]]
+role = "performed"
+place = "wd:Q138367"   # Camden
+reason = "Claude's stage check: database check: The band's Camden studio was in London, but the item is Camden, New Jersey."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q476309"   # Beborn Beton
+reason = "Claude's stage check: database check: The sentence means the Ukrainian punk band Beton, not the German group Beborn Beton."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7926901"   # Victoria Park
+reason = "Claude's stage check: database check: The concert was in Victoria Park, London, but the item is a park in Adelaide."
+review = false

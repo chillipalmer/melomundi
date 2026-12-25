@@ -7,3 +7,9 @@ place = "wd:Q189074"   # Harlem
 date = "1926"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1375584448", quote = "At age 17, Webb moved to New York City, and by 1926, he was leading his own band in Harlem." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q14118"   # Savoy
+reason = "Claude's stage check: database check: The sentence means the Savoy Ballroom in Harlem, not the historical region in the Alps."
+review = false

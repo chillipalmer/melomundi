@@ -7,3 +7,57 @@ place = "wd:Q3492277"   # South Side
 date = "1910/1970"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389141892", quote = "Between 1910 and 1970, hundreds of thousands of rural Southern blacks moved to Chicago, transforming a neighborhood in the South Side into Bronzeville, a black city within a city which was mostly self sufficient, prosperous, and teeming in the 1920s." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q485298"   # Gillian Anderson
+reason = "Claude's stage check: database check: Anderson is the singer Marian Anderson, not the actress Gillian Anderson."
+review = false
+
+[[reject]]
+role = "lived"
+place = "osm:node:358384790"   # Esther Street
+reason = "Claude's stage check: database check: The coordinates fall in the far east of New Orleans, not the uptown area of her childhood home, so the geocoded street looks like a namesake."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q7589831"   # St. Luke Baptist Church
+reason = "Claude's stage check: database check: The item is a church in Florida, a namesake of the one where Jackson directed the choir."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q8509569"   # Mount Moriah Cemetery
+reason = "Claude's stage check: database check: The sentence means a church in New Orleans, but the item is a cemetery in Philadelphia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7404143"   # Salem metropolitan area
+reason = "Claude's stage check: database check: Greater Salem is the church where she performed, not the metropolitan area of Salem, Oregon."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q5087707"   # Chatham Village
+reason = "Claude's stage check: database check: The house was in Chicago, and the match is Chatham Village in Pittsburgh."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q4552263"   # 16th Ward of New Orleans
+reason = "Claude's stage check: database check: The sentence states Water Street in the Sixteenth Ward, but the fact gives only the ward."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q244114"   # 55 Water Street
+reason = "Claude's stage check: database check: The sentence means Water Street in New Orleans, not a skyscraper in New York."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q192133"   # Robert Johnson
+reason = "Claude's stage check: database check: The item is the Delta blues guitarist, not the pastor's son who sang in her vocal group."
+review = false

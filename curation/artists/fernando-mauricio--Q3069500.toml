@@ -5,3 +5,21 @@ artist = "wd:Q3069500"
 role = "born"
 place = "osm:way:440540402"   # Rua do Capelão
 reason = "Birthplace: same street twice; the other is kept (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q6844749"   # Miguel Ramos
+reason = "Claude's stage check: database check: The item is a Portuguese racing driver, not the fado musician Miguel Ramos."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16209588"   # Diogo da Rocha
+reason = "Claude's stage check: database check: The sentence means a fado singer, but the item is a Portuguese sailor."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7903"   # Casablanca
+reason = "Claude's stage check: database check: Casablanca here is a venue at Parque Mayer in Lisbon, not the Moroccan city."
+review = false

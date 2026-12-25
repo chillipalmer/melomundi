@@ -1,0 +1,14 @@
+# Camille Saint-Saëns
+artist = "wd:Q150445"
+
+[[reject]]
+role = "lived"
+place = "wd:Q321621"   # Latin Quarter
+reason = "Claude's stage check: database check: The sentence gives the street, Rue Monsieur-le-Prince, so the quarter alone is less specific."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2095862"   # Steven Isserlis
+reason = "Claude's stage check: database check: The sentence only quotes Isserlis on Saint-Saëns and does not say he performed a work."
+review = false

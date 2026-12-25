@@ -1,0 +1,68 @@
+# José Ángel Trelles
+artist = "wd:Q41942050"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: The sentence describes a stage appearance at Carnegie Hall, not a recording in New York."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q483343"   # São Paulo Metrô
+reason = "Claude's stage check: database check: The sentence means the Memorial da América Latina, not the São Paulo metro system."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q10285"   # Colosseum
+reason = "Claude's stage check: database check: The sentence means the Teatro Coliseo in Buenos Aires, not the Colosseum in Rome."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q40313234"   # Schauspielhaus Zürich
+reason = "Claude's stage check: database check: The sentence means the Schauspielhaus in Cologne, not the one in Zürich."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1075212"   # Kuji district
+reason = "Claude's stage check: database check: The sentence means the Japanese city of Kuji, but the item is a rural district in Ibaraki."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q884234"   # Staatstheater Braunschweig
+reason = "Claude's stage check: database check: The sentence means the Staatstheater in Darmstadt, but the item is the one in Braunschweig."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q943708"   # Solís
+reason = "Claude's stage check: database check: The sentence means the Teatro Solís in Montevideo, but the item is a settlement in Maldonado."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q55037"   # Gesualdo
+reason = "Claude's stage check: database check: The sentence means the Gesualdo theatre in Avellino, not the town of Gesualdo."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1956181"   # Tokyo Metropolitan Theatre
+reason = "Claude's stage check: database check: The sentence says the opera was staged there but does not say Trelles performed in it."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q30304122"   # Galerías Pacífico
+reason = "Claude's stage check: database check: The item is the Galerías Pacífico building, not the Centro Cultural Borges, which has its own item."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q781245"   # General San Martín
+reason = "Claude's stage check: database check: The sentence means the San Martín theatre in Buenos Aires, not the city of General San Martín."
+review = false

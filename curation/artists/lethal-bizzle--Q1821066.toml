@@ -1,0 +1,14 @@
+# Lethal Bizzle
+artist = "wd:Q1821066"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6910935"   # More Fire Crew
+reason = "Claude's stage check: database check: The sentences name the MCs Neeko and Ozzie B as individuals, but the item is the whole group More Fire Crew."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says Walthamstow, London, so London alone is less specific than stated."
+review = false

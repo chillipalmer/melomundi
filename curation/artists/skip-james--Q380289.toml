@@ -1,0 +1,8 @@
+# Skip James
+artist = "wd:Q380289"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q14952097"   # Henry Stuckey
+reason = "Claude's stage check: database check: The role fits, but the item is an American football player and not the bluesman Henry Stuckey."
+review = false

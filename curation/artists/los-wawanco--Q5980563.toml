@@ -1,0 +1,14 @@
+# Los Wawancó
+artist = "wd:Q5980563"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q10295168"   # Hermínia da Cruz Fortes
+reason = "Claude's stage check: database check: The item is a Cape Verdean singer, not the lyricist Herminia Cruz who co-wrote Villa Cariño."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20014059"   # Martin
+reason = "Claude's stage check: database check: The sentence names Enrique Salazar of Colombia, but the item is a Spanish musician called Martin."
+review = false

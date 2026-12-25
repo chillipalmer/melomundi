@@ -1,0 +1,14 @@
+# Dimitris Mitropanos
+artist = "wd:Q1226042"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q92639"   # Christos Papadimitriou
+reason = "Claude's stage check: database check: The match is a computer scientist, not the songwriter Papadimitriou."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q28937302"   # George Katsaros
+reason = "Claude's stage check: database check: The composer meant is Giorgos Katsaros (Q5563539), not the Greek-American rebetiko musician."
+review = false

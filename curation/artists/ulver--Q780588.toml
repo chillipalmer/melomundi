@@ -1,0 +1,26 @@
+# Ulver
+artist = "wd:Q780588"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7085852"   # Ole Henrik Moe
+reason = "Claude's stage check: database check: The match is the older Ole Henrik Moe (1920-2013), not the contemporary composer Ole-Henrik Moe."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q161156"   # Palace of the Republic
+reason = "Claude's stage check: database check: The Volkspalast in the sentence is the venue in Leipzig, not the Palace of the Republic in Berlin."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q275179"   # Pamelia Kurstin
+reason = "Claude's stage check: database check: A bare theremin credit does not state that Kurstin was a member of the band."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q22073270"   # Crystal Canyon
+reason = "Claude's stage check: database check: The sentence means the Crystal Canyon studio in Oslo, but the item is a canyon in the United States."
+review = false

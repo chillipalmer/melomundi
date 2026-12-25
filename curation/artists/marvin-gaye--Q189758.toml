@@ -1,0 +1,20 @@
+# Marvin Gaye
+artist = "wd:Q189758"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q472487"   # Buddy Miles
+reason = "Claude's stage check: database check: The sentence only says Miles covered \"the song\"; it does not say Gaye wrote it, and the California Raisins song was by Whitfield and Strong."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q110555113"   # Fairfax Apartments
+reason = "Claude's stage check: database check: The sentence means a housing project in Southwest Washington, but the item is in Pittsburgh."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q4767045"   # Anna Gordy Gaye
+reason = "Claude's stage check: database check: The sentence is about Harvey and the New Moonglows and does not mention Anna Gordy."
+review = false

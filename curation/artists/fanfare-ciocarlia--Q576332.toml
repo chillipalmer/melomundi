@@ -1,0 +1,14 @@
+# Fanfare Ciocărlia
+artist = "wd:Q576332"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q12099357"   # Dagâța
+reason = "Claude's stage check: database check: The sentence names the village of Zece Prăjini, but the item is the wider commune of Dagâța."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2300760"   # Mitsou Gélinas
+reason = "Claude's stage check: database check: The Mitsou of the Gypsy Queens & Kings tour is a Romani singer, not the Canadian Mitsou Gélinas."
+review = false

@@ -1,0 +1,32 @@
+# Igor Stravinsky
+artist = "wd:Q7314"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4327903"   # Walter Nouvel
+reason = "Claude's stage check: database check: Nouvel only helped with Stravinsky's autobiography; no shared credit is stated."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q2315050"   # Oranienbaum ensemble with palace
+reason = "Claude's stage check: database check: The sentence means the town of Oranienbaum, now Lomonosov, but the item is the palace ensemble."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q7315"   # Pyotr Ilyich Tchaikovsky
+reason = "Claude's stage check: database check: The sentence says Stravinsky borrowed themes for a new ballet, not that he arranged a work by Tchaikovsky."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q99029959"   # Yekaterina Nosenko
+reason = "Claude's stage check: database check: The sentence means his mother Anna, but the item is Yekaterina Nosenko, a painter."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: The sentence means the United States by América, but the item is the whole of the Americas."
+review = false

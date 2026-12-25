@@ -1,0 +1,26 @@
+# Osvaldo Pugliese
+artist = "wd:Q380673"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3436880"   # Roberto Díaz
+reason = "Claude's stage check: database check: The singer of the Orquesta Típica Victor is an Argentine, not the American musician matched."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3356993"   # Oscar Herrero
+reason = "Claude's stage check: database check: The item is a Spanish musician of the same name, not the violinist of Pugliese's Argentine orchestra."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3619052"   # Antonino D'Agostino
+reason = "Claude's stage check: database check: The item is an Italian footballer, not the music teacher in Buenos Aires."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5955069"   # Julio Carrasco
+reason = "Claude's stage check: database check: The matched Julio Carrasco is a Chilean singer, not the violinist of Pugliese's orchestra."
+review = false

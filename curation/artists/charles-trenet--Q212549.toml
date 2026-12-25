@@ -1,0 +1,32 @@
+# Charles Trenet
+artist = "wd:Q212549"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is Olympia, Washington."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3248608"   # Bagdad
+reason = "Claude's stage check: database check: The item is a place in Kentucky, not the Bagdad venue in New York City."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q155"   # Brazil
+reason = "Claude's stage check: database check: The sentence only says he travelled the continent from Brazil to Canada and does not state a performance."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q47476"   # Alhambra
+reason = "Claude's stage check: database check: The sentences mean the Alhambra theatre in Paris, not the palace in Granada."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q746063"   # Villa d'Este
+reason = "Claude's stage check: database check: The sentence means a Parisian venue, but the item is the villa in Tivoli, Italy."
+review = false

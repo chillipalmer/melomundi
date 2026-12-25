@@ -1,0 +1,26 @@
+# Ariel Ramírez
+artist = "wd:Q356552"
+
+[[reject]]
+role = "performed"
+place = "wd:Q790654"   # David Geffen Hall
+reason = "Claude's stage check: database check: The sentence says the work was performed there, not that Ramírez performed."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16583766"   # José Ramón Navarro
+reason = "Claude's stage check: database check: The sentence means the Argentine musician Ramón Navarro, but the item is a Spanish judge."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: The sentence lists the country Holanda, the Netherlands, but the item is only the region of Holland."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q414"   # Argentina
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Santa Fe, but the fact says only Argentina."
+review = false

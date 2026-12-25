@@ -1,0 +1,14 @@
+# Quincy Jones
+artist = "wd:Q193645"
+
+[[reject]]
+role = "lived"
+place = "wd:Q695417"   # Bremerton
+reason = "Claude's stage check: database check: The sentence names Sinclair Park in Bremerton as the home, so Bremerton alone is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q26876"   # Taylor Swift
+reason = "Claude's stage check: database check: The Taylor meant is a bandleader from Jones's Seattle youth, not Taylor Swift."
+review = false

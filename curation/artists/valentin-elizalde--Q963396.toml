@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q9022"   # Guadalajara
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389246764", quote = "He then moved to Guadalajara, Jalisco, and later to Guasave, Sinaloa, where he, his father, also a singer, Everardo \"Lalo\" Elizalde, nicknamed \"El Gallo\" (The Rooster), and brothers resided for a few years." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2608238"   # José José
+reason = "Claude's stage check: database check: The sentence describes a cover of a song José José sang and does not say he wrote it."
+review = false

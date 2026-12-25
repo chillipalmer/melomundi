@@ -1,0 +1,32 @@
+# Hisaya Morishige
+artist = "wd:Q1078152"
+
+[[reject]]
+role = "studied"
+place = "wd:Q5365568"   # First Higher School
+reason = "Claude's stage check: database check: The sentence means Waseda's First Higher School, not the separate First Higher School."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q460940"   # Tsuneko Okazaki
+reason = "Claude's stage check: database check: The item is a molecular biologist, not the radio announcer whom Morishige trained."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1134652"   # Tokyo Takarazuka Theater
+reason = "Claude's stage check: database check: The sentence says only that he directed the play that launched the troupe there, not that he performed."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q1134652"   # Tokyo Takarazuka Theater
+reason = "Claude's stage check: database check: The sentence means the Takarazuka theatre company, now Toho, which he joined, not the theatre building."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q151030"   # Moulin Rouge
+reason = "Claude's stage check: database check: The sentence means the Moulin Rouge theatre troupe in Tokyo, not the cabaret in Paris."
+review = false

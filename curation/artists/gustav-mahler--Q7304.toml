@@ -1,0 +1,38 @@
+# Gustav Mahler
+artist = "wd:Q7304"
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: \"V Americe\" means the United States, not the Americas, and the sentence does not say Mahler performed."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q1781"   # Budapest
+reason = "Claude's stage check: database check: The sentence only says he was a candidate for the opera post in Budapest, not that he held it."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7294"   # Johannes Brahms
+reason = "Claude's stage check: database check: The sentence places Mahler in a line of composers including Brahms but states no influence."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7312"   # Franz Schubert
+reason = "Claude's stage check: database check: Being the last of a line of composers is not a stated influence by Schubert."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q876640"   # Music and Arts University of the City of Vienna
+reason = "Claude's stage check: database check: The Vienna Conservatory he left in 1878 is today's University of Music and Performing Arts, not the city's own Music and Arts University."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q1026567"   # Steinbach
+reason = "Claude's stage check: database check: The sentence means Steinbach in Austria, but the item is Steinbach in Manitoba, Canada."
+review = false

@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q5471250"   # Fort Greene
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387424559", quote = "Christopher George Latore Wallace was born at Cumberland Hospital in Fort Greene, Brooklyn, New York City, on May 21, 1972." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "studied"
+place = "wd:Q7270573"   # Queen of All Saints Church
+reason = "Claude's stage check: database check: He attended Queen of All Saints Middle School, but the item is the church building."
+review = false

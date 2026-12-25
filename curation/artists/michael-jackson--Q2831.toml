@@ -1,0 +1,14 @@
+# Michael Jackson
+artist = "wd:Q2831"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2908015"   # Bobby Taylor & the Vancouvers
+reason = "Claude's stage check: database check: The producer was Bobby Taylor himself, but the item is his band."
+review = false
+
+[[reject]]
+role = "lived"
+place = "osm:way:13297813"   # Jackson Street
+reason = "Claude's stage check: database check: The family home was on Jackson Street in Gary, Indiana, but the match is a street in Los Angeles."
+review = false

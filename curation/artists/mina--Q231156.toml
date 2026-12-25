@@ -7,3 +7,21 @@ place = "wd:Q6231"   # Cremona
 date = "1940"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=174306888", quote = "Mina Anna Mazzini nació en Busto Arsizio (en la región italiana de Lombardía), el 25 de marzo de 1940, aunque creció en Cremona, ciudad que le ha valido el sobrenombre popular de «Tigresa de Cremona»." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is Olympia, Washington."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q216853"   # Camaiore
+reason = "Claude's stage check: database check: The sentence says Lido di Camaiore, which has its own item, and the fact gives only the commune of Camaiore."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1519975"   # Santo Spirito
+reason = "Claude's stage check: database check: The sentence means Croce Santo Spirito near Castelvetro Piacentino, not the church in Florence."
+review = false

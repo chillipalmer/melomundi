@@ -1,0 +1,14 @@
+# Caifanes
+artist = "wd:Q1025839"
+
+[[reject]]
+role = "performed"
+place = "wd:Q78980"   # San Luis Potosí
+reason = "Claude's stage check: database check: The concert was in the city of San Luis Potosí, but the item is the state."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q173270"   # Veracruz
+reason = "Claude's stage check: database check: Cumbre Tajín is held in Veracruz state, near Papantla, but the match is the city of Veracruz."
+review = false

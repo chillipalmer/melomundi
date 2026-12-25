@@ -1,0 +1,32 @@
+# Paul Oakenfold
+artist = "wd:Q321339"
+
+[[reject]]
+role = "performed"
+place = "wd:Q16"   # Canada
+reason = "Claude's stage check: database check: The sentence only describes where the festival took place and does not say he performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence says Slane Castle in Ireland, and the fact gives only Ireland."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q8652"   # Miami
+reason = "Claude's stage check: database check: The sentence says an event took place in Miami and that he wrote music, not that he performed there."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: He remixed a recording by Presley; the sentence does not say Presley wrote the work."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3777131"   # Spike Island
+reason = "Claude's stage check: database check: The Stone Roses gig was at Spike Island in Widnes, England, not the island in County Cork."
+review = false

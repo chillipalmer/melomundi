@@ -1,0 +1,20 @@
+# Ludmilla
+artist = "wd:Q16337938"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16730400"   # Emilia Jones
+reason = "Claude's stage check: database check: The Argentine singer Emilia is meant, not the actress Emilia Jones."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q9093397"   # Victor & Leo
+reason = "Claude's stage check: database check: The single was with the solo singer Leo Chaves, but the item is the duo Victor & Leo."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence places the performance in Indio, and the fact gives only California."
+review = false

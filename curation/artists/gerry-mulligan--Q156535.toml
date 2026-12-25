@@ -1,0 +1,32 @@
+# Gerry Mulligan
+artist = "wd:Q156535"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q315780"   # Stan Kenton
+reason = "Claude's stage check: database check: He wrote arrangements for Kenton's orchestra, and arranging without shared credit is not collaboration."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q230523"   # Juliette Lewis
+reason = "Claude's stage check: database check: Lewis of the original Davis band is the pianist John Lewis, not the actress Juliette Lewis."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q4548429"   # West 55th Street
+reason = "Claude's stage check: database check: The item is the office building 125 West 55th Street, not the street where Evans had his apartment."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2927531"   # Buddy Clark
+reason = "Claude's stage check: database check: The sentence means the bassist Buddy Clark (Q1001147); the item is the 1930s and 1940s singer."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1055874"   # University of Bridgeport
+reason = "Claude's stage check: database check: He was guest composer at the festival; no performance is stated."
+review = false

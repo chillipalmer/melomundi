@@ -1,0 +1,32 @@
+# Jorge Sobral
+artist = "wd:Q16582321"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q108945"   # Christina Becker
+reason = "Claude's stage check: database check: The match is a German racing cyclist, not the mezzo-soprano Christina Becker."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q827401"   # Colón Theater
+reason = "Claude's stage check: database check: The sentence says only that a work premiered there, not that Sobral performed."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q16942072"   # Los Tres Ases
+reason = "Claude's stage check: database check: Los Ases is an ensemble in Sobral's Argentine career, not the Mexican trio Los Tres Ases."
+review = false
+
+[[reject]]
+role = "performed"
+place = "osm:node:377908347"   # On the Square
+reason = "Claude's stage check: database check: The map point is a different spot near Union Square, not the theatre on Post Street that the sentence means."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16568311"   # Floreal Ruiz
+reason = "Claude's stage check: database check: The line only lists a shared cast in a 1974 production and does not say they sang or played together."
+review = false

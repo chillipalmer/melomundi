@@ -1,0 +1,20 @@
+# Doc Watson
+artist = "wd:Q465636"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q183092"   # Merle Haggard
+reason = "Claude's stage check: database check: Merle is Doc Watson's son Merle Watson, not Merle Haggard."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1387"   # Rhode Island
+reason = "Claude's stage check: database check: The sentence gives the more specific Newport, Rhode Island."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2452637"   # Jack Lawrence
+reason = "Claude's stage check: database check: The item is the songwriter Jack Lawrence (1912-2009), not the guitarist who played with Doc Watson."
+review = false

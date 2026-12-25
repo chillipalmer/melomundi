@@ -1,0 +1,104 @@
+# Kino
+artist = "wd:Q650555"
+
+[[reject]]
+role = "performed"
+place = "wd:Q887"   # Yekaterinburg
+reason = "Claude's stage check: database check: The cited sentence is only a 2010 soundtrack title and does not mention Sverdlovsk or a concert."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6576"   # Irkutsk
+reason = "Claude's stage check: database check: The sentence only names a 2022 Symphonic Kino entry and says nothing of Irkutsk."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q35493"   # Almaty
+reason = "Claude's stage check: database check: The sentence only names the 1988 Igla soundtrack and says nothing of Almaty."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q32960"   # Olympiysky Sports Complex
+reason = "Claude's stage check: database check: The sentence is an album listing and says nothing about a performance at Olympiysky."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q102217"   # Vitebsk
+reason = "Claude's stage check: database check: The sentence is a 2018 tribute soundtrack entry and says nothing of Vitebsk."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q216"   # Vilnius
+reason = "Claude's stage check: database check: The cited sentence is only a 2000 album title and does not mention Vilnius or a concert."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q132732"   # Bratsk
+reason = "Claude's stage check: database check: The cited sentence is about a 1984 Moscow concert and does not mention Bratsk."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1068795"   # Yuri Kasparyan
+reason = "Claude's stage check: database check: An orchestra played Kino's songs with Kasparyan; the band itself did not perform with him there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q810961"   # Battery Park City
+reason = "Claude's stage check: database check: The cited sentence is only an album title, and Park City is not Battery Park City in Manhattan."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2280"   # Minsk
+reason = "Claude's stage check: database check: The sentence is a soundtrack listing and says nothing about a performance in Minsk."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q595887"   # Metallurg Stadium
+reason = "Claude's stage check: database check: The sentence is about a 1984 concert at a Moscow school and does not mention the Metallurg stadium."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q24886644"   # Palace of Culture Energetik
+reason = "Claude's stage check: database check: The sentence means the MIIT palace of culture in Moscow, but the item is in Pripyat, Ukraine."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q56098201"   # Trud Stadium (Krasnodar)
+reason = "Claude's stage check: database check: The sentence only names a 2022 symphonic project and mentions no stadium."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q911"   # Ufa
+reason = "Claude's stage check: database check: The sentence is only a 2018 Symphonic Kino discography line and does not mention Ufa."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3585"   # Metalist Stadium
+reason = "Claude's stage check: database check: The sentence is only a heading about side projects and mentions no stadium or concert."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3361136"   # Universal Sports Palace Molot
+reason = "Claude's stage check: database check: The sentence is about a 2012 symphonic project and mentions neither Molot nor a 1990 concert."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q4155963"   # Volgograd Sports Palace of Trade Unions
+reason = "Claude's stage check: database check: The sentence is about a 1986 concert in Leningrad, not the Volgograd sports palace."
+review = false

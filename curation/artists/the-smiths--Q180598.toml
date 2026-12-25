@@ -1,0 +1,14 @@
+# The Smiths
+artist = "wd:Q180598"
+
+[[reject]]
+role = "performed"
+place = "wd:Q11299"   # Manhattan
+reason = "Claude's stage check: database check: The sentence means the Manhattan venue in Manchester, not the New York borough."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q7232053"   # Portland Street
+reason = "Claude's stage check: database check: The Portland Street meant is in Manchester, not Hong Kong."
+review = false

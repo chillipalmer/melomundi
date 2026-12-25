@@ -1,0 +1,44 @@
+# Eduardo Mateo
+artist = "wd:Q704112"
+
+[[reject]]
+role = "performed"
+place = "wd:Q937811"   # Teatro Odeón
+reason = "Claude's stage check: database check: The Teatro Odeon named with the Teatro Solís is in Montevideo, but the item is the one in Buenos Aires."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q751977"   # Los Gatos
+reason = "Claude's stage check: database check: The sentence means Gastón \"Dino\" Ciarlo's Uruguayan group Los Gatos, not the Argentine rock band."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5750001"   # Carlos Castro
+reason = "Claude's stage check: database check: The sentence means the drummer of a Uruguayan band; the item is an Argentine musician and looks like a namesake."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q16493611"   # La Batuta
+reason = "Claude's stage check: database check: The item is a bar in Santiago de Chile, not the recording studio the sentence means."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2467902"   # Juan de Dios Filiberto
+reason = "Claude's stage check: database check: The sentence only says he learned to play the song on the cavaquinho, not that he performed or recorded it."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q107291366"   # Jorge Giménez Ochoa
+reason = "Claude's stage check: database check: The item is a Venezuelan sports executive, not Mateo's uncle, and no teaching is stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: Panamericano is a restaurant where Mateo played, not the Americas."
+review = false

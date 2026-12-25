@@ -1,0 +1,14 @@
+# John Dowland
+artist = "wd:Q207355"
+
+[[reject]]
+role = "lived"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence gives the more specific home Fetter Lane, but the fact says only London."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q150767"   # Benjamin Britten
+reason = "Claude's stage check: database check: Britten wrote his own variations based on the song, which is not an arrangement of it."
+review = false

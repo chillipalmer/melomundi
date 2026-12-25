@@ -1,0 +1,20 @@
+# Jorge Luis Borges
+artist = "wd:Q909"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2656"   # Palermo
+reason = "Claude's stage check: database check: Palermo is the Buenos Aires neighbourhood, not the city in Sicily."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q2656"   # Palermo
+reason = "Claude's stage check: database check: The item is Palermo in Sicily, not the Buenos Aires neighbourhood of his school."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q3152226"   # Institute of Contemporary Art, Boston
+reason = "Claude's stage check: database check: The institute that invited him was in London, but the item is the one in Boston."
+review = false

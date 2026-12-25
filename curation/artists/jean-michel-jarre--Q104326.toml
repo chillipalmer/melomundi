@@ -1,0 +1,38 @@
+# Jean-Michel Jarre
+artist = "wd:Q104326"
+
+[[reject]]
+role = "performed"
+place = "wd:Q985798"   # Sun City
+reason = "Claude's stage check: database check: The sentence only says Jarre was invited to the celebrations, not that he performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6583"   # Sahara
+reason = "Claude's stage check: database check: The sentence places the performance at the Erg Chebbi dunes of Merzouga, and the fact says only Sahara."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q29"   # Spain
+reason = "Claude's stage check: database check: The sentence places the concert at the Monasterio de Santo Toribio de Liébana, and the fact says only Spain."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q23936588"   # Pierre Gossez
+reason = "Claude's stage check: database check: The piece Gossez recorded is described as McNair's, not Jarre's."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21652196"   # Lin Min-Chen
+reason = "Claude's stage check: database check: The sentence names the musician Chen Lin; the item is the Malaysian actress Lin Min-Chen."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q365"   # Cologne
+reason = "Claude's stage check: database check: The sentence says he spent time working at Stockhausen's studio, not that he studied there."
+review = false

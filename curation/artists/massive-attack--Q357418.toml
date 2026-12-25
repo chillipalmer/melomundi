@@ -1,0 +1,20 @@
+# Massive Attack
+artist = "wd:Q357418"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q247259"   # Dexys Midnight Runners
+reason = "Claude's stage check: database check: The sentence means the keyboardist Michael Timothy, but the item is the band Dexys Midnight Runners."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q479469"   # Abbey Road
+reason = "Claude's stage check: database check: The item is the street Abbey Road, not the recording studio, which has its own item."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4496058"   # Wee Willie Harris
+reason = "Claude's stage check: database check: MC Willie Wee of the Wild Bunch is not the British rock and roll singer Wee Willie Harris."
+review = false

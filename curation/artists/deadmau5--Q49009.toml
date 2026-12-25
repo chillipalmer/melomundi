@@ -1,0 +1,14 @@
+# Deadmau5
+artist = "wd:Q49009"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q22044898"   # Sofi Tukker
+reason = "Claude's stage check: database check: The singer Sofi is meant, not the duo Sofi Tukker."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q22044898"   # Sofi Tukker
+reason = "Claude's stage check: database check: The sentence means the solo singer Sofi, but the item is the duo Sofi Tukker."
+review = false

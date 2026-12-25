@@ -1,0 +1,14 @@
+# Peregrino Paulos
+artist = "wd:Q25411028"
+
+[[reject]]
+role = "performed"
+place = "osm:node:2000542757"   # Avenida de Mayo 899
+reason = "Claude's stage check: database check: Another ensemble premiered his tango there; the sentence does not say Paulos performed."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q25411035"   # Luis Rubistein
+reason = "Claude's stage check: database check: Rubistein added lyrics to the piece; he did not arrange it."
+review = false

@@ -1,0 +1,32 @@
+# Paolo Conte
+artist = "wd:Q179516"
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: In a list of countries \"l'America\" means the United States, not the Americas."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q3831936"   # Liceo Classico Vittorio Alfieri
+reason = "Claude's stage check: database check: The item is a school in Turin, but the sentence means the one in Asti."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5658141"   # Teatre Principal
+reason = "Claude's stage check: database check: The sentence means the Teatro Principal in Valencia, but the item is a theatre in Barcelona."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q5658141"   # Teatre Principal
+reason = "Claude's stage check: database check: The recording was made at the Teatro Principal in Valencia, but the item is the theatre in Barcelona."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q16201"   # Province of Lodi
+reason = "Claude's stage check: database check: The sentence means the city of Lodi, where the Teatro alle Vigne is, but the item is the Province of Lodi."
+review = false

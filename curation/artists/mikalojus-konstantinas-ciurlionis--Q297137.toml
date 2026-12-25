@@ -1,0 +1,14 @@
+# Mikalojus Konstantinas Čiurlionis
+artist = "wd:Q297137"
+
+[[reject]]
+role = "born"
+place = "wd:Q835843"   # Varėna
+reason = "Claude's stage check: database check: The sentence means Senoji Varėna, a separate village (Q3114651), not the modern town of Varėna."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q37"   # Lithuania
+reason = "Claude's stage check: database check: The sentence gives Senoji Varėna as the birthplace, which is more specific than Lithuania."
+review = false

@@ -1,0 +1,14 @@
+# Jorge Ben
+artist = "wd:Q119015"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10333178"   # Mundo Livre S/A
+reason = "Claude's stage check: database check: Fred 04 is a person, but the item is his band Mundo Livre S/A."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10333178"   # Mundo Livre S/A
+reason = "Claude's stage check: database check: The person named is Fred 04, not his band Mundo Livre S/A."
+review = false

@@ -1,0 +1,14 @@
+# Romeo Santos
+artist = "wd:Q2570042"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2084517"   # DJ Mad Dog
+reason = "Claude's stage check: database check: The opening act is DJ Mad, not the Italian producer DJ Mad Dog."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q180224"   # Lenny Kravitz
+reason = "Claude's stage check: database check: Lenny is a member of his teenage bachata group, not Lenny Kravitz."
+review = false

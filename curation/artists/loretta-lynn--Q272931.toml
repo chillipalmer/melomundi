@@ -1,0 +1,8 @@
+# Loretta Lynn
+artist = "wd:Q272931"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2636223"   # Al Williams
+reason = "Claude's stage check: database check: The item is an American piano player (1919-1998), not shown to be the bass player on Lynn's session."
+review = false

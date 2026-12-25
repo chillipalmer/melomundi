@@ -1,0 +1,20 @@
+# Estrellita Castro
+artist = "wd:Q127643"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q675494"   # Berlin Radio Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence names the Berlin Symphony Orchestra, not the Berlin Radio Symphony Orchestra."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q665917"   # Domus Sanctae Marthae
+reason = "Claude's stage check: database check: The sentence means a square in Seville's Santa Cruz quarter, not the Vatican guesthouse."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1478566"   # Santa Cruz River
+reason = "Claude's stage check: database check: The sentence means the Santa Cruz neighbourhood of Seville, not a river in Argentina."
+review = false

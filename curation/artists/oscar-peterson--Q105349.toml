@@ -1,0 +1,8 @@
+# Oscar Peterson
+artist = "wd:Q105349"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q28532956"   # Oliver Jones
+reason = "Claude's stage check: database check: The item is a visual effects artist, not the pianist Oliver Jones."
+review = false

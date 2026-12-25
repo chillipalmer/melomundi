@@ -1,0 +1,14 @@
+# Czesław Niemen
+artist = "wd:Q458213"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q588456"   # SBB
+reason = "Claude's stage check: database check: The band meant is Grupa Niemen, made up of SBB's members, not SBB itself."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q38888"   # Olympia
+reason = "Claude's stage check: database check: The item is ancient Olympia in Greece, but the sentence means the Olympia hall in Paris."
+review = false

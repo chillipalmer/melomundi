@@ -1,0 +1,38 @@
+# Ghetts
+artist = "wd:Q5556594"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q72092"   # Rage Against the Machine
+reason = "Claude's stage check: database check: Rage here is a grime MC, not the American band Rage Against the Machine."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q131445836"   # Nasty Crew
+reason = "Claude's stage check: database check: The collaborator is the MC Griminal, not the collective Nasty Crew."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q131445836"   # Nasty Crew
+reason = "Claude's stage check: database check: The name read is Sharky Major, a person, but the item is the collective Nasty Crew."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1322915"   # Jordy
+reason = "Claude's stage check: database check: The item is the French singer of that name, not the artist featured on this British rap album."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q994671"   # Brutal Truth
+reason = "Claude's stage check: database check: The sentence means a UK MC called Brutal, not the American band Brutal Truth."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5205494"   # DJ U-Neek
+reason = "Claude's stage check: database check: DJ Unique of the UK grime collective The Movement is not the American producer DJ U-Neek."
+review = false

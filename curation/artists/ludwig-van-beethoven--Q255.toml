@@ -10,3 +10,21 @@ reason = "Birthplace: wider than Beethoven House (checked 25 Dec 2026, Noah aske
 role = "born"
 place = "osm:way:123651444"   # Bonngasse 20
 reason = "Birthplace: same house as Beethoven House, kept (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "performed"
+place = "wd:Q165636"   # Theater am Kärntnertor
+reason = "Claude's stage check: database check: The sentence says his symphony was first performed there, not that Beethoven himself performed."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q871671"   # Meiningen Court Orchestra
+reason = "Claude's stage check: database check: The court orchestra is the one in Bonn, not the Meiningen Court Orchestra."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q628981"   # Heiligenstadt in Oberfranken
+reason = "Claude's stage check: database check: The sentence means Heiligenstadt near Vienna, not Heiligenstadt in Upper Franconia."
+review = false

@@ -1,0 +1,14 @@
+# The Stooges
+artist = "wd:Q208767"
+
+[[reject]]
+role = "performed"
+place = "wd:Q199618"   # Monticello
+reason = "Claude's stage check: database check: The festival was in Monticello, New York, but the item is Jefferson's plantation in Virginia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3388829"   # State Street
+reason = "Claude's stage check: database check: The item is State Street in Boston, not the band's communal house in Michigan."
+review = false

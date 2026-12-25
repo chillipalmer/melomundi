@@ -1,0 +1,20 @@
+# Jaime Laredo
+artist = "wd:Q2520253"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5061610"   # Central Park Mall
+reason = "Claude's stage check: database check: The sentence means the Naumburg Bandshell, which has its own item, but the match is the Central Park Mall."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1509"   # Tennessee
+reason = "Claude's stage check: database check: The sentence says Germantown, Tennessee, and the fact says only Tennessee."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q279890"   # Germantown
+reason = "Claude's stage check: database check: The sentence means Germantown, Tennessee, not the Philadelphia neighbourhood."
+review = false

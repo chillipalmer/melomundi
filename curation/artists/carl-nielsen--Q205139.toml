@@ -5,3 +5,27 @@ artist = "wd:Q205139"
 role = "born"
 place = "wd:Q3200002"   # Nørre Lyndelse
 reason = "Birthplace: wider than Sortelung (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "composed"
+place = "wd:Q1524"   # Athens
+reason = "Claude's stage check: database check: The sentence says the stay in Athens inspired the overture, not that he wrote it there."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q1375404"   # Royal Shakespeare Theatre
+reason = "Claude's stage check: database check: The Royal Theatre meant is the one in Copenhagen, not the Royal Shakespeare Theatre in Stratford."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q270920"   # Royal Academy of Arts
+reason = "Claude's stage check: database check: Nielsen taught at the Royal Danish Academy of Music in Copenhagen, not London's Royal Academy of Arts."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q379758"   # Carl Anton Larsen
+reason = "Claude's stage check: database check: The item is a Norwegian explorer and whaler, not the Odense sexton who taught Nielsen."
+review = false

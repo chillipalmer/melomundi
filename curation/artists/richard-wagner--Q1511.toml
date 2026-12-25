@@ -1,0 +1,68 @@
+# Richard Wagner
+artist = "wd:Q1511"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q155540"   # Hans von Bülow
+reason = "Claude's stage check: database check: The sentence only calls Bülow an important conductor, not Wagner's pupil."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q63907"   # Katharina Wagner
+reason = "Claude's stage check: database check: She is a great-granddaughter named only as festival director, not as a musician."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q72612"   # Eva Wagner-Pasquier
+reason = "Claude's stage check: database check: She is his great-granddaughter but is an opera manager and festival director, not a musician."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q157672"   # Daniel François Esprit Auber
+reason = "Claude's stage check: database check: The sentence only names Auber among composers and does not say Wagner performed his work."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q519613"   # Gewandhaus
+reason = "Claude's stage check: database check: The 1862 concert was in the old Gewandhaus (Q63000434), but the item is the present hall on another site."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q2352779"   # Théâtre de la Ville
+reason = "Claude's stage check: database check: The phrase means the main theatre of the city where he was conductor (Dresden), not the Théâtre de la Ville in Paris."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q105237"   # Giacomo Meyerbeer
+reason = "Claude's stage check: database check: The sentence only lists Meyerbeer among opera composers and does not say Wagner performed his work."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1741"   # Vienna
+reason = "Claude's stage check: database check: The sentence says only that he stayed in Vienna for a while, not that he made a home there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q44403"   # Heinrich Heine
+reason = "Claude's stage check: database check: Wagner set Heine's poem to music, which is set_text_by, not collaboration."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q170209"   # Vincenzo Bellini
+reason = "Claude's stage check: database check: The sentence only lists opera composers and does not say Wagner performed Bellini."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q366147"   # Hans Richter
+reason = "Claude's stage check: database check: The sentence shows Richter as a conductor working with Wagner, not as his pupil."
+review = false

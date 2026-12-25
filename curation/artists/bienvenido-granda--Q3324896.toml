@@ -1,0 +1,8 @@
+# Bienvenido Granda
+artist = "wd:Q3324896"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q6682805"   # Los Hermanos Castro
+reason = "Claude's stage check: database check: The sentence means the Cuban orchestra Hermanos Castro, but the item is a singing quartet from Mexico City."
+review = false

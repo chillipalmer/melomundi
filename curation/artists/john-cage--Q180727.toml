@@ -1,0 +1,32 @@
+# John Cage
+artist = "wd:Q180727"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q39086707"   # Bari Weiss
+reason = "Claude's stage check: database check: Weiss is the composer Adolph Weiss, not the journalist Bari Weiss."
+review = false
+
+[[reject]]
+role = "lived"
+place = "osm:way:13429750"   # 326 Monroe Street
+reason = "Claude's stage check: database check: Cage's 326 Monroe Street was in New York, but the match is a street in Los Angeles."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q111648"   # Battle of Stony Point
+reason = "Claude's stage check: database check: The item is a Revolutionary War battle, not the town of Stony Point, New York."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q5059469"   # Center for Advanced Judaic Studies
+reason = "Claude's stage check: database check: The centre meant is at Wesleyan, not the Judaic studies centre in Philadelphia."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q65"   # Los Angeles
+reason = "Claude's stage check: database check: The sentence states piano lessons in the Greater Los Angeles area, not a home in Los Angeles."
+review = false

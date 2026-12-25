@@ -1,0 +1,62 @@
+# Violeta Parra
+artist = "wd:Q230499"
+
+[[reject]]
+role = "active"
+place = "wd:Q5858775"   # Santiago International Book Fair
+reason = "Claude's stage check: database check: The item is the Santiago book fair, not the International Fair of Santiago (FISA)."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q270"   # Warsaw
+reason = "Claude's stage check: database check: The sentence only states an invitation to perform in Warsaw, not that she performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2651388"   # La Candelaria
+reason = "Claude's stage check: database check: The sentence means a venue in Paris, but the item is a district of Bogotá."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q391103"   # L'Escale
+reason = "Claude's stage check: database check: The sentence means a nightclub in Paris's Latin Quarter, but the item is a commune in Alpes-de-Haute-Provence."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q738973"   # Mapocho River
+reason = "Claude's stage check: database check: The sentences mean the Mapocho district of Santiago; the match is the river, placed far away."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q201015"   # Villa Alegre
+reason = "Claude's stage check: database check: The sentence means a district of Chillán, not the separate town of Villa Alegre."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q721755"   # Ñuble Province
+reason = "Claude's stage check: database check: The sentence gives the town of San Carlos, so the province alone is less specific."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q504449"   # Chiloé Island
+reason = "Claude's stage check: database check: She organised courses and recitals and collected folklore there, but performing is not stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1786799"   # Candelária
+reason = "Claude's stage check: database check: La Candelaria here is a Paris venue, not a municipality in Brazil."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q8255505"   # calle de Segovia
+reason = "Claude's stage check: database check: The sentence means a street in La Reina, Santiago, but the item is a street in Madrid."
+review = false

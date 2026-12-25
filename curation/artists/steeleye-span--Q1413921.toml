@@ -1,0 +1,20 @@
+# Steeleye Span
+artist = "wd:Q1413921"
+
+[[reject]]
+role = "performed"
+place = "wd:Q28966558"   # Palladium Theatre, Edinburgh
+reason = "Claude's stage check: database check: The sentence says London's Palladium theatre, not the Palladium in Edinburgh."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at Pilton, not the town of Glastonbury."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7598749"   # Stanford Hall
+reason = "Claude's stage check: database check: The festival was at Stanford Hall in Leicestershire, but the item is the house in Nottinghamshire."
+review = false

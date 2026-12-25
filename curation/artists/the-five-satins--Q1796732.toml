@@ -1,0 +1,14 @@
+# The Five Satins
+artist = "wd:Q1796732"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q40912"   # Frank Sinatra
+reason = "Claude's stage check: database check: The Frank meant is Frank Hopkins, brother of Sylvester Hopkins, not Frank Sinatra."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q28934692"   # Jimmie Wilson
+reason = "Claude's stage check: database check: The item appears to be the blues singer Jimmie Wilson, who died in the 1960s and could not have joined in 1990."
+review = false

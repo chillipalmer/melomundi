@@ -1,0 +1,14 @@
+# Lyle Lovett
+artist = "wd:Q543637"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q83338"   # Robin Williams
+reason = "Claude's stage check: database check: The Williams meant is a record producer, not the actor Robin Williams."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q83338"   # Robin Williams
+reason = "Claude's stage check: database check: The item is the actor Robin Williams, not the musician Williams in Lovett's band."
+review = false

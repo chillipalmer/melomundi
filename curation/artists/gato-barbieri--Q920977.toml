@@ -1,0 +1,8 @@
+# Gato Barbieri
+artist = "wd:Q920977"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3445726"   # Sandra Mihanovich
+reason = "Claude's stage check: database check: The film composer is Sergio Mihanovich, not the singer Sandra Mihanovich."
+review = false

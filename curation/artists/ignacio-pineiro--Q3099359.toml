@@ -1,0 +1,14 @@
+# Ignacio Piñeiro
+artist = "wd:Q3099359"
+
+[[reject]]
+role = "studied"
+place = "wd:Q384453"   # Pueblo Nuevo
+reason = "Claude's stage check: database check: The sentence means a Pueblo Nuevo neighbourhood in Havana, but the item is a Madrid Metro station."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q384453"   # Pueblo Nuevo
+reason = "Claude's stage check: database check: The match is a Madrid Metro station, not the Cuban barrio of his childhood."
+review = false

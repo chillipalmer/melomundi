@@ -1,0 +1,14 @@
+# The Moonglows
+artist = "wd:Q1969478"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5287143"   # Doc Williams
+reason = "Claude's stage check: database check: The Doc Williams of the Moonglows is a vocal group singer, not the country singer born in 1914."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1759086"   # The Dells
+reason = "Claude's stage check: database check: The member was Chuck Barksdale, but the item is his other group, the Dells."
+review = false

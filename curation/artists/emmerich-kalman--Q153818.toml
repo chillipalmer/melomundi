@@ -1,0 +1,20 @@
+# Emmerich Kálmán
+artist = "wd:Q153818"
+
+[[reject]]
+role = "lived"
+place = "wd:Q160409"   # Central Park
+reason = "Claude's stage check: database check: He rented a flat on a street beside the park, so the park itself is not where he lived."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2513310"   # Vera Kálmán
+reason = "Claude's stage check: database check: The musician relative is his son Charles Kalman, but the match is Vera Kálmán."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q766583"   # Fertőrákos
+reason = "Claude's stage check: database check: The sentence means Kroisbach near Graz in Austria, not Fertőrákos in Hungary."
+review = false

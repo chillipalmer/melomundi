@@ -1,0 +1,20 @@
+# Oscar Castro-Neves
+artist = "wd:Q947953"
+
+[[reject]]
+role = "born"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence means the city of Rio de Janeiro, but the item is the state."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: Growing up in Rio de Janeiro here means the city, but the item is the state."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q192359"   # João Gilberto
+reason = "Claude's stage check: database check: He arranged an album sung by Gilberto; the sentence does not say Gilberto wrote the works."
+review = false

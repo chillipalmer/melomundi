@@ -11,3 +11,15 @@ type = "student_of"
 artist = "wd:Q131861"   # Sergei Rachmaninoff
 reason = "Rejected in link review"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176484410", quote = "Un día frente a su ventana escuchó de una casa vecina algo que le llamó la atención, alguien en un piano estaba interpretando a Johann Sebastian Bach, se trataba de un húngaro al que Piazzolla le atribuyó la condición de alumno de Serguéi Rajmáninov, cuyo nombre era Bela Wilda: «Charlábamos de jazz, de los canelones, de la amistad, de la necesidad de estudiar seis y hasta ocho horas diarias para lograr la perfección." }]
+
+[[reject]]
+role = "performed"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: Alemania means Germany, but the item is the historical territory of Alamannia."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1442690"   # Franco de Vita
+reason = "Claude's stage check: database check: The Franco meant is a tango composer paired with Rubinstein, not the Venezuelan singer Franco de Vita."
+review = false

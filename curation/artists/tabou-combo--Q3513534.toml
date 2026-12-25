@@ -6,3 +6,21 @@ type = "has_member"
 artist = "wd:Q20090110"   # Amy James-Kelly
 reason = "marked wrong in the Stage 2 check: the saxophonist James Kelly, not the actress"
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q308840"   # Jean-Claude Van Damme
+reason = "Claude's stage check: database check: The member is guitarist Jean-Claude Jean, not the actor Jean-Claude Van Damme."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11955522"   # Yves Abel
+reason = "Claude's stage check: database check: The item is a Canadian conductor, not the band's bassist."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q34261"   # Port-au-Prince
+reason = "Claude's stage check: database check: The sentence says the band was founded in Pétion-Ville, a suburb, so Port-au-Prince is less specific than stated."
+review = false

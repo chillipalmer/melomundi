@@ -1,0 +1,14 @@
+# Jaime Torres
+artist = "wd:Q542639"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2628596"   # Palais des Beaux-Arts de Lille
+reason = "Claude's stage check: database check: The sentence means the Palais des Beaux-Arts in Brussels, not the museum in Lille."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q317912"   # Beethovenhalle
+reason = "Claude's stage check: database check: The sentence places the hall in Braunschweig, but the item is the Beethovenhalle in Bonn."
+review = false

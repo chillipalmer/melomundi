@@ -1,0 +1,92 @@
+# Wilhelm Kempff
+artist = "wd:Q159946"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence is a title fragment that does not mention London or a recording there."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q487710"   # Anatole Fistoulari
+reason = "Claude's stage check: database check: The sentence is a fragment of a song title and does not mention Fistoulari."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q32653910"   # Berliner Philharmonie
+reason = "Claude's stage check: database check: The 1918 debut was in the old Philharmonie (Q25480587), not the present building."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q16537624"   # House of Orpheus
+reason = "Claude's stage check: database check: The Casa Orfeo meant is in Positano, not the ancient House of Orpheus in Pompeii."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q470033"   # Georg Kulenkampff
+reason = "Claude's stage check: database check: The sentence lists only movement titles and does not mention Kulenkampff performing the work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q63454"   # Franz Konwitschny
+reason = "Claude's stage check: database check: The sentence only names a text author and says nothing of Konwitschny performing Kempff's work."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1720"   # Mainz
+reason = "Claude's stage check: database check: The sentence is a list of piece titles and mentions neither Mainz nor a performance."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q77060"   # Dietrich Fischer-Dieskau
+reason = "Claude's stage check: database check: The sentence only lists a set of songs and does not mention Fischer-Dieskau."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q66912"   # Elly Ney
+reason = "Claude's stage check: database check: Both took part in the same festival, but playing together is not stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q77060"   # Dietrich Fischer-Dieskau
+reason = "Claude's stage check: database check: The sentence only lists Kempff's own songs and does not mention Fischer-Dieskau."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q62772"   # Hans Schmidt-Isserstedt
+reason = "Claude's stage check: database check: The sentence only lists song titles and does not mention Schmidt-Isserstedt."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q704926"   # Max von Schillings
+reason = "Claude's stage check: database check: The cited sentence only names a text author and does not mention Schillings."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q77060"   # Dietrich Fischer-Dieskau
+reason = "Claude's stage check: database check: The sentence only lists Kempff's Sieben Lieder and names no performer."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q487710"   # Anatole Fistoulari
+reason = "Claude's stage check: database check: The sentence is a fragment of a song title and does not mention Fistoulari."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q64"   # Berlin
+reason = "Claude's stage check: database check: The sentences shown list works and a Berlin premiere, not a recording made in Berlin."
+review = false

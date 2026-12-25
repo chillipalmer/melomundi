@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q193019"   # Juiz de Fora
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73485447", quote = "Nesse mesmo ano mudou-se para Juiz de Fora, onde viveu por cinco anos e teve a oportunidade de aprimorar sua habilidade com a sanfona." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2064727"   # Exu
+reason = "Claude's stage check: database check: The sentence describes a return visit to his home town in 1946, not living there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q113132835"   # Francisco Reis
+reason = "Claude's stage check: database check: The sentence means a songwriter, but the item is a Portuguese Paralympic athlete."
+review = false

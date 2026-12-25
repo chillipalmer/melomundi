@@ -1,0 +1,26 @@
+# Curtis Mayfield
+artist = "wd:Q310170"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7761498"   # The Roosters
+reason = "Claude's stage check: database check: Mayfield joined Jerry Butler's Chicago group, but the item is a Japanese rock band."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5095544"   # Chicago Club
+reason = "Claude's stage check: database check: The match is the Chicago Club, a private club building, not the music venue Club Chicago."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q584221"   # Carl Davis
+reason = "Claude's stage check: database check: Carl Davis here is the Chicago soul producer at OKeh, but the item is the conductor and composer (1936-2023)."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q7981675"   # Wells High School
+reason = "Claude's stage check: database check: The matched school is in Maine, while Mayfield's Wells High School is in Chicago."
+review = false

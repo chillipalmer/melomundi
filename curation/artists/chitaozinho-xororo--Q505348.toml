@@ -1,0 +1,14 @@
+# Chitãozinho & Xororó
+artist = "wd:Q505348"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q174"   # São Paulo
+reason = "Claude's stage check: database check: The recording was at a farm in the interior of São Paulo state, but the item is the city of São Paulo."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q568168"   # Nova Iorque
+reason = "Claude's stage check: database check: The item is Nova Iorque in Maranhão, Brazil, but Radio City Music Hall is in New York City."
+review = false

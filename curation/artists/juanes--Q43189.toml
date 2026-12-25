@@ -5,3 +5,9 @@ artist = "wd:Q43189"
 role = "born"
 place = "wd:Q1655875"   # Carolina del Príncipe
 reason = "Birthplace: two Spanish sentences put his birth in a Medellín clinic (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "lived"
+place = "wd:Q8652"   # Miami
+reason = "Claude's stage check: database check: The sentence gives the more specific Key Biscayne."
+review = false

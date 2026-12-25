@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q17194337"   # Tall Oaks
 reason = "Claude's stage check: The item is a historic home in South Carolina, not the estate in Bernardsville, New Jersey."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q792377"   # Axel Stordahl
+reason = "Claude's stage check: database check: The sentence only says Stordahl was a staff arranger for Dorsey, not that they performed together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7723277"   # The Clark Sisters
+reason = "Claude's stage check: database check: The sentence means the 1940s vocal group renamed the Sentimentalists, but the item is the gospel group The Clark Sisters."
+review = false

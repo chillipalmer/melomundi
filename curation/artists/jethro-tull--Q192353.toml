@@ -1,0 +1,26 @@
+# Jethro Tull
+artist = "wd:Q192353"
+
+[[reject]]
+role = "performed"
+place = "wd:Q8026231"   # Winter Gardens
+reason = "Claude's stage check: database check: The gig was at the Winter Gardens in Penzance, but the item is the one in Blackpool."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q65028269"   # Halle Bailey
+reason = "Claude's stage check: database check: Bailey here is a bass player on a 1990s Jethro Tull album, not the singer Halle Bailey."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q233365"   # Catherine O'Hara
+reason = "Claude's stage check: database check: The O'Hara meant is the keyboardist John O'Hara, not the actress Catherine O'Hara."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q328753"   # Gary Barlow
+reason = "Claude's stage check: database check: Barlow is Jethro Tull's drummer Barriemore Barlow, not Gary Barlow."
+review = false

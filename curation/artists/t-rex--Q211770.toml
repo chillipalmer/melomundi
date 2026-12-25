@@ -1,0 +1,14 @@
+# T. Rex
+artist = "wd:Q211770"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7613640"   # Steve Porter
+reason = "Claude's stage check: database check: The drummer is Steve Peregrin Took (Q2424308), born Porter; the match is a different, American musician."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q17021385"   # Wales Empire Pool
+reason = "Claude's stage check: database check: The shows were at the Empire Pool, Wembley, in London, not the Wales Empire Pool in Cardiff."
+review = false

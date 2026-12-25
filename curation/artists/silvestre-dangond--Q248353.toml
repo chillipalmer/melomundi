@@ -1,0 +1,14 @@
+# Silvestre Dangond
+artist = "wd:Q248353"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3576985"   # Álvaro López
+reason = "Claude's stage check: database check: The sentence means the Colombian vallenato accordionist, but the item is a Chilean singer and guitarist."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6292449"   # José Hernàndez
+reason = "Claude's stage check: database check: The item is an American composer and singer, not the vallenato songwriter José Hernández."
+review = false

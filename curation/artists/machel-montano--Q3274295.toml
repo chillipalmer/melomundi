@@ -1,0 +1,14 @@
+# Machel Montano
+artist = "wd:Q3274295"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15739824"   # C.J. Perry
+reason = "Claude's stage check: database check: J Perry on this track is a singer, not the wrestling manager and actress C.J. Perry."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15739824"   # C.J. Perry
+reason = "Claude's stage check: database check: J Perry is a musician on the remix, but the item is a wrestling manager and actress."
+review = false

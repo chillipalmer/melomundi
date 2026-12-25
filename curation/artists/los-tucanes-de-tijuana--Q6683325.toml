@@ -1,0 +1,8 @@
+# Los Tucanes de Tijuana
+artist = "wd:Q6683325"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q195371"   # Cantinflas
+reason = "Claude's stage check: database check: The band's Mario Moreno is a namesake of the film comedian Cantinflas."
+review = false

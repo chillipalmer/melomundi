@@ -1,0 +1,20 @@
+# James Brown
+artist = "wd:Q5950"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7715050"   # The Avons
+reason = "Claude's stage check: database check: The sentence means Bobby Byrd's R&B group in the United States, but the item is a UK group of the same name."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q33175015"   # Great Meadow
+reason = "Claude's stage check: database check: The Great Meadow is at Fort Mason in San Francisco, not a swamp in Maine."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1456"   # South Carolina
+reason = "Claude's stage check: database check: The sentence only mentions parole from the state prison system, not a home there."
+review = false

@@ -1,0 +1,26 @@
+# Amália Rodrigues
+artist = "wd:Q214813"
+
+[[reject]]
+role = "lived"
+place = "wd:Q26824"   # Alentejo region
+reason = "Claude's stage check: database check: Only a holiday home is mentioned, and the whole Alentejo is less specific than the stated Alentejo coast."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q5150418"   # Colégio de São Bento
+reason = "Claude's stage check: database check: The sentence means a street, Rua de São Bento, where her house is a museum, not a school in Rio de Janeiro."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The city with the Casino Copacabana is meant, but the match is the state of Rio de Janeiro."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentences mean the Olympia hall in Paris, but the item is Olympia, Washington."
+review = false

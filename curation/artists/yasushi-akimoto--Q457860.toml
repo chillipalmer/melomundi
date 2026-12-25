@@ -1,0 +1,8 @@
+# Yasushi Akimoto
+artist = "wd:Q457860"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q55522822"   # AKB48グループの派生ユニット
+reason = "Claude's stage check: database check: The item is a general page on AKB48 derivative units, not Yui Yokoyama or her unit."
+review = false

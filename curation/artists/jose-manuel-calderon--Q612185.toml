@@ -19,3 +19,9 @@ role = "born"
 place = "wd:Q1774831"   # El Seibo Province
 reason = "The Wikipedia article says otherwise (conflict review)"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=168732297", quote = "José Manuel Calderón nació el 9 de agosto de 1941 en Las Charcas, provincia de Azua, República Dominicana." }]
+
+[[reject]]
+role = "lived"
+place = "wd:Q1384"   # New York
+reason = "Claude's stage check: database check: The sentence says the city of New York, but the item is New York State."
+review = false

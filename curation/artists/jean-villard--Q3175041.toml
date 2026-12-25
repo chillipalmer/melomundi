@@ -1,0 +1,26 @@
+# Jean Villard
+artist = "wd:Q3175041"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2895806"   # théâtre de la Concorde
+reason = "Claude's stage check: database check: The sentence only credits a production at the theatre and does not say Villard performed in it."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1356701"   # Julien Clerc
+reason = "Claude's stage check: database check: Julien is Villard's duo partner of the time, not the later singer Julien Clerc."
+review = false
+
+[[reject]]
+role = "active"
+place = "osm:node:2770649785"   # 5 rue de l’Opéra
+reason = "Claude's stage check: database check: The cabaret was by the Opéra in central Paris, but the geocoded point is well to the north in the 9th arrondissement, on another street."
+review = false
+
+[[reject]]
+role = "performed"
+place = "osm:way:67028565"   # théâtre de l'Avenue
+reason = "Claude's stage check: database check: The geocoded point is by avenue Gabriel, not at the théâtre de l'Avenue in rue du Colisée."
+review = false

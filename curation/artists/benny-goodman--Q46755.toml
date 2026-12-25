@@ -1,0 +1,14 @@
+# Benny Goodman
+artist = "wd:Q46755"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q19872033"   # All-Star Orchestra
+reason = "Claude's stage check: database check: The 1928 Shilkret studio band is meant; the item is a different, orchestral music project."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5061610"   # Central Park Mall
+reason = "Claude's stage check: database check: The Naumburg Bandshell has its own item; this one is the Central Park Mall."
+review = false

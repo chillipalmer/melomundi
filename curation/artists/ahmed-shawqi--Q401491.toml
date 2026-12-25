@@ -1,0 +1,14 @@
+# Ahmed Shawqi
+artist = "wd:Q401491"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1278790"   # law school of Berytus
+reason = "Claude's stage check: database check: The school is a nineteenth-century law school, but the item is the ancient Roman law school of Berytus."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q41497113"   # Sorbonne University
+reason = "Claude's stage check: database check: The item is the university created in 2018, not the historic Sorbonne of his lifetime."
+review = false

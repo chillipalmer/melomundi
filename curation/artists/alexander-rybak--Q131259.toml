@@ -1,0 +1,14 @@
+# Alexander Rybak
+artist = "wd:Q131259"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2280"   # Minsk
+reason = "Claude's stage check: database check: The sentence says he visited Minsk as a competition jury member, not that he performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q597"   # Lisbon
+reason = "Claude's stage check: database check: The sentence only says he entered the Norwegian selection for Lisbon, not that he performed there."
+review = false

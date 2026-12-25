@@ -1,0 +1,20 @@
+# Lucio Dalla
+artist = "wd:Q167546"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2759"   # Urbino
+reason = "Claude's stage check: database check: The sentence only lists an apartment in Urbino among his property and does not say he lived there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6526"   # Bolzano
+reason = "Claude's stage check: database check: \"Da Bolzano a Palermo\" is a figure of speech for all of Italy, not a stated concert in Bolzano."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3902175"   # Piazza Castello
+reason = "Claude's stage check: database check: The item is Piazza Castello in Turin, while the concert was in Mantua."
+review = false

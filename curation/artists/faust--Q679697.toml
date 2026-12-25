@@ -1,0 +1,26 @@
+# Faust
+artist = "wd:Q679697"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q481588"   # Wümme
+reason = "Claude's stage check: database check: The item is the river Wümme, not the village whose schoolhouse held the studio."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q687257"   # Kraan
+reason = "Claude's stage check: database check: The member named is the drummer Jan Fride, but the item is the band Kraan."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q481588"   # Wümme
+reason = "Claude's stage check: database check: The item is the river Wümme, not the village where the band lived."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11898"   # Einstürzende Neubauten
+reason = "Claude's stage check: database check: Only members of Einstürzende Neubauten played on the album, not the band."
+review = false

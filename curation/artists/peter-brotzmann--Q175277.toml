@@ -1,0 +1,26 @@
+# Peter Brötzmann
+artist = "wd:Q175277"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6166997"   # Jay Oliver
+reason = "Claude's stage check: database check: The FMP partner is an improvising bassist, but the item is a keyboardist and producer of the same name."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q77919"   # Jörg Fischer
+reason = "Claude's stage check: database check: The item is a metal guitarist, not the improvising drummer Jörg Fischer."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6166997"   # Jay Oliver
+reason = "Claude's stage check: database check: The item is a keyboardist and producer, not the bassist Jay Oliver who recorded for FMP."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q77919"   # Jörg Fischer
+reason = "Claude's stage check: database check: The item is a metal guitarist, not the jazz and improvisation drummer Jörg Fischer who plays with Brötzmann."
+review = false

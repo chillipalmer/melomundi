@@ -1,0 +1,32 @@
+# James Galway
+artist = "wd:Q160371"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q154519"   # Brigitte Nielsen
+reason = "Claude's stage check: database check: The album title means the composer Carl Nielsen, but the item is the actress Brigitte Nielsen."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q342636"   # John Francis Daley
+reason = "Claude's stage check: database check: The item is an American actor, not the flute teacher John Francis."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20811307"   # New York Harp Ensemble
+reason = "Claude's stage check: database check: The sentence means the harp ensemble directed by Marisa Robles, not the New York Harp Ensemble."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20811307"   # New York Harp Ensemble
+reason = "Claude's stage check: database check: The ensemble meant is the one directed by Marisa Robles, not the New York Harp Ensemble."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q112212859"   # Johnny Franck
+reason = "Claude's stage check: database check: Franck here is the composer César Franck, not the modern musician Johnny Franck."
+review = false

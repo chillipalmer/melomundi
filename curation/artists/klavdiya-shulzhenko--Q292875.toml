@@ -1,0 +1,20 @@
+# Klavdiya Shulzhenko
+artist = "wd:Q292875"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3121896"   # Guy Lafarge
+reason = "Claude's stage check: database check: The garbled name fits the composer Guy Luypaerts, not Guy Lafarge."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q4303626"   # Moskalivka
+reason = "Claude's stage check: database check: Moskalyovka is a district of Kharkiv, but the item is a village in Sumy Oblast."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q106775"   # Richard Harris
+reason = "Claude's stage check: database check: 'Гарис' is a credited author of a Soviet song, not the Irish actor Richard Harris."
+review = false

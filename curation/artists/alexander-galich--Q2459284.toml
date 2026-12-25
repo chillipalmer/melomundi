@@ -1,0 +1,14 @@
+# Alexander Galich
+artist = "wd:Q2459284"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1726"   # Munich
+reason = "Claude's stage check: database check: The sentence says he moved to and worked in Munich; the concerts it mentions were in Paris and London."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4365888"   # Valentin Pluchek
+reason = "Claude's stage check: database check: The sentence says he moved to the studio-theatre of Arbuzov and Pluchek, not that Pluchek taught him."
+review = false

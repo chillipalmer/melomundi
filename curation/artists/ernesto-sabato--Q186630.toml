@@ -1,0 +1,20 @@
+# Ernesto Sabato
+artist = "wd:Q186630"
+
+[[reject]]
+role = "lived"
+place = "wd:Q142"   # France
+reason = "Claude's stage check: database check: The sentence says only that he was in France, not that he lived there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6752867"   # Manuel Sandoval Vallarta
+reason = "Claude's stage check: database check: This was physics work at MIT, with no shared credited work stated."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q10863319"   # Pantanillo
+reason = "Claude's stage check: database check: The sentence means Pantanillo in Córdoba, Argentina, not the settlement in Colombia."
+review = false

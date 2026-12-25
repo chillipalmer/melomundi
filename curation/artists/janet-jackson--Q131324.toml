@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q1190590"   # Encino
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389147009", quote = "The family then moved to the Encino neighborhood of Los Angeles." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q7313703"   # René Elizondo Jr.
+reason = "Claude's stage check: database check: The sentence only reports a lawsuit and states neither a family tie nor that Elizondo is a musician."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q729085"   # Bobby Watson
+reason = "Claude's stage check: database check: The sentence means Bobby Watson of Rufus, not the jazz saxophonist."
+review = false

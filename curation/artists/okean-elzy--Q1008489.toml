@@ -1,0 +1,26 @@
+# Okean Elzy
+artist = "wd:Q1008489"
+
+[[reject]]
+role = "performed"
+place = "wd:Q22687448"   # Luzhniki
+reason = "Claude's stage check: database check: The concert was at the Luzhniki venue, but the item is a railway platform."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1357713"   # Mount Lycabettus
+reason = "Claude's stage check: database check: The sentence means the Lycabettus theatre, which has its own item, not the hill."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q121765"   # Astoria
+reason = "Claude's stage check: database check: The match is Astoria in Queens, New York, not the Astoria club in London."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q40855"   # Dnieper
+reason = "Claude's stage check: database check: The sentence means the city of Dnipro and its stadium, but the item is the river Dnieper."
+review = false

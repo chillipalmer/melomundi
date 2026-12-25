@@ -1,0 +1,20 @@
+# The Clancy Brothers
+artist = "wd:Q1209252"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q311241"   # Bobby Brown
+reason = "Claude's stage check: database check: The member is Bobby Clancy, not the singer Bobby Brown."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q543737"   # Eric Bogle
+reason = "Claude's stage check: database check: The sentence says the Furey Brothers recorded Bogle's song, not that the Clancy Brothers performed it."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q363708"   # Eddie Fisher
+reason = "Claude's stage check: database check: The Eddie meant is Eddie Furey of the Furey Brothers, not Eddie Fisher."
+review = false

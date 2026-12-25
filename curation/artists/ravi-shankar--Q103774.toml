@@ -5,3 +5,9 @@ artist = "wd:Q103774"
 type = "student_of"
 artist = "wd:Q468356"   # Ali Akbar Khan
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388158375", quote = "He often studied with Khan's children Ali Akbar Khan and Annapurna Devi." }]
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5237829"   # David Murphy
+reason = "Claude's stage check: database check: The sentence means a conductor; the matched David Murphy is an Irish composer and harper."
+review = false

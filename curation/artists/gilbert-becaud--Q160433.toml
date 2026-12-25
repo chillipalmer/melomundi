@@ -1,0 +1,44 @@
+# Gilbert Bécaud
+artist = "wd:Q160433"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1410771"   # La Bussière
+reason = "Claude's stage check: database check: The sentence means La Bussière in Vienne, but the item is the commune in Loiret."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q28227"   # Morocco
+reason = "Claude's stage check: database check: The sentence says the Maghreb, which is a wider region than Morocco."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q954076"   # Poitou
+reason = "Claude's stage check: database check: The sentence says he settled in Poitou, not that he composed there."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q124294"   # Arianna Savall
+reason = "Claude's stage check: database check: The sentence means the Mexican singer Arianna, not the Spanish soprano Arianna Savall."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q472844"   # Orchestre philharmonique de Strasbourg
+reason = "Claude's stage check: database check: The orchestra meant is the Orchestre Philharmonique of the ORTF, not that of Strasbourg."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The albums were recorded at the Olympia hall in Paris, but the item is Olympia, Washington."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q124294"   # Arianna Savall
+reason = "Claude's stage check: database check: The sentence means a Mexican singer named Arianna, but the item is the Spanish soprano and harpist."
+review = false

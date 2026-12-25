@@ -1,0 +1,20 @@
+# Carlos di Sarli
+artist = "wd:Q1042863"
+
+[[reject]]
+role = "performed"
+place = "wd:Q36307"   # Salta
+reason = "Claude's stage check: database check: The sentence means the province of Salta, but the match is the city of Salta."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q148440"   # Flores Island
+reason = "Claude's stage check: database check: The sentence means the Buenos Aires neighbourhood of Flores, but the item is an Indonesian island."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q44795"   # La Pampa Province
+reason = "Claude's stage check: database check: The sentence says he moved to Santa Rosa in La Pampa, but the fact gives only the province."
+review = false

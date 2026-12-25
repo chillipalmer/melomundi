@@ -1,0 +1,14 @@
+# Billie Holiday
+artist = "wd:Q104358"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1779"   # Louis Armstrong
+reason = "Claude's stage check: database check: The sentence only says they co-starred in a film, not that they made music together."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1589718"   # House of the Good Shepherd
+reason = "Claude's stage check: database check: The match is a building in Slovakia, not the American Catholic reform school."
+review = false

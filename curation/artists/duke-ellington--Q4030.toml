@@ -1,0 +1,14 @@
+# Duke Ellington
+artist = "wd:Q4030"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q237805"   # Hayley Mills
+reason = "Claude's stage check: database check: The sentence means Ellington's manager Irving Mills, not the actress Hayley Mills."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q12060422"   # Hollywood Studio Club
+reason = "Claude's stage check: database check: The item is a residence in California, not the Hollywood Club at 49th and Broadway in New York."
+review = false

@@ -1,0 +1,44 @@
+# Enrique Morente
+artist = "wd:Q729973"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5754662"   # town hall of Málaga
+reason = "Claude's stage check: database check: The Casa de Málaga is a different venue from Málaga's town hall."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q638331"   # Arcángel
+reason = "Claude's stage check: database check: Arcángel is the flamenco singer, not the American rapper."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q19792068"   # Soleá Morente
+reason = "Claude's stage check: database check: The sentences name the guitarist Montoyita, not Soleá Morente, and state no family link."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q20669477"   # Centro de Arte Dos de Mayo
+reason = "Claude's stage check: database check: He took part in an exhibition opening; the sentence does not say he performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6170844"   # Zambra
+reason = "Claude's stage check: database check: Zambra here is a flamenco tablao, not the village of Zambra in Córdoba province."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q638331"   # Arcángel
+reason = "Claude's stage check: database check: The item is the American rapper, not the flamenco singer Arcángel."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q11951003"   # Teatre Circ Olympia
+reason = "Claude's stage check: database check: The item is a Barcelona theatre that was gone long before 1981, so it cannot be the Olympia meant."
+review = false

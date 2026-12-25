@@ -1,0 +1,32 @@
+# Jacques Brel
+artist = "wd:Q1666"
+
+[[reject]]
+role = "performed"
+place = "wd:Q857139"   # L'Écluse
+reason = "Claude's stage check: database check: The sentence means the Paris cabaret, but the item is a village in Beauvechain, Belgium."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is the city of Olympia, Washington."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q1391752"   # UCLouvain Saint-Louis – Bruxelles
+reason = "Claude's stage check: database check: The sentence means the Institut Saint-Louis school his parents enrolled him in, but the item is the university."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3159138"   # Jacques Hélian
+reason = "Claude's stage check: database check: The sentence only quotes Hélian on a meeting and does not say he performed a work by Brel."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q165789"   # Oxmo Puccino
+reason = "Claude's stage check: database check: The sentence says Oxmo Puccino was influenced by Brel, not that he performed a work by him."
+review = false

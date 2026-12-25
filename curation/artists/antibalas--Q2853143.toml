@@ -1,0 +1,20 @@
+# Antibalas
+artist = "wd:Q2853143"
+
+[[reject]]
+role = "performed"
+place = "wd:Q235065"   # Broadway theatre
+reason = "Claude's stage check: database check: The sentence names the Eugene O'Neill Theatre, and the item is a general type of theatre rather than that venue."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q58381"   # Duran Duran
+reason = "Claude's stage check: database check: The name read is drummer Chris Vatalaro, but the item is the band Duran Duran."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3288013"   # Sharon Jones & The Dap-Kings
+reason = "Claude's stage check: database check: The sentences name individual players, not the band Sharon Jones & The Dap-Kings."
+review = false

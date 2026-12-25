@@ -1,0 +1,8 @@
+# Milly Quezada
+artist = "wd:Q457379"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9015377"   # Juan Carlos Rodríguez Clavijo
+reason = "Claude's stage check: database check: The author is Juan Carlos Rodríguez of the Dominican duo Tercer Cielo, not the Bolivian musician Clavijo."
+review = false

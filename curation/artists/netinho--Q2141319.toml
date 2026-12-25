@@ -1,0 +1,38 @@
+# Netinho
+artist = "wd:Q2141319"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q10378817"   # Teatro Castro Alves
+reason = "Claude's stage check: database check: The recording was at the Concha Acústica, a separate venue with its own item, so the theatre is less specific."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q40430"   # Bahia
+reason = "Claude's stage check: database check: The sentence gives Hospital Aliança Star in Salvador; the fact says only Bahia."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2437762"   # Kid Abelha
+reason = "Claude's stage check: database check: The sentence means the singer Tomate, not the band Kid Abelha."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21005496"   # D-Black
+reason = "Claude's stage check: database check: The item is a Ghanaian rapper; the sentence means the Brazilian singer D'Black."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q21005496"   # D-Black
+reason = "Claude's stage check: database check: The item is a Ghanaian hip-hop musician, not the Brazilian singer D'Black."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2437762"   # Kid Abelha
+reason = "Claude's stage check: database check: The sentence means the singer Tomate, not the band Kid Abelha."
+review = false

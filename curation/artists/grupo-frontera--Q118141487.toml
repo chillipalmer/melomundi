@@ -1,0 +1,8 @@
+# Grupo Frontera
+artist = "wd:Q118141487"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q28518608"   # Carlos Guerrero
+reason = "Claude's stage check: database check: The item is a Peruvian singer, not the member of the Texas band Grupo Frontera."
+review = false

@@ -1,0 +1,32 @@
+# Hans-Joachim Koellreutter
+artist = "wd:Q315106"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q6942483"   # Musica Viva Australia
+reason = "Claude's stage check: database check: The group Musica Viva was created in Brazil; the item is Musica Viva Australia."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q10274661"   # Universidade Federal da Bahia. Escola de Teatro
+reason = "Claude's stage check: database check: He founded the university's School of Music, but the item is its School of Theatre."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q5163155"   # Conservatório Dramático e Musical de São Paulo
+reason = "Claude's stage check: database check: The sentence means the conservatory of Tatuí, not the one in the city of São Paulo."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q115599701"   # Eduardo Ribeiro
+reason = "Claude's stage check: database check: The item is a journalist and TV anchor, not the musician taught by Koellreutter."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: He went to live in the city of Rio de Janeiro, but the item is the state."
+review = false

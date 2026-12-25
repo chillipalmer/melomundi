@@ -1,0 +1,14 @@
+# Octeto Buenos Aires
+artist = "wd:Q7076856"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5746469"   # Channel 7 (Neuquén)
+reason = "Claude's stage check: database check: Canal 7 here is the Buenos Aires channel, not the one in Neuquén."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q1486"   # Buenos Aires
+reason = "Claude's stage check: database check: The sentence only carries the city in the group's name and does not say where it was formed."
+review = false

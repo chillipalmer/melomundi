@@ -13,3 +13,9 @@ place = "wd:Q672458"   # San Miguel
 date = "1703"
 exact = true
 reason = "-"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q710996"   # Gottfried Heinrich Bach
+reason = "Claude's stage check: database check: The sentence names Heinrich (1615–1692), not Bach's son Gottfried Heinrich."
+review = false

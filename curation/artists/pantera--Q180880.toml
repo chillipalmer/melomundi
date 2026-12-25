@@ -1,0 +1,14 @@
+# Pantera
+artist = "wd:Q180880"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q405269"   # Cattle Decapitation
+reason = "Claude's stage check: database check: The sentence means bassist Derek Engemann, not the band Cattle Decapitation."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q618352"   # Kevin Hart
+reason = "Claude's stage check: database check: The match is the comedian Kevin Hart, not Pantera's early singer."
+review = false

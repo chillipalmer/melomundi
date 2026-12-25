@@ -1,0 +1,38 @@
+# Pulp
+artist = "wd:Q504464"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7797874"   # Three Trapped Tigers
+reason = "Claude's stage check: database check: The item is the band Three Trapped Tigers, not the person Adam Betts."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2837593"   # All Seeing I
+reason = "Claude's stage check: database check: The member named is Jason Buckle, but the item is the group All Seeing I."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5526175"   # Gary Wilson
+reason = "Claude's stage check: database check: The sentence means a member of Pulp's early British line-up, but the item is an American namesake."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1057805"   # James Taylor Quartet
+reason = "Claude's stage check: database check: The member named is Andrew McKinney, not the James Taylor Quartet."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16240149"   # Richard Jones
+reason = "Claude's stage check: database check: The item is a British bassist, while Pulp's Richard Jones is a different musician who plays viola and keyboards."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival and its Pyramid Stage, held near Pilton, not the town of Glastonbury."
+review = false

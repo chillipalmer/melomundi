@@ -5,3 +5,27 @@ artist = "wd:Q130311"
 role = "born"
 place = "wd:Q84"   # London
 reason = "Birthplace: wider than East Finchley (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2319224"   # Goring-on-Thames
+reason = "Claude's stage check: database check: The sentence is about his sexuality and does not mention Goring-on-Thames."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q16557"   # Dallas
+reason = "Claude's stage check: database check: The sentence is a fragment of a quote about his sexuality and does not mention Dallas."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentences name the neighbourhood of Kingsbury in London, and the fact gives only London."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q7357523"   # Roe Green
+reason = "Claude's stage check: database check: The item is a village in Greater Manchester, while the sentence means Roe Green school in London."
+review = false

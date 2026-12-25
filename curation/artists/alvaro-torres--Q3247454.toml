@@ -1,0 +1,20 @@
+# Álvaro Torres
+artist = "wd:Q3247454"
+
+[[reject]]
+role = "performed"
+place = "wd:Q44241"   # San Juan
+reason = "Claude's stage check: database check: The sentence says San Juan, Puerto Rico, but the item is San Juan in Argentina."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q184345"   # Viña del Mar
+reason = "Claude's stage check: database check: The sentences say he served as a juror and received an award, not that he performed."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q16554"   # Denver
+reason = "Claude's stage check: database check: The sentence only says he arrived in Denver and recorded there, not that he made a home or stayed for months."
+review = false

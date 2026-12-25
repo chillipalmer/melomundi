@@ -1,0 +1,8 @@
+# Van der Graaf Generator
+artist = "wd:Q752170"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q40096"   # Will Smith
+reason = "Claude's stage check: database check: The sentence means the band's drummer Chris Judge Smith, not the actor Will Smith."
+review = false

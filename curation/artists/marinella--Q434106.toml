@@ -1,0 +1,92 @@
+# Marinella
+artist = "wd:Q434106"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15961656"   # Mary Linda
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not say that Marinella performed with Mary Linda."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q21405977"   # Panorama
+reason = "Claude's stage check: database check: The sentence means the Panorama nightclub in Thessaloniki, not a village near Drama."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2422556"   # Paschalis Terzis
+reason = "Claude's stage check: database check: Paschalis alone means the singer Paschalis Arvanitidis, not Paschalis Terzis."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: 'Αμερική' is listed beside Canada and so means the United States, not the whole Americas."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7756152"   # Park Theatre
+reason = "Claude's stage check: database check: The match is the Park Theatre in London, not the Park theatre in Athens."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q32"   # Luxembourg
+reason = "Claude's stage check: database check: Luxembourg here is a nightclub in Thessaloniki, not the country."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1325264"   # Skorpios
+reason = "Claude's stage check: database check: Skorpios here is a music club in Plaka, Athens, not the Ionian island."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q106899895"   # Nea Elvetia
+reason = "Claude's stage check: database check: The sentence means Nea Elvetia in Thessaloniki, not the one in Vyronas, Athens."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q118946511"   # Turkish Republic of Northern Cyprus Presidential Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence means the Cyprus Symphony Orchestra, not the Northern Cyprus presidential orchestra."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2353954"   # Stratos Pagioumtzis
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say that she performed with him."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2614296"   # Votanikos
+reason = "Claude's stage check: database check: The sentence means the nightclub Votanikos, but the item is the Athens neighbourhood."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q15088660"   # Neraida
+reason = "Claude's stage check: database check: The item is a village in north-western Greece, but the sentences mean the Neraida nightclub in Athens."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12873796"   # Antonis Repanis
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say Marinella performed with Repanis."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2976974"   # Sofia Vembo
+reason = "Claude's stage check: database check: Vembo was the singer of these songs; the sentence does not say she wrote them."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q913099"   # Herodium
+reason = "Claude's stage check: database check: The sentence means the Odeon of Herodes Atticus in Athens, not Herodium in the West Bank."
+review = false

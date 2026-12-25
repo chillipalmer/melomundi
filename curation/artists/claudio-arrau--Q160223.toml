@@ -1,0 +1,32 @@
+# Claudio Arrau
+artist = "wd:Q160223"
+
+[[reject]]
+role = "performed"
+place = "wd:Q205136"   # Santiago de Compostela Cathedral
+reason = "Claude's stage check: database check: The sentence most likely means the cathedral in Santiago, in Arrau's native Chile, but the item is the one in Santiago de Compostela."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q9531"   # BBC
+reason = "Claude's stage check: database check: The BBC's studios are meant as a place; the item is the broadcasting organisation."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q93341"   # Miles Davis
+reason = "Claude's stage check: database check: The sentence names only Arrau, and a Davis on his recordings would be the conductor Colin Davis, not Miles Davis."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q93341"   # Miles Davis
+reason = "Claude's stage check: database check: The Davis meant is the conductor Colin Davis, not Miles Davis, and the sentence names neither."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q103784"   # Donald Sutherland
+reason = "Claude's stage check: database check: The item is the film actor Donald Sutherland, not the pianist who studied with Arrau."
+review = false

@@ -1,0 +1,14 @@
+# Lucha Reyes
+artist = "wd:Q431554"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q111423455"   # Laureano Martínez
+reason = "Claude's stage check: database check: The item is an Argentine footballer, not the composer of the waltz \"Fatalidad\"."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q57554497"   # Carlos Salazar
+reason = "Claude's stage check: database check: The match is a Venezuelan disc jockey and producer, not the bolero composer."
+review = false

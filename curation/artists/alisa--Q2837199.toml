@@ -1,0 +1,116 @@
+# Alisa
+artist = "wd:Q2837199"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q19907758"   # Boris Borisov
+reason = "Claude's stage check: database check: The sentence means a rock saxophonist, but the item is a Soviet actor who died in 1939."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q512"   # Vladimir Vysotsky
+reason = "Claude's stage check: database check: The sentence is only a release title and does not mention Vysotsky or a text of his."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q127866"   # Piknik
+reason = "Claude's stage check: database check: The sentence gives only an album title and does not mention Piknik or a work by them."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4327792"   # Nochnoy Prospekt
+reason = "Claude's stage check: database check: The sentence only lists a compilation and does not mention Nochnoy Prospekt or its work."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4330520"   # Obyekt Nasmeshek
+reason = "Claude's stage check: database check: The sentence only lists a compilation and does not mention Obyekt Nasmeshek."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1961587"   # Kalinov Most
+reason = "Claude's stage check: database check: The sentence only lists a rock festival release and does not mention a work by Kalinov Most."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q192279"   # Aleksey Tolstoy
+reason = "Claude's stage check: database check: The sentence is a tribute album entry and does not mention Tolstoy or a text by him."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q89895301"   # Palace of Culture in Vyborg
+reason = "Claude's stage check: database check: The sentence means the Vyborgsky Palace of Culture in Leningrad, but the item is a building in the town of Vyborg."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1971579"   # Luzhniki Palace of Sports
+reason = "Claude's stage check: database check: The sentence means the Palace of Sports in Kyiv, not Luzhniki in Moscow."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2627344"   # Mike Naumenko
+reason = "Claude's stage check: database check: The sentence only lists a compilation with one song and does not mention Naumenko."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q36020"   # Su Shi
+reason = "Claude's stage check: database check: The sentence only lists a compilation with one song and says nothing of a text by Su Shi."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q4155944"   # Gorbunov Palace of Culture
+reason = "Claude's stage check: database check: The sentence means the Gaza Palace of Culture, not the Gorbunov Palace of Culture in Moscow."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q973400"   # Alexander Bashlachev
+reason = "Claude's stage check: database check: The sentence does not mention Bashlachev or any work of theirs."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q707968"   # Unheilig
+reason = "Claude's stage check: database check: The sentence is an unrelated live compilation entry and does not mention Unheilig."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1492998"   # Mashina Vremeni
+reason = "Claude's stage check: database check: The sentence is only a release title and does not mention Mashina Vremeni or a work of theirs."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q650555"   # Kino
+reason = "Claude's stage check: database check: The sentence is only a release title and does not mention Kino or a work of theirs."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4397148"   # Dyusha Romanov
+reason = "Claude's stage check: database check: The sentence only lists a compilation and does not mention Romanov or his work."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q127888"   # Nautilus Pompilius
+reason = "Claude's stage check: database check: The sentence only lists a compilation and says nothing of a Nautilus Pompilius work."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q1976514"   # Anatoly Krupnov
+reason = "Claude's stage check: database check: The sentence is only an album title with \"1 song\" and names neither Krupnov nor a text of his."
+review = false

@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q1191048"   # West Village
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387629098", quote = "She referred to this period as her \"third life\" and relocated to New York City, buying an apartment in West Village and living there for most of the 1980s and 1990s." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: The sentence says João Gilberto and Jobim were invited to record in New York, and does not mention Astrud recording."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q200131"   # Antônio Carlos Jobim
+reason = "Claude's stage check: database check: The sentence is about Gimbel's lyrics for Jobim's song and does not say Gilberto performed it."
+review = false

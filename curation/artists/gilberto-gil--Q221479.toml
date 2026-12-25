@@ -1,0 +1,44 @@
+# Gilberto Gil
+artist = "wd:Q221479"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia theatre in Paris, not the city of Olympia in Washington State."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10371567"   # Silvinho
+reason = "Claude's stage check: database check: The 1978 festival musician appears to be the guitarist Ivinho, not the singer Silvinho of the match."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q34584"   # Anastacia
+reason = "Claude's stage check: database check: The item is the American pop singer Anastacia, not the Brazilian songwriter Anastácia, partner of Dominguinhos."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2673255"   # Palco
+reason = "Claude's stage check: database check: The item is a town in Kansas, but the sentence means the Palco studio in Gavea, Rio de Janeiro."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q334197"   # Vila Velha
+reason = "Claude's stage check: database check: Gil's solo show was at the Vila Velha theatre in Salvador, not the municipality in Espírito Santo."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q997608"   # Redondo
+reason = "Claude's stage check: database check: Redondo here is a bar where Gil played, not the town in Portugal."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q10353237"   # Praça Arautos da Paz
+reason = "Claude's stage check: database check: The sentences mean the Praça da Paz in Ibirapuera Park, São Paulo, but the item is a square in Campinas."
+review = false

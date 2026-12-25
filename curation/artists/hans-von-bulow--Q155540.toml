@@ -1,0 +1,8 @@
+# Hans von Bülow
+artist = "wd:Q155540"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q547301"   # Joachim Raff
+reason = "Claude's stage check: database check: The sentence only says he turned towards Raff's music, not that he performed it."
+review = false

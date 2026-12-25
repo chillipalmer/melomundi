@@ -1,0 +1,14 @@
+# Thievery Corporation
+artist = "wd:Q546930"
+
+[[reject]]
+role = "formed"
+place = "osm:node:11148857105"   # Eighteenth Street Lounge
+reason = "Claude's stage check: database check: The matched point is near 9th Street NW, not the original 18th Street club where the group formed in 1995."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7207811"   # Poi Dog Pondering
+reason = "Claude's stage check: database check: The member is the person Frank Orrall, but the item is the band Poi Dog Pondering."
+review = false

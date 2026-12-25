@@ -7,3 +7,27 @@ place = "wd:Q5092"   # Baltimore
 date = "1984"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176532665", quote = "En 1984, la familia de Shakur se mudó de Nueva York a Baltimore, Maryland." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q433815"   # Tony Dize
+reason = "Claude's stage check: database check: Dize here is a DJ on Shakur's earliest recordings, not the reggaeton singer Tony Dize."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q7360374"   # Roland Park Country School
+reason = "Claude's stage check: database check: The sentence means Roland Park Middle School, not the private Roland Park Country School."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q433815"   # Tony Dize
+reason = "Claude's stage check: database check: Dize here is a DJ from Shakur's earliest recordings, not the reggaeton singer Tony Dize."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q7894830"   # University Medical Center of Southern Nevada
+reason = "Claude's stage check: database check: The sentence says he was taken there and put on life support, but does not say he died there."
+review = false

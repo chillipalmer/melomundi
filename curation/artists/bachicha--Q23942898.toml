@@ -1,0 +1,14 @@
+# Bachicha
+artist = "wd:Q23942898"
+
+[[reject]]
+role = "performed"
+place = "wd:Q185504"   # Coliseum Theatre of Buenos Aires
+reason = "Claude's stage check: database check: The sentence means the Teatro Buenos Aires at Cangallo 1053, not the Coliseum Theatre."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q195397"   # La Castellana
+reason = "Claude's stage check: database check: The item is a town in the Philippines, but the sentence means a cafe on Avenida de Mayo in Buenos Aires."
+review = false

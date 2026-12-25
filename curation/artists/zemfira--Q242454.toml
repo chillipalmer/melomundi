@@ -1,0 +1,20 @@
+# Zemfira
+artist = "wd:Q242454"
+
+[[reject]]
+role = "performed"
+place = "wd:Q10285"   # Colosseum
+reason = "Claude's stage check: database check: The venue is the Coliseum hall in Ufa, not the Colosseum in Rome."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q597382"   # Green Theatre
+reason = "Claude's stage check: database check: The sentence means the Green Theatre in Moscow, but the item is in Baku."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q17302933"   # Green theatre
+reason = "Claude's stage check: database check: The sentences mean the Green Theatre in Moscow, but the item is a theatre in Kyiv."
+review = false

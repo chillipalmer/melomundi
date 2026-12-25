@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q56037"   # East Berlin
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388152870", quote = "Paul van Dyk grew up in East Berlin in a single parent household; his father left him and his mother when he was four years old." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5035696"   # Capital Cities
+reason = "Claude's stage check: database check: The sentence names Ryan Merchant, but the item is the band Capital Cities."
+review = false

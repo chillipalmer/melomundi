@@ -1,0 +1,14 @@
+# Orquesta Francini-Pontier
+artist = "wd:Q7104024"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1124023"   # Piccadilly
+reason = "Claude's stage check: database check: The sentence means a Buenos Aires venue called Piccadilly, not Piccadilly in London."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5694401"   # Juan José Paz
+reason = "Claude's stage check: database check: The item is an Olympic judoka, not the tango pianist."
+review = false

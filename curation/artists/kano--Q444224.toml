@@ -1,0 +1,14 @@
+# Kano
+artist = "wd:Q444224"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28219891"   # Syrian National Orchestra for Arabic Music
+reason = "Claude's stage check: database check: \"White Flag\" features the Lebanese National Orchestra for Oriental Arabic Music, not the Syrian orchestra matched."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q18619638"   # Manor Road
+reason = "Claude's stage check: database check: The match is Manor Road in Oxford, while the sentence means one in the Newham area of London."
+review = false

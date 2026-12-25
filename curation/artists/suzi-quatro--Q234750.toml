@@ -1,0 +1,20 @@
+# Suzi Quatro
+artist = "wd:Q234750"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q557"   # Patti Smith
+reason = "Claude's stage check: database check: Patti is Quatro's sister Patti Quatro, not Patti Smith."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q13605596"   # Travis Scott
+reason = "Claude's stage check: database check: The item is the rapper Travis Scott, while the album is by Quatro, Andy Scott and Don Powell."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q487479"   # Cradle of Filth
+reason = "Claude's stage check: database check: Cradle is the Quatro sisters' band, not the metal band Cradle of Filth."
+review = false

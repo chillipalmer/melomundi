@@ -1,0 +1,14 @@
+# Olodum
+artist = "wd:Q2021108"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q174957"   # Nina Simone
+reason = "Claude's stage check: database check: The sentence means the Brazilian singer Simone, not Nina Simone."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q174957"   # Nina Simone
+reason = "Claude's stage check: database check: The sentence means the Brazilian singer Simone, not Nina Simone."
+review = false

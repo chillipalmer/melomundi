@@ -1,0 +1,8 @@
+# Artie Shaw
+artist = "wd:Q320065"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q13358595"   # Jerry Gray
+reason = "Claude's stage check: database check: The match is an American football player, not the arranger Jerry Gray."
+review = false

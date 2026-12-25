@@ -4,3 +4,9 @@ artist = "wd:Q44570"
 [[open]]
 role = "born"
 note = "Sources genuinely disagree: Tutwiler, Mississippi, or near Clarksdale, Mississippi, U.S."
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q8015771"   # William Moore
+reason = "Claude's stage check: database check: The item is a British actor, not the blues singer who was Hooker's stepfather."
+review = false

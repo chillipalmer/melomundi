@@ -6,3 +6,33 @@ role = "born"
 place = "wd:Q6046880"   # Nuevo Circo de Caracas
 reason = "Rejected in link review: the article sentence does not support it"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175652815", quote = "Fue el tercer hijo del matrimonio de Santana Torrealba Silva y María Esperanza Pérez, nacido en la esquina de Rosario en Caracas, para ese entonces, una zona rodeada de haciendas y en las inmediaciones del Nuevo Circo de Caracas." }]
+
+[[reject]]
+role = "lived"
+place = "wd:Q5788857"   # Corozopando
+reason = "Claude's stage check: database check: He grew up on the family ranch Banco Largo, which is only said to be near Corozopando."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q819016"   # Carlos Santana
+reason = "Claude's stage check: database check: 'Santana' is Torrealba's own son, not Carlos Santana."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q232458"   # Natalia Oreiro
+reason = "Claude's stage check: database check: The singer nicknamed Natalia in 1981 is not the Uruguayan actress Natalia Oreiro, who was a small child then."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q8344452"   # Metro Chacaito
+reason = "Claude's stage check: database check: The item is a Caracas metro station, not the Chacaíto area where the Rancho Pampero stood."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q43271"   # Barinas
+reason = "Claude's stage check: database check: The sentence names the town of La Unión, while the fact gives only the state of Barinas."
+review = false

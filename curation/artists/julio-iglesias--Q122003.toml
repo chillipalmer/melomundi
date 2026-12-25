@@ -1,0 +1,104 @@
+# Julio Iglesias
+artist = "wd:Q122003"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q53939"   # Françoise Hardy
+reason = "Claude's stage check: database check: The sentence given does not mention Françoise Hardy."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10750565"   # José Luis Rodríguez
+reason = "Claude's stage check: database check: The sentence only names a 1987 album and does not mention José Luis Rodríguez."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q523995"   # Andrés Calamaro
+reason = "Claude's stage check: database check: The sentence is about a Manolo Escobar song and does not mention Calamaro."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10750565"   # José Luis Rodríguez
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention José Luis Rodríguez."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7299865"   # Raúl di Blasio
+reason = "Claude's stage check: database check: The sentence names only another album and does not mention Raúl di Blasio."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q53939"   # Françoise Hardy
+reason = "Claude's stage check: database check: The sentence only names an album and does not mention Françoise Hardy."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q242084"   # Lola Flores
+reason = "Claude's stage check: database check: The sentence does not mention Lola Flores at all."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2570042"   # Romeo Santos
+reason = "Claude's stage check: database check: The sentence is about a 1985 various-artists song and does not mention Romeo Santos."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q29"   # Spain
+reason = "Claude's stage check: database check: The sentence shown is a song credit and does not say anything was recorded in Spain."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q170252"   # Los del Río
+reason = "Claude's stage check: database check: The sentence is about a Willie Nelson album and does not mention Los del Río."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2570042"   # Romeo Santos
+reason = "Claude's stage check: database check: The sentence is about a 1985 song and does not mention Romeo Santos."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q170252"   # Los del Río
+reason = "Claude's stage check: database check: The sentence is about a Willie Nelson song and does not mention Los del Río."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7299865"   # Raúl di Blasio
+reason = "Claude's stage check: database check: The sentence only gives an album title and does not mention Raúl di Blasio."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q523995"   # Andrés Calamaro
+reason = "Claude's stage check: database check: The sentence is about a Manolo Escobar album and does not mention Calamaro."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q242084"   # Lola Flores
+reason = "Claude's stage check: database check: The sentence only lists a 1987 album and does not mention Lola Flores."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q154662"   # Nana Mouskouri
+reason = "Claude's stage check: database check: The sentences only list album titles and do not mention Nana Mouskouri."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q154662"   # Nana Mouskouri
+reason = "Claude's stage check: database check: The sentences are only album titles and do not mention Nana Mouskouri."
+review = false

@@ -1,0 +1,20 @@
+# Renato Carosone
+artist = "wd:Q736099"
+
+[[reject]]
+role = "active"
+place = "wd:Q937811"   # Teatro Odeón
+reason = "Claude's stage check: database check: His cousin directed the Teatro Odeon in Asmara, not he, and the item is a theatre in Buenos Aires."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q2634"   # Naples
+reason = "Claude's stage check: database check: The sentences give the more specific birthplace Vico dei Tornieri, not just Naples."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The sentence places his home in via Flaminia Vecchia, Rome, and the fact gives only Rome."
+review = false

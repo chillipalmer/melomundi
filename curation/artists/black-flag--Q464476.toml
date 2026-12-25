@@ -1,0 +1,14 @@
+# Black Flag
+artist = "wd:Q464476"
+
+[[reject]]
+role = "performed"
+place = "wd:Q4268"   # East Coast of the United States
+reason = "Claude's stage check: database check: The band was seeking a singer while on the East Coast; no performance is stated."
+review = false
+
+[[reject]]
+role = "based"
+place = "wd:Q65"   # Los Angeles
+reason = "Claude's stage check: database check: The sentence only says they painted their logo around Los Angeles, not that they were based there."
+review = false

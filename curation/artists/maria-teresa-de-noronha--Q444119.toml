@@ -1,0 +1,14 @@
+# Maria Teresa de Noronha
+artist = "wd:Q444119"
+
+[[reject]]
+role = "performed"
+place = "wd:Q66814366"   # Hotel Ritz, incluindo o património integrado
+reason = "Claude's stage check: database check: The sentence means the Hotel Ritz in Madrid, but the item is the Ritz in Lisbon."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q18242634"   # Casa de Portugal in São Paulo
+reason = "Claude's stage check: database check: The sentence means the Casa de Portugal in London, not the one in São Paulo."
+review = false

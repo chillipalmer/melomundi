@@ -1,0 +1,14 @@
+# Kirk Franklin
+artist = "wd:Q1349627"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7759393"   # The Rance Allen Group
+reason = "Claude's stage check: database check: The sentences name the singer Rance Allen, but the item is his group."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5237091"   # David Mann
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say what they did with Franklin."
+review = false

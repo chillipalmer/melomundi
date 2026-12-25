@@ -1,0 +1,8 @@
+# Kula Shaker
+artist = "wd:Q611878"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4962165"   # Brett Findlay
+reason = "Claude's stage check: database check: The item is a British actor, not evidently the band's percussionist."
+review = false

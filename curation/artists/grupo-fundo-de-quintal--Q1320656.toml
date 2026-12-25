@@ -1,0 +1,8 @@
+# Grupo Fundo de Quintal
+artist = "wd:Q1320656"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q39444"   # Ronaldinho
+reason = "Claude's stage check: database check: The sentence means the banjo player Ronaldinho, but the item is the footballer."
+review = false

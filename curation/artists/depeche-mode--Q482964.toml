@@ -1,0 +1,26 @@
+# Depeche Mode
+artist = "wd:Q482964"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q312060"   # Simon Le Bon
+reason = "Claude's stage check: database check: The sentence names Vince Clarke, but the item is Simon Le Bon."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q312060"   # Simon Le Bon
+reason = "Claude's stage check: database check: The sentences mean Vince Clarke, but the item is Simon Le Bon of Duran Duran."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q61996247"   # Fletcher
+reason = "Claude's stage check: database check: The item is the American singer Fletcher, not Andy Fletcher of Depeche Mode."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q183"   # Germany
+reason = "Claude's stage check: database check: The sentence names the O2 World in Berlin, and the fact gives only Germany."
+review = false

@@ -1,0 +1,20 @@
+# Kálmán Balogh
+artist = "wd:Q789637"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q17502502"   # Elemér Balogh
+reason = "Claude's stage check: database check: The sentence means his uncle, a cimbalom teacher, but the item is a writer and journalist."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q44821"   # Santa Cruz Province
+reason = "Claude's stage check: database check: The list means Santa Cruz, California, not the Argentine province."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The sentence is a discography fragment that does not state he performed in Texas."
+review = false

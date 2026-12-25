@@ -1,0 +1,14 @@
+# Slayer
+artist = "wd:Q131231"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q181962"   # Augusta
+reason = "Claude's stage check: database check: The sentence means Augusta, Maine; the item is at the coordinates of Augusta, Georgia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q181962"   # Augusta
+reason = "Claude's stage check: database check: The concert was in Augusta, Maine, but the item is Augusta, Georgia."
+review = false

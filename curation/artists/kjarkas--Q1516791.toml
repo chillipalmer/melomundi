@@ -1,0 +1,20 @@
+# Kjarkas
+artist = "wd:Q1516791"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q313013"   # Brian Wilson
+reason = "Claude's stage check: database check: The sentence means Wilson, one of the brothers who founded Los Kjarkas, not Brian Wilson of the Beach Boys."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q183124"   # Cochabamba
+reason = "Claude's stage check: database check: The sentence names Capinota in Cochabamba department, but the fact gives the city of Cochabamba."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q2868"   # Lima
+reason = "Claude's stage check: database check: They founded a school in Lima, but no post, teaching or directing there is stated."
+review = false

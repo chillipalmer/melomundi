@@ -12,3 +12,9 @@ type = "student_of"
 artist = "wd:Q1226603"   # Dino 7 Cordas
 reason = "Rejected in link review"
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73096631", quote = "Apesar da insistência e admiração de Rafael, ele nunca teve aulas com o violonista Dino 7 Cordas, com quem gravou um álbum em 1991." }]
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3851729"   # Mateo Arias
+reason = "Claude's stage check: database check: Téo is a guitarist in a 1976 Brazilian group, not the Colombian-American actor Mateo Arias."
+review = false

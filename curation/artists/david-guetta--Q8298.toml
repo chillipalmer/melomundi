@@ -1,0 +1,8 @@
+# David Guetta
+artist = "wd:Q8298"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q273055"   # R. Kelly
+reason = "Claude's stage check: database check: Forever and a Day is a Kelly Rowland single, so Kelly here is not R. Kelly."
+review = false

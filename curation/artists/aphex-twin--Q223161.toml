@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q1010210"   # Redruth
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389969881", quote = "James was raised in Cornwall, living in Lanner and attending Redruth School in Redruth." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4093"   # Glasgow
+reason = "Claude's stage check: database check: The sentence says he lived in a village near Glasgow, not in Glasgow."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q17151701"   # Zammuto
+reason = "Claude's stage check: database check: The sentence means the person Nick Zammuto of the Books, but the item is the band Zammuto."
+review = false

@@ -1,0 +1,26 @@
+# Patti Smith
+artist = "wd:Q557"
+
+[[reject]]
+role = "performed"
+place = "wd:Q122576265"   # Court Tavern
+reason = "Claude's stage check: database check: The benefit was held for the Court Tavern; the sentence does not say Smith performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1754"   # Stockholm
+reason = "Claude's stage check: database check: The sentence says only that she attended the ceremony on Dylan's behalf, not that she performed."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q219512"   # Jesse Eisenberg
+reason = "Claude's stage check: database check: Jesse is Smith's daughter Jesse, not the actor Jesse Eisenberg."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7732972"   # The Fab Faux
+reason = "Claude's stage check: database check: The sentence names the guitarist Jack Petruzzelli, not the band The Fab Faux."
+review = false

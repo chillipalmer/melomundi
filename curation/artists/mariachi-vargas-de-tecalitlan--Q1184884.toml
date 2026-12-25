@@ -1,0 +1,32 @@
+# Mariachi Vargas de Tecalitlán
+artist = "wd:Q1184884"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q677129"   # Rodrigo González
+reason = "Claude's stage check: database check: The sentence names violinist Andres Gonzalez, not the German musician Rodrigo González."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5937518"   # José Alfredo Fuentes
+reason = "Claude's stage check: database check: The sentence means maestro Fuentes, the RCA Víctor artistic director in Mexico, not the Chilean singer José Alfredo Fuentes."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6752734"   # Manuel Mendoza
+reason = "Claude's stage check: database check: The item is an Ecuadorian footballer, not the mariachi harpist."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q136379918"   # Daniel Martínez
+reason = "Claude's stage check: database check: The item is only described as a musical artist and nothing ties it to the group's 1985 violinist, so it looks like a namesake (not confirmed)."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2634227"   # Tamazula de Victoria
+reason = "Claude's stage check: database check: The Tamazula near Tecalitlán is in Jalisco, not Tamazula de Victoria in Durango."
+review = false

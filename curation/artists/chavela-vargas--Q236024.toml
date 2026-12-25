@@ -1,0 +1,14 @@
+# Chavela Vargas
+artist = "wd:Q236024"
+
+[[reject]]
+role = "performed"
+place = "wd:Q6464362"   # La Perla
+reason = "Claude's stage check: database check: The sentence means the La Perla restaurant in Acapulco, not a district of San Juan, Puerto Rico."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3566311"   # Teatro Nacional de San Salvador
+reason = "Claude's stage check: database check: The sentence means the theatre in San José, Costa Rica, not the one in San Salvador."
+review = false

@@ -7,3 +7,15 @@ place = "wd:Q988515"   # East Orange
 date = "1967"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176345891", quote = "Más tarde, la familia se mudó a un área suburbana de East Orange tres años después de los disturbios raciales de Newark de 1967." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7008767"   # New Hope, Virginia
+reason = "Claude's stage check: database check: New Hope is her church in Newark, New Jersey, not a place in Virginia."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q7008767"   # New Hope, Virginia
+reason = "Claude's stage check: database check: New Hope here is the Baptist church in Newark, not New Hope, Virginia."
+review = false

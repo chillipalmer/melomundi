@@ -1,0 +1,14 @@
+# Sara Curruchich
+artist = "wd:Q28478246"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q389364"   # Amparanoia
+reason = "Claude's stage check: database check: The sentence names the singer Amparo Sánchez, but the item is the band Amparanoia."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q389364"   # Amparanoia
+reason = "Claude's stage check: database check: The sentence means the singer Amparo Sánchez (Q474415), but the item is the band Amparanoia."
+review = false

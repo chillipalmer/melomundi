@@ -1,0 +1,26 @@
+# Terry Riley
+artist = "wd:Q365243"
+
+[[reject]]
+role = "performed"
+place = "wd:Q28441"   # São Luís
+reason = "Claude's stage check: database check: The sentence means the Teatro São Luiz in Lisbon, but the item is the city of São Luís in Brazil."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q28441"   # São Luís
+reason = "Claude's stage check: database check: The concert was at the Teatro São Luiz in Lisbon, not the city of São Luís in Brazil."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5104081"   # Choir of Trinity College, Cambridge
+reason = "Claude's stage check: database check: The Trinity Choir under Julian Wachner is that of Trinity Church Wall Street in New York, not Trinity College, Cambridge."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q840610"   # Yamanashi
+reason = "Claude's stage check: database check: Yamanashi in Japan means the prefecture where Riley lives, but the item is Yamanashi city."
+review = false

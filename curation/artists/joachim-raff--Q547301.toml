@@ -1,0 +1,26 @@
+# Joachim Raff
+artist = "wd:Q547301"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q474368"   # Basel Symphony Orchestra
+reason = "Claude's stage check: database check: The Radio-Sinfonieorchester Basel has its own item (Q24895857); the match is a different orchestra."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2149920"   # Richard Kapp
+reason = "Claude's stage check: database check: The sentences mean the American conductor Richard Kapp, but the match is an Austrian composer of the same name."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q155540"   # Hans von Bülow
+reason = "Claude's stage check: database check: The sentence only says Bülow became his friend, not that he performed Raff's work."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q16199089"   # Paul Flemming
+reason = "Claude's stage check: database check: The item is a Canadian curler, not the poet Paul Fleming whose text was set."
+review = false

@@ -1,0 +1,26 @@
+# Olga Guillot
+artist = "wd:Q953117"
+
+[[reject]]
+role = "performed"
+place = "wd:Q930795"   # Sans-Souci Palace
+reason = "Claude's stage check: database check: The sentence means the Sans Souci cabaret in Havana, not the palace in Haiti."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q928"   # Philippines
+reason = "Claude's stage check: database check: The sentence names the Manila Hilton hotel, so Philippines alone is less specific than stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: The sentence means the América theatre, not the Americas."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q186115"   # Montmartre
+reason = "Claude's stage check: database check: The Montmartre here is a cabaret in Cuba, not the Paris hill."
+review = false

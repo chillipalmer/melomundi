@@ -1,0 +1,20 @@
+# Nana Caymmi
+artist = "wd:Q1635556"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q9675232"   # Camerata Brasiliana
+reason = "Claude's stage check: database check: The sentence means an Argentine ensemble called Camerata, but the item is a Brazilian orchestra."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q192359"   # João Gilberto
+reason = "Claude's stage check: database check: The João Gilberto meant is Nana Caymmi's son, not the bossa nova singer."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q192359"   # João Gilberto
+reason = "Claude's stage check: database check: This João Gilberto is Nana Caymmi's son, not the bossa nova musician."
+review = false

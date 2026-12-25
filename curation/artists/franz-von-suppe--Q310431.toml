@@ -1,0 +1,14 @@
+# Franz von Suppé
+artist = "wd:Q310431"
+
+[[reject]]
+role = "active"
+place = "wd:Q374336"   # Theater an der Wien
+reason = "Claude's stage check: database check: The sentence only says he wrote music for productions there, not that he held a post."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q105237"   # Giacomo Meyerbeer
+reason = "Claude's stage check: database check: The sentence only says he worked on the production, not that he conducted or performed the opera."
+review = false

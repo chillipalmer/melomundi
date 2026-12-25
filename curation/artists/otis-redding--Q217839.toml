@@ -1,0 +1,32 @@
+# Otis Redding
+artist = "wd:Q217839"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1348537"   # The Fillmore
+reason = "Claude's stage check: database check: The sentence says only that Graham proposed that Redding play there, not that he did."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q708969"   # Arthur Conley
+reason = "Claude's stage check: database check: The sentence says only that Redding wanted to record with Conley and the label was against it."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q1428"   # Georgia
+reason = "Claude's stage check: database check: The sentences say he was born in Dawson, Georgia, so the state alone is less specific."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1689324"   # Jimmy Campbell
+reason = "Claude's stage check: database check: The match is another British singer-songwriter; the 1932 songwriter has his own item (Q28835690)."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7733175"   # The Falcons
+reason = "Claude's stage check: database check: The Falcons and Redding only appear on the same multi-artist album, with no shared work stated."
+review = false

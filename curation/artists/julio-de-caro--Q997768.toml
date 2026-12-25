@@ -1,0 +1,44 @@
+# Julio de Caro
+artist = "wd:Q997768"
+
+[[reject]]
+role = "performed"
+place = "wd:Q781245"   # General San Martín
+reason = "Claude's stage check: database check: San Martín here is a theatre, not the city of General San Martín."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1489"   # Mexico City
+reason = "Claude's stage check: database check: Ciudad de México here is a shop at Florida and Sarmiento in Buenos Aires, not Mexico City."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q558709"   # Roberto Goyeneche
+reason = "Claude's stage check: database check: The item is the singer born in 1926, not the earlier pianist of the same name in Arolas's quintet."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q790443"   # 18 de Julio Avenue
+reason = "Claude's stage check: database check: The sentence means the 18 de Julio theatre in Montevideo, not the avenue."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1073341"   # St George's Hall
+reason = "Claude's stage check: database check: The hall is on calle Sarmiento in Buenos Aires, not St George's Hall in Liverpool."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5769470"   # Cine Callao
+reason = "Claude's stage check: database check: De Caro played at a cinema in Buenos Aires, not the Cine Callao in Madrid."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20870946"   # Hugo Baralis
+reason = "Claude's stage check: database check: The sentence means the double bassist, father of the violinist of the same name, and the item is the violinist."
+review = false

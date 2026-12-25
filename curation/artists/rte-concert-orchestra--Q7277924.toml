@@ -1,0 +1,14 @@
+# RTÉ Concert Orchestra
+artist = "wd:Q7277924"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q107618897"   # David Brophy
+reason = "Claude's stage check: database check: The sentences make him principal conductor, not a member, and a separate item (Q5231793) is the one described as the Irish conductor."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4963239"   # Brian Byrne
+reason = "Claude's stage check: database check: The item is a Canadian rock singer, not the Irish composer and conductor Brian Byrne."
+review = false

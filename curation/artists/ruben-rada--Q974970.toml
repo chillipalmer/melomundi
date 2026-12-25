@@ -1,0 +1,20 @@
+# Ruben Rada
+artist = "wd:Q974970"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2656"   # Palermo
+reason = "Claude's stage check: database check: The sentence means the Palermo neighbourhood of Montevideo, but the item is the city in Sicily."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5640221"   # Stretch
+reason = "Claude's stage check: database check: Stretch here is the British band of 'Why Did You Do It', not the American rapper."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q16638206"   # Summer Theater of Colón
+reason = "Claude's stage check: database check: The sentence means the Teatro de Verano in Montevideo (Ramón Collazo), not the summer theatre in Colón."
+review = false

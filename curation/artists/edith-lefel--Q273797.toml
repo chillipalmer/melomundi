@@ -1,0 +1,14 @@
+# Edith Lefel
+artist = "wd:Q273797"
+
+[[reject]]
+role = "lived"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says she settled in the suburb of Saint-Denis, so Paris is less specific than stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia concert hall in Paris, not Olympia, Washington."
+review = false

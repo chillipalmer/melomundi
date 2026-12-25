@@ -1,0 +1,14 @@
+# Richie Hawtin
+artist = "wd:Q378876"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q828087"   # Bigod 20
+reason = "Claude's stage check: database check: The sentence names Thomas Franzmann as an individual, but the item is the band Bigod 20."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q828087"   # Bigod 20
+reason = "Claude's stage check: database check: The sentence names Thomas Franzmann, but the match is the band Bigod 20."
+review = false

@@ -1,0 +1,20 @@
+# Terig Tucci
+artist = "wd:Q361762"
+
+[[reject]]
+role = "performed"
+place = "osm:way:477378579"   # Avenida
+reason = "Claude's stage check: database check: The sentence means the Teatro Avenida, but the match is a geocoded street elsewhere in Buenos Aires."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1524"   # Athens
+reason = "Claude's stage check: database check: 'Atenas' is a cinema in Buenos Aires, not the city of Athens."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1777060"   # NBC Symphony Orchestra
+reason = "Claude's stage check: database check: The NBC house orchestra of 1930 under Mariani is not the NBC Symphony Orchestra, founded in 1937."
+review = false

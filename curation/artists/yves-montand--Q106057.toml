@@ -1,0 +1,26 @@
+# Yves Montand
+artist = "wd:Q106057"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1326589"   # Alcázar of Toledo
+reason = "Claude's stage check: database check: The Alcazar here is a French music hall, not the Alcázar of Toledo in Spain."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1133501"   # Odéon-Théâtre de l'Europe
+reason = "Claude's stage check: database check: The sentence means the Odéon theatre in Marseille, not the one in Paris."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q169889"   # American Broadcasting Company
+reason = "Claude's stage check: database check: The ABC is a Paris music hall, but the item is the American broadcasting company."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentences mean the Paris Olympia music hall, but the item is Olympia, Washington."
+review = false

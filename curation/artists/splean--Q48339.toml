@@ -1,0 +1,38 @@
+# Splean
+artist = "wd:Q48339"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3037228"   # Zasada
+reason = "Claude's stage check: database check: The sentence means a rock club called Zasada, not a village in Bosnia and Herzegovina."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4125644"   # Nikolay Voronov
+reason = "Claude's stage check: database check: The item is the pop singer Nikolay Voronov, a child in 2000, not the bassist of 2000-2002."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q17302933"   # Green theatre
+reason = "Claude's stage check: database check: The sentence means the Green Theatre in Moscow, but the item is the one in Kyiv."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q198759"   # Yubileyny
+reason = "Claude's stage check: database check: The sentences mean the Yubileyny Sports Palace in Saint Petersburg, not a district near Moscow."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4416797"   # Vadim Sergeyev
+reason = "Claude's stage check: database check: The item is a Russian engineer, not the guitarist of Splean."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4302908"   # Alexander Morozov
+reason = "Claude's stage check: database check: The sentence means Splean's bass guitarist; the item is a different Russian musician born in 1948."
+review = false

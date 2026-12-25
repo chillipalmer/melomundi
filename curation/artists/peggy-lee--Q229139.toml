@@ -1,0 +1,38 @@
+# Peggy Lee
+artist = "wd:Q229139"
+
+[[reject]]
+role = "performed"
+place = "wd:Q456685"   # Ambassador Hotel
+reason = "Claude's stage check: database check: The Buttery in the Ambassador West was in Chicago, not at the Ambassador Hotel in Los Angeles."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2043963"   # Nortonville
+reason = "Claude's stage check: database check: The town is Nortonville, North Dakota, on the Midland Continental Railroad; the item is in Kentucky."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q8023525"   # Wimbledon High School
+reason = "Claude's stage check: database check: Peggy Lee's school was in Wimbledon, North Dakota, but the item is the school in London."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q323813"   # Jamestown
+reason = "Claude's stage check: database check: The sentence means Jamestown on the Midland Continental Railroad in North Dakota, not Jamestown, Virginia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q736742"   # Wimbledon
+reason = "Claude's stage check: database check: The sentence means Wimbledon, North Dakota, but the item is Wimbledon in London."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q736742"   # Wimbledon
+reason = "Claude's stage check: database check: The sentence means the North Dakota town on the Midland Continental Railroad, not the London suburb."
+review = false

@@ -1,0 +1,8 @@
+# Pupy y Los que Son, Son
+artist = "wd:Q2118731"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q587086"   # Charanga Habanera
+reason = "Claude's stage check: database check: The sentence names the singer Tirso Duarte, but the item is the band Charanga Habanera."
+review = false

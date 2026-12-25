@@ -1,0 +1,32 @@
+# Anastacia
+artist = "wd:Q34584"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5105"   # Céline Dion
+reason = "Claude's stage check: database check: They sang a cover live at a concert, which is played_with rather than a shared credited work."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence states Dublin, Ireland, so Ireland alone is less specific than the text."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q232458"   # Natalia Oreiro
+reason = "Claude's stage check: database check: Burning Star was sung with the Belgian singer Natalia, not Natalia Oreiro."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q232458"   # Natalia Oreiro
+reason = "Claude's stage check: database check: The Natalia of Burning Star is the Belgian singer, not Natalia Oreiro."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q434724"   # Oleta Adams
+reason = "Claude's stage check: database check: \"Get Here\" was written by Brenda Russell; Oleta Adams only recorded it."
+review = false

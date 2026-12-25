@@ -6,3 +6,33 @@ type = "played_with"
 artist = "wd:Q255565"   # Carol Burnett
 reason = "Claude's stage check: The sentences say only that they co-starred in TV specials, not that they sang or played music together."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q4801470"   # Arts Educational Schools
+reason = "Claude's stage check: database check: The sentence means the school that is now Tring Park, but the match is the separate ArtsEd school in west London."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q5338434"   # Edison Township Public Schools
+reason = "Claude's stage check: database check: Woodbrook School was in Beckenham, England, not a school district in Edison, New Jersey."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1183648"   # West Grove
+reason = "Claude's stage check: database check: The item is West Grove in Pennsylvania, not West Grove in Hersham, England."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q170263"   # Chester
+reason = "Claude's stage check: database check: The theatre is in Chester, Connecticut, but the item is Chester in England."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2318968"   # Richard M. Sherman
+reason = "Claude's stage check: database check: The sentence only quotes Sherman about her awards speech and does not say she performed his songs."
+review = false

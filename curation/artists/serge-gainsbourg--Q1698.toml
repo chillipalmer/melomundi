@@ -5,3 +5,15 @@ artist = "wd:Q1698"
 role = "born"
 place = "wd:Q190063"   # Île de la Cité
 reason = "Birthplace: wider than Hôtel-Dieu de Paris (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "lived"
+place = "osm:node:5720451276"   # 11 Rue Chaptal
+reason = "Claude's stage check: database check: The coordinates lie northwest of Paris around Levallois-Perret, not on Rue Chaptal in the 9th arrondissement."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q55030082"   # Charlotte Lawrence
+reason = "Claude's stage check: database check: The item is the American singer Charlotte Lawrence, while the sentence means Charlotte Gainsbourg."
+review = false

@@ -1,0 +1,14 @@
+# Heitor Villa-Lobos
+artist = "wd:Q203514"
+
+[[reject]]
+role = "studied"
+place = "wd:Q55154612"   # Colégio de São Bento (São Paulo)
+reason = "Claude's stage check: database check: The article concerns a Rio de Janeiro native and the school there, but the item is the São Paulo school."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence names Rio only for its popular music, and the item is the state rather than the city."
+review = false

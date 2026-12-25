@@ -1,0 +1,20 @@
+# Herbie Hancock
+artist = "wd:Q105875"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q83338"   # Robin Williams
+reason = "Claude's stage check: database check: The Williams meant is the drummer Tony Williams, not the actor Robin Williams."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q338786"   # Billy Cobham
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Billy Cobham."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1133600"   # Deep Forest
+reason = "Claude's stage check: database check: The collaborator was Eric Mouquet himself, not the group Deep Forest."
+review = false

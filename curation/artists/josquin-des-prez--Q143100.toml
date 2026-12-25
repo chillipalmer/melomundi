@@ -4,3 +4,21 @@ artist = "wd:Q143100"
 [[open]]
 role = "born"
 note = "Sources genuinely disagree: The musicologist William Elders noted that 'it could be called a twist of fate that neither the year, nor the place of birth of the greatest composer of the Renaissance is known'."
+
+[[reject]]
+role = "active"
+place = "wd:Q2983935"   # Collegiate Church of Notre-Dame, Melun
+reason = "Claude's stage check: database check: The sentence means the collegiate church at Condé-sur-l'Escaut, but the item is the one in Melun."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q143059"   # Johannes Ockeghem
+reason = "Claude's stage check: database check: Basing a new mass on Ockeghem's chanson is not arranging or orchestrating his work."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q11866280"   # Jean l'Héritier
+reason = "Claude's stage check: database check: The sentence only says his pupils may have included Lhéritier, so the teaching is not stated as fact."
+review = false

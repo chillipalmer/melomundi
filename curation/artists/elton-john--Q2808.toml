@@ -1,0 +1,8 @@
+# Elton John
+artist = "wd:Q2808"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q29250"   # Bill Murray
+reason = "Claude's stage check: database check: Murray here is the Elton John Band's bassist Dee Murray, not the actor Bill Murray."
+review = false

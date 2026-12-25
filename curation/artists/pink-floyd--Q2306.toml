@@ -1,0 +1,38 @@
+# Pink Floyd
+artist = "wd:Q2306"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q40096"   # Will Smith
+reason = "Claude's stage check: database check: The sentence means the producer Norman Smith, not the actor and rapper Will Smith."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q40096"   # Will Smith
+reason = "Claude's stage check: database check: Smith is the band's producer Norman Smith, not the actor and rapper Will Smith."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q317740"   # Jesse Metcalfe
+reason = "Claude's stage check: database check: The sentence means an early bandmate named Metcalfe, but the item is the American actor Jesse Metcalfe."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q142"   # France
+reason = "Claude's stage check: database check: The sentence names Strawberry Studios, Château d'Hérouville, but the fact says only France."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q121765"   # Astoria
+reason = "Claude's stage check: database check: Astoria is Gilmour's houseboat on the Thames, but the item is the neighbourhood in Queens, New York."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q597906"   # Earl's Court
+reason = "Claude's stage check: database check: The concert was at the Earls Court exhibition centre, but the item is the surrounding district."
+review = false

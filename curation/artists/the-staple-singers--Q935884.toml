@@ -1,0 +1,8 @@
+# The Staple Singers
+artist = "wd:Q935884"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3636541"   # Battle of Mount Zion Church
+reason = "Claude's stage check: database check: The sentence means a church in Chicago, but the item is a Civil War battle in Missouri."
+review = false

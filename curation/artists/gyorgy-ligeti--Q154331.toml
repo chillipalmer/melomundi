@@ -1,0 +1,20 @@
+# György Ligeti
+artist = "wd:Q154331"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q57418818"   # Riley Green
+reason = "Claude's stage check: database check: The sentence means the composer Terry Riley, but the item is the country singer Riley Green."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q16060042"   # Heinrich Hoffman
+reason = "Claude's stage check: database check: The item is a US Army Medal of Honor recipient, not the German author of the texts."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q365"   # Cologne
+reason = "Claude's stage check: database check: The sentence only says he left for Cologne, not that he lived there."
+review = false

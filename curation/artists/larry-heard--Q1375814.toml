@@ -1,0 +1,14 @@
+# Larry Heard
+artist = "wd:Q1375814"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7364548"   # Ron Wilson
+reason = "Claude's stage check: database check: The item is an American musician who lived 1944-1989 (the Surfaris drummer), not the Fingers Inc. singer and dancer."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7364548"   # Ron Wilson
+reason = "Claude's stage check: database check: The sentence means the singer and dancer of Fingers Inc., but the item is a namesake musician who lived 1944-1989."
+review = false

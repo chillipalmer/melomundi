@@ -1,0 +1,8 @@
+# Moscow Philharmonic Orchestra
+artist = "wd:Q1329573"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q926689"   # Vassily Sinaisky
+reason = "Claude's stage check: database check: The line is a term of office, that of a chief conductor, not of an orchestra member."
+review = false

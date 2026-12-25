@@ -1,0 +1,152 @@
+# Eugen d'Albert
+artist = "wd:Q57178"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3117430"   # Lisa Gasteen
+reason = "Claude's stage check: database check: The sentence only names a d'Albert work and does not mention Lisa Gasteen."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q457183"   # Munich Radio Orchestra
+reason = "Claude's stage check: database check: The cited sentence only names a work and does not mention the orchestra."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q61080"   # Hermann Prey
+reason = "Claude's stage check: database check: The sentence only lists a string quartet and does not mention Hermann Prey."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q480975"   # János Kulka
+reason = "Claude's stage check: database check: The sentence only lists a string quartet and does not mention Kulka."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q473817"   # Philharmonia Hungarica
+reason = "Claude's stage check: database check: The sentence only lists a string quartet and does not mention the Philharmonia Hungarica."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q72854"   # Edda Moser
+reason = "Claude's stage check: database check: The source sentence lists a string quartet and does not mention Edda Moser."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q62286"   # René Kollo
+reason = "Claude's stage check: database check: The sentence only names a d'Albert work and does not mention René Kollo."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q697105"   # Bertrand de Billy
+reason = "Claude's stage check: database check: The sentence only names a work by d'Albert and does not mention Bertrand de Billy."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q254"   # Wolfgang Amadeus Mozart
+reason = "Claude's stage check: database check: The sentence only lists a string quartet by d'Albert and does not mention Mozart."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q61410"   # Kurt Moll
+reason = "Claude's stage check: database check: The sentence only names the Venushymne and does not mention Kurt Moll."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q78754"   # Bernd Weikl
+reason = "Claude's stage check: database check: The sentence only lists a work and does not mention Bernd Weikl."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7312"   # Franz Schubert
+reason = "Claude's stage check: database check: The sentence lists a string quartet and does not mention Schubert."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q240652"   # Éva Marton
+reason = "Claude's stage check: database check: The sentence only names a d'Albert work and does not mention Éva Marton."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1543235"   # Marc Henry
+reason = "Claude's stage check: database check: The sentence names Hans von Wolzogen as librettist and does not mention Marc Henry."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q513314"   # Marek Janowski
+reason = "Claude's stage check: database check: The sentence only lists a work by d'Albert and does not mention Marek Janowski."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q57981"   # Peter Schreier
+reason = "Claude's stage check: database check: The sentence only lists a string quartet and does not mention Peter Schreier."
+review = false
+
+[[reject]]
+role = "lived"
+place = "osm:way:221105263"   # Bornstraße 9
+reason = "Claude's stage check: database check: The geocoded point lies just east of Weimar, while the villa street appears to be the Bornstraße in Eisenach."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q96750"   # Falk Struckmann
+reason = "Claude's stage check: database check: The sentence only names a d'Albert work and does not mention Struckmann."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q109575"   # Hans von Wolzogen
+reason = "Claude's stage check: database check: The sentence is only a date and Copenhagen; it does not mention Wolzogen."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q695491"   # Vienna Radio Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence only names the work and mentions no orchestra or performance."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4535939"   # Dmitry Yablonsky
+reason = "Claude's stage check: database check: The sentence is only a work title and does not mention Dmitry Yablonsky."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4304281"   # Moscow Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence is only a work title and does not mention the Moscow Symphony Orchestra."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q94043"   # Johan Botha
+reason = "Claude's stage check: database check: The sentence is only a work title and does not mention Johan Botha performing it."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q89341"   # Leo Feld
+reason = "Claude's stage check: database check: The sentence only names the opera Liebesketten and does not mention Leo Feld."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4077464"   # Joseph Banowetz
+reason = "Claude's stage check: database check: The sentence only lists a work by d'Albert and does not mention Banowetz."
+review = false

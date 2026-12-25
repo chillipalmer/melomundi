@@ -1,0 +1,14 @@
+# Al Green
+artist = "wd:Q313260"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q953895"   # Richard Palmer-James
+reason = "Claude's stage check: database check: Palmer James was a member of Al Green's early group, not the English musician Richard Palmer-James."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q16563"   # Memphis
+reason = "Claude's stage check: database check: The sentence says he preaches near Memphis, not in it."
+review = false

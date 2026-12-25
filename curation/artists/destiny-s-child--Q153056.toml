@@ -1,0 +1,14 @@
+# Destiny's Child
+artist = "wd:Q153056"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q465471"   # Nikki DeLoach
+reason = "Claude's stage check: database check: The sentence means Nikki Taylor of Girl's Tyme, not the actress Nikki DeLoach."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q83338"   # Robin Williams
+reason = "Claude's stage check: database check: The sentences mean the singer Michelle Williams, not the actor Robin Williams."
+review = false

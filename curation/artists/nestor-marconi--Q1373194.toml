@@ -1,0 +1,20 @@
+# Néstor Marconi
+artist = "wd:Q1373194"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1351401"   # René Schneider
+reason = "Claude's stage check: database check: The item is a Chilean general, not the music teacher Schneider in Rosario."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1905080"   # Victoria
+reason = "Claude's stage check: database check: The sentence means Victoria in Buenos Aires province near Tigre, not the city in Entre Ríos."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q444366"   # Dan Schneider
+reason = "Claude's stage check: database check: The sentence means his teacher Schneider in Rosario, but the item is an American television producer."
+review = false

@@ -1,0 +1,38 @@
+# Soda Stereo
+artist = "wd:Q1816849"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1809902"   # Le Grand Rex
+reason = "Claude's stage check: database check: The sentence means the Gran Rex theatre in Buenos Aires, not Le Grand Rex in Paris."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q139760781"   # Highland Road
+reason = "Claude's stage check: database check: The item is an archaeological site in Barbuda, not the discotheque in San Nicolás, Buenos Aires."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q855652"   # San Cristóbal Island
+reason = "Claude's stage check: database check: The sentence means the city of San Cristóbal in Venezuela, not the Galápagos island."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1026688"   # San Telmo
+reason = "Claude's stage check: database check: The sentence describes a press conference and a video shoot in San Telmo, not a performance."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q212991"   # Santa Rosa
+reason = "Claude's stage check: database check: The sentence means Santa Rosa in Argentina, but the item is Santa Rosa, California."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2027949"   # San Nicolás Partido
+reason = "Claude's stage check: database check: The sentence means the city of San Nicolás, while the item is the whole partido."
+review = false

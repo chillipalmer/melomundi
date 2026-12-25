@@ -12,3 +12,27 @@ type = "played_with"
 artist = "wd:Q3128897"   # Johnny Alf
 reason = "marked wrong in the Stage 2 check: Johnny Alf is in the album's repertoire, not someone he played with"
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q241801"   # Paulinho da Viola
+reason = "Claude's stage check: database check: The sentence only lists names on the same album and does not say they played together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q978375"   # Edu Lobo
+reason = "Claude's stage check: database check: Edu Lobo is only another name on the same album; no playing together is stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3246373"   # Jorge Mautner
+reason = "Claude's stage check: database check: The sentence only lists names on a various-artists album, not that they played together."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q18479065"   # O Terno
+reason = "Claude's stage check: database check: The sentence names Tim Bernardes as a guest, but the matched item is his band O Terno."
+review = false

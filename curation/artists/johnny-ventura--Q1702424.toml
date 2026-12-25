@@ -1,0 +1,50 @@
+# Johnny Ventura
+artist = "wd:Q1702424"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q457379"   # Milly Quezada
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Milly Quezada."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1088596"   # Juan José Arreola
+reason = "Claude's stage check: database check: The sentence means Ventura's son Juan José, not the Mexican writer Arreola."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q631720"   # La Feria
+reason = "Claude's stage check: database check: The sentence means a La Feria where he sang at dances early in his Dominican career, but the item is a city in Texas."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2273190"   # Sergio Vargas
+reason = "Claude's stage check: database check: The sentences only list album titles and do not mention Sergio Vargas."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2273190"   # Sergio Vargas
+reason = "Claude's stage check: database check: The sentences are only album titles and do not mention Sergio Vargas."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q973166"   # Wilfrido Vargas
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Wilfrido Vargas."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q457379"   # Milly Quezada
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Milly Quezada."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q973166"   # Wilfrido Vargas
+reason = "Claude's stage check: database check: The sentence shown is only an album title and does not mention Wilfrido Vargas."
+review = false

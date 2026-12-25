@@ -1,0 +1,26 @@
+# Oasis
+artist = "wd:Q382890"
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence names the Glastonbury Festival, which is held at Pilton, not in the town of Glastonbury."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q156990"   # Monmouth
+reason = "Claude's stage check: database check: The recording took place at Rockfield Studios near Monmouth, not in Monmouth itself."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q88360079"   # Alastair White
+reason = "Claude's stage check: database check: The item is a Scottish composer and writer, not the touring trombonist Alastair White."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q208926"   # Loch Lomond
+reason = "Claude's stage check: database check: The sentence names Balloch Country Park, so the lake alone is less specific than stated."
+review = false

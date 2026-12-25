@@ -1,0 +1,44 @@
+# Osborne Brothers
+artist = "wd:Q3522116"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16473"   # Steve Martin
+reason = "Claude's stage check: database check: The Martin meant is the bluegrass singer Jimmy Martin, not Steve Martin."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1360917"   # Ray Anderson
+reason = "Claude's stage check: database check: The item is the jazz trombonist Ray Anderson, not the bluegrass bassist."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1383538"   # Red Allen
+reason = "Claude's stage check: database check: The bluegrass singer Red Allen is meant, but the item is the jazz musician (1908-1967)."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1383538"   # Red Allen
+reason = "Claude's stage check: database check: The item is the jazz trumpeter Red Allen, not the bluegrass guitarist and singer."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1689324"   # Jimmy Campbell
+reason = "Claude's stage check: database check: The item is a British singer-songwriter, not the fiddler, who has a separate item."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16473"   # Steve Martin
+reason = "Claude's stage check: database check: The Martin who recorded with the Osbornes in 1954 is Jimmy Martin, not Steve Martin."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7955220"   # WROL
+reason = "Claude's stage check: database check: The item is a Boston radio station, while the sentence means WROL in Knoxville, Tennessee."
+review = false

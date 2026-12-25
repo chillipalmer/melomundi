@@ -1,0 +1,20 @@
+# Daddy Yankee
+artist = "wd:Q272591"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1221349"   # Duncan Dhu
+reason = "Claude's stage check: database check: Duncan is a rapper, not the Spanish band Duncan Dhu."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q313520"   # Naldo
+reason = "Claude's stage check: database check: The sentence means the reggaeton producer Naldo, but the item is a Brazilian footballer."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q3391113"   # Plan B
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not state any influence."
+review = false

@@ -1,0 +1,50 @@
+# Don Cherry
+artist = "wd:Q456180"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1702317"   # Johnny Dyani
+reason = "Claude's stage check: database check: The sentence gives only an album title and does not mention Johnny Dyani."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4479007"   # Jai Uttal
+reason = "Claude's stage check: database check: The sentence is a Wilbur Ware album credit and does not mention Jai Uttal."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1906681"   # Masahiko Togashi
+reason = "Claude's stage check: database check: The sentence only names the album Purple Night and does not mention Togashi."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q817205"   # Bengt Berger
+reason = "Claude's stage check: database check: The sentence only lists the album Somewhere Else (1993) and does not mention Bengt Berger."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q304631"   # Steve Hillage
+reason = "Claude's stage check: database check: The sentence is about a George Russell album and does not mention Hillage."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q665718"   # Tågarp
+reason = "Claude's stage check: database check: The item is the Tågarp in Svalöv Municipality, not the Tågarp near Hässleholm where the Cherrys had their schoolhouse."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q665718"   # Tågarp
+reason = "Claude's stage check: database check: The Cherrys' schoolhouse was in the Tågarp near Hässleholm, not the namesake in Svalöv Municipality."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5208433"   # Dag Vag
+reason = "Claude's stage check: database check: The source sentence only lists the album Epistrophy and does not mention Dag Vag."
+review = false

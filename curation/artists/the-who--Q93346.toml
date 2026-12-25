@@ -6,3 +6,33 @@ role = "lived"
 place = "wd:Q146858"   # Wembley
 reason = "Rejected in link review: the article sentence does not support it"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389658838", quote = "Moon grew up in Wembley, and had been drumming in bands since 1961." }]
+
+[[reject]]
+role = "performed"
+place = "wd:Q812"   # Florida
+reason = "Claude's stage check: database check: The sentence names Hollywood, Florida, and the fact gives only the state of Florida."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q633"   # Neil Young
+reason = "Claude's stage check: database check: The Who played at Young's benefit event; the sentence does not say they performed with him."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence says Indio, California, and the fact says only California."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7519910"   # Simon Toulson-Clarke
+reason = "Claude's stage check: database check: The sentence means horn player Simon Clarke, not the singer Simon Toulson-Clarke."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q272579"   # Glynis Johns
+reason = "Claude's stage check: database check: Johns is the producer Glyn Johns, not the actress Glynis Johns."
+review = false

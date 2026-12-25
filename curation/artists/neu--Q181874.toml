@@ -1,0 +1,14 @@
+# Neu!
+artist = "wd:Q181874"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q44892"   # Kraftwerk
+reason = "Claude's stage check: database check: The person is Eberhard Kranemann, but the match is the band Kraftwerk."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q37030"   # Thomas Mann
+reason = "Claude's stage check: database check: The sentence means Dinger's brother Thomas, not the writer Thomas Mann."
+review = false

@@ -1,0 +1,8 @@
+# Leoš Janáček
+artist = "wd:Q184933"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4764732"   # František Blažek
+reason = "Claude's stage check: database check: The item is an architect, not the music teacher at the Prague organ school."
+review = false

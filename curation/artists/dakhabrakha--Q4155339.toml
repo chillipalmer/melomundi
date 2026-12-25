@@ -1,0 +1,26 @@
+# DakhaBrakha
+artist = "wd:Q4155339"
+
+[[reject]]
+role = "performed"
+place = "wd:Q55"   # Netherlands
+reason = "Claude's stage check: database check: The sentence is only a bracketed country and year and states no performance."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q4155337"   # Dakh
+reason = "Claude's stage check: database check: The sentence means the Dakh theatre, not a river in Russia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q18125"   # Manchester
+reason = "Claude's stage check: database check: The festival was in Manchester, Tennessee, but the item is Manchester in England."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1509"   # Tennessee
+reason = "Claude's stage check: database check: The sentence gives the town of Manchester, Tennessee, but the fact says only Tennessee."
+review = false

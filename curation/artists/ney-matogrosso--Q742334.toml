@@ -1,0 +1,26 @@
+# Ney Matogrosso
+artist = "wd:Q742334"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6697403"   # Lucinha Lins
+reason = "Claude's stage check: database check: Lucinha here is the songwriter of the duo Luli e Lucinha, not the actress Lucinha Lins."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7155254"   # Paulo Mendonça
+reason = "Claude's stage check: database check: The sentence means the lyricist of \"Sangue Latino\", but the item appears to be a namesake, a funk guitarist."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q160451"   # Luigi Nono
+reason = "Claude's stage check: database check: Nono is the trumpeter in the band, not the composer Luigi Nono."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q106637723"   # Don B. Ray
+reason = "Claude's stage check: database check: Ray Don is a trumpeter in the band, not the television composer Don B. Ray."
+review = false

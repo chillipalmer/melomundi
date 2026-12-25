@@ -1,0 +1,14 @@
+# Ricardo Luis Brignolo
+artist = "wd:Q19521967"
+
+[[reject]]
+role = "performed"
+place = "wd:Q123316716"   # Sarmiento Street
+reason = "Claude's stage check: database check: The dance hall was in calle Sarmiento in Buenos Aires; the match is a street in Pontevedra, Spain."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q558709"   # Roberto Goyeneche
+reason = "Claude's stage check: database check: The sentence means a pianist active in 1924 who died soon after, but the item is the tango singer born in 1926."
+review = false

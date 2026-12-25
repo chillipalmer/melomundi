@@ -5,3 +5,21 @@ role = "composed"
 place = "wd:Q688625"   # Lichtental
 reason = "Claude's stage check: The item is a quarter of Vienna, but Brahms's house museum is in Lichtental, Baden-Baden."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7302"   # George Frideric Handel
+reason = "Claude's stage check: database check: The sentence only says Brahms studied Handel's music, not that it influenced his own."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q312941"   # Joseph Strauss
+reason = "Claude's stage check: database check: The Strauss whom Brahms urged to sign with Simrock is Johann Strauss II, not Josef."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1741"   # Vienna
+reason = "Claude's stage check: database check: The sentence only says he was invited to make a recording, not that he made one in Vienna."
+review = false

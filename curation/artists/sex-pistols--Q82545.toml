@@ -1,0 +1,14 @@
+# Sex Pistols
+artist = "wd:Q82545"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q464036"   # The Monkees
+reason = "Claude's stage check: database check: The sentence says they covered a song known from the Monkees, who did not write it."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q746071"   # Notre Dame
+reason = "Claude's stage check: database check: Notre Dame Hall is a venue in London, not Notre Dame in Indiana."
+review = false

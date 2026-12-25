@@ -5,3 +5,69 @@ role = "performed"
 place = "wd:Q17302933"   # Green theatre
 reason = "Claude's stage check: The item is a theatre in Kyiv, while the sentence's festival show sits beside a club date at B2 in Moscow."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q24083970"   # Vorovskogo Street
+reason = "Claude's stage check: database check: The concert was at the Film Actor's Theatre-Studio in Moscow, but the item is a street in Kazan."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q17198200"   # Alexander Ivanov
+reason = "Claude's stage check: database check: The sentence means a school guitarist of 1969, but the item is a Belarusian-Russian singer with the same name."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1261394"   # Druzhba Arena
+reason = "Claude's stage check: database check: The 1987 concerts were at the Druzhba hall in Moscow, not the later arena in Donetsk."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1130487"   # Dinamo Stadium
+reason = "Claude's stage check: database check: The sentence means the Dinamo stadium in Vladivostok, not the one in Minsk."
+review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q5283371"   # District School No. 19
+reason = "Claude's stage check: database check: The school is in Moscow, and the match is a schoolhouse in New York State."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q8168"   # Pechora
+reason = "Claude's stage check: database check: The sentence means the town of Pechora, but the match is the Pechora river."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q4881166"   # Beijing No. 4 High School
+reason = "Claude's stage check: database check: A Russian band's early gig at school no. 4 was not at a high school in Beijing."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1964661"   # Alexander Gradsky
+reason = "Claude's stage check: database check: The sentence only says they rehearsed at the same venue, not that they performed together."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q4494464"   # Yevgeny Khavtan
+reason = "Claude's stage check: database check: Khavtan only says the band was at its peak when he began playing, not that it influenced his music."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q536322"   # George Duke
+reason = "Claude's stage check: database check: George Duke was only another act on the same festival bill; no music made together is stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q4365635"   # Lenin Square (Novosibirsk)
+reason = "Claude's stage check: database check: The concert was on Lenin Square in Ryazan, but the item is the square in Novosibirsk."
+review = false

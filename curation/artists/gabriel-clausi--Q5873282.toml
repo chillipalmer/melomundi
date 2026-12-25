@@ -1,0 +1,14 @@
+# Gabriel Clausi
+artist = "wd:Q5873282"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5017170"   # Cafferatta
+reason = "Claude's stage check: database check: The sentence means the Cafferata neighbourhood of Buenos Aires, not the town in Santa Fe province."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q781245"   # General San Martín
+reason = "Claude's stage check: database check: The item is a city in Greater Buenos Aires, not the San Martín cinema in the Flores district."
+review = false

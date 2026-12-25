@@ -1,0 +1,14 @@
+# Rita Ora
+artist = "wd:Q229760"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1256786"   # Sarm East Studios
+reason = "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, a different studio."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The Pyramid Stage is at the Glastonbury Festival site near Pilton, but the item is the town of Glastonbury."
+review = false

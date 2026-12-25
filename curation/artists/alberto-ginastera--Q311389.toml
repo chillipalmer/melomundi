@@ -1,0 +1,20 @@
+# Alberto Ginastera
+artist = "wd:Q311389"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q442829"   # Silvina Ocampo
+reason = "Claude's stage check: database check: The sentence only shows Ocampo's name on a work, with no sign of working together."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q154685"   # Vienna Philharmonic
+reason = "Claude's stage check: database check: The Vienna Philharmonia Orchestra named on the record is not the Vienna Philharmonic."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q146246"   # Francia
+reason = "Claude's stage check: database check: The sentence means modern France, not the early medieval Frankish kingdom."
+review = false

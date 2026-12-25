@@ -1,0 +1,14 @@
+# Vinícius de Moraes
+artist = "wd:Q333856"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q493279"   # Fusa Municipality
+reason = "Claude's stage check: database check: Fusa here is the La Fusa nightclub in Argentina, not a municipality in Norway."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2473371"   # São Paulo State Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence concerns the Tapajós brothers and never mentions the orchestra."
+review = false

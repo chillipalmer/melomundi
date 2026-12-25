@@ -1,0 +1,14 @@
+# Marko Perković
+artist = "wd:Q935263"
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: Listed beside Canada, Amerika means the United States, not the Americas as a whole."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q12638120"   # Narodni trg
+reason = "Claude's stage check: database check: The sentence means the square in Split, but the matched item lies in Zadar."
+review = false

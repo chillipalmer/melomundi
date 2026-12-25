@@ -1,0 +1,200 @@
+# Niccolò Paganini
+artist = "wd:Q66075"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3154486"   # Irlande
+reason = "Claude's stage check: database check: The sentence means the country Ireland, but the item is a municipality in Quebec."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q863397"   # London Philharmonic Orchestra
+reason = "Claude's stage check: database check: The sentence credits Yehudi Menuhin with the solos and does not mention the London Philharmonic."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q160430"   # David Garrett
+reason = "Claude's stage check: database check: The sentence says Garrett plays the part of Paganini, not that he performed Paganini's works."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q470457"   # Shlomo Mintz
+reason = "Claude's stage check: database check: The sentence is only an episode title and does not mention Shlomo Mintz."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q9726"   # Gioachino Rossini
+reason = "Claude's stage check: database check: The sentences describe new pieces and variations on themes by Rossini, not arrangements of his works."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q268"   # Poznań
+reason = "Claude's stage check: database check: The sentence only says he travelled on to Posen; the stage appearance is stated for Warsaw."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q432938"   # Reynaldo Hahn
+reason = "Claude's stage check: database check: The sentence is about Leonid Kogan dubbing the violin in a film and does not mention Hahn."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4101360"   # Luigi Alberto Bianchi
+reason = "Claude's stage check: database check: The sentence shown does not mention Luigi Alberto Bianchi."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q131285"   # John Williams
+reason = "Claude's stage check: database check: The sentence names a TV film and not Williams, and the item is the film composer."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q77217"   # Julia Fischer
+reason = "Claude's stage check: database check: The sentence only names a Napoléon episode and does not mention Julia Fischer."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1065977"   # Velence
+reason = "Claude's stage check: database check: Velence here is the Hungarian name of Venice, not the town in Hungary."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q441388"   # Maxim Vengerov
+reason = "Claude's stage check: database check: The sentence names Leonid Kogan as the violinist and does not mention Vengerov."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q99678234"   # Durand Bernarr
+reason = "Claude's stage check: database check: The item is a modern singer, not the violinist Durand of Paganini's time."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1261877"   # James Ehnes
+reason = "Claude's stage check: database check: The cited sentence is only an episode title and says nothing about James Ehnes."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q852923"   # Bána Apa
+reason = "Claude's stage check: database check: The Hungarian word \"apa\" means his father, not a person called Bána Apa."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q980815"   # Lawrence Foster
+reason = "Claude's stage check: database check: The sentence is about a film dubbed by Leonid Kogan and does not mention Lawrence Foster."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q7349"   # Joseph Haydn
+reason = "Claude's stage check: database check: A sonata on a theme of Haydn is Paganini's own composition, not an arrangement of a Haydn work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2914921"   # Monte-Carlo Philharmonic Orchestra
+reason = "Claude's stage check: database check: The sentence is about a film dubbed by Leonid Kogan and does not mention this orchestra."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q678906"   # Hungarian National Philharmonic
+reason = "Claude's stage check: database check: The orchestra was the national orchestra in Lucca, not the Hungarian National Philharmonic."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q116995"   # Charles Dutoit
+reason = "Claude's stage check: database check: The sentence names Yehudi Menuhin as the performer and does not mention Dutoit."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q984594"   # Göran Söllscher
+reason = "Claude's stage check: database check: The sentence neither names Göran Söllscher nor says that he performed a work by Paganini."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1339670"   # Gil Shaham
+reason = "Claude's stage check: database check: The sentence is about attending a performance and does not mention Gil Shaham."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2833173"   # Alexander Markov
+reason = "Claude's stage check: database check: The sentence only names a television episode and does not mention Markov."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q718368"   # Ruggiero Ricci
+reason = "Claude's stage check: database check: The sentence is only an episode title and mentions neither Ricci nor a Paganini work."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q93227"   # Nikolai Rimsky-Korsakov
+reason = "Claude's stage check: database check: The sentence fragment names a Rimsky-Korsakov work but states no influence by Paganini."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2833626"   # Alexandre Dubach
+reason = "Claude's stage check: database check: The sentence shown names Leonid Kogan and does not mention Alexandre Dubach."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q442010"   # Ivry Gitlis
+reason = "Claude's stage check: database check: Gitlis wrote a cadenza for a Paganini concerto, which does not state an influence."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q215905"   # Itzhak Perlman
+reason = "Claude's stage check: database check: The sentences are about films on Paganini and do not mention Itzhak Perlman."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q49481"   # Sergei Prokofiev
+reason = "Claude's stage check: database check: The sentence cites Prokofiev's compositions as different ones appearing alongside the influence, not as influenced by Paganini."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q312825"   # Henryk Szeryng
+reason = "Claude's stage check: database check: The sentence names Leonid Kogan as the violinist and does not mention Szeryng."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1190842"   # Michael Rabin
+reason = "Claude's stage check: database check: The sentences shown do not mention Michael Rabin."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q442010"   # Ivry Gitlis
+reason = "Claude's stage check: database check: The sentence only names a television episode and does not mention Gitlis."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2914921"   # Monte-Carlo Philharmonic Orchestra
+reason = "Claude's stage check: database check: The sentence means the republican orchestra of Paganini's time, not the Monte-Carlo Philharmonic."
+review = false

@@ -1,0 +1,104 @@
+# Anna Vissi
+artist = "wd:Q229606"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15407958"   # Yorgos Moutsios
+reason = "Claude's stage check: database check: The sentence only says they starred in a stage production, not that they sang or played together."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3306191"   # A Sound Garden
+reason = "Claude's stage check: database check: The sentence means a club called The Sound Garden, but the item is an outdoor sculpture in Seattle."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: America here means the United States, while the item is the whole of the Americas."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q1575428"   # National Conservatory of Athens
+reason = "Claude's stage check: database check: The sentence means the National Conservatory of Cyprus, but the item is the one in Athens."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12874355"   # Vaggelis Papazoglou
+reason = "Claude's stage check: database check: The songwriter on this 2008 album is a modern namesake, not the rebetiko composer the item appears to be."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3066295"   # Fantasia International Film Festival
+reason = "Claude's stage check: database check: The item is a film festival in Montreal, but the sentence means the Fantasia nightclub in Athens."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1368556"   # Parliament Square
+reason = "Claude's stage check: database check: The sentences mean the square by the parliament in Athens, not Parliament Square in London."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q546634"   # Nea Smyrni
+reason = "Claude's stage check: database check: The sentence names Nea Smyrni Square, but the match is only the suburb."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2614296"   # Votanikos
+reason = "Claude's stage check: database check: The sentences mean the nightclub called Votanikos, but the item is the Athens neighbourhood."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q138783768"   # CenTRal cENtrAL
+reason = "Claude's stage check: database check: The sentence means a club called Central, but the item is a mixed-use development in Bangkok."
+review = false
+
+[[reject]]
+role = "performed"
+place = "osm:node:13761539502"   # Unirii square
+reason = "Claude's stage check: database check: The square is in Bucharest at about 44.428, 26.102, but the matched point lies some 750 m south of it."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q60582827"   # Marianthi Sontaki
+reason = "Claude's stage check: database check: The sentence only says they co-starred in a show, not that they sang or played together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q39487067"   # Ble Patumrach
+reason = "Claude's stage check: database check: The sentences mean the Greek band Ble, not a Thai singer called Ble Patumrach."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q644431"   # Palais des Sports Pierre Mendès France
+reason = "Claude's stage check: database check: The sentence means the Palais des Sports in Thessaloniki, but the item is an arena in Grenoble."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q200036"   # Volos
+reason = "Claude's stage check: database check: The sentence names the Volos Symphony Orchestra but does not say the concert was in Volos."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6249043"   # John Modinos
+reason = "Claude's stage check: database check: The sentence only says they co-starred in a show, not that they sang or played together."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q438410"   # Stereo Mike
+reason = "Claude's stage check: database check: The sentence means a young rapper called Mike; Stereo Mike is a different, older artist."
+review = false

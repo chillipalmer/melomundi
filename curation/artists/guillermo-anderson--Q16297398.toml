@@ -1,0 +1,14 @@
+# Guillermo Anderson
+artist = "wd:Q16297398"
+
+[[reject]]
+role = "studied"
+place = "wd:Q5917707"   # Instituto San Isidro
+reason = "Claude's stage check: database check: The school in the sentence is in La Ceiba, Honduras, but the item is a school in Madrid."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: Holanda here means the country, the Netherlands, but the item is the region of Holland."
+review = false

@@ -1,0 +1,20 @@
+# Jerry Lee Lewis
+artist = "wd:Q202729"
+
+[[reject]]
+role = "lived"
+place = "wd:Q7989130"   # Westminster Bridge Road
+reason = "Claude's stage check: database check: The road is Westminster Road in Foxrock, Dublin, not Westminster Bridge Road in London."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q81997"   # Boulogne-sur-Mer
+reason = "Claude's stage check: database check: The performance was on the ship; Boulogne is only the cruise's destination."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q203995"   # Southend-on-Sea
+reason = "Claude's stage check: database check: The performance was aboard a ship cruising from Southend to Boulogne, not in Southend."
+review = false

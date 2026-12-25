@@ -1,0 +1,8 @@
+# Péricles
+artist = "wd:Q10355696"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10303881"   # Izaías e seus Chorões
+reason = "Claude's stage check: database check: The sentences mean the pagode singer Izaías, not the choro group Izaías e seus Chorões."
+review = false

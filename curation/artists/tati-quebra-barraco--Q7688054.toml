@@ -1,0 +1,14 @@
+# Tati Quebra Barraco
+artist = "wd:Q7688054"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1511"   # Richard Wagner
+reason = "Claude's stage check: database check: The sentence means a Brazilian funk songwriter named Wagner, not Richard Wagner."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3645985"   # Bruno & Marrone
+reason = "Claude's stage check: database check: The item is the sertanejo duo Bruno & Marrone, not the funk songwriter credited as Bruno."
+review = false

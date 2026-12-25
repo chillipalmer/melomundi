@@ -1,0 +1,14 @@
+# Markus Schulz
+artist = "wd:Q57784"
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q772173"   # Michael Rodenberg
+reason = "Claude's stage check: database check: Miro in this list of remixed dance acts does not fit the item, Michael Rodenberg, a German metal keyboardist and producer."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1544683"   # Green Valley
+reason = "Claude's stage check: database check: The sentence means a nightclub called Green Valley, but the item is a town in Arizona."
+review = false

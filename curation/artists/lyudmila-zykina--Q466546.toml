@@ -1,0 +1,38 @@
+# Lyudmila Zykina
+artist = "wd:Q466546"
+
+[[reject]]
+role = "performed"
+place = "wd:Q934"   # North Pole
+reason = "Claude's stage check: database check: SP-6 was a drifting ice station, not the North Pole itself."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q4070650"   # Arkhangelskoye
+reason = "Claude's stage check: database check: The match is a settlement in Perm Krai, not Arkhangelskoye near Moscow."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q196402"   # Sosnovoborsk
+reason = "Claude's stage check: database check: The sentence is a title fragment that states no performance and does not show which Sosnovoborsk is meant."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4178260"   # Yevgeny Zharkovsky
+reason = "Claude's stage check: database check: The sentence only describes a programme about Zharkovsky's work and does not say she performed any of it."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4519623"   # Anatoliy Shalaev
+reason = "Claude's stage check: database check: The sentence only says she became acquainted with Shalaev's duo, not that they worked together."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4399500"   # Anya Rudneva
+reason = "Claude's stage check: database check: The item is a guitarist and composer called Anya Rudneva, not the choir leader Anna Rudneva."
+review = false

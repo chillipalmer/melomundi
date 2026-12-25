@@ -1,0 +1,20 @@
+# Ivi Adamou
+artist = "wd:Q211337"
+
+[[reject]]
+role = "performed"
+place = "wd:Q21080092"   # Kastanies
+reason = "Claude's stage check: database check: The sentence means Kastanies in Evros, but the item is a village in Kilkis."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q204347"   # Maritsa
+reason = "Claude's stage check: database check: The sentence means Kastanies in the Evros region, but the match is the Maritsa river."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3066295"   # Fantasia International Film Festival
+reason = "Claude's stage check: database check: The sentences mean the Athens nightclub Fantasia, not a Montreal film festival."
+review = false

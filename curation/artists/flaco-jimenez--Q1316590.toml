@@ -1,0 +1,14 @@
+# Flaco Jiménez
+artist = "wd:Q1316590"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6683293"   # Los Texmaniacs
+reason = "Claude's stage check: database check: The sentence means Max Baca himself, not his band Los Texmaniacs."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6683293"   # Los Texmaniacs
+reason = "Claude's stage check: database check: The sentence means Max Baca himself, but the item is his band Los Texmaniacs."
+review = false

@@ -1,0 +1,14 @@
+# Bessie Smith
+artist = "wd:Q93349"
+
+[[reject]]
+role = "died"
+place = "wd:Q990145"   # Clarksdale
+reason = "Claude's stage check: database check: The sentence says only that she was taken to hospital and had an arm amputated, not that she died there."
+review = false
+
+[[reject]]
+role = "active"
+place = "osm:way:114706060"   # Ridge Avenue
+reason = "Claude's stage check: database check: The sentence means Ridge Avenue in Philadelphia, but the match is in Chattanooga."
+review = false

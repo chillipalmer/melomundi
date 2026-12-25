@@ -1,0 +1,20 @@
+# Sheila
+artist = "wd:Q261489"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3235570"   # Les Solistes de Paris
+reason = "Claude's stage check: database check: Les Solistes here is a pop group on the bill, and nothing ties it to Les Solistes de Paris."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia music hall in Paris, not the city in Washington State."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider Brussels metropolitan area."
+review = false

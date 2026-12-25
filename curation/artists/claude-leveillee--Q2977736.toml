@@ -1,0 +1,8 @@
+# Claude Léveillée
+artist = "wd:Q2977736"
+
+[[reject]]
+role = "active"
+place = "wd:Q1138922"   # Le Chat Noir
+reason = "Claude's stage check: database check: The sentence means Le Chat Noir in Montreal, but the item is the cabaret in Paris."
+review = false

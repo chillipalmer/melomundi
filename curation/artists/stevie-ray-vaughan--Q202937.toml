@@ -1,0 +1,26 @@
+# Stevie Ray Vaughan
+artist = "wd:Q202937"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q675268"   # Nightcrawlers
+reason = "Claude's stage check: database check: The item is a Scottish band, not Marc Benno's Nightcrawlers from Texas."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q958507"   # Rolling Hills
+reason = "Claude's stage check: database check: Rolling Hills Club is a blues venue; the item is a city in Los Angeles County."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q929551"   # Brooklyn Jazz Underground
+reason = "Claude's stage check: database check: The Brooklyn Underground was a Dallas-area bar band, not the Brooklyn Jazz Underground."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6939300"   # Murray Hill Theatre
+reason = "Claude's stage check: database check: The item is a theatre in Jacksonville, Florida, while the sentence means the Hill Theatre in Dallas."
+review = false

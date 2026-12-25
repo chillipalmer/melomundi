@@ -1,0 +1,14 @@
+# New York Dolls
+artist = "wd:Q830586"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q21032345"   # Brian T. Delaney
+reason = "Claude's stage check: database check: The sentence means the band's drummer; the item is an American actor."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q988554"   # Hyde Park
+reason = "Claude's stage check: database check: The sentence means Hyde Park in London, but the item is a town in New York State."
+review = false

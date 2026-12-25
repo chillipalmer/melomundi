@@ -6,3 +6,33 @@ role = "born"
 place = "wd:Q2187595"   # Church Point
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1372119398", quote = "Iry LeJeune was born October 27, 1928, on a modest sharecropping farm at Pointe Noire, a rural area near Church Point, LA." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16238753"   # Karen LeBlanc
+reason = "Claude's stage check: database check: Leblanc is the owner of the Opera record label in 1946, not the Canadian musical theatre singer Karen LeBlanc, and playing together is not stated."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16238753"   # Karen LeBlanc
+reason = "Claude's stage check: database check: Leblanc is the owner of the 1946 Opera label, not the actress Karen LeBlanc."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q223920"   # Pointe-Noire
+reason = "Claude's stage check: database check: The sentence means a rural area near Church Point, Louisiana, but the item is the city in Congo."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q6335637"   # KPLC
+reason = "Claude's stage check: database check: LeJeune was recorded at the KPLC radio station, but the item is the television station."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q864106"   # Lake Charles
+reason = "Claude's stage check: database check: The sentence only says he asked to perform on the air, not that he did."
+review = false

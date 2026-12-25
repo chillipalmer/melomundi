@@ -7,3 +7,51 @@ place = "wd:Q60"   # New York City
 date = "1978"
 sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176645893", quote = "Criada en Míchigan, se trasladó en 1978 a la ciudad de Nueva York para desarrollar una carrera en la danza contemporánea." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1159073"   # Dan Gilroy
+reason = "Claude's stage check: database check: The sentence means the musician Dan Gilroy who taught her guitar, but the item is the American screenwriter."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q494707"   # Corona
+reason = "Claude's stage check: database check: The sentence means Corona in Queens, New York, but the item is Corona in California."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q33240"   # Drake
+reason = "Claude's stage check: database check: The sentence only says she kissed Drake on stage, not that they made music together."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q819179"   # St Andrew's
+reason = "Claude's stage check: database check: The item is a football stadium in Birmingham, England, not a Catholic elementary school."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q55032258"   # Noblesville West Middle School shooting
+reason = "Claude's stage check: database check: The item is a school shooting in Noblesville, Indiana, not the West Middle School Madonna attended."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q47447"   # Ed Sheeran
+reason = "Claude's stage check: database check: Ed is Gilroy's brother, not Ed Sheeran."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q4829246"   # Avon Township
+reason = "Claude's stage check: database check: She grew up in Avon Township, Michigan (Rochester Hills); the match is in Illinois."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q18424"   # Queens
+reason = "Claude's stage check: database check: The sentence says Corona, Queens, but the fact gives only Queens."
+review = false

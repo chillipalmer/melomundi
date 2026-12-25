@@ -1,0 +1,14 @@
+# Nick Drake
+artist = "wd:Q211588"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q19668654"   # Molly Drake
+reason = "Claude's stage check: database check: The sentence is about his father Rodney, an engineer, but the item is his mother Molly Drake."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q234074"   # Pattie Boyd
+reason = "Claude's stage check: database check: The sentence means the producer Joe Boyd, not the model Pattie Boyd."
+review = false

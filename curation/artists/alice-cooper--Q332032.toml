@@ -1,0 +1,26 @@
+# Alice Cooper
+artist = "wd:Q332032"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1025016"   # Cooperstown
+reason = "Claude's stage check: database check: CoopersTown is a venue in Phoenix, not the village in New York State."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1346522"   # Nazz
+reason = "Claude's stage check: database check: The item is another American band called Nazz, not the early name of Alice Cooper's own group."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q6550488"   # Lincoln Avenue
+reason = "Claude's stage check: database check: The street was in East Detroit, and the match is Lincoln Avenue in Chicago."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q641"   # Venice
+reason = "Claude's stage check: database check: The sentence means Venice, Los Angeles, but the item is Venice, Italy."
+review = false

@@ -1,0 +1,14 @@
+# Danilo Caymmi
+artist = "wd:Q5219593"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1790945"   # Emílio Santiago
+reason = "Claude's stage check: database check: The line only gives another singer's album title and label; it does not say Caymmi played on it."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q174957"   # Nina Simone
+reason = "Claude's stage check: database check: Simone here is Danilo Caymmi's wife, not Nina Simone."
+review = false

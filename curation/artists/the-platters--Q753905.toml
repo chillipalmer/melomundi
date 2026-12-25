@@ -1,0 +1,14 @@
+# The Platters
+artist = "wd:Q753905"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2071"   # David Lynch
+reason = "Claude's stage check: database check: The item is the film director David Lynch, not the Platters' singer."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q83338"   # Robin Williams
+reason = "Claude's stage check: database check: The Williams meant is the Platters' lead vocalist Tony Williams, not the actor Robin Williams."
+review = false

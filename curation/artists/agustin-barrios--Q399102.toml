@@ -1,0 +1,32 @@
+# Agustín Barrios
+artist = "wd:Q399102"
+
+[[reject]]
+role = "performed"
+place = "wd:Q239"   # Brussels
+reason = "Claude's stage check: database check: The sentence only says he went on from Brussels to other cities, not that he performed there."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q109519702"   # Cándido Morales
+reason = "Claude's stage check: database check: The item is a Cuban baseball player, not Barrios's guitar pupil in El Salvador."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q298"   # Chile
+reason = "Claude's stage check: database check: The sentence only says he travelled to Chile, not that he performed there."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q2039033"   # Universidad Nacional de Asunción
+reason = "Claude's stage check: database check: He attended the Colegio Nacional, a different institution from the Universidad Nacional de Asunción."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q733"   # Paraguay
+reason = "Claude's stage check: database check: The sentence names specific towns (San Juan Bautista or Villa Florida), but the fact gives only the country."
+review = false

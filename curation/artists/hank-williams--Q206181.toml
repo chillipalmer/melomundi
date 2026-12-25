@@ -1,0 +1,50 @@
+# Hank Williams
+artist = "wd:Q206181"
+
+[[reject]]
+role = "lived"
+place = "wd:Q15273300"   # Rose Street
+reason = "Claude's stage check: database check: The item is Rose Street in Edinburgh, not the street in the Alabama town where Williams lived."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2135973"   # Red Foley
+reason = "Claude's stage check: database check: The singers and songs are listed respectively, so Foley sang Peace in the Valley, which is not by Williams."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q704683"   # Rodney Crowell
+reason = "Claude's stage check: database check: The sentence says only that Crowell made a recording for the album, not that he set Williams's words."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2153098"   # Riley Puckett
+reason = "Claude's stage check: database check: Williams set his own lyrics to the tune of Puckett's song; no performance of a work written by Puckett is stated."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q356986"   # Levon Helm
+reason = "Claude's stage check: database check: The sentence only credits Helm with a recording on the album and does not say he set Williams's text to music."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q2756349"   # Liam Payne
+reason = "Claude's stage check: database check: The sentence means Rufus Payne, Williams's early mentor, but the item is the pop singer Liam Payne."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5750307"   # HiM
+reason = "Claude's stage check: database check: \"Him\" is a pronoun for his teacher, not the post-rock group HiM."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q256813"   # Lucinda Williams
+reason = "Claude's stage check: database check: The sentence credits Lucinda Williams only with a recording and does not say she set his text to music."
+review = false

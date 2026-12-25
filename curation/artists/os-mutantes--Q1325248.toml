@@ -1,0 +1,14 @@
+# Os Mutantes
+artist = "wd:Q1325248"
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, which is held at Pilton, not in the town of Glastonbury."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence names Itaipava as the place they moved to, while the fact gives only the city of Rio de Janeiro."
+review = false

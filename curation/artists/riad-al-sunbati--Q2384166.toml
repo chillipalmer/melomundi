@@ -1,0 +1,32 @@
+# Riad al Sunbati
+artist = "wd:Q2384166"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6822196"   # Ahmed Fathi
+reason = "Claude's stage check: database check: The sentence means the Egyptian poet of Qissat al-Ams, not the Yemeni musician Ahmed Fathi."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4832640"   # Aziz Abaza
+reason = "Claude's stage check: database check: The sentence only lists poets whose poems he set, including long-dead ones, not a collaboration."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q401491"   # Ahmed Shawqi
+reason = "Claude's stage check: database check: He set a poem by Shawqi to music; no shared work with the poet is stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6890939"   # Mohamed Abdelwahab Abdelfattah
+reason = "Claude's stage check: database check: The item is a contemporary classical composer, not the singer Mohammed Abdel Wahab whose takht is meant."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q6508602"   # Higher Institute of Arabic Music
+reason = "Claude's stage check: database check: The old Institute of Arabic Music in Cairo is meant, not the later Higher Institute in Giza."
+review = false

@@ -1,0 +1,8 @@
+# É o Tchan!
+artist = "wd:Q3577322"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q10344640"   # Parangolé
+reason = "Claude's stage check: database check: The sentence means the singer Tony Salles, but the match is the band Parangolé."
+review = false

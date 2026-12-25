@@ -1,0 +1,50 @@
+# Count Basie
+artist = "wd:Q107008"
+
+[[reject]]
+role = "lived"
+place = "wd:Q778"   # The Bahamas
+reason = "Claude's stage check: database check: The sentence gives Freeport, so the Bahamas alone is less specific than stated."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q6226"   # St Albans
+reason = "Claude's stage check: database check: St. Albans in Queens, New York is meant, not St Albans in England."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q202828"   # Freeport
+reason = "Claude's stage check: database check: The item is Freeport, Illinois, but the Basies' home was in Freeport in the Bahamas."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q104183"   # Lillian Gish
+reason = "Claude's stage check: database check: Lillian is Basie's mother, not the actress Lillian Gish."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1052807"   # Wrigley Field
+reason = "Claude's stage check: database check: The Cavalcade of Jazz was held at Wrigley Field in Los Angeles, but the item is the Chicago stadium."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3442463"   # Roseland
+reason = "Claude's stage check: database check: The sentence means the New York ballroom, not the Chicago community area."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q62295"   # St. Albans
+reason = "Claude's stage check: database check: The sentence names Addisleigh Park, which has its own item, but the match is the wider St. Albans."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1779"   # Louis Armstrong
+reason = "Claude's stage check: database check: They only shared the same bill and never recorded together; no joint playing is stated."
+review = false

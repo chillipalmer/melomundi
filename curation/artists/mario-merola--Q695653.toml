@@ -1,0 +1,32 @@
+# Mario Merola
+artist = "wd:Q695653"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3719785"   # Eduardo De Crescenzo
+reason = "Claude's stage check: database check: The De Crescenzo credited on this Neapolitan festival song is an older-generation songwriter, not the singer-songwriter Eduardo De Crescenzo."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16621781"   # Vincenzo D'Annibale
+reason = "Claude's stage check: database check: The song was entered in the 15th Naples festival in the 1960s, but this composer died in 1950."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3838885"   # Lucio Gregoretti
+reason = "Claude's stage check: database check: The credit is for a Neapolitan festival songwriter of the 1960s, but the item is the later classical composer Lucio Gregoretti."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q669464"   # Giuni Russo
+reason = "Claude's stage check: database check: The Russo in these Neapolitan song credits is a songwriter, not the singer Giuni Russo."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3345492"   # Lando Fiorini
+reason = "Claude's stage check: database check: The credit gives only the surname Fiorini; nothing identifies the singer Lando Fiorini."
+review = false

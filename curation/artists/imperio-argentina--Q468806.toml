@@ -1,0 +1,44 @@
+# Imperio Argentina
+artist = "wd:Q468806"
+
+[[reject]]
+role = "performed"
+place = "wd:Q9082155"   # Teatro Liceo
+reason = "Claude's stage check: database check: The sentence means the Teatro Liceo in Salamanca, but the item is in Buenos Aires."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q130613011"   # Teatro Comedia
+reason = "Claude's stage check: database check: The item is a theatre in Cordoba, Argentina, a namesake the sentence does not point to."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7691915"   # Teatro General San Martín
+reason = "Claude's stage check: database check: The 1916 debut was at the former Teatro San Martín, not the later Teatro General San Martín."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3847586"   # Maria Vidal
+reason = "Claude's stage check: database check: The match is an American singer, not the Spanish María Vidal of a copla show in Seville."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q44829"   # Tucumán Province
+reason = "Claude's stage check: database check: Tucumán stands in a list of cities on the tour, so San Miguel de Tucumán is meant, not the whole province."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3207073"   # Isla de La Cartuja
+reason = "Claude's stage check: database check: The item is the island of La Cartuja, not the auditorium the sentence names."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5818"   # Córdoba
+reason = "Claude's stage check: database check: The item is Cordoba in Spain, but the family toured Argentina, alongside Rosario, Tucuman and Mendoza."
+review = false

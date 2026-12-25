@@ -1,0 +1,32 @@
+# Silvio Rodríguez
+artist = "wd:Q377956"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q550067"   # Niurka Melani Marcos Calle
+reason = "Claude's stage check: database check: The sentence means the Cuban flautist Niurka González, not the vedette and actress matched."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6978793"   # National Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence means Cuba's national orchestra; the match is the one in Peru."
+review = false
+
+[[reject]]
+role = "lived"
+place = "osm:way:38588857"   # calle San Miguel 530
+reason = "Claude's stage check: database check: The address is in central Havana, but the coordinates lie well east of the city centre, on another street."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q22277850"   # Lazaro Fundora
+reason = "Claude's stage check: database check: The teacher was a magazine colleague who played guitar, but the item is a volleyball player."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6978794"   # National Symphony Orchestra of Cuba
+reason = "Claude's stage check: database check: Only some members of the orchestra took part in the album, not the orchestra itself."
+review = false

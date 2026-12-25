@@ -1,0 +1,38 @@
+# Irving Berlin
+artist = "wd:Q128746"
+
+[[reject]]
+role = "lived"
+place = "wd:Q6902278"   # Monroe Street Bridge
+reason = "Claude's stage check: database check: The home was on Monroe Street in New York City, but the item is a bridge in Spokane, Washington."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q27381"   # North Africa
+reason = "Claude's stage check: database check: The sentence says the show was presented in North Africa, not that Berlin himself performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q46"   # Europe
+reason = "Claude's stage check: database check: The sentence says the show toured Europe, not that Berlin himself performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q61"   # Washington, D.C.
+reason = "Claude's stage check: database check: The sentence only says the show was taken to Washington, not that Berlin performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7204"   # Middle East
+reason = "Claude's stage check: database check: The sentence says the show was presented in the Middle East, not that Berlin performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q38"   # Italy
+reason = "Claude's stage check: database check: The sentence says the show was staged in Italy, not that Berlin himself performed there."
+review = false

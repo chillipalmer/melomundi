@@ -1,0 +1,44 @@
+# Sergei Rachmaninoff
+artist = "wd:Q131861"
+
+[[reject]]
+role = "composed"
+place = "wd:Q7930499"   # Villa Senar
+reason = "Claude's stage check: database check: The sentences only say he spent summers at Villa Senar, not that he composed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q192240"   # Northampton
+reason = "Claude's stage check: database check: The item is Northampton in England, but the sentence means Northampton, Massachusetts."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1387"   # Rhode Island
+reason = "Claude's stage check: database check: The sentence gives Providence, Rhode Island; the fact gives only the state."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q429687"   # Upper West Side
+reason = "Claude's stage check: database check: The sentences give the home as 33 Riverside Drive, more specific than the Upper West Side."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q269373"   # Arbat Street
+reason = "Claude's stage check: database check: The sentence means the Arbat district of Moscow, but the item is Arbat Street."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q2706734"   # St Catherine's College
+reason = "Claude's stage check: database check: The item is the Oxford college, while the sentence means a women's school in Moscow."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q196479"   # Staraya Russa
+reason = "Claude's stage check: database check: He was born at Semyonovo, near Staraya Russa, not in the town itself."
+review = false

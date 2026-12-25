@@ -1,0 +1,32 @@
+# Ricky Martin
+artist = "wd:Q128799"
+
+[[reject]]
+role = "studied"
+place = "wd:Q55622196"   # Maristas Colegio Sagrado Corazón Valencia
+reason = "Claude's stage check: database check: The school meant is in University Gardens, Puerto Rico, not the Marist school in Valencia, Spain."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence gives the more specific San Juan, Puerto Rico."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q3452193"   # University Gardens
+reason = "Claude's stage check: database check: The item is a place in Nassau County, New York, not University Gardens in Puerto Rico."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q3452193"   # University Gardens
+reason = "Claude's stage check: database check: The sentence means University Gardens in San Juan, Puerto Rico, not the one in Nassau County, New York."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q797078"   # New York University Tisch School of the Arts
+reason = "Claude's stage check: database check: He was accepted but left for Mexico City before classes began, so he did not study there."
+review = false

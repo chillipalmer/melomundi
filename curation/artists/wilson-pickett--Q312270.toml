@@ -1,0 +1,8 @@
+# Wilson Pickett
+artist = "wd:Q312270"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q218837"   # The Supremes
+reason = "Claude's stage check: database check: The Supremes sang You Keep Me Hangin' On but did not write it."
+review = false

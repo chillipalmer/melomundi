@@ -1,0 +1,14 @@
+# Francesco De Gregori
+artist = "wd:Q114285"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3902175"   # Piazza Castello
+reason = "Claude's stage check: database check: The item is the square in Turin, but the sentence means Piazza Castello in Solferino."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1645600"   # piazza Unità d'Italia
+reason = "Claude's stage check: database check: The concert was in a square in Assisi, but the item is the square in Trieste."
+review = false

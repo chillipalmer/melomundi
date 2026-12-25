@@ -1,0 +1,26 @@
+# Kraftwerk
+artist = "wd:Q44892"
+
+[[reject]]
+role = "performed"
+place = "wd:Q781885"   # Kinross
+reason = "Claude's stage check: database check: The sentence gives the more specific place Balado, Kinross, and the fact says only Kinross."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q214990"   # New Order
+reason = "Claude's stage check: database check: New Order sampled \"Uranium\"; sampling is not performing or recording Kraftwerk's work."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q117975383"   # Charlotte Plank
+reason = "Claude's stage check: database check: The co-producer was Conny Plank, not Charlotte Plank."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1726"   # Munich
+reason = "Claude's stage check: database check: A Munich museum exhibited Kraftwerk 3-D pieces; no performance is stated."
+review = false

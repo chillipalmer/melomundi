@@ -1,0 +1,44 @@
+# Son House
+artist = "wd:Q352999"
+
+[[reject]]
+role = "lived"
+place = "wd:Q3561"   # Algiers
+reason = "Claude's stage check: database check: The Algiers meant is the New Orleans neighbourhood, not the capital of Algeria."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12010708"   # Willie Wilson
+reason = "Claude's stage check: database check: The sentence means a Mississippi blues musician of the 1920s, but the item is an English rock drummer."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1820408"   # Leroy Williams
+reason = "Claude's stage check: database check: The sentence means a harmonica player of 1941, not the jazz drummer Leroy Williams."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q6475466"   # Lake Cormorant
+reason = "Claude's stage check: database check: The sentence says he worked as a tractor driver in the area, not that he lived there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q719520"   # Alan Wilson
+reason = "Claude's stage check: database check: The sentence says Wilson performed live with House, which is played_with and not a shared credit."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1091499"   # LeSean McCoy
+reason = "Claude's stage check: database check: LeSean McCoy is an American football player, not the bluesman McCoy who taught Son House songs."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4708077"   # Alan Wilson
+reason = "Claude's stage check: database check: The sentence means the young blues musician Alan Wilson, but the item is an American politician."
+review = false

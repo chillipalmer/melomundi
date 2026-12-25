@@ -1,0 +1,44 @@
+# David Bowie
+artist = "wd:Q5383"
+
+[[reject]]
+role = "studied"
+place = "wd:Q148349"   # Lambeth
+reason = "Claude's stage check: database check: The sentence names Stockwell Infants School, while the fact gives only the district of Lambeth."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q994650"   # Metropolitan Borough of Lambeth
+reason = "Claude's stage check: database check: The sentence gives the address 40 Stansfield Road, but the fact says only the borough of Lambeth."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q26549243"   # The Three Tuns
+reason = "Claude's stage check: database check: The item is a pub in York, while the sentence means the Three Tuns in Beckenham."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q215546"   # Carrie Underwood
+reason = "Claude's stage check: database check: Underwood is George Underwood of the Konrads, not the country singer Carrie Underwood."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7744606"   # The Kingbees
+reason = "Claude's stage check: database check: The item is an American group, not Bowie's British band the King Bees."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says Brixton, London, and the fact gives only London."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7173047"   # Peter Buffett
+reason = "Claude's stage check: database check: The Peter who played Buddy Holly songs with Bowie at school is Peter Frampton, not Peter Buffett."
+review = false

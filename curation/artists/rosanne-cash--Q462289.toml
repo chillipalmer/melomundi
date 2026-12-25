@@ -1,0 +1,14 @@
+# Rosanne Cash
+artist = "wd:Q462289"
+
+[[reject]]
+role = "lived"
+place = "wd:Q11299"   # Manhattan
+reason = "Claude's stage check: database check: The sentence gives the more specific Chelsea section, but the fact says only Manhattan."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7754429"   # The Notorious Cherry Bombs
+reason = "Claude's stage check: database check: The sentence says she played with Crowell's band, not that she was a member of it."
+review = false

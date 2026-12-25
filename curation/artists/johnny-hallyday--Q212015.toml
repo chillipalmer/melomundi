@@ -1,0 +1,26 @@
+# Johnny Hallyday
+artist = "wd:Q212015"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1296916"   # Holy Trinity column
+reason = "Claude's stage check: database check: The sentence means the Trinité quarter of Paris, but the item is a column in Budapest."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1026520"   # Juan-les-Pins
+reason = "Claude's stage check: database check: The sentence places the performances at the casino de Juan-les-Pins, but the match is only the town."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: The sentence says he sings Presley, meaning songs Presley was known for, not works Presley wrote."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7819262"   # Tommy Brown
+reason = "Claude's stage check: database check: The sentence means Hallyday's musical director who worked with Mick Jones, not the American singer born in 1931."
+review = false

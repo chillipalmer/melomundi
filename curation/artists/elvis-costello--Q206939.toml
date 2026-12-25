@@ -1,0 +1,62 @@
+# Elvis Costello
+artist = "wd:Q206939"
+
+[[reject]]
+role = "lived"
+place = "wd:Q8691"   # London Heathrow Airport
+reason = "Claude's stage check: database check: He lived with relatives near Heathrow Airport, not at the airport."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q19057"   # The Specials
+reason = "Claude's stage check: database check: The sentence only lists the album Secret, Profane & Sugarcane and does not mention The Specials."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q175535"   # Matt Damon
+reason = "Claude's stage check: database check: The bassist is Costello's son Matt, not the actor Matt Damon."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q193645"   # Quincy Jones
+reason = "Claude's stage check: database check: The duet album My Very Special Guests is by George Jones, not Quincy Jones."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q43259"   # No Doubt
+reason = "Claude's stage check: database check: The sentence only lists a 2003 film appearance and does not mention No Doubt."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q24826"   # Liverpool
+reason = "Claude's stage check: database check: The sentence states Everton, Liverpool, so Liverpool alone is less specific."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1925786"   # Metropole Orkest
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention the Metropole Orkest."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q19866401"   # The New Basement Tapes
+reason = "Claude's stage check: database check: The sentence only lists the album All This Useless Beauty and says nothing of The New Basement Tapes."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q193645"   # Quincy Jones
+reason = "Claude's stage check: database check: The Jones of My Very Special Guests and Stranger in the House is George Jones, not Quincy Jones."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q193645"   # Quincy Jones
+reason = "Claude's stage check: database check: Jones here is a country singer, George Jones, not Quincy Jones."
+review = false

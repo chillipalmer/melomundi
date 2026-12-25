@@ -1,0 +1,26 @@
+# Nara Leão
+artist = "wd:Q940848"
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence reports only an invitation to sing in Paris, not that she performed there."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q202730"   # Copacabana
+reason = "Claude's stage check: database check: The sentence gives her parents' building on Avenida Atlântica, so Copacabana alone is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2395222"   # Roberto Menescal
+reason = "Claude's stage check: database check: A first boyfriend from school days is not a spouse or family link."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q550"   # avenue des Champs-Élysées
+reason = "Claude's stage check: database check: The home was the Champs-Elysées building in Copacabana, not the avenue in Paris."
+review = false

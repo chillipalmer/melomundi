@@ -1,0 +1,44 @@
+# Jimi Hendrix
+artist = "wd:Q5928"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q435600"   # Jimmy Reed
+reason = "Claude's stage check: database check: The sentence says only that Hendrix listened to him, not that he was an influence."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q23556"   # Atlanta
+reason = "Claude's stage check: database check: Atlanta is only part of the festival's name here, and the second festival was held near Byron, Georgia."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1123106"   # Regent Street
+reason = "Claude's stage check: database check: He was brought there to a Cream concert and met Clapton; no performance by him is stated."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q6175596"   # Jefferson Street Grounds
+reason = "Claude's stage check: database check: The sentence means Jefferson Street in Nashville, not the Jefferson Street Grounds ballpark in Philadelphia."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q93341"   # Miles Davis
+reason = "Claude's stage check: database check: The Davis meant got him a gig with the Midnighters and is a guitarist, not Miles Davis."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1585566"   # The Casuals
+reason = "Claude's stage check: database check: The item is the UK pop group, not the loose army-base band Hendrix played in."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2742614"   # Billy Roberts
+reason = "Claude's stage check: database check: The sentence only says Chandler liked Roberts's song, not that Hendrix performed it."
+review = false

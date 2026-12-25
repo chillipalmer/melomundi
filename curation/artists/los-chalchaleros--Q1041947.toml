@@ -1,0 +1,26 @@
+# Los Chalchaleros
+artist = "wd:Q1041947"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: The sentence means the country Germany, but the item is the historical territory of the Alemanni."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q34006"   # Hollywood
+reason = "Claude's stage check: database check: The sentence says only that they received a trophy in Hollywood, not that they performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: The sentence means the modern country of Germany, but the item is the historical territory Alamannia."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5699952"   # Antonio Tarragó Ros
+reason = "Claude's stage check: database check: The song is by the father, Tarragó Ros (Q6139056), but the match is his son Antonio, a guest on the album."
+review = false

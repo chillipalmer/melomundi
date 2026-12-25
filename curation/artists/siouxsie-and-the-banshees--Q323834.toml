@@ -1,0 +1,8 @@
+# Siouxsie and the Banshees
+artist = "wd:Q323834"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2916869"   # Garrett Morris
+reason = "Claude's stage check: database check: The sentence means the band's own member Morris, but the item is an American actor."
+review = false

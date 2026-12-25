@@ -1,0 +1,14 @@
+# Peppino di Capri
+artist = "wd:Q982377"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4721565"   # Alexx Calise
+reason = "Claude's stage check: database check: Calise is the Neapolitan songwriter, not the American guitarist Alexx Calise."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q234695"   # Dionne Warwick
+reason = "Claude's stage check: database check: They presented the same Sanremo song as a pairing of separate versions, which does not state that they performed together."
+review = false

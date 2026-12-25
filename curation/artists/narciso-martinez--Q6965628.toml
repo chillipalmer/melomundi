@@ -1,0 +1,26 @@
+# Narciso Martínez
+artist = "wd:Q6965628"
+
+[[reject]]
+role = "died"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The sentence says San Benito, Texas, and the fact gives only Texas."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The sentence gives the more specific La Paloma, but the fact says only Texas."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The sentence places the learning around Bishop, Texas, so Texas alone is less specific."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The sentence says San Benito, Texas, and the fact gives only Texas."
+review = false

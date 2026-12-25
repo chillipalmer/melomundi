@@ -1,0 +1,20 @@
+# Sabicas
+artist = "wd:Q729933"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q14333192"   # Javier Conde
+reason = "Claude's stage check: database check: The item is the Spanish bullfighter Javier Conde, not the guitarist who was his disciple."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q15788195"   # Teatro El Dorado
+reason = "Claude's stage check: database check: The sentence means the theatre later called Teatro Muñoz Seca, while the item is a different former Madrid theatre at another site."
+review = false
+
+[[reject]]
+role = "born"
+place = "osm:way:145320441"   # calle Mañueta
+reason = "Claude's stage check: database check: The sentence gives number 7 of calle Mañueta, but the fact has only the street."
+review = false

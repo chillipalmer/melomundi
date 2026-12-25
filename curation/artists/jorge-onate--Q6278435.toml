@@ -25,3 +25,45 @@ sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176596296", quote
 role = "born"
 place = "wd:Q234916"   # Cesar Department
 reason = "Birthplace: wider than La Paz (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3576985"   # Álvaro López
+reason = "Claude's stage check: database check: The item is a Chilean singer and guitarist, not Oñate's Colombian accordionist."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5205393"   # Nelson Díaz Martinez
+reason = "Claude's stage check: database check: Nelson Díaz here is a vallenato accordionist; the item is a Puerto Rican DJ and producer."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1491"   # La Paz
+reason = "Claude's stage check: database check: The sentence means La Paz in Cesar, Colombia, but the item is La Paz in Bolivia."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5645425"   # Enrique Gil Calderón
+reason = "Claude's stage check: database check: Enrique Calderón is the author of a vallenato song, not the Ecuadorian choral director Enrique Gil Calderón."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5205393"   # Nelson Díaz Martinez
+reason = "Claude's stage check: database check: Nelson Díaz here is a vallenato accordionist; the item is a Puerto Rican DJ and producer."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5955906"   # Julio de la Rosa
+reason = "Claude's stage check: database check: The sentence means the Colombian vallenato composer, but the item is a Spanish musician."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q1491"   # La Paz
+reason = "Claude's stage check: database check: The sentence means the small town of La Paz near Valledupar, Colombia, not La Paz in Bolivia."
+review = false

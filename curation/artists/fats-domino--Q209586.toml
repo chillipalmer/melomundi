@@ -1,0 +1,20 @@
+# Fats Domino
+artist = "wd:Q209586"
+
+[[reject]]
+role = "performed"
+place = "wd:Q219526"   # Fayetteville
+reason = "Claude's stage check: database check: The concert was in Fayetteville, North Carolina, but the item is in Arkansas."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1454"   # North Carolina
+reason = "Claude's stage check: database check: The sentence places the concert in Fayetteville, but the fact gives only North Carolina."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q1588"   # Louisiana
+reason = "Claude's stage check: database check: The sentence says he died in Harvey, Louisiana, and the fact gives only the state."
+review = false

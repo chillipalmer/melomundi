@@ -1,0 +1,14 @@
+# Leandro Díaz
+artist = "wd:Q11150439"
+
+[[reject]]
+role = "lived"
+place = "wd:Q16552"   # San Diego
+reason = "Claude's stage check: database check: The sentence means San Diego in Cesar, Colombia, not San Diego, California."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q1525358"   # Hatonuevo
+reason = "Claude's stage check: database check: The sentence gives a farm in Lagunita de la Sierra, so Hatonuevo alone is less specific than stated."
+review = false

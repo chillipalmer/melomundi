@@ -1,0 +1,8 @@
+# Jamala
+artist = "wd:Q2662517"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4364605"   # Viktoria Platova
+reason = "Claude's stage check: database check: The sentence names Platova as author of a song Jamala recorded, which is performed_work_by, not collaborated."
+review = false

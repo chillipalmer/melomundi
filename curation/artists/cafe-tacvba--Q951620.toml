@@ -1,0 +1,14 @@
+# Café Tacvba
+artist = "wd:Q951620"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2331865"   # Coachella Valley
+reason = "Claude's stage check: database check: The place is a fragment of the festival's name; the sentence means the festival itself."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q37403844"   # Alejandra Flores
+reason = "Claude's stage check: database check: The item is a Guatemalan soprano, apparently a namesake of the collaborator on the Mexican band's 1994 album."
+review = false

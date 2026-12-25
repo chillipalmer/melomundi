@@ -1,0 +1,14 @@
+# Los Hermanos Rosario
+artist = "wd:Q1582170"
+
+[[reject]]
+role = "performed"
+place = "wd:Q62823"   # Barranquilla
+reason = "Claude's stage check: database check: The sentences state awards at the Barranquilla carnival, not a performance there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1046524"   # Casa de Campo Park
+reason = "Claude's stage check: database check: The sentence means the Casa de Campo resort at La Romana, Dominican Republic, but the item is the park in Madrid."
+review = false

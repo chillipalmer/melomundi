@@ -1,0 +1,8 @@
+# Common
+artist = "wd:Q286022"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q219772"   # PJ Harvey
+reason = "Claude's stage check: database check: The sentence means the American singer PJ, not PJ Harvey."
+review = false

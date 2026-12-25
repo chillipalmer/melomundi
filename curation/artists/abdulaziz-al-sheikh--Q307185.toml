@@ -1,0 +1,26 @@
+# Abdulaziz Al Sheikh
+artist = "wd:Q307185"
+
+[[reject]]
+role = "studied"
+place = "wd:Q138542794"   # Faculty of Sharia of Fez
+reason = "Claude's stage check: database check: The sentence means the Sharia college in Riyadh, but the item is the faculty in Fez, Morocco."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q6768386"   # Dukhnah
+reason = "Claude's stage check: database check: Dukhnah here is a district of Riyadh, not the settlement in Qassim that was matched."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q138542794"   # Faculty of Sharia of Fez
+reason = "Claude's stage check: database check: The sentence means the Sharia faculty in Riyadh, not the one in Fez."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q15214464"   # Dohneh
+reason = "Claude's stage check: database check: The sentence means Dukhna in Riyadh, not a village in Iran."
+review = false

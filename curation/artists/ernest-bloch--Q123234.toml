@@ -5,3 +5,9 @@ role = "lived"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: \"Amerika\" here means the United States, not the whole landmass of the Americas."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q484678"   # Berkeley
+reason = "Claude's stage check: database check: The university at Berkeley is meant, but the item is the city."
+review = false

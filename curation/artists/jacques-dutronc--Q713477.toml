@@ -1,0 +1,20 @@
+# Jacques Dutronc
+artist = "wd:Q713477"
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: Bercy as the end of a concert tour means the arena, but the item is the administrative quarter."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18414564"   # Les Vieilles Canailles
+reason = "Claude's stage check: database check: Les Vieilles Canailles is the name of the trio he belonged to, so the role should be member_of."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q57208379"   # Nathy Peluso
+reason = "Claude's stage check: database check: This is Nathy of the group Tüxo, not the Argentine singer Nathy Peluso."
+review = false
