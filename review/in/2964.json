@@ -1,0 +1,33 @@
+{
+ "key": "Q611466|fact|performed|wd:Q44241|",
+ "musician": "Tego Calderón",
+ "musician_qid": "Q611466",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q44241",
+  "reason": "Claude's stage check: database check: The sentence means San Juan, Puerto Rico, but the item is San Juan, Argentina.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q44241",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Juan"
+   ],
+   "matched_label": "San Juan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174366890",
+     "n": 28,
+     "sentence": "Tres meses después de publicar el álbum, Calderón organizó su primer concierto, que tuvo lugar en el Coliseo Roberto Clemente en San Juan, Puerto Rico y se agotó el aforo del lugar.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

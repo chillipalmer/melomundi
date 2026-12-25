@@ -1,0 +1,33 @@
+{
+ "key": "Q1980296|fact|performed|wd:Q215419|",
+ "musician": "Joseph Kobzon",
+ "musician_qid": "Q1980296",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q215419",
+  "reason": "Claude's stage check: database check: He gave concerts in the region after the accident, not at the power plant itself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q215419",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Чернобыльская АЭС"
+   ],
+   "matched_label": "Chernobyl Nuclear Power Plant",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156685386",
+     "n": 87,
+     "sentence": "После аварии на Чернобыльской АЭС выезжал в регион с концертами, выступал перед ликвидаторами катастрофы.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

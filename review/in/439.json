@@ -1,0 +1,33 @@
+{
+ "key": "Q409|fact|performed|wd:Q1281874|",
+ "musician": "Bob Marley",
+ "musician_qid": "Q409",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1281874",
+  "reason": "Claude's stage check: database check: The sentence means the Stanley Theater in Pittsburgh, but the item is the one in Jersey City.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1281874",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stanley Theater"
+   ],
+   "matched_label": "Stanley Theater",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392213735",
+     "n": 185,
+     "sentence": "Marley's last concert took place two days later at the Stanley Theater (now The Benedum Center For The Performing Arts) in Pittsburgh, Pennsylvania.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

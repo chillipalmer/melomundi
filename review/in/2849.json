@@ -1,0 +1,43 @@
+{
+ "key": "Q48339|fact|performed|wd:Q198759|",
+ "musician": "Splean",
+ "musician_qid": "Q48339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q198759",
+  "reason": "Claude's stage check: database check: The sentences mean the Yubileyny Sports Palace in Saint Petersburg, not a district near Moscow.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q198759",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Юбилейный"
+   ],
+   "matched_label": "Yubileyny",
+   "how": "searched",
+   "dates": [
+    "1997",
+    "2 апреля 2006 года"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156816569",
+     "n": 42,
+     "sentence": "Тогда же был отыгран первый концерт во Дворце спорта «Юбилейный» (Санкт-Петербург), признанный всеми провальным.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156816569",
+     "n": 67,
+     "sentence": "2 апреля 2006 года группа участвует в фестивале «Премия Fuzz» на большой арене Санкт-Петербургского дворца спорта «Юбилейный».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

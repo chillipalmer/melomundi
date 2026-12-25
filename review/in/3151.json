@@ -1,0 +1,33 @@
+{
+ "key": "Q6107|fact|studied|wd:Q7360374|",
+ "musician": "Tupac Shakur",
+ "musician_qid": "Q6107",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q7360374",
+  "reason": "Claude's stage check: database check: The sentence means Roland Park Middle School, not the private Roland Park Country School.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7360374",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Roland Park Middle School"
+   ],
+   "matched_label": "Roland Park Country School",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390878491",
+     "n": 38,
+     "sentence": "After his death, the block was renamed Tupac Shakur Way.While living in Baltimore, Shakur attended eighth grade at Roland Park Middle School, then ninth grade at Paul Laurence Dunbar High School.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

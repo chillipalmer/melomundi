@@ -1,0 +1,35 @@
+{
+ "key": "Q58608|fact|performed|wd:Q16559|",
+ "musician": "Arcade Fire",
+ "musician_qid": "Q58608",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16559",
+  "reason": "Claude's stage check: database check: The sentence says the performance was outside of Austin, not in the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16559",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Austin"
+   ],
+   "matched_label": "Austin",
+   "how": "searched",
+   "dates": [
+    "March 2025"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391862328",
+     "n": 250,
+     "sentence": "In March 2025, members of Arcade Fire performed at Luck Reunion, outside of Austin, where they debuted new songs from their forthcoming album.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

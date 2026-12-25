@@ -1,0 +1,35 @@
+{
+ "key": "Q2121062|fact|performed|wd:Q23276|",
+ "musician": "The Weeknd",
+ "musician_qid": "Q2121062",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23276",
+  "reason": "Claude's stage check: database check: The sentence means Surrey in British Columbia, but the item is the English county.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23276",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Surrey"
+   ],
+   "matched_label": "Surrey",
+   "how": "searched",
+   "dates": [
+    "July"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392982294",
+     "n": 83,
+     "sentence": "In July, Tesfaye headlined the inaugural FVDED in the Park festival in Surrey, British Columbia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

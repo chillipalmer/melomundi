@@ -1,0 +1,35 @@
+{
+ "key": "Q180850|fact|performed|wd:Q1567378|",
+ "musician": "Tom Jones",
+ "musician_qid": "Q180850",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1567378",
+  "reason": "Claude's stage check: database check: The sentence means the SSE Arena in Wembley, not the arena in Belfast.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1567378",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "SSE Arena"
+   ],
+   "matched_label": "The O2 Belfast",
+   "how": "searched",
+   "dates": [
+    "November 2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391363422",
+     "n": 179,
+     "sentence": "In November 2015 Jones appeared, alongside Rob Brydon, in a special 90-minute show, from the SSE Arena, Wembley, for BBC's Children in Need.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q160433|fact|composed|wd:Q954076|",
+ "musician": "Gilbert Bécaud",
+ "musician_qid": "Q160433",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q954076",
+  "reason": "Claude's stage check: database check: The sentence says he settled in Poitou, not that he composed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q954076",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Poitou"
+   ],
+   "matched_label": "Poitou",
+   "how": "searched",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242258832",
+     "n": 127,
+     "sentence": "En 1979, Bécaud et sa famille s'installent dans le Poitou, dans une ferme de .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

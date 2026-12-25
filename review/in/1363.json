@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q961984|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q961984",
+  "reason": "Claude's stage check: database check: The mass was performed at the church of Saint-Roch in Paris, not in the commune in Indre-et-Loire.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q961984",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Saint-Roch"
+   ],
+   "matched_label": "Saint-Roch",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 242,
+     "sentence": "Grâce à un emprunt de contracté auprès d'Augustin de Pons et après avoir copié lui-même les parties, Berlioz fit exécuter la nouvelle version de sa Messe solennelle à Saint-Roch le .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

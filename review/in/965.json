@@ -1,0 +1,35 @@
+{
+ "key": "Q264029|fact|performed|wd:Q60|",
+ "musician": "Emperor",
+ "musician_qid": "Q264029",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence only announces planned concerts, not that they were performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York City"
+   ],
+   "matched_label": "New York City",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392738788",
+     "n": 42,
+     "sentence": "The band played a surprise three-song show in Oslo on 30 September 2005, at which they announced a series of full concerts to take place in California, New York City, and Europe in 2006.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

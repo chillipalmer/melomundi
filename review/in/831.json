@@ -1,0 +1,35 @@
+{
+ "key": "Q465636|fact|performed|wd:Q1387|",
+ "musician": "Doc Watson",
+ "musician_qid": "Q465636",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1387",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Newport, Rhode Island.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1387",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rhode Island"
+   ],
+   "matched_label": "Rhode Island",
+   "how": "searched",
+   "dates": [
+    "1963"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390902951",
+     "n": 27,
+     "sentence": "Watson eventually got his big break and rave reviews for his performance at the Newport Folk Festival in Newport, Rhode Island in 1963.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

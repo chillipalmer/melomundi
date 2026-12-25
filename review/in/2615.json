@@ -1,0 +1,35 @@
+{
+ "key": "Q1511|fact|performed|wd:Q519613|",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q519613",
+  "reason": "Claude's stage check: database check: The 1862 concert was in the old Gewandhaus (Q63000434), but the item is the present hall on another site.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q519613",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Leipziger Gewandhaus"
+   ],
+   "matched_label": "Gewandhaus",
+   "how": "searched",
+   "dates": [
+    "November 1862"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 268,
+     "sentence": "November 1862, etwa sechs Jahre vor der Münchner Uraufführung der Oper, konnte er die Ouvertüre im Leipziger Gewandhaus dirigieren.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

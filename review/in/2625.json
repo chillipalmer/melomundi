@@ -1,0 +1,61 @@
+{
+ "key": "Q1511|link|teacher_of|wd:Q366147",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q366147",
+  "reason": "Claude's stage check: database check: The sentence shows Richter as a conductor working with Wagner, not as his pupil.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q366147",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Hans Richter"
+   ],
+   "matched_label": "Hans Richter",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 885,
+     "sentence": "Bedeutende Dirigenten waren Hans von Bülow und Hans Richter, mit denen sich eine Arbeitsteilung entwickelte, die in München weiter ausgebaut und bei den Bayreuther Festspielen regelrecht systematisiert wurde.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Hans Richter"
+   ],
+   "matched_label": "Hans Richter",
+   "how": "link",
+   "dates": [
+    "13. August 1876",
+    "1876"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 425,
+     "sentence": "In Anwesenheit Kaiser Wilhelms&nbsp;I. begannen am 13.&nbsp;August 1876 unter der Leitung Hans Richters die ersten Bayreuther Festspiele mit der vollständigen Aufführung des Ring des Nibelungen.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392484508",
+     "n": 183,
+     "sentence": "The 1876 Festival consisted of three full Ring cycles (under the baton of Hans Richter).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q464993|fact|performed|wd:Q3434524|",
+ "musician": "Baden Powell",
+ "musician_qid": "Q464993",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3434524",
+  "reason": "Claude's stage check: database check: The sentence means the Palais des Glaces (Q3361114), but the item is the Théâtre du Rond-Point.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3434524",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Palais des glaces"
+   ],
+   "matched_label": "théâtre du Rond-Point",
+   "how": "searched",
+   "dates": [
+    "1981"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392725130",
+     "n": 30,
+     "sentence": "In 1981, he performed on the stage of Palais des glaces in Paris as guitarist and singer for four weeks.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

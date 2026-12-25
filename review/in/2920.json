@@ -1,0 +1,35 @@
+{
+ "key": "Q500683|fact|performed|osm:node:14268585592|",
+ "musician": "Sylvester",
+ "musician_qid": "Q500683",
+ "mark": {
+  "role": "performed",
+  "place": "osm:node:14268585592",
+  "reason": "Claude's stage check: database check: The street fair is on Castro Street in San Francisco; the coordinates are in Los Angeles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:node:14268585592",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Castro Street"
+   ],
+   "matched_label": "Castro Street",
+   "how": "address",
+   "dates": [
+    "1975"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391909576",
+     "n": 104,
+     "sentence": "Nevertheless, although he performed at such events as the 1975 Castro Street Fair, success continued to elude him, and he eventually fired Elzie, Davis, and Kirby.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

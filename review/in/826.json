@@ -1,0 +1,33 @@
+{
+ "key": "Q44122|fact|performed|wd:Q747360|",
+ "musician": "Django Reinhardt",
+ "musician_qid": "Q44122",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q747360",
+  "reason": "Claude's stage check: database check: Café Society Uptown was the separate club on East 58th Street, but the match is placed at the downtown club in Greenwich Village.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q747360",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Café Society Uptown"
+   ],
+   "matched_label": "Café Society",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389041826",
+     "n": 109,
+     "sentence": "After the tour, Reinhardt secured an engagement at Café Society Uptown, where he played four solos a day, backed by the resident band.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

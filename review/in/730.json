@@ -1,0 +1,33 @@
+{
+ "key": "Q995629|fact|performed|wd:Q2079615|",
+ "musician": "Daniel Santos",
+ "musician_qid": "Q995629",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2079615",
+  "reason": "Claude's stage check: database check: The sentence means the Paseo del Prado in Havana, beside Miramar and Vedado, not the one in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2079615",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Paseo del Prado"
+   ],
+   "matched_label": "Paseo del Prado",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381380662",
+     "n": 41,
+     "sentence": "Upon arriving he experienced success, making presentations in Paseo del Prado, Miramar and Vedado.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "Q303|fact|lived|wd:Q1509|",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1509",
+  "reason": "Claude's stage check: database check: The sentences say Memphis, Tennessee, but the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1509",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Tennessee"
+   ],
+   "matched_label": "Tennessee",
+   "how": "searched",
+   "dates": [
+    "when he was 13",
+    "November 1948"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 3,
+     "sentence": "Presley was born in Tupelo, Mississippi; his family moved to Memphis, Tennessee, when he was 13.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 41,
+     "sentence": "In November 1948, the family moved to Memphis, Tennessee.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

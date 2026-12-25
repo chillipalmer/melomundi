@@ -1,0 +1,35 @@
+{
+ "key": "Q83468|fact|performed|wd:Q23109|",
+ "musician": "Judas Priest",
+ "musician_qid": "Q83468",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23109",
+  "reason": "Claude's stage check: database check: The sentence means Norfolk, Virginia, but the item is the county in England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23109",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Norfolk"
+   ],
+   "matched_label": "Norfolk",
+   "how": "searched",
+   "dates": [
+    "30 January 1998"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392744277",
+     "n": 168,
+     "sentence": "Judas Priest returned to the stage on 30 January 1998 at the Boathouse in Norfolk, Virginia, marking Owens's live debut with the band and the beginning of the Jugulator World Tour.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

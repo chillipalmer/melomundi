@@ -1,0 +1,40 @@
+{
+ "key": "Q105237|fact|performed|wd:Q12804|",
+ "musician": "Giacomo Meyerbeer",
+ "musician_qid": "Q105237",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q12804",
+  "reason": "Claude's stage check: database check: The French \"Vienne\" here means Vienna, Austria, but the item is the French department of Vienne.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12804",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vienne"
+   ],
+   "matched_label": "Vienne",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=238326426",
+     "n": 39,
+     "sentence": "Meyerbeer tente de se faire remarquer à Vienne comme pianiste dans les cercles privés.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=238326426",
+     "n": 42,
+     "sentence": "Estimant qu’il est désormais prêt à affronter le public, il donne son premier concert à Vienne, qui fait sensation.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

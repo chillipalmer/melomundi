@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q35493|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q35493",
+  "reason": "Claude's stage check: database check: The sentence only names the 1988 Igla soundtrack and says nothing of Almaty.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q35493",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Алма-Ата"
+   ],
+   "matched_label": "Almaty",
+   "how": "searched",
+   "dates": [
+    "2-5 февраля 1989"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 373,
+     "sentence": "* 1988 — «Игла. Саундтрек к фильму»",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

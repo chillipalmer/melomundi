@@ -1,0 +1,35 @@
+{
+ "key": "Q830586|fact|performed|wd:Q988554|",
+ "musician": "New York Dolls",
+ "musician_qid": "Q830586",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q988554",
+  "reason": "Claude's stage check: database check: The sentence means Hyde Park in London, but the item is a town in New York State.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q988554",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hyde Park"
+   ],
+   "matched_label": "Hyde Park",
+   "how": "searched",
+   "dates": [
+    "July 4, 2008"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385294182",
+     "n": 100,
+     "sentence": "The band played the O2 Wireless Festival in Hyde Park, London on July 4, 2008, with Morrissey and Beck and the Lounge On The Farm Festival on July 12, 2008.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "key": "Q1151|fact|performed|wd:Q632175|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q632175",
+  "reason": "Claude's stage check: database check: Berlioz only visited Meylan; no performance there is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q632175",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Meylan"
+   ],
+   "matched_label": "Meylan",
+   "how": "searched",
+   "dates": [
+    "September 1864"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 449,
+     "sentence": "Der Tod seines Vaters veranlasste Berlioz, Meylan, die Heimatstadt seines Großvaters, zu besuchen.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 592,
+     "sentence": "Im September 1864 reiste er zunächst in die Dauphiné zu seinen Nichten, dann nach Grenoble und Meylan und schließlich nach Lyon, wo Estelle lebte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

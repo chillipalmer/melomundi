@@ -1,0 +1,35 @@
+{
+ "key": "Q53939|fact|performed|wd:Q3503|",
+ "musician": "Françoise Hardy",
+ "musician_qid": "Q53939",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3503",
+  "reason": "Claude's stage check: database check: The sentence means the country Congo (Kinshasa), not the river.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3503",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Congo"
+   ],
+   "matched_label": "Congo River",
+   "how": "searched",
+   "dates": [
+    "June 1967"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392061413",
+     "n": 305,
+     "sentence": "Hardy gave her last three live performances in Kinshasa, Congo, in June 1967.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

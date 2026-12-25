@@ -1,0 +1,51 @@
+{
+ "key": "Q214990|link|work_performed_by|wd:Q14045",
+ "musician": "New Order",
+ "musician_qid": "Q214990",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q14045",
+  "reason": "Claude's stage check: database check: \"New Dawn Fades\" is a cover, a Joy Division song, so it does not show Moby performing a work by New Order.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q14045",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Moby"
+   ],
+   "matched_label": "Moby",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391994998",
+     "n": 207,
+     "sentence": "The band have influenced techno, rock, and pop musicians including Moby, the Killers, and the xx.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Moby"
+   ],
+   "matched_label": "Moby",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391994998",
+     "n": 212,
+     "sentence": "The soundtrack features several New Order tracks, including \"Here to Stay\" and a cover of \"New Dawn Fades\" featuring Moby.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "key": "Q7315|link|work_performed_by|wd:Q335006",
+ "musician": "Pyotr Ilyich Tchaikovsky",
+ "musician_qid": "Q7315",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q335006",
+  "reason": "Claude's stage check: database check: The sentence only lists Taneyev among \"other artists\" and does not say he performed Tchaikovsky's work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q335006",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Sergei Taneyev"
+   ],
+   "matched_label": "Sergei Ivanovich Taneyev",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390909710",
+     "n": 146,
+     "sentence": "He helped support his former pupil Sergei Taneyev, who was now director of Moscow Conservatory, by attending student examinations and negotiating the sometimes sensitive relations among various members of the staff.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Sergei Taneyev"
+   ],
+   "matched_label": "Sergei Ivanovich Taneyev",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390909710",
+     "n": 99,
+     "sentence": "Other artists included Adele aus der Ohe, Max Erdmannsdörfer, Eduard Nápravník and Sergei Taneyev.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

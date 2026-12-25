@@ -1,0 +1,40 @@
+{
+ "key": "Q310339|fact|performed|wd:Q5351982|",
+ "musician": "Carl Perkins",
+ "musician_qid": "Q310339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5351982",
+  "reason": "Claude's stage check: database check: The item is a Las Vegas casino hotel; the sentence means a tavern near Jackson, Tennessee.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5351982",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "El Rancho"
+   ],
+   "matched_label": "El Rancho Vegas",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390051168",
+     "n": 33,
+     "sentence": "During the next couple of years, as they became better known, the Perkins brothers began playing other taverns around Bemis and Jackson, including El Rancho, the Roadside Inn, and the Hilltop.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390051168",
+     "n": 56,
+     "sentence": "Later, Presley told Perkins he had traveled to Jackson and had seen Perkins and his group playing at the El Rancho.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

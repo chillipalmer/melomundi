@@ -1,0 +1,35 @@
+{
+ "key": "Q714325|fact|performed|wd:Q65|",
+ "musician": "Max Richter",
+ "musician_qid": "Q714325",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q65",
+  "reason": "Claude's stage check: database check: The sentence says his work Sleep was performed there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q65",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Los Angeles"
+   ],
+   "matched_label": "Los Angeles",
+   "how": "searched",
+   "dates": [
+    "27–28 July and 28–29 July 2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391860833",
+     "n": 81,
+     "sentence": "Sleep was performed for its first outdoor performance and largest performance to date in Los Angeles on 27–28 July and 28–29 July 2018.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

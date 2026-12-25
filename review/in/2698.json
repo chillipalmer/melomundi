@@ -1,0 +1,35 @@
+{
+ "key": "Q839817|fact|performed|wd:Q606236|",
+ "musician": "Runrig",
+ "musician_qid": "Q839817",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q606236",
+  "reason": "Claude's stage check: database check: The match is a local government area in Perth, Australia, not Stirling City Park in Scotland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q606236",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stirling City Park"
+   ],
+   "matched_label": "City of Stirling",
+   "how": "searched",
+   "dates": [
+    "August 2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392596999",
+     "n": 8,
+     "sentence": "In August 2018, Runrig performed the final shows of their farewell tour, entitled The Last Dance, in Stirling City Park beneath the castle ramparts.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

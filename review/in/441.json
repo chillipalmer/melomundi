@@ -1,0 +1,33 @@
+{
+ "key": "Q409|link|student_of|wd:Q192112",
+ "musician": "Bob Marley",
+ "musician_qid": "Q409",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q192112",
+  "reason": "Claude's stage check: database check: The match is the physicist Peter Higgs, not the singer Joe Higgs who taught Marley.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q192112",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Higgs"
+   ],
+   "matched_label": "Peter Higgs",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392213735",
+     "n": 43,
+     "sentence": "Higgs helped them develop their vocal harmonies and began teaching Marley guitar.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

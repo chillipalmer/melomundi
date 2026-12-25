@@ -1,0 +1,35 @@
+{
+ "key": "Q229513|fact|performed|wd:Q419|",
+ "musician": "Sarah Vaughan",
+ "musician_qid": "Q229513",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q419",
+  "reason": "Claude's stage check: database check: The sentence says only that she traveled to Peru, not that she performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q419",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Peru"
+   ],
+   "matched_label": "Peru",
+   "how": "searched",
+   "dates": [
+    "1977"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391120802",
+     "n": 148,
+     "sentence": "She traveled throughout South America: Argentina, Colombia, Chile, Ecuador, and Peru.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

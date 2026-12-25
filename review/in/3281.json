@@ -1,0 +1,35 @@
+{
+ "key": "Q242454|fact|performed|wd:Q10285|",
+ "musician": "Zemfira",
+ "musician_qid": "Q242454",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10285",
+  "reason": "Claude's stage check: database check: The venue is the Coliseum hall in Ufa, not the Colosseum in Rome.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10285",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Колизео"
+   ],
+   "matched_label": "Colosseum",
+   "how": "searched",
+   "dates": [
+    "26 августа"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155999868",
+     "n": 187,
+     "sentence": "26 августа, в свой день рождения, Земфира сыграла концерт в Уфе, в мегазале «Колизео» развлекательного комплекса «Огни Уфы».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

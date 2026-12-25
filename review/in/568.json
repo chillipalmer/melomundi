@@ -1,0 +1,35 @@
+{
+ "key": "Q731775|fact|performed|wd:Q175|",
+ "musician": "Cazuza",
+ "musician_qid": "Q731775",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q175",
+  "reason": "Claude's stage check: database check: The sentence means the city of São Paulo, but the item is the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q175",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "São Paulo"
+   ],
+   "matched_label": "São Paulo",
+   "how": "link",
+   "dates": [
+    "1983"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73603977",
+     "n": 45,
+     "sentence": "Depois de alguns shows no Rio de Janeiro e em São Paulo, a banda voltou ao estúdio e com uma melhor produção gravou o disco Barão Vermelho 2, lançado em 1983.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

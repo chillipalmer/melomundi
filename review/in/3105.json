@@ -1,0 +1,42 @@
+{
+ "key": "Q317122|fact|performed|wd:Q340|",
+ "musician": "Tito Puente",
+ "musician_qid": "Q317122",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q340",
+  "reason": "Claude's stage check: database check: Neither sentence mentions Montreal or a performance there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q340",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Montreal"
+   ],
+   "matched_label": "Montreal",
+   "how": "searched",
+   "dates": [
+    "1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392109752",
+     "n": 193,
+     "sentence": "*Remembering Clifford (Milestone, 1998) With Quincy Jones",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176002643",
+     "n": 171,
+     "sentence": "* King of Kings: The Very Best of Tito Puente (2002)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

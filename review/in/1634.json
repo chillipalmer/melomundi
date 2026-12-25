@@ -1,0 +1,40 @@
+{
+ "key": "Q212015|fact|performed|wd:Q1026520|",
+ "musician": "Johnny Hallyday",
+ "musician_qid": "Q212015",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1026520",
+  "reason": "Claude's stage check: database check: The sentence places the performances at the casino de Juan-les-Pins, but the match is only the town.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1026520",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "casino de Juan-les-Pins"
+   ],
+   "matched_label": "Juan-les-Pins",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242629806",
+     "n": 84,
+     "sentence": "Johnny est engagé en première partie de la tournée de Sacha Distel, avant de se produire durant l'été au casino de Juan-les-Pins (Johnny Hallyday à Laroche Migennes et au Vieux Colombier).",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242629806",
+     "n": 155,
+     "sentence": "Le , le chanteur est libéré et (ce jour-là), il donne en matinée à Strasbourg, un gala d'« adieu aux copains de l'armée », puis (le soir même), chante au casino de Juan-les-Pins.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

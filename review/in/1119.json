@@ -1,0 +1,33 @@
+{
+ "key": "Q40912|link|played_with|wd:Q93341",
+ "musician": "Frank Sinatra",
+ "musician_qid": "Q40912",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q93341",
+  "reason": "Claude's stage check: database check: Davis here is Sammy Davis Jr. of the Rat Pack, not Miles Davis.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q93341",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Davis"
+   ],
+   "matched_label": "Miles Davis",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392094369",
+     "n": 293,
+     "sentence": "Two years later, Sinatra reunited with Martin and Davis and went on the Rat Pack Reunion Tour, during which they played many large arenas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

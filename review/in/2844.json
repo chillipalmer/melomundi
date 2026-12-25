@@ -1,0 +1,35 @@
+{
+ "key": "Q174817|fact|performed|wd:Q482993|",
+ "musician": "Soundgarden",
+ "musician_qid": "Q174817",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q482993",
+  "reason": "Claude's stage check: database check: The show was at City Park in New Orleans, not in Park City, Utah.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q482993",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "City Park"
+   ],
+   "matched_label": "Park City",
+   "how": "searched",
+   "dates": [
+    "2011"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392156873",
+     "n": 180,
+     "sentence": "The band later headlined Voodoo Experience at City Park in New Orleans on the 2011 Halloween weekend.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q230499|fact|lived|wd:Q8255505|",
+ "musician": "Violeta Parra",
+ "musician_qid": "Q230499",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q8255505",
+  "reason": "Claude's stage check: database check: The sentence means a street in La Reina, Santiago, but the item is a street in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8255505",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "calle Segovia"
+   ],
+   "matched_label": "calle de Segovia",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176601128",
+     "n": 49,
+     "sentence": "Luego, regresa a Santiago, donde comienza a pintar, bordar arpilleras e incursiona en la cerámica; construye su casa en la comuna de La Reina, en la calle Segovia; hace recitales en centros culturales; viaja al norte de Chile a investigar y grabar la Fiesta de La Tirana; compone música para el poema de Gonzalo Rojas Los Burgueses; celebra el 18 de septiembre con una ramada en la que baila y canta cueca; escribe Décimas Autobiográficas, obra la cual expone su vida desde su infancia hasta la gira en Europa; y acompaña a su hija Isabel en sus primeras grabaciones, que son interpretaciones de las canciones de su madre.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

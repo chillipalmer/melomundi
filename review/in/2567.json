@@ -1,0 +1,33 @@
+{
+ "key": "Q1140278|fact|performed|wd:Q657461|",
+ "musician": "Quilapayún",
+ "musician_qid": "Q1140278",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q657461",
+  "reason": "Claude's stage check: database check: The sentence says Cartagena in Spain; the item is the Colombian city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q657461",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cartagena"
+   ],
+   "matched_label": "Cartagena",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175622686",
+     "n": 46,
+     "sentence": "Se presentan también en Cartagena (España), Pasto, Ipiales y Bogotá (Colombia) y en el festival Suena Caracas (Venezuela).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q11649|fact|based|wd:Q5083|",
+ "musician": "Nirvana",
+ "musician_qid": "Q11649",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q5083",
+  "reason": "Claude's stage check: database check: Being part of the Seattle grunge scene does not state that the band was based in Seattle.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5083",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Seattle"
+   ],
+   "matched_label": "Seattle",
+   "how": "searched",
+   "dates": [
+    "late 1980s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391974542",
+     "n": 4,
+     "sentence": "In the late 1980s, Nirvana established itself as part of the Seattle grunge scene.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

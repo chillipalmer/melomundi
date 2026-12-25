@@ -1,0 +1,43 @@
+{
+ "key": "Q133405|fact|lived|wd:Q18125|",
+ "musician": "Bee Gees",
+ "musician_qid": "Q133405",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q18125",
+  "reason": "Claude's stage check: database check: The sentences give the more specific Chorlton(-cum-Hardy), Manchester, but the fact says only Manchester.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q18125",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Manchester"
+   ],
+   "matched_label": "Manchester",
+   "how": "searched",
+   "dates": [
+    "until the late 1950s",
+    "1955"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
+     "n": 7,
+     "sentence": "Born on the Isle of Man to English parents, the Gibb brothers lived in Chorlton, Manchester, England, until the late 1950s.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
+     "n": 21,
+     "sentence": "Born on the Isle of Man in the mid-late 1940s, the Gibb brothers moved to their father Hugh Gibb's home town Chorlton-cum-Hardy, Manchester, England, in 1955.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q244441|fact|performed|wd:Q29364|",
+ "musician": "Pete Seeger",
+ "musician_qid": "Q244441",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q29364",
+  "reason": "Claude's stage check: database check: He sang on the march from Selma, and no performance in Montgomery is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q29364",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Montgomery, Alabama"
+   ],
+   "matched_label": "Montgomery",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392732002",
+     "n": 161,
+     "sentence": "He sang it on the 50-mile walk from Selma to Montgomery, Alabama, along with 1,000 other marchers.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

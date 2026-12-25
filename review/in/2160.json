@@ -1,0 +1,44 @@
+{
+ "key": "Q1178|fact|composed|wd:Q1221095|",
+ "musician": "Maurice Ravel",
+ "musician_qid": "Q1178",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q1221095",
+  "reason": "Claude's stage check: database check: The sentences mean the villa Le Fresne in Lyons-la-Forêt, not the commune in Marne.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1221095",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Villa Le Fresne",
+    "villa Le Fresne"
+   ],
+   "matched_label": "Le Fresne",
+   "how": "searched",
+   "dates": [
+    "1917",
+    "1917 et 1922"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242512008",
+     "n": 190,
+     "sentence": "Normandie Eure Lyons2 tango7174.jpg|Villa Le Fresne à Lyons-la-Forêt où Ravel acheva la composition du Tombeau de Couperin en 1917 et l'orchestration des Tableaux d'une Exposition de Moussorgski en 1922.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242512008",
+     "n": 297,
+     "sentence": "* inaugurée en 1963, à Lyons-la-Forêt, sur la façade de la villa Le Fresne où il séjourna à plusieurs reprises et composa les étés 1917 et 1922, à l'invitation de sa marraine de guerre, , et du fils celle-ci, Roland-Manuel, compositeur, élève, ami et biographe de Ravel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

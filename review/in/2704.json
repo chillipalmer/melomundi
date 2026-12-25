@@ -1,0 +1,35 @@
+{
+ "key": "Q236638|fact|performed|wd:Q1278537|",
+ "musician": "Sandy Denny",
+ "musician_qid": "Q236638",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1278537",
+  "reason": "Claude's stage check: database check: The sentence means Ebbets Field in Denver, but the item is the ballpark in Brooklyn.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1278537",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ebbets Field"
+   ],
+   "matched_label": "Ebbets Field",
+   "how": "searched",
+   "dates": [
+    "23/24 May 1974"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392971711",
+     "n": 111,
+     "sentence": "Entitled Before The Moon, it originated from a radio broadcast from Ebbets Field in Denver, Colorado, on 23/24 May 1974.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

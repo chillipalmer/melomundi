@@ -1,0 +1,33 @@
+{
+ "key": "Q467940|fact|performed|wd:Q135581711|",
+ "musician": "Charly García",
+ "musician_qid": "Q467940",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q135581711",
+  "reason": "Claude's stage check: database check: The sentence means the street in Buenos Aires, but the item lies in Santiago, Chile.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q135581711",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "calle Esmeralda"
+   ],
+   "matched_label": "Calle Esmeralda",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176851571",
+     "n": 109,
+     "sentence": "León Gieco los invitó a participar en un concierto en el Teatro de Luz y Fuerza.El grupo empieza a tocar también, asiduamente, en el Teatro ABC, ubicado en la calle Esmeralda, casi esquina Lavalle, en el centro de la ciudad de Buenos Aires, que en aquel momento era un reducto rockero.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

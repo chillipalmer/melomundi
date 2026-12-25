@@ -1,0 +1,33 @@
+{
+ "key": "Q66075|link|work_performed_by|wd:Q160430",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q160430",
+  "reason": "Claude's stage check: database check: The sentence says Garrett plays the part of Paganini, not that he performed Paganini's works.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q160430",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "David Garrett"
+   ],
+   "matched_label": "David Garrett",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242131503",
+     "n": 388,
+     "sentence": "Paganini est interprété par David Garrett.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

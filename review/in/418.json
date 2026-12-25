@@ -1,0 +1,35 @@
+{
+ "key": "Q47670|fact|performed|wd:Q499196|",
+ "musician": "Black Sabbath",
+ "musician_qid": "Q47670",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q499196",
+  "reason": "Claude's stage check: database check: The sentence only says the band was invited to open there, not that it performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q499196",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Costa Mesa"
+   ],
+   "matched_label": "Costa Mesa",
+   "how": "searched",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 367,
+     "sentence": "While on tour, former vocalist Ozzy Osbourne announced his first retirement, and invited Sabbath to open for his solo band at the final two shows of his farewell tour in Costa Mesa, California.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

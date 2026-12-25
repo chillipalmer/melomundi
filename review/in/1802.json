@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q6576|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6576",
+  "reason": "Claude's stage check: database check: The sentence only names a 2022 Symphonic Kino entry and says nothing of Irkutsk.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6576",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Иркутск"
+   ],
+   "matched_label": "Irkutsk",
+   "how": "searched",
+   "dates": [
+    "27-28 мая 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 384,
+     "sentence": "* 2022 — «Симфоническое Кино» — «СимфоКино»",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

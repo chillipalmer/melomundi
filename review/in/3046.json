@@ -1,0 +1,35 @@
+{
+ "key": "Q180598|fact|performed|wd:Q11299|",
+ "musician": "The Smiths",
+ "musician_qid": "Q180598",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11299",
+  "reason": "Claude's stage check: database check: The sentence means the Manhattan venue in Manchester, not the New York borough.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11299",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Manhattan"
+   ],
+   "matched_label": "Manhattan",
+   "how": "searched",
+   "dates": [
+    "late January 1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391967597",
+     "n": 54,
+     "sentence": "Their next gig was Manchester's Manhattan in late January 1983, and although Maker would again appear as a go-go dancer, this was the last time that he did so.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q41309|fact|performed|wd:Q1803902|",
+ "musician": "Franz Liszt",
+ "musician_qid": "Q41309",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1803902",
+  "reason": "Claude's stage check: database check: The sentence means the country Scotland, but the item is a student fraternity in Tübingen.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1803902",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Schottland"
+   ],
+   "matched_label": "Landsmannschaft Schottland",
+   "how": "searched",
+   "dates": [
+    "1840/41"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272325834",
+     "n": 236,
+     "sentence": "Wenig erfolgreich war Liszt auch mit Konzerten in England, Schottland und Irland (zwei Tourneen 1840/41).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

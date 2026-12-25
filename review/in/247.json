@@ -1,0 +1,42 @@
+{
+ "key": "Q705530|link|has_member|wd:Q205721",
+ "musician": "Art Ensemble of Chicago",
+ "musician_qid": "Q705530",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q205721",
+  "reason": "Claude's stage check: database check: The sentences mean the ensemble's own members named Mitchell, not Joni Mitchell.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q205721",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Mitchell"
+   ],
+   "matched_label": "Joni Mitchell",
+   "how": "searched",
+   "dates": [
+    "2017-2019"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085435",
+     "n": 11,
+     "sentence": "Jarman and Mitchell's primary instruments were alto and tenor saxophone, respectively.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085435",
+     "n": 32,
+     "sentence": "As of 2017-2019 Mitchell and Moye remained active, with new and previous collaborators as guest under the name Art Ensemble of Chicago - 50th Anniversary Large Ensemble.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

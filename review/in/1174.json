@@ -1,0 +1,35 @@
+{
+ "key": "Q128085|fact|performed|wd:Q7926752|",
+ "musician": "Georg Solti",
+ "musician_qid": "Q128085",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7926752",
+  "reason": "Claude's stage check: database check: The concert was at Victoria Hall in Geneva, not the site of the Sunderland disaster.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7926752",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Victoria Hall"
+   ],
+   "matched_label": "Victoria Hall disaster",
+   "how": "searched",
+   "dates": [
+    "Júliusban"
+   ],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29359094",
+     "n": 424,
+     "sentence": "Júliusban Genfben, a Victoriasaalban vezényelt az ENSZ alapításának ötvenedik évfordulójára rendezett koncerten.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q9089319|fact|performed|wd:Q1525690|",
+ "musician": "Toña la Negra",
+ "musician_qid": "Q9089319",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1525690",
+  "reason": "Claude's stage check: database check: The sentence means a cabaret called El Retiro, but the item is a municipality in Colombia.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1525690",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "El Retiro"
+   ],
+   "matched_label": "Retiro",
+   "how": "searched",
+   "dates": [
+    "16 de julio de 1929"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176087529",
+     "n": 6,
+     "sentence": "El 16 de julio de 1929 debutó en el cabaret El Retiro y donde hizo la temporada y se la conocía como la Peregrina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

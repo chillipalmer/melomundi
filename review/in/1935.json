@@ -1,0 +1,35 @@
+{
+ "key": "Q6553395|fact|performed|wd:Q10285|",
+ "musician": "Los Nocheros",
+ "musician_qid": "Q6553395",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10285",
+  "reason": "Claude's stage check: database check: The Coliseo is listed with Buenos Aires venues (Gran Rex, Luna Park), not the Colosseum in Rome.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10285",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Coliseo"
+   ],
+   "matched_label": "Colosseum",
+   "how": "searched",
+   "dates": [
+    "1997"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=172817757",
+     "n": 19,
+     "sentence": "En el año 1997 actuaron en el Coliseo, en 1998 lo hicieron en el Teatro Gran Rex y en 1999 llegaron al Luna Park, realizando 5 shows.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

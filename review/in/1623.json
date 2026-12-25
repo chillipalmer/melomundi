@@ -1,0 +1,35 @@
+{
+ "key": "Q7346|fact|lived|wd:Q782|",
+ "musician": "John Coltrane",
+ "musician_qid": "Q7346",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q782",
+  "reason": "Claude's stage check: database check: The sentence only says he got to Hawaii with the Navy, not that he lived there for months.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q782",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Hawaii"
+   ],
+   "matched_label": "Hawaii",
+   "how": "searched",
+   "dates": [
+    "late 1945"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388196978",
+     "n": 22,
+     "sentence": "By the time he got to Hawaii in late 1945, the Navy was downsizing.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

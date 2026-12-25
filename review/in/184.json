@@ -1,0 +1,35 @@
+{
+ "key": "Q229606|fact|performed|wd:Q3306191|",
+ "musician": "Anna Vissi",
+ "musician_qid": "Q229606",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3306191",
+  "reason": "Claude's stage check: database check: The sentence means a club called The Sound Garden, but the item is an outdoor sculpture in Seattle.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3306191",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "The Sound Garden"
+   ],
+   "matched_label": "A Sound Garden",
+   "how": "searched",
+   "dates": [
+    "2005"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
+     "n": 136,
+     "sentence": "Some of the clubs included \"Central\", \"Mirage\", \"DNA\", \"The Sound Garden\" and \"Studio 9\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

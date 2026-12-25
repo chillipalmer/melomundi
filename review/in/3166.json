@@ -1,0 +1,35 @@
+{
+ "key": "Q5068769|fact|performed|wd:Q742713|",
+ "musician": "valentin",
+ "musician_qid": "Q5068769",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q742713",
+  "reason": "Claude's stage check: database check: The sentence means a restaurant bar in Coachella, California, but the item is a town in Navarre, Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q742713",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Plaza Los Arcos"
+   ],
+   "matched_label": "Los Arcos",
+   "how": "searched",
+   "dates": [
+    "24 de enero de 1992"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176349286",
+     "n": 19,
+     "sentence": "Un hecho que catapultó su fama en Estados Unidos, fue un ataque armado que sufrió durante un concierto en el restaurante bar Plaza Los Arcos, de Coachella, el 24 de enero de 1992.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

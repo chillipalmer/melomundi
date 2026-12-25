@@ -1,0 +1,33 @@
+{
+ "key": "Q332032|fact|performed|wd:Q641|",
+ "musician": "Alice Cooper",
+ "musician_qid": "Q332032",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q641",
+  "reason": "Claude's stage check: database check: The sentence means Venice, Los Angeles, but the item is Venice, Italy.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q641",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Venice"
+   ],
+   "matched_label": "Venice",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393090409",
+     "n": 42,
+     "sentence": "One night after an unsuccessful gig at the Cheetah club in Venice, Los Angeles, where the band emptied the entire room of patrons after playing just ten minutes, they were approached and enlisted by music manager Shep Gordon, who saw the band's negative impact that night as a force that could be turned in a more productive direction.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

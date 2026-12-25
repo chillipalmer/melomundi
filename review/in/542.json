@@ -1,0 +1,35 @@
+{
+ "key": "Q229613|fact|recorded|wd:Q90|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says a film was shot in Paris, not that he recorded there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "1931"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392000788",
+     "n": 123,
+     "sentence": "* The Lights of Buenos Aires (1931) (filmed in Paris)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

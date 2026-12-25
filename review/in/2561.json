@@ -1,0 +1,35 @@
+{
+ "key": "Q15862|fact|performed|wd:Q2624848|",
+ "musician": "Queen",
+ "musician_qid": "Q15862",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2624848",
+  "reason": "Claude's stage check: database check: The sentence says only that Queen received an award in Las Vegas, not that they performed, and the item is the wider valley.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2624848",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Las Vegas"
+   ],
+   "matched_label": "Las Vegas Valley",
+   "how": "link",
+   "dates": [
+    "25 May 2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391901265",
+     "n": 373,
+     "sentence": "Queen received the inaugural VH1 Rock Honors at the Mandalay Bay Events Center in Las Vegas, Nevada, on 25 May 2006.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

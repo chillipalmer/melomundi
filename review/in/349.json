@@ -1,0 +1,35 @@
+{
+ "key": "Q458663|fact|performed|wd:Q142148|",
+ "musician": "Beth Carvalho",
+ "musician_qid": "Q458663",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q142148",
+  "reason": "Claude's stage check: database check: The sentence means the city of San Francisco (Herbst Theatre), not the São Francisco River in Brazil.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q142148",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "São Francisco"
+   ],
+   "matched_label": "São Francisco River",
+   "how": "searched",
+   "dates": [
+    "2005"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
+     "n": 93,
+     "sentence": "A turnê mostrou sua força em números: mais de 10 mil pessoas assistiram ao show em Toulouse, na França, platéia lotada no Herbst Theatre, em São Francisco e lotação esgotada em Los Angeles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

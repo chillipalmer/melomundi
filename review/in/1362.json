@@ -1,0 +1,43 @@
+{
+ "key": "Q1151|fact|lived|wd:Q2044|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2044",
+  "reason": "Claude's stage check: database check: The sentences only show him attending operas in Florence, not living there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2044",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Florenz"
+   ],
+   "matched_label": "Florence",
+   "how": "searched",
+   "dates": [
+    "1831",
+    "Mai 1832"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 212,
+     "sentence": "In Florenz zeigte er sich enttäuscht von den Aufführungen von Vincenzo Bellinis I Capuleti e i Montecchi und Giovanni Pacinis La vestale.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 248,
+     "sentence": "In Florenz sah er Vincenzo Bellinis La sonnambula und war ähnlich enttäuscht wie ein Jahr zuvor von I Capuleti e i Montecchi.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

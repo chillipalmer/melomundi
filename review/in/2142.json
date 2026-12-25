@@ -1,0 +1,35 @@
+{
+ "key": "Q1492998|fact|performed|wd:Q24083970|",
+ "musician": "Mashina Vremeni",
+ "musician_qid": "Q1492998",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q24083970",
+  "reason": "Claude's stage check: database check: The concert was at the Film Actor's Theatre-Studio in Moscow, but the item is a street in Kazan.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q24083970",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "улица Воровского"
+   ],
+   "matched_label": "Vorovskogo Street",
+   "how": "searched",
+   "dates": [
+    "3 ноября 1971"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
+     "n": 53,
+     "sentence": "Первый концерт с участием Кутикова состоялся 3 ноября 1971 года в Театре-студии киноактёра на улице Воровского.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

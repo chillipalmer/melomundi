@@ -1,0 +1,33 @@
+{
+ "key": "Q1268|fact|studied|wd:Q25093926|",
+ "musician": "Frédéric Chopin",
+ "musician_qid": "Q1268",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q25093926",
+  "reason": "Claude's stage check: database check: Chopin's school was in Warsaw, but the item is a school in Lausanne, Switzerland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q25093926",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Haute École de Musique"
+   ],
+   "matched_label": "HEMU – Haute École de Musique",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242070910",
+     "n": 135,
+     "sentence": "À la Haute École de Musique le jeune musicien apprend la rigueur dans la composition.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

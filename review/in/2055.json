@@ -1,0 +1,33 @@
+{
+ "key": "Q128297|fact|performed|wd:Q23436|",
+ "musician": "Maria Callas",
+ "musician_qid": "Q128297",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23436",
+  "reason": "Claude's stage check: database check: The sentence only says she left Edinburgh claiming she was not contracted, not that she performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23436",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Edimburgo"
+   ],
+   "matched_label": "Edinburgh",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175868449",
+     "n": 73,
+     "sentence": "Maria aduce no estar contratada y deja Edimburgo por Venecia, donde la espera una fiesta de su amiga Elsa Maxwell en la que —según Maxwell— la columnista le presentó al magnate Aristóteles Onassis.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

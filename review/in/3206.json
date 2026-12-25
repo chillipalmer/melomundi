@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|performed|wd:Q1651087|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1651087",
+  "reason": "Claude's stage check: database check: The sentence names the settlement of Kholomkho, but the fact gives only the district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1651087",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Бодайбинский район"
+   ],
+   "matched_label": "Bodaybinsky District",
+   "how": "searched",
+   "dates": [
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 479,
+     "sentence": "Позже Туманов рассказывал, что в посёлке Холомхо, расположенном в Бодайбинской тайге, Высоцкий в течение четырёх часов пел для старателей, многие из которых специально ради этого концерта приехали с дальних приисков.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

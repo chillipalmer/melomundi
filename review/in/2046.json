@@ -1,0 +1,65 @@
+{
+ "key": "Q354141|link|played_with|wd:Q738404",
+ "musician": "Manolo Escobar",
+ "musician_qid": "Q354141",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q738404",
+  "reason": "Claude's stage check: database check: The sentence means Escobar's brother Juan Gabriel, not the Mexican singer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q738404",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Juan Gabriel"
+   ],
+   "matched_label": "Juan Gabriel",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1354447379",
+     "n": 12,
+     "sentence": "Juan Gabriel and sister, Maria José, would later write songs for the group.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176337101",
+     "n": 17,
+     "sentence": "Más adelante, con el éxito del grupo, se añadió otro de sus hermanos, Juan Gabriel. Tanto este último como José María (1932-2006) (otro de los hermanos García Escobar), escribieron poco después canciones para ser interpretadas por el grupo.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Juan Gabriel"
+   ],
+   "matched_label": "Juan Gabriel",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1354447379",
+     "n": 11,
+     "sentence": "Later, when the group started to become successful, Juan Gabriel, another brother, joined.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176337101",
+     "n": 17,
+     "sentence": "Más adelante, con el éxito del grupo, se añadió otro de sus hermanos, Juan Gabriel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

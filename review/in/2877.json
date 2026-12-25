@@ -1,0 +1,51 @@
+{
+ "key": "Q262791|link|performed_work_by|wd:Q365243",
+ "musician": "Steve Reich",
+ "musician_qid": "Q262791",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q365243",
+  "reason": "Claude's stage check: database check: The sentence says only that he was involved with the premiere of In C, not that he performed it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q365243",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Terry Riley"
+   ],
+   "matched_label": "Terry Riley",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392846275",
+     "n": 31,
+     "sentence": "Reich was influenced by fellow minimalist Terry Riley, whose work In C combines simple musical patterns, offset in time, to create a slowly shifting, cohesive whole.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Terry Riley"
+   ],
+   "matched_label": "Terry Riley",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392846275",
+     "n": 22,
+     "sentence": "He was involved with the premiere of Riley's In C and suggested the use of the eighth note pulse, which is now standard in performance of the piece.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

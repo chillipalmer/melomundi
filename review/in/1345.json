@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q210205|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q210205",
+  "reason": "Claude's stage check: database check: The sentence says his march was performed in Pest but not that he performed or was there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q210205",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Pesth"
+   ],
+   "matched_label": "Pest",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 218,
+     "sentence": "L’effet extraordinaire que produisit la marche sur le thème hongrois de Rákóczy, exécutée à Pesth le , décida Berlioz à l’introduire dans sa nouvelle œuvre.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q595887|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q595887",
+  "reason": "Claude's stage check: database check: The sentence is about a 1984 concert at a Moscow school and does not mention the Metallurg stadium.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q595887",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Металлург"
+   ],
+   "matched_label": "Metallurg Stadium",
+   "how": "searched",
+   "dates": [
+    "31 мая 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 385,
+     "sentence": "* 1984 — Концерт в 30-й спецшколе, Москва, 29 января (одиночный акустический концерт).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

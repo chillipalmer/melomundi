@@ -1,0 +1,35 @@
+{
+ "key": "Q3175041|fact|performed|wd:Q2895806|",
+ "musician": "Jean Villard",
+ "musician_qid": "Q3175041",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2895806",
+  "reason": "Claude's stage check: database check: The sentence only credits a production at the theatre and does not say Villard performed in it.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2895806",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "théâtre des Ambassadeurs"
+   ],
+   "matched_label": "théâtre de la Concorde",
+   "how": "link",
+   "dates": [
+    "1938"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242062372",
+     "n": 64,
+     "sentence": "* 1938 : La Cruche cassée d'Heinrich von Kleist, mise en scène Georges Douking, théâtre des Ambassadeurs",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

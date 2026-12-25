@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q3361136|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3361136",
+  "reason": "Claude's stage check: database check: The sentence is about a 2012 symphonic project and mentions neither Molot nor a 1990 concert.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3361136",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Молот"
+   ],
+   "matched_label": "Universal Sports Palace Molot",
+   "how": "searched",
+   "dates": [
+    "16 марта 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 380,
+     "sentence": "* 2012 — «Симфоническое Кино» — «Виктор Цой — 50»",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

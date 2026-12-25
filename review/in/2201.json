@@ -1,0 +1,35 @@
+{
+ "key": "Q873|fact|lived|wd:Q65|",
+ "musician": "Meryl Streep",
+ "musician_qid": "Q873",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q65",
+  "reason": "Claude's stage check: database check: The sentence says Brentwood, Los Angeles; the fact gives only Los Angeles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q65",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Los Angeles"
+   ],
+   "matched_label": "Los Angeles",
+   "how": "searched",
+   "dates": [
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392191836",
+     "n": 375,
+     "sentence": "In 1985, the family moved into a $1.8-million private estate in Connecticut and lived there until they bought a $3-million mansion in Brentwood, Los Angeles, in 1990.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q259152|fact|born|osm:way:75031246|",
+ "musician": "Rocío Jurado",
+ "musician_qid": "Q259152",
+ "mark": {
+  "role": "born",
+  "place": "osm:way:75031246",
+  "reason": "Claude's stage check: database check: The sentence gives the house number 20/22, but the fact gives only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:75031246",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "calle El Barrio"
+   ],
+   "matched_label": "calle El Barrio",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176673176",
+     "n": 2,
+     "sentence": "Nació en el seno de una familia de clase media, en la calle El Barrio, actual número 20/22, antes 20, antigua Capitán Cortés en Chipiona (Cádiz), en la casa de Mariquita Reyes, una vecina de dicha localidad, donde su madre, Rosario, se puso de parto.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

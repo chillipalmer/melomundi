@@ -1,0 +1,35 @@
+{
+ "key": "Q1276|fact|performed|wd:Q172|",
+ "musician": "Leonard Cohen",
+ "musician_qid": "Q1276",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q172",
+  "reason": "Claude's stage check: database check: The sentence states only a public appearance at an in-store event, not a musical performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q172",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Toronto"
+   ],
+   "matched_label": "Toronto",
+   "how": "searched",
+   "dates": [
+    "May 13"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392871932",
+     "n": 208,
+     "sentence": "On May 13, Cohen made his first public appearance in 13 years, at an in-store event at a bookstore in Toronto.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

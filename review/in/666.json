@@ -1,0 +1,33 @@
+{
+ "key": "Q4700|fact|lived|wd:Q3451138|",
+ "musician": "Claude Debussy",
+ "musician_qid": "Q4700",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3451138",
+  "reason": "Claude's stage check: database check: The sentence gives 11, rue de Vintimille, but the fact drops the house number.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3451138",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "rue de Vintimille"
+   ],
+   "matched_label": "rue de Vintimille",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 12,
+     "sentence": "Ils passent un moment à Clichy chez la grand-mère maternelle d’Achille-Claude, Edme Manoury, avant de revenir s’installer à Paris même, en , au 11, rue de Vintimille, où naît le troisième enfant de la famille, Emmanuel, le .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

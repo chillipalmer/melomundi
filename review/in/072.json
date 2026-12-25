@@ -1,0 +1,33 @@
+{
+ "key": "Q663116|fact|performed|wd:Q1962613|",
+ "musician": "Alexander Rosenbaum",
+ "musician_qid": "Q663116",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1962613",
+  "reason": "Claude's stage check: database check: The item is the Moscow institute, while Rosenbaum's First Medical Institute is in Leningrad.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1962613",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Первый медицинский институт"
+   ],
+   "matched_label": "I.M. Sechenov First Moscow State Medical University",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
+     "n": 30,
+     "sentence": "До сих пор ежегодно даёт там концерты.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

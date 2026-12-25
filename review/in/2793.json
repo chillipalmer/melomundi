@@ -1,0 +1,35 @@
+{
+ "key": "Q2519623|fact|born|wd:Q717|",
+ "musician": "Simón Díaz",
+ "musician_qid": "Q2519623",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q717",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Barbacoas, so Venezuela alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q717",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Venezuela"
+   ],
+   "matched_label": "Venezuela",
+   "how": "searched",
+   "dates": [
+    "August 8, 1928"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388012168",
+     "n": 8,
+     "sentence": "He was born in Barbacoas, Guárico state (nowadays in the state of Aragua), Venezuela, to Juan Díaz and María Márquez de Díaz.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

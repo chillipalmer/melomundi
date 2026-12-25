@@ -1,0 +1,35 @@
+{
+ "key": "Q1492998|fact|performed|wd:Q4365635|",
+ "musician": "Mashina Vremeni",
+ "musician_qid": "Q1492998",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4365635",
+  "reason": "Claude's stage check: database check: The concert was on Lenin Square in Ryazan, but the item is the square in Novosibirsk.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4365635",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "площадь Ленина"
+   ],
+   "matched_label": "Lenin Square (Novosibirsk)",
+   "how": "searched",
+   "dates": [
+    "8 июня 2008"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
+     "n": 352,
+     "sentence": "8 июня 2008 года, при поддержке компании «ТНК-BP», «Машина времени» играет бесплатный концерт в городе Рязани на площади Ленина, который собирает около 20 000 зрителей.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

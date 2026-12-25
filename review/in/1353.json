@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q151999|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q151999",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled to the Dauphiné to see his nieces, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q151999",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Dauphiné"
+   ],
+   "matched_label": "Dauphiné",
+   "how": "link",
+   "dates": [
+    "September 1864"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 592,
+     "sentence": "Im September 1864 reiste er zunächst in die Dauphiné zu seinen Nichten, dann nach Grenoble und Meylan und schließlich nach Lyon, wo Estelle lebte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

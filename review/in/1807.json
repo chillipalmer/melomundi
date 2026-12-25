@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q132732|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q132732",
+  "reason": "Claude's stage check: database check: The cited sentence is about a 1984 Moscow concert and does not mention Bratsk.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q132732",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Братск"
+   ],
+   "matched_label": "Bratsk",
+   "how": "searched",
+   "dates": [
+    "31 мая 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 385,
+     "sentence": "* 1984 — Концерт в 30-й спецшколе, Москва, 29 января (одиночный акустический концерт).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

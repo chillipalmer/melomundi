@@ -1,0 +1,40 @@
+{
+ "key": "Q729964|fact|performed|wd:Q657461|",
+ "musician": "Tomatito",
+ "musician_qid": "Q729964",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q657461",
+  "reason": "Claude's stage check: database check: La Mar de Músicas is held in Cartagena, Spain, not Cartagena, Colombia.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q657461",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cartagena"
+   ],
+   "matched_label": "Cartagena",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175798981",
+     "n": 63,
+     "sentence": "Esta obra también se presentó en el Festival Internacional de la Guitarra de Córdoba, Festival La Mar de Músicas, Cartagena y XIII Bienal de Flamenco de Sevilla.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175798981",
+     "n": 70,
+     "sentence": "Spain Again se publicó a mediados de mayo y el dúo actuó en el Festival Internacional De la Guitarra de Córdoba, el Festival La Mar de Músicas de Cartagena y El Grec de Barcelona.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q44809|fact|performed|wd:Q62|",
+ "musician": "Albert King",
+ "musician_qid": "Q44809",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q62",
+  "reason": "Claude's stage check: database check: The sentence only says he was offered three nights in San Francisco, not that he played them.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q62",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Francisco"
+   ],
+   "matched_label": "San Francisco",
+   "how": "searched",
+   "dates": [
+    "1968"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386242912",
+     "n": 46,
+     "sentence": "In 1968, King was performing at Ike Turner's Manhattan Club in East St. Louis when promoter Bill Graham offered him $1,600 to play three nights at the Fillmore Auditorium in San Francisco.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

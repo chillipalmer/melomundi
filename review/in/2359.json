@@ -1,0 +1,43 @@
+{
+ "key": "Q11649|link|has_member|wd:Q124040370",
+ "musician": "Nirvana",
+ "musician_qid": "Q11649",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q124040370",
+  "reason": "Claude's stage check: database check: The item is an English guitarist born in 1971, not Nirvana's 1988 drummer Dave Foster.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q124040370",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Dave Foster"
+   ],
+   "matched_label": "Dave Foster",
+   "how": "searched",
+   "dates": [
+    "early 1988",
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391974542",
+     "n": 40,
+     "sentence": "In early 1988, Crover moved to San Francisco but recommended Dave Foster as his replacement on drums.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391974542",
+     "n": 275,
+     "sentence": "* Dave Foster – drums (1988)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

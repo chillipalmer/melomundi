@@ -1,0 +1,35 @@
+{
+ "key": "Q192609|fact|performed|wd:Q6523478|",
+ "musician": "Clannad",
+ "musician_qid": "Q192609",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6523478",
+  "reason": "Claude's stage check: database check: The sentence only says the fathers bought and ran the tavern, not that Clannad performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6523478",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Leo's Tavern"
+   ],
+   "matched_label": "Leo's Tavern",
+   "how": "link",
+   "dates": [
+    "1968"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391868967",
+     "n": 19,
+     "sentence": "In 1968, the Brennan and Duggan fathers bought and restored a dilapidated old tavern in nearby Meenaleck and ran it as a music bar called Leo's Tavern.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

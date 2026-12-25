@@ -1,0 +1,43 @@
+{
+ "key": "Q125603|fact|performed|wd:Q7926901|",
+ "musician": "The Clash",
+ "musician_qid": "Q125603",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7926901",
+  "reason": "Claude's stage check: database check: The concert was in Victoria Park, London, but the item is a park in Adelaide.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7926901",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Victoria Park"
+   ],
+   "matched_label": "Victoria Park",
+   "how": "searched",
+   "dates": [
+    "30 April",
+    "30 April 1978"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392130627",
+     "n": 122,
+     "sentence": "On 30 April, the Clash played at Rock Against Racism in Victoria Park, London.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392130627",
+     "n": 258,
+     "sentence": "At their performance on 30 April 1978 at the Rock Against Racism concert in London's Victoria Park for a crowd of between 50,000 and 100,000 people, Strummer wore a T-shirt identifying two far-left armed militant groups: Italy's Red Brigades (Brigate Rosse, misspelt as Brigade Rosse on the T-shirt) and West Germany's Red Army Faction.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

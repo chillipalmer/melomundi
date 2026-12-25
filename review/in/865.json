@@ -1,0 +1,36 @@
+{
+ "key": "Q291970|fact|lived|wd:Q40|",
+ "musician": "Dragana Mirković",
+ "musician_qid": "Q291970",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q40",
+  "reason": "Claude's stage check: database check: The sentence only says she has been an owner in Austria since 2010, not that she lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q40",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Austria",
+    "Аустрија"
+   ],
+   "matched_label": "Austria",
+   "how": "searched",
+   "dates": [
+    "2010"
+   ],
+   "sentences": [
+    {
+     "lang": "sr",
+     "url": "https://sr.wikipedia.org/w/index.php?oldid=31979056",
+     "n": 21,
+     "sentence": "Од 2010. године власница је у Аустрији.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

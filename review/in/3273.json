@@ -1,0 +1,35 @@
+{
+ "key": "Q184386|fact|performed|wd:Q60|",
+ "musician": "Yes",
+ "musician_qid": "Q184386",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence states an induction ceremony, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York City"
+   ],
+   "matched_label": "New York City",
+   "how": "searched",
+   "dates": [
+    "7 April 2017"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390776505",
+     "n": 324,
+     "sentence": "Having been eligible to be inducted into the Rock and Roll Hall of Fame since 1994, Yes were inducted into the 2017 class by Geddy Lee and Alex Lifeson of Rush in a ceremony held in New York City on 7 April 2017.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

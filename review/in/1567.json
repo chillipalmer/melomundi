@@ -1,0 +1,35 @@
+{
+ "key": "Q5928|fact|performed|wd:Q1123106|",
+ "musician": "Jimi Hendrix",
+ "musician_qid": "Q5928",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1123106",
+  "reason": "Claude's stage check: database check: He was brought there to a Cream concert and met Clapton; no performance by him is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1123106",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Regent Street"
+   ],
+   "matched_label": "Regent Street",
+   "how": "searched",
+   "dates": [
+    "October 1, 1966"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389600573",
+     "n": 144,
+     "sentence": "On October 1, 1966, Chandler brought Hendrix to the London Polytechnic at Regent Street, where Cream was scheduled to perform, and where Hendrix and guitarist Eric Clapton met.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

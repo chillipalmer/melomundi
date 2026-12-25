@@ -1,0 +1,35 @@
+{
+ "key": "Q487919|fact|performed|wd:Q172438|",
+ "musician": "The Sweet",
+ "musician_qid": "Q487919",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q172438",
+  "reason": "Claude's stage check: database check: The sentence lists US and Canadian gigs, so this is Peterborough, Ontario, not the English city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q172438",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Peterborough"
+   ],
+   "matched_label": "Peterborough",
+   "how": "searched",
+   "dates": [
+    "2008"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391242294",
+     "n": 299,
+     "sentence": "The band spent the next several months playing festivals and gigs throughout the US and Canada, including Moondance Jam in Walker, Minnesota; headlining at the Rock N Resort Music Festival in North Lawrence, Ohio (near Canal Fulton); London, Ontario's Rock the Park; another headlining gig at Peterborough's Festival of Lights; the Common Ground Festival in Lansing, Michigan; and a benefit concert for victims of California's wildfires at Qualcomm Stadium in San Diego, California.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

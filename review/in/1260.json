@@ -1,0 +1,35 @@
+{
+ "key": "Q343627|fact|performed|wd:Q312576|",
+ "musician": "Giorgos Dalaras",
+ "musician_qid": "Q343627",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q312576",
+  "reason": "Claude's stage check: database check: The sentence points to the Deutsche Oper Berlin, whose choir sang, not the Berlin State Opera.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q312576",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berlin Opera"
+   ],
+   "matched_label": "Berlin State Opera",
+   "how": "searched",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389668525",
+     "n": 81,
+     "sentence": "*The artist's next collaboration with one of the most prominent and long-existent choirs in Europe took part when, in 1996, he interpreted Ariel Ramirez Misa Criolla Mass accompanied by the choir of the Deutsche Oper Berlin in the Berlin Opera.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

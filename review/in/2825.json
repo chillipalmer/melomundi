@@ -1,0 +1,35 @@
+{
+ "key": "Q43137|fact|performed|wd:Q4168741|",
+ "musician": "Sofia Rotaru",
+ "musician_qid": "Q43137",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4168741",
+  "reason": "Claude's stage check: database check: The concert was at the Druzhba stadium in Lviv, not the one in Bakhchysarai.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4168741",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "стадион «Дружба»"
+   ],
+   "matched_label": "Druzhba Stadium, Bakhchysarai",
+   "how": "searched",
+   "dates": [
+    "1989"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155617729",
+     "n": 223,
+     "sentence": "В конце 1980-х годов обострившиеся межнациональные отношения привели к тому, что в 1989 году на сборном концерте во Львове на стадионе «Дружба» присутствовавшая часть зрителей, настроенная против Софии Ротару, встретила певицу плакатами «София, тебя ждёт кара!» и свистом, что привело к столкновениям с её поклонниками.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

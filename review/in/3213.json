@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|performed|wd:Q270|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q270",
+  "reason": "Claude's stage check: database check: The sentence only says he flew to Warsaw, perhaps to act in Hamlet, not that he performed music.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q270",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Варшава"
+   ],
+   "matched_label": "Warsaw",
+   "how": "searched",
+   "dates": [
+    "мае"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 792,
+     "sentence": "Возможно, ради участия в «Гамлете» он в мае прервал лечение во французской клинике Шарантон и прилетел в Варшаву, где в ту пору гастролировала «Таганка».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

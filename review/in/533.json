@@ -1,0 +1,33 @@
+{
+ "key": "Q1042863|fact|performed|wd:Q36307|",
+ "musician": "Carlos di Sarli",
+ "musician_qid": "Q1042863",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q36307",
+  "reason": "Claude's stage check: database check: The sentence means the province of Salta, but the match is the city of Salta.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q36307",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Salta"
+   ],
+   "matched_label": "Salta",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369605117",
+     "n": 11,
+     "sentence": "The orchestra also did tours in the provinces La Pampa, Córdoba, Mendoza, San Juan and Salta.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q488260|fact|performed|wd:Q5448849|",
+ "musician": "Jefferson Airplane",
+ "musician_qid": "Q488260",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5448849",
+  "reason": "Claude's stage check: database check: Bill Graham's Fillmore Auditorium is in San Francisco, but the item is the venue in Denver.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5448849",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Fillmore Auditorium"
+   ],
+   "matched_label": "Fillmore Auditorium",
+   "how": "searched",
+   "dates": [
+    "December 10, 1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393004046",
+     "n": 53,
+     "sentence": "On December 10, 1965, the Airplane played at the first Bill Graham-promoted show at the Fillmore Auditorium, supported by the Great Society and others.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

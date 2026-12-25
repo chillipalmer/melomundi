@@ -1,0 +1,33 @@
+{
+ "key": "Q5928|link|influenced_by|wd:Q435600",
+ "musician": "Jimi Hendrix",
+ "musician_qid": "Q5928",
+ "mark": {
+  "type": "influenced_by",
+  "artist": "wd:Q435600",
+  "reason": "Claude's stage check: database check: The sentence says only that Hendrix listened to him, not that he was an influence.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q435600",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Jimmy Reed"
+   ],
+   "matched_label": "Jimmy Reed",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389600573",
+     "n": 455,
+     "sentence": "Cox stated that during their time serving in the US military, he and Hendrix primarily listened to southern blues artists such as Jimmy Reed and Albert King.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

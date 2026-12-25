@@ -1,0 +1,35 @@
+{
+ "key": "Q5557433|fact|performed|wd:Q9051124|",
+ "musician": "Alfredo Gobbi",
+ "musician_qid": "Q5557433",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q9051124",
+  "reason": "Claude's stage check: database check: The Teatro Nuevo of this tango orchestra was in Buenos Aires, not the Madrid theatre matched.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q9051124",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Nuevo"
+   ],
+   "matched_label": "Nuevo Teatro Alcalá",
+   "how": "searched",
+   "dates": [
+    "1927"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169584097",
+     "n": 7,
+     "sentence": "En 1926, compuso su primer tango, Perro fiel, y al año siguiente actuó en la orquesta del Teatro Nuevo, dirigida por el maestro Antonio Lozzi.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

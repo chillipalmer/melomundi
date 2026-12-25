@@ -1,0 +1,35 @@
+{
+ "key": "Q2710419|fact|performed|wd:Q995561|",
+ "musician": "Cartola",
+ "musician_qid": "Q2710419",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q995561",
+  "reason": "Claude's stage check: database check: The sentence says Flamengo beach (praia do Flamengo), and the item is the whole neighbourhood.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q995561",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "praia do Flamengo"
+   ],
+   "matched_label": "Flamengo District",
+   "how": "link",
+   "dates": [
+    "1970"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73177174",
+     "n": 123,
+     "sentence": "Em 1970 Cartola protagonizou uma série de apresentações promovidas pela União Nacional dos Estudantes, intituladas Cartola Convida, na praia do Flamengo, onde recebia grandes nomes do samba.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

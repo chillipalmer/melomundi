@@ -1,0 +1,35 @@
+{
+ "key": "Q1178|link|student_of|wd:Q6174361",
+ "musician": "Maurice Ravel",
+ "musician_qid": "Q1178",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q6174361",
+  "reason": "Claude's stage check: database check: The sentence means the composer Charles-René, but the item is a botanist.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q6174361",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Charles René"
+   ],
+   "matched_label": "Étienne Charles René Souèges",
+   "how": "searched",
+   "dates": [
+    "1887"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176535628",
+     "n": 15,
+     "sentence": "En 1887 recibió precozmente clases de Charles René (armonía, contrapunto y composición).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

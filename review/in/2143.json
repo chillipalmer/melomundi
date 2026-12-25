@@ -1,0 +1,35 @@
+{
+ "key": "Q1492998|fact|performed|wd:Q1261394|",
+ "musician": "Mashina Vremeni",
+ "musician_qid": "Q1492998",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1261394",
+  "reason": "Claude's stage check: database check: The 1987 concerts were at the Druzhba hall in Moscow, not the later arena in Donetsk.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1261394",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "УСЗ «Дружба»"
+   ],
+   "matched_label": "Druzhba Arena",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
+     "n": 257,
+     "sentence": "В этом же году прошли совместные с группой «Секрет» концерты в УСЗ «Дружба».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

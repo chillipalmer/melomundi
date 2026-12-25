@@ -1,0 +1,42 @@
+{
+ "key": "Q217839|fact|born|wd:Q1428|",
+ "musician": "Otis Redding",
+ "musician_qid": "Q217839",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1428",
+  "reason": "Claude's stage check: database check: The sentences say he was born in Dawson, Georgia, so the state alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1428",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Georgia"
+   ],
+   "matched_label": "Georgia",
+   "how": "searched",
+   "dates": [
+    "September 9, 1941"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390676270",
+     "n": 4,
+     "sentence": "Redding was born in Dawson, Georgia, and his family soon moved to Macon.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390676270",
+     "n": 20,
+     "sentence": "Otis Ray Redding Jr. was born in Dawson, Georgia, on September 9, 1941, the fourth of six children, and the first son of Rev. Otis Ray Redding Sr. and Fannie Mae Roseman.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

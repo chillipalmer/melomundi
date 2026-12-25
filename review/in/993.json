@@ -1,0 +1,43 @@
+{
+ "key": "Q5389553|fact|based|wd:Q994|",
+ "musician": "Erisioni",
+ "musician_qid": "Q5389553",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q994",
+  "reason": "Claude's stage check: database check: The sentences say the ensemble was working in Tbilisi in 1999, not that it is based there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q994",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Tbilisi",
+    "თბილისი"
+   ],
+   "matched_label": "Tbilisi",
+   "how": "link",
+   "dates": [
+    "1999"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1338093749",
+     "n": 5,
+     "sentence": "Georgian Legend was conceived in 1999 when Jim Lowe and Pascal Jourdan were working with Erisioni in Tbilisi.",
+     "status": "settled"
+    },
+    {
+     "lang": "ka",
+     "url": "https://ka.wikipedia.org/w/index.php?oldid=5399871",
+     "n": 5,
+     "sentence": "1999 წელს ანსამბლი თბილისში მუშაობდა ჯიმ ლოუსთან და პასკალ ჯორდანთან ერთად.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

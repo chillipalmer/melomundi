@@ -1,0 +1,33 @@
+{
+ "key": "Q185343|fact|lived|osm:way:214778991|",
+ "musician": "Mark Knopfler",
+ "musician_qid": "Q185343",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:214778991",
+  "reason": "Claude's stage check: database check: The coordinates are near Glasgow; the sentence means Briarfield Road in Gosforth, Newcastle.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:214778991",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Briarfield Road"
+   ],
+   "matched_label": "Briarfield Road",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389921572",
+     "n": 16,
+     "sentence": "The Knopflers originally lived in Glasgow but the family moved to Briarfield Road, Gosforth, Newcastle upon Tyne, in North East England, closer to Knopfler's mother's hometown of Blyth, when Mark was seven years old.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

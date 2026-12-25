@@ -1,0 +1,35 @@
+{
+ "key": "Q2837199|fact|performed|wd:Q1971579|",
+ "musician": "Alisa",
+ "musician_qid": "Q2837199",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1971579",
+  "reason": "Claude's stage check: database check: The sentence means the Palace of Sports in Kyiv, not Luzhniki in Moscow.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1971579",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Дворец спорта"
+   ],
+   "matched_label": "Luzhniki Palace of Sports",
+   "how": "searched",
+   "dates": [
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
+     "n": 62,
+     "sentence": "Летом того же года «Алиса» отыграла выступление на VI фестивале ленинградского рок-клуба, снятом компаний «Русское видео», и на рок-концерте во Дворце Спорта в Киеве, в котором также принимали участие «ДДТ», «Чёрный кофе», Ольга Кормухина и «Наутилус Помпилиус».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

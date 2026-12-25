@@ -1,0 +1,35 @@
+{
+ "key": "Q45682|fact|performed|wd:Q23109|",
+ "musician": "Jean Sibelius",
+ "musician_qid": "Q45682",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23109",
+  "reason": "Claude's stage check: database check: The 1914 Norfolk is the one in Connecticut, USA, but the item is the English county.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23109",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Norfolk"
+   ],
+   "matched_label": "Norfolk",
+   "how": "searched",
+   "dates": [
+    "1914"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391998203",
+     "n": 167,
+     "sentence": "After first composing the work in D-flat major, Sibelius undertook substantive revisions, presenting a D major version in Norfolk, which was well received, as were Finlandia and the Valse triste.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

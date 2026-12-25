@@ -1,0 +1,35 @@
+{
+ "key": "Q1120684|fact|performed|wd:Q23169|",
+ "musician": "Supergrass",
+ "musician_qid": "Q1120684",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23169",
+  "reason": "Claude's stage check: database check: The sentence says Hill Farm in Steventon, Oxfordshire, but the fact says only Oxfordshire.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23169",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Oxfordshire"
+   ],
+   "matched_label": "Oxfordshire",
+   "how": "searched",
+   "dates": [
+    "25–26 July"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390398649",
+     "n": 92,
+     "sentence": "There was also a co-headlining date at 2009's Truck Festival along with Ash, on 25–26 July at Hill Farm in Steventon, Oxfordshire.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q46096|link|work_performed_by|wd:Q219551",
+ "musician": "Felix Mendelssohn",
+ "musician_qid": "Q46096",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q219551",
+  "reason": "Claude's stage check: database check: The sentence gives only Busoni's opinion of Mendelssohn, not a performance of his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q219551",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Busoni"
+   ],
+   "matched_label": "Ferruccio Busoni",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391628745",
+     "n": 326,
+     "sentence": "A contrasting opinion came from the pianist and composer Ferruccio Busoni, who considered Mendelssohn \"a master of undisputed greatness\" and \"an heir of Mozart\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

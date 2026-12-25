@@ -1,0 +1,35 @@
+{
+ "key": "Q77002|fact|performed|wd:Q8652|",
+ "musician": "ATB",
+ "musician_qid": "Q77002",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q8652",
+  "reason": "Claude's stage check: database check: The sentence only says ATB made an announcement during the Miami event, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8652",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Miami"
+   ],
+   "matched_label": "Miami",
+   "how": "searched",
+   "dates": [
+    "24 March 2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375146032",
+     "n": 49,
+     "sentence": "On 24 March 2013, ATB announced during A State of Trance 600 Miami at Ultra Music Festival that he planned to release his next album during the second half of 2013.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

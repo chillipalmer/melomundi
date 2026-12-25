@@ -1,0 +1,35 @@
+{
+ "key": "Q207355|fact|lived|wd:Q84|",
+ "musician": "John Dowland",
+ "musician_qid": "Q207355",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific home Fetter Lane, but the fact says only London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "London"
+   ],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "1604"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386836140",
+     "n": 24,
+     "sentence": "The title page of his 1604 Lachrimae book states that he had a house in Fetter Lane in London.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

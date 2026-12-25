@@ -1,0 +1,33 @@
+{
+ "key": "Q1790036|fact|performed|wd:Q6078521|",
+ "musician": "Enanitos Verdes",
+ "musician_qid": "Q1790036",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6078521",
+  "reason": "Claude's stage check: database check: The beach is in Lima, Peru, but the item is a beach in Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6078521",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "playa El Silencio"
+   ],
+   "matched_label": "Playa Silencio",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176782905",
+     "n": 13,
+     "sentence": "Para promocionar el disco se inició la Big Bang Tour que llevó al grupo a tocar en la Plaza de las Naciones Unidas en Buenos Aires ante 50&nbsp;000 personas y en la playa El Silencio en Lima, Perú delante de 60&nbsp;000 asistentes, la gira tuvo un total de 129 conciertos que incluyeron Latinoamérica y Estados Unidos, se convirtió en la más extensa de un grupo de rock argentino.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

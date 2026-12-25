@@ -1,0 +1,35 @@
+{
+ "key": "Q128121|fact|performed|wd:Q3048859|",
+ "musician": "Mick Jagger",
+ "musician_qid": "Q128121",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3048859",
+  "reason": "Claude's stage check: database check: The sentence names the Eel Pie Island Hotel, but the match is only the island.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3048859",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Eel Pie Island Hotel"
+   ],
+   "matched_label": "Eel Pie Island",
+   "how": "searched",
+   "dates": [
+    "June 1963"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388960154",
+     "n": 50,
+     "sentence": "In June 1963, the band began a five-month residency at the Eel Pie Island Hotel, which the BBC later credited with shaping the band's career.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

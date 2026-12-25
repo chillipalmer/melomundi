@@ -1,0 +1,35 @@
+{
+ "key": "Q130853|fact|performed|wd:Q2946|",
+ "musician": "Plácido Domingo",
+ "musician_qid": "Q130853",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2946",
+  "reason": "Claude's stage check: database check: The sentence lists Versailles as a town among cities, but the item is the Palace of Versailles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2946",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Versailles"
+   ],
+   "matched_label": "Palace of Versailles",
+   "how": "searched",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389673674",
+     "n": 16,
+     "sentence": "Since 2019 he has performed continuously on stages in Berlin, Budapest, Cologne, Graz, Madrid, Mérida, Milan, Monte Carlo, Moscow, Munich, Palermo, Rome, Salzburg, Sofia, Verona, Versailles, Vienna and Zurich.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q887|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q887",
+  "reason": "Claude's stage check: database check: The cited sentence is only a 2010 soundtrack title and does not mention Sverdlovsk or a concert.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q887",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Свердловск"
+   ],
+   "matched_label": "Yekaterinburg",
+   "how": "searched",
+   "dates": [
+    "май 1989"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 375,
+     "sentence": "* 2010 — «Игла Remix. Саундтрек к фильму»",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

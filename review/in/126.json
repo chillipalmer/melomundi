@@ -1,0 +1,33 @@
+{
+ "key": "Q80510|fact|performed|wd:Q102217|",
+ "musician": "Alla Pugacheva",
+ "musician_qid": "Q80510",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q102217",
+  "reason": "Claude's stage check: database check: The line only names a festival in Vitebsk and does not say she performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q102217",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Витебск"
+   ],
+   "matched_label": "Vitebsk",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626916",
+     "n": 387,
+     "sentence": "* Славянский базар в Витебске (Беларусь)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

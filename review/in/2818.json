@@ -1,0 +1,35 @@
+{
+ "key": "Q6096|fact|performed|wd:Q34|",
+ "musician": "Snoop Dogg",
+ "musician_qid": "Q6096",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q34",
+  "reason": "Claude's stage check: database check: The sentence only describes his police stop in Sweden and states no performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sweden"
+   ],
+   "matched_label": "Sweden",
+   "how": "searched",
+   "dates": [
+    "July 25, 2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392989102",
+     "n": 430,
+     "sentence": "He declared in the videos, \"Niggas got me in the back of police car right now in Sweden, cuz\", and \"Pulled a nigga over for nothing, taking us to the station where I've got to go pee in a cup for nothin'.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q180598|fact|based|wd:Q7232053|",
+ "musician": "The Smiths",
+ "musician_qid": "Q180598",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q7232053",
+  "reason": "Claude's stage check: database check: The Portland Street meant is in Manchester, not Hong Kong.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7232053",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Portland Street"
+   ],
+   "matched_label": "Portland Street",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391967597",
+     "n": 52,
+     "sentence": "The band continued to practice, this time at the upstairs of the Portland Street Crazy Face Clothing company, a space secured by their new manager Joe Moss.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

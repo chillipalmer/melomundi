@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|performed|wd:Q2384139|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2384139",
+  "reason": "Claude's stage check: database check: The institute on Volkhonka is the Russian Language Institute of the Academy, not the Pushkin State Institute.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2384139",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Институт русского языка"
+   ],
+   "matched_label": "State Institute of Russian Language",
+   "how": "searched",
+   "dates": [
+    "4 января 1966 года"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 473,
+     "sentence": "4 января 1966 года состоялось выступление Высоцкого в Институте русского языка, расположенном на Волхонке.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

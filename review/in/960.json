@@ -1,0 +1,33 @@
+{
+ "key": "Q153818|fact|lived|wd:Q160409|",
+ "musician": "Emmerich Kálmán",
+ "musician_qid": "Q153818",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q160409",
+  "reason": "Claude's stage check: database check: He rented a flat on a street beside the park, so the park itself is not where he lived.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q160409",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Central Park"
+   ],
+   "matched_label": "Central Park",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29471949",
+     "n": 166,
+     "sentence": "A Central Park nyugati oldalán bérelt lakást egy bérház 11. emeletén.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

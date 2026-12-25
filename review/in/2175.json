@@ -1,0 +1,35 @@
+{
+ "key": "Q83431|fact|performed|wd:Q62|",
+ "musician": "Megadeth",
+ "musician_qid": "Q83431",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q62",
+  "reason": "Claude's stage check: database check: The sentence says only the San Francisco area, and the gigs it names were in Berkeley.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q62",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Francisco"
+   ],
+   "matched_label": "San Francisco",
+   "how": "searched",
+   "dates": [
+    "1984"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393050509",
+     "n": 45,
+     "sentence": "Slayer's Kerry King filled in on rhythm guitar for several shows in the San Francisco area in 1984, starting with the debut gig on February 17 at Ruthie's Inn in Berkeley, California, as well as a gig at The Keystone in Berkeley that April, and would play five shows in total with the band.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

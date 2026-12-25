@@ -1,0 +1,33 @@
+{
+ "key": "Q109612|link|work_performed_by|wd:Q56733980",
+ "musician": "Thelonious Monk",
+ "musician_qid": "Q109612",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q56733980",
+  "reason": "Claude's stage check: database check: The sentence means the jazz saxophonist Steve Lacy, but the item is a singer-songwriter born in 1998.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q56733980",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Steve Lacy"
+   ],
+   "matched_label": "Steve Lacy",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392967422",
+     "n": 154,
+     "sentence": "Lacy recorded many albums entirely focused on Monk's compositions.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

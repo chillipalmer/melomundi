@@ -1,0 +1,35 @@
+{
+ "key": "Q192359|fact|performed|wd:Q577042|",
+ "musician": "João Gilberto",
+ "musician_qid": "Q192359",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q577042",
+  "reason": "Claude's stage check: database check: The 2008 JVC Jazz Festival appearance was in New York, not at the Newport festival in Rhode Island.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q577042",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "JVC Jazz Festival"
+   ],
+   "matched_label": "Newport Jazz Festival",
+   "how": "searched",
+   "dates": [
+    "2008"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389717028",
+     "n": 32,
+     "sentence": "He performed at the JVC Jazz Festival in 2008.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

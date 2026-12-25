@@ -1,0 +1,33 @@
+{
+ "key": "Q124890|fact|performed|wd:Q1017|",
+ "musician": "Sviatoslav Richter",
+ "musician_qid": "Q124890",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1017",
+  "reason": "Claude's stage check: database check: The sentence only says Richter would like to play in Aachen, not that he did.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1017",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Aachen"
+   ],
+   "matched_label": "Aachen",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385302507",
+     "n": 87,
+     "sentence": "After reading a biography of Charlemagne (he was an avid reader), Richter had his secretary send a telegram to the director of the theater in Aachen, Charlemagne's favoured residence city and his burial place, stating \"The Maestro has read a biography of Charlemagne and would like to play at Aquisgrana (Aachen)\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

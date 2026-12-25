@@ -1,0 +1,35 @@
+{
+ "key": "Q1779|fact|recorded|wd:Q1415|",
+ "musician": "Louis Armstrong",
+ "musician_qid": "Q1779",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q1415",
+  "reason": "Claude's stage check: database check: The sentence says Richmond, Indiana, and the fact says only Indiana.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1415",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Indiana"
+   ],
+   "matched_label": "Indiana",
+   "how": "searched",
+   "dates": [
+    "1923"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389713684",
+     "n": 90,
+     "sentence": "They endured several hours on the train to remote Richmond, Indiana, and the band was paid little.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

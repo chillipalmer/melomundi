@@ -1,0 +1,42 @@
+{
+ "key": "Q131861|fact|composed|wd:Q7930499|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q7930499",
+  "reason": "Claude's stage check: database check: The sentences only say he spent summers at Villa Senar, not that he composed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7930499",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Villa Senar"
+   ],
+   "matched_label": "Villa Senar",
+   "how": "searched",
+   "dates": [
+    "1934"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
+     "n": 256,
+     "sentence": "Rachmaninoff spent his summers at Villa Senar until 1939, often with his daughters and grandchildren, with whom he would drive his motorboat on Lake Lucerne, one of his favourite activities.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
+     "n": 221,
+     "sentence": "Pasó los veranos en Villa Senar hasta 1939, a menudo con sus hijas y nietos, con quienes participaba en una de sus actividades favoritas, conducir su lancha a motor en el lago Lucerna.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

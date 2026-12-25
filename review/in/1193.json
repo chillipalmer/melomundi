@@ -1,0 +1,35 @@
+{
+ "key": "Q123829|fact|performed|wd:Q6749314|",
+ "musician": "George Gershwin",
+ "musician_qid": "Q123829",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6749314",
+  "reason": "Claude's stage check: database check: The theater meant is now the Ed Sullivan Theater, but the item is a different one demolished in the early 1900s.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6749314",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Manhattan Theater"
+   ],
+   "matched_label": "Manhattan Theatre",
+   "how": "searched",
+   "dates": [
+    "August 1931"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391939891",
+     "n": 174,
+     "sentence": "A 74-second newsreel film clip of Gershwin playing I Got Rhythm has survived, filmed at the opening of the Manhattan Theater (now The Ed Sullivan Theater) in August 1931.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

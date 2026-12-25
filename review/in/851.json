@@ -1,0 +1,42 @@
+{
+ "key": "Q310539|fact|born|wd:Q1183|",
+ "musician": "Don Omar",
+ "musician_qid": "Q310539",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentences name Santurce in San Juan, while the fact gives only Puerto Rico.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1183",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Puerto Rico",
+   "how": "searched",
+   "dates": [
+    "10 February 1978"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425672",
+     "n": 3,
+     "sentence": "Landrón was born in Santurce, a neighborhood of San Juan, Puerto Rico.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425672",
+     "n": 13,
+     "sentence": "Don Omar was born on 10 February 1978 in Santurce, a neighborhood of San Juan, Puerto Rico, where he was raised, the oldest son of William Landrón and Luz Antonia Rivera.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

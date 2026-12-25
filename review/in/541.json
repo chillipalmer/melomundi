@@ -1,0 +1,33 @@
+{
+ "key": "Q229613|fact|performed|wd:Q11260|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11260",
+  "reason": "Claude's stage check: database check: The sentence means the Broadway theatre in Ponce, Puerto Rico, but the item is Broadway in New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11260",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Broadway"
+   ],
+   "matched_label": "Broadway",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 351,
+     "sentence": "Cantó en los teatros Paramount de la capital, Yaguez de Mayagüez, Broadway de Ponce, así como en las ciudades de Yauco, Manatí, Río Piedras, Cayey, Guayama, Cataño y Arecibo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

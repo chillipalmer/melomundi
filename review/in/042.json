@@ -1,0 +1,33 @@
+{
+ "key": "Q128532|fact|performed|wd:Q7102375|",
+ "musician": "Al Jolson",
+ "musician_qid": "Q128532",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7102375",
+  "reason": "Claude's stage check: database check: The theatre was in Chicago, but the match is the Oriental Theatre in Milwaukee.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7102375",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Oriental Theatre"
+   ],
+   "matched_label": "Oriental Theatre",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392002901",
+     "n": 185,
+     "sentence": "In Chicago, a few weeks later, he sang to 100,000&nbsp;people at Soldier Field, and later that night appeared at the Oriental Theatre with George Jessel where 10,000&nbsp;people had to be turned away.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

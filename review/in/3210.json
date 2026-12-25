@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|composed|wd:Q270|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q270",
+  "reason": "Claude's stage check: database check: The sentence only says he sat by the Vistula looking at the city, not that he wrote a work there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q270",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Варшава"
+   ],
+   "matched_label": "Warsaw",
+   "how": "searched",
+   "dates": [
+    "1973"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 521,
+     "sentence": "Позже, вспоминая о встречах с Высоцким, Ольбрыхский рассказывал: «Он сидел на берегу Вислы и смотрел на реконструированное Старое Място, Варшава же очень сильно пострадала во время войны.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

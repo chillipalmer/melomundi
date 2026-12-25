@@ -1,0 +1,53 @@
+{
+ "key": "Q5977|link|influenced|wd:Q1203",
+ "musician": "Buddy Holly",
+ "musician_qid": "Q5977",
+ "mark": {
+  "type": "influenced",
+  "artist": "wd:Q1203",
+  "reason": "Claude's stage check: database check: The sentence only says Lennon saw Holly perform; it states no influence.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1203",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "John Lennon"
+   ],
+   "matched_label": "John Lennon",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393017559",
+     "n": 270,
+     "sentence": "John Lennon and Paul McCartney saw Holly for the first time when he appeared on Sunday Night at the London Palladium.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "John Lennon"
+   ],
+   "matched_label": "John Lennon",
+   "how": "searched",
+   "dates": [
+    "1975"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393017559",
+     "n": 278,
+     "sentence": "Lennon recorded a cover version of \"Peggy Sue\" on Rock 'n' Roll (1975).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

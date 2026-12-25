@@ -1,0 +1,35 @@
+{
+ "key": "Q343627|fact|performed|wd:Q1123019|",
+ "musician": "Giorgos Dalaras",
+ "musician_qid": "Q343627",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1123019",
+  "reason": "Claude's stage check: database check: The sentence means the Olympion cinema in Thessaloniki, not the Temple of Olympian Zeus in Athens.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1123019",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ολύμπιον"
+   ],
+   "matched_label": "Temple of Olympian Zeus",
+   "how": "searched",
+   "dates": [
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
+     "n": 247,
+     "sentence": "Τα Χριστούγεννα του 1991 παρέμεινε στη Θεσσαλονίκη όπου παρουσίασε το πρόγραμμά του με του Κατσιμιχαίους στο σινεμά \"Ολύμπιον\" μέχρι τον Ιανουάριο του 1992.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

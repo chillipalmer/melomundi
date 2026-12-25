@@ -1,0 +1,35 @@
+{
+ "key": "Q127888|fact|performed|wd:Q4534625|",
+ "musician": "Nautilus Pompilius",
+ "musician_qid": "Q127888",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4534625",
+  "reason": "Claude's stage check: database check: The sentence means the Yunost stadium in Yekaterinburg, but the item is in Belarus.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4534625",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Юность"
+   ],
+   "matched_label": "Yunost Stadium",
+   "how": "searched",
+   "dates": [
+    "14 июня 1997"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670167",
+     "n": 239,
+     "sentence": "Последний официальный концерт состоялся 14 июня 1997 года в Екатеринбурге на крытом хоккейном корте стадиона «Юность», после которого группа прекратила своё существование.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

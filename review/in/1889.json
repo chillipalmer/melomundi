@@ -1,0 +1,35 @@
+{
+ "key": "Q1346706|fact|born|wd:Q494751|",
+ "musician": "Lester Flatt",
+ "musician_qid": "Q1346706",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q494751",
+  "reason": "Claude's stage check: database check: The sentence gives Duncan's Chapel as the birthplace, so Overton County alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q494751",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Overton County"
+   ],
+   "matched_label": "Overton County",
+   "how": "searched",
+   "dates": [
+    "June 19, 1914"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387367091",
+     "n": 3,
+     "sentence": "Flatt was born in Duncan's Chapel, Overton County, Tennessee, United States, to Nannie Mae Haney and Isaac Columbus Flatt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

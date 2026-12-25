@@ -1,0 +1,43 @@
+{
+ "key": "Q80399|fact|performed|wd:Q42735|",
+ "musician": "Edita Piekha",
+ "musician_qid": "Q80399",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The sentences mean the Olympia hall in Paris, not Olympia, Washington.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q42735",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olympia",
+    "Олимпия"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [
+    "1965 и в 1969 году"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384928234",
+     "n": 34,
+     "sentence": "Among the highlights of her career were her appearances at Carnegie Hall, New York and at the Paris Olympia.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156625927",
+     "n": 38,
+     "sentence": "В 1965 и в 1969 году по приглашению Бруно Кокатрикса певица с успехом выступила на сцене парижской «Олимпии» с Московским мюзик-холлом.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q240885|fact|performed|wd:Q42735|",
+ "musician": "Sylvie Vartan",
+ "musician_qid": "Q240885",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The item is Olympia in Washington state, but the sentence means the Olympia hall in Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q42735",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olympia"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [
+    "16 January 1964"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392106482",
+     "n": 47,
+     "sentence": "On 16 January 1964, Sylvie performed with The Beatles, and opened their show at Olympia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

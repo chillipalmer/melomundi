@@ -1,0 +1,33 @@
+{
+ "key": "Q321339|fact|performed|wd:Q16|",
+ "musician": "Paul Oakenfold",
+ "musician_qid": "Q321339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16",
+  "reason": "Claude's stage check: database check: The sentence only describes where the festival took place and does not say he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Canada"
+   ],
+   "matched_label": "Canada",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392860559",
+     "n": 82,
+     "sentence": "The Mekka Electronic Music Festival, otherwise known as the \"electronic Lollapallooza\" took place in ten cities in the United States and Canada during August and September, including New York City, Los Angeles, Toronto and San Francisco.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

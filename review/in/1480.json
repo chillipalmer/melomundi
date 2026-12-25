@@ -1,0 +1,35 @@
+{
+ "key": "Q1666|fact|performed|wd:Q42735|",
+ "musician": "Jacques Brel",
+ "musician_qid": "Q1666",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is the city of Olympia, Washington.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q42735",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olympia"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [
+    "1 November"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385641299",
+     "n": 144,
+     "sentence": "On 1 November, he gave his final concert at the Olympia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q230499|fact|performed|wd:Q270|",
+ "musician": "Violeta Parra",
+ "musician_qid": "Q230499",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q270",
+  "reason": "Claude's stage check: database check: The sentence only states an invitation to perform in Warsaw, not that she performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q270",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Varsovia"
+   ],
+   "matched_label": "Warsaw",
+   "how": "link",
+   "dates": [
+    "1954"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176601128",
+     "n": 36,
+     "sentence": "En 1954 condujo junto a Ricardo García un programa de difusión folcórica en la Radio Chilena, además, este año ganó el Premio Caupolicán a la Mejor Folclorista del Año, lo que le valió una invitación para presentarse en un festival juvenil en Varsovia, Polonia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

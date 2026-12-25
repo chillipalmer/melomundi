@@ -1,0 +1,35 @@
+{
+ "key": "Q231156|fact|performed|wd:Q216853|",
+ "musician": "Mina",
+ "musician_qid": "Q231156",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q216853",
+  "reason": "Claude's stage check: database check: The sentence says Lido di Camaiore, which has its own item, and the fact gives only the commune of Camaiore.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q216853",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Lido di Camaiore"
+   ],
+   "matched_label": "Camaiore",
+   "how": "searched",
+   "dates": [
+    "1978"
+   ],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153943836",
+     "n": 277,
+     "sentence": "I concerti si svolgono non solo nella nuova location del teatro-tenda Bussoladomani in Versilia a Lido di Camaiore (LU), introdotti ogni sera da monologhi di attori comici, tra cui Walter Chiari, Gino Bramieri e il trio La Smorfia di Massimo Troisi, Enzo Decaro e Lello Arena.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

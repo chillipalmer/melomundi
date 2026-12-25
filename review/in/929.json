@@ -1,0 +1,35 @@
+{
+ "key": "Q1768|fact|lived|wd:Q2248839|",
+ "musician": "Ella Fitzgerald",
+ "musician_qid": "Q1768",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2248839",
+  "reason": "Claude's stage check: database check: The sentence means School Street in Yonkers, but the item is the street in Boston.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2248839",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "School Street"
+   ],
+   "matched_label": "School Street",
+   "how": "searched",
+   "dates": [
+    "1925"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389523506",
+     "n": 18,
+     "sentence": "By 1925, Fitzgerald and her family had moved to nearby School Street, a poor Italian area in the Nodine Hill neighborhood.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

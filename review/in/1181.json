@@ -1,0 +1,33 @@
+{
+ "key": "Q128085|fact|performed|wd:Q1781|",
+ "musician": "Georg Solti",
+ "musician_qid": "Q128085",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1781",
+  "reason": "Claude's stage check: database check: Budapest only describes the politician who sponsored the competition; the sentence does not say where he played.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1781",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Budapest"
+   ],
+   "matched_label": "Budapest",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29359094",
+     "n": 48,
+     "sentence": "Tizenhárom évesen megnyert egy budapesti politikus által támogatott zongoravetélkedőt, amelyen többek közt egy saját szerzeményét is eljátszotta.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

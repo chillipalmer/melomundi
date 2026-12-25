@@ -1,0 +1,35 @@
+{
+ "key": "Q997768|fact|performed|wd:Q790443|",
+ "musician": "Julio de Caro",
+ "musician_qid": "Q997768",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q790443",
+  "reason": "Claude's stage check: database check: The sentence means the 18 de Julio theatre in Montevideo, not the avenue.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q790443",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "teatro 18 de julio"
+   ],
+   "matched_label": "18 de Julio Avenue",
+   "how": "searched",
+   "dates": [
+    "1926"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175664997",
+     "n": 62,
+     "sentence": "En los Carnavales de 1926 De Caro volvió a animar los bailes en el teatro 18 de julio de Montevideo con algunos cambios en la orquesta: Baralis fue reemplazado por Olido Sinibaldi y se agregan los violines de Manlio Francia y Antonio Arcieri y los bandoneones de Enrique Pollet y Antonio Romano.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

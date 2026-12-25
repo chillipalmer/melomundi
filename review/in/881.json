@@ -1,0 +1,52 @@
+{
+ "key": "Q1282931|fact|born|wd:Q60|",
+ "musician": "Eddie Palmieri",
+ "musician_qid": "Q1282931",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence states Manhattan, New York City, and the fact gives only New York City.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "New York City",
+    "Nueva York",
+    "ciudad de Nueva York"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [
+    "December 15, 1936",
+    "15 de diciembre de 1936"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392969803",
+     "n": 2,
+     "sentence": "Eduardo Palmieri was born on December 15, 1936, in Manhattan, New York City; his parents were Isabel Maldonado and Carlos Manuel Palmieri, Puerto Ricans from Ponce who had settled in the South Bronx in 1925 and 1926 respectively.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175813202",
+     "n": 0,
+     "sentence": "Eduardo Palmieri Maldonado (Nueva York, 15 de diciembre de 1936-Hackensack, Nueva Jersey, 6 de agosto de 2025), conocido por su nombre artístico Eddie Palmieri, fue un pianista y compositor puertorriqueñoestadounidense de ascendencia corsa, fundador de los grupos La Perfecta, La Perfecta II y Harlem River Drive, reconocido como uno de los artistas más innovadores de la música afrocaribeña y del latín jazz y uno de los pioneros de la salsa.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175813202",
+     "n": 4,
+     "sentence": "Eduardo Palmieri Morales nace el 15 de diciembre de 1936 en la ciudad de Nueva York.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

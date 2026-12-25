@@ -1,0 +1,35 @@
+{
+ "key": "Q6206219|fact|died|wd:Q816|",
+ "musician": "Joanne Shenandoah",
+ "musician_qid": "Q6206219",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q816",
+  "reason": "Claude's stage check: database check: The sentence says she died in Scottsdale, Arizona, and the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q816",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Arizona"
+   ],
+   "matched_label": "Arizona",
+   "how": "searched",
+   "dates": [
+    "November 22, 2021"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392951193",
+     "n": 35,
+     "sentence": "Shenandoah died from idiopathic liver failure on November 22, 2021, in a Scottsdale, Arizona, hospital at age 64.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

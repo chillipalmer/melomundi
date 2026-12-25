@@ -1,0 +1,35 @@
+{
+ "key": "Q1356808|fact|performed|wd:Q6941557|",
+ "musician": "Ernesto Nazareth",
+ "musician_qid": "Q1356808",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6941557",
+  "reason": "Claude's stage check: database check: The match is a school in Illinois, not the National Institute of Music in Rio de Janeiro.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6941557",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "National Institute of Music"
+   ],
+   "matched_label": "Music Institute of Chicago",
+   "how": "searched",
+   "dates": [
+    "1909"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373648853",
+     "n": 21,
+     "sentence": "The following year, he participated in a concert held at the National Institute of Music, playing his gavotte Corbeille de fleurs and tango Batuque.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

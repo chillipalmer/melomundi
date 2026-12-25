@@ -1,0 +1,33 @@
+{
+ "key": "Q7314|fact|lived|wd:Q828|",
+ "musician": "Igor Stravinsky",
+ "musician_qid": "Q7314",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: The sentence means the United States by América, but the item is the whole of the Americas.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q828",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "América"
+   ],
+   "matched_label": "Americas",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=172015244",
+     "n": 50,
+     "sentence": "Stravinski se había adaptado a la vida en Francia, pero al trasladarse a América, a la edad de 58 años, se encontró con una situación muy diferente.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

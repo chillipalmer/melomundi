@@ -1,0 +1,33 @@
+{
+ "key": "Q1785|fact|lived|wd:Q3451281|",
+ "musician": "Charles Aznavour",
+ "musician_qid": "Q1785",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3451281",
+  "reason": "Claude's stage check: database check: The sentence names the Carrefour de l'Odéon neighbourhood, but the item is a different street, rue de l'Odéon.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3451281",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Carrefour de l'Odéon"
+   ],
+   "matched_label": "rue de l'Odéon",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392462164",
+     "n": 223,
+     "sentence": "* At Carrefour de l'Odéon in Paris, a bust of Aznavour was unveiled in 2021, in the neighborhood where Aznavour grew up.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

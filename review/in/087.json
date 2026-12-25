@@ -1,0 +1,35 @@
+{
+ "key": "Q5557433|fact|performed|wd:Q930795|",
+ "musician": "Alfredo Gobbi",
+ "musician_qid": "Q5557433",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q930795",
+  "reason": "Claude's stage check: database check: The sentence means the Sans Souci cabaret on Avenida Corrientes in Buenos Aires, not the palace in Haiti.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q930795",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sans Souci"
+   ],
+   "matched_label": "Sans-Souci Palace",
+   "how": "searched",
+   "dates": [
+    "1942"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169584097",
+     "n": 14,
+     "sentence": "En 1942, formó su primera orquesta, que debutó en el cabaré Sans Souci de la avenida Corrientes.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

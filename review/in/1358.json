@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q25443399|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q25443399",
+  "reason": "Claude's stage check: database check: The item is a municipal building in Simferopol, not the hall of the Assembly of the Nobility where Berlioz conducted.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q25443399",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "salle de l'Assemblée de la noblesse"
+   ],
+   "matched_label": "Gorky St., 10",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 116,
+     "sentence": "Aux concerts qu'il dirige dans la salle de l'Assemblée de la noblesse, il est bissé jusqu'à douze fois.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

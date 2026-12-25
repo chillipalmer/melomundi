@@ -1,0 +1,33 @@
+{
+ "key": "Q562158|fact|performed|wd:Q3766|",
+ "musician": "Thomas A. Dorsey",
+ "musician_qid": "Q562158",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3766",
+  "reason": "Claude's stage check: database check: The sentence only says he visited Damascus, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3766",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Damascus, Syria"
+   ],
+   "matched_label": "Damascus",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373972855",
+     "n": 109,
+     "sentence": "He recalled visiting Damascus, Syria, where he was approached in a bathroom by a man who recognized his name.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

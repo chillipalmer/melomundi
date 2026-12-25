@@ -1,0 +1,33 @@
+{
+ "key": "Q784036|link|performed_work_by|wd:Q454807",
+ "musician": "Jorge Bolet",
+ "musician_qid": "Q784036",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q454807",
+  "reason": "Claude's stage check: database check: The Mikado is by W. S. Gilbert of Gilbert and Sullivan, not the singer Gilbert O'Sullivan.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q454807",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Gilbert"
+   ],
+   "matched_label": "Gilbert O'Sullivan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273287291",
+     "n": 8,
+     "sentence": "musikalischer Direktor des amerikanischen Hauptquartiers in Tokio, wo er die japanische Erstaufführung der Operette The Mikado von Gilbert und Sullivan dirigierte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

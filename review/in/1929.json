@@ -1,0 +1,40 @@
+{
+ "key": "Q1582170|fact|performed|wd:Q62823|",
+ "musician": "Los Hermanos Rosario",
+ "musician_qid": "Q1582170",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q62823",
+  "reason": "Claude's stage check: database check: The sentences state awards at the Barranquilla carnival, not a performance there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q62823",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Barranquilla"
+   ],
+   "matched_label": "Barranquilla",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386223260",
+     "n": 32,
+     "sentence": "They have been awarded multiple times with the \"Congo de Oro\" (Golden Congo) at the Carnival of Barranquilla, in Colombia.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174299512",
+     "n": 27,
+     "sentence": "En Colombia han sido premiados en múltiples ocasiones con los famosos Congos de Oro de los Carnavales de Barranquilla, llegando a ganar en una ocasión El Super Congo de Oro.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

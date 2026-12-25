@@ -1,0 +1,35 @@
+{
+ "key": "Q122232|fact|lived|wd:Q1261|",
+ "musician": "Ginger Baker",
+ "musician_qid": "Q122232",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1261",
+  "reason": "Claude's stage check: database check: The sentence says Parker, Colorado, but the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1261",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Colorado"
+   ],
+   "matched_label": "Colorado",
+   "how": "searched",
+   "dates": [
+    "between 1993 and 1999"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386173959",
+     "n": 56,
+     "sentence": "Baker lived in Parker, Colorado between 1993 and 1999, in part due to his passion for polo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

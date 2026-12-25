@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q26180|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q26180",
+  "reason": "Claude's stage check: database check: The sentence means the church of Saint-Eustache in Paris, not the Caribbean island.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q26180",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Saint-Eustache"
+   ],
+   "matched_label": "Sint Eustatius",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 266,
+     "sentence": "En 1852, il espéra un moment le faire exécuter pour le sacre de ; mais cet événement n'ayant pu aboutir, c'est finalement à l'inauguration de l'exposition universelle le , qu'il fut entendu la première fois à Saint-Eustache sous sa direction.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

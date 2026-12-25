@@ -1,0 +1,95 @@
+{
+ "key": "Q347871|link|performed_work_by|wd:Q132232",
+ "musician": "Sigismond Thalberg",
+ "musician_qid": "Q347871",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q132232",
+  "reason": "Claude's stage check: database check: Kreisleriana is by Robert Schumann, not Clara Schumann.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q132232",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Clara Schumann"
+   ],
+   "matched_label": "Clara Schumann",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381083051",
+     "n": 79,
+     "sentence": "He also played with great skill and inspiration works by Beethoven, Schubert, and Dussek, as well as sight-reading Schumann's Kreisleriana, Op. 16.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=228904958",
+     "n": 66,
+     "sentence": "Ils se rencontrent à plusieurs reprises en octobre et novembre, et Thalberg joue à Schumann des Études de Chopin, de Kessler et Hiller, des morceaux de Beethoven, Schubert, Dussek, et déchiffre à vue les Kreisleriana de son auditeur.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Clara Wieck"
+   ],
+   "matched_label": "Clara Schumann",
+   "how": "link",
+   "dates": [
+    "1830"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
+     "n": 32,
+     "sentence": "In dem Jugendtagebuch Clara Wiecks, mit der Thalberg zusammen musizierte, wird sein Klavierspiel als sehr fertig, jedoch nicht effektvoll genug beschrieben.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=228904958",
+     "n": 21,
+     "sentence": "Il rencontre également Clara Wieck, future star du piano et future femme de Schumann.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Clara Schumann"
+   ],
+   "matched_label": "Clara Schumann",
+   "how": "link",
+   "dates": [
+    "1839",
+    "Frühjahr 1844"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
+     "n": 114,
+     "sentence": "Die Fantasie wurde schon bald nach ihrer Veröffentlichung im Frühjahr 1839 von vielen anderen Pianisten, darunter Clara Schumann, in das eigene Repertoire übernommen.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
+     "n": 127,
+     "sentence": "Die Fantasie wurde im Frühjahr 1844 von Clara Schumann einstudiert und in ihren Konzerten in Russland gespielt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

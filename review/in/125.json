@@ -1,0 +1,35 @@
+{
+ "key": "Q80510|fact|studied|wd:Q4525182|",
+ "musician": "Alla Pugacheva",
+ "musician_qid": "Q80510",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q4525182",
+  "reason": "Claude's stage check: database check: The sentence means a Moscow music school, but the item is a school in Murmansk.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4525182",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Музыкальная школа № 31"
+   ],
+   "matched_label": "School No 31 (Murmansk)",
+   "how": "searched",
+   "dates": [
+    "1956"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626916",
+     "n": 40,
+     "sentence": "В 1956 году, в возрасте 7 лет, родители отдали дочь в музыкальную школу № 31 при музыкальном училище имени М.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

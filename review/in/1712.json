@@ -1,0 +1,33 @@
+{
+ "key": "Q292180|fact|studied|wd:Q1522|",
+ "musician": "Joy Harjo",
+ "musician_qid": "Q292180",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q1522",
+  "reason": "Claude's stage check: database check: The sentence gives Santa Fe, New Mexico, and the fact says only New Mexico.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1522",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "New Mexico"
+   ],
+   "matched_label": "New Mexico",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392547093",
+     "n": 40,
+     "sentence": "She also took filmmaking classes at the Anthropology Film Center in Santa Fe, New Mexico.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "key": "Q560505|fact|performed|wd:Q5747|",
+ "musician": "Benny Moré",
+ "musician_qid": "Q560505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5747",
+  "reason": "Claude's stage check: database check: The sentence means Palmira in Cienfuegos, Cuba, not ancient Palmyra in Syria.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5747",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Palmira"
+   ],
+   "matched_label": "Palmyra",
+   "how": "searched",
+   "dates": [
+    "17 de febrero de 1963"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
+     "n": 62,
+     "sentence": "Su última presentación ocurrió el domingo 17 de febrero de 1963, en Palmira, Cienfuegos, a unos kilómetros de Santa Isabel de las Lajas, su pueblo natal.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
+     "n": 69,
+     "sentence": "A pesar de sentirse muy mal, viajó a Palmira para su próxima presentación pero seguía decaído y débil, en el intermedio de la función toma un breve descanso y acude nuevamente al escenario.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

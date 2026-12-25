@@ -1,0 +1,33 @@
+{
+ "key": "Q254|link|student_of|wd:Q12971",
+ "musician": "Wolfgang Amadeus Mozart",
+ "musician_qid": "Q254",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q12971",
+  "reason": "Claude's stage check: database check: Léopold is Mozart's father Leopold Mozart, not King Leopold I of Belgium.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q12971",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Léopold"
+   ],
+   "matched_label": "Leopold I of Belgium",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241709800",
+     "n": 34,
+     "sentence": "Léopold a envie de faire connaître cet élève hors de pair et son maître, le prince-archevêque, autorisera des tournées qui feront honneur à sa cour.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q44801|fact|performed|wd:Q783476|",
+ "musician": "Peter Alexander",
+ "musician_qid": "Q44801",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q783476",
+  "reason": "Claude's stage check: database check: He hosted the opening as presenter; the sentence does not say he performed music there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q783476",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Austria Center"
+   ],
+   "matched_label": "Austria Center Vienna",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273121475",
+     "n": 55,
+     "sentence": "1987 moderierte er unter großem Zuschauerinteresse die Eröffnung des Austria Centers in Wien.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

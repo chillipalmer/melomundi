@@ -1,0 +1,35 @@
+{
+ "key": "Q66075|link|work_performed_by|wd:Q131285",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q131285",
+  "reason": "Claude's stage check: database check: The sentence names a TV film and not Williams, and the item is the film composer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q131285",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "John Williams"
+   ],
+   "matched_label": "John Williams",
+   "how": "searched",
+   "dates": [
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242131503",
+     "n": 387,
+     "sentence": "* Der Teufelsgeiger [Paganini, le violoniste du diable] (2013), téléfilm allemand réalisé par Bernard Rose.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

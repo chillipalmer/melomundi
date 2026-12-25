@@ -1,0 +1,35 @@
+{
+ "key": "Q1176403|fact|born|wd:Q39178|",
+ "musician": "David Rudder",
+ "musician_qid": "Q1176403",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q39178",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Belmont, Port of Spain, but the fact says only Port of Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q39178",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Port of Spain"
+   ],
+   "matched_label": "Port of Spain",
+   "how": "searched",
+   "dates": [
+    "6 May 1953"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389565326",
+     "n": 5,
+     "sentence": "Born in Belmont, Port of Spain, Trinidad and Tobago, one of nine children, Rudder spent much of his early life with his grandmother, a devout Baptist.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

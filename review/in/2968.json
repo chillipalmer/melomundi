@@ -1,0 +1,35 @@
+{
+ "key": "Q365243|fact|performed|wd:Q28441|",
+ "musician": "Terry Riley",
+ "musician_qid": "Q365243",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q28441",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro São Luiz in Lisbon, but the item is the city of São Luís in Brazil.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q28441",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro São Luis"
+   ],
+   "matched_label": "São Luís",
+   "how": "searched",
+   "dates": [
+    "July 16, 1995"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390105785",
+     "n": 74,
+     "sentence": "* 1995: Lisbon Concert, solo piano concert, recorded live July 16, 1995 Festival dos Capuchos, Teatro São Luis, Lisbon, Portugal., New Albion Records",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

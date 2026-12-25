@@ -1,0 +1,35 @@
+{
+ "key": "Q3137013|fact|lived|wd:Q7473516|",
+ "musician": "Shizuko Kasagi",
+ "musician_qid": "Q3137013",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q7473516",
+  "reason": "Claude's stage check: database check: The sentence only says troupe members were chosen from Osaka and Tokyo, not that she lived in Tokyo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7473516",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "東京"
+   ],
+   "matched_label": "Tokyo",
+   "how": "searched",
+   "dates": [
+    "1938年4月21日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111807763",
+     "n": 89,
+     "sentence": "主な団員は、大阪と東京から選抜されることとなり、大阪からは大谷の指名によってシズ子が選ばれた。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

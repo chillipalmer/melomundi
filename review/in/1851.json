@@ -1,0 +1,51 @@
+{
+ "key": "Q44892|link|work_performed_by|wd:Q214990",
+ "musician": "Kraftwerk",
+ "musician_qid": "Q44892",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q214990",
+  "reason": "Claude's stage check: database check: New Order sampled \"Uranium\"; sampling is not performing or recording Kraftwerk's work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q214990",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "New Order"
+   ],
+   "matched_label": "New Order",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393183777",
+     "n": 274,
+     "sentence": "Post-punk bands Joy Division and New Order were heavily influenced by the band.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "New Order"
+   ],
+   "matched_label": "New Order",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393183777",
+     "n": 276,
+     "sentence": "New Order also sampled \"Uranium\" in its biggest hit \"Blue Monday\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

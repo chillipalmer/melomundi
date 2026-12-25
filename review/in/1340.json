@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q1261392|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1261392",
+  "reason": "Claude's stage check: database check: The sentence means the Drury Lane theatre and its orchestra, but the item is the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1261392",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Drury Lane"
+   ],
+   "matched_label": "Drury Lane",
+   "how": "searched",
+   "dates": [
+    "1847-1848"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 111,
+     "sentence": "Berlioz dirige l'orchestre de Drury Lane à Londres, dont le chef d'orchestre est le compositeur Louis-Antoine Jullien, le roi des concerts promenades et des concerts monstres.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

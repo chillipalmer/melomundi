@@ -1,0 +1,33 @@
+{
+ "key": "Q32927|fact|studied|wd:Q2495829|",
+ "musician": "Valery Leontiev",
+ "musician_qid": "Q32927",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q2495829",
+  "reason": "Claude's stage check: database check: He entered the institute's branch in Vorkuta, but the item is the main university in Saint Petersburg.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2495829",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Ленинградский горный институт"
+   ],
+   "matched_label": "Saint Petersburg Mining University",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626851",
+     "n": 15,
+     "sentence": "Затем переехал в Воркуту, где поступил в филиал Ленинградского горного института, работал лаборантом в Научно-исследовательском институте оснований и подземных сооружений.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

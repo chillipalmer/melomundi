@@ -1,0 +1,33 @@
+{
+ "key": "Q23543|link|performed_work_by|wd:Q300585",
+ "musician": "Selena",
+ "musician_qid": "Q23543",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q300585",
+  "reason": "Claude's stage check: database check: The sentence names Janice Marie Johnson, but the item is her band A Taste of Honey.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q300585",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Janice Marie Johnson"
+   ],
+   "matched_label": "A Taste of Honey",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391586084",
+     "n": 63,
+     "sentence": "\"Sukiyaki\" was originally recorded in Japanese in the 1960s by Kyu Sakamoto; Selena used a translation into Spanish of an English version of the song by Janice Marie Johnson.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

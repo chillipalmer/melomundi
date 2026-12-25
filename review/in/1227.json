@@ -1,0 +1,35 @@
+{
+ "key": "Q5560289|fact|performed|wd:Q84|",
+ "musician": "Giggs",
+ "musician_qid": "Q5560289",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says Drake headlined in London, not that Giggs performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "London"
+   ],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381318425",
+     "n": 53,
+     "sentence": "Giggs collaborator Drake was a surprise headline act at Wireless 2018 in London, filling in for DJ Khaled.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

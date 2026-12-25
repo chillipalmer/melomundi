@@ -1,0 +1,35 @@
+{
+ "key": "Q208767|fact|performed|wd:Q3388829|",
+ "musician": "The Stooges",
+ "musician_qid": "Q208767",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3388829",
+  "reason": "Claude's stage check: database check: The item is State Street in Boston, not the band's communal house in Michigan.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3388829",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "State Street house"
+   ],
+   "matched_label": "State Street",
+   "how": "searched",
+   "dates": [
+    "1967"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389429780",
+     "n": 21,
+     "sentence": "The band's 1967 debut was at their communal State Street house on Halloween night, followed by their next live gig in January 1968.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

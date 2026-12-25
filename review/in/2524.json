@@ -1,0 +1,33 @@
+{
+ "key": "Q736851|fact|performed|wd:Q241|",
+ "musician": "Pino Daniele",
+ "musician_qid": "Q736851",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q241",
+  "reason": "Claude's stage check: database check: The sentence states the more specific place Varadero, not just Cuba.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q241",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cuba"
+   ],
+   "matched_label": "Cuba",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153822643",
+     "n": 2,
+     "sentence": "Nel corso degli anni ha presenziato e suonato in molti palcoscenici di rilievo, come al Festival di Varadero a Cuba e al teatro Olympia di Parigi.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1120684|fact|performed|wd:Q45|",
+ "musician": "Supergrass",
+ "musician_qid": "Q1120684",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q45",
+  "reason": "Claude's stage check: database check: The sentence places the performance at the Paredes de Coura festival, so Portugal alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q45",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Portugal"
+   ],
+   "matched_label": "Portugal",
+   "how": "searched",
+   "dates": [
+    "30 July"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390398649",
+     "n": 91,
+     "sentence": "The band headlined Wychwood Festival on 30 May and also Sellindge Music Festival (6 June), Provinssirock Festival (13 June) and a short European trek in July at BBK Live (10 July) at Bilbao, Bikini Festival (11 July) in Toulouse, Festival Les Ardentes (12 July) in Liège (Belgium) and Paredes de Coura Festival (30 July) in Portugal.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

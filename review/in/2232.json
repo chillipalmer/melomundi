@@ -1,0 +1,35 @@
+{
+ "key": "Q231156|fact|performed|wd:Q42735|",
+ "musician": "Mina",
+ "musician_qid": "Q231156",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is Olympia, Washington.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q42735",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olympia"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [
+    "beginning of 1962"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392847820",
+     "n": 55,
+     "sentence": "Mina performed on Spanish TV and at the Paris Olympia hall at the beginning of 1962.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

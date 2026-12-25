@@ -1,0 +1,35 @@
+{
+ "key": "Q23543|fact|performed|wd:Q549437|",
+ "musician": "Selena",
+ "musician_qid": "Q23543",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q549437",
+  "reason": "Claude's stage check: database check: The concert was at the Memorial Coliseum in Corpus Christi, Texas, not the arena in Portland, Oregon.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q549437",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Memorial Coliseum"
+   ],
+   "matched_label": "Veterans Memorial Coliseum",
+   "how": "searched",
+   "dates": [
+    "7 de febrero de 1993"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176641268",
+     "n": 108,
+     "sentence": "Selena lanzó Selena Live! en 1993, el álbum incluye canciones en vivo que fueron interpretadas por Selena durante un concierto gratis en el Memorial Coliseum de Corpus Christi, el 7 de febrero de 1993; además incluye tres canciones de estudio: No debes jugar, La llamada, y Tú robaste mi corazón, un dueto con el artista mexicanoestadounidense de origen Tejano Emilio Navaira.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q964002|fact|performed|wd:Q23154|",
+ "musician": "Roni Size",
+ "musician_qid": "Q964002",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23154",
+  "reason": "Claude's stage check: database check: The sentence is about a charity football match, not a musical performance in Bristol.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23154",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bristol"
+   ],
+   "matched_label": "Bristol",
+   "how": "searched",
+   "dates": [
+    "September 2009"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392803404",
+     "n": 40,
+     "sentence": "Williams is an avid Bristol Rovers fan and turned out for them in the charity match vs rivals Bristol City on May Bank Holiday Monday, 2013.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

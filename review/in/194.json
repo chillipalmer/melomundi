@@ -1,0 +1,35 @@
+{
+ "key": "Q229606|fact|performed|wd:Q200036|",
+ "musician": "Anna Vissi",
+ "musician_qid": "Q229606",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q200036",
+  "reason": "Claude's stage check: database check: The sentence names the Volos Symphony Orchestra but does not say the concert was in Volos.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q200036",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Βόλος"
+   ],
+   "matched_label": "Volos",
+   "how": "searched",
+   "dates": [
+    "30 Νοεμβρίου 2021"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
+     "n": 337,
+     "sentence": "Η Βίσση τραγούδησε με την Συμφωνική Ορχήστρα του Βόλου, παρουσία χιλιάδων θεατών.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

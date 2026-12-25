@@ -1,0 +1,35 @@
+{
+ "key": "Q484427|fact|performed|wd:Q128260|",
+ "musician": "The Cure",
+ "musician_qid": "Q484427",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q128260",
+  "reason": "Claude's stage check: database check: St Edward's was a venue around Crawley, not the school in Oxford.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q128260",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "St Edward's"
+   ],
+   "matched_label": "St Edward's School",
+   "how": "searched",
+   "dates": [
+    "1977 and 1978"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392076626",
+     "n": 25,
+     "sentence": "The band continued to perform regularly around Crawley (including the Rocket, St Edward's, and Queen's Square in particular) throughout 1977 and 1978.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "Q242023|fact|performed|wd:Q7244850|",
+ "musician": "Carmen Amaya",
+ "musician_qid": "Q242023",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7244850",
+  "reason": "Claude's stage check: database check: The match is the Princess Theatre in Melbourne, not the one in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7244850",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "London Princess Theatre",
+    "Princess Theatre"
+   ],
+   "matched_label": "Princess Theatre",
+   "how": "link",
+   "dates": [
+    "1948"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380797324",
+     "n": 73,
+     "sentence": "She was a great success at the London Princess Theatre in 1948, and also on her next American tour.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176398676",
+     "n": 75,
+     "sentence": "Obtiene un resonante éxito en el Princess Theatre londinense en 1948, y en su siguiente gira por América, recorre Argentina en 1950.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

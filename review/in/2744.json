@@ -1,0 +1,35 @@
+{
+ "key": "Q49481|fact|performed|wd:Q649|",
+ "musician": "Sergei Prokofiev",
+ "musician_qid": "Q49481",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q649",
+  "reason": "Claude's stage check: database check: The sentence only says he spent time in Moscow, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q649",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Moscow"
+   ],
+   "matched_label": "Moscow",
+   "how": "searched",
+   "dates": [
+    "1927"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390614483",
+     "n": 104,
+     "sentence": "Over more than two months, he spent time in Moscow and Leningrad (as St Petersburg had been renamed), where he enjoyed a very successful staging of The Love for Three Oranges in the Mariinsky Theatre.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q930112|fact|based|wd:Q824|",
+ "musician": "The Decemberists",
+ "musician_qid": "Q930112",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q824",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Portland, Oregon.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q824",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Oregon"
+   ],
+   "matched_label": "Oregon",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392496195",
+     "n": 0,
+     "sentence": "The Decemberists are an American indie rock band from Portland, Oregon, formed in 2000.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

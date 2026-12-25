@@ -1,0 +1,33 @@
+{
+ "key": "Q541599|fact|performed|wd:Q1798235|",
+ "musician": "Dolores O'Riordan",
+ "musician_qid": "Q541599",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1798235",
+  "reason": "Claude's stage check: database check: The sentence means St Mary's Cathedral in Limerick, not the Dublin church matched.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1798235",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "St Mary's Cathedral"
+   ],
+   "matched_label": "St Mary's Cathedral",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391981982",
+     "n": 214,
+     "sentence": "During a New Year's Eve party under the Spire of St Mary's Cathedral, she performed with a quartet from the Irish Chamber Orchestra, playing \"Linger\", \"Zombie\" and one solo, \"The Journey\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

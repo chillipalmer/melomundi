@@ -1,0 +1,35 @@
+{
+ "key": "Q997768|fact|performed|wd:Q781245|",
+ "musician": "Julio de Caro",
+ "musician_qid": "Q997768",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q781245",
+  "reason": "Claude's stage check: database check: San Martín here is a theatre, not the city of General San Martín.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q781245",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Martín"
+   ],
+   "matched_label": "General San Martín",
+   "how": "searched",
+   "dates": [
+    "1928"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175664997",
+     "n": 70,
+     "sentence": "Para los Carnavales de 1928 actuó en los teatros Ópera y San Martín y prosiguió luego con actuaciones en cine.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

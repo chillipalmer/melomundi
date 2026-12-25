@@ -1,0 +1,33 @@
+{
+ "key": "Q7304|fact|composed|wd:Q1026567|",
+ "musician": "Gustav Mahler",
+ "musician_qid": "Q7304",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q1026567",
+  "reason": "Claude's stage check: database check: The sentence means Steinbach in Austria, but the item is Steinbach in Manitoba, Canada.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1026567",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Steinbach"
+   ],
+   "matched_label": "Steinbach",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392795320",
+     "n": 135,
+     "sentence": "Now firmly under the influence of the folk-poem collection, Mahler produced a stream of song settings at Steinbach, and composed his Second and Third Symphonies there.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

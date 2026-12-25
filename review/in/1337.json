@@ -1,0 +1,33 @@
+{
+ "key": "Q232752|fact|performed|wd:Q38888|",
+ "musician": "Haris Alexiou",
+ "musician_qid": "Q232752",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q38888",
+  "reason": "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is ancient Olympia in Greece.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38888",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olympia"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11963538",
+     "n": 82,
+     "sentence": "Η συνεργασία με τη Δήμητρα Γαλάνη τελειώνει με μια συναυλία στο Olympia του Παρισιού.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

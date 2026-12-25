@@ -1,0 +1,35 @@
+{
+ "key": "Q1351212|fact|performed|wd:Q1509|",
+ "musician": "Robert Lockwood Jr.",
+ "musician_qid": "Q1351212",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1509",
+  "reason": "Claude's stage check: database check: The sentence says Memphis, Tennessee, but the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1509",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Tennessee"
+   ],
+   "matched_label": "Tennessee",
+   "how": "searched",
+   "dates": [
+    "1938"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388325630",
+     "n": 17,
+     "sentence": "He also played with Howlin' Wolf and others in Memphis, Tennessee, around 1938.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

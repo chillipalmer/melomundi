@@ -1,0 +1,33 @@
+{
+ "key": "Q104326|fact|performed|wd:Q6583|",
+ "musician": "Jean-Michel Jarre",
+ "musician_qid": "Q104326",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6583",
+  "reason": "Claude's stage check: database check: The sentence places the performance at the Erg Chebbi dunes of Merzouga, and the fact says only Sahara.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6583",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sahara"
+   ],
+   "matched_label": "Sahara",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393022516",
+     "n": 157,
+     "sentence": "The performance was in front of the Erg Chebbi Dunes of Merzouga, in the Sahara.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

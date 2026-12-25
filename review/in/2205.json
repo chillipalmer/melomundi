@@ -1,0 +1,33 @@
+{
+ "key": "Q2831|fact|lived|osm:way:13297813|",
+ "musician": "Michael Jackson",
+ "musician_qid": "Q2831",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:13297813",
+  "reason": "Claude's stage check: database check: The family home was on Jackson Street in Gary, Indiana, but the match is a street in Los Angeles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:13297813",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Jackson Street"
+   ],
+   "matched_label": "Jackson Street",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391565824",
+     "n": 27,
+     "sentence": "He was the eighth of ten children in the Jackson family, an African-American working-class household living in a two-bedroom home on Jackson Street.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q26876|fact|performed|wd:Q334|",
+ "musician": "Taylor Swift",
+ "musician_qid": "Q26876",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q334",
+  "reason": "Claude's stage check: database check: The sentence mentions only Singapore's exclusivity deal and does not state that she performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q334",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Singapore"
+   ],
+   "matched_label": "Singapore",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393188606",
+     "n": 172,
+     "sentence": "During the run of the Eras Tour, there were controversies surrounding Ticketmaster's monopoly that led to political scrutiny in the US, venue mismanagement that led to a concertgoer's death in Brazil, and Singapore's exclusivity deal that led to political tension in Southeast Asia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

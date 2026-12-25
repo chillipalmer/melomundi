@@ -1,0 +1,33 @@
+{
+ "key": "Q839817|fact|performed|wd:Q482993|",
+ "musician": "Runrig",
+ "musician_qid": "Q839817",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q482993",
+  "reason": "Claude's stage check: database check: The show was in City Park, Stirling, Scotland, but the item is Park City, Utah.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q482993",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "City Park"
+   ],
+   "matched_label": "Park City",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392596999",
+     "n": 119,
+     "sentence": "The tour concluded with a final show in Stirling's City Park entitled The Last Dance which took place over two days and was attended by over 50,000 people over the course of the two dates.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

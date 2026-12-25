@@ -1,0 +1,33 @@
+{
+ "key": "Q1060576|link|has_member|wd:Q83338",
+ "musician": "The Drifters",
+ "musician_qid": "Q1060576",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q83338",
+  "reason": "Claude's stage check: database check: The Williams from Mobile, Alabama who left the Drifters is not the actor Robin Williams.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q83338",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Williams"
+   ],
+   "matched_label": "Robin Williams",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391741832",
+     "n": 107,
+     "sentence": "When the group passed through Williams's hometown of Mobile, Alabama, Williams left the group.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

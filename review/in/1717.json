@@ -1,0 +1,33 @@
+{
+ "key": "Q738404|fact|performed|wd:Q2028075|",
+ "musician": "Juan Gabriel",
+ "musician_qid": "Q738404",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2028075",
+  "reason": "Claude's stage check: database check: The sentence means the Orange Bowl stadium, but the item is the college football game.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2028075",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Orange Bowl"
+   ],
+   "matched_label": "Orange Bowl",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176828097",
+     "n": 13,
+     "sentence": "También conquistó otros escenarios míticos como el Hollywood Bowl, el Orange Bowl, el Florida Park de Madrid, la Plaza México, el Estadio Azteca.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

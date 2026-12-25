@@ -1,0 +1,35 @@
+{
+ "key": "Q463918|fact|performed|wd:Q1148023|",
+ "musician": "Mariza",
+ "musician_qid": "Q463918",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1148023",
+  "reason": "Claude's stage check: database check: The sentence means Bela Vista in Lisbon, not the municipality in Mato Grosso do Sul, Brazil.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1148023",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bela Vista"
+   ],
+   "matched_label": "Bela Vista",
+   "how": "searched",
+   "dates": [
+    "6 de Junho"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73574771",
+     "n": 97,
+     "sentence": "Neste ano, o festival realizou-se na Bela Vista, em Lisboa, e Mariza foi uma das convidadas portuguesas para o espetáculo, que reuniu numa tarde de Primavera, 6 de Junho, mais de oito mil pessoas na assistência.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

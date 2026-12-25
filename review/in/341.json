@@ -1,0 +1,35 @@
+{
+ "key": "Q332953|fact|performed|wd:Q1454|",
+ "musician": "Bert Jansch",
+ "musician_qid": "Q332953",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1454",
+  "reason": "Claude's stage check: database check: The sentence says Durham, North Carolina, but the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1454",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "North Carolina"
+   ],
+   "matched_label": "North Carolina",
+   "how": "searched",
+   "dates": [
+    "15 April"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389381097",
+     "n": 115,
+     "sentence": "Jansch again opened for Young's 2011 tour, beginning on 15 April in Durham, North Carolina, and having a final solo performance in Chicago on 7 May.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

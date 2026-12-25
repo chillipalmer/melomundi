@@ -1,0 +1,35 @@
+{
+ "key": "Q243472|fact|performed|wd:Q683720|",
+ "musician": "Jascha Heifetz",
+ "musician_qid": "Q243472",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q683720",
+  "reason": "Claude's stage check: database check: The item is the 1901 hall in Buffalo, not the Temple of Music and Art in Tucson.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q683720",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Temple of Music and Art"
+   ],
+   "matched_label": "Temple of Music",
+   "how": "searched",
+   "dates": [
+    "October 28, 1927"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392111225",
+     "n": 64,
+     "sentence": "On October 28, 1927, Heifetz was the starring act at the grand opening of Tucson, Arizona's Temple of Music and Art.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

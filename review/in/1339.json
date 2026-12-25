@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|lived|wd:Q1362663|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1362663",
+  "reason": "Claude's stage check: database check: The sentence only says a portrait was made for the Villa Medici, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1362663",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Villa Medici"
+   ],
+   "matched_label": "Villa Medici",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 245,
+     "sentence": "Ende April fertigte der Maler Émile Signol für die Villa Medici ein Porträt von Berlioz an.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

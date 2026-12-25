@@ -1,0 +1,35 @@
+{
+ "key": "Q7312|fact|performed|wd:Q254835|",
+ "musician": "Franz Schubert",
+ "musician_qid": "Q7312",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q254835",
+  "reason": "Claude's stage check: database check: The sentence only describes a journey through Gastein and states no performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q254835",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Gastein"
+   ],
+   "matched_label": "Bad Gastein",
+   "how": "link",
+   "dates": [
+    "été de 1825"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242120288",
+     "n": 83,
+     "sentence": "L'été de 1825 est consacré, en compagnie de Vogl, à un grand voyage à Linz, Steyr, Salzbourg, Gastein et Gmunden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

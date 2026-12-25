@@ -1,0 +1,33 @@
+{
+ "key": "Q5383|fact|studied|wd:Q148349|",
+ "musician": "David Bowie",
+ "musician_qid": "Q5383",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q148349",
+  "reason": "Claude's stage check: database check: The sentence names Stockwell Infants School, while the fact gives only the district of Lambeth.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q148349",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Stockwell Infants School"
+   ],
+   "matched_label": "Lambeth",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 29,
+     "sentence": "Bowie attended Stockwell Infants School until he was six, acquiring a reputation as a gifted and single-minded child—and a defiant brawler.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

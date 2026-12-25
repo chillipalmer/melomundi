@@ -1,0 +1,44 @@
+{
+ "key": "Q2306|fact|recorded|wd:Q2739066|",
+ "musician": "Pink Floyd",
+ "musician_qid": "Q2306",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q2739066",
+  "reason": "Claude's stage check: database check: The sentence places the studio at 35 Britannia Row in Islington, but the matched coordinates are its later Fulham site.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2739066",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "35 Britannia Row",
+    "Britannia Row Studios"
+   ],
+   "matched_label": "Britannia Row Studios",
+   "how": "link",
+   "dates": [
+    "1975",
+    "January 1993"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391488870",
+     "n": 223,
+     "sentence": "In 1975, Pink Floyd bought a three-storey group of church halls at 35 Britannia Row in Islington and began converting them into a recording studio and storage space.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391488870",
+     "n": 332,
+     "sentence": "In January 1993, they began working on a new album, The Division Bell, in Britannia Row Studios, where Gilmour, Mason and Wright worked collaboratively, improvising material.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

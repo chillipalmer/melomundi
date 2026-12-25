@@ -1,0 +1,35 @@
+{
+ "key": "Q40912|link|played_with|wd:Q568509",
+ "musician": "Frank Sinatra",
+ "musician_qid": "Q40912",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q568509",
+  "reason": "Claude's stage check: database check: The sentence means bandleader Harry James, not the actor Theo James.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q568509",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "James"
+   ],
+   "matched_label": "Theo James",
+   "how": "searched",
+   "dates": [
+    "July"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392094369",
+     "n": 52,
+     "sentence": "It was with the James band that Sinatra released his first commercial record \"From the Bottom of My Heart\" in July.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

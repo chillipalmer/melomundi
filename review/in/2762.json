@@ -1,0 +1,33 @@
+{
+ "key": "Q131433|fact|lived|wd:Q23768|",
+ "musician": "Shania Twain",
+ "musician_qid": "Q131433",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q23768",
+  "reason": "Claude's stage check: database check: She only owns property in Las Vegas; the sentence gives Corseaux as her residence.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23768",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Las Vegas"
+   ],
+   "matched_label": "Las Vegas",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392109656",
+     "n": 338,
+     "sentence": "She is a long-time resident of Corseaux, Switzerland, where her son was born, and she also owns properties in Las Vegas and the Bahamas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

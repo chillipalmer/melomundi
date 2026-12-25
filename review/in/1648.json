@@ -1,0 +1,33 @@
+{
+ "key": "Q205721|link|work_performed_by|wd:Q203871",
+ "musician": "Joni Mitchell",
+ "musician_qid": "Q205721",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q203871",
+  "reason": "Claude's stage check: database check: The \"Rush\" who recorded \"Urge for Going\" is the folk singer Tom Rush, not the Canadian rock band.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q203871",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Rush"
+   ],
+   "matched_label": "Rush",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391768387",
+     "n": 96,
+     "sentence": "He took \"Urge for Going\" to the popular folk artist Judy Collins, but she was not interested in the song at the time, so Rush recorded it himself.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

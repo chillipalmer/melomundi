@@ -1,0 +1,35 @@
+{
+ "key": "Q229613|fact|performed|wd:Q7777430|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7777430",
+  "reason": "Claude's stage check: database check: The match is the Theatre Royal in Glasgow, not the Teatro Royal where Gardel made this debut.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7777430",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Royal"
+   ],
+   "matched_label": "Theatre Royal",
+   "how": "searched",
+   "dates": [
+    "18 de junio de 1915"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 82,
+     "sentence": "El 18 de junio de 1915 debutaron en el Teatro Royal, con lleno completo, y por primera vez el público les pidió que repitieran los temas al grito de «tocate otra, Carlitos».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q2622339|fact|performed|wd:Q5206|",
+ "musician": "Lev Leshchenko",
+ "musician_qid": "Q2622339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5206",
+  "reason": "Claude's stage check: database check: The sentence only says a festival took place in Stavropol, not that Leshchenko performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5206",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ставрополь"
+   ],
+   "matched_label": "Stavropol",
+   "how": "searched",
+   "dates": [
+    "2022"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156263347",
+     "n": 122,
+     "sentence": "В конце апреля, начале мая 2022 года в Ставрополе прошёл фестиваль «Солдатский конверт».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

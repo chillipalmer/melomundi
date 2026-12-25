@@ -1,0 +1,42 @@
+{
+ "key": "Q1151|fact|performed|wd:Q9005|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q9005",
+  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is its metropolitan area.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q9005",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Brüssel"
+   ],
+   "matched_label": "Brussels metropolitan area",
+   "how": "searched",
+   "dates": [
+    "September 1842"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 346,
+     "sentence": "In Brüssel, der ersten Zwischenstation, wo Berlioz gemeinsam mit Marie ab dem 21. September 1842 drei Wochen verbrachte, war dieser neben dem mäßigen finanziellen Ertrag auch enttäuscht vom desinteressierten Publikum.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 521,
+     "sentence": "In Brüssel hingegen, der nächsten Station von Berlioz und Marie, fand die Aufführung von L’enfance du Christ nur mäßige Resonanz.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

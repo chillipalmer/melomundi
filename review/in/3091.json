@@ -1,0 +1,35 @@
+{
+ "key": "Q546930|fact|formed|osm:node:11148857105|",
+ "musician": "Thievery Corporation",
+ "musician_qid": "Q546930",
+ "mark": {
+  "role": "formed",
+  "place": "osm:node:11148857105",
+  "reason": "Claude's stage check: database check: The matched point is near 9th Street NW, not the original 18th Street club where the group formed in 1995.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:node:11148857105",
+ "facts": [
+  {
+   "role": "formed",
+   "names_as_read": [
+    "Eighteenth Street Lounge"
+   ],
+   "matched_label": "Eighteenth Street Lounge",
+   "how": "address",
+   "dates": [
+    "summer of 1995"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391260556",
+     "n": 2,
+     "sentence": "Thievery Corporation was formed in the summer of 1995 at Washington D.C.'s Eighteenth Street Lounge.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

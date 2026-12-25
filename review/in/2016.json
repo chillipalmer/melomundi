@@ -1,0 +1,42 @@
+{
+ "key": "Q462983|fact|born|wd:Q1563|",
+ "musician": "Machito",
+ "musician_qid": "Q462983",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1563",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace more exactly as the Jesús María neighbourhood of Havana.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1563",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "La Habana"
+   ],
+   "matched_label": "Havana",
+   "how": "link",
+   "dates": [
+    "3 de diciembre de 1909"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175813276",
+     "n": 0,
+     "sentence": "Francisco Raúl Gutiérrez Grillo, más conocido por su nombre artístico Machito, El Padrino o Frank Grillo (La Habana, 3 de diciembre de 1909 - Londres, 15 de abril de 1984) fue un músico y cantante cubano que desempeñó un papel fundamental en la historia y creación del jazz afrocubano. y de la difusión del mambo.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175813276",
+     "n": 3,
+     "sentence": "Francisco nació en el barrio Jesús María, en La Habana, Cuba, el 3 de diciembre de 1909.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

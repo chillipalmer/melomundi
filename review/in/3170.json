@@ -1,0 +1,33 @@
+{
+ "key": "Q5068769|fact|lived|wd:Q948219|",
+ "musician": "valentin",
+ "musician_qid": "Q5068769",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q948219",
+  "reason": "Claude's stage check: database check: The sentence says he worked in the fields of Coachella, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q948219",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Coachella"
+   ],
+   "matched_label": "Coachella",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176349286",
+     "n": 6,
+     "sentence": "Una vez allá, comenzó a trabajar en los campos de Coachella y en varios trabajos que le encomendaban.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

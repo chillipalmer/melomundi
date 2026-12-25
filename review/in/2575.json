@@ -1,0 +1,43 @@
+{
+ "key": "Q44190|fact|performed|wd:Q210891|",
+ "musician": "Radiohead",
+ "musician_qid": "Q44190",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentences mean the Glastonbury Festival, but the item is the town of Glastonbury.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q210891",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glastonbury"
+   ],
+   "matched_label": "Glastonbury",
+   "how": "searched",
+   "dates": [
+    "2003 and 2004",
+    "2017"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392946028",
+     "n": 161,
+     "sentence": "Radiohead toured in 2003 and 2004, with performances in Europe, the US, Australia and Japan, including performances at the Field Day, Glastonbury and Coachella festivals.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392946028",
+     "n": 277,
+     "sentence": "OKNOTOK reached number two on the UK Album Chart, boosted by Radiohead's televised Glastonbury performance that week, and reached number 23 on the US Billboard 200.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

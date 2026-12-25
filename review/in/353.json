@@ -1,0 +1,35 @@
+{
+ "key": "Q458663|fact|performed|wd:Q38888|",
+ "musician": "Beth Carvalho",
+ "musician_qid": "Q458663",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q38888",
+  "reason": "Claude's stage check: database check: The venue is the Olímpia concert house in São Paulo, not Olympia in Greece.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38888",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olímpia"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
+     "n": 207,
+     "sentence": "* 1991 - Show de Beth Carvalho - na casa de shows Olímpia, em São Paulo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

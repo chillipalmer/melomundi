@@ -1,0 +1,56 @@
+{
+ "key": "Q1151|fact|performed|wd:Q64|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q64",
+  "reason": "Claude's stage check: database check: The sentences describe stays and meetings in Berlin but do not say he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q64",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berlin"
+   ],
+   "matched_label": "Berlin",
+   "how": "searched",
+   "dates": [
+    "1843"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 364,
+     "sentence": "Während des einmonatigen Aufenthalts in Berlin zeigte sich Berlioz beeindruckt vom musikalischen Niveau der Stadt; auch König Friedrich Wilhelm IV. und die Kronprinzessin zeigten musikalisches Interesse.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 406,
+     "sentence": "Auf seiner Rückreise nach Paris kam Berlioz nach einer Zwischenstation in Riga am in Berlin an.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 646,
+     "sentence": "In Berlin – er besuchte die Stadt mehrfach, unter anderem 1843 und 1847 – war er von der reichen musikalischen Landschaft beeindruckt.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391042058",
+     "n": 159,
+     "sentence": "During the tour he had enjoyable meetings with Mendelssohn and Schumann in Leipzig, Wagner in Dresden and Meyerbeer in Berlin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

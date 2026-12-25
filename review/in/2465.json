@@ -1,0 +1,36 @@
+{
+ "key": "Q202536|fact|performed|wd:Q812|",
+ "musician": "Paulina Rubio",
+ "musician_qid": "Q202536",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q812",
+  "reason": "Claude's stage check: database check: The sentence says Orlando, Florida, and the fact says only Florida.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q812",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Florida"
+   ],
+   "matched_label": "Florida",
+   "how": "searched",
+   "dates": [
+    "15 April 2022",
+    "15 de abril de 2022"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391020653",
+     "n": 381,
+     "sentence": "It began on 15 April 2022 in Orlando, Florida, and ended on 22 May in Los Angeles, California.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

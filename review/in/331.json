@@ -1,0 +1,43 @@
+{
+ "key": "Q560505|fact|performed|wd:Q211604|",
+ "musician": "Benny Moré",
+ "musician_qid": "Q560505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q211604",
+  "reason": "Claude's stage check: database check: The sentence means a cabaret in Mexico, not the Paris district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q211604",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Montparnasse"
+   ],
+   "matched_label": "Montparnasse",
+   "how": "searched",
+   "dates": [
+    "1945",
+    "junio de 1945"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392321575",
+     "n": 34,
+     "sentence": "On 21 June 1945, Moré went with Conjunto Matamoros to Mexico, where he performed in two of the most famous cabarets: the Montparnasse and the Río Rosa.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
+     "n": 30,
+     "sentence": "En junio de 1945 viajó con el Conjunto Matamoros a México, donde actuó en dos de los más famosos cabarets de la época, el Montparnasse y el Río Rosa.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

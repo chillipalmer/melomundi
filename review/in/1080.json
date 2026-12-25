@@ -1,0 +1,34 @@
+{
+ "key": "Q504583|fact|born|wd:Q786|",
+ "musician": "Fernando Villalona",
+ "musician_qid": "Q504583",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q786",
+  "reason": "Claude's stage check: database check: The sentence says he was born in Montecristi, Dominican Republic, but the fact gives only the country.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q786",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Dominican Republic",
+    "República Dominicana"
+   ],
+   "matched_label": "Dominican Republic",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173037609",
+     "n": 12,
+     "sentence": "Fernando Villalona nació en Montecristi, República Dominicana, hijo de Ángel Ramón Villalona y Virginia Arcadia Évora de Villalona.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q272203|fact|performed|wd:Q1121950|",
+ "musician": "Van Morrison",
+ "musician_qid": "Q272203",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1121950",
+  "reason": "Claude's stage check: database check: The sentence means the O2 in Dublin, but the item is the O2 in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1121950",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "O2"
+   ],
+   "matched_label": "The O2",
+   "how": "searched",
+   "dates": [
+    "4 February 2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390827794",
+     "n": 304,
+     "sentence": "He appeared in concert at Odyssey Arena in Belfast on 3 February and at the O2 in Dublin on 4 February 2012.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q229139|fact|studied|wd:Q8023525|",
+ "musician": "Peggy Lee",
+ "musician_qid": "Q229139",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q8023525",
+  "reason": "Claude's stage check: database check: Peggy Lee's school was in Wimbledon, North Dakota, but the item is the school in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8023525",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Wimbledon High School"
+   ],
+   "matched_label": "Wimbledon High School",
+   "how": "searched",
+   "dates": [
+    "1937"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386209556",
+     "n": 15,
+     "sentence": "She graduated from Wimbledon High School in 1937.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

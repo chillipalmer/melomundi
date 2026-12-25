@@ -1,0 +1,33 @@
+{
+ "key": "Q1209252|link|performed_work_by|wd:Q543737",
+ "musician": "The Clancy Brothers",
+ "musician_qid": "Q1209252",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q543737",
+  "reason": "Claude's stage check: database check: The sentence says the Furey Brothers recorded Bogle's song, not that the Clancy Brothers performed it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q543737",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Eric Bogle"
+   ],
+   "matched_label": "Eric Bogle",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386746041",
+     "n": 170,
+     "sentence": "\"The Green Fields of France\", also known as \"Willie McBride\", by Eric Bogle had become a hit with a recording by the Clancys' old back-up musicians, the Furey Brothers, in the early 1980s.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

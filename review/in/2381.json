@@ -1,0 +1,33 @@
+{
+ "key": "Q1008489|fact|performed|wd:Q40855|",
+ "musician": "Okean Elzy",
+ "musician_qid": "Q1008489",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q40855",
+  "reason": "Claude's stage check: database check: The sentence means the city of Dnipro and its stadium, but the item is the river Dnieper.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q40855",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Дніпро"
+   ],
+   "matched_label": "Dnieper",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "uk",
+     "url": "https://uk.wikipedia.org/w/index.php?oldid=49322830",
+     "n": 68,
+     "sentence": "Виступи також відбулись на стадіонах Львова, Дніпра, Одеси та Харкова.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

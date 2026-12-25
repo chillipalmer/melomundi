@@ -1,0 +1,33 @@
+{
+ "key": "Q7076856|fact|performed|wd:Q5746469|",
+ "musician": "Octeto Buenos Aires",
+ "musician_qid": "Q7076856",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5746469",
+  "reason": "Claude's stage check: database check: Canal 7 here is the Buenos Aires channel, not the one in Neuquén.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5746469",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Canal 7"
+   ],
+   "matched_label": "Channel 7 (Neuquén)",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174962757",
+     "n": 15,
+     "sentence": "Una de sus actuaciones fue en Canal 7 Grabaron dos discos de larga duración y el segundo tiene una deficiente calidad técnica de grabación.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q123829|fact|composed|wd:Q90|",
+ "musician": "George Gershwin",
+ "musician_qid": "Q123829",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says he stayed in Paris and sought teachers, not that he composed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "mid-1920s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391939891",
+     "n": 72,
+     "sentence": "In the mid-1920s, Gershwin stayed in Paris for a short period, during which he applied to study composition with the noted Nadia Boulanger, who, along with several other prospective tutors such as Maurice Ravel, turned him down, afraid that rigorous classical study would ruin his jazz-influenced style.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

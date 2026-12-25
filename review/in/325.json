@@ -1,0 +1,33 @@
+{
+ "key": "Q150767|fact|lived|wd:Q5187677|",
+ "musician": "Benjamin Britten",
+ "musician_qid": "Q150767",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q5187677",
+  "reason": "Claude's stage check: database check: The matched item is the whole of Cromwell Road, not the house at number 173 the sentence names.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5187677",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "173 Cromwell Road"
+   ],
+   "matched_label": "173 Cromwell Road",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390570753",
+     "n": 369,
+     "sentence": "There are memorial plaques to him at three of his London homes: 173 Cromwell Road, 45a St John's Wood High Street, and 8 Halliford Street in Islington.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

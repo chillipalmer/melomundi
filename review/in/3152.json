@@ -1,0 +1,35 @@
+{
+ "key": "Q6107|fact|died|wd:Q7894830|",
+ "musician": "Tupac Shakur",
+ "musician_qid": "Q6107",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q7894830",
+  "reason": "Claude's stage check: database check: The sentence says he was taken there and put on life support, but does not say he died there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7894830",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "University Medical Center of Southern Nevada"
+   ],
+   "matched_label": "University Medical Center of Southern Nevada",
+   "how": "link",
+   "dates": [
+    "September 13, 1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390878491",
+     "n": 276,
+     "sentence": "Shakur was taken to the University Medical Center of Southern Nevada where he was heavily sedated and put on life support.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

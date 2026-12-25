@@ -1,0 +1,35 @@
+{
+ "key": "Q16582321|fact|performed|osm:node:377908347|",
+ "musician": "Jorge Sobral",
+ "musician_qid": "Q16582321",
+ "mark": {
+  "role": "performed",
+  "place": "osm:node:377908347",
+  "reason": "Claude's stage check: database check: The map point is a different spot near Union Square, not the theatre on Post Street that the sentence means.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:node:377908347",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "On the Square"
+   ],
+   "matched_label": "On the Square",
+   "how": "address",
+   "dates": [
+    "1995"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=167747388",
+     "n": 51,
+     "sentence": "* Forever (1995), estrenada en el teatro \"On the Square\" en San Francisco, California, junto a los bailarines Mayoral y Elsa María y la cantante Marcela Ríos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

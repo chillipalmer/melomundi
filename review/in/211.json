@@ -1,0 +1,35 @@
+{
+ "key": "Q603123|link|played_with|wd:Q60823362",
+ "musician": "Antonio Mairena",
+ "musician_qid": "Q603123",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q60823362",
+  "reason": "Claude's stage check: database check: The sentence means a guitarist active in 1930, but the item is a Spanish drummer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q60823362",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Javier Molina"
+   ],
+   "matched_label": "Javier Molina",
+   "how": "searched",
+   "dates": [
+    "1930"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174694763",
+     "n": 26,
+     "sentence": "En 1930 actuó en el cabaret Kursaal de Sevilla, acompañado por la guitarra de Javier Molina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

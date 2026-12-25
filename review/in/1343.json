@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q1794|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1794",
+  "reason": "Claude's stage check: database check: The sentence only says he arrived and was well received in Frankfurt, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1794",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Frankfurt"
+   ],
+   "matched_label": "Frankfurt",
+   "how": "searched",
+   "dates": [
+    "1842"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 348,
+     "sentence": "Berlioz’ Ankunft in Frankfurt traf Operndirektor Carl Guhr unvorbereitet, da Meyerbeers diesbezügliche Briefe ihn nicht erreicht hatten, doch wurde Berlioz von den Frankfurtern wohlgesonnen empfangen, da er hier durch Robert Schumann bereits einen Namen hatte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

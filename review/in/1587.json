@@ -1,0 +1,35 @@
+{
+ "key": "Q131725|link|played_with|wd:Q311232",
+ "musician": "Joan Baez",
+ "musician_qid": "Q131725",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q311232",
+  "reason": "Claude's stage check: database check: Gibson is the folk singer Bob Gibson at Newport in 1959, not Tyrese Gibson.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q311232",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Gibson"
+   ],
+   "matched_label": "Tyrese Gibson",
+   "how": "searched",
+   "dates": [
+    "1959"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391066125",
+     "n": 61,
+     "sentence": "Gibson invited Baez to perform with him at the 1959 Newport Folk Festival, where they sang two duets, \"Virgin Mary Had One Son\" and \"We Are Crossing Jordan River\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

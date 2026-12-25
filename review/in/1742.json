@@ -1,0 +1,41 @@
+{
+ "key": "Q156485|fact|lived|wd:Q3450053|",
+ "musician": "Juliette Gréco",
+ "musician_qid": "Q156485",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3450053",
+  "reason": "Claude's stage check: database check: Number 20 is given as the home of her mother's friend, while the sentence that says Gréco lived there gives number 7.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3450053",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "20, rue Servandoni",
+    "7, rue Servandoni"
+   ],
+   "matched_label": "20, rue Servandoni",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242037909",
+     "n": 19,
+     "sentence": "Elle sait que cette amie de sa mère habite près de l'église Saint-Sulpice, 20, rue Servandoni.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242037909",
+     "n": 26,
+     "sentence": "[[Fichier:Greco-1950-Harcourt.jpg|vignette|redresse|gauche|En 1950, elle pose pour le Studio Harcourt, cheveux longs et frange.]] Juliette noue des relations amicales avec de jeunes artistes (elle vit un temps avec le peintre Bernard Quentin au 7, rue Servandoni) et intellectuels du quartier de Saint-Germain-des-Prés, dont Anne-Marie Cazalis et Boris Vian.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

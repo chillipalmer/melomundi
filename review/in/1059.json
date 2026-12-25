@@ -1,0 +1,33 @@
+{
+ "key": "Q313868|fact|performed|wd:Q16985502|",
+ "musician": "Fela Kuti",
+ "musician_qid": "Q313868",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16985502",
+  "reason": "Claude's stage check: database check: Fela Kuti's nightclub was in the Empire Hotel in Lagos, but the item is a hotel in New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16985502",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Empire Hotel"
+   ],
+   "matched_label": "The Empire Hotel",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389131579",
+     "n": 34,
+     "sentence": "Kuti set up a nightclub in the Empire Hotel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

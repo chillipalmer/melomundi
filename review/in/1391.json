@@ -1,0 +1,35 @@
+{
+ "key": "Q1078152|fact|performed|wd:Q1134652|",
+ "musician": "Hisaya Morishige",
+ "musician_qid": "Q1078152",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1134652",
+  "reason": "Claude's stage check: database check: The sentence says only that he directed the play that launched the troupe there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1134652",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "東京宝塚劇場"
+   ],
+   "matched_label": "Tokyo Takarazuka Theater",
+   "how": "searched",
+   "dates": [
+    "1962年1月"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112156953",
+     "n": 90,
+     "sentence": "東京宝塚劇場で自ら演出した『南の島に雪が降る』で旗揚げした。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

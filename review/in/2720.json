@@ -1,0 +1,33 @@
+{
+ "key": "Q556024|fact|studied|wd:Q5383987|",
+ "musician": "Sasha",
+ "musician_qid": "Q556024",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q5383987",
+  "reason": "Claude's stage check: database check: The sentence only says he passed the entrance exam, not that he studied at the college.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5383987",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Epsom College"
+   ],
+   "matched_label": "Epsom College",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385052540",
+     "n": 14,
+     "sentence": "After what he described as an \"idyllic childhood\", Sasha passed the entrance exam for Epsom College at age 17.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

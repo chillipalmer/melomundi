@@ -1,0 +1,33 @@
+{
+ "key": "Q512|fact|lived|wd:Q598741|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q598741",
+  "reason": "Claude's stage check: database check: The sentence means Vorontsovka in Orenburg Oblast, Russia, but the item is Tashir in Armenia.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q598741",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Vorontsovka"
+   ],
+   "matched_label": "Tashir",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380298962",
+     "n": 19,
+     "sentence": "Nina and Vladimir were evacuated to the village of Vorontsovka in Orenburg Oblast, where the boy had to spend six days a week at kindergarten while his mother worked twelve hours a day in a chemical factory.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

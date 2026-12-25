@@ -1,0 +1,35 @@
+{
+ "key": "Q152505|fact|performed|wd:Q1741|",
+ "musician": "Leonard Bernstein",
+ "musician_qid": "Q152505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1741",
+  "reason": "Claude's stage check: database check: He wrote and narrated a film shot in Vienna; no musical performance there is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1741",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vienna"
+   ],
+   "matched_label": "Vienna",
+   "how": "searched",
+   "dates": [
+    "1970"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389453989",
+     "n": 269,
+     "sentence": "In 1970, Bernstein wrote and narrated \"Bernstein on Beethoven: A Celebration in Vienna,\" an in-depth exploration of Beethoven on the composer's 200th birthday, filmed on location in and around Vienna.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

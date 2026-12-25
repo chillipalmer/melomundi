@@ -1,0 +1,35 @@
+{
+ "key": "Q309913|fact|performed|wd:Q2887|",
+ "musician": "Ibrahim Ferrer",
+ "musician_qid": "Q309913",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2887",
+  "reason": "Claude's stage check: database check: The sentence means Santiago, Cuba, but the item is Santiago, Chile.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2887",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Santiago"
+   ],
+   "matched_label": "Santiago",
+   "how": "searched",
+   "dates": [
+    "1953"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377586903",
+     "n": 11,
+     "sentence": "In 1953, Ferrer began performing with Pacho Alonso's group in Santiago, Cuba.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

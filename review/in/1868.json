@@ -1,0 +1,35 @@
+{
+ "key": "Q536566|fact|lived|wd:Q84|",
+ "musician": "Laurel Aitken",
+ "musician_qid": "Q536566",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says Brixton, London; the fact says only London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "London"
+   ],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389589831",
+     "n": 7,
+     "sentence": "Aitken moved to Brixton, London, in 1960 and recorded for the Blue Beat label, releasing fifteen singles before returning to Jamaica in 1963.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

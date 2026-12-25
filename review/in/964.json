@@ -1,0 +1,35 @@
+{
+ "key": "Q264029|fact|performed|wd:Q2326|",
+ "musician": "Emperor",
+ "musician_qid": "Q264029",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2326",
+  "reason": "Claude's stage check: database check: The sentence means the town of Notodden, but the item is the wider municipality, and the town has its own item.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2326",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Notodden"
+   ],
+   "matched_label": "Notodden Municipality",
+   "how": "searched",
+   "dates": [
+    "7 October 2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392738788",
+     "n": 45,
+     "sentence": "On 7 October 2006, Emperor performed at the under-18 Motstøy-festival in their home town of Notodden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

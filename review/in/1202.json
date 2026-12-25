@@ -1,0 +1,33 @@
+{
+ "key": "Q130311|fact|studied|wd:Q7357523|",
+ "musician": "George Michael",
+ "musician_qid": "Q130311",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q7357523",
+  "reason": "Claude's stage check: database check: The item is a village in Greater Manchester, while the sentence means Roe Green school in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7357523",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Roe Green"
+   ],
+   "matched_label": "Roe Green",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73703853",
+     "n": 25,
+     "sentence": "Ele estudou na escola de ensino fundamental Roe Green e na Kingsbury High School, no ensino médio.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

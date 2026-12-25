@@ -1,0 +1,35 @@
+{
+ "key": "Q310339|fact|performed|wd:Q23109|",
+ "musician": "Carl Perkins",
+ "musician_qid": "Q310339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23109",
+  "reason": "Claude's stage check: database check: The sentence means Norfolk, Virginia, not the English county.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23109",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Norfolk"
+   ],
+   "matched_label": "Norfolk",
+   "how": "searched",
+   "dates": [
+    "March 21, 1956"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390051168",
+     "n": 88,
+     "sentence": "After playing a show in Norfolk, Virginia, on March 21, 1956, the Perkins Brothers Band headed to New York City for a March 24 appearance on NBC-TV's Perry Como Show.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

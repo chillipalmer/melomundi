@@ -1,0 +1,35 @@
+{
+ "key": "Q104326|fact|performed|wd:Q29|",
+ "musician": "Jean-Michel Jarre",
+ "musician_qid": "Q104326",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q29",
+  "reason": "Claude's stage check: database check: The sentence places the concert at the Monasterio de Santo Toribio de Liébana, and the fact says only Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q29",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Spain"
+   ],
+   "matched_label": "Spain",
+   "how": "searched",
+   "dates": [
+    "2017"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393022516",
+     "n": 199,
+     "sentence": "In 2017, he performed a concert near the fortress of Masada, for the purpose of saving the Dead Sea and to highlight \"the anti-environmental policies of Donald Trump.\" He also performed a special concert for the opening of the Año Jubilar (Jubilee year) at the Monasterio de Santo Toribio de Liébana, in Spain.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q42775|fact|performed|wd:Q503366|",
+ "musician": "Johnny Cash",
+ "musician_qid": "Q42775",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q503366",
+  "reason": "Claude's stage check: database check: The shows were at the Carter Family Fold outside Bristol, not in Bristol.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q503366",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bristol, Virginia"
+   ],
+   "matched_label": "Bristol",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392023098",
+     "n": 335,
+     "sentence": "He also performed surprise shows at the Carter Family Fold outside Bristol, Virginia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q5977|fact|performed|wd:Q5429895|",
+ "musician": "Buddy Holly",
+ "musician_qid": "Q5977",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5429895",
+  "reason": "Claude's stage check: database check: The sentence means the Fair Park Coliseum in Lubbock; the item is the arena in Dallas.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5429895",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Fair Park Coliseum"
+   ],
+   "matched_label": "Fair Park Coliseum",
+   "how": "searched",
+   "dates": [
+    "February"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393017559",
+     "n": 50,
+     "sentence": "In February, Holly opened for Presley at the Fair Park Coliseum, in April at the Cotton Club, and again in June at the Coliseum.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

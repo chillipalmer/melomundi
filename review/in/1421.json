@@ -1,0 +1,60 @@
+{
+ "key": "Q7314|link|arranged_work_by|wd:Q7315",
+ "musician": "Igor Stravinsky",
+ "musician_qid": "Q7314",
+ "mark": {
+  "type": "arranged_work_by",
+  "artist": "wd:Q7315",
+  "reason": "Claude's stage check: database check: The sentence says Stravinsky borrowed themes for a new ballet, not that he arranged a work by Tchaikovsky.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7315",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "Tchaikovsky"
+   ],
+   "matched_label": "Pyotr Ilyich Tchaikovsky",
+   "how": "searched",
+   "dates": [
+    "1928"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392691984",
+     "n": 128,
+     "sentence": "Basing the music on romantic ballets like Swan Lake and borrowing many themes from Tchaikovsky, Stravinsky wrote The Fairy's Kiss with Danish writer Hans Christian Andersen's tale The Ice-Maiden as the subject.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Tchaikovsky"
+   ],
+   "matched_label": "Pyotr Ilyich Tchaikovsky",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392691984",
+     "n": 38,
+     "sentence": "Stravinsky's first major task from Rimsky-Korsakov was the four-movement Piano Sonata in F minor in the style of Glazunov and Tchaikovsky – Stravinsky paused temporarily to write a cantata for Rimsky-Korsakov's 60th birthday celebration, which the latter described as \"not bad\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392691984",
+     "n": 108,
+     "sentence": "The interest in Pushkin shared by Stravinsky and Diaghilev led to Mavra, a comic opera begun in 1921 that exhibited the former's rejection of Rimsky-Korsakov's style and his turn towards classic Russian operatists like Tchaikovsky, Glinka, and Dargomyzhsky.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

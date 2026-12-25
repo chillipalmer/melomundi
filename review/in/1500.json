@@ -1,0 +1,33 @@
+{
+ "key": "Q5950|fact|lived|wd:Q1456|",
+ "musician": "James Brown",
+ "musician_qid": "Q5950",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1456",
+  "reason": "Claude's stage check: database check: The sentence only mentions parole from the state prison system, not a home there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1456",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "South Carolina"
+   ],
+   "matched_label": "South Carolina",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391380603",
+     "n": 177,
+     "sentence": "This was Brown's first public performance since his parole from the South Carolina prison system in February.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

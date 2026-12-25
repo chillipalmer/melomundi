@@ -1,0 +1,35 @@
+{
+ "key": "Q303|fact|performed|wd:Q673772|",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q673772",
+  "reason": "Claude's stage check: database check: The Bon Air was a club, but the item is a residential community in Virginia.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q673772",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bon Air club"
+   ],
+   "matched_label": "Bon Air",
+   "how": "searched",
+   "dates": [
+    "July 17, 1954"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 81,
+     "sentence": "The trio played publicly for the first time at the Bon Air club on July 17, 1954.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

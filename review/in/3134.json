@@ -1,0 +1,35 @@
+{
+ "key": "Q365567|fact|performed|wd:Q3123802|",
+ "musician": "Toots Thielemans",
+ "musician_qid": "Q365567",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3123802",
+  "reason": "Claude's stage check: database check: The sentence says the concerts celebrated Thielemans with other players, not that Thielemans performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3123802",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Jazz at Lincoln Center"
+   ],
+   "matched_label": "Jazz at Lincoln Center",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378388214",
+     "n": 70,
+     "sentence": "In 2012 the Jazz at Lincoln Center concerts in New York celebrated Thieleman's 90th birthday with, among others, Herbie Hancock, Eliane Elias, and Kenny Werner.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q217839|fact|performed|wd:Q1348537|",
+ "musician": "Otis Redding",
+ "musician_qid": "Q217839",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1348537",
+  "reason": "Claude's stage check: database check: The sentence says only that Graham proposed that Redding play there, not that he did.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1348537",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Fillmore Auditorium"
+   ],
+   "matched_label": "The Fillmore",
+   "how": "link",
+   "dates": [
+    "late 1966"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390676270",
+     "n": 105,
+     "sentence": "Booking agent Bill Graham proposed that Redding play at the Fillmore Auditorium in late 1966.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

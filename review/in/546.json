@@ -1,0 +1,33 @@
+{
+ "key": "Q229613|fact|lived|osm:way:1503793897|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:1503793897",
+  "reason": "Claude's stage check: database check: The coordinates fall well south of the San Nicolás district of Buenos Aires where the sentence puts this address.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:1503793897",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Calle Uruguay 162"
+   ],
+   "matched_label": "Calle Uruguay 162",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392000788",
+     "n": 20,
+     "sentence": "Gardel's mother settled at the western edge of the central San Nicolás district of Buenos Aires, at Calle Uruguay 162.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

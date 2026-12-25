@@ -1,0 +1,33 @@
+{
+ "key": "Q153300|link|played_with|wd:Q1234845",
+ "musician": "Paco de Lucía",
+ "musician_qid": "Q153300",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q1234845",
+  "reason": "Claude's stage check: database check: María is Paco's sister, but the item is a Japanese band.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1234845",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "María"
+   ],
+   "matched_label": "Maria",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176421216",
+     "n": 18,
+     "sentence": "Por deseo de aquel, se dedicó a aprender los fundamentos de la guitarra flamenca, manteniéndose alejado de virtuosismos y centrándose en los estándares del toque y en el acompañamiento del cante, tanto de su hermano Pepe como de su hermana María.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

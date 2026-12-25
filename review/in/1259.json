@@ -1,0 +1,35 @@
+{
+ "key": "Q343627|fact|performed|wd:Q10305|",
+ "musician": "Giorgos Dalaras",
+ "musician_qid": "Q343627",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10305",
+  "reason": "Claude's stage check: database check: The sentence places it in the USA with the Philadelphia Orchestra (Saratoga), not Zaragoza in Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10305",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Σαραγόσα"
+   ],
+   "matched_label": "Zaragoza",
+   "how": "searched",
+   "dates": [
+    "Αύγουστο του 2001"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
+     "n": 126,
+     "sentence": "* Τον Αύγουστο του 2001, συνεργάστηκε με την περίφημη Philadelphia Orchestra στη Σαραγόσα των ΗΠΑ, υπό τη διεύθυνση του Charles Dutoit.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

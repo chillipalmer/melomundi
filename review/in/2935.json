@@ -1,0 +1,35 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q11502616|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11502616",
+  "reason": "Claude's stage check: database check: The sentence names the Yokohama Prince Hotel, a different hotel from the Shin Yokohama Prince.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11502616",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "横浜プリンスホテル"
+   ],
+   "matched_label": "Shin Yokohama Prince Hotel",
+   "how": "searched",
+   "dates": [
+    "10月30日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 741,
+     "sentence": ": 10月30日：ホンダ・サウンド・カーゴ トゥデイ・ライブ（神奈川県・横浜プリンスホテル）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

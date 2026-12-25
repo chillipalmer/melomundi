@@ -1,0 +1,35 @@
+{
+ "key": "Q58608|link|has_member|wd:Q40096",
+ "musician": "Arcade Fire",
+ "musician_qid": "Q58608",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q40096",
+  "reason": "Claude's stage check: database check: \"Will\" is band member Will Butler, not the actor Will Smith.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q40096",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Will"
+   ],
+   "matched_label": "Will Smith",
+   "how": "searched",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391862328",
+     "n": 155,
+     "sentence": "On May 19, 2012, Arcade Fire (minus members Will and Tim) made their third appearance on Saturday Night Live, playing as a backup band for musical guest and host Mick Jagger.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q206466|fact|lived|wd:Q4552263|",
+ "musician": "Mahalia Jackson",
+ "musician_qid": "Q206466",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q4552263",
+  "reason": "Claude's stage check: database check: The sentence states Water Street in the Sixteenth Ward, but the fact gives only the ward.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4552263",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Sixteenth Ward"
+   ],
+   "matched_label": "16th Ward of New Orleans",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389141892",
+     "n": 26,
+     "sentence": "Duke hosted Charity and their five other sisters and children in her leaky three-room shotgun house on Water Street in New Orleans' Sixteenth Ward.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q4100|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4100",
+  "reason": "Claude's stage check: database check: The sentence states only an opera commission in Baden-Baden, not a performance by him.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4100",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Baden-Baden"
+   ],
+   "matched_label": "Baden-Baden",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 561,
+     "sentence": "In Baden-Baden bekam Berlioz vom Spielbankpächter Edouard Bénazet den Auftrag, für die Eröffnung des Theater Baden-Baden die Oper Béatrice et Bénédict frei nach William Shakespeares Viel Lärm um nichts zu schreiben.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

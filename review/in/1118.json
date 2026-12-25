@@ -1,0 +1,37 @@
+{
+ "key": "Q40912|fact|performed|wd:Q782|",
+ "musician": "Frank Sinatra",
+ "musician_qid": "Q40912",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q782",
+  "reason": "Claude's stage check: database check: The sentence places the show at the Kauai County Fair, so Hawaii alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q782",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hawaii",
+    "Havaí"
+   ],
+   "matched_label": "Hawaii",
+   "how": "link",
+   "dates": [
+    "April 1952",
+    "abril de 1952"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73754617",
+     "n": 166,
+     "sentence": "Em abril de 1952, se apresentou na Feira do Condado de Kauai, no Havaí.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

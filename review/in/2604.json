@@ -1,0 +1,44 @@
+{
+ "key": "Q736099|fact|born|wd:Q2634|",
+ "musician": "Renato Carosone",
+ "musician_qid": "Q736099",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2634",
+  "reason": "Claude's stage check: database check: The sentences give the more specific birthplace Vico dei Tornieri, not just Naples.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2634",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Naples",
+    "Napoli"
+   ],
+   "matched_label": "Naples",
+   "how": "link",
+   "dates": [
+    "3 January 1920",
+    "3 gennaio 1920"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376478200",
+     "n": 5,
+     "sentence": "Carosone was born on 3 January 1920 in Naples, in Vico dei Tornieri, near Piazza Mercato, to Antonio and Carolina Daino, along with sister Olga and brother Ottavio.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152808302",
+     "n": 3,
+     "sentence": "Renato Carosone (per l'anagrafe Carusone) nacque il 3 gennaio 1920 a Napoli, in vico dei Tornieri, a due passi da piazza del Mercato, da Antonio e da Carolina Daino, primo di altri due fratelli, Olga e Ottavio.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1086279|fact|lived|wd:Q2922078|",
+ "musician": "Christophe",
+ "musician_qid": "Q1086279",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2922078",
+  "reason": "Claude's stage check: database check: The matched item is the whole boulevard, not the house at number 146 that the sentence gives.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2922078",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "146, boulevard du Montparnasse"
+   ],
+   "matched_label": "146, boulevard du Montparnasse",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241167361",
+     "n": 103,
+     "sentence": "À Paris, il a habité boulevard Flandrin (arrondissement) puis au 146, boulevard du Montparnasse (arrondissement).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

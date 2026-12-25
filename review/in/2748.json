@@ -1,0 +1,36 @@
+{
+ "key": "Q131861|fact|performed|wd:Q1387|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1387",
+  "reason": "Claude's stage check: database check: The sentence gives Providence, Rhode Island; the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1387",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rhode Island"
+   ],
+   "matched_label": "Rhode Island",
+   "how": "searched",
+   "dates": [
+    "8 December",
+    "8 de diciembre de 1918"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
+     "n": 219,
+     "sentence": "Ellis organised 36 performances for Rachmaninoff for the upcoming 1918–1919 concert season; the first, a piano recital, took place on 8 December at Providence, Rhode Island.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q663116|fact|performed|wd:Q11825|",
+ "musician": "Alexander Rosenbaum",
+ "musician_qid": "Q663116",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11825",
+  "reason": "Claude's stage check: database check: The source sentence is only an ISBN line and says nothing of a performance at the palace.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11825",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Национальный дворец искусств «Украина»"
+   ],
+   "matched_label": "Palace \"Ukraine\"",
+   "how": "searched",
+   "dates": [
+    "25 февраля 1992"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
+     "n": 467,
+     "sentence": "(«Золотая серия поэзии») ISBN 978-5-699-45684-0",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

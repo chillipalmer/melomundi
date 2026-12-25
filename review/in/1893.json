@@ -1,0 +1,35 @@
+{
+ "key": "Q2622339|fact|performed|wd:Q1144475|",
+ "musician": "Lev Leshchenko",
+ "musician_qid": "Q2622339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1144475",
+  "reason": "Claude's stage check: database check: The item is the Ostankino Palace, but the sentence means the Ostankino television centre and its concerts.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1144475",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Останкино"
+   ],
+   "matched_label": "Ostankino Palace",
+   "how": "searched",
+   "dates": [
+    "1970-х"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156263347",
+     "n": 48,
+     "sentence": "В 1970-х годах популярность певца росла очень быстро, Лещенко приобрёл репутацию ведущего молодого исполнителя в СССР (чему способствовала и идеологическая окраска ряда его песен), он стал заметной, узнаваемой персоной на советском телевидении и радио, постоянным участником главных концертов страны в Кремле и в «Останкине», много гастролировал по Советскому Союзу и странам социалистического лагеря, бывал на комсомольских стройках Сибири и Дальнего Востока, выступал даже в Японии.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

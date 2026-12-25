@@ -1,0 +1,33 @@
+{
+ "key": "Q927242|fact|performed|wd:Q3070138|",
+ "musician": "Jimmy Rosenberg",
+ "musician_qid": "Q927242",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3070138",
+  "reason": "Claude's stage check: database check: The festival is in France, but the point given is in Belgium.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3070138",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Django Reinhardt Festival"
+   ],
+   "matched_label": "Django Reinhardt Jazz Festival",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1302843703",
+     "n": 7,
+     "sentence": "They performed at the Django Reinhardt Festival in France and toured the U.S. Rosenberg pursued a solo career in 1997.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

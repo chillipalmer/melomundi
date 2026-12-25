@@ -1,0 +1,35 @@
+{
+ "key": "Q5880658|fact|performed|wd:Q1478566|",
+ "musician": "Gladys Moreno",
+ "musician_qid": "Q5880658",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1478566",
+  "reason": "Claude's stage check: database check: The sentence means the city of Santa Cruz in Bolivia, not a river in Argentina.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1478566",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Santa Cruz"
+   ],
+   "matched_label": "Santa Cruz River",
+   "how": "searched",
+   "dates": [
+    "finales de los 80"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176567579",
+     "n": 8,
+     "sentence": "Oficialmente se retiró de la música a finales de los 80 luego de presentaciones en Santa Cruz y Cochabamba",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

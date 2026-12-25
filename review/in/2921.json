@@ -1,0 +1,35 @@
+{
+ "key": "Q500683|fact|born|wd:Q65|",
+ "musician": "Sylvester",
+ "musician_qid": "Q500683",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q65",
+  "reason": "Claude's stage check: database check: The sentence says Watts, Los Angeles; the fact gives only Los Angeles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q65",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Los Angeles"
+   ],
+   "matched_label": "Los Angeles",
+   "how": "searched",
+   "dates": [
+    "September 6, 1947"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391909576",
+     "n": 2,
+     "sentence": "Born in Watts, Los Angeles, to a middle-class African-American family, Sylvester developed a love of singing through the gospel choir of his Pentecostal church.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

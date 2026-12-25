@@ -1,0 +1,35 @@
+{
+ "key": "Q1295430|fact|born|wd:Q1761|",
+ "musician": "Seán Potts",
+ "musician_qid": "Q1295430",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1761",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific The Liberties, Dublin.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1761",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Dublin"
+   ],
+   "matched_label": "Dublin",
+   "how": "searched",
+   "dates": [
+    "5 October 1930"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337258463",
+     "n": 2,
+     "sentence": "Potts was born in The Liberties, Dublin, on 5 October 1930.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

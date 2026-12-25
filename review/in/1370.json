@@ -1,0 +1,40 @@
+{
+ "key": "Q555195|fact|performed|wd:Q1384|",
+ "musician": "Héctor Lavoe",
+ "musician_qid": "Q555195",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1384",
+  "reason": "Claude's stage check: database check: The sentences mean New York City, but the item is the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1384",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Nueva York"
+   ],
+   "matched_label": "New York",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176819230",
+     "n": 46,
+     "sentence": "En una de las presentaciones que daba la orquesta de Willie en los locales latinos de Nueva York, coincidió con The New Yorkers, la orquesta donde cantaba Héctor Lavoe.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176819230",
+     "n": 191,
+     "sentence": "En ese año se presentó en diversos clubes de Nueva York, Filadelfia, Boston, Nueva Jersey y siguió brindando conciertos en Perú, Panamá, Venezuela, Colombia, Puerto Rico y otros países más.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "key": "Q254|link|played_with|wd:Q490381",
+ "musician": "Wolfgang Amadeus Mozart",
+ "musician_qid": "Q254",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q490381",
+  "reason": "Claude's stage check: database check: The Haydn who visited Vienna and played chamber music with Mozart was Joseph, not Michael.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q490381",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Michael Haydn"
+   ],
+   "matched_label": "Michael Haydn",
+   "how": "searched",
+   "dates": [
+    "1773"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588787",
+     "n": 286,
+     "sentence": "Some of his quartets from 1773 have fugal finales, probably influenced by Haydn, who had included three such finales in his recently published Opus&nbsp;20 set.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241709800",
+     "n": 280,
+     "sentence": "On sent facilement l’influence débutante du Sturm und Drang allemand dans les dernières années mozartiennes (et pas seulement dans Don Giovanni ou dans le Requiem inachevé, qui reprend des thèmes du remarquable requiem de Michael Haydn, son ami).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Michael Haydn"
+   ],
+   "matched_label": "Michael Haydn",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588787",
+     "n": 161,
+     "sentence": "When Haydn visited Vienna, they sometimes played chamber music together with other friends.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

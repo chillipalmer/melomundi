@@ -1,0 +1,35 @@
+{
+ "key": "Q83468|fact|performed|wd:Q7092516|",
+ "musician": "Judas Priest",
+ "musician_qid": "Q83468",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7092516",
+  "reason": "Claude's stage check: database check: The concert was at the Capital Center in Landover, Maryland, but the item is a building in Boise, Idaho.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7092516",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Capital Center"
+   ],
+   "matched_label": "One Capital Center",
+   "how": "searched",
+   "dates": [
+    "31 May 1986"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392744277",
+     "n": 115,
+     "sentence": "It documents the heavy metal fans waiting on 31 May 1986 for Priest's concert (with special guests Dokken) at the Capital Center (later renamed US Airways Arena) in Landover, Maryland.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

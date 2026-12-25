@@ -1,0 +1,35 @@
+{
+ "key": "Q11036|fact|performed|wd:Q21|",
+ "musician": "The Rolling Stones",
+ "musician_qid": "Q11036",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q21",
+  "reason": "Claude's stage check: database check: The sentence states Knebworth in England, so England alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q21",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "England"
+   ],
+   "matched_label": "England",
+   "how": "searched",
+   "dates": [
+    "August 1976"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392410996",
+     "n": 319,
+     "sentence": "In August 1976, the Stones played Knebworth in England in front of 200,000—their largest audience to date—and finished their set at 7&nbsp;a.m.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

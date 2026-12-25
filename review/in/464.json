@@ -1,0 +1,43 @@
+{
+ "key": "Q651231|fact|performed|wd:Q240711|",
+ "musician": "Boyz II Men",
+ "musician_qid": "Q651231",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q240711",
+  "reason": "Claude's stage check: database check: The Chelsea here is the Las Vegas concert venue, not the Hotel Chelsea in New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q240711",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "The Chelsea"
+   ],
+   "matched_label": "Hotel Chelsea",
+   "how": "searched",
+   "dates": [
+    "August 30, 2024",
+    "August 9, 2025"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390211639",
+     "n": 165,
+     "sentence": "On August 30, 2024, at The Chelsea, Michael McCary made a surprise appearance on stage with Boyz II Men, when he was called up to the stage and embraced by all three current members.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390211639",
+     "n": 171,
+     "sentence": "On August 9, 2025, again at The Chelsea, McCary again appeared on stage with Boyz II Men, and this time he joined them in performing part of \"In The Still of the Nite\" and \"I'll Make Love to You\", marking the first time McCary had sung publicly with Boyz II Men since 2002, more than twenty years earlier.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

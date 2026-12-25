@@ -1,0 +1,35 @@
+{
+ "key": "Q236638|fact|born|osm:way:144923525|",
+ "musician": "Sandy Denny",
+ "musician_qid": "Q236638",
+ "mark": {
+  "role": "born",
+  "place": "osm:way:144923525",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Nelson Hospital; the fact gives only its street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:144923525",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kingston Road"
+   ],
+   "matched_label": "Kingston Road",
+   "how": "address",
+   "dates": [
+    "6 January 1947"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392971711",
+     "n": 11,
+     "sentence": "Denny was born on 6 January 1947 at Nelson Hospital, Kingston Road, Merton Park, London, to Neil and Edna Denny.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

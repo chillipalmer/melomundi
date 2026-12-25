@@ -1,0 +1,40 @@
+{
+ "key": "Q47122|fact|performed|wd:Q1874|",
+ "musician": "Enrique Iglesias",
+ "musician_qid": "Q47122",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1874",
+  "reason": "Claude's stage check: database check: The sentence means Odessa, Texas, not Odesa in Ukraine.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1874",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Odessa"
+   ],
+   "matched_label": "Odesa",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392072456",
+     "n": 45,
+     "sentence": "Beginning in Odessa, Texas, the tour went on to play three consecutive nights in Mexico City's Plaza de Toros, two nights at Monterrey's Auditorio Coca-Cola, and two nights (with over 50,000 attendees each) at the Estadio Ciudad de La Plata in Argentina, totaling over 130,000 people.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176154994",
+     "n": 56,
+     "sentence": "La gira empezó en Odessa, Texas (EE. UU.).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1299|fact|performed|wd:Q16568|",
+ "musician": "The Beatles",
+ "musician_qid": "Q1299",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16568",
+  "reason": "Claude's stage check: database check: The sentence only says they threatened to refuse the planned Jacksonville concert, not that they played it.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16568",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Jacksonville"
+   ],
+   "matched_label": "Jacksonville",
+   "how": "searched",
+   "dates": [
+    "11 September"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393075993",
+     "n": 162,
+     "sentence": "When informed that the venue for their 11 September concert, the Gator Bowl in Jacksonville, Florida, was segregated, the Beatles said they would refuse to perform unless the audience was integrated.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

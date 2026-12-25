@@ -1,0 +1,33 @@
+{
+ "key": "Q953117|fact|performed|wd:Q928|",
+ "musician": "Olga Guillot",
+ "musician_qid": "Q953117",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q928",
+  "reason": "Claude's stage check: database check: The sentence names the Manila Hilton hotel, so Philippines alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q928",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Filipinas"
+   ],
+   "matched_label": "Philippines",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175175178",
+     "n": 45,
+     "sentence": "Es en esa época firmó contrato como Artista Exclusiva de la cadena hotelera Hilton inaugurando los hoteles Tokio Hilton, Tel Aviv Hilton, presentándose al lado de Frank Sinatra en la inauguración del Hotel Manila-Hilton de Filipinas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

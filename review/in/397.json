@@ -1,0 +1,33 @@
+{
+ "key": "Q208205|link|student_of|wd:Q4420064",
+ "musician": "Bill Evans",
+ "musician_qid": "Q208205",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q4420064",
+  "reason": "Claude's stage check: database check: Leland is Evans's piano teacher, not the talent agent Leland Hayward.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q4420064",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Leland"
+   ],
+   "matched_label": "Leland Hayward",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387221290",
+     "n": 23,
+     "sentence": "Evans remembered Leland with affection for not insisting on a heavy technical approach, with scales and arpeggios.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "key": "Q3247454|fact|performed|wd:Q184345|",
+ "musician": "Álvaro Torres",
+ "musician_qid": "Q3247454",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q184345",
+  "reason": "Claude's stage check: database check: The sentences say he served as a juror and received an award, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q184345",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Viña del Mar"
+   ],
+   "matched_label": "Viña del Mar",
+   "how": "searched",
+   "dates": [
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175409096",
+     "n": 26,
+     "sentence": "Participó en el XXXII Festival Internacional de la Canción de Viña del Mar en el año 1991 donde se ganó la admiración del público chileno y latinoamericano ahí fungió como jurado calificador y se le otorgó el premio Gaviota por los grandes éxitos de su carrera.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175409096",
+     "n": 47,
+     "sentence": "* 1991: Gaviota de Plata en Festival de Viña del Mar Chile.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q66075|fact|performed|wd:Q3154486|",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3154486",
+  "reason": "Claude's stage check: database check: The sentence means the country Ireland, but the item is a municipality in Quebec.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3154486",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Irlande"
+   ],
+   "matched_label": "Irlande",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242131503",
+     "n": 157,
+     "sentence": "Il est revu par la presse locale ainsi : [[Fichier:Petralia.jpg|thumb|left|Affiche du concert au King's Theatre de Londres, le 15 juillet 1831. Au programme : Symphonie de Mozart, Concerto de Paganini, arias et ouverture de Rossini.|alt=]] Il rencontre plusieurs musiciens italiens, notamment Pio Cianchettini, Michele Costa, Domenico Dragonetti, Michele Lablache, Nicolas Mori, Giuditta Pasta et Paolo Spagnoletti, avant d'entamer une tournée en Irlande et en Écosse avec le pianiste Cianchettini et Costanza Pietralia, chanteuse chargée de remplir la partie vocale de ses programmes.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

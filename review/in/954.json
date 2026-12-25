@@ -1,0 +1,53 @@
+{
+ "key": "Q303|link|played_with|wd:Q1124",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q1124",
+  "reason": "Claude's stage check: database check: \"Bill\" is the bass player in the Sun studio session, not Bill Clinton.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1124",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Bill"
+   ],
+   "matched_label": "Bill Clinton",
+   "how": "searched",
+   "dates": [
+    "1955"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 105,
+     "sentence": "By August, Sun had released 10 sides credited to \"Elvis Presley, Scotty and Bill\"; the latest recordings included a drummer.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bill"
+   ],
+   "matched_label": "Bill Clinton",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 75,
+     "sentence": "Moore recalled, \"All of a sudden, Elvis just started singing this song, jumping around and acting the fool, and then Bill picked up his bass, and he started acting the fool, too, and I started playing with them.\" Phillips quickly began taping; this was the sound he had been looking for.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

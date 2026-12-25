@@ -1,0 +1,35 @@
+{
+ "key": "Q3206727|fact|born|wd:Q176|",
+ "musician": "La Bolduc",
+ "musician_qid": "Q3206727",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q176",
+  "reason": "Claude's stage check: database check: The sentence says Newport, Quebec, and the fact gives only Quebec.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q176",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Quebec"
+   ],
+   "matched_label": "Quebec",
+   "how": "searched",
+   "dates": [
+    "June 4, 1894"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "n": 5,
+     "sentence": "Mary Rose-Anne Travers was born in Newport, Quebec, in the Gaspé region.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q997768|fact|performed|wd:Q5769470|",
+ "musician": "Julio de Caro",
+ "musician_qid": "Q997768",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5769470",
+  "reason": "Claude's stage check: database check: De Caro played at a cinema in Buenos Aires, not the Cine Callao in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5769470",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "cine Callao"
+   ],
+   "matched_label": "Cine Callao",
+   "how": "searched",
+   "dates": [
+    "1927"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175664997",
+     "n": 67,
+     "sentence": "Asumiendo el papel de empresario con el jazzista Gordon Stretton, De Caro actúa con gran éxito durante los bailes del Carnaval de 1927 al mismo tiempo en el teatro avenida y en el cine Callao.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

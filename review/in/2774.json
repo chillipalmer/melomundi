@@ -1,0 +1,35 @@
+{
+ "key": "Q3137013|fact|performed|wd:Q9032201|",
+ "musician": "Shizuko Kasagi",
+ "musician_qid": "Q3137013",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q9032201",
+  "reason": "Claude's stage check: database check: The sentence means the Kokusai theatre in Honolulu, not the Asakusa theatre in Tokyo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q9032201",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "国際劇場"
+   ],
+   "matched_label": "Asakusa International Theater",
+   "how": "searched",
+   "dates": [
+    "1950年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111807763",
+     "n": 580,
+     "sentence": "公演会場となったホノルルの国際劇場でもシズ子一行は熱狂的に迎えられて、連日長蛇の列となり、興行は服部の懸念をよそに大成功となった。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

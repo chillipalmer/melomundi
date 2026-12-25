@@ -1,0 +1,33 @@
+{
+ "key": "Q18233|link|work_performed_by|wd:Q1802",
+ "musician": "ABBA",
+ "musician_qid": "Q18233",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q1802",
+  "reason": "Claude's stage check: database check: The sentence says Lyngstad sang a duet with Balavoine, not that he performed a work written by ABBA.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1802",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Daniel Balavoine"
+   ],
+   "matched_label": "Daniel Balavoine",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391332045",
+     "n": 309,
+     "sentence": "Lyngstad, who had recently moved to Paris, participated in the French version, and recorded a single, \"Belle\", a duet with French singer Daniel Balavoine.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

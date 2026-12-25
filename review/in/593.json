@@ -1,0 +1,33 @@
+{
+ "key": "Q212549|fact|performed|wd:Q155|",
+ "musician": "Charles Trenet",
+ "musician_qid": "Q212549",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q155",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled the continent from Brazil to Canada and does not state a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q155",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Brésil"
+   ],
+   "matched_label": "Brazil",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242373980",
+     "n": 60,
+     "sentence": "Il va ainsi parcourir pendant près de deux ans le continent américain, du Brésil au Canada.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

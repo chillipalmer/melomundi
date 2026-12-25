@@ -1,0 +1,35 @@
+{
+ "key": "Q472644|fact|performed|wd:Q96|",
+ "musician": "Mongo Santamaría",
+ "musician_qid": "Q472644",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q96",
+  "reason": "Claude's stage check: database check: The sentence only says he returned from Mexico, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q96",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mexico"
+   ],
+   "matched_label": "Mexico",
+   "how": "searched",
+   "dates": [
+    "1950"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374101079",
+     "n": 37,
+     "sentence": "After returning from Mexico in 1950, Santamaría moved to New York City, where he became Tito Puente's conga player.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

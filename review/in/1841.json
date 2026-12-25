@@ -1,0 +1,35 @@
+{
+ "key": "Q850290|fact|performed|wd:Q26339|",
+ "musician": "Kool & The Gang",
+ "musician_qid": "Q850290",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q26339",
+  "reason": "Claude's stage check: database check: The sentence says only 'Jersey' and does not name Jersey City.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q26339",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Jersey City"
+   ],
+   "matched_label": "Jersey City",
+   "how": "searched",
+   "dates": [
+    "1967"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390269730",
+     "n": 28,
+     "sentence": "In 1967, they became regular performers at the Blue Note Lounge in Jersey, where one of the emcees advertised them with a new name, Kool & the Flames.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "Q1151|fact|performed|wd:Q864123|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q864123",
+  "reason": "Claude's stage check: database check: The sentences describe family visits, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q864123",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "La Côte-Saint-André"
+   ],
+   "matched_label": "La Côte-Saint-André",
+   "how": "searched",
+   "dates": [
+    "November 1847",
+    "1832"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 412,
+     "sentence": "Im November 1847 besuchte Berlioz gemeinsam mit Sohn Louis zur großen Freude des 13-Jährigen sein Elternhaus in La Côte-Saint-André.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391042058",
+     "n": 99,
+     "sentence": "Heeding Vernet's advice that it would be prudent to delay his return to Paris, where the Conservatoire authorities might be less indulgent about his premature ending of his studies, he made a leisurely journey back, detouring via La Côte-Saint-André to see his family.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

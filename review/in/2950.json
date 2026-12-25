@@ -1,0 +1,35 @@
+{
+ "key": "Q153616|fact|performed|wd:Q3931|",
+ "musician": "Tangerine Dream",
+ "musician_qid": "Q153616",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3931",
+  "reason": "Claude's stage check: database check: The sentence names the theatre in Brandenburg an der Havel, but the match is only the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3931",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Theater von Brandenburg an der Havel"
+   ],
+   "matched_label": "Brandenburg an der Havel",
+   "how": "searched",
+   "dates": [
+    "September 2005"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273080307",
+     "n": 225,
+     "sentence": "Der dritte Teil der Göttlichen Komödie – Paradiso (Paradies) wurde am 23., 24. und 25. September 2005 im Theater von Brandenburg an der Havel uraufgeführt und erneut am 18. und 19. Januar 2006 im Hans Otto Theater in Potsdam mit dem Brandenburger Symphonie-Orchester.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

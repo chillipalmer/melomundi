@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|born|osm:way:261753454|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "born",
+  "place": "osm:way:261753454",
+  "reason": "Claude's stage check: database check: The sentence gives the house number 61/2, but the fact is only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:261753454",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "3rd Meshchanskaya Street"
+   ],
+   "matched_label": "3rd Meshchanskaya Street",
+   "how": "address",
+   "dates": [
+    "25 January 1938"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380298962",
+     "n": 4,
+     "sentence": "Vysotsky was born on 25 January 1938, at the 3rd Meshchanskaya Street (61/2) maternity hospital in Moscow.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

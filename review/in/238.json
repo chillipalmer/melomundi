@@ -1,0 +1,35 @@
+{
+ "key": "Q62617|fact|performed|wd:Q5421481|",
+ "musician": "Armin van Buuren",
+ "musician_qid": "Q62617",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5421481",
+  "reason": "Claude's stage check: database check: The sentence means the Expo Arena in Bratislava, but the item is a venue in the United States.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5421481",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Expo Arena"
+   ],
+   "matched_label": "Expo Arena",
+   "how": "searched",
+   "dates": [
+    "9 April"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392282052",
+     "n": 74,
+     "sentence": "The locations were: The Guvernment, Toronto, Canada on 1 April 2010, Roseland Ballroom, New York City on 2 April and on 3 April again, Expo Arena, Bratislava, Slovakia on 9 April and Centennial Hall, Wrocław, Poland on 24 April.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

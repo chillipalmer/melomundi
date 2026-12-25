@@ -1,0 +1,35 @@
+{
+ "key": "Q361762|fact|performed|osm:way:477378579|",
+ "musician": "Terig Tucci",
+ "musician_qid": "Q361762",
+ "mark": {
+  "role": "performed",
+  "place": "osm:way:477378579",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro Avenida, but the match is a geocoded street elsewhere in Buenos Aires.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:477378579",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Avenida"
+   ],
+   "matched_label": "Avenida",
+   "how": "address",
+   "dates": [
+    "Hasta 1923"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=170089305",
+     "n": 10,
+     "sentence": "Hasta 1923 actuó como violinista en Buenos Aires, en los teatros Politeama, Excelsior, Avenida y los cines Atenas y Bijou.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q123829|fact|died|wd:Q65|",
+ "musician": "George Gershwin",
+ "musician_qid": "Q123829",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q65",
+  "reason": "Claude's stage check: database check: The sentence says he was taken to hospital and fell into a coma, but does not state his death.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q65",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Los Angeles"
+   ],
+   "matched_label": "Los Angeles",
+   "how": "searched",
+   "dates": [
+    "July 11, 1937"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391939891",
+     "n": 101,
+     "sentence": "He was rushed to Cedars of Lebanon Hospital in Los Angeles, and fell into a coma.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

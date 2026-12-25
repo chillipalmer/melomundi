@@ -1,0 +1,35 @@
+{
+ "key": "Q4155339|fact|performed|wd:Q18125|",
+ "musician": "DakhaBrakha",
+ "musician_qid": "Q4155339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q18125",
+  "reason": "Claude's stage check: database check: The festival was in Manchester, Tennessee, but the item is Manchester in England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q18125",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Manchester"
+   ],
+   "matched_label": "Manchester",
+   "how": "searched",
+   "dates": [
+    "June 2014"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391898057",
+     "n": 9,
+     "sentence": "DakhaBrakha performed in June 2014 at the Bonnaroo Music and Arts Festival held in Manchester, Tennessee.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

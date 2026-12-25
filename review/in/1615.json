@@ -1,0 +1,35 @@
+{
+ "key": "Q7294|fact|recorded|wd:Q1741|",
+ "musician": "Johannes Brahms",
+ "musician_qid": "Q7294",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q1741",
+  "reason": "Claude's stage check: database check: The sentence only says he was invited to make a recording, not that he made one in Vienna.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1741",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Vienna"
+   ],
+   "matched_label": "Vienna",
+   "how": "searched",
+   "dates": [
+    "1889"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 159,
+     "sentence": "In 1889, Theo Wangemann, a representative of the American inventor Thomas Edison, visited the composer in Vienna and invited him to make an experimental recording.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q205322|fact|performed|wd:Q7764728|",
+ "musician": "Frankie Knuckles",
+ "musician_qid": "Q205322",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7764728",
+  "reason": "Claude's stage check: database check: The Gallery was a New York disco, not the Sladmore art gallery in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7764728",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "The Gallery"
+   ],
+   "matched_label": "The Sladmore Gallery",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387109295",
+     "n": 5,
+     "sentence": "While studying textile design at the FIT, Knuckles and Levan began working as DJs, playing soul, disco, and R&B at two of the most important early discos, The Continental Baths and The Gallery.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

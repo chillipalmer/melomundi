@@ -1,0 +1,35 @@
+{
+ "key": "Q351670|fact|died|wd:Q90|",
+ "musician": "Komitas",
+ "musician_qid": "Q351670",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says he died in a clinic in Villejuif; the fact gives only Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "1935"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392412555",
+     "n": 80,
+     "sentence": "In the autumn of 1916, he was taken to a hospital in Constantinople, Hôpital de la paix, and then moved to Paris in 1919, where he died in a psychiatric clinic in Villejuif in 1935.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

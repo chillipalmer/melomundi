@@ -1,0 +1,35 @@
+{
+ "key": "Q950309|fact|performed|wd:Q172|",
+ "musician": "The B-52's",
+ "musician_qid": "Q950309",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q172",
+  "reason": "Claude's stage check: database check: The festival was near Toronto, not in the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q172",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Toronto"
+   ],
+   "matched_label": "Toronto",
+   "how": "searched",
+   "dates": [
+    "August 1980"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392973731",
+     "n": 35,
+     "sentence": "The B-52s performed on Saturday Night Live on January 26, 1980, and at the Heatwave festival (promoted as the \"New Wave Woodstock\") near Toronto, Canada, in August 1980.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

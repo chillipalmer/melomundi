@@ -1,0 +1,33 @@
+{
+ "key": "Q714325|fact|performed|wd:Q1867854|",
+ "musician": "Max Richter",
+ "musician_qid": "Q714325",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1867854",
+  "reason": "Claude's stage check: database check: The sentence means the Concertgebouw in Amsterdam, not the one in Bruges.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1867854",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Concertgebouw"
+   ],
+   "matched_label": "Concertgebouw",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391860833",
+     "n": 79,
+     "sentence": "Richter has performed the full-length Sleep live at the Concertgebouw (Grote Zaal) Amsterdam; the Sydney Opera House; in Berlin (as part of Berliner Festspiele's Maerz Musik Festival); in Madrid (as part of Veranos de la Villa); and in London (at the Barbican).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

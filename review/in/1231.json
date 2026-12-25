@@ -1,0 +1,35 @@
+{
+ "key": "Q160433|fact|performed|wd:Q28227|",
+ "musician": "Gilbert Bécaud",
+ "musician_qid": "Q160433",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q28227",
+  "reason": "Claude's stage check: database check: The sentence says the Maghreb, which is a wider region than Morocco.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q28227",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Maghreb"
+   ],
+   "matched_label": "Morocco",
+   "how": "searched",
+   "dates": [
+    "1955"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242258832",
+     "n": 54,
+     "sentence": "Dès 1955, Bécaud consacre une grande partie de son temps aux tournées qui l'emmènent de l'Europe à l'Amérique du Nord en passant par le Maghreb.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

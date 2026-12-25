@@ -1,0 +1,35 @@
+{
+ "key": "Q557|fact|performed|wd:Q1754|",
+ "musician": "Patti Smith",
+ "musician_qid": "Q557",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1754",
+  "reason": "Claude's stage check: database check: The sentence says only that she attended the ceremony on Dylan's behalf, not that she performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1754",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stockholm"
+   ],
+   "matched_label": "Stockholm",
+   "how": "searched",
+   "dates": [
+    "December 10, 2016"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392440809",
+     "n": 86,
+     "sentence": "On December 10, 2016, Smith attended the Nobel Prize Award Ceremony in Stockholm on behalf of Bob Dylan, winner of the Nobel Prize in Literature, who could not be present due to prior commitments.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

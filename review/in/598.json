@@ -1,0 +1,51 @@
+{
+ "key": "Q354519|link|teacher_of|wd:Q44780",
+ "musician": "Charley Patton",
+ "musician_qid": "Q354519",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q44780",
+  "reason": "Claude's stage check: database check: The sentence only says Burnett lived and performed in the area, not that Patton taught him.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q44780",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Howlin' Wolf"
+   ],
+   "matched_label": "Howlin' Wolf",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371005016",
+     "n": 23,
+     "sentence": "Patton was about 5 feet 5 inches tall (1.65m), but his gravelly voice was reputed to have been loud enough to carry 500 yards without amplification; a singing style which particularly influenced Howlin' Wolf (even though Jimmie Rodgers, the \"singing brakeman\", has to be cited there primarily).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Chester Burnett"
+   ],
+   "matched_label": "Howlin' Wolf",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371005016",
+     "n": 17,
+     "sentence": "Tommy Johnson, Fiddlin' Joe Martin, Robert Johnson, and Chester Burnett (who later became famous in Chicago as Howlin' Wolf) also lived and performed in the area.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

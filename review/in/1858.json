@@ -1,0 +1,33 @@
+{
+ "key": "Q447571|fact|performed|wd:Q5739141|",
+ "musician": "La Niña de los Peines",
+ "musician_qid": "Q447571",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5739141",
+  "reason": "Claude's stage check: database check: The Café de las Columnas meant is in Bilbao; the item is a café in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5739141",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Café de las Columnas"
+   ],
+   "matched_label": "Café Lorenzini",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174259020",
+     "n": 3,
+     "sentence": "En 1901 debutó en Madrid, en el Café del Brillante, donde conoció a Ignacio Zuloaga, que la convenció para actuar en Bilbao en el Café de las Columnas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

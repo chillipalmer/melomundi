@@ -1,0 +1,35 @@
+{
+ "key": "Q1347095|fact|born|wd:Q1603|",
+ "musician": "Ricky Skaggs",
+ "musician_qid": "Q1347095",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1603",
+  "reason": "Claude's stage check: database check: The sentence names Cordell, Kentucky, so Kentucky alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1603",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kentucky"
+   ],
+   "matched_label": "Kentucky",
+   "how": "searched",
+   "dates": [
+    "July 18, 1954"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378345276",
+     "n": 4,
+     "sentence": "Skaggs was born in Cordell, Kentucky to Hobart Skaggs and Dorothy Mae Thompson Skaggs.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

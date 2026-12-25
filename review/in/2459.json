@@ -1,0 +1,35 @@
+{
+ "key": "Q321339|fact|performed|wd:Q22890|",
+ "musician": "Paul Oakenfold",
+ "musician_qid": "Q321339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q22890",
+  "reason": "Claude's stage check: database check: The sentence says Slane Castle in Ireland, and the fact gives only Ireland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q22890",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ireland"
+   ],
+   "matched_label": "Ireland",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392860559",
+     "n": 120,
+     "sentence": "During Oakenfold's career he has remixed a variety of songs from Madonna, like \"What It Feels Like for a Girl\", \"Hollywood\", \"American Life\", \"Sorry\" and later in 2008 \"Give It 2 Me\" from her album Hard Candy, Oakenfold went on tour with Madonna for two months opening her presentation in the Confessions Tour, previously he had supported her in 2004 at Slane Castle in Ireland.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

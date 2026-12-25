@@ -1,0 +1,33 @@
+{
+ "key": "Q560505|fact|performed|wd:Q7698452|",
+ "musician": "Benny Moré",
+ "musician_qid": "Q560505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7698452",
+  "reason": "Claude's stage check: database check: The sentence means a bar called El Temple, but the item is a synagogue in Casablanca.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7698452",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "El Temple"
+   ],
+   "matched_label": "Temple Beth-El",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392321575",
+     "n": 29,
+     "sentence": "Ciro Rodríguez, of the famed Trío Matamoros, heard Moré singing in the bar El Temple and was greatly impressed.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

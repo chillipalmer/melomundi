@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q56098201|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q56098201",
+  "reason": "Claude's stage check: database check: The sentence only names a 2022 symphonic project and mentions no stadium.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q56098201",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Труд"
+   ],
+   "matched_label": "Trud Stadium (Krasnodar)",
+   "how": "searched",
+   "dates": [
+    "27-28 мая 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 384,
+     "sentence": "* 2022 — «Симфоническое Кино» — «СимфоКино»",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

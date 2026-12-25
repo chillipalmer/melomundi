@@ -1,0 +1,33 @@
+{
+ "key": "Q463918|fact|lived|wd:Q987548|",
+ "musician": "Mariza",
+ "musician_qid": "Q463918",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q987548",
+  "reason": "Claude's stage check: database check: The sentence gives the address Travessa dos Lagares 22, and the fact says only Mouraria.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q987548",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Mouraria"
+   ],
+   "matched_label": "Mouraria",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73574771",
+     "n": 12,
+     "sentence": "Instalaram-se em Corroios e mais tarde no n.º 22 da Travessa dos Lagares, na Mouraria.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

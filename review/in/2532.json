@@ -1,0 +1,43 @@
+{
+ "key": "Q281086|fact|performed|wd:Q174|",
+ "musician": "Pixinguinha",
+ "musician_qid": "Q281086",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q174",
+  "reason": "Claude's stage check: database check: The tour sentence means the state of São Paulo, listed with other states, while the item is the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q174",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "São Paulo"
+   ],
+   "matched_label": "São Paulo",
+   "how": "searched",
+   "dates": [
+    "entre o fim de 1919 e meados de 1921",
+    "1924 e 1925"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73197387",
+     "n": 34,
+     "sentence": "Em 1919 foram contatados pelos milionários Arnaldo Guinle e seu irmão Carlos Guinle, que patrocinaram duas turnês entre o fim de 1919 e meados de 1921, passando por diversas cidades na Bahia, São Paulo, Paraná, Minas Gerais e Pernambuco, que projetaram os Batutas nacionalmente, recebendo elogios entusiásticos na imprensa pelo seu apelo à brasilidade, anunciando seus programas como \"um repertório em que palpitam as tradições brasileiras\", \"tradutoras da nossa alma simples e de costumes que vão desaparecendo\".",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73197387",
+     "n": 66,
+     "sentence": "As notícias de 1924 e 1925 são poucas e parece que permanecia alguma tensão interna no grupo, mas fizeram algumas viagens para São Paulo e Santos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

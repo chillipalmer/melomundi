@@ -1,0 +1,35 @@
+{
+ "key": "Q303|fact|performed|wd:Q60|",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence only says the program was produced in New York City and does not state that Presley performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York City"
+   ],
+   "matched_label": "New York City",
+   "how": "searched",
+   "dates": [
+    "1956"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 127,
+     "sentence": "The program, produced in New York City, was hosted on alternate weeks by big band leaders and brothers Tommy and Jimmy Dorsey.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q834621|fact|studied|wd:Q2021986|",
+ "musician": "Bono",
+ "musician_qid": "Q834621",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q2021986",
+  "reason": "Claude's stage check: database check: The sentence means the Glasnevin National School, which has its own item, but the match is the suburb of Glasnevin.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2021986",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Glasnevin National School"
+   ],
+   "matched_label": "Glasnevin",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389651059",
+     "n": 23,
+     "sentence": "Bono attended a Protestant primary school, Glasnevin National School, rather than the local Catholic-managed primary school in Ballymun.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

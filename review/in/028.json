@@ -1,0 +1,33 @@
+{
+ "key": "Q399102|fact|performed|wd:Q298|",
+ "musician": "Agustín Barrios",
+ "musician_qid": "Q399102",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q298",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled to Chile, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q298",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Chile"
+   ],
+   "matched_label": "Chile",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
+     "n": 50,
+     "sentence": "De Corrientes pasó a Buenos Aires y de allí viajó a Uruguay en 1912, Brasil en 1916, y a Chile.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

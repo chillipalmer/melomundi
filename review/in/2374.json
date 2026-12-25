@@ -1,0 +1,35 @@
+{
+ "key": "Q1291507|link|has_member|wd:Q2680",
+ "musician": "Ohio Players",
+ "musician_qid": "Q1291507",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q2680",
+  "reason": "Claude's stage check: database check: The sentence means a member of the Ohio Players, not the actor Bruce Willis.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q2680",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Willis"
+   ],
+   "matched_label": "Bruce Willis",
+   "how": "searched",
+   "dates": [
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392698037",
+     "n": 37,
+     "sentence": "It featured, for the first time in nearly a decade, Williams, Willis, and Robert \"Kuumba\" Jones.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q50187|fact|performed|wd:Q329948|",
+ "musician": "César Franck",
+ "musician_qid": "Q50187",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q329948",
+  "reason": "Claude's stage check: database check: The Royal Palace in Brussels is meant; the item is the Palais-Royal in Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q329948",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Palais royal"
+   ],
+   "matched_label": "Palais-Royal",
+   "how": "searched",
+   "dates": [
+    "1834"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241687866",
+     "n": 6,
+     "sentence": "La même année il se produit à Bruxelles au Palais royal devant Léopold au cours d'une tournée organisée par son père en Allemagne et en Belgique.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q1773|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1773",
+  "reason": "Claude's stage check: database check: The sentence gives Riga only as a stopover and states no performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1773",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Riga"
+   ],
+   "matched_label": "Riga",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 406,
+     "sentence": "Auf seiner Rückreise nach Paris kam Berlioz nach einer Zwischenstation in Riga am in Berlin an.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

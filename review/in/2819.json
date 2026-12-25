@@ -1,0 +1,35 @@
+{
+ "key": "Q1816849|fact|performed|wd:Q1809902|",
+ "musician": "Soda Stereo",
+ "musician_qid": "Q1816849",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1809902",
+  "reason": "Claude's stage check: database check: The sentence means the Gran Rex theatre in Buenos Aires, not Le Grand Rex in Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1809902",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Grand Rex"
+   ],
+   "matched_label": "Le Grand Rex",
+   "how": "searched",
+   "dates": [
+    "8 September"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390310174",
+     "n": 164,
+     "sentence": "The record became the catalyst for the extensive Gira Sueño Stereo (Sueño Stereo Tour), which began on 8 September in Buenos Aires, at the Grand Rex Theaterit spanned Venezuela, Colombia, Peru, Panama, Mexico and the United States (Los Angeles, Chicago, New York and Miami).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

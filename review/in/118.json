@@ -1,0 +1,33 @@
+{
+ "key": "Q2837199|link|performed_work_by|wd:Q650555",
+ "musician": "Alisa",
+ "musician_qid": "Q2837199",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q650555",
+  "reason": "Claude's stage check: database check: The sentence is only a release title and does not mention Kino or a work of theirs.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q650555",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Кино"
+   ],
+   "matched_label": "Kino",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
+     "n": 261,
+     "sentence": "* 1991 — «Однажды в Рок-клубе» (1 песня)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

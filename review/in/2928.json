@@ -1,0 +1,33 @@
+{
+ "key": "Q358538|fact|performed|wd:Q5060392|",
+ "musician": "T-Bone Walker",
+ "musician_qid": "Q358538",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5060392",
+  "reason": "Claude's stage check: database check: The sentence means Central Avenue in Los Angeles, not the one in Albuquerque.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5060392",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Central Avenue"
+   ],
+   "matched_label": "Central Avenue",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390236222",
+     "n": 13,
+     "sentence": "By the age of 25, Walker was working in clubs on Central Avenue in Los Angeles, sometimes as the featured singer and as guitarist with Les Hite's orchestra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

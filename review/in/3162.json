@@ -1,0 +1,35 @@
+{
+ "key": "Q165911|fact|performed|wd:Q265107|",
+ "musician": "Usher",
+ "musician_qid": "Q165911",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q265107",
+  "reason": "Claude's stage check: database check: The item is the arena in Hamburg, but the sentence means the Brooklyn venue.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q265107",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Barclays Arena"
+   ],
+   "matched_label": "Barclays Arena",
+   "how": "searched",
+   "dates": [
+    "October 20, 2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392031381",
+     "n": 233,
+     "sentence": "Usher performed the song for the first time at the Tidal X:1020 concert on October 20, 2015, at Brooklyn's Barclays Arena.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

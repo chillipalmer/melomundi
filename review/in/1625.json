@@ -1,0 +1,35 @@
+{
+ "key": "Q7346|link|student_of|wd:Q6847090",
+ "musician": "John Coltrane",
+ "musician_qid": "Q7346",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q6847090",
+  "reason": "Claude's stage check: database check: Coltrane's teacher was a saxophonist, but the item is a baseball player.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q6847090",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Mike Guerra"
+   ],
+   "matched_label": "Mike Guerra",
+   "how": "searched",
+   "dates": [
+    "1944 to 1945"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388196978",
+     "n": 16,
+     "sentence": "From 1944 to 1945, Coltrane took saxophone lessons at the Ornstein School of Music with Mike Guerra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

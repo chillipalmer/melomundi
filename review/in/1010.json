@@ -1,0 +1,59 @@
+{
+ "key": "Q182725|link|student_of|wd:Q217839",
+ "musician": "Etta James",
+ "musician_qid": "Q182725",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q217839",
+  "reason": "Claude's stage check: database check: Otis is Johnny Otis, who discovered the Creolettes, not Otis Redding.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q217839",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Otis",
+    "Otis Redding"
+   ],
+   "matched_label": "Otis Redding",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388780024",
+     "n": 30,
+     "sentence": "Another story was that Otis spotted the Creolettes performing at a Los Angeles nightclub and sought for them to record his \"answer song\" to Hank Ballard's \"Work with Me, Annie\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388780024",
+     "n": 67,
+     "sentence": "An album of the same name was also released that year and included James' take on Otis Redding's \"Security\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Otis"
+   ],
+   "matched_label": "Otis Redding",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388780024",
+     "n": 31,
+     "sentence": "Otis took the Creolettes under his wing and helped them sign to Modern Records, at which point they changed their name to Peaches.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1804|fact|lived|wd:Q3451725|",
+ "musician": "Barbara",
+ "musician_qid": "Q1804",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3451725",
+  "reason": "Claude's stage check: database check: The sentence means the rue des Carmes in Tarbes, not the street in Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3451725",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "rue des Carmes"
+   ],
+   "matched_label": "Rue des Carmes",
+   "how": "searched",
+   "dates": [
+    "1941"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242647820",
+     "n": 10,
+     "sentence": "En 1941, elle s’établit à Tarbes au rue des Carmes à Tarbes (Hautes-Pyrénées), puis renonce au voyage vers l’Espagne, jugé trop risqué.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

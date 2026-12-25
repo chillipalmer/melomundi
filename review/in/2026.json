@@ -1,0 +1,33 @@
+{
+ "key": "Q206466|fact|lived|osm:node:358384790|",
+ "musician": "Mahalia Jackson",
+ "musician_qid": "Q206466",
+ "mark": {
+  "role": "lived",
+  "place": "osm:node:358384790",
+  "reason": "Claude's stage check: database check: The coordinates fall in the far east of New Orleans, not the uptown area of her childhood home, so the geocoded street looks like a namesake.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:node:358384790",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Esther Street"
+   ],
+   "matched_label": "Esther Street",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389141892",
+     "n": 51,
+     "sentence": "Aunt Duke took in Jackson and her half-brother at another house on Esther Street.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q5068769|fact|performed|wd:Q55610652|",
+ "musician": "valentin",
+ "musician_qid": "Q5068769",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q55610652",
+  "reason": "Claude's stage check: database check: The venue was in Los Angeles, while the item is a restaurant in New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q55610652",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "El Quijote"
+   ],
+   "matched_label": "El Quijote",
+   "how": "searched",
+   "dates": [
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176349286",
+     "n": 16,
+     "sentence": "A partir de 1990, realizó conciertos en diversos sitios de Los Ángeles como: El Cerrito Nightclub, El Quijote, La Explanada Tecate, El Parral Nightclub, El Farallón, Keystone Mostrar Ford y Noches de Taconazo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

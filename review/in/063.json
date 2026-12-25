@@ -1,0 +1,33 @@
+{
+ "key": "Q663116|fact|lived|wd:Q382500|",
+ "musician": "Alexander Rosenbaum",
+ "musician_qid": "Q663116",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q382500",
+  "reason": "Claude's stage check: database check: The sentence gives house 102 on Nevsky Prospect, but the fact gives only the avenue.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q382500",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Невский проспект"
+   ],
+   "matched_label": "Nevsky Prospect",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
+     "n": 20,
+     "sentence": "Семья жила в доме № 102 на Невском проспекте.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

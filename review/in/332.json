@@ -1,0 +1,33 @@
+{
+ "key": "Q560505|fact|performed|wd:Q63031|",
+ "musician": "Benny Moré",
+ "musician_qid": "Q560505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q63031",
+  "reason": "Claude's stage check: database check: The sentence means the La Campana cabaret in Havana, not a municipality in Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q63031",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "La Campana"
+   ],
+   "matched_label": "La Campana",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392321575",
+     "n": 71,
+     "sentence": "In Havana, they played at a multitude of dance halls and cabarets such as the Tropicana Club, La Campana, El Sierra, Night and Day, Alí Bar Club, and the Hotel Habana Riviera and Hotel Tryp Habana Libre.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

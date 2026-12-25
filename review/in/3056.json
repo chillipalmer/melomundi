@@ -1,0 +1,35 @@
+{
+ "key": "Q487919|fact|performed|wd:Q39|",
+ "musician": "The Sweet",
+ "musician_qid": "Q487919",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q39",
+  "reason": "Claude's stage check: database check: The sentence says only that Connolly performed in Switzerland, not the band The Sweet.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q39",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Switzerland"
+   ],
+   "matched_label": "Switzerland",
+   "how": "searched",
+   "dates": [
+    "1995"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391242294",
+     "n": 289,
+     "sentence": "Connolly also performed in Switzerland that year.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

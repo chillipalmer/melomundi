@@ -1,0 +1,35 @@
+{
+ "key": "Q124179|fact|performed|wd:Q2339581|",
+ "musician": "Kiss",
+ "musician_qid": "Q124179",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2339581",
+  "reason": "Claude's stage check: database check: The Sturgis Motorcycle Rally is in Sturgis, South Dakota, but the item is Sturgis, Michigan.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2339581",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sturgis"
+   ],
+   "matched_label": "Sturgis",
+   "how": "searched",
+   "dates": [
+    "August 4"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393155175",
+     "n": 354,
+     "sentence": "On August 4, Kiss played at Rockin' the Rally at the Sturgis Motorcycle Rally as part of the tour.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q273079|fact|lived|wd:Q5308980|",
+ "musician": "Cab Calloway",
+ "musician_qid": "Q273079",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q5308980",
+  "reason": "Claude's stage check: database check: The sentence means the West Baltimore neighborhood of Druid Hill, but the item is the public park.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5308980",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Druid Hill"
+   ],
+   "matched_label": "Druid Hill Park",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390882705",
+     "n": 22,
+     "sentence": "Calloway grew up in the West Baltimore neighborhood of Druid Hill.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1779|fact|performed|wd:Q1065206|",
+ "musician": "Louis Armstrong",
+ "musician_qid": "Q1779",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1065206",
+  "reason": "Claude's stage check: database check: The sentence means the Town Hall concert venue, not New York City Hall.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1065206",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York Town Hall"
+   ],
+   "matched_label": "New York City Hall",
+   "how": "searched",
+   "dates": [
+    "May 17, 1947"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389713684",
+     "n": 193,
+     "sentence": "Armstrong also led a highly successful small-group jazz concert at New York Town Hall on May 17, 1947, featuring him with trombonist/singer Jack Teagarden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

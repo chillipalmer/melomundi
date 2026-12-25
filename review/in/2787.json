@@ -1,0 +1,35 @@
+{
+ "key": "Q377956|fact|lived|osm:way:38588857|",
+ "musician": "Silvio Rodríguez",
+ "musician_qid": "Q377956",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:38588857",
+  "reason": "Claude's stage check: database check: The address is in central Havana, but the coordinates lie well east of the city centre, on another street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:38588857",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "calle San Miguel 530"
+   ],
+   "matched_label": "calle San Miguel 530",
+   "how": "address",
+   "dates": [
+    "1958"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176659439",
+     "n": 25,
+     "sentence": "Sin embargo, en 1958 sus padres se reconcilian y deciden regresar a la capital, específicamente a la calle San Miguel 530, en el centro de la ciudad.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q873|fact|born|wd:Q1408|",
+ "musician": "Meryl Streep",
+ "musician_qid": "Q873",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1408",
+  "reason": "Claude's stage check: database check: The sentence says Summit, New Jersey, so the state alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1408",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "New Jersey"
+   ],
+   "matched_label": "New Jersey",
+   "how": "searched",
+   "dates": [
+    "June 22, 1949"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392191836",
+     "n": 15,
+     "sentence": "Mary Louise Streep was born on June 22, 1949, in Summit, New Jersey, to artist Mary Wilkinson Streep and pharmaceutical executive Harry William Streep Jr. She has two younger brothers, Harry William Streep III and Dana David Streep, both actors.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

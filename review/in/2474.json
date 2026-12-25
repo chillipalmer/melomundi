@@ -1,0 +1,33 @@
+{
+ "key": "Q360386|fact|performed|wd:Q5963583|",
+ "musician": "Pedro Laurenz",
+ "musician_qid": "Q360386",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5963583",
+  "reason": "Claude's stage check: database check: The sentence means La Glorieta on Las Heras street in Buenos Aires, but the item lies in Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5963583",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "La Glorieta"
+   ],
+   "matched_label": "La Gloria",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174219207",
+     "n": 18,
+     "sentence": "Luego de 1920 regresó a Buenos Aires donde integró la orquesta del pianista Roberto Emilio Goyeneche, actuando con este en las emisiones de Radio Cultura, y en La Glorieta de la calle Las Heras.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

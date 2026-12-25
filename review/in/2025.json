@@ -1,0 +1,58 @@
+{
+ "key": "Q1744|link|performed_work_by|wd:Q18233",
+ "musician": "Madonna",
+ "musician_qid": "Q1744",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q18233",
+  "reason": "Claude's stage check: database check: The sentences say only that her song sampled an ABBA song, not that she performed a work of theirs.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q18233",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "ABBA"
+   ],
+   "matched_label": "ABBA",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242539628",
+     "n": 169,
+     "sentence": "Contrairement à , l'objectif de l'album de et il se caractérise par un son néo-disco rendant hommage aux artistes emblématiques des années 1970 (Donna Summer, Giorgio Moroder, Chic, ABBA, Cerrone). est un succès : il se classe dans , gagnant une place dans le Livre Guinness des records, et remporte plusieurs prix, dont un .",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "ABBA"
+   ],
+   "matched_label": "ABBA",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392818678",
+     "n": 245,
+     "sentence": "It sampled ABBA's \"Gimme! Gimme! Gimme! (A Man After Midnight)\", marking the second time the band permitted such use.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242539628",
+     "n": 171,
+     "sentence": "Le , (qui contient un de la chanson d'ABBA), connaît le même succès et se retrouve dans (un record), suivi par les singles , et .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1768|fact|studied|wd:Q4888641|",
+ "musician": "Ella Fitzgerald",
+ "musician_qid": "Q1768",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q4888641",
+  "reason": "Claude's stage check: database check: The item is a high school in New Orleans, not the junior high school she attended in New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4888641",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Benjamin Franklin Junior High School"
+   ],
+   "matched_label": "Benjamin Franklin High School",
+   "how": "searched",
+   "dates": [
+    "1929"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389523506",
+     "n": 19,
+     "sentence": "Fitzgerald began her formal education at the age of six and was an outstanding student, moving through a variety of schools before attending Benjamin Franklin Junior High School in 1929.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

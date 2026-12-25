@@ -1,0 +1,53 @@
+{
+ "key": "Q7294|link|influenced_by|wd:Q312941",
+ "musician": "Johannes Brahms",
+ "musician_qid": "Q7294",
+ "mark": {
+  "type": "influenced_by",
+  "artist": "wd:Q312941",
+  "reason": "Claude's stage check: database check: The Strauss whom Brahms urged to sign with Simrock is Johann Strauss II, not Josef.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q312941",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Josef Strauss"
+   ],
+   "matched_label": "Joseph Strauss",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 164,
+     "sentence": "Brahms admired much of Strauss's music and encouraged the composer to sign with his publisher Simrock.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Josef Strauss"
+   ],
+   "matched_label": "Joseph Strauss",
+   "how": "link",
+   "dates": [
+    "1889"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 160,
+     "sentence": "Brahms played an abbreviated version of his first Hungarian Dance and of Josef Strauss's Die Libelle on the piano.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

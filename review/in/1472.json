@@ -1,0 +1,33 @@
+{
+ "key": "Q3545150|link|performed_work_by|wd:Q267471",
+ "musician": "Izumi Yukimura",
+ "musician_qid": "Q3545150",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q267471",
+  "reason": "Claude's stage check: database check: The sentence says the song was written for Yukimura, not that Yukimura performed it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q267471",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "荒井由実"
+   ],
+   "matched_label": "Yumi Matsutoya",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111162037",
+     "n": 98,
+     "sentence": "*荒井由実（現：松任谷由実）の代表曲「ひこうき雲」は、元々はいづみのために書き下ろされた曲である。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q337673|fact|performed|wd:Q3145438|",
+ "musician": "Toma Zdravković",
+ "musician_qid": "Q337673",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3145438",
+  "reason": "Claude's stage check: database check: The sentence means the Hotel Bristol in Tuzla, but the item is the one in Belgrade.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3145438",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Хотел Бристол"
+   ],
+   "matched_label": "The Bristol Belgrade",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "sr",
+     "url": "https://sr.wikipedia.org/w/index.php?oldid=32004508",
+     "n": 16,
+     "sentence": "Након што је постао популаран, прешао је у Тузлу, где је наступао у хотелу „Бристол“.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

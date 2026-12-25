@@ -1,0 +1,35 @@
+{
+ "key": "Q2520253|fact|performed|wd:Q1509|",
+ "musician": "Jaime Laredo",
+ "musician_qid": "Q2520253",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1509",
+  "reason": "Claude's stage check: database check: The sentence says Germantown, Tennessee, and the fact says only Tennessee.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1509",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Tennessee"
+   ],
+   "matched_label": "Tennessee",
+   "how": "searched",
+   "dates": [
+    "November 3, 2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388146910",
+     "n": 56,
+     "sentence": "It was first performed by the violinists Jennifer Koh and Jaime Laredo with the IRIS Orchesra under conductor Michael Stern on November 3, 2012, in Germantown, Tennessee.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

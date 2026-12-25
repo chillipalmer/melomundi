@@ -1,0 +1,33 @@
+{
+ "key": "Q212549|fact|performed|wd:Q746063|",
+ "musician": "Charles Trenet",
+ "musician_qid": "Q212549",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q746063",
+  "reason": "Claude's stage check: database check: The sentence means a Parisian venue, but the item is the villa in Tivoli, Italy.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q746063",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "La Villa d'Este"
+   ],
+   "matched_label": "Villa d'Este",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378914306",
+     "n": 18,
+     "sentence": "They performed at various Parisian venues, such as Le Fiacre, La Villa d'Este, the Européen and the Alhambra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

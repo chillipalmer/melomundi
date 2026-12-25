@@ -1,0 +1,35 @@
+{
+ "key": "Q729964|fact|performed|wd:Q8826|",
+ "musician": "Tomatito",
+ "musician_qid": "Q729964",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q8826",
+  "reason": "Claude's stage check: database check: The sentence names the Auditorio de Palma de Mallorca, but the fact gives only the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8826",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Auditorio de Palma de Mallorca"
+   ],
+   "matched_label": "Palma de Mallorca",
+   "how": "searched",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175798981",
+     "n": 23,
+     "sentence": "Durante 1996 y 1997 Tomatito presentó Guitarra Gitana en la Plaza de Cataluña y en el Auditorio de Palma de Mallorca, entre otros.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

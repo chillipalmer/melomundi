@@ -1,0 +1,35 @@
+{
+ "key": "Q212533|fact|performed|wd:Q16551|",
+ "musician": "Grateful Dead",
+ "musician_qid": "Q212533",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16551",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Highgate, Vermont, but the fact says only Vermont.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16551",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vermont"
+   ],
+   "matched_label": "Vermont",
+   "how": "searched",
+   "dates": [
+    "June 15, 1995"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056359",
+     "n": 233,
+     "sentence": "We're more into transportation than we are into music, per se, I mean, the business of the Grateful Dead is transportation.\" One of the band's largest concerts took place just months before Garcia's death, at their outdoor show with Bob Dylan in Highgate, Vermont, on June 15, 1995.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

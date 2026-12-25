@@ -1,0 +1,43 @@
+{
+ "key": "Q1025839|fact|performed|wd:Q78980|",
+ "musician": "Caifanes",
+ "musician_qid": "Q1025839",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q78980",
+  "reason": "Claude's stage check: database check: The concert was in the city of San Luis Potosí, but the item is the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q78980",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Luis Potosí"
+   ],
+   "matched_label": "San Luis Potosí",
+   "how": "searched",
+   "dates": [
+    "18 August 1995",
+    "18 de agosto de 1995"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373179308",
+     "n": 74,
+     "sentence": "On 18 August 1995, Caifanes played the final show in San Luis Potosí.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176785235",
+     "n": 92,
+     "sentence": "Caifanes ofreció su concierto de transición el viernes 18 de agosto de 1995 en la ciudad de San Luis Potosí.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

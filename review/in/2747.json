@@ -1,0 +1,43 @@
+{
+ "key": "Q131861|fact|performed|wd:Q192240|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q192240",
+  "reason": "Claude's stage check: database check: The item is Northampton in England, but the sentence means Northampton, Massachusetts.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q192240",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Northampton"
+   ],
+   "matched_label": "Northampton",
+   "how": "searched",
+   "dates": [
+    "4 November 1909",
+    "4 de noviembre de 1909"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
+     "n": 165,
+     "sentence": "His first appearance was at Smith College in Northampton, Massachusetts for a recital on 4 November 1909.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
+     "n": 142,
+     "sentence": "Su primera aparición fue en el Smith College en Northampton (Massachusetts), el 4 de noviembre de 1909.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

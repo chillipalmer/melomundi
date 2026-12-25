@@ -1,0 +1,33 @@
+{
+ "key": "Q311389|link|work_performed_by|wd:Q154685",
+ "musician": "Alberto Ginastera",
+ "musician_qid": "Q311389",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q154685",
+  "reason": "Claude's stage check: database check: The Vienna Philharmonia Orchestra named on the record is not the Vienna Philharmonic.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q154685",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Vienna Philharmonia Orchestra"
+   ],
+   "matched_label": "Vienna Philharmonic",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384253080",
+     "n": 226,
+     "sentence": "1, Hilde Somer, piano; Ernst Märzendorfer, conductor; Vienna Philharmonia Orchestra; Desto (D-402/DS-6402)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q4030|fact|performed|wd:Q12060422|",
+ "musician": "Duke Ellington",
+ "musician_qid": "Q4030",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q12060422",
+  "reason": "Claude's stage check: database check: The item is a residence in California, not the Hollywood Club at 49th and Broadway in New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12060422",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hollywood Club"
+   ],
+   "matched_label": "Hollywood Studio Club",
+   "how": "searched",
+   "dates": [
+    "September 1923"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392793447",
+     "n": 65,
+     "sentence": "This was followed in September 1923 by a move to the Hollywood Club (at 49th and Broadway) and a four-year engagement, which gave Ellington a solid artistic base.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

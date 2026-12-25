@@ -1,0 +1,43 @@
+{
+ "key": "Q1785|fact|performed|wd:Q1628172|",
+ "musician": "Charles Aznavour",
+ "musician_qid": "Q1785",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1628172",
+  "reason": "Claude's stage check: database check: The sentence means the Petit-Monde theatre, not the Théâtre du Nouveau Monde in Montreal.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1628172",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "théâtre du Petit-Monde",
+    "théâtre du Petit Monde"
+   ],
+   "matched_label": "Théâtre du Nouveau Monde",
+   "how": "searched",
+   "dates": [
+    "1933"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242560558",
+     "n": 23,
+     "sentence": "À l'âge de , Charles prend pour nom de scène « Aznavour » et commence au théâtre du Petit-Monde une carrière de chanteur et de comédien.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242560558",
+     "n": 322,
+     "sentence": "* 1933 : Danseur au théâtre du Petit Monde.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

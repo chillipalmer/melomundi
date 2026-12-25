@@ -1,0 +1,33 @@
+{
+ "key": "Q5981294|fact|performed|wd:Q79923|",
+ "musician": "Los Ángeles Azules",
+ "musician_qid": "Q5981294",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q79923",
+  "reason": "Claude's stage check: database check: The sentence lists Puebla as a city, but the item is the state of Puebla.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q79923",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Puebla"
+   ],
+   "matched_label": "Puebla",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176144048",
+     "n": 49,
+     "sentence": "Se presentaron en México en algunos ciudades de la República Mexicana; Monterrey, Veracruz, Puebla, Monclova, Cancún y Guadalajara, entre otras.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q521949|fact|lived|osm:way:24288791|",
+ "musician": "Marifé de Triana",
+ "musician_qid": "Q521949",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:24288791",
+  "reason": "Claude's stage check: database check: The coordinates are in Madrid, not on the calle Alfarería in Triana, Seville, and the house number 89 is missing.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:24288791",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "calle Alfarería"
+   ],
+   "matched_label": "calle Alfarería",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175629843",
+     "n": 4,
+     "sentence": "Vivía en el número 89 de la calle Alfarería (esa casa fue derribada en el año 2022 y la casa museo se trasladó al número 94 en dicha calle).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

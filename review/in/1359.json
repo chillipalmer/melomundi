@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q71|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q71",
+  "reason": "Claude's stage check: database check: He only visited Estelle in Geneva, and no performance there is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q71",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Genf"
+   ],
+   "matched_label": "Geneva",
+   "how": "searched",
+   "dates": [
+    "September 1866"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 606,
+     "sentence": "Nach einem dreitägigen Besuch Mitte September 1866 bei Estelle in Genf überwachte Berlioz eine Neuaufführung von Christoph Willibald Glucks Alceste.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

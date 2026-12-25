@@ -1,0 +1,35 @@
+{
+ "key": "Q1666|link|work_performed_by|wd:Q3159138",
+ "musician": "Jacques Brel",
+ "musician_qid": "Q1666",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q3159138",
+  "reason": "Claude's stage check: database check: The sentence only quotes Hélian on a meeting and does not say he performed a work by Brel.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q3159138",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Jacques Hélian"
+   ],
+   "matched_label": "Jacques Hélian",
+   "how": "searched",
+   "dates": [
+    "1954"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242242438",
+     "n": 59,
+     "sentence": "Évoquant cette rencontre, Jacques Hélian confie : La France va ainsi entendre parler pour la première fois du …",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

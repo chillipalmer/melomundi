@@ -1,0 +1,42 @@
+{
+ "key": "Q242454|fact|performed|wd:Q17302933|",
+ "musician": "Zemfira",
+ "musician_qid": "Q242454",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q17302933",
+  "reason": "Claude's stage check: database check: The sentences mean the Green Theatre in Moscow, but the item is a theatre in Kyiv.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q17302933",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Зелёный театр"
+   ],
+   "matched_label": "Green theatre",
+   "how": "searched",
+   "dates": [
+    "8 июня 2007 года"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155999868",
+     "n": 195,
+     "sentence": "Завершился тур концертом в Москве, в Зелёном театре на Пушкинской набережной, посетители которого могли видеть салют в честь исполнительницы по окончании концерта.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155999868",
+     "n": 219,
+     "sentence": "В этот же период на экраны был выпущен фильм «Зелёный театр в Земфире», снятый Ренатой Литвиновой во время концерта в «Зелёном Театре» парка им.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q215855|fact|performed|wd:Q1511813|",
+ "musician": "Jeff Buckley",
+ "musician_qid": "Q215855",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1511813",
+  "reason": "Claude's stage check: database check: The sentence only says he discovered a bar there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1511813",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Lower East Side"
+   ],
+   "matched_label": "Lower East Side",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242300671",
+     "n": 75,
+     "sentence": "Par l'intermédiaire de Daniel Harnett, un ami de Rebecca Moore, il découvre un petit bar irlandais du nom de Sin-é, situé dans le Lower East Side de New York et qui accueille fréquemment les musiciens locaux.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

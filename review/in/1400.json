@@ -1,0 +1,33 @@
+{
+ "key": "Q629788|fact|performed|wd:Q766|",
+ "musician": "Horacio Salgán",
+ "musician_qid": "Q629788",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q766",
+  "reason": "Claude's stage check: database check: Jamaica here is a venue where Salgan played, not the country.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q766",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Jamaica"
+   ],
+   "matched_label": "Jamaica",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173753695",
+     "n": 24,
+     "sentence": "Según afirmó Salgán en una entrevista: «Él venía a escucharme al local \"Jamaica\", y nos quedábamos tocando.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "Q1646482|fact|performed|wd:Q1183|",
+ "musician": "Lin-Manuel Miranda",
+ "musician_qid": "Q1646482",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentences give San Juan, Puerto Rico, and the fact says only Puerto Rico.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1183",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Puerto Rico",
+   "how": "searched",
+   "dates": [
+    "January 11–27, 2019",
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390362045",
+     "n": 42,
+     "sentence": "He again joined the tour in San Juan, Puerto Rico.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390362045",
+     "n": 183,
+     "sentence": "Miranda discovered that he is related to artists Residente and iLe of Calle 13 during a 2009 concert by the group in San Juan, Puerto Rico, where Miranda was invited to perform.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

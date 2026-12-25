@@ -1,0 +1,33 @@
+{
+ "key": "Q150445|link|work_performed_by|wd:Q2095862",
+ "musician": "Camille Saint-Saëns",
+ "musician_qid": "Q150445",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q2095862",
+  "reason": "Claude's stage check: database check: The sentence only quotes Isserlis on Saint-Saëns and does not say he performed a work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q2095862",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Steven Isserlis"
+   ],
+   "matched_label": "Steven Isserlis",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383659553",
+     "n": 303,
+     "sentence": "In 2004, the cellist Steven Isserlis said, \"Saint-Saens is exactly the sort of composer who needs a festival to himself&nbsp;... there are Masses, all of which are interesting.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

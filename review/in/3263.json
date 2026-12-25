@@ -1,0 +1,33 @@
+{
+ "key": "Q4061|fact|performed|wd:Q184382|",
+ "musician": "Woody Guthrie",
+ "musician_qid": "Q4061",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q184382",
+  "reason": "Claude's stage check: database check: The sentence means the town of Pampa, Texas, but the item is the Pampas region in South America.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q184382",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Pampa"
+   ],
+   "matched_label": "Pampas",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393122408",
+     "n": 43,
+     "sentence": "Guthrie, then 18, was reluctant to attend high school classes in Pampa; he spent most of his time learning songs by busking on the streets and reading in the library at Pampa's city hall.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

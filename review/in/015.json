@@ -1,0 +1,35 @@
+{
+ "key": "Q27593|fact|performed|wd:Q21030032|",
+ "musician": "AC/DC",
+ "musician_qid": "Q27593",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q21030032",
+  "reason": "Claude's stage check: database check: The sentence means Victoria Park in Sydney, but the item is a park in Brisbane.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q21030032",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Victoria Park"
+   ],
+   "matched_label": "Victoria Park, Brisbane",
+   "how": "searched",
+   "dates": [
+    "April 1974"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392726828",
+     "n": 42,
+     "sentence": "Angus first&nbsp;wore his characteristic school-uniform stage outfit in April 1974 at Victoria Park, Sydney; the idea was Margaret's.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

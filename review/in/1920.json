@@ -1,0 +1,35 @@
+{
+ "key": "Q1041947|fact|performed|wd:Q34006|",
+ "musician": "Los Chalchaleros",
+ "musician_qid": "Q1041947",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q34006",
+  "reason": "Claude's stage check: database check: The sentence says only that they received a trophy in Hollywood, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34006",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hollywood"
+   ],
+   "matched_label": "Hollywood",
+   "how": "link",
+   "dates": [
+    "1964"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175904811",
+     "n": 34,
+     "sentence": "Para recibir el reconocimiento, viajaron a Estados Unidos, y recibieron en Hollywood el trofeo Premio al Canto Nativo de América.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

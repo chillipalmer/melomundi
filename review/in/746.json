@@ -1,0 +1,33 @@
+{
+ "key": "Q5383|fact|lived|wd:Q994650|",
+ "musician": "David Bowie",
+ "musician_qid": "Q5383",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q994650",
+  "reason": "Claude's stage check: database check: The sentence gives the address 40 Stansfield Road, but the fact says only the borough of Lambeth.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q994650",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Lambeth"
+   ],
+   "matched_label": "Metropolitan Borough of Lambeth",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 28,
+     "sentence": "The family lived at 40 Stansfield Road in the south London borough of Lambeth.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

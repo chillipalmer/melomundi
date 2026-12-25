@@ -1,0 +1,55 @@
+{
+ "key": "Q78532|link|arranged_work_by|wd:Q7312",
+ "musician": "Ernő Dohnányi",
+ "musician_qid": "Q78532",
+ "mark": {
+  "type": "arranged_work_by",
+  "artist": "wd:Q7312",
+  "reason": "Claude's stage check: database check: The sentence mentions only a manuscript in a library and does not support an arrangement of Schubert.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7312",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "Schubert"
+   ],
+   "matched_label": "Franz Schubert",
+   "how": "searched",
+   "dates": [
+    "1920"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391670012",
+     "n": 129,
+     "sentence": "Manuscript at the National Széchényi Library)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Schubert"
+   ],
+   "matched_label": "Franz Schubert",
+   "how": "link",
+   "dates": [
+    "1959"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391670012",
+     "n": 62,
+     "sentence": "* The BBC issued an LP recording taken from one of his last concerts, heard in 1959 at Florida State University, in which he played Beethoven's piano sonata Op. 31 No. 1 and Schubert's piano sonata D. 894.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

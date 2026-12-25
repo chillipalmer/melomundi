@@ -1,0 +1,33 @@
+{
+ "key": "Q1374560|fact|lived|wd:Q7335261|",
+ "musician": "Nicky Jam",
+ "musician_qid": "Q1374560",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q7335261",
+  "reason": "Claude's stage check: database check: The sentence means the Río Hondo suburb in Puerto Rico, but the item is a college in California.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7335261",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Río Hondo"
+   ],
+   "matched_label": "Rio Hondo College",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389673958",
+     "n": 15,
+     "sentence": "When Nicky Jam was ten years old, his family moved to the Río Hondo suburb of San Juan, Puerto Rico, in an attempt to reconnect with the family's Puerto Rican roots.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

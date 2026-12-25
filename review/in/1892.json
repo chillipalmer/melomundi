@@ -1,0 +1,42 @@
+{
+ "key": "Q2622339|fact|performed|wd:Q407110|",
+ "musician": "Lev Leshchenko",
+ "musician_qid": "Q2622339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q407110",
+  "reason": "Claude's stage check: database check: The sentence says Sopot in Poland, but the match is Sopot in Bulgaria.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q407110",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Сопот"
+   ],
+   "matched_label": "Sopot",
+   "how": "searched",
+   "dates": [
+    "1972"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156263347",
+     "n": 47,
+     "sentence": "В том же году получил первую премию на Международном фестивале песни в Сопоте (Польша) за песню Марка Фрадкина на стихи Р. Рождественского «За того парня», которую спел, по оценке композитора, как никто до него не пел, «ярко, эмоционально, броско и выразительно».",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156263347",
+     "n": 503,
+     "sentence": "* I премия на фестивале в Сопоте с песней «За того парня» (1972)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

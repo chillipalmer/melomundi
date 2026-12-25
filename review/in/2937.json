@@ -1,0 +1,36 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q120730|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q120730",
+  "reason": "Claude's stage check: database check: The sentence names the Silk Hall in Kyoto, but the fact gives only the prefecture.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q120730",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "京都府"
+   ],
+   "matched_label": "Kyoto Prefecture",
+   "how": "searched",
+   "dates": [
+    "8月8日",
+    "2月28日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 963,
+     "sentence": ": 2月28日：朝日新聞創刊125周年 京都新工場誕生特別企画 来生たかおアコースティックコンサート（京都府・京都産業会館シルクホール）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

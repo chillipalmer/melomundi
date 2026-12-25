@@ -1,0 +1,33 @@
+{
+ "key": "Q128085|fact|performed|wd:Q3923|",
+ "musician": "Georg Solti",
+ "musician_qid": "Q128085",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3923",
+  "reason": "Claude's stage check: database check: The sentence says the opera company appeared in Bayreuth and does not state that Solti performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3923",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bayreuth"
+   ],
+   "matched_label": "Bayreuth",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29359094",
+     "n": 165,
+     "sentence": "Az egyre intenzívebb német gazdasági fejlődéssel párhuzamosan az opera előadásai is egyre jobbak lettek, sőt a társulat vidéken, többek között Bayreuthban is, fellépett.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q179516|fact|performed|wd:Q5658141|",
+ "musician": "Paolo Conte",
+ "musician_qid": "Q179516",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5658141",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro Principal in Valencia, but the item is a theatre in Barcelona.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5658141",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Principal"
+   ],
+   "matched_label": "Teatre Principal",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153501019",
+     "n": 171,
+     "sentence": "Il primo presenta registrazioni effettuate in Europa all'Hamburg Congress Centrum, al Paris/Théâtre des Champs Elysées, al Valencia/Teatro Principal e al Monte Carlo Sporting Club.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

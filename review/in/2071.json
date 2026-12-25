@@ -1,0 +1,33 @@
+{
+ "key": "Q2590062|fact|performed|wd:Q1183|",
+ "musician": "Mariano Mores",
+ "musician_qid": "Q2590062",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentence only says they travelled to and visited Puerto Rico, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1183",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Puerto Rico",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175767599",
+     "n": 241,
+     "sentence": "Todos los años viajaban al Caribe, visitando Puerto Rico, México y República Dominicana, entre otros países.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

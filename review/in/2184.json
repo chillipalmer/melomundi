@@ -1,0 +1,35 @@
+{
+ "key": "Q385618|link|has_member|wd:Q3739231",
+ "musician": "Melvins",
+ "musician_qid": "Q385618",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q3739231",
+  "reason": "Claude's stage check: database check: The sentence names Tom Flynn as bassist, but the matched item is the band Fang.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q3739231",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Tom Flynn"
+   ],
+   "matched_label": "Fang",
+   "how": "link",
+   "dates": [
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391308878",
+     "n": 165,
+     "sentence": "*Tom Flynn – bass (1990)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

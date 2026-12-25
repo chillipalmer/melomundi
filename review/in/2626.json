@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|teacher_of|wd:Q694070",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q694070",
+  "reason": "Claude's stage check: database check: The sentence calls Mottl a notable interpreter, not a pupil of Wagner.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q694070",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Felix Mottl"
+   ],
+   "matched_label": "Felix Mottl",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 887,
+     "sentence": "Weitere namhafte Interpreten waren Felix Mottl und der jüdische Dirigent Hermann Levi, der ursprünglich dem Kreis um Johannes Brahms angehört hatte, dann aber in den Bann Wagners geriet.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

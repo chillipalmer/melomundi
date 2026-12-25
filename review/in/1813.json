@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q911|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q911",
+  "reason": "Claude's stage check: database check: The sentence is only a 2018 Symphonic Kino discography line and does not mention Ufa.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q911",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Уфа"
+   ],
+   "matched_label": "Ufa",
+   "how": "searched",
+   "dates": [
+    "8 апреля 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 381,
+     "sentence": "* 2018 — «Симфоническое Кино» — «СимфониК»",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

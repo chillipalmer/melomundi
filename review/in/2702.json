@@ -1,0 +1,33 @@
+{
+ "key": "Q729933|fact|born|osm:way:145320441|",
+ "musician": "Sabicas",
+ "musician_qid": "Q729933",
+ "mark": {
+  "role": "born",
+  "place": "osm:way:145320441",
+  "reason": "Claude's stage check: database check: The sentence gives number 7 of calle Mañueta, but the fact has only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:145320441",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "calle Mañueta"
+   ],
+   "matched_label": "calle Mañueta",
+   "how": "address",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176384009",
+     "n": 3,
+     "sentence": "Sabicas nació en el número 7 de la calle Mañueta de Pamplona.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

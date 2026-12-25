@@ -1,0 +1,35 @@
+{
+ "key": "Q440898|fact|died|wd:Q84|",
+ "musician": "Gregory Isaacs",
+ "musician_qid": "Q440898",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says Harrow Weald, London, but the fact gives only London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "London"
+   ],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "25 October 2010"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383072906",
+     "n": 43,
+     "sentence": "Isaacs died of lung cancer on 25 October 2010 at his home in Harrow Weald, London.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

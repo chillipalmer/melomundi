@@ -1,0 +1,33 @@
+{
+ "key": "Q313704|fact|performed|wd:Q1439|",
+ "musician": "Paolo Nutini",
+ "musician_qid": "Q313704",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1439",
+  "reason": "Claude's stage check: database check: The sentence places the performance at the Austin City Limits festival, so Texas alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1439",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Texas"
+   ],
+   "matched_label": "Texas",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389042423",
+     "n": 30,
+     "sentence": "He also played at the V Festival, The Austin City Limits Music Festival, Texas, and at BBC Radio 1's Big Weekend in Dundee.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

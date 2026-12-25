@@ -1,0 +1,35 @@
+{
+ "key": "Q37615|fact|performed|wd:Q22890|",
+ "musician": "Luciano Pavarotti",
+ "musician_qid": "Q37615",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q22890",
+  "reason": "Claude's stage check: database check: The sentence names Dundalk, but the fact gives only Ireland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q22890",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ireland"
+   ],
+   "matched_label": "Ireland",
+   "how": "searched",
+   "dates": [
+    "1963"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382556833",
+     "n": 39,
+     "sentence": "The same year, he performed his first solo non-opera concert outside Italy when he sang in Dundalk, Ireland, for the St Cecilia's Gramophone Society.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

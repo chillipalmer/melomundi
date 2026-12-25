@@ -1,0 +1,35 @@
+{
+ "key": "Q66075|link|work_performed_by|wd:Q863397",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q863397",
+  "reason": "Claude's stage check: database check: The sentence credits Yehudi Menuhin with the solos and does not mention the London Philharmonic.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q863397",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Orchestre philharmonique de Londres"
+   ],
+   "matched_label": "London Philharmonic Orchestra",
+   "how": "searched",
+   "dates": [
+    "milieu des années 1970"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242131503",
+     "n": 381,
+     "sentence": "Paganini est joué par Stewart Granger et les solos sont interprétés par Yehudi Menuhin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

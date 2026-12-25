@@ -1,0 +1,33 @@
+{
+ "key": "Q82545|link|performed_work_by|wd:Q464036",
+ "musician": "Sex Pistols",
+ "musician_qid": "Q82545",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q464036",
+  "reason": "Claude's stage check: database check: The sentence says they covered a song known from the Monkees, who did not write it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q464036",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "the Monkees"
+   ],
+   "matched_label": "The Monkees",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393070271",
+     "n": 53,
+     "sentence": "They performed several covers including the Who's \"Substitute\", the Small Faces' \"Whatcha Gonna Do About It\", and the Monkees' \"(I'm Not Your) Steppin' Stone\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

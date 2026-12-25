@@ -1,0 +1,35 @@
+{
+ "key": "Q255|fact|performed|wd:Q165636|",
+ "musician": "Ludwig van Beethoven",
+ "musician_qid": "Q255",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q165636",
+  "reason": "Claude's stage check: database check: The sentence says his symphony was first performed there, not that Beethoven himself performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q165636",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Kärntnertortheater"
+   ],
+   "matched_label": "Theater am Kärntnertor",
+   "how": "link",
+   "dates": [
+    "7 May 1824"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392391895",
+     "n": 325,
+     "sentence": "Beethoven was won over, and the symphony was first performed, along with sections of the Missa solemnis, on 7 May 1824, to great acclaim at the Kärntnertortheater.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

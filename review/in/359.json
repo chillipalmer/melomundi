@@ -1,0 +1,35 @@
+{
+ "key": "Q36153|fact|performed|wd:Q210891|",
+ "musician": "Beyoncé",
+ "musician_qid": "Q36153",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at Pilton, not the town of Glastonbury.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q210891",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glastonbury"
+   ],
+   "matched_label": "Glastonbury",
+   "how": "searched",
+   "dates": [
+    "June 26, 2011"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392666917",
+     "n": 130,
+     "sentence": "On June 26, 2011, Beyoncé became the first solo female artist in over two decades to headline the main Pyramid Stage at the Glastonbury Festival.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

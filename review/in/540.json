@@ -1,0 +1,35 @@
+{
+ "key": "Q229613|fact|performed|wd:Q1183|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentence only says he arrived in Puerto Rico, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1183",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Puerto Rico",
+   "how": "searched",
+   "dates": [
+    "1 de abril"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 348,
+     "sentence": "Gardel llegó a Puerto Rico el 1 de abril a las 5 de la mañana.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

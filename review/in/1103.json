@@ -1,0 +1,33 @@
+{
+ "key": "Q25147|fact|born|wd:Q1460|",
+ "musician": "Franco Battiato",
+ "musician_qid": "Q25147",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1460",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Ionia (Giarre-Riposto), but the fact says only Sicily.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1460",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Sicily"
+   ],
+   "matched_label": "Sicily",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378995110",
+     "n": 6,
+     "sentence": "Battiato was born in Ionia, the former name of the town of Giarre-Riposto, in Sicily, southern Italy.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

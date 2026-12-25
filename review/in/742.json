@@ -1,0 +1,53 @@
+{
+ "key": "Q193338|link|arranged_work_by|wd:Q155124",
+ "musician": "Danny Elfman",
+ "musician_qid": "Q193338",
+ "mark": {
+  "type": "arranged_work_by",
+  "artist": "wd:Q155124",
+  "reason": "Claude's stage check: database check: The sentence says Elfman used Giacchino's theme in his own score, not that he arranged a work by him.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q155124",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "Michael Giacchino"
+   ],
+   "matched_label": "Michael Giacchino",
+   "how": "searched",
+   "dates": [
+    "2022"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391699112",
+     "n": 51,
+     "sentence": "Elfman also scored MCU's Doctor Strange in the Multiverse of Madness in 2022, utilizing Giacchino's theme to the original Doctor Strange film, as well as themes from WandaVision and X-Men: The Animated Series, and music from Beethoven's Fifth Symphony and Bach's Toccata and Fugue.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "Michael Giacchino"
+   ],
+   "matched_label": "Michael Giacchino",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391699112",
+     "n": 48,
+     "sentence": "Elfman's Spider-Man theme was incorporated into the MCU film Spider-Man: No Way Home composed by Michael Giacchino.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

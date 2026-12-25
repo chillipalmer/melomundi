@@ -1,0 +1,33 @@
+{
+ "key": "Q343627|fact|performed|wd:Q38888|",
+ "musician": "Giorgos Dalaras",
+ "musician_qid": "Q343627",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q38888",
+  "reason": "Claude's stage check: database check: The sentence lists concert halls and means the Paris Olympia, not the town in Greece.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38888",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olympia"
+   ],
+   "matched_label": "Olympia",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
+     "n": 281,
+     "sentence": "Έχει τραγουδήσει στους μεγαλύτερους συναυλιακούς χώρους παγκοσμίως (Royal Albert Hall, Metropolitan Opera, Olympia, Roy Thompson Hall, Meadowlands Arena, Sydney Opera House, Hammerstein Ballroom, Madison Square Garden, Wembley Arena, Rosemont Theatre, Trump Taj Mahal, The Wang Theatre, Place des Arts, Wiener Konzerthaus, Palais des Congrès κ.α.) και θεωρείται ένας από τους κυριότερους εκπροσώπους της ελληνικής μουσικής διεθνώς.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

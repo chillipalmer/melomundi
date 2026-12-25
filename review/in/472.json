@@ -1,0 +1,42 @@
+{
+ "key": "Q569003|fact|born|wd:Q23111|",
+ "musician": "Brian Eno",
+ "musician_qid": "Q569003",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q23111",
+  "reason": "Claude's stage check: database check: The sentences say Melton, Suffolk, but the fact gives only the county.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23111",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Suffolk"
+   ],
+   "matched_label": "Suffolk",
+   "how": "searched",
+   "dates": [
+    "15 May 1948"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393146531",
+     "n": 4,
+     "sentence": "Eno was born in Melton, Suffolk, and studied at Ipswich School of Art and the Winchester School of Art.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393146531",
+     "n": 21,
+     "sentence": "Brian Peter George Eno was born on 15 May 1948 in the village of Melton, Suffolk, and grew up in the nearby town of Woodbridge.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

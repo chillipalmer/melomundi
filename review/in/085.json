@@ -1,0 +1,33 @@
+{
+ "key": "Q2080507|fact|lived|wd:Q1826778|",
+ "musician": "Alfredo Alcón",
+ "musician_qid": "Q2080507",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1826778",
+  "reason": "Claude's stage check: database check: The sentence names the street pasaje El Carpintero, but the fact says only the Liniers neighbourhood.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1826778",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Liniers"
+   ],
+   "matched_label": "Liniers",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175694898",
+     "n": 6,
+     "sentence": "Tras la muerte de su padre cuando Alfredo tenía cinco años, la familia se mudó a una casa en el pasaje El Carpintero, en el barrio porteño de Liniers.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

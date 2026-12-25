@@ -1,0 +1,42 @@
+{
+ "key": "Q505559|fact|performed|wd:Q3442463|",
+ "musician": "Fletcher Henderson",
+ "musician_qid": "Q505559",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3442463",
+  "reason": "Claude's stage check: database check: The sentence means the Roseland Ballroom in New York, but the item is a community area of Chicago.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3442463",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Roseland"
+   ],
+   "matched_label": "Roseland",
+   "how": "searched",
+   "dates": [
+    "October 13, 1924"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372866536",
+     "n": 34,
+     "sentence": "On October 13, 1924, history was made when Henderson's band began their re-engagement at Roseland, with Armstrong now in the orchestra.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372866536",
+     "n": 47,
+     "sentence": "Besides playing at the Roseland, Henderson played at the Savoy Ballroom in Harlem, playing until 3:30 in the morning.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

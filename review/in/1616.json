@@ -1,0 +1,51 @@
+{
+ "key": "Q7294|link|influenced_by|wd:Q7302",
+ "musician": "Johannes Brahms",
+ "musician_qid": "Q7294",
+ "mark": {
+  "type": "influenced_by",
+  "artist": "wd:Q7302",
+  "reason": "Claude's stage check: database check: The sentence only says Brahms studied Handel's music, not that it influenced his own.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7302",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "George Frideric Handel"
+   ],
+   "matched_label": "George Frideric Handel",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 221,
+     "sentence": "He studied the music of pre-classical composers, including Giovanni Pierluigi da Palestrina, Giovanni Gabrieli, Johann Adolph Hasse, Heinrich Schütz, Domenico Scarlatti, George Frideric Handel, and Johann Sebastian Bach.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "George Frideric Handel"
+   ],
+   "matched_label": "George Frideric Handel",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 130,
+     "sentence": "He conducted a repertoire noted and criticized for its emphasis on early and often \"serious\" music, running from Isaac, Bach, Handel, and Cherubini to the nineteenth century composers who were not of the New German School.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

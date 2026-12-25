@@ -1,0 +1,42 @@
+{
+ "key": "Q560505|fact|performed|wd:Q3432639|",
+ "musician": "Benny Moré",
+ "musician_qid": "Q560505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3432639",
+  "reason": "Claude's stage check: database check: The item is a river near the Argentine-Brazilian border, but the sentence means the Rio Rosa cabaret in Mexico.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3432639",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Río Rosa"
+   ],
+   "matched_label": "Santa Rosa River",
+   "how": "searched",
+   "dates": [
+    "junio de 1945"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
+     "n": 30,
+     "sentence": "En junio de 1945 viajó con el Conjunto Matamoros a México, donde actuó en dos de los más famosos cabarets de la época, el Montparnasse y el Río Rosa.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
+     "n": 35,
+     "sentence": "Durante un tiempo actuó en el Río Rosa formando parte del Dueto Fantasma, con Lalo Montané.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

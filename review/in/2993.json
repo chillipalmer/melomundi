@@ -1,0 +1,35 @@
+{
+ "key": "Q125603|link|work_performed_by|wd:Q476309",
+ "musician": "The Clash",
+ "musician_qid": "Q125603",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q476309",
+  "reason": "Claude's stage check: database check: The sentence means the Ukrainian punk band Beton, not the German group Beborn Beton.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q476309",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Beton"
+   ],
+   "matched_label": "Beborn Beton",
+   "how": "searched",
+   "dates": [
+    "March 2022"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392130627",
+     "n": 330,
+     "sentence": "In March 2022, following Russia's invasion of Ukraine, surviving members of the Clash gave permission to Ukrainian punk band Beton to rewrite the lyrics of London Calling.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

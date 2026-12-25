@@ -1,0 +1,72 @@
+{
+ "key": "Q1768|link|performed_work_by|wd:Q547132",
+ "musician": "Ella Fitzgerald",
+ "musician_qid": "Q1768",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q547132",
+  "reason": "Claude's stage check: database check: The sentence links \"Judy\" to Boswell as its singer, parallel to the Boswell Sisters, not as its writer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q547132",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Connee Boswell"
+   ],
+   "matched_label": "Connee Boswell",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389523506",
+     "n": 25,
+     "sentence": "She loved the Boswell Sisters' lead singer Connee Boswell, later saying: \"My mother brought home one of her records, and I fell in love with it...I tried so hard to sound just like her.\"",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389523506",
+     "n": 36,
+     "sentence": "Performing in the style of Connee Boswell, Fitzgerald sang \"Judy\" and \"The Object of My Affection\" and won first prize.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73764671",
+     "n": 28,
+     "sentence": "Ella idolatrava a cantora Connee Boswell, dizendo mais tarde: \"Minha mãe trouxe para casa um de seus discos, e me apaixonei por ele....Tentei tanto soar exatamente como ela\". Ao sair do asilo de órfãos, aos 17 anos, voltou a procurar sua professora de piano, que a deixou ficar em sua casa e a incentivou a se inscrever em um concurso de artistas amadores na matinê do Teatro Apollo, no Harlem.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73764671",
+     "n": 31,
+     "sentence": "Originalmente pretendia dançar, porém, intimidada pelas Edward Sisters, uma dupla local de dançarinas, optou por cantar no estilo de Connee Boswell.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Connee Boswell"
+   ],
+   "matched_label": "Connee Boswell",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73764671",
+     "n": 32,
+     "sentence": "Interpretou \"Judy\", de Boswell, e \"The Object of My Affection\", das Boswell Sisters, conquistando o prêmio principal, de 25 dólares.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

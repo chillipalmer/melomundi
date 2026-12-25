@@ -1,0 +1,35 @@
+{
+ "key": "Q18857529|fact|performed|wd:Q64|",
+ "musician": "Martha Remmert",
+ "musician_qid": "Q18857529",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q64",
+  "reason": "Claude's stage check: database check: The sentence is a fragment giving a date and occasion in Berlin and does not say she performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q64",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berlin"
+   ],
+   "matched_label": "Berlin",
+   "how": "searched",
+   "dates": [
+    "Dezember 1928"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=251078768",
+     "n": 42,
+     "sentence": "Dezember 1928 anlässlich des Geburtstags der Prinzessin in Berlin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q208258|fact|performed|wd:Q1289|",
+ "musician": "France Gall",
+ "musician_qid": "Q208258",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1289",
+  "reason": "Claude's stage check: database check: The sentence only mentions her passing through Grenoble, not performing there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1289",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Grenoble"
+   ],
+   "matched_label": "Grenoble",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242630148",
+     "n": 188,
+     "sentence": "Lors d'un passage à Grenoble en , France Gall est abordée par un jeune fan de seize ans venant de participer à une émission de RTL consacrée à de jeunes talents.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

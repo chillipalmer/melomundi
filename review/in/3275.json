@@ -1,0 +1,35 @@
+{
+ "key": "Q106057|fact|performed|wd:Q1326589|",
+ "musician": "Yves Montand",
+ "musician_qid": "Q106057",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1326589",
+  "reason": "Claude's stage check: database check: The Alcazar here is a French music hall, not the Alcázar of Toledo in Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1326589",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Alcazar"
+   ],
+   "matched_label": "Alcázar of Toledo",
+   "how": "searched",
+   "dates": [
+    "1941"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242571070",
+     "n": 52,
+     "sentence": "Au début de l'été 1941, Yves Montand se produit une seconde fois à l'Alcazar et obtient un triomphe.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "key": "Q4700|fact|lived|wd:Q21|",
+ "musician": "Claude Debussy",
+ "musician_qid": "Q4700",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q21",
+  "reason": "Claude's stage check: database check: This was a temporary summer hotel stay in Eastbourne, not a home or a stay of months.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q21",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "England",
+    "Inglaterra",
+    "Angleterre"
+   ],
+   "matched_label": "England",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392610451",
+     "n": 117,
+     "sentence": "Finding the hostility in Paris intolerable, Debussy and Emma (now pregnant) went to England.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175689779",
+     "n": 111,
+     "sentence": "Ante la insoportable hostilidad en París, Claude y Emma (que estaba embarazada) viajaron a Inglaterra; se alojaron en el Grand Hotel de Eastbourne entre julio y agosto, donde Debussy corrigió las pruebas de sus bocetos sinfónicos La mer, celebrando su divorcio de Lilly el 2 de agosto.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 205,
+     "sentence": "Debussy et Emma quittent Paris pour se réfugier un temps en Angleterre.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

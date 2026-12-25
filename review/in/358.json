@@ -1,0 +1,33 @@
+{
+ "key": "Q36153|fact|performed|wd:Q7588848|",
+ "musician": "Beyoncé",
+ "musician_qid": "Q36153",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7588848",
+  "reason": "Claude's stage check: database check: The item is a church in Davenport, Iowa, not the church where Beyoncé sang in the choir.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7588848",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "St. John's United Methodist Church"
+   ],
+   "matched_label": "St. John's United Methodist Church",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392666917",
+     "n": 29,
+     "sentence": "Beyoncé was also a member of the choir at St. John's United Methodist Church, where she sang her first solo and was a soloist for two years.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

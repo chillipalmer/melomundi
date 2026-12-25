@@ -1,0 +1,35 @@
+{
+ "key": "Q505159|fact|performed|wd:Q6080315|",
+ "musician": "Vicente Amigo",
+ "musician_qid": "Q505159",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6080315",
+  "reason": "Claude's stage check: database check: The sentence names the Lisbon bullring, but the item is the bullring in Granada.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6080315",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Plaza de Toros de Lisboa"
+   ],
+   "matched_label": "Plaza de toros de Granada",
+   "how": "searched",
+   "dates": [
+    "1993"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174895504",
+     "n": 11,
+     "sentence": "En 1993 compartió escenario con Al Di Meola, Paco de Lucía y John Mclaughlin en la Plaza de Toros de Lisboa, en el concierto \"Mestres Da Guitarra\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

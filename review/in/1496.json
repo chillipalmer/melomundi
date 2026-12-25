@@ -1,0 +1,35 @@
+{
+ "key": "Q542639|fact|performed|wd:Q317912|",
+ "musician": "Jaime Torres",
+ "musician_qid": "Q542639",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q317912",
+  "reason": "Claude's stage check: database check: The sentence places the hall in Braunschweig, but the item is the Beethovenhalle in Bonn.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q317912",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Beethovenhalle"
+   ],
+   "matched_label": "Beethovenhalle",
+   "how": "searched",
+   "dates": [
+    "1967"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176285000",
+     "n": 5,
+     "sentence": "Su primera gira por Europa, fue en 1967, tocó en Stuttgart, (Liederhalle); Düsseldorf, (Rheinhalle); Braunschweig, (Beethovenhalle); Berlín, (Neue Philarmonie); Hamburgo, (Musikhalle); Róterdam, (Concertgebow) y Bruselas, (Palais de Beaux Arts).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

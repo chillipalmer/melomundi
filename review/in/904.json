@@ -1,0 +1,33 @@
+{
+ "key": "Q80621|fact|composed|wd:Q38|",
+ "musician": "Edvard Grieg",
+ "musician_qid": "Q80621",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q38",
+  "reason": "Claude's stage check: database check: The sentence only says he learned of Nordraak's death in that country, not that he composed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Italie"
+   ],
+   "matched_label": "Italy",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242036637",
+     "n": 80,
+     "sentence": "C'est dans ce pays qu'il apprend la mort de Nordraak survenue le .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

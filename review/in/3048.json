@@ -1,0 +1,33 @@
+{
+ "key": "Q935884|fact|performed|wd:Q3636541|",
+ "musician": "The Staple Singers",
+ "musician_qid": "Q935884",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3636541",
+  "reason": "Claude's stage check: database check: The sentence means a church in Chicago, but the item is a Civil War battle in Missouri.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3636541",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mount Zion Church"
+   ],
+   "matched_label": "Battle of Mount Zion Church",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355115451",
+     "n": 11,
+     "sentence": "Their first public singing appearance was at the Mount Zion Church, Chicago, where Roebuck's brother, the Rev. Chester Staples, was pastor.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

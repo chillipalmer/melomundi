@@ -1,0 +1,33 @@
+{
+ "key": "Q512|fact|performed|wd:Q155955|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q155955",
+  "reason": "Claude's stage check: database check: Kuybyshev here is the city now called Samara, not the small town in Novosibirsk Oblast.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q155955",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Куйбышев"
+   ],
+   "matched_label": "Kuybyshev",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 290,
+     "sentence": "Но это не те по-настоящему хорошие песни из „Вертикали“ и других фильмов, которые исполнял Высоцкий в Куйбышеве, а те, из его же „репертуара“, что крутят по вечерам в подворотнях».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

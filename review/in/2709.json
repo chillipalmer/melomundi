@@ -1,0 +1,63 @@
+{
+ "key": "Q236638|link|work_performed_by|wd:Q7777206",
+ "musician": "Sandy Denny",
+ "musician_qid": "Q236638",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q7777206",
+  "reason": "Claude's stage check: database check: The sentence only says Thea Gilmore performed at an event, not that she performed a work by Denny.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7777206",
+ "facts": [
+  {
+   "role": "text_set_by",
+   "names_as_read": [
+    "Thea Gilmore"
+   ],
+   "matched_label": "Thea Gilmore",
+   "how": "link",
+   "dates": [
+    "late 2010",
+    "May 2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392971711",
+     "n": 132,
+     "sentence": "In late 2010, Thea Gilmore was commissioned by Denny's estate, in conjunction with Island Records, to write melodies to unrecorded lyrics found in Denny's papers.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392971711",
+     "n": 181,
+     "sentence": "The tour showcased Sandy's entire songbook taking in her work with Fairport Convention, Fotheringay, her solo career and the new songs completed by Thea Gilmore on her album Don't Stop Singing.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Thea Gilmore"
+   ],
+   "matched_label": "Thea Gilmore",
+   "how": "searched",
+   "dates": [
+    "May 2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392971711",
+     "n": 183,
+     "sentence": "Other acts performing included the aforementioned Thea Gilmore and up-and-coming folk acts Lavinia Blackwall of Trembling Bells, Blair Dunlop and Sam Carter, alongside more established folk stars Maddy Prior, Dave Swarbrick and Jerry Donahue.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

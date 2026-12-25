@@ -1,0 +1,44 @@
+{
+ "key": "Q434106|fact|performed|wd:Q2614296|",
+ "musician": "Marinella",
+ "musician_qid": "Q434106",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2614296",
+  "reason": "Claude's stage check: database check: The sentence means the nightclub Votanikos, but the item is the Athens neighbourhood.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2614296",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Βοτανικός",
+    "Votanikos"
+   ],
+   "matched_label": "Votanikos",
+   "how": "searched",
+   "dates": [
+    "2011-2012",
+    "2011–12"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11953868",
+     "n": 294,
+     "sentence": "Το χειμώνα του 2011-2012 η Μαρινέλλα συνεργάστηκε με τη Νατάσα Θεοδωρίδου στο νυχτερινό κέντρο «Βοτανικός» από τις 11 Νοεμβρίου, σε καλλιτεχνική επιμέλεια του Σταμάτη Φασουλή.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380479612",
+     "n": 42,
+     "sentence": "She then returned to nightlife, by performing live with Antonis Remos at the Athens Arena in 2006–07 and 2007–08, with Giannis Parios at the Diogenis Studio in the winter season 2008–09, and with Natassa Theodoridou at the Votanikos in 2011–12, in Athens.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

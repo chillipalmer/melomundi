@@ -1,0 +1,70 @@
+{
+ "key": "Q1114144|link|has_member|wd:Q516037",
+ "musician": "The Penguins",
+ "musician_qid": "Q1114144",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q516037",
+  "reason": "Claude's stage check: database check: The item is the disco singer Randy Jones, not the 1950s doo-wop singer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q516037",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Randy Jones"
+   ],
+   "matched_label": "Randy Jones",
+   "how": "searched",
+   "dates": [
+    "1955",
+    "1956"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1296787051",
+     "n": 31,
+     "sentence": "He was replaced by Randy Jones (who would later sing with the Cadets).",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1296787051",
+     "n": 32,
+     "sentence": "During the summer of 1956, Jones and Tisby were briefly out of the group, and were replaced by Ray Brewster and Teddy Harper, respectively.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1296787051",
+     "n": 33,
+     "sentence": "Jones and Tisby returned shortly afterwards.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Randy Jones"
+   ],
+   "matched_label": "Randy Jones",
+   "how": "searched",
+   "dates": [
+    "2001"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1296787051",
+     "n": 43,
+     "sentence": "Duncan, Madison, and Saulsberry also performed with Randy Jones as guest, in 2001.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

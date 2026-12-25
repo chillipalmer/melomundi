@@ -1,0 +1,33 @@
+{
+ "key": "Q1582170|fact|performed|wd:Q1046524|",
+ "musician": "Los Hermanos Rosario",
+ "musician_qid": "Q1582170",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1046524",
+  "reason": "Claude's stage check: database check: The sentence means the Casa de Campo resort at La Romana, Dominican Republic, but the item is the park in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1046524",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Casa de Campo"
+   ],
+   "matched_label": "Casa de Campo Park",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174299512",
+     "n": 3,
+     "sentence": "A partir de este momento, Los Hermanos Rosario iniciaron un proceso de crecimiento y esfuerzos en busca del éxito artístico, desarrollando sus actividades inicialmente en su pueblo natal y en algunas ciudades de la zona este del país, siendo un paso importante en esta etapa, el período en el cual fueron contratados por el maestro Chiquitín Payán para amenizar las actividades del Hotel Romana en Casa de Campo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q42482|fact|recorded|wd:Q6146481|",
+ "musician": "Iron Maiden",
+ "musician_qid": "Q42482",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q6146481",
+  "reason": "Claude's stage check: database check: The sentence means the NEC Arena, which has its own item (Q22097653), not the whole exhibition centre.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6146481",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "NEC Arena"
+   ],
+   "matched_label": "National Exhibition Centre",
+   "how": "link",
+   "dates": [
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392605607",
+     "n": 111,
+     "sentence": "The tour concluded with several headline shows in the UK in November and December 1988, with the concerts at the NEC Arena, Birmingham, recorded for a live video, entitled Maiden England.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q705530|fact|based|wd:Q90|",
+ "musician": "Art Ensemble of Chicago",
+ "musician_qid": "Q705530",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says only that the group traveled to Paris, not that it was based there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085435",
+     "n": 20,
+     "sentence": "After a farewell concert at the Unitarian Church in Evanston, Illinois, in fall, 1968, the remaining group traveled to Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

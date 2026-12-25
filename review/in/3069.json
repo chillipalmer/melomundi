@@ -1,0 +1,35 @@
+{
+ "key": "Q488916|fact|performed|wd:Q22890|",
+ "musician": "The Verve",
+ "musician_qid": "Q488916",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q22890",
+  "reason": "Claude's stage check: database check: The sentence names Slane Castle, so Ireland is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q22890",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ireland"
+   ],
+   "matched_label": "Ireland",
+   "how": "searched",
+   "dates": [
+    "29 August"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375359705",
+     "n": 69,
+     "sentence": "The Verve played their last gig at Slane Castle in Ireland on 29 August.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

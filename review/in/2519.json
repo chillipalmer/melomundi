@@ -1,0 +1,35 @@
+{
+ "key": "Q2306|fact|performed|wd:Q597906|",
+ "musician": "Pink Floyd",
+ "musician_qid": "Q2306",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q597906",
+  "reason": "Claude's stage check: database check: The concert was at the Earls Court exhibition centre, but the item is the surrounding district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q597906",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Earls Court"
+   ],
+   "matched_label": "Earl's Court",
+   "how": "searched",
+   "dates": [
+    "20 October 1994"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391488870",
+     "n": 503,
+     "sentence": "During a televised concert at Earls Court on 20 October 1994, someone projected the word \"enigma\" in large letters on to the backdrop of the stage.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

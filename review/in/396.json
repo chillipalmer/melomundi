@@ -1,0 +1,35 @@
+{
+ "key": "Q208205|fact|performed|wd:Q964460|",
+ "musician": "Bill Evans",
+ "musician_qid": "Q208205",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q964460",
+  "reason": "Claude's stage check: database check: The club was in Brooklyn, but the item is the Colony Club clubhouse in Manhattan.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q964460",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Colony Club"
+   ],
+   "matched_label": "Colony Club",
+   "how": "searched",
+   "dates": [
+    "February 1958"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387221290",
+     "n": 103,
+     "sentence": "In February 1958, at Miles Davis's urging, Russell drove Evans to the Colony Club in Brooklyn to play with Davis's sextet.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q158753|fact|performed|wd:Q38|",
+ "musician": "Juan Luis Guerra",
+ "musician_qid": "Q158753",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q38",
+  "reason": "Claude's stage check: database check: The sentence places it at the San Remo festival, but the fact says only Italy.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Italia"
+   ],
+   "matched_label": "Italy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176533670",
+     "n": 66,
+     "sentence": "Con anterioridad, participó como invitado en el Festival de San Remo, en Italia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

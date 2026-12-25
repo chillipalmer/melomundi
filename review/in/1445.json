@@ -1,0 +1,35 @@
+{
+ "key": "Q743353|fact|performed|wd:Q183|",
+ "musician": "Iron Butterfly",
+ "musician_qid": "Q743353",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q183",
+  "reason": "Claude's stage check: database check: The sentence only says Ellis died in Darmstadt during the tour, not that the band performed in Germany.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q183",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Germany"
+   ],
+   "matched_label": "Germany",
+   "how": "searched",
+   "dates": [
+    "December 12, 1978"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392337326",
+     "n": 60,
+     "sentence": "During the tour, Ellis died in Darmstadt, Germany, on December 12, 1978.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "key": "Q1178|fact|lived|wd:Q65554979|",
+ "musician": "Maurice Ravel",
+ "musician_qid": "Q1178",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q65554979",
+  "reason": "Claude's stage check: database check: The sentence gives the house at 16 bis, but the matched item and point are the whole street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q65554979",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "16 bis rue Louis Rouquier",
+    "11 rue Louis Rouquier"
+   ],
+   "matched_label": "16 bis rue Louis Rouquier",
+   "how": "searched",
+   "dates": [
+    "de 1930 à sa mort en 1937",
+    "de 1904 à 1908"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242512008",
+     "n": 286,
+     "sentence": "* inaugurée en 1951, au 16 bis rue Louis Rouquier à Levallois-Perret, domicile secondaire de Maurice Ravel de 1930 à sa mort en 1937, consistant en un appartement aménagé et décoré par Léon Leyritz dans l'immeuble construit et occupé par le frère cadet du compositeur, Édouard Ravel (1878-1960)",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242512008",
+     "n": 288,
+     "sentence": "* inaugurée en 2015, au 11 rue Louis Rouquier à Levallois-Perret, son adresse de 1904 à 1908",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

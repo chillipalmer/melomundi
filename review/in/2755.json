@@ -1,0 +1,35 @@
+{
+ "key": "Q1054527|fact|performed|wd:Q1375404|",
+ "musician": "Sergio Bruni",
+ "musician_qid": "Q1054527",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1375404",
+  "reason": "Claude's stage check: database check: The sentence means the Royal Theatre in Naples, not the theatre in Stratford-upon-Avon.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1375404",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Royal Theatre"
+   ],
+   "matched_label": "Royal Shakespeare Theatre",
+   "how": "searched",
+   "dates": [
+    "14 May 1944"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358830478",
+     "n": 9,
+     "sentence": "After his release from the hospital, he returned to studying music under Vittorio Parisi and had his singing debut at the Royal Theatre in Naples on 14 May 1944.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

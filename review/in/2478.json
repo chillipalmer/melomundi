@@ -1,0 +1,33 @@
+{
+ "key": "Q229139|fact|performed|wd:Q456685|",
+ "musician": "Peggy Lee",
+ "musician_qid": "Q229139",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q456685",
+  "reason": "Claude's stage check: database check: The Buttery in the Ambassador West was in Chicago, not at the Ambassador Hotel in Los Angeles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q456685",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ambassador Hotel West"
+   ],
+   "matched_label": "Ambassador Hotel",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386209556",
+     "n": 36,
+     "sentence": "He offered her a gig at the Buttery Room, a nightclub in the Ambassador Hotel West.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q273095|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q273095",
+  "reason": "Claude's stage check: database check: He was at the Great Exhibition as a judge of instruments, not as a performer.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q273095",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Great Exhibition"
+   ],
+   "matched_label": "Great Exhibition",
+   "how": "searched",
+   "dates": [
+    "1851"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391042058",
+     "n": 185,
+     "sentence": "In 1851 he was at the Great Exhibition in London as a member of an international committee judging musical instruments.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

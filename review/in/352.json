@@ -1,0 +1,42 @@
+{
+ "key": "Q458663|fact|performed|wd:Q80344|",
+ "musician": "Beth Carvalho",
+ "musician_qid": "Q458663",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q80344",
+  "reason": "Claude's stage check: database check: Olimpo is a venue in Rio de Janeiro, not Mount Olympus in Greece.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q80344",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Olimpo"
+   ],
+   "matched_label": "Mount Olympus",
+   "how": "searched",
+   "dates": [
+    "2000"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
+     "n": 210,
+     "sentence": "* 2000 - convidada para participar do Show de Jorge Aragão - no Olimpo, Rio de Janeiro",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
+     "n": 211,
+     "sentence": "* 2000 - Beth Carvalho e a bateria da Mangueira - no Olimpo, Rio de Janeiro.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

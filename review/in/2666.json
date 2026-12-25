@@ -1,0 +1,33 @@
+{
+ "key": "Q259152|fact|performed|wd:Q5821785|",
+ "musician": "Rocío Jurado",
+ "musician_qid": "Q259152",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5821785",
+  "reason": "Claude's stage check: database check: The sentence means Pastora Imperio's flamenco venue, but the item is a neighbourhood in Málaga.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5821785",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "El Duende"
+   ],
+   "matched_label": "El Duende",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176673176",
+     "n": 13,
+     "sentence": "Pastora Imperio contrató a Rocío para el tablao que regentaba, El Duende, uno de los primeros de la época de los tablaos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q43137|fact|performed|wd:Q1971579|",
+ "musician": "Sofia Rotaru",
+ "musician_qid": "Q43137",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1971579",
+  "reason": "Claude's stage check: database check: The concert was in the Palace of Sports in Kyiv, not Luzhniki in Moscow.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1971579",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Дворец спорта"
+   ],
+   "matched_label": "Luzhniki Palace of Sports",
+   "how": "searched",
+   "dates": [
+    "23 марта"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155617729",
+     "n": 351,
+     "sentence": "23 марта в Киеве во Дворце спорта участвовала в концерте-бенефисе Руслана Квинты.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

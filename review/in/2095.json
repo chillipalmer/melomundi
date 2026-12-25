@@ -1,0 +1,43 @@
+{
+ "key": "Q434106|fact|performed|wd:Q32|",
+ "musician": "Marinella",
+ "musician_qid": "Q434106",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q32",
+  "reason": "Claude's stage check: database check: Luxembourg here is a nightclub in Thessaloniki, not the country.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q32",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Λουξεμβούργο",
+    "Luxembourg"
+   ],
+   "matched_label": "Luxembourg",
+   "how": "searched",
+   "dates": [
+    "1957"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11953868",
+     "n": 27,
+     "sentence": "Από το παραθαλάσσιο κέντρο «Λουξεμβούργο» της Θεσσαλονίκης όπου έκαναν τις πρώτες τους επιτυχημένες εμφανίσεις, στις 12 Νοεμβρίου του 1957 κατέβηκαν στην Αθήνα, και από εκεί άρχισε η ανοδική τους πορεία.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380479612",
+     "n": 20,
+     "sentence": "Starting at the night club \"Luxembourg\" in Thessaloniki where they enjoyed great success, they later moved to Athens, where they became widely known.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

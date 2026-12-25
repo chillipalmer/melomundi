@@ -1,0 +1,41 @@
+{
+ "key": "Q158124|fact|studied|wd:Q1575428|",
+ "musician": "Evridiki",
+ "musician_qid": "Q158124",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q1575428",
+  "reason": "Claude's stage check: database check: The match is the conservatory in Athens, while the sentence says the National Conservatory of Cyprus.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1575428",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Εθνικό Ωδείο της Κύπρου",
+    "National Conservatory of Cyprus"
+   ],
+   "matched_label": "National Conservatory of Athens",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11751912",
+     "n": 2,
+     "sentence": "Ως μαθήτρια, σπούδασε μουσική στο Εθνικό Ωδείο της Κύπρου.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1361355337",
+     "n": 3,
+     "sentence": "While still at school, she studied music at the National Conservatory of Cyprus.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

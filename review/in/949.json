@@ -1,0 +1,35 @@
+{
+ "key": "Q303|fact|performed|wd:Q5324973|",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5324973",
+  "reason": "Claude's stage check: database check: The sentence means a club in Memphis; the item is a building in Maryland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5324973",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Eagle's Nest club"
+   ],
+   "matched_label": "Eagle's Nest",
+   "how": "searched",
+   "dates": [
+    "August through October"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 87,
+     "sentence": "From August through October, they played frequently at the Eagle's Nest club, a dance venue in Memphis.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

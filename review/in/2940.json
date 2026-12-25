@@ -1,0 +1,43 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q81863|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q81863",
+  "reason": "Claude's stage check: database check: The sentences name a hall in Sennan village and one in Akita city, but the fact says only Akita Prefecture.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q81863",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "秋田県"
+   ],
+   "matched_label": "Akita Prefecture",
+   "how": "searched",
+   "dates": [
+    "11月8日",
+    "1月29日・30日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 875,
+     "sentence": ": 11月8日：アコースティックコンサート（秋田県・仙南村公民館）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 1012,
+     "sentence": ": 1月29日・30日：めざましクラシックス in 秋田 Vol.9（秋田県・秋田市文化会館大ホール）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

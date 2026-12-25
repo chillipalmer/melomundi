@@ -1,0 +1,69 @@
+{
+ "key": "Q7312|link|played_with|wd:Q78867",
+ "musician": "Franz Schubert",
+ "musician_qid": "Q7312",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q78867",
+  "reason": "Claude's stage check: database check: The sentence only says they travelled together, not that they made music.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q78867",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Johann Michael Vogl"
+   ],
+   "matched_label": "Johann Michael Vogl",
+   "how": "searched",
+   "dates": [
+    "été de 1825"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242120288",
+     "n": 83,
+     "sentence": "L'été de 1825 est consacré, en compagnie de Vogl, à un grand voyage à Linz, Steyr, Salzbourg, Gastein et Gmunden.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Johann Michael Vogl"
+   ],
+   "matched_label": "Johann Michael Vogl",
+   "how": "link",
+   "dates": [
+    "March 1821"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391179761",
+     "n": 108,
+     "sentence": "The situation improved somewhat in March 1821 when Vogl performed the song \"Erlkönig\" (D. 328) at a concert that was extremely well received.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242120288",
+     "n": 55,
+     "sentence": "Le succès n'est pas retentissant, mais son nom commence à se faire connaître, ce à quoi contribuent les exécutions de ses lieder par Johann Michael Vogl.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242120288",
+     "n": 111,
+     "sentence": "Le baryton Johann Michael Vogl, très célèbre à l'époque, devenu l'ami et l'admirateur de Schubert, a largement contribué à faire connaître les lieder, tout comme le baron Carl von Schönstein et la cantatrice Anna Milder.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q310339|fact|performed|wd:Q4093|",
+ "musician": "Carl Perkins",
+ "musician_qid": "Q310339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4093",
+  "reason": "Claude's stage check: database check: The sentence means Glasgow, Kentucky, not Glasgow in Scotland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4093",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glasgow"
+   ],
+   "matched_label": "Glasgow",
+   "how": "searched",
+   "dates": [
+    "1993"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390051168",
+     "n": 212,
+     "sentence": "In 1993, Perkins performed with the Kentucky Headhunters in the music video for a re-recording of his song \"Dixie Fried\" filmed in Glasgow, Kentucky.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

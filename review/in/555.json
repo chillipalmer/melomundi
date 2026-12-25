@@ -1,0 +1,33 @@
+{
+ "key": "Q567872|fact|performed|wd:Q160236|",
+ "musician": "Carlos Lyra",
+ "musician_qid": "Q567872",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q160236",
+  "reason": "Claude's stage check: database check: The Metropolitan here is a venue in Rio, not the New York museum.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q160236",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Metropolitan"
+   ],
+   "matched_label": "Metropolitan Museum of Art",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71958343",
+     "n": 100,
+     "sentence": "Ao final desse ano, estreou, no Metropolitan, no Rio, o show Vivendo Vinícius, ao lado de Leila Pinheiro, Toquinho e Baden Powell.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q133405|fact|performed|wd:Q698140|",
+ "musician": "Bee Gees",
+ "musician_qid": "Q133405",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q698140",
+  "reason": "Claude's stage check: database check: The sentence means the Stadthalle in Braunschweig, not the Wiener Stadthalle.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q698140",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stadthalle"
+   ],
+   "matched_label": "Wiener Stadthalle",
+   "how": "searched",
+   "dates": [
+    "1968"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
+     "n": 87,
+     "sentence": "As Robin's partner Molly Hullis recalls: \"Germans were wilder than the fans in England at the heights of Beatlemania.\" The tour schedule took them to 11 venues in as many days with 18 concerts played, finishing with a brace of shows at the Stadthalle, Braunschweig.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

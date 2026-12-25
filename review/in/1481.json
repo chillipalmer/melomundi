@@ -1,0 +1,35 @@
+{
+ "key": "Q1666|fact|studied|wd:Q1391752|",
+ "musician": "Jacques Brel",
+ "musician_qid": "Q1666",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q1391752",
+  "reason": "Claude's stage check: database check: The sentence means the Institut Saint-Louis school his parents enrolled him in, but the item is the university.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1391752",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Institut Saint-Louis"
+   ],
+   "matched_label": "UCLouvain Saint-Louis – Bruxelles",
+   "how": "link",
+   "dates": [
+    "September 1941"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385641299",
+     "n": 18,
+     "sentence": "In September 1941, his parents enrolled Brel at the Institut Saint-Louis on the / near the Botanical Garden of Brussels.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

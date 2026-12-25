@@ -1,0 +1,35 @@
+{
+ "key": "Q7304|fact|performed|wd:Q828|",
+ "musician": "Gustav Mahler",
+ "musician_qid": "Q7304",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: \"V Americe\" means the United States, not the Americas, and the sentence does not say Mahler performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q828",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Amerika"
+   ],
+   "matched_label": "Americas",
+   "how": "searched",
+   "dates": [
+    "16. prosince 1909"
+   ],
+   "sentences": [
+    {
+     "lang": "cs",
+     "url": "https://cs.wikipedia.org/w/index.php?oldid=26513855",
+     "n": 261,
+     "sentence": "Jeho vlastní První symfonie, poprvé uvedená v Americe 16. prosince 1909, u kritiky i publika propadla a sezóna skončila velkými finančními ztrátami.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q15862|fact|performed|wd:Q36998|",
+ "musician": "Queen",
+ "musician_qid": "Q15862",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q36998",
+  "reason": "Claude's stage check: database check: The sentence means Freedom Square in Kharkiv, not the one in Tbilisi.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q36998",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Freedom Square"
+   ],
+   "matched_label": "Freedom Square",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391901265",
+     "n": 377,
+     "sentence": "The band again toured Europe, opening on Kharkiv's Freedom Square in front of 350,000 Ukrainian fans; the concert was released on DVD.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

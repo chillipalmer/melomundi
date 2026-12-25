@@ -1,0 +1,33 @@
+{
+ "key": "Q505749|fact|performed|wd:Q14118|",
+ "musician": "Chick Webb",
+ "musician_qid": "Q505749",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q14118",
+  "reason": "Claude's stage check: database check: The sentence means the Savoy Ballroom in Harlem, not the historical region in the Alps.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q14118",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Savoy"
+   ],
+   "matched_label": "Savoy",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375584448",
+     "n": 21,
+     "sentence": "At the Savoy, Webb competed in battle of the bands contests with the Benny Goodman Orchestra and the Count Basie Orchestra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

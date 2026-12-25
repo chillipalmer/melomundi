@@ -1,0 +1,53 @@
+{
+ "key": "Q543637|link|played_with|wd:Q83338",
+ "musician": "Lyle Lovett",
+ "musician_qid": "Q543637",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q83338",
+  "reason": "Claude's stage check: database check: The item is the actor Robin Williams, not the musician Williams in Lovett's band.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q83338",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Williams"
+   ],
+   "matched_label": "Robin Williams",
+   "how": "searched",
+   "dates": [
+    "1987 to 2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392838062",
+     "n": 20,
+     "sentence": "Williams produced or co-produced several of his albums from 1987 to 2007.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Williams"
+   ],
+   "matched_label": "Robin Williams",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392838062",
+     "n": 19,
+     "sentence": "Some of the Rogues players including Herndon, Matt McKenzie, Rollings, and Williams played in Lovett's band.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

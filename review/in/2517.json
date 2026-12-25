@@ -1,0 +1,33 @@
+{
+ "key": "Q2306|fact|composed|wd:Q142|",
+ "musician": "Pink Floyd",
+ "musician_qid": "Q2306",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The sentence names Strawberry Studios, Château d'Hérouville, but the fact says only France.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q142",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "France"
+   ],
+   "matched_label": "France",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391488870",
+     "n": 169,
+     "sentence": "The band took two breaks to Strawberry Studios, Château d'Hérouville, France, either side of a Japanese tour, to write and record music for the film.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

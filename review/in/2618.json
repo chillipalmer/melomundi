@@ -1,0 +1,76 @@
+{
+ "key": "Q1511|link|teacher_of|wd:Q155540",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q155540",
+  "reason": "Claude's stage check: database check: The sentence only calls Bülow an important conductor, not Wagner's pupil.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q155540",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Hans von Bülow"
+   ],
+   "matched_label": "Hans von Bülow",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 885,
+     "sentence": "Bedeutende Dirigenten waren Hans von Bülow und Hans Richter, mit denen sich eine Arbeitsteilung entwickelte, die in München weiter ausgebaut und bei den Bayreuther Festspielen regelrecht systematisiert wurde.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Hans von Bülow"
+   ],
+   "matched_label": "Hans von Bülow",
+   "how": "link",
+   "dates": [
+    "Juni 1865",
+    "Juni 1868",
+    "10 June 1865"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 324,
+     "sentence": "Juni 1865 Tristan und Isolde unter Hans von Bülow uraufgeführt.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 365,
+     "sentence": "Juni 1868 am Hoftheater unter der Leitung Hans von Bülows erstmals aufgeführt wurden und sich bald großer Beliebtheit erfreuten.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392484508",
+     "n": 151,
+     "sentence": "(The premiere had been scheduled for 15 May, but was delayed by bailiffs acting for Wagner's creditors, and also because the Isolde, Malvina Schnorr von Carolsfeld, was hoarse and needed time to recover.) The conductor of this premiere was Hans von Bülow, whose wife, Cosima, had given birth in April that year to a daughter, named Isolde, a child not of Bülow but of Wagner.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242325760",
+     "n": 106,
+     "sentence": "Il s'agit de la femme de Hans von Bülow, un fervent partisan de Wagner, qui a œuvré comme chef d'orchestre pour Tristan et Isolde.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

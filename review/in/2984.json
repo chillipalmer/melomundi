@@ -1,0 +1,33 @@
+{
+ "key": "Q208507|fact|performed|wd:Q298|",
+ "musician": "The Chemical Brothers",
+ "musician_qid": "Q208507",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q298",
+  "reason": "Claude's stage check: database check: The sentence only says they visited and arrived in Chile, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q298",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Chile"
+   ],
+   "matched_label": "Chile",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387954493",
+     "n": 157,
+     "sentence": "They also visited South America for the second time (the first time being in 1999), arriving at Chile, Argentina, and Brazil.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

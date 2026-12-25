@@ -1,0 +1,62 @@
+{
+ "key": "Q5252933|link|played_with|wd:Q5252931",
+ "musician": "Del McCoury",
+ "musician_qid": "Q5252933",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q5252931",
+  "reason": "Claude's stage check: database check: The sentences name the individual players Mike Brantley and Mike Bub, but the item is the whole Del McCoury Band.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q5252931",
+ "facts": [
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Del McCoury Band"
+   ],
+   "matched_label": "Del McCoury Band",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390884482",
+     "n": 1,
+     "sentence": "As leader of the Del McCoury Band, he plays guitar and sings lead vocals along with his two sons, Ronnie McCoury and Rob McCoury, who play mandolin and banjo respectively.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mike Brantley",
+    "Mike Bub"
+   ],
+   "matched_label": "Del McCoury Band",
+   "how": "searched",
+   "dates": [
+    "early 1990s",
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390884482",
+     "n": 22,
+     "sentence": "Fiddler Tad Marks and bass player Mike Brantley joined McCoury's group in early 1990s.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390884482",
+     "n": 25,
+     "sentence": "Fiddler Jason Carter and bassist Mike Bub joined in 1992.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

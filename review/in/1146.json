@@ -1,0 +1,35 @@
+{
+ "key": "Q253990|fact|performed|wd:Q1133501|",
+ "musician": "Fréhel",
+ "musician_qid": "Q253990",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1133501",
+  "reason": "Claude's stage check: database check: The sentence means the Odéon theatre in Bucharest, not the Odéon in Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1133501",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "théâtre de l'Odéon"
+   ],
+   "matched_label": "Odéon-Théâtre de l'Europe",
+   "how": "searched",
+   "dates": [
+    "1913"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=237203708",
+     "n": 33,
+     "sentence": "Fin 1913, elle part pour la Roumanie, chante à Bucarest au théâtre de l'Odéon, avant de rejoindre Petrograd (actuelle Saint-Petersbourg) sur la demande de la duchesse Anastasia de Mecklembourg-Schwerin, cousine du tsar Nicolas II.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

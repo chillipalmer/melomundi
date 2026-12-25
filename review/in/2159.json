@@ -1,0 +1,33 @@
+{
+ "key": "Q1178|fact|performed|wd:Q60|",
+ "musician": "Maurice Ravel",
+ "musician_qid": "Q1178",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence says he visited jazz clubs in New York to listen, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242512008",
+     "n": 117,
+     "sentence": "À New York, où le peintre Raymond Woog fit son portrait, il fréquenta les clubs de jazz de Harlem et se fascina pour les improvisations du jeune George Gershwin, auteur quatre ans plus tôt d'une retentissante Rhapsody in Blue et dont il appréciait particulièrement la musique.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

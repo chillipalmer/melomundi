@@ -1,0 +1,42 @@
+{
+ "key": "Q512|fact|lived|osm:way:261753454|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:261753454",
+  "reason": "Claude's stage check: database check: The sentences give house numbers 126 and 76, but the fact gives only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:261753454",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "1st Meshchanskaya Street"
+   ],
+   "matched_label": "1st Meshchanskaya Street",
+   "how": "address",
+   "dates": [
+    "1955"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380298962",
+     "n": 7,
+     "sentence": "The family lived in a communal flat at No. 126, 1st Meshchanskaya Street.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380298962",
+     "n": 34,
+     "sentence": "In 1955 Vladimir moved into his mother's new home at No. 76, 1st Meshchanskaya Street, and in June of that year he graduated from school with five A's.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

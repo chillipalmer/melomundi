@@ -1,0 +1,35 @@
+{
+ "key": "Q4039|fact|performed|wd:Q264186|",
+ "musician": "Art Garfunkel",
+ "musician_qid": "Q4039",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q264186",
+  "reason": "Claude's stage check: database check: The sentence says Simon and his band re-opened the theatre and does not say Garfunkel performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q264186",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Beacon Theatre"
+   ],
+   "matched_label": "Beacon Theatre",
+   "how": "searched",
+   "dates": [
+    "February 13, 2009"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
+     "n": 136,
+     "sentence": "On February 13, 2009, Simon and his band re-opened New York's Beacon Theatre, which had been closed for seven months for renovation.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

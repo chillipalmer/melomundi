@@ -1,0 +1,33 @@
+{
+ "key": "Q58381|link|has_member|wd:Q312252",
+ "musician": "Duran Duran",
+ "musician_qid": "Q58381",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q312252",
+  "reason": "Claude's stage check: database check: Andy is Duran Duran's guitarist Andy Taylor, not the actor Andy Griffith.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q312252",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Andy"
+   ],
+   "matched_label": "Andy Griffith",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392526313",
+     "n": 199,
+     "sentence": "This announcement was confirmed the next day by Duran Duran's website, followed a day later by the news that John, Roger and Andy had rejoined.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

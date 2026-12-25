@@ -1,0 +1,33 @@
+{
+ "key": "Q3522116|fact|performed|wd:Q7955220|",
+ "musician": "Osborne Brothers",
+ "musician_qid": "Q3522116",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7955220",
+  "reason": "Claude's stage check: database check: The item is a Boston radio station, while the sentence means WROL in Knoxville, Tennessee.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7955220",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "WROL"
+   ],
+   "matched_label": "WROL",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378924441",
+     "n": 6,
+     "sentence": "Following Bobby's discharge, the Osbornes teamed up with Jimmy Martin, performing at radio stations WROL in Knoxville, Tennessee and WJR in Detroit, Michigan.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

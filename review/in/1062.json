@@ -1,0 +1,33 @@
+{
+ "key": "Q46096|link|work_performed_by|wd:Q41370",
+ "musician": "Felix Mendelssohn",
+ "musician_qid": "Q46096",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q41370",
+  "reason": "Claude's stage check: database check: The violinist Ferdinand David is meant, but the item is the biblical King David.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q41370",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "David"
+   ],
+   "matched_label": "David",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391628745",
+     "n": 220,
+     "sentence": "David, who had worked closely with Mendelssohn during the piece's preparation, gave the premiere of the concerto on his Guarneri violin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q206112|fact|performed|wd:Q109058029|",
+ "musician": "Willie Nelson",
+ "musician_qid": "Q206112",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q109058029",
+  "reason": "Claude's stage check: database check: The sentence means Tootsie's bar in Nashville, but the item is a strip club in Miami.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q109058029",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Tootsie's"
+   ],
+   "matched_label": "Tootsie's Cabaret Miami",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393034298",
+     "n": 81,
+     "sentence": "On hearing Nelson sing \"Hello Walls\" at Tootsie's, Faron Young decided to record it.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

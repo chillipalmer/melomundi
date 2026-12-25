@@ -1,0 +1,65 @@
+name: Database review
+# Claude reviews the database check's Wrong marks (reading/REVIEW.md) in six parallel jobs: finds the right
+# item for a wrong match, or confirms a wrong reading. Each batch reports plan usage; the jobs stop when the
+# 7-day window reaches the cap in review/usage_cap (Noah: no more than a day's share, weekly/7, today).
+on:
+  push:
+    branches: [checks/db-sweep]
+    paths: [.github/workflows/db-review.yml, review/usage_cap]
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: checks/db-sweep }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Claude reviews this job's share
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+          K: ${{ matrix.k }}
+          N: 6
+        run: |
+          git config user.name chillipalmer
+          git config user.email chillipalmer@users.noreply.github.com
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          mkdir -p review/out
+          while true; do
+            git pull -q --rebase origin checks/db-sweep || true
+            cap=$(cat review/usage_cap)
+            if [ -f review/stop ]; then echo "stopped: $(cat review/stop)"; break; fi
+            files=$(ls review/in/*.json | awk -v k=$K -v n=$N 'NR % n == k' | while read f; do b=$(basename $f); [ -f review/out/$b ] || echo $f; done | head -12)
+            [ -z "$files" ] && break
+            rm -rf reading/review/in reading/review/out; mkdir -p reading/review/in reading/review/out
+            cp $files reading/review/in/
+            timeout 2400 claude -p "Read reading/REVIEW.md and follow it exactly for every file in reading/review/in/. Write one reading/review/out/<n>.json for each. When all are done, check each output parses as JSON with python3 and stop." \
+              --model opus --max-turns 500 --output-format stream-json --verbose \
+              --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)" > run.jsonl || true
+            use=$(python3 .github/usage.py run.jsonl)
+            got=$(ls reading/review/out/*.json 2>/dev/null | wc -l)
+            echo "$(date -u +%H:%M) job $K: $got of $(echo $files | wc -w) files; 7-day, 5-hour, status: $use"
+            if [ "$got" -gt 0 ]; then
+              cp reading/review/out/*.json review/out/
+              echo "$(date -u +%FT%TZ) job $K $use" >> review/usage.log
+              git add review/out review/usage.log
+              git commit -qm "Database review: job $K, $got files (usage $use)" || true
+              for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/db-sweep && git push -q origin HEAD:checks/db-sweep && break; sleep $((RANDOM % 20 + 5)); done
+            else
+              sleep 60
+            fi
+            set -- $use
+            if python3 -c "import sys; sys.exit(0 if float('$1') >= float('$cap') or '$3' != 'allowed' else 1)"; then
+              echo "$(date -u +%FT%TZ) job $K: 7-day usage $1 reached the cap $cap (status $3)" > review/stop
+              git add review/stop && git commit -qm "Database review: usage cap reached ($1 of the 7-day window)" || true
+              for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/db-sweep && git push -q origin HEAD:checks/db-sweep && break; sleep $((RANDOM % 20 + 5)); done
+              break
+            fi
+          done

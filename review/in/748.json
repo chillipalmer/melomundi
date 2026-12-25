@@ -1,0 +1,35 @@
+{
+ "key": "Q5383|fact|born|wd:Q84|",
+ "musician": "David Bowie",
+ "musician_qid": "Q5383",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says Brixton, London, and the fact gives only London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "London"
+   ],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "8 January 1947"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 24,
+     "sentence": "David Robert Jones was born on 8&nbsp;January 1947 in Brixton, London.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

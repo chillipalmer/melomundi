@@ -1,0 +1,33 @@
+{
+ "key": "Q19848|fact|performed|wd:Q34925|",
+ "musician": "Lady Gaga",
+ "musician_qid": "Q19848",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q34925",
+  "reason": "Claude's stage check: database check: The Capitole here is the United States Capitol in Washington, not the Capitoline Hill in Rome.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34925",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Capitole"
+   ],
+   "matched_label": "Capitoline Hill",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242591335",
+     "n": 554,
+     "sentence": "En , après l'élection de Joe Biden à la présidence des États-Unis, Gaga, qui avait activement soutenu le candidat démocrate, est choisie par ce dernier pour chanter l'hymne national américain sur les marches du Capitole lors de la cérémonie d'investiture le .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q83468|fact|performed|wd:Q1124292|",
+ "musician": "Judas Priest",
+ "musician_qid": "Q83468",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1124292",
+  "reason": "Claude's stage check: database check: The sentence means the city of Royal Oak, Michigan, but the item is an oak tree in England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1124292",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Royal Oak"
+   ],
+   "matched_label": "Royal Oak",
+   "how": "searched",
+   "dates": [
+    "24 August 2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392744277",
+     "n": 184,
+     "sentence": "The band continued touring throughout 2002, concluding the tour at the Royal Oak Music Theatre in Royal Oak, Michigan, on 24 August, which also marked Owens's final concert with Judas Priest.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

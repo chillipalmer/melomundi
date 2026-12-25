@@ -1,0 +1,35 @@
+{
+ "key": "Q1268|fact|performed|wd:Q1187508|",
+ "musician": "Frédéric Chopin",
+ "musician_qid": "Q1268",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1187508",
+  "reason": "Claude's stage check: database check: The sentence means the National Theatre in Warsaw, not the one in Budapest.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1187508",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Nemzeti Színház"
+   ],
+   "matched_label": "National Theatre",
+   "how": "searched",
+   "dates": [
+    "március 17."
+   ],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29352299",
+     "n": 19,
+     "sentence": "A következő évben visszatért Varsóba, ahol a Nemzeti Színházban március 17-én bemutatta f-moll zongoraversenyét.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

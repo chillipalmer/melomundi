@@ -1,0 +1,35 @@
+{
+ "key": "Q234380|fact|performed|wd:Q55019|",
+ "musician": "Kirsten Flagstad",
+ "musician_qid": "Q234380",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q55019",
+  "reason": "Claude's stage check: database check: The sentence means the Covent Garden opera house, but the match is the London district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q55019",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Covent Garden"
+   ],
+   "matched_label": "Covent Garden",
+   "how": "searched",
+   "dates": [
+    "1947"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392688988",
+     "n": 78,
+     "sentence": "She also returned to Covent Garden following its reopening in 1947 (a rare exception – the Opera House, in acute financial straits following the war-time closure, was attempting to build up a house company of English nationals, principally singing in English, in preference to expensive guest stars).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

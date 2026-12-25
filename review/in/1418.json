@@ -1,0 +1,35 @@
+{
+ "key": "Q7314|fact|born|wd:Q2315050|",
+ "musician": "Igor Stravinsky",
+ "musician_qid": "Q7314",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2315050",
+  "reason": "Claude's stage check: database check: The sentence means the town of Oranienbaum, now Lomonosov, but the item is the palace ensemble.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2315050",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Oranienbaum"
+   ],
+   "matched_label": "Oranienbaum ensemble with palace",
+   "how": "searched",
+   "dates": [
+    "17 de junio de 1882"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=172015244",
+     "n": 13,
+     "sentence": "Stravinski nació el 17 de junio de 1882 en Oranienbaum (hoy Lomonósov), gobernación de San Petersburgo, Imperio ruso.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

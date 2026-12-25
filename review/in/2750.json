@@ -1,0 +1,35 @@
+{
+ "key": "Q131861|fact|lived|wd:Q269373|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q269373",
+  "reason": "Claude's stage check: database check: The sentence means the Arbat district of Moscow, but the item is Arbat Street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q269373",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Arbat"
+   ],
+   "matched_label": "Arbat Street",
+   "how": "searched",
+   "dates": [
+    "1892"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
+     "n": 61,
+     "sentence": "Pasó el verano de 1892 en la finca de Iván Konoválov, un rico terrateniente en la Gobernación de Kostromá, y regresó con los Satin al distrito de Arbat.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

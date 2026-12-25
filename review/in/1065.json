@@ -1,0 +1,43 @@
+{
+ "key": "Q213558|fact|composed|wd:Q38|",
+ "musician": "Ferdinand Ries",
+ "musician_qid": "Q213558",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q38",
+  "reason": "Claude's stage check: database check: The sentences describe a journey and concerts in Italy, not composing there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Italien",
+    "Italy"
+   ],
+   "matched_label": "Italy",
+   "how": "searched",
+   "dates": [
+    "1832/33"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271601717",
+     "n": 85,
+     "sentence": "1832/33 unternahm das Ehepaar Ries eine mehrmonatige Reise durch Italien, die sie nach Venedig, Mailand, Rom und Neapel führte.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380408005",
+     "n": 80,
+     "sentence": "In 1832/33 Ries and his wife made a several-month journey through Italy for a concert tour (which would be his last), with concerts in Venice, Milan, Rome and Naples.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

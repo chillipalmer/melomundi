@@ -1,0 +1,35 @@
+{
+ "key": "Q170042|fact|performed|wd:Q1603|",
+ "musician": "Bill Monroe",
+ "musician_qid": "Q170042",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1603",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Martha, Kentucky, but the fact says only Kentucky.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1603",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Kentucky"
+   ],
+   "matched_label": "Kentucky",
+   "how": "searched",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388721114",
+     "n": 99,
+     "sentence": "Skaggs was only six years old, in 1960, when he first got to perform onstage with Monroe and his band at the high school in Martha, Kentucky.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

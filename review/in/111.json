@@ -1,0 +1,33 @@
+{
+ "key": "Q2837199|link|performed_work_by|wd:Q1961587",
+ "musician": "Alisa",
+ "musician_qid": "Q2837199",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q1961587",
+  "reason": "Claude's stage check: database check: The sentence only lists a rock festival release and does not mention a work by Kalinov Most.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1961587",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Калинов Мост"
+   ],
+   "matched_label": "Kalinov Most",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
+     "n": 260,
+     "sentence": "* 1990 — «Ленинградский фестиваль рок-музыки (6-й рок-фестиваль)» (1 песня)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

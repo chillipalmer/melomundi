@@ -1,0 +1,36 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q133879|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q133879",
+  "reason": "Claude's stage check: database check: The sentence places the concert at an outdoor stage in Mikata town, but the fact says only Fukui Prefecture.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q133879",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "福井県"
+   ],
+   "matched_label": "Fukui Prefecture",
+   "how": "searched",
+   "dates": [
+    "9月22日",
+    "2月16日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 850,
+     "sentence": ": 9月22日：縄文まつり（福井県・三方町屋外特設ステージ）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q41942050|fact|performed|wd:Q10285|",
+ "musician": "José Ángel Trelles",
+ "musician_qid": "Q41942050",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10285",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro Coliseo in Buenos Aires, not the Colosseum in Rome.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10285",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Coliseo"
+   ],
+   "matched_label": "Colosseum",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176692644",
+     "n": 28,
+     "sentence": "En Argentina se presentó en los teatros El Círculo, Mateo Boz y Fundación Astengo (de la ciudad de Rosario), Santa Fe y Astral, Presidente Alvear, San&nbsp;Martín, Colón, Astros, Coliseo, Roma, entre otros de Buenos Aires.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q160154|fact|performed|wd:Q130871|",
+ "musician": "Evgeny Kissin",
+ "musician_qid": "Q160154",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q130871",
+  "reason": "Claude's stage check: database check: The Festival de Berlin where a pianist played is a music festival, not the Berlin film festival.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q130871",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Festival de Berlin"
+   ],
+   "matched_label": "Berlin International Film Festival",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239218437",
+     "n": 5,
+     "sentence": "Kissine commence à se faire remarquer en Europe en 1987 au Festival de Berlin et il joue en 1988 et 1989 sous la direction d'Herbert von Karajan le Concerto pour piano nº 1 de Tchaïkovski.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

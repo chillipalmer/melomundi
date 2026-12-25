@@ -1,0 +1,33 @@
+{
+ "key": "Q242023|fact|performed|wd:Q3891573|",
+ "musician": "Carmen Amaya",
+ "musician_qid": "Q242023",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3891573",
+  "reason": "Claude's stage check: database check: The sentence places the Teatro Español in Barcelona, but the item is the theatre in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3891573",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Español"
+   ],
+   "matched_label": "Teatro Español",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176398676",
+     "n": 26,
+     "sentence": "A su regreso a Barcelona bailó en el Teatro Español, recomendada por José Cepero.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

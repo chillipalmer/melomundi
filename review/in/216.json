@@ -1,0 +1,35 @@
+{
+ "key": "Q1340|fact|performed|wd:Q6221|",
+ "musician": "Antonio Vivaldi",
+ "musician_qid": "Q1340",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6221",
+  "reason": "Claude's stage check: database check: The sentence says his Stabat Mater was played there, not that Vivaldi himself performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6221",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Brescia"
+   ],
+   "matched_label": "Brescia",
+   "how": "link",
+   "dates": [
+    "February 1711"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392791062",
+     "n": 57,
+     "sentence": "In February 1711, Vivaldi and his father traveled to Brescia, where his setting of the Stabat Mater (RV 621) was played as part of a religious festival.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

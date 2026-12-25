@@ -1,0 +1,43 @@
+{
+ "key": "Q943241|fact|performed|wd:Q1144673|",
+ "musician": "Gentle Giant",
+ "musician_qid": "Q943241",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1144673",
+  "reason": "Claude's stage check: database check: The sentences mean the Academy of Music in New York City, not the Royal Academy of Music in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1144673",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Academy of Music"
+   ],
+   "matched_label": "Royal Academy of Music",
+   "how": "searched",
+   "dates": [
+    "18 January 1975",
+    "5 November 1975"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374458640",
+     "n": 278,
+     "sentence": "* Live on the King Biscuit Flower Hour (1998, recorded at the Academy of Music, New York City, 18 January 1975)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374458640",
+     "n": 284,
+     "sentence": "* Playing the Cleveland (2003, recorded at the Agora Ballroom, Cleveland, 27 January 1975 and at Academy of Music, New York City, 5 November 1975)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

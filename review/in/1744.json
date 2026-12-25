@@ -1,0 +1,35 @@
+{
+ "key": "Q997768|fact|performed|wd:Q1489|",
+ "musician": "Julio de Caro",
+ "musician_qid": "Q997768",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1489",
+  "reason": "Claude's stage check: database check: Ciudad de México here is a shop at Florida and Sarmiento in Buenos Aires, not Mexico City.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1489",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ciudad de México"
+   ],
+   "matched_label": "Mexico City",
+   "how": "searched",
+   "dates": [
+    "1929"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175664997",
+     "n": 72,
+     "sentence": "Hacia fines de 1929 José Niesow sustituyó a Emilio De Caro y la orquesta animó los desfiles de modelos que se hacían en la tienda Ciudad de México ubicada en Florida y Sarmiento en tanto al mismo tiempo grababa para el sello Brunswick.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

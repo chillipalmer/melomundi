@@ -1,0 +1,35 @@
+{
+ "key": "Q487919|fact|performed|wd:Q398|",
+ "musician": "The Sweet",
+ "musician_qid": "Q487919",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q398",
+  "reason": "Claude's stage check: database check: The sentence says \"he\" performed in Bahrain, a single person rather than the band.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q398",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bahrain"
+   ],
+   "matched_label": "Bahrain",
+   "how": "searched",
+   "dates": [
+    "1994"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391242294",
+     "n": 284,
+     "sentence": "He also performed in Bahrain.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

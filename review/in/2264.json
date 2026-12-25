@@ -1,0 +1,33 @@
+{
+ "key": "Q558799|fact|lived|wd:Q82048096|",
+ "musician": "Muslim Magomayev",
+ "musician_qid": "Q558799",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q82048096",
+  "reason": "Claude's stage check: database check: The sentence gives house No. 1 on the street, and the fact keeps only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q82048096",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "улица Фикрета Амирова"
+   ],
+   "matched_label": "Fikret Amirov street",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156099298",
+     "n": 525,
+     "sentence": "* 6 июля 2011 года в Баку на доме № 1 по улице Фикрета Амирова, где проживал певец, установлена мемориальная доска, а одна из школ Баку названа его именем.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

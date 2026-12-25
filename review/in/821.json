@@ -1,0 +1,35 @@
+{
+ "key": "Q192108|fact|performed|wd:Q210466|",
+ "musician": "DJ BoBo",
+ "musician_qid": "Q192108",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q210466",
+  "reason": "Claude's stage check: database check: The concert was in the Zentralstadion in Ulaanbaatar, Mongolia, not the stadium in Leipzig.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q210466",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Zentralstadion"
+   ],
+   "matched_label": "Red Bull Arena",
+   "how": "searched",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=269215935",
+     "n": 72,
+     "sentence": "Als zweites Konzert im Jahr 2002 fand eine Reise nach Ulaanbaatar in die Mongolei statt, wo er als erster westlicher Musiker im dortigen Zentralstadion vor Tausenden Zuschauern ein Konzert gab.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

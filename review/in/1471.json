@@ -1,0 +1,33 @@
+{
+ "key": "Q3545150|fact|performed|wd:Q812|",
+ "musician": "Izumi Yukimura",
+ "musician_qid": "Q3545150",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q812",
+  "reason": "Claude's stage check: database check: Florida is a dance hall in Shinbashi, Tokyo, where she went for ice cream, not the US state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q812",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "フロリダ"
+   ],
+   "matched_label": "Florida",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111162037",
+     "n": 13,
+     "sentence": "仕事を探すなか、気晴らしに新橋のダンスホール「フロリダ」の喫茶室へアイスクリームを食べに行く。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

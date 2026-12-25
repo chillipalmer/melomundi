@@ -1,0 +1,33 @@
+{
+ "key": "Q4700|fact|lived|wd:Q159|",
+ "musician": "Claude Debussy",
+ "musician_qid": "Q4700",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q159",
+  "reason": "Claude's stage check: database check: The sentence only says he discovered Russia for the first time, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q159",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Russie"
+   ],
+   "matched_label": "Russia",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 154,
+     "sentence": "Ce fut l’occasion pour lui de découvrir la Russie pour la première fois.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q2880876|link|work_performed_by|wd:Q125106",
+ "musician": "Baligh Hamdi",
+ "musician_qid": "Q2880876",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q125106",
+  "reason": "Claude's stage check: database check: The sentence means an Arab singer called Salma, not the actress Salma Hayek.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q125106",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "سلمى"
+   ],
+   "matched_label": "Salma Hayek",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77800502",
+     "n": 192,
+     "sentence": "* سلمى: (الا إذا حبيت)، (يا مروح بلدى)، (أدى عنوانه وادى مكانه)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q3175041|fact|performed|osm:way:67028565|",
+ "musician": "Jean Villard",
+ "musician_qid": "Q3175041",
+ "mark": {
+  "role": "performed",
+  "place": "osm:way:67028565",
+  "reason": "Claude's stage check: database check: The geocoded point is by avenue Gabriel, not at the théâtre de l'Avenue in rue du Colisée.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:67028565",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "théâtre de l'Avenue"
+   ],
+   "matched_label": "théâtre de l'Avenue",
+   "how": "address",
+   "dates": [
+    "1929"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242062372",
+     "n": 62,
+     "sentence": "* 1929 : Prise d'André Pascal et Albert-Jean, mise en scène Albert-Jean, théâtre de l'Avenue",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

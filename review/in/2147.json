@@ -1,0 +1,33 @@
+{
+ "key": "Q1492998|fact|performed|wd:Q4881166|",
+ "musician": "Mashina Vremeni",
+ "musician_qid": "Q1492998",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4881166",
+  "reason": "Claude's stage check: database check: A Russian band's early gig at school no. 4 was not at a high school in Beijing.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4881166",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "школа № 4"
+   ],
+   "matched_label": "Beijing No. 4 High School",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
+     "n": 30,
+     "sentence": "Первое выступление «на выезде» состоялось в школе № 4 — всю аппаратуру для этого выступления музыканты были вынуждены нести «на себе».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q3391192|fact|performed|wd:Q195955|",
+ "musician": "Juan Carlos Cobian",
+ "musician_qid": "Q3391192",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q195955",
+  "reason": "Claude's stage check: database check: The Buckingham was a cinema in Buenos Aires, not the town in England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q195955",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Buckingham"
+   ],
+   "matched_label": "Buckingham",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175862611",
+     "n": 12,
+     "sentence": "En Buenos Aires comenzó a ganarse la vida tocando en una cervecería y en varios cines, entre ellos el Buckingham de avenida Corrientes y Callao y el Las Familias de la avenida Santa Fe, en los que se proyectaban películas mudas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

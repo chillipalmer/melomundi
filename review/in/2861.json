@@ -1,0 +1,33 @@
+{
+ "key": "Q1413921|fact|performed|wd:Q7598749|",
+ "musician": "Steeleye Span",
+ "musician_qid": "Q1413921",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7598749",
+  "reason": "Claude's stage check: database check: The festival was at Stanford Hall in Leicestershire, but the item is the house in Nottinghamshire.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7598749",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stanford Hall"
+   ],
+   "matched_label": "Stanford Hall",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389899159",
+     "n": 137,
+     "sentence": "As Kentwell Hall declined to hold the festival again, it was held at Stanford Hall in Leicestershire.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q82222|fact|performed|wd:Q880905|",
+ "musician": "Little Richard",
+ "musician_qid": "Q82222",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q880905",
+  "reason": "Claude's stage check: database check: The Tower Ballroom meant is in New Brighton, not Blackpool Tower.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q880905",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Tower Ballroom"
+   ],
+   "matched_label": "Blackpool Tower",
+   "how": "searched",
+   "dates": [
+    "October"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391197772",
+     "n": 138,
+     "sentence": "The first show for which the Beatles opened was at New Brighton's Tower Ballroom that October.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

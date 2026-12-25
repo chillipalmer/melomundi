@@ -1,0 +1,35 @@
+{
+ "key": "Q130853|fact|performed|wd:Q60176|",
+ "musician": "Plácido Domingo",
+ "musician_qid": "Q130853",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60176",
+  "reason": "Claude's stage check: database check: The sentence states Mérida, Yucatán, so the state alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60176",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Yucatán"
+   ],
+   "matched_label": "Yucatán",
+   "how": "searched",
+   "dates": [
+    "1957"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389673674",
+     "n": 26,
+     "sentence": "In 1957, at age sixteen, Domingo made his first professional appearance, accompanying his mother on the piano at a concert at Mérida, Yucatán.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

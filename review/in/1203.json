@@ -1,0 +1,51 @@
+{
+ "key": "Q366584|link|played_with|wd:Q888326",
+ "musician": "George Strait",
+ "musician_qid": "Q366584",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q888326",
+  "reason": "Claude's stage check: database check: The sentence names the Texas Playboys, the band, but the match is Bob Wills himself, who is not mentioned.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q888326",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Bob Wills"
+   ],
+   "matched_label": "Bob Wills",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
+     "n": 31,
+     "sentence": "His musical preference soon turned to country with singers Hank Thompson, Lefty Frizzell, Merle Haggard, George Jones, Bob Wills, Hank Williams, and Frank Sinatra influencing his style.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Texas Playboys"
+   ],
+   "matched_label": "Bob Wills",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
+     "n": 46,
+     "sentence": "They gained a regional following and opened for national acts such as the Texas Playboys and Asleep at the Wheel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

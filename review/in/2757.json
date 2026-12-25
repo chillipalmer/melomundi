@@ -1,0 +1,35 @@
+{
+ "key": "Q82545|fact|performed|wd:Q746071|",
+ "musician": "Sex Pistols",
+ "musician_qid": "Q82545",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q746071",
+  "reason": "Claude's stage check: database check: Notre Dame Hall is a venue in London, not Notre Dame in Indiana.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q746071",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Notre Dame Hall"
+   ],
+   "matched_label": "Notre Dame",
+   "how": "searched",
+   "dates": [
+    "28 March"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393070271",
+     "n": 170,
+     "sentence": "Vicious first performed with the Pistols at London's Notre Dame Hall on 28 March.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

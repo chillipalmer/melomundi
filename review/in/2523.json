@@ -1,0 +1,35 @@
+{
+ "key": "Q2306|link|has_member|wd:Q317740",
+ "musician": "Pink Floyd",
+ "musician_qid": "Q2306",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q317740",
+  "reason": "Claude's stage check: database check: The sentence means an early bandmate named Metcalfe, but the item is the American actor Jesse Metcalfe.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q317740",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Metcalfe"
+   ],
+   "matched_label": "Jesse Metcalfe",
+   "how": "searched",
+   "dates": [
+    "September 1963"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391488870",
+     "n": 30,
+     "sentence": "In September 1963, Metcalfe and Noble left to form their own band.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

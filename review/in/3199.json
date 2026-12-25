@@ -1,0 +1,42 @@
+{
+ "key": "Q230499|fact|performed|wd:Q738973|",
+ "musician": "Violeta Parra",
+ "musician_qid": "Q230499",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q738973",
+  "reason": "Claude's stage check: database check: The sentences mean the Mapocho district of Santiago; the match is the river, placed far away.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q738973",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mapocho"
+   ],
+   "matched_label": "Mapocho River",
+   "how": "searched",
+   "dates": [
+    "1934"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391031388",
+     "n": 22,
+     "sentence": "The Parras performed in nightclubs, such as El Tordo Azul and El Popular, in the Mapocho district, interpreting boleros, rancheras, Mexican corridos and other styles.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176601128",
+     "n": 25,
+     "sentence": "En 1934, Violeta deja los estudios para trabajar junto a sus hermanos, cantando en locales del barrio Mapocho, como El Tordo Azul y El Popular, interpretan rancheras, corridos mexicanos y boleros, entre otros estilos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

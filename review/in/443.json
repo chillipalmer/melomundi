@@ -1,0 +1,33 @@
+{
+ "key": "Q4935625|fact|performed|wd:Q1359589|",
+ "musician": "Bobby Tench",
+ "musician_qid": "Q4935625",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1359589",
+  "reason": "Claude's stage check: database check: The sentence means the West End area and its clubs, but the item is the term for West End theatre.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1359589",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "West End"
+   ],
+   "matched_label": "West End theatre",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379613082",
+     "n": 13,
+     "sentence": "The band played mainly in the London Club circuit appearing at West End venues such as Rasputin's, The Bag O'Nails, The Speakeasy Club, The Flamingo Club (also known as The Pink Flamingo), Sibyllas and Revolution.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

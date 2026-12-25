@@ -1,0 +1,51 @@
+{
+ "key": "Q66075|link|arranged_work_by|wd:Q7349",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "type": "arranged_work_by",
+  "artist": "wd:Q7349",
+  "reason": "Claude's stage check: database check: A sonata on a theme of Haydn is Paganini's own composition, not an arrangement of a Haydn work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7349",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "Haydn"
+   ],
+   "matched_label": "Joseph Haydn",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242131503",
+     "n": 345,
+     "sentence": "* Grande sonate sentimentale sur un thème de Haydn (mai/) Création au Hoftheater, le",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Haydn"
+   ],
+   "matched_label": "Joseph Haydn",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242131503",
+     "n": 162,
+     "sentence": "Paganini aimait beaucoup jouer la musique de chambre de Mozart, Haydn et surtout Beethoven.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

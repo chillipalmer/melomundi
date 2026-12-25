@@ -1,0 +1,33 @@
+{
+ "key": "Q22001324|fact|studied|wd:Q60|",
+ "musician": "Karol G",
+ "musician_qid": "Q22001324",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence says she studied marketing in New York, not music, and names no school there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Nueva York"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176863608",
+     "n": 26,
+     "sentence": "Estudió música en la Universidad de Antioquia, y mercadotecnia en Nueva York durante tres meses.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

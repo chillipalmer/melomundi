@@ -1,0 +1,33 @@
+{
+ "key": "Q873|fact|studied|wd:Q7073733|",
+ "musician": "Meryl Streep",
+ "musician_qid": "Q873",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q7073733",
+  "reason": "Claude's stage check: database check: The school meant is in the Basking Ridge area of New Jersey, not in Fulton, New York.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7073733",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Oak Street School"
+   ],
+   "matched_label": "Oak Street School",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392191836",
+     "n": 21,
+     "sentence": "Streep was raised as a Presbyterian in Basking Ridge, New Jersey, and attended Cedar Hill Elementary School and the Oak Street School, which was a junior high school at that time.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

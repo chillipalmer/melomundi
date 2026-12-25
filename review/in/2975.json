@@ -1,0 +1,35 @@
+{
+ "key": "Q950309|fact|performed|wd:Q1524|",
+ "musician": "The B-52's",
+ "musician_qid": "Q950309",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1524",
+  "reason": "Claude's stage check: database check: The sentence means Athens, Georgia, not the Greek capital.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1524",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Athens"
+   ],
+   "matched_label": "Athens",
+   "how": "searched",
+   "dates": [
+    "1977"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392973731",
+     "n": 11,
+     "sentence": "They later played their first concert (with Wilson on guitar) in 1977, on North Milledge Avenue in Athens, at a Valentine's Day party for their friends.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q242023|fact|performed|wd:Q10285|",
+ "musician": "Carmen Amaya",
+ "musician_qid": "Q242023",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10285",
+  "reason": "Claude's stage check: database check: The Coliseum here is a theatre in Madrid, not the Colosseum in Rome.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10285",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Coliseum"
+   ],
+   "matched_label": "Colosseum",
+   "how": "searched",
+   "dates": [
+    "1935"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380797324",
+     "n": 48,
+     "sentence": "In 1935, Luisita Esteo presented her in Madrid, in a show at the Coliseum.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

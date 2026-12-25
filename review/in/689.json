@@ -1,0 +1,35 @@
+{
+ "key": "Q705382|fact|performed|wd:Q40|",
+ "musician": "Cluster",
+ "musician_qid": "Q705382",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q40",
+  "reason": "Claude's stage check: database check: The sentence says Lunz, Austria, so the country alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q40",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Austria"
+   ],
+   "matched_label": "Austria",
+   "how": "searched",
+   "dates": [
+    "10 August 2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368128829",
+     "n": 86,
+     "sentence": "They also performed at the opening of documenta 12 on 15 June 2007 in Kassel, Germany, and at the fourth annual More Ohr Less festival in Lunz, Austria, on 10 August 2007.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

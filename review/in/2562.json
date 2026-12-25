@@ -1,0 +1,43 @@
+{
+ "key": "Q15862|fact|performed|wd:Q21|",
+ "musician": "Queen",
+ "musician_qid": "Q15862",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q21",
+  "reason": "Claude's stage check: database check: The sentences name Knebworth and the Isle of Wight Festival, so England alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q21",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "England"
+   ],
+   "matched_label": "England",
+   "how": "searched",
+   "dates": [
+    "August 1986",
+    "12 June"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391901265",
+     "n": 13,
+     "sentence": "In August 1986, Mercury gave his last performance with Queen at Knebworth, England.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391901265",
+     "n": 418,
+     "sentence": "This included closing the Isle of Wight Festival in England on 12 June where they performed \"Who Wants to Live Forever\" as a tribute to the victims of the mass shooting at a gay nightclub in Orlando, Florida earlier that day.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

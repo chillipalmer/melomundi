@@ -1,0 +1,51 @@
+{
+ "key": "Q229606|fact|performed|wd:Q2614296|",
+ "musician": "Anna Vissi",
+ "musician_qid": "Q229606",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2614296",
+  "reason": "Claude's stage check: database check: The sentences mean the nightclub called Votanikos, but the item is the Athens neighbourhood.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2614296",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Βοτανικός",
+    "Votanikos"
+   ],
+   "matched_label": "Votanikos",
+   "how": "searched",
+   "dates": [
+    "24 November 2005",
+    "14 March 2006"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
+     "n": 156,
+     "sentence": "Επιπλέον, εμφανίστηκε στον Βοτανικό με τους Goin’ Through, Δημήτρη Κοργιαλά και Δέσποινα Ολυμπίου.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
+     "n": 148,
+     "sentence": "On 24 November 2005, Vissi started performances at \"Votanikos\" club in Athens, Greece with Goin' Through, Dimitris Korgialas and Despina Olympiou, which lasted until March 2006.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
+     "n": 150,
+     "sentence": "There were four candidate songs, which she sang during a song selection show on 14 March 2006 at \"Votanikos\" club.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

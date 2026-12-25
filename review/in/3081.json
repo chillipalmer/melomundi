@@ -1,0 +1,35 @@
+{
+ "key": "Q109612|fact|recorded|wd:Q90|",
+ "musician": "Thelonious Monk",
+ "musician_qid": "Q109612",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence states only a first visit to Paris, not a recording there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "1954"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392967422",
+     "n": 66,
+     "sentence": "In 1954, Monk paid his first visit to Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

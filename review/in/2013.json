@@ -1,0 +1,33 @@
+{
+ "key": "Q466546|link|student_of|wd:Q4399500",
+ "musician": "Lyudmila Zykina",
+ "musician_qid": "Q466546",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q4399500",
+  "reason": "Claude's stage check: database check: The item is a guitarist and composer called Anya Rudneva, not the choir leader Anna Rudneva.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q4399500",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Анна Руднева"
+   ],
+   "matched_label": "Anya Rudneva",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156537939",
+     "n": 24,
+     "sentence": "В хоре становление Зыкиной как певицы шло под началом Анны Рудневой.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

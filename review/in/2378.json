@@ -1,0 +1,33 @@
+{
+ "key": "Q1008489|fact|performed|wd:Q22687448|",
+ "musician": "Okean Elzy",
+ "musician_qid": "Q1008489",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q22687448",
+  "reason": "Claude's stage check: database check: The concert was at the Luzhniki venue, but the item is a railway platform.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q22687448",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Лужники"
+   ],
+   "matched_label": "Luzhniki",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "uk",
+     "url": "https://uk.wikipedia.org/w/index.php?oldid=49322830",
+     "n": 241,
+     "sentence": "* Великий сольний концерт в «Лужніках» (Москва, Росія).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

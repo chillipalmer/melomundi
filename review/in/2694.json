@@ -1,0 +1,33 @@
+{
+ "key": "Q974970|fact|performed|wd:Q16638206|",
+ "musician": "Ruben Rada",
+ "musician_qid": "Q974970",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16638206",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro de Verano in Montevideo (Ramón Collazo), not the summer theatre in Colón.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16638206",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro de Verano de Montevideo"
+   ],
+   "matched_label": "Summer Theater of Colón",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 82,
+     "sentence": "Es un disco homenaje donde regresó al intérprete de los orígenes de su carrera y fue presentado en el Teatro de Verano de Montevideo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

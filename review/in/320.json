@@ -1,0 +1,35 @@
+{
+ "key": "Q589846|fact|born|wd:Q34692|",
+ "musician": "Beenie Man",
+ "musician_qid": "Q589846",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence states the Waterhouse district of Kingston, so Kingston alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34692",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kingston"
+   ],
+   "matched_label": "Kingston",
+   "how": "searched",
+   "dates": [
+    "1972"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390274899",
+     "n": 3,
+     "sentence": "Davis was born in the Waterhouse district of Kingston in 1972.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

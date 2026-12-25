@@ -1,0 +1,35 @@
+{
+ "key": "Q1816849|fact|performed|wd:Q1026688|",
+ "musician": "Soda Stereo",
+ "musician_qid": "Q1816849",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1026688",
+  "reason": "Claude's stage check: database check: The sentence describes a press conference and a video shoot in San Telmo, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1026688",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Telmo"
+   ],
+   "matched_label": "San Telmo",
+   "how": "searched",
+   "dates": [
+    "20 de septiembre"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176722248",
+     "n": 246,
+     "sentence": "El 20 de septiembre, a exactamente diez años de su último concierto, Soda realizó su esperada conferencia de prensa en la discoteca Club Museum, instalada en un histórico edificio del barrio de San Telmo diseñado por Gustave Eiffel en el que años antes habían filmado el video «En la ciudad de la furia».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

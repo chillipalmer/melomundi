@@ -1,0 +1,33 @@
+{
+ "key": "Q3099359|fact|studied|wd:Q384453|",
+ "musician": "Ignacio Piñeiro",
+ "musician_qid": "Q3099359",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q384453",
+  "reason": "Claude's stage check: database check: The sentence means a Pueblo Nuevo neighbourhood in Havana, but the item is a Madrid Metro station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q384453",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Pueblo Nuevo"
+   ],
+   "matched_label": "Pueblo Nuevo",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174136091",
+     "n": 3,
+     "sentence": "Su niñez transcurrió en el popular barrio de Pueblo Nuevo, donde realizó sus estudios primarios y comenzó su interés por la música al participar en coros infantiles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

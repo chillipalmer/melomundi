@@ -1,0 +1,35 @@
+{
+ "key": "Q483203|fact|performed|wd:Q6417410|",
+ "musician": "Sting",
+ "musician_qid": "Q483203",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6417410",
+  "reason": "Claude's stage check: database check: The sentence means the park in Taos, New Mexico, but the item lies in Escondido, California.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6417410",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Kit Carson Park"
+   ],
+   "matched_label": "Kit Carson Park",
+   "how": "searched",
+   "dates": [
+    "2 September 2019"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392018171",
+     "n": 180,
+     "sentence": "In support of the album, a world tour named the My Songs Tour started on 28 May 2019 at La Seine Musicale in Paris and ended on 2 September 2019 at Kit Carson Park in Taos, New Mexico.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

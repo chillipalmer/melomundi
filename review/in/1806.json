@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q216|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q216",
+  "reason": "Claude's stage check: database check: The cited sentence is only a 2000 album title and does not mention Vilnius or a concert.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q216",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Вильнюс"
+   ],
+   "matched_label": "Vilnius",
+   "how": "searched",
+   "dates": [
+    "19-24 мая 1987"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 360,
+     "sentence": "* 2000 — «КИНОпробы» (2CD)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

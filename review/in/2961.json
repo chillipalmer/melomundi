@@ -1,0 +1,40 @@
+{
+ "key": "Q510161|fact|performed|wd:Q208889|",
+ "musician": "Tchavolo Schmitt",
+ "musician_qid": "Q510161",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q208889",
+  "reason": "Claude's stage check: database check: The sentences say he was influential and met his peers there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q208889",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Saint-Ouen"
+   ],
+   "matched_label": "Saint-Ouen-sur-Seine",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1294261120",
+     "n": 6,
+     "sentence": "He became influential among his peers, in particular at Porte de Montreuil or Chope des Puces in Saint-Ouen, homes of tavolo-manouche swing.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239946739",
+     "n": 3,
+     "sentence": "Tchavolo Schmitt développe au fil des années une virtuosité dans le style manouche dont la renommée dépasse rapidement les limites de l'Alsace, sa région d'origine, et qui le fait devenir un musicien influent parmi ses pairs qu'il retrouve notamment dans les petits cafés de la Porte de Montreuil ou à la Chope des Puces à Saint-Ouen, lieux mythiques du swing manouche.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

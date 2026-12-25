@@ -1,0 +1,33 @@
+{
+ "key": "Q150767|fact|performed|wd:Q7332|",
+ "musician": "Benjamin Britten",
+ "musician_qid": "Q150767",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7332",
+  "reason": "Claude's stage check: database check: The sentence says only what Britten saw at Belsen, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7332",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Belsen"
+   ],
+   "matched_label": "Bergen-Belsen concentration camp",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390570753",
+     "n": 117,
+     "sentence": "What they saw, at Belsen most of all, so shocked Britten that he refused to talk about it until towards the end of his life, when he told Pears that it had coloured everything he had written since.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q180727|fact|lived|osm:way:13429750|",
+ "musician": "John Cage",
+ "musician_qid": "Q180727",
+ "mark": {
+  "role": "lived",
+  "place": "osm:way:13429750",
+  "reason": "Claude's stage check: database check: Cage's 326 Monroe Street was in New York, but the match is a street in Los Angeles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:13429750",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "326 Monroe Street"
+   ],
+   "matched_label": "326 Monroe Street",
+   "how": "address",
+   "dates": [
+    "1946"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390710378",
+     "n": 130,
+     "sentence": "Although he still had an apartment at 326 Monroe Street (which he had occupied since around 1946), his financial situation in 1951 worsened so much that while working on Music of Changes, he prepared a set of instructions for Tudor as to how to complete the piece in the event of his death.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

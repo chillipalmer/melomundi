@@ -1,0 +1,35 @@
+{
+ "key": "Q1093533|fact|performed|wd:Q4092|",
+ "musician": "Ede Reményi",
+ "musician_qid": "Q1093533",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4092",
+  "reason": "Claude's stage check: database check: A concert tour stop means the Cape Colony, but the item is the headland itself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4092",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cape of Good Hope"
+   ],
+   "matched_label": "Cape of Good Hope",
+   "how": "searched",
+   "dates": [
+    "1886"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374132523",
+     "n": 13,
+     "sentence": "A concert tour round the world was undertaken by him in 1886, in the course of which he visited Japan, China, Cochinchina, and the Cape of Good Hope.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

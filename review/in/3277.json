@@ -1,0 +1,35 @@
+{
+ "key": "Q106057|fact|performed|wd:Q169889|",
+ "musician": "Yves Montand",
+ "musician_qid": "Q106057",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q169889",
+  "reason": "Claude's stage check: database check: The ABC is a Paris music hall, but the item is the American broadcasting company.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q169889",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "ABC"
+   ],
+   "matched_label": "American Broadcasting Company",
+   "how": "searched",
+   "dates": [
+    "1947"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242571070",
+     "n": 88,
+     "sentence": "vignette|180px|gauche|Yves Montand en 1948. vignette|180px|gauche|Le 15 place Dauphine où vivait Yves Montand. Début 1947, le chanteur passe en vedette à l'ABC.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

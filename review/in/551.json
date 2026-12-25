@@ -1,0 +1,33 @@
+{
+ "key": "Q229613|fact|performed|wd:Q1190585|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1190585",
+  "reason": "Claude's stage check: database check: The Rialto meant is a theatre in Venezuela, not the Rialto in Venice.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1190585",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rialto"
+   ],
+   "matched_label": "Rialto",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 357,
+     "sentence": "Permaneció en Venezuela doce días, actuando en los teatros Principal y Rialto, así como en el Hotel Majestic y en la Radio de Caracas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q3110260|fact|performed|wd:Q90|",
+ "musician": "Savia Andina",
+ "musician_qid": "Q3110260",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence states only an invitation to open at the Olympia in Paris, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "París"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175559311",
+     "n": 30,
+     "sentence": "En 1976, Savia Andina terminaron siendo por una época, teloneros de las presentaciones de Julio Iglesias en La Paz y recibieron la invitación para continuar con este rol en el Teatro Olympia de París.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

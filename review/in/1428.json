@@ -1,0 +1,35 @@
+{
+ "key": "Q468806|fact|performed|wd:Q44829|",
+ "musician": "Imperio Argentina",
+ "musician_qid": "Q468806",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q44829",
+  "reason": "Claude's stage check: database check: Tucumán stands in a list of cities on the tour, so San Miguel de Tucumán is meant, not the whole province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q44829",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Tucumán"
+   ],
+   "matched_label": "Tucumán Province",
+   "how": "searched",
+   "dates": [
+    "1922"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176266059",
+     "n": 20,
+     "sentence": "En 1922 la familia entera se fue de gira por el país pasando por Rosario, Córdoba, Tucumán y Mendoza.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

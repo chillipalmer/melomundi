@@ -1,0 +1,36 @@
+{
+ "key": "Q93346|fact|performed|wd:Q99|",
+ "musician": "The Who",
+ "musician_qid": "Q93346",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q99",
+  "reason": "Claude's stage check: database check: The sentence says Indio, California, and the fact says only California.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q99",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "California"
+   ],
+   "matched_label": "California",
+   "how": "searched",
+   "dates": [
+    "20 November",
+    "16 October"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391072928",
+     "n": 414,
+     "sentence": "After 13 concerts, it concluded with a performance at the Desert Trip festival in Indio, California on 16 October.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

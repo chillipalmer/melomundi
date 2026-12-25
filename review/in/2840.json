@@ -1,0 +1,35 @@
+{
+ "key": "Q188626|fact|performed|wd:Q46|",
+ "musician": "Sonic Youth",
+ "musician_qid": "Q188626",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q46",
+  "reason": "Claude's stage check: database check: The sentence says they were well received in Europe, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q46",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Europe"
+   ],
+   "matched_label": "Europe",
+   "how": "searched",
+   "dates": [
+    "1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391600031",
+     "n": 34,
+     "sentence": "Sonic Youth were well received in Europe, but the New York press largely ignored the local noise rock scene.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

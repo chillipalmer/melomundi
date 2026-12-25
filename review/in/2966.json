@@ -1,0 +1,35 @@
+{
+ "key": "Q361762|fact|performed|wd:Q1524|",
+ "musician": "Terig Tucci",
+ "musician_qid": "Q361762",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1524",
+  "reason": "Claude's stage check: database check: 'Atenas' is a cinema in Buenos Aires, not the city of Athens.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1524",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Atenas"
+   ],
+   "matched_label": "Athens",
+   "how": "searched",
+   "dates": [
+    "Hasta 1923"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=170089305",
+     "n": 10,
+     "sentence": "Hasta 1923 actuó como violinista en Buenos Aires, en los teatros Politeama, Excelsior, Avenida y los cines Atenas y Bijou.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "key": "Q704112|fact|performed|wd:Q828|",
+ "musician": "Eduardo Mateo",
+ "musician_qid": "Q704112",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: Panamericano is a restaurant where Mateo played, not the Americas.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q828",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Panamericano"
+   ],
+   "matched_label": "Americas",
+   "how": "searched",
+   "dates": [
+    "octubre de 1977"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176329468",
+     "n": 238,
+     "sentence": "Pippo Spera lo presentó a Gregorio Yizmeyián, dueño del restorán Panamericano, y Mateo comenzó a tocar todas las noches profesionalmente, lo que le brindaría estabilidad económica durante tres años.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176329468",
+     "n": 242,
+     "sentence": "Mientras tanto, Mateo alternó sus actuaciones en el Panamericano con actuaciones en otro bares y con un nuevo ciclo organizado por Atilio Duncan Pérez da Cunha «Macunaíma», quien había también organizado junto con Homero «Pirucho» Diano el primer ciclo de La escalera.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176329468",
+     "n": 256,
+     "sentence": "En octubre de 1977, durante una actuación en el Panamericano, se prohibió la entrada de un grupo de amigos de Mateo y este se negó a tocar, por lo que fue despedido.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

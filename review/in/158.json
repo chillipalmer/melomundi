@@ -1,0 +1,33 @@
+{
+ "key": "Q3614738|fact|studied|wd:Q64|",
+ "musician": "Amy Fay",
+ "musician_qid": "Q3614738",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q64",
+  "reason": "Claude's stage check: database check: The sentence only states her goal of becoming Tausig's pupil in Berlin, not that she studied there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q64",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Berlin"
+   ],
+   "matched_label": "Berlin",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1350374539",
+     "n": 9,
+     "sentence": "She had made it her goal to become a pupil of Carl Tausig who had just opened a piano class in Berlin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

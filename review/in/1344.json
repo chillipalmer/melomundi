@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|lived|wd:Q864123|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q864123",
+  "reason": "Claude's stage check: database check: The sentence says the violinist Imbert spent time there and does not state that Berlioz lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q864123",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "La Côte-Saint-André"
+   ],
+   "matched_label": "La Côte-Saint-André",
+   "how": "searched",
+   "dates": [
+    "1817"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 66,
+     "sentence": "Von einem Lyoner Geiger namens Imbert, der eine Zeitlang in La Côte-Saint-André verbrachte, bekam Berlioz 1817 Gesangsstunden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

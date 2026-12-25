@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q586|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q586",
+  "reason": "Claude's stage check: database check: The sentence says only that Berlioz took part in the Beethoven festival in Bonn, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q586",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bonn"
+   ],
+   "matched_label": "Bonn",
+   "how": "searched",
+   "dates": [
+    "1845"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 381,
+     "sentence": "Im Herbst 1845 nahm Berlioz an dem von Franz Liszt organisierten Beethovenfest in Bonn teil, das ihn zur Komposition seiner Oper La damnation de Faust anregte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

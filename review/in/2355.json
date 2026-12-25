@@ -1,0 +1,36 @@
+{
+ "key": "Q1044154|fact|born|wd:Q2634|",
+ "musician": "Nino D'Angelo",
+ "musician_qid": "Q1044154",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2634",
+  "reason": "Claude's stage check: database check: The sentence only says a dramatic genre is native to Naples, not that he was born there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2634",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Naples",
+    "Napoli"
+   ],
+   "matched_label": "Naples",
+   "how": "searched",
+   "dates": [
+    "21 June 1957"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379376535",
+     "n": 4,
+     "sentence": "He started a career as an actor in sceneggiate musical dramas, a genre native to Naples, and later as a cinema actor.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

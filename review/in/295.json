@@ -1,0 +1,35 @@
+{
+ "key": "Q4854311|fact|performed|wd:Q3392|",
+ "musician": "Banda El Recodo",
+ "musician_qid": "Q4854311",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3392",
+  "reason": "Claude's stage check: database check: Río Nilo is a concert venue in Guadalajara, Mexico, not the river Nile.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3392",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Río Nilo"
+   ],
+   "matched_label": "Nile",
+   "how": "searched",
+   "dates": [
+    "1997"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=172923563",
+     "n": 42,
+     "sentence": "De esta manera de 1997 se marca un parteaguas en la historia de la agrupación, con el lanzamiento del disco Histórico grabado en una presentación de ese mismo año, en el lugar conocido como Río Nilo, uno de los primeros recintos masivos destinados a la presentación de cantantes del movimiento grupero de la década de 1990, ubicado en Guadalajara, Jalisco., en el recital en vivo se hace un recorrido musical de los temas grabados durante los 90's y lanzando en directo dos temas inéditos: \"Tiro de gracia\" composición de Preciado y \"Te sigo amando\" continuando con el homenaje a Juan Gabriel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

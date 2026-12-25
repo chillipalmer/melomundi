@@ -1,0 +1,35 @@
+{
+ "key": "Q273171|fact|based|wd:Q3367868|",
+ "musician": "Emerson, Lake & Palmer",
+ "musician_qid": "Q273171",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q3367868",
+  "reason": "Claude's stage check: database check: The sentence only says the band bought a rehearsal hall in Fulham, not that the group was based there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3367868",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Fulham"
+   ],
+   "matched_label": "Fulham",
+   "how": "link",
+   "dates": [
+    "early 1973"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391010796",
+     "n": 80,
+     "sentence": "In early 1973, the band formed their own record label, Manticore Records, and purchased an abandoned cinema as their own rehearsal hall in Fulham, London.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

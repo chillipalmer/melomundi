@@ -1,0 +1,40 @@
+{
+ "key": "Q131861|fact|lived|wd:Q429687|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q429687",
+  "reason": "Claude's stage check: database check: The sentences give the home as 33 Riverside Drive, more specific than the Upper West Side.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q429687",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Upper West Side"
+   ],
+   "matched_label": "Upper West Side",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
+     "n": 233,
+     "sentence": "After leaving the hospital, he purchased an apartment on 33 Riverside Drive on the Upper West Side of Manhattan, overlooking the Hudson River.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
+     "n": 204,
+     "sentence": "Después de salir del hospital, compró un apartamento en 33 Riverside Drive en el Upper West Side de Manhattan, con vistas al río Hudson.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

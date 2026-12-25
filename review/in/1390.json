@@ -1,0 +1,33 @@
+{
+ "key": "Q1078152|fact|studied|wd:Q5365568|",
+ "musician": "Hisaya Morishige",
+ "musician_qid": "Q1078152",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q5365568",
+  "reason": "Claude's stage check: database check: The sentence means Waseda's First Higher School, not the separate First Higher School.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5365568",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "早稲田第一高等学院"
+   ],
+   "matched_label": "First Higher School",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112156953",
+     "n": 35,
+     "sentence": "旧制北野中学から旧制早稲田第一高等学院に進み、1934年に早稲田大学商学部へ進学。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

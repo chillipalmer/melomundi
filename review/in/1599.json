@@ -1,0 +1,35 @@
+{
+ "key": "Q192359|fact|performed|wd:Q46475|",
+ "musician": "João Gilberto",
+ "musician_qid": "Q192359",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q46475",
+  "reason": "Claude's stage check: database check: The sentence lists cities, so it means the city of Guanajuato (Q61306), but the item is the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q46475",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Guanajuato"
+   ],
+   "matched_label": "Guanajuato",
+   "how": "searched",
+   "dates": [
+    "1969"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73493826",
+     "n": 213,
+     "sentence": "Em 1969, João participou de festivais de jazz em Guadalajara, Guanajuato, Cidade do México e Puebla.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

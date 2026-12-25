@@ -1,0 +1,33 @@
+{
+ "key": "Q1042863|fact|lived|wd:Q44795|",
+ "musician": "Carlos di Sarli",
+ "musician_qid": "Q1042863",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q44795",
+  "reason": "Claude's stage check: database check: The sentence says he moved to Santa Rosa in La Pampa, but the fact gives only the province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q44795",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "La Pampa"
+   ],
+   "matched_label": "La Pampa Province",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369605117",
+     "n": 8,
+     "sentence": "Then he moved to Santa Rosa in the La Pampa province where a friend of his father, another Italian immigrant by the name of Mario Manara, owned a cinema and a club.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

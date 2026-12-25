@@ -1,0 +1,35 @@
+{
+ "key": "Q537854|fact|performed|wd:Q12557874|",
+ "musician": "Mark Bernes",
+ "musician_qid": "Q537854",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q12557874",
+  "reason": "Claude's stage check: database check: The concert was in the House of Officers in Sverdlovsk, not Almaty.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12557874",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Дом офицеров"
+   ],
+   "matched_label": "House of Officers (Almaty)",
+   "how": "searched",
+   "dates": [
+    "30 декабря 1943"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156100250",
+     "n": 23,
+     "sentence": "[[Файл:Foto andreev bernes.jpg|thumb|250px|Кадр из фильма «Два бойца» (1943)]] Первый публичный концерт Марка Бернеса как певца состоялся в Свердловске в Доме офицеров 30 декабря 1943 года, после чего последовало концертное турне по Уралу.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

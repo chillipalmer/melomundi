@@ -1,0 +1,33 @@
+{
+ "key": "Q752170|link|has_member|wd:Q40096",
+ "musician": "Van der Graaf Generator",
+ "musician_qid": "Q752170",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q40096",
+  "reason": "Claude's stage check: database check: The sentence means the band's drummer Chris Judge Smith, not the actor Will Smith.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q40096",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Smith"
+   ],
+   "matched_label": "Will Smith",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385492975",
+     "n": 26,
+     "sentence": "Along with two female dancers, the initial line-up was Hammill on guitar and vocals, Smith on drums, wind instruments and vocals, and Pearne on organ (though he did not initially have an instrument).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1388336|fact|performed|wd:Q51103|",
+ "musician": "Willie Colón",
+ "musician_qid": "Q1388336",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q51103",
+  "reason": "Claude's stage check: database check: The sentence is about his death in hospital and says nothing of a performance in Cali.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q51103",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cali"
+   ],
+   "matched_label": "Cali",
+   "how": "searched",
+   "dates": [
+    "27 de diciembre de 2023"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176689318",
+     "n": 167,
+     "sentence": "Su deceso se produjo tras permanecer varios días hospitalizado en una clínica local, debido a diversas complicaciones en su estado de salud.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

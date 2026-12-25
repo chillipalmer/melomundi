@@ -1,0 +1,33 @@
+{
+ "key": "Q483203|fact|performed|wd:Q200959|",
+ "musician": "Sting",
+ "musician_qid": "Q483203",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q200959",
+  "reason": "Claude's stage check: database check: The sentence says a benefit concert he supports is held there and names other performers, not that Sting performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q200959",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Carnegie Hall"
+   ],
+   "matched_label": "Carnegie Hall",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392018171",
+     "n": 225,
+     "sentence": "His support continues and includes an annual benefit concert at Carnegie Hall, which has featured Billy Joel, Elton John, James Taylor and others.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

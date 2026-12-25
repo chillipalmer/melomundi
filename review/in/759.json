@@ -1,0 +1,35 @@
+{
+ "key": "Q949424|fact|performed|wd:Q11996510|",
+ "musician": "DDT",
+ "musician_qid": "Q949424",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11996510",
+  "reason": "Claude's stage check: database check: The concert was dedicated to the art centre's birthday, but the sentence does not say it took place there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11996510",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Пушкинская, 10"
+   ],
+   "matched_label": "Art-Center 'Pushkinskaya, 10'",
+   "how": "searched",
+   "dates": [
+    "26 октября 2015"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156733969",
+     "n": 215,
+     "sentence": "26 октября 2015 года, на концерте, посвящённом дню рождения арт-центра «Пушкинская, 10» были представлены новые песни группы, одна из которых («Русская весна») стала одной из самых обсуждаемых в новостях и социальных сетях.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

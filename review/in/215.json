@@ -1,0 +1,62 @@
+{
+ "key": "Q51088|link|collaborated|wd:Q29473",
+ "musician": "Antonio Salieri",
+ "musician_qid": "Q51088",
+ "mark": {
+  "type": "collaborated",
+  "artist": "wd:Q29473",
+  "reason": "Claude's stage check: database check: Salieri set a text by Metastasio, and the sentence states no work together.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q29473",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Metastasio"
+   ],
+   "matched_label": "Pietro Metastasio",
+   "how": "searched",
+   "dates": [
+    "1776"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392846269",
+     "n": 79,
+     "sentence": "His most important compositions during this period were a symphony in D major, performed in the summer of 1776, and the oratorio La Passione di Gesù Cristo with a text by Metastasio, performed during Advent of 1776.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Pietro Metastasio"
+   ],
+   "matched_label": "Pietro Metastasio",
+   "how": "link",
+   "dates": [
+    "1767"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271619247",
+     "n": 7,
+     "sentence": "Bei den Kammermusiken Kaiser Josephs II. eingeführt, lernte er 1767 den Dichter Pietro Metastasio kennen, der ihn in der Deklamation schulte, und 1769 Christoph Willibald Gluck, der ihm zeit seines Lebens ein Gönner und Freund war.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392846269",
+     "n": 37,
+     "sentence": "Over the next several years, Metastasio gave Salieri informal instruction in prosody and the declamation of Italian poetry, and Gluck became an informal advisor, friend, and confidante.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

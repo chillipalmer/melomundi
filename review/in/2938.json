@@ -1,0 +1,35 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q11305545|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11305545",
+  "reason": "Claude's stage check: database check: The sentence means Osaka's Sankei Hall, but the match is the hall in Tokyo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11305545",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "大阪サンケイホール"
+   ],
+   "matched_label": "Sankei hall",
+   "how": "searched",
+   "dates": [
+    "1月30日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 882,
+     "sentence": ": 1月30日：ヒューマニティ大阪 演劇とライブ 来生たかおLIVE（大阪府・大阪サンケイホール/第2部）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

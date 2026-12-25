@@ -1,0 +1,35 @@
+{
+ "key": "Q20672|fact|performed|wd:Q42314|",
+ "musician": "Pendulum",
+ "musician_qid": "Q20672",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q42314",
+  "reason": "Claude's stage check: database check: The sentence says Jersey, Channel Islands, so the fact is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q42314",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Channel Islands"
+   ],
+   "matched_label": "Channel Islands",
+   "how": "searched",
+   "dates": [
+    "2 September"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387305675",
+     "n": 97,
+     "sentence": "On 2 September Pendulum headlined the first day of the Weekender festival in Jersey, Channel Islands.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

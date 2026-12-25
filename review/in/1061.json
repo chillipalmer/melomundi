@@ -1,0 +1,42 @@
+{
+ "key": "Q46096|fact|lived|wd:Q1669723|",
+ "musician": "Felix Mendelssohn",
+ "musician_qid": "Q46096",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1669723",
+  "reason": "Claude's stage check: database check: The sentence means the Königstraße in Leipzig, but the item is the street in Stuttgart.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1669723",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Königstraße"
+   ],
+   "matched_label": "Königstraße",
+   "how": "searched",
+   "dates": [
+    "1845"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069015",
+     "n": 162,
+     "sentence": "1845 zog die Familie nochmals um, nun in den ersten Stock eines dreistöckigen Neorenaissance-Neubaus an der Königstraße (das Mendelssohn-Haus liegt heute in der Goldschmidtstraße 12, wird von der Felix-Mendelssohn-Bartholdy-Stiftung gepflegt und beherbergt das Mendelssohn-Museum).",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069015",
+     "n": 198,
+     "sentence": "Sein Wohn- und Sterbehaus in der Königstraße (heute Goldschmidtstraße 12) in Leipzig ist als Mendelssohn-Haus heute ein Museum und wurde als Ort von nationaler Bedeutung in das Blaubuch der Bundesregierung aufgenommen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

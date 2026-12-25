@@ -1,0 +1,35 @@
+{
+ "key": "Q1492998|fact|performed|wd:Q8168|",
+ "musician": "Mashina Vremeni",
+ "musician_qid": "Q1492998",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q8168",
+  "reason": "Claude's stage check: database check: The sentence means the town of Pechora, but the match is the Pechora river.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8168",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Печора"
+   ],
+   "matched_label": "Pechora",
+   "how": "searched",
+   "dates": [
+    "осень 1978"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
+     "n": 133,
+     "sentence": "Осенью 1978 года от Ованеса Мелик-Пашаева «Машине времени» поступило предложение о выступлении в стройотряде в городе Печоре.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

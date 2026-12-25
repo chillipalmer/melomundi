@@ -1,0 +1,35 @@
+{
+ "key": "Q650555|fact|performed|wd:Q4155963|",
+ "musician": "Kino",
+ "musician_qid": "Q650555",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4155963",
+  "reason": "Claude's stage check: database check: The sentence is about a 1986 concert in Leningrad, not the Volgograd sports palace.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4155963",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Дворец Спорта Профсоюзов"
+   ],
+   "matched_label": "Volgograd Sports Palace of Trade Unions",
+   "how": "searched",
+   "dates": [
+    "16-17 июня 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156809329",
+     "n": 387,
+     "sentence": "* 1986 — Концерт в ЛДМ, Ленинград, фестиваль «Спасём мир», 19 октября.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

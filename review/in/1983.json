@@ -1,0 +1,33 @@
+{
+ "key": "Q167546|fact|performed|wd:Q6526|",
+ "musician": "Lucio Dalla",
+ "musician_qid": "Q167546",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6526",
+  "reason": "Claude's stage check: database check: \"Da Bolzano a Palermo\" is a figure of speech for all of Italy, not a stated concert in Bolzano.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6526",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bolzano"
+   ],
+   "matched_label": "Bolzano",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153876605",
+     "n": 72,
+     "sentence": "Poi cominciai a cantarla in pubblico […] da Bolzano a Palermo era uno scatenarsi di manifestazioni di consenso».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

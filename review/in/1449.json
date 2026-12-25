@@ -1,0 +1,33 @@
+{
+ "key": "Q42482|fact|based|wd:Q801480|",
+ "musician": "Iron Maiden",
+ "musician_qid": "Q42482",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q801480",
+  "reason": "Claude's stage check: database check: The sentence means the district of Stratford, but the item is the railway station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q801480",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Stratford"
+   ],
+   "matched_label": "Stratford railway station",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392605607",
+     "n": 283,
+     "sentence": "In a 2012 interview, Steve Harris recalled designing an earlier logo in an Old English style, which was used on posters during the band's formative years in Stratford.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

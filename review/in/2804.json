@@ -1,0 +1,35 @@
+{
+ "key": "Q2245893|fact|performed|wd:Q5122448|",
+ "musician": "Skank",
+ "musician_qid": "Q2245893",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5122448",
+  "reason": "Claude's stage check: database check: The item is a Rio de Janeiro venue, but the sentence means the Citibank Hall in São Paulo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5122448",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Citibank Hall"
+   ],
+   "matched_label": "Qualistage",
+   "how": "searched",
+   "dates": [
+    "19 e 20 de novembro"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73679667",
+     "n": 78,
+     "sentence": "Nos dias 19 e 20 de novembro, o novo show teve estreia em São Paulo, no Citibank Hall.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

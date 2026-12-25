@@ -1,0 +1,33 @@
+{
+ "key": "Q107008|fact|performed|wd:Q3442463|",
+ "musician": "Count Basie",
+ "musician_qid": "Q107008",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3442463",
+  "reason": "Claude's stage check: database check: The sentence means the New York ballroom, not the Chicago community area.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3442463",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Roseland"
+   ],
+   "matched_label": "Roseland",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391532842",
+     "n": 86,
+     "sentence": "Next, Basie played at the Savoy, which was noted more for lindy-hopping, while the Roseland was a place for fox-trots and congas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

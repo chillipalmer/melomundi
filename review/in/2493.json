@@ -1,0 +1,33 @@
+{
+ "key": "Q244441|fact|performed|wd:Q1016615|",
+ "musician": "Pete Seeger",
+ "musician_qid": "Q244441",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1016615",
+  "reason": "Claude's stage check: database check: The sentence says he came to the camp many times, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1016615",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cold Spring, New York"
+   ],
+   "matched_label": "Cold Spring",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392732002",
+     "n": 176,
+     "sentence": "He came to Surprise Lake Camp in Cold Spring, New York, over the summer many times.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

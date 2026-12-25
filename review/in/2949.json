@@ -1,0 +1,35 @@
+{
+ "key": "Q153616|fact|performed|wd:Q1677897|",
+ "musician": "Tangerine Dream",
+ "musician_qid": "Q153616",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1677897",
+  "reason": "Claude's stage check: database check: The sentence means the Victoria Palace theatre in London, not the government palace in Bucharest.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1677897",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Victoria Palace"
+   ],
+   "matched_label": "Victoria Palace",
+   "how": "searched",
+   "dates": [
+    "16. Juni 1974"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273080307",
+     "n": 52,
+     "sentence": "Am 16. Juni 1974 fand im Londoner Victoria Palace ihr erstes Konzert im englischsprachigen Ausland statt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

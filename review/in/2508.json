@@ -1,0 +1,53 @@
+{
+ "key": "Q654716|link|has_member|wd:Q105460",
+ "musician": "Peter, Paul and Mary",
+ "musician_qid": "Q654716",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q105460",
+  "reason": "Claude's stage check: database check: The sentence names bassist Dick Kniss, not John Denver.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q105460",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Dick Kniss"
+   ],
+   "matched_label": "John Denver",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390076968",
+     "n": 42,
+     "sentence": "After their reunion, double-bassist Dick Kniss (who had been their bassist in their studio recordings and with their 1960s tours) rejoined the group.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "John Denver"
+   ],
+   "matched_label": "John Denver",
+   "how": "link",
+   "dates": [
+    "December 1969"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390076968",
+     "n": 24,
+     "sentence": "In December 1969 \"Leaving on a Jet Plane\", written by the group's friend John Denver, became their only No. 1 single (as well as their final top 40 pop hit) and the group's sixth million-selling gold single.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

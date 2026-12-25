@@ -1,0 +1,33 @@
+{
+ "key": "Q864524|link|student_of|wd:Q3751020",
+ "musician": "Lydia Mendoza",
+ "musician_qid": "Q864524",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q3751020",
+  "reason": "Claude's stage check: database check: The sentence means her father, but the item is a Mexican footballer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q3751020",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Francisco Mendoza"
+   ],
+   "matched_label": "Francisco Mendoza",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388193321",
+     "n": 60,
+     "sentence": "Her father taught her how to play 12-string guitars, including the Bajo sexto, also known as a \"Mexican guitar\", which is tuned one octave below a standard six-string.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

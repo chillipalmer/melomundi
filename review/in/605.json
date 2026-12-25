@@ -1,0 +1,33 @@
+{
+ "key": "Q467940|fact|performed|wd:Q777052|",
+ "musician": "Charly García",
+ "musician_qid": "Q467940",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q777052",
+  "reason": "Claude's stage check: database check: The sentence only says a festival was organised on the avenue, not that García performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q777052",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Avenue 9 de Julio"
+   ],
+   "matched_label": "Avenue 9 de Julio",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392565235",
+     "n": 384,
+     "sentence": "That year, the Government of Buenos Aires organized Mi Buenos Aires Rock (My B.A. rock), a public rock festival on Avenue 9 de Julio, the city's most famous avenue.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

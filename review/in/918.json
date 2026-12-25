@@ -1,0 +1,42 @@
+{
+ "key": "Q58975|fact|performed|wd:Q2614296|",
+ "musician": "Eleftheria Eleftheriou",
+ "musician_qid": "Q58975",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2614296",
+  "reason": "Claude's stage check: database check: The sentence means the nightclub called Votanikos, but the item is the Athens neighbourhood.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2614296",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Βοτανικός"
+   ],
+   "matched_label": "Votanikos",
+   "how": "searched",
+   "dates": [
+    "2021-2022"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11895883",
+     "n": 32,
+     "sentence": "Τη χειμερινή σεζόν 2021-2022 εμφανιζόταν στο νυχτερινό κέντρο «Βοτανικός» με τους Σταμάτη Γονίδη και Νίκο Μακρόπουλο.",
+     "status": "settled"
+    },
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11895883",
+     "n": 52,
+     "sentence": "* Βοτανικός (μαζί με Σταμάτη Γονίδη και Νίκο Μακρόπουλο) (2021-2022)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1744|link|student_of|wd:Q1159073",
+ "musician": "Madonna",
+ "musician_qid": "Q1744",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q1159073",
+  "reason": "Claude's stage check: database check: The sentence means the musician Dan Gilroy who taught her guitar, but the item is the American screenwriter.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1159073",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Dan Gilroy"
+   ],
+   "matched_label": "Dan Gilroy",
+   "how": "searched",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242539628",
+     "n": 42,
+     "sentence": "En 1979, elle fait la connaissance de Dan Gilroy, qui lui apprend la guitare.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q193273|fact|performed|wd:Q290801|",
+ "musician": "Goran Bregović",
+ "musician_qid": "Q193273",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q290801",
+  "reason": "Claude's stage check: database check: The sentence means the Dynamo stadium in Moscow, but the item is the Dinamo Arena in Tbilisi.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q290801",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Dynamo Arena"
+   ],
+   "matched_label": "Dinamo Arena",
+   "how": "searched",
+   "dates": [
+    "30 July 1985"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386553806",
+     "n": 64,
+     "sentence": "Two days later on 30 July 1985, instead at the marquee Gorky Park in central Moscow, Bijelo Dugme got to play the Dynamo Arena on the city outskirts at an unpopular noon time slot.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

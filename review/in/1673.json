@@ -1,0 +1,33 @@
+{
+ "key": "Q16582321|fact|performed|wd:Q827401|",
+ "musician": "Jorge Sobral",
+ "musician_qid": "Q16582321",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q827401",
+  "reason": "Claude's stage check: database check: The sentence says only that a work premiered there, not that Sobral performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q827401",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Colón"
+   ],
+   "matched_label": "Colón Theater",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=167747388",
+     "n": 47,
+     "sentence": "Fue estrenada en el Teatro Colón.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

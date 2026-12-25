@@ -1,0 +1,33 @@
+{
+ "key": "Q40912|fact|performed|wd:Q785|",
+ "musician": "Frank Sinatra",
+ "musician_qid": "Q40912",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q785",
+  "reason": "Claude's stage check: database check: The sentence means Jersey City or New Jersey, not the Channel Island of Jersey.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q785",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Jersey"
+   ],
+   "matched_label": "Jersey",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73754617",
+     "n": 45,
+     "sentence": "Apresentou-se em clubes sociais da cidade, como o The Cat's Meow e The Comedy Club, cantando gratuitamente em estações de rádio, em Jersey.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

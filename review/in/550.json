@@ -1,0 +1,38 @@
+{
+ "key": "Q229613|fact|born|wd:Q142|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The sentence gives France as only one of two competing versions of his birth, so it does not state he was born there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q142",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "France",
+    "Francia"
+   ],
+   "matched_label": "France",
+   "how": "link",
+   "dates": [
+    "11 December 1890",
+    "1890",
+    "11 de diciembre de 1890"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 478,
+     "sentence": "Existen dos versiones sobre el nacimiento de Carlos Gardel: una sostiene que nació en Francia y la otra que nació en Uruguay.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

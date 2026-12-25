@@ -1,0 +1,35 @@
+{
+ "key": "Q242084|fact|born|osm:way:32824676|",
+ "musician": "Lola Flores",
+ "musician_qid": "Q242084",
+ "mark": {
+  "role": "born",
+  "place": "osm:way:32824676",
+  "reason": "Claude's stage check: database check: The sentence gives calle Sol number 45, but the fact drops the house number.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:32824676",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "calle Sol"
+   ],
+   "matched_label": "calle Sol",
+   "how": "address",
+   "dates": [
+    "21 de enero de 1923"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176337064",
+     "n": 6,
+     "sentence": "María Dolores Flores Ruiz nació el 21 de enero de 1923 en Jerez de la Frontera (Cádiz), en el número 45 de la calle Sol, en el barrio de gran tradición flamenca de San Miguel y a pocos metros de donde nació el gran cantaor Antonio Chacón.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

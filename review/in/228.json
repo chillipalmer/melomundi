@@ -1,0 +1,35 @@
+{
+ "key": "Q125121|fact|died|wd:Q12439|",
+ "musician": "Aretha Franklin",
+ "musician_qid": "Q125121",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q12439",
+  "reason": "Claude's stage check: database check: The sentence says only that she was gravely ill at her Detroit home, not that she died there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12439",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Detroit"
+   ],
+   "matched_label": "Detroit",
+   "how": "searched",
+   "dates": [
+    "August 16, 2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393184754",
+     "n": 262,
+     "sentence": "On August 13, 2018, Franklin was reported to be gravely ill at her home in Riverfront Towers, Detroit.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

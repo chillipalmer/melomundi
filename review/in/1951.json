@@ -1,0 +1,35 @@
+{
+ "key": "Q1779|fact|performed|wd:Q214575|",
+ "musician": "Louis Armstrong",
+ "musician_qid": "Q1779",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q214575",
+  "reason": "Claude's stage check: database check: The Vendome is a Chicago theatre, not the town of Vendôme in France.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q214575",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vendome"
+   ],
+   "matched_label": "Vendôme",
+   "how": "searched",
+   "dates": [
+    "1920s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389713684",
+     "n": 255,
+     "sentence": "His relationship with Alpha began while he was playing at the Vendome during the 1920s and continued long after.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1698|link|work_performed_by|wd:Q55030082",
+ "musician": "Serge Gainsbourg",
+ "musician_qid": "Q1698",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q55030082",
+  "reason": "Claude's stage check: database check: The item is the American singer Charlotte Lawrence, while the sentence means Charlotte Gainsbourg.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q55030082",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Charlotte"
+   ],
+   "matched_label": "Charlotte Lawrence",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387230129",
+     "n": 157,
+     "sentence": "An album of the same name by Charlotte was also written by Gainsbourg.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

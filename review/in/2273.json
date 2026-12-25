@@ -1,0 +1,35 @@
+{
+ "key": "Q447032|fact|performed|wd:Q1456|",
+ "musician": "Nanci Griffith",
+ "musician_qid": "Q447032",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1456",
+  "reason": "Claude's stage check: database check: The sentence names the city of Columbia, while the fact gives only South Carolina.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1456",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "South Carolina"
+   ],
+   "matched_label": "South Carolina",
+   "how": "searched",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392072613",
+     "n": 39,
+     "sentence": "Griffith performed five songs, \"She Crawls Away\", \"Earth Stopped Cold At Dawn\", \"Gravity of the Situation\", \"So Strange\", and \"Hold My Hand\" with Hootie & the Blowfish during their MTV Unplugged performance in 1996 in Columbia, South Carolina, to raise awareness for Sweet Relief Musicians Fund.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

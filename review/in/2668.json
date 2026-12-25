@@ -1,0 +1,35 @@
+{
+ "key": "Q259152|fact|performed|wd:Q16398|",
+ "musician": "Rocío Jurado",
+ "musician_qid": "Q259152",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16398",
+  "reason": "Claude's stage check: database check: The item is the wine sherry, not the city of Jerez.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16398",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Jerez"
+   ],
+   "matched_label": "sherry",
+   "how": "searched",
+   "dates": [
+    "1998"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176673176",
+     "n": 36,
+     "sentence": "En la edición de 1998 del Festival de Jerez dedicado al baile flamenco, el Teatro Villamarta tuvo que colgar el cartel de «entradas agotadas» para la gala de Rocío semanas antes que para cualquier otro espectáculo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

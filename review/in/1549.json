@@ -1,0 +1,35 @@
+{
+ "key": "Q40715|fact|born|wd:Q2617743|",
+ "musician": "Jennifer Lopez",
+ "musician_qid": "Q40715",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2617743",
+  "reason": "Claude's stage check: database check: The item is the Castle Hill Avenue subway station, not the Castle Hill neighborhood of the Bronx.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2617743",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Castle Hill"
+   ],
+   "matched_label": "Castle Hill Avenue",
+   "how": "searched",
+   "dates": [
+    "24 de julio de 1969"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176823950",
+     "n": 36,
+     "sentence": "Jennifer Lynn Lopez nació en Castle Hill, en el barrio de El Bronx de Nueva York, el 24 de julio de 1969.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

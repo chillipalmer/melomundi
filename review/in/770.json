@@ -1,0 +1,33 @@
+{
+ "key": "Q3364612|fact|studied|wd:Q184478|",
+ "musician": "Debi Nova",
+ "musician_qid": "Q3364612",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q184478",
+  "reason": "Claude's stage check: database check: The sentence means UCLA in Los Angeles, but the item is the whole University of California system, placed in Oakland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q184478",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Universidad de California (UCLA)"
+   ],
+   "matched_label": "University of California",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176282421",
+     "n": 7,
+     "sentence": "A los 17 años, tomó la decisión de irse a vivir a Los Ángeles, California, en donde continuó sus estudios en la Universidad de California (UCLA) y firmó su primer contrato discográfico.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

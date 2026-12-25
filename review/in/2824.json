@@ -1,0 +1,35 @@
+{
+ "key": "Q1816849|fact|performed|wd:Q2027949|",
+ "musician": "Soda Stereo",
+ "musician_qid": "Q1816849",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2027949",
+  "reason": "Claude's stage check: database check: The sentence means the city of San Nicolás, while the item is the whole partido.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2027949",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Nicolás"
+   ],
+   "matched_label": "San Nicolás Partido",
+   "how": "searched",
+   "dates": [
+    "2 de mayo"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176722248",
+     "n": 111,
+     "sentence": "El 2 de mayo, se presentaban en la discoteca Highland Road de San Nicolás, Buenos Aires, cuando sucedió un derrumbe en el que murieron cinco jóvenes y hubo más de 100 heridos, mientras estaban tocando «Persiana Americana».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

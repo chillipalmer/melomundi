@@ -1,0 +1,35 @@
+{
+ "key": "Q40912|fact|performed|wd:Q2500974|",
+ "musician": "Frank Sinatra",
+ "musician_qid": "Q40912",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2500974",
+  "reason": "Claude's stage check: database check: He was on stage in Richmond, Virginia, but the item is Richmond in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2500974",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Richmond"
+   ],
+   "matched_label": "Richmond",
+   "how": "searched",
+   "dates": [
+    "March 1994"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392094369",
+     "n": 302,
+     "sentence": "During his tours in the early 1990s, Sinatra's memory failed him at times during concerts, and he fainted onstage in Richmond, Virginia in March 1994.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

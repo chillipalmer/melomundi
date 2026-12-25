@@ -1,0 +1,35 @@
+{
+ "key": "Q25411028|fact|performed|osm:node:2000542757|",
+ "musician": "Peregrino Paulos",
+ "musician_qid": "Q25411028",
+ "mark": {
+  "role": "performed",
+  "place": "osm:node:2000542757",
+  "reason": "Claude's stage check: database check: Another ensemble premiered his tango there; the sentence does not say Paulos performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:node:2000542757",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Avenida de Mayo 899"
+   ],
+   "matched_label": "Avenida de Mayo 899",
+   "how": "address",
+   "dates": [
+    "1918"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=162392180",
+     "n": 6,
+     "sentence": "Fue este conjunto que estrenó en 1918 en el café de Avenida de Mayo 899 que se llamó Café Gaulois y luego Bar Central, donde Berto actuaba desde 1914, el tango de Peregrino Paulos que llevó inicialmente el nombre 6ª del R. 2, titulado así a pedido de Niels que deseaba homenajear a sus compañeros de servicio militar eb la Sexta Compañía del Regimiento 2 de Infantería, pero a partir de 1922 en que fue grabado por Roberto Firpo, llevó el título, ya definitivo, de Inspiración.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

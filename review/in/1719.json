@@ -1,0 +1,33 @@
+{
+ "key": "Q158753|fact|studied|wd:Q3106542|",
+ "musician": "Juan Luis Guerra",
+ "musician_qid": "Q158753",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q3106542",
+  "reason": "Claude's stage check: database check: The sentence means the La Salle school he attended as a boy, not La Salle University in Philadelphia.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3106542",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "La Salle"
+   ],
+   "matched_label": "La Salle University",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176533670",
+     "n": 30,
+     "sentence": "Fue alumno del colegio La Salle y Santa Teresita, donde destacó por su afición a los deportes.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}
