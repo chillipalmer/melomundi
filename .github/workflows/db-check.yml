@@ -1,0 +1,71 @@
+name: Database check
+# Claude checks the whole database (pipeline/db_sweep.py): flagged facts first, then a random sample, then the
+# rest as time allows. Runs on branch checks/db-sweep only, so the readings' runs are never cancelled by it.
+on:
+  push:
+    branches: [checks/db-sweep]
+    paths: [.github/workflows/db-check.yml, pipeline/db_sweep.py, sweep/deadline]
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Facts to check
+        env:
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+        run: |
+          git config user.name chillipalmer
+          git config user.email chillipalmer@users.noreply.github.com
+          git fetch -q origin identified lookups
+          python pipeline/lookups.py get || true
+          if ! ls sweep/in/*.json >/dev/null 2>&1; then
+            python pipeline/db_sweep.py prepare
+            git add sweep/in
+            git commit -qm "Database check: facts to check"
+            git push -q origin HEAD:checks/db-sweep
+          fi
+  check:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: checks/db-sweep }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Claude checks this job's share, flagged first
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+          K: ${{ matrix.k }}
+          N: 6
+        run: |
+          git config user.name chillipalmer
+          git config user.email chillipalmer@users.noreply.github.com
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          deadline=$(cat sweep/deadline)
+          mkdir -p sweep/out
+          while [ "$(date -u +%s)" -lt "$deadline" ]; do
+            files=$(ls sweep/in/*.json | awk -v k=$K -v n=$N 'NR % n == k' | while read f; do b=$(basename $f); [ -f sweep/out/$b ] || echo $f; done | head -8)
+            [ -z "$files" ] && break
+            rm -rf reading/check/in reading/check/out; mkdir -p reading/check/in reading/check/out
+            cp $files reading/check/in/
+            timeout 2400 claude -p "Read reading/CHECK.md and follow it exactly for every file in reading/check/in/. Write one reading/check/out/<name>.json for each. When all are done, check every output parses as JSON with python3, and stop." \
+              --model opus --max-turns 400 --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)" | tail -2 || true
+            got=$(ls reading/check/out/*.json 2>/dev/null | wc -l)
+            echo "$(date -u +%H:%M) job $K: $got of $(echo $files | wc -w) files"
+            [ "$got" -eq 0 ] && { sleep 60; continue; }
+            cp reading/check/out/*.json sweep/out/
+            git add sweep/out
+            git commit -qm "Database check: job $K, $got files" || true
+            for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/db-sweep && git push -q origin HEAD:checks/db-sweep && break; sleep $((RANDOM % 20 + 5)); done
+          done
