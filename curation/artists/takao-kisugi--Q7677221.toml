@@ -10,13 +10,13 @@ reason = "Birthplace: wider than Ōmori (checked 25 Dec 2026, Noah asked to keep
 role = "performed"
 place = "wd:Q11502616"   # Shin Yokohama Prince Hotel
 reason = "Claude's stage check: database check: The sentence names the Yokohama Prince Hotel, a different hotel from the Shin Yokohama Prince."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q211277"   # The Mamas & the Papas
 reason = "Claude's stage check: database check: The performer is an act called Papas, not The Mamas & the Papas."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
@@ -28,58 +28,58 @@ review = true
 role = "performed"
 place = "wd:Q47896"   # Miyagi Prefecture
 reason = "Claude's stage check: database check: The sentences name venues in Sendai and Iwadeyama, but the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q120730"   # Kyoto Prefecture
 reason = "Claude's stage check: database check: The sentence names the Silk Hall in Kyoto, but the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11305545"   # Sankei hall
 reason = "Claude's stage check: database check: The sentence means Osaka's Sankei Hall, but the match is the hall in Tokyo."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q133879"   # Fukui Prefecture
 reason = "Claude's stage check: database check: The sentence places the concert at an outdoor stage in Mikata town, but the fact says only Fukui Prefecture."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q11350631"   # ロブバード
 reason = "Claude's stage check: database check: The sentence only lists acts on a festival bill and does not show they made music with Kisugi."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q616550"   # Shiori Tamai
 reason = "Claude's stage check: database check: The Shiori in the 1982 concert line-up cannot be Shiori Tamai, a later pop idol."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q81863"   # Akita Prefecture
 reason = "Claude's stage check: database check: The sentences name a hall in Sennan village and one in Akita city, but the fact says only Akita Prefecture."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q125863"   # Yamagata Prefecture
 reason = "Claude's stage check: database check: The sentences name towns and halls (Iide, Yamagata city, Sakata, Shinjo), and the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11245985"   # Shibuya O-East
 reason = "Claude's stage check: database check: Duo Music Exchange is a different venue from Shibuya O-East."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4474025"   # Panasonic Globe Theatre
 reason = "Claude's stage check: database check: The listed cast of the show does not include Kisugi, so a performance by them is not stated."
-review = false
+review = true

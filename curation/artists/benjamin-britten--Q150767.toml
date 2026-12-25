@@ -5,7 +5,7 @@ artist = "wd:Q150767"
 role = "performed"
 place = "wd:Q7332"   # Bergen-Belsen concentration camp
 reason = "Claude's stage check: database check: The sentence says only what Britten saw at Belsen, not that he performed there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -17,10 +17,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q444380"   # Imogen Holst
 reason = "Claude's stage check: database check: The sentence says only Holst, which means Gustav Holst, not Imogen."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q5187677"   # 173 Cromwell Road
 reason = "Claude's stage check: database check: The matched item is the whole of Cromwell Road, not the house at number 173 the sentence names."
-review = false
+review = true

@@ -11,28 +11,28 @@ review = true
 role = "active"
 place = "wd:Q824"   # Oregon
 reason = "Claude's stage check: database check: The sentence only mentions a month in Oregon and states no job or post there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q184382"   # Pampas
 reason = "Claude's stage check: database check: The sentence means the town of Pampa, Texas, but the item is the Pampas region in South America."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q629353"   # Beach Haven
 reason = "Claude's stage check: database check: The sentence means the Beach Haven apartments in Gravesend, Brooklyn, but the item is a borough in New Jersey."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q184382"   # Pampas
 reason = "Claude's stage check: database check: The sentence means the town of Pampa, Texas, not the Pampas of South America."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q3473386"   # Sarah Lee Guthrie & Johnny Irion
 reason = "Claude's stage check: database check: The sentence means Woody's granddaughter Sarah Lee Guthrie, but the item is the duo Sarah Lee Guthrie & Johnny Irion."
-review = false
+review = true

@@ -5,37 +5,37 @@ artist = "wd:Q456180"
 type = "played_with"
 artist = "wd:Q1702317"   # Johnny Dyani
 reason = "Claude's stage check: database check: The sentence gives only an album title and does not mention Johnny Dyani."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q4479007"   # Jai Uttal
 reason = "Claude's stage check: database check: The sentence is a Wilbur Ware album credit and does not mention Jai Uttal."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1906681"   # Masahiko Togashi
 reason = "Claude's stage check: database check: The sentence only names the album Purple Night and does not mention Togashi."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q817205"   # Bengt Berger
 reason = "Claude's stage check: database check: The sentence only lists the album Somewhere Else (1993) and does not mention Bengt Berger."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q304631"   # Steve Hillage
 reason = "Claude's stage check: database check: The sentence is about a George Russell album and does not mention Hillage."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q665718"   # Tågarp
 reason = "Claude's stage check: database check: The item is the Tågarp in Svalöv Municipality, not the Tågarp near Hässleholm where the Cherrys had their schoolhouse."
-review = false
+review = true
 
 [[reject]]
 role = "active"

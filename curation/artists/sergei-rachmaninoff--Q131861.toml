@@ -5,7 +5,7 @@ artist = "wd:Q131861"
 role = "composed"
 place = "wd:Q7930499"   # Villa Senar
 reason = "Claude's stage check: database check: The sentences only say he spent summers at Villa Senar, not that he composed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
@@ -17,7 +17,7 @@ review = true
 role = "performed"
 place = "wd:Q1387"   # Rhode Island
 reason = "Claude's stage check: database check: The sentence gives Providence, Rhode Island; the fact gives only the state."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -29,13 +29,13 @@ review = true
 role = "lived"
 place = "wd:Q269373"   # Arbat Street
 reason = "Claude's stage check: database check: The sentence means the Arbat district of Moscow, but the item is Arbat Street."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2706734"   # St Catherine's College
 reason = "Claude's stage check: database check: The item is the Oxford college, while the sentence means a women's school in Moscow."
-review = false
+review = true
 
 [[reject]]
 role = "born"

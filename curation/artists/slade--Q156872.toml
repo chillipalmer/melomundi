@@ -11,10 +11,10 @@ review = true
 type = "played_with"
 artist = "wd:Q40912"   # Frank Sinatra
 reason = "Claude's stage check: database check: Frank is Jim Lea's brother, who stood in on drums, not Frank Sinatra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q6467756"   # John Berry
 reason = "Claude's stage check: database check: The item is the American guitarist John Berry (1963-2016), not Slade's bassist and singer."
-review = false
+review = true

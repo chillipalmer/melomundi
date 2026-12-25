@@ -5,37 +5,37 @@ artist = "wd:Q229613"
 type = "performed_work_by"
 artist = "wd:Q7166214"   # Pepe Aguilar
 reason = "Claude's stage check: database check: The sentence means Gardel's guitarist José Aguilar, not the Mexican singer Pepe Aguilar."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q142"   # France
 reason = "Claude's stage check: database check: The sentences say films were shot at Joinville, which is more specific than France and is not a recording session."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q831232"   # Abasto of Buenos Aires
 reason = "Claude's stage check: database check: The sentences mean the Abasto neighbourhood, but the item is the Abasto shopping mall."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1183"   # Puerto Rico
 reason = "Claude's stage check: database check: The sentence only says he arrived in Puerto Rico, not that he performed."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11260"   # Broadway
 reason = "Claude's stage check: database check: The sentence means the Broadway theatre in Ponce, Puerto Rico, but the item is Broadway in New York."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence says a film was shot in Paris, not that he recorded there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
@@ -47,31 +47,31 @@ review = true
 role = "recorded"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentences say filmed in Long Island, with Nueva York as the state, so New York City is not the place meant."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q156819"   # Joinville
 reason = "Claude's stage check: database check: The sentence says Joinville in France; the item is Joinville in Brazil."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:1503793897"   # Calle Uruguay 162
 reason = "Claude's stage check: database check: The coordinates fall well south of the San Nicolás district of Buenos Aires where the sentence puts this address."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q127164606"   # Hotel Majestic
 reason = "Claude's stage check: database check: The Hotel Majestic meant is in Venezuela (Caracas), not the one in Barcelona."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7691915"   # Teatro General San Martín
 reason = "Claude's stage check: database check: The item is the later theatre centre, not the former Teatro San Martín of Gardel's time."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
@@ -83,16 +83,16 @@ review = true
 role = "born"
 place = "wd:Q142"   # France
 reason = "Claude's stage check: database check: The sentence gives France as only one of two competing versions of his birth, so it does not state he was born there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1190585"   # Rialto
 reason = "Claude's stage check: database check: The Rialto meant is a theatre in Venezuela, not the Rialto in Venice."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q833016"   # Tacuarembó
 reason = "Claude's stage check: database check: The sentences give this only as a disputed hypothesis about his birthplace, not as a stated fact."
-review = false
+review = true

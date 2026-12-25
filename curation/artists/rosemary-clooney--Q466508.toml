@@ -5,7 +5,7 @@ artist = "wd:Q466508"
 role = "lived"
 place = "wd:Q181962"   # Augusta
 reason = "Claude's stage check: database check: Her home was in Augusta, Kentucky, not Augusta, Georgia."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
@@ -17,4 +17,4 @@ review = true
 role = "lived"
 place = "wd:Q2589766"   # Riverside Drive
 reason = "Claude's stage check: database check: Her home was on Riverside Drive in Augusta, Kentucky, but the item is the street in Manhattan."
-review = false
+review = true

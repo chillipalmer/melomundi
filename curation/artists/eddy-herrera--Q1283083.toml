@@ -5,7 +5,7 @@ artist = "wd:Q1283083"
 role = "performed"
 place = "wd:Q18"   # South America
 reason = "Claude's stage check: database check: The sentence only says he travelled through South America, not that he performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
@@ -17,22 +17,22 @@ review = true
 role = "performed"
 place = "wd:Q2887"   # Santiago
 reason = "Claude's stage check: database check: The Dominican singer's contest was in Santiago de los Caballeros, not Santiago, Chile."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6730731"   # Magic Juan
 reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Magic Juan."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q664609"   # Caribbean
 reason = "Claude's stage check: database check: The sentence says only that he traveled through the Caribbean islands, not that he performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q6730731"   # Magic Juan
 reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Magic Juan."
-review = false
+review = true

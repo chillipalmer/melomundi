@@ -5,7 +5,7 @@ artist = "wd:Q737903"
 role = "recorded"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: Here the Greek word for America means the United States, not the Americas as a whole."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
@@ -17,10 +17,10 @@ review = true
 role = "performed"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: Here the Greek word for America means the United States, with Carnegie Hall in New York, not the Americas as a whole."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q160544"   # Heraklion
 reason = "Claude's stage check: database check: The venues listed are Athens nightclubs, so Ηράκλειο is the Athens suburb, not the city in Crete."
-review = false
+review = true

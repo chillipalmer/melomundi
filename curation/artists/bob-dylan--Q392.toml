@@ -5,7 +5,7 @@ artist = "wd:Q392"
 type = "performed_work_by"
 artist = "wd:Q4061"   # Woody Guthrie
 reason = "Claude's stage check: database check: He signed off a radio show with Guthrie's song, which does not state that he performed it."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -17,10 +17,10 @@ review = true
 role = "recorded"
 place = "wd:Q164815"   # Woodstock Festival
 reason = "Claude's stage check: database check: The sentences mean the town of Woodstock, New York, but the item is the Woodstock Festival."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q23018088"   # Blue Rock Creek
 reason = "Claude's stage check: database check: Blue Rock was a studio in Greenwich Village, but the item is a creek in Ohio."
-review = false
+review = true

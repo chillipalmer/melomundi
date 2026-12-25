@@ -5,16 +5,16 @@ artist = "wd:Q192915"
 type = "collaborated"
 artist = "wd:Q7672765"   # Ta Mara and the Seen
 reason = "Claude's stage check: database check: The sentence names songwriter Oliver Leiber, not the group Ta Mara and the Seen."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q766230"   # Keith Duffy
 reason = "Claude's stage check: database check: The Corrs' bassist is Keith Duffy the bass guitarist (Q3814316), not this Boyzone singer."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q192587"   # Duffy
 reason = "Claude's stage check: database check: The item is the Welsh singer Duffy, not the Duffy who played in The Corrs' band."
-review = false
+review = true

@@ -5,13 +5,13 @@ artist = "wd:Q347871"
 role = "performed"
 place = "wd:Q9005"   # Brussels metropolitan area
 reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the Brussels metropolitan area."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q132232"   # Clara Schumann
 reason = "Claude's stage check: database check: Kreisleriana is by Robert Schumann, not Clara Schumann."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
@@ -23,4 +23,4 @@ review = true
 type = "played_with"
 artist = "wd:Q1995861"   # Charles-Wilfrid de Bériot
 reason = "Claude's stage check: database check: The concert partner is the violinist Charles-Auguste de Bériot, not his son Charles-Wilfrid."
-review = false
+review = true

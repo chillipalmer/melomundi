@@ -5,10 +5,10 @@ artist = "wd:Q312093"
 role = "active"
 place = "wd:Q98501260"   # Torres Bermejas Castle
 reason = "Claude's stage check: database check: The sentence means the Torres Bermejas tablao in Madrid, but the item is the castle in Granada."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q12969760"   # Rafael Amador
 reason = "Claude's stage check: database check: The sentence means the flamenco guitarist Rafael Amador, not a Mexican actor."
-review = false
+review = true

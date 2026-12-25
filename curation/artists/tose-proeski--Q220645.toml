@@ -11,22 +11,22 @@ review = true
 role = "performed"
 place = "wd:Q81734"   # Macedonia
 reason = "Claude's stage check: database check: The sentence means the country of Macedonia, but the item is the Greek region."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q468970"   # Goca Tržan
 reason = "Claude's stage check: database check: The line only lists a song title with Goca Tržan's name and states no shared work or credit with Proeski."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q12910354"   # Synthesis
 reason = "Claude's stage check: database check: The bare song-list lines name Synthesis but do not state any shared credit or work with Proeski."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q867902"   # Cardiff City Stadium
 reason = "Claude's stage check: database check: The sentences mean the City Stadium in Skopje, not the stadium in Cardiff."
-review = false
+review = true

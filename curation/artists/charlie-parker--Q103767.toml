@@ -11,25 +11,25 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389943348", quot
 type = "influenced"
 artist = "wd:Q354867"   # Alan Watts
 reason = "Claude's stage check: database check: The Watts who learned jazz as a boy is the drummer Charlie Watts, not the writer Alan Watts."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1264406"   # Duke Jordan
 reason = "Claude's stage check: database check: The sentence only says Davis preferred Jordan as pianist, not that he played with Parker."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q367653"   # Gregory Hines
 reason = "Claude's stage check: database check: The sentence means bandleader Earl Hines, not dancer Gregory Hines."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q314319"   # Cody Simpson
 reason = "Claude's stage check: database check: The sentence names the trombonist Robert Simpson, not the Australian singer Cody Simpson."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"

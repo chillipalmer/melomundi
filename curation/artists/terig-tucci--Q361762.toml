@@ -5,13 +5,13 @@ artist = "wd:Q361762"
 role = "performed"
 place = "osm:way:477378579"   # Avenida
 reason = "Claude's stage check: database check: The sentence means the Teatro Avenida, but the match is a geocoded street elsewhere in Buenos Aires."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1524"   # Athens
 reason = "Claude's stage check: database check: 'Atenas' is a cinema in Buenos Aires, not the city of Athens."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"

@@ -5,16 +5,16 @@ artist = "wd:Q16663058"
 type = "arranged_work_by"
 artist = "wd:Q1511"   # Richard Wagner
 reason = "Claude's stage check: database check: Wagner employed him as a piano teacher and copyist, which is not arranging Wagner's work."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q1726"   # Munich
 reason = "Claude's stage check: database check: The sentence says only that he established himself in Munich, with no job or post stated."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q3923"   # Bayreuth
 reason = "Claude's stage check: database check: The post was with the Duke at Schloss Fantaisie near Bayreuth, not in Bayreuth itself."
-review = false
+review = true

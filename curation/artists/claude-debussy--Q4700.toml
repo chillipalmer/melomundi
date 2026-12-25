@@ -5,25 +5,25 @@ artist = "wd:Q4700"
 role = "active"
 place = "wd:Q3578024"   # International School of Geneva
 reason = "Claude's stage check: database check: The sentence means a music school in rue Royale, Paris, not the International School of Geneva."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3451138"   # rue de Vintimille
 reason = "Claude's stage check: database check: The sentence gives 11, rue de Vintimille, but the fact drops the house number."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q159"   # Russia
 reason = "Claude's stage check: database check: The sentence only says he discovered Russia for the first time, not that he lived there."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q209626"   # bois de Boulogne
 reason = "Claude's stage check: database check: He died at 24 square du Bois-de-Boulogne, a street address, but the item is the Bois de Boulogne park."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -35,13 +35,13 @@ review = true
 role = "lived"
 place = "wd:Q21"   # England
 reason = "Claude's stage check: database check: This was a temporary summer hotel stay in Eastbourne, not a home or a stay of months."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q3120"   # Jura
 reason = "Claude's stage check: database check: The sentence gives Rahon in the Jura, so the department alone is less specific."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
@@ -53,16 +53,16 @@ review = true
 role = "composed"
 place = "wd:Q2545885"   # Rahon
 reason = "Claude's stage check: database check: The sentence means Rahon in the Jura, France, but the item is Rahon in India."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q649"   # Moscow
 reason = "Claude's stage check: database check: The sentences only state summer stays at a family's home in Moscow, not a job or post there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q220"   # Rome
 reason = "Claude's stage check: database check: The sentence says only that he left for Rome, not that he lived there."
-review = false
+review = true

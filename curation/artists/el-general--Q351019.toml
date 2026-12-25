@@ -5,16 +5,16 @@ artist = "wd:Q351019"
 role = "lived"
 place = "wd:Q804"   # Panama
 reason = "Claude's stage check: database check: The sentence says only that the genre rose in Panama while he grew up, not that he lived there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1146597"   # Cutty Ranks
 reason = "Claude's stage check: database check: The sentence says only that his recordings were inspired by the hit, not that he performed it."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3306"   # Panama City
 reason = "Claude's stage check: database check: A category label calling him a musician from Panama City does not state that he lived there."
-review = false
+review = true

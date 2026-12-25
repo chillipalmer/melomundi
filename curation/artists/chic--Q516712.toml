@@ -5,7 +5,7 @@ artist = "wd:Q516712"
 type = "played_with"
 artist = "wd:Q1239597"   # Don Harris
 reason = "Claude's stage check: database check: The sentence means a trumpeter, but the item is a rock and roll violinist and guitarist."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
@@ -17,16 +17,16 @@ review = true
 type = "played_with"
 artist = "wd:Q3645241"   # Broken English
 reason = "Claude's stage check: database check: The sentence names the saxophonist Steve Elson, but the item is the British band Broken English."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q503701"   # George Young
 reason = "Claude's stage check: database check: The item is the Australian rock musician, not the saxophonist and flautist George Young."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3347291"   # Graham Russell
 reason = "Claude's stage check: database check: The item is a different musician, Graham Russell, not Chic's keyboardist Russell Graham."
-review = false
+review = true

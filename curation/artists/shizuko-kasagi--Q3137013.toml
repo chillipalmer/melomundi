@@ -11,19 +11,19 @@ review = true
 role = "performed"
 place = "wd:Q17221956"   # Yachiyo-za
 reason = "Claude's stage check: database check: The sentence means the Yachiyo-za in Kobe, not the theatre in Yamaga, Kumamoto."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q387136"   # Kawaguchi
 reason = "Claude's stage check: database check: The list Fukushima, Nakatsu, Juso, Kawaguchi, Minami-Okajima is of Osaka neighbourhoods, not Kawaguchi in Saitama."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q751156"   # HEP
 reason = "Claude's stage check: database check: The match is the HEP shopping mall, not the Umeda theatre where she sang."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
@@ -35,7 +35,7 @@ review = true
 role = "performed"
 place = "wd:Q62"   # San Francisco
 reason = "Claude's stage check: database check: The sentence says the party travelled through San Francisco and met show-business people, not that she performed there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -47,10 +47,10 @@ review = true
 type = "student_of"
 artist = "wd:Q528506"   # Hitoshi Matsumoto
 reason = "Claude's stage check: database check: The teacher Matsumoto is not Hitoshi Matsumoto, a comedian born decades later."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q34006"   # Hollywood
 reason = "Claude's stage check: database check: The sentence says the troupe travelled through Hollywood and met show business people, not that she performed there."
-review = false
+review = true

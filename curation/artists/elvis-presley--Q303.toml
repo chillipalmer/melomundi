@@ -5,37 +5,37 @@ artist = "wd:Q303"
 type = "played_with"
 artist = "wd:Q1197180"   # The Jordanaires
 reason = "Claude's stage check: database check: The name read is the singer Gordon Stoker, while the item is the whole quartet."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1124"   # Bill Clinton
 reason = "Claude's stage check: database check: \"Bill\" is the bass player in the Sun studio session, not Bill Clinton."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence only says the program was produced in New York City and does not state that Presley performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5324973"   # Eagle's Nest
 reason = "Claude's stage check: database check: The sentence means a club in Memphis; the item is a building in Maryland."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q713750"   # West Germany
 reason = "Claude's stage check: database check: The sentence places him at Ray Barracks, and the fact gives only West Germany."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1124"   # Bill Clinton
 reason = "Claude's stage check: database check: \"Bill\" is the bassist Bill Black, not Bill Clinton."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -47,4 +47,4 @@ review = true
 role = "performed"
 place = "wd:Q673772"   # Bon Air
 reason = "Claude's stage check: database check: The Bon Air was a club, but the item is a residential community in Virginia."
-review = false
+review = true

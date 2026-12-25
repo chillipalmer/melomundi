@@ -5,19 +5,19 @@ artist = "wd:Q11036"
 role = "recorded"
 place = "wd:Q766"   # Jamaica
 reason = "Claude's stage check: database check: The sentence says Kingston, Jamaica, and the fact gives only Jamaica."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q193645"   # Quincy Jones
 reason = "Claude's stage check: database check: Jones here is Brian Jones, the band's founder, not Quincy Jones."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q21"   # England
 reason = "Claude's stage check: database check: The sentence states Knebworth in England, so England alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -29,4 +29,4 @@ review = true
 role = "recorded"
 place = "wd:Q202973"   # Kingston
 reason = "Claude's stage check: database check: The sentence means Kingston, Jamaica, not Kingston in Canada."
-review = false
+review = true

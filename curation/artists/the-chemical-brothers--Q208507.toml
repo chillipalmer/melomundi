@@ -5,22 +5,22 @@ artist = "wd:Q208507"
 type = "has_member"
 artist = "wd:Q28785373"   # Ed Simons
 reason = "Claude's stage check: database check: The item is an American violinist and conductor (1917-2018), not the Ed Simons of The Chemical Brothers."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q298"   # Chile
 reason = "Claude's stage check: database check: The sentence only says they visited and arrived in Chile, not that they performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1754136"   # This Mortal Coil
 reason = "Claude's stage check: database check: Sampling a This Mortal Coil recording is not performing a work written by them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1395950"   # Schoolly D
 reason = "Claude's stage check: database check: The sentence says only that the track contained a Schoolly D vocal sample, not that they performed his work."
-review = false
+review = true

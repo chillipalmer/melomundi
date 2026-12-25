@@ -5,7 +5,7 @@ artist = "wd:Q352999"
 role = "lived"
 place = "wd:Q3561"   # Algiers
 reason = "Claude's stage check: database check: The Algiers meant is the New Orleans neighbourhood, not the capital of Algeria."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
@@ -17,13 +17,13 @@ review = true
 type = "played_with"
 artist = "wd:Q1820408"   # Leroy Williams
 reason = "Claude's stage check: database check: The sentence means a harmonica player of 1941, not the jazz drummer Leroy Williams."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q6475466"   # Lake Cormorant
 reason = "Claude's stage check: database check: The sentence says he worked as a tractor driver in the area, not that he lived there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
@@ -35,10 +35,10 @@ review = true
 type = "student_of"
 artist = "wd:Q1091499"   # LeSean McCoy
 reason = "Claude's stage check: database check: LeSean McCoy is an American football player, not the bluesman McCoy who taught Son House songs."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q4708077"   # Alan Wilson
 reason = "Claude's stage check: database check: The sentence means the young blues musician Alan Wilson, but the item is an American politician."
-review = false
+review = true

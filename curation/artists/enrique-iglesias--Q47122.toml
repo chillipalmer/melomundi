@@ -5,16 +5,16 @@ artist = "wd:Q47122"
 type = "collaborated"
 artist = "wd:Q7821971"   # Tony Bruno
 reason = "Claude's stage check: database check: The sentence means Iglesias's guitarist, but the item is an American sports announcer."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1439"   # Texas
 reason = "Claude's stage check: database check: The sentence names Odessa, Texas, so Texas alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1874"   # Odesa
 reason = "Claude's stage check: database check: The sentence means Odessa, Texas, not Odesa in Ukraine."
-review = false
+review = true

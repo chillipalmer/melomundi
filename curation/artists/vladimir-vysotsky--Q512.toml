@@ -10,19 +10,19 @@ reason = "Birthplace: today's name of 3rd Meshchanskaya Street, kept (checked 25
 role = "lived"
 place = "wd:Q4284617"   # Matveyevskaya Street
 reason = "Claude's stage check: database check: The sentence gives house 6 on Matveyevskaya Street, but the fact gives only the street."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1651087"   # Bodaybinsky District
 reason = "Claude's stage check: database check: The sentence names the settlement of Kholomkho, but the fact gives only the district."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q2623803"   # Vladimir Bogomolov
 reason = "Claude's stage check: database check: The item is the Russian-Soviet writer Vladimir Bogomolov, not the teacher who led Vysotsky's drama courses."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
@@ -34,25 +34,25 @@ review = true
 role = "performed"
 place = "wd:Q2384139"   # State Institute of Russian Language
 reason = "Claude's stage check: database check: The institute on Volkhonka is the Russian Language Institute of the Academy, not the Pushkin State Institute."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q4276829"   # Malaya Gruzinskaya Street
 reason = "Claude's stage check: database check: The sentences give the house as Malaya Gruzinskaya 28, but the fact has only the street."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q270"   # Warsaw
 reason = "Claude's stage check: database check: The sentence only says he sat by the Vistula looking at the city, not that he wrote a work there."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q4284617"   # Matveyevskaya Street
 reason = "Claude's stage check: database check: The sentence gives an address, house 6 on Matveyevskaya, and the fact has only the street."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -64,22 +64,22 @@ review = true
 type = "related"
 artist = "wd:Q240896"   # Marina Vlady
 reason = "Claude's stage check: database check: The sentences show them recording together but do not state a family relation."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q270"   # Warsaw
 reason = "Claude's stage check: database check: The sentence only says he flew to Warsaw, perhaps to act in Hamlet, not that he performed music."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q598741"   # Tashir
 reason = "Claude's stage check: database check: The sentence means Vorontsovka in Orenburg Oblast, Russia, but the item is Tashir in Armenia."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "osm:way:261753454"   # 3rd Meshchanskaya Street
 reason = "Claude's stage check: database check: The sentence gives the house number 61/2, but the fact is only the street."
-review = false
+review = true

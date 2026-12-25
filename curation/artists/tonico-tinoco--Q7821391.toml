@@ -5,10 +5,10 @@ artist = "wd:Q7821391"
 role = "lived"
 place = "wd:Q106545028"   # Fazenda Vargem Grande
 reason = "Claude's stage check: database check: The farm in the sentence is in Botucatu, not the one matched in Areias."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q506364"   # Francisco Ribeiro
 reason = "Claude's stage check: database check: The item is a Portuguese musician born in 1965, not the co-writer of the 1946 song Chico Mineiro."
-review = false
+review = true

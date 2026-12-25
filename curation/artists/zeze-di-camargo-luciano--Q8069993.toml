@@ -5,22 +5,22 @@ artist = "wd:Q8069993"
 type = "has_member"
 artist = "wd:Q8069996"   # Zezé Motta
 reason = "Claude's stage check: database check: Zezé here is Mirosmar José de Camargo, but the item is the actress and singer Zezé Motta."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: The DVD was recorded in the city of Sao Paulo, but the item is the state of Sao Paulo."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: The DVD was recorded in the city of São Paulo, but the item is the state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q10343492"   # José Fernandes de Oliveira
 reason = "Claude's stage check: database check: The item is a priest and religious singer, a namesake not supported as the co-writer of this bolero."
-review = false
+review = true

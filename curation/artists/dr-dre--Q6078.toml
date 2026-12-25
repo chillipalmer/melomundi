@@ -5,7 +5,7 @@ artist = "wd:Q6078"
 type = "teacher_of"
 artist = "wd:Q18764127"   # Eliza Hittman
 reason = "Claude's stage check: database check: The protégé Hittman is a rapper, not the film director Eliza Hittman."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
@@ -17,16 +17,16 @@ review = true
 type = "influenced"
 artist = "wd:Q722042"   # Master P
 reason = "Claude's stage check: database check: The sentence says Master P used G-funk instrumentation, not that Dr. Dre influenced him."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q7366450"   # Roosevelt High School
 reason = "Claude's stage check: database check: The sentence means a junior high school in the Compton area, but the item is a school in New York state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q3501214"   # Likwit Crew
 reason = "Claude's stage check: database check: The sentence names the rapper Defari, but the item is the group Likwit Crew."
-review = false
+review = true

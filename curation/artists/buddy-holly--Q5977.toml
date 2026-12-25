@@ -5,7 +5,7 @@ artist = "wd:Q5977"
 role = "performed"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence names Woolwich, while the fact gives only London."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
@@ -17,28 +17,28 @@ review = true
 type = "influenced"
 artist = "wd:Q1203"   # John Lennon
 reason = "Claude's stage check: database check: The sentence only says Lennon saw Holly perform; it states no influence."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q109858"   # 11 Fifth Avenue
 reason = "Claude's stage check: database check: The item is the whole of Fifth Avenue, with a point far from number 11 in Greenwich Village."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5429895"   # Fair Park Coliseum
 reason = "Claude's stage check: database check: The sentence means the Fair Park Coliseum in Lubbock; the item is the arena in Dallas."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1136776"   # Cotton Club
 reason = "Claude's stage check: database check: The Cotton Club here is the one in Lubbock, Texas, not the Manhattan jazz club."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q309725"   # Ritchie Valens
 reason = "Claude's stage check: database check: The sentence only describes a coin flip for a seat, not the two playing together."
-review = false
+review = true

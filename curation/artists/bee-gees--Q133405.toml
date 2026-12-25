@@ -11,22 +11,22 @@ review = true
 role = "performed"
 place = "wd:Q698140"   # Wiener Stadthalle
 reason = "Claude's stage check: database check: The sentence means the Stadthalle in Braunschweig, not the Wiener Stadthalle."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1355409"   # Giuseppe Andrews
 reason = "Claude's stage check: database check: Joey Murcia the guitarist is not the actor Giuseppe Andrews."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3130"   # Sydney
 reason = "Claude's stage check: database check: The sentence gives 171 Bunnerong Road, Maroubra, and the fact says only Sydney."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q18125"   # Manchester
 reason = "Claude's stage check: database check: The sentences give the more specific Chorlton(-cum-Hardy), Manchester, but the fact says only Manchester."
-review = false
+review = true

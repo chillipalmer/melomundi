@@ -5,13 +5,13 @@ artist = "wd:Q2306"
 type = "collaborated"
 artist = "wd:Q40096"   # Will Smith
 reason = "Claude's stage check: database check: The sentence means the producer Norman Smith, not the actor and rapper Will Smith."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q40096"   # Will Smith
 reason = "Claude's stage check: database check: Smith is the band's producer Norman Smith, not the actor and rapper Will Smith."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
@@ -23,7 +23,7 @@ review = true
 role = "composed"
 place = "wd:Q142"   # France
 reason = "Claude's stage check: database check: The sentence names Strawberry Studios, Château d'Hérouville, but the fact says only France."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"

@@ -5,31 +5,31 @@ artist = "wd:Q569003"
 role = "recorded"
 place = "wd:Q1197"   # Lower Saxony
 reason = "Claude's stage check: database check: The sentence gives the more specific place Forst, Lower Saxony, but the fact says only Lower Saxony."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q7589136"   # St. Joseph's College, Stoke-on-Trent
 reason = "Claude's stage check: database check: The sentence means St Joseph's College in Ipswich, but the item is the school in Stoke-on-Trent."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q3761"   # Accra
 reason = "Claude's stage check: database check: He was invited to meet musicians in Accra; no recording there is stated."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q23111"   # Suffolk
 reason = "Claude's stage check: database check: The sentence gives the town of Woodbridge, Suffolk, and the fact says only Suffolk."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q5495241"   # Fred Gibson
 reason = "Claude's stage check: database check: The item is an American football player, not the producer Fred Again."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
@@ -41,25 +41,25 @@ review = true
 type = "collaborated"
 artist = "wd:Q568509"   # Theo James
 reason = "Claude's stage check: database check: James here is the English rock band, not the actor Theo James."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q23111"   # Suffolk
 reason = "Claude's stage check: database check: The sentences say Melton, Suffolk, but the fact gives only the county."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q52631"   # Ibiza
 reason = "Claude's stage check: database check: Eno only visited Sinfield's home in Ibiza; no recording there is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q736338"   # The Bomb Squad
 reason = "Claude's stage check: database check: The sentence quotes Hank Shocklee as an individual, but the item is his production group."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"

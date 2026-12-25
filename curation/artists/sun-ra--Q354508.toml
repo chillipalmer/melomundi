@@ -17,34 +17,34 @@ review = true
 type = "played_with"
 artist = "wd:Q2660307"   # Donald Jones
 reason = "Claude's stage check: database check: The sentence means a drummer of 1973-1974, but the item is an American-Dutch actor."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q40096"   # Will Smith
 reason = "Claude's stage check: database check: The Smith meant is the violinist Stuff Smith, not Will Smith."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q40096"   # Will Smith
 reason = "Claude's stage check: database check: The sentence means the violinist Stuff Smith, not the actor and rapper Will Smith."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2256"   # Birmingham
 reason = "Claude's stage check: database check: The item is Birmingham in England, while Sun Ra worked in Birmingham, Alabama."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2256"   # Birmingham
 reason = "Claude's stage check: database check: Sun Ra's birth city is Birmingham, Alabama, not Birmingham in England."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1017770"   # Buster Smith
 reason = "Claude's stage check: database check: The sentence means a drummer, but the item is the alto saxophonist Buster Smith."
-review = false
+review = true

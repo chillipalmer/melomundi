@@ -5,10 +5,10 @@ artist = "wd:Q465351"
 type = "performed_work_by"
 artist = "wd:Q4405337"   # Ana Paula Valadão
 reason = "Claude's stage check: database check: Ana Paula is the co-writer of a 1983 xaxado, not the Christian singer Ana Paula Valadão."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q76967141"   # Chico Chico
 reason = "Claude's stage check: database check: The sentence means Chico Buarque, but the item is Chico Chico."
-review = false
+review = true

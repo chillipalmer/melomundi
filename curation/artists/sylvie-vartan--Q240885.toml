@@ -5,16 +5,16 @@ artist = "wd:Q240885"
 role = "lived"
 place = "wd:Q616619"   # Michel Bizot
 reason = "Claude's stage check: database check: The item is a Paris Métro station, not the avenue where the family's apartment was."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q7819261"   # Tommy Brown
 reason = "Claude's stage check: database check: Tommy Brown is the English drummer and songwriter, not the American record producer."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The item is Olympia in Washington state, but the sentence means the Olympia hall in Paris."
-review = false
+review = true

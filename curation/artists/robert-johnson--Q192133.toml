@@ -5,13 +5,13 @@ artist = "wd:Q192133"
 role = "lived"
 place = "wd:Q1908427"   # Lucas Township
 reason = "Claude's stage check: database check: The sentence means Lucas Township in Arkansas; the item is in Minnesota."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q6020162"   # Indian Creek School
 reason = "Claude's stage check: database check: The school was in Tunica, Mississippi, but the item is a school in Maryland."
-review = false
+review = true
 
 [[reject]]
 role = "lived"

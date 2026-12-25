@@ -11,28 +11,28 @@ review = true
 role = "performed"
 place = "wd:Q3248608"   # Bagdad
 reason = "Claude's stage check: database check: The item is a place in Kentucky, not the Bagdad venue in New York City."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q155"   # Brazil
 reason = "Claude's stage check: database check: The sentence only says he travelled the continent from Brazil to Canada and does not state a performance."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q47476"   # Alhambra
 reason = "Claude's stage check: database check: The sentences mean the Alhambra theatre in Paris, not the palace in Granada."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q746063"   # Villa d'Este
 reason = "Claude's stage check: database check: The sentence means a Parisian venue, but the item is the villa in Tivoli, Italy."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q449"   # Georges Brassens
 reason = "Claude's stage check: database check: The sentence says Brassens sang Trenet's songs on radio, not that the two played together."
-review = false
+review = true

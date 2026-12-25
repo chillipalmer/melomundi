@@ -17,19 +17,19 @@ review = true
 role = "performed"
 place = "wd:Q773527"   # Winona
 reason = "Claude's stage check: database check: The sentence means Winona in the Mississippi Delta, not Winona, Minnesota."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q574192"   # Greenville
 reason = "Claude's stage check: database check: The sentence means Greenville in the Mississippi Delta, but the item is in South Carolina."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1204"   # Illinois
 reason = "Claude's stage check: database check: The sentence says Aurora, Illinois, and the fact gives only the state."
-review = false
+review = true
 
 [[reject]]
 role = "performed"

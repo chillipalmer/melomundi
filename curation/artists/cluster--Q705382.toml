@@ -5,10 +5,10 @@ artist = "wd:Q705382"
 role = "performed"
 place = "wd:Q40"   # Austria
 reason = "Claude's stage check: database check: The sentence says Lunz, Austria, so the country alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1197"   # Lower Saxony
 reason = "Claude's stage check: database check: The sentence names the village of Forst, so Lower Saxony is less specific than stated."
-review = false
+review = true

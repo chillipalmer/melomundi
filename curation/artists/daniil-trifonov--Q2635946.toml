@@ -5,13 +5,13 @@ artist = "wd:Q2635946"
 type = "performed_work_by"
 artist = "wd:Q254"   # Wolfgang Amadeus Mozart
 reason = "Claude's stage check: database check: The work is Chopin's variations on a Mozart theme, so it was written by Chopin."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q929868"   # Friedrich-Ebert-Halle
 reason = "Claude's stage check: database check: The sentence means the hall in Hamburg, but the item is the hall in Ludwigshafen."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
@@ -23,10 +23,10 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q291627"   # Vilde Frang
 reason = "Claude's stage check: database check: The sentence shows Frang playing with Trifonov at Verbier but does not say the work was written by him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q11806"   # John Adams
 reason = "Claude's stage check: database check: The sentence means the composer John Adams, not the US president."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q17274366"
 type = "has_member"
 artist = "wd:Q164562"   # Sergio Leone
 reason = "Claude's stage check: database check: The member is Sergio Lizárraga, but the item is the film director Sergio Leone."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q5553507"   # Gervasio
 reason = "Claude's stage check: database check: The item is the Uruguayan musician Gervasio (1948-1990), not the Banda MS trombonist José Viera."
-review = false
+review = true

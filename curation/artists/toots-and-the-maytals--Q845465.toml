@@ -5,16 +5,16 @@ artist = "wd:Q845465"
 type = "has_member"
 artist = "wd:Q44855"   # Jackie Jackson
 reason = "Claude's stage check: database check: The Maytals' bassist Jackie Jackson is Jamaican, not the American singer of the Jackson 5."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q7628209"   # Studio One
 reason = "Claude's stage check: database check: The sentence means Coxsone Dodd's Studio One in Jamaica, but the item is a studio in the United States."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q180194"   # Third World
 reason = "Claude's stage check: database check: The sentence means the reggae band; the item is the political concept of the Third World."
-review = false
+review = true

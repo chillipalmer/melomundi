@@ -5,13 +5,13 @@ artist = "wd:Q185828"
 type = "work_performed_by"
 artist = "wd:Q5084390"   # Charli XCX
 reason = "Claude's stage check: database check: Interpolating Technologic in a new song is not performing or recording the Daft Punk work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q3441108"   # Romanthony
 reason = "Claude's stage check: database check: The sentence states a collaboration with Romanthony, not an influence."
-review = false
+review = true
 
 [[reject]]
 role = "active"
@@ -23,4 +23,4 @@ review = true
 type = "played_with"
 artist = "wd:Q185140"   # Joaquin Phoenix
 reason = "Claude's stage check: database check: Phoenix is the French band, not the actor Joaquin Phoenix."
-review = false
+review = true

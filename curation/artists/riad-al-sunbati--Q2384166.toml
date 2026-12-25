@@ -11,13 +11,13 @@ review = true
 type = "collaborated"
 artist = "wd:Q4832640"   # Aziz Abaza
 reason = "Claude's stage check: database check: The sentence only lists poets whose poems he set, including long-dead ones, not a collaboration."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q401491"   # Ahmed Shawqi
 reason = "Claude's stage check: database check: He set a poem by Shawqi to music; no shared work with the poet is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"

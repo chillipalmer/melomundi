@@ -5,28 +5,28 @@ artist = "wd:Q484427"
 role = "performed"
 place = "wd:Q3414013"   # Queen Square
 reason = "Claude's stage check: database check: Queen's Square is in Crawley, but the item is a square in Bloomsbury, London."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q807966"   # Barclays Center
 reason = "Claude's stage check: database check: The sentence only says the induction ceremony was held there, not that the band performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q103876"   # Peter O'Toole
 reason = "Claude's stage check: database check: The item is the actor Peter O'Toole, and the sentence says the singer is no relation to the actor."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q128260"   # St Edward's School
 reason = "Claude's stage check: database check: St Edward's was a venue around Crawley, not the school in Oxford."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q276463"   # The Psychedelic Furs
 reason = "Claude's stage check: database check: The person who played with The Cure was Vince Ely, not his band."
-review = false
+review = true

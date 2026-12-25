@@ -11,10 +11,10 @@ review = true
 type = "has_member"
 artist = "wd:Q3645985"   # Bruno & Marrone
 reason = "Claude's stage check: database check: Bruno is the group's own singer, not the duo Bruno & Marrone."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q124703909"   # Fred Liel
 reason = "Claude's stage check: database check: The sentence names only Fred, the surdo player; nothing ties him to the singer Fred Liel found by search."
-review = false
+review = true

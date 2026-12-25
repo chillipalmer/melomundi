@@ -5,13 +5,13 @@ artist = "wd:Q409"
 role = "performed"
 place = "wd:Q1281874"   # Stanley Theater
 reason = "Claude's stage check: database check: The sentence means the Stanley Theater in Pittsburgh, but the item is the one in Jersey City."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q7628209"   # Studio One
 reason = "Claude's stage check: database check: The sentence means the Jamaican Studio One, not the facility in Georgia, United States."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"

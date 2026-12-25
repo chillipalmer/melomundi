@@ -5,25 +5,25 @@ artist = "wd:Q357340"
 role = "recorded"
 place = "wd:Q5432024"   # Fall Creek Falls
 reason = "Claude's stage check: database check: The sentence means Fall Creek, Wisconsin, not Fall Creek Falls in Tennessee."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q70063212"   # Baby Keem
 reason = "Claude's stage check: database check: Baby Keem only sampled the song; sampling is not performing the work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q2099688"   # Mike Lewis
 reason = "Claude's stage check: database check: The item is a Welsh guitarist, not the Mike Lewis of Happy Apple and Andrew Bird."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q230523"   # Juliette Lewis
 reason = "Claude's stage check: database check: The band member is the musician Mike Lewis, not the actress Juliette Lewis."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
@@ -35,4 +35,4 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q130798"   # Kendrick Lamar
 reason = "Claude's stage check: database check: Lamar only sampled the song in a new one, which is not performing or recording Bon Iver's work."
-review = false
+review = true

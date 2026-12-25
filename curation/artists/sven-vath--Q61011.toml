@@ -5,10 +5,10 @@ artist = "wd:Q61011"
 type = "member_of"
 artist = "wd:Q1121084"   # Off!
 reason = "Claude's stage check: database check: The item is the American band Off!, not the German group OFF (Organisation for Fun)."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q705689"   # Snap!
 reason = "Claude's stage check: database check: The sentence only says he met Münzing and Anzilotti, and Snap! is a band, not those two people."
-review = false
+review = true

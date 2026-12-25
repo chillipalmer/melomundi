@@ -5,16 +5,16 @@ artist = "wd:Q1682114"
 type = "influenced"
 artist = "wd:Q212715"   # DragonForce
 reason = "Claude's stage check: database check: The person influenced is drummer Gee Anzalone, not the band DragonForce."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q212715"   # DragonForce
 reason = "Claude's stage check: database check: The pupil was the drummer Gee Anzalone, not the band DragonForce."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q453574"   # Valerie Dore
 reason = "Claude's stage check: database check: The song was co-written by Dora Carofiglio, but the item is the act Valerie Dore."
-review = false
+review = true
