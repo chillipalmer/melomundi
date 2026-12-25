@@ -48,3 +48,9 @@ type = "student_of"
 artist = "wd:Q528506"   # Hitoshi Matsumoto
 reason = "Claude's stage check: database check: The teacher Matsumoto is not Hitoshi Matsumoto, a comedian born decades later."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q34006"   # Hollywood
+reason = "Claude's stage check: database check: The sentence says the troupe travelled through Hollywood and met show business people, not that she performed there."
+review = false

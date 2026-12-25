@@ -23,3 +23,9 @@ role = "performed"
 place = "wd:Q857139"   # L'Écluse
 reason = "Claude's stage check: database check: The Paris cabaret L'Écluse is meant; the item is a section of a village in Belgium."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2142219"   # Vincent Delerm
+reason = "Claude's stage check: database check: The sentence calls Delerm an exponent of Nouvelle Chanson and does not say Barbara influenced him."
+review = false

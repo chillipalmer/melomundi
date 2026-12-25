@@ -1,6 +1,6 @@
 # Database-wide check (25 Dec 2026)
 
-30785 of 89261 facts checked; 3275 wrong; 3270 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
+31385 of 89261 facts checked; 3297 wrong; 21 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
 
 **Random sample (the database's error rate):** 1000 facts, 46 wrong — 4.6% (±1.3%).
 - searched matches: 217 facts, 23 wrong — 10.6% (±4.1%)
@@ -10,13 +10,14 @@
 - flagged **namesake**: 1974 checked, 390 wrong (20%)
 - flagged **musician**: 447 checked, 60 wrong (13%)
 - flagged **date**: 19 checked, 4 wrong (21%)
-- the rest, checked as time allowed: 25242, 2625 wrong (10.4%)
+- the rest, checked as time allowed: 25842, 2647 wrong (10.2%)
 
 ## Wrong
 
 - **ABBA** — collaborated — Mary Mary: The sentence means Mary McCluskey, wife of Buddy McCluskey, not the American gospel duo Mary Mary.
 - **ABBA** — performed — Japan: The sentence only says ABBA travelled to Japan and were greeted at the airport, not that they performed.
 - **ABBA** — performed — Boston Music Hall: The match is the old Boston Music Hall (now the Orpheum), whereas the Music Hall of 1979 was the present Wang Theatre.
+- **ABBA** — work_performed_by — Daniel Balavoine: The sentence says Lyngstad sang a duet with Balavoine, not that he performed a work written by ABBA.
 - **AC/DC** — has_member — Neil Amin-Smith: The AC/DC bassist Neil Smith of the 1970s is not Neil Amin-Smith.
 - **AC/DC** — performed — Apollo Theater: The venue meant is The Apollo in Glasgow, not the Apollo Theater in New York.
 - **AC/DC** — performed — Victoria Park, Brisbane (flag: namesake: this name is matched to Q429540 in 2 other facts): The sentence means Victoria Park in Sydney, but the item is a park in Brisbane.
@@ -225,6 +226,7 @@
 - **Antonio Nóbrega** — studied — Colégio Marista Arquidiocesano: The item is a specific São Paulo school, a different Marist school from Nóbrega's in Recife.
 - **Antonio Salieri** — collaborated — Pietro Metastasio: Salieri set a text by Metastasio, and the sentence states no work together.
 - **Antonio Salieri** — performed — La Scala: The sentence says his opera was produced for La Scala, not that Salieri performed there.
+- **Antonio Vivaldi** — performed — Brescia: The sentence says his Stabat Mater was played there, not that Vivaldi himself performed.
 - **Antonín Dvořák** — family — Anna Čermáková: Otýlie is Dvořák's daughter, but the item is his wife Anna Čermáková.
 - **Antonín Dvořák** — lived — Dům U Bílého lva: The house meant is at Žitná 14 in the New Town; the match is a namesake in the Old Town.
 - **Antonín Dvořák** — student_of — Josef Bohuslav Foerster: The teacher was the elder Josef Foerster (1833-1907), not his son Josef Bohuslav, born in 1859.
@@ -312,6 +314,7 @@
 - **Banda Eva** — recorded — Angra dos Reis: The sentence says a music video was filmed in Angra dos Reis, not that music was recorded there.
 - **Banda MS** — has_member — Sergio Leone: The member is Sergio Lizárraga, but the item is the film director Sergio Leone.
 - **Banda MS** — has_member — Gervasio: The item is the Uruguayan musician Gervasio (1948-1990), not the Banda MS trombonist José Viera.
+- **Barbara** — influenced — Vincent Delerm: The sentence calls Delerm an exponent of Nouvelle Chanson and does not say Barbara influenced him.
 - **Barbara** — lived — Rue des Carmes: The sentence means the rue des Carmes in Tarbes, not the street in Paris.
 - **Barbara** — lived — 2, rue de Verdun: The house was in Précy-sur-Marne, but the item is a street in Évreux.
 - **Barbara** — performed — L'Écluse: The Paris cabaret L'Écluse is meant; the item is a section of a village in Belgium.
@@ -320,6 +323,7 @@
 - **Barão Vermelho** — has_member — Ultraje a Rigor: The sentence means guitarist Sérgio Serra, but the item is the band Ultraje a Rigor.
 - **Bathory** — work_performed_by — Nocturno Culto: The sentence only lists a lineup and does not say that Bathory's works were performed.
 - **Battlefield Band** — has_member — Alex Gray (flag: musician: the other person is not a musician in Wikidata): The sentence names Sandra Lang, but the match is the writer Alex Gray.
+- **Battlefield Band** — has_member — MacDonald Brothers: The sentence names Iain MacDonald, but the item is the group MacDonald Brothers.
 - **Battlefield Band** — has_member — Sandra Lang: The item is a Hong Kong singer and actress, not the Strathclyde student who became the author Alex Gray.
 - **Bedřich Smetana** — performed — Provisional Theatre: The sentence says his opera was performed there, not that Smetana himself performed.
 - **Bee Gees** — has_member — Robin Williams: The Robin meant is Robin Gibb, not the actor Robin Williams.
@@ -541,6 +545,7 @@
 - **Carl Perkins** — performed_work_by — Roy Acuff: He only taught himself parts of songs heard on the Opry, and Acuff did not write them.
 - **Carl Perkins** — played_with — Paul McCartney: The sentence only reports a publishing contract with McCartney's company, not playing together.
 - **Carl Perkins** — student_of — John Westbrook: The item is an English actor born in 1922, not the African-American field worker who taught Perkins.
+- **Carlos Gardel** — born — Tacuarembó: The sentences give this only as a disputed hypothesis about his birthplace, not as a stated fact.
 - **Carlos Gardel** — born — France: The sentence gives France as only one of two competing versions of his birth, so it does not state he was born there.
 - **Carlos Gardel** — lived — Abasto of Buenos Aires (flag: namesake: this name is matched to Q16488122 in 2 other facts): The sentences mean the Abasto neighbourhood, but the item is the Abasto shopping mall.
 - **Carlos Gardel** — lived — Calle Uruguay 162: The coordinates fall well south of the San Nicolás district of Buenos Aires where the sentence puts this address.
@@ -598,6 +603,7 @@
 - **Charles Trenet** — performed — Brazil (flag: far: 6457 km from the musician's other places): The sentence only says he travelled the continent from Brazil to Canada and does not state a performance.
 - **Charles Trenet** — performed — Alhambra (flag: namesake: this name is matched to Q4724424 in 7 other facts): The sentences mean the Alhambra theatre in Paris, not the palace in Granada.
 - **Charles Trenet** — performed — Villa d'Este: The sentence means a Parisian venue, but the item is the villa in Tivoli, Italy.
+- **Charles Trenet** — played_with — Georges Brassens: The sentence says Brassens sang Trenet's songs on radio, not that the two played together.
 - **Charley Patton** — lived — Holly Ridge: The item is Holly Ridge in Louisiana, not Patton's Holly Ridge in Mississippi.
 - **Charley Patton** — teacher_of — Howlin' Wolf: The sentence only says Burnett lived and performed in the area, not that Patton taught him.
 - **Charlie Parker** — influenced — Alan Watts: The Watts who learned jazz as a boy is the drummer Charlie Watts, not the writer Alan Watts.
@@ -718,6 +724,7 @@
 - **César Franck** — active — Notre Dame de Lorette National Cemetery: The sentence means the church of Notre-Dame-de-Lorette in Paris, not the military cemetery near Arras.
 - **César Franck** — collaborated — Louis de Fourcaud (flag: musician: the other person is not a musician in Wikidata): The text was only based on a poetic sketch by Fourcaud; no joint work with Franck is stated.
 - **César Franck** — performed — Palais-Royal: The Royal Palace in Brussels is meant; the item is the Palais-Royal in Paris.
+- **D Double E** — born — East London: The sentence says only that he is from Forest Gate, East London, so birth is not stated and the more specific place is dropped.
 - **D Double E** — played_with — Nasty Crew: The sentence name is Hitman Hyper, a person, not the collective Nasty Crew.
 - **DDT** — based — Palace of Culture Energetik (flag: namesake: this name is matched to Q649 in 15 other facts): The venue is the Avangard palace in Ufa and housed another band; the item is Energetik in Pripyat.
 - **DDT** — based — Kirov Palace of Culture (flag: namesake: this name is matched to Q649 in 15 other facts): The item is the Kirov Palace of Culture in Ishimbay, not the Neftyanik palace the sentence names.
@@ -797,6 +804,7 @@
 - **Depeche Mode** — work_arranged_by — Simon Le Bon (flag: namesake: this name is matched to Q436150 in 3 other facts): The sentence names Vince Clarke, but the item is Simon Le Bon.
 - **Derrick May** — collaborated — Michael James Scott: The item is an American actor and singer, not the Michael James who worked on Strings of Life.
 - **Derrick May** — performed_work_by — Thomas Barnett: The item is a hardcore punk singer, not the Detroit techno producer who wrote Nude Photo.
+- **Derrick May** — teacher_of — Stacey Pullen: The sentence only reports Pullen's view of May's labels and says nothing of teaching or mentoring.
 - **Derrick Morgan** — played_with — The Aces: The sentence names Winston Samuels, a singer, but the match is the group The Aces.
 - **Desmond Dekker** — born — Jamaica: The sentence gives the more specific Saint Andrew Parish, Jamaica.
 - **Desmond Dekker** — played_with — Patrick Stewart: The sentence means the backing singer Patrick Howard, not the actor Patrick Stewart.
@@ -1114,6 +1122,7 @@
 - **Franco Battiato** — played_with — Erica Mou: She is only listed as taking part in the festival, while the sentence has him singing with Noemi.
 - **Frank Sinatra** — performed — Riobamba (flag: far: 2456 km from the musician's other places): Riobamba was a New York nightclub, not the city in Ecuador.
 - **Frank Sinatra** — performed — Jersey: The sentence means Jersey City or New Jersey, not the Channel Island of Jersey.
+- **Frank Sinatra** — performed — Hawaii: The sentence places the show at the Kauai County Fair, so Hawaii alone is less specific than stated.
 - **Frank Sinatra** — performed — Richmond: He was on stage in Richmond, Virginia, but the item is Richmond in London.
 - **Frank Sinatra** — performed — Teatro Renault: The Paramount meant is the New York theatre, not the one in São Paulo.
 - **Frank Sinatra** — played_with — Miles Davis: Davis here is Sammy Davis Jr. of the Rat Pack, not Miles Davis.
@@ -1914,6 +1923,7 @@
 - **London Philharmonic Orchestra** — performed — Covent Garden: The opera seasons were at the Royal Opera House, but the item is the London district.
 - **Loreena McKennitt** — lived — Morden: The sentence means Morden in Manitoba, with its Mennonite community, not Morden in London.
 - **Loretta Lynn** — played_with — Al Williams: The item is an American piano player (1919-1998), not shown to be the bass player on Lynn's session.
+- **Loretta Lynn** — recorded — House of Cash: The sentence means Cash Cabin Studio, but the item is the House of Cash museum and headquarters, a different building.
 - **Los Cadetes de Linares** — formed — Nuevo León: The sentence gives the more specific Linares, Nuevo León.
 - **Los Chalchaleros** — performed — Hollywood (flag: far: 3534 km from the musician's other places): The sentence says only that they received a trophy in Hollywood, not that they performed there.
 - **Los Chalchaleros** — performed — Alamannia (flag: namesake: this name is matched to Q183 in 8 other facts): The sentence means the modern country of Germany, but the item is the historical territory Alamannia.
@@ -1987,6 +1997,7 @@
 - **Ludmilla** — collaborated — Emilia Jones: The Argentine singer Emilia is meant, not the actress Emilia Jones.
 - **Ludmilla** — collaborated — Victor & Leo: The single was with the solo singer Leo Chaves, but the item is the duo Victor & Leo.
 - **Ludmilla** — performed — California (flag: far: 9001 km from the musician's other places): The sentence places the performance in Indio, and the fact gives only California.
+- **Ludwig van Beethoven** — born — Bonngasse: The sentence gives the house (No. 515, now No. 20), so the street alone is less specific than stated.
 - **Ludwig van Beethoven** — composed — Heiligenstadt in Oberfranken: The sentence means Heiligenstadt near Vienna, not Heiligenstadt in Upper Franconia.
 - **Ludwig van Beethoven** — member_of — Meiningen Court Orchestra: The court orchestra is the one in Bonn, not the Meiningen Court Orchestra.
 - **Ludwig van Beethoven** — performed — Theater am Kärntnertor: The sentence says his symphony was first performed there, not that Beethoven himself performed.
@@ -2022,6 +2033,7 @@
 - **Madonna** — lived — Corona: The sentence means Corona in Queens, New York, but the item is Corona in California.
 - **Madonna** — lived — Avon Township: She grew up in Avon Township, Michigan (Rochester Hills); the match is in Illinois.
 - **Madonna** — lived — Queens: The sentence says Corona, Queens, but the fact gives only Queens.
+- **Madonna** — performed_work_by — ABBA: The sentences say only that her song sampled an ABBA song, not that she performed a work of theirs.
 - **Madonna** — played_with — Drake: The sentence only says she kissed Drake on stage, not that they made music together.
 - **Madonna** — played_with — Ed Sheeran: Ed is Gilroy's brother, not Ed Sheeran.
 - **Madonna** — student_of — Dan Gilroy (flag: namesake: this name is matched to Q18685609 in 2 other facts): The sentence means the musician Dan Gilroy who taught her guitar, but the item is the American screenwriter.
@@ -2313,6 +2325,7 @@
 - **Ney Matogrosso** — played_with — Don B. Ray: Ray Don is a trumpeter in the band, not the television composer Don B. Ray.
 - **Niccolò Paganini** — arranged_work_by — Gioachino Rossini: The sentences describe new pieces and variations on themes by Rossini, not arrangements of his works.
 - **Niccolò Paganini** — arranged_work_by — Joseph Haydn: A sonata on a theme of Haydn is Paganini's own composition, not an arrangement of a Haydn work.
+- **Niccolò Paganini** — influenced — Johann Nepomuk Hummel: The sentence only lists a Hummel fantasia titled 'Souvenir de Paganini' and states no influence on his music.
 - **Niccolò Paganini** — influenced — Nikolai Rimsky-Korsakov: The sentence fragment names a Rimsky-Korsakov work but states no influence by Paganini.
 - **Niccolò Paganini** — influenced — Ivry Gitlis: Gitlis wrote a cadenza for a Paganini concerto, which does not state an influence.
 - **Niccolò Paganini** — influenced — Sergei Prokofiev: The sentence cites Prokofiev's compositions as different ones appearing alongside the influence, not as influenced by Paganini.
@@ -2518,6 +2531,7 @@
 - **Pink Floyd** — has_member — Jesse Metcalfe: The sentence means an early bandmate named Metcalfe, but the item is the American actor Jesse Metcalfe.
 - **Pink Floyd** — performed — Earl's Court: The concert was at the Earls Court exhibition centre, but the item is the surrounding district.
 - **Pink Floyd** — played_with — Will Smith: Smith is the band's producer Norman Smith, not the actor and rapper Will Smith.
+- **Pink Floyd** — recorded — Britannia Row Studios: The sentence places the studio at 35 Britannia Row in Islington, but the matched coordinates are its later Fulham site.
 - **Pink Floyd** — recorded — Astoria: Astoria is Gilmour's houseboat on the Thames, but the item is the neighbourhood in Queens, New York.
 - **Pino Daniele** — performed — Cuba: The sentence states the more specific place Varadero, not just Cuba.
 - **Pino Presti** — played_with — Mina Myoi (flag: namesake: this name is matched to Q231156 in 19 other facts): The sentence means the Italian singer Mina, not Mina Myoi.
@@ -2626,6 +2640,7 @@
 - **Richard Wagner** — performed_work_by — Giacomo Meyerbeer: The sentence only lists Meyerbeer among opera composers and does not say Wagner performed his work.
 - **Richard Wagner** — performed_work_by — Vincenzo Bellini: The sentence only lists opera composers and does not say Wagner performed Bellini.
 - **Richard Wagner** — teacher_of — Hans von Bülow: The sentence only calls Bülow an important conductor, not Wagner's pupil.
+- **Richard Wagner** — teacher_of — Felix Mottl: The sentence calls Mottl a notable interpreter, not a pupil of Wagner.
 - **Richard Wagner** — teacher_of — Hans Richter: The sentence shows Richter as a conductor working with Wagner, not as his pupil.
 - **Richie Hawtin** — collaborated — Bigod 20: The sentence names Thomas Franzmann, but the match is the band Bigod 20.
 - **Richie Hawtin** — played_with — Bigod 20: The sentence names Thomas Franzmann as an individual, but the item is the band Bigod 20.
@@ -2733,6 +2748,7 @@
 - **Seamie O'Dowd** — played_with — Flook: The sentence names John Joe Kelly, a person, but the item is the band Flook.
 - **Sebastián Piana** — student_of — Gigi D'Agostino: The match is the modern Italian DJ Gigi D'Agostino, not Piana's teacher at the Odeón institute.
 - **Selena** — performed — Veterans Memorial Coliseum: The concert was at the Memorial Coliseum in Corpus Christi, Texas, not the arena in Portland, Oregon.
+- **Selena** — performed_work_by — A Taste of Honey: The sentence names Janice Marie Johnson, but the item is her band A Taste of Honey.
 - **Selena** — recorded — Veterans Memorial Coliseum: The item is the arena in Portland, Oregon, not the one in Corpus Christi.
 - **Sepultura** — collaborated — Krisiun: The sentence names the singer Alex Camargo as guest, but the match is his band Krisiun.
 - **Sepultura** — has_member — Richard Wagner: Wagner is the singer who left to form Sarcófago, not the composer Richard Wagner.
@@ -2753,6 +2769,7 @@
 - **Sex Pistols** — performed — Notre Dame: Notre Dame Hall is a venue in London, not Notre Dame in Indiana.
 - **Sex Pistols** — performed_work_by — The Monkees: The sentence says they covered a song known from the Monkees, who did not write it.
 - **Seán Potts** — born — Dublin: The sentence gives the more specific The Liberties, Dublin.
+- **Shakira** — influenced — will.i.am: The sentence is a bare list of names and states no influence by Shakira.
 - **Shakira** — influenced — María Becerra: The sentence is a bare list of names, including an actress, and never says Shakira influenced them.
 - **Shania Twain** — lived — The Bahamas (flag: far: 1993 km from the musician's other places): The sentence only says she owns property in the Bahamas; it gives Switzerland as her residence.
 - **Shania Twain** — lived — Las Vegas: She only owns property in Las Vegas; the sentence gives Corseaux as her residence.
@@ -2762,12 +2779,14 @@
 - **Shery** — student_of — José Luis Pacheco: The match is a Spanish former boxer, not the Cuban music teacher.
 - **Shery** — student_of — Óscar Conde: The item is a Venezuelan footballer, not the Guatemalan musician of Alux Nahual.
 - **Shirley Caesar** — played_with — The Caravans: The name read is Delores Washington, a person, but the match is the group The Caravans.
+- **Shirley Collins** — played_with — David Munrow: The sentence says only that Dolly Collins wrote arrangements featuring Munrow, not that Shirley performed with him.
 - **Shizuko Kasagi** — lived — Tokyo (flag: namesake: this name is matched to Q649 in 15 other facts): The sentence only says troupe members were chosen from Osaka and Tokyo, not that she lived in Tokyo.
 - **Shizuko Kasagi** — lived — Kawaguchi (flag: namesake: this name is matched to Q649 in 15 other facts): The list Fukushima, Nakatsu, Juso, Kawaguchi, Minami-Okajima is of Osaka neighbourhoods, not Kawaguchi in Saitama.
 - **Shizuko Kasagi** — lived — Fukushima Prefecture (flag: namesake: this name is matched to Q649 in 15 other facts): Fukushima here is the Osaka neighbourhood, listed with Nakatsu, Juso and others, not the prefecture.
 - **Shizuko Kasagi** — performed — Yachiyo-za (flag: namesake: this name is matched to Q649 in 15 other facts): The sentence means the Yachiyo-za in Kobe, not the theatre in Yamaga, Kumamoto.
 - **Shizuko Kasagi** — performed — HEP: The match is the HEP shopping mall, not the Umeda theatre where she sang.
 - **Shizuko Kasagi** — performed — Asakusa International Theater (flag: namesake: this name is matched to Q649 in 15 other facts): The sentence means the Kokusai theatre in Honolulu, not the Asakusa theatre in Tokyo.
+- **Shizuko Kasagi** — performed — Hollywood: The sentence says the troupe travelled through Hollywood and met show business people, not that she performed there.
 - **Shizuko Kasagi** — performed — San Francisco: The sentence says the party travelled through San Francisco and met show-business people, not that she performed there.
 - **Shizuko Kasagi** — student_of — Hitoshi Matsumoto (flag: namesake: this name is matched to Q147811 in 7 other facts): The teacher Matsumoto is not Hitoshi Matsumoto, a comedian born decades later.
 - **Sigismond Thalberg** — collaborated — Charles-Wilfrid de Bériot: The joint opus numbers point to the violinist Charles-Auguste de Bériot, not his son Charles-Wilfrid.
@@ -2908,6 +2927,7 @@
 - **Suzi Quatro** — played_with — Patti Smith: Patti is Quatro's sister Patti Quatro, not Patti Smith.
 - **Sven Väth** — collaborated — Snap!: The sentence only says he met Münzing and Anzilotti, and Snap! is a band, not those two people.
 - **Sven Väth** — member_of — Off!: The item is the American band Off!, not the German group OFF (Organisation for Fun).
+- **Sviatoslav Richter** — performed — Aachen: The sentence only says Richter would like to play in Aachen, not that he did.
 - **Sylvester** — born — Los Angeles: The sentence says Watts, Los Angeles; the fact gives only Los Angeles.
 - **Sylvester** — lived — Newcastle upon Tyne: Collingwood Street is in the Castro, San Francisco, not Newcastle upon Tyne.
 - **Sylvester** — lived — Dover Street Market: The sentence means Market Street in San Francisco, but the item is Dover Street Market in London.
@@ -2982,6 +3002,7 @@
 - **The Bothy Band** — performed — Ireland: The sentence is only a track-listing link and states no performance in Ireland.
 - **The Chemical Brothers** — has_member — Ed Simons: The item is an American violinist and conductor (1917-2018), not the Ed Simons of The Chemical Brothers.
 - **The Chemical Brothers** — performed — Chile: The sentence only says they visited and arrived in Chile, not that they performed there.
+- **The Chemical Brothers** — performed_work_by — Schoolly D: The sentence says only that the track contained a Schoolly D vocal sample, not that they performed his work.
 - **The Chemical Brothers** — performed_work_by — This Mortal Coil: Sampling a This Mortal Coil recording is not performing a work written by them.
 - **The Clancy Brothers** — has_member — Bobby Brown: The member is Bobby Clancy, not the singer Bobby Brown.
 - **The Clancy Brothers** — has_member — Eddie Fisher: The Eddie meant is Eddie Furey of the Furey Brothers, not Eddie Fisher.
@@ -3255,6 +3276,7 @@
 - **Woody Guthrie** — lived — Pampas: The sentence means the town of Pampa, Texas, not the Pampas of South America.
 - **Woody Guthrie** — performed — Pampas: The sentence means the town of Pampa, Texas, but the item is the Pampas region in South America.
 - **Woody Herman** — performed_work_by — Dizzy Gillespie: The sentence says Gillespie wrote arrangements for Herman, not that Herman performed works composed by him.
+- **Yasushi Akimoto** — collaborated — Adam Young: The sentence reports only a jointly named award, not that the two worked together on a piece.
 - **Yasushi Akimoto** — work_performed_by — AKB48グループの派生ユニット: The item is a general page on AKB48 derivative units, not Yui Yokoyama or her unit.
 - **Yehudi Menuhin** — active — Hillsborough Stadium: The sentence means Hillsborough, California, not the football stadium in Sheffield.
 - **Yehudi Menuhin** — lived — The Grove: The sentence gives the house, 2 The Grove, but the fact has only the street.

@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q597906"   # Earl's Court
 reason = "Claude's stage check: database check: The concert was at the Earls Court exhibition centre, but the item is the surrounding district."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2739066"   # Britannia Row Studios
+reason = "Claude's stage check: database check: The sentence places the studio at 35 Britannia Row in Islington, but the matched coordinates are its later Fulham site."
+review = false

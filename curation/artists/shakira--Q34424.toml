@@ -6,3 +6,9 @@ type = "influenced"
 artist = "wd:Q69821388"   # María Becerra
 reason = "Claude's stage check: database check: The sentence is a bare list of names, including an actress, and never says Shakira influenced them."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q185610"   # will.i.am
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no influence by Shakira."
+review = false

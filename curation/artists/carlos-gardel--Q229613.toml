@@ -90,3 +90,9 @@ role = "performed"
 place = "wd:Q1190585"   # Rialto
 reason = "Claude's stage check: database check: The Rialto meant is a theatre in Venezuela, not the Rialto in Venice."
 review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q833016"   # Tacuarembó
+reason = "Claude's stage check: database check: The sentences give this only as a disputed hypothesis about his birthplace, not as a stated fact."
+review = false

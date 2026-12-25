@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q2636223"   # Al Williams
 reason = "Claude's stage check: database check: The item is an American piano player (1919-1998), not shown to be the bass player on Lynn's session."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q28464436"   # House of Cash
+reason = "Claude's stage check: database check: The sentence means Cash Cabin Studio, but the item is the House of Cash museum and headquarters, a different building."
+review = false

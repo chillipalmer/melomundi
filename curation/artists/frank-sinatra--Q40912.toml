@@ -42,3 +42,9 @@ type = "played_with"
 artist = "wd:Q568509"   # Theo James
 reason = "Claude's stage check: database check: The sentence means bandleader Harry James, not the actor Theo James."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q782"   # Hawaii
+reason = "Claude's stage check: database check: The sentence places the show at the Kauai County Fair, so Hawaii alone is less specific than stated."
+review = false

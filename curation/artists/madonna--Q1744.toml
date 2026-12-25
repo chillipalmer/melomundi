@@ -55,3 +55,9 @@ role = "lived"
 place = "wd:Q18424"   # Queens
 reason = "Claude's stage check: database check: The sentence says Corona, Queens, but the fact gives only Queens."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q18233"   # ABBA
+reason = "Claude's stage check: database check: The sentences say only that her song sampled an ABBA song, not that she performed a work of theirs."
+review = false

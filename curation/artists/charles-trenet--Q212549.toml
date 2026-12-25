@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q746063"   # Villa d'Este
 reason = "Claude's stage check: database check: The sentence means a Parisian venue, but the item is the villa in Tivoli, Italy."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q449"   # Georges Brassens
+reason = "Claude's stage check: database check: The sentence says Brassens sang Trenet's songs on radio, not that the two played together."
+review = false

@@ -198,3 +198,9 @@ type = "played_with"
 artist = "wd:Q2914921"   # Monte-Carlo Philharmonic Orchestra
 reason = "Claude's stage check: database check: The sentence means the republican orchestra of Paganini's time, not the Monte-Carlo Philharmonic."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q151953"   # Johann Nepomuk Hummel
+reason = "Claude's stage check: database check: The sentence only lists a Hummel fantasia titled 'Souvenir de Paganini' and states no influence on his music."
+review = false

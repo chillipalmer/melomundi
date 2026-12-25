@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q14715412"   # Boston Music Hall
 reason = "Claude's stage check: database check: The match is the old Boston Music Hall (now the Orpheum), whereas the Music Hall of 1979 was the present Wang Theatre."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1802"   # Daniel Balavoine
+reason = "Claude's stage check: database check: The sentence says Lyngstad sang a duet with Balavoine, not that he performed a work written by ABBA."
+review = false

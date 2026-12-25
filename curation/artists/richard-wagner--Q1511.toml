@@ -66,3 +66,9 @@ type = "teacher_of"
 artist = "wd:Q366147"   # Hans Richter
 reason = "Claude's stage check: database check: The sentence shows Richter as a conductor working with Wagner, not as his pupil."
 review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q694070"   # Felix Mottl
+reason = "Claude's stage check: database check: The sentence calls Mottl a notable interpreter, not a pupil of Wagner."
+review = false

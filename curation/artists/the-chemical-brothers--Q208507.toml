@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q1754136"   # This Mortal Coil
 reason = "Claude's stage check: database check: Sampling a This Mortal Coil recording is not performing a work written by them."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1395950"   # Schoolly D
+reason = "Claude's stage check: database check: The sentence says only that the track contained a Schoolly D vocal sample, not that they performed his work."
+review = false
