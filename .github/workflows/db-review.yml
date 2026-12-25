@@ -33,7 +33,7 @@ jobs:
           npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
           mkdir -p review/out
           while true; do
-            git pull -q --rebase origin checks/db-sweep || true
+            git pull -q --rebase origin checks/db-sweep || { git rebase --abort 2>/dev/null; git reset -q --hard origin/checks/db-sweep; }
             cap=$(cat review/usage_cap)
             if [ -f review/stop ]; then echo "stopped: $(cat review/stop)"; break; fi
             files=$(ls review/in/*.json | awk -v k=$K -v n=$N 'NR % n == k' | while read f; do b=$(basename $f); [ -f review/out/$b ] || echo $f; done | head -12)
@@ -48,8 +48,8 @@ jobs:
             echo "$(date -u +%H:%M) job $K: $got of $(echo $files | wc -w) files; 7-day, 5-hour, status: $use"
             if [ "$got" -gt 0 ]; then
               cp reading/review/out/*.json review/out/
-              echo "$(date -u +%FT%TZ) job $K $use" >> review/usage.log
-              git add review/out review/usage.log
+              echo "$(date -u +%FT%TZ) job $K $use" >> review/usage-$K.log
+              git add review/out review/usage-$K.log
               git commit -qm "Database review: job $K, $got files (usage $use)" || true
               for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/db-sweep && git push -q origin HEAD:checks/db-sweep && break; sleep $((RANDOM % 20 + 5)); done
             else
