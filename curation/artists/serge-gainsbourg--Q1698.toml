@@ -17,3 +17,21 @@ type = "work_performed_by"
 artist = "wd:Q55030082"   # Charlotte Lawrence
 reason = "Claude's stage check: database check: The item is the American singer Charlotte Lawrence, while the sentence means Charlotte Gainsbourg."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q152293"   # Aram Khachaturian
+reason = "Claude's stage check: database check: The sentence only says Khachaturian's heirs sued over a song, not that Gainsbourg arranged a work of his."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q146256"   # Miriam Makeba
+reason = "Claude's stage check: database check: Gainsbourg borrowed the tune for his own song; he did not arrange a work by Makeba."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q797599"   # Babatunde Olatunji
+reason = "Claude's stage check: database check: He borrowed Olatunji's themes uncredited for his own songs, which is not arranging a work by him."
+review = false

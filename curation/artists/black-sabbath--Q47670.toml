@@ -18,3 +18,15 @@ role = "performed"
 place = "wd:Q577802"   # Bloomington
 reason = "Claude's stage check: database check: The sentence says Bloomington, Minnesota; the item is Bloomington, Illinois."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15873"   # Brian May
+reason = "Claude's stage check: database check: May only played a guest solo on one song, which is session playing (played_with), not shared credit."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2844026"   # Denmark Street
+reason = "Claude's stage check: database check: The sentence means Regent Sounds Studio, but the item is the street Denmark Street."
+review = false

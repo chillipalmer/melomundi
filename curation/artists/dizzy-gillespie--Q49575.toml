@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q107432"   # Charles Mingus
 reason = "Claude's stage check: database check: The sentence names only Gene Krupa and Buddy Rich, not Charles Mingus."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q350938"   # Jonah Jones
+reason = "Claude's stage check: database check: The sentence only says both recounted an incident in a film, not that they played together."
+review = false

@@ -22,3 +22,15 @@ role = "lived"
 place = "wd:Q85767012"   # Holly Ridge
 reason = "Claude's stage check: database check: The item is Holly Ridge in Louisiana, not Patton's Holly Ridge in Mississippi."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q112733"   # Ruleville
+reason = "Claude's stage check: database check: The family moved to the Dockery Plantation near Ruleville, not to Ruleville itself."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q192133"   # Robert Johnson
+reason = "Claude's stage check: database check: The sentence only says Johnson lived and performed in the area, not that Patton taught him."
+review = false

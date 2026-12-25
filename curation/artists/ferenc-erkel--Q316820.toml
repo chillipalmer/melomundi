@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q674032"   # Vigadó Concert Hall
 reason = "Claude's stage check: database check: The sentence only says the Philharmonic Society moved into the Vigadó, not that Erkel performed there."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20721860"   # Miklós Udvarhelyi
+reason = "Claude's stage check: database check: The sentence only lists Udvarhelyi among the soloists and does not say Erkel performed with them."
+review = false

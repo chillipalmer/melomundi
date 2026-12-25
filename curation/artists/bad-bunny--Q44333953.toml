@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q3391113"   # Plan B
 reason = "Claude's stage check: database check: The sentence names Chencho Corleone himself, but the item is the duo Plan B."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3391113"   # Plan B
+reason = "Claude's stage check: database check: The sentence means Chencho Corleone himself, but the match is the duo Plan B."
+review = false

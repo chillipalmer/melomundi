@@ -18,3 +18,15 @@ type = "influenced"
 artist = "wd:Q3391113"   # Plan B
 reason = "Claude's stage check: database check: The sentence is a bare list of names and does not state any influence."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q910354"   # Wisin & Yandel
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not state any influence by Daddy Yankee."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q65550251"   # Myke Towers
+reason = "Claude's stage check: database check: The sentence is a bare fragment of names and does not say Daddy Yankee influenced Myke Towers."
+review = false

@@ -6,3 +6,9 @@ role = "recorded"
 place = "wd:Q943708"   # Solís
 reason = "Claude's stage check: database check: The sentence means the Teatro Solís in Montevideo, not the settlement of Solís in Maldonado."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1201889"   # Tokyo Opera City Tower
+reason = "Claude's stage check: database check: The sentence means the New National Theatre Tokyo (Q1056064), not the Tokyo Opera City Tower."
+review = false

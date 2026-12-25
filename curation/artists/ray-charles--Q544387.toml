@@ -42,3 +42,9 @@ role = "lived"
 place = "wd:Q7986790"   # West View Park
 reason = "Claude's stage check: database check: The sentence means View Park, California, not an amusement park in Pennsylvania."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1895258"   # Margie Hendrix
+reason = "Claude's stage check: database check: The sentence states only an affair and a son, not that they performed together."
+review = false

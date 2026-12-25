@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q1874"   # Odesa
 reason = "Claude's stage check: database check: The sentence means Odessa, Texas, not Odesa in Ukraine."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: New York is where the attacks took place; the sentence does not say the tribute performance was held there."
+review = false

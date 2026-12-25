@@ -18,3 +18,9 @@ type = "member_of"
 artist = "wd:Q1777060"   # NBC Symphony Orchestra
 reason = "Claude's stage check: database check: The NBC house orchestra of 1930 under Mariani is not the NBC Symphony Orchestra, founded in 1937."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q712683"   # Percy Faith
+reason = "Claude's stage check: database check: Tucci worked as an arranger for the radio orchestra under Faith; the sentence does not say they performed together."
+review = false

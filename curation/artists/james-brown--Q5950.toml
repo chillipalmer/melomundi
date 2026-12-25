@@ -18,3 +18,15 @@ role = "lived"
 place = "wd:Q1456"   # South Carolina
 reason = "Claude's stage check: database check: The sentence only mentions parole from the state prison system, not a home there."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q450714"   # Heavy D
+reason = "Claude's stage check: database check: The sentence only lists guests featured in something, including non-musicians, and does not say Brown played music with them."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4877352"   # Beau Dollar
+reason = "Claude's stage check: database check: The sentence means the band the Dapps, but the item is the individual musician Beau Dollar."
+review = false

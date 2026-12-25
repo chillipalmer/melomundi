@@ -23,3 +23,15 @@ reason = "Birthplace: the municipal seat; he was born in Benito Juárez in the m
 role = "born"
 place = "wd:Q4251701"   # La Concordia Municipality
 reason = "Birthplace: wider than Benito Juárez (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6465167"   # La Santa Cecilia
+reason = "Claude's stage check: database check: The sentence names the singer La Marisoul alone, but the item is her band La Santa Cecilia."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q60123"   # Chiapas
+reason = "Claude's stage check: database check: The sentence gives La Concordia, Chiapas, so Chiapas alone is less specific than stated."
+review = false

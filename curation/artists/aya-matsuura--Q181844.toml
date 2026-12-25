@@ -6,3 +6,15 @@ role = "performed"
 place = "wd:Q1136776"   # Cotton Club
 reason = "Claude's stage check: database check: The item is the Cotton Club in New York, but the sentence means the one in Marunouchi, Tokyo."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q681144"   # Zepp
+reason = "Claude's stage check: database check: The item is the Zepp hall chain, placed in Sapporo, not the Zepp Osaka hall."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q11342386"   # Minihams
+reason = "Claude's stage check: database check: The unit named is Ayayamu with Ecohams, not the separate unit Minihams."
+review = false

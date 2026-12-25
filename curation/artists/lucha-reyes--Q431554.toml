@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q57554497"   # Carlos Salazar
 reason = "Claude's stage check: database check: The match is a Venezuelan disc jockey and producer, not the bolero composer."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q55974070"   # Celina & Reutilio
+reason = "Claude's stage check: database check: The sentence means the singer Celina González (Q2038255), but the match is the duo Celina & Reutilio."
+review = false

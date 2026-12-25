@@ -1,0 +1,8 @@
+# Alfred Brendel
+artist = "wd:Q84148"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q219551"   # Ferruccio Busoni
+reason = "Claude's stage check: database check: The works named are Bach's, as the BWV numbers show; Busoni only transcribed them."
+review = false

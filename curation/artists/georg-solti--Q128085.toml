@@ -106,3 +106,21 @@ role = "lived"
 place = "wd:Q2116086"   # Roccamare
 reason = "Claude's stage check: database check: The sentence says only that he withdrew to Roccamare in June 1991, not that he made a home there."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q188547"   # Castiglione della Pescaia
+reason = "Claude's stage check: database check: The sentence describes a holiday house used for summer holidays, which does not count as lived."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3376610"   # Peter Glossop
+reason = "Claude's stage check: database check: The sentence only says Glossop called Solti a bully and states no performance together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4979975"   # Sylvia Stahlman
+reason = "Claude's stage check: database check: The sentence says only that Solti recruited her to the opera house, not that they performed together."
+review = false

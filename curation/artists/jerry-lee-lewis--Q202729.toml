@@ -18,3 +18,15 @@ role = "performed"
 place = "wd:Q203995"   # Southend-on-Sea
 reason = "Claude's stage check: database check: The performance was aboard a ship cruising from Southend to Boulogne, not in Southend."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1761"   # Dublin
+reason = "Claude's stage check: database check: The sentence places his home on Westminster Road in Foxrock, but the fact gives only Dublin."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1929135"   # Ray Price
+reason = "Claude's stage check: database check: Crazy Arms was Ray Price's hit but was written by Ralph Mooney and Chuck Seals, not by Price."
+review = false

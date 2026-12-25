@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q3202310"   # L'Arlequin
 reason = "Claude's stage check: database check: The 1953 venue was a cabaret in Saint-Germain-des-Prés, while the item is a cinema that took this name later."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q91403"   # San Casciano dei Bagni
+reason = "Claude's stage check: database check: The sentence means San Casciano between Florence and Siena (in Val di Pesa), not San Casciano dei Bagni in southern Tuscany."
+review = false

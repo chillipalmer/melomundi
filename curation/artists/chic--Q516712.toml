@@ -30,3 +30,15 @@ type = "played_with"
 artist = "wd:Q3347291"   # Graham Russell
 reason = "Claude's stage check: database check: The item is a different musician, Graham Russell, not Chic's keyboardist Russell Graham."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q765409"   # Grandmaster Flash and the Furious Five
+reason = "Claude's stage check: database check: The sentence only says the group used \"Good Times\" on a record; it does not state an influence."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1425262"   # Modjo
+reason = "Claude's stage check: database check: The sentence only says Modjo sampled a Chic guitar part, not that Chic influenced them."
+review = false

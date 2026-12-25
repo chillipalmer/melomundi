@@ -66,3 +66,39 @@ role = "lived"
 place = "wd:Q220"   # Rome
 reason = "Claude's stage check: database check: The sentence says only that he left for Rome, not that he lived there."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q649"   # Moscow
+reason = "Claude's stage check: database check: The sentence only says he joined them in Moscow, not that he made a home or long stay there."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2044"   # Florence
+reason = "Claude's stage check: database check: Florence is a stop on the von Mecks' travels, and the sentences state no home or months-long stay there."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q3447463"   # rue Clapeyron
+reason = "Claude's stage check: database check: The sentence gives 13, rue Clapeyron, so the street alone is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q517605"   # André Caplet
+reason = "Claude's stage check: database check: Caplet orchestrated and completed Debussy's scores, which is work_arranged_by, not collaborated."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q275659"   # Edison Denisov
+reason = "Claude's stage check: database check: Denisov completed Debussy's unfinished opera; the sentence does not say he performed it."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q952990"   # rue de Londres
+reason = "Claude's stage check: database check: The sentence gives the address 42 rue de Londres, but the fact has only the street without the number."
+review = false

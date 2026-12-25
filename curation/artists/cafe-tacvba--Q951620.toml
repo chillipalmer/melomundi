@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q37403844"   # Alejandra Flores
 reason = "Claude's stage check: database check: The item is a Guatemalan soprano, apparently a namesake of the collaborator on the Mexican band's 1994 album."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q222738"   # National Autonomous University of Mexico
+reason = "Claude's stage check: database check: The sentence gives the more specific Sala Nezahualcóyotl, while the fact gives only the university."
+review = false

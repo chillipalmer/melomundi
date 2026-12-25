@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q1384"   # New York
 reason = "Claude's stage check: database check: The sentences mean New York City, but the item is the state."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2918692"   # Coliseo Rubén Rodríguez
+reason = "Claude's stage check: database check: The sentences only say he was scheduled to perform there, not that he did."
+review = false

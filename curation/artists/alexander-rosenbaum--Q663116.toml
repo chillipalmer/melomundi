@@ -113,3 +113,9 @@ role = "performed"
 place = "wd:Q1962613"   # I.M. Sechenov First Moscow State Medical University
 reason = "Claude's stage check: database check: The item is the Moscow institute, while Rosenbaum's First Medical Institute is in Leningrad."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q814388"   # Bagram
+reason = "Claude's stage check: database check: The sentence only lists Bagram on his route between guard posts and does not state a performance."
+review = false

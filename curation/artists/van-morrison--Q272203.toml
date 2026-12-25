@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q6765810"   # Maritime Hotel
 reason = "Claude's stage check: database check: The Maritime Hotel where Them played was in Belfast, but the item is a New York hotel."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q588315"   # Georgie Fame
+reason = "Claude's stage check: database check: Fame is described as singing and playing organ in Morrison's band, which is played_with; no shared credit is stated."
+review = false

@@ -1,0 +1,8 @@
+# Satyricon
+artist = "wd:Q335352"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q893858"   # Borknagar
+reason = "Claude's stage check: database check: The member named is Jan Erik Tyr Tiwaz, but the item is the band Borknagar."
+review = false

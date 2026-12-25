@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q597"   # Lisbon
 reason = "Claude's stage check: database check: The sentence only says he entered the Norwegian selection for Lisbon, not that he performed there."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q720005"   # Jahn Teigen
+reason = "Claude's stage check: database check: Teigen is named as the inspiration for entering the contest, not as an influence on Rybak's music."
+review = false

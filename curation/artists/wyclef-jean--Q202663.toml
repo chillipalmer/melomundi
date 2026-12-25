@@ -1,0 +1,8 @@
+# Wyclef Jean
+artist = "wd:Q202663"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6183524"   # Jerry Duplessis
+reason = "Claude's stage check: database check: The sentences show Duplessis only as a co-composer and state no family relation."
+review = false

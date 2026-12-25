@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q2977736"   # Claude Léveillée
 reason = "Claude's stage check: database check: The sentence says they performed together at a concert, which is playing together, with no shared credited work stated."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3169283"   # Jean-Pierre Ferland
+reason = "Claude's stage check: database check: The sentence states only a shared concert, which is played_with, not a shared credited work."
+review = false

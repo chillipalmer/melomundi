@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q16987871"   # Bindu Subramaniam
 reason = "Claude's stage check: database check: The duets were with the violinist L. Subramaniam, but the item is Bindu Subramaniam."
 review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q862250"   # Bill Kreutzmann
+reason = "Claude's stage check: database check: He taught Mickey Hart, and Kreutzmann only \"by extension\", so not as a direct pupil."
+review = false

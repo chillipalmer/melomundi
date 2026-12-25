@@ -42,3 +42,9 @@ type = "collaborated"
 artist = "wd:Q467497"   # Arne Garborg
 reason = "Claude's stage check: database check: Grieg set Garborg's poems to music; no joint work is stated."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q312778"   # Nikolai Myaskovsky
+reason = "Claude's stage check: database check: Myaskovsky used a Grieg theme for variations, which is reworking a theme and not a stated influence."
+review = false

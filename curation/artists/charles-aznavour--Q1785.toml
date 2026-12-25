@@ -40,3 +40,9 @@ role = "performed"
 place = "wd:Q1628172"   # Théâtre du Nouveau Monde
 reason = "Claude's stage check: database check: The sentence means the Petit-Monde theatre, not the Théâtre du Nouveau Monde in Montreal."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q55019"   # Covent Garden
+reason = "Claude's stage check: database check: The sentence describes a production starring Te Kanawa at the Royal Opera House and does not say Aznavour performed there."
+review = false

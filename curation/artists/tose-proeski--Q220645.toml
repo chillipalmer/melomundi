@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q867902"   # Cardiff City Stadium
 reason = "Claude's stage check: database check: The sentences mean the City Stadium in Skopje, not the stadium in Cardiff."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q47513820"   # Ilija Nikolovski
+reason = "Claude's stage check: database check: The song's lyricist is matched to an item described only as a North Macedonian politician, apparently a namesake."
+review = false

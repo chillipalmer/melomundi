@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q641"   # Venice
 reason = "Claude's stage check: database check: The sentence means Venice, Los Angeles, but the item is Venice, Italy."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q187165"   # Dave Mustaine
+reason = "Claude's stage check: database check: Mustaine only contributed to a Cooper tribute album; no family tie is stated."
+review = false

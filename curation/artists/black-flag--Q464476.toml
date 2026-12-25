@@ -12,3 +12,9 @@ role = "based"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence only says they painted their logo around Los Angeles, not that they were based there."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5581530"   # Gone
+reason = "Claude's stage check: database check: The sentence names the drummer Gregory Moore, but the item is the band Gone."
+review = false

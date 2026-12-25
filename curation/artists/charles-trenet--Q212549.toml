@@ -36,3 +36,21 @@ type = "played_with"
 artist = "wd:Q449"   # Georges Brassens
 reason = "Claude's stage check: database check: The sentence says Brassens sang Trenet's songs on radio, not that the two played together."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q193313"   # Saint-Maur-des-Fossés
+reason = "Claude's stage check: database check: The sentence names La Varenne Saint-Hilaire, but the match is only the wider commune of Saint-Maur-des-Fossés."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q600469"   # Orchestre Philharmonique de Radio France
+reason = "Claude's stage check: database check: Only musicians from the orchestra accompanied him in the studio, which is not a shared credit with the orchestra."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q16"   # Canada
+reason = "Claude's stage check: database check: The sentence only says he travelled from Brazil to Canada and does not state a performance."
+review = false

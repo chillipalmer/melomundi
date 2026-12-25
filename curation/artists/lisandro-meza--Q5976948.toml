@@ -1,0 +1,8 @@
+# Lisandro Meza
+artist = "wd:Q5976948"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q754549"   # Aterciopelados
+reason = "Claude's stage check: database check: The sentence says only that they recorded \"Baracunatana\", not that Meza wrote it; the author was Leonidas Plaza."
+review = false

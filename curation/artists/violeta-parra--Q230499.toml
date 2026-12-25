@@ -60,3 +60,9 @@ role = "lived"
 place = "wd:Q8255505"   # calle de Segovia
 reason = "Claude's stage check: database check: The sentence means a street in La Reina, Santiago, but the item is a street in Madrid."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q14466"   # La Reina
+reason = "Claude's stage check: database check: The sentences place her house on Segovia Street, but the fact gives only the municipality."
+review = false

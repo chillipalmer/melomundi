@@ -23,3 +23,9 @@ role = "recorded"
 place = "wd:Q1256786"   # Sarm East Studios
 reason = "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios, a different studio."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1385043"   # In Tua Nua
+reason = "Claude's stage check: database check: The sentence only says the band's drummer heard her sing, not that she performed with the band."
+review = false

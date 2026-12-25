@@ -54,3 +54,15 @@ type = "work_performed_by"
 artist = "wd:Q2664073"   # Rafael Orozco
 reason = "Claude's stage check: database check: The singer is the Colombian vallenato artist Rafael Orozco, but the item is a Spanish musician (1946-1996)."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2648340"   # Usaquén
+reason = "Claude's stage check: database check: The sentence places his apartment in the San Patricio neighbourhood, so Usaquén alone is less specific."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q272747"   # La Guajira Department
+reason = "Claude's stage check: database check: The sentences give the town of Carrizal, but the fact says only La Guajira."
+review = false

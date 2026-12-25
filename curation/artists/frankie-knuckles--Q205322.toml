@@ -18,3 +18,15 @@ role = "active"
 place = "wd:Q7757923"   # The Power Plant
 reason = "Claude's stage check: database check: The sentence means the Chicago club, but the item is an art gallery in Toronto."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6498138"   # Laughing Pizza
+reason = "Claude's stage check: database check: The sentence names the singer Lisa Michaelis, but the item is the band Laughing Pizza."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6498138"   # Laughing Pizza
+reason = "Claude's stage check: database check: The sentence means singer Lisa Michaelis, but the item is the band Laughing Pizza."
+review = false

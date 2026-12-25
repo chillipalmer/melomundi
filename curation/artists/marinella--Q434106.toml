@@ -90,3 +90,15 @@ role = "performed"
 place = "wd:Q913099"   # Herodium
 reason = "Claude's stage check: database check: The sentence means the Odeon of Herodes Atticus in Athens, not Herodium in the West Bank."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12878590"   # Cathy Gray
+reason = "Claude's stage check: database check: The sentence is only a fragment of a list of names and states no link with Marinella."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1313717"   # Manolis Chiotis
+reason = "Claude's stage check: database check: The sentence is a bare list of names with no verb, so it does not state that she played with Chiotis."
+review = false

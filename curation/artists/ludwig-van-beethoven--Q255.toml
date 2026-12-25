@@ -28,3 +28,15 @@ role = "composed"
 place = "wd:Q628981"   # Heiligenstadt in Oberfranken
 reason = "Claude's stage check: database check: The sentence means Heiligenstadt near Vienna, not Heiligenstadt in Upper Franconia."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q130759"   # Christoph Willibald von Gluck
+reason = "Claude's stage check: database check: The sentence says only that he became familiar with Gluck's operas, not that he performed them."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1708395"   # Josephine Brunsvik
+reason = "Claude's stage check: database check: The sentence says only that he fell in love with Josephine, not that he taught her."
+review = false

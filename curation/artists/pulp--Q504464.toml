@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival and its Pyramid Stage, held near Pilton, not the town of Glastonbury."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7513468"   # Siiiii
+reason = "Claude's stage check: database check: The sentence names the musician Wayne Furniss, but the match is the band Siiiii."
+review = false

@@ -6,3 +6,9 @@ type = "influenced_by"
 artist = "wd:Q261467"   # 702
 reason = "Claude's stage check: database check: The sentence names the singer Meelah, but the match is her group 702."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q361657"   # GZA
+reason = "Claude's stage check: database check: The sentence is about the origin of S's stage name, not about GZA's music influencing S's music."
+review = false

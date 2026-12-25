@@ -1,0 +1,8 @@
+# Gino Paoli
+artist = "wd:Q470554"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q604431"   # Antonio Prieto
+reason = "Claude's stage check: database check: The sentence only says they presented the song as a pair at Sanremo and does not say Paoli wrote it."
+review = false

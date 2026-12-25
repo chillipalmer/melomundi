@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q9015377"   # Juan Carlos Rodríguez Clavijo
 reason = "Claude's stage check: database check: The author is Juan Carlos Rodríguez of the Dominican duo Tercer Cielo, not the Bolivian musician Clavijo."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3320463"   # Monchy & Alexandra
+reason = "Claude's stage check: database check: The sentence means the singer Alexandra alone, but the item is the duo Monchy & Alexandra."
+review = false

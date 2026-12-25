@@ -12,3 +12,15 @@ type = "work_performed_by"
 artist = "wd:Q335006"   # Sergei Ivanovich Taneyev
 reason = "Claude's stage check: database check: The sentence only lists Taneyev among \"other artists\" and does not say he performed Tchaikovsky's work."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q4776343"   # Antonina Miliukova
+reason = "Claude's stage check: database check: She was his wife, but nothing in the sentence shows she was a musician."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q271414"   # Désirée Artôt
+reason = "Claude's stage check: database check: Tchaikovsky only considered marrying Artôt and the relationship ended, so she was not family."
+review = false

@@ -30,3 +30,9 @@ type = "has_member"
 artist = "wd:Q4886186"   # Ben Moore
 reason = "Claude's stage check: database check: The gospel vocalist Ben Moore is matched to an American composer of the same name."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q452258"   # Amadou & Mariam
+reason = "Claude's stage check: database check: The sentence states only a joint tour, which is played_with, not a work with shared credit."
+review = false

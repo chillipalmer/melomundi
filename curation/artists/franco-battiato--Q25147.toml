@@ -42,3 +42,9 @@ role = "lived"
 place = "osm:way:198954435"   # Via Perugino
 reason = "Claude's stage check: database check: The coordinates are in Rome, while the sentence means Via Perugino in Milan."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q592751"   # Enrico Ruggeri
+reason = "Claude's stage check: database check: The sentence only lists Ruggeri as a festival participant; only Noemi is said to have sung with Battiato."
+review = false

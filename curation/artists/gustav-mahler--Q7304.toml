@@ -36,3 +36,15 @@ role = "composed"
 place = "wd:Q1026567"   # Steinbach
 reason = "Claude's stage check: database check: The sentence means Steinbach in Austria, but the item is Steinbach in Manitoba, Canada."
 review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q190933"   # Anton Webern
+reason = "Claude's stage check: database check: The sentence calls Webern Schoenberg's pupil and a disciple of Mahler, with no teaching by Mahler stated."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q79036"   # Julius Epstein
+reason = "Claude's stage check: database check: The sentence says only that Epstein auditioned Mahler, not that he taught him."
+review = false

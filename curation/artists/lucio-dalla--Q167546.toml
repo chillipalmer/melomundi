@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q3902175"   # Piazza Castello
 reason = "Claude's stage check: database check: The item is Piazza Castello in Turin, while the concert was in Mantua."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1119005"   # Seconda Roman New Orleans Jazz Band
+reason = "Claude's stage check: database check: The sentence only says he got noticed by the band, not that he played with it."
+review = false

@@ -24,3 +24,9 @@ type = "has_member"
 artist = "wd:Q362332"   # David Cross
 reason = "Claude's stage check: database check: The sentence means the King Crimson violinist, but the item is the American comedian David Cross."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7616221"   # Stick Men
+reason = "Claude's stage check: database check: The sentence only says Levin leads Stick Men, not that they performed a King Crimson work."
+review = false

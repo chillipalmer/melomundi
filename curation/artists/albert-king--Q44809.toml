@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q62"   # San Francisco
 reason = "Claude's stage check: database check: The sentence only says he was offered three nights in San Francisco, not that he played them."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q188969"   # B. B. King
+reason = "Claude's stage check: database check: The sentence names B. B. King as a fellow influence, not as influenced by Albert King, and the name read was Robert Cray."
+review = false

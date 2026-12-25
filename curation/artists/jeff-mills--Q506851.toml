@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q560317"   # Anna F.
 reason = "Claude's stage check: database check: The 1999 techno release cannot be with the Austrian singer-songwriter Anna F., who was a child then."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q124646925"   # Young Men’s Hebrew Association movement
+reason = "Claude's stage check: database check: The sentence means the Jewish Community Center in San Francisco, but the item is a movement placed in New York."
+review = false

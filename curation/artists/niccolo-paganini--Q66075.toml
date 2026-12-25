@@ -204,3 +204,27 @@ type = "influenced"
 artist = "wd:Q151953"   # Johann Nepomuk Hummel
 reason = "Claude's stage check: database check: The sentence only lists a Hummel fantasia titled 'Souvenir de Paganini' and states no influence on his music."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q310518"   # Franz Xaver Süssmayr
+reason = "Claude's stage check: database check: Paganini wrote new variations and pieces on Süssmayr's themes; he did not arrange a Süssmayr work."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q681634"   # Julián Carrillo
+reason = "Claude's stage check: database check: Sentence only says Carrillo dedicated sonatas to Paganini, not that Paganini's music influenced him."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1794"   # Frankfurt
+reason = "Claude's stage check: database check: The sentence only says he travelled on to Frankfurt; the stage appearance is tied to Warsaw."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q254"   # Wolfgang Amadeus Mozart
+reason = "Claude's stage check: database check: The sentences describe original variations and pieces on Mozart's themes, not arrangements of his works."
+review = false

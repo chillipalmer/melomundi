@@ -61,3 +61,9 @@ type = "performed_work_by"
 artist = "wd:Q18233"   # ABBA
 reason = "Claude's stage check: database check: The sentences say only that her song sampled an ABBA song, not that she performed a work of theirs."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q466422"   # Patty Pravo
+reason = "Claude's stage check: database check: Patty Pravo is named only as the singer of La bambola, not as its writer."
+review = false

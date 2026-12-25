@@ -102,3 +102,9 @@ type = "collaborated"
 artist = "wd:Q438410"   # Stereo Mike
 reason = "Claude's stage check: database check: The sentence means a young rapper called Mike; Stereo Mike is a different, older artist."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q189663"   # Olympic Stadium in Athens
+reason = "Claude's stage check: database check: The sentence only says a concert was announced there, not that she performed."
+review = false

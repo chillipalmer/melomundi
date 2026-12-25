@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q10285"   # Colosseum
 reason = "Claude's stage check: database check: The Coliseum here is a theatre in Madrid, not the Colosseum in Rome."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6139794"   # Teatro Maravillas
+reason = "Claude's stage check: database check: The sentence means the Teatro Maravillas in Buenos Aires, but the item is the theatre of that name in Madrid."
+review = false

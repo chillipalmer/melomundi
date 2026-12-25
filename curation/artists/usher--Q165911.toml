@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q2831"   # Michael Jackson
 reason = "Claude's stage check: database check: The sentence only says Usher danced with Jackson during the song, not that they made music together."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1573029"   # Veil of Maya
+reason = "Claude's stage check: database check: The sentence names the singer Lukas Magyar, but the item is his band Veil of Maya."
+review = false

@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q16638206"   # Summer Theater of Colón
 reason = "Claude's stage check: database check: The sentence means the Teatro de Verano in Montevideo (Ramón Collazo), not the summer theatre in Colón."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1335"   # Montevideo
+reason = "Claude's stage check: database check: The sentences state the Palermo neighborhood of Montevideo, and the fact gives only the city."
+review = false

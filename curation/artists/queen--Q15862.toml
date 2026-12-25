@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q21"   # England
 reason = "Claude's stage check: database check: The sentences name Knebworth and the Isle of Wight Festival, so England alone is less specific than stated."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q441600"   # Spike Edney
+reason = "Claude's stage check: database check: Edney is described as an extra live musician on tour, not a member of Queen."
+review = false

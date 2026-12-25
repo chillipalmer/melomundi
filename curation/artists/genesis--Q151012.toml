@@ -24,3 +24,9 @@ role = "composed"
 place = "wd:Q3520846"   # The Farm
 reason = "Claude's stage check: database check: The Farm is the band's studio in Surrey, England, not a community in Tennessee."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q597906"   # Earl's Court
+reason = "Claude's stage check: database check: The shows were at the Earl's Court exhibition venue, but the item is the London district."
+review = false

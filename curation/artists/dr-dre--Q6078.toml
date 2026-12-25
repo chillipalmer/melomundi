@@ -30,3 +30,9 @@ type = "collaborated"
 artist = "wd:Q3501214"   # Likwit Crew
 reason = "Claude's stage check: database check: The sentence names the rapper Defari, but the item is the group Likwit Crew."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q868482"   # Comerica Park
+reason = "Claude's stage check: database check: The sentence says Eminem honoured Dre before the crowd, not that Dre performed there."
+review = false

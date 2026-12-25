@@ -60,3 +60,9 @@ type = "teacher_of"
 artist = "wd:Q38375661"   # J. Paul Leigh
 reason = "Claude's stage check: database check: The item is an American economist, not Sondheim's student Paul Leigh."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6413159"   # Kingsbury Hall
+reason = "Claude's stage check: database check: He joined a theatre critic before an audience for a talk; no musical performance is stated."
+review = false

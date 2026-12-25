@@ -18,3 +18,9 @@ role = "recorded"
 place = "wd:Q5122448"   # Qualistage
 reason = "Claude's stage check: database check: The sentence means the Citibank Hall in São Paulo, but the item is the venue in Rio de Janeiro."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q821761"   # Estádio do Morumbi
+reason = "Claude's stage check: database check: The sentence only says the festival took place at Morumbi, not that the band performed there."
+review = false

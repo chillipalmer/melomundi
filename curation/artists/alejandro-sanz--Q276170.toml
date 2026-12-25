@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q965888"   # Carlos Vives
 reason = "Claude's stage check: database check: The sentence says only that Vives joined an initiative, not that he and Sanz performed together."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q158753"   # Juan Luis Guerra
+reason = "Claude's stage check: database check: The sentence only says Guerra joined an initiative, not that he made music with Sanz."
+review = false

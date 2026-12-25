@@ -36,3 +36,15 @@ role = "performed"
 place = "wd:Q36"   # Poland
 reason = "Claude's stage check: database check: The sentence places the festival in Sopot, Poland, but the fact gives only Poland."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1288444"   # UMA2RMAN
+reason = "Claude's stage check: database check: The sentence is a fragment of a list of names and does not state any collaboration."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q32361154"   # Moya Mishel
+reason = "Claude's stage check: database check: The sentence is only a list fragment naming the group and does not state any performance with Leshchenko."
+review = false

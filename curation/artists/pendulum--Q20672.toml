@@ -18,3 +18,9 @@ type = "has_member"
 artist = "wd:Q692219"   # Paul Harding
 reason = "Claude's stage check: database check: The item is an American musician and author, not Pendulum's Australian DJ (Q64154148)."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q183508"   # Tiësto
+reason = "Claude's stage check: database check: Tiësto remixed a Pendulum track, which is not performing or recording their work."
+review = false

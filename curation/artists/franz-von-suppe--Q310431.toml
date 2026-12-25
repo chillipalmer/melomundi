@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q105237"   # Giacomo Meyerbeer
 reason = "Claude's stage check: database check: The sentence only says he worked on the production, not that he conducted or performed the opera."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q877699"   # Carltheater
+reason = "Claude's stage check: database check: The sentence says only that he wrote music for productions there, not that he held a post at the theatre."
+review = false

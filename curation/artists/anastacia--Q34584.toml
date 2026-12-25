@@ -30,3 +30,9 @@ type = "performed_work_by"
 artist = "wd:Q434724"   # Oleta Adams
 reason = "Claude's stage check: database check: \"Get Here\" was written by Brenda Russell; Oleta Adams only recorded it."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6446670"   # Kurt Carr
+reason = "Claude's stage check: database check: The sentence means the group The Kurt Carr Singers, but the match is Kurt Carr the individual."
+review = false

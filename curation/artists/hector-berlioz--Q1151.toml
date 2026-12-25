@@ -162,3 +162,45 @@ role = "performed"
 place = "wd:Q961984"   # Saint-Roch
 reason = "Claude's stage check: database check: The mass was performed at the church of Saint-Roch in Paris, not in the commune in Indre-et-Loire."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q33959"   # Nice
+reason = "Claude's stage check: database check: Berlioz's stays in Nice lasted only weeks, so they were visits and not a home or a stay of months."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q945876"   # Grenoble Alpes University
+reason = "Claude's stage check: database check: He only passed the baccalauréat examination at the university; no study there is stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q159605"   # Tivoli
+reason = "Claude's stage check: database check: Tivoli was only an excursion; the music was played for people where he was staying."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q908"   # Rostov-on-Don
+reason = "Claude's stage check: database check: He travelled to hear the famous bells, not to perform, and those are in Rostov Veliky, not Rostov-on-Don."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q81720"   # Silesia
+reason = "Claude's stage check: database check: The sentence only mentions a journey through Silesia during which he resumed a project, not a performance there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q173882"   # St Paul's Cathedral
+reason = "Claude's stage check: database check: Berlioz only heard a choir sing at St Paul's; he did not perform there."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q2430641"   # Théâtre des Nouveautés
+reason = "Claude's stage check: database check: Berlioz's 1820s theatre was a different, vanished house; the item is the modern one on boulevard Poissonnière."
+review = false

@@ -18,3 +18,9 @@ role = "born"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence states Manhattan, New York City, and the fact gives only New York City."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q581044"   # Lincoln Center
+reason = "Claude's stage check: database check: The sentence names Avery Fisher Hall, a more specific venue than Lincoln Center."
+review = false

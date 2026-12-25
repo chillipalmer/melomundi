@@ -6,3 +6,9 @@ type = "has_member"
 artist = "wd:Q40096"   # Will Smith
 reason = "Claude's stage check: database check: The sentence means the band's drummer Chris Judge Smith, not the actor Will Smith."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q678410"   # Marillion
+reason = "Claude's stage check: database check: The sentence states influence on the neo-prog subgenre and names Marillion only as its most successful band."
+review = false

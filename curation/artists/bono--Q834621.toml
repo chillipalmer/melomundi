@@ -18,3 +18,9 @@ role = "studied"
 place = "wd:Q846365"   # St Patrick's Cathedral
 reason = "Claude's stage check: database check: He attended the cathedral's grammar school, but the item is the cathedral itself."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q175907"   # Adam Clayton
+reason = "Claude's stage check: database check: The sentence only says both answered an advertisement about forming a band, not that they played together."
+review = false

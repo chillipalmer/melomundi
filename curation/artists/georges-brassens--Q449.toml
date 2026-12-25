@@ -35,3 +35,9 @@ type = "set_text_by"
 artist = "wd:Q3343669"   # Norge
 reason = "Claude's stage check: database check: The sentence credits the music for Norge's text to Jacques Yvart, not Brassens."
 review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q1285628"   # Edmond Haraucourt
+reason = "Claude's stage check: database check: The sentence says the music is by Marcel Legay, so Brassens did not set this text."
+review = false

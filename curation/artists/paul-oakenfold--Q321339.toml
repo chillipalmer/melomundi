@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q3777131"   # Spike Island
 reason = "Claude's stage check: database check: The Stone Roses gig was at Spike Island in Widnes, England, not the island in County Cork."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2048307"   # Palms Casino Resort
+reason = "Claude's stage check: database check: The sentence names Rain Nightclub, but the fact gives only the casino resort that housed it."
+review = false

@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q12873520"   # Anastasi
 reason = "Claude's stage check: database check: The sentence means Anastasi in Keratsini near Piraeus, but the item is a village in the Peloponnese."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q41"   # Greece
+reason = "Claude's stage check: database check: The sentence states only his arrival at the port of Piraeus, which is more specific than Greece and not a stated home."
+review = false

@@ -59,3 +59,9 @@ role = "lived"
 place = "wd:Q232135"   # Saint-Jean-de-Luz
 reason = "Claude's stage check: database check: The sentence describes regular returns for holidays or work, not a home there."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q132682"   # Modest Petrovich Mussorgsky
+reason = "Claude's stage check: database check: Ravel orchestrated and arranged Mussorgsky's works; the sentences do not say he performed, conducted or recorded them."
+review = false

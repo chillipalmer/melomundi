@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q140782565"   # Les Ambassadeurs Club
 reason = "Claude's stage check: database check: The item is a casino club in Mayfair, London, while Merman sang with Durante at the New York nightclub."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q152520"   # Sophie Tucker
+reason = "Claude's stage check: database check: The sentence only says she saw Tucker in a vaudeville show, not that she was influenced."
+review = false

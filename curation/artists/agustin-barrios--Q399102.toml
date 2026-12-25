@@ -30,3 +30,15 @@ role = "born"
 place = "wd:Q733"   # Paraguay
 reason = "Claude's stage check: database check: The sentence names specific towns (San Juan Bautista or Villa Florida), but the fact gives only the country."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q64"   # Berlin
+reason = "Claude's stage check: database check: The sentence only says he went on to Berlin and does not state that he performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence only says he moved on to Paris, not that he performed there."
+review = false

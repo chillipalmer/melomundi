@@ -138,3 +138,9 @@ role = "performed"
 place = "wd:Q4813666"   # Athinaio
 reason = "Claude's stage check: database check: The sentence means the summer theatre Athinaion, but the item is a village in Arcadia."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q658437"   # Imbros
+reason = "Claude's stage check: database check: The sentence places the concert in Schoinoudi, a village on Imbros, but the fact gives only the island."
+review = false

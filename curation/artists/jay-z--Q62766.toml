@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q6168029"   # Jaz-O
 reason = "Claude's stage check: database check: The sentence only reports a label's idea for an album, not that they performed together."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q174710"   # University of California, Los Angeles
+reason = "Claude's stage check: database check: The sentence names Pauley Pavilion, a more specific venue than UCLA."
+review = false

@@ -23,3 +23,9 @@ type = "collaborated"
 artist = "wd:Q10333178"   # Mundo Livre S/A
 reason = "Claude's stage check: database check: The sentence names Fred 04 as an individual, but the item is the band Mundo Livre S/A."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence gives Padre Miguel, Rio de Janeiro, so the city alone is less specific than stated."
+review = false

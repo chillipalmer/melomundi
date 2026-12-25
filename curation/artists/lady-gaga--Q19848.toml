@@ -23,3 +23,15 @@ type = "collaborated"
 artist = "wd:Q834621"   # Bono
 reason = "Claude's stage check: database check: The sentence describes a charity campaign with Bono and RED, not a musical work with shared credit."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2973328"   # Circle in the Square Theatre
+reason = "Claude's stage check: database check: The sentence means the Theatre School, which has its own item (Q5121453), not the Broadway theatre."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q202730"   # Copacabana
+reason = "Claude's stage check: database check: The sentence says Copacabana Beach, but the item is the neighbourhood, and the beach has its own item (Q63894)."
+review = false

@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q30933614"   # Gloria Groove
 reason = "Claude's stage check: database check: The sentence only says Gloria Groove was an announced guest, not that they shared credit on a work."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1652205"   # Geraldo Azevedo
+reason = "Claude's stage check: database check: She was only invited to open Azevedo's show; they did not make music together."
+review = false

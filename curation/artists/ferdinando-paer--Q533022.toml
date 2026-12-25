@@ -18,3 +18,9 @@ role = "active"
 place = "wd:Q1581237"   # Comédie-Italienne
 reason = "Claude's stage check: database check: Paër directed the Théâtre-Italien of 1812, but the item is the Comédie-Italienne, placed at a different Paris theatre site."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7301733"   # Rebecca Evans
+reason = "Claude's stage check: database check: The item is a Welsh politician born in 1976, not the opera singer Rebecca Evans."
+review = false

@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q126208609"   # Juan de la Calle
 reason = "Claude's stage check: database check: The item is a Spanish composer of 1654-1730, not the 20th-century tango lyricist."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q28933294"   # Tito Reyes
+reason = "Claude's stage check: database check: The sentence only lists singers who passed through a group and does not say De Rosas performed with Reyes."
+review = false

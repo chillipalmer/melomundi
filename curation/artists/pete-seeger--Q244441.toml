@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q98"   # Pacific Ocean
 reason = "Claude's stage check: database check: The sentence says the South Pacific, and the match is the whole Pacific Ocean."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7646596"   # Surprise Lake Camp
+reason = "Claude's stage check: database check: The sentence says only that he came to the camp many times over the summer, not that he performed there."
+review = false

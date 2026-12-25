@@ -6,3 +6,15 @@ type = "played_with"
 artist = "wd:Q75940117"   # Ann Marie
 reason = "Claude's stage check: database check: The item is a present-day American rapper, not the freestyle singer of 1989."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2608238"   # José José
+reason = "Claude's stage check: database check: José José is named as an artist whose songs are covered, and the sentence does not say he wrote them."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3993289"   # Tony Moran
+reason = "Claude's stage check: database check: The sentence names the group Latin Rascals, but the match is the individual singer Tony Moran."
+review = false

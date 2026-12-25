@@ -42,3 +42,15 @@ type = "performed_work_by"
 artist = "wd:Q2742614"   # Billy Roberts
 reason = "Claude's stage check: database check: The sentence only says Chandler liked Roberts's song, not that Hendrix performed it."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3258938"   # London Astoria
+reason = "Claude's stage check: database check: The 31 March 1967 show was at the Finsbury Park Astoria (later the Rainbow), not this Charing Cross Road venue."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q3236113"   # Seattle Public Schools
+reason = "Claude's stage check: database check: The item is the whole Seattle school district, not Washington Junior High School."
+review = false

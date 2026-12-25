@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q3442463"   # Roseland
 reason = "Claude's stage check: database check: The Roseland is the New York ballroom, not the Chicago community area."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6723510"   # Machete Ensemble
+reason = "Claude's stage check: database check: The sentence names the person John Santos, but the item is a band, the Machete Ensemble."
+review = false

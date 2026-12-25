@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q896071"   # Boytronic
 reason = "Claude's stage check: database check: Boytronic is listed among Croatian musicians, but the item is the German synth-pop band."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4636"   # Barbra Streisand
+reason = "Claude's stage check: database check: Streisand is named as the singer of Woman in Love, not its writer; the song was written by others."
+review = false

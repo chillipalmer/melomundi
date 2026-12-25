@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q491368"   # Cal Tjader
 reason = "Claude's stage check: database check: Ogerman worked with Tjader as arranger and producer, which is not performing with him."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q230401"   # Astrud Gilberto
+reason = "Claude's stage check: database check: The sentences say Ogerman worked with her as arranger and producer, not that they performed together."
+review = false

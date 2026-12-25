@@ -12,3 +12,9 @@ type = "member_of"
 artist = "wd:Q7754429"   # The Notorious Cherry Bombs
 reason = "Claude's stage check: database check: The sentence says she played with Crowell's band, not that she was a member of it."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q1542213"   # Lee Strasberg Theatre and Film Institute
+reason = "Claude's stage check: database check: She studied at the institute in Hollywood, but the match places it in New York."
+review = false

@@ -18,3 +18,15 @@ role = "performed"
 place = "wd:Q2396842"   # Mariposa
 reason = "Claude's stage check: database check: Mariposa here is the Canadian folk festival, not the town in California."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16741886"   # Lucius
+reason = "Claude's stage check: database check: The sentence means the singer Holly Laessig, but the item is the band Lucius."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5645778"   # Hammerstein Ballroom
+reason = "Claude's stage check: database check: The sentence describes an all-star tribute to her and does not say she performed."
+review = false

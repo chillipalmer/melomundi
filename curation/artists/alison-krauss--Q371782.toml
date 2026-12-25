@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q5217728"   # Daniel Joseph Schafer
 reason = "Claude's stage check: database check: Baby, Now That I've Found You was written by Tony Macaulay and John MacLeod; Schafer only recorded a version."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q25094992"   # Moody Bluegrass
+reason = "Claude's stage check: database check: The match is the tribute album, not the Moody Blues named in the sentence."
+review = false

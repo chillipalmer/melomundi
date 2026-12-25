@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q721088"   # Stefano di Battista
 reason = "Claude's stage check: database check: The sentence says di Battista accompanied him on the album, which is played_with rather than shared credit."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1351507"   # San Ferdinando
+reason = "Claude's stage check: database check: The sentence names the more specific Pallonetto di Santa Lucia, within San Ferdinando."
+review = false

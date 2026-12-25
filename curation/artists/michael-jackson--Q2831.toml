@@ -12,3 +12,9 @@ role = "lived"
 place = "osm:way:13297813"   # Jackson Street
 reason = "Claude's stage check: database check: The family home was on Jackson Street in Gary, Indiana, but the match is a street in Los Angeles."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2908015"   # Bobby Taylor & the Vancouvers
+reason = "Claude's stage check: database check: The name read is Bobby Taylor the singer, while the matched item is his group."
+review = false

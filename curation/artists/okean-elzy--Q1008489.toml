@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q40855"   # Dnieper
 reason = "Claude's stage check: database check: The sentence means the city of Dnipro and its stadium, but the item is the river Dnieper."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2671046"   # Mertvy Piven
+reason = "Claude's stage check: database check: The sentence names the musician Oleg Sook, but the item is the band Mertvy Piven."
+review = false

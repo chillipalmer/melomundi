@@ -96,3 +96,15 @@ role = "born"
 place = "wd:Q833016"   # Tacuarembó
 reason = "Claude's stage check: database check: The sentences give this only as a disputed hypothesis about his birthplace, not as a stated fact."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q815569"   # Belgrano
+reason = "Claude's stage check: database check: The sentence says Bajo Belgrano, which has its own item, not the wider Belgrano."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5484113"   # Francisco de Caro
+reason = "Claude's stage check: database check: The sentence says De Caro was hired to play the music, not that Gardel performed with him."
+review = false

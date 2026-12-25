@@ -83,3 +83,9 @@ role = "born"
 place = "osm:way:261753454"   # 3rd Meshchanskaya Street
 reason = "Claude's stage check: database check: The sentence gives the house number 61/2, but the fact is only the street."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q501027"   # Zeravshan
+reason = "Claude's stage check: database check: The sentence means the city of Zarafshan on the tour route, but the item is the Zeravshan river."
+review = false

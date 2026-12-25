@@ -72,3 +72,9 @@ role = "performed"
 place = "wd:Q7203366"   # Playhouse Theatre
 reason = "Claude's stage check: database check: The gig was at the Playhouse in Walton-on-Thames, not the Playhouse Theatre in central London."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q33788"   # New Caledonia
+reason = "Claude's stage check: database check: New Caledonia is only a stop on the cruise; no performance there is stated."
+review = false

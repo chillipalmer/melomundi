@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q279890"   # Germantown
 reason = "Claude's stage check: database check: The sentence means Germantown, Tennessee, not the Philadelphia neighbourhood."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q155712"   # André Previn
+reason = "Claude's stage check: database check: The sentence only describes Previn's concerto and its commission, not a performance by Laredo."
+review = false

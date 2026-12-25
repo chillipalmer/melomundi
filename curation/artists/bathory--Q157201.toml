@@ -6,3 +6,9 @@ type = "work_performed_by"
 artist = "wd:Q438518"   # Nocturno Culto
 reason = "Claude's stage check: database check: The sentence only lists a lineup and does not say that Bathory's works were performed."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q457595"   # Tomas Haugen
+reason = "Claude's stage check: database check: The sentence only lists a lineup and does not say that Samoth performed Bathory's work."
+review = false

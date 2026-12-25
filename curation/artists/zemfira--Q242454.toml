@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q17302933"   # Green theatre
 reason = "Claude's stage check: database check: The sentences mean the Green Theatre in Moscow, but the item is a theatre in Kyiv."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q948934"   # Mumiy Troll
+reason = "Claude's stage check: database check: The sentence names the musician Oleg Pungin, but the match is the band Mumiy Troll."
+review = false

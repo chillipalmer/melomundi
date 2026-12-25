@@ -12,3 +12,9 @@ type = "influenced"
 artist = "wd:Q220730"   # The Killers
 reason = "Claude's stage check: database check: The sentence says only that Brandon Flowers felt depressed on hearing the album, not that it influenced The Killers' music."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q504464"   # Pulp
+reason = "Claude's stage check: database check: They were only billed below Pulp at a festival; they did not make music together."
+review = false

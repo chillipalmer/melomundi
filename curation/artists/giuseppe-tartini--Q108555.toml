@@ -6,3 +6,9 @@ type = "teacher_of"
 artist = "wd:Q18945395"   # Giovanni Battista Nicolai
 reason = "Claude's stage check: database check: The matched Nicolai (1726-1793) appears to be the mathematician of that name, not Tartini's violin pupil."
 review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q17575"   # Luigi Dallapiccola
+reason = "Claude's stage check: database check: Dallapiccola wrote a new piece based on Tartini's themes, which is not stated as arranging a work."
+review = false

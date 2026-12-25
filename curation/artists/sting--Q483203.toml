@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q200959"   # Carnegie Hall
 reason = "Claude's stage check: database check: The sentence says a benefit concert he supports is held there and names other performers, not that Sting performed."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q141440829"   # Villa La Palagina
+reason = "Claude's stage check: database check: The sentence means Villa Il Palagio in Figline Valdarno (Q108782199), not Villa La Palagina."
+review = false

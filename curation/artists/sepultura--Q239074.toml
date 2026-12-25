@@ -18,3 +18,15 @@ role = "performed"
 place = "wd:Q5296701"   # Donnington
 reason = "Claude's stage check: database check: The festival site is Donington Park in Leicestershire, not the Gloucestershire village of Donnington."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1166157"   # Toyota Center
+reason = "Claude's stage check: database check: Sentence only says the Latin Grammy ceremony was held there, not that Sepultura performed."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q3130973"   # Rio das Mortes
+reason = "Claude's stage check: database check: The recording was in the village Aldeia Pimentel Barbosa; the river only says where the village lies."
+review = false

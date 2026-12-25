@@ -12,3 +12,15 @@ type = "collaborated"
 artist = "wd:Q2473371"   # São Paulo State Symphony Orchestra
 reason = "Claude's stage check: database check: The sentence concerns the Tapajós brothers and never mentions the orchestra."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q1339"   # Johann Sebastian Bach
+reason = "Claude's stage check: database check: Vinícius wrote verses to a theme by Bach; writing words is not arranging or orchestrating the work."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2297627"   # Municipal Theater of São Paulo
+reason = "Claude's stage check: database check: The theatre hosted a homage to him; the sentence does not say he performed in it."
+review = false

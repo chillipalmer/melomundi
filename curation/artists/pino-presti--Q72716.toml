@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q20688186"   # Mina Myoi
 reason = "Claude's stage check: database check: The sentence means the Italian singer Mina, not Mina Myoi."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q221377"   # Viareggio
+reason = "Claude's stage check: database check: The sentence states only that Mina performed there and does not mention Presti taking part."
+review = false

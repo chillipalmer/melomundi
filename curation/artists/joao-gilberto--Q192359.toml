@@ -96,3 +96,45 @@ role = "lived"
 place = "wd:Q40430"   # Bahia
 reason = "Claude's stage check: database check: The sentence says he moved to Salvador, Bahia, but the fact gives only the state."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q221479"   # Gilberto Gil
+reason = "Claude's stage check: database check: The sentence only lists Gil among \"the young people\" and states no influence by João Gilberto."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q381547"   # Jaques Morelenbaum
+reason = "Claude's stage check: database check: Morelenbaum only wrote arrangements for the disc, which were left off it, and arranging is not collaboration."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q542847"   # Milton Nascimento
+reason = "Claude's stage check: database check: The sentence only lists Nascimento among some young people and states no influence by Gilberto."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q655175"   # Estádio do Pacaembu
+reason = "Claude's stage check: database check: The sentence is about locations where a video clip was filmed, not a place where he recorded music."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q7924455"   # Viaduto do Chá
+reason = "Claude's stage check: database check: The sentence is about filming a video clip on location, not recording music there."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q40269"   # Porto Alegre
+reason = "Claude's stage check: database check: The sentence only says he went to Porto Alegre, not that he lived there."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q241801"   # Paulinho da Viola
+reason = "Claude's stage check: database check: The sentence only lists him among some young people and states no influence by Gilberto."
+review = false

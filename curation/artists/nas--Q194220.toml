@@ -1,0 +1,8 @@
+# Nas
+artist = "wd:Q194220"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1431970"   # Trackmasters
+reason = "Claude's stage check: database check: Red Hot Lover Tone is a single rapper, while the matched item is the production duo Trackmasters."
+review = false

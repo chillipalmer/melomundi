@@ -6,3 +6,9 @@ type = "student_of"
 artist = "wd:Q4764732"   # František Blažek
 reason = "Claude's stage check: database check: The item is an architect, not the music teacher at the Prague organ school."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q535547"   # Václav Talich
+reason = "Claude's stage check: database check: The sentence names the Talich Quartet, but the item is the conductor Václav Talich."
+review = false

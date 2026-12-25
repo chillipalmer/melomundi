@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q16058388"   # Mike Henderson
 reason = "Claude's stage check: database check: The Kelly Four saxophonist is meant, but the item is a singer-songwriter born in 1953."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q763765"   # Seals and Crofts
+reason = "Claude's stage check: database check: The sentence names saxophonist Jim Seals, but the item is the duo Seals and Crofts."
+review = false

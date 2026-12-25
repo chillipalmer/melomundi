@@ -1,0 +1,8 @@
+# Rubén Blades
+artist = "wd:Q474980"
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q5878"   # Gabriel García Márquez
+reason = "Claude's stage check: database check: The songs were based on or inspired by his stories; his text was not set to music."
+review = false

@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q279830"   # West Zone of São Paulo
 reason = "Claude's stage check: database check: The sentence means the Zona Oeste of Rio de Janeiro, not that of São Paulo."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q10322683"   # Mabel Veloso
+reason = "Claude's stage check: database check: The sentence presents her sister Mabel as a writer, not a musician, so the family link does not count."
+review = false

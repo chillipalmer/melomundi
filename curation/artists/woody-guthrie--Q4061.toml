@@ -36,3 +36,15 @@ type = "related"
 artist = "wd:Q3473386"   # Sarah Lee Guthrie & Johnny Irion
 reason = "Claude's stage check: database check: The sentence means Woody's granddaughter Sarah Lee Guthrie, but the item is the duo Sarah Lee Guthrie & Johnny Irion."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5362140"   # Eliza Gilkyson
+reason = "Claude's stage check: database check: The sentence only lists her in a rotating cast and does not say she performed a work by Guthrie."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q4034017"   # AJJ
+reason = "Claude's stage check: database check: The sentence names the songwriter Sean Bonnette, but the item is his band AJJ."
+review = false

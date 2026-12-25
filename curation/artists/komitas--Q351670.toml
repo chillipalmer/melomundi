@@ -12,3 +12,9 @@ type = "student_of"
 artist = "wd:Q1696606"   # Richard Schmidt
 reason = "Claude's stage check: database check: The item is a German indologist born in 1866, not the Berlin music teacher."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1294648"   # Etchmiadzin Cathedral
+reason = "Claude's stage check: database check: The sentence means Etchmiadzin, the town and religious center he was taken to, not the cathedral building."
+review = false

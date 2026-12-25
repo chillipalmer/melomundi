@@ -36,3 +36,27 @@ type = "collaborated"
 artist = "wd:Q18479065"   # O Terno
 reason = "Claude's stage check: database check: The sentence names Tim Bernardes as a guest, but the matched item is his band O Terno."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5290443"   # Dominguinhos
+reason = "Claude's stage check: database check: The sentence only lists Dominguinhos among the artists on the same album, not playing with Macalé."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q542847"   # Milton Nascimento
+reason = "Claude's stage check: database check: The sentence only lists artists on a various-artists album, not joint work with Macalé."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q777949"   # Gonzaguinha
+reason = "Claude's stage check: database check: The sentence only lists Gonzaguinha among the names on an album, not as playing with Macalé."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q333632"   # Chico Buarque
+reason = "Claude's stage check: database check: The sentence only lists artists on the same album, not that the two played together."
+review = false

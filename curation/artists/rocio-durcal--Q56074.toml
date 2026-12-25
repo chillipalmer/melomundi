@@ -6,3 +6,9 @@ role = "studied"
 place = "wd:Q1092656"   # Society of the Sacred Heart
 reason = "Claude's stage check: database check: The item is the religious congregation in Rome, not the school in Chamartín de la Rosa."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1228384"   # Los Brincos
+reason = "Claude's stage check: database check: Los Brincos wrote songs for the film, but the sentences do not say she performed them."
+review = false

@@ -18,3 +18,9 @@ role = "based"
 place = "wd:Q824"   # Oregon
 reason = "Claude's stage check: database check: The sentence gives the more specific Portland, Oregon."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1049632"   # Prospect Park
+reason = "Claude's stage check: database check: The sentence names the Prospect Park Bandshell, but the match is only the whole park."
+review = false

@@ -11,3 +11,9 @@ note = "Confirmed in link review"
 role = "born"
 place = "wd:Q16488122"   # Abasto
 reason = "Birthplace: a second item for Abasto of Buenos Aires, kept (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q24713672"   # Argentino Galván
+reason = "Claude's stage check: database check: Galván is credited only with arrangements, and arranging is not collaboration under the rules."
+review = false

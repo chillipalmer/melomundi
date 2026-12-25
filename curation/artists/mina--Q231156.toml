@@ -25,3 +25,9 @@ role = "performed"
 place = "wd:Q1519975"   # Santo Spirito
 reason = "Claude's stage check: database check: The sentence means Croce Santo Spirito near Castelvetro Piacentino, not the church in Florence."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q102636"   # Castelvetro Piacentino
+reason = "Claude's stage check: database check: The sentence places the show in Croce Santo Spirito, a hamlet, but the fact gives only the municipality."
+review = false

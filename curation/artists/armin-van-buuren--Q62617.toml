@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q116419283"   # Alika Milova
 reason = "Claude's stage check: database check: The sentence gives only the first name Alika, and nothing links this singer to the Estonian Alika Milova."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1397383"   # Port of Amsterdam
+reason = "Claude's stage check: database check: The sentence places the show on Java-eiland, but the item is the port as a whole, located well to the west."
+review = false

@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q128089"   # Gaeta
 reason = "Claude's stage check: database check: He stayed in the fortress of Gaeta during a siege, which is not making a home there."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q656"   # Saint Petersburg
+reason = "Claude's stage check: database check: The sentence only says he served as a diplomat in Saint Petersburg, not that he composed there."
+review = false

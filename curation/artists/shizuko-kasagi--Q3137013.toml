@@ -54,3 +54,9 @@ role = "performed"
 place = "wd:Q34006"   # Hollywood
 reason = "Claude's stage check: database check: The sentence says the troupe travelled through Hollywood and met show business people, not that she performed there."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: The sentence says the party travelled through New York and met show people, not that she performed there."
+review = false

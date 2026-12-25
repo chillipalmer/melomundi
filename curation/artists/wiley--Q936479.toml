@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q63314145"   # Pay as U Go
 reason = "Claude's stage check: database check: The name read is Major Ace, an MC, but the item is the crew Pay As U Go."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2220704"   # East London
+reason = "Claude's stage check: database check: The sentence says Bow, East London, and the fact gives only East London."
+review = false

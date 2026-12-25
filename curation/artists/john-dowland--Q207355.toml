@@ -12,3 +12,9 @@ type = "work_arranged_by"
 artist = "wd:Q150767"   # Benjamin Britten
 reason = "Claude's stage check: database check: Britten wrote his own variations based on the song, which is not an arrangement of it."
 review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q207947"   # Ralph Vaughan Williams
+reason = "Claude's stage check: database check: The sentence names an arrangement of a hymn and does not say that Dowland wrote it."
+review = false

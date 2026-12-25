@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q773318"   # Quartier de Bercy
 reason = "Claude's stage check: database check: Bercy here means the concert arena, while the item is the administrative quarter."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1414059"   # parc Monceau
+reason = "Claude's stage check: database check: She lived in a building near the parc Monceau, not in the park itself."
+review = false

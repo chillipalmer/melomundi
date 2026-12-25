@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q52427"   # San Marco
 reason = "Claude's stage check: database check: The sentence means the basilica of San Marco and its chapel, but the item is the San Marco district."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q316074"   # Cipriano de Rore
+reason = "Claude's stage check: database check: The sentence only calls the style reminiscent of de Rore; it does not state that he influenced Monteverdi."
+review = false

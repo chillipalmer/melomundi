@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q234695"   # Dionne Warwick
 reason = "Claude's stage check: database check: They presented the same Sanremo song as a pairing of separate versions, which does not state that they performed together."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q317254"   # Chubby Checker
+reason = "Claude's stage check: database check: Let's Twist Again was sung by Chubby Checker but written by others."
+review = false

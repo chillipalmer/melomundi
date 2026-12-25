@@ -30,3 +30,9 @@ type = "played_with"
 artist = "wd:Q1234845"   # Maria
 reason = "Claude's stage check: database check: María is Paco's sister, but the item is a Japanese band."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5390766"   # José Luis Torregrosa
+reason = "Claude's stage check: database check: The item is a singer named José Luis Torregrosa; the producer José Torregrosa has his own item, Q55993763."
+review = false

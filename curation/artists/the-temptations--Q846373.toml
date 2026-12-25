@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q134691738"   # Cameron Winter
 reason = "Claude's stage check: database check: Cameron here is a Temptations singer, not the rock singer Cameron Winter born in 2002."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7772498"   # The Vibrations
+reason = "Claude's stage check: database check: The sentence means the singer Ricky Owens, but the match is his former group, the Vibrations."
+review = false

@@ -19,3 +19,9 @@ role = "studied"
 place = "wd:Q7008767"   # New Hope, Virginia
 reason = "Claude's stage check: database check: New Hope here is the Baptist church in Newark, not New Hope, Virginia."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q790541"   # Aventura
+reason = "Claude's stage check: database check: The sentence places the condo at Williams Island in Aventura, but the fact gives only Aventura."
+review = false

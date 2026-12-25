@@ -36,3 +36,15 @@ type = "influenced_by"
 artist = "wd:Q5950"   # James Brown
 reason = "Claude's stage check: database check: The Brown paired with Billy Wright is Roy Brown, not James Brown."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1514"   # Janis Joplin
+reason = "Claude's stage check: database check: They were only on the same festival bill; nothing says they played together."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6724843"   # Macon City Auditorium
+reason = "Claude's stage check: database check: He was overheard singing before Tharpe's performance; the sentence does not say he performed there."
+review = false

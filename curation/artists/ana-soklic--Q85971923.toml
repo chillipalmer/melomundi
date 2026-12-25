@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q21044636"   # Savica Falls
 reason = "Claude's stage check: database check: She comes from Savica, a settlement, but the item is the Savica waterfall."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2117325"   # Brestanica
+reason = "Claude's stage check: database check: The sentence names Rajhenburg Castle, but the item is the settlement of Brestanica."
+review = false

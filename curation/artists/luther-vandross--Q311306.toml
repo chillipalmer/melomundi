@@ -6,3 +6,15 @@ role = "born"
 place = "wd:Q2894927"   # Bellevue Hospital Center
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389190250", quote = "Luther Ronzoni Vandross Jr. was born on April 20, 1951, at Bellevue Hospital in the Kips Bay neighborhood of Manhattan, New York City." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q125121"   # Aretha Franklin
+reason = "Claude's stage check: database check: Her named rendition is A House Is Not a Home, a Bacharach and David song, not one Vandross wrote."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3195227"   # Kenny Lattimore
+reason = "Claude's stage check: database check: Lattimore only provided background vocals; he is not said to perform a work written by Vandross."
+review = false

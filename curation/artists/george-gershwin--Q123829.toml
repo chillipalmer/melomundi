@@ -30,3 +30,9 @@ role = "died"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence says he was taken to hospital and fell into a coma, but does not state his death."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q5464816"   # Folly Island
+reason = "Claude's stage check: database check: The sentence says he spent the summer there but not that he composed there."
+review = false

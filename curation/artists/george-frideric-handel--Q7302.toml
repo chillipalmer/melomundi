@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q23276"   # Surrey
 reason = "Claude's stage check: database check: The sentence places his stay at Barn Elms, Surrey, so Surrey alone is less specific."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1355125"   # Luis Gianneo
+reason = "Claude's stage check: database check: The sentence reports one set of variations on a Handel theme and states no influence on his music."
+review = false

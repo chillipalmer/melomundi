@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q185140"   # Joaquin Phoenix
 reason = "Claude's stage check: database check: Phoenix is the French band, not the actor Joaquin Phoenix."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q240523"   # Swizz Beatz
+reason = "Claude's stage check: database check: Swizz Beatz only sampled Technologic for a Busta Rhymes song; he did not perform or record the work."
+review = false

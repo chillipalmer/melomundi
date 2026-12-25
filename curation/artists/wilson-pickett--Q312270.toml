@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q218837"   # The Supremes
 reason = "Claude's stage check: database check: The Supremes sang You Keep Me Hangin' On but did not write it."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5928"   # Jimi Hendrix
+reason = "Claude's stage check: database check: Hey Joe was a hit for Hendrix but was not written by him."
+review = false

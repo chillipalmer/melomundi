@@ -30,3 +30,9 @@ type = "performed_work_by"
 artist = "wd:Q474045"   # Celia Cruz
 reason = "Claude's stage check: database check: The sentence says she sang a medley of Celia Cruz's hits, not works written by her."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q23543"   # Selena
+reason = "Claude's stage check: database check: The sentence says S performed Selena's hits, not that Selena wrote them."
+review = false

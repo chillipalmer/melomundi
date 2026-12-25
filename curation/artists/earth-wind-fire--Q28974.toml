@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q7919737"   # Venetian Theatre
 reason = "Claude's stage check: database check: The show was at the Venetian in Las Vegas, but the match is a theatre in Hillsboro, Oregon."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5149662"   # Columbia College Chicago
+reason = "Claude's stage check: database check: The members received honorary degrees there; no performance is stated."
+review = false

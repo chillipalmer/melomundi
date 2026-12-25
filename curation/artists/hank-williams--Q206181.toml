@@ -48,3 +48,15 @@ type = "text_set_by"
 artist = "wd:Q256813"   # Lucinda Williams
 reason = "Claude's stage check: database check: The sentence credits Lucinda Williams only with a recording and does not say she set his text to music."
 review = true
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q924232"   # Vince Gill
+reason = "Claude's stage check: database check: The sentence only says Gill made a recording for the album, not that he set Williams's words to music."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q380927"   # Alan Jackson
+reason = "Claude's stage check: database check: The sentence only says Alan Jackson made a recording for the album, not that he set Williams's text to music."
+review = false

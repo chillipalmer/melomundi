@@ -30,3 +30,9 @@ type = "teacher_of"
 artist = "wd:Q4516986"   # Seong-Jin Cho
 reason = "Claude's stage check: database check: The sentence only lists Cho among young pianists and does not state that Pletnev taught him."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q255"   # Ludwig van Beethoven
+reason = "Claude's stage check: database check: The sentence credits Pletnev only as conductor and does not say who made the arrangement."
+review = false

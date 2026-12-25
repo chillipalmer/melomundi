@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q1486"   # Buenos Aires
 reason = "Claude's stage check: database check: The family moved to Ciudadela, a more specific place than the Buenos Aires given in the fact."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7141903"   # Paseo La Plaza
+reason = "Claude's stage check: database check: The sentence says only that the play premiered there and does not state that Alcón performed."
+review = false

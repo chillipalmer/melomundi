@@ -12,3 +12,9 @@ type = "student_of"
 artist = "wd:Q2734870"   # Pablo Armando Fernández
 reason = "Claude's stage check: database check: The teacher is a musician named Armando Fernández, not the Cuban writer Pablo Armando Fernández."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q12273"   # Gijón
+reason = "Claude's stage check: database check: The sentence only says he took the bus to Gijón, not that he studied there."
+review = false

@@ -35,3 +35,9 @@ type = "played_with"
 artist = "wd:Q4355015"   # Jean Shepherd
 reason = "Claude's stage check: database check: The sentence means a musician of the band Navegante, but the item is the radio host Jean Shepherd (1921-1999)."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4865735"   # Bartosz Brenes
+reason = "Claude's stage check: database check: The lines show only a track by Barzo and his remix of her song, not music performed together."
+review = false

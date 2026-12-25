@@ -34,3 +34,15 @@ role = "performed"
 place = "wd:Q12804"   # Vienne
 reason = "Claude's stage check: database check: The French \"Vienne\" here means Vienna, Austria, but the item is the French department of Vienne."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q85127"   # Franz Fuchs
+reason = "Claude's stage check: database check: The item is an Austrian serial killer (1949-2000), not the singer on the 1955 recording."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q1268"   # Frédéric Chopin
+reason = "Claude's stage check: database check: Chopin and Franchomme composed a new Grand duo on themes from the opera; the sentence does not say they arranged Meyerbeer's work."
+review = false

@@ -42,3 +42,21 @@ type = "played_with"
 artist = "wd:Q7173047"   # Peter Buffett
 reason = "Claude's stage check: database check: The Peter who played Buddy Holly songs with Bowie at school is Peter Frampton, not Peter Buffett."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q287514"   # Marc Bolan
+reason = "Claude's stage check: database check: On this tour Bowie performed a mime act on the bill, so no music made with Bolan is stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q211770"   # T. Rex
+reason = "Claude's stage check: database check: Bowie only performed a mime act on the tour, so they did not make music together."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q541634"   # Bobby Bland
+reason = "Claude's stage check: database check: Bland was the singer whose record Bowie's band covered; he did not write \"I Pity the Fool\"."
+review = false

@@ -1,0 +1,14 @@
+# Olivier Messiaen
+artist = "wd:Q151593"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3592319"   # Étienne Pasquier
+reason = "Claude's stage check: database check: The sentence only says Messiaen met Pasquier among fellow prisoners, not that they played together."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q123359"   # Heinz Holliger
+reason = "Claude's stage check: database check: The sentence says only that Messiaen was composing a concerto for Holliger, not that Holliger performed it."
+review = false

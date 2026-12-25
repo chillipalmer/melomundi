@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q3851729"   # Mateo Arias
 reason = "Claude's stage check: database check: Téo is a guitarist in a 1976 Brazilian group, not the Colombian-American actor Mateo Arias."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q9696192"   # Capiba
+reason = "Claude's stage check: database check: The sentence says he was producing a tribute to Capiba, not that he arranged Capiba's works."
+review = false

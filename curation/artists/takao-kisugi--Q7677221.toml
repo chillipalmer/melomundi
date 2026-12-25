@@ -83,3 +83,21 @@ role = "performed"
 place = "wd:Q4474025"   # Panasonic Globe Theatre
 reason = "Claude's stage check: database check: The listed cast of the show does not include Kisugi, so a performance by them is not stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11244797"   # Studio Coast
+reason = "Claude's stage check: database check: The performers listed for the Studio Coast concert do not include Kisugi."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q83273"   # Ibaraki Prefecture
+reason = "Claude's stage check: database check: The sentences name the towns and halls of the concerts, but the fact gives only the prefecture."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11256933"   # Morio Agata
+reason = "Claude's stage check: database check: The sentence lists the band Virgin VS on a festival bill, not Agata himself or any playing together."
+review = false

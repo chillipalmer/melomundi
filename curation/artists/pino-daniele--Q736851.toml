@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q241"   # Cuba
 reason = "Claude's stage check: database check: The sentence states the more specific place Varadero, not just Cuba."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q832228"   # Santa Maria La Nova
+reason = "Claude's stage check: database check: The sentence means the square where he lived with two aunts, but the item is the church of that name."
+review = false

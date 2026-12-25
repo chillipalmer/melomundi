@@ -30,3 +30,9 @@ type = "student_of"
 artist = "wd:Q4764732"   # František Blažek
 reason = "Claude's stage check: database check: The match is a Czech architect, not the music theorist František Blažek."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q128708"   # Alexander Mackenzie
+reason = "Claude's stage check: database check: The item is the Canadian prime minister, not the composer and conductor who promoted Dvořák in England."
+review = false

@@ -18,3 +18,9 @@ type = "work_performed_by"
 artist = "wd:Q57208379"   # Nathy Peluso
 reason = "Claude's stage check: database check: This is Nathy of the group Tüxo, not the Argentine singer Nathy Peluso."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q261320"   # Paris-Bercy-Bourgogne-Pays-d'Auvergne railway station
+reason = "Claude's stage check: database check: The concerts were at the Bercy arena, but the item is a railway station."
+review = false

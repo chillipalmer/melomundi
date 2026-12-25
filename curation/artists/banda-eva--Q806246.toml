@@ -24,3 +24,15 @@ type = "has_member"
 artist = "wd:Q1291096"   # Eddie Gil
 reason = "Claude's stage check: database check: The sentence means a Salvador school friend, but the item is a Filipino musician."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q505384"   # Timbalada
+reason = "Claude's stage check: database check: The sentences name the singer Ninha, but the match is the band Timbalada."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q505384"   # Timbalada
+reason = "Claude's stage check: database check: The sentences name the singer Ninha, but the item is the band Timbalada."
+review = false

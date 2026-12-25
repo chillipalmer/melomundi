@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q1331922"   # Villers-Saint-Frambourg
 reason = "Claude's stage check: database check: The collegiate church of Saint-Frambourg he bought is in Senlis, not the village of Villers-Saint-Frambourg."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2983958"   # collégiale Saint-Frambourg de Senlis
+reason = "Claude's stage check: database check: The sentence only says he bought the abandoned chapel, not that he held a post or worked there."
+review = false

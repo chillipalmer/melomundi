@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q1334885"   # Simon Townshend
 reason = "Claude's stage check: database check: The co-writer in the Who is Pete Townshend, but the item is his brother Simon."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5883776"   # Holmshurst Manor
+reason = "Claude's stage check: database check: The sentence says only that Daltrey bought a farm there, not that S lived there."
+review = false

@@ -30,3 +30,21 @@ role = "performed"
 place = "wd:Q1055874"   # University of Bridgeport
 reason = "Claude's stage check: database check: He was guest composer at the festival; no performance is stated."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q269094"   # Richard Rodgers
+reason = "Claude's stage check: database check: He only attempted an arrangement of Lover that was seized before being played; that is arranging, not performing."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5543263"   # George Paxton
+reason = "Claude's stage check: database check: He only contributed arrangements to Paxton's band, which is not shared-credit collaboration."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q353943"   # John Lewis
+reason = "Claude's stage check: database check: Both only supplied arrangements to Davis's band; no work with shared credit between them is stated."
+review = false

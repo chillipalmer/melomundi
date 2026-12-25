@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q454933"   # Leo Brouwer
 reason = "Claude's stage check: database check: The line only credits Mitología de las aguas to Leo Brouwer and does not say they performed together."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2038255"   # Celina González
+reason = "Claude's stage check: database check: The names in brackets after the song title read as its authors, not as performers with Milanés."
+review = false

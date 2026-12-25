@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q942235"   # Santa Luzia
 reason = "Claude's stage check: database check: The sentence means a church in Honório Gurgel, Rio de Janeiro, not the town of Santa Luzia in Minas Gerais."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1754633"   # Vidigal
+reason = "Claude's stage check: database check: She only filmed a music video in Vidigal; no music was recorded there."
+review = false

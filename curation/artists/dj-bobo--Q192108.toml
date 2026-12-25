@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q210466"   # Red Bull Arena
 reason = "Claude's stage check: database check: The concert was in the Zentralstadion in Ulaanbaatar, Mongolia, not the stadium in Leipzig."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1164258"   # Dankner
+reason = "Claude's stage check: database check: The sentence means the keyboardist Phil Dankner, but the item is a band called Dankner."
+review = false

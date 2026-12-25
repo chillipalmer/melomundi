@@ -18,3 +18,21 @@ type = "performed_work_by"
 artist = "wd:Q1388488"   # Noel Edmonds
 reason = "Claude's stage check: database check: Edmonds is the songwriter Kenneth \"Babyface\" Edmonds, not the television presenter Noel Edmonds."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1571747"   # The Time
+reason = "Claude's stage check: database check: The Time recorded Get It Up, but Prince wrote it."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2630403"   # YoungBloodZ
+reason = "Claude's stage check: database check: The sentence credits Sean P, one member, but the item is the duo YoungBloodZ."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2630403"   # YoungBloodZ
+reason = "Claude's stage check: database check: The sentence names the rapper Sean P as the featured artist, but the match is his group YoungBloodZ."
+review = false

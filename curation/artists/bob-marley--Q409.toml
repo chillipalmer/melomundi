@@ -18,3 +18,9 @@ type = "student_of"
 artist = "wd:Q192112"   # Peter Higgs
 reason = "Claude's stage check: database check: The match is the physicist Peter Higgs, not the singer Joe Higgs who taught Marley."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q16988953"   # Keskidee Centre
+reason = "Claude's stage check: database check: He filmed a music video there; the sentence does not say he recorded music at the venue."
+review = false

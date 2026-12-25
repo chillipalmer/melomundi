@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q5058709"   # Mihăileni
 reason = "Claude's stage check: database check: Several places are called Mihăileni; the item is a commune in Harghita, and nothing in the sentence supports that one."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q19660"   # Bucharest
+reason = "Claude's stage check: database check: The sentences say he was born near or outside Bucharest, not in it."
+review = false

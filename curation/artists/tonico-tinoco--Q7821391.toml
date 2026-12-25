@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q506364"   # Francisco Ribeiro
 reason = "Claude's stage check: database check: The item is a Portuguese musician born in 1965, not the co-writer of the 1946 song Chico Mineiro."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q944467"   # Pratânia
+reason = "Claude's stage check: database check: The sentence says they lived in Botucatu (Q1625598), but the item is Pratânia, a different municipality."
+review = false

@@ -6,3 +6,21 @@ role = "performed"
 place = "wd:Q44241"   # San Juan
 reason = "Claude's stage check: database check: The sentence means San Juan, Puerto Rico, but the item is San Juan, Argentina."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q205352"   # Zion & Lennox
+reason = "Claude's stage check: database check: The sentence names Zion alone, but the item is the duo Zion & Lennox."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18857653"   # Ñejo & Dálmata
+reason = "Claude's stage check: database check: The sentence means Ñejo alone, but the item is the duo Ñejo & Dálmata."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1543804"   # Jowell & Randy
+reason = "Claude's stage check: database check: The sentences name only Randy as the featured artist, but the item is the duo Jowell & Randy."
+review = false

@@ -30,3 +30,9 @@ type = "work_performed_by"
 artist = "wd:Q165789"   # Oxmo Puccino
 reason = "Claude's stage check: database check: The sentence says Oxmo Puccino was influenced by Brel, not that he performed a work by him."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1126"   # Luxembourg Province
+reason = "Claude's stage check: database check: The sentence places the recital at the Halles d'Arlon, so the province alone is less specific than stated."
+review = false

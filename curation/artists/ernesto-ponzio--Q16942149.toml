@@ -1,0 +1,14 @@
+# Ernesto Ponzio
+artist = "wd:Q16942149"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1622565"   # Lanús
+reason = "Claude's stage check: database check: The sentence says Lanús Oeste, a separate locality, but the match is only the city of Lanús."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16941795"   # Alfredo Eusebio Gobbi
+reason = "Claude's stage check: database check: Gobbi wrote a later alternative lyric to the tune; no joint work with Ponzio is stated."
+review = false

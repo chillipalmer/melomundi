@@ -61,3 +61,9 @@ type = "played_with"
 artist = "wd:Q192133"   # Robert Johnson
 reason = "Claude's stage check: database check: The item is the Delta blues guitarist, not the pastor's son who sang in her vocal group."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q200959"   # Carnegie Hall
+reason = "Claude's stage check: database check: The sentence only says a promoter approached her to perform at Carnegie Hall, not that she did."
+review = false

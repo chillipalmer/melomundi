@@ -29,3 +29,21 @@ type = "played_with"
 artist = "wd:Q490381"   # Michael Haydn
 reason = "Claude's stage check: database check: The Haydn who visited Vienna and played chamber music with Mozart was Joseph, not Michael."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q440486"   # Viviana Sofronitsky
+reason = "Claude's stage check: database check: The sentence is a bare name and does not state that she performed his work."
+review = false
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q106641"   # Johann Christian Bach
+reason = "Claude's stage check: database check: The sentence says he met Bach and was marked by him, not that he studied with him."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q72"   # Zurich
+reason = "Claude's stage check: database check: Zurich is named only as a point on the way home, not as a place where he performed."
+review = false

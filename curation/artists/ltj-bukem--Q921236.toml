@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q16954728"   # Mystic Moods Orchestra
 reason = "Claude's stage check: database check: The 1996 track is with a drum and bass act called Mystic Moods, not the 1960s-70s easy-listening Mystic Moods Orchestra."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q105875"   # Herbie Hancock
+reason = "Claude's stage check: database check: Bukem remixed a Hancock track, which is not performing a work written by him."
+review = false

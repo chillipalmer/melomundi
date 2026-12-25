@@ -36,3 +36,9 @@ type = "work_performed_by"
 artist = "wd:Q7416573"   # Sandra Church
 reason = "Claude's stage check: database check: The recording needs an alto flute player, but the item is Sandra Church the actress."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7416573"   # Sandra Church
+reason = "Claude's stage check: database check: The match is the American actress Sandra Church, not the instrumentalist who recorded this chamber music with Previn."
+review = false

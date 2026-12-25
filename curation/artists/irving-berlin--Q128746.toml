@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q38"   # Italy
 reason = "Claude's stage check: database check: The sentence says the show was staged in Italy, not that Berlin himself performed there."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q235065"   # Broadway theatre
+reason = "Claude's stage check: database check: The sentence only says Berlin was an owner of the Music Box Theatre, which is not a post held, and Broadway is less specific than the theatre named."
+review = false

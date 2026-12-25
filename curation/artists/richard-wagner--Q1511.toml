@@ -72,3 +72,33 @@ type = "teacher_of"
 artist = "wd:Q694070"   # Felix Mottl
 reason = "Claude's stage check: database check: The sentence calls Mottl a notable interpreter, not a pupil of Wagner."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q313917"   # Fromental Halévy
+reason = "Claude's stage check: database check: Wagner made a piano-vocal reduction of Halévy's opera, which is arranging it, not performing it."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q309709"   # Thomas Arne
+reason = "Claude's stage check: database check: Wagner composed an overture transcribing Arne's ode, which is arranging it, not performing it."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q154812"   # Carl Maria von Weber
+reason = "Claude's stage check: database check: The sentence only lists composers worth naming and does not say Wagner performed Weber's works."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q214063"   # Ludwig Geyer
+reason = "Claude's stage check: database check: Geyer is described as a painter, actor and playwright, not a musician."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q81427"   # Ravello
+reason = "Claude's stage check: database check: Ravello was one of several stopping places during ten months in Italy; no home or months-long stay there is stated."
+review = false

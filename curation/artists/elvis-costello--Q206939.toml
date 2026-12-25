@@ -60,3 +60,9 @@ type = "influenced_by"
 artist = "wd:Q193645"   # Quincy Jones
 reason = "Claude's stage check: database check: Jones here is a country singer, George Jones, not Quincy Jones."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1545232"   # Sam & Dave
+reason = "Claude's stage check: database check: Sam and Dave recorded the song but did not write it, so it is not a work written by them."
+review = false

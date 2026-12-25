@@ -24,3 +24,21 @@ role = "performed"
 place = "wd:Q1726"   # Munich
 reason = "Claude's stage check: database check: A Munich museum exhibited Kraftwerk 3-D pieces; no performance is stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q430682"   # Tate
+reason = "Claude's stage check: database check: The sentence says an exhibit toured to the Tate Gallery, not that the group performed there."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q45752"   # LCD Soundsystem
+reason = "Claude's stage check: database check: LCD Soundsystem built its own song on a sample of \"The Robots\", which is not performing or recording Kraftwerk's work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q45188"   # Coldplay
+reason = "Claude's stage check: database check: Coldplay used the melody of \"Computer Love\" within their own song \"Talk\", which is not performing Kraftwerk's work."
+review = false

@@ -36,3 +36,9 @@ type = "work_performed_by"
 artist = "wd:Q130798"   # Kendrick Lamar
 reason = "Claude's stage check: database check: Lamar only sampled the song in a new one, which is not performing or recording Bon Iver's work."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q729978"   # Mediolanum
+reason = "Claude's stage check: database check: The sentence means the modern concert arena in Milan, but the item is the ancient Roman city of Mediolanum."
+review = false

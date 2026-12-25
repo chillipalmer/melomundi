@@ -12,3 +12,15 @@ type = "played_with"
 artist = "wd:Q3530806"   # Tom Morgan
 reason = "Claude's stage check: database check: The item is an Australian singer, not the guitarist of the 1960s Mynah Birds."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6847938"   # Mike McKenna
+reason = "Claude's stage check: database check: The sentence says they co-wrote a song, which is collaboration, not playing together."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1386098"   # Melvin Franklin
+reason = "Claude's stage check: database check: Franklin is called David Ruffin's self-proclaimed cousin, not a relative of Rick James."
+review = false

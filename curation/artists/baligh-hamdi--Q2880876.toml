@@ -18,3 +18,9 @@ type = "work_performed_by"
 artist = "wd:Q125106"   # Salma Hayek
 reason = "Claude's stage check: database check: The sentence means an Arab singer called Salma, not the actress Salma Hayek."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q85"   # Cairo
+reason = "Claude's stage check: database check: The sentence gives the Shubra district of Cairo, and the fact says only Cairo."
+review = false

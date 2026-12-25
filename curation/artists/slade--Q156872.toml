@@ -18,3 +18,9 @@ type = "has_member"
 artist = "wd:Q6467756"   # John Berry
 reason = "Claude's stage check: database check: The item is the American guitarist John Berry (1963-2016), not Slade's bassist and singer."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1428813"   # Hanoi Rocks
+reason = "Claude's stage check: database check: The sentence only lists other artists and does not say that Slade influenced them."
+review = false

@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q20593168"   # Encrucijada
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1279489460", quote = "His family moved to the small village of Encrucijada when he was 6 years old." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q19893323"   # Lilí Martínez
+reason = "Claude's stage check: database check: The sentence only says he was approached with the idea of recording the songs, not that he did."
+review = false

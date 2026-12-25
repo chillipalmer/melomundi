@@ -29,3 +29,27 @@ type = "influenced"
 artist = "wd:Q2142219"   # Vincent Delerm
 reason = "Claude's stage check: database check: The sentence calls Delerm an exponent of Nouvelle Chanson and does not say Barbara influenced him."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q156485"   # Juliette Gréco
+reason = "Claude's stage check: database check: Gréco was the singer of these songs, and the sentences do not say she wrote them."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q262294"   # Keren Ann
+reason = "Claude's stage check: database check: The sentence only names Keren Ann as an exponent of Nouvelle Chanson and does not say Barbara influenced her."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q234737"   # Émilie Simon
+reason = "Claude's stage check: database check: The sentence only names Simon as an exponent of Nouvelle Chanson and states no influence from Barbara."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3291323"   # Marianne Oswald
+reason = "Claude's stage check: database check: Marianne Oswald was a singer whose repertoire Barbara sang; the sentence does not say Oswald wrote the songs."
+review = false

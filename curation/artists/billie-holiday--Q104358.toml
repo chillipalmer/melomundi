@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q1589718"   # House of the Good Shepherd
 reason = "Claude's stage check: database check: The match is a building in Slovakia, not the American Catholic reform school."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2129867"   # Ram Ramirez
+reason = "Claude's stage check: database check: The sentence only says the writers tried to interest Holiday in the song, not that she performed it."
+review = false

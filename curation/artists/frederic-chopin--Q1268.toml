@@ -54,3 +54,21 @@ type = "work_performed_by"
 artist = "wd:Q35495997"   # Krzysztof Książek
 reason = "Claude's stage check: database check: The sentence is only a bare name in a list and does not say he performed a work by Chopin."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1649419"   # Salle Pleyel
+reason = "Claude's stage check: database check: The item is the present hall in rue du Faubourg Saint-Honoré, opened in 1927, not the earlier Pleyel rooms where Chopin played."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1393493"   # Saxon Palace
+reason = "Claude's stage check: database check: The sentence says only that the Lyceum was housed there; the family is said to have moved to Warsaw, not into the palace."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q434328"   # Leopold Godowsky
+reason = "Claude's stage check: database check: The sentence is only a name and dates and does not say he performed Chopin."
+review = false

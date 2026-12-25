@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q7712247"   # The Aces
 reason = "Claude's stage check: database check: The sentence names Winston Samuels, a singer, but the match is the group The Aces."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11682491"   # Higgs and Wilson
+reason = "Claude's stage check: database check: The sentence names Roy Wilson alone, but the item is the duo Higgs and Wilson."
+review = false

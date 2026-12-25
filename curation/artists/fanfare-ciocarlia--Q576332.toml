@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q2300760"   # Mitsou Gélinas
 reason = "Claude's stage check: database check: The Mitsou of the Gypsy Queens & Kings tour is a Romani singer, not the Canadian Mitsou Gélinas."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q465862"   # Steppenwolf
+reason = "Claude's stage check: database check: Steppenwolf made Born to Be Wild famous, but Mars Bonfire wrote it."
+review = false

@@ -36,3 +36,9 @@ type = "student_of"
 artist = "wd:Q3436307"   # Robert Homer Simpson
 reason = "Claude's stage check: database check: The item is an American meteorologist, not the young trombone player Robert Simpson."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1043326"   # East Village
+reason = "Claude's stage check: database check: The sentence gives the exact address, 151 Avenue B, but the fact gives only the neighbourhood."
+review = false

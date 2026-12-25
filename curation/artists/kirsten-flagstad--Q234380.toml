@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The sentence means the Covent Garden opera house, but the match is the London district."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6819864"   # Mermaid Theatre
+reason = "Claude's stage check: database check: The sentence means the first Mermaid Theatre of 1951, but the item is the later theatre at Puddle Dock."
+review = false

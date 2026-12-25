@@ -30,3 +30,9 @@ type = "collaborated"
 artist = "wd:Q7733175"   # The Falcons
 reason = "Claude's stage check: database check: The Falcons and Redding only appear on the same multi-artist album, with no shared work stated."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q82222"   # Little Richard
+reason = "Claude's stage check: database check: He worked with Little Richard's backing band, the Upsetters, not with Little Richard himself."
+review = false

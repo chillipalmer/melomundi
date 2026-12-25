@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q618352"   # Kevin Hart
 reason = "Claude's stage check: database check: The match is the comedian Kevin Hart, not Pantera's early singer."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1661036"   # Incubus
+reason = "Claude's stage check: database check: They were only on the same festival line-up; nothing says they made music together."
+review = false

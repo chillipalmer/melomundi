@@ -54,3 +54,9 @@ role = "performed"
 place = "wd:Q3432639"   # Santa Rosa River
 reason = "Claude's stage check: database check: The item is a river near the Argentine-Brazilian border, but the sentence means the Rio Rosa cabaret in Mexico."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5532691"   # Generoso Jiménez
+reason = "Claude's stage check: database check: Jiménez is named only as an arranger for Moré; the sentence does not say they performed together."
+review = false

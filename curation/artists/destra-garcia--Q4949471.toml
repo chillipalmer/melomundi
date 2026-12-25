@@ -18,3 +18,9 @@ role = "studied"
 place = "wd:Q8565218"   # Fox School of Business and Management
 reason = "Claude's stage check: database check: The sentence names no Temple University or Philadelphia; the Fox School is only a similar name."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18419"   # Brooklyn
+reason = "Claude's stage check: database check: The sentence says she won the Road March title at the Brooklyn carnival, not that she performed there."
+review = false

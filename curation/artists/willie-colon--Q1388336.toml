@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q51103"   # Cali
 reason = "Claude's stage check: database check: The sentence is about his death in hospital and says nothing of a performance in Cali."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21427392"   # Willie Colón & Héctor Lavoe
+reason = "Claude's stage check: database check: The name read is Héctor Lavoe, but the item is the duo Willie Colón & Héctor Lavoe, to which Colón belonged."
+review = false

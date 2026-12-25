@@ -12,3 +12,27 @@ type = "influenced"
 artist = "wd:Q185610"   # will.i.am
 reason = "Claude's stage check: database check: The sentence is a bare list of names and states no influence by Shakira."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q47447"   # Ed Sheeran
+reason = "Claude's stage check: database check: The sentence is only a list of names and says nothing of Shakira influencing Sheeran."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q17478270"   # Sebastián Yatra
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no influence by Shakira."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q64214980"   # Simaria Mendes
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no influence by Shakira."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q138824"   # Danna Paola
+reason = "Claude's stage check: database check: The sentence is a bare list of names and never says they were influenced by Shakira."
+review = false

@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q38733"   # Helena
 reason = "Claude's stage check: database check: The sentences mean Helena, Arkansas, home of KFFA, but the item is Helena, Montana."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q322236"   # Roosevelt Sykes
+reason = "Claude's stage check: database check: The list is misread: \"With Roosevelt Sykes\" heads the next album, not the 1960 one, and shows no shared credit."
+review = false

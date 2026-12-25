@@ -30,3 +30,9 @@ role = "active"
 place = "wd:Q6508602"   # Higher Institute of Arabic Music
 reason = "Claude's stage check: database check: The old Institute of Arabic Music in Cairo is meant, not the later Higher Institute in Giza."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12221549"   # Ṭāhir Abū Fāshā
+reason = "Claude's stage check: database check: The sentence only says he set five poems from Abu Fasha's poetry, not that the poet took part, so this is set_text_by."
+review = false

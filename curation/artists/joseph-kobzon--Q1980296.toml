@@ -18,3 +18,9 @@ role = "active"
 place = "wd:Q2177054"   # Russian Institute of Theatre Arts
 reason = "Claude's stage check: database check: The sentence means the separate Institute of Theatrical Art that Kobzon headed, not GITIS."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4315020"   # Mustai Karim Theatre
+reason = "Claude's stage check: database check: The sentence reports a memorial plaque unveiled at the theatre in 2019, not a performance by him."
+review = false

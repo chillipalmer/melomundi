@@ -22,3 +22,9 @@ type = "teacher_of"
 artist = "wd:Q11866280"   # Jean l'Héritier
 reason = "Claude's stage check: database check: The sentence only says his pupils may have included Lhéritier, so the teaching is not stated as fact."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q316074"   # Cipriano de Rore
+reason = "Claude's stage check: database check: The sentence says de Rore parodied or quoted Josquin's works, not that he was influenced by him."
+review = false

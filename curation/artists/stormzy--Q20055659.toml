@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence says he grew up in South Norwood, London, and the fact gives only London."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7377896"   # Ruff Sqwad
+reason = "Claude's stage check: database check: The instrumental is by XTC, an individual producer, but the match is the group Ruff Sqwad."
+review = false

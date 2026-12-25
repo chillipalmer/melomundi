@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q3771949"   # Glen Duncan
 reason = "Claude's stage check: database check: The Glen Duncan featured on the recording is the bluegrass musician, not the British writer."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q310300"   # James Taylor
+reason = "Claude's stage check: database check: They only appeared on the same bill; nothing says they made music together."
+review = false

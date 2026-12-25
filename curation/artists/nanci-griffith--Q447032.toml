@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q1456"   # South Carolina
 reason = "Claude's stage check: database check: The sentence names the city of Columbia, while the fact gives only South Carolina."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q16559"   # Austin
+reason = "Claude's stage check: database check: She grew up in Rollingwood, a suburb of Austin, so Austin is not the place stated."
+review = false

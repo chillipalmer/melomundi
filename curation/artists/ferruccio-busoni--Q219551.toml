@@ -6,3 +6,21 @@ role = "active"
 place = "wd:Q1891"   # Bologna
 reason = "Claude's stage check: database check: He was only offered the directorship in Bologna; the sentence does not say he held it."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q83326"   # Béla Bartók
+reason = "Claude's stage check: database check: The sentence says the series included a Bartók premiere, not that Busoni performed it."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q56158"   # Georges Bizet
+reason = "Claude's stage check: database check: The sentence describes a new Busoni work based on Bizet's themes, not an arrangement of Bizet's work."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q57257"   # Peter Cornelius
+reason = "Claude's stage check: database check: The sentence only reports an offer to commission a fantasy on Cornelius's opera, not that Busoni arranged it."
+review = false

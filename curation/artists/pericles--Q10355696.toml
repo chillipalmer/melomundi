@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q10303881"   # Izaías e seus Chorões
 reason = "Claude's stage check: database check: The sentences mean the pagode singer Izaías, not the choro group Izaías e seus Chorões."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q206105"   # Matinhos
+reason = "Claude's stage check: database check: The sentence says Pico de Matinhos, a more specific place than the municipality."
+review = false

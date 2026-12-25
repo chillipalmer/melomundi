@@ -12,3 +12,15 @@ role = "based"
 place = "wd:Q1524"   # Athens
 reason = "Claude's stage check: database check: The sentences mean Athens, Georgia, not the Greek capital."
 review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q111949817"   # St. Mary's Episcopal Church
+reason = "Claude's stage check: database check: The band only rehearsed in the church for a few months, which does not make it their base."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1123997"   # Waldorf-Astoria Hotel (New York, N.Y.)
+reason = "Claude's stage check: database check: The sentence only places the induction ceremony there and does not say the band performed."
+review = false

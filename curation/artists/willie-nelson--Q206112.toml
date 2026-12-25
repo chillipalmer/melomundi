@@ -48,3 +48,9 @@ role = "performed"
 place = "wd:Q109058029"   # Tootsie's Cabaret Miami
 reason = "Claude's stage check: database check: The sentence means Tootsie's bar in Nashville, but the item is a strip club in Miami."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6701696"   # Promise of the Real
+reason = "Claude's stage check: database check: The sentence means Nelson's son Lukas, but the item is the band Promise of the Real."
+review = false

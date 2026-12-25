@@ -12,3 +12,15 @@ type = "collaborated"
 artist = "wd:Q977067"   # Trombone Shorty
 reason = "Claude's stage check: database check: The sentence means the grime MC Shorty, but the item is the trombonist Trombone Shorty."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q63313993"   # D-Block Europe
+reason = "Claude's stage check: database check: The sentence names the rapper Young Adz, but the match is the group D-Block Europe."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q63313993"   # D-Block Europe
+reason = "Claude's stage check: database check: The sentence names the rapper Young Adz (Q130045759), but the item is his group D-Block Europe."
+review = false

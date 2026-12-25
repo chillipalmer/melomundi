@@ -6,3 +6,9 @@ type = "student_of"
 artist = "wd:Q6138877"   # Juan Brito
 reason = "Claude's stage check: database check: The item is a Dominican baseball player, not the Peruvian guitar teacher."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2634400"   # Constitutional Province of Callao
+reason = "Claude's stage check: database check: The sentence gives calle Zepita in Callao as the birthplace, and the fact gives only the province."
+review = false

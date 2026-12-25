@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q5525957"   # Gary Smith
 reason = "Claude's stage check: database check: The item is a British avant-garde guitarist, not the producer of Come On Pilgrim."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q464476"   # Black Flag
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not state that Black Flag influenced the Pixies."
+review = false

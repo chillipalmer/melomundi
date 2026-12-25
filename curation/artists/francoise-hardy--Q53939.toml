@@ -30,3 +30,9 @@ role = "studied"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: She studied astrology there, not music, and no school is named."
 review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q539143"   # Simon Napier-Bell
+reason = "Claude's stage check: database check: He is named as an arranger on an album, but nothing says the works he arranged were written by Hardy."
+review = false

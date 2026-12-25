@@ -12,3 +12,9 @@ role = "studied"
 place = "wd:Q41497113"   # Sorbonne University
 reason = "Claude's stage check: database check: The item is the university created in 2018, not the historic Sorbonne of his lifetime."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q123559"   # al-Andalus
+reason = "Claude's stage check: database check: The sentence means Spain, where the modern poet was exiled, but the item is the medieval Muslim-ruled territory of 711-1492."
+review = false

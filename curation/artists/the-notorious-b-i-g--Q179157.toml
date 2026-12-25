@@ -12,3 +12,9 @@ role = "studied"
 place = "wd:Q7270573"   # Queen of All Saints Church
 reason = "Claude's stage check: database check: He attended Queen of All Saints Middle School, but the item is the church building."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5508461"   # Fulton Street
+reason = "Claude's stage check: database check: He spent time on Fulton Street as a child; the sentence does not say he had a home there."
+review = false

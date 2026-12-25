@@ -1,0 +1,8 @@
+# Camané
+artist = "wd:Q718180"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q28843094"   # Luís Macedo
+reason = "Claude's stage check: database check: The sentence means the poet Luís de Macedo (Q123250637), but the item is a Portuguese military man of the same name."
+review = false
