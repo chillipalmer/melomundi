@@ -48,3 +48,9 @@ type = "played_with"
 artist = "wd:Q1779"   # Louis Armstrong
 reason = "Claude's stage check: database check: They only shared the same bill and never recorded together; no joint playing is stated."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q727693"   # Eddie Durham
+reason = "Claude's stage check: database check: The sentence only says they were co-arrangers, which is collaboration, not playing together."
+review = false

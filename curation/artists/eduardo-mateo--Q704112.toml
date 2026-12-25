@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: Panamericano is a restaurant where Mateo played, not the Americas."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1486"   # Buenos Aires
+reason = "Claude's stage check: database check: The sentence says Denoir was recording in Buenos Aires and wanted Mateo to join, not that he recorded there."
+review = false

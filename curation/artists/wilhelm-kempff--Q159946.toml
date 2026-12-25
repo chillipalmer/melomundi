@@ -90,3 +90,9 @@ role = "recorded"
 place = "wd:Q64"   # Berlin
 reason = "Claude's stage check: database check: The sentences shown list works and a Berlin premiere, not a recording made in Berlin."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q284702"   # Ginette Neveu
+reason = "Claude's stage check: database check: They only took part in the same Beethoven festival; the sentence does not say they played together."
+review = false

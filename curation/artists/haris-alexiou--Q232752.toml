@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q16328732"   # Panos Tzavellas
 reason = "Claude's stage check: database check: She sang on Tzavellas's album, but the sentence does not say he wrote the song."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6433511"   # Kostas Mountakis
+reason = "Claude's stage check: database check: The sentence says she took part in Mountakis's own album, which is working together rather than performing his work without him."
+review = false

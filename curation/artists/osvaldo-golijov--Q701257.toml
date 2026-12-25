@@ -1,0 +1,8 @@
+# Osvaldo Golijov
+artist = "wd:Q701257"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4951274"   # María Guinand
+reason = "Claude's stage check: database check: The sentence only says he often worked with Guinand; it credits performing his work to Upshaw, not to her."
+review = false

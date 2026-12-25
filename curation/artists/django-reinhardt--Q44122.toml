@@ -24,3 +24,15 @@ role = "performed"
 place = "wd:Q747360"   # Café Society
 reason = "Claude's stage check: database check: Café Society Uptown was the separate club on East 58th Street, but the match is placed at the downtown club in Greenwich Village."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1351751"   # Lonnie Johnson
+reason = "Claude's stage check: database check: The sentence only says Johnson was in an acquaintance's record collection and states no influence on Reinhardt."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1344139"   # Joe Venuti
+reason = "Claude's stage check: database check: Venuti is only named in an acquaintance's record collection, and no influence on Reinhardt is stated."
+review = false

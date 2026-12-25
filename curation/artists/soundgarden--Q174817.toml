@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q482993"   # Park City
 reason = "Claude's stage check: database check: The show was at City Park in New Orleans, not in Park City, Utah."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4024135"   # Zen Guerrilla
+reason = "Claude's stage check: database check: The sentence names the singer Marcus Durant, but the item is the band Zen Guerrilla."
+review = false

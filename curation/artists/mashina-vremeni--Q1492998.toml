@@ -71,3 +71,15 @@ role = "performed"
 place = "wd:Q4365635"   # Lenin Square (Novosibirsk)
 reason = "Claude's stage check: database check: The concert was on Lenin Square in Ryazan, but the item is the square in Novosibirsk."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q4349701"   # Q4349701
+reason = "Claude's stage check: database check: The sentence gives the school at house 3a, but the fact gives only the street."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q4258792"   # Maxim Leonidov
+reason = "Claude's stage check: database check: The sentence only says Leonidov heard the band in 1981; it states no influence on his music."
+review = false

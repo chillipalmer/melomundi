@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q1197"   # Lower Saxony
 reason = "Claude's stage check: database check: The sentence names the village of Forst, so Lower Saxony is less specific than stated."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q713750"   # West Germany
+reason = "Claude's stage check: database check: The sentence gives the village of Forst, but the fact says only West Germany."
+review = false

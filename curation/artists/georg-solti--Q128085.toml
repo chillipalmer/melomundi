@@ -124,3 +124,9 @@ type = "played_with"
 artist = "wd:Q4979975"   # Sylvia Stahlman
 reason = "Claude's stage check: database check: The sentence says only that Solti recruited her to the opera house, not that they performed together."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q9125"   # Winterthur
+reason = "Claude's stage check: database check: The sentence only says he gave concerts with the Winterthur city orchestra, not that they were in Winterthur."
+review = false

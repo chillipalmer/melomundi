@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q215072"   # John Goodman
 reason = "Claude's stage check: database check: Goodman here is the bandleader Benny Goodman, not the actor John Goodman."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q354508"   # Sun Ra
+reason = "Claude's stage check: database check: The sentence says only that Sun Ra worked as an arranger, not that they performed together."
+review = false

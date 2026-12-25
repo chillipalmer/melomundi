@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q256732"   # Martina McBride
 reason = "Claude's stage check: database check: Martina is Tricky's young vocalist Martina Topley-Bird, not the country singer Martina McBride."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q42455"   # Björk
+reason = "Claude's stage check: database check: A brief relationship is a love affair, not a spouse or partner as the family role requires."
+review = false

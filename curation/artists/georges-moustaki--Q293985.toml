@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q3361167"   # Hôtel des Deux-Ponts
 reason = "Claude's stage check: database check: He lived in rue des Deux-Ponts in Paris; the match is a building in Strasbourg."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3434524"   # théâtre du Rond-Point
+reason = "Claude's stage check: database check: The photo caption only places him at the theatre and does not say he performed there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1804"   # Barbara
+reason = "Claude's stage check: database check: Barbara only sang his film song, which is work_performed_by rather than collaboration."
+review = false

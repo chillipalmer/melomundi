@@ -6,3 +6,9 @@ type = "influenced_by"
 artist = "wd:Q538681"   # Elvira Ríos
 reason = "Claude's stage check: database check: The sentence only says Ríos was popular at the time, not that she influenced Gatica."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q953117"   # Olga Guillot
+reason = "Claude's stage check: database check: The sentence only says she became popular then and states no influence on Gatica."
+review = false

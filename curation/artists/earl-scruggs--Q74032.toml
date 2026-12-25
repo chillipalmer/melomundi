@@ -30,3 +30,15 @@ type = "played_with"
 artist = "wd:Q310300"   # James Taylor
 reason = "Claude's stage check: database check: They only appeared on the same bill; nothing says they made music together."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q888022"   # Bob Johnston
+reason = "Claude's stage check: database check: The sentence only reports the label's intention to try Johnston as producer, not that they worked together."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q511691"   # Cleveland County
+reason = "Claude's stage check: database check: The sentence gives the more specific Flint Hill community, but the fact says only Cleveland County."
+review = false

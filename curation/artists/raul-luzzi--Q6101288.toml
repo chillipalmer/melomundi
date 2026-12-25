@@ -6,3 +6,15 @@ role = "performed"
 place = "wd:Q37951"   # Sapporo
 reason = "Claude's stage check: database check: The sentence says only that they travelled through cities such as Sapporo, not that he performed there."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5562952"   # Ginamaría Hidalgo
+reason = "Claude's stage check: database check: The sentence only says he performed and toured with her, which is played_with and not a shared credit."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10750565"   # José Luis Rodríguez
+reason = "Claude's stage check: database check: The sentence is a bare list item with a name and does not say they played together."
+review = false

@@ -12,3 +12,15 @@ type = "collaborated"
 artist = "wd:Q1362514"   # Armik
 reason = "Claude's stage check: database check: The sentence only says \"the guitarist\" and never names Armik; the Grammy-winning guitarist's album is Santana's."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q30449"   # Avril Lavigne
+reason = "Claude's stage check: database check: Sharing the stage at an awards event does not show that they made music together."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q523240"   # Concord
+reason = "Claude's stage check: database check: The item is Concord, Massachusetts, but the West Coast tour stop means Concord, California."
+review = false

@@ -18,3 +18,15 @@ type = "performed_work_by"
 artist = "wd:Q2129867"   # Ram Ramirez
 reason = "Claude's stage check: database check: The sentence only says the writers tried to interest Holiday in the song, not that she performed it."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q20737466"   # Jimmy Davis
+reason = "Claude's stage check: database check: The sentence says only that the writers tried to interest her in the song, not that she performed it."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1689431"   # Jimmy Rushing
+reason = "Claude's stage check: database check: The sentence only says Rushing called her unprofessional, not that they performed together."
+review = false

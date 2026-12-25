@@ -1,0 +1,8 @@
+# Carlos Mejía Godoy
+artist = "wd:Q2501478"
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q7121567"   # Pablo Antonio Cuadra
+reason = "Claude's stage check: database check: Sentence says only that the work was inspired by Cuadra's poems, not that it sets his text."
+review = false

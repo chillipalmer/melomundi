@@ -67,3 +67,15 @@ type = "performed_work_by"
 artist = "wd:Q466422"   # Patty Pravo
 reason = "Claude's stage check: database check: Patty Pravo is named only as the singer of La bambola, not as its writer."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q12439"   # Detroit
+reason = "Claude's stage check: database check: The sentences place her upbringing in the suburbs of Pontiac and Rochester Hills, not Detroit itself."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1699312"   # John Benitez
+reason = "Claude's stage check: database check: Only a brief romance is stated, not a spouse or lasting partner."
+review = false

@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q7819262"   # Tommy Brown
 reason = "Claude's stage check: database check: The sentence means Hallyday's musical director who worked with Mick Jones, not the American singer born in 1931."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q718501"   # Miossec
+reason = "Claude's stage check: database check: Miossec wrote the songs that Hallyday sang, which the instructions class as performed_work_by, not collaborated."
+review = false

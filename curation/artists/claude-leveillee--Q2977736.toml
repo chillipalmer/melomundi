@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q1138922"   # Le Chat Noir
 reason = "Claude's stage check: database check: The sentence means Le Chat Noir in Montreal, but the item is the cabaret in Paris."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2983691"   # Collège Sainte-Marie de Montréal
+reason = "Claude's stage check: database check: The sentence names the Salles du Gesù, a venue with its own item, but the match is the college."
+review = false

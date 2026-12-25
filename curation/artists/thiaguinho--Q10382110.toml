@@ -12,3 +12,15 @@ type = "collaborated"
 artist = "wd:Q10303881"   # Izaías e seus Chorões
 reason = "Claude's stage check: database check: The sentence names a singer called Izaías, not the choro group Izaías e seus Chorões."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2801238"   # Sorriso Maroto
+reason = "Claude's stage check: database check: The sentence names Bruno Cardoso alone, but the item is his group Sorriso Maroto."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7105483"   # Os Travessos
+reason = "Claude's stage check: database check: The co-writer is the person Rodriguinho, but the match is the band Os Travessos."
+review = false

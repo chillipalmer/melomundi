@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q5187677"   # 173 Cromwell Road
 reason = "Claude's stage check: database check: The matched item is the whole of Cromwell Road, not the house at number 173 the sentence names."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q895929"   # Boyd Neel
+reason = "Claude's stage check: database check: The sentence means the Boyd Neel string orchestra, but the item is the conductor Boyd Neel, while Britten conducted."
+review = false

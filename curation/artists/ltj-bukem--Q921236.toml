@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q105875"   # Herbie Hancock
 reason = "Claude's stage check: database check: Bukem remixed a Hancock track, which is not performing a work written by him."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1661305"   # Jodeci
+reason = "Claude's stage check: database check: A remix of Jodeci's track is a rearrangement of their work, not a performance of it."
+review = false

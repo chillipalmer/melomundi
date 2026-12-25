@@ -12,3 +12,21 @@ type = "arranged_work_by"
 artist = "wd:Q155124"   # Michael Giacchino
 reason = "Claude's stage check: database check: The sentence says Elfman used Giacchino's theme in his own score, not that he arranged a work by him."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q152222"   # Berlin Philharmonic
+reason = "Claude's stage check: database check: The sentence means the Berlin Philharmonic Piano Quartet, a chamber group, not the Berlin Philharmonic orchestra."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7784805"   # Third Coast Percussion
+reason = "Claude's stage check: database check: The sentence says only that Third Coast Percussion commissioned the quartet, not that they performed it."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q155124"   # Michael Giacchino
+reason = "Claude's stage check: database check: Elfman's theme was incorporated into a film scored by Giacchino; no arrangement by Giacchino is stated."
+review = false

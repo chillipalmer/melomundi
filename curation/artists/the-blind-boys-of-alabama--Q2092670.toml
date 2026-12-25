@@ -36,3 +36,15 @@ type = "collaborated"
 artist = "wd:Q452258"   # Amadou & Mariam
 reason = "Claude's stage check: database check: The sentence states only a joint tour, which is played_with, not a work with shared credit."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q99703516"   # Jay Buchanan
+reason = "Claude's stage check: database check: The sentence gives only a name and a label, with no work or collaboration stated."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1550716"   # Robert Randolph & The Family Band
+reason = "Claude's stage check: database check: The sentence names Robert Randolph the person, but the item is his group, the Family Band."
+review = false

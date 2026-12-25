@@ -12,3 +12,15 @@ role = "based"
 place = "wd:Q7232053"   # Portland Street
 reason = "Claude's stage check: database check: The Portland Street meant is in Manchester, not Hong Kong."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q215855"   # Jeff Buckley
+reason = "Claude's stage check: database check: The sentence only says Buckley was a fan, not that he performed a Smiths song."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q497759"   # Nile Rodgers
+reason = "Claude's stage check: database check: The sentence only compares Marr's style to players like Nile Rodgers and does not state an influence."
+review = false

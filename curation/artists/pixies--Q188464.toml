@@ -24,3 +24,15 @@ type = "influenced_by"
 artist = "wd:Q464476"   # Black Flag
 reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not state that Black Flag influenced the Pixies."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1413926"   # XTC
+reason = "Claude's stage check: database check: The sentence says only that Deal listened to XTC, not that they influenced the band's music."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q273171"   # Emerson, Lake & Palmer
+reason = "Claude's stage check: database check: The sentence only says one member listened to them as a child, not that they influenced the band's music."
+review = false

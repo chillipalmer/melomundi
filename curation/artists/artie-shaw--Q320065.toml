@@ -6,3 +6,9 @@ type = "work_arranged_by"
 artist = "wd:Q13358595"   # Jerry Gray
 reason = "Claude's stage check: database check: The match is an American football player, not the arranger Jerry Gray."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q208447"   # Thousand Oaks
+reason = "Claude's stage check: database check: The sentence names the Newbury Park section, but the fact gives only Thousand Oaks."
+review = false

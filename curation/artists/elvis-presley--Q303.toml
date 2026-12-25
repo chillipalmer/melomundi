@@ -48,3 +48,9 @@ role = "performed"
 place = "wd:Q673772"   # Bon Air
 reason = "Claude's stage check: database check: The Bon Air was a club, but the item is a residential community in Virginia."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7114028"   # Overton Park
+reason = "Claude's stage check: database check: The sentence names the Overton Park Shell, a specific venue, but the item is only Overton Park."
+review = false

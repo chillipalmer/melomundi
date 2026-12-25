@@ -36,3 +36,9 @@ role = "lived"
 place = "wd:Q948219"   # Coachella
 reason = "Claude's stage check: database check: The sentence says he worked in the fields of Coachella, not that he lived there."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q80252"   # Sinaloa
+reason = "Claude's stage check: database check: The sentences name Las Flechas in El Guayabo, Sinaloa, but the fact gives only the state."
+review = false

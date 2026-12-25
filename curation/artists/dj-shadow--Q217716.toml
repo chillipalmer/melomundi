@@ -1,0 +1,8 @@
+# DJ Shadow
+artist = "wd:Q217716"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q5299721"   # Double Dee and Steinski
+reason = "Claude's stage check: database check: The sentence means Steinski himself, but the matched item is the duo Double Dee and Steinski."
+review = false

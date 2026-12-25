@@ -18,3 +18,9 @@ role = "died"
 place = "wd:Q816"   # Arizona
 reason = "Claude's stage check: database check: The sentence says she died in Scottsdale, Arizona, and the fact gives only the state."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1380694"   # Oneida
+reason = "Claude's stage check: database check: She grew up on the Oneida Reservation near the city, not in the city of Oneida itself."
+review = false

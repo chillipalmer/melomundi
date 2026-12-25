@@ -12,3 +12,15 @@ type = "played_with"
 artist = "wd:Q20973952"   # Anthony Ramos
 reason = "Claude's stage check: database check: The sentence only says Miranda acted alongside Ramos, not that they sang or played together."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q7328714"   # Richard Rodgers Theatre
+reason = "Claude's stage check: database check: The sentence says only that the show ran at the theatre, not that Miranda performed in it."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2640843"   # Vega Alta
+reason = "Claude's stage check: database check: A month each year with his grandparents is a regular visit, not a home there."
+review = false

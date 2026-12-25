@@ -48,3 +48,9 @@ role = "performed"
 place = "wd:Q6724843"   # Macon City Auditorium
 reason = "Claude's stage check: database check: He was overheard singing before Tharpe's performance; the sentence does not say he performed there."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q295919"   # Sam Cooke
+reason = "Claude's stage check: database check: Cooke credits him with contributing to the soul genre's development, not with influencing Cooke's own music."
+review = false

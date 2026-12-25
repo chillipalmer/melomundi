@@ -30,3 +30,9 @@ type = "has_member"
 artist = "wd:Q113625582"   # Chencho Corleone
 reason = "Claude's stage check: database check: The sentence means the flautist Orlando \"Maraca\" Valle, but the item is the Puerto Rican singer Chencho Corleone."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q103767"   # Charlie Parker
+reason = "Claude's stage check: database check: Chékere-son is only described as based on Parker's Billie's Bounce, not as a work written by Parker."
+review = false

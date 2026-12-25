@@ -12,3 +12,15 @@ type = "work_performed_by"
 artist = "wd:Q600344"   # The Band
 reason = "Claude's stage check: database check: The words \"the band\" mean the ensemble being described, not the rock group The Band."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q483407"   # Ramones
+reason = "Claude's stage check: database check: The Ramones only used the piece as a closing theme at shows; the sentence does not say they performed or recorded it."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q484993"   # The Mars Volta
+reason = "Claude's stage check: database check: Using the theme as a concert intro does not state that the band performed or recorded it."
+review = false

@@ -48,3 +48,9 @@ type = "influenced"
 artist = "wd:Q4034017"   # AJJ
 reason = "Claude's stage check: database check: The sentence names the songwriter Sean Bonnette, but the item is his band AJJ."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6830393"   # Michael Fracasso
+reason = "Claude's stage check: database check: The sentence only lists Fracasso in a rotating cast and does not say he performed Guthrie's work."
+review = false

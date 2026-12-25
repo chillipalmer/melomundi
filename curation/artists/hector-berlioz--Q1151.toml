@@ -204,3 +204,57 @@ role = "active"
 place = "wd:Q2430641"   # Théâtre des Nouveautés
 reason = "Claude's stage check: database check: Berlioz's 1820s theatre was a different, vanished house; the item is the modern one on boulevard Poissonnière."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q632175"   # Meylan
+reason = "Claude's stage check: database check: Meylan was the grandfather's village, where Berlioz only spent summer holidays."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q193819"   # Vincennes
+reason = "Claude's stage check: database check: The sentence says they only spent their honeymoon in Vincennes, which is a short stay and not a home."
+review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q1289"   # Grenoble
+reason = "Claude's stage check: database check: The sentence only says he was awarded his baccalauréat at Grenoble, not that he studied there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1289"   # Grenoble
+reason = "Claude's stage check: database check: The sentences describe visits and judging a choral festival in Grenoble, not a performance."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q243467"   # Subiaco
+reason = "Claude's stage check: database check: Subiaco is only named as an excursion, not as a place where he played."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1284"   # Abruzzo
+reason = "Claude's stage check: database check: Berlioz only recalls wandering in the Abruzzi; no performance is stated."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q3145797"   # Hôtel de Charost
+reason = "Claude's stage check: database check: The sentence only says his wedding took place there, not that he lived there."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1034113"   # Harriet Smithson
+reason = "Claude's stage check: database check: Smithson was his wife but an actress, and family links are only for musicians."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1167752"   # Montville
+reason = "Claude's stage check: database check: The sentence mentions only stays at a friend's house, not a home."
+review = false

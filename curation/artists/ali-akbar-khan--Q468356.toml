@@ -18,3 +18,9 @@ type = "teacher_of"
 artist = "wd:Q862250"   # Bill Kreutzmann
 reason = "Claude's stage check: database check: He taught Mickey Hart, and Kreutzmann only \"by extension\", so not as a direct pupil."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q188740"   # Museum of Modern Art
+reason = "Claude's stage check: database check: The recording was made at a museum guest house, not at the museum, where he only performed the next day."
+review = false

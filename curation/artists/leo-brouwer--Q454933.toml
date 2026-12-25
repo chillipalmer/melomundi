@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holland here means the country, the Netherlands, but the item is the western region."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q747053"   # University of Hartford
+reason = "Claude's stage check: database check: The sentence names the Hartt College of Music, and the fact gives only the wider university."
+review = false

@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q317254"   # Chubby Checker
 reason = "Claude's stage check: database check: Let's Twist Again was sung by Chubby Checker but written by others."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1871404"   # Teatro Ariston
+reason = "Claude's stage check: database check: The sentence only says he received a career award on the Ariston stage, not that he performed."
+review = false

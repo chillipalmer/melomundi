@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q17021385"   # Wales Empire Pool
 reason = "Claude's stage check: database check: The shows were at the Empire Pool, Wembley, in London, not the Wales Empire Pool in Cardiff."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q65"   # Los Angeles
+reason = "Claude's stage check: database check: The quoted remark about Los Angeles going quiet does not state that T. Rex performed there."
+review = false

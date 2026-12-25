@@ -60,3 +60,9 @@ type = "performed_work_by"
 artist = "wd:Q541634"   # Bobby Bland
 reason = "Claude's stage check: database check: Bland was the singer whose record Bowie's band covered; he did not write \"I Pity the Fool\"."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q385841"   # The McCoys
+reason = "Claude's stage check: database check: The sentence only says he covered the McCoys's Sorrow, a song the group did not write."
+review = false

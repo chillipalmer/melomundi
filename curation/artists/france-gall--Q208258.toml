@@ -24,3 +24,21 @@ role = "lived"
 place = "wd:Q1414059"   # parc Monceau
 reason = "Claude's stage check: database check: She lived in a building near the parc Monceau, not in the park itself."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q319537"   # Gianni Morandi
+reason = "Claude's stage check: database check: The sentence has her acting a girl seducing Morandi in a TV show and does not say they sang together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2965939"   # Christine Lebail
+reason = "Claude's stage check: database check: The sentence only has Lebail acting a role beside Gall in a television show, not singing or playing with her."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q229295"   # Gigliola Cinquetti
+reason = "Claude's stage check: database check: The sentence names Cinquetti as the singer of the original song, not as its writer."
+review = false

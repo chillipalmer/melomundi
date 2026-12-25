@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q712992"   # Tinchy Stryder
 reason = "Claude's stage check: database check: The sentence only says the show promoted Tinchy Stryder, not that they performed together."
 review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q1025593"   # East Ham
+reason = "Claude's stage check: database check: The sentence only says he is from East Ham, not that he was born there."
+review = false

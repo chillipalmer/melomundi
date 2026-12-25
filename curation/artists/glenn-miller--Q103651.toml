@@ -6,3 +6,15 @@ type = "member_of"
 artist = "wd:Q19872033"   # All-Star Orchestra
 reason = "Claude's stage check: database check: Shilkret's 1928 studio All-Star Orchestra is not the modern orchestral music project matched."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q953019"   # Ray Noble
+reason = "Claude's stage check: database check: The sentence says Miller assembled an orchestra for Noble, not that they played together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q355592"   # Ray McKinley
+reason = "Claude's stage check: database check: The sentence only describes McKinley and does not say he played with Miller."
+review = false

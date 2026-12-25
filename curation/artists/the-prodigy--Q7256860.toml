@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q1234588"   # Does It Offend You, Yeah?
 reason = "Claude's stage check: database check: The co-producer was James Rushent himself, but the item is his band."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q522043"   # Towers of London
+reason = "Claude's stage check: database check: The sentences name the members Rev and Snell, but the match is a band, Towers of London."
+review = false

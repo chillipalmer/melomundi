@@ -102,3 +102,15 @@ role = "lived"
 place = "wd:Q952990"   # rue de Londres
 reason = "Claude's stage check: database check: The sentence gives the address 42 rue de Londres, but the fact has only the street without the number."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q34266"   # Russian Empire
+reason = "Claude's stage check: database check: The sentence only says he agreed to go to Russia, not that he performed there."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q68103"   # Interlaken
+reason = "Claude's stage check: database check: Sentence only says he joined her and her children there, with no job or post stated."
+review = false

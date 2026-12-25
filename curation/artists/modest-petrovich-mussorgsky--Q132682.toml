@@ -17,3 +17,15 @@ role = "studied"
 place = "wd:Q2445966"   # Hamina Cadet School
 reason = "Claude's stage check: database check: Mussorgsky's Cadet School was in Saint Petersburg, not Hamina in Finland."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q311384"   # Alexander Dargomyzhsky
+reason = "Claude's stage check: database check: The sentence says only that Mussorgsky moved closer to him, not that his music was influenced by him."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q2533424"   # Kunyinsky District
+reason = "Claude's stage check: database check: He was born in the village of Karevo, but the match is only the whole Kunyinsky District."
+review = false

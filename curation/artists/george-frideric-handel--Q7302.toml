@@ -24,3 +24,21 @@ type = "influenced"
 artist = "wd:Q1355125"   # Luis Gianneo
 reason = "Claude's stage check: database check: The sentence reports one set of variations on a Handel theme and states no influence on his music."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q379560"   # Mauro Giuliani
+reason = "Claude's stage check: database check: Giuliani wrote variations on one Handel theme, which is a reworking and not a stated influence."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q1155331"   # His Majesty's Theatre
+reason = "Claude's stage check: database check: The sentence only gives the theatre's history and does not say Handel worked there."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q154770"   # Arnold Schoenberg
+reason = "Claude's stage check: database check: The sentence describes one concerto reworked from a Handel work, which is an arrangement, not a stated influence on Schoenberg's music."
+review = false

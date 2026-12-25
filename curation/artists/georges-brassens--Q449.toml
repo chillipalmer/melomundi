@@ -41,3 +41,9 @@ type = "set_text_by"
 artist = "wd:Q1285628"   # Edmond Haraucourt
 reason = "Claude's stage check: database check: The sentence says the music is by Marcel Legay, so Brassens did not set this text."
 review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q515715"   # Basdorf
+reason = "Claude's stage check: database check: The sentence only says he was travelling to the Basdorf labour camp, not that he wrote anything there."
+review = false

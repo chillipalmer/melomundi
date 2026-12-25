@@ -23,3 +23,9 @@ role = "performed"
 place = "wd:Q7903"   # Casablanca
 reason = "Claude's stage check: database check: Casablanca here is a venue at Parque Mayer in Lisbon, not the Moroccan city."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q597"   # Lisbon
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Mouraria, Lisbon, and the fact says only Lisbon."
+review = false

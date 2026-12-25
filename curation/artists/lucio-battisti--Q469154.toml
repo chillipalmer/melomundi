@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q20962738"   # Circolo della Stampa
 reason = "Claude's stage check: database check: The sentence means the Circolo della Stampa in Milan, but the item's coordinates are in Turin."
 review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3790085"   # I Campioni
+reason = "Claude's stage check: database check: The sentence only says I Campioni were looking for a guitarist, not that Battisti joined them."
+review = false

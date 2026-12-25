@@ -24,3 +24,9 @@ type = "related"
 artist = "wd:Q271414"   # Désirée Artôt
 reason = "Claude's stage check: database check: Tchaikovsky only considered marrying Artôt and the relationship ended, so she was not family."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1289468"   # Eduard Nápravník
+reason = "Claude's stage check: database check: The sentence only lists him among other artists and does not say he performed Tchaikovsky's works."
+review = false

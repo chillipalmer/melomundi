@@ -23,3 +23,21 @@ role = "recorded"
 place = "wd:Q1741"   # Vienna
 reason = "Claude's stage check: database check: The sentence only says he was invited to make a recording, not that he made one in Vienna."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q34624"   # Giovanni Gabrieli
+reason = "Claude's stage check: database check: The sentence says only that Brahms studied Gabrieli's music, not that it influenced his own."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q167837"   # Domenico Scarlatti
+reason = "Claude's stage check: database check: The sentence says only that Brahms studied Scarlatti's music, not that it influenced him or that he admired it."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q179277"   # Giovanni Pierluigi da Palestrina
+reason = "Claude's stage check: database check: The sentence says he studied Palestrina's music, not that it influenced him."
+review = false

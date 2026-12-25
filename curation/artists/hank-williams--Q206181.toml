@@ -60,3 +60,21 @@ type = "text_set_by"
 artist = "wd:Q380927"   # Alan Jackson
 reason = "Claude's stage check: database check: The sentence only says Alan Jackson made a recording for the album, not that he set Williams's text to music."
 review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q272031"   # Jack White
+reason = "Claude's stage check: database check: The sentence only says White made a recording for the album, not that he set Williams's words to music."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q455939"   # Patty Loveless
+reason = "Claude's stage check: database check: The sentence credits Loveless with a recording and does not say she set his text to music."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q183092"   # Merle Haggard
+reason = "Claude's stage check: database check: The sentence only credits Haggard with a recording on the album, not with setting Williams's words to music."
+review = false

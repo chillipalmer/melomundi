@@ -1,0 +1,14 @@
+# Daniel Binelli
+artist = "wd:Q16297831"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q115934296"   # Jesús Isaac Ríos Loredo
+reason = "Claude's stage check: database check: The sentences mean guitarist Eduardo Isaac, but the item is Jesús Isaac Ríos Loredo, a promoter."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q115934296"   # Jesús Isaac Ríos Loredo
+reason = "Claude's stage check: database check: The sentences mean the guitarist Eduardo Isaac, but the item is Jesús Isaac Ríos Loredo, a promoter."
+review = false

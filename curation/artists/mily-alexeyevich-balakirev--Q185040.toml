@@ -6,3 +6,15 @@ type = "teacher_of"
 artist = "wd:Q164004"   # Alexander Borodin
 reason = "Claude's stage check: database check: The sentences only place Borodin in Balakirev's circle and do not say Balakirev taught Borodin."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1085"   # Prague
+reason = "Claude's stage check: database check: He travelled to Prague to arrange opera productions; the sentence does not say he performed there."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q208546"   # César Cui
+reason = "Claude's stage check: database check: The sentences name Cui as a member of Balakirev's circle, not as his pupil."
+review = false

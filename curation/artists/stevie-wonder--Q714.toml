@@ -12,3 +12,15 @@ role = "lived"
 place = "wd:Q6861671"   # Milwaukee Avenue
 reason = "Claude's stage check: database check: The sentence means a street in Detroit, but the item is Milwaukee Avenue in Chicago."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2831"   # Michael Jackson
+reason = "Claude's stage check: database check: The sentences describe duets and collaborations, not any family relationship."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1454"   # North Carolina
+reason = "Claude's stage check: database check: The sentence only reports a car accident while on tour in North Carolina; it states no performance there."
+review = false

@@ -108,3 +108,27 @@ type = "played_with"
 artist = "wd:Q5484113"   # Francisco de Caro
 reason = "Claude's stage check: database check: The sentence says De Caro was hired to play the music, not that Gardel performed with him."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q609134"   # Joinville-le-Pont
+reason = "Claude's stage check: database check: The sentence is about his intention to shoot a film at the Paramount studios, not a music recording."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q77"   # Uruguay
+reason = "Claude's stage check: database check: The sentence only reports Uruguay as one of two rival versions of his birthplace."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5062830"   # Centro Español de Ponce
+reason = "Claude's stage check: database check: The sentence says only Puerto Rico, but the item is a single building in Ponce."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q109276994"   # Jose del Valle
+reason = "Claude's stage check: database check: The item is a sociolinguist, not the author of the song Serrana impía recorded in 1929."
+review = false

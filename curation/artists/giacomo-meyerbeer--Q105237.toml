@@ -46,3 +46,27 @@ type = "work_arranged_by"
 artist = "wd:Q1268"   # Frédéric Chopin
 reason = "Claude's stage check: database check: Chopin and Franchomme composed a new Grand duo on themes from the opera; the sentence does not say they arranged Meyerbeer's work."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q207951"   # Léo Delibes
+reason = "Claude's stage check: database check: Sentence only says a Meyerbeer character foreshadows Lakmé, not that Delibes was influenced by him."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q4749606"   # Amédée Méreaux
+reason = "Claude's stage check: database check: Méreaux wrote a piece based on the opera, which is not stated to be an arrangement of it."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3830364"   # Leonardo Silva
+reason = "Claude's stage check: database check: The item is a Brazilian footballer, not the singer on this opera recording."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q41555"   # Jacques Offenbach
+reason = "Claude's stage check: database check: The sentence only says a Meyerbeer character foreshadows one of Offenbach's, not that he influenced Offenbach."
+review = false

@@ -24,3 +24,9 @@ type = "has_member"
 artist = "wd:Q4893801"   # Raúl Díaz
 reason = "Claude's stage check: database check: The sentence means the band's own drummer, but the item is a Venezuelan musician of the same name."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q753529"   # Yankee Stadium
+reason = "Claude's stage check: database check: The item is the stadium opened in 2009, but the 2004 show was at the old Yankee Stadium (Q675214)."
+review = false

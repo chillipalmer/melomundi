@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q1320656"   # Grupo Fundo de Quintal
 reason = "Claude's stage check: database check: The sentence names the person Ubirany, but the item is the group Fundo de Quintal."
 review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2936235"   # Antônio Candeia Filho
+reason = "Claude's stage check: database check: Candeia is called his musical godfather and a fellow player, with no teaching stated."
+review = false

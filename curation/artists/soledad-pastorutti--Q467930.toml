@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q6158147"   # Usina del Arte
 reason = "Claude's stage check: database check: The sentence calls her a protagonist of an industry night there but does not say she performed."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q44214"   # Formosa
+reason = "Claude's stage check: database check: The Fiesta del Pomelo is held in Laguna Blanca, so Formosa means the province, but the item is the city."
+review = false

@@ -28,3 +28,27 @@ type = "influenced"
 artist = "wd:Q316074"   # Cipriano de Rore
 reason = "Claude's stage check: database check: The sentence says de Rore parodied or quoted Josquin's works, not that he was influenced by him."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q1996162"   # Walter Frye
+reason = "Claude's stage check: database check: Basing a mass on Frye's song is composing a new work, not arranging or orchestrating Frye's."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q549689"   # Nicolas Gombert
+reason = "Claude's stage check: database check: The sentence says only that the pupils \"may have included\" Gombert, so the teaching is not stated as fact."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q9438"   # Thomas Aquinas
+reason = "Claude's stage check: database check: The sentence says the mass is a paraphrase based on Aquinas's hymn, not that Josquin set Aquinas's text."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q455101"   # Antoine Brumel
+reason = "Claude's stage check: database check: Basing a new mass on Brumel's motet is original composition, not an arrangement of his work."
+review = false

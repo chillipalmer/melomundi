@@ -48,3 +48,9 @@ type = "collaborated"
 artist = "wd:Q973166"   # Wilfrido Vargas
 reason = "Claude's stage check: database check: The sentence shown is only an album title and does not mention Wilfrido Vargas."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8652"   # Miami
+reason = "Claude's stage check: database check: Being king of Calle 8 is an honour; the sentence does not state a performance in Miami."
+review = false

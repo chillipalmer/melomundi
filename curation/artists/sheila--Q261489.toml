@@ -18,3 +18,15 @@ role = "performed"
 place = "wd:Q9005"   # Brussels metropolitan area
 reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider Brussels metropolitan area."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q365985"   # Claude François
+reason = "Claude's stage check: database check: The duet was a virtual one built on Claude François's voice, not work done together."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q4724424"   # Alhambra
+reason = "Claude's stage check: database check: The item is the former Alhambra theatre (1866-1967), not the present Paris hall where she sang in 2017."
+review = false

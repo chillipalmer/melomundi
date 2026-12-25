@@ -18,3 +18,9 @@ role = "born"
 place = "wd:Q34"   # Sweden
 reason = "Claude's stage check: database check: The sentence gives Stora Tuna, Borlänge; the fact says only Sweden."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q28287"   # Ystad
+reason = "Claude's stage check: database check: The sentence only says he found a job in Ystad, not that he made a home there; that is active, not lived."
+review = false

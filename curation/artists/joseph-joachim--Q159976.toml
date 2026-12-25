@@ -48,3 +48,21 @@ type = "performed_work_by"
 artist = "wd:Q106434"   # Max Bruch
 reason = "Claude's stage check: database check: Bruch only consulted him on revising the concerto; no performance by Joachim is stated."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q695038"   # Bremen Cathedral
+reason = "Claude's stage check: database check: The sentence says he joined Brahms in celebrating the premiere there, not that he performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q4416300"   # St James's Hall
+reason = "Claude's stage check: database check: The sentence only describes the hall and its concert series and does not say Joachim performed there."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1679073"   # Jakob Grün
+reason = "Claude's stage check: database check: The sentence only says Joachim resigned in protest over Grün's treatment, not that he taught Grün."
+review = false

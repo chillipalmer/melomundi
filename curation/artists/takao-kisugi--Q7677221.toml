@@ -101,3 +101,45 @@ type = "played_with"
 artist = "wd:Q11256933"   # Morio Agata
 reason = "Claude's stage check: database check: The sentence lists the band Virgin VS on a festival bill, not Agata himself or any playing together."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q131320"   # Shizuoka Prefecture
+reason = "Claude's stage check: database check: The sentences name venues in Gotemba and Fuji, but the fact gives only the prefecture."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1396833"   # Kazumi Watanabe
+reason = "Claude's stage check: database check: The sentence bills Watanabe as guest of Yukihide Takekawa and does not say he played with Kisugi."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q132705"   # Niigata Prefecture
+reason = "Claude's stage check: database check: The sentences name more specific places, such as Niigata City and Muikamachi, so the prefecture alone is too broad."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7190531"   # Picasso
+reason = "Claude's stage check: database check: The sentence lists the concert's performers and Kisugi is not among them."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q128186"   # Saitama Prefecture
+reason = "Claude's stage check: database check: The sentences name specific halls and cities such as Urawa, Iruma and Sayama, but the fact gives only the prefecture."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11522330"   # Masamichi Sugi
+reason = "Claude's stage check: database check: The entry lists only Seiko Matsuda and Sugi as performers, not Kisugi playing with him."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q11341861"   # Mewe Hashimoto
+reason = "Claude's stage check: database check: The sentence names the concert hall Mori no Hall Hashimoto, but the item is the shopping centre that houses it."
+review = false

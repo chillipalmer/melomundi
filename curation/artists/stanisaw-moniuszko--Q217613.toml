@@ -6,3 +6,15 @@ type = "collaborated"
 artist = "wd:Q82925"   # Joseph Conrad
 reason = "Claude's stage check: database check: The librettist is the older dramatist Józef Korzeniowski; Joseph Conrad was an infant in 1858."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q593230"   # Minsk Governorate
+reason = "Claude's stage check: database check: Sentence states Ubiel in Minsk Governorate, and the fact gives only the governorate."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q2091744"   # Červień District
+reason = "Claude's stage check: database check: The sentence says the village of Ubiel, but the match is the whole Červień District; the village has its own item (Q9364297)."
+review = false

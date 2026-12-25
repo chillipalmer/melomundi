@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q1351507"   # San Ferdinando
 reason = "Claude's stage check: database check: The sentence names the more specific Pallonetto di Santa Lucia, within San Ferdinando."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1339427"   # Enrico Rava
+reason = "Claude's stage check: database check: Rava only accompanied Ranieri on the album, which is played_with rather than shared credit."
+review = false

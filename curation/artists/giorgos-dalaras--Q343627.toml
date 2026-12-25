@@ -144,3 +144,9 @@ role = "performed"
 place = "wd:Q658437"   # Imbros
 reason = "Claude's stage check: database check: The sentence places the concert in Schoinoudi, a village on Imbros, but the fact gives only the island."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q36"   # Poland
+reason = "Claude's stage check: database check: The sentences place the performance at the Poznań festival, and the fact says only Poland."
+review = false

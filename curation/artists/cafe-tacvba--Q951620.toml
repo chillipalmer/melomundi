@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q222738"   # National Autonomous University of Mexico
 reason = "Claude's stage check: database check: The sentence gives the more specific Sala Nezahualcóyotl, while the fact gives only the university."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2608238"   # José José
+reason = "Claude's stage check: database check: A tribute album to José José, a singer, does not show that they performed a work he wrote."
+review = false

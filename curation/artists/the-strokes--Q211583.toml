@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q504464"   # Pulp
 reason = "Claude's stage check: database check: They were only billed below Pulp at a festival; they did not make music together."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q772529"   # Mercury Lounge
+reason = "Claude's stage check: database check: The sentence only says they frequented the club, not that they performed there."
+review = false

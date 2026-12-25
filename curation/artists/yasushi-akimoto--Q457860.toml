@@ -18,3 +18,9 @@ type = "work_performed_by"
 artist = "wd:Q11301213"   # KERA
 reason = "Claude's stage check: database check: The sentence is only a bare name in a list and does not say KERA performed a work by Akimoto."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q11616564"   # Chinatsu Wakatsuki
+reason = "Claude's stage check: database check: The sentence only names a unit and its members and states no work by Akimoto."
+review = false

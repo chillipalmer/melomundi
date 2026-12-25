@@ -35,3 +35,9 @@ role = "performed"
 place = "wd:Q102217"   # Vitebsk
 reason = "Claude's stage check: database check: The line only names a festival in Vitebsk and does not say she performed there."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q486"   # Chernobyl disaster
+reason = "Claude's stage check: database check: The sentence means the place Chernobyl, but the match is the item for the 1986 nuclear accident."
+review = false

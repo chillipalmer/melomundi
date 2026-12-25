@@ -41,3 +41,9 @@ role = "born"
 place = "osm:way:144923525"   # Kingston Road
 reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Nelson Hospital; the fact gives only its street."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5602580"   # Green Gartside
+reason = "Claude's stage check: database check: The sentence only names Gartside in a line-up and does not say he performed a work by Denny."
+review = false

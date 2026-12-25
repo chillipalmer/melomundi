@@ -89,3 +89,15 @@ role = "performed"
 place = "wd:Q501027"   # Zeravshan
 reason = "Claude's stage check: database check: The sentence means the city of Zarafshan on the tour route, but the item is the Zeravshan river."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q5338"   # Orenburg Oblast
+reason = "Claude's stage check: database check: The sentence names the village of Vorontsovka, so the oblast alone is less specific than stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1770"   # Tallinn
+reason = "Claude's stage check: database check: The sentence only says he was invited to Tallinn to film a programme about him, not that he performed."
+review = false

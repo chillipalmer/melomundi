@@ -5,3 +5,15 @@ artist = "wd:Q464191"
 role = "born"
 place = "wd:Q5377085"   # Karasjok
 reason = "Birthplace: wider than Gámehisnjárga (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "born"
+place = "wd:Q1825"   # Karasjok Municipality
+reason = "Claude's stage check: database check: The sentence names the village Gámehisnjárga, and the fact gives only the wider municipality."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1825"   # Karasjok Municipality
+reason = "Claude's stage check: database check: The sentence says she grew up in the village of Gámehisnjárga, but the fact gives only the municipality."
+review = false

@@ -102,3 +102,15 @@ type = "played_with"
 artist = "wd:Q1313717"   # Manolis Chiotis
 reason = "Claude's stage check: database check: The sentence is a bare list of names with no verb, so it does not state that she played with Chiotis."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12884049"   # Poly Panou
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not state that she performed with Panou."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3567300"   # Giorgos Zampetas
+reason = "Claude's stage check: database check: The sentence is only a fragment of a list of names and states no shared performance."
+review = false

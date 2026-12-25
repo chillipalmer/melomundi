@@ -24,3 +24,15 @@ type = "played_with"
 artist = "wd:Q1156338"   # V6
 reason = "Claude's stage check: database check: V6 are only said to have danced as backing dancers, not to have made music with Mori."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q985899"   # Tsuyoshi Domoto
+reason = "Claude's stage check: database check: Domoto is named only as a backing dancer, not as making music with her."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1156521"   # Tackey & Tsubasa
+reason = "Claude's stage check: database check: The sentence describes Johnny's Jr. members taking part as dancers, not making music with her."
+review = false

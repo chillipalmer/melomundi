@@ -12,3 +12,15 @@ type = "work_performed_by"
 artist = "wd:Q2095862"   # Steven Isserlis
 reason = "Claude's stage check: database check: The sentence only quotes Isserlis on Saint-Saëns and does not say he performed a work."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q69068"   # Devise
+reason = "Claude's stage check: database check: The sentence tells of a stay in Devise and buying a painting, not of composing there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1649419"   # Salle Pleyel
+reason = "Claude's stage check: database check: The 1846 and 1896 concerts were in the older Salle Pleyel, not the 1927 hall the item locates."
+review = false

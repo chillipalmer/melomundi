@@ -12,3 +12,9 @@ type = "work_arranged_by"
 artist = "wd:Q204503"   # Pablo de Sarasate
 reason = "Claude's stage check: database check: The sentence says his melodies were used by Sarasate, not that Sarasate arranged a work of his."
 review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q255"   # Ludwig van Beethoven
+reason = "Claude's stage check: database check: The sentence says Beethoven used his melodies, not that he arranged a work of his."
+review = false

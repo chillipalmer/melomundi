@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q10353237"   # Praça Arautos da Paz
 reason = "Claude's stage check: database check: The sentences mean the Praça da Paz in Ibirapuera Park, São Paulo, but the item is a square in Campinas."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10289230"   # Germano Mathias
+reason = "Claude's stage check: database check: The album was completed with old recordings by Mathias, so the two did not work together on it."
+review = false

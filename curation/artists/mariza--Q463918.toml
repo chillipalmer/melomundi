@@ -24,3 +24,21 @@ role = "lived"
 place = "wd:Q987548"   # Mouraria
 reason = "Claude's stage check: database check: The sentence gives the address Travessa dos Lagares 22, and the fact says only Mouraria."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q60243825"   # Wet Bed Gang
+reason = "Claude's stage check: database check: The featured artist is the rapper GSon, but the item is his group."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q60243825"   # Wet Bed Gang
+reason = "Claude's stage check: database check: The sentence names the rapper GSon, but the item is his group Wet Bed Gang."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q10231"   # Rivoli
+reason = "Claude's stage check: database check: The sentence means the Rivoli theatre in Portugal, not the Italian town of Rivoli."
+review = false

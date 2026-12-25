@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q6939300"   # Murray Hill Theatre
 reason = "Claude's stage check: database check: The item is a theatre in Jacksonville, Florida, while the sentence means the Hill Theatre in Dallas."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q181483"   # Jackie Wilson
+reason = "Claude's stage check: database check: The sentence only says he covered Jackie Wilson, a singer, not that Wilson wrote the work."
+review = false

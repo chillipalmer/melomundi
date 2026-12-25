@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q11898"   # Einstürzende Neubauten
 reason = "Claude's stage check: database check: Only members of Einstürzende Neubauten played on the album, not the band."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q188626"   # Sonic Youth
+reason = "Claude's stage check: database check: Sonic Youth members were only an opening act for Faust; no playing together is stated."
+review = false

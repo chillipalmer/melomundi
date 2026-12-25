@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q123947"   # Highgate
 reason = "Claude's stage check: database check: The concert was in Highgate, Vermont, but the item is Highgate in London."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q5281517"   # Disco Biscuits
+reason = "Claude's stage check: database check: The sentence lists the band as part of the jam scene and does not state influence by the Grateful Dead."
+review = false

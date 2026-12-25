@@ -12,3 +12,15 @@ type = "played_with"
 artist = "wd:Q23807941"   # Little Victor
 reason = "Claude's stage check: database check: The sentence names Victor Little, an American session musician, not the artist Little Victor."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1288"   # Carpathians
+reason = "Claude's stage check: database check: She sang on Mount Khomyak, and the fact gives only the whole Carpathian range."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q8684"   # Seoul
+reason = "Claude's stage check: database check: She was only an invited guest attending the festival, and no performance is stated."
+review = false

@@ -18,3 +18,21 @@ role = "performed"
 place = "wd:Q99"   # California
 reason = "Claude's stage check: database check: The sentence places the performance in Indio, and the fact gives only California."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9766445"   # Ciro Monteiro
+reason = "Claude's stage check: database check: Cyro Monteiro was the singer who first recorded Beija-Me, not its writer, and the sentence only calls it a re-recording."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2801238"   # Sorriso Maroto
+reason = "Claude's stage check: database check: The sentence names the singer Bruno Cardoso, but the match is the band Sorriso Maroto."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q804016"   # Baixada Fluminense
+reason = "Claude's stage check: database check: The sentence says she grew up in Duque de Caxias, and the fact gives only the wider region."
+review = false

@@ -36,3 +36,15 @@ type = "collaborated"
 artist = "wd:Q1268"   # Frédéric Chopin
 reason = "Claude's stage check: database check: Chopin wrote études at the request of Fétis and Moscheles, which is a commission and not shared work."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q710199"   # Stephen Heller
+reason = "Claude's stage check: database check: Heller wrote études at the request of Fétis and Moscheles, a commission and not joint work."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q347871"   # Sigismond Thalberg
+reason = "Claude's stage check: database check: Thalberg only wrote études at the request of Fétis and Moscheles, a commission and not shared work."
+review = false

@@ -11,3 +11,15 @@ role = "performed"
 place = "wd:Q4534625"   # Yunost Stadium
 reason = "Claude's stage check: database check: The sentence means the Yunost stadium in Yekaterinburg, but the item is in Belarus."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q391042"   # Agatha Christie
+reason = "Claude's stage check: database check: The sentence only says the band took part in something unnamed, not that it performed a Nautilus Pompilius work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q949424"   # DDT
+reason = "Claude's stage check: database check: The sentence only says DDT took part in some unnamed events, not that they performed the band's work."
+review = false

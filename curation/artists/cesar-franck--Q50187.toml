@@ -18,3 +18,9 @@ role = "active"
 place = "wd:Q2972644"   # Notre Dame de Lorette National Cemetery
 reason = "Claude's stage check: database check: The sentence means the church of Notre-Dame-de-Lorette in Paris, not the military cemetery near Arras."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q321067"   # Nemours
+reason = "Claude's stage check: database check: He only hoped to work on the pieces in Nemours; no work is said to have been written there."
+review = false

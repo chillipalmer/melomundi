@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q10863319"   # Pantanillo
 reason = "Claude's stage check: database check: The sentence means Pantanillo in Córdoba, Argentina, not the settlement in Colombia."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2280901"   # Caucete
+reason = "Claude's stage check: database check: The sentences say Rojas, Buenos Aires Province, but the item is Caucete in San Juan Province."
+review = false

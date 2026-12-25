@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q350"   # Cambridge
 reason = "Claude's stage check: database check: Club 47 was in Cambridge, Massachusetts, not Cambridge, England."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42422181"   # Lucerna Music Bar
+reason = "Claude's stage check: database check: Lucerna Hall is the large hall of the Lucerna Palace, not the separate Lucerna Music Bar club."
+review = false

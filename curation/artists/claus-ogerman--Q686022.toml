@@ -12,3 +12,21 @@ type = "played_with"
 artist = "wd:Q230401"   # Astrud Gilberto
 reason = "Claude's stage check: database check: The sentences say Ogerman worked with her as arranger and producer, not that they performed together."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q638824"   # Stanley Turrentine
+reason = "Claude's stage check: database check: The sentences say Ogerman worked with Turrentine as arranger and producer, not as a fellow performer."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q297816"   # Sammy Davis Jr.
+reason = "Claude's stage check: database check: The sentences describe Ogerman's work as arranger and producer and do not say he played with Davis."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q105349"   # Oscar Peterson
+reason = "Claude's stage check: database check: Ogerman worked with Peterson as arranger and producer, which does not show they played together."
+review = false

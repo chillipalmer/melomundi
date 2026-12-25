@@ -48,3 +48,9 @@ type = "played_with"
 artist = "wd:Q5208433"   # Dag Vag
 reason = "Claude's stage check: database check: The source sentence only lists the album Epistrophy and does not mention Dag Vag."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1396801"   # L. Shankar
+reason = "Claude's stage check: database check: Shankar only invited Cherry to perform in Mumbai; the sentence does not say they played together."
+review = false

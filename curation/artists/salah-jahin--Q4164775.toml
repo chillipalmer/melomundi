@@ -1,0 +1,14 @@
+# Salah Jahin
+artist = "wd:Q4164775"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3092023"   # Soad Hosny
+reason = "Claude's stage check: database check: The sentence says she sang these songs in films but does not say Jahin wrote them."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q7504605"   # Shobra
+reason = "Claude's stage check: database check: The sentence names Jamil Pasha Street in Shubra, so the district alone is less specific than stated."
+review = false

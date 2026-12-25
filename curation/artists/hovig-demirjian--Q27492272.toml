@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q544387"   # Ray Charles
 reason = "Claude's stage check: database check: The sentence names Ray Charles only as a performer of Unchain My Heart, which was written by someone else."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q467057"   # Eleftheria Arvanitaki
+reason = "Claude's stage check: database check: Arvanitaki is the singer of the song he covered, not its writer."
+review = false

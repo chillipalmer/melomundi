@@ -36,3 +36,9 @@ role = "lived"
 place = "wd:Q736742"   # Wimbledon
 reason = "Claude's stage check: database check: The sentence means the North Dakota town on the Midland Continental Railroad, not the London suburb."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q228899"   # Linda McCartney
+reason = "Claude's stage check: database check: The sentence says the McCartneys gave Lee a song, not that she performed or recorded it."
+review = false

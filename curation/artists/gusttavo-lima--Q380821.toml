@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q42328"   # Revere
 reason = "Claude's stage check: database check: Revere in Massachusetts is meant, not Revere in Italy."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q771"   # Massachusetts
+reason = "Claude's stage check: database check: The sentences name the city of Revere, but the fact gives only the state of Massachusetts."
+review = false

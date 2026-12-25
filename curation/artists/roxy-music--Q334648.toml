@@ -12,3 +12,9 @@ type = "influenced"
 artist = "wd:Q193645"   # Quincy Jones
 reason = "Claude's stage check: database check: The Jones meant became part of punk, so it is not Quincy Jones."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence gives Stradbally, County Laois, so Ireland alone is less specific than stated."
+review = false

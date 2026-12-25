@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q4817249"   # Expo '70 Commemorative Park
 reason = "Claude's stage check: database check: The sentence names the Festival Plaza at Expo '70, but the item is the whole commemorative park."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q751156"   # HEP
+reason = "Claude's stage check: database check: The Kitano Theatre was a cinema and stage in Umeda, while the item is the later HEP shopping mall."
+review = false

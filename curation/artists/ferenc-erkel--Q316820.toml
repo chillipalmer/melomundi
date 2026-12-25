@@ -42,3 +42,9 @@ type = "played_with"
 artist = "wd:Q20721860"   # Miklós Udvarhelyi
 reason = "Claude's stage check: database check: The sentence only lists Udvarhelyi among the soloists and does not say Erkel performed with them."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q986959"   # Róza Déryné Széppataki
+reason = "Claude's stage check: database check: The sentences only name her as a soloist in the performances and do not say Erkel performed with her."
+review = false

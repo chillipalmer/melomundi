@@ -35,3 +35,15 @@ role = "performed"
 place = "wd:Q202730"   # Copacabana
 reason = "Claude's stage check: database check: The sentence says Copacabana Beach, but the item is the neighbourhood, and the beach has its own item (Q63894)."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1203"   # John Lennon
+reason = "Claude's stage check: database check: The sentence concerns a tattoo and Lennon as a hero, and does not state an influence on her music."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q192668"   # Nick Cave
+reason = "Claude's stage check: database check: The soundtrack album has songs by each singer, and nothing says Gaga and Cave performed together."
+review = false

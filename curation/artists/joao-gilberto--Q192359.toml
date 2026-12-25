@@ -138,3 +138,27 @@ type = "influenced"
 artist = "wd:Q241801"   # Paulinho da Viola
 reason = "Claude's stage check: database check: The sentence only lists him among some young people and states no influence by Gilberto."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q3056502"   # Francis Hime
+reason = "Claude's stage check: database check: The sentence only lists Francis Hime among some young people and states no influence."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q65164751"   # Lindolfo Gaya
+reason = "Claude's stage check: database check: Gaya is only named as an arranger for the show, and arranging is not collaboration."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1223"   # Washington
+reason = "Claude's stage check: database check: The sentences mean the city of Washington, D.C., but the item is Washington state."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q465191"   # Roberto Carlos
+reason = "Claude's stage check: database check: The sentence only lists young people and states no influence by Gilberto."
+review = false

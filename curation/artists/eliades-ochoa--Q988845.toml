@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q392"   # Bob Dylan
 reason = "Claude's stage check: database check: From Another World is a tribute album of Dylan's songs, so the entry does not show Dylan playing with Ochoa."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8810"   # Granada
+reason = "Claude's stage check: database check: In a list with Guadeloupe, Martinique and Curaçao, Granada means the Caribbean country Grenada, not the Spanish city."
+review = false

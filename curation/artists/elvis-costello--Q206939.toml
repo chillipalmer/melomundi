@@ -66,3 +66,15 @@ type = "performed_work_by"
 artist = "wd:Q1545232"   # Sam & Dave
 reason = "Claude's stage check: database check: Sam and Dave recorded the song but did not write it, so it is not a work written by them."
 review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentences give Paddington in London, so London alone is less specific than stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q172"   # Toronto
+reason = "Claude's stage check: database check: The sentence says the festival was near Toronto, not in the city."
+review = false

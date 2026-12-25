@@ -18,3 +18,9 @@ role = "active"
 place = "wd:Q2868"   # Lima
 reason = "Claude's stage check: database check: They founded a school in Lima, but no post, teaching or directing there is stated."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q40715"   # Jennifer Lopez
+reason = "Claude's stage check: database check: Lopez's \"On the Floor\" only samples part of the melody; she did not perform the group's work itself."
+review = false

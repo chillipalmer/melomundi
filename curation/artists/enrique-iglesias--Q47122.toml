@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: New York is where the attacks took place; the sentence does not say the tribute performance was held there."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q27394"   # Southern Africa
+reason = "Claude's stage check: database check: \"África del Sur\" as the tour's last stop means the country South Africa, not the region Southern Africa."
+review = false

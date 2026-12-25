@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q24642554"   # Vladimir Krasnovsky
 reason = "Claude's stage check: database check: The sentence is a bare fragment of names and states no shared work with Vizbor."
 review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q24642554"   # Vladimir Krasnovsky
+reason = "Claude's stage check: database check: Krasnovsky was a classmate who inspired his love of music, not someone he studied with."
+review = false

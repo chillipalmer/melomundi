@@ -12,3 +12,15 @@ role = "born"
 place = "wd:Q7989168"   # Westminster Hospital
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390204969", quote = "Lloyd Webber was born on 22 March 1948, at Westminster Hospital in London, the elder son of William Lloyd Webber (1914–1982), a composer and organist, and Jean Hermione Johnstone (1921–1993), a violinist and pianist." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "lived"
+place = "wd:Q123024"   # Belgravia
+reason = "Claude's stage check: database check: The sentence states Eaton Square in Belgravia, and the fact says only Belgravia."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q66075"   # Niccolò Paganini
+reason = "Claude's stage check: database check: Variations is an original composition based on a Paganini caprice, not an arrangement or orchestration of it."
+review = false

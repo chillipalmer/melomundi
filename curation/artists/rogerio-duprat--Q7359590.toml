@@ -12,3 +12,15 @@ type = "arranged_work_by"
 artist = "wd:Q940848"   # Nara Leão
 reason = "Claude's stage check: database check: The sentence says he made arrangements for Nara Leão as an artist, not that he arranged works written by Leão."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q727090"   # Dorival Caymmi
+reason = "Claude's stage check: database check: He only learned songs performed by Caymmi and others from the radio; no influence is stated."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q4783603"   # Aracy de Almeida
+reason = "Claude's stage check: database check: He only learned to play songs that Aracy sang on the radio; no influence or admiration is stated."
+review = false

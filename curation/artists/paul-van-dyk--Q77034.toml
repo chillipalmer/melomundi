@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q5035696"   # Capital Cities
 reason = "Claude's stage check: database check: The sentence names Ryan Merchant, but the item is the band Capital Cities."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q110579"   # Energy 52
+reason = "Claude's stage check: database check: The sentence means the DJ Kid Paul, who has his own item, but the match is the band Energy 52."
+review = false

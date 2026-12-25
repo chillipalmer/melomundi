@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q16568"   # Jacksonville
 reason = "Claude's stage check: database check: The sentence only says they threatened to refuse the planned Jacksonville concert, not that they played it."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q239177"   # Lennon-McCartney
+reason = "Claude's stage check: database check: The sentence means John Lennon, but the match is the Lennon-McCartney songwriting partnership."
+review = false

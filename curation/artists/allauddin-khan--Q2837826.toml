@@ -36,3 +36,9 @@ type = "teacher_of"
 artist = "wd:Q6435638"   # Robin Ghosh
 reason = "Claude's stage check: database check: The disciple meant is the violinist Rabin Ghosh (Q7278734), but the item is the film composer Robin Ghosh."
 review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q15431046"   # Sasipada Banerji
+reason = "Claude's stage check: database check: The item is a social worker, Sasipada Banerji, not the musician Sripada Bandyopadhyay named as a disciple."
+review = false

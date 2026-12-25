@@ -36,3 +36,15 @@ role = "performed"
 place = "wd:Q868482"   # Comerica Park
 reason = "Claude's stage check: database check: The sentence says Eminem honoured Dre before the crowd, not that Dre performed there."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q55641"   # Spice Girls
+reason = "Claude's stage check: database check: The sentence says only that they used G-funk instrumentation, not that Dr. Dre influenced them."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q130311"   # George Michael
+reason = "Claude's stage check: database check: The sentence only says George Michael used G-funk instrumentation, not that Dr. Dre influenced the song."
+review = false

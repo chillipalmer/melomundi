@@ -12,3 +12,9 @@ type = "arranged_work_by"
 artist = "wd:Q236361"   # Gal Costa
 reason = "Claude's stage check: database check: He arranged albums by the singer Gal Costa, and the sentences do not say she wrote the works."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q1635556"   # Nana Caymmi
+reason = "Claude's stage check: database check: He wrote arrangements for an album by Nana, who is not said to have written the works."
+review = false

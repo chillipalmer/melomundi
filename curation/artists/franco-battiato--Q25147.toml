@@ -48,3 +48,9 @@ type = "played_with"
 artist = "wd:Q592751"   # Enrico Ruggeri
 reason = "Claude's stage check: database check: The sentence only lists Ruggeri as a festival participant; only Noemi is said to have sung with Battiato."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5928"   # Jimi Hendrix
+reason = "Claude's stage check: database check: Hey Joe was made famous by Hendrix but was not written by him."
+review = false

@@ -24,3 +24,9 @@ type = "has_member"
 artist = "wd:Q1881282"   # MC Rage
 reason = "Claude's stage check: database check: The item is the hardcore techno emcee MC Rage, not the MC of Chase & Status."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7881899"   # Un-Cut
+reason = "Claude's stage check: database check: The sentence means the singer Jenna G, but the item is the group Un-Cut."
+review = false

@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q1133600"   # Deep Forest
 reason = "Claude's stage check: database check: The collaborator was Eric Mouquet himself, not the group Deep Forest."
 review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q943061"   # Chris Anderson
+reason = "Claude's stage check: database check: The sentence only says Hancock begged to be accepted as a student, not that he studied with Anderson."
+review = false

@@ -24,3 +24,15 @@ type = "played_with"
 artist = "wd:Q4682339"   # Adequate Seven
 reason = "Claude's stage check: database check: The sentence names Gavin Fitzjohn, a person, but the item is the band Adequate Seven."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q36844"   # Rihanna
+reason = "Claude's stage check: database check: Umbrella is called Rihanna's hit, but others wrote it and the sentence does not credit Rihanna as author."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q220730"   # The Killers
+reason = "Claude's stage check: database check: The band only opened for the Killers on tour; no playing together is stated."
+review = false

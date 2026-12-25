@@ -5,3 +5,15 @@ artist = "wd:Q981505"
 role = "born"
 place = "wd:Q1094368"   # Perico
 reason = "Birthplace: not named in the sentences (El Carmen) (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1966637"   # Huanguelén
+reason = "Claude's stage check: database check: The sentence says only that he met and promoted Larralde in Huanguelén, not that he performed there."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q579869"   # El Carmen
+reason = "Claude's stage check: database check: The sentences state La Matilde in El Sunchal, near El Carmen, and the fact says only El Carmen."
+review = false

@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q5694401"   # Juan José Paz
 reason = "Claude's stage check: database check: The item is an Olympic judoka, not the tango pianist."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q60827"   # Yawning Man
+reason = "Claude's stage check: database check: The sentence means the tango violinist Mario Lalli, but the item is the American rock band Yawning Man."
+review = false

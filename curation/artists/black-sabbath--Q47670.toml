@@ -30,3 +30,27 @@ role = "recorded"
 place = "wd:Q2844026"   # Denmark Street
 reason = "Claude's stage check: database check: The sentence means Regent Sounds Studio, but the item is the street Denmark Street."
 review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q5130970"   # Clearwell Castle
+reason = "Claude's stage check: database check: The sentence only says they rented the castle, not that they wrote anything there."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q83431"   # Megadeth
+reason = "Claude's stage check: database check: The sentence is about Megadeth opening for Heaven & Hell, a separately named band, not Black Sabbath."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q190155"   # Van Halen
+reason = "Claude's stage check: database check: The co-writer was Eddie Van Halen himself, but the item is the band Van Halen."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q902997"   # Forest of Dean
+reason = "Claude's stage check: database check: The sentence only says they rented Clearwell Castle there, not that they wrote anything, and the castle is the more specific place."
+review = false

@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q3113057"   # João Carlos Martins
 reason = "Claude's stage check: database check: The sentence names Carlos Martins, but the item is the Brazilian pianist João Carlos Martins."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1703902"   # Jorge Palma
+reason = "Claude's stage check: database check: The song's lyric was written by Palma himself at do Carmo's request, so it is not shown to be a work by do Carmo."
+review = false

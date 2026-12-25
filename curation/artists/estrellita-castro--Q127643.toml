@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q1478566"   # Santa Cruz River
 reason = "Claude's stage check: database check: The sentence means the Santa Cruz neighbourhood of Seville, not a river in Argentina."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q27108025"   # calle de Silva
+reason = "Claude's stage check: database check: The sentence gives number 17 of the street, but the fact gives only the street."
+review = false

@@ -19,3 +19,9 @@ type = "collaborated"
 artist = "wd:Q10389101"   # Vanguart
 reason = "Claude's stage check: database check: The sentence names the singer Helio Flanders, but the match is his band Vanguart."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q38"   # Italy
+reason = "Claude's stage check: database check: The sentence only says the family moved to Italy, not that he composed anything there."
+review = false

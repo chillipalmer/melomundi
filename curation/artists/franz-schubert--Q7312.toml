@@ -35,3 +35,21 @@ type = "work_performed_by"
 artist = "wd:Q66717"   # Andreas Staier
 reason = "Claude's stage check: database check: The line only lists two names and does not state any Schubert work or performance."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q430449"   # Gmunden
+reason = "Claude's stage check: database check: The sentence describes a summer journey to Gmunden and does not say he performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q41329"   # Linz
+reason = "Claude's stage check: database check: The sentence only describes a journey to Linz with Vogl and does not say Schubert performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q34713"   # Salzburg
+reason = "Claude's stage check: database check: The sentence only describes a journey through Salzburg with Vogl and does not say he performed there."
+review = false

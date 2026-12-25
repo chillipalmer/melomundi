@@ -12,3 +12,15 @@ type = "collaborated"
 artist = "wd:Q559819"   # Toby Keith
 reason = "Claude's stage check: database check: The sentence means producer Gordon Keith in 1967, not country singer Toby Keith."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q204496"   # Millennium Stadium
+reason = "Claude's stage check: database check: The brothers were at the stadium for a press conference, and no performance there is stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q372820"   # Jerry Butler
+reason = "Claude's stage check: database check: Butler only opened for them, which does not show that they made music together."
+review = false

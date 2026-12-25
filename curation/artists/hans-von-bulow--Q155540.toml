@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q547301"   # Joachim Raff
 reason = "Claude's stage check: database check: The sentence only says he turned towards Raff's music, not that he performed it."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q75789"   # Cosima Wagner
+reason = "Claude's stage check: database check: Cosima was his wife, but the sentences do not show her as a musician, so no family link counts."
+review = false

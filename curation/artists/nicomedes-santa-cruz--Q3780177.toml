@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q2868"   # Lima
 reason = "Claude's stage check: database check: The English sentence gives the birthplace as La Victoria District in Lima, and the fact says only Lima."
 review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q6673106"   # Hospital Clínico San Carlos
+reason = "Claude's stage check: database check: The sentence says he was operated on at the hospital before he died, not that he died there."
+review = false

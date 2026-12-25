@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q1973"   # British Columbia
 reason = "Claude's stage check: database check: The sentence names Surrey, British Columbia, so the province alone is less specific than stated."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q18353558"   # Tory Lanez
+reason = "Claude's stage check: database check: A reviewer only notes a similar style and does not state that The Weeknd influenced Lanez."
+review = false

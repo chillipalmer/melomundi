@@ -12,3 +12,15 @@ role = "performed"
 place = "wd:Q223000"   # South Street Seaport
 reason = "Claude's stage check: database check: The sentence names The Rooftop at Pier 17, but the match is the wider South Street Seaport district."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q648501"   # Asheville
+reason = "Claude's stage check: database check: The sentence says only that Devo received an award in Asheville, not that they performed there."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7754679"   # The Octopus Project
+reason = "Claude's stage check: database check: Two Devo members performed live with the band at an event, which is played_with, not a shared credited work."
+review = false

@@ -30,3 +30,9 @@ role = "studied"
 place = "wd:Q4525153"   # School No.1
 reason = "Claude's stage check: database check: The item is a school in Obninsk; the sentence means school no. 1 in Yuryevets."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2073"   # Komi Republic
+reason = "Claude's stage check: database check: The sentence gives the village of Ust-Usa as the birthplace, so the Komi Republic is less specific than stated."
+review = false

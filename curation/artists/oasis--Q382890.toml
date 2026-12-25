@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q208926"   # Loch Lomond
 reason = "Claude's stage check: database check: The sentence names Balloch Country Park, so the lake alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q647390"   # Royal Festival Hall
+reason = "Claude's stage check: database check: The sentence says only that they were due to record there and Liam pulled out, not that Oasis performed."
+review = false

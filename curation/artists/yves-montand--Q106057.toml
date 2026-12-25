@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The sentences mean the Paris Olympia music hall, but the item is Olympia, Washington."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q313281"   # Michel Legrand
+reason = "Claude's stage check: database check: The song was composed by Boris Mokrousov; Legrand only adapted it."
+review = false

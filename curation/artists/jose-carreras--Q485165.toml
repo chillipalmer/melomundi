@@ -30,3 +30,9 @@ type = "played_with"
 artist = "wd:Q7346958"   # Robert Lloyd
 reason = "Claude's stage check: database check: The match is an English rock singer, not the operatic bass Robert Lloyd."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1486"   # Buenos Aires
+reason = "Claude's stage check: database check: The sentence says he lived in Villa Ballester, and the fact gives only Buenos Aires."
+review = false

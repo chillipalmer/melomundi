@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q558162"   # Miroslav Vitouš
 reason = "Claude's stage check: database check: The sentence says she organised a concert that brought in Vitouš, not that she played with him."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5440156"   # Federal Correctional Institution, Terminal Island
+reason = "Claude's stage check: database check: The sentence says only that she was imprisoned there, not that she performed."
+review = false

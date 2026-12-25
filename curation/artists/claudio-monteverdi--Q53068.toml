@@ -12,3 +12,9 @@ type = "influenced_by"
 artist = "wd:Q316074"   # Cipriano de Rore
 reason = "Claude's stage check: database check: The sentence only calls the style reminiscent of de Rore; it does not state that he influenced Monteverdi."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q948575"   # Alessandro Grandi
+reason = "Claude's stage check: database check: The sentence only says Grandi was his assistant at San Marco, not that they performed together."
+review = false

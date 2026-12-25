@@ -6,3 +6,9 @@ type = "student_of"
 artist = "wd:Q311748"   # Gigi D'Agostino
 reason = "Claude's stage check: database check: The match is the modern Italian DJ Gigi D'Agostino, not Piana's teacher at the Odeón institute."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1486"   # Buenos Aires
+reason = "Claude's stage check: database check: The sentence says he was born in the Almagro neighbourhood, but the fact gives only Buenos Aires."
+review = false

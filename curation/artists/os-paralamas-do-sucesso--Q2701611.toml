@@ -6,3 +6,9 @@ type = "has_member"
 artist = "wd:Q134984529"   # Bi-ray
 reason = "Claude's stage check: database check: Bi is the Brazilian band's bass player, but the item is a Japanese girl group."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q212248"   # Ibirapuera Park
+reason = "Claude's stage check: database check: Sentence says Ibirapuera Stadium, the gymnasium (Q3106847), but the item is the park."
+review = false

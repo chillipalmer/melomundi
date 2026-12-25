@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q21601776"   # Kokkinia
 reason = "Claude's stage check: database check: The sentence means Kokkinia in Attica, now Nikaia, not the settlement in Messenia."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12874355"   # Vaggelis Papazoglou
+reason = "Claude's stage check: database check: The sentence only says she worked with Papazoglou, not that she performed a work he wrote."
+review = false

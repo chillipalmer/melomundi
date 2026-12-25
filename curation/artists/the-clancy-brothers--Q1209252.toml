@@ -18,3 +18,9 @@ type = "has_member"
 artist = "wd:Q363708"   # Eddie Fisher
 reason = "Claude's stage check: database check: The Eddie meant is Eddie Furey of the Furey Brothers, not Eddie Fisher."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5092419"   # Cherry Lane Theatre
+reason = "Claude's stage check: database check: The sentence says only that two members organised concerts at the theatre they rented, not that the group performed there."
+review = false

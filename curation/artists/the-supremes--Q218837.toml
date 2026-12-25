@@ -12,3 +12,9 @@ type = "student_of"
 artist = "wd:Q16006764"   # Jesse Greer
 reason = "Claude's stage check: database check: The item is the older Tin Pan Alley songwriter, a namesake of the quartet's mentor."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1987935"   # Hitsville U.S.A.
+reason = "Claude's stage check: database check: The sentence says only that they frequented the Hitsville studio, not that they performed there."
+review = false

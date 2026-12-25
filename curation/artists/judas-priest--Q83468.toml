@@ -30,3 +30,9 @@ type = "has_member"
 artist = "wd:Q3097804"   # John Bennett Perry
 reason = "Claude's stage check: database check: The item is an American actor, not Judas Priest's original guitarist John Perry."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q745608"   # Las Vegas Strip
+reason = "Claude's stage check: database check: The sentence says a ceremony was held in Las Vegas, Nevada, not on the Strip, and does not say the band performed."
+review = false

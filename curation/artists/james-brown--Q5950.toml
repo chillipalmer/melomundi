@@ -30,3 +30,15 @@ type = "collaborated"
 artist = "wd:Q4877352"   # Beau Dollar
 reason = "Claude's stage check: database check: The sentence means the band the Dapps, but the item is the individual musician Beau Dollar."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q193645"   # Quincy Jones
+reason = "Claude's stage check: database check: The sentence only lists Jones among people featured, including actors, and does not say he made music with Brown."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4877352"   # Beau Dollar
+reason = "Claude's stage check: database check: The sentence means the band the Dapps, but the item is one person, the musician Beau Dollar."
+review = false

@@ -30,3 +30,9 @@ role = "lived"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence states piano lessons in the Greater Los Angeles area, not a home in Los Angeles."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q590911"   # Lou Harrison
+reason = "Claude's stage check: database check: The sentence only says Cage sought out Harrison, not that they worked together."
+review = false

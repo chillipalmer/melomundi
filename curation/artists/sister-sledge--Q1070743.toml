@@ -18,3 +18,9 @@ type = "has_member"
 artist = "wd:Q161819"   # Julie Andrews
 reason = "Claude's stage check: database check: Julie is the daughter of Kathy or Kim Sledge, not the actress Julie Andrews."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q435857"   # Mary Wells
+reason = "Claude's stage check: database check: My Guy is called Wells' song as its singer; it was written by Smokey Robinson."
+review = false

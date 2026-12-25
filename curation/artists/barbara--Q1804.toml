@@ -53,3 +53,21 @@ type = "performed_work_by"
 artist = "wd:Q3291323"   # Marianne Oswald
 reason = "Claude's stage check: database check: Marianne Oswald was a singer whose repertoire Barbara sang; the sentence does not say Oswald wrote the songs."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3104214"   # Germaine Montero
+reason = "Claude's stage check: database check: Montero is named as a singer whose repertoire Barbara sang, not as the writer of the songs."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2870751"   # Tancrède
+reason = "Claude's stage check: database check: The sentence lists Tancrède as an exponent of Nouvelle Chanson and states no influence by Barbara."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q321621"   # Latin Quarter
+reason = "Claude's stage check: database check: The sentence says her fans were students from the Latin Quarter, not that she sang there."
+review = false

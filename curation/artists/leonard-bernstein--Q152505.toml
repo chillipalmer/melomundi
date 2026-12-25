@@ -30,3 +30,39 @@ type = "teacher_of"
 artist = "wd:Q520493"   # Michael Tilson Thomas
 reason = "Claude's stage check: database check: The sentence says Bernstein directly influenced these young conductors, not that he taught or mentored Tilson Thomas."
 review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1377591"   # Jaap van Zweden
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced young conductors, not that he taught or trained van Zweden."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q242931"   # Marin Alsop
+reason = "Claude's stage check: database check: The sentence says Bernstein directly influenced Alsop among other young conductors, not that he taught her."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q581286"   # Yutaka Sado
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced Sado, not that he taught him."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q3182015"   # John Mauceri
+reason = "Claude's stage check: database check: The sentence says only that Bernstein influenced Mauceri, not that he taught him."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1681135"   # Maurice Peress
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced Peress, not that he taught him."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q4718906"   # Alexander Frey
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced Frey, not that he taught or mentored him."
+review = false

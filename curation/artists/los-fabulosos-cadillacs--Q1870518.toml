@@ -1,0 +1,8 @@
+# Los Fabulosos Cadillacs
+artist = "wd:Q1870518"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q180850"   # Tom Jones
+reason = "Claude's stage check: database check: Tom Jones sang \"What's New Pussycat?\" but did not write it, so this is a cover of his recording, not of his work."
+review = false

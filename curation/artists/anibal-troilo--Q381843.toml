@@ -17,3 +17,9 @@ type = "collaborated"
 artist = "wd:Q24713672"   # Argentino Galván
 reason = "Claude's stage check: database check: Galván is credited only with arrangements, and arranging is not collaboration under the rules."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3719848"   # Eduardo Rovira
+reason = "Claude's stage check: database check: Rovira only wrote arrangements for Troilo's orchestra, which is not collaboration under the rules."
+review = false

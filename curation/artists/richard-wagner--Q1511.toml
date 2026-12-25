@@ -102,3 +102,63 @@ role = "lived"
 place = "wd:Q81427"   # Ravello
 reason = "Claude's stage check: database check: Ravello was one of several stopping places during ten months in Italy; no home or months-long stay there is stated."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q160063"   # Heinrich August Marschner
+reason = "Claude's stage check: database check: The sentence only lists Marschner among composers to be named and does not say Wagner performed his work."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q309243"   # Grand Canal
+reason = "Claude's stage check: database check: The sentence says he lived in the Palazzo Vendramin-Calergi, but the fact gives only the canal it stands on."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q78230"   # Minna Planer
+reason = "Claude's stage check: database check: Planer is described only as an actress, and family links are for musicians only."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9726"   # Gioachino Rossini
+reason = "Claude's stage check: database check: The sentence only lists Rossini among composers to be mentioned; it does not say Wagner performed his work."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q66467"   # Hermann Zumpe
+reason = "Claude's stage check: database check: The sentence calls Zumpe an assistant, not a pupil."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q61175"   # Hermann Levi
+reason = "Claude's stage check: database check: Levi is named as a conductor who fell under Wagner's spell, not as a pupil."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6396911"   # Blandine Gravina
+reason = "Claude's stage check: database check: Nothing shows Blandine was a musician, and family links are only for musicians."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q75789"   # Cosima Wagner
+reason = "Claude's stage check: database check: Cosima was his wife, but nothing in the sentences shows her to be a musician."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q642615"   # Hotel Danieli
+reason = "Claude's stage check: database check: The sentence refers to a stay at a hotel, not a home or a stay of months."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1493426"   # Rosalie Wagner
+reason = "Claude's stage check: database check: Rosalie is described only as a stage actress, not a musician, so the family link does not count."
+review = false

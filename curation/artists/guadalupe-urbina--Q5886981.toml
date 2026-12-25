@@ -12,3 +12,15 @@ role = "lived"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holanda here means the country, but the item is the region in the western Netherlands."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1074610"   # Callejeros
+reason = "Claude's stage check: database check: The item is the Argentine rock band Callejeros, not the group on this Costa Rican singer's 1995 and 1996 albums."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1074610"   # Callejeros
+reason = "Claude's stage check: database check: The item is the Argentine rock band Callejeros, not the group on this Costa Rican singer's 1995 and 1996 albums."
+review = false

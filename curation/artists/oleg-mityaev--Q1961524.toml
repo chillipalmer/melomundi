@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q4241301"   # Vladimir Kristovsky
 reason = "Claude's stage check: database check: The line gives only a year and two names and does not say what they did together."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1288444"   # UMA2RMAN
+reason = "Claude's stage check: database check: The sentence names Vladimir Kristovsky, a person, but the item is the band UMA2RMAN."
+review = false

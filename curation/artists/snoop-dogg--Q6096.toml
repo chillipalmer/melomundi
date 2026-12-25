@@ -36,3 +36,27 @@ type = "related"
 artist = "wd:Q551154"   # Daz Dillinger
 reason = "Claude's stage check: database check: The sentences show joint work with Daz Dillinger but state no family relation."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6107"   # Tupac Shakur
+reason = "Claude's stage check: database check: The sentence is only an entry in an album list and states no influence."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1351122"   # Eric B. & Rakim
+reason = "Claude's stage check: database check: The sentence is only a fragment of an album list and states no influence."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q214226"   # Lauryn Hill
+reason = "Claude's stage check: database check: The sentence is only an album entry in a numbered list and states no influence on Snoop Dogg."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1410741"   # Westside
+reason = "Claude's stage check: database check: The sentence says the Palms neighborhood; the fact gives only the wider West Los Angeles region."
+review = false

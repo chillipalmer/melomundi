@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q1525358"   # Hatonuevo
 reason = "Claude's stage check: database check: The sentence gives a farm in Lagunita de la Sierra, so Hatonuevo alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q234916"   # Cesar Department
+reason = "Claude's stage check: database check: The sentences name Tocaimo and San Diego as his homes, but the fact says only the Cesar department."
+review = false

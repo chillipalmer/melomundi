@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q83338"   # Robin Williams
 reason = "Claude's stage check: database check: The Williams of the all-star band's 2007 season is not the actor Robin Williams."
 review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2108115"   # Praxis
+reason = "Claude's stage check: database check: The sentence names Praxis only as a collaboration and does not say he was a member."
+review = false

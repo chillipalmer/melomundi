@@ -12,3 +12,15 @@ type = "performed_work_by"
 artist = "wd:Q10390227"   # Vicente Celestino
 reason = "Claude's stage check: database check: She sang Celestino's repertoire, which does not say he wrote the songs."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q717755"   # Ary Barroso
+reason = "Claude's stage check: database check: The sentence describes a stage sketch inspired by Barroso's song, not her performing the song."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1709029"   # José Batista
+reason = "Claude's stage check: database check: The item is a Uruguayan footballer, not the Brazilian songwriter José Batista."
+review = false

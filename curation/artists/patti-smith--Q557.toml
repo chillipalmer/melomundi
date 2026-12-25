@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q7732972"   # The Fab Faux
 reason = "Claude's stage check: database check: The sentence names the guitarist Jack Petruzzelli, not the band The Fab Faux."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1204714"   # Pratt Institute
+reason = "Claude's stage check: database check: She received an honorary doctorate from Pratt; no performance there is stated."
+review = false

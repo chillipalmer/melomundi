@@ -29,3 +29,15 @@ role = "studied"
 place = "wd:Q7357523"   # Roe Green
 reason = "Claude's stage check: database check: The item is a village in Greater Manchester, while the sentence means Roe Green school in London."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q597906"   # Earl's Court
+reason = "Claude's stage check: database check: The sentence means the Earls Court concert venue, which has its own item, but the match is the London district."
+review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q23169"   # Oxfordshire
+reason = "Claude's stage check: database check: The sentence says he died in Goring-on-Thames, but the fact gives only the county of Oxfordshire."
+review = false

@@ -24,3 +24,15 @@ role = "born"
 place = "wd:Q414"   # Argentina
 reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Santa Fe, but the fact says only Argentina."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q827401"   # Colón Theater
+reason = "Claude's stage check: database check: The sentence says a work was performed at the theatre, not that Ramírez performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q581044"   # Lincoln Center
+reason = "Claude's stage check: database check: The sentence says a work was performed there, not that Ramírez himself performed."
+review = false

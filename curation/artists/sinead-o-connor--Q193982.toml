@@ -29,3 +29,15 @@ type = "played_with"
 artist = "wd:Q1385043"   # In Tua Nua
 reason = "Claude's stage check: database check: The sentence only says the band's drummer heard her sing, not that she performed with the band."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q736338"   # The Bomb Squad
+reason = "Claude's stage check: database check: The sentence names Hank Shocklee alone, but the item is the production team The Bomb Squad."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1385043"   # In Tua Nua
+reason = "Claude's stage check: database check: The sentence only says the band's drummer heard her sing, not that they worked together."
+review = false

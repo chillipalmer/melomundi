@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q6080315"   # Plaza de toros de Granada
 reason = "Claude's stage check: database check: The sentence names the Lisbon bullring, but the item is the bullring in Granada."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5492371"   # Nyno Vargas
+reason = "Claude's stage check: database check: Potito is a different flamenco singer, already recording in 1990, not Nyno Vargas."
+review = false

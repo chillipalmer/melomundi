@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q1665209"   # Instituto Nacional de Bellas Artes y Literatura
 reason = "Claude's stage check: database check: The sentence means the Palacio de Bellas Artes building (Q1139081), but the item is the cultural institute."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q543429"   # Rose Bowl Game
+reason = "Claude's stage check: database check: The item is the Rose Bowl college football game, not the stadium where he sang."
+review = false

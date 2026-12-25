@@ -12,3 +12,15 @@ role = "lived"
 place = "wd:Q7335261"   # Rio Hondo College
 reason = "Claude's stage check: database check: The sentence means the Río Hondo suburb in Puerto Rico, but the item is a college in California."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q201516"   # Miami Beach
+reason = "Claude's stage check: database check: The sentence only says he bought a house, and it names the more specific Palm Island."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1190382"   # R.K.M. & Ken-Y
+reason = "Claude's stage check: database check: The sentence names RKM alone, but the matched item is the duo R.K.M. & Ken-Y."
+review = false

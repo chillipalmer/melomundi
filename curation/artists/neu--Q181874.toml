@@ -12,3 +12,27 @@ type = "has_member"
 artist = "wd:Q37030"   # Thomas Mann
 reason = "Claude's stage check: database check: The sentence means Dinger's brother Thomas, not the writer Thomas Mann."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q666697"   # Primal Scream
+reason = "Claude's stage check: database check: The sentence only lists Primal Scream on a compilation and states no influence."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1279159"   # Eberhard Kranemann
+reason = "Claude's stage check: database check: He was invited in to help play live and is named apart from the band, so a guest rather than a member."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q570559"   # Holy Fuck
+reason = "Claude's stage check: database check: The sentence only lists Holy Fuck on a compilation and states no influence from Neu!."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q944871"   # Khan
+reason = "Claude's stage check: database check: The item is the British rock group Khan, not the electronic artist Khan meant on this 1999 tribute album."
+review = false

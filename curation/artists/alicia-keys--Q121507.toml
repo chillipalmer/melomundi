@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q12501"   # Great Wall of China
 reason = "Claude's stage check: database check: The sentence names the Juyongguan section, but the fact gives only the whole Great Wall, placed elsewhere."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q18424"   # Queens
+reason = "Claude's stage check: database check: The sentence says she moved to Queens and built a studio there, not that she recorded there."
+review = false

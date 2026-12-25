@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q826561"   # Halifax
 reason = "Claude's stage check: database check: The Halifax Pop Explosion is in Halifax, Nova Scotia, not Halifax in England."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q8000711"   # Wild Light
+reason = "Claude's stage check: database check: The member is the guitarist Tim Kile, but the item is the band Wild Light."
+review = false

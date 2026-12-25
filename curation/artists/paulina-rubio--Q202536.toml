@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q17995722"   # Marco Flores
 reason = "Claude's stage check: database check: The sentence means a songwriter or producer on Rubio's album, but the item is a Spanish flamenco dancer."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q15862"   # Queen
+reason = "Claude's stage check: database check: It says Queen's concert was her first taste of rock, not that they influenced her music or that she admired it."
+review = false

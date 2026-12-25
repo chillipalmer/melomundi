@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q5591645"   # Gracinha Leporace
 reason = "Claude's stage check: database check: The item is the bossa nova singer Gracinha Leporace, whom nothing links to the samba composer credited only as Gracinha."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentences say he was born on Morro do Salgueiro in Rio, but the fact gives only the city."
+review = false

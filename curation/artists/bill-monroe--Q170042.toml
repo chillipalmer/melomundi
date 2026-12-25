@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q1546"   # Iowa
 reason = "Claude's stage check: database check: The sentence gives the town of Shenandoah, Iowa, but the fact says only Iowa."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2151848"   # Riders in the Sky
+reason = "Claude's stage check: database check: The sentence names Doug Green, a person, but the item is his later band Riders in the Sky."
+review = false

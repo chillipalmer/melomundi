@@ -18,3 +18,15 @@ type = "performed_work_by"
 artist = "wd:Q300585"   # A Taste of Honey
 reason = "Claude's stage check: database check: The sentence names Janice Marie Johnson, but the item is her band A Taste of Honey."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q228918"   # Gloria Gaynor
+reason = "Claude's stage check: database check: Gaynor is the singer of I Will Survive, not its writer."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3247454"   # Álvaro Torres
+reason = "Claude's stage check: database check: The sentences say only that Torres wrote a duet he wanted to sing with Selena, not that they made it."
+review = false

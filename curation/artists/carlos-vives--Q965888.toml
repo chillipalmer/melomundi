@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q2357594"   # Reik
 reason = "Claude's stage check: database check: The sentence names Jesús Navarro of Reik as an individual, but the item is the band."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2893072"   # Sin Bandera
+reason = "Claude's stage check: database check: The collaborator is Leonel García alone, but the item is the duo Sin Bandera."
+review = false

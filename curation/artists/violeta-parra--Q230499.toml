@@ -66,3 +66,15 @@ role = "lived"
 place = "wd:Q14466"   # La Reina
 reason = "Claude's stage check: database check: The sentences place her house on Segovia Street, but the fact gives only the municipality."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3110260"   # Savia Andina
+reason = "Claude's stage check: database check: The bare list entry does not say that Savia Andina performed a work by Parra."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q377956"   # Silvio Rodríguez
+reason = "Claude's stage check: database check: The sentence is a bare list of names under Cuba and does not say he performed her work."
+review = false

@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q832228"   # Santa Maria La Nova
 reason = "Claude's stage check: database check: The sentence means the square where he lived with two aunts, but the item is the church of that name."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q392"   # Bob Dylan
+reason = "Claude's stage check: database check: Daniele only opened the concert for Santana and Dylan; no playing together is stated."
+review = false

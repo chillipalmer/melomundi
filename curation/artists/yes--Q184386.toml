@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence states an induction ceremony, not a performance."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7744916"   # The Koobas
+reason = "Claude's stage check: database check: The sentence names the drummer Tony O'Reilly, but the item is the band The Koobas."
+review = false

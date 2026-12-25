@@ -17,3 +17,15 @@ type = "played_with"
 artist = "wd:Q7173047"   # Peter Buffett
 reason = "Claude's stage check: database check: The sentence means his brother Peter Harrison, not the American musician Peter Buffett."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q203736"   # Cream
+reason = "Claude's stage check: database check: The sentence says only that Harrison co-wrote a song on Cream's album, not that he played with them."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q3492981"   # Speke
+reason = "Claude's stage check: database check: The sentence gives the address 25 Upton Green, Speke, and the fact keeps only Speke."
+review = false

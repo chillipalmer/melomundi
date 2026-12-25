@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q502240"   # Martinsville
 reason = "Claude's stage check: database check: The item is Martinsville in Virginia, while Johnson lived in Martinsville, Mississippi."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q332635"   # Johnny Winter
+reason = "Claude's stage check: database check: The sentence is only a quote praising Johnson and does not say Winter performed his work."
+review = false

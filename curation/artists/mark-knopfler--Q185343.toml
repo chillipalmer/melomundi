@@ -18,3 +18,9 @@ role = "lived"
 place = "osm:way:214778991"   # Briarfield Road
 reason = "Claude's stage check: database check: The coordinates are near Glasgow; the sentence means Briarfield Road in Gosforth, Newcastle."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q49001837"   # New City College
+reason = "Claude's stage check: database check: He taught at Loughton College in Essex, but the item is a later merged college placed in Poplar, east London."
+review = false

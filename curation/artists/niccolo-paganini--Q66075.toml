@@ -228,3 +228,21 @@ type = "arranged_work_by"
 artist = "wd:Q254"   # Wolfgang Amadeus Mozart
 reason = "Claude's stage check: database check: The sentences describe original variations and pieces on Mozart's themes, not arrangements of his works."
 review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q934369"   # Cesare Pugni
+reason = "Claude's stage check: database check: The sentence only lists a Pugni pas de deux and does not say he arranged a work by Paganini."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q373703"   # Salvatore Accardo
+reason = "Claude's stage check: database check: Accardo is only said to have distinguished himself at the Paganini competition; the solos are credited to Menuhin."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q80135"   # Dmitri Shostakovich
+reason = "Claude's stage check: database check: The sentence sets Shostakovich's compositions apart as different, not as influenced by Paganini."
+review = false

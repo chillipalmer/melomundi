@@ -12,3 +12,9 @@ type = "influenced"
 artist = "wd:Q7098972"   # Optimo
 reason = "Claude's stage check: database check: The item is a Glasgow DJ duo, not the bachata group Optimo."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1190382"   # R.K.M. & Ken-Y
+reason = "Claude's stage check: database check: The sentence names only the singer Ken-Y, but the item is the duo R.K.M. & Ken-Y."
+review = false

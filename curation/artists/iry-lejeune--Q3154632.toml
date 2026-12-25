@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q864106"   # Lake Charles
 reason = "Claude's stage check: database check: The sentence only says he asked to perform on the air, not that he did."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6335637"   # KPLC
+reason = "Claude's stage check: database check: He only asked the radio station to let him perform; the sentence does not say he did."
+review = false

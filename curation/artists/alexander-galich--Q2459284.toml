@@ -12,3 +12,9 @@ type = "student_of"
 artist = "wd:Q4365888"   # Valentin Pluchek
 reason = "Claude's stage check: database check: The sentence says he moved to the studio-theatre of Arbuzov and Pluchek, not that Pluchek taught him."
 review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q49484"   # Constantine Stanislavsky
+reason = "Claude's stage check: database check: He attended Stanislavski's studio; the sentences do not say Stanislavski himself taught him."
+review = false

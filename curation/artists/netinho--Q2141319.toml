@@ -36,3 +36,15 @@ type = "collaborated"
 artist = "wd:Q2437762"   # Kid Abelha
 reason = "Claude's stage check: database check: The sentence means the singer Tomate, not the band Kid Abelha."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The show was in Três Rios, in Rio de Janeiro state, not in the city of Rio de Janeiro."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10289628"   # Gilmelândia
+reason = "Claude's stage check: database check: Netinho relaunched the band and chose her as its singer, but no shared performance is stated."
+review = false

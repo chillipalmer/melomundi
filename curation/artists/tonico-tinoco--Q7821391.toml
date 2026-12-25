@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q944467"   # Pratânia
 reason = "Claude's stage check: database check: The sentence says they lived in Botucatu (Q1625598), but the item is Pratânia, a different municipality."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1789883"   # Chitãozinho
+reason = "Claude's stage check: database check: The sentence means the duo Chitãozinho & Xororó, but the item is only the individual singer Chitãozinho."
+review = false

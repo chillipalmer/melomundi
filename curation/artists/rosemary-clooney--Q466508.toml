@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q2589766"   # Riverside Drive
 reason = "Claude's stage check: database check: Her home was on Riverside Drive in Augusta, Kentucky, but the item is the street in Manhattan."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q709509"   # Arthur Godfrey
+reason = "Claude's stage check: database check: Guest appearances on Godfrey's radio show do not state that they made music together."
+review = false

@@ -18,3 +18,9 @@ type = "influenced_by"
 artist = "wd:Q152520"   # Sophie Tucker
 reason = "Claude's stage check: database check: The sentence only says she saw Tucker in a vaudeville show, not that she was influenced."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q153358"   # Fanny Brice
+reason = "Claude's stage check: database check: The sentence only says she saw Fanny Brice perform, not that Brice influenced her."
+review = false

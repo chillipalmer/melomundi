@@ -24,3 +24,9 @@ type = "has_member"
 artist = "wd:Q328753"   # Gary Barlow
 reason = "Claude's stage check: database check: Barlow is Jethro Tull's drummer Barriemore Barlow, not Gary Barlow."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1200131"   # Derek Shulman
+reason = "Claude's stage check: database check: Shulman only praises Jethro Tull; no shared performance is stated."
+review = false

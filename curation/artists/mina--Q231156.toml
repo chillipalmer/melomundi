@@ -31,3 +31,21 @@ role = "performed"
 place = "wd:Q102636"   # Castelvetro Piacentino
 reason = "Claude's stage check: database check: The sentence places the show in Croce Santo Spirito, a hamlet, but the fact gives only the municipality."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q219330"   # Pietrasanta
+reason = "Claude's stage check: database check: The sentence says Marina di Pietrasanta, a separate seaside locality, but the match is only the comune of Pietrasanta."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q977975"   # Walter Chiari
+reason = "Claude's stage check: database check: A bare list heading with the actor Chiari does not state that they made music together."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q219330"   # Pietrasanta
+reason = "Claude's stage check: database check: The sentence says Marina di Pietrasanta, a separate seaside locality, but the item is the whole comune of Pietrasanta."
+review = false

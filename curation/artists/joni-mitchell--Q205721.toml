@@ -30,3 +30,15 @@ role = "performed"
 place = "wd:Q5645778"   # Hammerstein Ballroom
 reason = "Claude's stage check: database check: The sentence describes an all-star tribute to her and does not say she performed."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q213887"   # Pat Metheny
+reason = "Claude's stage check: database check: The sentence only says she began working with Metheny among other jazz musicians, with no shared credit stated."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q708999"   # Vince Mendoza
+reason = "Claude's stage check: database check: The sentence says he arranged an album mostly of covers of jazz standards, not works written by Mitchell."
+review = false

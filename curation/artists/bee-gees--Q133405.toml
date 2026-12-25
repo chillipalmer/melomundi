@@ -30,3 +30,9 @@ role = "lived"
 place = "wd:Q18125"   # Manchester
 reason = "Claude's stage check: database check: The sentences give the more specific Chorlton(-cum-Hardy), Manchester, but the fact says only Manchester."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q337089"   # Peter Frampton
+reason = "Claude's stage check: database check: The sentence only says they co-starred in a film, not that they sang or played together."
+review = false

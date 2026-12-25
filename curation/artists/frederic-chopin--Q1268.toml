@@ -72,3 +72,33 @@ type = "work_performed_by"
 artist = "wd:Q434328"   # Leopold Godowsky
 reason = "Claude's stage check: database check: The sentence is only a name and dates and does not say he performed Chopin."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q908933"   # Donna Summer
+reason = "Claude's stage check: database check: Summer sang Could It Be Magic, a new song only based on a Chopin prelude, not a work written by Chopin."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q58202"   # July Monarchy
+reason = "Claude's stage check: database check: The sentence means the country France, but the item is the July Monarchy, a political regime."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q740641"   # Witold Małcużyński
+reason = "Claude's stage check: database check: The sentence only praises him as a great Polish pianist and never says he performed Chopin's works."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q302762"   # Barry Manilow
+reason = "Claude's stage check: database check: Manilow used the prelude as the basis for a new song of his own, which is not arranging Chopin's work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q241494"   # Teresa Carreño
+reason = "Claude's stage check: database check: The sentence is only a photo caption with her name and dates; it says nothing of her playing Chopin."
+review = false

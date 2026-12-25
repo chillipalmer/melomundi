@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q41"   # Greece
 reason = "Claude's stage check: database check: The sentence states only his arrival at the port of Piraeus, which is more specific than Greece and not a stated home."
 review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q17151"   # Thessaloniki
+reason = "Claude's stage check: database check: The sentence only says he went to Thessaloniki with a companion, not that he worked there."
+review = false

@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q6651945"   # Little Sister
 reason = "Claude's stage check: database check: The name read is the singer Elva Mouton, but the item is the group Little Sister."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1550716"   # Robert Randolph & The Family Band
+reason = "Claude's stage check: database check: The sentence means Robert Randolph himself, who has his own item, but the match is his Family Band."
+review = false

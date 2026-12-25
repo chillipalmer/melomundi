@@ -12,3 +12,9 @@ type = "member_of"
 artist = "wd:Q7227590"   # Ponce Municipal Band
 reason = "Claude's stage check: database check: The sentence means the Municipal Band in Havana, not the one in Ponce, Puerto Rico."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q234200"   # Santiago de Cuba Province
+reason = "Claude's stage check: database check: The sentence says Siboney, Santiago de Cuba, but the fact gives only the province."
+review = false

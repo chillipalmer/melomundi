@@ -65,3 +65,15 @@ type = "performed_work_by"
 artist = "wd:Q132682"   # Modest Petrovich Mussorgsky
 reason = "Claude's stage check: database check: Ravel orchestrated and arranged Mussorgsky's works; the sentences do not say he performed, conducted or recorded them."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q154748"   # Verdun
+reason = "Claude's stage check: database check: He was sent near Verdun as a military driver, which is not making a home there."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q313374"   # Emmanuel Chabrier
+reason = "Claude's stage check: database check: Ravel orchestrated Chabrier's piano work, which is arranging it, not performing it."
+review = false

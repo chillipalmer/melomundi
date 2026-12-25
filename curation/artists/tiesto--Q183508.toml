@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q505476"   # Avicii
 reason = "Claude's stage check: database check: Tiësto remixed Avicii's track, which is reworking it, not performing a work by him."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q903496"   # Delerium
+reason = "Claude's stage check: database check: A remix of Delerium's track is a rearrangement of their work, not a performance of it."
+review = false

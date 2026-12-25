@@ -29,3 +29,9 @@ type = "collaborated"
 artist = "wd:Q10346612"   # Paulo Gracindo
 reason = "Claude's stage check: database check: Gracindo was an actor who co-starred with her in a stage show, which is not a shared musical credit."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q65164751"   # Lindolfo Gaya
+reason = "Claude's stage check: database check: Gaya is credited with the arrangements and orchestrations, not with playing alongside her."
+review = false

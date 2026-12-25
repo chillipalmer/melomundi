@@ -19,3 +19,15 @@ type = "related"
 artist = "wd:Q710996"   # Gottfried Heinrich Bach
 reason = "Claude's stage check: database check: The sentence names Heinrich (1615–1692), not Bach's son Gottfried Heinrich."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1711"   # Potsdam
+reason = "Claude's stage check: database check: The sentence only says Bach visited the court in Potsdam, not that he performed."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q509029"   # Maurane
+reason = "Claude's stage check: database check: Maurane added lyrics to Bach's music; that is not arranging or orchestrating it."
+review = false

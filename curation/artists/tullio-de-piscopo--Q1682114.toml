@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q453574"   # Valerie Dore
 reason = "Claude's stage check: database check: The song was co-written by Dora Carofiglio, but the item is the act Valerie Dore."
 review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q654537"   # New Trolls
+reason = "Claude's stage check: database check: The sentence means New Trolls Atomic System, a separate band with its own item (Q3875463), not New Trolls."
+review = false

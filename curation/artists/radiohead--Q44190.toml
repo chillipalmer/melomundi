@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q58381"   # Duran Duran
 reason = "Claude's stage check: database check: The sentence names the drummer Chris Vatalaro, not Duran Duran."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q22889"   # Bath
+reason = "Claude's stage check: database check: They recorded at St. Catherine's Court, a mansion near Bath, not in Bath itself."
+review = false

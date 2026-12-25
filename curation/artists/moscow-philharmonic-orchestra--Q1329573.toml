@@ -6,3 +6,9 @@ type = "has_member"
 artist = "wd:Q926689"   # Vassily Sinaisky
 reason = "Claude's stage check: database check: The line is a term of office, that of a chief conductor, not of an orchestra member."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q664572"   # Dmitri Kitayenko
+reason = "Claude's stage check: database check: The line only gives his years as conductor of the orchestra, which is not membership of it."
+review = false

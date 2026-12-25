@@ -48,3 +48,9 @@ role = "performed"
 place = "wd:Q736"   # Ecuador
 reason = "Claude's stage check: database check: The sentence only says she traveled through Ecuador, not that she performed there."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q201798"   # Azymuth
+reason = "Claude's stage check: database check: The sentence names the musician Jose Roberto Bertrami, but the item is the band Azymuth."
+review = false

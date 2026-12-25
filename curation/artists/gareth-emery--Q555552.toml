@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q33952045"   # Maria Poonlertlarp
 reason = "Claude's stage check: database check: The sentence credits a singer named Maria Lynn, and the item is a model and pageant titleholder found only by name search."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q77034"   # Paul van Dyk
+reason = "Claude's stage check: database check: Van Dyk only played Emery's track on the radio as a DJ, which is not performing or recording the work."
+review = false

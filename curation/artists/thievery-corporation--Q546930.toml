@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q7207811"   # Poi Dog Pondering
 reason = "Claude's stage check: database check: The member is the person Frank Orrall, but the item is the band Poi Dog Pondering."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2599"   # Paul McCartney
+reason = "Claude's stage check: database check: They were only the opening act for McCartney; no music made together is stated."
+review = false

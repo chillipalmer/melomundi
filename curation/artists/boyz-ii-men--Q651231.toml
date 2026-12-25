@@ -18,3 +18,9 @@ type = "has_member"
 artist = "wd:Q17198340"   # Shawn Mendes
 reason = "Claude's stage check: database check: The Shawn meant is Shawn Stockman of Boyz II Men, not Shawn Mendes."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1179312"   # Dazz Band
+reason = "Claude's stage check: database check: The album covers a song the Dazz Band recorded; the sentence does not say they wrote it, and it was written by others."
+review = false

@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q1563"   # Havana
 reason = "Claude's stage check: database check: The sentence gives the birthplace more exactly as the Jesús María neighbourhood of Havana."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1069687"   # East Harlem
+reason = "Claude's stage check: database check: The sentence gives the home as 112th Street and Second Avenue, and the fact says only East Harlem."
+review = false

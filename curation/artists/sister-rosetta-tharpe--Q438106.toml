@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q2704085"   # The Twilight Singers
 reason = "Claude's stage check: database check: The sentence means the backing group later called the Rosettes, not the American indie rock band."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q54953886"   # North Philadelphia East
+reason = "Claude's stage check: database check: The sentence names the Yorktown neighbourhood, but the item is the broader North Philadelphia East."
+review = false

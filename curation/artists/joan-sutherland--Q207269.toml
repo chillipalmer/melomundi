@@ -43,3 +43,15 @@ type = "played_with"
 artist = "wd:Q125503916"   # Richard Morton
 reason = "Claude's stage check: database check: The item is a comedian named Richard Morton, not the opera singer who sang Riccardo."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3296726"   # John Alldis
+reason = "Claude's stage check: database check: The sentence names the John Alldis Choir, which has its own item, not the conductor himself."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3296726"   # John Alldis
+reason = "Claude's stage check: database check: The sentence names the John Alldis Choir, but the item is the conductor John Alldis himself."
+review = false

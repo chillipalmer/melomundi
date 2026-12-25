@@ -12,3 +12,9 @@ role = "based"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence says only that the group traveled to Paris, not that it was based there."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5986894"   # Ida
+reason = "Claude's stage check: database check: The sentence names the violinist Jean Cook, but the match is the indie rock band Ida."
+review = false

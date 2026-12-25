@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q1479436"   # Onmyo-Za
 reason = "Claude's stage check: database check: The group Za meant here made music with Aquarium and is not the Japanese metal band Onmyo-Za."
 review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q777997"   # Arseny Tarkovsky
+reason = "Claude's stage check: database check: Only the album's title comes from a line of his poem; no setting of his text is stated."
+review = false

@@ -12,3 +12,21 @@ type = "played_with"
 artist = "wd:Q26876"   # Taylor Swift
 reason = "Claude's stage check: database check: The Taylor meant is a bandleader from Jones's Seattle youth, not Taylor Swift."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q270893"   # Shirley Horn
+reason = "Claude's stage check: database check: The sentence says he worked as an arranger for her, not that they played together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1768"   # Ella Fitzgerald
+reason = "Claude's stage check: database check: The sentence says only that he worked as an arranger for her, not that they performed together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q154662"   # Nana Mouskouri
+reason = "Claude's stage check: database check: The sentence says Jones was an arranger for Mouskouri, not that he performed with her."
+review = false

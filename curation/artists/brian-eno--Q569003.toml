@@ -66,3 +66,15 @@ type = "played_with"
 artist = "wd:Q2599"   # Paul McCartney
 reason = "Claude's stage check: database check: The sentence only calls McCartney an attendee and does not say they made music together."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3522714"   # The Silhouettes
+reason = "Claude's stage check: database check: The sentence only says Eno was exposed to their music, not that it influenced him."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q5293773"   # Don and Juan
+reason = "Claude's stage check: database check: The sentence says only that Eno was exposed to Don and Juan, not that they influenced his music."
+review = false

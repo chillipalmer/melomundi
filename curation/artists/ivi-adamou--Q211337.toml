@@ -18,3 +18,21 @@ role = "performed"
 place = "wd:Q3066295"   # Fantasia International Film Festival
 reason = "Claude's stage check: database check: The sentences mean the Athens nightclub Fantasia, not a Montreal film festival."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q437107"   # Sonia
+reason = "Claude's stage check: database check: The sentence only announces both for the same cruise event, not that they made music together."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2420983"   # Sanna Nielsen
+reason = "Claude's stage check: database check: They were only announced for the same Eurovision Cruise, and nothing says they made music together."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q229606"   # Anna Vissi
+reason = "Claude's stage check: database check: The songs are named as Vissi's as a singer, and nothing says she wrote them."
+review = false

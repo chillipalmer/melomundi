@@ -30,3 +30,9 @@ type = "influenced"
 artist = "wd:Q65550251"   # Myke Towers
 reason = "Claude's stage check: database check: The sentence is a bare fragment of names and does not say Daddy Yankee influenced Myke Towers."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q41211"   # San Juan
+reason = "Claude's stage check: database check: The sentence names the Villa Kennedy housing project as his neighbourhood, and the fact gives only San Juan."
+review = false

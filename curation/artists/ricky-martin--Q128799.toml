@@ -30,3 +30,15 @@ role = "studied"
 place = "wd:Q797078"   # New York University Tisch School of the Arts
 reason = "Claude's stage check: database check: He was accepted but left for Mexico City before classes began, so he did not study there."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q784192"   # Golden Beach
+reason = "Claude's stage check: database check: The sentence only says he bought a mansion there, not that he lived in it."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q769803"   # Fania All-Stars
+reason = "Claude's stage check: database check: The sentence says the CDs made him appreciate Puerto Rican culture, not that they influenced his music."
+review = false

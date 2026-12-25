@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q2922078"   # 146, boulevard du Montparnasse
 reason = "Claude's stage check: database check: The matched item is the whole boulevard, not the house at number 146 that the sentence gives."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3527654"   # Théâtre de l'Agora
+reason = "Claude's stage check: database check: The sentence means the Centre culturel Robert-Desnos in Ris-Orangis, but the item is the Théâtre de l'Agora in Évry."
+review = false

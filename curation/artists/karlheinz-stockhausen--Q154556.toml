@@ -1,0 +1,14 @@
+# Karlheinz Stockhausen
+artist = "wd:Q154556"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q434392"   # Per Nørgård
+reason = "Claude's stage check: database check: The sentence only says Nørgård heard Kontakte, not that it influenced him."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q872901"   # Mödrath
+reason = "Claude's stage check: database check: The sentence gives the birthplace as the castle Burg Mödrath, but the match is only the village of Mödrath."
+review = false

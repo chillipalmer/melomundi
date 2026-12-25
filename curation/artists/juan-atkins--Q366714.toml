@@ -6,3 +6,21 @@ type = "collaborated"
 artist = "wd:Q93341"   # Miles Davis
 reason = "Claude's stage check: database check: Davis is Atkins's Cybotron partner Richard Davis, not Miles Davis."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q676522"   # The Style Council
+reason = "Claude's stage check: database check: The song was a cover of a Joe Smooth work, so it was not written by the Style Council."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1258824"   # Drexciya
+reason = "Claude's stage check: database check: The clause about covering Model 500 tracks reads as describing Aux 88, while Drexciya is only said to be influenced."
+review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q3200953"   # Kym Mazelle
+reason = "Claude's stage check: database check: Atkins remixed a single performed by Mazelle; the sentence does not say he arranged a work she wrote."
+review = false

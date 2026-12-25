@@ -1,0 +1,14 @@
+# Metallica
+artist = "wd:Q15920"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q202733"   # Tony Iommi
+reason = "Claude's stage check: database check: Only Hetfield performed with Iommi and Queen, not Metallica as a band."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15862"   # Queen
+reason = "Claude's stage check: database check: Only Hetfield performed with the remaining members of Queen, not Metallica."
+review = false

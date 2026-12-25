@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q174957"   # Nina Simone
 reason = "Claude's stage check: database check: Simone here is Danilo Caymmi's wife, not Nina Simone."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q844579"   # Quarteto em Cy
+reason = "Claude's stage check: database check: The sentence is a bare album listing and does not say he played with the group."
+review = false

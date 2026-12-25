@@ -78,3 +78,9 @@ role = "performed"
 place = "wd:Q33788"   # New Caledonia
 reason = "Claude's stage check: database check: New Caledonia is only a stop on the cruise; no performance there is stated."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q686"   # Vanuatu
+reason = "Claude's stage check: database check: The sentence only says the cruise ship called at Vanuatu, not that the band performed there."
+review = false

@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q2048307"   # Palms Casino Resort
 reason = "Claude's stage check: database check: The sentence names Rain Nightclub, but the fact gives only the casino resort that housed it."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q11975"   # Britney Spears
+reason = "Claude's stage check: database check: He remixed a hit she sang, and the sentences do not say she wrote it."
+review = false

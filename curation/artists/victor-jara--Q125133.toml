@@ -18,3 +18,9 @@ role = "active"
 place = "wd:Q2177054"   # Russian Institute of Theatre Arts
 reason = "Claude's stage check: database check: The item is a Moscow institute, not the theatre institute of the University of Chile."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q232141"   # University of Chile
+reason = "Claude's stage check: database check: The sentence only says he joined the university's choir, not that he studied there."
+review = false

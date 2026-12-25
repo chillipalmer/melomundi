@@ -48,3 +48,15 @@ role = "performed"
 place = "wd:Q782"   # Hawaii
 reason = "Claude's stage check: database check: The sentence places the show at the Kauai County Fair, so Hawaii alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q399976"   # Palm Desert
+reason = "Claude's stage check: database check: The sentence only says he designed a holiday retreat near Palm Desert, not that he made a home there."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q104000"   # Lauren Bacall
+reason = "Claude's stage check: database check: A broken engagement is not a spouse or partner link, and nothing shows Bacall as a musician."
+review = false

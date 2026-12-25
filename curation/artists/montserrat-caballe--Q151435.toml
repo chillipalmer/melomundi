@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: Appearances at Covent Garden mean the Royal Opera House, but the item is the London district."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q188031"   # Metropolitan Opera House
+reason = "Claude's stage check: database check: The 1965 debut was in the old Met on Broadway, while the item is the Lincoln Center house opened in 1966."
+review = false

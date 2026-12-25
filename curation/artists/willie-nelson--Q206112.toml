@@ -54,3 +54,21 @@ type = "played_with"
 artist = "wd:Q6701696"   # Promise of the Real
 reason = "Claude's stage check: database check: The sentence means Nelson's son Lukas, but the item is the band Promise of the Real."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6701696"   # Promise of the Real
+reason = "Claude's stage check: database check: The sentences mean his son Lukas Nelson, but the item is the band Promise of the Real."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q494676"   # Karen O
+reason = "Claude's stage check: database check: The sentence only says Karen O approached him to collaborate, not that they performed together."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q6339897"   # KVAN
+reason = "Claude's stage check: database check: The sentence means KVAN in Vancouver, Washington; the item is a station in Burbank, Washington, far away."
+review = false

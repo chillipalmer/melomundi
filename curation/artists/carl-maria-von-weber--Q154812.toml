@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q1726"   # Munich
 reason = "Claude's stage check: database check: The sentence says only that he met Baermann in Munich, not that he held a post there."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q1630590"   # Hosterwitz
+reason = "Claude's stage check: database check: The sentence only says a museum is in his former summer house, not that he composed there."
+review = false

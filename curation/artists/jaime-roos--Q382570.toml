@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q858880"   # Cascada
 reason = "Claude's stage check: database check: The item is the German dance group Cascada, not the group Roos recorded with."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q804"   # Panama
+reason = "Claude's stage check: database check: The sentence says he represented Uruguay at a youth gathering, not that he performed there."
+review = false

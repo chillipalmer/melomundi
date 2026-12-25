@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q146246"   # Francia
 reason = "Claude's stage check: database check: The item is the early medieval Frankish Kingdom, not modern France."
 review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q2887"   # Santiago
+reason = "Claude's stage check: database check: The sentence only describes a welcome at Santiago's airport, not the group being based there."
+review = false

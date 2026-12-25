@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q20101443"   # Nacho de Paz
 reason = "Claude's stage check: database check: The item is the Spanish conductor Nacho de Paz, not the folk singer Nacho Paz from Buenos Aires."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5550278"   # Gerardo I. Lopez
+reason = "Claude's stage check: database check: The sentence means the Argentine folk singer Gerardo López, but the item is labelled and described as an American businessman, Gerardo I. Lopez."
+review = false

@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q5928"   # Jimi Hendrix
 reason = "Claude's stage check: database check: Hey Joe was a hit for Hendrix but was not written by him."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q512836"   # The Archies
+reason = "Claude's stage check: database check: Sugar, Sugar is given as the Archies' recording, not their composition; it was written by Jeff Barry and Andy Kim."
+review = false

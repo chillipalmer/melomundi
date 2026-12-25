@@ -25,3 +25,9 @@ role = "lived"
 place = "wd:Q165204"   # Mérida
 reason = "Claude's stage check: database check: The sentence states the La Cruz de Gálvez neighbourhood of Mérida, so Mérida alone is less specific."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2357594"   # Reik
+reason = "Claude's stage check: database check: The sentence names the singer Jesús Navarro, but the match is the band Reik."
+review = false

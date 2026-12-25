@@ -42,3 +42,21 @@ type = "played_with"
 artist = "wd:Q1278069"   # East of Eden
 reason = "Claude's stage check: database check: The sentence names the violinist Dave Arbus, but the item is the band East of Eden."
 review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q500463"   # John Bundrick
+reason = "Claude's stage check: database check: The sentence says he was not made an official member."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2380145"   # Peter Meaden
+reason = "Claude's stage check: database check: Meaden is only said to have become their manager, which is not a shared musical credit."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q845465"   # Toots and the Maytals
+reason = "Claude's stage check: database check: Toots and the Maytals were only the tour's support act; no playing together is stated."
+review = false

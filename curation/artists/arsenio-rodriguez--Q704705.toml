@@ -18,3 +18,9 @@ type = "work_performed_by"
 artist = "wd:Q7290570"   # Ramón Gómez valdes
 reason = "Claude's stage check: database check: The item is a Mexican comic actor, not the singer Valdés who sang the song."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q115438"   # Matanzas Province
+reason = "Claude's stage check: database check: The sentence names Güira de Macurijes in Bolondrón, but the fact gives only the province."
+review = false

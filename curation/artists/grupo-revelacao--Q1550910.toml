@@ -6,3 +6,9 @@ type = "has_member"
 artist = "wd:Q41370"   # David
 reason = "Claude's stage check: database check: The Davi meant is a Brazilian singer in the group, not the biblical King David."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q210722"   # Sugarloaf Mountain
+reason = "Claude's stage check: database check: Morro da Urca is a separate hill (Q22030730), not Sugarloaf Mountain."
+review = false

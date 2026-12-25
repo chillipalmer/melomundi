@@ -108,3 +108,9 @@ role = "performed"
 place = "wd:Q189663"   # Olympic Stadium in Athens
 reason = "Claude's stage check: database check: The sentence only says a concert was announced there, not that she performed."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12882747"   # Panagiotis Petrakis
+reason = "Claude's stage check: database check: The sentence only says Petrakis co-starred in an acting role; no singing or playing together is stated."
+review = false

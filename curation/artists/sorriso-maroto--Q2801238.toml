@@ -30,3 +30,15 @@ type = "collaborated"
 artist = "wd:Q9660855"   # Bom Gosto
 reason = "Claude's stage check: database check: The sentence describes a guest appearance on one song at a show, which is playing together, not a shared credit."
 review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q2043418"   # Grajaú
+reason = "Claude's stage check: database check: The sentence means Grajaú in Rio de Janeiro, but the item is a municipality in Maranhão."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q13476301"   # Anitta
+reason = "Claude's stage check: database check: Anitta sang as a guest at a live show, which is played_with; no shared credited work is stated."
+review = false

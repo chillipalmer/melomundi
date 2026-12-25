@@ -60,3 +60,15 @@ type = "played_with"
 artist = "wd:Q333632"   # Chico Buarque
 reason = "Claude's stage check: database check: The sentence only lists artists on the same album, not that the two played together."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q542847"   # Milton Nascimento
+reason = "Claude's stage check: database check: The sentence only lists Nascimento among the names on a various-artists album, not playing with Macalé."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: The sentence only calls it a cover of Elvis Presley, a performer; it does not say he wrote the song."
+review = false
