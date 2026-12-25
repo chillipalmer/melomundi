@@ -237,8 +237,22 @@ def texts(inp, out):
     json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False)
 
 
+def places(out, titles):
+    """English Wikipedia titles → Wikidata item, label, description, instance of (P31) and coordinates."""
+    tq = titles_to_q(titles)
+    es = entities(list(tq.values()), props="labels|descriptions|claims")
+    res = {}
+    for t in titles:
+        e = es.get(tq.get(t), {})
+        res[t] = [tq.get(t), e.get("labels", {}).get("en", {}).get("value"), e.get("descriptions", {}).get("en", {}).get("value"),
+                  vals(e, "P31")[:3], bool(e.get("claims", {}).get("P625"))]
+    json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "texts":
+    if sys.argv[1] == "places":
+        places(sys.argv[2], sys.argv[3:])
+    elif sys.argv[1] == "texts":
         texts(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "check":
         check(sys.argv[2], sys.argv[3:])
