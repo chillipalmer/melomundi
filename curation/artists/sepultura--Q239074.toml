@@ -5,16 +5,16 @@ artist = "wd:Q239074"
 type = "has_member"
 artist = "wd:Q1511"   # Richard Wagner
 reason = "Claude's stage check: database check: Wagner is the singer who left to form Sarcófago, not the composer Richard Wagner."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q937907"   # Krisiun
 reason = "Claude's stage check: database check: The sentence names the singer Alex Camargo as guest, but the match is his band Krisiun."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5296701"   # Donnington
 reason = "Claude's stage check: database check: The festival site is Donington Park in Leicestershire, not the Gloucestershire village of Donnington."
-review = false
+review = true

@@ -5,22 +5,22 @@ artist = "wd:Q244441"
 type = "teacher_of"
 artist = "wd:Q13358595"   # Jerry Gray
 reason = "Claude's stage check: database check: The sentence means the folk musician of The Travellers, not an American football player."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1016615"   # Cold Spring
 reason = "Claude's stage check: database check: The sentence says he came to the camp many times, not that he performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q29364"   # Montgomery
 reason = "Claude's stage check: database check: He sang on the march from Selma, and no performance in Montgomery is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q98"   # Pacific Ocean
 reason = "Claude's stage check: database check: The sentence says the South Pacific, and the match is the whole Pacific Ocean."
-review = false
+review = true

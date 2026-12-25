@@ -5,16 +5,16 @@ artist = "wd:Q983270"
 type = "student_of"
 artist = "wd:Q42615960"   # Dimitar Yovçev
 reason = "Claude's stage check: database check: The item is a Bulgarian politician, not the local self-taught musician who taught Spassov the kaval."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q638331"   # Arcángel
 reason = "Claude's stage check: database check: Arcángel here fits the Spanish flamenco singer, not the American rapper."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: In a list of countries Holland means the Netherlands, but the item is only the western region Holland."
-review = false
+review = true

@@ -5,34 +5,34 @@ artist = "wd:Q1467310"
 type = "played_with"
 artist = "wd:Q1627834"   # Marco Antonio Solís
 reason = "Claude's stage check: database check: The sentence is only a song title and does not mention Solís."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q553528"   # Alejandro Fernández
 reason = "Claude's stage check: database check: The sentence only lists the song Vivan los mojados and does not mention Alejandro Fernández."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q553528"   # Alejandro Fernández
 reason = "Claude's stage check: database check: The sentence is only a 1977 song title and does not mention Alejandro Fernández."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q8772308"   # Eduardo Hernández Asiaín
 reason = "Claude's stage check: database check: The item is a Spanish classical violinist, not the Los Tigres del Norte accordionist."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q816"   # Arizona
 reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Arizona."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1627834"   # Marco Antonio Solís
 reason = "Claude's stage check: database check: The sentence only gives the title Pueblo querido (1976) and does not mention Solís or a collaboration."
-review = false
+review = true

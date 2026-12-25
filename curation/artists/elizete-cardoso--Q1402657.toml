@@ -5,10 +5,10 @@ artist = "wd:Q1402657"
 role = "recorded"
 place = "wd:Q155"   # Brazil
 reason = "Claude's stage check: database check: The sentence says her LPs were released in Brazil; recording is stated only for other countries."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q10390227"   # Vicente Celestino
 reason = "Claude's stage check: database check: She sang Celestino's repertoire, which does not say he wrote the songs."
-review = false
+review = true

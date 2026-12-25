@@ -5,10 +5,10 @@ artist = "wd:Q794815"
 type = "work_arranged_by"
 artist = "wd:Q41309"   # Franz Liszt
 reason = "Claude's stage check: database check: The sentence says Liszt used Bihari's melodies, not that he arranged a work of his."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q204503"   # Pablo de Sarasate
 reason = "Claude's stage check: database check: The sentence says his melodies were used by Sarasate, not that Sarasate arranged a work of his."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q184697"
 role = "performed"
 place = "wd:Q146246"   # Francia
 reason = "Claude's stage check: database check: Francia here is the country France, not the matched place near Besancon."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q34424"   # Shakira
 reason = "Claude's stage check: database check: The sentence says Estefan opened the English-language market for Latin singers, not that her music influenced Shakira's."
-review = false
+review = true

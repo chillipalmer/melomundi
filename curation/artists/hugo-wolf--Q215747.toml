@@ -5,16 +5,16 @@ artist = "wd:Q215747"
 type = "set_text_by"
 artist = "wd:Q115209"   # Moriz Hoernes
 reason = "Claude's stage check: database check: The item is the geologist who died in 1868, not the later namesake who wrote the Manuel Venegas text."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q6660927"   # Ljubljana City Theatre
 reason = "Claude's stage check: database check: The sentence says the city theatre in Salzburg, not the one in Ljubljana."
-review = false
+review = true
 
 [[reject_connection]]
 type = "set_text_by"
 artist = "wd:Q192749"   # Just Fontaine
 reason = "Claude's stage check: database check: The item is a French footballer, not the poet Just."
-review = false
+review = true

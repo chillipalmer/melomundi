@@ -5,28 +5,28 @@ artist = "wd:Q153300"
 type = "student_of"
 artist = "wd:Q729264"   # Ramón Estévez
 reason = "Claude's stage check: database check: The sentence means Paco's brother Ramón, but the item is an American actor and director."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q27048338"   # Calle de Barcelona, Madrid
 reason = "Claude's stage check: database check: Calle Barcelona is in the Bajadilla quarter of Algeciras, not in Madrid."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7290570"   # Ramón Gómez valdes
 reason = "Claude's stage check: database check: The match is the Mexican actor Ramón Valdés, not the guitarist brother Ramón de Algeciras."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q131318"   # Juan Ramón Jiménez
 reason = "Claude's stage check: database check: Ramón is Paco's brother, the guitarist, not the poet Juan Ramón Jiménez."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1234845"   # Maria
 reason = "Claude's stage check: database check: María is Paco's sister, but the item is a Japanese band."
-review = false
+review = true

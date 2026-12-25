@@ -5,10 +5,10 @@ artist = "wd:Q1192339"
 role = "lived"
 place = "wd:Q2500974"   # Richmond
 reason = "Claude's stage check: database check: The sentence means Richmond, North Yorkshire; the item is Richmond in London."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q180975"   # Andrew Lloyd Webber
 reason = "Claude's stage check: database check: The Lloyd at the Singers' Club is the folk singer A. L. Lloyd, not Andrew Lloyd Webber."
-review = false
+review = true

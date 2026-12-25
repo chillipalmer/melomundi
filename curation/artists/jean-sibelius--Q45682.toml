@@ -5,28 +5,28 @@ artist = "wd:Q45682"
 type = "student_of"
 artist = "wd:Q317654"   # Raul Julia
 reason = "Claude's stage check: database check: The sentence means Sibelius's aunt Julia, not the actor Raul Julia."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2350921"   # Croatian Music Institute
 reason = "Claude's stage check: database check: The Music Institute where Sibelius taught is the one in Helsinki, not the Croatian one in Zagreb."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q216790"   # Hanko
 reason = "Claude's stage check: database check: The sentence says Tvärminne near Hanko, but the match is the town of Hanko."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q107014885"   # The Linda Lindas
 reason = "Claude's stage check: database check: Linda is Sibelius's sister, not the band The Linda Lindas."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q23109"   # Norfolk
 reason = "Claude's stage check: database check: The 1914 Norfolk is the one in Connecticut, USA, but the item is the English county."
-review = false
+review = true

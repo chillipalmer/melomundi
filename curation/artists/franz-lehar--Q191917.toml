@@ -5,22 +5,22 @@ artist = "wd:Q191917"
 type = "work_performed_by"
 artist = "wd:Q87519"   # Louis Treumann
 reason = "Claude's stage check: database check: The sentence only says Treumann persuaded the company to rehearse at night, not that he performed the work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q525867"   # Mizzi Günther
 reason = "Claude's stage check: database check: The sentence only says she persuaded the company to rehearse at night, not that she performed Lehár's work."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q625154"   # Komárom
 reason = "Claude's stage check: database check: His birthplace is the Komárom north of the Danube, now Komárno in Slovakia, not the present Hungarian town."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q1461329"   # Piarista Gimnázium
 reason = "Claude's stage check: database check: The sentence means the Piarist school in Budapest, but the item is the one in Vác."
-review = false
+review = true

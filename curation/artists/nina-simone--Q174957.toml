@@ -5,10 +5,10 @@ artist = "wd:Q174957"
 role = "born"
 place = "wd:Q1454"   # North Carolina
 reason = "Claude's stage check: database check: The sentence gives the birthplace more exactly as Tryon, North Carolina."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q731635"   # Mount Vernon
 reason = "Claude's stage check: database check: Her home was Mount Vernon, New York, but the item is Mount Vernon in Virginia."
-review = false
+review = true

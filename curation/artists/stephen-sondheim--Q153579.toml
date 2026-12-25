@@ -5,58 +5,58 @@ artist = "wd:Q153579"
 type = "teacher_of"
 artist = "wd:Q7151541"   # Paul James
 reason = "Claude's stage check: database check: The item is an Australian academic on globalization, not the musical-theatre writer."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q779"   # Connecticut
 reason = "Claude's stage check: database check: The sentence says Roxbury, Connecticut, so the state alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q20138"   # Roxbury
 reason = "Claude's stage check: database check: The sentence means Roxbury, Connecticut, but the item is Roxbury in Boston."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q923607"   # Don Ed Hardy
 reason = "Claude's stage check: database check: The sentence means a student of Sondheim's, but the item is the American tattoo artist."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q106506581"   # Ben Mason
 reason = "Claude's stage check: database check: The item is an American football player born in 1999, not Sondheim's 1989 student."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q741784"   # Jim Walton
 reason = "Claude's stage check: database check: The item is an American businessman, not the stage performer Jim Walton."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q16104852"   # Patrick Dineen
 reason = "Claude's stage check: database check: The item is an Irish cricketer, not Sondheim's composition student."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q779"   # Connecticut
 reason = "Claude's stage check: database check: The sentence says Roxbury, Connecticut, and the fact gives only Connecticut."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q7345033"   # Robert H. Barrow
 reason = "Claude's stage check: database check: The match is a Marine Corps commandant, not the music teacher Robert Barrow."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q38375661"   # J. Paul Leigh
 reason = "Claude's stage check: database check: The item is an American economist, not Sondheim's student Paul Leigh."
-review = false
+review = true

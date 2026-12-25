@@ -5,22 +5,22 @@ artist = "wd:Q354141"
 type = "student_of"
 artist = "wd:Q18644267"   # José Antonio Manzano
 reason = "Claude's stage check: database check: The sentence means a village schoolteacher; the match is a hard rock singer."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q738404"   # Juan Gabriel
 reason = "Claude's stage check: database check: Juan Gabriel here is Escobar's own brother, not the Mexican singer-songwriter."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5558579"   # Teatre Clavé
 reason = "Claude's stage check: database check: The sentence means the theatre in Mataró, but the item lies some 30 km away near Tordera."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q738404"   # Juan Gabriel
 reason = "Claude's stage check: database check: The sentence means Escobar's brother Juan Gabriel, not the Mexican singer."
-review = false
+review = true

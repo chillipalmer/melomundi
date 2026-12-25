@@ -5,16 +5,16 @@ artist = "wd:Q23543"
 role = "performed"
 place = "wd:Q549437"   # Veterans Memorial Coliseum
 reason = "Claude's stage check: database check: The concert was at the Memorial Coliseum in Corpus Christi, Texas, not the arena in Portland, Oregon."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q549437"   # Veterans Memorial Coliseum
 reason = "Claude's stage check: database check: The item is the arena in Portland, Oregon, not the one in Corpus Christi."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q300585"   # A Taste of Honey
 reason = "Claude's stage check: database check: The sentence names Janice Marie Johnson, but the item is her band A Taste of Honey."
-review = false
+review = true

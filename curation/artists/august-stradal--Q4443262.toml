@@ -5,10 +5,10 @@ artist = "wd:Q4443262"
 type = "arranged_work_by"
 artist = "wd:Q83309"   # Johann Strauss II
 reason = "Claude's stage check: database check: Dorfschwalben aus Österreich is by Josef Strauss, not Johann Strauss II."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q27916341"   # Víkingur Ólafsson
 reason = "Claude's stage check: database check: The work performed was written by Bach; Stradal only transcribed it."
-review = false
+review = true

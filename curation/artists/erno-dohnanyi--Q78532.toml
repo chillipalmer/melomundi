@@ -5,22 +5,22 @@ artist = "wd:Q78532"
 role = "active"
 place = "wd:Q5461653"   # Florida State University School
 reason = "Claude's stage check: database check: The item is a high school, not the university's School of Music."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q7312"   # Franz Schubert
 reason = "Claude's stage check: database check: The sentence mentions only a manuscript in a library and does not support an arrangement of Schubert."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q207951"   # Léo Delibes
 reason = "Claude's stage check: database check: The sentence given does not mention Delibes."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q1674893"   # Istvan Kantor
 reason = "Claude's stage check: database check: The item is an artist born in 1949, not the Istvan Kantor who was Dohnányi's pupil."
-review = false
+review = true

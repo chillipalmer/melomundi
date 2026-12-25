@@ -5,16 +5,16 @@ artist = "wd:Q5557433"
 role = "performed"
 place = "wd:Q930795"   # Sans-Souci Palace
 reason = "Claude's stage check: database check: The sentence means the Sans Souci cabaret on Avenida Corrientes in Buenos Aires, not the palace in Haiti."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q65455956"   # Mario Demarco
 reason = "Claude's stage check: database check: The item is a writer on popular culture, not the tango bandoneonist."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q9051124"   # Nuevo Teatro Alcalá
 reason = "Claude's stage check: database check: The Teatro Nuevo of this tango orchestra was in Buenos Aires, not the Madrid theatre matched."
-review = false
+review = true

@@ -11,22 +11,22 @@ reason = "Duplicate"
 role = "lived"
 place = "wd:Q11863259"   # Dům U Bílého lva
 reason = "Claude's stage check: database check: The house meant is at Žitná 14 in the New Town; the match is a namesake in the Old Town."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q60467653"   # Anna Čermáková
 reason = "Claude's stage check: database check: Otýlie is Dvořák's daughter, but the item is his wife Anna Čermáková."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q450803"   # Josef Bohuslav Foerster
 reason = "Claude's stage check: database check: The teacher was the elder Josef Foerster (1833-1907), not his son Josef Bohuslav, born in 1859."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q4764732"   # František Blažek
 reason = "Claude's stage check: database check: The match is a Czech architect, not the music theorist František Blažek."
-review = false
+review = true

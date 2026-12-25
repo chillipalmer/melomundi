@@ -5,16 +5,16 @@ artist = "wd:Q2710419"
 role = "performed"
 place = "wd:Q995561"   # Flamengo District
 reason = "Claude's stage check: database check: The sentence says Flamengo beach (praia do Flamengo), and the item is the whole neighbourhood."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q20058822"   # Zé e Zilda
 reason = "Claude's stage check: database check: The co-writer is Zé da Zilda, a person; the match is the duo Zé e Zilda."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q108711128"   # Waldemiro Pires Ferreira
 reason = "Claude's stage check: database check: Nothing ties the matched Waldemiro Pires Ferreira to the Mangueira percussionist, who is named only as Waldemiro."
-review = false
+review = true

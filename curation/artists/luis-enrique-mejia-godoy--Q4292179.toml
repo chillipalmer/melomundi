@@ -5,16 +5,16 @@ artist = "wd:Q4292179"
 role = "performed"
 place = "wd:Q21483924"   # Teatro Arlequín
 reason = "Claude's stage check: database check: The item is a theatre in Madrid, while the performance with musicians from Costa Rica points to a Central American venue."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: \"Holanda\", listed beside Greece and Belgium, means the Netherlands, but the item is only the western region of Holland."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q21483924"   # Teatro Arlequín
 reason = "Claude's stage check: database check: The item is a theatre in Madrid, while the performance with a group of Costa Rican, Venezuelan and Chilean musicians points to a namesake in Central America."
-review = false
+review = true

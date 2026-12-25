@@ -5,22 +5,22 @@ artist = "wd:Q365567"
 role = "performed"
 place = "wd:Q3123802"   # Jazz at Lincoln Center
 reason = "Claude's stage check: database check: The sentence says the concerts celebrated Thielemans with other players, not that Thielemans performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q49575"   # Dizzy Gillespie
 reason = "Claude's stage check: database check: The sentence only says he heard Gillespie's records, not that they influenced him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q350124"   # Kevin Mulligan
 reason = "Claude's stage check: database check: The item is a British philosopher, not the musician on the soundtrack album."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q103767"   # Charlie Parker
 reason = "Claude's stage check: database check: The sentence says only that he heard Parker's records, not that he was influenced."
-review = false
+review = true

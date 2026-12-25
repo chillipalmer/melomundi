@@ -10,28 +10,28 @@ reason = "Birthplace: wider than calle Sol (checked 25 Dec 2026, Noah asked to k
 type = "influenced_by"
 artist = "wd:Q468806"   # Imperio Argentina
 reason = "Claude's stage check: database check: The sentence names her as a model in film, not as a musical influence."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q3320419"   # Xosé Quiroga Suárez
 reason = "Claude's stage check: database check: Maestro Quiroga is the composer Manuel Quiroga, not the politician Xosé Quiroga Suárez."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "osm:way:32824676"   # calle Sol
 reason = "Claude's stage check: database check: The sentence gives calle Sol number 45, but the fact drops the house number."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q110191731"   # María Pantoja
 reason = "Claude's stage check: database check: The sentence means a dance teacher in Jerez, but the item is a Peruvian sociologist."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q96475982"   # Sebastián Núñez
 reason = "Claude's stage check: database check: The item is a Chilean football manager, not the flamenco teacher of Lola Flores."
-review = false
+review = true

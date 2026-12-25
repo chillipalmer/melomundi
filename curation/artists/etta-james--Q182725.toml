@@ -5,10 +5,10 @@ artist = "wd:Q182725"
 type = "student_of"
 artist = "wd:Q217839"   # Otis Redding
 reason = "Claude's stage check: database check: Otis is Johnny Otis, who discovered the Creolettes, not Otis Redding."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7417596"   # Sanford-Townsend Band
 reason = "Claude's stage check: database check: The sentence means the organist Ed Sanford, but the item is a band."
-review = false
+review = true

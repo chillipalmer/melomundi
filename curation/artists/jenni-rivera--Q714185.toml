@@ -5,16 +5,16 @@ artist = "wd:Q714185"
 role = "died"
 place = "wd:Q96"   # Mexico
 reason = "Claude's stage check: database check: The sentence places the crash near Monterrey, and the fact gives only Mexico."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7055656"   # North Hollywood station
 reason = "Claude's stage check: database check: The item is a metro station, but she performed at a nightclub in the North Hollywood neighbourhood."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q25411107"   # Luis Enrique Martínez Argote
 reason = "Claude's stage check: database check: The item is the Colombian vallenato composer Luis Enrique Martínez, not the producer Enrique Martinez."
-review = false
+review = true

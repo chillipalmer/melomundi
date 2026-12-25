@@ -5,22 +5,22 @@ artist = "wd:Q1754308"
 role = "studied"
 place = "wd:Q586904"   # Federal University of Rio de Janeiro
 reason = "Claude's stage check: database check: The sentence names the university's Music School, and the fact gives only the whole university."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q4532742"   # Juan Carlos Escobar
 reason = "Claude's stage check: database check: The orchestra leader Juan Escobar is meant, but the item is a Colombian footballer."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q9051329"   # Núria Feliu
 reason = "Claude's stage check: database check: The match is a Catalan woman singer, not the Feliu of the Paraguayan trio."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q731323"   # Los Paraguayos
 reason = "Claude's stage check: database check: The sentence means Los Guaireños, a separate group (Q137825294), not Los Paraguayos."
-review = false
+review = true

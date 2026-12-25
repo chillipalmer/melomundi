@@ -5,28 +5,28 @@ artist = "wd:Q2121062"
 type = "played_with"
 artist = "wd:Q679289"   # Daniel Jones
 reason = "Claude's stage check: database check: The item is the Savage Garden musician, not the touring keyboardist who died in 2023."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q174"   # São Paulo
 reason = "Claude's stage check: database check: The sentence only announces a planned show, not that it was performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3870711"   # Nate James
 reason = "Claude's stage check: database check: The item is the British singer-songwriter Nate James, not the touring bassist and keyboardist Nathaniel James."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q23276"   # Surrey
 reason = "Claude's stage check: database check: The sentence means Surrey in British Columbia, but the item is the English county."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1973"   # British Columbia
 reason = "Claude's stage check: database check: The sentence names Surrey, British Columbia, so the province alone is less specific than stated."
-review = false
+review = true

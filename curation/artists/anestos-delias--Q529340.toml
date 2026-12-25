@@ -5,10 +5,10 @@ artist = "wd:Q529340"
 type = "performed_work_by"
 artist = "wd:Q331263"   # Giorgos Batis
 reason = "Claude's stage check: database check: The sentence shows Batis playing on the record with him, not that he wrote the song."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q12873520"   # Anastasi
 reason = "Claude's stage check: database check: The sentence means Anastasi in Keratsini near Piraeus, but the item is a village in the Peloponnese."
-review = false
+review = true

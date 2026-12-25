@@ -5,16 +5,16 @@ artist = "wd:Q603123"
 type = "played_with"
 artist = "wd:Q6075750"   # Pilar Bayona López de Ansó
 reason = "Claude's stage check: database check: Pilar López led a ballet company; the item is the pianist Pilar Bayona."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q5396586"   # Plaza de las Flores
 reason = "Claude's stage check: database check: His house was on the square in Mairena del Alcor, but the item is a square in Isla Cristina."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q60823362"   # Javier Molina
 reason = "Claude's stage check: database check: The sentence means a guitarist active in 1930, but the item is a Spanish drummer."
-review = false
+review = true

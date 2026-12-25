@@ -5,16 +5,16 @@ artist = "wd:Q132232"
 role = "lived"
 place = "wd:Q897215"   # Lichtenthal Abbey
 reason = "Claude's stage check: database check: The sentence means the town of Lichtenthal near Baden-Baden, but the item is Lichtenthal Abbey."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q95697"   # Johann George Tromlitz
 reason = "Claude's stage check: database check: The sentence means her mother Marianne Tromlitz, but the item is an 18th-century flautist."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holland stands here for the country among other countries, but the match is the western region of Holland."
-review = false
+review = true

@@ -5,16 +5,16 @@ artist = "wd:Q555552"
 type = "arranged_work_by"
 artist = "wd:Q11975"   # Britney Spears
 reason = "Claude's stage check: database check: He remixed a track sung by Britney Spears; the sentence does not say she wrote it, so it is not an arrangement of her work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1749482"   # Omnia
 reason = "Claude's stage check: database check: The dance track partner is the Ukrainian musician Omnia, but the item is a Dutch pagan folk band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q33952045"   # Maria Poonlertlarp
 reason = "Claude's stage check: database check: The sentence credits a singer named Maria Lynn, and the item is a model and pageant titleholder found only by name search."
-review = false
+review = true

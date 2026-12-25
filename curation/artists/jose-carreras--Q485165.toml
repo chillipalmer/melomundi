@@ -5,28 +5,28 @@ artist = "wd:Q485165"
 type = "collaborated"
 artist = "wd:Q7346958"   # Robert Lloyd
 reason = "Claude's stage check: database check: The sentence means the operatic bass Robert Lloyd, but the item is the English rock singer."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q16956229"   # New Philharmonia Orchestra of Massachusetts
 reason = "Claude's stage check: database check: The recordings are with London's New Philharmonia Orchestra, not the Massachusetts orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q16956229"   # New Philharmonia Orchestra of Massachusetts
 reason = "Claude's stage check: database check: The recordings are with London's New Philharmonia Orchestra, not a Massachusetts orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q242538"   # Katia Ricciarelli
 reason = "Claude's stage check: database check: The sentences show only an artistic partnership, not a family tie."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7346958"   # Robert Lloyd
 reason = "Claude's stage check: database check: The match is an English rock singer, not the operatic bass Robert Lloyd."
-review = false
+review = true

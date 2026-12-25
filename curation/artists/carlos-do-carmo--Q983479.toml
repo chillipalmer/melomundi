@@ -5,10 +5,10 @@ artist = "wd:Q983479"
 role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is Olympia, the capital of Washington state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q3113057"   # João Carlos Martins
 reason = "Claude's stage check: database check: The sentence names Carlos Martins, but the item is the Brazilian pianist João Carlos Martins."
-review = false
+review = true

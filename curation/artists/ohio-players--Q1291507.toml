@@ -5,22 +5,22 @@ artist = "wd:Q1291507"
 type = "has_member"
 artist = "wd:Q2680"   # Bruce Willis
 reason = "Claude's stage check: database check: The sentence means a member of the Ohio Players, not the actor Bruce Willis."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q373976"   # David Hyde Pierce
 reason = "Claude's stage check: database check: The Pierce meant is the band's horn player, not the actor David Hyde Pierce."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q181116"   # Eric Alexander
 reason = "Claude's stage check: database check: The sentence means a trombonist, but the item is the jazz saxophonist Eric Alexander."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q193645"   # Quincy Jones
 reason = "Claude's stage check: database check: Jones here is the band's bassist, not Quincy Jones."
-review = false
+review = true

@@ -5,16 +5,16 @@ artist = "wd:Q466508"
 role = "lived"
 place = "wd:Q181962"   # Augusta
 reason = "Claude's stage check: database check: Her home was in Augusta, Kentucky, not Augusta, Georgia."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q18149337"   # Betty Clooney
 reason = "Claude's stage check: database check: The name read is \"Pastor band\", and the sentence neither names Betty nor states a family link."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2589766"   # Riverside Drive
 reason = "Claude's stage check: database check: Her home was on Riverside Drive in Augusta, Kentucky, but the item is the street in Manhattan."
-review = false
+review = true

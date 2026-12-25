@@ -5,34 +5,34 @@ artist = "wd:Q316820"
 type = "collaborated"
 artist = "wd:Q1461919"   # Antal Várady
 reason = "Claude's stage check: database check: Várady's libretto was only offered to Erkel; no joint work is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q140613201"   # József Erkel
 reason = "Claude's stage check: database check: The item is a singer and conductor born in 1813, too late to be Ferenc's father or grandfather."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q93358"   # Oradea
 reason = "Claude's stage check: database check: The sentence states only a short stay and teaching in Nagyvárad, not a performance."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1162578"   # Magyar utca 1.
 reason = "Claude's stage check: database check: The sentence lists his homes in Budapest, but the item is a street in Cluj-Napoca, Romania."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q7304"   # Gustav Mahler
 reason = "Claude's stage check: database check: Mahler revived the operas as the opera house's director; the sentence does not say he performed them."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q674032"   # Vigadó Concert Hall
 reason = "Claude's stage check: database check: The sentence only says the Philharmonic Society moved into the Vigadó, not that Erkel performed there."
-review = false
+review = true

@@ -5,22 +5,22 @@ artist = "wd:Q26876"
 type = "collaborated"
 artist = "wd:Q231286"   # Emmylou Harris
 reason = "Claude's stage check: database check: The Harris who made \"This Is What You Came For\" is Calvin Harris, not Emmylou Harris."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q4661798"   # Aaron Academy
 reason = "Claude's stage check: database check: The item is a school in New York, not the homeschooling academy Swift transferred to from Hendersonville."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q334"   # Singapore
 reason = "Claude's stage check: database check: The sentence mentions only Singapore's exclusivity deal and does not state that she performed there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1400"   # Pennsylvania
 reason = "Claude's stage check: database check: The sentence describes holiday seasons on a farm, not a home in Pennsylvania."
-review = false
+review = true

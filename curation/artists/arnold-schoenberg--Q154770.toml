@@ -5,10 +5,10 @@ artist = "wd:Q154770"
 role = "lived"
 place = "wd:Q909975"   # Brentwood
 reason = "Claude's stage check: database check: The sentence gives the home at 116 North Rockingham, Brentwood Park, but the fact says only Brentwood."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q184478"   # University of California
 reason = "Claude's stage check: database check: The sentence means the university in Los Angeles, but the item is the whole system, placed in Oakland."
-review = false
+review = true

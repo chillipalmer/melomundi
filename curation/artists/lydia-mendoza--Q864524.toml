@@ -5,10 +5,10 @@ artist = "wd:Q864524"
 type = "played_with"
 artist = "wd:Q6301536"   # Juanita Coco
 reason = "Claude's stage check: database check: Juanita is Mendoza's sister, not the Australian singer Juanita Coco."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q3751020"   # Francisco Mendoza
 reason = "Claude's stage check: database check: The sentence means her father, but the item is a Mexican footballer."
-review = false
+review = true

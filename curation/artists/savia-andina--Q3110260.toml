@@ -5,52 +5,52 @@ artist = "wd:Q3110260"
 role = "based"
 place = "wd:Q750"   # Bolivia
 reason = "Claude's stage check: database check: The sentence speaks only of the group's popularity in Bolivia, not of being based there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence states only an invitation to open at the Olympia in Paris, not a performance."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q947953"   # Oscar Castro-Neves
 reason = "Claude's stage check: database check: The match is the Brazilian Oscar Castro-Neves, not the Bolivian schoolmate Oscar Castro from Potosí."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q2007584"   # Oscar D'León
 reason = "Claude's stage check: database check: Oscar is a Bolivian member of Savia Andina, not the Venezuelan salsa singer Oscar D'León."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q2409501"   # Cristian Castro
 reason = "Claude's stage check: database check: Castro is a Bolivian founding member of Savia Andina, not the Mexican pop singer Cristian Castro."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q975"   # San Antonio
 reason = "Claude's stage check: database check: San Antonio appears only in the name of the orchestra they played with; the sentence does not say the concert was there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q6174758"   # Óscar Nicolás Castro
 reason = "Claude's stage check: database check: The match is a Chilean poet who died in 1947, not the Bolivian musician Óscar Castro."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q57904986"   # Edwin Herrera
 reason = "Claude's stage check: database check: The item is a football player, not the musician in Savia Andina."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q2274080"   # Davide Perez
 reason = "Claude's stage check: database check: The item is an 18th-century Italian composer, not the Bolivian group's member David Pérez."
-review = false
+review = true

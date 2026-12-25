@@ -5,10 +5,10 @@ artist = "wd:Q309913"
 type = "member_of"
 artist = "wd:Q462889"   # Jóvenes Clásicos del Son
 reason = "Claude's stage check: database check: Jóvenes del Son was a duet with Ferrer's cousin, not the later band Jóvenes Clásicos del Son."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2887"   # Santiago
 reason = "Claude's stage check: database check: The sentence means Santiago, Cuba, but the item is Santiago, Chile."
-review = false
+review = true

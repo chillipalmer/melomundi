@@ -5,16 +5,16 @@ artist = "wd:Q940617"
 type = "collaborated"
 artist = "wd:Q3391862"   # Cátulo Castillo
 reason = "Claude's stage check: database check: The sentence is only a song title and does not mention Cátulo Castillo."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q44253"   # Santiago del Estero
 reason = "Claude's stage check: database check: He grew up in Añatuya in Santiago del Estero province, but the item is the provincial capital city."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2590062"   # Mariano Mores
 reason = "Claude's stage check: database check: The sentence credits the music to Lucio Demare and does not mention Mariano Mores."
-review = false
+review = true

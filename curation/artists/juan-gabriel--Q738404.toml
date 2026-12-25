@@ -5,10 +5,10 @@ artist = "wd:Q738404"
 type = "student_of"
 artist = "wd:Q137710602"   # Juan Contreras
 reason = "Claude's stage check: database check: The item is a basketball player born in 1997, not the boarding school teacher."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2028075"   # Orange Bowl
 reason = "Claude's stage check: database check: The sentence means the Orange Bowl stadium, but the item is the college football game."
-review = false
+review = true

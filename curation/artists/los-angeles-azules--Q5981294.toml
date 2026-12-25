@@ -5,22 +5,22 @@ artist = "wd:Q5981294"
 role = "performed"
 place = "wd:Q79923"   # Puebla
 reason = "Claude's stage check: database check: The sentence lists Puebla as a city, but the item is the state of Puebla."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q173270"   # Veracruz
 reason = "Claude's stage check: database check: The sentence means the state of Veracruz, but the item is the city."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q6110515"   # Rodolfo García
 reason = "Claude's stage check: database check: The item is an Argentine drummer, not the vocalist of Los Ángeles Azules."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q4893801"   # Raúl Díaz
 reason = "Claude's stage check: database check: The sentence means the band's own drummer, but the item is a Venezuelan musician of the same name."
-review = false
+review = true

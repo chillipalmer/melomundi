@@ -5,10 +5,10 @@ artist = "wd:Q366147"
 type = "played_with"
 artist = "wd:Q1229042"   # Pannon Filharmonikusok
 reason = "Claude's stage check: database check: The orchestra he took over is the Budapest Philharmonic, not the Pannon Philharmonic of Pécs."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The sentence means the Covent Garden opera house where he conducted, but the item is the London district."
-review = false
+review = true

@@ -10,40 +10,40 @@ review = true
 role = "studied"
 place = "wd:Q27448042"   # Colegio Divina Pastora
 reason = "Claude's stage check: database check: The sentence means her childhood school, but the item is a school in Madrid, where she did not grow up."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3728"   # Calle Larga
 reason = "Claude's stage check: database check: The sentence means a street in Chipiona, Spain, but the item is a city in Chile."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "osm:way:75031246"   # calle El Barrio
 reason = "Claude's stage check: database check: The sentence gives the house number 20/22, but the fact gives only the street."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5821785"   # El Duende
 reason = "Claude's stage check: database check: The sentence means Pastora Imperio's flamenco venue, but the item is a neighbourhood in Málaga."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q27448042"   # Colegio Divina Pastora
 reason = "Claude's stage check: database check: The sentence means her own childhood school, but the item is a namesake school in Madrid."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q16398"   # sherry
 reason = "Claude's stage check: database check: The item is the wine sherry, not the city of Jerez."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3847586"   # Maria Vidal
 reason = "Claude's stage check: database check: The sentence means the Spanish copla singer María Vidal; the item is an American pop singer."
-review = false
+review = true

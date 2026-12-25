@@ -16,22 +16,22 @@ note = "Confirmed in link review"
 role = "performed"
 place = "wd:Q3434524"   # théâtre du Rond-Point
 reason = "Claude's stage check: database check: The sentence means the Palais des Glaces (Q3361114), but the item is the Théâtre du Rond-Point."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q839003"   # São Cristóvão
 reason = "Claude's stage check: database check: The sentence means the Sao Cristovao neighbourhood of Rio de Janeiro, but the item is a town in Sergipe."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q10378921"   # Santa Rosa Theater
 reason = "Claude's stage check: database check: The album was made at the Teatro Santa Rosa in Rio de Janeiro, not the theatre in João Pessoa."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q10378921"   # Santa Rosa Theater
 reason = "Claude's stage check: database check: The item is a theatre in João Pessoa, while the live album was made at the Teatro Santa Rosa in Rio de Janeiro."
-review = false
+review = true

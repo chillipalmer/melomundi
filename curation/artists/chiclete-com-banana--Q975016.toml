@@ -5,28 +5,28 @@ artist = "wd:Q975016"
 role = "recorded"
 place = "wd:Q5420218"   # Exhibition Park
 reason = "Claude's stage check: database check: The item is Exhibition Park in Newcastle, England, not the one in Salvador, Bahia."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q10345490"   # Parque de Exposições de Salvador
 reason = "Claude's stage check: database check: The sentence says only that an event took place there and does not state a recording."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5420218"   # Exhibition Park
 reason = "Claude's stage check: database check: The sentence means the Exhibition Park in Salvador, Brazil, but the item is in Newcastle upon Tyne."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q168929"   # Campo Grande
 reason = "Claude's stage check: database check: The sentence means the Campo Grande in Salvador, not the city in Mato Grosso do Sul."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q37150"   # Lana Del Rey
 reason = "Claude's stage check: database check: The sentence means the band's drummer Rey, not Lana Del Rey."
-review = false
+review = true

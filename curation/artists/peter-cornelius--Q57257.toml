@@ -5,16 +5,16 @@ artist = "wd:Q57257"
 role = "active"
 place = "wd:Q454527"   # Roman theater at Mainz
 reason = "Claude's stage check: database check: The sentence means the 19th-century theatre in Mainz, but the item is the ancient Roman theatre."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q706203"   # Philipp Nicolai
 reason = "Claude's stage check: database check: The song uses Nicolai's chorale tune as accompaniment; the sentence does not say Cornelius arranged Nicolai's work."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:397585747"   # Hauptstraße 4
 reason = "Claude's stage check: database check: The sentence calls Hauptstraße 4 the former home of Schily, not of Cornelius."
-review = false
+review = true

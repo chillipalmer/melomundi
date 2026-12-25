@@ -5,22 +5,22 @@ artist = "wd:Q83431"
 type = "has_member"
 artist = "wd:Q6167100"   # Jay Reynolds
 reason = "Claude's stage check: database check: The item is a British record engineer, not the guitarist Jay Reynolds of Malice."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q609214"   # Antrim
 reason = "Claude's stage check: database check: The sentence means the town of Antrim (Q609235); the item is a former local government district."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q62"   # San Francisco
 reason = "Claude's stage check: database check: The sentence says only the San Francisco area, and the gigs it names were in Berkeley."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1291701"   # Steven Adler
 reason = "Claude's stage check: database check: The Adler who played with Lamb of God and Megadeth is Chris Adler, not Steven Adler."
-review = false
+review = true

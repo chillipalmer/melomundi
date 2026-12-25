@@ -5,22 +5,22 @@ artist = "wd:Q199943"
 role = "performed"
 place = "wd:Q522074"   # Santa Tecla
 reason = "Claude's stage check: database check: The Santa Tecla meant is a club in Milan, not the village in Sicily."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q20688186"   # Mina Myoi
 reason = "Claude's stage check: database check: The sentence means the Italian singer Mina, not Mina Myoi of Twice."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q20688186"   # Mina Myoi
 reason = "Claude's stage check: database check: The sentence means the Italian singer Mina, but the item is Mina Myoi of Twice."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q3706229"   # Detto Mariano
 reason = "Claude's stage check: database check: He is only named as the official arranger; no work written by Celentano is said to be arranged."
-review = false
+review = true

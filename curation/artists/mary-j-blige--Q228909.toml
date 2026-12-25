@@ -5,10 +5,10 @@ artist = "wd:Q228909"
 role = "lived"
 place = "wd:Q59006"   # Richmond Hill
 reason = "Claude's stage check: database check: The sentence means Richmond Hill in Georgia, not the one in Queens, New York."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1428"   # Georgia
 reason = "Claude's stage check: database check: The sentence gives Richmond Hill, Georgia, so the state alone is less specific."
-review = false
+review = true

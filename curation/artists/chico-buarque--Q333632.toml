@@ -12,10 +12,10 @@ note = "Confirmed in link review"
 type = "played_with"
 artist = "wd:Q10389101"   # Vanguart
 reason = "Claude's stage check: database check: The sentence names the singer Helio Flanders; the item is his band Vanguart."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q10389101"   # Vanguart
 reason = "Claude's stage check: database check: The sentence names the singer Helio Flanders, but the match is his band Vanguart."
-review = false
+review = true

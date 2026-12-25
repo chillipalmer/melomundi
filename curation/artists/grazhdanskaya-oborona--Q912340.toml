@@ -5,10 +5,10 @@ artist = "wd:Q912340"
 type = "has_member"
 artist = "wd:Q174843"   # Jeff Bridges
 reason = "Claude's stage check: database check: The sentence means a Russian guitarist nicknamed Jeff, but the item is the actor Jeff Bridges."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q198759"   # Yubileyny
 reason = "Claude's stage check: database check: The sentence means the Yubileyny arena in Saint Petersburg, but the item is a town near Moscow."
-review = false
+review = true

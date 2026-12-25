@@ -5,16 +5,16 @@ artist = "wd:Q907554"
 role = "lived"
 place = "wd:Q1073287"   # Yamashina Station
 reason = "Claude's stage check: database check: Yamashina is the district of Kyoto where she convalesced, not the railway station."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q362271"   # Satoshi Ohno
 reason = "Claude's stage check: database check: Ohno took part as a backing dancer, which is not making music together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1036665"   # Noriyuki Higashiyama
 reason = "Claude's stage check: database check: The sentence says Higashiyama appeared as a backing dancer, not making music with her."
-review = false
+review = true

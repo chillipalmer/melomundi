@@ -5,28 +5,28 @@ artist = "wd:Q1068887"
 role = "performed"
 place = "wd:Q183"   # Germany
 reason = "Claude's stage check: database check: The tour was by Inti-Illimani Histórico, a separate offshoot band with its own item (Q5919238)."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q583025"   # Patricio Manns
 reason = "Claude's stage check: database check: The album is by Inti-Illimani Histórico, a separate offshoot band with its own item (Q5919238)."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q38"   # Italy
 reason = "Claude's stage check: database check: The touring band is Inti-Illimani Histórico, an offshoot with its own item, not Inti-Illimani."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q31"   # Belgium
 reason = "Claude's stage check: database check: The tour was by Inti-Illimani Histórico, a separate offshoot band with its own item."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q146246"   # Francia
 reason = "Claude's stage check: database check: The item is the early medieval Frankish Kingdom, not modern France."
-review = false
+review = true

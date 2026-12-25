@@ -5,22 +5,22 @@ artist = "wd:Q455229"
 type = "student_of"
 artist = "wd:Q560969"   # Hermeto Pascoal
 reason = "Claude's stage check: database check: The sentence only says which instruments Pascoal played, not that he taught her."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q1417538"   # fourth world
 reason = "Claude's stage check: database check: The item is the geopolitical \"fourth world\" concept, not the Latin jazz group."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q155"   # Brazil
 reason = "Claude's stage check: database check: The sentence says only that she began her career in Brazil, not that she performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q558162"   # Miroslav Vitouš
 reason = "Claude's stage check: database check: The sentence says she organised a concert that brought in Vitouš, not that she played with him."
-review = false
+review = true

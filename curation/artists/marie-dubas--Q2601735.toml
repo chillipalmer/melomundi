@@ -5,16 +5,16 @@ artist = "wd:Q2601735"
 role = "lived"
 place = "wd:Q2921974"   # 104 boulevard de Courcelles
 reason = "Claude's stage check: database check: The sentence gives the house at no. 104, but the matched item and point are the whole boulevard."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q47476"   # Alhambra
 reason = "Claude's stage check: database check: The Alhambra here is the Paris music hall, not the palace in Granada."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q46"   # Europe
 reason = "Claude's stage check: database check: L'Européen is a Paris music hall, not the continent of Europe."
-review = false
+review = true

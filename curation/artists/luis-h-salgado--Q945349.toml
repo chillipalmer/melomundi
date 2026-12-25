@@ -5,22 +5,22 @@ artist = "wd:Q945349"
 role = "born"
 place = "wd:Q1990489"   # Cayambe Canton
 reason = "Claude's stage check: database check: The sentence means the small town of Cayambe, but the item is the wider canton, and the town has its own item."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q6292263"   # José Francisco Salgado
 reason = "Claude's stage check: database check: The item is an American astronomer, not the Ecuadorian composer Francisco Salgado."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2120416"   # Pontifical Institute of Sacred Music
 reason = "Claude's stage check: database check: The match is the pontifical institute in Rome, and nothing in the sentence points there rather than to a local institute."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q5550803"   # Luis Arias
 reason = "Claude's stage check: database check: The sentence lists a double bass player, but the item is an Argentine composer."
-review = false
+review = true

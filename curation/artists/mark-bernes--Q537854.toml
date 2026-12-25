@@ -5,22 +5,22 @@ artist = "wd:Q537854"
 role = "active"
 place = "wd:Q108888630"   # Moscow Pushkin Drama Theatre
 reason = "Claude's stage check: database check: The Moscow Drama Theatre of 1930-33 was the former Korsh theatre, not the later Pushkin Drama Theatre."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5462"   # Sverdlovsk Oblast
 reason = "Claude's stage check: database check: The concert was in the city of Sverdlovsk, but the item is Sverdlovsk Oblast."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q4277387"   # Malaya Sukharevskaya square
 reason = "Claude's stage check: database check: The sentence gives house No. 1 on the square, but the matched place is only the square."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q12557874"   # House of Officers (Almaty)
 reason = "Claude's stage check: database check: The concert was in the House of Officers in Sverdlovsk, not Almaty."
-review = false
+review = true

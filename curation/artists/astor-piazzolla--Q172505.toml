@@ -16,10 +16,10 @@ sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176484410", quote
 role = "performed"
 place = "wd:Q2208978"   # Alamannia
 reason = "Claude's stage check: database check: Alemania means Germany, but the item is the historical territory of Alamannia."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1442690"   # Franco de Vita
 reason = "Claude's stage check: database check: The Franco meant is a tango composer paired with Rubinstein, not the Venezuelan singer Franco de Vita."
-review = false
+review = true

@@ -5,22 +5,22 @@ artist = "wd:Q1114144"
 type = "has_member"
 artist = "wd:Q915447"   # Vesta Williams
 reason = "Claude's stage check: database check: The sentence means Vesta King, listed with Evelyn King, not the singer Vesta Williams."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q290468"   # Evelyn "Champagne" King
 reason = "Claude's stage check: database check: The Penguins' Evelyn King is a different singer from the disco star Evelyn \"Champagne\" King."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q516037"   # Randy Jones
 reason = "Claude's stage check: database check: The item is the disco singer Randy Jones, not the 1950s doo-wop singer."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q516037"   # Randy Jones
 reason = "Claude's stage check: database check: The item is the disco singer of the Village People, an unsafe name match for the guest of this doo-wop group."
-review = false
+review = true

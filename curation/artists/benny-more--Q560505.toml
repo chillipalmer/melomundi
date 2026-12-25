@@ -5,52 +5,52 @@ artist = "wd:Q560505"
 role = "performed"
 place = "wd:Q5747"   # Palmyra
 reason = "Claude's stage check: database check: The sentence means Palmira in Cienfuegos, Cuba, not ancient Palmyra in Syria."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q27819074"   # Sierra El Aliso
 reason = "Claude's stage check: database check: The sentence means a Havana dance hall or cabaret, but the item is a mountain range in Mexico."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q211604"   # Montparnasse
 reason = "Claude's stage check: database check: The sentence means a cabaret in Mexico, not the Paris district."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q63031"   # La Campana
 reason = "Claude's stage check: database check: The sentence means the La Campana cabaret in Havana, not a municipality in Spain."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2227269"   # Las Lajas Sanctuary
 reason = "Claude's stage check: database check: The item is a sanctuary in Colombia, not the Cuban Las Lajas where Moré cut cane."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2429704"   # Miguel Matamoros
 reason = "Claude's stage check: database check: The sentence means the group, los Matamoros, but the item is the person Miguel Matamoros."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q8773463"   # El Templete
 reason = "Claude's stage check: database check: The sentence means a bar called El Templete, but the item is a commemorative chapel in Havana."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7698452"   # Temple Beth-El
 reason = "Claude's stage check: database check: The sentence means a bar called El Temple, but the item is a synagogue in Casablanca."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3432639"   # Santa Rosa River
 reason = "Claude's stage check: database check: The item is a river near the Argentine-Brazilian border, but the sentence means the Rio Rosa cabaret in Mexico."
-review = false
+review = true

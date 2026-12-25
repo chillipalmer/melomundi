@@ -5,10 +5,10 @@ artist = "wd:Q2245893"
 role = "performed"
 place = "wd:Q5122448"   # Qualistage
 reason = "Claude's stage check: database check: The item is a Rio de Janeiro venue, but the sentence means the Citibank Hall in São Paulo."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: The sentence means the city, at the AeroAnta concert house, but the item is the state of São Paulo."
-review = false
+review = true

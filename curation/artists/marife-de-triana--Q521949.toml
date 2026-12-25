@@ -5,16 +5,16 @@ artist = "wd:Q521949"
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holanda in this list of countries means the Netherlands, not the region of Holland."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q30334074"   # calle de Portugal
 reason = "Claude's stage check: database check: The item is a street in Valladolid, but the sentence means calle Portugal in Burguillos, Seville."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:24288791"   # calle Alfarería
 reason = "Claude's stage check: database check: The coordinates are in Madrid, not on the calle Alfarería in Triana, Seville, and the house number 89 is missing."
-review = false
+review = true

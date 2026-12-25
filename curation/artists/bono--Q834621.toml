@@ -5,16 +5,16 @@ artist = "wd:Q834621"
 role = "studied"
 place = "wd:Q2021986"   # Glasnevin
 reason = "Claude's stage check: database check: The sentence means the Glasnevin National School, which has its own item, but the match is the suburb of Glasnevin."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q814065"   # Larry Mullen Jr.
 reason = "Claude's stage check: database check: The sentence only says Bono answered Mullen's advertisement, not that they played music together."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q846365"   # St Patrick's Cathedral
 reason = "Claude's stage check: database check: He attended the cathedral's grammar school, but the item is the cathedral itself."
-review = false
+review = true

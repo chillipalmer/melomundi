@@ -15,22 +15,22 @@ reason = "Birthplace: wider than Rüdersdorf; 'near Berlin' (checked 25 Dec 2026
 role = "active"
 place = "wd:Q254283"   # Royal Swedish Opera
 reason = "Claude's stage check: database check: The sentence means the royal opera in Berlin; the item is the Royal Swedish Opera in Stockholm."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q26922381"   # Geoffrey Mitchell
 reason = "Claude's stage check: database check: The sentence means the Geoffrey Mitchell Choir, but the item is the person Geoffrey Mitchell."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q16011276"   # Henri François Gallois
 reason = "Claude's stage check: database check: The sentence means the conductor Henri Gallois, but the item is a French politician."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q12804"   # Vienne
 reason = "Claude's stage check: database check: The French \"Vienne\" here means Vienna, Austria, but the item is the French department of Vienne."
-review = false
+review = true

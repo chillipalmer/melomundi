@@ -5,10 +5,10 @@ artist = "wd:Q1364197"
 role = "lived"
 place = "wd:Q18426"   # The Bronx
 reason = "Claude's stage check: database check: The sentence gives the neighbourhood of Edenwald, so the Bronx alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3709365"   # Eastchester
 reason = "Claude's stage check: database check: The sentence means Eastchester in the Bronx, but the item is the town in Westchester County."
-review = false
+review = true

@@ -5,22 +5,22 @@ artist = "wd:Q27593"
 role = "recorded"
 place = "wd:Q619124"   # Apollo Theater
 reason = "Claude's stage check: database check: The sentence means the Apollo in Glasgow, but the item is the Apollo Theater in New York."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q619124"   # Apollo Theater
 reason = "Claude's stage check: database check: The venue meant is The Apollo in Glasgow, not the Apollo Theater in New York."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q136558196"   # Neil Amin-Smith
 reason = "Claude's stage check: database check: The AC/DC bassist Neil Smith of the 1970s is not Neil Amin-Smith."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q21030032"   # Victoria Park, Brisbane
 reason = "Claude's stage check: database check: The sentence means Victoria Park in Sydney, but the item is a park in Brisbane."
-review = false
+review = true

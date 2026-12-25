@@ -5,28 +5,28 @@ artist = "wd:Q53939"
 role = "studied"
 place = "wd:Q40"   # Austria
 reason = "Claude's stage check: database check: She was sent to Austria in summers to learn German, not to a named school or to study music."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q7819261"   # Tommy Brown
 reason = "Claude's stage check: database check: The arranger is the British musician from Nero and the Gladiators, but the item is an American record producer."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3503"   # Congo River
 reason = "Claude's stage check: database check: The sentence means the country Congo (Kinshasa), not the river."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, not the city of Olympia, Washington."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: She studied astrology there, not music, and no school is named."
-review = false
+review = true

@@ -5,16 +5,16 @@ artist = "wd:Q2080507"
 role = "performed"
 place = "wd:Q6139609"   # Teatro Bellas Artes
 reason = "Claude's stage check: database check: The only sentence is a bare venue name, which neither says Alcón performed there nor shows the Madrid theatre is meant."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1826778"   # Liniers
 reason = "Claude's stage check: database check: The sentence names the street pasaje El Carpintero, but the fact says only the Liniers neighbourhood."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1486"   # Buenos Aires
 reason = "Claude's stage check: database check: The family moved to Ciudadela, a more specific place than the Buenos Aires given in the fact."
-review = false
+review = true

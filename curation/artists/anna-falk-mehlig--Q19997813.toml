@@ -5,16 +5,16 @@ artist = "wd:Q19997813"
 role = "performed"
 place = "wd:Q1646181"   # Worcester
 reason = "Claude's stage check: database check: The sentence means Worcester in the United States, not Worcester in England."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q983779"   # Titusville
 reason = "Claude's stage check: database check: A concert stop around 1870 beside Wheeling and Philadelphia means Titusville, Pennsylvania, not the Florida town."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q805727"   # Baltics
 reason = "Claude's stage check: database check: The sentence specifies Riga and Reval (Tallinn), so the fact is less specific than what is stated."
-review = false
+review = true

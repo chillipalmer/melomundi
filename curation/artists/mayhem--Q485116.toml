@@ -5,10 +5,10 @@ artist = "wd:Q485116"
 role = "lived"
 place = "wd:Q585"   # Oslo
 reason = "Claude's stage check: database check: The house was in the forest near Oslo, not in Oslo."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q685190"   # Hellhammer
 reason = "Claude's stage check: database check: The sentence means the drummer Hellhammer (Q370323); the item is the Swiss band."
-review = false
+review = true

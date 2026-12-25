@@ -5,40 +5,40 @@ artist = "wd:Q202741"
 type = "has_member"
 artist = "wd:Q557"   # Patti Smith
 reason = "Claude's stage check: database check: Smith here is the bassist Fred Smith, who left Blondie for Television, not Patti Smith."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q42775"   # Johnny Cash
 reason = "Claude's stage check: database check: Cash made Ring of Fire famous but did not write it; it is by June Carter and Merle Kilgore."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1351424"   # KMFDM
 reason = "Claude's stage check: database check: The sentence names the guitarist Andee Blacksugar, not the band KMFDM."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q193982"   # Sinéad O'Connor
 reason = "Claude's stage check: database check: The sentence means an early Blondie member of the 1970s, not Sinéad O'Connor."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q619124"   # Apollo Theater
 reason = "Claude's stage check: database check: The sentence means the Apollo in Glasgow; the item is the Apollo Theater in New York."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1351424"   # KMFDM
 reason = "Claude's stage check: database check: The member is Andee Blacksugar, but the item is the band KMFDM."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q164815"   # Woodstock Festival
 reason = "Claude's stage check: database check: The album was recorded in the town of Woodstock, New York, but the item is the 1969 Woodstock Festival."
-review = false
+review = true

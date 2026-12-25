@@ -5,22 +5,22 @@ artist = "wd:Q151012"
 type = "collaborated"
 artist = "wd:Q5000047"   # Burns
 reason = "Claude's stage check: database check: The sentence means the 1970s co-producer John Burns, not the musician and DJ known as Burns."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q219519"   # Phillip Phillips
 reason = "Claude's stage check: database check: The sentence means Genesis's early guitarist Anthony Phillips, not the singer Phillip Phillips."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q3520846"   # The Farm
 reason = "Claude's stage check: database check: The sentence means Genesis's studio The Farm in Surrey, not the community in Tennessee."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q3520846"   # The Farm
 reason = "Claude's stage check: database check: The Farm is the band's studio in Surrey, England, not a community in Tennessee."
-review = false
+review = true

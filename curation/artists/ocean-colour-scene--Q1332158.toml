@@ -5,10 +5,10 @@ artist = "wd:Q1332158"
 role = "performed"
 place = "wd:Q22890"   # Ireland
 reason = "Claude's stage check: database check: The sentence names Stradbally, Ireland, but the fact gives only Ireland."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q6470937"   # Rockfield
 reason = "Claude's stage check: database check: The sentence means Rockfield Studios, but the item is the village."
-review = false
+review = true

@@ -11,22 +11,22 @@ note = "Confirmed in link review"
 role = "studied"
 place = "wd:Q172157"   # Winchester
 reason = "Claude's stage check: database check: John Handley High School is in Winchester, Virginia, not Winchester in England."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q172157"   # Winchester
 reason = "Claude's stage check: database check: The match is Winchester in England, but WINC is in Winchester, Virginia."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q6391929"   # Kent Street
 reason = "Claude's stage check: database check: The match is Kent Street in Perth, Australia, not South Kent Street in Winchester, Virginia."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q6908585"   # Loyal Order of Moose
 reason = "Claude's stage check: database check: The item is the national fraternal organization, placed in Illinois, not the lodge in Brunswick, Maryland."
-review = false
+review = true

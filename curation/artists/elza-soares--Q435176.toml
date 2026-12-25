@@ -10,16 +10,16 @@ reason = "Birthplace: Moça Bonita is the favela, not the stadium; Padre Miguel 
 role = "active"
 place = "wd:Q690649"   # La Boca
 reason = "Claude's stage check: database check: La Boca was the name of her own restaurant and show venue, but the item is a neighbourhood of Buenos Aires."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q3888795"   # Padre Miguel
 reason = "Claude's stage check: database check: The sentence gives the more specific birthplace, the favela Moça Bonita (Vila Vintém) in Padre Miguel."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q10333178"   # Mundo Livre S/A
 reason = "Claude's stage check: database check: The sentence names Fred 04 as an individual, but the item is the band Mundo Livre S/A."
-review = false
+review = true

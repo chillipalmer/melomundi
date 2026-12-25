@@ -5,28 +5,28 @@ artist = "wd:Q15862"
 type = "collaborated"
 artist = "wd:Q841767"   # Mike Stone
 reason = "Claude's stage check: database check: The item is an American heavy metal guitarist, not the engineer Mike Stone who assisted on Queen's album."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q146858"   # Wembley
 reason = "Claude's stage check: database check: The sentence only says a studio in Wembley needed a group to test equipment, not that Queen recorded there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q36998"   # Freedom Square
 reason = "Claude's stage check: database check: The sentence means Freedom Square in Kharkiv, not the one in Tbilisi."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2624848"   # Las Vegas Valley
 reason = "Claude's stage check: database check: The sentence says only that Queen received an award in Las Vegas, not that they performed, and the item is the wider valley."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q21"   # England
 reason = "Claude's stage check: database check: The sentences name Knebworth and the Isle of Wight Festival, so England alone is less specific than stated."
-review = false
+review = true

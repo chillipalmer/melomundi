@@ -18,10 +18,10 @@ sources = [{ url = "https://www.wikidata.org/wiki/Q1453045", quote = "" }]
 type = "work_performed_by"
 artist = "wd:Q2357594"   # Reik
 reason = "Claude's stage check: database check: The sentence names the singer Jesús Navarro himself, but the item is his band Reik."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q165204"   # Mérida
 reason = "Claude's stage check: database check: The sentence states the La Cruz de Gálvez neighbourhood of Mérida, so Mérida alone is less specific."
-review = false
+review = true

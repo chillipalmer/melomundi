@@ -5,46 +5,46 @@ artist = "wd:Q40912"
 role = "performed"
 place = "wd:Q478675"   # Riobamba
 reason = "Claude's stage check: database check: Riobamba was a New York nightclub, not the city in Ecuador."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q785"   # Jersey
 reason = "Claude's stage check: database check: The sentence means Jersey City or New Jersey, not the Channel Island of Jersey."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q93341"   # Miles Davis
 reason = "Claude's stage check: database check: Davis here is Sammy Davis Jr. of the Rat Pack, not Miles Davis."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q6253706"   # John Quinlan
 reason = "Claude's stage check: database check: The item is a wrestler and bodybuilder, not the singing teacher John Quinlan."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2500974"   # Richmond
 reason = "Claude's stage check: database check: He was on stage in Richmond, Virginia, but the item is Richmond in London."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7691938"   # Teatro Renault
 reason = "Claude's stage check: database check: The Paramount meant is the New York theatre, not the one in São Paulo."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q568509"   # Theo James
 reason = "Claude's stage check: database check: The sentence means bandleader Harry James, not the actor Theo James."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q782"   # Hawaii
 reason = "Claude's stage check: database check: The sentence places the show at the Kauai County Fair, so Hawaii alone is less specific than stated."
-review = false
+review = true

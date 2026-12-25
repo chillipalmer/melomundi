@@ -5,10 +5,10 @@ artist = "wd:Q520761"
 type = "member_of"
 artist = "wd:Q6978793"   # National Symphony Orchestra
 reason = "Claude's stage check: database check: The item is Peru's National Symphony Orchestra, while the sentence means Paraguay's."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q286325"   # National Conservatory of Argentina
 reason = "Claude's stage check: database check: The conservatory he directed is Paraguay's national one, created by a 1996 law, not Argentina's."
-review = false
+review = true

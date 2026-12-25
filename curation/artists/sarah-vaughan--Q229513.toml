@@ -11,40 +11,40 @@ review = true
 role = "performed"
 place = "wd:Q298"   # Chile
 reason = "Claude's stage check: database check: The sentence says only that she traveled through Chile, not that she performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q367653"   # Gregory Hines
 reason = "Claude's stage check: database check: The bandleader who hired Vaughan in 1943 was Earl Hines, not Gregory Hines."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q419"   # Peru
 reason = "Claude's stage check: database check: The sentence says only that she traveled to Peru, not that she performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q414"   # Argentina
 reason = "Claude's stage check: database check: The sentence says only that she traveled through Argentina, not that she performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q5040779"   # Carl Schroeder
 reason = "Claude's stage check: database check: The sentence has him helping her rework a song, not performing with her, and the item is described as a composer rather than the pianist."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q739"   # Colombia
 reason = "Claude's stage check: database check: The sentence says only that she travelled through Colombia, not that she performed."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q736"   # Ecuador
 reason = "Claude's stage check: database check: The sentence only says she traveled through Ecuador, not that she performed there."
-review = false
+review = true

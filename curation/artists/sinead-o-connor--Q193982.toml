@@ -10,16 +10,16 @@ reason = "Birthplace: not named in the sentence (Baggot Street, Dublin) (checked
 role = "lived"
 place = "wd:Q4285552"   # Mount Temple
 reason = "Claude's stage check: database check: An Grianán was a correctional centre she was sent to, not the village of Mount Temple."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q4963239"   # Brian Byrne
 reason = "Claude's stage check: database check: The matched Brian Byrne is a Canadian rock singer, not the Irish film composer who wrote the song."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1256786"   # Sarm East Studios
 reason = "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios, a different studio."
-review = false
+review = true

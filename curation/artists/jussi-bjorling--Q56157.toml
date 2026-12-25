@@ -5,16 +5,16 @@ artist = "wd:Q56157"
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holland beside Norway means the country, but the item is the region in the western Netherlands."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q34"   # Sweden
 reason = "Claude's stage check: database check: The sentence places his death on a particular island in Sweden, but the fact says only Sweden."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q34"   # Sweden
 reason = "Claude's stage check: database check: The sentence gives Stora Tuna, Borlänge; the fact says only Sweden."
-review = false
+review = true

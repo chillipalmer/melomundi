@@ -5,10 +5,10 @@ artist = "wd:Q469154"
 role = "lived"
 place = "wd:Q486382"   # Castel Sant'Angelo
 reason = "Claude's stage check: database check: The sentence means the comune of Castel Sant'Angelo in the province of Rieti, not the castle in Rome."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q20962738"   # Circolo della Stampa
 reason = "Claude's stage check: database check: The sentence means the Circolo della Stampa in Milan, but the item's coordinates are in Turin."
-review = false
+review = true

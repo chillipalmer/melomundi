@@ -5,34 +5,34 @@ artist = "wd:Q159551"
 type = "collaborated"
 artist = "wd:Q41309"   # Franz Liszt
 reason = "Claude's stage check: database check: Liszt wrote études at his request, which is a commission and not shared work."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q5093683"   # 3, Chester Place
 reason = "Claude's stage check: database check: The item is Chester Place in Los Angeles, not the London address near Regent's Park."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q46096"   # Felix Mendelssohn
 reason = "Claude's stage check: database check: Mendelssohn wrote studies at Moscheles's request, which is not shared work on one piece."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1741"   # Vienna
 reason = "Claude's stage check: database check: The sentence only says he became a favourite virtuoso of Vienna, which is popularity, not a stated performance."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q491099"   # Carlsbad
 reason = "Claude's stage check: database check: The sentence means the Bohemian spa Karlovy Vary, not Carlsbad in California."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1268"   # Frédéric Chopin
 reason = "Claude's stage check: database check: Chopin wrote études at the request of Fétis and Moscheles, which is a commission and not shared work."
-review = false
+review = true

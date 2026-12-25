@@ -5,16 +5,16 @@ artist = "wd:Q651231"
 type = "performed_work_by"
 artist = "wd:Q2831"   # Michael Jackson
 reason = "Claude's stage check: database check: \"Human Nature\" was recorded by Michael Jackson but written by others."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q240711"   # Hotel Chelsea
 reason = "Claude's stage check: database check: The Chelsea here is the Las Vegas concert venue, not the Hotel Chelsea in New York."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q17198340"   # Shawn Mendes
 reason = "Claude's stage check: database check: The Shawn meant is Shawn Stockman of Boyz II Men, not Shawn Mendes."
-review = false
+review = true

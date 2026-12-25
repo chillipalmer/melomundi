@@ -5,10 +5,10 @@ artist = "wd:Q4854311"
 role = "performed"
 place = "wd:Q3392"   # Nile
 reason = "Claude's stage check: database check: Río Nilo is a concert venue in Guadalajara, Mexico, not the river Nile."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q20724915"   # Felipe Santos
 reason = "Claude's stage check: database check: The item is a Colombian singer, not the Mexican band's snare drummer."
-review = false
+review = true

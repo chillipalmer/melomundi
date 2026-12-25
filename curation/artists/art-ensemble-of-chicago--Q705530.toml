@@ -5,10 +5,10 @@ artist = "wd:Q705530"
 type = "has_member"
 artist = "wd:Q205721"   # Joni Mitchell
 reason = "Claude's stage check: database check: The sentences mean the ensemble's own members named Mitchell, not Joni Mitchell."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence says only that the group traveled to Paris, not that it was based there."
-review = false
+review = true

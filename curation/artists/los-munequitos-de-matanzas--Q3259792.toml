@@ -5,22 +5,22 @@ artist = "wd:Q3259792"
 role = "performed"
 place = "wd:Q16898883"   # Puerto Cárdenas
 reason = "Claude's stage check: database check: The sentence means Cárdenas in Matanzas, Cuba, but the item is a place in Chilean Patagonia."
-review = false
+review = true
 
 [[reject]]
 role = "formed"
 place = "wd:Q961966"   # La Marina Elche -Alicante-
 reason = "Claude's stage check: database check: The sentence means the La Marina barrio of Matanzas, Cuba, but the item is a settlement in Spain."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q272471"   # Matanzas
 reason = "Claude's stage check: database check: Both sentences mean the province of Matanzas, but the item is the city."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q961966"   # La Marina Elche -Alicante-
 reason = "Claude's stage check: database check: La Marina is a barrio of Matanzas, Cuba, but the item is a settlement in Spain."
-review = false
+review = true

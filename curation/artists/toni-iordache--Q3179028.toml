@@ -5,10 +5,10 @@ artist = "wd:Q3179028"
 role = "born"
 place = "wd:Q2310564"   # Tărtășești
 reason = "Claude's stage check: database check: The sentence says the village of Bâldana, but the item is the commune of Tărtășești."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q19660"   # Bucharest
 reason = "Claude's stage check: database check: The sentence places the family's home in the Herăstrău neighborhood, so Bucharest alone is less specific than stated."
-review = false
+review = true

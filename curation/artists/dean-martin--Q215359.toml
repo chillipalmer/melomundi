@@ -5,16 +5,16 @@ artist = "wd:Q215359"
 type = "played_with"
 artist = "wd:Q230523"   # Juliette Lewis
 reason = "Claude's stage check: database check: Lewis here is Jerry Lewis, not the actress Juliette Lewis."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q93341"   # Miles Davis
 reason = "Claude's stage check: database check: Davis on the 1988 tour with Sinatra is Sammy Davis Jr., not Miles Davis."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q86768"   # Bel Air
 reason = "Claude's stage check: database check: The sentence gives 363 Copa De Oro Road; the fact says only Bel Air."
-review = false
+review = true

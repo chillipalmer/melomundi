@@ -5,10 +5,10 @@ artist = "wd:Q3088516"
 type = "performed_work_by"
 artist = "wd:Q1137568"   # Couperin family
 reason = "Claude's stage check: database check: The sentence means one composer named Couperin, but the item is the whole family."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q7843100"   # Trio con Brio Copenhagen
 reason = "Claude's stage check: database check: The work is for flute, viola and guitar, so the Danish piano trio Trio con Brio Copenhagen is a namesake."
-review = false
+review = true

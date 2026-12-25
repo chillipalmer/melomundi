@@ -5,34 +5,34 @@ artist = "wd:Q215855"
 type = "played_with"
 artist = "wd:Q902881"   # Fishbone
 reason = "Claude's stage check: database check: The sentence says he rehearsed with Chris Dowd, not with the band Fishbone."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q712139"   # Porter Wagoner
 reason = "Claude's stage check: database check: The sentence only marks Satisfied Mind as a cover of Wagoner's record; he did not write the song."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1511813"   # Lower East Side
 reason = "Claude's stage check: database check: The sentence only says he discovered a bar there, not that he performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2831"   # Michael Jackson
 reason = "Claude's stage check: database check: Michael is a friend who ran a studio for demo clients, not Michael Jackson."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q164815"   # Woodstock Festival
 reason = "Claude's stage check: database check: He recorded at Bearsville Studios in the town of Woodstock, not at the Woodstock Festival."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q11637"   # Judy Garland
 reason = "Claude's stage check: database check: \"The Man That Got Away\" was sung by Judy Garland but written by Harold Arlen and Ira Gershwin."
-review = false
+review = true

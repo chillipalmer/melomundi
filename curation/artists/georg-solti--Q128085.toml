@@ -15,94 +15,94 @@ reason = "Birthplace: one sentence against two for Maros utca 29 (checked 25 Dec
 type = "student_of"
 artist = "wd:Q65215555"   # László Á. Kóczy
 reason = "Claude's stage check: database check: The item is a mathematician born in 1976, not Solti's woman piano teacher Kóczy."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7926752"   # Victoria Hall disaster
 reason = "Claude's stage check: database check: The concert was at Victoria Hall in Geneva, not the site of the Sunderland disaster."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q16523484"   # Tóth Aladár Zeneiskola
 reason = "Claude's stage check: database check: The Fodor music school has its own item, and the match is the differently named Tóth Aladár school."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q13894"   # Richard Strauss
 reason = "Claude's stage check: database check: Solti visited Strauss and got advice; the sentence does not state lessons or training."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The sentences mean the Royal Opera House at Covent Garden, but the item is the London district."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q64417"   # Anja Silja
 reason = "Claude's stage check: database check: The sentence only calls Silja talented and mentions her marriage; it does not say they performed together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q430829"   # Carlo Maria Giulini
 reason = "Claude's stage check: database check: Both are named as conductors who led the orchestra on tour, not as making music together."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q288781"   # Kensington
 reason = "Claude's stage check: database check: The sentence gives the house's street, Lexham Walk, and the fact gives only Kensington."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3923"   # Bayreuth
 reason = "Claude's stage check: database check: The sentence says the opera company appeared in Bayreuth and does not state that Solti performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q959863"   # Richard Rodney Bennett
 reason = "Claude's stage check: database check: The sentence says the company gave Bennett's Victory, not that Solti conducted it."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q585"   # Oslo
 reason = "Claude's stage check: database check: Solti only helped rehearse Figaro in Oslo; the sentence has Dobrowen conducting it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q458775"   # Werner Egk
 reason = "Claude's stage check: database check: The sentence says he met Egk and that Abraxas was staged, not that Solti conducted it."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: Covent Garden here means the opera house where he conducted, but the item is the London district."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1781"   # Budapest
 reason = "Claude's stage check: database check: Budapest only describes the politician who sponsored the competition; the sentence does not say where he played."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q93751"   # Josef Krips
 reason = "Claude's stage check: database check: The sentences say Krips employed Solti and worked with him, not that they performed music together."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2116086"   # Roccamare
 reason = "Claude's stage check: database check: The sentence says only that he withdrew to Roccamare in June 1991, not that he made a home there."
-review = false
+review = true

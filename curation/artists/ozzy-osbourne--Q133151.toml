@@ -5,16 +5,16 @@ artist = "wd:Q133151"
 role = "lived"
 place = "osm:way:452468982"   # Lodge Road
 reason = "Claude's stage check: database check: The coordinates fall on the Lodge Road in Hockley and Winson Green, not the one in Aston near Villa Park."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7825936"   # Tormé
 reason = "Claude's stage check: database check: The sentence means the guitarist Bernie Tormé, but the item is the band Tormé."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q271576"   # Rob Halford
 reason = "Claude's stage check: database check: Halford here is the opening band of that name, a separate item, not the singer Rob Halford."
-review = false
+review = true

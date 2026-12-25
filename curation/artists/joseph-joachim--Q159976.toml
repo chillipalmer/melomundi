@@ -5,28 +5,28 @@ artist = "wd:Q159976"
 role = "active"
 place = "wd:Q1144673"   # Royal Academy of Music
 reason = "Claude's stage check: database check: The academy meant is the one in Berlin, but the item is the London conservatory."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q827625"   # Müller Brothers
 reason = "Claude's stage check: database check: The sentence means the cellist Wilhelm Müller, but the item is the Müller Brothers string quartets."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2062675"   # Madrid Royal Conservatory
 reason = "Claude's stage check: database check: The item is the conservatory in Madrid, but the sentence means the one in Berlin."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:node:2964523590"   # Beethovenstraße 3
 reason = "Claude's stage check: database check: The villa stood in Beethovenstraße in Berlin's Tiergarten, but the geocoded point is a different Beethovenstraße in the far north of the city."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q370470"   # Lower Rhine
 reason = "Claude's stage check: database check: He was only invited to a festival named after the region; no performance is stated."
-review = false
+review = true

@@ -5,40 +5,40 @@ artist = "wd:Q80621"
 type = "influenced"
 artist = "wd:Q7315"   # Pyotr Ilyich Tchaikovsky
 reason = "Claude's stage check: database check: Tchaikovsky admired Grieg's music, but no influence on him is stated."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q38"   # Italy
 reason = "Claude's stage check: database check: The sentence only says he learned of Nordraak's death in that country, not that he composed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q7294"   # Johannes Brahms
 reason = "Claude's stage check: database check: The sentence only places the ballade in the line of Brahms' and does not state an influence."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q303687"   # Aasmund Olavsson Vinje
 reason = "Claude's stage check: database check: Grieg set Vinje's poems to music, which is set_text_by and not collaboration."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q202206"   # Freetown Christiania
 reason = "Claude's stage check: database check: Christiania here is the old name of Oslo, not Freetown Christiania in Copenhagen."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q499674"   # Andreas Munch
 reason = "Claude's stage check: database check: Grieg set some of Munch's poems to music; no joint work is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q467497"   # Arne Garborg
 reason = "Claude's stage check: database check: Grieg set Garborg's poems to music; no joint work is stated."
-review = false
+review = true

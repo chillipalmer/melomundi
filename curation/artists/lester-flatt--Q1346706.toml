@@ -11,10 +11,10 @@ review = true
 role = "lived"
 place = "wd:Q1509"   # Tennessee
 reason = "Claude's stage check: database check: The sentence names his hometown as Sparta, Tennessee, so the fact is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q494751"   # Overton County
 reason = "Claude's stage check: database check: The sentence gives Duncan's Chapel as the birthplace, so Overton County alone is less specific."
-review = false
+review = true

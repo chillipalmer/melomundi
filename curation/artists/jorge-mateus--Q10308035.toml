@@ -5,16 +5,16 @@ artist = "wd:Q10308035"
 role = "recorded"
 place = "wd:Q1789450"   # Rio Preto
 reason = "Claude's stage check: database check: Villa Mix Rio Preto refers to São José do Rio Preto in São Paulo, not the small town in Minas Gerais."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1630281"   # Fábio Jr.
 reason = "Claude's stage check: database check: The sentence means the duo's percussionist, but the item is the famous singer and actor Fábio Jr."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q193350"   # Itumbiara
 reason = "Claude's stage check: database check: The sentence says the two members come from Itumbiara, not that the duo is based there."
-review = false
+review = true

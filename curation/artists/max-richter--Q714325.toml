@@ -11,22 +11,22 @@ note = "Confirmed in link review"
 type = "played_with"
 artist = "wd:Q30686985"   # yMusic
 reason = "Claude's stage check: database check: The name read is cellist Clarice Jensen of the American Contemporary Music Ensemble, not yMusic."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1867854"   # Concertgebouw
 reason = "Claude's stage check: database check: The sentence means the Concertgebouw in Amsterdam, not the one in Bruges."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence says his work Sleep was performed there, not that he performed."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence says Islington, London, so London alone is less specific than stated."
-review = false
+review = true

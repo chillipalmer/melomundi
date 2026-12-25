@@ -5,28 +5,28 @@ artist = "wd:Q512015"
 type = "teacher_of"
 artist = "wd:Q11570199"   # Tomoharu Ushida
 reason = "Claude's stage check: database check: The sentence only lists young pianists and does not say Pletnev taught Ushida."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q1361982"   # Natan Rakhlin
 reason = "Claude's stage check: database check: The sentence only says he mimicked the conductor at rehearsals, not that Rakhlin influenced his music."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q895965"   # Konzerthaus Dortmund
 reason = "Claude's stage check: database check: The sentence places him conducting at the Konzerthaus Dortmund but does not say a recording was made there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5735976"   # Iwanówka
 reason = "Claude's stage check: database check: Ivanovka is in Russia's Tambov Oblast, but the item is a village in Poland."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q4516986"   # Seong-Jin Cho
 reason = "Claude's stage check: database check: The sentence only lists Cho among young pianists and does not state that Pletnev taught him."
-review = false
+review = true

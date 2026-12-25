@@ -5,10 +5,10 @@ artist = "wd:Q1044154"
 role = "performed"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: 'America', paired here with the country Germany, means the United States, not the whole Americas."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q2634"   # Naples
 reason = "Claude's stage check: database check: The sentence only says a dramatic genre is native to Naples, not that he was born there."
-review = false
+review = true

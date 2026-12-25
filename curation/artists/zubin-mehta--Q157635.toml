@@ -5,16 +5,16 @@ artist = "wd:Q157635"
 type = "related"
 artist = "wd:Q8066781"   # Zarin Mehta
 reason = "Claude's stage check: database check: The sentences name his wife Carmen Lasky, but the item is Zarin Mehta, a different person."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q3967641"   # St Mary's School
 reason = "Claude's stage check: database check: The school is St. Mary's in Mumbai, not the girls' boarding school in Ascot, England."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4801443"   # Arts Centre Melbourne
 reason = "Claude's stage check: database check: The sentence names Hamer Hall, which has its own item, but the fact gives only the wider arts centre."
-review = false
+review = true

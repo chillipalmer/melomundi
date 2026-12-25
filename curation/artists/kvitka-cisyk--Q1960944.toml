@@ -5,10 +5,10 @@ artist = "wd:Q1960944"
 type = "performed_work_by"
 artist = "wd:Q104266"   # Mel Brooks
 reason = "Claude's stage check: database check: The sentence means Joseph Brooks, who wrote You Light Up My Life, not Mel Brooks."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3181013"   # John Beal
 reason = "Claude's stage check: database check: The sentence means a New York session bassist; the item is the film composer John Beal."
-review = false
+review = true

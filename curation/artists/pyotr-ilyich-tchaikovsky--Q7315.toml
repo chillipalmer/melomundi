@@ -5,10 +5,10 @@ artist = "wd:Q7315"
 type = "collaborated"
 artist = "wd:Q132682"   # Modest Petrovich Mussorgsky
 reason = "Claude's stage check: database check: Modest is the composer's brother Modest Tchaikovsky, the librettist, not Mussorgsky."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q335006"   # Sergei Ivanovich Taneyev
 reason = "Claude's stage check: database check: The sentence only lists Taneyev among \"other artists\" and does not say he performed Tchaikovsky's work."
-review = false
+review = true

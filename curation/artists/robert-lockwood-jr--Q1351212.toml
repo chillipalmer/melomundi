@@ -5,34 +5,34 @@ artist = "wd:Q1351212"
 role = "performed"
 place = "wd:Q20713704"   # GreenWood
 reason = "Claude's stage check: database check: The sentence means Greenwood, Mississippi, not a theme park in Wales."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1509"   # Tennessee
 reason = "Claude's stage check: database check: The sentence says Memphis, Tennessee, but the fact gives only the state."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q773527"   # Winona
 reason = "Claude's stage check: database check: The sentence means Winona in the Mississippi Delta, not Winona, Minnesota."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q574192"   # Greenville
 reason = "Claude's stage check: database check: The sentence means Greenville in the Mississippi Delta, but the item is in South Carolina."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1204"   # Illinois
 reason = "Claude's stage check: database check: The sentence says Aurora, Illinois, and the fact gives only the state."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q38733"   # Helena
 reason = "Claude's stage check: database check: The sentences mean Helena, Arkansas, home of KFFA, but the item is Helena, Montana."
-review = false
+review = true

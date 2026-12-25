@@ -5,16 +5,16 @@ artist = "wd:Q202536"
 role = "performed"
 place = "wd:Q812"   # Florida
 reason = "Claude's stage check: database check: The sentence says Orlando, Florida, and the fact says only Florida."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q104994"   # Los Angeles County
 reason = "Claude's stage check: database check: The sentence means the city of Los Angeles, but the item is Los Angeles County."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q17995722"   # Marco Flores
 reason = "Claude's stage check: database check: The sentence means a songwriter or producer on Rubio's album, but the item is a Spanish flamenco dancer."
-review = false
+review = true

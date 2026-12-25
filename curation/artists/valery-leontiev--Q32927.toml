@@ -5,28 +5,28 @@ artist = "wd:Q32927"
 type = "member_of"
 artist = "wd:Q5350412"   # Ekho
 reason = "Claude's stage check: database check: The item is an Israeli heavy metal band, not the Soviet ensemble Ekho that Leontiev sang with."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q198834"   # Yuryevets
 reason = "Claude's stage check: database check: The cited sentence is a fragment naming the town only and states no performance."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q2495829"   # Saint Petersburg Mining University
 reason = "Claude's stage check: database check: He entered the institute's branch in Vorkuta, but the item is the main university in Saint Petersburg."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1665441"   # Miners' Palace of Culture
 reason = "Claude's stage check: database check: The item is the Miners' Palace in Karaganda, while Leontiev's early performances were at the one in Vorkuta."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q4525153"   # School No.1
 reason = "Claude's stage check: database check: The item is a school in Obninsk; the sentence means school no. 1 in Yuryevets."
-review = false
+review = true

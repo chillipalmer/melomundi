@@ -5,10 +5,10 @@ artist = "wd:Q629788"
 type = "played_with"
 artist = "wd:Q9065784"   # Rafael Ferro
 reason = "Claude's stage check: database check: The item is the Argentinian actor Rafael Ferro, not the double bassist of the Quinteto Real."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q766"   # Jamaica
 reason = "Claude's stage check: database check: Jamaica here is a venue where Salgan played, not the country."
-review = false
+review = true

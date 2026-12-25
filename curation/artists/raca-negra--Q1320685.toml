@@ -5,10 +5,10 @@ artist = "wd:Q1320685"
 type = "has_member"
 artist = "wd:Q18243347"   # Cezar & Paulinho
 reason = "Claude's stage check: database check: Paulinho is the group's bassist, but the item is the sertanejo duo Cezar & Paulinho."
-review = false
+review = true
 
 [[reject]]
 role = "formed"
 place = "wd:Q4801589"   # Artur Alvim District
 reason = "Claude's stage check: database check: The sentence names the neighbourhood Vila Nhocuné, which has its own item, not the Artur Alvim district."
-review = false
+review = true

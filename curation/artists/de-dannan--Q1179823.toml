@@ -10,10 +10,10 @@ review = true
 type = "has_member"
 artist = "wd:Q26308335"   # Finn Wolfhard
 reason = "Claude's stage check: database check: The member is the Irish musician Finn, not the actor Finn Wolfhard."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q20029978"   # Finneas O'Connell
 reason = "Claude's stage check: database check: The O'Connell who left De Dannan is not Finneas O'Connell, Billie Eilish's brother."
-review = false
+review = true

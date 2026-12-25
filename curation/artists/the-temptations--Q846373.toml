@@ -5,10 +5,10 @@ artist = "wd:Q846373"
 type = "has_member"
 artist = "wd:Q83338"   # Robin Williams
 reason = "Claude's stage check: database check: Williams is a member of the Temptations, not the actor Robin Williams."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q134691738"   # Cameron Winter
 reason = "Claude's stage check: database check: Cameron here is a Temptations singer, not the rock singer Cameron Winter born in 2002."
-review = false
+review = true

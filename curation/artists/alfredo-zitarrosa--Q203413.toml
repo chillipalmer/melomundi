@@ -5,28 +5,28 @@ artist = "wd:Q203413"
 role = "lived"
 place = "wd:Q148440"   # Flores Island
 reason = "Claude's stage check: database check: The sentence means the department of Flores in Uruguay, but the item is Flores Island in Indonesia."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q16579"   # San José Department
 reason = "Claude's stage check: database check: The sentence is only an address fragment and does not say he lived there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q128323"   # Trinidad
 reason = "Claude's stage check: database check: The sentence means the city of Trinidad in Flores, Uruguay, not the Caribbean island."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q155"   # Brazil
 reason = "Claude's stage check: database check: The sentence names São Paulo, and the fact gives only Brazil."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:47259058"   # calle Dante
 reason = "Claude's stage check: database check: The street between Paullier and Requena is in Montevideo, but the point is in Greater Buenos Aires."
-review = false
+review = true

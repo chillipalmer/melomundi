@@ -5,22 +5,22 @@ artist = "wd:Q382570"
 type = "played_with"
 artist = "wd:Q858880"   # Cascada
 reason = "Claude's stage check: database check: The item is a German dance act, not the group Cascada that recorded with Jaime Roos."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1525332"   # Convención
 reason = "Claude's stage check: database check: The sentence means Convención street in Montevideo, not a municipality in Colombia."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q18097"   # Korea
 reason = "Claude's stage check: database check: The 2002 World Cup was in South Korea, while the item is the historical region of all Korea."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q858880"   # Cascada
 reason = "Claude's stage check: database check: The item is the German dance group Cascada, not the group Roos recorded with."
-review = false
+review = true

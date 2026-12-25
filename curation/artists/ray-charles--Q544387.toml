@@ -5,40 +5,40 @@ artist = "wd:Q544387"
 role = "lived"
 place = "wd:Q99"   # California
 reason = "Claude's stage check: database check: The sentence says View Park, California, so the state alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q22060724"   # Rocking Chair Butte
 reason = "Claude's stage check: database check: The Rocking Chair was a club, but the item is a butte in Montana."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1415"   # Indiana
 reason = "Claude's stage check: database check: He was arrested before the performance, so the sentence does not state that he performed in Indiana."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q574192"   # Greenville
 reason = "Claude's stage check: database check: The sentence means Greenville, Florida, but the item is Greenville, South Carolina."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q68341850"   # James Pitman, Lord Pitman
 reason = "Claude's stage check: database check: His teacher was Wylie Pitman, a cafe owner, not the Scottish judge Lord Pitman."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q14686674"   # James Brown Arena
 reason = "Claude's stage check: database check: The sentence means the Bell Auditorium, a different venue from the James Brown Arena."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q7986790"   # West View Park
 reason = "Claude's stage check: database check: The sentence means View Park, California, not an amusement park in Pennsylvania."
-review = false
+review = true

@@ -5,16 +5,16 @@ artist = "wd:Q273079"
 role = "lived"
 place = "wd:Q18438"   # Long Island
 reason = "Claude's stage check: database check: The sentence gives the more specific Long Beach on Long Island."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q13738551"   # Johnny & Jones
 reason = "Claude's stage check: database check: The match is the Dutch duo Johnny & Jones, not the pianist Johnny Jones."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q5308980"   # Druid Hill Park
 reason = "Claude's stage check: database check: The sentence means the West Baltimore neighborhood of Druid Hill, but the item is the public park."
-review = false
+review = true

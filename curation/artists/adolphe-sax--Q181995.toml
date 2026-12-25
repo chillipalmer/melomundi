@@ -5,10 +5,10 @@ artist = "wd:Q181995"
 role = "lived"
 place = "wd:Q9005"   # Brussels metropolitan area
 reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q9005"   # Brussels metropolitan area
 reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the matched item is the Brussels metropolitan area."
-review = false
+review = true

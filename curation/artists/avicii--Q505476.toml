@@ -5,28 +5,28 @@ artist = "wd:Q505476"
 type = "work_performed_by"
 artist = "wd:Q183519"   # Leona Lewis
 reason = "Claude's stage check: database check: Lewis sampled Avicii's track in her own single, which is not performing his work."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q842"   # Oman
 reason = "Claude's stage check: database check: The sentence gives Muscat as the place of death, which is more specific than Oman."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q8298"   # David Guetta
 reason = "Claude's stage check: database check: Guetta headlined a tribute concert; the sentence does not say he performed a work by Avicii."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q47455688"   # The Jaded Hearts Club
 reason = "Claude's stage check: database check: Jaded is a remixing dance act, not the rock supergroup The Jaded Hearts Club."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q5807252"   # Dimitri Vegas & Like Mike
 reason = "Claude's stage check: database check: The sentence quotes Thivaios as one person, but the item is the duo."
-review = false
+review = true

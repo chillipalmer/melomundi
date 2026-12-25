@@ -10,16 +10,16 @@ reason = "Birthplace: he was born in Himmelpfortgrund, now Alsergrund, kept (che
 type = "work_performed_by"
 artist = "wd:Q709215"   # Mike Brant
 reason = "Claude's stage check: database check: The entry only gives a song with Schubert's name in the title, not a work stated to be his."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q78867"   # Johann Michael Vogl
 reason = "Claude's stage check: database check: The sentence only says they travelled together, not that they made music."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q254835"   # Bad Gastein
 reason = "Claude's stage check: database check: The sentence only describes a journey through Gastein and states no performance."
-review = false
+review = true

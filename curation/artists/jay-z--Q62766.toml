@@ -5,22 +5,22 @@ artist = "wd:Q62766"
 type = "collaborated"
 artist = "wd:Q55365344"   # The Carters
 reason = "Claude's stage check: database check: The Carters is the duo Jay-Z himself belongs to, not a separate collaborator."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q5360348"   # Eli Whitney Technical High School
 reason = "Claude's stage check: database check: The school meant is in Brooklyn, while the item is a school in Connecticut."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival (Q309066), but the item is the town."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6168029"   # Jaz-O
 reason = "Claude's stage check: database check: The sentence only reports a label's idea for an album, not that they performed together."
-review = false
+review = true

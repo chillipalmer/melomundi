@@ -5,22 +5,22 @@ artist = "wd:Q382962"
 role = "recorded"
 place = "wd:Q350"   # Cambridge
 reason = "Claude's stage check: database check: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1494"   # Mississippi
 reason = "Claude's stage check: database check: The sentence says he was raised in Avalon, Mississippi, but the fact gives only the state."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q1494"   # Mississippi
 reason = "Claude's stage check: database check: The sentence gives Grenada, Mississippi, so the state alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q771"   # Massachusetts
 reason = "Claude's stage check: database check: The sentence says Cambridge, Massachusetts, and the fact gives only Massachusetts."
-review = false
+review = true

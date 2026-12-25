@@ -5,28 +5,28 @@ artist = "wd:Q873"
 role = "lived"
 place = "wd:Q909993"   # Brentwood
 reason = "Claude's stage check: database check: The mansion was in Brentwood, Los Angeles, not Brentwood in Essex, England."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence says Brentwood, Los Angeles; the fact gives only Los Angeles."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q189226"   # Amanda Seyfried
 reason = "Claude's stage check: database check: The sentence only says they co-starred in the film, not that they sang together."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q1408"   # New Jersey
 reason = "Claude's stage check: database check: The sentence says Summit, New Jersey, so the state alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q7073733"   # Oak Street School
 reason = "Claude's stage check: database check: The school meant is in the Basking Ridge area of New Jersey, not in Fulton, New York."
-review = false
+review = true

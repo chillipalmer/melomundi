@@ -11,10 +11,10 @@ note = "Confirmed in link review"
 role = "recorded"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence says João Gilberto and Jobim were invited to record in New York, and does not mention Astrud recording."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q200131"   # Antônio Carlos Jobim
 reason = "Claude's stage check: database check: The sentence is about Gimbel's lyrics for Jobim's song and does not say Gilberto performed it."
-review = false
+review = true

@@ -10,106 +10,106 @@ review = true
 type = "played_with"
 artist = "wd:Q7970606"   # Warren Wolf
 reason = "Claude's stage check: database check: The sentence means an American pianist and composer, but the item is the jazz vibraphonist Warren Wolf."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q1962613"   # I.M. Sechenov First Moscow State Medical University
 reason = "Claude's stage check: database check: The sentence means the First Medical Institute in Leningrad, but the item is the Sechenov university in Moscow."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1132624"   # Palace Square
 reason = "Claude's stage check: database check: The sentence is only a publisher's imprint and says nothing of Palace Square."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q4387091"   # Q4387091
 reason = "Claude's stage check: database check: The cited sentence is only an ISBN and says nothing about working with Rada Rai."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q382500"   # Nevsky Prospect
 reason = "Claude's stage check: database check: The sentence gives house 102 on Nevsky Prospect, but the fact gives only the avenue."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q1930339"   # Mikhail Minin
 reason = "Claude's stage check: database check: The teacher was a guitarist neighbour, but the item is a Soviet soldier who lived 1922-2008."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q4143897"   # Dmitry Gordon
 reason = "Claude's stage check: database check: The sentence only notes a film cameo and says nothing of Dmitry Gordon."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2139924"   # Altai
 reason = "Claude's stage check: database check: The sentence says only that his parents went to live in Zyryanovsk, not that he did."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q649"   # Moscow
 reason = "Claude's stage check: database check: The sentences do not mention Moscow or any performance."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11825"   # Palace "Ukraine"
 reason = "Claude's stage check: database check: The source sentence is only an ISBN line and says nothing of a performance at the palace."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q656"   # Saint Petersburg
 reason = "Claude's stage check: database check: The sentences are a venue-name fragment and a medal entry, and neither states a performance."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q4387091"   # Q4387091
 reason = "Claude's stage check: database check: The source sentence is only an ISBN line and says nothing of playing with Rada Rai."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q29389279"   # Q29389279
 reason = "Claude's stage check: database check: The sentence lists a jubilee medal and mentions neither a performance nor this venue."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q946406"   # Zara
 reason = "Claude's stage check: database check: The sentence only lists a film role and says nothing of Zara."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q2618766"   # Catholic Church of St. Catherine
 reason = "Claude's stage check: database check: The Melodiya studio was in the Lutheran church of St Catherine on Vasilievsky Island, not the Catholic church."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5187"   # Chechnya
 reason = "Claude's stage check: database check: He accompanied Putin to greet the troops; no performance is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5472"   # Hindu Kush
 reason = "Claude's stage check: database check: The sentence only lists outposts on his Afghan route and does not state a performance in the Hindu Kush."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1962613"   # I.M. Sechenov First Moscow State Medical University
 reason = "Claude's stage check: database check: The item is the Moscow institute, while Rosenbaum's First Medical Institute is in Leningrad."
-review = false
+review = true

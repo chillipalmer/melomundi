@@ -5,10 +5,10 @@ artist = "wd:Q559658"
 type = "teacher_of"
 artist = "wd:Q2831856"   # Alberto Árias
 reason = "Claude's stage check: database check: Alberto Arias is a pupil and computer programmer, but the item is a Dominican baseball player."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q2734870"   # Pablo Armando Fernández
 reason = "Claude's stage check: database check: The teacher is a musician named Armando Fernández, not the Cuban writer Pablo Armando Fernández."
-review = false
+review = true

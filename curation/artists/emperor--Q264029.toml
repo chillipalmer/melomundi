@@ -10,16 +10,16 @@ review = true
 role = "performed"
 place = "wd:Q121765"   # Astoria
 reason = "Claude's stage check: database check: The item is the Queens neighbourhood, while the gig was at the Astoria venue in London."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2326"   # Notodden Municipality
 reason = "Claude's stage check: database check: The sentence means the town of Notodden, but the item is the wider municipality, and the town has its own item."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence only announces planned concerts, not that they were performed."
-review = false
+review = true

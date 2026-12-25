@@ -5,10 +5,10 @@ artist = "wd:Q37615"
 role = "performed"
 place = "wd:Q22890"   # Ireland
 reason = "Claude's stage check: database check: The sentence names Dundalk, but the fact gives only Ireland."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3441079"   # Romano Musumarra
 reason = "Claude's stage check: database check: The sentence is a bare credit fragment and does not state that they performed together."
-review = false
+review = true

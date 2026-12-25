@@ -5,40 +5,40 @@ artist = "wd:Q25147"
 type = "played_with"
 artist = "wd:Q3731559"   # Erica Mou
 reason = "Claude's stage check: database check: She is only listed as taking part in the festival, while the sentence has him singing with Noemi."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2104856"   # Porta Romana
 reason = "Claude's stage check: database check: The sentence means the Porta Romana district of Milan and names his street, but the item is the city gate."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q1460"   # Sicily
 reason = "Claude's stage check: database check: The sentence gives the birthplace as Ionia (Giarre-Riposto), but the fact says only Sicily."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:33654865"   # via Gustavo Modena, 25
 reason = "Claude's stage check: database check: The street is in Milan, but the point is in Rome."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q1010602"   # Giorgio Gaber
 reason = "Claude's stage check: database check: The sentence gives him the musical direction of Gaber's show, not an arrangement of his work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q5475595"   # Four Voices
 reason = "Claude's stage check: database check: The item is a barbershop quartet, not the pop group, and the sentence calls the song theirs without saying they wrote it."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:198954435"   # Via Perugino
 reason = "Claude's stage check: database check: The coordinates are in Rome, while the sentence means Via Perugino in Milan."
-review = false
+review = true

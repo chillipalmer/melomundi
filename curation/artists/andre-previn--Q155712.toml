@@ -5,34 +5,34 @@ artist = "wd:Q155712"
 type = "collaborated"
 artist = "wd:Q454353"   # Michael Feinstein
 reason = "Claude's stage check: database check: The matched singer Michael Feinstein was born in 1956, so he cannot be on a 1958 album."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2839247"   # Nathan Gunn
 reason = "Claude's stage check: database check: Gunn is a singer in the cast of Previn's opera, which is performing his work, not shared authorship."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q356715"   # Benny Carter
 reason = "Claude's stage check: database check: \"With Benny Carter\" reads as a sideman heading following the album entry, so no shared credit is shown."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q16195351"   # Patrick Summers
 reason = "Claude's stage check: database check: Summers conducted a recording of Previn's opera, which is performing his work, not collaborating on it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1369304"   # Pete Rugolo
 reason = "Claude's stage check: database check: The album is Lyle Murphy's and \"with Pete Rugolo\" reads as a sideman heading, so no shared credit with Rugolo is shown."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q7416573"   # Sandra Church
 reason = "Claude's stage check: database check: The recording needs an alto flute player, but the item is Sandra Church the actress."
-review = false
+review = true

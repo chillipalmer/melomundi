@@ -5,10 +5,10 @@ artist = "wd:Q6553529"
 type = "has_member"
 artist = "wd:Q6455641"   # Juan Carlos Moreno González
 reason = "Claude's stage check: database check: The match is a Paraguayan pianist, not the guitarist Juan Carlos Moreno of Los Fronterizos."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q20101443"   # Nacho de Paz
 reason = "Claude's stage check: database check: The item is the Spanish conductor Nacho de Paz, not the folk singer Nacho Paz from Buenos Aires."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q123614422"
 role = "active"
 place = "wd:Q5821595"   # El Cortijo
 reason = "Claude's stage check: database check: El Cortijo is a venue in Barcelona, not the settlement in Logrono."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q930795"   # Sans-Souci Palace
 reason = "Claude's stage check: database check: The sentence means the Sans Souci cabaret in Havana, not the palace in Haiti."
-review = false
+review = true

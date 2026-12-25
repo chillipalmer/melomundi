@@ -11,10 +11,10 @@ note = "Confirmed in link review"
 role = "lived"
 place = "wd:Q15"   # Africa
 reason = "Claude's stage check: database check: The sentence says he sought advice from medicine men in Africa, not that he made a home there."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q766"   # Jamaica
 reason = "Claude's stage check: database check: The sentence tells of a gang coming to his house and does not state his death."
-review = false
+review = true

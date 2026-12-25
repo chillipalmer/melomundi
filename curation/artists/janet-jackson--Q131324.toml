@@ -11,10 +11,10 @@ note = "Confirmed in link review"
 type = "related"
 artist = "wd:Q7313703"   # René Elizondo Jr.
 reason = "Claude's stage check: database check: The sentence only reports a lawsuit and states neither a family tie nor that Elizondo is a musician."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q729085"   # Bobby Watson
 reason = "Claude's stage check: database check: The sentence means Bobby Watson of Rufus, not the jazz saxophonist."
-review = false
+review = true

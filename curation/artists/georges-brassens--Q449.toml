@@ -10,28 +10,28 @@ review = true
 role = "performed"
 place = "wd:Q8638"   # Théâtre National Populaire
 reason = "Claude's stage check: database check: Brassens's TNP was in Paris at the Palais de Chaillot, but the item is placed at the company's later home in Villeurbanne."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q746063"   # Villa d'Este
 reason = "Claude's stage check: database check: The recording was made at the Paris cabaret Villa d'Este, not the villa in Tivoli, Italy."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1326589"   # Alcázar of Toledo
 reason = "Claude's stage check: database check: The Alcazar meant is the Marseille music hall, not the fortress in Toledo."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q288972"   # Étang de la Bonde
 reason = "Claude's stage check: database check: The moulin de la Bonde is at Crespières (Yvelines), not the Étang de la Bonde in Provence."
-review = false
+review = true
 
 [[reject_connection]]
 type = "set_text_by"
 artist = "wd:Q3343669"   # Norge
 reason = "Claude's stage check: database check: The sentence credits the music for Norge's text to Jacques Yvart, not Brassens."
-review = false
+review = true

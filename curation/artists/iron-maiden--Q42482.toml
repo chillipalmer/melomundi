@@ -5,10 +5,10 @@ artist = "wd:Q42482"
 role = "recorded"
 place = "wd:Q6146481"   # National Exhibition Centre
 reason = "Claude's stage check: database check: The sentence means the NEC Arena, which has its own item (Q22097653), not the whole exhibition centre."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q801480"   # Stratford railway station
 reason = "Claude's stage check: database check: The sentence means the district of Stratford, but the item is the railway station."
-review = false
+review = true

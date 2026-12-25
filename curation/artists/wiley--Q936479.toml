@@ -5,22 +5,22 @@ artist = "wd:Q936479"
 type = "collaborated"
 artist = "wd:Q17542265"   # Fresh Kid Ice
 reason = "Claude's stage check: database check: The item is an American rapper, not the grime MC Ice-Kid of Hoodstars."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q44833"   # J.J. Cale
 reason = "Claude's stage check: database check: JJ is a grime DJ, not the American guitarist J.J. Cale."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence only says he is from Bow, London, which is not a stated birthplace and is more specific than London."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q63314145"   # Pay as U Go
 reason = "Claude's stage check: database check: The name read is Major Ace, an MC, but the item is the crew Pay As U Go."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q10336072"
 type = "collaborated"
 artist = "wd:Q10278345"   # Eustórgio Wanderley
 reason = "Claude's stage check: database check: The sentence is a bare name in a list and does not state any collaboration."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q10304583"   # J. Borges
 reason = "Claude's stage check: database check: The item is the cordel artist J. Borges born in 1935, who cannot have co-written a song recorded in 1923."
-review = false
+review = true

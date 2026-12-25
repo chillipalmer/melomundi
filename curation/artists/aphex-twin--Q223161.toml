@@ -11,10 +11,10 @@ note = "Confirmed in link review"
 role = "lived"
 place = "wd:Q4093"   # Glasgow
 reason = "Claude's stage check: database check: The sentence says he lived in a village near Glasgow, not in Glasgow."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q17151701"   # Zammuto
 reason = "Claude's stage check: database check: The sentence means the person Nick Zammuto of the Books, but the item is the band Zammuto."
-review = false
+review = true

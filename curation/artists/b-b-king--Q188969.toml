@@ -18,10 +18,10 @@ sources = [{ url = "https://www.wikidata.org/wiki/Q188969", quote = "" }]
 type = "influenced_by"
 artist = "wd:Q358538"   # T-Bone Walker
 reason = "Claude's stage check: database check: The sentence only says King met T-Bone Walker, not that Walker influenced him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7966451"   # Walter Woolf King
 reason = "Claude's stage check: database check: The item is an American actor who died in 1984, not King's former band member."
-review = false
+review = true

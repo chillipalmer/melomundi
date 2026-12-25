@@ -5,28 +5,28 @@ artist = "wd:Q555195"
 type = "played_with"
 artist = "wd:Q7298234"   # Ray Vega
 reason = "Claude's stage check: database check: The item is an American country singer, not the member of Lavoe's salsa orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q471154"   # New York Philharmonic
 reason = "Claude's stage check: database check: Orquesta Nueva York was a Latin dance band, not the New York Philharmonic."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q6372069"   # Karl Marx Theatre
 reason = "Claude's stage check: database check: The sentence says the Fania All Stars played there and does not state that Lavoe took part."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q15684"   # Segovia
 reason = "Claude's stage check: database check: Segovia here is a club he sang in, not the city in Spain."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1384"   # New York
 reason = "Claude's stage check: database check: The sentences mean New York City, but the item is the state."
-review = false
+review = true

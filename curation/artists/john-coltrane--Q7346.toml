@@ -5,22 +5,22 @@ artist = "wd:Q7346"
 type = "student_of"
 artist = "wd:Q6847090"   # Mike Guerra
 reason = "Claude's stage check: database check: Coltrane's teacher was a saxophonist, but the item is a baseball player."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q782"   # Hawaii
 reason = "Claude's stage check: database check: The sentence only says he got to Hawaii with the Navy, not that he lived there for months."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q193645"   # Quincy Jones
 reason = "Claude's stage check: database check: The Jones of the Classic Quartet is drummer Elvin Jones, not Quincy Jones."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q18438"   # Long Island
 reason = "Claude's stage check: database check: The sentence gives the more specific Dix Hills, but the fact says only Long Island."
-review = false
+review = true

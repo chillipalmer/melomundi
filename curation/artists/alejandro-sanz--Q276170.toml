@@ -5,16 +5,16 @@ artist = "wd:Q276170"
 type = "played_with"
 artist = "wd:Q6299728"   # Juan Fernando Velasco
 reason = "Claude's stage check: database check: The sentence says Velasco joined an initiative, not that he and Sanz made music together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q629888"   # Ricardo Macaco
 reason = "Claude's stage check: database check: The sentence says Montaner joined an initiative and does not state that he and Sanz made music together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q965888"   # Carlos Vives
 reason = "Claude's stage check: database check: The sentence says only that Vives joined an initiative, not that he and Sanz performed together."
-review = false
+review = true

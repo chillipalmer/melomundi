@@ -5,34 +5,34 @@ artist = "wd:Q1383367"
 role = "recorded"
 place = "wd:Q80344"   # Mount Olympus
 reason = "Claude's stage check: database check: The sentence means the Olimpo concert venue in Rio de Janeiro, but the item is Mount Olympus in Greece."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: A show at a club in São Paulo means the city, but the item is the state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q10303881"   # Izaías e seus Chorões
 reason = "Claude's stage check: database check: The member is a guitarist named Izaías; the match is the unrelated group Izaías e seus Chorões."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q7357479"   # Rodriguinho
 reason = "Claude's stage check: database check: The item is a footballer born 1984, not the singer Rodriguinho."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q41428"   # Rio de Janeiro
 reason = "Claude's stage check: database check: The sentence places the recording at the Olimpo venue, and the fact gives only the state of Rio de Janeiro."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q41428"   # Rio de Janeiro
 reason = "Claude's stage check: database check: The shows were at Vivo Rio in the city of Rio de Janeiro, but the item is the state."
-review = false
+review = true

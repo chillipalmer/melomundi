@@ -5,22 +5,22 @@ artist = "wd:Q4733825"
 type = "played_with"
 artist = "wd:Q1320656"   # Grupo Fundo de Quintal
 reason = "Claude's stage check: database check: The sentence names the musician Ubirany, but the item is the whole band Fundo de Quintal."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q19707018"   # Santa Clara (São Paulo Metro)
 reason = "Claude's stage check: database check: The item is a metro station, not the venue Espaço Santa Clara."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q79426740"   # Bira
 reason = "Claude's stage check: database check: The item is another Bira (1934–2019), not Bira Presidente (Q16336934) of Fundo de Quintal."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q5591645"   # Gracinha Leporace
 reason = "Claude's stage check: database check: The item is the bossa nova singer Gracinha Leporace, whom nothing links to the samba composer credited only as Gracinha."
-review = false
+review = true

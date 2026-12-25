@@ -5,10 +5,10 @@ artist = "wd:Q5105"
 type = "student_of"
 artist = "wd:Q1287768"   # W. R. Burnett
 reason = "Claude's stage check: database check: The sentence means the voice doctor William Riley, not the novelist W. R. Burnett."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q773318"   # Quartier de Bercy
 reason = "Claude's stage check: database check: Bercy here means the Paris arena where she toured, but the match is the administrative quarter."
-review = false
+review = true

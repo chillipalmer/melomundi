@@ -11,16 +11,16 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1378849731", quot
 type = "collaborated"
 artist = "wd:Q8338403"   # Carlos Torres
 reason = "Claude's stage check: database check: The item is a Colombian actor, not the musician on the album."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
 reason = "Claude's stage check: database check: The sentence means the Cuban urban singer Ovi, not the Romanian-Norwegian singer Ovidiu Cernăuțeanu."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
 reason = "Claude's stage check: database check: The item is a Romanian-Norwegian singer, not the Cuban urban singer Ovi."
-review = false
+review = true

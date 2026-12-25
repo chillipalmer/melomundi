@@ -5,10 +5,10 @@ artist = "wd:Q4249935"
 type = "performed_work_by"
 artist = "wd:Q13894"   # Richard Strauss
 reason = "Claude's stage check: database check: The fragment gives only the surname Strauss, so it does not support Richard Strauss."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: The competition was in the Netherlands as a country, but the item is only the region of Holland."
-review = false
+review = true

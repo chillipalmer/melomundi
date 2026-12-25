@@ -5,10 +5,10 @@ artist = "wd:Q41076"
 role = "lived"
 place = "wd:Q241808"   # Huntington
 reason = "Claude's stage check: database check: The Huntington where Carey's family lived is on Long Island, New York, not in West Virginia."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q271738"   # Brenda K. Starr
 reason = "Claude's stage check: database check: The song is a cover of one Starr recorded; the sentence does not say she wrote it, and others did."
-review = false
+review = true

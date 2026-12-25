@@ -5,40 +5,40 @@ artist = "wd:Q234380"
 role = "performed"
 place = "wd:Q1568785"   # Opera Comique
 reason = "Claude's stage check: database check: The sentences mean the Opera Comique in Christiania (Oslo), not the London theatre."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2695530"   # Chris Frantz
 reason = "Claude's stage check: database check: Frantz here is a singer in a Furtwängler opera recording, not Chris Frantz of Talking Heads."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1133883"   # Christiana
 reason = "Claude's stage check: database check: Christiana here is the Norwegian capital (Oslo), not the borough in Pennsylvania."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2695530"   # Chris Frantz
 reason = "Claude's stage check: database check: Frantz here is the opera singer Ferdinand Frantz, not the Talking Heads drummer."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q79010"   # Ludwig Weber
 reason = "Claude's stage check: database check: Der Freischütz and Oberon are by Carl Maria von Weber; the item is the bass singer Ludwig Weber."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q270281"   # Viorica Ursuleac
 reason = "Claude's stage check: database check: The sentence describes a live opera performance together, which is played_with, not a shared credited work."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The sentence means the Covent Garden opera house, but the match is the London district."
-review = false
+review = true

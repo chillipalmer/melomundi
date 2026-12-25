@@ -5,28 +5,28 @@ artist = "wd:Q2914477"
 type = "has_member"
 artist = "wd:Q63204"   # John Kay
 reason = "Claude's stage check: database check: The item is the Steppenwolf rock musician, not Haley's lead guitarist of the 1960s."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q927057"   # Jack Haley
 reason = "Claude's stage check: database check: Haley here is Bill Haley himself, not the actor Jack Haley."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q7734862"   # The Format
 reason = "Claude's stage check: database check: Don Raymond was a drummer, but the item is The Format, a different act."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q801480"   # Stratford railway station
 reason = "Claude's stage check: database check: The show was in Stratford, Connecticut, not at Stratford railway station in London."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q7771008"   # The Tyrones
 reason = "Claude's stage check: database check: Al Dean is a saxophonist; the item is the band The Tyrones."
-review = false
+review = true

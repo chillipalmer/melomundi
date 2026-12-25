@@ -5,16 +5,16 @@ artist = "wd:Q38361"
 type = "collaborated"
 artist = "wd:Q38363"   # Frejat
 reason = "Claude's stage check: database check: The sentence shows Frejat only as a guest at a live show, which is not a shared credit."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q516704"   # Ultraje a Rigor
 reason = "Claude's stage check: database check: The sentence means guitarist Sérgio Serra, but the item is the band Ultraje a Rigor."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q142555708"   # Jade Baraldo
 reason = "Claude's stage check: database check: The sentence describes a guest appearance in a live show, which is played_with rather than a shared credit."
-review = false
+review = true

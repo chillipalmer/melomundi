@@ -11,10 +11,10 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388140121", quot
 type = "student_of"
 artist = "wd:Q7322617"   # Ricardo Dominguez
 reason = "Claude's stage check: database check: The sentence means a singing teacher; the item is a Mexican boxer born in 1985."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q126208609"   # Juan de la Calle
 reason = "Claude's stage check: database check: The item is a Spanish composer of 1654-1730, not the 20th-century tango lyricist."
-review = false
+review = true

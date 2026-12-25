@@ -5,28 +5,28 @@ artist = "wd:Q947908"
 role = "performed"
 place = "wd:Q11439906"   # Ōsaka
 reason = "Claude's stage check: database check: The sentence says Asahina did the actual conducting in Osaka, so it does not support Yamada performing."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q2667562"   # New Zealand Symphony Orchestra
 reason = "Claude's stage check: database check: The sentence is only a work title and does not mention the New Zealand Symphony Orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1814160"   # Ulster Orchestra
 reason = "Claude's stage check: database check: The sentence is only a work title and does not mention the Ulster Orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q418621"   # Akio Yashiro
 reason = "Claude's stage check: database check: The sentence only lists a Yamada piano work and names no arrangement by Yashiro."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q186359"   # Jean-Pierre Rampal
 reason = "Claude's stage check: database check: The sentence only lists a work title and does not mention Rampal or any performance."
-review = false
+review = true

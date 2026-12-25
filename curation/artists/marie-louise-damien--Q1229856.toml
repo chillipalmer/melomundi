@@ -5,16 +5,16 @@ artist = "wd:Q1229856"
 type = "performed_work_by"
 artist = "wd:Q643747"   # John Lodge
 reason = "Claude's stage check: database check: The composer of a 1936 song cannot be the Moody Blues' John Lodge, born in 1943."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence says rue Jeanne d'Arc in the 13th arrondissement, and the fact says only Paris."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q3122109"   # Guy Roberty
 reason = "Claude's stage check: database check: Roberty is Fréhel's husband, who gave singing lessons, not the botanist Guy Roberty."
-review = false
+review = true

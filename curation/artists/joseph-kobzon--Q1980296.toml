@@ -5,16 +5,16 @@ artist = "wd:Q1980296"
 type = "played_with"
 artist = "wd:Q80510"   # Alla Pugacheva
 reason = "Claude's stage check: database check: The slashed title only shows a record shared by the two singers, not that they performed together."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q215419"   # Chernobyl Nuclear Power Plant
 reason = "Claude's stage check: database check: He gave concerts in the region after the accident, not at the power plant itself."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2177054"   # Russian Institute of Theatre Arts
 reason = "Claude's stage check: database check: The sentence means the separate Institute of Theatrical Art that Kobzon headed, not GITIS."
-review = false
+review = true

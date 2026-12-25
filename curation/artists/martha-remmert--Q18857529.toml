@@ -5,10 +5,10 @@ artist = "wd:Q18857529"
 role = "performed"
 place = "wd:Q9005"   # Brussels metropolitan area
 reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the Brussels metropolitan area."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q64"   # Berlin
 reason = "Claude's stage check: database check: The sentence is a fragment giving a date and occasion in Berlin and does not say she performed."
-review = false
+review = true

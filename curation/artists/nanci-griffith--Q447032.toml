@@ -5,10 +5,10 @@ artist = "wd:Q447032"
 role = "born"
 place = "wd:Q1439"   # Texas
 reason = "Claude's stage check: database check: The sentence says Seguin, Texas; the fact says only Texas."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1456"   # South Carolina
 reason = "Claude's stage check: database check: The sentence names the city of Columbia, while the fact gives only South Carolina."
-review = false
+review = true

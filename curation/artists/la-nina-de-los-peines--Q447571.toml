@@ -5,28 +5,28 @@ artist = "wd:Q447571"
 type = "played_with"
 artist = "wd:Q5948410"   # Luis Manuel Molina
 reason = "Claude's stage check: database check: The sentence means a flamenco guitarist who accompanied her; the item is a Cuban musician."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5739141"   # Café Lorenzini
 reason = "Claude's stage check: database check: The Café de las Columnas meant is in Bilbao; the item is a café in Madrid."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q291228"   # Antonio Moreno
 reason = "Claude's stage check: database check: The sentence means a flamenco guitarist, but the item is a Spanish film actor."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q366540"   # Antonio Chacón
 reason = "Claude's stage check: database check: The sentence speaks of her singing in Chacón's style, not of performing a work he wrote."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1708912"   # José Alberto, el Canario
 reason = "Claude's stage check: database check: The sentence means the old flamenco singer El Canario, not the Dominican salsa singer José Alberto."
-review = false
+review = true

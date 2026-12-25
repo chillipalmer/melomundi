@@ -5,10 +5,10 @@ artist = "wd:Q193273"
 role = "performed"
 place = "wd:Q290801"   # Dinamo Arena
 reason = "Claude's stage check: database check: The sentence means the Dynamo stadium in Moscow, but the item is the Dinamo Arena in Tbilisi."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, but the item is Olympia, Washington."
-review = false
+review = true

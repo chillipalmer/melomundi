@@ -5,28 +5,28 @@ artist = "wd:Q170726"
 role = "died"
 place = "wd:Q2634"   # Naples
 reason = "Claude's stage check: database check: The sentence only says he was gravely ill on reaching Naples, not that he died there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q14707189"   # Grand Opera House
 reason = "Claude's stage check: database check: The opera house was in San Francisco, but the item is a New York theatre."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1028877"   # Aimé Leborne
 reason = "Claude's stage check: database check: Hedda is by Fernand Le Borne, not the earlier composer Aimé Leborne."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The opera house at Covent Garden is meant, but the item is the London district."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q901259"   # Trinity Church
 reason = "Claude's stage check: database check: The studio was in Trinity Church in Camden, New Jersey, not the church in Boston."
-review = false
+review = true

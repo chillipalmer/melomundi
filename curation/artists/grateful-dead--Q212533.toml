@@ -5,22 +5,22 @@ artist = "wd:Q212533"
 type = "influenced"
 artist = "wd:Q493697"   # The String Cheese Incident
 reason = "Claude's stage check: database check: The sentence only associates the band with the jam scene and states no influence from the Grateful Dead."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q16551"   # Vermont
 reason = "Claude's stage check: database check: The sentence gives the more specific Highgate, Vermont, but the fact says only Vermont."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q71787"   # Widespread Panic
 reason = "Claude's stage check: database check: The sentence links the band to the jam scene but states no influence from the Grateful Dead."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q123947"   # Highgate
 reason = "Claude's stage check: database check: The concert was in Highgate, Vermont, but the item is Highgate in London."
-review = false
+review = true

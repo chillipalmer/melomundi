@@ -5,10 +5,10 @@ artist = "wd:Q273347"
 role = "performed"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: A show at the Palace in São Paulo means the city, but the item is the state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1375576"   # Tom Zé
 reason = "Claude's stage check: database check: A various-artists compilation on which she recorded her own track does not show work with Tom Zé."
-review = false
+review = true

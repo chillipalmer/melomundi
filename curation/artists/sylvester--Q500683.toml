@@ -5,34 +5,34 @@ artist = "wd:Q500683"
 role = "lived"
 place = "wd:Q1425428"   # Newcastle upon Tyne
 reason = "Claude's stage check: database check: Collingwood Street is in the Castro, San Francisco, not Newcastle upon Tyne."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q5302521"   # Dover Street Market
 reason = "Claude's stage check: database check: The sentence means Market Street in San Francisco, but the item is Dover Street Market in London."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6469974"   # Lady Bianca
 reason = "Claude's stage check: database check: The sentence means a drag queen backing singer, while the match appears to be the female blues singer of that name."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "osm:node:14268585592"   # Castro Street
 reason = "Claude's stage check: database check: The street fair is on Castro Street in San Francisco; the coordinates are in Los Angeles."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q5387382"   # Eric Robinson
 reason = "Claude's stage check: database check: The match is a British conductor (1908-1974), not the disco songwriter Eric Robinson."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence says Watts, Los Angeles; the fact gives only Los Angeles."
-review = false
+review = true

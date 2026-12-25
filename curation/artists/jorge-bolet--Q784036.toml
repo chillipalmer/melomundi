@@ -5,46 +5,46 @@ artist = "wd:Q784036"
 role = "recorded"
 place = "wd:Q54954093"   # RCA Studio A
 reason = "Claude's stage check: database check: The sentence gives no city, and a New York RCA Studio A fits this pianist better than the Nashville one matched."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q16902873"   # Waltham Forest Town Hall
 reason = "Claude's stage check: database check: The sentence means Walthamstow Assembly Hall, but the item is the neighbouring town hall."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q1234845"   # Maria
 reason = "Claude's stage check: database check: The teacher was his sister Maria Bolet, but the item is a Japanese band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q675494"   # Berlin Radio Symphony Orchestra
 reason = "Claude's stage check: database check: Chailly's orchestra was the West Berlin radio orchestra, now the Deutsches Symphonie-Orchester, not this one."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q454807"   # Gilbert O'Sullivan
 reason = "Claude's stage check: database check: The Mikado is by W. S. Gilbert of Gilbert and Sullivan, not the singer Gilbert O'Sullivan."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q340"   # Montreal
 reason = "Claude's stage check: database check: The sentence says St Eustache, Montreal, so Montreal alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q675494"   # Berlin Radio Symphony Orchestra
 reason = "Claude's stage check: database check: Chailly's orchestra was the one now called Deutsches Symphonie-Orchester (Q691641), not this one."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1338207"   # Church of Saint Eustache
 reason = "Claude's stage check: database check: The item is the church in Paris, while the recordings were made in St-Eustache, Quebec."
-review = false
+review = true

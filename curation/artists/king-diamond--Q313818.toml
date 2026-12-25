@@ -5,10 +5,10 @@ artist = "wd:Q313818"
 type = "played_with"
 artist = "wd:Q647370"   # Mercyful Fate
 reason = "Claude's stage check: database check: The name read is Michael Denner, a guitarist, but the item is the band Mercyful Fate."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q30937364"   # Brats
 reason = "Claude's stage check: database check: The match is a Japanese band, not the Danish punk band Brats."
-review = false
+review = true

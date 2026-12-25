@@ -5,28 +5,28 @@ artist = "wd:Q22001324"
 type = "collaborated"
 artist = "wd:Q3391113"   # Plan B
 reason = "Claude's stage check: database check: The collaborator was Maldy himself, but the item is the duo Plan B."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q629519"   # Cali & El Dandee
 reason = "Claude's stage check: database check: The sentence names the producer Mauricio Rengifo, but the item is the duo Cali & El Dandee."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3391113"   # Plan B
 reason = "Claude's stage check: database check: The sentence means the rapper Maldy, but the match is the duo Plan B."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence says she studied marketing in New York, not music, and names no school there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q474045"   # Celia Cruz
 reason = "Claude's stage check: database check: The sentence says she sang a medley of Celia Cruz's hits, not works written by her."
-review = false
+review = true

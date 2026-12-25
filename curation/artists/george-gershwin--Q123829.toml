@@ -11,22 +11,22 @@ sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=176532577", quote
 role = "performed"
 place = "wd:Q6749314"   # Manhattan Theatre
 reason = "Claude's stage check: database check: The theater meant is now the Ed Sullivan Theater, but the item is a different one demolished in the early 1900s."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence says he stayed in Paris and sought teachers, not that he composed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q469546"   # Kay Swift
 reason = "Claude's stage check: database check: An affair is a lover relationship, not a spouse or family link."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: The sentence says he was taken to hospital and fell into a coma, but does not state his death."
-review = false
+review = true

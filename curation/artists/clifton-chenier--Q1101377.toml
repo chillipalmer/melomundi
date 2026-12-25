@@ -5,10 +5,10 @@ artist = "wd:Q1101377"
 type = "influenced_by"
 artist = "wd:Q219512"   # Jesse Eisenberg
 reason = "Claude's stage check: database check: \"Jesse\" is the Creole musician Jesse Reynolds, not the actor Jesse Eisenberg."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q184478"   # University of California
 reason = "Claude's stage check: database check: The item is the statewide university system placed in Oakland, but the sentence means the Berkeley campus."
-review = false
+review = true

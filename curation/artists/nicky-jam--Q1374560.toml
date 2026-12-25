@@ -5,10 +5,10 @@ artist = "wd:Q1374560"
 role = "lived"
 place = "wd:Q1519356"   # Great Palm Island
 reason = "Claude's stage check: database check: The sentence means Palm Island in Miami Beach, not the Australian island."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q7335261"   # Rio Hondo College
 reason = "Claude's stage check: database check: The sentence means the Río Hondo suburb in Puerto Rico, but the item is a college in California."
-review = false
+review = true

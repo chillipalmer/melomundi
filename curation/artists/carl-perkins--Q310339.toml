@@ -5,58 +5,58 @@ artist = "wd:Q310339"
 type = "student_of"
 artist = "wd:Q3182718"   # John Westbrook
 reason = "Claude's stage check: database check: The item is an English actor born in 1922, not the African-American field worker who taught Perkins."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q455773"   # Roy Acuff
 reason = "Claude's stage check: database check: He only taught himself parts of songs heard on the Opry, and Acuff did not write them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q7700143"   # Tennessee Ramblers
 reason = "Claude's stage check: database check: Perkins's group was a local band in Jackson, but the item is the old-time string band founded by Bill Sievers."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q747599"   # Covington
 reason = "Claude's stage check: database check: The sentence says Covington, Tennessee, but the item is Covington, Kentucky."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5351982"   # El Rancho Vegas
 reason = "Claude's stage check: database check: The item is a Las Vegas casino hotel; the sentence means a tavern near Jackson, Tennessee."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4093"   # Glasgow
 reason = "Claude's stage check: database check: The sentence means Glasgow, Kentucky, not Glasgow in Scotland."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q984155"   # Folsom
 reason = "Claude's stage check: database check: The sentence means the concert at Folsom prison, not the city of Folsom, so the place is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2599"   # Paul McCartney
 reason = "Claude's stage check: database check: The sentence only reports a publishing contract with McCartney's company, not playing together."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q484263"   # Lake County
 reason = "Claude's stage check: database check: The item is Lake County, Illinois, not Lake County, Tennessee."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q23109"   # Norfolk
 reason = "Claude's stage check: database check: The sentence means Norfolk, Virginia, not the English county."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q908933"
 type = "performed_work_by"
 artist = "wd:Q218837"   # The Supremes
 reason = "Claude's stage check: database check: Reflections was a hit sung by the Supremes; nothing says they wrote it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1190319"   # Josh Gad
 reason = "Claude's stage check: database check: The Gad who worked on the single is a songwriter, not the actor Josh Gad."
-review = false
+review = true

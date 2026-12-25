@@ -5,16 +5,16 @@ artist = "wd:Q205322"
 role = "performed"
 place = "wd:Q7764728"   # The Sladmore Gallery
 reason = "Claude's stage check: database check: The Gallery was a New York disco, not the Sladmore art gallery in London."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q7765399"   # The Sound Factory
 reason = "Claude's stage check: database check: The sentence means the Manhattan nightclub, but the item is a recording studio in Los Angeles."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q7757923"   # The Power Plant
 reason = "Claude's stage check: database check: The sentence means the Chicago club, but the item is an art gallery in Toronto."
-review = false
+review = true

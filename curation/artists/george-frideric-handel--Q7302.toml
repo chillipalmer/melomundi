@@ -5,16 +5,16 @@ artist = "wd:Q7302"
 type = "influenced_by"
 artist = "wd:Q758130"   # Attilio Ariosti
 reason = "Claude's stage check: database check: The text says only that Handel met Ariosti; the influence it states is Telemann's."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q156803"   # Moritzburg Castle
 reason = "Claude's stage check: database check: The Moritzburg where Handel lodged is the castle in Halle, not Moritzburg Castle near Dresden."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q23276"   # Surrey
 reason = "Claude's stage check: database check: The sentence places his stay at Barn Elms, Surrey, so Surrey alone is less specific."
-review = false
+review = true

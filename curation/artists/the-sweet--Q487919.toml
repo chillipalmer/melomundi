@@ -5,70 +5,70 @@ artist = "wd:Q487919"
 role = "performed"
 place = "wd:Q1989"   # Saskatchewan
 reason = "Claude's stage check: database check: The sentence names Casino Regina, so the province alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q39"   # Switzerland
 reason = "Claude's stage check: database check: The sentence says only that Connolly performed in Switzerland, not the band The Sweet."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q172438"   # Peterborough
 reason = "Claude's stage check: database check: The sentence lists US and Canadian gigs, so this is Peterborough, Ontario, not the English city."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q4828910"   # Avion
 reason = "Claude's stage check: database check: The sentence names guitarist Randall Waller, not the band Avion he used to belong to."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q16296"   # Patrick Stewart
 reason = "Claude's stage check: database check: The sentence means the band's own member surnamed Stewart, not the actor Patrick Stewart."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q612"   # Dubai
 reason = "Claude's stage check: database check: The sentence is about Connolly and his own band, not The Sweet."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1350150"   # Peter Sarstedt
 reason = "Claude's stage check: database check: The sentence means Peter Lincoln, ex-Sailor, not Peter Sarstedt."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q187814"   # Tracy Chapman
 reason = "Claude's stage check: database check: The sentence means Mike Chapman, Chinn's songwriting partner, not Tracy Chapman."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q713750"   # West Germany
 reason = "Claude's stage check: database check: \"His\" concerts are those of an individual former member, not of the band The Sweet."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q156872"   # Slade
 reason = "Claude's stage check: database check: This was Brian Connolly's own final concert with Slade II, not the Sweet playing with Slade."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q398"   # Bahrain
 reason = "Claude's stage check: database check: The sentence says \"he\" performed in Bahrain, a single person rather than the band."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7203366"   # Playhouse Theatre
 reason = "Claude's stage check: database check: The gig was at the Playhouse in Walton-on-Thames, not the Playhouse Theatre in central London."
-review = false
+review = true

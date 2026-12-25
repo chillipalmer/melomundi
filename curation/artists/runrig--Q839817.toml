@@ -5,10 +5,10 @@ artist = "wd:Q839817"
 role = "performed"
 place = "wd:Q482993"   # Park City
 reason = "Claude's stage check: database check: The show was in City Park, Stirling, Scotland, but the item is Park City, Utah."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q606236"   # City of Stirling
 reason = "Claude's stage check: database check: The match is a local government area in Perth, Australia, not Stirling City Park in Scotland."
-review = false
+review = true

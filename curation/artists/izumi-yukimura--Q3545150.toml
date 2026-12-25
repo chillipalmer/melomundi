@@ -5,10 +5,10 @@ artist = "wd:Q3545150"
 type = "performed_work_by"
 artist = "wd:Q267471"   # Yumi Matsutoya
 reason = "Claude's stage check: database check: The sentence says the song was written for Yukimura, not that Yukimura performed it."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q812"   # Florida
 reason = "Claude's stage check: database check: Florida is a dance hall in Shinbashi, Tokyo, where she went for ice cream, not the US state."
-review = false
+review = true

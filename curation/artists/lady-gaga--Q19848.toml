@@ -10,16 +10,16 @@ reason = "Birthplace: wider than Lenox Hill Hospital (checked 25 Dec 2026, Noah 
 role = "performed"
 place = "wd:Q34925"   # Capitoline Hill
 reason = "Claude's stage check: database check: The Capitole here is the United States Capitol in Washington, not the Capitoline Hill in Rome."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1461"   # Manila
 reason = "Claude's stage check: database check: The sentence only reports conditions set by the mayor of Pasay City, not a performance in Manila."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q834621"   # Bono
 reason = "Claude's stage check: database check: The sentence describes a charity campaign with Bono and RED, not a musical work with shared credit."
-review = false
+review = true

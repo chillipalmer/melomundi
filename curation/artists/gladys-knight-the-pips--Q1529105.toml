@@ -5,16 +5,16 @@ artist = "wd:Q1529105"
 type = "played_with"
 artist = "wd:Q544387"   # Ray Charles
 reason = "Claude's stage check: database check: The sentence is only a title of a Ray Charles live show and does not say the group played with him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q16199482"   # Peter Maurice King
 reason = "Claude's stage check: database check: The item is an Australian politician, not the music mentor Maurice King."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q544387"   # Ray Charles
 reason = "Claude's stage check: database check: The sentence is only the title of a Ray Charles live release and states no shared credit with the group."
-review = false
+review = true

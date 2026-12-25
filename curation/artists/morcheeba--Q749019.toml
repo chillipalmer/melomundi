@@ -5,16 +5,16 @@ artist = "wd:Q749019"
 role = "formed"
 place = "wd:Q179385"   # Greenwich
 reason = "Claude's stage check: database check: Only the first meeting at a party is placed in Greenwich, not the forming of the band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q7327825"   # Richard Milner
 reason = "Claude's stage check: database check: The band's keyboardist was matched to an American historian of the same name."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q5230418"   # David & Steve Gordon
 reason = "Claude's stage check: database check: The sentence means Morcheeba's bassist Steve Gordon, not the American duo David & Steve Gordon."
-review = false
+review = true

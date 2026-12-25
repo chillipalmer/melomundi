@@ -5,28 +5,28 @@ artist = "wd:Q949424"
 role = "performed"
 place = "wd:Q953885"   # Yubileyny Sports Palace
 reason = "Claude's stage check: database check: The sentence only says a festival of the DDT Theatre was held there, not that the band performed."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q24886644"   # Palace of Culture Energetik
 reason = "Claude's stage check: database check: The venue is the Avangard palace in Ufa and housed another band; the item is Energetik in Pripyat."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q133259688"   # 揽佬SKAI ISYOURGOD
 reason = "Claude's stage check: database check: The sentence means the Ukrainian rock band Skai, not a Chinese rapper."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q4155946"   # Kirov Palace of Culture
 reason = "Claude's stage check: database check: The item is the Kirov Palace of Culture in Ishimbay, not the Neftyanik palace the sentence names."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11996510"   # Art-Center 'Pushkinskaya, 10'
 reason = "Claude's stage check: database check: The concert was dedicated to the art centre's birthday, but the sentence does not say it took place there."
-review = false
+review = true

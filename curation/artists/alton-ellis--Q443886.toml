@@ -5,10 +5,10 @@ artist = "wd:Q443886"
 role = "performed"
 place = "wd:Q2312269"   # Boys Town
 reason = "Claude's stage check: database check: The sentence means Boys' Town in Jamaica, but the item is a village in Nebraska."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q2312269"   # Boys Town
 reason = "Claude's stage check: database check: Boys' Town is a school the Jamaican singer attended, but the item is a village in Nebraska."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q51088"
 role = "performed"
 place = "wd:Q5471"   # La Scala
 reason = "Claude's stage check: database check: The sentence says his opera was produced for La Scala, not that Salieri performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q29473"   # Pietro Metastasio
 reason = "Claude's stage check: database check: Salieri set a text by Metastasio, and the sentence states no work together."
-review = false
+review = true

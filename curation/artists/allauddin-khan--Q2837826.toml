@@ -5,34 +5,34 @@ artist = "wd:Q2837826"
 type = "member_of"
 artist = "wd:Q7754773"   # The Ohio State University Marching Band
 reason = "Claude's stage check: database check: The State Band is an Indian court band, not the Ohio State University Marching Band."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q7496073"   # Shibpur
 reason = "Claude's stage check: database check: The sentence only says he attended gatherings at a temple in Shibpur, not that he lived there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q4724578"   # Ali Ahmed Hussain Khan
 reason = "Claude's stage check: database check: The teacher is the sarod player Ahmed Ali Khan, not Ali Ahmed Hussain Khan."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q5584165"   # Gopal Chandra Bhattacharya
 reason = "Claude's stage check: database check: The teacher was a Calcutta vocalist, but the item is an entomologist born in 1895."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q35484"   # Medina
 reason = "Claude's stage check: database check: The sentence means the house Madina Bhavan in Maihar, but the item is the city of Medina."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q6435638"   # Robin Ghosh
 reason = "Claude's stage check: database check: The disciple meant is the violinist Rabin Ghosh (Q7278734), but the item is the film composer Robin Ghosh."
-review = false
+review = true

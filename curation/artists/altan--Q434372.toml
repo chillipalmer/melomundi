@@ -5,16 +5,16 @@ artist = "wd:Q434372"
 role = "performed"
 place = "wd:Q3811130"   # Pobalscoil Ghaoth Dobhair
 reason = "Claude's stage check: database check: Ghaoth Dobhair is the locality, not the secondary school Pobalscoil Ghaoth Dobhair."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4787942"   # Arden Theatre Company
 reason = "Claude's stage check: database check: The sentence means the Arden Theatre in St. Albert, Alberta, not the company in Philadelphia."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q362824"   # Todd Phillips
 reason = "Claude's stage check: database check: The album guest is a musician, but the item is the film director Todd Phillips."
-review = false
+review = true

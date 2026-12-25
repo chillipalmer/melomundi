@@ -5,22 +5,22 @@ artist = "wd:Q1961524"
 role = "active"
 place = "wd:Q18801582"   # Sosnovaya Gorka
 reason = "Claude's stage check: database check: The sentence means a boarding house near Chelyabinsk, but the item is a settlement in Leningrad Oblast."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4036690"   # Crocus City Hall
 reason = "Claude's stage check: database check: The text is a citation fragment naming the hall and a date, and does not state that Mityaev performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1288444"   # UMA2RMAN
 reason = "Claude's stage check: database check: The sentence names the singer Vladimir Kristovsky, but the item is the band UMA2RMAN."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q4241301"   # Vladimir Kristovsky
 reason = "Claude's stage check: database check: The line gives only a year and two names and does not say what they did together."
-review = false
+review = true

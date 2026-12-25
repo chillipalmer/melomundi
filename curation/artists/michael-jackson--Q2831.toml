@@ -5,10 +5,10 @@ artist = "wd:Q2831"
 type = "collaborated"
 artist = "wd:Q2908015"   # Bobby Taylor & the Vancouvers
 reason = "Claude's stage check: database check: The producer was Bobby Taylor himself, but the item is his band."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:13297813"   # Jackson Street
 reason = "Claude's stage check: database check: The family home was on Jackson Street in Gary, Indiana, but the match is a street in Los Angeles."
-review = false
+review = true

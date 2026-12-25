@@ -5,46 +5,46 @@ artist = "wd:Q253990"
 role = "performed"
 place = "wd:Q1133501"   # Odéon-Théâtre de l'Europe
 reason = "Claude's stage check: database check: The sentence means the Odéon theatre in Bucharest, not the Odéon in Paris."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q166941"   # Plougasnou
 reason = "Claude's stage check: database check: The sentence names the village of Primel-Trégastel, and the match is the wider commune of Plougasnou."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The sentence means the Paris Olympia music hall, not Olympia in Washington state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q3193399"   # Karl Himmel
 reason = "Claude's stage check: database check: The match is an American drummer, not the songwriter credited on this French chanson."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q927384"   # Christian Vander
 reason = "Claude's stage check: database check: The Vander credited on these chanson-era songs is not Christian Vander, the later French musician."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q948723"   # Ronn Moss
 reason = "Claude's stage check: database check: Ronn is a writer of an old French chanson, not the American actor Ronn Moss."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3527655"   # Théâtre de l'Aquarium
 reason = "Claude's stage check: database check: The item is a later theatre in Vincennes, not the Aquarium where Fréhel sang before grand dukes."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q297831"   # Rick Ross
 reason = "Claude's stage check: database check: The Rick credited on a French chanson is a period songwriter, not the rapper Rick Ross."
-review = false
+review = true

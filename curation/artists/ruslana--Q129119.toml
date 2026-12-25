@@ -5,10 +5,10 @@ artist = "wd:Q129119"
 type = "related"
 artist = "wd:Q3502855"   # Oleksandr Ksenofontov
 reason = "Claude's stage check: database check: The sentences show her husband only as a producer, not a musician, and family links are only for musicians."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q23807941"   # Little Victor
 reason = "Claude's stage check: database check: The sentence names Victor Little, an American session musician, not the artist Little Victor."
-review = false
+review = true

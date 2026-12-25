@@ -5,16 +5,16 @@ artist = "wd:Q483407"
 type = "influenced"
 artist = "wd:Q380477"   # SSD
 reason = "Claude's stage check: database check: The sentence says the guitarist Al Barile was inspired, but the item is his band SSD, not him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q550395"   # Joey Lawrence
 reason = "Claude's stage check: database check: Joey is Joey Ramone (Jeffrey Hyman), not the actor Joey Lawrence."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1284241"   # Tommy Steele
 reason = "Claude's stage check: database check: The Tommy meant is Tommy Ramone, not the British entertainer Tommy Steele."
-review = false
+review = true

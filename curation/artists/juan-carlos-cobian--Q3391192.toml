@@ -11,10 +11,10 @@ sources = [{ url = "https://es.wikipedia.org/w/index.php?oldid=175862611", quote
 role = "performed"
 place = "wd:Q195955"   # Buckingham
 reason = "Claude's stage check: database check: The Buckingham was a cinema in Buenos Aires, not the town in England."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q186115"   # Montmartre
 reason = "Claude's stage check: database check: Montmartre here is a cabaret on Corrientes in Buenos Aires, not the Paris district."
-review = false
+review = true

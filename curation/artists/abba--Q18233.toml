@@ -5,22 +5,22 @@ artist = "wd:Q18233"
 type = "collaborated"
 artist = "wd:Q1906374"   # Mary Mary
 reason = "Claude's stage check: database check: The sentence means Mary McCluskey, wife of Buddy McCluskey, not the American gospel duo Mary Mary."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q17"   # Japan
 reason = "Claude's stage check: database check: The sentence only says ABBA travelled to Japan and were greeted at the airport, not that they performed."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q14715412"   # Boston Music Hall
 reason = "Claude's stage check: database check: The match is the old Boston Music Hall (now the Orpheum), whereas the Music Hall of 1979 was the present Wang Theatre."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1802"   # Daniel Balavoine
 reason = "Claude's stage check: database check: The sentence says Lyngstad sang a duet with Balavoine, not that he performed a work written by ABBA."
-review = false
+review = true

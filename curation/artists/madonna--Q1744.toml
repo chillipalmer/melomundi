@@ -12,52 +12,52 @@ note = "Confirmed in link review"
 type = "student_of"
 artist = "wd:Q1159073"   # Dan Gilroy
 reason = "Claude's stage check: database check: The sentence means the musician Dan Gilroy who taught her guitar, but the item is the American screenwriter."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q494707"   # Corona
 reason = "Claude's stage check: database check: The sentence means Corona in Queens, New York, but the item is Corona in California."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q33240"   # Drake
 reason = "Claude's stage check: database check: The sentence only says she kissed Drake on stage, not that they made music together."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q819179"   # St Andrew's
 reason = "Claude's stage check: database check: The item is a football stadium in Birmingham, England, not a Catholic elementary school."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q55032258"   # Noblesville West Middle School shooting
 reason = "Claude's stage check: database check: The item is a school shooting in Noblesville, Indiana, not the West Middle School Madonna attended."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q47447"   # Ed Sheeran
 reason = "Claude's stage check: database check: Ed is Gilroy's brother, not Ed Sheeran."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q4829246"   # Avon Township
 reason = "Claude's stage check: database check: She grew up in Avon Township, Michigan (Rochester Hills); the match is in Illinois."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q18424"   # Queens
 reason = "Claude's stage check: database check: The sentence says Corona, Queens, but the fact gives only Queens."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q18233"   # ABBA
 reason = "Claude's stage check: database check: The sentences say only that her song sampled an ABBA song, not that she performed a work of theirs."
-review = false
+review = true

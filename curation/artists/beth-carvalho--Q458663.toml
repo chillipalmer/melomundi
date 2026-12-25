@@ -5,46 +5,46 @@ artist = "wd:Q458663"
 role = "performed"
 place = "wd:Q142148"   # São Francisco River
 reason = "Claude's stage check: database check: The sentence means the city of San Francisco (Herbst Theatre), not the São Francisco River in Brazil."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q10378921"   # Santa Rosa Theater
 reason = "Claude's stage check: database check: The sentence means the Teatro Santa Rosa in Ipanema, Rio, but the item is the theatre in João Pessoa."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q847037"   # Maricá
 reason = "Claude's stage check: database check: The house was for rest and holidays, not a home, and the sentence names the Cordeirinho neighbourhood."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q80344"   # Mount Olympus
 reason = "Claude's stage check: database check: Olimpo is a venue in Rio de Janeiro, not Mount Olympus in Greece."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q23905439"   # Xande de Pilares
 reason = "Claude's stage check: database check: Both merely took part in the same awards DVD among many artists, with no shared work credited."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q38888"   # Olympia
 reason = "Claude's stage check: database check: The venue is the Olímpia concert house in São Paulo, not Olympia in Greece."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q945549"   # Zélia Duncan
 reason = "Claude's stage check: database check: Both merely appeared among many artists on an awards-show DVD, with no joint work stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2194161"   # Arlindo Cruz
 reason = "Claude's stage check: database check: They were only among many participants in an awards-show DVD, with no shared work stated."
-review = false
+review = true

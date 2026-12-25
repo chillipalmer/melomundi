@@ -5,16 +5,16 @@ artist = "wd:Q239652"
 role = "lived"
 place = "wd:Q269373"   # Arbat Street
 reason = "Claude's stage check: database check: The sentence gives Arbat Street, house 43, but the fact gives only the street."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q4264351"   # Q4264351
 reason = "Claude's stage check: database check: The school No. 32 meant is in Nizhny Tagil, but the item is in Vologda."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q512"   # Vladimir Vysotsky
 reason = "Claude's stage check: database check: The sentence as given only names Vysotsky alongside Okudzhava and states no influence."
-review = false
+review = true

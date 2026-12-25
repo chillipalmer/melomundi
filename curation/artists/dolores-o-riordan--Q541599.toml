@@ -5,34 +5,34 @@ artist = "wd:Q541599"
 role = "lived"
 place = "wd:Q1904"   # Ontario
 reason = "Claude's stage check: database check: The sentences say Buckhorn, Ontario, but the fact gives only Ontario."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1798235"   # St Mary's Cathedral
 reason = "Claude's stage check: database check: The sentence means St Mary's Cathedral in Limerick, not the Dublin church matched."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1761"   # Dublin
 reason = "Claude's stage check: database check: The sentence only says the Cranberries were invited to reunite for a concert, not that she performed."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2222550"   # Abington Township
 reason = "Claude's stage check: database check: Abington here is near Dublin, Ireland; the item is a township in Pennsylvania."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1927705"   # Trinity College
 reason = "Claude's stage check: database check: The sentence means Trinity College, Dublin, but the item is Trinity College in Hartford, Connecticut."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q483810"   # The Cranberries
 reason = "Claude's stage check: database check: The name read is the drummer Fergal Lawler, but the item is the whole band."
-review = false
+review = true

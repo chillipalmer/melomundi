@@ -5,34 +5,34 @@ artist = "wd:Q6763416"
 role = "recorded"
 place = "wd:Q105261"   # Mount Parnassus
 reason = "Claude's stage check: database check: The sentence means the Parnassos hall, not the mountain."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2873518"   # Alexandras Avenue
 reason = "Claude's stage check: database check: The fragment only names a venue on the avenue and does not say she worked there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7903"   # Casablanca
 reason = "Claude's stage check: database check: Casablanca here is a nightclub in Istanbul, not the city in Morocco."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q812"   # Florida
 reason = "Claude's stage check: database check: Florida here is a Greek music venue where she was hired as singer, not the US state."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: America here means the United States, but the item is the Americas as a whole."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: Greek \"Αμερική\" here means the United States, but the item is the whole Americas."
-review = false
+review = true

@@ -11,10 +11,10 @@ note = "Confirmed in link review"
 role = "lived"
 place = "wd:Q2064727"   # Exu
 reason = "Claude's stage check: database check: The sentence describes a return visit to his home town in 1946, not living there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q113132835"   # Francisco Reis
 reason = "Claude's stage check: database check: The sentence means a songwriter, but the item is a Portuguese Paralympic athlete."
-review = false
+review = true

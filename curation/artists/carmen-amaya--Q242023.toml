@@ -5,22 +5,22 @@ artist = "wd:Q242023"
 role = "performed"
 place = "wd:Q7244850"   # Princess Theatre
 reason = "Claude's stage check: database check: The match is the Princess Theatre in Melbourne, not the one in London."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6014014"   # Miguel Borrull
 reason = "Claude's stage check: database check: The sentence says \"los Borrull\", a family of flamenco artists, and does not single out Miguel Borrull."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3891573"   # Teatro Español
 reason = "Claude's stage check: database check: The sentence places the Teatro Español in Barcelona, but the item is the theatre in Madrid."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q10285"   # Colosseum
 reason = "Claude's stage check: database check: The Coliseum here is a theatre in Madrid, not the Colosseum in Rome."
-review = false
+review = true

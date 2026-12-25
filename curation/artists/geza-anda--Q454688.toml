@@ -5,10 +5,10 @@ artist = "wd:Q454688"
 role = "lived"
 place = "wd:Q96052513"   # Collegium Hungaricum Vienna
 reason = "Claude's stage check: database check: The sentence means the Collegium Hungaricum in Berlin, but the item is the one in Vienna."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q675494"   # Berlin Radio Symphony Orchestra
 reason = "Claude's stage check: database check: Fricsay's orchestra was the West Berlin radio orchestra, now the Deutsches Symphonie-Orchester, not the Rundfunk-Sinfonieorchester in the item."
-review = false
+review = true

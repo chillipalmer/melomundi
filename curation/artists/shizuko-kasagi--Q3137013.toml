@@ -5,52 +5,52 @@ artist = "wd:Q3137013"
 role = "lived"
 place = "wd:Q7473516"   # Tokyo
 reason = "Claude's stage check: database check: The sentence only says troupe members were chosen from Osaka and Tokyo, not that she lived in Tokyo."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q17221956"   # Yachiyo-za
 reason = "Claude's stage check: database check: The sentence means the Yachiyo-za in Kobe, not the theatre in Yamaga, Kumamoto."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q387136"   # Kawaguchi
 reason = "Claude's stage check: database check: The list Fukushima, Nakatsu, Juso, Kawaguchi, Minami-Okajima is of Osaka neighbourhoods, not Kawaguchi in Saitama."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q751156"   # HEP
 reason = "Claude's stage check: database check: The match is the HEP shopping mall, not the Umeda theatre where she sang."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q9032201"   # Asakusa International Theater
 reason = "Claude's stage check: database check: The sentence means the Kokusai theatre in Honolulu, not the Asakusa theatre in Tokyo."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q62"   # San Francisco
 reason = "Claude's stage check: database check: The sentence says the party travelled through San Francisco and met show-business people, not that she performed there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q71707"   # Fukushima Prefecture
 reason = "Claude's stage check: database check: Fukushima here is the Osaka neighbourhood, listed with Nakatsu, Juso and others, not the prefecture."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q528506"   # Hitoshi Matsumoto
 reason = "Claude's stage check: database check: The teacher Matsumoto is not Hitoshi Matsumoto, a comedian born decades later."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q34006"   # Hollywood
 reason = "Claude's stage check: database check: The sentence says the troupe travelled through Hollywood and met show business people, not that she performed there."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q6553395"
 type = "collaborated"
 artist = "wd:Q972193"   # Alfredo Rojas
 reason = "Claude's stage check: database check: The album guest is a musician, but the item is the Argentine footballer Alfredo Rojas."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q10285"   # Colosseum
 reason = "Claude's stage check: database check: The Coliseo is listed with Buenos Aires venues (Gran Rex, Luna Park), not the Colosseum in Rome."
-review = false
+review = true

@@ -5,16 +5,16 @@ artist = "wd:Q3997302"
 type = "work_performed_by"
 artist = "wd:Q23808778"   # Greg Lawson
 reason = "Claude's stage check: database check: The item is a record producer and songwriter, not the conductor of the Grit orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q138335508"   # David E. Taylor
 reason = "Claude's stage check: database check: The item is an American televangelist, not the history teacher and piper in Kingussie."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q23808778"   # Greg Lawson
 reason = "Claude's stage check: database check: The sentence means the friend who scored Bennett's music for orchestra, but the item appears to be a namesake record producer and songwriter."
-review = false
+review = true

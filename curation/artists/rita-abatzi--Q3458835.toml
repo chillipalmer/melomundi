@@ -5,22 +5,22 @@ artist = "wd:Q3458835"
 type = "performed_work_by"
 artist = "wd:Q6433522"   # Kostas Skarvelis
 reason = "Claude's stage check: database check: The sentence says she collaborated with Skarvelis, not that she performed a work of his."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q3494407"   # Spiros Peristéris
 reason = "Claude's stage check: database check: The sentence says she worked with him but not that she performed a work he wrote."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q3361939"   # Panagiotis Toundas
 reason = "Claude's stage check: database check: The sentence only says she collaborated with the composer Toundas, not that she performed a work by him."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q21601776"   # Kokkinia
 reason = "Claude's stage check: database check: The sentence means Kokkinia in Attica, now Nikaia, not the settlement in Messenia."
-review = false
+review = true

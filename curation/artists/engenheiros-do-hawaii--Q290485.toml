@@ -5,16 +5,16 @@ artist = "wd:Q290485"
 role = "performed"
 place = "wd:Q374245"   # Morumbi
 reason = "Claude's stage check: database check: The sentence means the Morumbi stadium (Q821761), but the item is the city district."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q840791"   # Paolo Casarin
 reason = "Claude's stage check: database check: The item is an Italian football referee, not the band's keyboardist."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q5122448"   # Qualistage
 reason = "Claude's stage check: database check: The sentence means the Citibank Hall in São Paulo, but the item is the venue in Rio de Janeiro."
-review = false
+review = true

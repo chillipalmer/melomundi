@@ -5,10 +5,10 @@ artist = "wd:Q484255"
 type = "played_with"
 artist = "wd:Q7060088"   # Northwest Indiana Symphony Orchestra
 reason = "Claude's stage check: database check: The sentence names the Northwest Symphony Orchestra; the item is the Northwest Indiana Symphony Orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q1094052"   # City and Colour
 reason = "Claude's stage check: database check: The sentence means the musician Dallas Green, who has his own item (Q3012447), not his project City and Colour."
-review = false
+review = true

@@ -5,16 +5,16 @@ artist = "wd:Q40715"
 role = "born"
 place = "wd:Q2617743"   # Castle Hill Avenue
 reason = "Claude's stage check: database check: The item is the Castle Hill Avenue subway station, not the Castle Hill neighborhood of the Bronx."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q21010107"   # Julio Reyes
 reason = "Claude's stage check: database check: The album's producer is Julio Reyes Copello, who has a separate item (Q20991889)."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q47122"   # Enrique Iglesias
 reason = "Claude's stage check: database check: The sentence shown is only a film title and does not mention Enrique Iglesias."
-review = false
+review = true

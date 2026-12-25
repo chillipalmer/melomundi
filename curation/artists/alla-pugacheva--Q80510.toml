@@ -10,28 +10,28 @@ review = true
 type = "played_with"
 artist = "wd:Q7504360"   # Shtar
 reason = "Claude's stage check: database check: The matched Israeli rap rock band does not fit the Russian group named in the sentence."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2551037"   # Krestyanskaya Zastava
 reason = "Claude's stage check: database check: The family lived in the Krestyanskaya Zastava area, but the item is a metro station."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q19614678"   # Oil Workers' Palace of Culture
 reason = "Claude's stage check: database check: The sentence means the palace in Tyumen, but the item is in Türkmenbaşy, Turkmenistan."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q4525182"   # School No 31 (Murmansk)
 reason = "Claude's stage check: database check: The sentence means a Moscow music school, but the item is a school in Murmansk."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q102217"   # Vitebsk
 reason = "Claude's stage check: database check: The line only names a festival in Vitebsk and does not say she performed there."
-review = false
+review = true

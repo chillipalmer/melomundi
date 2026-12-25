@@ -5,16 +5,16 @@ artist = "wd:Q505559"
 role = "performed"
 place = "wd:Q3442463"   # Roseland
 reason = "Claude's stage check: database check: The sentence means the Roseland Ballroom in New York, but the item is a community area of Chicago."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q215072"   # John Goodman
 reason = "Claude's stage check: database check: Goodman here is the bandleader Benny Goodman, not the actor John Goodman."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q215072"   # John Goodman
 reason = "Claude's stage check: database check: Goodman here is the bandleader Benny Goodman, not the actor John Goodman."
-review = false
+review = true

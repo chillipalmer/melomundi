@@ -5,28 +5,28 @@ artist = "wd:Q1672362"
 role = "performed"
 place = "wd:Q1951"   # Alberta
 reason = "Claude's stage check: database check: The sentence names the Banff Center in Alberta, but the fact gives only the province."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q2887"   # Santiago
 reason = "Claude's stage check: database check: For this Cuban band Santiago means Santiago de Cuba, but the item is Santiago, Chile."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q114413858"   # Jorge Alfonso
 reason = "Claude's stage check: database check: The item is an Argentine footballer, not Irakere's conga player."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1151982"   # César López
 reason = "Claude's stage check: database check: The sentence means the Cuban saxophonist, but the item is a Colombian musician."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q113625582"   # Chencho Corleone
 reason = "Claude's stage check: database check: The sentence means the flautist Orlando \"Maraca\" Valle, but the item is the Puerto Rican singer Chencho Corleone."
-review = false
+review = true

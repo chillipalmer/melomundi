@@ -5,22 +5,22 @@ artist = "wd:Q156485"
 role = "performed"
 place = "wd:Q1082222"   # Paris unité urbaine
 reason = "Claude's stage check: database check: The sentence means the Paris suburbs, but the item is the whole urban area including Paris, placed in the city centre."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q29999"   # Kingdom of the Netherlands
 reason = "Claude's stage check: database check: The sentence means the country, the Netherlands, not the wider Kingdom of the Netherlands."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q95144"   # Châtelet
 reason = "Claude's stage check: database check: The sentence means the Châtelet theatre in Paris, not the town in Belgium."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3450053"   # 20, rue Servandoni
 reason = "Claude's stage check: database check: Number 20 is given as the home of her mother's friend, while the sentence that says Gréco lived there gives number 7."
-review = false
+review = true

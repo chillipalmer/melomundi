@@ -5,16 +5,16 @@ artist = "wd:Q1522692"
 type = "collaborated"
 artist = "wd:Q3574100"   # Yvon Deschamps
 reason = "Claude's stage check: database check: The sentence only says they performed together at a concert, which is played_with, not collaborated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q311726"   # Battle of the Plains of Abraham
 reason = "Claude's stage check: database check: The item is the 1759 battle, not the Plains of Abraham park where the concert was held."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2977736"   # Claude Léveillée
 reason = "Claude's stage check: database check: The sentence says they performed together at a concert, which is playing together, with no shared credited work stated."
-review = false
+review = true

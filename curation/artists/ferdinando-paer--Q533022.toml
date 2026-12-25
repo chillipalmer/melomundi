@@ -5,16 +5,16 @@ artist = "wd:Q533022"
 type = "collaborated"
 artist = "wd:Q16831341"   # Felicitas Blangini-Klenze
 reason = "Claude's stage check: database check: The match is Felicitas Blangini-Klenze, not the opera composer Blangini."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1065977"   # Velence
 reason = "Claude's stage check: database check: Hungarian \"Velence\" here means Venice, not the Hungarian town of Velence."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q1581237"   # Comédie-Italienne
 reason = "Claude's stage check: database check: Paër directed the Théâtre-Italien of 1812, but the item is the Comédie-Italienne, placed at a different Paris theatre site."
-review = false
+review = true

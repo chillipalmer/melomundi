@@ -5,46 +5,46 @@ artist = "wd:Q206112"
 type = "played_with"
 artist = "wd:Q5433027"   # Family
 reason = "Claude's stage check: database check: The name read is the drummer Billy English, but the item is Nelson's band Family."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q24639"   # Vancouver
 reason = "Claude's stage check: database check: Nelson's radio and club work was in Vancouver, Washington, but the item is the city in Canada."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q6701696"   # Promise of the Real
 reason = "Claude's stage check: database check: The sentence means his son Lukas Nelson, a person, not the band Promise of the Real."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q42775"   # Johnny Cash
 reason = "Claude's stage check: database check: Busted was written by Harlan Howard; Cash only recorded it."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q60746213"   # KEEI
 reason = "Claude's stage check: database check: The sentence means KDNT in Denton, but the item is KEEI, a station in Oakwood, Texas."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q19560875"   # Johnny Christopher
 reason = "Claude's stage check: database check: The sentence only says Christopher pitched the song to an uninterested Haggard, not that Nelson performed it."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q6340693"   # KWMF
 reason = "Claude's stage check: database check: The sentence says only that he auditioned for a job at KBOP, not that he held it."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q109058029"   # Tootsie's Cabaret Miami
 reason = "Claude's stage check: database check: The sentence means Tootsie's bar in Nashville, but the item is a strip club in Miami."
-review = false
+review = true

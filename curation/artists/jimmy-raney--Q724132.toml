@@ -5,28 +5,28 @@ artist = "wd:Q724132"
 type = "collaborated"
 artist = "wd:Q7325120"   # Richard Davis
 reason = "Claude's stage check: database check: The item is a techno producer, not the jazz bassist Richard Davis."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q203075"   # Bob Mover
 reason = "Claude's stage check: database check: The line lists artists, three of them pianists, on a label anniversary compilation, which does not show the two playing together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7325120"   # Richard Davis
 reason = "Claude's stage check: database check: The item is a techno producer, not the jazz bassist Richard Davis on the 1974 album."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q489233"   # Kenny Barron
 reason = "Claude's stage check: database check: The line only lists leaders on a label album and does not show Raney and Barron playing together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q174908"   # Michael Moore
 reason = "Claude's stage check: database check: The musician on the jazz album is a namesake, not the filmmaker Michael Moore."
-review = false
+review = true

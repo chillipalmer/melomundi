@@ -5,22 +5,22 @@ artist = "wd:Q62617"
 role = "performed"
 place = "wd:Q4365743"   # Republic Square
 reason = "Claude's stage check: database check: The show was at Republic Square in Yerevan, but the item is the square in Almaty."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q116419283"   # Alika Milova
 reason = "Claude's stage check: database check: The item is the Estonian singer Alika Milova, who does not appear to be the Alika on this track."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5421481"   # Expo Arena
 reason = "Claude's stage check: database check: The sentence means the Expo Arena in Bratislava, but the item is a venue in the United States."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q116419283"   # Alika Milova
 reason = "Claude's stage check: database check: The sentence gives only the first name Alika, and nothing links this singer to the Estonian Alika Milova."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q1870602"
 type = "has_member"
 artist = "wd:Q5941222"   # José Luis Cortés
 reason = "Claude's stage check: database check: The sentence means the flautist El Tosco, but the item is a Spanish priest and cartoonist."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q467532"   # NG La Banda
 reason = "Claude's stage check: database check: The member was José Luis Cortés, but the item is the band NG La Banda."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q156193"
 type = "performed_work_by"
 artist = "wd:Q190933"   # Anton Webern
 reason = "Claude's stage check: database check: The sentence gives the programme focus of the concerts and does not say Boulez performed or conducted Webern."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q301818"   # Aaron Carter
 reason = "Claude's stage check: database check: Carter among Boulez's contemporaries is the composer Elliott Carter, not the pop singer Aaron Carter."
-review = false
+review = true

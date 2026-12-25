@@ -5,22 +5,22 @@ artist = "wd:Q158753"
 role = "studied"
 place = "wd:Q3106542"   # La Salle University
 reason = "Claude's stage check: database check: The sentence means the La Salle school he attended as a boy, not La Salle University in Philadelphia."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1387726"   # Luis Fonsi
 reason = "Claude's stage check: database check: The sentence does not mention Luis Fonsi."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q38"   # Italy
 reason = "Claude's stage check: database check: The sentence places it at the San Remo festival, but the fact says only Italy."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q44241"   # San Juan
 reason = "Claude's stage check: database check: The sentence means San Juan, Puerto Rico, not San Juan in Argentina."
-review = false
+review = true

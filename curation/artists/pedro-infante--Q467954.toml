@@ -5,10 +5,10 @@ artist = "wd:Q467954"
 role = "performed"
 place = "wd:Q254861"   # Waikiki
 reason = "Claude's stage check: database check: Waikiki here is a nightclub, not the neighbourhood of Honolulu."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:1290724751"   # Avenida Itzáes #587
 reason = "Claude's stage check: database check: The address is a hotel with a gallery about Infante; the sentence does not say he lived there."
-review = false
+review = true

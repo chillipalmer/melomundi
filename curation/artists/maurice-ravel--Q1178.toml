@@ -10,52 +10,52 @@ reason = "Birthplace: same house as Maison de Maurice Ravel, kept (checked 25 De
 role = "lived"
 place = "wd:Q755347"   # Athens City Hall
 reason = "Claude's stage check: database check: The Hôtel d'Athènes is a hotel in Paris, not Athens City Hall."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q65554979"   # 16 bis rue Louis Rouquier
 reason = "Claude's stage check: database check: The sentence gives the house at 16 bis, but the matched item and point are the whole street."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q6174361"   # Étienne Charles René Souèges
 reason = "Claude's stage check: database check: The sentence means the composer Charles-René, but the item is a botanist."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence says he visited jazz clubs in New York to listen, not that he performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q4700"   # Claude Debussy
 reason = "Claude's stage check: database check: The sentences say Ravel orchestrated Debussy's works, which is arranging, not performing."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q1221095"   # Le Fresne
 reason = "Claude's stage check: database check: The sentences mean the villa Le Fresne in Lyons-la-Forêt, not the commune in Marne."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q1137568"   # Couperin family
 reason = "Claude's stage check: database check: The sentence means the composer François Couperin, not the whole Couperin family."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2971522"   # Château des Monthairons
 reason = "Claude's stage check: database check: The sentence calls it his posting in spring 1916, not a home or a stay of months."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q232135"   # Saint-Jean-de-Luz
 reason = "Claude's stage check: database check: The sentence describes regular returns for holidays or work, not a home there."
-review = false
+review = true

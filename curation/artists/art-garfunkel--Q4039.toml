@@ -5,22 +5,22 @@ artist = "wd:Q4039"
 type = "collaborated"
 artist = "wd:Q464213"   # Amy Grant
 reason = "Claude's stage check: database check: The sentence is about a Simon & Garfunkel Grammy and does not mention Amy Grant."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6735227"   # Maia Sharp
 reason = "Claude's stage check: database check: The sentence concerns a Simon & Garfunkel Grammy and does not mention Maia Sharp."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q264186"   # Beacon Theatre
 reason = "Claude's stage check: database check: The sentence says Simon and his band re-opened the theatre and does not say Garfunkel performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q464213"   # Amy Grant
 reason = "Claude's stage check: database check: The sentence is about a Simon & Garfunkel Grammy and does not mention Amy Grant."
-review = false
+review = true

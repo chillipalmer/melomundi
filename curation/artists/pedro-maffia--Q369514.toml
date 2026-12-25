@@ -5,10 +5,10 @@ artist = "wd:Q369514"
 role = "lived"
 place = "osm:way:798967912"   # calle Alsina 730
 reason = "Claude's stage check: database check: The geocoded point lies south of the city around Lanús, not at Alsina 730 in central Buenos Aires."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q148440"   # Flores Island
 reason = "Claude's stage check: database check: Flores here is a neighbourhood of Buenos Aires, not the Indonesian island."
-review = false
+review = true

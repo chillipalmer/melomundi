@@ -5,16 +5,16 @@ artist = "wd:Q527853"
 role = "active"
 place = "wd:Q2466637"   # El Tambo Canton
 reason = "Claude's stage check: database check: The festival is in El Tambo, Uruguay, but the item is a canton in Ecuador."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q686537"   # Orchestre National de France
 reason = "Claude's stage check: database check: The sentence means the national orchestra of Cuba, but the item is the Orchestre National de France."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7290570"   # Ramón Gómez valdes
 reason = "Claude's stage check: database check: Valdés is the Cuban musician who co-founded Irakere, not the Mexican actor Ramón Valdés."
-review = false
+review = true

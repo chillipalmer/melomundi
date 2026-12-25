@@ -5,16 +5,16 @@ artist = "wd:Q185343"
 role = "lived"
 place = "wd:Q2388452"   # Gosforth
 reason = "Claude's stage check: database check: The sentence gives the more specific Briarfield Road, Gosforth, but the fact says only Gosforth."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1026182"   # Shepherd's Bush
 reason = "Claude's stage check: database check: \"The Shepherd's Bush\" here is the concert venue (the Empire), not the London district matched."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "osm:way:214778991"   # Briarfield Road
 reason = "Claude's stage check: database check: The coordinates are near Glasgow; the sentence means Briarfield Road in Gosforth, Newcastle."
-review = false
+review = true

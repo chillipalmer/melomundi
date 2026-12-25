@@ -5,22 +5,22 @@ artist = "wd:Q729964"
 role = "performed"
 place = "wd:Q657461"   # Cartagena
 reason = "Claude's stage check: database check: La Mar de Músicas is held in Cartagena, Spain, not Cartagena, Colombia."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q8826"   # Palma de Mallorca
 reason = "Claude's stage check: database check: The sentence names the Auditorio de Palma de Mallorca, but the fact gives only the city."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q5492371"   # Nyno Vargas
 reason = "Claude's stage check: database check: The sentence means the flamenco singer Potito, but the item is a different singer, Nyno Vargas."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q44210"   # Córdoba
 reason = "Claude's stage check: database check: The sentences mean the guitar festival in Córdoba, Spain, not Córdoba in Argentina."
-review = false
+review = true
