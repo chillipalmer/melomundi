@@ -99,10 +99,11 @@ def fetch(out):
     splits = {k: v for k, v in json.load(open(os.path.join(ROOT, "curation", "genre_splits.json"))).items()
               if not k.startswith("_")}
     parts = [p for v in splits.values() for p in v]
-    pq = titles_to_q([p[2] for p in parts])
+    pq = titles_to_q([p[2] for p in parts if not p[2].startswith("wd:")])
+    pq.update({p[2]: p[2][3:] for p in parts if p[2].startswith("wd:")})
     res = {"parts": {}, "musicians": [], "items": {}}
     for key, name, title, origin in parts:
-        wt = head(title)
+        wt = head(title) if not title.startswith("wd:") else ""
         res["parts"][key] = {"name": name, "title": title, "qid": pq.get(title), "origin": origin,
                              "cultural_origins": field(wt, ["cultural_origins", "cultural origins"]),
                              "lead": re.sub(r"\{\{[^{}]*\}\}|<ref[^>]*/>|<ref.*?</ref>", "",
@@ -148,25 +149,54 @@ def sort(path):
               if not k.startswith("_")}
     items = d["items"]
 
-    def ups(x, n=2):
-        s = {x}
-        for _ in range(n):
-            s |= {u for y in s for u in items.get(y, {}).get("up", [])}
-        return s
+    pq = {v["qid"]: k for k, v in d["parts"].items() if v["qid"]}
+
+    def nearest(x, allowed):
+        """The parts a genre tag is, or the nearest parts it falls under (two steps up at most)."""
+        level, seen = {x}, set()
+        for _ in range(3):
+            hit = {pq[y] for y in level if y in pq and pq[y] in allowed}
+            if hit:
+                return hit
+            seen |= level
+            level = {u for y in level for u in items.get(y, {}).get("up", [])} - seen
+        return set()
     for r in d["musicians"]:
-        tags = set(r["p136"]) | {x for x in r["infobox_q"] if x}
+        tags = list(dict.fromkeys(r["p136"] + [x for x in r["infobox_q"] if x]))
         r["parts"] = {}
         for g in r["genres"]:
-            if g not in splits:
-                continue
-            hit = [p[0] for p in splits[g] if d["parts"][p[0]]["qid"]
-                   and any(d["parts"][p[0]]["qid"] in ups(t) for t in tags)]
-            r["parts"][g] = hit
+            if g in splits:
+                allowed = {p[0] for p in splits[g]}
+                r["parts"][g] = sorted(set().union(*[nearest(t, allowed) for t in tags]) if tags else set(),
+                                       key=[p[0] for p in splits[g]].index)
     return d
 
 
+def check(out, names):
+    """Each part's Wikidata item as its English article title resolves, with label and description, and
+    Wikidata search results for names whose article is missing or is an umbrella article."""
+    splits = {k: v for k, v in json.load(open(os.path.join(ROOT, "curation", "genre_splits.json"))).items()
+              if not k.startswith("_")}
+    parts = [p for v in splits.values() for p in v]
+    pq = titles_to_q([p[2] for p in parts if not p[2].startswith("wd:")])
+    pq.update({p[2]: p[2][3:] for p in parts if p[2].startswith("wd:")})
+    es = entities(list(pq.values()), props="labels|descriptions")
+    res = {"parts": {}, "search": {}}
+    for p in parts:
+        x = pq.get(p[2])
+        e = es.get(x, {})
+        res["parts"][p[0]] = [x, e.get("labels", {}).get("en", {}).get("value"),
+                              e.get("descriptions", {}).get("en", {}).get("value")]
+    for n in names:
+        d = q(WD, action="wbsearchentities", search=n, language="en", limit=7, type="item")
+        res["search"][n] = [[s["id"], s.get("label"), s.get("description")] for s in d.get("search", [])]
+    json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "fetch":
+    if sys.argv[1] == "check":
+        check(sys.argv[2], sys.argv[3:])
+    elif sys.argv[1] == "fetch":
         fetch(sys.argv[2])
     else:
         d = sort(sys.argv[2])
