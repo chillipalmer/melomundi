@@ -5,16 +5,16 @@ artist = "wd:Q38257"
 role = "born"
 place = "wd:Q693164"   # Gaoth Dobhair
 reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Dore, within Gaoth Dobhair."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
 place = "wd:Q43195"   # Aigle
 reason = "Claude's stage check: database check: The sentence means Enya's Aigle Studio in Ireland, not the Swiss town."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q15485492"   # Niall Morris
 reason = "Claude's stage check: database check: The item is an Irish opera singer, apparently a namesake of the keyboard player on the demo."
-review = true
+review = false

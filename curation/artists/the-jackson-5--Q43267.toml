@@ -5,10 +5,10 @@ artist = "wd:Q43267"
 type = "student_of"
 artist = "wd:Q6279"   # Joe Biden
 reason = "Claude's stage check: database check: The Joe meant is the boys' father Joe Jackson, not Joe Biden."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q559819"   # Toby Keith
 reason = "Claude's stage check: database check: The sentence means producer Gordon Keith in 1967, not country singer Toby Keith."
-review = true
+review = false

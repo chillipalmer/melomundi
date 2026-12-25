@@ -5,10 +5,10 @@ artist = "wd:Q365985"
 role = "studied"
 place = "wd:Q187840"   # Palais Garnier
 reason = "Claude's stage check: database check: The sentence means a music academy with instrument classes, not the Palais Garnier opera house."
-review = true
+review = false
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q3161929"   # Janet Woollacott
 reason = "Claude's stage check: database check: The sentences name an orchestra and its conductor Louis Frosio, not Janet Woollacott or any relative."
-review = true
+review = false

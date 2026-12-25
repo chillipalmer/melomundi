@@ -5,13 +5,13 @@ artist = "wd:Q736099"
 role = "active"
 place = "wd:Q937811"   # Teatro Odeón
 reason = "Claude's stage check: database check: His cousin directed the Teatro Odeon in Asmara, not he, and the item is a theatre in Buenos Aires."
-review = true
+review = false
 
 [[reject]]
 role = "born"
 place = "wd:Q2634"   # Naples
 reason = "Claude's stage check: database check: The sentences give the more specific birthplace Vico dei Tornieri, not just Naples."
-review = true
+review = false
 
 [[reject]]
 role = "lived"

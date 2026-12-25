@@ -5,10 +5,10 @@ artist = "wd:Q272203"
 role = "performed"
 place = "wd:Q1121950"   # The O2
 reason = "Claude's stage check: database check: The sentence means the O2 in Dublin, but the item is the O2 in London."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q6765810"   # Maritime Hotel
 reason = "Claude's stage check: database check: The Maritime Hotel where Them played was in Belfast, but the item is a New York hotel."
-review = true
+review = false

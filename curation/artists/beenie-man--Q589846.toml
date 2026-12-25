@@ -5,16 +5,16 @@ artist = "wd:Q589846"
 role = "born"
 place = "wd:Q34692"   # Kingston
 reason = "Claude's stage check: database check: The sentence states the Waterhouse district of Kingston, so Kingston alone is less specific."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q317427"   # Donovan
 reason = "Claude's stage check: database check: Donovan here is a producer on a Jamaican single, not the Scottish singer Donovan."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q71040765"   # Dave Mills
 reason = "Claude's stage check: database check: The sentence means a Jamaican record producer; the item is an English-Australian singer born in 1935."
-review = true
+review = false

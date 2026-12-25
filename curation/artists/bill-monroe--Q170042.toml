@@ -5,25 +5,25 @@ artist = "wd:Q170042"
 type = "played_with"
 artist = "wd:Q25208975"   # Black Bob
 reason = "Claude's stage check: database check: The sentence means banjo player Bob Black, not the blues pianist Black Bob."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1603"   # Kentucky
 reason = "Claude's stage check: database check: The sentence gives the more specific Martha, Kentucky, but the fact says only Kentucky."
-review = true
+review = false
 
 [[reject]]
 role = "died"
 place = "wd:Q1509"   # Tennessee
 reason = "Claude's stage check: database check: The sentence says Springfield, Tennessee, and the fact says only Tennessee."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q882"   # Charlie Chaplin
 reason = "Claude's stage check: database check: Charlie is Bill's brother Charlie Monroe, not Charlie Chaplin."
-review = true
+review = false
 
 [[reject]]
 role = "performed"

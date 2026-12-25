@@ -5,10 +5,10 @@ artist = "wd:Q316102"
 role = "lived"
 place = "wd:Q2887"   # Santiago
 reason = "Claude's stage check: database check: The sentence means Santiago de Cuba, but the item is Santiago in Chile."
-review = true
+review = false
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q7227590"   # Ponce Municipal Band
 reason = "Claude's stage check: database check: The sentence means the Municipal Band in Havana, not the one in Ponce, Puerto Rico."
-review = true
+review = false

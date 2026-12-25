@@ -5,16 +5,16 @@ artist = "wd:Q918872"
 type = "student_of"
 artist = "wd:Q65161400"   # Zenaida Castro Romeu
 reason = "Claude's stage check: database check: His teacher was the older Zenaida Romeu, not the conductor Zenaida Castro Romeu, who is younger than he is."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q10750565"   # José Luis Rodríguez
 reason = "Claude's stage check: database check: The sentence means Luis Rodríguez of his first jazz trio in Cuba, but the item is the Venezuelan singer José Luis Rodríguez."
-review = true
+review = false
 
 [[reject]]
 role = "active"
 place = "wd:Q209021"   # Deauville
 reason = "Claude's stage check: database check: Deauville here is a hotel in Havana, not the town in France."
-review = true
+review = false

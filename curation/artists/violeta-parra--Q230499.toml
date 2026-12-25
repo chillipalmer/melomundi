@@ -5,7 +5,7 @@ artist = "wd:Q230499"
 role = "active"
 place = "wd:Q5858775"   # Santiago International Book Fair
 reason = "Claude's stage check: database check: The item is the Santiago book fair, not the International Fair of Santiago (FISA)."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -17,25 +17,25 @@ review = true
 role = "performed"
 place = "wd:Q2651388"   # La Candelaria
 reason = "Claude's stage check: database check: The sentence means a venue in Paris, but the item is a district of Bogotá."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q391103"   # L'Escale
 reason = "Claude's stage check: database check: The sentence means a nightclub in Paris's Latin Quarter, but the item is a commune in Alpes-de-Haute-Provence."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q738973"   # Mapocho River
 reason = "Claude's stage check: database check: The sentences mean the Mapocho district of Santiago; the match is the river, placed far away."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q201015"   # Villa Alegre
 reason = "Claude's stage check: database check: The sentence means a district of Chillán, not the separate town of Villa Alegre."
-review = true
+review = false
 
 [[reject]]
 role = "born"
@@ -47,16 +47,16 @@ review = true
 role = "performed"
 place = "wd:Q504449"   # Chiloé Island
 reason = "Claude's stage check: database check: She organised courses and recitals and collected folklore there, but performing is not stated."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1786799"   # Candelária
 reason = "Claude's stage check: database check: La Candelaria here is a Paris venue, not a municipality in Brazil."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q8255505"   # calle de Segovia
 reason = "Claude's stage check: database check: The sentence means a street in La Reina, Santiago, but the item is a street in Madrid."
-review = true
+review = false

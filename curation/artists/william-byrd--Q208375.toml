@@ -5,16 +5,16 @@ artist = "wd:Q208375"
 type = "set_text_by"
 artist = "wd:Q231595"   # Sylvia Sidney
 reason = "Claude's stage check: database check: The item is the actress Sylvia Sidney, not the poet Sir Philip Sidney."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q19186"   # Middlesex
 reason = "Claude's stage check: database check: The sentence states Harlington in Middlesex, so Middlesex alone is less specific than what is stated."
-review = true
+review = false
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q438124"   # Gram Parsons
 reason = "Claude's stage check: database check: The item is the country-rock singer Gram Parsons, while the sentence means the Tudor composer Parsons."
-review = true
+review = false

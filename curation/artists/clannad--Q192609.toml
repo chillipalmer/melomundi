@@ -5,25 +5,25 @@ artist = "wd:Q192609"
 role = "performed"
 place = "wd:Q6523478"   # Leo's Tavern
 reason = "Claude's stage check: database check: The sentence only says the fathers bought and ran the tavern, not that Clannad performed there."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q219521"   # Walter Brennan
 reason = "Claude's stage check: database check: Brennan is a member of the Irish family band, not the American actor Walter Brennan."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q110919"   # Gerry Rafferty
 reason = "Claude's stage check: database check: The song is by Jim Rafferty, but the match is Gerry Rafferty."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q192486"   # Kings of Leon
 reason = "Claude's stage check: database check: Leon is a member of the Brennan family, not the band Kings of Leon."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"

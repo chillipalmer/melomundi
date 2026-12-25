@@ -5,10 +5,10 @@ artist = "wd:Q215120"
 type = "work_performed_by"
 artist = "wd:Q73089"   # Gene Kelly
 reason = "Claude's stage check: database check: The sentence only names Kelly as in the film with Porter's songs, not as performing them."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q764073"   # Gyllene Tider
 reason = "Claude's stage check: database check: The band recorded a song with Porter's name in its title, not a work by him."
-review = true
+review = false

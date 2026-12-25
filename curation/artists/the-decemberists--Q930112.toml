@@ -11,10 +11,10 @@ review = true
 type = "played_with"
 artist = "wd:Q7765869"   # The Spinanes
 reason = "Claude's stage check: database check: The sentence names Rebecca Gates, but the item is her band The Spinanes."
-review = true
+review = false
 
 [[reject]]
 role = "based"
 place = "wd:Q824"   # Oregon
 reason = "Claude's stage check: database check: The sentence gives the more specific Portland, Oregon."
-review = true
+review = false

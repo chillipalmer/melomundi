@@ -11,7 +11,7 @@ review = true
 type = "has_member"
 artist = "wd:Q308840"   # Jean-Claude Van Damme
 reason = "Claude's stage check: database check: The member is guitarist Jean-Claude Jean, not the actor Jean-Claude Van Damme."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
@@ -23,4 +23,4 @@ review = true
 role = "formed"
 place = "wd:Q34261"   # Port-au-Prince
 reason = "Claude's stage check: database check: The sentence says the band was founded in Pétion-Ville, a suburb, so Port-au-Prince is less specific than stated."
-review = true
+review = false

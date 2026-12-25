@@ -5,10 +5,10 @@ artist = "wd:Q2519623"
 role = "born"
 place = "wd:Q717"   # Venezuela
 reason = "Claude's stage check: database check: The sentence gives the birthplace as Barbacoas, so Venezuela alone is less specific than stated."
-review = true
+review = false
 
 [[reject]]
 role = "studied"
 place = "wd:Q44241"   # San Juan
 reason = "Claude's stage check: database check: The match is San Juan in Argentina, not the San Juan parish of Caracas."
-review = true
+review = false

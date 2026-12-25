@@ -18,22 +18,22 @@ review = true
 role = "lived"
 place = "wd:Q619114"   # North Street
 reason = "Claude's stage check: database check: The sentence means North Street in Kingston, Jamaica, not a sports venue in England."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q202973"   # Kingston
 reason = "Claude's stage check: database check: The sentence means Kingston in Jamaica, not Kingston in Ontario, Canada."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1246237"   # Freddie Gibbs
 reason = "Claude's stage check: database check: The Gibbs meant is the reggae producer Joe Gibbs, not the rapper Freddie Gibbs."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
 place = "wd:Q7628209"   # Studio One
 reason = "Claude's stage check: database check: The item is an American studio near Atlanta, not Coxsone Dodd's Studio One in Kingston, Jamaica."
-review = true
+review = false

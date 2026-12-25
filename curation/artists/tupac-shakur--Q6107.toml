@@ -12,19 +12,19 @@ note = "Confirmed in link review"
 type = "played_with"
 artist = "wd:Q433815"   # Tony Dize
 reason = "Claude's stage check: database check: Dize here is a DJ on Shakur's earliest recordings, not the reggaeton singer Tony Dize."
-review = true
+review = false
 
 [[reject]]
 role = "studied"
 place = "wd:Q7360374"   # Roland Park Country School
 reason = "Claude's stage check: database check: The sentence means Roland Park Middle School, not the private Roland Park Country School."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q433815"   # Tony Dize
 reason = "Claude's stage check: database check: Dize here is a DJ from Shakur's earliest recordings, not the reggaeton singer Tony Dize."
-review = true
+review = false
 
 [[reject]]
 role = "died"

@@ -11,10 +11,10 @@ review = true
 role = "performed"
 place = "wd:Q240711"   # Hotel Chelsea
 reason = "Claude's stage check: database check: The Chelsea here is the Las Vegas concert venue, not the Hotel Chelsea in New York."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q17198340"   # Shawn Mendes
 reason = "Claude's stage check: database check: The Shawn meant is Shawn Stockman of Boyz II Men, not Shawn Mendes."
-review = true
+review = false

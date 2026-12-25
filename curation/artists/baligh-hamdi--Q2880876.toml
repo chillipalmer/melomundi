@@ -5,13 +5,13 @@ artist = "wd:Q2880876"
 type = "collaborated"
 artist = "wd:Q12210014"   # Khalid bin Sa'ud Al Sa'ud
 reason = "Claude's stage check: database check: The match is a politician, while the lyricist fits the poet Khalid bin Saud al-Kabir."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q127514027"   # Kamal Mansour
 reason = "Claude's stage check: database check: The sentence means the lyricist Kamal Mansour, but the searched item is described as an Egyptian singer."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_performed_by"

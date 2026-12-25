@@ -10,22 +10,22 @@ reason = "Birthplace: wider than Mozart's birthplace (checked 25 Dec 2026, Noah 
 role = "performed"
 place = "wd:Q38"   # Italy
 reason = "Claude's stage check: database check: The sentence only says he set off for Italy and does not mention performing."
-review = true
+review = false
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q12971"   # Leopold I of Belgium
 reason = "Claude's stage check: database check: Léopold is Mozart's father Leopold Mozart, not King Leopold I of Belgium."
-review = true
+review = false
 
 [[reject]]
 role = "composed"
 place = "wd:Q34713"   # Salzburg
 reason = "Claude's stage check: database check: The caption only says Salzburg was his horizon, not that he composed there."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q490381"   # Michael Haydn
 reason = "Claude's stage check: database check: The Haydn who visited Vienna and played chamber music with Mozart was Joseph, not Michael."
-review = true
+review = false

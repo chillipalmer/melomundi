@@ -5,10 +5,10 @@ artist = "wd:Q23848"
 type = "set_text_by"
 artist = "wd:Q85155439"   # Olinto Dini
 reason = "Claude's stage check: database check: The text is by the poet Olinto Dini, but the item is an Italian physicist."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q600344"   # The Band
 reason = "Claude's stage check: database check: The words \"the band\" mean the ensemble being described, not the rock group The Band."
-review = true
+review = false

@@ -5,10 +5,10 @@ artist = "wd:Q995629"
 role = "performed"
 place = "wd:Q2079615"   # Paseo del Prado
 reason = "Claude's stage check: database check: The sentence means the Paseo del Prado in Havana, beside Miramar and Vedado, not the one in Madrid."
-review = true
+review = false
 
 [[reject]]
 role = "active"
 place = "wd:Q1183"   # Puerto Rico
 reason = "Claude's stage check: database check: Borinquen here is the name of a bar and restaurant, not the island of Puerto Rico."
-review = true
+review = false

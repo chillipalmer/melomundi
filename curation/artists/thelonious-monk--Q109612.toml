@@ -5,25 +5,25 @@ artist = "wd:Q109612"
 type = "work_performed_by"
 artist = "wd:Q56733980"   # Steve Lacy
 reason = "Claude's stage check: database check: The sentence means the jazz saxophonist Steve Lacy, but the item is a singer-songwriter born in 1998."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q7414587"   # San Juan Hill
 reason = "Claude's stage check: database check: The sentence means San Juan Hill in Manhattan, but the item is the hills near Santiago, Cuba."
-review = true
+review = false
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q216195"   # Tom Wolfe
 reason = "Claude's stage check: database check: The teacher was an unidentified piano teacher, Mr. Wolfe, not the writer Tom Wolfe."
-review = true
+review = false
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q2287907"   # Simon Wolf
 reason = "Claude's stage check: database check: The teacher was an Austrian-born pianist and violinist, but the item is an American businessman and diplomat."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
@@ -35,4 +35,4 @@ review = true
 role = "performed"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence only reports a first visit to Paris and does not mention performing."
-review = true
+review = false

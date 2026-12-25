@@ -5,10 +5,10 @@ artist = "wd:Q1347095"
 role = "born"
 place = "wd:Q1603"   # Kentucky
 reason = "Claude's stage check: database check: The sentence names Cordell, Kentucky, so Kentucky alone is less specific than stated."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q713099"   # Dwight Yoakam
 reason = "Claude's stage check: database check: Dwight is Keith Whitley's brother Dwight Whitley, not Dwight Yoakam."
-review = true
+review = false

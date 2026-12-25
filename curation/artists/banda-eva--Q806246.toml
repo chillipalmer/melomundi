@@ -5,19 +5,19 @@ artist = "wd:Q806246"
 type = "has_member"
 artist = "wd:Q10298734"   # Hugo Alves
 reason = "Claude's stage check: database check: The item appears to be a Portuguese jazz trumpeter of the same name, not the band's percussionist."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
 place = "wd:Q568168"   # Nova Iorque
 reason = "Claude's stage check: database check: The sentence means New York City, not the town in Maranhão, and it was a video that was shot there."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
 place = "wd:Q542829"   # Angra dos Reis
 reason = "Claude's stage check: database check: The sentence says a music video was filmed in Angra dos Reis, not that music was recorded there."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"

@@ -5,16 +5,16 @@ artist = "wd:Q229789"
 role = "performed"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: Amerikë here means the United States, not the Americas as a whole."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q828"   # Americas
 reason = "Claude's stage check: database check: \"Amerikë\" here means the United States, not the Americas."
-review = true
+review = false
 
 [[reject]]
 role = "studied"
 place = "wd:Q42755307"   # Galeria e Arteve Figurative (Tirana, Albania)
 reason = "Claude's stage check: database check: The item is an art gallery in Tirana, not the Academy of Arts where she studied."
-review = true
+review = false

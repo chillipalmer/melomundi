@@ -5,13 +5,13 @@ artist = "wd:Q377956"
 type = "collaborated"
 artist = "wd:Q550067"   # Niurka Melani Marcos Calle
 reason = "Claude's stage check: database check: The sentence means the Cuban flautist Niurka González, not the vedette and actress matched."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q6978793"   # National Symphony Orchestra
 reason = "Claude's stage check: database check: The sentence means Cuba's national orchestra; the match is the one in Peru."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
@@ -29,4 +29,4 @@ review = true
 type = "collaborated"
 artist = "wd:Q6978794"   # National Symphony Orchestra of Cuba
 reason = "Claude's stage check: database check: Only some members of the orchestra took part in the album, not the orchestra itself."
-review = true
+review = false

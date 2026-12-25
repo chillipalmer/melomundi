@@ -5,13 +5,13 @@ artist = "wd:Q6096"
 role = "performed"
 place = "wd:Q408"   # Australia
 reason = "Claude's stage check: database check: The sentence is about a visa decision and past behaviour in Australia, not a performance."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q79728"   # Auburn
 reason = "Claude's stage check: database check: The item is Auburn, Alabama, not Auburn, Washington."
-review = true
+review = false
 
 [[reject]]
 role = "performed"

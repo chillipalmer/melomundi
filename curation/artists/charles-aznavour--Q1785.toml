@@ -15,28 +15,28 @@ reason = "Birthplace: wider than Hôpital Tarnier (checked 25 Dec 2026, Noah ask
 role = "studied"
 place = "wd:Q2983639"   # College Child
 reason = "Claude's stage check: database check: The sentence only places his father's café opposite the school and does not say Aznavour studied there."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q295844"   # Church of Saint-Sulpice
 reason = "Claude's stage check: database check: The sentence means the municipality in Vaud, Switzerland, not the church in Paris."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q55018"   # Royal Opera House
 reason = "Claude's stage check: database check: The sentence is about a production starring Kiri Te Kanawa and does not say Aznavour performed there."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q3451281"   # rue de l'Odéon
 reason = "Claude's stage check: database check: The sentence names the Carrefour de l'Odéon neighbourhood, but the item is a different street, rue de l'Odéon."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1628172"   # Théâtre du Nouveau Monde
 reason = "Claude's stage check: database check: The sentence means the Petit-Monde theatre, not the Théâtre du Nouveau Monde in Montreal."
-review = true
+review = false

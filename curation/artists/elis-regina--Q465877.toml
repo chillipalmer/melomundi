@@ -5,16 +5,16 @@ artist = "wd:Q465877"
 role = "performed"
 place = "wd:Q942392"   # Anhembi
 reason = "Claude's stage check: database check: The sentence means the Anhembi venue in São Paulo city, not the municipality of Anhembi."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q40269"   # Porto Alegre
 reason = "Claude's stage check: database check: The sentence gives the home as Vila do IAPI in Passo d'Areia, so the city alone is less specific."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q7689142"   # Tavito Nanao
 reason = "Claude's stage check: database check: Tavito is the Brazilian songwriter of Casa no Campo, not the Japanese singer Tavito Nanao."
-review = true
+review = false

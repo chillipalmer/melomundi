@@ -5,22 +5,22 @@ artist = "wd:Q337673"
 role = "performed"
 place = "wd:Q7137810"   # Park Inn Hotel
 reason = "Claude's stage check: database check: The sentence means the Hotel Park in Niš, but the item is a hotel in Mason City, Iowa."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q3145438"   # The Bristol Belgrade
 reason = "Claude's stage check: database check: The sentence means the Hotel Bristol in Tuzla, but the item is the one in Belgrade."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q11215801"   # Vasilija Radojčić
 reason = "Claude's stage check: database check: The sentence only names a festival placing and says nothing of Vasilija Radojčić performing his work."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q97192383"   # Q97192383
 reason = "Claude's stage check: database check: The hotel is in Zrenjanin, but the item lies near Pančevo, about 60 km away."
-review = true
+review = false

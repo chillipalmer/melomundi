@@ -23,16 +23,16 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q356287"   # Balthazar Getty
 reason = "Claude's stage check: database check: The singer is the Brazilian Balthazar, not the American actor Balthazar Getty."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q36290"   # Diana Ross
 reason = "Claude's stage check: database check: The sentence means the Brazilian singer Diana, not Diana Ross."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q19705466"   # Délcio Luiz
 reason = "Claude's stage check: database check: The sentence means Délcio Gama of Raul Seixas's early band, not the musician Délcio Luiz."
-review = true
+review = false

@@ -5,10 +5,10 @@ artist = "wd:Q291970"
 role = "performed"
 place = "wd:Q266953"   # Bansko
 reason = "Claude's stage check: database check: The concert was in Bansko, Bulgaria, not the village of Bansko in North Macedonia."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q40"   # Austria
 reason = "Claude's stage check: database check: The sentence only says she has been an owner in Austria since 2010, not that she lived there."
-review = true
+review = false

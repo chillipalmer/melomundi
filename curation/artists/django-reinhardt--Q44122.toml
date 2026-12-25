@@ -5,22 +5,22 @@ artist = "wd:Q44122"
 type = "influenced_by"
 artist = "wd:Q338957"   # Eddie Lang
 reason = "Claude's stage check: database check: Lang only appears in an acquaintance's record collection; no influence on Reinhardt is stated."
-review = true
+review = false
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q312870"   # Jerry Garcia
 reason = "Claude's stage check: database check: Garcia was inspired by Reinhardt's example of overcoming injury; no influence on his music is stated."
-review = true
+review = false
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q4030"   # Duke Ellington
 reason = "Claude's stage check: database check: The sentence only says he heard Ellington in a record collection, not that he was influenced by him."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q747360"   # Café Society
 reason = "Claude's stage check: database check: Café Society Uptown was the separate club on East 58th Street, but the match is placed at the downtown club in Greenwich Village."
-review = true
+review = false

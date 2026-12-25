@@ -5,19 +5,19 @@ artist = "wd:Q153616"
 type = "performed_work_by"
 artist = "wd:Q41309"   # Franz Liszt
 reason = "Claude's stage check: database check: A Tangerine Dream piece only quotes from Totentanz, which is not a performance of Liszt's work."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q17798859"   # Shoe Warehouse, 45, 47, 49 Bankhall Street, Glasgow
 reason = "Claude's stage check: database check: The Picture House is in Edinburgh, but the item is a building in Glasgow."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1677897"   # Victoria Palace
 reason = "Claude's stage check: database check: The sentence means the Victoria Palace theatre in London, not the government palace in Bucharest."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -29,4 +29,4 @@ review = true
 role = "performed"
 place = "wd:Q110713255"   # Technische Universität Berlin, Mathematikgebäude
 reason = "Claude's stage check: database check: The concert was in the university's Mensa, but the item is its mathematics building."
-review = true
+review = false

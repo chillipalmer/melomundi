@@ -5,10 +5,10 @@ artist = "wd:Q314206"
 role = "recorded"
 place = "wd:Q65"   # Los Angeles
 reason = "Claude's stage check: database check: Only the music video was shot in Los Angeles, and no recording there is stated."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7704340"   # Terry Edwards
 reason = "Claude's stage check: database check: The item is a multi-instrumentalist, not the choral conductor who led London Voices."
-review = true
+review = false

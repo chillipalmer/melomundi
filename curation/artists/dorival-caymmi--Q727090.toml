@@ -5,10 +5,10 @@ artist = "wd:Q727090"
 role = "born"
 place = "wd:Q40430"   # Bahia
 reason = "Claude's stage check: database check: The sentence gives Salvador, Bahia, and the fact says only Bahia."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q184440"   # Jorge Amado
 reason = "Claude's stage check: database check: He set an existing poem by Amado to music, with no sign that Amado took part, so it is set_text_by."
-review = true
+review = false

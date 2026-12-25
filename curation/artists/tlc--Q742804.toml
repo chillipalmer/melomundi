@@ -5,16 +5,16 @@ artist = "wd:Q742804"
 type = "collaborated"
 artist = "wd:Q1388488"   # Noel Edmonds
 reason = "Claude's stage check: database check: Edmonds here is Kenneth \"Babyface\" Edmonds, not the broadcaster Noel Edmonds."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q12325014"   # Lucy Love
 reason = "Claude's stage check: database check: The sentence means a contestant on a television show, not the Copenhagen musician."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1388488"   # Noel Edmonds
 reason = "Claude's stage check: database check: Edmonds is the songwriter Kenneth \"Babyface\" Edmonds, not the television presenter Noel Edmonds."
-review = true
+review = false

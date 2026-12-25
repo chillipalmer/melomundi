@@ -5,22 +5,22 @@ artist = "wd:Q1120684"
 type = "collaborated"
 artist = "wd:Q131451385"   # Sam Williams
 reason = "Claude's stage check: database check: The item is an American singer-songwriter, not the British producer of Supergrass."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q23169"   # Oxfordshire
 reason = "Claude's stage check: database check: The sentence says Hill Farm in Steventon, Oxfordshire, but the fact says only Oxfordshire."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1231836"   # Steventon
 reason = "Claude's stage check: database check: The festival was in Steventon, Oxfordshire, but the item is Steventon in Hampshire."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q45"   # Portugal
 reason = "Claude's stage check: database check: The sentence places the performance at the Paredes de Coura festival, so Portugal alone is less specific."
-review = true
+review = false

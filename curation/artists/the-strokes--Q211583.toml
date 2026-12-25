@@ -5,10 +5,10 @@ artist = "wd:Q211583"
 role = "performed"
 place = "wd:Q298"   # Chile
 reason = "Claude's stage check: database check: The cited sentence covers the United States, Europe and Asia and does not mention Chile."
-review = true
+review = false
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q220730"   # The Killers
 reason = "Claude's stage check: database check: The sentence says only that Brandon Flowers felt depressed on hearing the album, not that it influenced The Killers' music."
-review = true
+review = false

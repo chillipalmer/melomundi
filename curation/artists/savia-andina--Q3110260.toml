@@ -5,13 +5,13 @@ artist = "wd:Q3110260"
 role = "based"
 place = "wd:Q750"   # Bolivia
 reason = "Claude's stage check: database check: The sentence speaks only of the group's popularity in Bolivia, not of being based there."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence states only an invitation to open at the Olympia in Paris, not a performance."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
@@ -23,7 +23,7 @@ review = true
 type = "has_member"
 artist = "wd:Q2007584"   # Oscar D'León
 reason = "Claude's stage check: database check: Oscar is a Bolivian member of Savia Andina, not the Venezuelan salsa singer Oscar D'León."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
@@ -35,19 +35,19 @@ review = true
 role = "performed"
 place = "wd:Q975"   # San Antonio
 reason = "Claude's stage check: database check: San Antonio appears only in the name of the orchestra they played with; the sentence does not say the concert was there."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q6174758"   # Óscar Nicolás Castro
 reason = "Claude's stage check: database check: The match is a Chilean poet who died in 1947, not the Bolivian musician Óscar Castro."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q57904986"   # Edwin Herrera
 reason = "Claude's stage check: database check: The item is a football player, not the musician in Savia Andina."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"

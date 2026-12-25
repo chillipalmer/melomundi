@@ -5,7 +5,7 @@ artist = "wd:Q483203"
 role = "lived"
 place = "wd:Q22890"   # Ireland
 reason = "Claude's stage check: database check: The sentence says Galway, Ireland, but the fact gives only Ireland."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -17,4 +17,4 @@ review = true
 role = "performed"
 place = "wd:Q200959"   # Carnegie Hall
 reason = "Claude's stage check: database check: The sentence says a benefit concert he supports is held there and names other performers, not that Sting performed."
-review = true
+review = false

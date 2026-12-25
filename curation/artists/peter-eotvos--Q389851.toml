@@ -5,7 +5,7 @@ artist = "wd:Q389851"
 role = "active"
 place = "wd:Q32"   # Luxembourg
 reason = "Claude's stage check: database check: Listed among cities, Luxemburgo means Luxembourg City, but the match is the country."
-review = true
+review = false
 
 [[reject_connection]]
 type = "arranged_work_by"
@@ -17,4 +17,4 @@ review = true
 role = "lived"
 place = "wd:Q1781"   # Budapest
 reason = "Claude's stage check: database check: The sentence says he died in Budapest, not that he lived there."
-review = true
+review = false

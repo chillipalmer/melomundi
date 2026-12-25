@@ -5,22 +5,22 @@ artist = "wd:Q333598"
 type = "played_with"
 artist = "wd:Q16296"   # Patrick Stewart
 reason = "Claude's stage check: database check: The sentence means the backing singer Patrick Howard, not the actor Patrick Stewart."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q504920"   # Carl Wilson
 reason = "Claude's stage check: database check: The backing vocalist is Carl Howard, not Carl Wilson of the Beach Boys."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1065627"   # Charles Nelson Reilly
 reason = "Claude's stage check: database check: Charles Nelson is a keyboard player and session musician, not the American actor Charles Nelson Reilly."
-review = true
+review = false
 
 [[reject]]
 role = "born"
 place = "wd:Q766"   # Jamaica
 reason = "Claude's stage check: database check: The sentence gives the more specific Saint Andrew Parish, Jamaica."
-review = true
+review = false

@@ -11,19 +11,19 @@ review = true
 type = "collaborated"
 artist = "wd:Q121306325"   # Tali Golergant
 reason = "Claude's stage check: database check: Tali is the singer from New Zealand, not the Israeli-Luxembourgish Tali Golergant born in 2000."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q23154"   # Bristol
 reason = "Claude's stage check: database check: The sentence is about a charity football match, not a musical performance in Bristol."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7314192"   # Reprazent
 reason = "Claude's stage check: database check: The sentence names the band member Pete Josef, not the band Reprazent."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"

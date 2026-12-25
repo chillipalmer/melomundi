@@ -11,13 +11,13 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389658838", quot
 role = "performed"
 place = "wd:Q812"   # Florida
 reason = "Claude's stage check: database check: The sentence names Hollywood, Florida, and the fact gives only the state of Florida."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q633"   # Neil Young
 reason = "Claude's stage check: database check: The Who played at Young's benefit event; the sentence does not say they performed with him."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -29,10 +29,10 @@ review = true
 type = "played_with"
 artist = "wd:Q7519910"   # Simon Toulson-Clarke
 reason = "Claude's stage check: database check: The sentence means horn player Simon Clarke, not the singer Simon Toulson-Clarke."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q272579"   # Glynis Johns
 reason = "Claude's stage check: database check: Johns is the producer Glyn Johns, not the actress Glynis Johns."
-review = true
+review = false

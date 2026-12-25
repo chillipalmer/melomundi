@@ -5,25 +5,25 @@ artist = "wd:Q1816849"
 role = "performed"
 place = "wd:Q1809902"   # Le Grand Rex
 reason = "Claude's stage check: database check: The sentence means the Gran Rex theatre in Buenos Aires, not Le Grand Rex in Paris."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q139760781"   # Highland Road
 reason = "Claude's stage check: database check: The item is an archaeological site in Barbuda, not the discotheque in San Nicolás, Buenos Aires."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q855652"   # San Cristóbal Island
 reason = "Claude's stage check: database check: The sentence means the city of San Cristóbal in Venezuela, not the Galápagos island."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1026688"   # San Telmo
 reason = "Claude's stage check: database check: The sentence describes a press conference and a video shoot in San Telmo, not a performance."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -35,4 +35,4 @@ review = true
 role = "performed"
 place = "wd:Q2027949"   # San Nicolás Partido
 reason = "Claude's stage check: database check: The sentence means the city of San Nicolás, while the item is the whole partido."
-review = true
+review = false

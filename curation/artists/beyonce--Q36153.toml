@@ -11,10 +11,10 @@ review = true
 role = "performed"
 place = "wd:Q7588848"   # St. John's United Methodist Church
 reason = "Claude's stage check: database check: The item is a church in Davenport, Iowa, not the church where Beyoncé sang in the choir."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at Pilton, not the town of Glastonbury."
-review = true
+review = false

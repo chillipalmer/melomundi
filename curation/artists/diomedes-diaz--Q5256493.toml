@@ -5,25 +5,25 @@ artist = "wd:Q5256493"
 type = "collaborated"
 artist = "wd:Q3576985"   # Álvaro López
 reason = "Claude's stage check: database check: The item is a Chilean singer and guitarist, while the sentence means the vallenato accordionist."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q206112"   # Willie Nelson
 reason = "Claude's stage check: database check: The sentence gives only \"Nelson\", and nothing supports the American country singer Willie Nelson."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1442690"   # Franco de Vita
 reason = "Claude's stage check: database check: The Franco meant is the accordionist Franco Argüelles, not Franco de Vita."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q206112"   # Willie Nelson
 reason = "Claude's stage check: database check: Nelson here is a vallenato colleague of Díaz, not the American singer Willie Nelson."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
@@ -41,16 +41,16 @@ review = true
 role = "lived"
 place = "wd:Q1012444"   # La Junta
 reason = "Claude's stage check: database check: The sentence means La Junta in La Guajira, Colombia, not La Junta, Colorado."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3576985"   # Álvaro López
 reason = "Claude's stage check: database check: The item is a Chilean singer and guitarist, not the Colombian accordionist."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q2664073"   # Rafael Orozco
 reason = "Claude's stage check: database check: The singer is the Colombian vallenato artist Rafael Orozco, but the item is a Spanish musician (1946-1996)."
-review = true
+review = false

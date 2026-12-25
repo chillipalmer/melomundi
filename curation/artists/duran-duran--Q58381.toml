@@ -5,10 +5,10 @@ artist = "wd:Q58381"
 type = "played_with"
 artist = "wd:Q7004371"   # Never the Bride
 reason = "Claude's stage check: database check: The sentence names the drummer Fergus Gerrand, but the item is the band Never the Bride."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q312252"   # Andy Griffith
 reason = "Claude's stage check: database check: Andy is Duran Duran's guitarist Andy Taylor, not the actor Andy Griffith."
-review = true
+review = false

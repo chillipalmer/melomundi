@@ -5,16 +5,16 @@ artist = "wd:Q5252933"
 type = "played_with"
 artist = "wd:Q5252931"   # Del McCoury Band
 reason = "Claude's stage check: database check: The sentences name the individual players Mike Brantley and Mike Bub, but the item is the whole Del McCoury Band."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q4731232"   # Allegany County Fairgrounds
 reason = "Claude's stage check: database check: The sentence says he started a festival held there, not that he performed there."
-review = true
+review = false
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q20684902"   # Girish Chandra Murmu
 reason = "Claude's stage check: database check: G. C. is Del McCoury's brother, not the Indian official Girish Chandra Murmu."
-review = true
+review = false

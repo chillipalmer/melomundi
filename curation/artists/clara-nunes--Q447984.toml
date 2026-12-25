@@ -10,22 +10,22 @@ reason = "Birthplace: wider than Cedro, now Caetanópolis (checked 25 Dec 2026, 
 role = "lived"
 place = "wd:Q1773323"   # Renascença
 reason = "Claude's stage check: database check: The sentence means a city neighbourhood (bairro), but the item is a municipality in Paraná."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q10295172"   # Hermínio Bello de Carvalho
 reason = "Claude's stage check: database check: The sentence places the song on a Maurício Tapajós album and does not say Clara Nunes performed it."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q4349765"   # Armando José Fernandes
 reason = "Claude's stage check: database check: The writer of this samba is a Brazilian songwriter, not the Portuguese musician Armando José Fernandes."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q10346612"   # Paulo Gracindo
 reason = "Claude's stage check: database check: Gracindo was an actor who co-starred with her in a stage show, which is not a shared musical credit."
-review = true
+review = false

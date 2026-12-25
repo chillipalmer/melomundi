@@ -5,7 +5,7 @@ artist = "wd:Q1209252"
 type = "has_member"
 artist = "wd:Q311241"   # Bobby Brown
 reason = "Claude's stage check: database check: The member is Bobby Clancy, not the singer Bobby Brown."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
@@ -17,4 +17,4 @@ review = true
 type = "has_member"
 artist = "wd:Q363708"   # Eddie Fisher
 reason = "Claude's stage check: database check: The Eddie meant is Eddie Furey of the Furey Brothers, not Eddie Fisher."
-review = true
+review = false

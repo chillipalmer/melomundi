@@ -17,13 +17,13 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1384319194", quot
 role = "recorded"
 place = "wd:Q568168"   # Nova Iorque
 reason = "Claude's stage check: database check: The item is a small town in Maranhão, Brazil, not New York City where the album was recorded."
-review = true
+review = false
 
 [[reject]]
 role = "studied"
 place = "wd:Q10279519"   # Faculty of Medicine of Bahia
 reason = "Claude's stage check: database check: He entered the Faculty of Philosophy, but the item is the Faculty of Medicine of Bahia."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
@@ -35,10 +35,10 @@ review = true
 type = "played_with"
 artist = "wd:Q27093742"   # Armando Marçal
 reason = "Claude's stage check: database check: The item is a composer who died in 1947, not the later percussionist who played on the album."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1815994"   # Pontifícia Universidade Católica de São Paulo
 reason = "Claude's stage check: database check: The sentence says only that he took part in a TV special honouring a poet there, not that he performed."
-review = true
+review = false

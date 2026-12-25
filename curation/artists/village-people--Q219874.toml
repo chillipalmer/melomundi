@@ -5,13 +5,13 @@ artist = "wd:Q219874"
 type = "has_member"
 artist = "wd:Q6174630"   # Jeff Olson
 reason = "Claude's stage check: database check: The item is a different Jeff Olson, a drummer, not the group's cowboy."
-review = true
+review = false
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q5902033"   # Horace Ott
 reason = "Claude's stage check: database check: Ott arranged for the producer Morali; the sentence does not say the works were written by Village People."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
@@ -23,10 +23,10 @@ review = true
 type = "has_member"
 artist = "wd:Q6197168"   # Jim Newman
 reason = "Claude's stage check: database check: The item is a musician of the same name; the Village People cowboy is the stage actor Jim Newman, a separate item."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q26689986"   # Mark Lee
 reason = "Claude's stage check: database check: The item is a South Korean-Canadian rapper, not the Village People member who died in 2021."
-review = true
+review = false

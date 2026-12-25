@@ -11,13 +11,13 @@ review = true
 type = "related"
 artist = "wd:Q63907"   # Katharina Wagner
 reason = "Claude's stage check: database check: She is a great-granddaughter named only as festival director, not as a musician."
-review = true
+review = false
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q72612"   # Eva Wagner-Pasquier
 reason = "Claude's stage check: database check: She is his great-granddaughter but is an opera manager and festival director, not a musician."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
@@ -29,7 +29,7 @@ review = true
 role = "performed"
 place = "wd:Q519613"   # Gewandhaus
 reason = "Claude's stage check: database check: The 1862 concert was in the old Gewandhaus (Q63000434), but the item is the present hall on another site."
-review = true
+review = false
 
 [[reject]]
 role = "active"
@@ -59,16 +59,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q170209"   # Vincenzo Bellini
 reason = "Claude's stage check: database check: The sentence only lists opera composers and does not say Wagner performed Bellini."
-review = true
+review = false
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q366147"   # Hans Richter
 reason = "Claude's stage check: database check: The sentence shows Richter as a conductor working with Wagner, not as his pupil."
-review = true
+review = false
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q694070"   # Felix Mottl
 reason = "Claude's stage check: database check: The sentence calls Mottl a notable interpreter, not a pupil of Wagner."
-review = true
+review = false

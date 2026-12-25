@@ -5,16 +5,16 @@ artist = "wd:Q44190"
 role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentences mean the Glastonbury Festival, but the item is the town of Glastonbury."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q16554"   # Denver
 reason = "Claude's stage check: database check: The sentence only says the van and equipment were stolen the night before a planned performance, not that they played."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q58381"   # Duran Duran
 reason = "Claude's stage check: database check: The sentence names the drummer Chris Vatalaro, not Duran Duran."
-review = true
+review = false

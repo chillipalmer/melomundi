@@ -5,10 +5,10 @@ artist = "wd:Q469505"
 role = "performed"
 place = "wd:Q1772825"   # Hisar
 reason = "Claude's stage check: database check: Hisar is a restaurant in Leskovac, Serbia, but the item is a city in India."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q13085015"   # Ismet Alajbegović Šerbo
 reason = "Claude's stage check: database check: The sentence only shows Šerbo offering her a job with pay, not the two making music together."
-review = true
+review = false

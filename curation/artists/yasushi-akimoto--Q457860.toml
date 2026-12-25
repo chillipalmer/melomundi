@@ -5,10 +5,10 @@ artist = "wd:Q457860"
 type = "work_performed_by"
 artist = "wd:Q55522822"   # AKB48グループの派生ユニット
 reason = "Claude's stage check: database check: The item is a general page on AKB48 derivative units, not Yui Yokoyama or her unit."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2072790"   # Adam Young
 reason = "Claude's stage check: database check: The sentence reports only a jointly named award, not that the two worked together on a piece."
-review = true
+review = false

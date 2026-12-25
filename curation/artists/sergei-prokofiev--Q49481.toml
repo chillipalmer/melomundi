@@ -5,10 +5,10 @@ artist = "wd:Q49481"
 type = "collaborated"
 artist = "wd:Q435584"   # Samuil Marshak
 reason = "Claude's stage check: database check: The sentence only says the works are on poems by Marshak, which is setting a text, not stated collaboration."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q649"   # Moscow
 reason = "Claude's stage check: database check: The sentence only says he spent time in Moscow, not that he performed there."
-review = true
+review = false

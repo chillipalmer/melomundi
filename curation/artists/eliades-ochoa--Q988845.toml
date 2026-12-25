@@ -5,10 +5,10 @@ artist = "wd:Q988845"
 type = "played_with"
 artist = "wd:Q20995174"   # Ana María Ochoa
 reason = "Claude's stage check: database check: María Ochoa is a performer with her own album, not the Colombian ethnomusicologist Ana María Ochoa."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q392"   # Bob Dylan
 reason = "Claude's stage check: database check: From Another World is a tribute album of Dylan's songs, so the entry does not show Dylan playing with Ochoa."
-review = true
+review = false

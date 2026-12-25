@@ -29,7 +29,7 @@ review = true
 role = "performed"
 place = "wd:Q174"   # São Paulo
 reason = "Claude's stage check: database check: The tour sentence means the state of São Paulo, listed with other states, while the item is the city."
-review = true
+review = false
 
 [[reject_connection]]
 type = "member_of"
@@ -41,7 +41,7 @@ review = true
 role = "performed"
 place = "wd:Q234912"   # Córdoba Department
 reason = "Claude's stage check: database check: The sentence means the city of Córdoba in Argentina, not the department in Colombia."
-review = true
+review = false
 
 [[reject]]
 role = "performed"

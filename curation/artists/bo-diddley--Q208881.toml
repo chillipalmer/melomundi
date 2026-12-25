@@ -5,7 +5,7 @@ artist = "wd:Q208881"
 role = "performed"
 place = "wd:Q846178"   # McComb
 reason = "Claude's stage check: database check: He came to McComb for the unveiling of a plaque, and the sentence states no performance."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -17,28 +17,28 @@ review = true
 role = "performed"
 place = "wd:Q537749"   # Florida Keys
 reason = "Claude's stage check: database check: The sentence mentions a fundraising concert there but does not say Bo Diddley performed."
-review = true
+review = false
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q4545068"   # ...And the Native Hipsters
 reason = "Claude's stage check: database check: Diddley's street-corner band the Hipsters is not this unrelated later group."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "osm:node:10186157839"   # Bo Diddley Community Plaza
 reason = "Claude's stage check: database check: The sentence says only that the plaza was renamed for him, not that he performed there."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q2256"   # Birmingham
 reason = "Claude's stage check: database check: The sentence says Birmingham, Alabama, but the item is Birmingham in England."
-review = true
+review = false
 
 [[reject]]
 role = "died"
 place = "wd:Q812"   # Florida
 reason = "Claude's stage check: database check: The sentence says he died in Archer, Florida, and the fact gives only Florida."
-review = true
+review = false

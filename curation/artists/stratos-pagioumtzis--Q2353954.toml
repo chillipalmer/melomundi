@@ -5,10 +5,10 @@ artist = "wd:Q2353954"
 role = "performed"
 place = "wd:Q21560654"   # Spilia
 reason = "Claude's stage check: database check: Spilia here is a nightclub where he worked for Greek expatriates, not the village in Achaea."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q331263"   # Giorgos Batis
 reason = "Claude's stage check: database check: The sentence says Batis could not sing the song, not that he wrote it."
-review = true
+review = false

@@ -11,10 +11,10 @@ review = true
 type = "has_member"
 artist = "wd:Q1738960"   # Kenny Davis
 reason = "Claude's stage check: database check: The item appears to be a namesake, the jazz bassist Kenny Davis, rather than the member of this vocal group."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q2883752"   # Paul Wilson
 reason = "Claude's stage check: database check: The baritone of the 1950s vocal group was matched to a Scottish musician born in 1978."
-review = true
+review = false

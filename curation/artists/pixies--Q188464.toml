@@ -5,13 +5,13 @@ artist = "wd:Q188464"
 role = "recorded"
 place = "wd:Q5470741"   # Fort Apache Indian Reservation
 reason = "Claude's stage check: database check: Fort Apache here is the recording studio in the Boston area, not the reservation in Arizona."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1018071"   # The Paul Butterfield Blues Band
 reason = "Claude's stage check: database check: Born in Chicago was recorded by the Butterfield Blues Band but written by Nick Gravenites."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"

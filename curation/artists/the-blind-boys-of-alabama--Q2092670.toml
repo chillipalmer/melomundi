@@ -5,19 +5,19 @@ artist = "wd:Q2092670"
 type = "collaborated"
 artist = "wd:Q2120656"   # Tune-Yards
 reason = "Claude's stage check: database check: The sentence means the person Merrill Garbus, who has her own item; the match is the music project Tune-Yards."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q124414515"   # Scott George
 reason = "Claude's stage check: database check: The member was George Scott, but the item is Scott George, a different singer."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2120656"   # Tune-Yards
 reason = "Claude's stage check: database check: The sentence names Merrill Garbus, who has a separate item, but the match is the project Tune-Yards."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -29,4 +29,4 @@ review = true
 type = "has_member"
 artist = "wd:Q4886186"   # Ben Moore
 reason = "Claude's stage check: database check: The gospel vocalist Ben Moore is matched to an American composer of the same name."
-review = true
+review = false

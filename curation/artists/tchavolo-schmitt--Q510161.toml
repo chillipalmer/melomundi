@@ -5,7 +5,7 @@ artist = "wd:Q510161"
 role = "performed"
 place = "wd:Q47476"   # Alhambra
 reason = "Claude's stage check: database check: The sentence means the Alhambra hall in Paris, not the Alhambra in Granada."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -17,10 +17,10 @@ review = true
 role = "recorded"
 place = "wd:Q47476"   # Alhambra
 reason = "Claude's stage check: database check: The live album was recorded at the Alhambra in Paris, not the palace in Granada."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q968336"   # Porte de Montreuil
 reason = "Claude's stage check: database check: The sentence says he was influential there, not that he performed, and the item is a metro station."
-review = true
+review = false

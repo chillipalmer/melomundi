@@ -5,31 +5,31 @@ artist = "wd:Q332953"
 role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at a site outside the town, but the item is the town of Glastonbury."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1454"   # North Carolina
 reason = "Claude's stage check: database check: The sentence says Durham, North Carolina, but the fact gives only the state."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
 place = "wd:Q23346"   # Sussex
 reason = "Claude's stage check: database check: The sentence names Ticehurst, Sussex, so Sussex alone is less specific than stated."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
 place = "wd:Q99"   # California
 reason = "Claude's stage check: database check: The sentence says he spent years in California, not that he recorded there."
-review = true
+review = false
 
 [[reject]]
 role = "active"
 place = "wd:Q7740747"   # The Howff
 reason = "Claude's stage check: database check: The Howff here is a folk club where he slept and played; the item is a cemetery in Dundee."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -41,4 +41,4 @@ review = true
 type = "played_with"
 artist = "wd:Q7172063"   # Pete Kirtley
 reason = "Claude's stage check: database check: The sentence means the guitarist Peter Kirtley, but the item appears to be the namesake musician Pete Kirtley."
-review = true
+review = false

@@ -11,19 +11,19 @@ review = true
 role = "performed"
 place = "wd:Q2946"   # Palace of Versailles
 reason = "Claude's stage check: database check: The sentence lists Versailles as a town among cities, but the item is the Palace of Versailles."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q6912578"   # Morlocks
 reason = "Claude's stage check: database check: The item is a Swedish rock band, not the composer J. Strauss."
-review = true
+review = false
 
 [[reject]]
 role = "active"
 place = "wd:Q555356"   # Tel Aviv Performing Arts Center
 reason = "Claude's stage check: database check: The sentence means the Israeli national opera company in 1962, not this arts centre, which was built decades later."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
@@ -41,7 +41,7 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q1374708"   # George Alexander Macfarren
 reason = "Claude's stage check: database check: The sentence is only a bare name and does not state that Domingo performed a work by Macfarren."
-review = true
+review = false
 
 [[reject]]
 role = "studied"

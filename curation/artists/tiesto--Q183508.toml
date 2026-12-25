@@ -5,13 +5,13 @@ artist = "wd:Q183508"
 role = "performed"
 place = "wd:Q81734"   # Macedonia
 reason = "Claude's stage check: database check: The country Macedonia is meant, but the match is the region of Greece."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q14045"   # Moby
 reason = "Claude's stage check: database check: He remixed Moby's songs, which is reworking them, not performing them."
-review = true
+review = false
 
 [[reject_connection]]
 type = "performed_work_by"

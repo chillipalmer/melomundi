@@ -10,13 +10,13 @@ review = true
 role = "studied"
 place = "wd:Q27448042"   # Colegio Divina Pastora
 reason = "Claude's stage check: database check: The sentence means her childhood school, but the item is a school in Madrid, where she did not grow up."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q3728"   # Calle Larga
 reason = "Claude's stage check: database check: The sentence means a street in Chipiona, Spain, but the item is a city in Chile."
-review = true
+review = false
 
 [[reject]]
 role = "born"
@@ -40,10 +40,10 @@ review = true
 role = "performed"
 place = "wd:Q16398"   # sherry
 reason = "Claude's stage check: database check: The item is the wine sherry, not the city of Jerez."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3847586"   # Maria Vidal
 reason = "Claude's stage check: database check: The sentence means the Spanish copla singer María Vidal; the item is an American pop singer."
-review = true
+review = false

@@ -5,10 +5,10 @@ artist = "wd:Q188626"
 role = "performed"
 place = "wd:Q174"   # São Paulo
 reason = "Claude's stage check: database check: The concert was in Paulínia in São Paulo state, not in the city of São Paulo."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q46"   # Europe
 reason = "Claude's stage check: database check: The sentence says they were well received in Europe, not that they performed there."
-review = true
+review = false

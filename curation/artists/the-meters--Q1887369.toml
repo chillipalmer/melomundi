@@ -5,10 +5,10 @@ artist = "wd:Q1887369"
 type = "has_member"
 artist = "wd:Q162667"   # Glen Campbell
 reason = "Claude's stage check: database check: The 1965 drummer known only as Glen is not the singer Glen Campbell."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q4889921"   # Benny's Bar bombing
 reason = "Claude's stage check: database check: The match is a 1972 pub bombing in Belfast, not the New Orleans bar."
-review = true
+review = false

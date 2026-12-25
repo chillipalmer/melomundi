@@ -11,16 +11,16 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1381886132", quot
 type = "performed_work_by"
 artist = "wd:Q7787408"   # Thomas Barnett
 reason = "Claude's stage check: database check: The item is a hardcore punk singer, not the Detroit techno producer who wrote Nude Photo."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q23416892"   # Michael James Scott
 reason = "Claude's stage check: database check: The item is an American actor and singer, not the Michael James who worked on Strings of Life."
-review = true
+review = false
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q3495427"   # Stacey Pullen
 reason = "Claude's stage check: database check: The sentence only reports Pullen's view of May's labels and says nothing of teaching or mentoring."
-review = true
+review = false

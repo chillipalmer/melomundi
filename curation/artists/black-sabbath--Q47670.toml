@@ -5,16 +5,16 @@ artist = "wd:Q47670"
 type = "played_with"
 artist = "wd:Q181341"   # Godspeed You! Black Emperor
 reason = "Claude's stage check: database check: The item is the Canadian post-rock band, not the metal band Godspeed that toured in 1994."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q499196"   # Costa Mesa
 reason = "Claude's stage check: database check: The sentence only says the band was invited to open there, not that it performed."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q577802"   # Bloomington
 reason = "Claude's stage check: database check: The sentence says Bloomington, Minnesota; the item is Bloomington, Illinois."
-review = true
+review = false

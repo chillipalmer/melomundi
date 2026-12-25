@@ -17,19 +17,19 @@ review = true
 type = "has_member"
 artist = "wd:Q5526175"   # Gary Wilson
 reason = "Claude's stage check: database check: The sentence means a member of Pulp's early British line-up, but the item is an American namesake."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q1057805"   # James Taylor Quartet
 reason = "Claude's stage check: database check: The member named is Andrew McKinney, not the James Taylor Quartet."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q16240149"   # Richard Jones
 reason = "Claude's stage check: database check: The item is a British bassist, while Pulp's Richard Jones is a different musician who plays viola and keyboards."
-review = true
+review = false
 
 [[reject]]
 role = "performed"

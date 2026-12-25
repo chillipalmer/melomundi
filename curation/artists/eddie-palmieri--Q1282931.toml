@@ -5,16 +5,16 @@ artist = "wd:Q1282931"
 type = "member_of"
 artist = "wd:Q3211471"   # La Perfecta
 reason = "Claude's stage check: database check: The item is a French-Martinican band, not Palmieri's New York group La Perfecta."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q882"   # Charlie Chaplin
 reason = "Claude's stage check: database check: Charlie is his brother Charlie Palmieri, not Charlie Chaplin."
-review = true
+review = false
 
 [[reject]]
 role = "born"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence states Manhattan, New York City, and the fact gives only New York City."
-review = true
+review = false

@@ -11,19 +11,19 @@ note = "Confirmed in link review"
 role = "performed"
 place = "wd:Q742713"   # Los Arcos
 reason = "Claude's stage check: database check: The sentence means a restaurant bar in Coachella, California, but the item is a town in Navarre, Spain."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q889872"   # Coachella Valley Music and Arts Festival
 reason = "Claude's stage check: database check: He performed in the city of Coachella, California, not at the Coachella festival."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q55610652"   # El Quijote
 reason = "Claude's stage check: database check: The venue was in Los Angeles, while the item is a restaurant in New York."
-review = true
+review = false
 
 [[reject]]
 role = "recorded"
@@ -35,4 +35,4 @@ review = true
 role = "lived"
 place = "wd:Q948219"   # Coachella
 reason = "Claude's stage check: database check: The sentence says he worked in the fields of Coachella, not that he lived there."
-review = true
+review = false

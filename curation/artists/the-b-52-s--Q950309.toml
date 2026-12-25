@@ -5,22 +5,22 @@ artist = "wd:Q950309"
 type = "played_with"
 artist = "wd:Q140026797"   # John Andrews & The Yawns
 reason = "Claude's stage check: database check: The item is an indie rock band, not the guitarist John Andrews who plays with The B-52's."
-review = true
+review = false
 
 [[reject]]
 role = "based"
 place = "wd:Q1524"   # Athens
 reason = "Claude's stage check: database check: The band's Athens is in Georgia, USA, not the Greek capital."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q172"   # Toronto
 reason = "Claude's stage check: database check: The festival was near Toronto, not in the city."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1524"   # Athens
 reason = "Claude's stage check: database check: The sentence means Athens, Georgia, not the Greek capital."
-review = true
+review = false

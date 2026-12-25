@@ -5,19 +5,19 @@ artist = "wd:Q1808409"
 role = "performed"
 place = "wd:Q2166850"   # Triple Frontier
 reason = "Claude's stage check: database check: The Espaço das Américas is a São Paulo venue, not the border area of three countries."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q584762"   # Barra Funda
 reason = "Claude's stage check: database check: The sentence means the Barra Funda district of São Paulo, not the municipality in Rio Grande do Sul."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q6963369"   # Os Infernais
 reason = "Claude's stage check: database check: The sentence means the singer Nando Reis, but the item is his later band Os Infernais."
-review = true
+review = false
 
 [[reject]]
 role = "performed"

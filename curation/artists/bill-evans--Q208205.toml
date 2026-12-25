@@ -5,10 +5,10 @@ artist = "wd:Q208205"
 type = "student_of"
 artist = "wd:Q4420064"   # Leland Hayward
 reason = "Claude's stage check: database check: Leland is Evans's piano teacher, not the talent agent Leland Hayward."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q964460"   # Colony Club
 reason = "Claude's stage check: database check: The club was in Brooklyn, but the item is the Colony Club clubhouse in Manhattan."
-review = true
+review = false

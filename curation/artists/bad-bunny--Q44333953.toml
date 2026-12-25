@@ -5,16 +5,16 @@ artist = "wd:Q44333953"
 type = "collaborated"
 artist = "wd:Q2504700"   # Héctor el Father
 reason = "Claude's stage check: database check: The sentences name Yaviah, but the item is Héctor el Father, a different artist."
-review = true
+review = false
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q65013174"   # Cazzu
 reason = "Claude's stage check: database check: They only dated during his breakups with someone else; she is not stated to be a spouse or partner."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q3391113"   # Plan B
 reason = "Claude's stage check: database check: The sentence names Chencho Corleone himself, but the item is the duo Plan B."
-review = true
+review = false

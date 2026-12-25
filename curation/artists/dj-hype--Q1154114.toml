@@ -5,16 +5,16 @@ artist = "wd:Q1154114"
 type = "played_with"
 artist = "wd:Q219772"   # PJ Harvey
 reason = "Claude's stage check: database check: PJ is the member of Shut Up and Dance from Hackney, not PJ Harvey."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q84356665"   # Mariah the Scientist
 reason = "Claude's stage check: database check: The sentence means a producer active around 1989, not the singer Mariah the Scientist."
-review = true
+review = false
 
 [[reject]]
 role = "active"
 place = "wd:Q2220704"   # East London
 reason = "Claude's stage check: database check: The sentence says Hackney, East London, so the fact gives a less specific place than stated."
-review = true
+review = false

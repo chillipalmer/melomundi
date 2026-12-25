@@ -16,16 +16,16 @@ review = true
 role = "active"
 place = "wd:Q1375404"   # Royal Shakespeare Theatre
 reason = "Claude's stage check: database check: The Royal Theatre meant is the one in Copenhagen, not the Royal Shakespeare Theatre in Stratford."
-review = true
+review = false
 
 [[reject]]
 role = "active"
 place = "wd:Q270920"   # Royal Academy of Arts
 reason = "Claude's stage check: database check: Nielsen taught at the Royal Danish Academy of Music in Copenhagen, not London's Royal Academy of Arts."
-review = true
+review = false
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q379758"   # Carl Anton Larsen
 reason = "Claude's stage check: database check: The item is a Norwegian explorer and whaler, not the Odense sexton who taught Nielsen."
-review = true
+review = false

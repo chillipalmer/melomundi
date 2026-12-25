@@ -5,10 +5,10 @@ artist = "wd:Q29033346"
 type = "played_with"
 artist = "wd:Q131445836"   # Nasty Crew
 reason = "Claude's stage check: database check: The sentence name is Hitman Hyper, a person, not the collective Nasty Crew."
-review = true
+review = false
 
 [[reject]]
 role = "born"
 place = "wd:Q2220704"   # East London
 reason = "Claude's stage check: database check: The sentence says only that he is from Forest Gate, East London, so birth is not stated and the more specific place is dropped."
-review = true
+review = false

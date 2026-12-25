@@ -5,16 +5,16 @@ artist = "wd:Q505159"
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holanda here means the country, but the match is only the Holland region of the Netherlands."
-review = true
+review = false
 
 [[reject_connection]]
 type = "set_text_by"
 artist = "wd:Q118936"   # Rafael Alberti
 reason = "Claude's stage check: database check: The work is described as based on or inspired by Alberti's writing, not as a setting of his text."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q6080315"   # Plaza de toros de Granada
 reason = "Claude's stage check: database check: The sentence names the Lisbon bullring, but the item is the bullring in Granada."
-review = true
+review = false

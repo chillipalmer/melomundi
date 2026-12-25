@@ -5,43 +5,43 @@ artist = "wd:Q467940"
 type = "work_performed_by"
 artist = "wd:Q5408825"   # Billy Bond and the Jets
 reason = "Claude's stage check: database check: Bond reused the band's discarded tracks for a disc of that name; no work by García is stated."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q135581711"   # Calle Esmeralda
 reason = "Claude's stage check: database check: The sentence means the street in Buenos Aires, but the item lies in Santiago, Chile."
-review = true
+review = false
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2834302"   # Billy Bond y La Pesada del Rock and Roll
 reason = "Claude's stage check: database check: The sentences mean the person Billy Bond, but the item is the band Billy Bond y La Pesada."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q777052"   # Avenue 9 de Julio
 reason = "Claude's stage check: database check: The sentence only says a festival was organised on the avenue, not that García performed there."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q56136"   # San Bernardo
 reason = "Claude's stage check: database check: The item is a commune in Chile, but they travelled to Chile only after playing San Bernardo, which is in Argentina."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q1018381"   # Santa Rosa
 reason = "Claude's stage check: database check: The sentence means a school, the Instituto Santa Rosa, but the item is an Argentine municipality."
-review = true
+review = false
 
 [[reject]]
 role = "studied"
 place = "wd:Q43332"   # Pompeii
 reason = "Claude's stage check: database check: Pompeya is a neighbourhood of Buenos Aires, not the ancient city of Pompeii in Italy."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
@@ -53,16 +53,16 @@ review = true
 type = "played_with"
 artist = "wd:Q125290395"   # Jorge Suárez
 reason = "Claude's stage check: database check: The item is a Mexican Canadian pianist, not the member of García's Argentine band Casandra Lange."
-review = true
+review = false
 
 [[reject]]
 role = "lived"
 place = "wd:Q2656"   # Palermo
 reason = "Claude's stage check: database check: The sentence means the Palermo neighbourhood of Buenos Aires, not Palermo in Sicily."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q6460865"   # LaSalle College
 reason = "Claude's stage check: database check: The concert was at a La Salle school in Buenos Aires, not LaSalle College in Montreal."
-review = true
+review = false

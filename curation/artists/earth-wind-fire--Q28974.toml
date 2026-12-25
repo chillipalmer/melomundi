@@ -5,19 +5,19 @@ artist = "wd:Q28974"
 type = "played_with"
 artist = "wd:Q7308338"   # Reggie Young
 reason = "Claude's stage check: database check: The item is the American guitarist Reggie Young, not the trombonist of the horn section."
-review = true
+review = false
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2085496"   # Phenix Horns
 reason = "Claude's stage check: database check: The name read is the trumpeter Michael Harris, but the item is the whole Phenix Horns group."
-review = true
+review = false
 
 [[reject]]
 role = "performed"
 place = "wd:Q3143666"   # Hyde Park
 reason = "Claude's stage check: database check: Proms in the Park with the BBC Concert Orchestra was in Hyde Park, London, not the Chicago neighbourhood."
-review = true
+review = false
 
 [[reject_connection]]
 type = "has_member"
@@ -29,4 +29,4 @@ review = true
 role = "performed"
 place = "wd:Q7919737"   # Venetian Theatre
 reason = "Claude's stage check: database check: The show was at the Venetian in Las Vegas, but the match is a theatre in Hillsboro, Oregon."
-review = true
+review = false
