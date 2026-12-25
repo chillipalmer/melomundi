@@ -149,6 +149,7 @@ def sort(path):
     splits = {k: v for k, v in json.load(open(os.path.join(ROOT, "curation", "genre_splits.json"))).items()
               if not k.startswith("_")}
     items = d["items"]
+    cty = json.load(open(os.path.join(ROOT, "curation", "genre_splits.json")))["_countries"]
 
     pq = {}
     for v in splits.values():
@@ -173,6 +174,11 @@ def sort(path):
         for g in r["genres"]:
             if g in splits:
                 allowed = {p[0] for p in splits[g]}
+                hit = set().union(*[nearest(t, allowed) for t in tags]) if tags else set()
+                if not hit:
+                    hit = {k for k in allowed if cty.get(k) in r.get("p27", [])}
+                r["parts"][g] = sorted(hit, key=[p[0] for p in splits[g]].index)
+                continue
                 r["parts"][g] = sorted(set().union(*[nearest(t, allowed) for t in tags]) if tags else set(),
                                        key=[p[0] for p in splits[g]].index)
     return d
@@ -199,8 +205,42 @@ def check(out, names):
     json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+LANGS = ["en", "es", "pt", "fr", "tr", "ro", "bg", "mk", "sr", "hr", "bs", "el", "fa", "ar", "id", "ms", "si", "bn",
+         "hi", "kk", "ky", "mn", "am", "zh", "de", "it"]
+
+
+def texts(inp, out):
+    """Full articles (up to three languages) of the musicians no genre tag placed, with their Wikidata
+    description and countries, so the parts their articles name can be counted; names with no Wikidata id
+    are searched on Wikidata."""
+    d = json.load(open(inp, encoding="utf-8"))
+    res = {"musicians": {}, "search": {}}
+    for n in d["names"]:
+        s = q(WD, action="wbsearchentities", search=n, language="en", limit=5, type="item")
+        res["search"][n] = [[x["id"], x.get("label"), x.get("description")] for x in s.get("search", [])]
+    ids = d["qids"]
+    for i in range(0, len(ids), 50):
+        es = q(WD, action="wbgetentities", ids="|".join(ids[i:i + 50]), props="labels|descriptions|claims|sitelinks",
+               languages="en")["entities"]
+        for k, e in es.items():
+            sl = e.get("sitelinks", {})
+            langs = [l for l in LANGS if l + "wiki" in sl][:3]
+            arts = {}
+            for l in langs:
+                api = f"https://{l}.wikipedia.org/w/api.php?"
+                p = q(api, action="parse", page=sl[l + "wiki"]["title"], prop="wikitext", redirects=1)
+                arts[l] = p.get("parse", {}).get("wikitext", "")
+            res["musicians"][k] = {"label": e.get("labels", {}).get("en", {}).get("value"),
+                                   "description": e.get("descriptions", {}).get("en", {}).get("value"),
+                                   "p27": vals(e, "P27") + vals(e, "P495"), "articles": arts}
+            print(k, langs, flush=True)
+    json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False)
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "check":
+    if sys.argv[1] == "texts":
+        texts(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "check":
         check(sys.argv[2], sys.argv[3:])
     elif sys.argv[1] == "fetch":
         fetch(sys.argv[2])

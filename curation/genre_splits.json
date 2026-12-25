@@ -1,5 +1,5 @@
 {
- "_note": "Bundled genres split into their parts (approved by Noah, 25 Dec 2026). Each part names its English Wikipedia article; musicians are sorted by their Wikidata genre tags (P136) and the genres in their article's infobox. pipeline/genre_split.py applies this. A fifth field, when present, lists the Wikidata items that stand for the part (the article title alone resolves to an umbrella item or to none).",
+ "_note": "Bundled genres split into their parts (approved by Noah, 25 Dec 2026). Each part names its English Wikipedia article; musicians are sorted by their Wikidata genre tags (P136) and the genres in their article's infobox. pipeline/genre_split.py applies this. A fifth field, when present, lists the Wikidata items that stand for the part (the article title alone resolves to an umbrella item or to none). \"_countries\": for bundles split by country, a musician no genre tag places goes by their Wikidata citizenship or country of origin (P27, P495).",
  "balkan-brass-romani-music": [
   [
    "balkan-brass",
@@ -39,7 +39,8 @@
    "novokomponovana",
    "Novokomponovana muzika",
    "Newly composed folk music",
-   "Yugoslavia"
+   "Yugoslavia",
+   "Q11135733"
   ]
  ],
  "bulgarian-macedonian-folk": [
@@ -339,7 +340,8 @@
    "sungura",
    "Sungura",
    "Sungura",
-   "Zimbabwe"
+   "Zimbabwe",
+   "Q109538468"
   ]
  ],
  "malian-music-griot-desert-blues": [
@@ -474,7 +476,8 @@
    "sinhala-song",
    "Sinhala song",
    "Sinhala music",
-   "Sri Lanka"
+   "Sri Lanka",
+   "Q109719071"
   ],
   [
    "baila",
@@ -547,7 +550,8 @@
    "indonesian-pop-rock",
    "Indonesian pop & rock",
    "Indonesian pop",
-   "Indonesia"
+   "Indonesia",
+   "Q1884689,Q4200851"
   ],
   [
    "keroncong",
@@ -613,5 +617,15 @@
    "Ambient music",
    "UK / USA"
   ]
- ]
+ ],
+ "_countries": {
+  "bulgarian-folk": "Q219",
+  "macedonian-folk": "Q221",
+  "romanian-folk": "Q218",
+  "moldovan-folk": "Q217",
+  "kazakh-music": "Q232",
+  "kyrgyz-music": "Q813",
+  "malaysian-music": "Q833",
+  "singaporean-music": "Q334"
+ }
 }

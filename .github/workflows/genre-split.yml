@@ -2,7 +2,7 @@ name: Genre split lookups
 on:
   push:
     branches: [tools/genre-split]
-    paths: [curation/genre_splits.json, pipeline/genre_split.py, pipeline/genre_split_job.sh, .github/workflows/genre-split.yml]
+    paths: [curation/genre_splits.json, pipeline/genre_split.py, pipeline/genre_split_job.sh, reports/genre_split_unplaced.json, .github/workflows/genre-split.yml]
 permissions:
   contents: write
 jobs:
