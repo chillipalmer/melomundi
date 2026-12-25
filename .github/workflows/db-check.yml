@@ -4,7 +4,7 @@ name: Database check
 on:
   push:
     branches: [checks/db-sweep]
-    paths: [.github/workflows/db-check.yml, pipeline/db_sweep.py, sweep/deadline]
+    paths: [.github/workflows/db-check.yml, pipeline/db_sweep.py, sweep/deadline, sweep/usage_cap]
 permissions:
   contents: write
 jobs:
@@ -55,17 +55,30 @@ jobs:
           deadline=$(cat sweep/deadline)
           mkdir -p sweep/out
           while [ "$(date -u +%s)" -lt "$deadline" ]; do
+            git pull -q --rebase origin checks/db-sweep || { git rebase --abort 2>/dev/null; git reset -q --hard origin/checks/db-sweep; }
+            if [ -f sweep/stop ]; then echo "stopped: $(cat sweep/stop)"; break; fi
+            cap=$(cat sweep/usage_cap)
             files=$(ls sweep/in/*.json | awk -v k=$K -v n=$N 'NR % n == k' | while read f; do b=$(basename $f); [ -f sweep/out/$b ] || echo $f; done | head -8)
             [ -z "$files" ] && break
             rm -rf reading/check/in reading/check/out; mkdir -p reading/check/in reading/check/out
             cp $files reading/check/in/
             timeout 2400 claude -p "Read reading/CHECK.md and follow it exactly for every file in reading/check/in/. Write one reading/check/out/<name>.json for each. When all are done, check every output parses as JSON with python3, and stop." \
-              --model opus --max-turns 400 --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)" | tail -2 || true
+              --model opus --max-turns 400 --output-format stream-json --verbose \
+              --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)" > run.jsonl || true
+            use=$(python3 .github/usage.py run.jsonl)
             got=$(ls reading/check/out/*.json 2>/dev/null | wc -l)
-            echo "$(date -u +%H:%M) job $K: $got of $(echo $files | wc -w) files"
+            echo "$(date -u +%H:%M) job $K: $got of $(echo $files | wc -w) files; 7-day, 5-hour, status: $use"
             [ "$got" -eq 0 ] && { sleep 60; continue; }
             cp reading/check/out/*.json sweep/out/
-            git add sweep/out
-            git commit -qm "Database check: job $K, $got files" || true
+            echo "$(date -u +%FT%TZ) job $K $use" >> sweep/usage-$K.log
+            git add sweep/out sweep/usage-$K.log
+            git commit -qm "Database check: job $K, $got files (usage $use)" || true
             for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/db-sweep && git push -q origin HEAD:checks/db-sweep && break; sleep $((RANDOM % 20 + 5)); done
+            set -- $use
+            if python3 -c "import sys; sys.exit(0 if float('$1') >= float('$cap') or '$3' == 'rejected' else 1)"; then
+              echo "$(date -u +%FT%TZ) job $K: 7-day usage $1 reached the cap $cap (status $3)" > sweep/stop
+              git add sweep/stop && git commit -qm "Database check: usage cap reached ($1 of the 7-day window)" || true
+              for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/db-sweep && git push -q origin HEAD:checks/db-sweep && break; sleep $((RANDOM % 20 + 5)); done
+              break
+            fi
           done
