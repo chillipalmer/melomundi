@@ -503,8 +503,8 @@ name = "Senegalese music (mbalax and more)"
 region = "Sub-Saharan Africa"
 origin = "Senegal"
 
-[malian-music-griot-desert-blues]
-name = "Malian music (griot, desert blues)"
+[malian-music]
+name = "Malian music"
 region = "Sub-Saharan Africa"
 origin = "Mali"
 
@@ -512,13 +512,13 @@ origin = "Mali"
 name = "Mande griot music"
 region = "Sub-Saharan Africa"
 origin = "Mali"
-split_from = "malian-music-griot-desert-blues"
+split_from = "malian-music"
 
 [desert-blues]
 name = "Desert blues"
 region = "Sub-Saharan Africa"
 origin = "Mali / Sahara"
-split_from = "malian-music-griot-desert-blues"
+split_from = "malian-music"
 
 [ethiopian-music]
 name = "Ethiopian music"
@@ -1010,8 +1010,8 @@ name = "Arab pop"
 region = "Middle East & North Africa"
 origin = "Egypt / Lebanon / Iraq"
 
-[egyptian-shaabi-mahraganat]
-name = "Egyptian shaabi & mahraganat"
+[egyptian-popular-music]
+name = "Egyptian popular music"
 region = "Middle East & North Africa"
 origin = "Egypt"
 
@@ -1019,13 +1019,13 @@ origin = "Egypt"
 name = "Egyptian shaabi"
 region = "Middle East & North Africa"
 origin = "Egypt"
-split_from = "egyptian-shaabi-mahraganat"
+split_from = "egyptian-popular-music"
 
 [mahraganat]
 name = "Mahraganat"
 region = "Middle East & North Africa"
 origin = "Egypt (Cairo)"
-split_from = "egyptian-shaabi-mahraganat"
+split_from = "egyptian-popular-music"
 
 [khaleeji-gulf-music]
 name = "Khaleeji (Gulf music)"
@@ -1104,8 +1104,8 @@ name = "Kwaito"
 region = "Sub-Saharan Africa"
 origin = "South Africa"
 
-[zimbabwean-music-chimurenga-sungura]
-name = "Zimbabwean music (chimurenga, sungura)"
+[zimbabwean-music]
+name = "Zimbabwean music"
 region = "Sub-Saharan Africa"
 origin = "Zimbabwe"
 
@@ -1113,16 +1113,16 @@ origin = "Zimbabwe"
 name = "Chimurenga"
 region = "Sub-Saharan Africa"
 origin = "Zimbabwe"
-split_from = "zimbabwean-music-chimurenga-sungura"
+split_from = "zimbabwean-music"
 
 [sungura]
 name = "Sungura"
 region = "Sub-Saharan Africa"
 origin = "Zimbabwe"
-split_from = "zimbabwean-music-chimurenga-sungura"
+split_from = "zimbabwean-music"
 
-[ivorian-music-zouglou-coupe-decale]
-name = "Ivorian music (zouglou, coupé-décalé)"
+[ivorian-music]
+name = "Ivorian music"
 region = "Sub-Saharan Africa"
 origin = "Côte d'Ivoire"
 
@@ -1130,16 +1130,16 @@ origin = "Côte d'Ivoire"
 name = "Zouglou"
 region = "Sub-Saharan Africa"
 origin = "Côte d'Ivoire"
-split_from = "ivorian-music-zouglou-coupe-decale"
+split_from = "ivorian-music"
 
 [coupe-decale]
 name = "Coupé-décalé"
 region = "Sub-Saharan Africa"
 origin = "Côte d'Ivoire / France"
-split_from = "ivorian-music-zouglou-coupe-decale"
+split_from = "ivorian-music"
 
-[cameroonian-music-makossa-bikutsi]
-name = "Cameroonian music (makossa, bikutsi)"
+[cameroonian-music]
+name = "Cameroonian music"
 region = "Sub-Saharan Africa"
 origin = "Cameroon"
 
@@ -1147,21 +1147,21 @@ origin = "Cameroon"
 name = "Makossa"
 region = "Sub-Saharan Africa"
 origin = "Cameroon (Douala)"
-split_from = "cameroonian-music-makossa-bikutsi"
+split_from = "cameroonian-music"
 
 [bikutsi]
 name = "Bikutsi"
 region = "Sub-Saharan Africa"
 origin = "Cameroon"
-split_from = "cameroonian-music-makossa-bikutsi"
+split_from = "cameroonian-music"
 
 [hiplife-ghanaian-pop]
 name = "Hiplife & Ghanaian pop"
 region = "Sub-Saharan Africa"
 origin = "Ghana"
 
-[angolan-semba-kizomba]
-name = "Angolan semba & kizomba"
+[angolan-music]
+name = "Angolan music"
 region = "Sub-Saharan Africa"
 origin = "Angola"
 
@@ -1169,13 +1169,13 @@ origin = "Angola"
 name = "Semba"
 region = "Sub-Saharan Africa"
 origin = "Angola"
-split_from = "angolan-semba-kizomba"
+split_from = "angolan-music"
 
 [kizomba]
 name = "Kizomba"
 region = "Sub-Saharan Africa"
 origin = "Angola"
-split_from = "angolan-semba-kizomba"
+split_from = "angolan-music"
 
 [marrabenta-mozambican-music]
 name = "Marrabenta & Mozambican music"
@@ -1561,12 +1561,12 @@ date = "200X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389247394", quote = "2000s Ghana, Nigeria, United Kingdom" }, { url = "https://fr.wikipedia.org/w/index.php?oldid=238993559", quote = "Années 2000 et 2010 ; Nigeria, Ghana, Royaume-Uni" }]
 note = "Confirmed in genre review"
 
-[[angolan-semba-kizomba.fact]]
+[[kizomba.fact]]
 role = "originated"
 place = "wd:Q916"   # Angola
 date = "1984"
 sources = [{ url = "https://www.wikidata.org/wiki/Q1597549" }, { url = "https://en.wikipedia.org/w/index.php?oldid=1378498782", quote = "1984, Angola" }, { url = "https://en.wikipedia.org/w/index.php?oldid=1378498782", quote = "Kizomba is a social dance and music genre that originated in Angola during the late 1970s to early 1980s." }, { url = "https://pt.wikipedia.org/w/index.php?oldid=70532365", quote = "Angola início dos anos 80" }, { url = "https://pt.wikipedia.org/w/index.php?oldid=70532365", quote = "Kizomba é um gênero musical e um estilo de dança originado em Angola...com raízes no Semba angolano., erradamente confundido com o zouk, devido ao ritmo ser muito semelhante." }]
-note = "Confirmed in genre review"
+note = "Confirmed in genre review; moved from Angolan semba & kizomba in the genre split"
 
 [[choro.fact]]
 role = "originated"
@@ -1575,12 +1575,12 @@ date = "18XX"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1372689332", quote = "Late 19th century, Rio de Janeiro, Brazil" }, { url = "https://en.wikipedia.org/w/index.php?oldid=1372689332", quote = "Choro (, \"cry\" or \"lament\"), also popularly called chorinho (\"little cry\" or \"little lament\"), is an instrumental Brazilian popular music genre which originated in 19th century Rio de Janeiro." }, { url = "https://es.wikipedia.org/w/index.php?oldid=170688978", quote = "Como forma musical surgió probablemente a mediados de 1870, en Río de Janeiro, y en ese inicio era sólo considerada una forma autóctona de tocar ritmos extranjeros, que eran populares en aquel tiempo, como el vals y el chotis europeos, y principalmente polca, o los africanos, como el lundu." }, { url = "https://fr.wikipedia.org/w/index.php?oldid=223583486", quote = "Fin du ; Rio de Janeiro, Brésil" }, { url = "https://fr.wikipedia.org/w/index.php?oldid=223583486", quote = "Le choro aussi appelé chorinho (petit pleur), est un genre de musique populaire et instrumentale, ayant émergé au à Rio de Janeiro, au Brésil." }, { url = "https://pt.wikipedia.org/w/index.php?oldid=73622755", quote = "Da segunda metade do século XIX, no Rio de Janeiro até hoje" }, { url = "https://pt.wikipedia.org/w/index.php?oldid=73622755", quote = "O choro ou chorinho é um gênero da música popular brasileira surgido no Rio de Janeiro na segunda metade do século XIX." }]
 note = "Confirmed in genre review"
 
-[[cameroonian-music-makossa-bikutsi.fact]]
+[[makossa.fact]]
 role = "originated"
 place = "wd:Q132830"   # Douala
 date = "19XX"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1385949848", quote = "20th century, Douala, Cameroon" }, { url = "https://en.wikipedia.org/w/index.php?oldid=1385949848", quote = "Makossa is a music genre originating in Douala, Littoral Region, Cameroon in the late 20th century." }, { url = "https://es.wikipedia.org/w/index.php?oldid=164230270", quote = "El makossa tiene su origen en un tipo de baile duala llamado kossa, con importantes influencias de otras músicas, como el jazz, el ambasse bey, la música latina, la rumba y el highlife." }, { url = "https://fr.wikipedia.org/w/index.php?oldid=233867239", quote = "Douala, Cameroun" }, { url = "https://pt.wikipedia.org/w/index.php?oldid=68304391", quote = "Makossa é originário de um tipo de dança dos Duala chamada kossa, que possui influências significantes do Jazz, Ambasse Bey, música latina, highlife e Soukous." }]
-note = "Confirmed in genre review"
+note = "Confirmed in genre review; moved from Cameroonian music in the genre split"
 
 [[britpop.fact]]
 role = "originated"
@@ -1698,3 +1698,270 @@ place = "wd:Q1136194"   # Northeast Region
 date = "198X"
 sources = [{ url = "https://fr.wikipedia.org/w/index.php?oldid=240328346", quote = "L'axé (prononciation portugaise du Brésil : []) est un genre musical afro-brésilien ayant émergé dans la Région Nord-Est, symbole sacré du carnaval de Salvador de Bahia." }, { url = "https://en.wikipedia.org/wiki/Ax%C3%A9", quote = "1980s, Salvador, Bahia, Brazil" }]
 note = "Confirmed in genre review; dated 25 Dec 2026, approved by Noah"
+
+# ---- Origins of the genres split from bundles (infobox "Cultural origins" of each genre's article; approved by Noah, 25 Dec 2026)
+
+[[ska.fact]]
+role = "originated"
+place = "wd:Q766"   # Jamaica
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ska", quote = "Late 1950s, Jamaica" }]
+note = "Genre split, approved by Noah"
+
+[[rocksteady.fact]]
+role = "originated"
+place = "wd:Q766"   # Jamaica
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rocksteady", quote = "Mid-1960s, Jamaica" }]
+note = "Genre split, approved by Noah"
+
+[[soca.fact]]
+role = "originated"
+place = "wd:Q754"   # Trinidad and Tobago
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Soca_music", quote = "Early 1970s, Afro-Caribbean, Indo-Caribbean, Trinidad and Tobago" }]
+note = "Genre split, approved by Noah"
+
+[[zouk.fact]]
+role = "originated"
+place = "wd:Q17012"   # Guadeloupe
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Zouk", quote = "Early 1980s, French Antilles (esp. Guadeloupe and Martinique)" }]
+note = "Genre split, approved by Noah"
+
+[[zouk.fact]]
+role = "originated"
+place = "wd:Q17054"   # Martinique
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Zouk", quote = "Early 1980s, French Antilles (esp. Guadeloupe and Martinique)" }]
+note = "Genre split, approved by Noah"
+
+[[kompa.fact]]
+role = "originated"
+place = "wd:Q790"   # Haiti
+date = "1955"
+sources = [{ url = "https://en.wikipedia.org/wiki/Compas", quote = "1955, Haiti" }]
+note = "Genre split, approved by Noah"
+
+[[timba.fact]]
+role = "originated"
+place = "wd:Q241"   # Cuba
+date = "1988"
+sources = [{ url = "https://en.wikipedia.org/wiki/Timba", quote = "1988, Cuba" }]
+note = "Genre split, approved by Noah"
+
+[[mariachi.fact]]
+role = "originated"
+place = "wd:Q20241676"   # Cocula
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Mariachi", quote = "18th century, Cocula, Jalisco, Mexico (Jalisco, Colima, Michoacán, Nayarit)" }]
+note = "Genre split, approved by Noah"
+
+[[norteno.fact]]
+role = "originated"
+place = "wd:Q96"   # Mexico
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Norteño_(music)", quote = "Late 19th Century, Northeastern Mexico" }]
+note = "Genre split, approved by Noah; the source says northeastern Mexico, which has no Wikidata item"
+
+[[tejano.fact]]
+role = "originated"
+place = "wd:Q1439"   # Texas
+date = "19XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Tejano_music", quote = "20th century, Texas and Mexico" }]
+note = "Genre split, approved by Noah"
+
+[[forro.fact]]
+role = "originated"
+place = "wd:Q1136194"   # Northeast Region
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Forró", quote = "19th century, Sertão, Brazil" }]
+note = "Genre split, approved by Noah; the source says the Sertão, whose Wikidata item has no coordinates"
+
+[[manguebeat.fact]]
+role = "originated"
+place = "wd:Q48344"   # Recife
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Manguebeat", quote = "Early 1990s, Northeast Brazil" }]
+note = "Genre split, approved by Noah"
+
+[[soukous.fact]]
+role = "originated"
+place = "wd:Q971"   # Republic of the Congo
+date = "1966"
+sources = [{ url = "https://en.wikipedia.org/wiki/Soukous", quote = "1966 in the Republic of the Congo and the Democratic Republic of the Congo; the 1980s in France." }]
+note = "Genre split, approved by Noah"
+
+[[soukous.fact]]
+role = "originated"
+place = "wd:Q974"   # Democratic Republic of the Congo
+date = "1966"
+sources = [{ url = "https://en.wikipedia.org/wiki/Soukous", quote = "1966 in the Republic of the Congo and the Democratic Republic of the Congo; the 1980s in France." }]
+note = "Genre split, approved by Noah"
+
+[[bikutsi.fact]]
+role = "originated"
+place = "wd:Q1009"   # Cameroon
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Bikutsi", quote = "1940s Beti" }]
+note = "Genre split, approved by Noah"
+
+[[zouglou.fact]]
+role = "originated"
+place = "wd:Q1008"   # Ivory Coast
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Zouglou", quote = "1990s Côte d'Ivoire" }]
+note = "Genre split, approved by Noah"
+
+[[chimurenga.fact]]
+role = "originated"
+place = "wd:Q954"   # Zimbabwe
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Chimurenga_music", quote = "1970s, Shona people" }]
+note = "Genre split, approved by Noah"
+
+[[desert-blues.fact]]
+role = "originated"
+place = "wd:Q6583"   # Sahara
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Desert_blues", quote = "From 1980s to 1990s, Tuareg people in North Africa, West Africa and Sahara regions" }]
+note = "Genre split, approved by Noah; the source says the Tuareg of the Sahara"
+
+[[ethio-jazz.fact]]
+role = "originated"
+place = "wd:Q3624"   # Addis Ababa
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ethio-jazz", quote = "1950s, Addis Ababa and northern Ethiopia" }]
+note = "Genre split, approved by Noah"
+
+[[mahraganat.fact]]
+role = "originated"
+place = "wd:Q79"   # Egypt
+date = "200X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Mahraganat", quote = "Early 2000s, Egypt" }]
+note = "Genre split, approved by Noah"
+
+[[arabesk.fact]]
+role = "originated"
+place = "wd:Q43"   # Turkey
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Arabesque_(Turkish_music)", quote = "1940s, Turkey" }]
+note = "Genre split, approved by Noah"
+
+[[entekhno.fact]]
+role = "originated"
+place = "wd:Q41"   # Greece
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Éntekhno", quote = "Late 1950s, Greece" }]
+note = "Genre split, approved by Noah"
+
+[[turbo-folk.fact]]
+role = "originated"
+place = "wd:Q83286"   # Socialist Federal Republic of Yugoslavia
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Turbo-folk", quote = "1980s SFR Yugoslavia" }]
+note = "Genre split, approved by Noah"
+
+[[ye-ye.fact]]
+role = "originated"
+place = "wd:Q142"   # France
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Yé-yé", quote = "Early 1960s, Western and Southern Europe" }]
+note = "Genre split, approved by Noah; the source says Western and Southern Europe"
+
+[[french-pop.fact]]
+role = "originated"
+place = "wd:Q142"   # France
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/French_pop_music", quote = "1950s, France" }]
+note = "Genre split, approved by Noah"
+
+[[mandopop.fact]]
+role = "originated"
+place = "wd:Q8686"   # Shanghai
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Mandopop", quote = "1920s–1940s, Shanghai, Republic of China" }]
+note = "Genre split, approved by Noah"
+
+[[cantopop.fact]]
+role = "originated"
+place = "wd:Q8646"   # Hong Kong
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Cantopop", quote = "1970s Hong Kong" }]
+note = "Genre split, approved by Noah"
+
+[[indonesian-pop-rock.fact]]
+role = "originated"
+place = "wd:Q252"   # Indonesia
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Indonesian_pop", quote = "1960s, Indonesia" }]
+note = "Genre split, approved by Noah"
+
+[[keroncong.fact]]
+role = "originated"
+place = "wd:Q3757"   # Java
+date = "15XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Kroncong", quote = "16th century Javanese and Eastern Indonesia" }]
+note = "Genre split, approved by Noah; the source says Javanese and Eastern Indonesia"
+
+[[new-wave.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/New_wave_music", quote = "Mid-to-late 1970s, United States and United Kingdom" }]
+note = "Genre split, approved by Noah"
+
+[[new-wave.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/New_wave_music", quote = "Mid-to-late 1970s, United States and United Kingdom" }]
+note = "Genre split, approved by Noah"
+
+[[post-punk.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Post-punk", quote = "Late 1970s, United Kingdom" }]
+note = "Genre split, approved by Noah"
+
+[[cajun.fact]]
+role = "originated"
+place = "wd:Q1588"   # Louisiana
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Cajun_music", quote = "Late 18th century, Cajuns in Louisiana, New Spain" }]
+note = "Genre split, approved by Noah"
+
+[[zydeco.fact]]
+role = "originated"
+place = "wd:Q1588"   # Louisiana
+date = "19XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Zydeco", quote = "Early 20th century, Louisiana, U.S." }]
+note = "Genre split, approved by Noah"
+
+[[minimalism.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Minimal_music", quote = "Early 1960s, United States" }]
+note = "Genre split, approved by Noah"
+
+[[ambient.fact]]
+role = "originated"
+place = "wd:Q17"   # Japan
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ambient_music", quote = "1960s–70s, Japan and United Kingdom" }]
+note = "Genre split, approved by Noah"
+
+[[ambient.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ambient_music", quote = "1960s–70s, Japan and United Kingdom" }]
+note = "Genre split, approved by Noah"
+
+[[nazrul-sangeet.fact]]
+role = "originated"
+place = "wd:Q80338"   # Bengal
+sources = [{ url = "https://en.wikipedia.org/wiki/Nazrul_Sangeet", quote = "Early 20th century, Bengal" }]
+note = "Genre split, approved by Noah"
