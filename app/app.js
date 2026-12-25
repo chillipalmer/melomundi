@@ -296,8 +296,11 @@ function setGenre(id, toggle = false) {
   redraw();                                           // the open card's button shows the new state
   if (id) {                                           // and the map goes to where the genre's musicians are
     if (!S.on.mus) { S.on.mus = true; renderLayers(); applyVisibility(); }
-    fit([...current.groups.mus.keys()].map(pid => D.P.get(pid)).filter(Boolean).map(p => [p.lon, p.lat]));
+    if (current) fitGenre();                          // (at start-up the layers come later: start() fits)
   }
+}
+function fitGenre() {
+  fit([...current.groups.mus.keys()].map(pid => D.P.get(pid)).filter(Boolean).map(p => [p.lon, p.lat]));
 }
 $("#collapse").addEventListener("click", () => { $("#side").hidden = true; $("#expand").hidden = false; });
 $("#expand").addEventListener("click", () => { $("#side").hidden = false; $("#expand").hidden = true; });
@@ -483,7 +486,12 @@ function fit(coords) {
   if (!coords.length) return;
   if (coords.length === 1) return map.flyTo({ center: coords[0], zoom: Math.max(map.getZoom(), 4), essential: true });
   const b = coords.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
-  map.fitBounds(b, { padding: { top: 80, bottom: 80, left: $("#side").hidden ? 60 : 340, right: 420 }, maxZoom: 7, duration: 1200 });
+  const w = map.getContainer().clientWidth, h = map.getContainer().clientHeight;
+  const pad = w < 800 ? { top: 40, bottom: 40, left: 20, right: 20 }      // a phone: the panel lies over the map
+    : { top: 80, bottom: 80, left: $("#side").hidden ? 60 : 340, right: 420 };
+  if (pad.left + pad.right >= w || pad.top + pad.bottom >= h) return map.flyTo({ center: b.getCenter(), zoom: 3, essential: true });
+  try { map.fitBounds(b, { padding: pad, maxZoom: 7, duration: 1200 }); }
+  catch { map.flyTo({ center: b.getCenter(), zoom: 3, essential: true }); }
 }
 function flyTo(pid) { const p = D.P.get(pid); if (p) map.flyTo({ center: [p.lon, p.lat], zoom: p.prec === "country" ? 4 : p.prec === "region" ? 6 : 11, essential: true }); }
 
@@ -692,7 +700,7 @@ getJSON("data/core.json", (n, total) => {
   // saved edits the map now has: drop them (a build that started after the save includes it)
   if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }
   if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
-  const start = () => { try { addLayers(); stats(); route(); } catch (e) { status("The map could not be drawn: " + e.message); } };
+  const start = () => { try { addLayers(); stats(); if (S.genre) fitGenre(); route(); } catch (e) { status("The map could not be drawn: " + e.message); } };
   if (mapLoaded) start(); else map.once("load", start);
 }).catch(err => { const m = "The atlas could not load: " + err.message; status(m); const l = $("#loading"); if (l) l.textContent = m; });
 function route() { const m = location.hash.match(/^#(artist|genre|org|place|work|conn):(.+)$/); if (m) open({ t: m[1], id: decodeURIComponent(m[2]) }); }
