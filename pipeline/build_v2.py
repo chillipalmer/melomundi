@@ -28,6 +28,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import core_read as C            # noqa: E402
 import core_identify as I        # noqa: E402
 import curation as CU            # noqa: E402
+import edtf as ED                 # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TYPES = dict(CU.CONNECTION_TYPES, family=("related", "sym"))
@@ -176,8 +177,10 @@ def main(out=None):
             if not pid or f.get("role") not in CU.ROLES:
                 continue
             fid = hid("fact", aid, f["role"], pid)
-            d.x("INSERT OR IGNORE INTO fact (id, subject_kind, subject_id, role, place_id, date_edtf, origin, note) "
-                "VALUES (?,?,?,?,?,?, 'curated', ?)", fid, "artist", aid, f["role"], pid, f.get("date"), f.get("note"))
+            lo, hi = ED.bounds(f.get("date")) if f.get("date") else (None, None)   # "198X" → 1980–1989
+            d.x("INSERT OR IGNORE INTO fact (id, subject_kind, subject_id, role, place_id, date_edtf, date_earliest, "
+                "date_latest, origin, note) VALUES (?,?,?,?,?,?,?,?, 'curated', ?)", fid, "artist", aid, f["role"], pid,
+                f.get("date"), lo, hi, f.get("note"))
             d.x("UPDATE fact SET origin = 'both' WHERE id = ? AND origin = 'harvest'", fid)
             for s in f.get("sources", []):
                 if s.get("url"):
@@ -230,8 +233,10 @@ def main(out=None):
                 continue
             edtf = f.get("date")
             fid = hid("fact", gid, f.get("role", "originated"), pid)
-            d.x("INSERT OR IGNORE INTO fact (id, subject_kind, subject_id, role, place_id, date_edtf, origin, note) "
-                "VALUES (?,?,?,?,?,?, 'curated', ?)", fid, "genre", gid, f.get("role", "originated"), pid, edtf, f.get("note"))
+            lo, hi = ED.bounds(edtf) if edtf else (None, None)               # "198X" → 1980–1989
+            d.x("INSERT OR IGNORE INTO fact (id, subject_kind, subject_id, role, place_id, date_edtf, date_earliest, "
+                "date_latest, origin, note) VALUES (?,?,?,?,?,?,?,?, 'curated', ?)", fid, "genre", gid,
+                f.get("role", "originated"), pid, edtf, lo, hi, f.get("note"))
             for s in f.get("sources", []):
                 if s.get("url"):
                     d.x("INSERT OR IGNORE INTO fact_source (fact_id, source_id, quote) VALUES (?,?,?)",
