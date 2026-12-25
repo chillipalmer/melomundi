@@ -23,9 +23,14 @@ jobs:
         run: |
           git config user.name "chillipalmer"
           git config user.email "chillipalmer@users.noreply.github.com"
-          git fetch -q origin main
-          git merge -q --no-edit origin/main -m "App edits from main"
-          git push -q origin HEAD:pilot/llm-readings
+          for i in 1 2 3 4 5; do        # the readings run pushes to the same branch: try again on a clash
+            git fetch -q origin main pilot/llm-readings
+            git reset -q --hard origin/pilot/llm-readings
+            git merge -q --no-edit origin/main -m "App edits from main"
+            git push -q origin HEAD:pilot/llm-readings && exit 0
+            sleep 20
+          done
+          exit 1
       - name: Rebuild the database and the site
         env:
           GH_TOKEN: ${{ github.token }}
