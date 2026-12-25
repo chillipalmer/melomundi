@@ -99,12 +99,12 @@ def fetch(out):
     splits = {k: v for k, v in json.load(open(os.path.join(ROOT, "curation", "genre_splits.json"))).items()
               if not k.startswith("_")}
     parts = [p for v in splits.values() for p in v]
-    pq = titles_to_q([p[2] for p in parts if not p[2].startswith("wd:")])
-    pq.update({p[2]: p[2][3:] for p in parts if p[2].startswith("wd:")})
+    pq = titles_to_q([p[2] for p in parts])
     res = {"parts": {}, "musicians": [], "items": {}}
-    for key, name, title, origin in parts:
-        wt = head(title) if not title.startswith("wd:") else ""
-        res["parts"][key] = {"name": name, "title": title, "qid": pq.get(title), "origin": origin,
+    for key, name, title, origin, *qs in parts:
+        wt = head(title)
+        res["parts"][key] = {"name": name, "title": title, "origin": origin,
+                             "qids": qs[0].split(",") if qs else [pq.get(title)] if pq.get(title) else [],
                              "cultural_origins": field(wt, ["cultural_origins", "cultural origins"]),
                              "lead": re.sub(r"\{\{[^{}]*\}\}|<ref[^>]*/>|<ref.*?</ref>", "",
                                             wt.split("\n'''", 1)[-1], flags=re.S)[:1500]}
@@ -119,6 +119,7 @@ def fetch(out):
     for r in rows:
         e = ents.get(r["qid"], {})
         r["p136"] = vals(e, "P136")
+        r["p27"] = vals(e, "P27") + vals(e, "P495")
         t = e.get("sitelinks", {}).get("enwiki", {}).get("title")
         r["enwiki"] = t
         if t:
@@ -149,7 +150,12 @@ def sort(path):
               if not k.startswith("_")}
     items = d["items"]
 
-    pq = {v["qid"]: k for k, v in d["parts"].items() if v["qid"]}
+    pq = {}
+    for v in splits.values():
+        for key, name, title, origin, *qs in v:
+            for x in (qs[0].split(",") if qs else d["parts"][key].get("qids") or [d["parts"][key].get("qid")]):
+                if x:
+                    pq[x] = key
 
     def nearest(x, allowed):
         """The parts a genre tag is, or the nearest parts it falls under (two steps up at most)."""
