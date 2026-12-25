@@ -17,3 +17,4 @@ jobs:
           claude -p "Reply with the word ok." --model sonnet --output-format stream-json --verbose > out.jsonl || true
           grep -i "rate\|limit\|utiliz" out.jsonl | cut -c1-800 || echo "no rate-limit lines"
           python3 -c "import json;[print(json.loads(l).get('type'), json.loads(l).get('subtype'), list(json.loads(l))) for l in open('out.jsonl')]"
+# 2026-12-25T23:11:39Z
