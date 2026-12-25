@@ -73,6 +73,53 @@ class DB:
         return sid
 
 
+ONCE = {"born", "died", "formed", "dissolved"}     # one place each: a wider place is the same fact
+
+
+def redundant(d, anc=None):
+    """Drop a fact whose place contains another place of the same musician and role ("born in Muskogee,
+    Oklahoma" gives Muskogee and Oklahoma). For birth, death, formation and dissolution the wider place always
+    goes; for the other roles only when every sentence behind it also stands behind the narrower one, since
+    "lived in Texas" in another sentence can be a different stay. A rejected narrower fact keeps the wider one."""
+    up = {}
+    for p, par in d.x("SELECT place_id, parent_id FROM place_parent"):
+        up.setdefault(p, set()).add(par)
+
+    def ancestors(p):
+        if anc and p.startswith("wd:") and p[3:] in anc:
+            return {"wd:" + q for q in anc[p[3:]]}
+        seen, todo = set(), [p]
+        while todo:
+            for q in up.get(todo.pop(), ()):
+                if q not in seen:
+                    seen.add(q)
+                    todo.append(q)
+        return seen
+    facts = {}
+    for fid, sub, role, pid, status, origin in d.x("SELECT id, subject_id, role, place_id, status, origin FROM fact "
+                                                   "WHERE subject_kind = 'artist' AND place_id IS NOT NULL"):
+        facts.setdefault((sub, role), []).append((fid, pid, status, origin))
+    src = {}
+    for fid, loc in d.x("SELECT fact_id, COALESCE(locator, quote) FROM fact_source"):
+        src.setdefault(fid, set()).add(loc)
+    drop = []
+    for (sub, role), fs in facts.items():
+        if len(fs) < 2:
+            continue
+        for fid, pid, status, origin in fs:
+            if origin != "harvest":          # a fact confirmed in curation stays
+                continue
+            for fid2, pid2, status2, _ in fs:
+                if fid2 != fid and status2 != "rejected" and pid in ancestors(pid2) and \
+                        (role in ONCE or src.get(fid, set()) <= src.get(fid2, set())):
+                    drop.append(fid)
+                    break
+    for fid in drop:
+        d.x("DELETE FROM fact_source WHERE fact_id = ?", fid)
+        d.x("DELETE FROM fact WHERE id = ?", fid)
+    return len(drop)
+
+
 def main(out=None):
     out = out or C.OUT
     os.makedirs(out, exist_ok=True)
@@ -221,6 +268,8 @@ def main(out=None):
                 nrej += d.x("UPDATE connection SET status = 'rejected' WHERE type = ? AND ((from_id = ? AND to_id = ?) OR "
                             "(from_id = ? AND to_id = ? AND ? = 'sym'))", ctype, x, y, y, x, direction).rowcount
 
+    nred = redundant(d, anc)
+
     # genres and their checked origins
     for key, g in cur.genres.items():
         gid = "mm:" + key
@@ -253,7 +302,7 @@ def main(out=None):
     d.db.commit()
     n = lambda t: d.x(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
     print(f"database: {len(ident)} musicians read; {n('artist')} artists, {n('place')} places, {n('fact')} facts, "
-          f"{n('connection')} connections ({ncf} curated facts, {ncc} curated links, {nrej} rejected by curation)",
+          f"{n('connection')} connections ({nred} facts dropped as a wider place of another, {ncf} curated facts, {ncc} curated links, {nrej} rejected by curation)",
           flush=True)
 
 
