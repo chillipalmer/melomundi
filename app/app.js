@@ -390,10 +390,13 @@ function viewPlace(pid) {
   const gen = here.filter(f => f.k === "g"), org = here.filter(f => f.k === "o"), songs = here.filter(f => f.k === "w");
   const ev = D.E.filter(e => e.pid === pid);
   highlightPlace(p);
-  const shown = mus.filter(f => inGenre(f.sid));
+  // the card shows what the map shows: the time span, the kinds of fact switched on, the genre
+  const shown = mus.filter(f => inGenre(f.sid) && inTime(f.lo, f.hi) && S.sub[f.role] !== false);
+  const limits = [S.genre && esc(nameOf(S.genre)), (S.y0 > DEF.y0 || S.y1 < DEF.y1) && `${S.y0}–${S.y1}`].filter(Boolean);
+  const filtered = shown.length !== mus.length;
   return `<h2 class="title">${esc(p.name)}</h2><div class="kicker">${esc(p.prec)}${wd(pid)} · <button class="link" data-fly="${esc(pid)}">fly here</button></div>
     ${gen.length ? `<div class="sect"><h3>Genres that originated here</h3>${gen.map(f => factRow(f, true)).join("")}</div>` : ""}
-    <div class="sect"><h3>Musicians ${S.genre ? `<span class="dim">in ${esc(nameOf(S.genre))}: ${shown.length} of ${mus.length}</span>` : `<span class="dim">${mus.length}</span>`}</h3>
+    <div class="sect"><h3>Musicians <span class="dim">${filtered ? `${limits.length ? "in " + limits.join(", ") + ": " : "shown: "}${shown.length} of ${mus.length}` : mus.length}</span></h3>
       ${shown.length ? shown.slice(0, 400).map(f => factRow(f, true)).join("") : `<p class="empty">None.</p>`}</div>
     ${org.length ? `<div class="sect"><h3>Organisations</h3>${org.map(f => factRow(f, true)).join("")}</div>` : ""}
     ${songs.length ? `<div class="sect"><h3>Songs about ${esc(p.name)}</h3>${songs.map(f => factRow(f, true)).join("")}</div>` : ""}
