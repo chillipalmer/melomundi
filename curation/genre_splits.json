@@ -1,0 +1,631 @@
+{
+ "_note": "Bundled genres split into their parts (approved by Noah, 25 Dec 2026). Each part names its English Wikipedia article; musicians are sorted by their Wikidata genre tags (P136) and the genres in their article's infobox. pipeline/genre_split.py applies this. A fifth field, when present, lists the Wikidata items that stand for the part (the article title alone resolves to an umbrella item or to none). \"_countries\": for bundles split by country, a musician no genre tag places goes by their Wikidata citizenship or country of origin (P27, P495).",
+ "balkan-brass-romani-music": [
+  [
+   "balkan-brass",
+   "Balkan brass",
+   "Balkan brass",
+   "Serbia"
+  ],
+  [
+   "romani-music",
+   "Romani music",
+   "Romani music",
+   "Europe"
+  ]
+ ],
+ "laiko-entekhno": [
+  [
+   "laiko",
+   "Laïkó",
+   "Laïkó",
+   "Greece"
+  ],
+  [
+   "entekhno",
+   "Éntekhno",
+   "Éntekhno",
+   "Greece"
+  ]
+ ],
+ "turbo-folk-novokomponovana": [
+  [
+   "turbo-folk",
+   "Turbo-folk",
+   "Turbo-folk",
+   "Serbia"
+  ],
+  [
+   "novokomponovana",
+   "Novokomponovana muzika",
+   "Newly composed folk music",
+   "Yugoslavia",
+   "Q11135733"
+  ]
+ ],
+ "bulgarian-macedonian-folk": [
+  [
+   "bulgarian-folk",
+   "Bulgarian folk music",
+   "Bulgarian folk music",
+   "Bulgaria",
+   "Q12274232,Q1003981"
+  ],
+  [
+   "macedonian-folk",
+   "Macedonian folk music",
+   "Music of North Macedonia",
+   "North Macedonia",
+   "Q108866081,Q12908272,Q3328714"
+  ]
+ ],
+ "romanian-moldovan-folk": [
+  [
+   "romanian-folk",
+   "Romanian folk music",
+   "Romanian folk music",
+   "Romania",
+   "Q12736123,Q852210"
+  ],
+  [
+   "moldovan-folk",
+   "Moldovan folk music",
+   "Music of Moldova",
+   "Moldova",
+   "Q111440420,Q2000397"
+  ]
+ ],
+ "galician-asturian-folk": [
+  [
+   "galician-folk",
+   "Galician folk music",
+   "Music of Galicia",
+   "Spain (Galicia)",
+   "Q3327514"
+  ],
+  [
+   "asturian-folk",
+   "Asturian folk music",
+   "Music of Asturias",
+   "Spain (Asturias)",
+   "Q107611523"
+  ]
+ ],
+ "ye-ye-french-pop": [
+  [
+   "ye-ye",
+   "Yé-yé",
+   "Yé-yé",
+   "France"
+  ],
+  [
+   "french-pop",
+   "French pop",
+   "French pop music",
+   "France"
+  ]
+ ],
+ "calypso-soca": [
+  [
+   "calypso",
+   "Calypso",
+   "Calypso music",
+   "Trinidad and Tobago"
+  ],
+  [
+   "soca",
+   "Soca",
+   "Soca music",
+   "Trinidad and Tobago"
+  ]
+ ],
+ "ska-rocksteady": [
+  [
+   "ska",
+   "Ska",
+   "Ska",
+   "Jamaica"
+  ],
+  [
+   "rocksteady",
+   "Rocksteady",
+   "Rocksteady",
+   "Jamaica"
+  ]
+ ],
+ "zouk-kompa": [
+  [
+   "zouk",
+   "Zouk",
+   "Zouk",
+   "Guadeloupe / Martinique"
+  ],
+  [
+   "kompa",
+   "Kompa",
+   "Compas",
+   "Haiti"
+  ]
+ ],
+ "timba-cuban-rumba": [
+  [
+   "timba",
+   "Timba",
+   "Timba",
+   "Cuba"
+  ],
+  [
+   "cuban-rumba",
+   "Cuban rumba",
+   "Rumba",
+   "Cuba",
+   "Q388475,Q21684437"
+  ]
+ ],
+ "ranchera-mariachi": [
+  [
+   "ranchera",
+   "Ranchera",
+   "Ranchera",
+   "Mexico"
+  ],
+  [
+   "mariachi",
+   "Mariachi",
+   "Mariachi",
+   "Mexico (Jalisco)"
+  ]
+ ],
+ "norteno-tejano": [
+  [
+   "norteno",
+   "Norteño",
+   "Norteño (music)",
+   "Mexico (north)"
+  ],
+  [
+   "tejano",
+   "Tejano",
+   "Tejano music",
+   "USA (Texas)"
+  ]
+ ],
+ "corridos-tumbados-new-regional-mexican": [
+  [
+   "corridos-tumbados",
+   "Corridos tumbados",
+   "Corridos tumbados",
+   "Mexico / USA"
+  ],
+  [
+   "regional-mexican",
+   "Regional Mexican",
+   "Regional Mexican",
+   "Mexico / USA"
+  ]
+ ],
+ "musica-criolla-afro-peruvian": [
+  [
+   "musica-criolla",
+   "Música criolla",
+   "Música criolla",
+   "Peru"
+  ],
+  [
+   "afro-peruvian",
+   "Afro-Peruvian music",
+   "Afro-Peruvian music",
+   "Peru"
+  ]
+ ],
+ "uruguayan-candombe-murga-song": [
+  [
+   "candombe",
+   "Candombe",
+   "Candombe",
+   "Uruguay"
+  ],
+  [
+   "murga",
+   "Murga",
+   "Murga",
+   "Uruguay / Argentina"
+  ],
+  [
+   "uruguayan-popular-song",
+   "Uruguayan popular song",
+   "Canto popular",
+   "Uruguay",
+   "Q5747907"
+  ]
+ ],
+ "forro-baiao": [
+  [
+   "forro",
+   "Forró",
+   "Forró",
+   "Brazil (Northeast)"
+  ],
+  [
+   "baiao",
+   "Baião",
+   "Baião (music)",
+   "Brazil (Northeast)"
+  ]
+ ],
+ "frevo-maracatu-manguebeat": [
+  [
+   "frevo",
+   "Frevo",
+   "Frevo",
+   "Brazil (Pernambuco)"
+  ],
+  [
+   "maracatu",
+   "Maracatu",
+   "Maracatu",
+   "Brazil (Pernambuco)"
+  ],
+  [
+   "manguebeat",
+   "Manguebeat",
+   "Manguebeat",
+   "Brazil (Recife)"
+  ]
+ ],
+ "congolese-rumba-soukous": [
+  [
+   "congolese-rumba",
+   "Congolese rumba",
+   "Congolese rumba",
+   "DR Congo / Congo"
+  ],
+  [
+   "soukous",
+   "Soukous",
+   "Soukous",
+   "DR Congo / Congo"
+  ]
+ ],
+ "angolan-semba-kizomba": [
+  [
+   "semba",
+   "Semba",
+   "Semba",
+   "Angola"
+  ],
+  [
+   "kizomba",
+   "Kizomba",
+   "Kizomba",
+   "Angola"
+  ]
+ ],
+ "cameroonian-music-makossa-bikutsi": [
+  [
+   "makossa",
+   "Makossa",
+   "Makossa",
+   "Cameroon (Douala)"
+  ],
+  [
+   "bikutsi",
+   "Bikutsi",
+   "Bikutsi",
+   "Cameroon"
+  ]
+ ],
+ "ivorian-music-zouglou-coupe-decale": [
+  [
+   "zouglou",
+   "Zouglou",
+   "Zouglou",
+   "Côte d'Ivoire"
+  ],
+  [
+   "coupe-decale",
+   "Coupé-décalé",
+   "Coupé-décalé",
+   "Côte d'Ivoire / France"
+  ]
+ ],
+ "zimbabwean-music-chimurenga-sungura": [
+  [
+   "chimurenga",
+   "Chimurenga",
+   "Chimurenga music",
+   "Zimbabwe"
+  ],
+  [
+   "sungura",
+   "Sungura",
+   "Sungura",
+   "Zimbabwe",
+   "Q109538468"
+  ]
+ ],
+ "malian-music-griot-desert-blues": [
+  [
+   "mande-griot",
+   "Mande griot music",
+   "Griot",
+   "Mali",
+   "Q98528238,Q511054"
+  ],
+  [
+   "desert-blues",
+   "Desert blues",
+   "Desert blues",
+   "Mali / Sahara"
+  ]
+ ],
+ "ethiopian-music-ethio-jazz": [
+  [
+   "ethiopian-music",
+   "Ethiopian music",
+   "Music of Ethiopia",
+   "Ethiopia"
+  ],
+  [
+   "ethio-jazz",
+   "Ethio-jazz",
+   "Ethio-jazz",
+   "Ethiopia"
+  ]
+ ],
+ "sudanese-nubian-music": [
+  [
+   "sudanese-music",
+   "Sudanese music",
+   "Music of Sudan",
+   "Sudan"
+  ],
+  [
+   "nubian-music",
+   "Nubian music",
+   "Nubian music",
+   "Sudan / Egyptian Nubia",
+   "Q109753852"
+  ]
+ ],
+ "egyptian-shaabi-mahraganat": [
+  [
+   "egyptian-shaabi",
+   "Egyptian shaabi",
+   "Shaabi",
+   "Egypt"
+  ],
+  [
+   "mahraganat",
+   "Mahraganat",
+   "Mahraganat",
+   "Egypt (Cairo)"
+  ]
+ ],
+ "persian-classical-pop": [
+  [
+   "persian-classical",
+   "Persian classical music",
+   "Persian traditional music",
+   "Iran"
+  ],
+  [
+   "persian-pop",
+   "Persian pop",
+   "Persian pop music",
+   "Iran"
+  ]
+ ],
+ "turkish-arabesk-folk-pop": [
+  [
+   "arabesk",
+   "Arabesk",
+   "Arabesque (Turkish music)",
+   "Turkey"
+  ],
+  [
+   "turkish-folk",
+   "Turkish folk music",
+   "Turkish folk music",
+   "Turkey"
+  ],
+  [
+   "turkish-pop",
+   "Turkish pop",
+   "Turkish pop music",
+   "Turkey",
+   "Q7855391"
+  ]
+ ],
+ "bengali-music-baul-rabindra-nazrul-sangeet": [
+  [
+   "baul",
+   "Baul",
+   "Baul",
+   "Bengal"
+  ],
+  [
+   "rabindra-sangeet",
+   "Rabindra Sangeet",
+   "Rabindra Sangeet",
+   "Bengal"
+  ],
+  [
+   "nazrul-sangeet",
+   "Nazrul Sangeet",
+   "Nazrul Sangeet",
+   "Bengal"
+  ]
+ ],
+ "bhajan-kirtan": [
+  [
+   "bhajan",
+   "Bhajan",
+   "Bhajan",
+   "India"
+  ],
+  [
+   "kirtan",
+   "Kirtan",
+   "Kirtan",
+   "India"
+  ]
+ ],
+ "sri-lankan-music-sinhala-song-baila": [
+  [
+   "sinhala-song",
+   "Sinhala song",
+   "Sinhala music",
+   "Sri Lanka",
+   "Q109719071"
+  ],
+  [
+   "baila",
+   "Baila",
+   "Baila",
+   "Sri Lanka",
+   "Q2879826"
+  ]
+ ],
+ "mandopop-cantopop": [
+  [
+   "mandopop",
+   "Mandopop",
+   "Mandopop",
+   "Taiwan / China"
+  ],
+  [
+   "cantopop",
+   "Cantopop",
+   "Cantopop",
+   "Hong Kong"
+  ]
+ ],
+ "tuvan-mongolian-throat-singing": [
+  [
+   "tuvan-throat-singing",
+   "Tuvan throat singing",
+   "Tuvan throat singing",
+   "Tuva"
+  ],
+  [
+   "mongolian-throat-singing",
+   "Mongolian throat singing",
+   "Khoomei",
+   "Mongolia",
+   "Q16801007"
+  ]
+ ],
+ "kazakh-kyrgyz-music": [
+  [
+   "kazakh-music",
+   "Kazakh music",
+   "Music of Kazakhstan",
+   "Kazakhstan"
+  ],
+  [
+   "kyrgyz-music",
+   "Kyrgyz music",
+   "Music of Kyrgyzstan",
+   "Kyrgyzstan",
+   "Q20627595,Q3328704"
+  ]
+ ],
+ "malaysian-singaporean-music": [
+  [
+   "malaysian-music",
+   "Malaysian music",
+   "Music of Malaysia",
+   "Malaysia"
+  ],
+  [
+   "singaporean-music",
+   "Singaporean music",
+   "Music of Singapore",
+   "Singapore"
+  ]
+ ],
+ "indonesian-pop-rock-keroncong": [
+  [
+   "indonesian-pop-rock",
+   "Indonesian pop & rock",
+   "Indonesian pop",
+   "Indonesia",
+   "Q1884689,Q4200851"
+  ],
+  [
+   "keroncong",
+   "Keroncong",
+   "Kroncong",
+   "Indonesia"
+  ]
+ ],
+ "gamelan-java-bali": [
+  [
+   "javanese-gamelan",
+   "Javanese gamelan",
+   "Javanese gamelan",
+   "Indonesia (Java)",
+   "Q11215782"
+  ],
+  [
+   "balinese-gamelan",
+   "Balinese gamelan",
+   "Gamelan of Bali",
+   "Indonesia (Bali)",
+   "Q11210968"
+  ]
+ ],
+ "new-wave-post-punk": [
+  [
+   "new-wave",
+   "New wave",
+   "New wave music",
+   "UK / USA"
+  ],
+  [
+   "post-punk",
+   "Post-punk",
+   "Post-punk",
+   "UK"
+  ]
+ ],
+ "cajun-zydeco": [
+  [
+   "cajun",
+   "Cajun music",
+   "Cajun music",
+   "USA (Louisiana)"
+  ],
+  [
+   "zydeco",
+   "Zydeco",
+   "Zydeco",
+   "USA (Louisiana)"
+  ]
+ ],
+ "minimalism-ambient": [
+  [
+   "minimalism",
+   "Minimalism",
+   "Minimal music",
+   "USA"
+  ],
+  [
+   "ambient",
+   "Ambient",
+   "Ambient music",
+   "UK / USA"
+  ]
+ ],
+ "_countries": {
+  "bulgarian-folk": "Q219",
+  "macedonian-folk": "Q221",
+  "romanian-folk": "Q218",
+  "moldovan-folk": "Q217",
+  "kazakh-music": "Q232",
+  "kyrgyz-music": "Q813",
+  "malaysian-music": "Q833",
+  "singaporean-music": "Q334"
+ }
+}

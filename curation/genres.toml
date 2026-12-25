@@ -116,10 +116,17 @@ name = "Film score"
 region = "Global / North America & UK"
 origin = "Global"
 
-[minimalism-ambient]
-name = "Minimalism & ambient"
+[minimalism]
+name = "Minimalism"
 region = "Global / North America & UK"
-origin = "USA / UK / Estonia"
+origin = "USA"
+split_from = "minimalism-ambient"
+
+[ambient]
+name = "Ambient"
+region = "Global / North America & UK"
+origin = "UK / USA"
+split_from = "minimalism-ambient"
 
 [classical-western-art-music]
 name = "Classical (Western art music)"
@@ -181,10 +188,29 @@ name = "Laïkó & éntekhno"
 region = "Europe"
 origin = "Greece"
 
-[balkan-brass-romani-music]
-name = "Balkan brass & Romani music"
+[laiko]
+name = "Laïkó"
 region = "Europe"
-origin = "Balkans"
+origin = "Greece"
+split_from = "laiko-entekhno"
+
+[entekhno]
+name = "Éntekhno"
+region = "Europe"
+origin = "Greece"
+split_from = "laiko-entekhno"
+
+[balkan-brass]
+name = "Balkan brass"
+region = "Europe"
+origin = "Serbia"
+split_from = "balkan-brass-romani-music"
+
+[romani-music]
+name = "Romani music"
+region = "Europe"
+origin = "Europe"
+split_from = "balkan-brass-romani-music"
 
 [klezmer]
 name = "Klezmer"
@@ -206,20 +232,34 @@ name = "Reggae"
 region = "Caribbean"
 origin = "Jamaica"
 
-[ska-rocksteady]
-name = "Ska & rocksteady"
+[ska]
+name = "Ska"
 region = "Caribbean"
 origin = "Jamaica"
+split_from = "ska-rocksteady"
+
+[rocksteady]
+name = "Rocksteady"
+region = "Caribbean"
+origin = "Jamaica"
+split_from = "ska-rocksteady"
 
 [dancehall]
 name = "Dancehall"
 region = "Caribbean"
 origin = "Jamaica"
 
-[calypso-soca]
-name = "Calypso & soca"
+[calypso]
+name = "Calypso"
 region = "Caribbean"
 origin = "Trinidad and Tobago"
+split_from = "calypso-soca"
+
+[soca]
+name = "Soca"
+region = "Caribbean"
+origin = "Trinidad and Tobago"
+split_from = "calypso-soca"
 
 [son-cubano]
 name = "Son cubano"
@@ -251,10 +291,17 @@ name = "Reggaeton"
 region = "Caribbean"
 origin = "Puerto Rico / Panama"
 
-[zouk-kompa]
-name = "Zouk & kompa"
+[zouk]
+name = "Zouk"
 region = "Caribbean"
-origin = "Antilles / Haiti"
+origin = "Guadeloupe / Martinique"
+split_from = "zouk-kompa"
+
+[kompa]
+name = "Kompa"
+region = "Caribbean"
+origin = "Haiti"
+split_from = "zouk-kompa"
 
 [tango]
 name = "Tango"
@@ -271,10 +318,17 @@ name = "Nueva canción"
 region = "Latin America"
 origin = "Chile / Cuba / Latin America"
 
-[musica-criolla-afro-peruvian]
-name = "Música criolla & Afro-Peruvian"
+[musica-criolla]
+name = "Música criolla"
 region = "Latin America"
 origin = "Peru"
+split_from = "musica-criolla-afro-peruvian"
+
+[afro-peruvian]
+name = "Afro-Peruvian music"
+region = "Latin America"
+origin = "Peru"
+split_from = "musica-criolla-afro-peruvian"
 
 [andean-music]
 name = "Andean music"
@@ -291,15 +345,29 @@ name = "Vallenato"
 region = "Latin America"
 origin = "Colombia"
 
-[ranchera-mariachi]
-name = "Ranchera & mariachi"
+[ranchera]
+name = "Ranchera"
 region = "Latin America"
 origin = "Mexico"
+split_from = "ranchera-mariachi"
 
-[norteno-tejano]
-name = "Norteño & Tejano"
+[mariachi]
+name = "Mariachi"
 region = "Latin America"
-origin = "Mexico / Texas"
+origin = "Mexico (Jalisco)"
+split_from = "ranchera-mariachi"
+
+[norteno]
+name = "Norteño"
+region = "Latin America"
+origin = "Mexico (north)"
+split_from = "norteno-tejano"
+
+[tejano]
+name = "Tejano"
+region = "Latin America"
+origin = "USA (Texas)"
+split_from = "norteno-tejano"
 
 [latin-jazz]
 name = "Latin jazz"
@@ -326,10 +394,17 @@ name = "MPB"
 region = "Brazil"
 origin = "Brazil"
 
-[forro-baiao]
-name = "Forró & baião"
+[forro]
+name = "Forró"
 region = "Brazil"
 origin = "Brazil (Northeast)"
+split_from = "forro-baiao"
+
+[baiao]
+name = "Baião"
+region = "Brazil"
+origin = "Brazil (Northeast)"
+split_from = "forro-baiao"
 
 [sertanejo]
 name = "Sertanejo"
@@ -351,15 +426,40 @@ name = "Raï"
 region = "Middle East & North Africa"
 origin = "Algeria"
 
-[persian-classical-pop]
-name = "Persian classical & pop"
+[persian-classical]
+name = "Persian classical music"
 region = "Middle East & North Africa"
 origin = "Iran"
+split_from = "persian-classical-pop"
+
+[persian-pop]
+name = "Persian pop"
+region = "Middle East & North Africa"
+origin = "Iran"
+split_from = "persian-classical-pop"
 
 [turkish-arabesk-folk-pop]
 name = "Turkish arabesk, folk & pop"
 region = "Middle East & North Africa"
 origin = "Turkey"
+
+[arabesk]
+name = "Arabesk"
+region = "Middle East & North Africa"
+origin = "Turkey"
+split_from = "turkish-arabesk-folk-pop"
+
+[turkish-folk]
+name = "Turkish folk music"
+region = "Middle East & North Africa"
+origin = "Turkey"
+split_from = "turkish-arabesk-folk-pop"
+
+[turkish-pop]
+name = "Turkish pop"
+region = "Middle East & North Africa"
+origin = "Turkey"
+split_from = "turkish-arabesk-folk-pop"
 
 [highlife]
 name = "Highlife"
@@ -386,10 +486,17 @@ name = "Fuji"
 region = "Sub-Saharan Africa"
 origin = "Nigeria"
 
-[congolese-rumba-soukous]
-name = "Congolese rumba & soukous"
+[congolese-rumba]
+name = "Congolese rumba"
 region = "Sub-Saharan Africa"
 origin = "DR Congo / Congo"
+split_from = "congolese-rumba-soukous"
+
+[soukous]
+name = "Soukous"
+region = "Sub-Saharan Africa"
+origin = "DR Congo / Congo"
+split_from = "congolese-rumba-soukous"
 
 [senegalese-music-mbalax-and-more]
 name = "Senegalese music (mbalax and more)"
@@ -401,10 +508,29 @@ name = "Malian music (griot, desert blues)"
 region = "Sub-Saharan Africa"
 origin = "Mali"
 
-[ethiopian-music-ethio-jazz]
-name = "Ethiopian music & Ethio-jazz"
+[mande-griot]
+name = "Mande griot music"
+region = "Sub-Saharan Africa"
+origin = "Mali"
+split_from = "malian-music-griot-desert-blues"
+
+[desert-blues]
+name = "Desert blues"
+region = "Sub-Saharan Africa"
+origin = "Mali / Sahara"
+split_from = "malian-music-griot-desert-blues"
+
+[ethiopian-music]
+name = "Ethiopian music"
 region = "Sub-Saharan Africa"
 origin = "Ethiopia"
+split_from = "ethiopian-music-ethio-jazz"
+
+[ethio-jazz]
+name = "Ethio-jazz"
+region = "Sub-Saharan Africa"
+origin = "Ethiopia"
+split_from = "ethiopian-music-ethio-jazz"
 
 [south-african-music]
 name = "South African music"
@@ -466,10 +592,17 @@ name = "Enka"
 region = "East & Southeast Asia"
 origin = "Japan"
 
-[mandopop-cantopop]
-name = "Mandopop & Cantopop"
+[mandopop]
+name = "Mandopop"
 region = "East & Southeast Asia"
-origin = "Taiwan / Hong Kong / China"
+origin = "Taiwan / China"
+split_from = "mandopop-cantopop"
+
+[cantopop]
+name = "Cantopop"
+region = "East & Southeast Asia"
+origin = "Hong Kong"
+split_from = "mandopop-cantopop"
 
 [dangdut]
 name = "Dangdut"
@@ -486,10 +619,17 @@ name = "OPM (Filipino music)"
 region = "East & Southeast Asia"
 origin = "Philippines"
 
-[tuvan-mongolian-throat-singing]
-name = "Tuvan & Mongolian throat singing"
+[tuvan-throat-singing]
+name = "Tuvan throat singing"
 region = "East & Southeast Asia"
-origin = "Tuva / Mongolia"
+origin = "Tuva"
+split_from = "tuvan-mongolian-throat-singing"
+
+[mongolian-throat-singing]
+name = "Mongolian throat singing"
+region = "East & Southeast Asia"
+origin = "Mongolia"
+split_from = "tuvan-mongolian-throat-singing"
 
 [hawaiian-music]
 name = "Hawaiian music"
@@ -531,10 +671,17 @@ name = "Psychedelic rock"
 region = "Global / North America & UK"
 origin = "USA / UK"
 
-[new-wave-post-punk]
-name = "New wave & post-punk"
+[new-wave]
+name = "New wave"
 region = "Global / North America & UK"
 origin = "UK / USA"
+split_from = "new-wave-post-punk"
+
+[post-punk]
+name = "Post-punk"
+region = "Global / North America & UK"
+origin = "UK"
+split_from = "new-wave-post-punk"
 
 [britpop]
 name = "Britpop"
@@ -576,10 +723,17 @@ name = "Doo-wop"
 region = "Global / North America & UK"
 origin = "USA"
 
-[cajun-zydeco]
-name = "Cajun & zydeco"
+[cajun]
+name = "Cajun music"
 region = "Global / North America & UK"
 origin = "USA (Louisiana)"
+split_from = "cajun-zydeco"
+
+[zydeco]
+name = "Zydeco"
+region = "Global / North America & UK"
+origin = "USA (Louisiana)"
+split_from = "cajun-zydeco"
 
 [native-american-music]
 name = "Native American music"
@@ -621,6 +775,24 @@ name = "Frevo, maracatu & manguebeat"
 region = "Brazil"
 origin = "Brazil (Pernambuco)"
 
+[frevo]
+name = "Frevo"
+region = "Brazil"
+origin = "Brazil (Pernambuco)"
+split_from = "frevo-maracatu-manguebeat"
+
+[maracatu]
+name = "Maracatu"
+region = "Brazil"
+origin = "Brazil (Pernambuco)"
+split_from = "frevo-maracatu-manguebeat"
+
+[manguebeat]
+name = "Manguebeat"
+region = "Brazil"
+origin = "Brazil (Recife)"
+split_from = "frevo-maracatu-manguebeat"
+
 [funk-carioca]
 name = "Funk carioca"
 region = "Brazil"
@@ -641,10 +813,17 @@ name = "Banda sinaloense"
 region = "Latin America"
 origin = "Mexico (Sinaloa)"
 
-[corridos-tumbados-new-regional-mexican]
-name = "Corridos tumbados & new regional Mexican"
+[corridos-tumbados]
+name = "Corridos tumbados"
 region = "Latin America"
 origin = "Mexico / USA"
+split_from = "corridos-tumbados-new-regional-mexican"
+
+[regional-mexican]
+name = "Regional Mexican"
+region = "Latin America"
+origin = "Mexico / USA"
+split_from = "corridos-tumbados-new-regional-mexican"
 
 [joropo-musica-llanera]
 name = "Joropo & música llanera"
@@ -656,10 +835,40 @@ name = "Uruguayan candombe, murga & song"
 region = "Latin America"
 origin = "Uruguay"
 
+[candombe]
+name = "Candombe"
+region = "Latin America"
+origin = "Uruguay"
+split_from = "uruguayan-candombe-murga-song"
+
+[murga]
+name = "Murga"
+region = "Latin America"
+origin = "Uruguay / Argentina"
+split_from = "uruguayan-candombe-murga-song"
+
+[uruguayan-popular-song]
+name = "Uruguayan popular song"
+region = "Latin America"
+origin = "Uruguay"
+split_from = "uruguayan-candombe-murga-song"
+
 [timba-cuban-rumba]
 name = "Timba & Cuban rumba"
 region = "Caribbean"
 origin = "Cuba"
+
+[timba]
+name = "Timba"
+region = "Caribbean"
+origin = "Cuba"
+split_from = "timba-cuban-rumba"
+
+[cuban-rumba]
+name = "Cuban rumba"
+region = "Caribbean"
+origin = "Cuba"
+split_from = "timba-cuban-rumba"
 
 [steelpan]
 name = "Steelpan"
@@ -671,15 +880,34 @@ name = "Yé-yé & French pop"
 region = "Europe"
 origin = "France"
 
+[ye-ye]
+name = "Yé-yé"
+region = "Europe"
+origin = "France"
+split_from = "ye-ye-french-pop"
+
+[french-pop]
+name = "French pop"
+region = "Europe"
+origin = "France"
+split_from = "ye-ye-french-pop"
+
 [copla]
 name = "Copla"
 region = "Europe"
 origin = "Spain"
 
-[galician-asturian-folk]
-name = "Galician & Asturian folk"
+[galician-folk]
+name = "Galician folk music"
 region = "Europe"
-origin = "Spain (Galicia, Asturias)"
+origin = "Spain (Galicia)"
+split_from = "galician-asturian-folk"
+
+[asturian-folk]
+name = "Asturian folk music"
+region = "Europe"
+origin = "Spain (Asturias)"
+split_from = "galician-asturian-folk"
 
 [scottish-traditional]
 name = "Scottish traditional"
@@ -716,25 +944,51 @@ name = "Ukrainian music"
 region = "Europe"
 origin = "Ukraine"
 
-[romanian-moldovan-folk]
-name = "Romanian & Moldovan folk"
+[romanian-folk]
+name = "Romanian folk music"
 region = "Europe"
-origin = "Romania / Moldova"
+origin = "Romania"
+split_from = "romanian-moldovan-folk"
+
+[moldovan-folk]
+name = "Moldovan folk music"
+region = "Europe"
+origin = "Moldova"
+split_from = "romanian-moldovan-folk"
 
 [hungarian-folk-tanchaz]
 name = "Hungarian folk & táncház"
 region = "Europe"
 origin = "Hungary"
 
-[bulgarian-macedonian-folk]
-name = "Bulgarian & Macedonian folk"
+[bulgarian-folk]
+name = "Bulgarian folk music"
 region = "Europe"
-origin = "Bulgaria / North Macedonia"
+origin = "Bulgaria"
+split_from = "bulgarian-macedonian-folk"
+
+[macedonian-folk]
+name = "Macedonian folk music"
+region = "Europe"
+origin = "North Macedonia"
+split_from = "bulgarian-macedonian-folk"
 
 [turbo-folk-novokomponovana]
 name = "Turbo-folk & novokomponovana"
 region = "Europe"
 origin = "Serbia / Bosnia"
+
+[turbo-folk]
+name = "Turbo-folk"
+region = "Europe"
+origin = "Serbia"
+split_from = "turbo-folk-novokomponovana"
+
+[novokomponovana]
+name = "Novokomponovana muzika"
+region = "Europe"
+origin = "Yugoslavia"
+split_from = "turbo-folk-novokomponovana"
 
 [sevdah]
 name = "Sevdah"
@@ -760,6 +1014,18 @@ origin = "Egypt / Lebanon / Iraq"
 name = "Egyptian shaabi & mahraganat"
 region = "Middle East & North Africa"
 origin = "Egypt"
+
+[egyptian-shaabi]
+name = "Egyptian shaabi"
+region = "Middle East & North Africa"
+origin = "Egypt"
+split_from = "egyptian-shaabi-mahraganat"
+
+[mahraganat]
+name = "Mahraganat"
+region = "Middle East & North Africa"
+origin = "Egypt (Cairo)"
+split_from = "egyptian-shaabi-mahraganat"
 
 [khaleeji-gulf-music]
 name = "Khaleeji (Gulf music)"
@@ -811,10 +1077,17 @@ name = "Uzbek & Tajik music (shashmaqam)"
 region = "Central & South Asia"
 origin = "Uzbekistan / Tajikistan"
 
-[kazakh-kyrgyz-music]
-name = "Kazakh & Kyrgyz music"
+[kazakh-music]
+name = "Kazakh music"
 region = "Central & South Asia"
-origin = "Kazakhstan / Kyrgyzstan"
+origin = "Kazakhstan"
+split_from = "kazakh-kyrgyz-music"
+
+[kyrgyz-music]
+name = "Kyrgyz music"
+region = "Central & South Asia"
+origin = "Kyrgyzstan"
+split_from = "kazakh-kyrgyz-music"
 
 [azerbaijani-mugham]
 name = "Azerbaijani mugham"
@@ -836,15 +1109,51 @@ name = "Zimbabwean music (chimurenga, sungura)"
 region = "Sub-Saharan Africa"
 origin = "Zimbabwe"
 
+[chimurenga]
+name = "Chimurenga"
+region = "Sub-Saharan Africa"
+origin = "Zimbabwe"
+split_from = "zimbabwean-music-chimurenga-sungura"
+
+[sungura]
+name = "Sungura"
+region = "Sub-Saharan Africa"
+origin = "Zimbabwe"
+split_from = "zimbabwean-music-chimurenga-sungura"
+
 [ivorian-music-zouglou-coupe-decale]
 name = "Ivorian music (zouglou, coupé-décalé)"
 region = "Sub-Saharan Africa"
 origin = "Côte d'Ivoire"
 
+[zouglou]
+name = "Zouglou"
+region = "Sub-Saharan Africa"
+origin = "Côte d'Ivoire"
+split_from = "ivorian-music-zouglou-coupe-decale"
+
+[coupe-decale]
+name = "Coupé-décalé"
+region = "Sub-Saharan Africa"
+origin = "Côte d'Ivoire / France"
+split_from = "ivorian-music-zouglou-coupe-decale"
+
 [cameroonian-music-makossa-bikutsi]
 name = "Cameroonian music (makossa, bikutsi)"
 region = "Sub-Saharan Africa"
 origin = "Cameroon"
+
+[makossa]
+name = "Makossa"
+region = "Sub-Saharan Africa"
+origin = "Cameroon (Douala)"
+split_from = "cameroonian-music-makossa-bikutsi"
+
+[bikutsi]
+name = "Bikutsi"
+region = "Sub-Saharan Africa"
+origin = "Cameroon"
+split_from = "cameroonian-music-makossa-bikutsi"
 
 [hiplife-ghanaian-pop]
 name = "Hiplife & Ghanaian pop"
@@ -855,6 +1164,18 @@ origin = "Ghana"
 name = "Angolan semba & kizomba"
 region = "Sub-Saharan Africa"
 origin = "Angola"
+
+[semba]
+name = "Semba"
+region = "Sub-Saharan Africa"
+origin = "Angola"
+split_from = "angolan-semba-kizomba"
+
+[kizomba]
+name = "Kizomba"
+region = "Sub-Saharan Africa"
+origin = "Angola"
+split_from = "angolan-semba-kizomba"
 
 [marrabenta-mozambican-music]
 name = "Marrabenta & Mozambican music"
@@ -881,15 +1202,40 @@ name = "Taarab"
 region = "Sub-Saharan Africa"
 origin = "Zanzibar / East African coast"
 
-[sudanese-nubian-music]
-name = "Sudanese & Nubian music"
+[sudanese-music]
+name = "Sudanese music"
+region = "Sub-Saharan Africa"
+origin = "Sudan"
+split_from = "sudanese-nubian-music"
+
+[nubian-music]
+name = "Nubian music"
 region = "Sub-Saharan Africa"
 origin = "Sudan / Egyptian Nubia"
+split_from = "sudanese-nubian-music"
 
 [bengali-music-baul-rabindra-nazrul-sangeet]
 name = "Bengali music (Baul, Rabindra & Nazrul Sangeet)"
 region = "Central & South Asia"
 origin = "Bengal (India / Bangladesh)"
+
+[baul]
+name = "Baul"
+region = "Central & South Asia"
+origin = "Bengal"
+split_from = "bengali-music-baul-rabindra-nazrul-sangeet"
+
+[rabindra-sangeet]
+name = "Rabindra Sangeet"
+region = "Central & South Asia"
+origin = "Bengal"
+split_from = "bengali-music-baul-rabindra-nazrul-sangeet"
+
+[nazrul-sangeet]
+name = "Nazrul Sangeet"
+region = "Central & South Asia"
+origin = "Bengal"
+split_from = "bengali-music-baul-rabindra-nazrul-sangeet"
 
 [tamil-film-music]
 name = "Tamil film music"
@@ -901,15 +1247,29 @@ name = "Pakistani pop & rock"
 region = "Central & South Asia"
 origin = "Pakistan"
 
-[bhajan-kirtan]
-name = "Bhajan & kirtan"
+[bhajan]
+name = "Bhajan"
 region = "Central & South Asia"
-origin = "India / global"
+origin = "India"
+split_from = "bhajan-kirtan"
 
-[sri-lankan-music-sinhala-song-baila]
-name = "Sri Lankan music (Sinhala song, baila)"
+[kirtan]
+name = "Kirtan"
+region = "Central & South Asia"
+origin = "India"
+split_from = "bhajan-kirtan"
+
+[sinhala-song]
+name = "Sinhala song"
 region = "Central & South Asia"
 origin = "Sri Lanka"
+split_from = "sri-lankan-music-sinhala-song-baila"
+
+[baila]
+name = "Baila"
+region = "Central & South Asia"
+origin = "Sri Lanka"
+split_from = "sri-lankan-music-sinhala-song-baila"
 
 [nepali-music]
 name = "Nepali music"
@@ -961,20 +1321,46 @@ name = "Vietnamese music"
 region = "East & Southeast Asia"
 origin = "Vietnam"
 
-[malaysian-singaporean-music]
-name = "Malaysian & Singaporean music"
+[malaysian-music]
+name = "Malaysian music"
 region = "East & Southeast Asia"
-origin = "Malaysia / Singapore"
+origin = "Malaysia"
+split_from = "malaysian-singaporean-music"
 
-[indonesian-pop-rock-keroncong]
-name = "Indonesian pop, rock & keroncong"
+[singaporean-music]
+name = "Singaporean music"
+region = "East & Southeast Asia"
+origin = "Singapore"
+split_from = "malaysian-singaporean-music"
+
+[indonesian-pop-rock]
+name = "Indonesian pop & rock"
 region = "East & Southeast Asia"
 origin = "Indonesia"
+split_from = "indonesian-pop-rock-keroncong"
+
+[keroncong]
+name = "Keroncong"
+region = "East & Southeast Asia"
+origin = "Indonesia"
+split_from = "indonesian-pop-rock-keroncong"
 
 [gamelan-java-bali]
 name = "Gamelan (Java & Bali)"
 region = "East & Southeast Asia"
 origin = "Indonesia"
+
+[javanese-gamelan]
+name = "Javanese gamelan"
+region = "East & Southeast Asia"
+origin = "Indonesia (Java)"
+split_from = "gamelan-java-bali"
+
+[balinese-gamelan]
+name = "Balinese gamelan"
+region = "East & Southeast Asia"
+origin = "Indonesia (Bali)"
+split_from = "gamelan-java-bali"
 
 [cambodian-music]
 name = "Cambodian music"
@@ -1031,14 +1417,14 @@ date = "198X"
 sources = [{ url = "https://ja.wikipedia.org/w/index.php?oldid=111034525", quote = "1980年代から1990年代前半, 北ヨーロッパ" }]
 note = "Confirmed in genre review"
 
-[[congolese-rumba-soukous.fact]]
+[[congolese-rumba.fact]]
 role = "originated"
 place = "wd:Q3838"   # Kinshasa
 date = "193X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389542153", quote = "Late 1930s in the Congos (esp. Kinshasa and Brazzaville)" }, { url = "https://ja.wikipedia.org/w/index.php?oldid=112069493", quote = "1930年代後期のコンゴ（キンシャサやブラザヴィル）" }]
 note = "Confirmed in genre review"
 
-[[congolese-rumba-soukous.fact]]
+[[congolese-rumba.fact]]
 role = "originated"
 place = "wd:Q3844"   # Brazzaville
 date = "193X"
@@ -1078,7 +1464,7 @@ date = "197X"
 sources = [{ url = "https://www.wikidata.org/wiki/Q11307326" }, { url = "https://fr.wikipedia.org/w/index.php?oldid=242021870", quote = "Fin des années 1970 ; Japon" }, { url = "https://pt.wikipedia.org/w/index.php?oldid=73632652", quote = "Meados da década de 1970 no Japão." }]
 note = "Confirmed in genre review"
 
-[[calypso-soca.fact]]
+[[calypso.fact]]
 role = "originated"
 place = "wd:Q128323"   # Trinidad
 date = "18XX"
@@ -1230,21 +1616,21 @@ date = "196X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1386521365", quote = "1960s, Nigeria" }, { url = "https://es.wikipedia.org/w/index.php?oldid=169964133", quote = "Años 60, Nigeria" }, { url = "https://fr.wikipedia.org/w/index.php?oldid=241423991", quote = "Années 1920, Ghana ; années 1970, Nigeria" }, { url = "https://ja.wikipedia.org/w/index.php?oldid=110564503", quote = "1920年代 ガーナ − 1970年代 ナイジェリア" }, { url = "https://pt.wikipedia.org/w/index.php?oldid=66485485", quote = "1970s Nigéria" }]
 note = "Confirmed in genre review"
 
-[[balkan-brass-romani-music.fact]]
+[[balkan-brass.fact]]
 role = "originated"
 place = "wd:Q16086793"   # Revolutionary Serbia
 date = "18XX"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1384668840", quote = "19th century, Revolutionary Serbia and Principality of Serbia" }]
 note = "Confirmed in genre review"
 
-[[balkan-brass-romani-music.fact]]
+[[balkan-brass.fact]]
 role = "originated"
 place = "wd:Q684030"   # Principality of Serbia
 date = "18XX"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1384668840", quote = "19th century, Revolutionary Serbia and Principality of Serbia" }]
 note = "Confirmed in genre review"
 
-[[balkan-brass-romani-music.fact]]
+[[balkan-brass.fact]]
 role = "originated"
 place = "wd:Q403"   # Serbia
 date = "183X"
