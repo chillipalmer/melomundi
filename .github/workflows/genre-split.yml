@@ -1,0 +1,28 @@
+name: Genre split lookups
+on:
+  push:
+    branches: [tools/genre-split]
+    paths: [curation/genre_splits.json, pipeline/genre_split.py, .github/workflows/genre-split.yml]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Look up genres on Wikidata and Wikipedia
+        env:
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+        run: |
+          git fetch -q --depth 1 origin identified
+          git show FETCH_HEAD:core_identified.json.gz | gunzip > /tmp/ident.json
+          IDENT=/tmp/ident.json python pipeline/genre_split.py fetch reports/genre_split_lookups.json
+      - name: Keep the result
+        run: |
+          git config user.name chillipalmer
+          git config user.email chillipalmer@users.noreply.github.com
+          git add reports/genre_split_lookups.json
+          git commit -qm "Genre split lookups"
+          git push -q origin HEAD:tools/genre-split
