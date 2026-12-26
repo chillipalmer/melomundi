@@ -1458,6 +1458,32 @@ def test_same_name_is_the_same_person():
     assert match(fact("Q8", "Debby Boone", "Q7"), fact("Q8", "Debby Boone", role="family"))[0] == "Q7"
 
 
+def test_writers_only_set_to_music_are_left_out():
+    """Noah, 26 Dec 2026: a poet with no work with musicians in his lifetime is not in the database. One
+    collaboration in any article keeps the writer and every link; a lyricist or composer always stays."""
+    import core_identify as I
+    item = lambda *occ: {"p31": ["Q5"], "p106": list(occ), "p279": []}
+    cache = {"items": {"Q1": item("Q49757"), "Q2": item("Q49757"), "Q3": item("Q822146"), "Q4": item("Q49757"),
+                       "Q49757": {"p279": []}, "Q822146": {"p279": []}}}
+
+    def left(*links, out={}):
+        fs = [{"_s": s, "kind": "person", "role": r, "qid": q, "name": n} for s, r, q, n in links]
+        fetch, I.items = I.items, lambda cache, qids: None        # everything needed is in the cache above
+        try:
+            I.text_only_writers(fs, cache, out)
+        finally:
+            I.items = fetch
+        return [f["name"] for f in fs if "drop" not in f]
+
+    assert left(("Q8", "set_text_by", "Q1", "Rilke"), ("Q9", "performed_work_by", "Q1", "Rilke")) == []
+    assert left(("Q8", "set_text_by", "Q2", "Shawqi"), ("Q9", "collaborated", "Q2", "Shawqi")) == ["Shawqi"] * 2
+    assert left(("Q8", "set_text_by", "Q3", "a lyricist")) == ["a lyricist"]
+    assert left(("Q8", "set_text_by", "Q4", "Tasso"), out={"worked": {"Q4"}}) == ["Tasso"]
+    assert left(("Q8", "set_text_by", None, "Tibbs"), ("Q8", "performed_work_by", None, "A Composer")) == ["A Composer"]
+    d = I.left_out()
+    assert "Q168962" in d["worked"] and not d["worked"] & set(d["people"])
+
+
 def test_people_who_are_not_musicians_are_left_out():
     """curation/not_musicians.json (26 Dec 2026): Meryl Streep is neither read nor linked; Borges stays as a
     link from Piazzolla, without his own article; a list entry never touches a namesake with another item."""

@@ -1,5 +1,5 @@
 {
- "_note": "Who Melomundi leaves out (26 Dec 2026). The map is for people known mainly as musicians, and for those who wrote the music or words others perform; an actor who sometimes sings is not one. Not strict: when in doubt, keep. people: left out altogether, as someone to read and as a link. article_only: their own article is not used, but musicians' links to them stay (writers whose words were set or sung). names: the same as people, for names with no Wikidata match (full names only).",
+ "_note": "Who Melomundi leaves out (26 Dec 2026). The map is for people known mainly as musicians, and for those who wrote the music or words others perform; an actor who sometimes sings is not one. Not strict: when in doubt, keep. people: left out altogether, as someone to read and as a link. article_only: their own article is not used, but musicians' links to them stay (writers whose words were set or sung). names: the same as people, for names with no Wikidata match (full names only). Poets and writers (Noah, 26 Dec 2026, replacing the rule of 24 Dec): one whose words were only set to music, without them taking part, is left out by the matching itself (core_identify.text_only_writers). worked_with_musicians: writers the articles show only that way who did work with musicians in their lifetime, so they stay.",
  "people": {
   "Q678053": {
    "label": "Aleksei Arbuzov",
@@ -524,6 +524,46 @@
   "Q923116": {
    "label": "Xawery Dunikowski",
    "why": "visual artist, designer or photographer"
+  },
+  "Q35900": {
+   "label": "Omar Khayyám",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q1401": {
+   "label": "Petrarch",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q140412": {
+   "label": "John Donne",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q44403": {
+   "label": "Heinrich Heine",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q37767": {
+   "label": "T. S. Eliot",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q63699": {
+   "label": "Eduard Mörike",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q849": {
+   "label": "François Villon",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q918599": {
+   "label": "Rutebeuf",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q331893": {
+   "label": "Nikolaj Frederik Severin Grundtvig",
+   "why": "poet: no work with musicians in his lifetime"
+  },
+  "Q77418": {
+   "label": "Paul Fleming",
+   "why": "poet: no work with musicians in his lifetime"
   }
  },
  "article_only": {
@@ -534,10 +574,6 @@
   "Q186630": {
    "label": "Ernesto Sabato",
    "why": "writer: linked from the musicians he worked with"
-  },
-  "Q35900": {
-   "label": "Omar Khayyám",
-   "why": "poet: musicians set his poems"
   }
  },
  "names": {
@@ -564,5 +600,130 @@
   "Paolo Stoppa": "actor",
   "Othon Bastos": "actor",
   "Silvio Berlusconi": "politician"
+ },
+ "worked_with_musicians": {
+  "people": {
+   "Q691471": {
+    "label": "Dmytro Pavlychko",
+    "why": "wrote songs with Oleksandr Bilash"
+   },
+   "Q7362053": {
+    "label": "Roman Kudlyk",
+    "why": "lyricist of Volodymyr Ivasyuk"
+   },
+   "Q1444405": {
+    "label": "Jiří Mucha",
+    "why": "wrote the text of the Field Mass for Bohuslav Martinů"
+   },
+   "Q160478": {
+    "label": "Odysseas Elytis",
+    "why": "worked with Mikis Theodorakis"
+   },
+   "Q297409": {
+    "label": "Yannis Ritsos",
+    "why": "worked with Mikis Theodorakis"
+   },
+   "Q297736": {
+    "label": "Yevgeny Yevtushenko",
+    "why": "worked with Dmitri Shostakovich and wrote songs"
+   },
+   "Q259921": {
+    "label": "Edith Sitwell",
+    "why": "made and performed Façade with William Walton"
+   },
+   "Q317967": {
+    "label": "Kostis Palamas",
+    "why": "wrote the Olympic Hymn with Spyridon Samaras"
+   },
+   "Q349507": {
+    "label": "Apostolo Zeno",
+    "why": "opera librettist"
+   },
+   "Q2344301": {
+    "label": "Gabriello Chiabrera",
+    "why": "wrote for Giulio Caccini"
+   },
+   "Q168962": {
+    "label": "Torquato Tasso",
+    "why": "wrote madrigals for Carlo Gesualdo"
+   },
+   "Q747": {
+    "label": "Pierre Corneille",
+    "why": "wrote Psyché with Jean-Baptiste Lully"
+   },
+   "Q165257": {
+    "label": "Lope de Vega",
+    "why": "wrote the first Spanish opera libretto"
+   },
+   "Q755": {
+    "label": "Paul Verlaine",
+    "why": "wrote librettos with Emmanuel Chabrier"
+   },
+   "Q535": {
+    "label": "Victor Hugo",
+    "why": "wrote La Esmeralda with Louise Bertin"
+   },
+   "Q77333": {
+    "label": "Emanuel Geibel",
+    "why": "wrote Die Loreley for Felix Mendelssohn"
+   },
+   "Q5673": {
+    "label": "Hans Christian Andersen",
+    "why": "wrote librettos for J. P. E. Hartmann"
+   },
+   "Q551744": {
+    "label": "Jean Richepin",
+    "why": "wrote Le mage for Jules Massenet"
+   },
+   "Q171976": {
+    "label": "Alexander Ostrovsky",
+    "why": "wrote The Voyevoda with Tchaikovsky"
+   },
+   "Q174210": {
+    "label": "Julio Cortázar",
+    "why": "wrote tangos with Edgardo Cantón"
+   },
+   "Q4143661": {
+    "label": "Gleb Gorbovskiĭ",
+    "why": "song lyricist"
+   },
+   "Q159967": {
+    "label": "Augusto Roa Bastos",
+    "why": "wrote songs with Agustín Barboza"
+   },
+   "Q1661285": {
+    "label": "Rafael Pombo",
+    "why": "wrote librettos for José María Ponce de León"
+   },
+   "Q93356": {
+    "label": "Seamus Heaney",
+    "why": "performed and recorded with Liam O'Flynn"
+   },
+   "Q583636": {
+    "label": "Bernhard Severin Ingemann",
+    "why": "wrote songs with C. E. F. Weyse"
+   },
+   "Q12080029": {
+    "label": "Vasyl Babukh",
+    "why": "lyricist of Volodymyr Ivasyuk"
+   }
+  },
+  "names": {
+   "Bohdan Stelmakh": "lyricist of Volodymyr Ivasyuk",
+   "Rostyslav Bratun": "lyricist of Volodymyr Ivasyuk",
+   "В. Миколайчук": "lyricist of Volodymyr Ivasyuk",
+   "Dimitra Manda": "lyricist of Mikis Theodorakis",
+   "Kostas Kartelias": "lyricist of Mikis Theodorakis",
+   "Oskar Dietrich": "wrote Deutsche Auferstehung for Franz Schmidt",
+   "Rushdie": "Salman Rushdie: worked with U2",
+   "Safet Kafedžić": "wrote songs with Zaim Imamović",
+   "D. Avotiņa": "lyricist of Raimonds Pauls",
+   "Б. Стельмах": "lyricist of Volodymyr Ivasyuk",
+   "Богдан Гура": "lyricist of Volodymyr Ivasyuk",
+   "Братунь": "lyricist of Volodymyr Ivasyuk",
+   "Р. Братунь": "lyricist of Volodymyr Ivasyuk",
+   "Р. Кудлик": "lyricist of Volodymyr Ivasyuk",
+   "Ю. Рибчинський": "lyricist of Volodymyr Ivasyuk"
+  }
  }
 }

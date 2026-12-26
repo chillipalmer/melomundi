@@ -205,7 +205,7 @@ def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
 
 
 # who is read in full: musicians, groups, and lyricists or songwriters who write words with musicians.
-# A poet whose poems others set to music is not (they still appear as a link: texts set by)
+# A poet whose poems others set to music is not, nor is he a link (text_only_writers)
 READ_ROOTS = MUSIC_ROOTS | {"Q822146", "Q753110"}       # lyricist, songwriter
 
 
@@ -215,7 +215,9 @@ def left_out():
     p = os.path.join(C.ROOT, "curation", "not_musicians.json")
     d = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
     return {"people": d.get("people", {}), "article_only": d.get("article_only", {}),
-            "names": {C.fold(n) for n in d.get("names", {})}}
+            "names": {C.fold(n) for n in d.get("names", {})},
+            "worked": set(d.get("worked_with_musicians", {}).get("people", {})),
+            "worked_names": {C.fold(n) for n in d.get("worked_with_musicians", {}).get("names", {})}}
 
 
 def leave_out(facts, out):
@@ -230,6 +232,37 @@ def leave_out(facts, out):
             continue
         n += not f.get("drop")
         f["drop"] = why
+    return n
+
+
+# links that do not show a writer working with a musician: their words set, sung or admired
+SET_ONLY = {"set_text_by", "text_set_by", "performed_work_by", "work_performed_by", "influenced", "influenced_by"}
+
+
+def text_only_writers(facts, cache, out):
+    """Drop every link to a poet or writer whose words were only set to music, without them taking part
+    (Shakespeare, Rilke): Noah, 26 Dec 2026, replacing the rule of 24 Dec that kept them as links. One who
+    worked with any musician in their lifetime stays: a collaboration in any article read, a musical
+    occupation in Wikidata, or worked_with_musicians in curation/not_musicians.json. Returns how many."""
+    who = {}
+    for f in facts:
+        if f["kind"] == "person" and not f.get("drop"):
+            who.setdefault(f["qid"] or "name:" + C.fold(f["name"]), []).append(f)
+    subjects = {f["_s"] for f in facts if not f.get("drop")}
+    found = {k: fs for k, fs in who.items() if k not in subjects and any(f["role"] == "set_text_by" for f in fs)
+             and all(f["role"] in SET_ONLY for f in fs) and k not in out.get("worked", ())
+             and not (k.startswith("name:") and k[5:] in out.get("worked_names", ()))}
+    items(cache, sorted(k for k in found if not k.startswith("name:")))
+    occ = {k: set(cache["items"].get(k, {}).get("p106", [])) for k in found}
+    music = musical_occupations(cache, set().union(*occ.values()), roots=READ_ROOTS) if occ else set()
+    n = 0
+    for k, fs in found.items():
+        it = cache["items"].get(k, {})
+        if occ[k] & music or (it.get("p31") and HUMAN not in it["p31"]):
+            continue                             # a musician or a group
+        for f in fs:
+            f["drop"] = "a writer whose words were set to music without them"
+            n += 1
     return n
 
 
@@ -672,6 +705,7 @@ def main(path=None, prefix="core"):
             f["drop"] = "not alive at the same time"
 
     print(f"{leave_out(facts, left_out())} facts left out: not about musicians", flush=True)
+    print(f"{text_only_writers(facts, cache, left_out())} links left out: writers whose words were only set to music", flush=True)
 
     # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
     # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
