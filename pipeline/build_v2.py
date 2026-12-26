@@ -237,10 +237,23 @@ def redundant(d, anc=None):
     return len(drop)
 
 
+def held_back():
+    """Musicians of a stage not yet released (curation/stages.json): read, but kept off the site until all
+    their facts are checked."""
+    st = json.load(open(os.path.join(ROOT, "curation", "stages.json"), encoding="utf-8"))
+    q = json.load(open(os.path.join(ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
+    out = {m["qid"] for m in q if (m.get("stage") or 0) >= st["full_check_from"] and m["stage"] not in st["released"]}
+    if out:
+        print(f"{len(out)} musicians held back until their stage is checked", flush=True)
+    return out
+
+
 def main(out=None):
     out = out or C.OUT
     os.makedirs(out, exist_ok=True)
     ident = json.load(open(os.path.join(C.OUT, "core_identified.json"), encoding="utf-8"))
+    held = held_back()
+    ident = {q: r for q, r in ident.items() if q not in held}
     cache = I.load_cache()
     cur = CU.load(os.path.join(ROOT, "curation"))
     if cur.errors:

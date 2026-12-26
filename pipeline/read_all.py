@@ -132,7 +132,9 @@ def check_stages():
             n, k = stages.get(m["stage"], (0, 0))
             stages[m["stage"]] = (n + 1, k + done)
     # a stage is finished when 97% of it is read: a few articles the reader keeps failing on stay behind
-    todo = [s for s, (n, k) in sorted(stages.items()) if k >= 0.97 * n and
+    # from full_check_from on, a stage gets Claude's full check instead (curation/stages.json, db_sweep.py)
+    full = json.load(open(os.path.join(ROOT, "curation", "stages.json"), encoding="utf-8"))["full_check_from"]
+    todo = [s for s, (n, k) in sorted(stages.items()) if k >= 0.97 * n and s < full and
             not os.path.exists(os.path.join(ROOT, "reports", f"stage-{s}-check.md"))]
     if not todo:
         return False
