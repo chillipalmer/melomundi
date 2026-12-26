@@ -1,13 +1,40 @@
 # Flag checks after the build
 
-2287 facts no check has seen; 73 of them flagged, 0 new since the last build.
+3000 facts no check has seen; 97 of them flagged, 24 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
-- **far**: 24
-- **namesake**: 2
+- **far**: 47
+- **namesake**: 3
 - **musician**: 46
 - **date**: 1
+
+## New since the last build
+
+- **Asake** — performed — Barclays Center (Q807966): far: 5570 km from the musician's other places
+- **Asake** — studied — Obafemi Awolowo University (Q2008672): far: 4905 km from the musician's other places
+- **Burna Boy** — performed — Estadio Azteca (Q320454): far: 3373 km from the musician's other places
+- **Burna Boy** — performed — Harare (Q3921): far: 3642 km from the musician's other places
+- **Daddy Lumba** — performed — Chicago (Q1297): far: 6783 km from the musician's other places
+- **Daddy Lumba** — recorded — Düsseldorf (Q1718): far: 4973 km from the musician's other places
+- **Davido** — performed — Boston (Q100): far: 1506 km from the musician's other places
+- **Dele Sosimi** — performed — Calgary (Q36312): far: 3759 km from the musician's other places
+- **Dele Sosimi** — performed — Mexico City (Q1489): far: 3759 km from the musician's other places
+- **Dele Sosimi** — performed — Mâcon (Q174247): namesake: this name is matched to Q219656 in 7 other facts
+- **Geraldo Pino** — born — Freetown (Q3780): far: 2254 km from the musician's other places
+- **I. K. Dairo** — performed — Europe (Q46): far: 4575 km from the musician's other places
+- **King Sunny Adé** — performed — Seattle (Q5083): far: 11977 km from the musician's other places
+- **P-Square** — lived — Atlanta (Q23556): far: 2271 km from the musician's other places
+- **P-Square** — performed — Dubai (Q612): far: 4755 km from the musician's other places
+- **P-Square** — performed — North America (Q49): far: 2271 km from the musician's other places
+- **Segun Bucknor** — studied — Columbia University (Q49088): far: 8475 km from the musician's other places
+- **Seun Kuti** — born — Lagos (Q8673): far: 4727 km from the musician's other places
+- **Seun Kuti** — performed — Asia (Q48): far: 5775 km from the musician's other places
+- **Seun Kuti** — performed — Oceania (Q55643): far: 8707 km from the musician's other places
+- **Tems** — studied — IIE MSA (Q176667): far: 4462 km from the musician's other places
+- **Tiwa Savage** — born — Lagos State (Q815913): far: 4488 km from the musician's other places
+- **Tiwa Savage** — performed — FNB Stadium (Q163521): far: 4488 km from the musician's other places
+- **Wizkid** — performed — Durban (Q5468): far: 4995 km from the musician's other places
 
 ## Flagged earlier
 
