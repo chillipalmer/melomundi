@@ -1589,3 +1589,44 @@ def test_vague_regions_give_way_to_precise_places():
         assert B.vague(d, {"Q585": {"Q20"}, "Q84": {"Q145"}}) == 1
         assert {i for i, in d.x("SELECT id FROM fact")} == set("bcdefghijk")
         d.db.close()
+
+
+def test_flag_checks_after_a_build():
+    """db_sweep.py flags (26 Dec 2026): what the rules flag among the facts no check has seen."""
+    import auto_check as A
+    import core_identify as I
+    import db_sweep as D
+    keep = I.items, I.musical_occupations
+    I.items, I.musical_occupations = (lambda cache, qids: None), (lambda cache, occs, roots=None: {"Q639669"})
+    human = lambda occ: {"p31": ["Q5"], "p106": [occ]}
+    cache = {"items": {"Q1": dict(human("Q639669"), life=[1940, 1990]), "Q30": {"p31": ["Q6256"]},
+                       "Q51": human("Q33999"), "Q52": human("Q639669")}}
+
+    def place(qid, name, coord, role="performed", dates=(), how="link"):
+        return {"kind": "place", "role": role, "qid": qid, "label": name, "names": [name], "how": how, "coord": coord,
+                "dates": list(dates), "sources": [{"lang": "en", "sentence": "…"}]}
+
+    def person(qid, name, how="searched"):
+        return dict(place(qid, name, None, "played_with", how=how), kind="person")
+
+    a = [place("Q10", "Paris", [48.9, 2.4]), place("Q11", "Lyon", [45.8, 4.8]), place("Q12", "Lille", [50.6, 3.1]),
+         place("Q13", "Lima", [-12.0, -77.0]), place("Q30", "United States", [39.8, -98.6]),
+         place("Q10", "Paris", [48.9, 2.4], "recorded", ["1999"]),
+         person("Q51", "An Actor"), person("Q52", "Борис"), person("Q53", "Анна"),
+         dict(person("Q55", "Анна", "correction"), role="collaborated")]   # put right by hand: no namesake flag
+    b = [person("Q54", "Анна"), dict(person("Q54", "Анна"), role="collaborated")]
+    ident = {"Q1": {"subject": "S", "facts": a}, "Q2": {"subject": "T", "facts": b}}
+    try:
+        cases, flags = D.unchecked(ident, cache, set())
+        why = {(cases[i]["role"], cases[i]["target"]): v.split(":")[0] for i, v in flags.items()}
+        assert why == {("performed", "Lima"): "far",                  # but not the United States, a country
+                       ("recorded", "Paris"): "date",                 # nine years after the musician's death
+                       ("played_with", "An Actor"): "musician",
+                       ("played_with", "Анна"): "namesake"}           # but not Борис: another Cyrillic name
+        lima = next(i for i in flags if cases[i]["target"] == "Lima")
+        assert lima not in D.unchecked(ident, cache, {lima})[1]       # checked facts are not flagged again
+        text = D.flag_report(cases, flags, before=set(flags) - {lima})
+        assert "4 of them flagged, 1 new since the last build" in text
+        assert text.index("**S** — performed — Lima") < text.index("## Flagged earlier")
+    finally:
+        I.items, I.musical_occupations = keep
