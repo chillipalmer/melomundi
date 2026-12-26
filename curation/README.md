@@ -56,6 +56,10 @@ What a change costs:
 `names` leave the map altogether; `article_only` keeps musicians' links to a writer (Borges) but not the
 facts of the writer's own article. It is applied each time the readings are matched.
 
+A poet or writer whose words were only set to music, without them taking part, is left out by the matching
+itself (Shakespeare, Rilke). A collaboration in any article read keeps them; `worked_with_musicians` names
+those who did work with musicians although the articles do not say so (Edith Sitwell, Tasso).
+
 ## Candidates from Wikipedia
 
 Each build also publishes suggestions to the `pilot-results` branch: `candidates.md` (a
