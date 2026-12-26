@@ -1509,3 +1509,80 @@ def test_people_who_are_not_musicians_are_left_out():
     assert not set(d["people"]) & set(d["article_only"])
     assert all(v["label"] and v["why"] for k in ("people", "article_only") for v in d[k].values())
     assert I.not_musician({"items": {}}, "Q873") == "left out by hand: actor"     # so she is never queued again
+
+
+def test_borrowed_coordinates():
+    """London shares its coordinates with the old United Kingdom, which lists itself as its country: that must not
+    cost London its own, nor move it to Wessex. A school still takes its town's."""
+    import core_identify as I
+    def it(coord, up=(), p31=()):
+        return {"label": "x", "coord": coord, "up": list(up), "p31": list(p31), "life": [None, None]}
+    london, wessex, uk = [51.50722, -0.1275], [51.2, -2], [51.50722, -0.1275]
+    wikidata = {"Q84": it(london, ["Q105313", "Q174193"])}
+    asked = []
+
+    def fake(cache, qids):
+        for q in qids:
+            if q not in cache["items"]:
+                asked.append(q)
+                cache["items"][q] = dict(wikidata[q])
+
+    def world(london_now):
+        return {"items": {"Q84": it(london_now, ["Q105313", "Q174193"]),
+                          "Q105313": it(wessex, p31=["Q3024240"]), "Q174193": it(uk, ["Q174193"], ["Q3024240"]),
+                          "Q1": it(None, ["Q105313", "Q84"]), "Q2": it(None, ["Q105313"])}}
+    real, I.items = I.items, fake
+    try:
+        for now in (london, wessex):              # right in the lookups, and as it was on the site
+            c = world(now)
+            fs = [{"kind": "place", "wd_fix": q} for q in ("Q84", "Q1", "Q2")]
+            I.town_coordinates(c, fs)
+            assert c["items"]["Q84"]["coord"] == london
+            assert c["items"]["Q1"]["coord"] == london and c["items"]["Q1"]["borrowed"] == "Q84"
+            assert c["items"]["Q2"]["coord"] is None      # a former kingdom's middle is no place at all
+            n = len(asked)
+            I.town_coordinates(c, fs)
+            assert len(asked) == n                        # asked once, not at every build
+    finally:
+        I.items = real
+
+
+def test_misplaced_places_stop_the_build():
+    import sqlite3
+    import build_v2 as B
+    db = sqlite3.connect(":memory:")
+    db.executescript("CREATE TABLE place (id, name, lat, lon); CREATE TABLE fact (place_id);"
+                     "INSERT INTO place VALUES ('wd:Q84','London',51.2,-2.0), ('wd:Q90','Paris',48.857,2.352),"
+                     "('wd:Q9','Unknown',1,1); INSERT INTO fact VALUES ('wd:Q84');")
+    known = {"Q84": [51.50722, -0.1275], "Q90": [48.85667, 2.35222]}
+    assert [(p, n) for _, p, _, n in B.misplaced(db, known)] == [("wd:Q84", 1)]
+
+
+def test_no_musician_facts_on_whole_continents():
+    import build_v2 as B
+    assert {"Q46", "Q15", "Q48", "Q49", "Q18"} <= B.CONTINENTS
+    assert not {"Q408", "Q51", "Q21195"} & B.CONTINENTS   # Australia the country, Antarctica, Scandinavia
+
+
+def test_vague_regions_give_way_to_precise_places():
+    import build_v2 as B
+    with tempfile.TemporaryDirectory() as t:
+        d = B.DB(os.path.join(t, "x.sqlite"))
+        d.db.execute("PRAGMA foreign_keys = OFF")
+        for fid, who, role, place, status, origin in [
+                ("a", "wd:Q1", "performed", "wd:Q21195", "accepted", "harvest"),    # Scandinavia, and Oslo
+                ("b", "wd:Q1", "performed", "wd:Q585", "accepted", "harvest"),
+                ("c", "wd:Q1", "lived", "wd:Q21195", "accepted", "harvest"),        # another role: all there is
+                ("d", "wd:Q2", "performed", "wd:Q21195", "accepted", "harvest"),    # two regions, nothing finer
+                ("e", "wd:Q2", "performed", "wd:Q12585", "accepted", "harvest"),
+                ("f", "wd:Q3", "performed", "wd:Q21195", "accepted", "harvest"),    # the finer one is rejected
+                ("g", "wd:Q3", "performed", "wd:Q585", "rejected", "harvest"),
+                ("h", "wd:Q4", "performed", "wd:Q21195", "accepted", "curated"),    # confirmed by hand
+                ("i", "wd:Q4", "performed", "wd:Q585", "accepted", "harvest"),
+                ("j", "wd:Q5", "performed", "wd:Q21195", "accepted", "harvest"),    # London is not in Scandinavia
+                ("k", "wd:Q5", "performed", "wd:Q84", "accepted", "harvest")]:
+            d.x("INSERT INTO fact (id, subject_kind, subject_id, role, place_id, status, origin) VALUES (?,'artist',?,?,?,?,?)",
+                fid, who, role, place, status, origin)
+        assert B.vague(d, {"Q585": {"Q20"}, "Q84": {"Q145"}}) == 1
+        assert {i for i, in d.x("SELECT id FROM fact")} == set("bcdefghijk")
+        d.db.close()

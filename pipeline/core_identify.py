@@ -182,6 +182,46 @@ def items(cache, qids):
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
+# Wikidata classes of states and divisions that no longer exist: London also "lies in" the Kingdom of Wessex
+FORMER = {"Q3024240", "Q99541706", "Q48349", "Q1790360", "Q28171280", "Q11514315", "Q1620908", "Q19953632",
+          "Q26830017", "Q47530375", "Q18867465", "Q2560551", "Q67376938"}
+
+
+def town_coordinates(cache, facts):
+    """A place put right by hand or by review may have no coordinates of its own (a school): it takes those of
+    the town it is in, and "borrowed" records which. An entry that shares its coordinates with a place it lies
+    in, with no record of why, is asked of Wikidata again, never guessed at: London has the coordinates of the
+    old United Kingdom, was taken for a country's middle, and was given those of Wessex (26 Dec 2026)."""
+    its = cache["items"]
+    fixed = [f for f in facts if f["kind"] == "place" and f.get("wd_fix")]
+    again = sorted({q for q in (f["wd_fix"] for f in fixed) if its.get(q, {}).get("coord")
+                    and "own" not in its[q] and "borrowed" not in its[q]
+                    and any(u != q and its.get(u, {}).get("coord") == its[q]["coord"] for u in its[q].get("up", []))})
+    old = {q: its.pop(q) for q in again}
+    try:
+        items(cache, again)
+    finally:                                      # Wikidata did not answer: what was there stays, to ask next time
+        for q in again:
+            its.setdefault(q, old[q])
+    for q in again:
+        if its[q] is not old[q] and its[q].get("coord"):
+            its[q]["own"] = True
+    for f in fixed:
+        it = its.get(f["wd_fix"], {})
+        if not it or it.get("coord"):
+            continue
+        up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
+        for _ in range(3):
+            items(cache, up)
+            up = [u for u in up if not FORMER & set(its.get(u, {}).get("p31", []))]
+            # a town's coordinates, never a country's middle (P17 lists a country as its own)
+            u = next((u for u in up if its.get(u, {}).get("coord") and u not in its[u].get("up", [])), None)
+            if u:
+                it["coord"], it["borrowed"] = its[u]["coord"], u
+                break
+            up = [x for u in up for x in its.get(u, {}).get("up", []) if x not in its.get(x, {}).get("up", [x])]
+
+
 def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
     """The occupations (or classes) among occs that Wikidata files under one of roots, following subclass of."""
     known = {}
@@ -461,24 +501,7 @@ def main(path=None, prefix="core"):
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
     items(cache, [f["qid"] for f in facts])
-    # a place put right by hand or by review may have no coordinates of its own (a school): it takes those
-    # of the town it is in
-    for f in facts:
-        it = cache["items"].get(f.get("wd_fix") or "", {})
-        if it and it.get("coord") and any(cache["items"].get(u, {}).get("coord") == it["coord"] and
-                                          u in cache["items"].get(u, {}).get("up", []) for u in it.get("up", [])):
-            it.pop("coord")                       # a country's middle, given by an earlier version of this
-        if f["kind"] == "place" and it and not it.get("coord"):
-            up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
-            for _ in range(3):
-                items(cache, up)
-                # a town's coordinates, never a country's middle (P17 lists a country as its own)
-                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")
-                          and u not in cache["items"][u].get("up", [])), None)
-                if c:
-                    it["coord"] = c
-                    break
-                up = [x for u in up for x in cache["items"].get(u, {}).get("up", []) if x not in cache["items"].get(x, {}).get("up", [x])]
+    town_coordinates(cache, facts)
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:
