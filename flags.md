@@ -1,15 +1,15 @@
 # Flag checks after the build
 
-2296 facts no check has seen; 81 of them flagged.
+2287 facts no check has seen; 73 of them flagged, 0 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
 - **far**: 24
-- **namesake**: 3
-- **musician**: 53
+- **namesake**: 2
+- **musician**: 46
 - **date**: 1
 
-## Flagged
+## Flagged earlier
 
 - **Above & Beyond** — performed — Barra da Tijuca Beach (Q10352555): far: 7765 km from the musician's other places
 - **Ahmed Shawqi** — studied — Faculty of Law, Cairo University (Q12235956): date: 1303–1885 against a life of 1868–1932
@@ -21,7 +21,6 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Bulat Okudzhava** — played_with — Aleksandr Kavalerov (Q4206795): musician: the other person is not a musician in Wikidata
 - **Caetano Veloso** — recorded — New York City (Q60): far: 5422 km from the musician's other places
 - **Café Tacvba** — performed — Coachella Valley Music and Arts Festival (Q889872): far: 2302 km from the musician's other places
-- **Chick Corea** — influenced_by — Salvatore Sullo (Q3946236): musician: the other person is not a musician in Wikidata
 - **Chico Buarque** — played_with — Fernando Anitelli (Q10281235): musician: the other person is not a musician in Wikidata
 - **Clara Nunes** — played_with — Paulo Gracindo (Q10346612): musician: the other person is not a musician in Wikidata
 - **Claude Léveillée** — played_with — Yvon Deschamps (Q3574100): musician: the other person is not a musician in Wikidata
@@ -37,7 +36,6 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Diomedes Díaz** — played_with — Rafael Santos Díaz (Q24567382): musician: the other person is not a musician in Wikidata
 - **Earl Scruggs** — played_with — Randy Scruggs (Q7292426): namesake: this name is matched to Q6100244 in 2 other facts
 - **Engenheiros do Hawaii** — played_with — Carlos Maltz (Q9697195): musician: the other person is not a musician in Wikidata
-- **Enrique Iglesias** — played_with — Tony Bruno (Q7821971): musician: the other person is not a musician in Wikidata
 - **Esma Redžepova** — performed — Sebastopol (Q985264): far: 8759 km from the musician's other places
 - **France Gall** — played_with — Maurice Biraud (Q3300432): musician: the other person is not a musician in Wikidata
 - **Genesis** — collaborated — John Burns (Q6223984): musician: the other person is not a musician in Wikidata
@@ -50,8 +48,6 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Irakere** — performed — Banff Centre for Arts and Creativity (Q4854863): far: 3503 km from the musician's other places
 - **Jackson do Pandeiro** — played_with — Rosil Cavalcanti (Q10364631): musician: the other person is not a musician in Wikidata
 - **Joan Sutherland** — recorded — The Metropolitan Opera (Q10583424): namesake: this name is matched to Q188031 in 2 other facts
-- **John Lee Hooker** — influenced_by — William Moore (Q8015771): musician: the other person is not a musician in Wikidata
-- **Jorge Sobral** — played_with — Christina Becker (Q108945): musician: the other person is not a musician in Wikidata
 - **Juan Gabriel** — performed — Miami Orange Bowl (Q619512): far: 1552 km from the musician's other places
 - **Kon Ōmura** — played_with — Kan'ichi Tani (Q11632912): musician: the other person is not a musician in Wikidata
 - **Kon Ōmura** — played_with — Kin Ishii (Q11584905): musician: the other person is not a musician in Wikidata
@@ -63,7 +59,6 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Lady Gaga** — played_with — Bradley Cooper (Q205707): musician: the other person is not a musician in Wikidata
 - **Lee "Scratch" Perry** — performed — Indio (Q838789): far: 1752 km from the musician's other places
 - **Lola Beltrán** — performed — P. I. Tchaikovsky Concert Hall (Q4231898): far: 2485 km from the musician's other places
-- **Los Nocheros** — played_with — Alfredo Rojas (Q972193): musician: the other person is not a musician in Wikidata
 - **Lucho Bermúdez** — influenced — Gregorio Barrios (Q16572573): musician: the other person is not a musician in Wikidata
 - **Ludmilla** — performed — Indio (Q838789): far: 9727 km from the musician's other places
 - **Luigi Dallapiccola** — active — University of California, Berkeley (Q168756): far: 4112 km from the musician's other places
@@ -78,9 +73,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Pete Seeger** — performed — South Pacific Ocean (Q12355425): far: 8738 km from the musician's other places
 - **Philip Glass** — collaborated — Robert Israel (Q106271947): musician: the other person is not a musician in Wikidata
 - **Riad al Sunbati** — collaborated — Aḥmad Fatḥī (Q12178485): musician: the other person is not a musician in Wikidata
-- **Robbie Robertson** — played_with — Robert Randolph & The Family Band (Q1550716): namesake: this name is matched to Q29466026 in 5 other facts
 - **Rocío Dúrcal** — played_with — Amalia de Isaura (Q20977960): musician: the other person is not a musician in Wikidata
-- **Rodolfo Mederos** — played_with — Sergio Rivas (Q62396191): musician: the other person is not a musician in Wikidata
 - **Soledad Bravo** — played_with — Rafael Alberti (Q118936): musician: the other person is not a musician in Wikidata
 - **Soundgarden** — performed — City Park (Q166880): far: 1508 km from the musician's other places
 - **Stanisław Moniuszko** — collaborated — Józef Korzeniowski (Q2338973): musician: the other person is not a musician in Wikidata
@@ -88,7 +81,6 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Terry Riley** — lived — Yamanashi Prefecture (Q132720): far: 7420 km from the musician's other places
 - **The Chieftains** — played_with — Catherine Coleman (Q7468): musician: the other person is not a musician in Wikidata
 - **The Who** — performed — Hollywood (Q234453): far: 1509 km from the musician's other places
-- **Toots Thielemans** — played_with — Kevin Mulligan (Q350124): musician: the other person is not a musician in Wikidata
 - **U2** — recorded — Fez (Q80985): far: 1614 km from the musician's other places
 - **Village People** — has_member — Jim Newman (Q6197167): musician: the other person is not a musician in Wikidata
 - **Vinícius de Moraes** — played_with — Odete Lara (Q7077732): musician: the other person is not a musician in Wikidata
