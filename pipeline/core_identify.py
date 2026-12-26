@@ -191,12 +191,15 @@ def town_coordinates(cache, facts):
     """A place put right by hand or by review may have no coordinates of its own (a school): it takes those of
     the town it is in, and "borrowed" records which. An entry that shares its coordinates with a place it lies
     in, with no record of why, is asked of Wikidata again, never guessed at: London has the coordinates of the
-    old United Kingdom, was taken for a country's middle, and was given those of Wessex (26 Dec 2026)."""
+    old United Kingdom, was taken for a country's middle, and was given those of Wessex (26 Dec 2026). So is an
+    entry with none: the same step took theirs from the United States, the United Kingdom, France, Germany and four
+    more countries, each being its own country, and every fact naming them was dropped."""
     its = cache["items"]
     fixed = [f for f in facts if f["kind"] == "place" and f.get("wd_fix")]
-    again = sorted({q for q in (f["wd_fix"] for f in fixed) if its.get(q, {}).get("coord")
-                    and "own" not in its[q] and "borrowed" not in its[q]
-                    and any(u != q and its.get(u, {}).get("coord") == its[q]["coord"] for u in its[q].get("up", []))})
+    again = sorted({q for q in (f["wd_fix"] for f in fixed) if its.get(q)
+                    and "asked" not in its[q] and "borrowed" not in its[q]
+                    and (not its[q].get("coord") or
+                         any(u != q and its.get(u, {}).get("coord") == its[q]["coord"] for u in its[q].get("up", [])))})
     old = {q: its.pop(q) for q in again}
     try:
         items(cache, again)
@@ -204,8 +207,8 @@ def town_coordinates(cache, facts):
         for q in again:
             its.setdefault(q, old[q])
     for q in again:
-        if its[q] is not old[q] and its[q].get("coord"):
-            its[q]["own"] = True
+        if its[q] is not old[q]:
+            its[q]["asked"] = True
     for f in fixed:
         it = its.get(f["wd_fix"], {})
         if not it or it.get("coord"):
@@ -739,7 +742,8 @@ def main(path=None, prefix="core"):
     by_sent = {}
     for f in placed:
         by_sent.setdefault((f["_s"], f["lang"], f["n"]), []).append(f)
-    BREAK = re.compile(r"[,;:()\[\]、・，]|\b(and|et|y|e|und|en|og|och|ve|és|و|to|towards|nach|vers|para|hacia|naar|till)\b|ও|এবং|और", re.I)
+    BREAK = re.compile(r"[,;:()\[\]、・，]|\b(and|et|y|e|und|en|og|och|ve|és|و|to|towards|nach|vers|para|hacia|naar|till|"
+                       r"before|after|during|until)\b|ও|এবং|और", re.I)     # "back to Geneva before settling in the US"
 
     def countries(q):                             # a country is its own country (P17 points to itself)
         return {a for a in anc.get(q, set()) | {q} if a in cache["items"].get(a, {}).get("up", [])}
@@ -786,7 +790,7 @@ def main(path=None, prefix="core"):
             if o is f or o["qid"] == f["qid"]:
                 continue
             j = after.find(o["name"])
-            if j < 0 or BREAK.search(after[:j]):
+            if j < 0 or BREAK.search(after[:j]) or len(after[:j].split()) > 6:   # "Frome the band embarked on … France"
                 continue
             cf, co = countries(f["qid"]), countries(o["qid"])
             a, b = cache["items"].get(f["qid"], {}).get("coord"), cache["items"].get(o["qid"], {}).get("coord")

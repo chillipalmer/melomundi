@@ -424,6 +424,9 @@ def main(out=None):
 
     d.db.commit()
     known = json.load(open(os.path.join(ROOT, "curation", "place_coords.json"), encoding="utf-8"))["places"]
+    lost = sorted(it.get("label") or q for q, it in items.items() if q in known and not it.get("coord"))
+    if lost:                                     # every fact naming one is left out, and nothing else would show it
+        raise SystemExit("places the harvest has, with no coordinates in the lookups: " + ", ".join(lost))
     wrong = misplaced(d.db, known)
     if wrong:                                    # nothing is published: the site keeps its last good data
         raise SystemExit("places far from where the harvest has them (if Wikidata is right now, correct "
