@@ -1456,6 +1456,13 @@ def test_same_name_is_the_same_person():
     # relatives share names: only one that Wikidata records
     assert match(fact("Q1", "João Gilberto", "Q6"), fact("Q1", "João Gilberto", role="family"))[0] is None
     assert match(fact("Q8", "Debby Boone", "Q7"), fact("Q8", "Debby Boone", role="family"))[0] == "Q7"
+    # a match the review judged wrong for one role does not come back for another
+    fs = [fact("Q1", "J Dilla", "Q2"), fact("Q1", "J Dilla", role="played_with")]
+    I.same_name(fs, cache, {("Q1", "collaborated", "Q2")})
+    assert fs[1]["qid"] is None
+    assert all(len(x) == 3 and x[2].startswith("Q") for x in I.judged_wrong())
+    # a name kept by hand as a person without an item stays one
+    assert match(fact("Q1", "J Dilla", "Q2"), dict(fact("Q1", "J Dilla"), by_name=True))[0] is None
 
 
 def test_writers_only_set_to_music_are_left_out():

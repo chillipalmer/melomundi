@@ -1,5 +1,5 @@
 {
- "_note": "Names a reading gave that Wikidata matching gets wrong, fixed by hand. Key: <musician's Wikidata id>|<name as the reading gives it>. Value: <language>:<Wikipedia article title> for the right item, or null to drop the fact (not a place or person worth keeping). Applies to every sentence of that musician with that name.",
+ "_note": "Names a reading gave that Wikidata matching gets wrong, fixed by hand. Key: <musician's Wikidata id>|<name as the reading gives it>. Value: <language>:<Wikipedia article title> for the right item, wd:<item>, name:<full name> for a real person without a Wikidata item (kept by name), or null to drop the fact (not a place or person worth keeping). Applies to every sentence of that musician with that name.",
  "items": {
   "Q1631|ABC": "fr:ABC (music-hall)",
   "Q567470|German Pavilion": null,
@@ -1891,6 +1891,16 @@
   "Q363265|Billo's Caracas Boys": "wd:Q5728667",
   "Q16337938|Baixada Fluminense": "wd:Q193021",
   "Q16337938|Bruno Cardoso": "wd:Q16336981",
-  "Q255|Baden": "wd:Q486450"
+  "Q255|Baden": "wd:Q486450",
+  "Q16582321|Christina Becker": "name:Christina Becker",
+  "Q445934|Sergio Rivas": "name:Sergio Rivas",
+  "Q6553395|Alfredo Rojas": "name:Alfredo Rojas",
+  "Q192465|Salvatore Sullo": "name:Salvatore Sullo",
+  "Q192465|Sullo": "name:Salvatore Sullo",
+  "Q365567|Kevin Mulligan": "name:Kevin Mulligan",
+  "Q47122|Tony Bruno": "name:Tony Bruno",
+  "Q44570|William Moore": "name:William Moore",
+  "Q44570|Moore": "name:William Moore",
+  "Q117249|Robert Randolph": "wd:Q29466026"
  }
 }

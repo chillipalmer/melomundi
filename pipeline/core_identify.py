@@ -416,13 +416,26 @@ def kind_ok(fact, it, searched=False):
     return human or group
 
 
-def same_name(facts, cache):
+def judged_wrong():
+    """(musician, role, item) of every link whose match Claude's review found to be the wrong person."""
+    p = os.path.join(C.ROOT, "curation", "core_claude", "reviews.json")
+    out = set()
+    for k, v in (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}).items():
+        s, kind, role, target = k.split("|")[:4]
+        if kind == "link" and v.get("verdict") == "wrong_match":
+            out.add((s, {"related": "family"}.get(role, role), target.replace("wd:", "")))
+    return out
+
+
+def same_name(facts, cache, wrong=frozenset()):
     """A name that found nothing is whoever the same article already ties to the musician under that name:
     J Dilla linked in one sentence of Bilal's article and only named in another is one person, not a second
     entry mm:j-dilla. The search misses them when the plain name is another article's title (Nirvana, the
     belief), or when the person is no musician (Mina's guest Javier Zanetti). Names count both ways: someone
     only named here, whose own article links this musician, is that person too. Two people of one name (Violeta
-    Parra's son and grandson, both Angel Parra) are left as they are. Returns how many facts it matched."""
+    Parra's son and grandson, both Angel Parra) are left as they are, and a match judged wrong (judged_wrong)
+    says nothing: "collaborated" with a racing cyclist, marked wrong, must not come back as "played with" her.
+    Returns how many facts it matched."""
     known = {}                                    # musician -> {folded name: items}
 
     def names(q, sure, *read):
@@ -439,14 +452,15 @@ def same_name(facts, cache):
 
     subject = {f["_s"]: f["subject"] for f in facts}
     for f in facts:
-        if f["kind"] == "person" and f["qid"] and not f.get("drop") and f["qid"] != f["_s"]:
+        if f["kind"] == "person" and f["qid"] and not f.get("drop") and f["qid"] != f["_s"] \
+                and (f["_s"], f["role"], f["qid"]) not in wrong:
             sure = f["how"] != "searched"
             add(f["_s"], f["qid"], names(f["qid"], sure, f["name"], f.get("latin")))
             if f["qid"] in subject:
                 add(f["qid"], f["_s"], names(f["_s"], sure, subject[f["_s"]]))
     n = 0
     for f in facts:
-        if f["kind"] != "person" or f["qid"] or f["how"] != "unidentified" or f.get("drop"):
+        if f["kind"] != "person" or f["qid"] or f["how"] != "unidentified" or f.get("drop") or f.get("by_name"):
             continue
         k = known.get(f["_s"], {})
         hits = k.get(C.fold(f["name"]), set()) | (k.get(C.fold(f["latin"]), set()) if f.get("latin") else set())
@@ -472,8 +486,9 @@ def main(path=None, prefix="core"):
     for f in facts:                               # "Mt. Lambert" is found as "Mount Lambert"
         if f["kind"] == "place" and not f.get("latin") and re.search(r"\b(Mt|Ft|Pt)\.", f["name"]):
             f["latin"] = re.sub(r"\bMt\.\s*", "Mount ", re.sub(r"\bFt\.\s*", "Fort ", re.sub(r"\bPt\.\s*", "Point ", f["name"])))
-    # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", or null (not a place
-    # or person to keep)
+    # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", "wd:<item>",
+    # "name:<full name>" (a real person with no Wikidata item: kept by name), or null (not a place or
+    # person to keep)
     corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
     corr = json.load(open(corr_path, encoding="utf-8")).get("items", {}) if os.path.exists(corr_path) else {}
     for f in facts:
@@ -485,6 +500,8 @@ def main(path=None, prefix="core"):
                 f["wd_fix"], f["corrected"] = corr[k][3:].split("@")[0], True
                 if "@" in corr[k]:                  # and the town it is in, for one without coordinates
                     f["wd_town"] = corr[k].split("@")[1]
+            elif corr[k].startswith("name:"):       # never looked up again: a search finds only namesakes
+                f["name"], f["link"], f["latin"], f["by_name"] = corr[k][5:], None, None, True
             else:
                 f["link_lang"], f["link"] = corr[k].split(":", 1)
                 f["corrected"] = True
@@ -499,7 +516,7 @@ def main(path=None, prefix="core"):
     # linked names first; then a search for the rest (a fact's first fitting search result)
     for f in facts:
         f["qid"] = f.get("wd_fix") or (cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None)
-        f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else None
+        f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else "unidentified" if f.get("by_name") else None
     for f in facts:                                 # people cached before occupations were recorded
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
@@ -563,7 +580,7 @@ def main(path=None, prefix="core"):
             cand = full.get((f["_s"], w[0]), set())
             if len(cand) == 1:
                 f["name"] = next(iter(cand))
-    need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
+    need = [f for f in facts if not f.get("by_name") and not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
         if f["how"] == "link":                   # the name sits inside a link to something else (an album
             f["qid"], f["how"] = None, None      # titled after two artists): look the name itself up instead
@@ -724,7 +741,7 @@ def main(path=None, prefix="core"):
             else:
                 f["drop"] = "not alive at the same time"
     # after that check, so that only facts that stand say who a name is, and nobody loses their last link
-    n = same_name(facts, cache)
+    n = same_name(facts, cache, judged_wrong())
     print(f"{n} names are people the same musician is already tied to", flush=True)
     for f in facts:
         if f["how"] == "same name" and apart(f):
