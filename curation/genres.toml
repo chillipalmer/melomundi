@@ -2084,9 +2084,10 @@ note = "Genre split, approved by Noah"
 
 [[persian-classical.fact]]
 role = "originated"
-place = "wd:Q794"   # Iran
-sources = [{ url = "https://en.wikipedia.org/wiki/Persian_traditional_music", quote = "the classical music of Iran (historically known as Persia)" }]
-note = "Genre split, approved by Noah"
+place = "wd:Q3616"   # Tehran
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Persian_traditional_music", quote = "the classical music of Iran (historically known as Persia)" }, { url = "https://en.wikipedia.org/wiki/Radif_(music)", quote = "it appeared rather suddenly in the mid-19th century" }]
+note = "Genre split, approved by Noah. The date is the radif, the basis of the music played today; older court music goes back much further"
 
 [[persian-pop.fact]]
 role = "originated"
@@ -2151,8 +2152,9 @@ note = "Genre split, approved by Noah"
 [[mande-griot.fact]]
 role = "originated"
 place = "wd:Q912"   # Mali
-sources = [{ url = "https://en.wikipedia.org/wiki/Griot" }]
-note = "Genre split, approved by Noah"
+date = "12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Griot" }, { url = "https://en.wikipedia.org/wiki/List_of_inventions_in_the_medieval_Islamic_world", quote = "the first professional griot was Balla Fasséké" }]
+note = "Genre split, approved by Noah. The date is the founding of the Mali Empire"
 
 [[sungura.fact]]
 role = "originated"
@@ -2175,14 +2177,16 @@ note = "Genre split, approved by Noah"
 [[javanese-gamelan.fact]]
 role = "originated"
 place = "wd:Q3757"   # Java
-sources = [{ url = "https://en.wikipedia.org/wiki/Javanese_gamelan", quote = "the traditional ensemble music of the Javanese, Sundanese, and Balinese peoples of Indonesia" }]
-note = "Genre split, approved by Noah"
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Javanese_gamelan", quote = "the traditional ensemble music of the Javanese, Sundanese, and Balinese peoples of Indonesia" }, { ref = "church-other-classical-musics", locator = "chapter 2", quote = "The documented history of the modern gamelan begins" }]
+note = "Genre split, approved by Noah. The date is the modern gamelan; ensembles are carved at Borobudur in the 8th century"
 
 [[balinese-gamelan.fact]]
 role = "originated"
 place = "wd:Q3125978"   # Bali
-sources = [{ url = "https://en.wikipedia.org/wiki/Gamelan_of_Bali" }]
-note = "Genre split, approved by Noah"
+date = "15XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Gamelan_of_Bali" }, { ref = "church-other-classical-musics", locator = "chapter 2" }]
+note = "Genre split, approved by Noah. Approximate: when Javanese nobles moved to Bali and the styles began to part"
 
 [[bulgarian-folk.fact]]
 role = "originated"
@@ -2243,3 +2247,190 @@ role = "originated"
 place = "wd:Q334"   # Singapore
 sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Singapore", quote = "Singapore has a diverse music culture" }]
 note = "Genre split, approved by Noah"
+
+# The traditions of Michael Church (ed.), The Other Classical Musics (Globalise 1)
+
+[southeast-asian-court-music]
+name = "Thai, Lao & Khmer court music"
+region = "East & Southeast Asia"
+origin = "Cambodia / Thailand / Laos"
+
+[[southeast-asian-court-music.fact]]
+role = "originated"
+place = "wd:Q163607"   # Angkor
+date = "08XX/14XX"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 1", quote = "building their court and temple centres around Angkor" }, { url = "https://en.wikipedia.org/wiki/Pin_(harp)" }]
+note = "Khmer court music. The date is the Angkor court; when the ensemble itself began is not known"
+
+[[southeast-asian-court-music.fact]]
+role = "originated"
+place = "wd:Q203370"   # Phra Nakhon Si Ayutthaya
+date = "1351/1767"
+sources = [{ url = "https://en.wikipedia.org/wiki/Mahori", quote = "dating back to at least the Ayutthaya period" }, { ref = "church-other-classical-musics", locator = "chapter 1" }]
+note = "Siamese (Thai) court music. The date is the Ayutthaya kingdom"
+
+[[southeast-asian-court-music.fact]]
+role = "originated"
+place = "wd:Q190165"   # Luang Prabang
+date = "15XX"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 1", quote = "blossomed only in the mid-sixteenth century" }]
+note = "Lao court music. Approximate: the date is the rise of the Lan Xang kingdom, the place its royal capital"
+
+[vietnamese-chamber-music]
+name = "Vietnamese chamber music (ca trù, ca Huế, nhạc tài tử)"
+region = "East & Southeast Asia"
+origin = "Vietnam"
+
+[[vietnamese-chamber-music.fact]]
+role = "originated"
+place = "wd:Q1858"   # Hanoi
+date = "14XX"
+sources = [{ url = "https://ich.unesco.org/en/USL/ca-tru-singing-00309?RL=00309", quote = "became a fully developed music genre in the 15th century" }]
+note = "Ca trù. The sources say northern Vietnam; Hanoi stands for the region"
+
+[[vietnamese-chamber-music.fact]]
+role = "originated"
+place = "wd:Q36167"   # Huế
+date = "1691/1725"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ca_Hu%E1%BA%BF", quote = "believed to date back to the era of the Nguyễn lords" }]
+note = "Ca Huế. The date is the rule of Lord Hiếu Minh (Nguyễn Phúc Chu), when it is believed to have begun"
+
+[[vietnamese-chamber-music.fact]]
+role = "originated"
+place = "wd:Q2289221"   # Southern Vietnam
+date = "1870/1899"
+sources = [{ url = "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%9Dn_ca_t%C3%A0i_t%E1%BB%AD_Nam_B%E1%BB%99", quote = "hình thành và phát triển từ cuối thế kỷ 19" }]
+note = "Nhạc tài tử (đờn ca tài tử): late 19th century"
+
+[gagaku]
+name = "Gagaku"
+region = "East & Southeast Asia"
+origin = "Japan"
+
+[[gagaku.fact]]
+role = "originated"
+place = "wd:Q34600"   # Kyoto
+date = "09XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Gagaku", quote = "developed as court music of the Kyoto Imperial Palace" }]
+note = "Near its present form around the 10th century; the court music bureau dates from 701, and the source music came from Tang China"
+
+[noh]
+name = "Noh"
+region = "East & Southeast Asia"
+origin = "Japan"
+
+[[noh.fact]]
+role = "originated"
+place = "wd:Q34600"   # Kyoto
+date = "13XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Noh", quote = "originated from sarugaku in the mid 14th century" }, { url = "https://en.m.wikipedia.org/wiki/Sarugaku" }]
+note = "Kan'ami's troupe came from the Nara area; the shogun's patronage in Kyoto from 1374 made it noh"
+
+[kabuki-music]
+name = "Kabuki music (nagauta, tokiwazu, kiyomoto)"
+region = "East & Southeast Asia"
+origin = "Japan"
+
+[[kabuki-music.fact]]
+role = "originated"
+place = "wd:Q34600"   # Kyoto
+date = "1603"
+sources = [{ url = "https://en.wikipedia.org/wiki/Kabuki", quote = "formed a female dance troupe that performed dances and light sketches in Kyoto" }]
+note = "Izumo no Okuni; the shamisen came into kabuki later in the 17th century"
+
+[guqin]
+name = "Guqin"
+region = "East & Southeast Asia"
+origin = "China"
+
+[[guqin.fact]]
+role = "originated"
+place = "wd:Q29520"   # China
+date = "../0024"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 4", quote = "attained its current size, its familiar trapezoidal form" }, { url = "https://en.m.wikipedia.org/wiki/Zither" }]
+note = "Country only: no single birthplace is known. The present form was reached under the Western Han (206 BCE–24 CE); the oldest instrument found, from Hubei, is of 433 BCE"
+
+[kunqu]
+name = "Kunqu"
+region = "East & Southeast Asia"
+origin = "China (Jiangsu)"
+
+[[kunqu.fact]]
+role = "originated"
+place = "wd:Q42773"   # Kunshan
+date = "13XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Kunqu", quote = "evolved from a music style local to Kunshan" }, { ref = "church-other-classical-musics", locator = "chapter 5", quote = "evolved in the fourteenth century" }]
+note = "Reshaped by Wei Liangfu in the 16th century"
+
+[andalusian-classical]
+name = "Andalusian classical (nūba)"
+region = "Middle East & North Africa"
+origin = "Al-Andalus (Spain)"
+
+[[andalusian-classical.fact]]
+role = "originated"
+place = "wd:Q5818"   # Córdoba
+date = "08XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Andalusi_classical_music", quote = "allegedly born in the Emirate of Córdoba (Al-Andalus) in the 9th century" }, { ref = "church-other-classical-musics", locator = "chapter 11" }]
+note = "Taken to Morocco, Algeria, Tunisia and Libya, where it lives on"
+
+[turkish-makam]
+name = "Turkish makam (Ottoman classical)"
+region = "Middle East & North Africa"
+origin = "Turkey"
+
+[[turkish-makam.fact]]
+role = "originated"
+place = "wd:Q406"   # Istanbul
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/List_of_classical_and_art_music_traditions", quote = "emerged as a unique tradition in the 17th century" }, { url = "https://en.m.wikipedia.org/wiki/Culture_of_the_Ottoman_Empire" }]
+note = "Distinct from the shared Persian and Arab court music by the 17th century"
+
+[[jazz.fact]]
+role = "originated"
+place = "wd:Q34404"   # New Orleans
+date = "1890/1910"
+sources = [{ url = "https://en.wikipedia.org/wiki/Jazz", quote = "originated in the African-American communities of New Orleans" }]
+note = "Late 19th to early 20th century"
+
+[[classical-western-art-music.fact]]
+role = "originated"
+place = "wd:Q27496"   # Western Europe
+date = "08XX"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 10", quote = "The ninth century seems apt" }]
+note = "From the first notated church chant, in the Frankish empire; no single birthplace"
+
+[[early-music-medieval-renaissance.fact]]
+role = "originated"
+place = "wd:Q27496"   # Western Europe
+date = "08XX"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 10", quote = "The ninth century seems apt" }]
+note = "From the first notated church chant, in the Frankish empire; no single birthplace"
+
+[[arabic-classical-tarab.fact]]
+role = "originated"
+place = "wd:Q85"   # Cairo
+date = "1850/1899"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 12", quote = "the oldest pieces of today’s repertoire" }]
+note = "The repertoire performed today; the art itself goes back to the courts of Damascus and Baghdad"
+
+[[hindustani-classical.fact]]
+role = "originated"
+place = "wd:Q158467"   # Gwalior
+date = "14XX"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 6", quote = "the court singers of Man Singh Tomar" }, { url = "https://en.wikipedia.org/?title=Dhrupad" }]
+note = "Dhrupad, the oldest living style"
+
+[[uzbek-tajik-music-shashmaqam.fact]]
+role = "originated"
+place = "wd:Q5764"   # Bukhara
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Shashmaqam", quote = "may have developed in the city of Bukhara" }, { url = "https://de.wikipedia.org/wiki/Schaschmaqam" }]
+note = "Shashmaqam. The first written references are mid-19th century"
+
+[[peking-opera.fact]]
+role = "originated"
+place = "wd:Q956"   # Beijing
+date = "1790"
+sources = [{ url = "https://en.wikipedia.org/wiki/Peking_opera", quote = "born when the Four Great Anhui Troupes brought Hui opera" }]
+note = "Fully formed by the mid-19th century"
