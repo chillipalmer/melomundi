@@ -22,10 +22,10 @@ review = true
 role = "performed"
 place = "wd:Q622830"   # Caruaru
 reason = "Claude's stage check: database check: The sentence says he and his family moved to and from Caruaru, not that he performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q5940000"   # Humberto Clayber
 reason = "Claude's stage check: database check: The sentence only says they played in the same trio, which is played with, not collaborated."
-review = false
+review = true

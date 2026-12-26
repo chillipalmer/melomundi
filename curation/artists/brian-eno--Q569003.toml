@@ -71,22 +71,22 @@ review = true
 type = "influenced_by"
 artist = "wd:Q3522714"   # The Silhouettes
 reason = "Claude's stage check: database check: The sentence only says Eno was exposed to their music, not that it influenced him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q5293773"   # Don and Juan
 reason = "Claude's stage check: database check: The sentence says only that Eno was exposed to Don and Juan, not that they influenced his music."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q321381"   # Abingdon-on-Thames
 reason = "Claude's stage check: database check: The sentence says he lived near Abingdon in Oxfordshire, not in Abingdon itself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q151231"   # Annie Lennox
 reason = "Claude's stage check: database check: The sentence only lists Lennox as an attendee and does not say they made music together."
-review = false
+review = true

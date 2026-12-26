@@ -23,10 +23,10 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q2719841"   # Gilberto Alves
 reason = "Claude's stage check: database check: The item is a Brazilian footballer, not the singer Gilberto Alves who recorded Sim."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q18242080"   # Camerata Carioca
 reason = "Claude's stage check: database check: The sentence names Joel Nascimento, but the item is the band Camerata Carioca."
-review = false
+review = true

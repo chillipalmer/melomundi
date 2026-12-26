@@ -29,16 +29,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q36844"   # Rihanna
 reason = "Claude's stage check: database check: Umbrella is called Rihanna's hit, but others wrote it and the sentence does not credit Rihanna as author."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q220730"   # The Killers
 reason = "Claude's stage check: database check: The band only opened for the Killers on tour; no playing together is stated."
-review = false
+review = true
 
 [[reject]]
 role = "formed"
 place = "wd:Q1286223"   # South Wales
 reason = "Claude's stage check: database check: The sentence names a school in Blackwood; South Wales alone is less specific."
-review = false
+review = true

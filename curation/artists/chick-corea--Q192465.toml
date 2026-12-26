@@ -11,10 +11,10 @@ review = true
 role = "born"
 place = "wd:Q771"   # Massachusetts
 reason = "Claude's stage check: database check: The sentence states Chelsea, Massachusetts, but the fact gives only the state."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q812"   # Florida
 reason = "Claude's stage check: database check: The sentences say Tampa, Florida, and the fact gives only Florida."
-review = false
+review = true

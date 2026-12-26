@@ -23,10 +23,10 @@ review = true
 role = "lived"
 place = "wd:Q5883776"   # Holmshurst Manor
 reason = "Claude's stage check: database check: The sentence says only that Daltrey bought a farm there, not that S lived there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: New York City appears only in the name of a benefit concert, not as the place where he performed."
-review = false
+review = true

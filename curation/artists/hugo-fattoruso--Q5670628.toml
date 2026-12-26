@@ -11,10 +11,10 @@ review = true
 role = "performed"
 place = "wd:Q1201889"   # Tokyo Opera City Tower
 reason = "Claude's stage check: database check: The sentence means the New National Theatre Tokyo (Q1056064), not the Tokyo Opera City Tower."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q957627"   # Luis Alberto Spinetta
 reason = "Claude's stage check: database check: The sentence is only a bare name in a list and does not state that they played together."
-review = false
+review = true

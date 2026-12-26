@@ -23,22 +23,22 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q183508"   # Tiësto
 reason = "Claude's stage check: database check: Tiësto remixed a Pendulum track, which is not performing or recording their work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q49009"   # Deadmau5
 reason = "Claude's stage check: database check: deadmau5 made a remix, which is reworking the track, not performing Pendulum's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1089237"   # Chuckie
 reason = "Claude's stage check: database check: Chuckie remixed a Pendulum track, which is not performing or recording their work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q7256860"   # The Prodigy
 reason = "Claude's stage check: database check: Pendulum remixed the track, which is reworking a recording rather than performing the work."
-review = false
+review = true

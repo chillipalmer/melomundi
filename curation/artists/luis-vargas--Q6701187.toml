@@ -5,4 +5,10 @@ artist = "wd:Q6701187"
 role = "born"
 place = "wd:Q592624"   # Monte Cristi Province
 reason = "Claude's stage check: database check: The sentence gives Santa María as the birthplace, and the fact keeps only the province."
-review = false
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3899368"   # Pepillo Salcedo
+reason = "Claude's stage check: database check: The sentence says he was born in Santa María, a village in the municipality, so Pepillo Salcedo is less specific than stated."
+review = true

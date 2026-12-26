@@ -17,10 +17,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q7377896"   # Ruff Sqwad
 reason = "Claude's stage check: database check: The instrumental is by XTC, an individual producer, but the match is the group Ruff Sqwad."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q2213391"   # Croydon
 reason = "Claude's stage check: database check: The sentence says he was born in Thornton Heath, so Croydon is less specific than stated."
-review = false
+review = true

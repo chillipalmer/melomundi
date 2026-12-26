@@ -11,16 +11,16 @@ review = true
 role = "performed"
 place = "wd:Q3434524"   # théâtre du Rond-Point
 reason = "Claude's stage check: database check: The photo caption only places him at the theatre and does not say he performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1804"   # Barbara
 reason = "Claude's stage check: database check: Barbara only sang his film song, which is work_performed_by rather than collaboration."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q87"   # Alexandria
 reason = "Claude's stage check: database check: The sentence only says that 'they' owned a bookshop in Alexandria, not that Moustaki lived there."
-review = false
+review = true

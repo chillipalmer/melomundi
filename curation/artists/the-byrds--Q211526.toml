@@ -5,10 +5,10 @@ artist = "wd:Q211526"
 type = "work_performed_by"
 artist = "wd:Q557"   # Patti Smith
 reason = "Claude's stage check: database check: The sentence names the Patti Smith Group, which has its own item (Q12043957), not Patti Smith herself."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4804381"   # Ash Grove
 reason = "Claude's stage check: database check: The sentence says three former members appeared at the concert, not the Byrds as a group."
-review = false
+review = true

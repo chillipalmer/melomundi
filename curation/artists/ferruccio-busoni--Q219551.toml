@@ -11,22 +11,22 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q83326"   # Béla Bartók
 reason = "Claude's stage check: database check: The sentence says the series included a Bartók premiere, not that Busoni performed it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q56158"   # Georges Bizet
 reason = "Claude's stage check: database check: The sentence describes a new Busoni work based on Bizet's themes, not an arrangement of Bizet's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q57257"   # Peter Cornelius
 reason = "Claude's stage check: database check: The sentence only reports an offer to commission a fantasy on Cornelius's opera, not that Busoni arranged it."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q518851"   # Sibelius Academy
 reason = "Claude's stage check: database check: The sentence only says he was recommended for the vacant post, not that he held it."
-review = false
+review = true

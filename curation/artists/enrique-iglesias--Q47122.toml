@@ -23,16 +23,16 @@ review = true
 role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: New York is where the attacks took place; the sentence does not say the tribute performance was held there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q27394"   # Southern Africa
 reason = "Claude's stage check: database check: \"África del Sur\" as the tour's last stop means the country South Africa, not the region Southern Africa."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q338602"   # National Arena
 reason = "Claude's stage check: database check: The Lia Manoliu Stadium was the old national stadium of 1953-2007 (Q15977299), not the later National Arena."
-review = false
+review = true

@@ -17,10 +17,16 @@ review = true
 role = "born"
 place = "wd:Q176"   # Quebec
 reason = "Claude's stage check: database check: The sentences place the birth in Charlemagne, Quebec, so the bare province is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q468815"   # Peter Cetera
 reason = "Claude's stage check: database check: Cetera is named as directing the recording with David Foster, not as performing music with Dion."
-review = false
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q7799899"   # Thérèse Dion
+reason = "Claude's stage check: database check: One name read is her brother Jacques Dion, yet it is matched to her mother Thérèse, a television personality."
+review = true

@@ -17,16 +17,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q717755"   # Ary Barroso
 reason = "Claude's stage check: database check: The sentence describes a stage sketch inspired by Barroso's song, not her performing the song."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1709029"   # José Batista
 reason = "Claude's stage check: database check: The item is a Uruguayan footballer, not the Brazilian songwriter José Batista."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q12665"   # Robert Baden-Powell, 1st Baron Baden-Powell
 reason = "Claude's stage check: database check: The song is by the Brazilian guitarist Baden Powell, but the item is the founder of the Scouts."
-review = false
+review = true

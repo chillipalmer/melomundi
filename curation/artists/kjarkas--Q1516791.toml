@@ -23,22 +23,22 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q40715"   # Jennifer Lopez
 reason = "Claude's stage check: database check: Lopez's \"On the Floor\" only samples part of the melody; she did not perform the group's work itself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q187844"   # Pitbull
 reason = "Claude's stage check: database check: Pitbull performed \"On the Floor\", a different song that only used part of the melody, not Kjarkas's work itself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q910354"   # Wisin & Yandel
 reason = "Claude's stage check: database check: The duo only used part of the tune inside their own song \"Pam Pam\"; they did not perform Kjarkas's work."
-review = false
+review = true
 
 [[reject]]
 role = "formed"
 place = "wd:Q1366004"   # Capinota Province
 reason = "Claude's stage check: database check: \"Capinota, Cochabamba\" means the town of Capinota (Q1034638), but the match is the province, with coordinates well away from the town."
-review = false
+review = true

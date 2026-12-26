@@ -48,16 +48,16 @@ review = true
 type = "played_with"
 artist = "wd:Q3296726"   # John Alldis
 reason = "Claude's stage check: database check: The sentence names the John Alldis Choir, which has its own item, not the conductor himself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q3296726"   # John Alldis
 reason = "Claude's stage check: database check: The sentence names the John Alldis Choir, but the item is the conductor John Alldis himself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q254"   # Wolfgang Amadeus Mozart
 reason = "Claude's stage check: database check: The only sentence is the composer's bare name, which does not state that she performed his work."
-review = false
+review = true

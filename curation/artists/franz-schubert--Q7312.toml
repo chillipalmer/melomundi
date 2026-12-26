@@ -28,46 +28,46 @@ review = true
 role = "performed"
 place = "wd:Q260320"   # Steyr
 reason = "Claude's stage check: database check: The sentence only describes a journey to Steyr and states no performance."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q66717"   # Andreas Staier
 reason = "Claude's stage check: database check: The line only lists two names and does not state any Schubert work or performance."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q430449"   # Gmunden
 reason = "Claude's stage check: database check: The sentence describes a summer journey to Gmunden and does not say he performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q41329"   # Linz
 reason = "Claude's stage check: database check: The sentence only describes a journey to Linz with Vogl and does not say Schubert performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q34713"   # Salzburg
 reason = "Claude's stage check: database check: The sentence only describes a journey through Salzburg with Vogl and does not say he performed there."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q257780"   # Alsergrund
 reason = "Claude's stage check: database check: It was Schubert's father, not Schubert, who gained the post in Rossau."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q41967"   # Upper Austria
 reason = "Claude's stage check: database check: The sentence only describes a holiday in Upper Austria and mentions no composing there."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q257780"   # Alsergrund
 reason = "Claude's stage check: database check: The sentences say Himmelpfortgrund, which has its own item, while the fact gives only the larger district Alsergrund."
-review = false
+review = true

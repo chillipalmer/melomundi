@@ -29,16 +29,16 @@ review = true
 role = "performed"
 place = "wd:Q1204714"   # Pratt Institute
 reason = "Claude's stage check: database check: She received an honorary doctorate from Pratt; no performance there is stated."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3017751"   # Deptford Township
 reason = "Claude's stage check: database check: The sentence says the Woodbury Gardens section of Deptford Township, and the fact gives only the township."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q2615615"   # Fred Smith
 reason = "Claude's stage check: database check: The sentences say only that she met him and that he played guitar, not that they were partners or married."
-review = false
+review = true

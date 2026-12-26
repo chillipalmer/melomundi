@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q7290570"   # Ramón Gómez valdes
 reason = "Claude's stage check: database check: Valdés is the Cuban musician who co-founded Irakere, not the Mexican actor Ramón Valdés."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q813553"   # Bebo Valdés
+reason = "Claude's stage check: database check: The sentence says he rescued Valdés from ostracism, not that they shared credit on a work."
+review = true

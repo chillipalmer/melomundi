@@ -35,10 +35,10 @@ review = true
 type = "played_with"
 artist = "wd:Q82222"   # Little Richard
 reason = "Claude's stage check: database check: He worked with Little Richard's backing band, the Upsetters, not with Little Richard himself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q451326"   # Doris Troy
 reason = "Claude's stage check: database check: They are only separate acts featured on the same album, with no joint work stated."
-review = false
+review = true

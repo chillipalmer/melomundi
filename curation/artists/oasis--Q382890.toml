@@ -29,10 +29,10 @@ review = true
 role = "performed"
 place = "wd:Q647390"   # Royal Festival Hall
 reason = "Claude's stage check: database check: The sentence says only that they were due to record there and Liam pulled out, not that Oasis performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q317742"   # Johnny Marr
 reason = "Claude's stage check: database check: Marr only added guitar and backing vocals as a guest player, which is played_with, with no shared credit stated."
-review = false
+review = true

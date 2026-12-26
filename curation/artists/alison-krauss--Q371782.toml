@@ -11,10 +11,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q25094992"   # Moody Bluegrass
 reason = "Claude's stage check: database check: The match is the tribute album, not the Moody Blues named in the sentence."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q346036"   # Keith Whitley
 reason = "Claude's stage check: database check: Whitley only recorded the song first; it was written by Paul Overstreet and Don Schlitz."
-review = false
+review = true

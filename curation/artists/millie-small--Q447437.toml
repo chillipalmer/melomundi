@@ -11,16 +11,16 @@ review = true
 type = "collaborated"
 artist = "wd:Q519884"   # Sonia Pottinger
 reason = "Claude's stage check: database check: The sentence names the producer Lindon Pottinger, but the item is Sonia Pottinger, a different person."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q182655"   # Rod Stewart
 reason = "Claude's stage check: database check: Her claim that Stewart played harmonica is reported as denied by him, not stated as fact."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q326649"   # Wynonie Harris
 reason = "Claude's stage check: database check: Harris is named as the earlier performer of \"Bloodshot Eyes\"; the song was written by someone else."
-review = false
+review = true

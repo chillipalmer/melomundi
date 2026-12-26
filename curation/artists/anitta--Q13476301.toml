@@ -11,40 +11,46 @@ review = true
 role = "recorded"
 place = "wd:Q1754633"   # Vidigal
 reason = "Claude's stage check: database check: She only filmed a music video in Vidigal; no music was recorded there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q620290"   # Mr. Thug
 reason = "Claude's stage check: database check: The sentence says only that she dated Mr. Thug, not that he was a spouse or partner."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2166850"   # Triple Frontier
 reason = "Claude's stage check: database check: Espaço das Américas is a São Paulo music venue, not the three-country border area near Foz do Iguaçu."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q10333874"   # Museum of Tomorrow
 reason = "Claude's stage check: database check: The sentence says only that she participated in the award ceremony, not that she performed."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q177567"   # Amazon rainforest
 reason = "Claude's stage check: database check: Only a music video was filmed in the Amazon, and no music is said to have been recorded there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q2980493"   # Claudia Leitte
 reason = "Claude's stage check: database check: The sentence names Leitte only as the artist associated with \"Exttravasa\" and does not say she wrote it."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q272162"   # St James's Palace
 reason = "Claude's stage check: database check: She co-hosted an award ceremony there, and no musical performance is stated."
-review = false
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q23768"   # Las Vegas
+reason = "Claude's stage check: database check: Only the music video was filmed in Las Vegas; no music recording there is stated."
+review = true

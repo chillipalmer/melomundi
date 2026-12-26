@@ -11,28 +11,28 @@ note = "Confirmed in link review"
 type = "work_performed_by"
 artist = "wd:Q125121"   # Aretha Franklin
 reason = "Claude's stage check: database check: Her named rendition is A House Is Not a Home, a Bacharach and David song, not one Vandross wrote."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q3195227"   # Kenny Lattimore
 reason = "Claude's stage check: database check: Lattimore only provided background vocals; he is not said to perform a work written by Vandross."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q5351107"   # El DeBarge
 reason = "Claude's stage check: database check: The sentence only says DeBarge provided background vocals, not that he performed a work written by Vandross."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q2393563"   # Johnny Gill
 reason = "Claude's stage check: database check: The sentence only says Gill sang background vocals, not that he performed a work written by Vandross."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q234695"   # Dionne Warwick
 reason = "Claude's stage check: database check: The sentence says only that he produced her album, not that they performed together."
-review = false
+review = true

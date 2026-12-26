@@ -23,10 +23,22 @@ review = true
 type = "played_with"
 artist = "wd:Q1119005"   # Seconda Roman New Orleans Jazz Band
 reason = "Claude's stage check: database check: The sentence only says he got noticed by the band, not that he played with it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q7311"   # Giacomo Puccini
 reason = "Claude's stage check: database check: Dalla composed an original work based on Puccini's Tosca, which is not arranging Puccini's work."
-review = false
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1460"   # Sicily
+reason = "Claude's stage check: database check: The sentence only lists villas in Sicily among property and other assets, and does not say he lived there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2274"   # Chet Baker
+reason = "Claude's stage check: database check: The sentence states only a meeting with Chet Baker, not playing together."
+review = true

@@ -17,10 +17,10 @@ review = true
 type = "collaborated"
 artist = "wd:Q3281937"   # Archie Fisher
 reason = "Claude's stage check: database check: The sentence names the Fisher Family as a group, not Archie Fisher."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3281937"   # Archie Fisher
 reason = "Claude's stage check: database check: The sentence names the group the Fisher Family, but the item is Archie Fisher alone."
-review = false
+review = true

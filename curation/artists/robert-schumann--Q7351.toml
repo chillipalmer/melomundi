@@ -5,10 +5,10 @@ artist = "wd:Q7351"
 role = "lived"
 place = "wd:Q2259354"   # Schönlaterngasse
 reason = "Claude's stage check: database check: The sentence gives the house, Nr. 679 (now 7a), but the fact gives only the street."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q84594"   # Thomas Zehetmair
 reason = "Claude's stage check: database check: The sentence means the Zehetmair Quartet, but the item is the violinist Thomas Zehetmair alone."
-review = false
+review = true

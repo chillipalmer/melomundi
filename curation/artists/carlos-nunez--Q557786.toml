@@ -5,16 +5,16 @@ artist = "wd:Q557786"
 type = "played_with"
 artist = "wd:Q478629"   # The Dubliners
 reason = "Claude's stage check: database check: The sentence names Ronnie Drew, but the matched item is the band The Dubliners, not Drew."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1034596"   # Capercaillie
 reason = "Claude's stage check: database check: The sentence names Donald Shaw, but the item is the band Capercaillie."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q176457"   # Supertramp
 reason = "Claude's stage check: database check: The sentence names Roger Hodgson himself, but the match is the band Supertramp."
-review = false
+review = true

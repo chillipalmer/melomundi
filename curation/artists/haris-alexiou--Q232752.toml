@@ -11,16 +11,22 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q16328732"   # Panos Tzavellas
 reason = "Claude's stage check: database check: She sang on Tzavellas's album, but the sentence does not say he wrote the song."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q6433511"   # Kostas Mountakis
 reason = "Claude's stage check: database check: The sentence says she took part in Mountakis's own album, which is working together rather than performing his work without him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q274562"   # Loreena McKennitt
 reason = "Claude's stage check: database check: She wrote a lyric to McKennitt's music; the sentence does not say she performed it."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3567300"   # Giorgos Zampetas
+reason = "Claude's stage check: database check: The sentence only says Zambetas was present at the concert, in a list that includes non-musicians."
+review = true

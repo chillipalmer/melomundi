@@ -24,22 +24,40 @@ review = true
 role = "performed"
 place = "wd:Q1711"   # Potsdam
 reason = "Claude's stage check: database check: The sentence only says Bach visited the court in Potsdam, not that he performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q509029"   # Maurane
 reason = "Claude's stage check: database check: Maurane added lyrics to Bach's music; that is not arranging or orchestrating it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q311571"   # Antonio Caldara
 reason = "Claude's stage check: database check: The sentence says Bach copied, transcribed, expanded or programmed several composers' music, not that he arranged Caldara's."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q310894"   # Bobby McFerrin
 reason = "Claude's stage check: database check: The sentence only says McFerrin recommends and demonstrates a practice; it names no Bach work he performed."
-review = false
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2079690"   # St. Peter
+reason = "Claude's stage check: database check: The item is located at the present St. Peter's, built in the 1880s on another site, not the church Bach served."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1796771"   # Köthen
+reason = "Claude's stage check: database check: The sentence only mentions a journey starting from Köthen and does not state that he lived there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q151330"   # Sanssouci
+reason = "Claude's stage check: database check: The sentence says only that Bach visited the court at Sanssouci, not that he performed."
+review = true

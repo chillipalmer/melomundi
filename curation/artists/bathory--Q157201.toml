@@ -11,22 +11,22 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q457595"   # Tomas Haugen
 reason = "Claude's stage check: database check: The sentence only lists a lineup and does not say that Samoth performed Bathory's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q3320495"   # Grutle Kjellson
 reason = "Claude's stage check: database check: The sentence only lists a lineup and does not say that Kjellson performed a work by Bathory."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1257488"   # Gaahl
 reason = "Claude's stage check: database check: The sentence only lists a line-up of musicians and does not say they performed Bathory's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q2575825"   # Ole Moe
 reason = "Claude's stage check: database check: The sentence only gives a lineup including Apollyon and says nothing about performing Bathory's music."
-review = false
+review = true

@@ -34,4 +34,10 @@ review = true
 type = "played_with"
 artist = "wd:Q65164751"   # Lindolfo Gaya
 reason = "Claude's stage check: database check: Gaya is credited with the arrangements and orchestrations, not with playing alongside her."
-review = false
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q10327676"   # Maurício Tapajós
+reason = "Claude's stage check: database check: The songs appeared on Tapajós's own posthumous album, and nothing says Clara Nunes performed them."
+review = true

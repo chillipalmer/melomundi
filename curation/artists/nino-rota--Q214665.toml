@@ -5,10 +5,10 @@ artist = "wd:Q214665"
 type = "work_performed_by"
 artist = "wd:Q447509"   # Hal Willner
 reason = "Claude's stage check: database check: Willner is named only as the maker of a tribute album featuring other musicians, not as a performer of Rota's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q7298"   # Antonín Dvořák
 reason = "Claude's stage check: database check: Rota used Dvořák's Larghetto as a film theme; the sentence does not say he arranged or orchestrated the work."
-review = false
+review = true

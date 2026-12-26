@@ -101,34 +101,40 @@ review = true
 role = "performed"
 place = "wd:Q815569"   # Belgrano
 reason = "Claude's stage check: database check: The sentence says Bajo Belgrano, which has its own item, not the wider Belgrano."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q5484113"   # Francisco de Caro
 reason = "Claude's stage check: database check: The sentence says De Caro was hired to play the music, not that Gardel performed with him."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q609134"   # Joinville-le-Pont
 reason = "Claude's stage check: database check: The sentence is about his intention to shoot a film at the Paramount studios, not a music recording."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q77"   # Uruguay
 reason = "Claude's stage check: database check: The sentence only reports Uruguay as one of two rival versions of his birthplace."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5062830"   # Centro Español de Ponce
 reason = "Claude's stage check: database check: The sentence says only Puerto Rico, but the item is a single building in Ponce."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q109276994"   # Jose del Valle
 reason = "Claude's stage check: database check: The item is a sociolinguist, not the author of the song Serrana impía recorded in 1929."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16494060"   # Mario Battistella
+reason = "Claude's stage check: database check: Battistella is named as a composer and author in Gardel's team, with no statement that they performed together."
+review = true

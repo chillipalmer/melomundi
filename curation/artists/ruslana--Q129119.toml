@@ -17,22 +17,22 @@ review = true
 role = "performed"
 place = "wd:Q1288"   # Carpathians
 reason = "Claude's stage check: database check: She sang on Mount Khomyak, and the fact gives only the whole Carpathian range."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q8684"   # Seoul
 reason = "Claude's stage check: database check: She was only an invited guest attending the festival, and no performance is stated."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence only says the album was mixed at the studio, not that she recorded there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q531287"   # Peter Maffay
 reason = "Claude's stage check: database check: They joined forces for a charity project, but the sentence does not say they performed music together."
-review = false
+review = true

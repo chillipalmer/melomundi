@@ -5,16 +5,16 @@ artist = "wd:Q2980493"
 type = "performed_work_by"
 artist = "wd:Q465191"   # Roberto Carlos
 reason = "Claude's stage check: database check: The sentences only say she covered his recording; \"Amor Perfeito\" was written by other songwriters."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q202730"   # Copacabana
 reason = "Claude's stage check: database check: The sentence says Copacabana Beach, which has its own item, but the match is the wider neighbourhood."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2808"   # Elton John
 reason = "Claude's stage check: database check: They only appeared on the same festival bill; no playing together is stated."
-review = false
+review = true

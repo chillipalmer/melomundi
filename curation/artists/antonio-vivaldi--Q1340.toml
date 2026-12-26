@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q6221"   # Brescia
 reason = "Claude's stage check: database check: The sentence says his Stabat Mater was played there, not that Vivaldi himself performed."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q29473"   # Pietro Metastasio
+reason = "Claude's stage check: database check: The sentence says only that Metastasio wrote the librettos, not that he worked on the operas with Vivaldi."
+review = true

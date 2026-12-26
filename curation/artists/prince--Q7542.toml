@@ -17,16 +17,16 @@ review = true
 type = "played_with"
 artist = "wd:Q11036"   # The Rolling Stones
 reason = "Claude's stage check: database check: Prince was only an opening act for the Rolling Stones; no playing together is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2624848"   # Las Vegas Valley
 reason = "Claude's stage check: database check: The sentence says only that Prince opened a nightclub in Las Vegas, not that he performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q2000558"   # The Delfonics
 reason = "Claude's stage check: database check: The sentence names the songwriter William Hart, but the match is the group The Delfonics."
-review = false
+review = true

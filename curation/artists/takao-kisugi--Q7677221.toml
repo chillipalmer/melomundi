@@ -88,88 +88,100 @@ review = true
 role = "performed"
 place = "wd:Q11244797"   # Studio Coast
 reason = "Claude's stage check: database check: The performers listed for the Studio Coast concert do not include Kisugi."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q83273"   # Ibaraki Prefecture
 reason = "Claude's stage check: database check: The sentences name the towns and halls of the concerts, but the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q11256933"   # Morio Agata
 reason = "Claude's stage check: database check: The sentence lists the band Virgin VS on a festival bill, not Agata himself or any playing together."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q131320"   # Shizuoka Prefecture
 reason = "Claude's stage check: database check: The sentences name venues in Gotemba and Fuji, but the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1396833"   # Kazumi Watanabe
 reason = "Claude's stage check: database check: The sentence bills Watanabe as guest of Yukihide Takekawa and does not say he played with Kisugi."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q132705"   # Niigata Prefecture
 reason = "Claude's stage check: database check: The sentences name more specific places, such as Niigata City and Muikamachi, so the prefecture alone is too broad."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q7190531"   # Picasso
 reason = "Claude's stage check: database check: The sentence lists the concert's performers and Kisugi is not among them."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q128186"   # Saitama Prefecture
 reason = "Claude's stage check: database check: The sentences name specific halls and cities such as Urawa, Iruma and Sayama, but the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q11522330"   # Masamichi Sugi
 reason = "Claude's stage check: database check: The entry lists only Seiko Matsuda and Sugi as performers, not Kisugi playing with him."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11341861"   # Mewe Hashimoto
 reason = "Claude's stage check: database check: The sentence names the concert hall Mori no Hall Hashimoto, but the item is the shopping centre that houses it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q329588"   # Sadao Watanabe
 reason = "Claude's stage check: database check: The sentence only lists Watanabe's group on the same festival bill, not making music with Kisugi."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q80434"   # Aichi Prefecture
 reason = "Claude's stage check: database check: The sentences place the concerts at named venues in Nagoya, Kariya and Inazawa, so the prefecture alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q44843"   # Tochigi Prefecture
 reason = "Claude's stage check: database check: The sentences name specific halls and towns, but the fact gives only the prefecture."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q7678153"   # Takeshi Terauchi
 reason = "Claude's stage check: database check: The sentence names the band Takeshi Terauchi and the Blue Jeans, which has its own item (Q11457706), not the guitarist alone."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q129499"   # Gunma Prefecture
 reason = "Claude's stage check: database check: The sentences name the halls and towns, but the fact gives only the prefecture."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q127877"   # Nagano Prefecture
+reason = "Claude's stage check: database check: Every sentence names a specific town or venue, such as Karuizawa or Matsumoto, but the fact gives only the prefecture."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q681144"   # Zepp
+reason = "Claude's stage check: database check: The sentences mean Zepp Nagoya and Zepp Sendai, but the item is the whole chain, placed in Sapporo."
+review = true

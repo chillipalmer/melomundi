@@ -29,4 +29,10 @@ review = true
 type = "played_with"
 artist = "wd:Q350938"   # Jonah Jones
 reason = "Claude's stage check: database check: The sentence only says both recounted an incident in a film, not that they played together."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7127710"   # Palladium
+reason = "Claude's stage check: database check: The match is the 14th Street concert hall and nightclub, not the Palladium Ballroom dance club that is meant."
+review = true

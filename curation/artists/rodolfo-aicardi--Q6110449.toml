@@ -11,10 +11,10 @@ review = true
 type = "member_of"
 artist = "wd:Q1799154"   # La Sonora Dinamita
 reason = "Claude's stage check: database check: The Spanish sentence says he was only a guest artist with La Sonora Dinamita, not a member."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1870547"   # Los Shapis
 reason = "Claude's stage check: database check: The sentence says these songs were originally recorded by such groups, not that Los Shapis wrote El Aguajal."
-review = false
+review = true

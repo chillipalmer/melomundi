@@ -45,22 +45,22 @@ review = true
 role = "performed"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The sentence describes a production starring Te Kanawa at the Royal Opera House and does not say Aznavour performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q16481675"   # Alhambra Theatre
 reason = "Claude's stage check: database check: The match is a theatre in Brussels, while the sentence means the Alhambra in Paris."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3449962"   # rue Saint-Rustique
 reason = "Claude's stage check: database check: The sentence gives the address 18 Saint-Rustique, but the match is only the whole street without the house number."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q380133"   # Kiri Te Kanawa
 reason = "Claude's stage check: database check: The sentence only says she stars in this version and does not say Aznavour performed with her."
-review = false
+review = true

@@ -11,10 +11,10 @@ review = true
 role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence means Uniondale in New York State, where the Nassau Coliseum is, not New York City."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q209651"   # Abbey Road Studios
 reason = "Claude's stage check: database check: The sentence means EMI Studios in Paris, but the match is Abbey Road Studios in London."
-review = false
+review = true

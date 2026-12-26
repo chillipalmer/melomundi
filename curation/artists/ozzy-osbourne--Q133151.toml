@@ -23,4 +23,10 @@ review = true
 role = "lived"
 place = "wd:Q2256"   # Birmingham
 reason = "Claude's stage check: database check: The sentence says he grew up in Aston, so Birmingham alone is less specific."
-review = false
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q23140"   # Warwickshire
+reason = "Claude's stage check: database check: The sentence names Marston Green as the birthplace, and the fact gives only the county of Warwickshire."
+review = true

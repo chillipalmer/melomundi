@@ -11,34 +11,40 @@ review = true
 type = "played_with"
 artist = "wd:Q205352"   # Zion & Lennox
 reason = "Claude's stage check: database check: The sentence names Zion alone, but the item is the duo Zion & Lennox."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q18857653"   # Ñejo & Dálmata
 reason = "Claude's stage check: database check: The sentence means Ñejo alone, but the item is the duo Ñejo & Dálmata."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1543804"   # Jowell & Randy
 reason = "Claude's stage check: database check: The sentences name only Randy as the featured artist, but the item is the duo Jowell & Randy."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q8652"   # Miami
 reason = "Claude's stage check: database check: Miami is where he moved to; the place of study named is the school, Miami Beach Senior High."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q205352"   # Zion & Lennox
 reason = "Claude's stage check: database check: The sentence names only the singer Zion, but the item is the duo Zion & Lennox."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1543804"   # Jowell & Randy
 reason = "Claude's stage check: database check: The song features only Randy, while the match is the duo Jowell & Randy."
-review = false
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2208089"   # Trébol Clan
+reason = "Claude's stage check: database check: The sentence means the producer DJ Joe, but the item is the group Trébol Clan."
+review = true

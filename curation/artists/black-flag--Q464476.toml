@@ -17,16 +17,16 @@ review = true
 type = "played_with"
 artist = "wd:Q5581530"   # Gone
 reason = "Claude's stage check: database check: The sentence names the drummer Gregory Moore, but the item is the band Gone."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q188980"   # John Frusciante
 reason = "Claude's stage check: database check: Frusciante cited Greg Ginn personally as an influence, not the band Black Flag."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q844837"   # Southern California
 reason = "Claude's stage check: database check: The sentence describes the scarcity of punk venues in Southern California and does not say the band was based there."
-review = false
+review = true

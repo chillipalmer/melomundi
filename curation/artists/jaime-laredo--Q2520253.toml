@@ -23,4 +23,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q155712"   # André Previn
 reason = "Claude's stage check: database check: The sentence only describes Previn's concerto and its commission, not a performance by Laredo."
-review = false
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4766925"   # Anna Clyne
+reason = "Claude's stage check: database check: The sentence only describes Clyne's concerto and does not say Laredo performed it."
+review = true

@@ -22,34 +22,40 @@ review = true
 type = "arranged_work_by"
 artist = "wd:Q152293"   # Aram Khachaturian
 reason = "Claude's stage check: database check: The sentence only says Khachaturian's heirs sued over a song, not that Gainsbourg arranged a work of his."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q146256"   # Miriam Makeba
 reason = "Claude's stage check: database check: Gainsbourg borrowed the tune for his own song; he did not arrange a work by Makeba."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q797599"   # Babatunde Olatunji
 reason = "Claude's stage check: database check: He borrowed Olatunji's themes uncredited for his own songs, which is not arranging a work by him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q971889"   # Michel Gaudry
 reason = "Claude's stage check: database check: Gaudry was an accompanying bassist on stage and in the studio, which is played_with and not a shared credit."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2525354"   # Bob Marley & The Wailers
 reason = "Claude's stage check: database check: The sentence means the backing trio The I-Threes, but the item is the band Bob Marley & The Wailers."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q6602"   # Strasbourg
 reason = "Claude's stage check: database check: The sentence says he was due to perform in Strasbourg and the hall was invaded; it does not say he performed."
-review = false
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q192474"   # Jeff Beck
+reason = "Claude's stage check: database check: The Beck of Paper Tiger and Sea Change is the American singer Beck, not the guitarist Jeff Beck."
+review = true

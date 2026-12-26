@@ -11,16 +11,16 @@ review = true
 role = "born"
 place = "wd:Q85"   # Cairo
 reason = "Claude's stage check: database check: Both sentences give the Bab al-Sha'riya neighbourhood, so Cairo alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q6508602"   # Higher Institute of Arabic Music
 reason = "Claude's stage check: database check: The item is the later Higher Institute in Giza, not the Cairo Arabic Music Institute where he studied in 1920."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q382312"   # Nizar Qabbani
 reason = "Claude's stage check: database check: The sentences only show him setting poems by Qabbani, with no sign that the poet took part, so this is set_text_by."
-review = false
+review = true

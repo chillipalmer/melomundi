@@ -17,28 +17,28 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q152222"   # Berlin Philharmonic
 reason = "Claude's stage check: database check: The sentence means the Berlin Philharmonic Piano Quartet, a chamber group, not the Berlin Philharmonic orchestra."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q7784805"   # Third Coast Percussion
 reason = "Claude's stage check: database check: The sentence says only that Third Coast Percussion commissioned the quartet, not that they performed it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q155124"   # Michael Giacchino
 reason = "Claude's stage check: database check: Elfman's theme was incorporated into a film scored by Giacchino; no arrangement by Giacchino is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q504078"   # Christopher Young
 reason = "Claude's stage check: database check: The sentence says Elfman's themes were used in a film Young scored, not that Young arranged them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q6572159"   # Pınar Toprak
 reason = "Claude's stage check: database check: The sentence only names Toprak on Justice League and does not say she arranged or orchestrated Elfman's work."
-review = false
+review = true

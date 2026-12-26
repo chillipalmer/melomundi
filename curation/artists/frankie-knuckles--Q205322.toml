@@ -23,22 +23,22 @@ review = true
 type = "played_with"
 artist = "wd:Q6498138"   # Laughing Pizza
 reason = "Claude's stage check: database check: The sentence names the singer Lisa Michaelis, but the item is the band Laughing Pizza."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q6498138"   # Laughing Pizza
 reason = "Claude's stage check: database check: The sentence means singer Lisa Michaelis, but the item is the band Laughing Pizza."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2859435"   # Aragon Ballroom
 reason = "Claude's stage check: database check: The sentence only says a DJ battle was held at the Aragon Ballroom, not that Knuckles performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3521621"   # The Loft
 reason = "Claude's stage check: database check: The sentence says only that their DJing led them to the Loft, not that he performed there."
-review = false
+review = true

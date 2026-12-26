@@ -11,10 +11,10 @@ review = true
 role = "born"
 place = "wd:Q533915"   # Malmöhus County
 reason = "Claude's stage check: database check: The sentence gives the parish of Stävie, but the fact gives only the county."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1422979"   # Hedningarna
 reason = "Claude's stage check: database check: He was responsible for the music of a play whose orchestra became the band; playing with Hedningarna is not stated."
-review = false
+review = true

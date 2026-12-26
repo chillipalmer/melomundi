@@ -29,16 +29,16 @@ review = true
 type = "collaborated"
 artist = "wd:Q505384"   # Timbalada
 reason = "Claude's stage check: database check: The sentences name the singer Ninha, but the match is the band Timbalada."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q505384"   # Timbalada
 reason = "Claude's stage check: database check: The sentences name the singer Ninha, but the item is the band Timbalada."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q10269144"   # Durval Lélys
 reason = "Claude's stage check: database check: The sentence says he led the carnival bloco Eva during the festivities, not that he was a member of the band."
-review = false
+review = true

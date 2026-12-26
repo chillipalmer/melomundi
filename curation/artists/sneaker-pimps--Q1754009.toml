@@ -5,10 +5,16 @@ artist = "wd:Q1754009"
 type = "has_member"
 artist = "wd:Q2942190"   # Cathy Davey
 reason = "Claude's stage check: database check: She only sang backing vocals on one album, which does not make her a member."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q2601732"   # Robots in Disguise
 reason = "Claude's stage check: database check: The sentence means the singer Sue Denim, but the item is her band Robots in Disguise."
-review = false
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7835725"   # Trash Money
+reason = "Claude's stage check: database check: The sentence means the keyboardist Chris Tate, but the item is the music group Trash Money."
+review = true

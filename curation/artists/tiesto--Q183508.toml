@@ -23,16 +23,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q903496"   # Delerium
 reason = "Claude's stage check: database check: A remix of Delerium's track is a rearrangement of their work, not a performance of it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q16236455"   # Ben Platt
 reason = "Claude's stage check: database check: Tiësto remixed Platt's song; a remix is not a performance of a work by him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q44857"   # John Legend
 reason = "Claude's stage check: database check: Tiësto remixed Legend's song, which is reworking it, not performing a work written by him."
-review = false
+review = true

@@ -29,52 +29,64 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q240523"   # Swizz Beatz
 reason = "Claude's stage check: database check: Swizz Beatz only sampled Technologic for a Busta Rhymes song; he did not perform or record the work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q6287481"   # Joseph Trapanese
 reason = "Claude's stage check: database check: Trapanese arranged and orchestrated Daft Punk's score, which is work_arranged_by and not collaborated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q909916"   # The Fall
 reason = "Claude's stage check: database check: The Fall's song contains a clip of the Daft Punk track, which is sampling, not performing the work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q936479"   # Wiley
 reason = "Claude's stage check: database check: Wiley only sampled the track in his own single; he did not perform or record Daft Punk's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q515942"   # Orbital
 reason = "Claude's stage check: database check: They only headlined the same festival, and the sentence does not say they made music together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q215219"   # JoJo
 reason = "Claude's stage check: database check: JoJo's song only sampled \"Around the World\"; she did not perform or record the work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q131324"   # Janet Jackson
 reason = "Claude's stage check: database check: Jackson's song only samples Daftendirekt, which is not performing or recording the work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q59185"   # Busta Rhymes
 reason = "Claude's stage check: database check: Technologic was only sampled for the song, so Busta Rhymes did not perform Daft Punk's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1713550"   # Junior Kimbrough
 reason = "Claude's stage check: database check: Providing a mix of Kimbrough's songs for a fashion show is not performing or recording his work."
-review = false
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q267070"   # Jazmine Sullivan
+reason = "Claude's stage check: database check: Her song only sampled Veridis Quo; she did not perform or record the work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q15935"   # Kanye West
+reason = "Claude's stage check: database check: West sampled the Daft Punk recording in his own song, which is not performing their work."
+review = true

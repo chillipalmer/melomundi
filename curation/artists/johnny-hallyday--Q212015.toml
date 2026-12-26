@@ -29,10 +29,10 @@ review = true
 type = "collaborated"
 artist = "wd:Q718501"   # Miossec
 reason = "Claude's stage check: database check: Miossec wrote the songs that Hallyday sang, which the instructions class as performed_work_by, not collaborated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3091701"   # Théâtre du Capitole
 reason = "Claude's stage check: database check: The captions show him at a gala talking with a general and do not say he performed."
-review = false
+review = true

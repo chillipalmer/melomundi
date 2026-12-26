@@ -41,34 +41,40 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q5362140"   # Eliza Gilkyson
 reason = "Claude's stage check: database check: The sentence only lists her in a rotating cast and does not say she performed a work by Guthrie."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q4034017"   # AJJ
 reason = "Claude's stage check: database check: The sentence names the songwriter Sean Bonnette, but the item is his band AJJ."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q6830393"   # Michael Fracasso
 reason = "Claude's stage check: database check: The sentence only lists Fracasso in a rotating cast and does not say he performed Guthrie's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q3473386"   # Sarah Lee Guthrie & Johnny Irion
 reason = "Claude's stage check: database check: The sentence only lists her in a rotating cast and does not say she performed a work by Guthrie."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1860656"   # Slaid Cleaves
 reason = "Claude's stage check: database check: The sentence only lists Cleaves in a rotating cast and does not say he performed Guthrie's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "text_set_by"
 artist = "wd:Q938630"   # Dropkick Murphys
 reason = "Claude's stage check: database check: The sentence says only that the band released an album, not that it set Guthrie's texts."
-review = false
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q109951"   # Eighth Avenue
+reason = "Claude's stage check: database check: The sentence says Central Park West, but the match is the whole of Eighth Avenue, with a point up in Harlem."
+review = true

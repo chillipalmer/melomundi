@@ -29,10 +29,16 @@ review = true
 type = "influenced_by"
 artist = "wd:Q1351751"   # Lonnie Johnson
 reason = "Claude's stage check: database check: The sentence only says Johnson was in an acquaintance's record collection and states no influence on Reinhardt."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q1344139"   # Joe Venuti
 reason = "Claude's stage check: database check: Venuti is only named in an acquaintance's record collection, and no influence on Reinhardt is stated."
-review = false
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1779"   # Louis Armstrong
+reason = "Claude's stage check: database check: The sentence only says Armstrong was in an acquaintance's record collection, not that he influenced Reinhardt."
+review = true

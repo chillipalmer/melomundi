@@ -23,10 +23,10 @@ review = true
 role = "lived"
 place = "wd:Q1775957"   # Valestrandfossen
 reason = "Claude's stage check: database check: The sentence only says the Bull family had a property there, not that Ole Bull lived there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q80621"   # Edvard Grieg
 reason = "Claude's stage check: database check: The sentences call Bull a mentor and inspiration to Grieg, not a relative."
-review = false
+review = true

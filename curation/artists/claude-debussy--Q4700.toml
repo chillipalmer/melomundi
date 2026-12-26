@@ -71,52 +71,52 @@ review = true
 role = "lived"
 place = "wd:Q649"   # Moscow
 reason = "Claude's stage check: database check: The sentence only says he joined them in Moscow, not that he made a home or long stay there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2044"   # Florence
 reason = "Claude's stage check: database check: Florence is a stop on the von Mecks' travels, and the sentences state no home or months-long stay there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3447463"   # rue Clapeyron
 reason = "Claude's stage check: database check: The sentence gives 13, rue Clapeyron, so the street alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q517605"   # André Caplet
 reason = "Claude's stage check: database check: Caplet orchestrated and completed Debussy's scores, which is work_arranged_by, not collaborated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q275659"   # Edison Denisov
 reason = "Claude's stage check: database check: Denisov completed Debussy's unfinished opera; the sentence does not say he performed it."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q952990"   # rue de Londres
 reason = "Claude's stage check: database check: The sentence gives the address 42 rue de Londres, but the fact has only the street without the number."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q34266"   # Russian Empire
 reason = "Claude's stage check: database check: The sentence only says he agreed to go to Russia, not that he performed there."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q68103"   # Interlaken
 reason = "Claude's stage check: database check: Sentence only says he joined her and her children there, with no job or post stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q72543"   # Charles Koechlin
 reason = "Claude's stage check: database check: Koechlin completed the orchestration of Khamma, which is arranging Debussy's work and not a collaboration."
-review = false
+review = true

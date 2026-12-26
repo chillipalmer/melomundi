@@ -41,22 +41,22 @@ review = true
 role = "active"
 place = "wd:Q235065"   # Broadway theatre
 reason = "Claude's stage check: database check: The sentence only says Berlin was an owner of the Music Box Theatre, which is not a post held, and Broadway is less specific than the theatre named."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q235065"   # Broadway theatre
 reason = "Claude's stage check: database check: The sentence says the show was taken to Broadway, not that Berlin himself performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1275079"   # Rodgers and Hammerstein
 reason = "Claude's stage check: database check: The name read is Richard Rodgers, but the item is the duo Rodgers and Hammerstein, not the person."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q1954899"   # Music Box Theatre
 reason = "Claude's stage check: database check: He only owned the theatre; the sentence states no job, post or residency there."
-review = false
+review = true

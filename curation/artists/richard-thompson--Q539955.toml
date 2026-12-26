@@ -11,16 +11,16 @@ review = true
 type = "played_with"
 artist = "wd:Q174718"   # Fotheringay
 reason = "Claude's stage check: database check: The sentence names Pat Donaldson, but the match is the band Fotheringay."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q336640"   # David Byrne
 reason = "Claude's stage check: database check: The sentence only says they performed together, which is played_with and not collaborated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q709612"   # Martin Lamble
 reason = "Claude's stage check: database check: The sentence only reports Lamble's death and does not say he played with Thompson."
-review = false
+review = true

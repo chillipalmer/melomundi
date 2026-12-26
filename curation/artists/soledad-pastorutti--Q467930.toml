@@ -29,16 +29,16 @@ review = true
 role = "performed"
 place = "wd:Q44214"   # Formosa
 reason = "Claude's stage check: database check: The Fiesta del Pomelo is held in Laguna Blanca, so Formosa means the province, but the item is the city."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q432069"   # Ángel Parra
 reason = "Claude's stage check: database check: The item is the elder Ángel Parra (1943-2017), while the director alongside Javiera Parra appears to be his son of the same name."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q6827269"   # Miami Beach Convention Center
 reason = "Claude's stage check: database check: The show was at the Fillmore Miami Beach at the Jackie Gleason Theater, but the item is the separate Miami Beach Convention Center."
-review = false
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q1385721"
 role = "lived"
 place = "wd:Q734547"   # North London
 reason = "Claude's stage check: database check: The sentences state the more specific Tottenham, but the fact gives only North London."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q544939"   # Enfield
 reason = "Claude's stage check: database check: The school was in Winchmore Hill in the borough, but the item is Enfield town, elsewhere and less specific."
-review = false
+review = true

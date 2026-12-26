@@ -17,16 +17,16 @@ review = true
 type = "related"
 artist = "wd:Q4776343"   # Antonina Miliukova
 reason = "Claude's stage check: database check: She was his wife, but nothing in the sentence shows she was a musician."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q271414"   # Désirée Artôt
 reason = "Claude's stage check: database check: Tchaikovsky only considered marrying Artôt and the relationship ended, so she was not family."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1289468"   # Eduard Nápravník
 reason = "Claude's stage check: database check: The sentence only lists him among other artists and does not say he performed Tchaikovsky's works."
-review = false
+review = true

@@ -11,16 +11,16 @@ review = true
 role = "based"
 place = "wd:Q2841"   # Bogotá
 reason = "Claude's stage check: database check: The sentence places an earlier group, Delia y los Aminoácidos, in Bogotá, not Aterciopelados."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q5391323"   # Andrés Lewin
 reason = "Claude's stage check: database check: The producer of \"The Price of Silence\" is the Venezuelan Andrés Levin (Q4756118), not the songwriter Andrés Lewin (1978-2016)."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holanda is listed among countries and means the Netherlands, but the item is the region of Holland."
-review = false
+review = true

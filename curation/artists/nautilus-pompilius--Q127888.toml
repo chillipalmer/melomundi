@@ -16,10 +16,10 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q391042"   # Agatha Christie
 reason = "Claude's stage check: database check: The sentence only says the band took part in something unnamed, not that it performed a Nautilus Pompilius work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q949424"   # DDT
 reason = "Claude's stage check: database check: The sentence only says DDT took part in some unnamed events, not that they performed the band's work."
-review = false
+review = true

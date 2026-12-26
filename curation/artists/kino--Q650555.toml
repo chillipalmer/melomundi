@@ -102,3 +102,9 @@ role = "performed"
 place = "wd:Q4155963"   # Volgograd Sports Palace of Trade Unions
 reason = "Claude's stage check: database check: The sentence is about a 1986 concert in Leningrad, not the Volgograd sports palace."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q7835"   # Crimea
+reason = "Claude's stage check: database check: The sentence says the decision to form the group was made in the village of Morskoye, so Crimea alone is less specific than stated."
+review = true

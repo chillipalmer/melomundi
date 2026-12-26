@@ -23,10 +23,10 @@ review = true
 role = "lived"
 place = "wd:Q28287"   # Ystad
 reason = "Claude's stage check: database check: The sentence only says he found a job in Ystad, not that he made a home there; that is active, not lived."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q37615"   # Luciano Pavarotti
 reason = "Claude's stage check: database check: The sentence only introduces an interview quote by Pavarotti and does not state any influence."
-review = false
+review = true

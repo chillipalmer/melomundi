@@ -29,10 +29,10 @@ review = true
 role = "performed"
 place = "wd:Q6139794"   # Teatro Maravillas
 reason = "Claude's stage check: database check: The sentence means the Teatro Maravillas in Buenos Aires, but the item is the theatre of that name in Madrid."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q1492"   # Barcelona
 reason = "Claude's stage check: database check: The English sentence gives the Somorrostro district of Barcelona, which is more specific than the city."
-review = false
+review = true

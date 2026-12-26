@@ -11,10 +11,10 @@ review = true
 role = "composed"
 place = "wd:Q656"   # Saint Petersburg
 reason = "Claude's stage check: database check: The sentence only says he served as a diplomat in Saint Petersburg, not that he composed there."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1055237"   # Horpács
 reason = "Claude's stage check: database check: The matched Horpács is in Nógrád county, while the Széchényi estate was at Sopronhorpács (Q1089757) in western Hungary."
-review = false
+review = true

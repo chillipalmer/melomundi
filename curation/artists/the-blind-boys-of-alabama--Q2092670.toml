@@ -35,34 +35,34 @@ review = true
 type = "collaborated"
 artist = "wd:Q452258"   # Amadou & Mariam
 reason = "Claude's stage check: database check: The sentence states only a joint tour, which is played_with, not a work with shared credit."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q99703516"   # Jay Buchanan
 reason = "Claude's stage check: database check: The sentence gives only a name and a label, with no work or collaboration stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1550716"   # Robert Randolph & The Family Band
 reason = "Claude's stage check: database check: The sentence names Robert Randolph the person, but the item is his group, the Family Band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1550716"   # Robert Randolph & The Family Band
 reason = "Claude's stage check: database check: The sentence names the guest Robert Randolph himself, but the match is his group, The Family Band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q963044"   # Allen Toussaint
 reason = "Claude's stage check: database check: Toussaint only plays piano on one track, which is played_with rather than shared credit."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q206466"   # Mahalia Jackson
 reason = "Claude's stage check: database check: Jackson is linked to this song as a singer, and the sentence does not say she wrote it, unlike Earl King's."
-review = false
+review = true

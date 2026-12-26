@@ -29,10 +29,16 @@ review = true
 role = "performed"
 place = "wd:Q804"   # Panama
 reason = "Claude's stage check: database check: The sentence says he represented Uruguay at a youth gathering, not that he performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q5849246"   # Estela Magnone
 reason = "Claude's stage check: database check: The sentences show only shared musical work and state no family relation."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1709075"   # José Carbajal
+reason = "Claude's stage check: database check: The sentence sets the group's shows beside Carbajal's own and does not say they played together."
+review = true

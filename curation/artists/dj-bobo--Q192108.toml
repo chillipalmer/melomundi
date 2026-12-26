@@ -11,10 +11,10 @@ review = true
 type = "played_with"
 artist = "wd:Q1164258"   # Dankner
 reason = "Claude's stage check: database check: The sentence means the keyboardist Phil Dankner, but the item is a band called Dankner."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q181185"   # Disneyland
 reason = "Claude's stage check: database check: The European tour ended at Disneyland in Paris, but the match is the Disneyland park in California."
-review = false
+review = true

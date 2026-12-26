@@ -17,10 +17,16 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q215855"   # Jeff Buckley
 reason = "Claude's stage check: database check: The sentence only says Buckley was a fan, not that he performed a Smiths song."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q497759"   # Nile Rodgers
 reason = "Claude's stage check: database check: The sentence only compares Marr's style to players like Nile Rodgers and does not state an influence."
-review = false
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q4950774"   # Bowdon
+reason = "Claude's stage check: database check: The sentence only reports a first rehearsal in Marr's attic room in Bowdon, not that the band was based there."
+review = true

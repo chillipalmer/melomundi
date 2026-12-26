@@ -23,22 +23,22 @@ review = true
 type = "played_with"
 artist = "wd:Q3391113"   # Plan B
 reason = "Claude's stage check: database check: The sentence means Chencho Corleone himself, but the match is the duo Plan B."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2504700"   # Héctor el Father
 reason = "Claude's stage check: database check: The sentences name Yaviah, but the matched item is Héctor el Father, a different artist."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1370292"   # Washington Heights
 reason = "Claude's stage check: database check: The metro car carrying him only passed through Washington Heights; no performance there is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q18426"   # The Bronx
 reason = "Claude's stage check: database check: The sentence only says the vehicle carrying him passed through the Bronx, not that he performed there."
-review = false
+review = true

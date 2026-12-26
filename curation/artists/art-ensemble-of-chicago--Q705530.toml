@@ -17,4 +17,10 @@ review = true
 type = "played_with"
 artist = "wd:Q5986894"   # Ida
 reason = "Claude's stage check: database check: The sentence names the violinist Jean Cook, but the match is the indie rock band Ida."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q131252"   # University of Chicago
+reason = "Claude's stage check: database check: The sentence names Mandel Hall, but the item is the whole University of Chicago."
+review = true

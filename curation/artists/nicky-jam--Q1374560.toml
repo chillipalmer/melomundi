@@ -17,10 +17,10 @@ review = true
 role = "lived"
 place = "wd:Q201516"   # Miami Beach
 reason = "Claude's stage check: database check: The sentence only says he bought a house, and it names the more specific Palm Island."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1190382"   # R.K.M. & Ken-Y
 reason = "Claude's stage check: database check: The sentence names RKM alone, but the matched item is the duo R.K.M. & Ken-Y."
-review = false
+review = true

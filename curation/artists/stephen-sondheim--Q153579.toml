@@ -65,22 +65,28 @@ review = true
 role = "performed"
 place = "wd:Q6413159"   # Kingsbury Hall
 reason = "Claude's stage check: database check: He joined a theatre critic before an audience for a talk; no musical performance is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q2322261"   # Rob Brydon
 reason = "Claude's stage check: database check: The sentence lists performers at an unnamed event and does not say they performed Sondheim's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q6828695"   # Michael Bland
 reason = "Claude's stage check: database check: The item is the American musician of that name, known as a drummer, not the student in Sondheim's 1989 class."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q1377663"   # Stephen Clarke
 reason = "Claude's stage check: database check: The item is a British author, not the student in Sondheim's class whom the sentence means."
-review = false
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q7151542"   # Paul James
+reason = "Claude's stage check: database check: The Paul James in Sondheim's student group is matched to a Canadian musician who appears to be a namesake."
+review = true

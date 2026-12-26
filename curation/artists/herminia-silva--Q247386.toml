@@ -5,3 +5,9 @@ artist = "wd:Q247386"
 role = "born"
 place = "wd:Q1466131"   # Socorro
 reason = "Birthplace: wider than Hospital de São José (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject]]
+role = "died"
+place = "wd:Q597"   # Lisbon
+reason = "Claude's stage check: database check: The sentence gives the parish of Coração de Jesus in Lisbon, so Lisbon alone is less specific than stated."
+review = true

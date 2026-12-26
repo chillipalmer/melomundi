@@ -17,10 +17,10 @@ review = true
 type = "arranged_work_by"
 artist = "wd:Q1339"   # Johann Sebastian Bach
 reason = "Claude's stage check: database check: Vinícius wrote verses to a theme by Bach; writing words is not arranging or orchestrating the work."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2297627"   # Municipal Theater of São Paulo
 reason = "Claude's stage check: database check: The theatre hosted a homage to him; the sentence does not say he performed in it."
-review = false
+review = true

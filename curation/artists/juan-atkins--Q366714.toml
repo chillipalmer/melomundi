@@ -11,22 +11,22 @@ review = true
 type = "arranged_work_by"
 artist = "wd:Q676522"   # The Style Council
 reason = "Claude's stage check: database check: The song was a cover of a Joe Smooth work, so it was not written by the Style Council."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q1258824"   # Drexciya
 reason = "Claude's stage check: database check: The clause about covering Model 500 tracks reads as describing Aux 88, while Drexciya is only said to be influenced."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q3200953"   # Kym Mazelle
 reason = "Claude's stage check: database check: Atkins remixed a single performed by Mazelle; the sentence does not say he arranged a work she wrote."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q1759222"   # The Blow Monkeys
 reason = "Claude's stage check: database check: The sentence credits Robert Howard with Kym Mazelle, but the item is the band The Blow Monkeys."
-review = false
+review = true

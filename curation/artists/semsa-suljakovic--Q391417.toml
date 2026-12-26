@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q204434"   # Bihać
 reason = "Claude's stage check: database check: The lines give only a town and a song title and do not state a performance there."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q11194"   # Sarajevo
+reason = "Claude's stage check: database check: The sentences name the Širokača neighbourhood, but the fact gives only Sarajevo."
+review = true

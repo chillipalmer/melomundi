@@ -35,22 +35,22 @@ review = true
 role = "performed"
 place = "wd:Q3672552"   # Sant'Anna alle Paludi
 reason = "Claude's stage check: database check: The performance was in the small square near the church, not at the church itself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q5565425"   # Giuseppe Giordano
 reason = "Claude's stage check: database check: The item is an Olympic pistol shooter born in 1974, not the prefect who co-wrote the song."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q13178437"   # Enzo Del Forno
 reason = "Claude's stage check: database check: The sentence only says a title was done with Enzo Del Forno and does not say they sang or played together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3619325"   # Antonio Buonomo
 reason = "Claude's stage check: database check: The festival singer is Antonio Buonomo the singer and actor (Q3619324), not this namesake."
-review = false
+review = true

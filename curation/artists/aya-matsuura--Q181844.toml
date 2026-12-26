@@ -11,22 +11,28 @@ review = true
 role = "performed"
 place = "wd:Q681144"   # Zepp
 reason = "Claude's stage check: database check: The item is the Zepp hall chain, placed in Sapporo, not the Zepp Osaka hall."
-review = false
+review = true
 
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q11342386"   # Minihams
 reason = "Claude's stage check: database check: The unit named is Ayayamu with Ecohams, not the separate unit Minihams."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q11306870"   # Theater BRAVA!
 reason = "Claude's stage check: database check: The sentence lists a fan gathering at the theatre and does not say she performed."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q22502"   # Taiwan Island
 reason = "Claude's stage check: database check: The sentence names the Tianmu baseball stadium in Taipei, so Taiwan alone is less specific."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4817249"   # Expo '70 Commemorative Park
+reason = "Claude's stage check: database check: The sentence names the Expo hall, but the item is the whole park around it, which is less specific."
+review = true

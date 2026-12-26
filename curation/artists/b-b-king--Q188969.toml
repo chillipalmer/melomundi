@@ -30,10 +30,10 @@ review = true
 type = "played_with"
 artist = "wd:Q2994084"   # Ivan Neville
 reason = "Claude's stage check: database check: The name read is the band Dumpstaphunk, but the item is the person Ivan Neville."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q2994084"   # Ivan Neville
 reason = "Claude's stage check: database check: The sentence credits the band Dumpstaphunk, but the item is its leader Ivan Neville."
-review = false
+review = true

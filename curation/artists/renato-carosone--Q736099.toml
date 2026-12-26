@@ -23,16 +23,16 @@ review = true
 role = "performed"
 place = "wd:Q426213"   # Versilia
 reason = "Claude's stage check: database check: The sentence reports only the opening of the Bussola club and does not say Carosone performed."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3982061"   # Teatro Mercadante
 reason = "Claude's stage check: database check: The sentence says RAI staged a show for his birthday there, not that he performed."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q13496"   # Brindisi
 reason = "Claude's stage check: database check: The sentences only say he arrived at Brindisi on returning to Italy by ship, not that he made a home there."
-review = false
+review = true

@@ -23,28 +23,28 @@ review = true
 type = "influenced"
 artist = "wd:Q1428813"   # Hanoi Rocks
 reason = "Claude's stage check: database check: The sentence only lists other artists and does not say that Slade influenced them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q5928"   # Jimi Hendrix
 reason = "Claude's stage check: database check: The sentence credits Chandler's connections with Hendrix as an influence, not Hendrix's music."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q15862"   # Queen
 reason = "Claude's stage check: database check: The sentence only says \"other artists include\" Queen and does not state any influence."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q131422"   # The Animals
 reason = "Claude's stage check: database check: The influence stated is Chas Chandler's connections, not the music of The Animals."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q600311"   # Cock Sparrer
 reason = "Claude's stage check: database check: The sentence only lists other artists and does not say they were influenced by Slade."
-review = false
+review = true

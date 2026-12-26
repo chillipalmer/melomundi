@@ -17,22 +17,22 @@ review = true
 role = "performed"
 place = "wd:Q204496"   # Millennium Stadium
 reason = "Claude's stage check: database check: The brothers were at the stadium for a press conference, and no performance there is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q372820"   # Jerry Butler
 reason = "Claude's stage check: database check: Butler only opened for them, which does not show that they made music together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q846373"   # The Temptations
 reason = "Claude's stage check: database check: My Girl was the Temptations' hit but was written by Smokey Robinson and Ronald White."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1543041"   # The Osmonds
 reason = "Claude's stage check: database check: The sentence only compares the two groups and does not say they played together."
-review = false
+review = true

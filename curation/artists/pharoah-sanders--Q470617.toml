@@ -11,4 +11,10 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387486421", quot
 role = "studied"
 place = "wd:Q7166895"   # Peralta Community College District
 reason = "Claude's stage check: database check: The sentence means Oakland City College, but the item is the administrative college district."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q644768"   # James Blood Ulmer
+reason = "Claude's stage check: database check: The sentence names the band Music Revelation Ensemble, but the match is the guitarist James Blood Ulmer."
+review = true

@@ -77,22 +77,22 @@ review = true
 role = "performed"
 place = "wd:Q33788"   # New Caledonia
 reason = "Claude's stage check: database check: New Caledonia is only a stop on the cruise; no performance there is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q686"   # Vanuatu
 reason = "Claude's stage check: database check: The sentence only says the cruise ship called at Vanuatu, not that the band performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q108666"   # Uriah Heep
 reason = "Claude's stage check: database check: The member named is the keyboardist Phil Lanzon, but the match is the band Uriah Heep."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q337089"   # Peter Frampton
 reason = "Claude's stage check: database check: The sentence only puts Frampton on the same festival bill, not making music with The Sweet."
-review = false
+review = true

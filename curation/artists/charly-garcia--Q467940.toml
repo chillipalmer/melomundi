@@ -71,28 +71,28 @@ review = true
 role = "lived"
 place = "wd:Q947033"   # Paso del Rey
 reason = "Claude's stage check: database check: A family weekend country house is not a home he lived in or a stay of months."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q790459"   # Corrientes Avenue
 reason = "Claude's stage check: database check: The concert was at the Astral Theatre; the avenue is only the theatre's location and is less specific than the venue named."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q6108928"   # Rinaldo Rafanelli
 reason = "Claude's stage check: database check: The instrumental is only said to be possibly included, so a performance by García is not stated."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q44754"   # Buenos Aires Province
 reason = "Claude's stage check: database check: He was taken to a friend's estate for treatment, and no home or stay of months is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q19960845"   # Libertad Palace, Domingo Faustino Sarmiento Cultural Center
 reason = "Claude's stage check: database check: The centre celebrated García's birthday with music, but the sentence does not say he performed."
-review = false
+review = true

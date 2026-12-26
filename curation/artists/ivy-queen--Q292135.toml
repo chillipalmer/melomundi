@@ -12,3 +12,9 @@ type = "related"
 artist = "wd:Q6902524"   # Monserrate & DJ Urba
 reason = "Claude's stage check: database check: The item is the duo Monserrate & DJ Urba, not DJ Urba the person."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q23543"   # Selena
+reason = "Claude's stage check: database check: The sentence names Selena as an influence honoured with Si Una Vez, not as the song's writer."
+review = true

@@ -41,52 +41,52 @@ review = true
 type = "teacher_of"
 artist = "wd:Q190933"   # Anton Webern
 reason = "Claude's stage check: database check: The sentence calls Webern Schoenberg's pupil and a disciple of Mahler, with no teaching by Mahler stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q79036"   # Julius Epstein
 reason = "Claude's stage check: database check: The sentence says only that Epstein auditioned Mahler, not that he taught him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q112641"   # Natalie Bauer-Lechner
 reason = "Claude's stage check: database check: The sentence calls the violist only his long-time companion, which does not clearly state a spouse or partner."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q36833"   # Hungarian State Opera House
 reason = "Claude's stage check: database check: The sentence only says his name went forward as a potential director, not that he held the post."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q152505"   # Leonard Bernstein
 reason = "Claude's stage check: database check: The sentence says Bernstein claimed to have rescued Mahler from oblivion, not that he performed his work."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q664432"   # Maria Wörth
 reason = "Claude's stage check: database check: The sentences name Maiernigg, but the fact gives Maria Wörth, a different place on the same lake."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q664432"   # Maria Wörth
 reason = "Claude's stage check: database check: The sentences mean Maiernigg, which has its own item (Q203356), not the separate municipality of Maria Wörth."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q78475"   # Alban Berg
 reason = "Claude's stage check: database check: Berg is called a disciple of Mahler but a pupil of Schoenberg, with no sign that Mahler taught him."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q267248"   # Leipzig Opera House
 reason = "Claude's stage check: database check: The sentence only reports a premiere at the Stadttheater and does not say Mahler performed."
-review = false
+review = true

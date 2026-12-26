@@ -35,34 +35,34 @@ review = true
 type = "has_member"
 artist = "wd:Q441600"   # Spike Edney
 reason = "Claude's stage check: database check: Edney is described as an extra live musician on tour, not a member of Queen."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q82238"   # Cliff Richard
 reason = "Claude's stage check: database check: The sentence only names Cliff Richard and the Shadows as the act whose song was covered, and Richard did not write \"Please Don't Tease\"."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q158236"   # Bophuthatswana
 reason = "Claude's stage check: database check: The sentence states the more specific arena in Sun City, and the fact says only Bophuthatswana."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1888848"   # Michelob Ultra Arena
 reason = "Claude's stage check: database check: The sentence only says Queen received an award there, not that they performed."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q438688"   # Neil Murray
 reason = "Claude's stage check: database check: The line only lists Murray on bass and does not show that he was a member of Queen."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q843535"   # De Lane Lea Studios
 reason = "Claude's stage check: database check: The sentence means the studio's Wembley premises, but the item is placed in Soho."
-review = false
+review = true

@@ -35,4 +35,10 @@ review = true
 role = "studied"
 place = "wd:Q4893992"   # Bernards Township School District
 reason = "Claude's stage check: database check: The sentence names Cedar Hill Elementary School, but the match is the whole school district."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q81520"   # Pierce Brosnan
+reason = "Claude's stage check: database check: They are only stated to co-star in the film, not to sing or play together."
+review = true

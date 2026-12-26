@@ -15,10 +15,10 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q392"   # Bob Dylan
 reason = "Claude's stage check: database check: The sentence does not say Waters wrote the song, which is the older \"Rollin' and Tumblin'\"."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q339088"   # Canned Heat
 reason = "Claude's stage check: database check: The sentence only says they covered \"the song\" and does not show that Waters wrote it."
-review = false
+review = true

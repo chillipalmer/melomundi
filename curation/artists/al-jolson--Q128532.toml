@@ -30,3 +30,9 @@ type = "played_with"
 artist = "wd:Q215026"   # Debbie Harry
 reason = "Claude's stage check: database check: Harry is Jolson's brother, not the singer Debbie Harry."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7006506"   # Jolson's 59th Street Theatre
+reason = "Claude's stage check: database check: The sentence only says the theatre was renamed for him, not that he performed there."
+review = true

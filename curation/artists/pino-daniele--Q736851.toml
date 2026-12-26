@@ -11,16 +11,16 @@ review = true
 role = "lived"
 place = "wd:Q832228"   # Santa Maria La Nova
 reason = "Claude's stage check: database check: The sentence means the square where he lived with two aunts, but the item is the church of that name."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q392"   # Bob Dylan
 reason = "Claude's stage check: database check: Daniele only opened the concert for Santana and Dylan; no playing together is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1550716"   # Robert Randolph & The Family Band
 reason = "Claude's stage check: database check: The sentence means the guitarist Robert Randolph himself, not his band."
-review = false
+review = true

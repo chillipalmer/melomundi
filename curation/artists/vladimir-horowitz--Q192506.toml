@@ -5,16 +5,16 @@ artist = "wd:Q192506"
 type = "related"
 artist = "wd:Q13003"   # Arturo Toscanini
 reason = "Claude's stage check: database check: The sentences only show them performing and recording together; none states a family tie."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q185647"   # Alexander Scriabin
 reason = "Claude's stage check: database check: The relative is Horowitz's uncle Alexandre, while Scriabin was only that uncle's teacher."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3451432"   # rue de la Fédération
 reason = "Claude's stage check: database check: The sentence says rue Kléber, but the item is rue de la Fédération, a different Paris street."
-review = false
+review = true

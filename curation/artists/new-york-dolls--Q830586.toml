@@ -17,10 +17,10 @@ review = true
 type = "played_with"
 artist = "wd:Q202741"   # Blondie
 reason = "Claude's stage check: database check: The sentence only says Blondie was on the same bill, not that the two played music together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q205001"   # Talking Heads
 reason = "Claude's stage check: database check: Talking Heads are only named as part of the New York scene; the stated influence is on British punk bands."
-review = false
+review = true

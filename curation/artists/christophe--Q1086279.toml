@@ -11,10 +11,10 @@ review = true
 role = "performed"
 place = "wd:Q3527654"   # Théâtre de l'Agora
 reason = "Claude's stage check: database check: The sentence means the Centre culturel Robert-Desnos in Ris-Orangis, but the item is the Théâtre de l'Agora in Évry."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q240128"   # Michèle Torr
 reason = "Claude's stage check: database check: The sentence describes only a liaison with Torr, not a spouse or partner, so it is not a family link."
-review = false
+review = true

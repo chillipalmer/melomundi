@@ -23,16 +23,16 @@ review = true
 type = "collaborated"
 artist = "wd:Q3169283"   # Jean-Pierre Ferland
 reason = "Claude's stage check: database check: The sentence states only a shared concert, which is played_with, not a shared credited work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q464534"   # Robert Charlebois
 reason = "Claude's stage check: database check: They only shared the stage at live concerts, which is played_with; no jointly credited work is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q594644"   # Félix Leclerc
 reason = "Claude's stage check: database check: They appeared in the same concert, which is playing together, not a jointly credited work."
-review = false
+review = true

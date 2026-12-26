@@ -5,16 +5,16 @@ artist = "wd:Q3277788"
 role = "lived"
 place = "wd:Q4519131"   # El Gomrok
 reason = "Claude's stage check: database check: The sentence says the Anfoushi neighbourhood, which has its own item, but the match is the wider El Gomrok district."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q29943"   # Alexandria Governorate
 reason = "Claude's stage check: database check: The sentence gives the Sayala district of Alexandria city, but the match is the whole governorate."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q4519131"   # El Gomrok
 reason = "Claude's stage check: database check: The sentence says the Anfoushi quarter (Q4067763), and the item is the different district El Gomrok."
-review = false
+review = true

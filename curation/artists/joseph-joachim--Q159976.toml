@@ -35,34 +35,34 @@ review = true
 type = "teacher_of"
 artist = "wd:Q17384316"   # Agnes Tschetschulin
 reason = "Claude's stage check: database check: The sentence is only a bare name and does not state that Joachim taught her."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q694020"   # Großer Tiergarten
 reason = "Claude's stage check: database check: The family lived in the Berlin district of Tiergarten, but the item is the park."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q106434"   # Max Bruch
 reason = "Claude's stage check: database check: Bruch only consulted him on revising the concerto; no performance by Joachim is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q695038"   # Bremen Cathedral
 reason = "Claude's stage check: database check: The sentence says he joined Brahms in celebrating the premiere there, not that he performed."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q4416300"   # St James's Hall
 reason = "Claude's stage check: database check: The sentence only describes the hall and its concert series and does not say Joachim performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q1679073"   # Jakob Grün
 reason = "Claude's stage check: database check: The sentence only says Joachim resigned in protest over Grün's treatment, not that he taught Grün."
-review = false
+review = true

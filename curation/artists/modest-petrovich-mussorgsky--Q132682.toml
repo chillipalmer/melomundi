@@ -22,10 +22,10 @@ review = true
 type = "influenced_by"
 artist = "wd:Q311384"   # Alexander Dargomyzhsky
 reason = "Claude's stage check: database check: The sentence says only that Mussorgsky moved closer to him, not that his music was influenced by him."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q2533424"   # Kunyinsky District
 reason = "Claude's stage check: database check: He was born in the village of Karevo, but the match is only the whole Kunyinsky District."
-review = false
+review = true

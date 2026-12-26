@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q12969760"   # Rafael Amador
 reason = "Claude's stage check: database check: The sentence means the flamenco guitarist Rafael Amador, not a Mexican actor."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1380158"   # Paco Cepero
+reason = "Claude's stage check: database check: The sentence names Hugo Martínez Cachón as the guitarist, not Paco Cepero."
+review = true

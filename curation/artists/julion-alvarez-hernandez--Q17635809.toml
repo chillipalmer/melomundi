@@ -28,16 +28,16 @@ reason = "Birthplace: wider than Benito Juárez (checked 25 Dec 2026, Noah asked
 type = "collaborated"
 artist = "wd:Q6465167"   # La Santa Cecilia
 reason = "Claude's stage check: database check: The sentence names the singer La Marisoul alone, but the item is her band La Santa Cecilia."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q60123"   # Chiapas
 reason = "Claude's stage check: database check: The sentence gives La Concordia, Chiapas, so Chiapas alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6465167"   # La Santa Cecilia
 reason = "Claude's stage check: database check: The sentence names the singer La Marisoul, but the matched item is the band La Santa Cecilia."
-review = false
+review = true

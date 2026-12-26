@@ -5,4 +5,10 @@ artist = "wd:Q113349"
 role = "performed"
 place = "wd:Q261439"   # Teatro Massimo Vittorio Emanuele
 reason = "Claude's stage check: database check: The matched Teatro Massimo Vittorio Emanuele opened only in 1897, so it cannot be the Palermo theatre of her 1835 season."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1581237"   # Comédie-Italienne
+reason = "Claude's stage check: database check: The 1833 Théâtre-Italien was the Paris opera house of Rossini's day, but the item is the Comédie-Italienne, placed at a modern Montparnasse theatre."
+review = true

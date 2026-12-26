@@ -11,10 +11,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q44809"   # Albert King
 reason = "Claude's stage check: database check: Albert King was the performer of Born Under a Bad Sign, which was written by Booker T. Jones and William Bell."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q44780"   # Howlin' Wolf
 reason = "Claude's stage check: database check: \"Sitting on Top of the World\" was not written by Howlin' Wolf, who had recorded an earlier version."
-review = false
+review = true

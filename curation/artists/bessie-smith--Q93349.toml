@@ -17,16 +17,16 @@ review = true
 role = "based"
 place = "wd:Q23556"   # Atlanta
 reason = "Claude's stage check: database check: The role \"based\" is defined for groups only, and she is a solo singer who worked at an Atlanta theatre."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q352967"   # W. C. Handy
 reason = "Claude's stage check: database check: The sentence says only that Smith starred in a film based on Handy's song, not that she performed the song."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q718617"   # Billy Taylor
 reason = "Claude's stage check: database check: The item is the pianist born in 1921, but the sentence means the bassist Billy Taylor."
-review = false
+review = true

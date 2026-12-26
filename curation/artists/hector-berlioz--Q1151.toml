@@ -167,130 +167,136 @@ review = true
 role = "lived"
 place = "wd:Q33959"   # Nice
 reason = "Claude's stage check: database check: Berlioz's stays in Nice lasted only weeks, so they were visits and not a home or a stay of months."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q945876"   # Grenoble Alpes University
 reason = "Claude's stage check: database check: He only passed the baccalauréat examination at the university; no study there is stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q159605"   # Tivoli
 reason = "Claude's stage check: database check: Tivoli was only an excursion; the music was played for people where he was staying."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q908"   # Rostov-on-Don
 reason = "Claude's stage check: database check: He travelled to hear the famous bells, not to perform, and those are in Rostov Veliky, not Rostov-on-Don."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q81720"   # Silesia
 reason = "Claude's stage check: database check: The sentence only mentions a journey through Silesia during which he resumed a project, not a performance there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q173882"   # St Paul's Cathedral
 reason = "Claude's stage check: database check: Berlioz only heard a choir sing at St Paul's; he did not perform there."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2430641"   # Théâtre des Nouveautés
 reason = "Claude's stage check: database check: Berlioz's 1820s theatre was a different, vanished house; the item is the modern one on boulevard Poissonnière."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q632175"   # Meylan
 reason = "Claude's stage check: database check: Meylan was the grandfather's village, where Berlioz only spent summer holidays."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q193819"   # Vincennes
 reason = "Claude's stage check: database check: The sentence says they only spent their honeymoon in Vincennes, which is a short stay and not a home."
-review = false
+review = true
 
 [[reject]]
 role = "studied"
 place = "wd:Q1289"   # Grenoble
 reason = "Claude's stage check: database check: The sentence only says he was awarded his baccalauréat at Grenoble, not that he studied there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1289"   # Grenoble
 reason = "Claude's stage check: database check: The sentences describe visits and judging a choral festival in Grenoble, not a performance."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q243467"   # Subiaco
 reason = "Claude's stage check: database check: Subiaco is only named as an excursion, not as a place where he played."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1284"   # Abruzzo
 reason = "Claude's stage check: database check: Berlioz only recalls wandering in the Abruzzi; no performance is stated."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3145797"   # Hôtel de Charost
 reason = "Claude's stage check: database check: The sentence only says his wedding took place there, not that he lived there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q1034113"   # Harriet Smithson
 reason = "Claude's stage check: database check: Smithson was his wife but an actress, and family links are only for musicians."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1167752"   # Montville
 reason = "Claude's stage check: database check: The sentence mentions only stays at a friend's house, not a home."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q586142"   # Église de la Sainte-Trinité
 reason = "Claude's stage check: database check: The sentence says Berlioz married in this church, not that he lived there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q193819"   # Vincennes
 reason = "Claude's stage check: database check: The sentence is about an attempted elopement that turned back at Vincennes, not a performance."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q437228"   # Marie Pleyel
 reason = "Claude's stage check: database check: The sentence only says Berlioz fell in love with her, not that she was a spouse, partner or relative."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q467294"   # Néris-les-Bains
 reason = "Claude's stage check: database check: His doctor sent him to Néris-les-Bains for a cure; no performance is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q130759"   # Christoph Willibald von Gluck
 reason = "Claude's stage check: database check: Berlioz was asked to stage and supervised Gluck revivals; the sentences do not say he performed or conducted them."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q151330"   # Sanssouci
 reason = "Claude's stage check: database check: He was only invited to dinner at Sanssouci, and no performance is stated."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q33959"   # Nice
+reason = "Claude's stage check: database check: The sentence only says he travelled to Nice and was hurt in a fall there, not that he performed."
+review = true

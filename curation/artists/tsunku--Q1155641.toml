@@ -11,10 +11,10 @@ review = true
 type = "collaborated"
 artist = "wd:Q147811"   # Hibari Misora
 reason = "Claude's stage check: database check: Misora died in 1989, so Tsunku set her existing lyrics without her taking part, which is set_text_by."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1139888"   # Port of Tokyo
 reason = "Claude's stage check: database check: The sentence names the Harumi Passenger Ship Terminal, a specific venue, while the item is the whole Port of Tokyo."
-review = false
+review = true

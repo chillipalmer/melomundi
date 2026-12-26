@@ -209,70 +209,70 @@ review = true
 type = "arranged_work_by"
 artist = "wd:Q310518"   # Franz Xaver Süssmayr
 reason = "Claude's stage check: database check: Paganini wrote new variations and pieces on Süssmayr's themes; he did not arrange a Süssmayr work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q681634"   # Julián Carrillo
 reason = "Claude's stage check: database check: Sentence only says Carrillo dedicated sonatas to Paganini, not that Paganini's music influenced him."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1794"   # Frankfurt
 reason = "Claude's stage check: database check: The sentence only says he travelled on to Frankfurt; the stage appearance is tied to Warsaw."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q254"   # Wolfgang Amadeus Mozart
 reason = "Claude's stage check: database check: The sentences describe original variations and pieces on Mozart's themes, not arrangements of his works."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q934369"   # Cesare Pugni
 reason = "Claude's stage check: database check: The sentence only lists a Pugni pas de deux and does not say he arranged a work by Paganini."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q373703"   # Salvatore Accardo
 reason = "Claude's stage check: database check: Accardo is only said to have distinguished himself at the Paganini competition; the solos are credited to Menuhin."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q80135"   # Dmitri Shostakovich
 reason = "Claude's stage check: database check: The sentence sets Shostakovich's compositions apart as different, not as influenced by Paganini."
-review = false
+review = true
 
 [[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q379560"   # Mauro Giuliani
 reason = "Claude's stage check: database check: The sentence says Paganini wrote his own small caprices on themes borrowed from Giuliani, not that he arranged a work of his."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q2044"   # Florence
 reason = "Claude's stage check: database check: The sentence only says Baciocchi's court moved to Florence, not that Paganini held a post there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q193397"   # Steve Vai
 reason = "Claude's stage check: database check: The sentence only names a Vai piece from a film and states no influence by Paganini."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q762623"   # Marilyn Shrude
 reason = "Claude's stage check: database check: The line only lists a piece by Shrude and states no influence from Paganini's music."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q13364"   # Ravenna
 reason = "Claude's stage check: database check: The sentence places the concert at Cappi di Piangipane, but the fact gives only Ravenna."
-review = false
+review = true

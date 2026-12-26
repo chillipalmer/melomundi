@@ -66,28 +66,28 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q466422"   # Patty Pravo
 reason = "Claude's stage check: database check: Patty Pravo is named only as the singer of La bambola, not as its writer."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q12439"   # Detroit
 reason = "Claude's stage check: database check: The sentences place her upbringing in the suburbs of Pontiac and Rochester Hills, not Detroit itself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q1699312"   # John Benitez
 reason = "Claude's stage check: database check: Only a brief romance is stated, not a spouse or lasting partner."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q6107"   # Tupac Shakur
 reason = "Claude's stage check: database check: Madonna only briefly dated Shakur, which does not make him family."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1043326"   # East Village
 reason = "Claude's stage check: database check: The sentence names the more specific Alphabet City area, but the fact gives only the East Village."
-review = false
+review = true

@@ -23,16 +23,16 @@ review = true
 type = "played_with"
 artist = "wd:Q2038255"   # Celina González
 reason = "Claude's stage check: database check: The names in brackets after the song title read as its authors, not as performers with Milanés."
-review = false
+review = true
 
 [[reject]]
 role = "died"
 place = "wd:Q3297837"   # Clínica Universidad de Navarra
 reason = "Claude's stage check: database check: The sentence says the clinic in Madrid, but the matched item is the hospital in Pamplona."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q55974070"   # Celina & Reutilio
 reason = "Claude's stage check: database check: The names in brackets after the song title are its writers' credit, not people he played with."
-review = false
+review = true

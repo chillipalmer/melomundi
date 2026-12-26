@@ -35,4 +35,10 @@ review = true
 role = "based"
 place = "wd:Q2887"   # Santiago
 reason = "Claude's stage check: database check: The sentence only describes a welcome at Santiago's airport, not the group being based there."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1202455"   # Seville Expo '92
+reason = "Claude's stage check: database check: The sentence says they took part in the Expo as cultural ambassadors, not that they performed there."
+review = true

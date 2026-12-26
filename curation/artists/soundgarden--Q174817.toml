@@ -11,10 +11,10 @@ review = true
 type = "played_with"
 artist = "wd:Q4024135"   # Zen Guerrilla
 reason = "Claude's stage check: database check: The sentence names the singer Marcus Durant, but the item is the band Zen Guerrilla."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q3020722"   # Death Grips
 reason = "Claude's stage check: database check: The sentence only reports an announced future tour, not that they played together."
-review = false
+review = true

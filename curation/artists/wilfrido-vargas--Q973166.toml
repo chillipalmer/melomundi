@@ -11,10 +11,10 @@ review = true
 role = "born"
 place = "wd:Q693487"   # Puerto Plata Province
 reason = "Claude's stage check: database check: The sentence says he was born in Altamira, so the province alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q21087"   # DJ Laz
 reason = "Claude's stage check: database check: The sentence only says a song from his album was the basis for DJ Laz's hit, not that DJ Laz performed a work Vargas wrote."
-review = false
+review = true

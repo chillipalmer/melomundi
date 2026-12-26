@@ -23,4 +23,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q1179312"   # Dazz Band
 reason = "Claude's stage check: database check: The album covers a song the Dazz Band recorded; the sentence does not say they wrote it, and it was written by others."
-review = false
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5512166"   # G. C. Cameron
+reason = "Claude's stage check: database check: Cameron is the original singer of the covered song, which was written by others."
+review = true

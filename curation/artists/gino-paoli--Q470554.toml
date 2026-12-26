@@ -5,10 +5,10 @@ artist = "wd:Q470554"
 type = "work_performed_by"
 artist = "wd:Q604431"   # Antonio Prieto
 reason = "Claude's stage check: database check: The sentence only says they presented the song as a pair at Sanremo and does not say Paoli wrote it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q3903205"   # Piero Ciampi
 reason = "Claude's stage check: database check: The sentence says only that the album was dedicated to Ciampi, not that Paoli performed his songs."
-review = false
+review = true

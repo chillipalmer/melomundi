@@ -35,34 +35,34 @@ review = true
 role = "performed"
 place = "wd:Q868482"   # Comerica Park
 reason = "Claude's stage check: database check: The sentence says Eminem honoured Dre before the crowd, not that Dre performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q55641"   # Spice Girls
 reason = "Claude's stage check: database check: The sentence says only that they used G-funk instrumentation, not that Dr. Dre influenced them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q130311"   # George Michael
 reason = "Claude's stage check: database check: The sentence only says George Michael used G-funk instrumentation, not that Dr. Dre influenced the song."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q1069140"   # Luis Miguel
 reason = "Claude's stage check: database check: The sentence says only that Luis Miguel used G-funk instrumentation and states no influence from Dr. Dre."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q41076"   # Mariah Carey
 reason = "Claude's stage check: database check: The sentence says Carey used G-funk instrumentation, not that Dr. Dre influenced her."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q357327"   # Adina Howard
 reason = "Claude's stage check: database check: The sentence only says Howard's song used G-funk instrumentation, not that Dr. Dre influenced her."
-review = false
+review = true

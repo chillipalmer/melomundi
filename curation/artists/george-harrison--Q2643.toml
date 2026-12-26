@@ -22,10 +22,10 @@ review = true
 type = "played_with"
 artist = "wd:Q203736"   # Cream
 reason = "Claude's stage check: database check: The sentence says only that Harrison co-wrote a song on Cream's album, not that he played with them."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q3492981"   # Speke
 reason = "Claude's stage check: database check: The sentence gives the address 25 Upton Green, Speke, and the fact keeps only Speke."
-review = false
+review = true

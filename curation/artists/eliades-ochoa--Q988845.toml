@@ -17,4 +17,10 @@ review = true
 role = "performed"
 place = "wd:Q8810"   # Granada
 reason = "Claude's stage check: database check: In a list with Guadeloupe, Martinique and Curaçao, Granada means the Caribbean country Grenada, not the Spanish city."
-review = false
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1193899"   # Songo-La Maya
+reason = "Claude's stage check: database check: The sentences name Loma de la Avispa within Songo-La Maya, but the fact gives only the municipality."
+review = true

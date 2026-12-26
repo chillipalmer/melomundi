@@ -5,22 +5,22 @@ artist = "wd:Q4164775"
 type = "work_performed_by"
 artist = "wd:Q3092023"   # Soad Hosny
 reason = "Claude's stage check: database check: The sentence says she sang these songs in films but does not say Jahin wrote them."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q7504605"   # Shobra
 reason = "Claude's stage check: database check: The sentence names Jamil Pasha Street in Shubra, so the district alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q85"   # Cairo
 reason = "Claude's stage check: database check: The sentence gives the Shobra district of Cairo, but the fact says only Cairo."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q3474723"   # Sayed Mekawy
 reason = "Claude's stage check: database check: The sentence says only that Mekawy set Jahin's quatrains to music, which is text_set_by, not collaboration."
-review = false
+review = true

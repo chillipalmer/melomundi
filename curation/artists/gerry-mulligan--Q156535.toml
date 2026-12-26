@@ -35,40 +35,46 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q269094"   # Richard Rodgers
 reason = "Claude's stage check: database check: He only attempted an arrangement of Lover that was seized before being played; that is arranging, not performing."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q5543263"   # George Paxton
 reason = "Claude's stage check: database check: He only contributed arrangements to Paxton's band, which is not shared-credit collaboration."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q353943"   # John Lewis
 reason = "Claude's stage check: database check: Both only supplied arrangements to Davis's band; no work with shared credit between them is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q967223"   # Elliot Lawrence
 reason = "Claude's stage check: database check: He wrote for Lawrence's band, which is a work performed by them and not a shared credit."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q494976"   # Kai Winding
 reason = "Claude's stage check: database check: The sentence states performing with and arranging for Winding, not work with shared credit."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q264163"   # The Dave Brubeck Quartet
 reason = "Claude's stage check: database check: The sentence means Dave Brubeck and his Trio with Mulligan, not the Dave Brubeck Quartet."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1097191"   # Claude Thornhill
 reason = "Claude's stage check: database check: Mulligan arranged for and sat in with Thornhill's orchestra, which is not shared-credit collaboration."
-review = false
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q491400"   # Georgie Auld
+reason = "Claude's stage check: database check: He arranged for and recorded with Auld's band, which is played_with; no shared credit is stated."
+review = true

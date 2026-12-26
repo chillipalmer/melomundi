@@ -5,10 +5,10 @@ artist = "wd:Q257267"
 role = "lived"
 place = "wd:Q18125"   # Manchester
 reason = "Claude's stage check: database check: Sentence states the Rusholme area of Manchester, and the fact gives only Manchester."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q1209252"   # The Clancy Brothers
 reason = "Claude's stage check: database check: The name read is Tommy Makem, but the item is the Clancy Brothers, named separately in the sentence."
-review = false
+review = true

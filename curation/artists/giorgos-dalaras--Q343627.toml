@@ -143,28 +143,28 @@ review = true
 role = "performed"
 place = "wd:Q658437"   # Imbros
 reason = "Claude's stage check: database check: The sentence places the concert in Schoinoudi, a village on Imbros, but the fact gives only the island."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q36"   # Poland
 reason = "Claude's stage check: database check: The sentences place the performance at the Poznań festival, and the fact says only Poland."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q913099"   # Herodium
 reason = "Claude's stage check: database check: The sentences mean the Odeon of Herodes Atticus in Athens, but the item is the Herodium mountain in the West Bank."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q3567189"   # Chronis Aidonidis
 reason = "Claude's stage check: database check: The sentence only calls it a personal album of Aidonidis and states no shared work with Dalaras."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q12880379"   # Manos Eleutheriou
 reason = "Claude's stage check: database check: Eleutheriou only wrote the lyrics Dalaras sings, which is performed_work_by and not collaborated."
-review = false
+review = true

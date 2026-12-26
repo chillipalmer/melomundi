@@ -28,28 +28,28 @@ review = true
 type = "influenced_by"
 artist = "wd:Q34624"   # Giovanni Gabrieli
 reason = "Claude's stage check: database check: The sentence says only that Brahms studied Gabrieli's music, not that it influenced his own."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q167837"   # Domenico Scarlatti
 reason = "Claude's stage check: database check: The sentence says only that Brahms studied Scarlatti's music, not that it influenced him or that he admired it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q179277"   # Giovanni Pierluigi da Palestrina
 reason = "Claude's stage check: database check: The sentence says he studied Palestrina's music, not that it influenced him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q153643"   # Heinrich Schütz
 reason = "Claude's stage check: database check: The sentence says only that Brahms studied Schütz's music, not that it influenced him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q164732"   # Johann Adolf Hasse
 reason = "Claude's stage check: database check: The sentence says only that Brahms studied Hasse's music, not that it influenced his own or that he admired it."
-review = false
+review = true

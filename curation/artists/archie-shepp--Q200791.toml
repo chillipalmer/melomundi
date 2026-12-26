@@ -5,10 +5,10 @@ artist = "wd:Q200791"
 role = "active"
 place = "wd:Q1140241"   # State University of New York
 reason = "Claude's stage check: database check: The sentence means SUNY in Buffalo, but the item is the statewide system, placed in Albany."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q313519"   # Sidney Bechet
 reason = "Claude's stage check: database check: The sentence says only that Shepp recorded tributes to Bechet, not that Bechet influenced his music."
-review = false
+review = true

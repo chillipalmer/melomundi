@@ -23,16 +23,16 @@ review = true
 type = "played_with"
 artist = "wd:Q175907"   # Adam Clayton
 reason = "Claude's stage check: database check: The sentence only says both answered an advertisement about forming a band, not that they played together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q2136220"   # Dik Evans
 reason = "Claude's stage check: database check: The sentence only says both answered an advertisement about forming a band, not that they played together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q85799211"   # Saint Sister
 reason = "Claude's stage check: database check: The sentence means the harpist Gemma Doherty, but the item is the duo Saint Sister."
-review = false
+review = true

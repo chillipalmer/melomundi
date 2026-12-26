@@ -53,4 +53,10 @@ review = true
 type = "played_with"
 artist = "wd:Q727693"   # Eddie Durham
 reason = "Claude's stage check: database check: The sentence only says they were co-arrangers, which is collaboration, not playing together."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q75579"   # Edith Peters
+reason = "Claude's stage check: database check: The sentence names the trio The Peters Sisters, which has its own item, but the match is the single member Edith Peters."
+review = true

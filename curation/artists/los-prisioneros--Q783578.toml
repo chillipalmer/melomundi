@@ -5,10 +5,16 @@ artist = "wd:Q783578"
 role = "performed"
 place = "wd:Q2839118"   # Plaza Benjamín Vicuña Mackenna
 reason = "Claude's stage check: database check: The sentence says only Vicuña Mackenna, most likely the avenue, while the item is a square of that name."
-review = false
+review = true
 
 [[reject]]
 role = "formed"
 place = "wd:Q2887"   # Santiago
 reason = "Claude's stage check: database check: The sentence names the commune of San Miguel, but the fact gives only Santiago."
-review = false
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q47284"   # Robert Rodriguez
+reason = "Claude's stage check: database check: The item is the American filmmaker Robert Rodriguez, not the band's Chilean bassist."
+review = true

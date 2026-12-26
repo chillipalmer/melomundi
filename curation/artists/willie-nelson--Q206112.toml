@@ -53,34 +53,34 @@ review = true
 type = "played_with"
 artist = "wd:Q6701696"   # Promise of the Real
 reason = "Claude's stage check: database check: The sentence means Nelson's son Lukas, but the item is the band Promise of the Real."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q6701696"   # Promise of the Real
 reason = "Claude's stage check: database check: The sentences mean his son Lukas Nelson, but the item is the band Promise of the Real."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q494676"   # Karen O
 reason = "Claude's stage check: database check: The sentence only says Karen O approached him to collaborate, not that they performed together."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q6339897"   # KVAN
 reason = "Claude's stage check: database check: The sentence means KVAN in Vancouver, Washington; the item is a station in Burbank, Washington, far away."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q494676"   # Karen O
 reason = "Claude's stage check: database check: The sentence only says Karen O approached Nelson to collaborate, not that they made a work together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q888326"   # Bob Wills
 reason = "Claude's stage check: database check: Old Fashioned Love is a song Wills made known, not one he wrote, and the sentence does not say he composed it."
-review = false
+review = true

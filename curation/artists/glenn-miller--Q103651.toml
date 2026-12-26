@@ -11,16 +11,16 @@ review = true
 type = "played_with"
 artist = "wd:Q953019"   # Ray Noble
 reason = "Claude's stage check: database check: The sentence says Miller assembled an orchestra for Noble, not that they played together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q355592"   # Ray McKinley
 reason = "Claude's stage check: database check: The sentence only describes McKinley and does not say he played with Miller."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5567832"   # Glen Island Park
 reason = "Claude's stage check: database check: The sentence names the Glen Island Casino, but the match is the whole park."
-review = false
+review = true

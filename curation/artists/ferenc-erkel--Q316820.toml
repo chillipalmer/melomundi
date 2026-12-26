@@ -41,16 +41,16 @@ review = true
 type = "played_with"
 artist = "wd:Q20721860"   # Miklós Udvarhelyi
 reason = "Claude's stage check: database check: The sentence only lists Udvarhelyi among the soloists and does not say Erkel performed with them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q986959"   # Róza Déryné Széppataki
 reason = "Claude's stage check: database check: The sentences only name her as a soloist in the performances and do not say Erkel performed with her."
-review = false
+review = true
 
 [[reject]]
 role = "active"
 place = "wd:Q1233423"   # Magyar Theatre
 reason = "Claude's stage check: database check: The sentence means the 1837 theatre that became the National Theatre, but the matched item is placed at the site of the later Magyar Színház."
-review = false
+review = true

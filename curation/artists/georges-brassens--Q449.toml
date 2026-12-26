@@ -40,22 +40,22 @@ review = true
 type = "set_text_by"
 artist = "wd:Q1285628"   # Edmond Haraucourt
 reason = "Claude's stage check: database check: The sentence says the music is by Marcel Legay, so Brassens did not set this text."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q515715"   # Basdorf
 reason = "Claude's stage check: database check: The sentence only says he was travelling to the Basdorf labour camp, not that he wrote anything there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_performed_by"
 artist = "wd:Q262294"   # Keren Ann
 reason = "Claude's stage check: database check: The sentence only says Keren Ann sings in the backing chorus and names no work by Brassens."
-review = false
+review = true
 
 [[reject_connection]]
 type = "set_text_by"
 artist = "wd:Q510114"   # Francis Carco
 reason = "Claude's stage check: database check: The sentence says the music of La Chanson tendre is by Jacques Larmanjat, so Brassens did not set Carco's text."
-review = false
+review = true

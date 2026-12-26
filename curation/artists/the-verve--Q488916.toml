@@ -11,10 +11,10 @@ review = true
 role = "performed"
 place = "wd:Q920393"   # Haigh
 reason = "Claude's stage check: database check: The item is the village of Haigh, less specific than Haigh Hall & Country Park named in the sentence."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival and its Pyramid Stage, but the item is the town of Glastonbury."
-review = false
+review = true

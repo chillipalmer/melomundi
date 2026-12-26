@@ -11,16 +11,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q4636"   # Barbra Streisand
 reason = "Claude's stage check: database check: Streisand is named as the singer of Woman in Love, not its writer; the song was written by others."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q896071"   # Boytronic
 reason = "Claude's stage check: database check: The sentence means a Croatian musician called Boytronic, but the item is the German synth-pop band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q13056788"   # Sonja Kovač
 reason = "Claude's stage check: database check: The item is an actress and model born in 1984, an unlikely match for a songwriter on a 2000 album."
-review = false
+review = true

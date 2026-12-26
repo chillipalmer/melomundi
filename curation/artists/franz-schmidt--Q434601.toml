@@ -11,10 +11,10 @@ review = true
 type = "influenced_by"
 artist = "wd:Q57139"   # Max Reger
 reason = "Claude's stage check: database check: The sentence says the style is reminiscent of Reger, not that Reger influenced him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "set_text_by"
 artist = "wd:Q535"   # Victor Hugo
 reason = "Claude's stage check: database check: The opera's libretto is by Schmidt and Wilk after Hugo, so Hugo's own text was not set."
-review = false
+review = true

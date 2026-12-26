@@ -59,10 +59,16 @@ review = true
 type = "played_with"
 artist = "wd:Q5532691"   # Generoso Jiménez
 reason = "Claude's stage check: database check: Jiménez is named only as an arranger for Moré; the sentence does not say they performed together."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q190005"   # Cienfuegos
 reason = "Claude's stage check: database check: The performance was in Palmira, Cienfuegos, but the fact gives only the city of Cienfuegos."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18207278"   # Peruchín
+reason = "Claude's stage check: database check: The sentence names Peruchín only as one of his arrangers, not as someone he played with."
+review = true

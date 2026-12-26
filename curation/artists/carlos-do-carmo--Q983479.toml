@@ -17,10 +17,10 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q1703902"   # Jorge Palma
 reason = "Claude's stage check: database check: The song's lyric was written by Palma himself at do Carmo's request, so it is not shown to be a work by do Carmo."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q10309885"   # José Manuel Mendes
 reason = "Claude's stage check: database check: The item is a Portuguese actor, while the sentence means the writer who supplied lyrics."
-review = false
+review = true

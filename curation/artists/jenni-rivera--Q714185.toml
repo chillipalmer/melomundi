@@ -23,10 +23,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q23543"   # Selena
 reason = "Claude's stage check: database check: The sentence only calls it a tribute album to the singer Selena and does not say Rivera performed works written by her."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3267860"   # L.A. Live
 reason = "Claude's stage check: database check: The sentences name the Nokia Theatre, but the item is the whole L.A. Live entertainment complex."
-review = false
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q3267860"   # L.A. Live
+reason = "Claude's stage check: database check: The sentence names the Nokia Theatre, but the item is the whole L.A. Live complex."
+review = true

@@ -5,10 +5,10 @@ artist = "wd:Q893231"
 role = "lived"
 place = "wd:Q864106"   # Lake Charles
 reason = "Claude's stage check: database check: His property was in Dog Hill, on the outskirts, so Lake Charles is less specific than the sentence."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q864106"   # Lake Charles
 reason = "Claude's stage check: database check: The sentence gives a more specific birthplace, the settlement Pied des Chiens (Dog Hill), than Lake Charles."
-review = false
+review = true

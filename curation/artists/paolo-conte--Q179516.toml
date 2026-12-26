@@ -35,16 +35,16 @@ review = true
 role = "performed"
 place = "wd:Q16201"   # Province of Lodi
 reason = "Claude's stage check: database check: The Teatro alle Vigne is in the city of Lodi, but the item is the province."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q21"   # England
 reason = "Claude's stage check: database check: The sentence speaks of success and conquering audiences in England, and states no performance there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q5471"   # La Scala
 reason = "Claude's stage check: database check: The sentence only mentions an announced concert that Conte was urged not to give, not a performance."
-review = false
+review = true

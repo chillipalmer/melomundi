@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q173270"   # Veracruz
 reason = "Claude's stage check: database check: Cumbre Tajín is held in Veracruz state, near Papantla, but the match is the city of Veracruz."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11036"   # The Rolling Stones
+reason = "Claude's stage check: database check: Caifanes only opened for the Rolling Stones; the sentences do not say they made music together."
+review = true

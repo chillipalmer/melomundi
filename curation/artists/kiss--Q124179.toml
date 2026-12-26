@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q2339581"   # Sturgis
 reason = "Claude's stage check: database check: The Sturgis Motorcycle Rally is in Sturgis, South Dakota, but the item is Sturgis, Michigan."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q72912"   # Brooklyn Academy of Music
+reason = "Claude's stage check: database check: The Academy of Music where Kiss opened for Blue Öyster Cult was the Manhattan theatre on 14th Street, not the Brooklyn Academy of Music."
+review = true

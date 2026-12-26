@@ -23,22 +23,28 @@ review = true
 role = "lived"
 place = "wd:Q141440829"   # Villa La Palagina
 reason = "Claude's stage check: database check: The sentence means Villa Il Palagio in Figline Valdarno (Q108782199), not Villa La Palagina."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q160642"   # Salisbury
 reason = "Claude's stage check: database check: The home stated is Lake House and its estate near Salisbury, not Salisbury itself."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q285966"   # Hawkwind
 reason = "Claude's stage check: database check: The sentence says members of Hawkwind took part as the Radio Actors, not the band Hawkwind."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1256786"   # Sarm East Studios
 reason = "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios."
-review = false
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q509248"   # Joe Sumner
+reason = "Claude's stage check: database check: The sentence names Joe Sumner only as a special guest on tour and states no family link."
+review = true

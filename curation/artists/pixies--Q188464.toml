@@ -23,34 +23,34 @@ review = true
 type = "influenced_by"
 artist = "wd:Q464476"   # Black Flag
 reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not state that Black Flag influenced the Pixies."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q1413926"   # XTC
 reason = "Claude's stage check: database check: The sentence says only that Deal listened to XTC, not that they influenced the band's music."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q273171"   # Emerson, Lake & Palmer
 reason = "Claude's stage check: database check: The sentence only says one member listened to them as a child, not that they influenced the band's music."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q3627594"   # Astoria 2
 reason = "Claude's stage check: database check: The Mean Fiddler where this early Pixies tour began was the Harlesden club, not Astoria 2, which took that name only later."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q206939"   # Elvis Costello
 reason = "Claude's stage check: database check: The sentence only says Deal listened to Costello, not that he influenced the band's music."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q205001"   # Talking Heads
 reason = "Claude's stage check: database check: The sentence only says a member listened to Talking Heads as a child, not that they influenced the music."
-review = false
+review = true

@@ -17,4 +17,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q125121"   # Aretha Franklin
 reason = "Claude's stage check: database check: Franklin sang A Natural Woman but did not write it; Goffin, King and Wexler did."
-review = false
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5298560"   # Dorothy Moore
+reason = "Claude's stage check: database check: The sentence only gives \"Misty Blue\" as Moore's previous recording, not as a song she wrote."
+review = true

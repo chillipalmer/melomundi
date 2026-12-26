@@ -35,10 +35,10 @@ review = true
 type = "arranged_work_by"
 artist = "wd:Q255"   # Ludwig van Beethoven
 reason = "Claude's stage check: database check: The sentence credits Pletnev only as conductor and does not say who made the arrangement."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q32653910"   # Berliner Philharmonie
 reason = "Claude's stage check: database check: The sentence is a fragment naming the hall and does not say that Pletnev performed there."
-review = false
+review = true

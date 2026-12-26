@@ -53,10 +53,10 @@ review = true
 role = "born"
 place = "wd:Q173"   # Alabama
 reason = "Claude's stage check: database check: The second sentence gives Birmingham, Alabama, so the state alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q65548769"   # The Sun Ra Arkestra
 reason = "Claude's stage check: database check: The sentence names the drummer Luqman Ali, but the item is the Sun Ra Arkestra."
-review = false
+review = true

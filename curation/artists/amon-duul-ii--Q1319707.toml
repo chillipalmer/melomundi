@@ -11,10 +11,10 @@ review = true
 role = "formed"
 place = "wd:Q877933"   # Leopoldstraße
 reason = "Claude's stage check: database check: The sentence describes the founding of the artists' commune in Leopoldstraße, not of the band Amon Düül II."
-review = false
+review = true
 
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q7572476"   # Space Ritual
 reason = "Claude's stage check: database check: The sentence means bassist Dave Anderson, but the item is the band Space Ritual."
-review = false
+review = true

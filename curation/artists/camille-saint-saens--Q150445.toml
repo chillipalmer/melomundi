@@ -17,10 +17,10 @@ review = true
 role = "composed"
 place = "wd:Q69068"   # Devise
 reason = "Claude's stage check: database check: The sentence tells of a stay in Devise and buying a painting, not of composing there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1649419"   # Salle Pleyel
 reason = "Claude's stage check: database check: The 1846 and 1896 concerts were in the older Salle Pleyel, not the 1927 hall the item locates."
-review = false
+review = true

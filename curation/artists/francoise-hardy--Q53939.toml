@@ -35,46 +35,46 @@ review = true
 type = "work_arranged_by"
 artist = "wd:Q539143"   # Simon Napier-Bell
 reason = "Claude's stage check: database check: He is named as an arranger on an album, but nothing says the works he arranged were written by Hardy."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q27922628"   # Tony Cox
 reason = "Claude's stage check: database check: Sentence says Cox was enlisted to produce her album, not that he arranged a work written by Hardy."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q40"   # Austria
 reason = "Claude's stage check: database check: These were summer holidays with a host family, not a home, and the sentence names a more specific place near Innsbruck."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q956208"   # Mick Jones
 reason = "Claude's stage check: database check: The sentence says only that he was one of the arrangers, not that the songs he arranged were written by Hardy."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence gives the 9th arrondissement of Paris, so Paris alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q2087642"   # Luis Mariano
 reason = "Claude's stage check: database check: Mariano is only named among her first musical memories, not as an influence or someone she admired."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q359026"   # Tino Rossi
 reason = "Claude's stage check: database check: Tino Rossi is only among her earliest musical memories; no influence or imitation is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "work_arranged_by"
 artist = "wd:Q1382688"   # Saint-Preux
 reason = "Claude's stage check: database check: Saint-Preux is named as an arranger on the album, but the sentence does not say he arranged a work written by Hardy."
-review = false
+review = true

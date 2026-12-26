@@ -17,28 +17,28 @@ review = true
 role = "performed"
 place = "wd:Q222738"   # National Autonomous University of Mexico
 reason = "Claude's stage check: database check: The sentence gives the more specific Sala Nezahualcóyotl, while the fact gives only the university."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q2608238"   # José José
 reason = "Claude's stage check: database check: A tribute album to José José, a singer, does not show that they performed a work he wrote."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q41129"   # Germán Valdés
 reason = "Claude's stage check: database check: Taking part in a tribute album to Tin Tan does not state that they performed a work written by him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q9021472"   # Leo Dan
 reason = "Claude's stage check: database check: The sentence only says the band covered his songs, not that he influenced them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q158753"   # Juan Luis Guerra
 reason = "Claude's stage check: database check: The sentence says the band covered his song, not that he influenced them."
-review = false
+review = true

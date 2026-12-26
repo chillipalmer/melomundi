@@ -17,10 +17,10 @@ review = true
 role = "performed"
 place = "wd:Q22890"   # Ireland
 reason = "Claude's stage check: database check: The sentence gives Stradbally, County Laois, so Ireland alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2616359"   # Bestival
 reason = "Claude's stage check: database check: The sentence places the festival on the Isle of Wight, but the matched coordinates are its later site in Dorset."
-review = false
+review = true

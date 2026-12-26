@@ -41,10 +41,10 @@ review = true
 role = "performed"
 place = "wd:Q8678"   # Rio de Janeiro
 reason = "Claude's stage check: database check: The show was in Três Rios, in Rio de Janeiro state, not in the city of Rio de Janeiro."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q10289628"   # Gilmelândia
 reason = "Claude's stage check: database check: Netinho relaunched the band and chose her as its singer, but no shared performance is stated."
-review = false
+review = true

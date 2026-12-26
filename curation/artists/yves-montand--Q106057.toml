@@ -29,16 +29,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q313281"   # Michel Legrand
 reason = "Claude's stage check: database check: The song was composed by Boris Mokrousov; Legrand only adapted it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q100937"   # Fred Astaire
 reason = "Claude's stage check: database check: He admired Astaire for his films and tap dancing, not as a musical influence."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q2352779"   # Théâtre de la Ville
 reason = "Claude's stage check: database check: The sentence says only that a play was first presented at the theatre and does not say Montand performed."
-review = false
+review = true

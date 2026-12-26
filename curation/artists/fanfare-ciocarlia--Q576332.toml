@@ -17,16 +17,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q465862"   # Steppenwolf
 reason = "Claude's stage check: database check: Steppenwolf made Born to Be Wild famous, but Mars Bonfire wrote it."
-review = false
+review = true
 
 [[reject]]
 role = "formed"
 place = "wd:Q12099357"   # Dagâța
 reason = "Claude's stage check: database check: The sentence names the village Zece Prăjini, but the item is the wider commune of Dagâța."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q12099357"   # Dagâța
 reason = "Claude's stage check: database check: The sentence names the village of Zece Prăjini, but the item is the whole commune of Dagâța."
-review = false
+review = true

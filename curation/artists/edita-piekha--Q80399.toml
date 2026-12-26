@@ -11,10 +11,10 @@ review = true
 role = "lived"
 place = "wd:Q81720"   # Silesia
 reason = "Claude's stage check: database check: The sentence names the town of Boguszów in Silesia, so Silesia alone is less specific than stated."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2191"   # Leningrad Oblast
 reason = "Claude's stage check: database check: The sentence names the village of Severnaya Samarka, but the fact gives only the whole Leningrad Oblast."
-review = false
+review = true

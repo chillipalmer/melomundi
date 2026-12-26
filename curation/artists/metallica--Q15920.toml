@@ -5,22 +5,22 @@ artist = "wd:Q15920"
 type = "played_with"
 artist = "wd:Q202733"   # Tony Iommi
 reason = "Claude's stage check: database check: Only Hetfield performed with Iommi and Queen, not Metallica as a band."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q15862"   # Queen
 reason = "Claude's stage check: database check: Only Hetfield performed with the remaining members of Queen, not Metallica."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q123453344"   # Osprey V
 reason = "Claude's stage check: database check: The sentence only says Sky News ran an article on Osprey V and states no influence from Metallica."
-review = false
+review = true
 
 [[reject]]
 role = "based"
 place = "wd:Q213205"   # San Francisco Bay Area
 reason = "Claude's stage check: database check: The sentence names El Cerrito as the place the band was to move to, so the Bay Area alone is less specific."
-review = false
+review = true

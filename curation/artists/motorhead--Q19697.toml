@@ -11,16 +11,16 @@ review = true
 role = "performed"
 place = "wd:Q4735137"   # Alpha Tower
 reason = "Claude's stage check: database check: The set was played in the car park of the Central TV studios, while the item is the Alpha Tower office building."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1780197"   # Roundhouse
 reason = "Claude's stage check: database check: The sentence means Roundhouse Studios, a recording studio, but the item is the Roundhouse concert venue."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1612406"   # Belladonna
 reason = "Claude's stage check: database check: The 1996 tour partner appears to be Joey Belladonna's band, while the item seems to be a different band of that name."
-review = false
+review = true

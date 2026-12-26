@@ -5,10 +5,10 @@ artist = "wd:Q236361"
 type = "related"
 artist = "wd:Q1375576"   # Tom Zé
 reason = "Claude's stage check: database check: The sentence mentions a romantic relationship among several, not a spouse or life partner."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q3848053"   # Marina Lima
 reason = "Claude's stage check: database check: The sentences say they dated, and lovers who are not stated as spouse or partner do not count as family."
-review = false
+review = true

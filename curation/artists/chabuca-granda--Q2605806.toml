@@ -11,28 +11,28 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q2301549"   # Sonia Schrebler
 reason = "Claude's stage check: database check: The sentence means the duo Sonia y Myriam, but the item is Sonia Schrebler alone."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q6071034"   # Pelo Madueño
 reason = "Claude's stage check: database check: The sentence means the 1969 collaborator Jorge Madueño, who has his own item, not the singer Pelo Madueño."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q3321937"   # Progreso District
 reason = "Claude's stage check: database check: The sentence gives the mining settlement Cotabambas Auraria as the birthplace, so the district alone is less specific."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q208185"   # Apurímac Department
 reason = "Claude's stage check: database check: The sentences name Cotabambas in Apurímac, so the department alone is less specific than stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q6071034"   # Pelo Madueño
 reason = "Claude's stage check: database check: The match is the later singer Pelo Madueño, not the Jorge Madueño who recorded with her in 1969."
-review = false
+review = true

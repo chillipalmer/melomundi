@@ -10,10 +10,10 @@ sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=72676492", quote 
 role = "performed"
 place = "wd:Q12439"   # Detroit
 reason = "Claude's stage check: database check: The sentences only say Miranda and her musicians travelled to Detroit, not that they performed there."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q172"   # Toronto
 reason = "Claude's stage check: database check: The sentences say only that Miranda and her musicians travelled to Toronto, not that he performed there."
-review = false
+review = true

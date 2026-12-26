@@ -17,10 +17,10 @@ review = true
 role = "died"
 place = "wd:Q60176"   # Yucatán
 reason = "Claude's stage check: database check: The sentences state the more specific place Mérida, Yucatán, while the fact gives only the state."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q951330"   # Luis Aguilar
 reason = "Claude's stage check: database check: Aguilar is named only as co-star of the film, with no statement that they sang or played together."
-review = false
+review = true

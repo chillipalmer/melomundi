@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q1524"   # Athens
 reason = "Claude's stage check: database check: The sentence means Athens, Georgia, not the Greek capital."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12003"   # Cher
+reason = "Claude's stage check: database check: The band only opened for Cher; the sentence does not say they made music together."
+review = true

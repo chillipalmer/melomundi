@@ -23,16 +23,16 @@ review = true
 type = "played_with"
 artist = "wd:Q1765101"   # Paul Weston
 reason = "Claude's stage check: database check: The sentence only says Weston was an arranger for Dorsey, not that they performed together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q1138796"   # Sy Oliver
 reason = "Claude's stage check: database check: The sentence only says Dorsey hired him as an arranger, not that they performed together."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q862093"   # Bill Finegan
 reason = "Claude's stage check: database check: Finegan arranged for the Dorsey band; the sentence does not say he played with it."
-review = false
+review = true

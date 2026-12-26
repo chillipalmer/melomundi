@@ -23,10 +23,16 @@ review = true
 type = "influenced_by"
 artist = "wd:Q15862"   # Queen
 reason = "Claude's stage check: database check: It says Queen's concert was her first taste of rock, not that they influenced her music or that she admired it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q1299"   # The Beatles
 reason = "Claude's stage check: database check: The sentence says The Beatles were her first connection to music, not that they influenced her music."
-review = false
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q629519"   # Cali & El Dandee
+reason = "Claude's stage check: database check: The sentence names the producer Mauricio Rengifo, one person, but the item is the duo Cali & El Dandee."
+review = true

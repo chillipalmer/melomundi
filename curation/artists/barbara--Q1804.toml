@@ -34,58 +34,70 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q156485"   # Juliette Gréco
 reason = "Claude's stage check: database check: Gréco was the singer of these songs, and the sentences do not say she wrote them."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q262294"   # Keren Ann
 reason = "Claude's stage check: database check: The sentence only names Keren Ann as an exponent of Nouvelle Chanson and does not say Barbara influenced her."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q234737"   # Émilie Simon
 reason = "Claude's stage check: database check: The sentence only names Simon as an exponent of Nouvelle Chanson and states no influence from Barbara."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q3291323"   # Marianne Oswald
 reason = "Claude's stage check: database check: Marianne Oswald was a singer whose repertoire Barbara sang; the sentence does not say Oswald wrote the songs."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q3104214"   # Germaine Montero
 reason = "Claude's stage check: database check: Montero is named as a singer whose repertoire Barbara sang, not as the writer of the songs."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q2870751"   # Tancrède
 reason = "Claude's stage check: database check: The sentence lists Tancrède as an exponent of Nouvelle Chanson and states no influence by Barbara."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q321621"   # Latin Quarter
 reason = "Claude's stage check: database check: The sentence says her fans were students from the Latin Quarter, not that she sang there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q47371377"   # Daphne
 reason = "Claude's stage check: database check: The item is a Cameroonian singer, not the French chanson singer Daphné, and the sentence states no influence from Barbara."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q182991"   # Benjamin Biolay
 reason = "Claude's stage check: database check: The sentence calls Biolay an exponent of Nouvelle Chanson and does not mention influence from Barbara."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q273913"   # Coralie Barbier
 reason = "Claude's stage check: database check: The sentence only lists Coralie Clement as an exponent of Nouvelle Chanson and states no influence from Barbara; the item is also described as a stylist."
-review = false
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3092525"   # Félix Marten
+reason = "Claude's stage check: database check: She only opened for Félix Marten; the sentence does not say they made music together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q29999"   # Kingdom of the Netherlands
+reason = "Claude's stage check: database check: The sentence means the country, the Netherlands, but the match is the wider Kingdom of the Netherlands."
+review = true

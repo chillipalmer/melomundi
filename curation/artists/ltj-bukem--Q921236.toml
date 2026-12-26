@@ -17,28 +17,34 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q105875"   # Herbie Hancock
 reason = "Claude's stage check: database check: Bukem remixed a Hancock track, which is not performing a work written by him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q1661305"   # Jodeci
 reason = "Claude's stage check: database check: A remix of Jodeci's track is a rearrangement of their work, not a performance of it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q5590943"   # Grace
 reason = "Claude's stage check: database check: Bukem remixed Grace's track, which is not performing a work written by Grace."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q346285"   # David Arnold
 reason = "Claude's stage check: database check: The credit is a remix of Arnold's recording, not a performance of a work written by him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q587713"   # The Shamen
 reason = "Claude's stage check: database check: Bukem remixed the Shamen's track, which is reworking it, not performing it."
-review = false
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1396177"   # Michelle Gayle
+reason = "Claude's stage check: database check: This is a remix of a Michelle Gayle single; the sentence does not say she wrote it or that he performed a work of hers."
+review = true

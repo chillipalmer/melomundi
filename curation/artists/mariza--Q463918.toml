@@ -29,22 +29,22 @@ review = true
 type = "collaborated"
 artist = "wd:Q60243825"   # Wet Bed Gang
 reason = "Claude's stage check: database check: The featured artist is the rapper GSon, but the item is his group."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q60243825"   # Wet Bed Gang
 reason = "Claude's stage check: database check: The sentence names the rapper GSon, but the item is his group Wet Bed Gang."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q10231"   # Rivoli
 reason = "Claude's stage check: database check: The sentence means the Rivoli theatre in Portugal, not the Italian town of Rivoli."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q103759"   # Cesária Évora
 reason = "Claude's stage check: database check: \"Sodade\" is a song Évora made famous, but it was written by Armando Zeferino Soares."
-review = false
+review = true

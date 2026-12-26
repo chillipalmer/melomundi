@@ -77,160 +77,166 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q313917"   # Fromental Halévy
 reason = "Claude's stage check: database check: Wagner made a piano-vocal reduction of Halévy's opera, which is arranging it, not performing it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q309709"   # Thomas Arne
 reason = "Claude's stage check: database check: Wagner composed an overture transcribing Arne's ode, which is arranging it, not performing it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q154812"   # Carl Maria von Weber
 reason = "Claude's stage check: database check: The sentence only lists composers worth naming and does not say Wagner performed Weber's works."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q214063"   # Ludwig Geyer
 reason = "Claude's stage check: database check: Geyer is described as a painter, actor and playwright, not a musician."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q81427"   # Ravello
 reason = "Claude's stage check: database check: Ravello was one of several stopping places during ten months in Italy; no home or months-long stay there is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q160063"   # Heinrich August Marschner
 reason = "Claude's stage check: database check: The sentence only lists Marschner among composers to be named and does not say Wagner performed his work."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q309243"   # Grand Canal
 reason = "Claude's stage check: database check: The sentence says he lived in the Palazzo Vendramin-Calergi, but the fact gives only the canal it stands on."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q78230"   # Minna Planer
 reason = "Claude's stage check: database check: Planer is described only as an actress, and family links are for musicians only."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q9726"   # Gioachino Rossini
 reason = "Claude's stage check: database check: The sentence only lists Rossini among composers to be mentioned; it does not say Wagner performed his work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q66467"   # Hermann Zumpe
 reason = "Claude's stage check: database check: The sentence calls Zumpe an assistant, not a pupil."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q61175"   # Hermann Levi
 reason = "Claude's stage check: database check: Levi is named as a conductor who fell under Wagner's spell, not as a pupil."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q6396911"   # Blandine Gravina
 reason = "Claude's stage check: database check: Nothing shows Blandine was a musician, and family links are only for musicians."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q75789"   # Cosima Wagner
 reason = "Claude's stage check: database check: Cosima was his wife, but nothing in the sentences shows her to be a musician."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q642615"   # Hotel Danieli
 reason = "Claude's stage check: database check: The sentence refers to a stay at a hotel, not a home or a stay of months."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q1493426"   # Rosalie Wagner
 reason = "Claude's stage check: database check: Rosalie is described only as a stage actress, not a musician, so the family link does not count."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2751"   # Siena
 reason = "Claude's stage check: database check: The sentence only says Wagner stayed in Siena among several places on a ten-month trip, not that he lived there or stayed months."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q362639"   # Ferdinand Hérold
 reason = "Claude's stage check: database check: The sentence only lists opera composers worth mentioning and does not say Wagner performed Hérold's work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q57226"   # Louis Spohr
 reason = "Claude's stage check: database check: The sentence only lists Spohr among opera composers to be named and does not say Wagner performed his work."
-review = false
+review = true
 
 [[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q20721"   # Luigi Cherubini
 reason = "Claude's stage check: database check: The sentence only lists composers and does not say Wagner performed a work by Cherubini."
-review = false
+review = true
 
 [[reject]]
 role = "composed"
 place = "wd:Q8611"   # La Spezia
 reason = "Claude's stage check: database check: Only the idea for the prelude came to him in La Spezia; no writing there is stated."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q594113"   # Anton Seidl
 reason = "Claude's stage check: database check: Seidl is only named as one of the assistants, with no statement that Wagner taught or trained him."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q57713"   # Winifred Wagner
 reason = "Claude's stage check: database check: Winifred is a daughter-in-law shown only as festival director, not as a musician, so the family link does not count."
-review = false
+review = true
 
 [[reject]]
 role = "born"
 place = "wd:Q996919"   # Brühl
 reason = "Claude's stage check: database check: The sentence gives the inn at Brühl Nr. 3, but the fact gives only the street."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q60452"   # Wolfgang Wagner
 reason = "Claude's stage check: database check: The grandson is shown only as a festival director, not a musician."
-review = false
+review = true
 
 [[reject_connection]]
 type = "teacher_of"
 artist = "wd:Q5731485"   # Franz Fischer
 reason = "Claude's stage check: database check: The sentence calls Franz Fischer an assistant and does not say Wagner taught him."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q1040"   # Karlsruhe
 reason = "Claude's stage check: database check: The sentence only says he stayed for a while in Karlsruhe and Vienna, not that he made a home there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "related"
 artist = "wd:Q60465"   # Wieland Wagner
 reason = "Claude's stage check: database check: Wieland is shown only as a director of the Bayreuth Festival, not as a musician."
-review = false
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q123164"   # Arthur Honegger
+reason = "Claude's stage check: database check: The sentence says only that Honegger illustrated 'this' in a quartet and does not state Wagner's influence."
+review = true

@@ -11,22 +11,22 @@ review = true
 type = "played_with"
 artist = "wd:Q20973952"   # Anthony Ramos
 reason = "Claude's stage check: database check: The sentence only says Miranda acted alongside Ramos, not that they sang or played together."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q7328714"   # Richard Rodgers Theatre
 reason = "Claude's stage check: database check: The sentence says only that the show ran at the theatre, not that Miranda performed in it."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q2640843"   # Vega Alta
 reason = "Claude's stage check: database check: A month each year with his grandparents is a regular visit, not a home there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q5973792"   # Leslie Grace
 reason = "Claude's stage check: database check: The sentence only says they acted alongside each other in the film, not that they sang or played together."
-review = false
+review = true

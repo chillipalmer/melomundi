@@ -76,10 +76,16 @@ review = true
 role = "formed"
 place = "wd:Q4349701"   # Q4349701
 reason = "Claude's stage check: database check: The sentence gives the school at house 3a, but the fact gives only the street."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q4258792"   # Maxim Leonidov
 reason = "Claude's stage check: database check: The sentence only says Leonidov heard the band in 1981; it states no influence on his music."
-review = false
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q202163"   # Luzhniki Stadium
+reason = "Claude's stage check: database check: The concert was on the square outside the Luzhniki sports complex, not in the stadium matched."
+review = true

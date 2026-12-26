@@ -35,10 +35,10 @@ review = true
 role = "lived"
 place = "wd:Q784192"   # Golden Beach
 reason = "Claude's stage check: database check: The sentence only says he bought a mansion there, not that he lived in it."
-review = false
+review = true
 
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q769803"   # Fania All-Stars
 reason = "Claude's stage check: database check: The sentence says the CDs made him appreciate Puerto Rican culture, not that they influenced his music."
-review = false
+review = true

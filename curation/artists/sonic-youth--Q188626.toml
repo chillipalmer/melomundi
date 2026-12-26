@@ -17,4 +17,10 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q223495"   # The Carpenters
 reason = "Claude's stage check: database check: Superstar was only a hit for the Carpenters; it was written by others and the sentence does not call them its writers."
-review = false
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q728559"   # Quicksand
+reason = "Claude's stage check: database check: The sentence names Walter Schreifels, frontman of Quicksand and Rival Schools, as the one influenced, not the band Quicksand."
+review = true

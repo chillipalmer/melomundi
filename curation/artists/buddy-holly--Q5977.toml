@@ -47,10 +47,10 @@ review = true
 type = "played_with"
 artist = "wd:Q366207"   # The Big Bopper
 reason = "Claude's stage check: database check: The sentence only concerns a seat given up to The Big Bopper and does not say they performed together."
-review = false
+review = true
 
 [[reject]]
 role = "lived"
 place = "wd:Q205380"   # Greenwich Village
 reason = "Claude's stage check: database check: The sentence gives a precise home, the Brevoort Apartments at 11 Fifth Avenue, and the fact says only Greenwich Village."
-review = false
+review = true

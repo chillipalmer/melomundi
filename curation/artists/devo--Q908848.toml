@@ -17,10 +17,10 @@ review = true
 role = "performed"
 place = "wd:Q648501"   # Asheville
 reason = "Claude's stage check: database check: The sentence says only that Devo received an award in Asheville, not that they performed there."
-review = false
+review = true
 
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q7754679"   # The Octopus Project
 reason = "Claude's stage check: database check: Two Devo members performed live with the band at an event, which is played_with, not a shared credited work."
-review = false
+review = true

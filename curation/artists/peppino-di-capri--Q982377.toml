@@ -17,10 +17,16 @@ review = true
 type = "performed_work_by"
 artist = "wd:Q317254"   # Chubby Checker
 reason = "Claude's stage check: database check: Let's Twist Again was sung by Chubby Checker but written by others."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q1871404"   # Teatro Ariston
 reason = "Claude's stage check: database check: The sentence only says he received a career award on the Ariston stage, not that he performed."
-review = false
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q356140"   # Ben E. King
+reason = "Claude's stage check: database check: The sentence names King only as the artist whose song was covered, not its writer, and others wrote it."
+review = true

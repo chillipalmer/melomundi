@@ -17,16 +17,16 @@ review = true
 type = "played_with"
 artist = "wd:Q30449"   # Avril Lavigne
 reason = "Claude's stage check: database check: Sharing the stage at an awards event does not show that they made music together."
-review = false
+review = true
 
 [[reject]]
 role = "performed"
 place = "wd:Q523240"   # Concord
 reason = "Claude's stage check: database check: The item is Concord, Massachusetts, but the West Coast tour stop means Concord, California."
-review = false
+review = true
 
 [[reject]]
 role = "recorded"
 place = "wd:Q1183"   # Puerto Rico
 reason = "Claude's stage check: database check: The sentence names the Coliseo José M. Agrelot, so Puerto Rico alone is less specific than stated."
-review = false
+review = true
