@@ -1434,14 +1434,16 @@ note = "Confirmed in genre review"
 [[australian-indigenous-music.fact]]
 role = "originated"
 place = "wd:Q408"   # Australia
-sources = [{ url = "https://www.wikidata.org/wiki/Q2340395" }]
-note = "Confirmed in genre review"
+date = "../1788"
+sources = [{ url = "https://www.wikidata.org/wiki/Q2340395" }, { url = "https://en.wikipedia.org/wiki/Music_of_Australia", quote = "has been so for over 60,000 years" }]
+note = "Confirmed in genre review. Only a latest date: tens of thousands of years older than the colony"
 
 [[bengali-music-baul-rabindra-nazrul-sangeet.fact]]
 role = "originated"
 place = "wd:Q80338"   # Bengal
-sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387759042", quote = "Early 20th century, Bengal" }]
-note = "Confirmed in genre review; date dropped in check of 23 Dec 2026 (weak source)"
+date = "14XX/19XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387759042", quote = "Early 20th century, Bengal" }, { url = "https://en.wikipedia.org/wiki/Baul", quote = "has appeared in Bengali texts as old as the 15th century" }]
+note = "Confirmed in genre review; date dropped in check of 23 Dec 2026 (weak source). Three traditions of different ages: Baul by the 15th century, Tagore's and Nazrul's songs from the late 19th and 20th"
 
 [[blues.fact]]
 role = "originated"
@@ -1481,8 +1483,9 @@ note = "Confirmed in genre review"
 [[argentine-folklore.fact]]
 role = "originated"
 place = "wd:Q414"   # Argentina
-sources = [{ url = "https://www.wikidata.org/wiki/Q354204" }]
-note = "Confirmed in genre review"
+date = "195X"
+sources = [{ url = "https://www.wikidata.org/wiki/Q354204" }, { url = "https://en.wikipedia.org/wiki/History_of_folkloric_music_in_Argentina", quote = "to establish itself in the 1950s, with the \"folklore boom\"" }]
+note = "Confirmed in genre review. The date is the folklore boom; the rural styles go back to colonial times"
 
 [[banda-sinaloense.fact]]
 role = "originated"
@@ -1599,8 +1602,9 @@ note = "Confirmed in genre review; dated 25 Dec 2026, approved by Noah"
 [[azerbaijani-mugham.fact]]
 role = "originated"
 place = "wd:Q227"   # Azerbaijan
-sources = [{ url = "https://www.wikidata.org/wiki/Q1474372" }]
-note = "Confirmed in genre review"
+date = "../13XX"
+sources = [{ url = "https://www.wikidata.org/wiki/Q1474372" }, { url = "https://en.wikipedia.org/wiki/Mugham", quote = "disintegrated around the end of the fourteenth century" }]
+note = "Confirmed in genre review. Only a latest date: a medieval court art"
 
 [[canzone-napoletana.fact]]
 role = "originated"
@@ -1654,8 +1658,9 @@ note = "Confirmed in genre review; dated 25 Dec 2026, approved by Noah"
 [[armenian-music.fact]]
 role = "originated"
 place = "wd:Q211263"   # Armenian Highlands
-sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1369012776", quote = "The music of Armenia ( haykakan yerazhshtut’yun) has its origins in the Armenian highlands, dating back to the 3rd millennium BCE, and is a long-standing musical tradition that encompasses diverse secular and religious, or sacred, music (such as the sharakan Armenian chant and taghs, along with the indigenous khaz musical notation)." }]
-note = "Confirmed in genre review"
+date = "../04XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1369012776", quote = "The music of Armenia ( haykakan yerazhshtut’yun) has its origins in the Armenian highlands, dating back to the 3rd millennium BCE, and is a long-standing musical tradition that encompasses diverse secular and religious, or sacred, music (such as the sharakan Armenian chant and taghs, along with the indigenous khaz musical notation)." }, { url = "https://en.wikipedia.org/wiki/Music_of_Armenia", quote = "first mentioned in early Armenian texts of the 5th century AD" }]
+note = "Confirmed in genre review. Only a latest date: the first mention of the gusan minstrels"
 
 [[australian-rock.fact]]
 role = "originated"
@@ -1963,8 +1968,9 @@ note = "Genre split, approved by Noah"
 [[nazrul-sangeet.fact]]
 role = "originated"
 place = "wd:Q80338"   # Bengal
-sources = [{ url = "https://en.wikipedia.org/wiki/Nazrul_Sangeet", quote = "Early 20th century, Bengal" }]
-note = "Genre split, approved by Noah"
+date = "1920/1942"
+sources = [{ url = "https://en.wikipedia.org/wiki/Nazrul_Sangeet", quote = "Early 20th century, Bengal" }, { url = "https://en.wikipedia.org/wiki/Nazrul_Geeti", quote = "songs written and composed by Kazi Nazrul Islam" }]
+note = "Genre split, approved by Noah. Date approximate: Nazrul's working life"
 
 # ---- Origins of the other split genres, from the leads of their articles (approved by Noah, 25 Dec 2026)
 
@@ -2013,73 +2019,84 @@ note = "Genre split, approved by Noah"
 [[ranchera.fact]]
 role = "originated"
 place = "wd:Q96"   # Mexico
-sources = [{ url = "https://en.wikipedia.org/wiki/Ranchera", quote = "Mexico" }]
-note = "Genre split, approved by Noah"
+date = "191X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ranchera", quote = "Mexico" }, { url = "https://es.wikipedia.org/wiki/Ranchera", quote = "pero fue desarrollado en el teatro nacionalista" }]
+note = "Genre split, approved by Noah. Older roots in the 19th century"
 
 [[regional-mexican.fact]]
 role = "originated"
 place = "wd:Q96"   # Mexico
-sources = [{ url = "https://en.wikipedia.org/wiki/Regional_Mexican", quote = "Mexico and Southwestern U.S." }]
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Regional_Mexican", quote = "Mexico and Southwestern U.S." }, { url = "https://en.wikipedia.org/wiki/Mariachi", quote = "in the town of Cocula, Jalisco, during the 19th century" }, { url = "https://en.wikipedia.org/wiki/Norte%C3%B1o_(music)" }]
 note = "Genre split, approved by Noah"
 
 [[regional-mexican.fact]]
 role = "originated"
 place = "wd:Q858847"   # Southwestern United States
-sources = [{ url = "https://en.wikipedia.org/wiki/Regional_Mexican", quote = "Mexico and Southwestern U.S." }]
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Regional_Mexican", quote = "Mexico and Southwestern U.S." }, { url = "https://en.wikipedia.org/wiki/Mariachi", quote = "in the town of Cocula, Jalisco, during the 19th century" }, { url = "https://en.wikipedia.org/wiki/Norte%C3%B1o_(music)" }]
 note = "Genre split, approved by Noah"
 
 [[laiko.fact]]
 role = "originated"
 place = "wd:Q41"   # Greece
-sources = [{ url = "https://en.wikipedia.org/wiki/Laïkó", quote = "Greece" }]
-note = "Genre split, approved by Noah"
+date = "1950/1969"
+sources = [{ url = "https://en.wikipedia.org/wiki/Laïkó", quote = "Greece" }, { url = "https://en.wikipedia.org/wiki/La%C3%AFko", quote = "the mainstream popular music of Greece during mainly the 1960s and 1970s" }]
+note = "Genre split, approved by Noah. Date approximate: classic laïkó, after rebetiko became commercial"
 
 [[musica-criolla.fact]]
 role = "originated"
-place = "wd:Q419"   # Peru
-sources = [{ url = "https://en.wikipedia.org/wiki/Música_criolla", quote = "Central coast of Peru" }]
+place = "wd:Q2868"   # Lima
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Música_criolla", quote = "Central coast of Peru" }, { url = "https://en.wikipedia.org/wiki/M%C3%BAsica_criolla", quote = "It has its origins in Peru in the 19th century" }]
 note = "Genre split, approved by Noah"
 
 [[afro-peruvian.fact]]
 role = "originated"
 place = "wd:Q419"   # Peru
-sources = [{ url = "https://en.wikipedia.org/wiki/Afro-Peruvian_music", quote = "first developed in Peru by enslaved black people from West Africa" }]
-note = "Genre split, approved by Noah"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Afro-Peruvian_music", quote = "first developed in Peru by enslaved black people from West Africa" }, { url = "https://en.wikipedia.org/wiki/Afro-Peruvian_music", quote = "a revival period in the 1950s" }]
+note = "Genre split, approved by Noah. The date is the revival; the colonial beginnings are undated"
 
 [[candombe.fact]]
 role = "originated"
-place = "wd:Q77"   # Uruguay
-sources = [{ url = "https://en.wikipedia.org/wiki/Candombe", quote = "a style of music and dance that originated in Uruguay" }]
+place = "wd:Q1335"   # Montevideo
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Candombe", quote = "a style of music and dance that originated in Uruguay" }, { url = "https://en.wikipedia.org/wiki/Uruguayan_Carnival", quote = "to the rhythm of the drums of Candombe music" }]
 note = "Genre split, approved by Noah"
 
 [[uruguayan-popular-song.fact]]
 role = "originated"
 place = "wd:Q77"   # Uruguay
 sources = [{ url = "https://en.wikipedia.org/wiki/Canto_popular" }]
-note = "Genre split, approved by Noah"
+note = "Genre split, approved by Noah. No sourced date yet"
 
 [[frevo.fact]]
 role = "originated"
 place = "wd:Q48344"   # Recife
-sources = [{ url = "https://en.wikipedia.org/wiki/Frevo", quote = "a dance and musical style originating from Recife, Pernambuco, Brazil" }]
+date = "1890/1907"
+sources = [{ url = "https://en.wikipedia.org/wiki/Frevo", quote = "a dance and musical style originating from Recife, Pernambuco, Brazil" }, { url = "https://en.wikipedia.org/wiki/Frevo", quote = "By the end of the 19th century, bands from the Brazilian Army" }]
 note = "Genre split, approved by Noah"
 
 [[maracatu.fact]]
 role = "originated"
 place = "wd:Q40942"   # Pernambuco
-sources = [{ url = "https://en.wikipedia.org/wiki/Maracatu", quote = "performance genres found in Pernambuco, Northeastern Brazil" }]
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Maracatu", quote = "performance genres found in Pernambuco, Northeastern Brazil" }, { url = "https://fr.wikipedia.org/wiki/Maracatu" }]
 note = "Genre split, approved by Noah"
 
 [[baiao.fact]]
 role = "originated"
 place = "wd:Q1136194"   # Northeast Region
-sources = [{ url = "https://en.wikipedia.org/wiki/Baião_(music)", quote = "a Northeastern Brazilian music genre and dance style" }]
-note = "Genre split, approved by Noah"
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Baião_(music)", quote = "a Northeastern Brazilian music genre and dance style" }, { url = "https://pt.wikipedia.org/wiki/Bai%C3%A3o_(m%C3%BAsica)", quote = "foi gênero de dança popular bastante comum durante o século XIX" }]
+note = "Genre split, approved by Noah. Made a national style by Luiz Gonzaga from 1946"
 
 [[semba.fact]]
 role = "originated"
 place = "wd:Q916"   # Angola
-sources = [{ url = "https://en.wikipedia.org/wiki/Semba", quote = "a traditional type of music and dance from Angola" }]
+date = "194X/195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Semba", quote = "a traditional type of music and dance from Angola" }, { url = "https://en.wikipedia.org/wiki/Kizomba", quote = "rose in popularity in Angola during the 1950s" }, { url = "https://en.wikipedia.org/wiki/Ngola_Ritmos" }]
 note = "Genre split, approved by Noah"
 
 [[persian-classical.fact]]
@@ -2092,62 +2109,69 @@ note = "Genre split, approved by Noah. The date is the radif, the basis of the m
 [[persian-pop.fact]]
 role = "originated"
 place = "wd:Q794"   # Iran
-sources = [{ url = "https://en.wikipedia.org/wiki/Persian_pop_music", quote = "pop music originated in Iran" }]
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Persian_pop_music", quote = "pop music originated in Iran" }, { url = "https://en.wikipedia.org/wiki/Iranian_pop_music", quote = "Iran's Western-influenced pop music emerged by the 1950s" }]
 note = "Genre split, approved by Noah"
 
 [[turkish-folk.fact]]
 role = "originated"
 place = "wd:Q43"   # Turkey
-sources = [{ url = "https://en.wikipedia.org/wiki/Turkish_folk_music", quote = "the traditional music of Turkish people living in Turkey" }]
-note = "Genre split, approved by Noah"
+date = "12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Turkish_folk_music", quote = "the traditional music of Turkish people living in Turkey" }, { url = "https://en.wikipedia.org/wiki/Turkish_literature" }]
+note = "Genre split, approved by Noah. The date is the first Turkish folk poets, such as Yunus Emre"
 
 [[baul.fact]]
 role = "originated"
 place = "wd:Q80338"   # Bengal
-sources = [{ url = "https://en.wikipedia.org/wiki/Baul", quote = "mystic minstrels … from different parts of Bangladesh and the Indian states of West Bengal" }]
-note = "Genre split, approved by Noah"
+date = "../14XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Baul", quote = "mystic minstrels … from different parts of Bangladesh and the Indian states of West Bengal" }, { url = "https://en.wikipedia.org/wiki/Baul", quote = "has appeared in Bengali texts as old as the 15th century" }]
+note = "Genre split, approved by Noah. Only a latest date: the first mention of the word"
 
 [[rabindra-sangeet.fact]]
 role = "originated"
 place = "wd:Q80338"   # Bengal
-sources = [{ url = "https://en.wikipedia.org/wiki/Rabindra_Sangeet", quote = "songs from the Indian subcontinent written and composed by … Rabindranath Tagore" }]
-note = "Genre split, approved by Noah"
+date = "1880/1941"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rabindra_Sangeet", quote = "songs from the Indian subcontinent written and composed by … Rabindranath Tagore" }, { url = "https://en.wikipedia.org/wiki/Rabindra_Sangeet", quote = "created and popular in Bengal" }]
+note = "Genre split, approved by Noah. Date approximate: Tagore's working life as a songwriter"
 
 [[bhajan.fact]]
 role = "originated"
 place = "wd:Q668"   # India
-sources = [{ url = "https://en.wikipedia.org/wiki/Bhajan", quote = "an Indian term for any devotional song" }]
+date = "05XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Bhajan", quote = "an Indian term for any devotional song" }, { url = "https://en.wikipedia.org/wiki/Bhajan", quote = "began in southern India in the sixth century CE" }]
 note = "Genre split, approved by Noah"
 
 [[kirtan.fact]]
 role = "originated"
 place = "wd:Q668"   # India
 sources = [{ url = "https://en.wikipedia.org/wiki/Kirtan", quote = "native to the Indian subcontinent" }]
-note = "Genre split, approved by Noah"
+note = "Genre split, approved by Noah. No sourced date yet"
 
 [[tuvan-throat-singing.fact]]
 role = "originated"
 place = "wd:Q960"   # Tuva
 sources = [{ url = "https://en.wikipedia.org/wiki/Tuvan_throat_singing", quote = "It is practiced by people in Tuva, Mongolia, Inner Mongolia and Altay" }]
-note = "Genre split, approved by Noah"
+note = "Genre split, approved by Noah. No sourced date: an old tradition with no known beginning"
 
 [[mongolian-throat-singing.fact]]
 role = "originated"
 place = "wd:Q711"   # Mongolia
 sources = [{ url = "https://en.wikipedia.org/wiki/Khoomei", quote = "It is practiced by people in Tuva, Mongolia, Inner Mongolia and Altay" }]
-note = "Genre split, approved by Noah"
+note = "Genre split, approved by Noah. No sourced date: an old tradition with no known beginning"
 
 [[ethiopian-music.fact]]
 role = "originated"
 place = "wd:Q115"   # Ethiopia
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ethiopia", quote = "Ethiopia" }]
-note = "Genre split, approved by Noah"
+date = "05XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ethiopia", quote = "Ethiopia" }, { url = "https://en.wikipedia.org/wiki/Music_of_Ethiopia", quote = "in the 6th century" }]
+note = "Genre split, approved by Noah. The date is the church chant of Yared; popular music grew from the 1950s"
 
 [[sudanese-music.fact]]
 role = "originated"
-place = "wd:Q1049"   # Sudan
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Sudan", quote = "the music of Sudan" }]
-note = "Genre split, approved by Noah"
+place = "wd:Q180921"   # Omdurman
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Sudan", quote = "the music of Sudan" }, { url = "https://en.wikipedia.org/wiki/Music_of_Sudan", quote = "The 1920s: hageeba, the origin of modern popular music in Sudan" }]
+note = "Genre split, approved by Noah. The date is haqiba"
 
 [[mande-griot.fact]]
 role = "originated"
@@ -2159,20 +2183,23 @@ note = "Genre split, approved by Noah. The date is the founding of the Mali Empi
 [[sungura.fact]]
 role = "originated"
 place = "wd:Q954"   # Zimbabwe
-sources = [{ url = "https://en.wikipedia.org/wiki/Sungura" }]
-note = "Genre split, approved by Noah"
+date = "1953/1985"
+sources = [{ url = "https://en.wikipedia.org/wiki/Sungura" }, { url = "https://en.wikipedia.org/wiki/Music_of_Zimbabwe", quote = "It emerged in 1953" }]
+note = "Genre split, approved by Noah. Popular from the early 1980s, with Ephraim Joe's Sungura Boys"
 
 [[sinhala-song.fact]]
 role = "originated"
 place = "wd:Q854"   # Sri Lanka
-sources = [{ url = "https://en.wikipedia.org/wiki/Sinhala_music" }]
-note = "Genre split, approved by Noah"
+date = "1903"
+sources = [{ url = "https://en.wikipedia.org/wiki/Sinhala_music" }, { url = "https://en.wikipedia.org/wiki/Music_of_Sri_Lanka", quote = "the first recorded album to come out of Sri Lanka" }]
+note = "Genre split, approved by Noah. The first recordings, of nurthi theatre songs; sarala gee followed in the 1940s"
 
 [[baila.fact]]
 role = "originated"
 place = "wd:Q854"   # Sri Lanka
-sources = [{ url = "https://en.wikipedia.org/wiki/Baila" }]
-note = "Genre split, approved by Noah"
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Baila" }, { url = "https://en.wikipedia.org/wiki/Baila_music", quote = "originated centuries ago among the Portuguese Burghers and Sri Lankan Kaffirs" }]
+note = "Genre split, approved by Noah. Date approximate; it became popular song in the early 1960s"
 
 [[javanese-gamelan.fact]]
 role = "originated"
@@ -2191,61 +2218,70 @@ note = "Genre split, approved by Noah. Approximate: when Javanese nobles moved t
 [[bulgarian-folk.fact]]
 role = "originated"
 place = "wd:Q219"   # Bulgaria
-sources = [{ url = "https://en.wikipedia.org/wiki/Bulgarian_folk_music", quote = "all forms of music associated with the country of Bulgaria" }]
-note = "Genre split, approved by Noah"
+date = "1951"
+sources = [{ url = "https://en.wikipedia.org/wiki/Bulgarian_folk_music", quote = "all forms of music associated with the country of Bulgaria" }, { url = "https://en.wikipedia.org/wiki/Philip_Kutev_National_Folk_Ensemble", quote = "marked the beginning of a new artistic genre" }]
+note = "Genre split, approved by Noah. The arranged style of the state ensembles, founded in Sofia; the village music is much older"
 
 [[macedonian-folk.fact]]
 role = "originated"
 place = "wd:Q221"   # North Macedonia
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_North_Macedonia", quote = "all forms of music associated with North Macedonia and its people" }]
-note = "Genre split, approved by Noah"
+date = "1949"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_North_Macedonia", quote = "all forms of music associated with North Macedonia and its people" }, { url = "https://en.wikipedia.org/wiki/Tanec", quote = "founded by the Government of the People's Republic of Macedonia in 1949" }]
+note = "Genre split, approved by Noah. The date is the state ensemble; the village music is much older"
 
 [[romanian-folk.fact]]
 role = "originated"
 place = "wd:Q218"   # Romania
-sources = [{ url = "https://en.wikipedia.org/wiki/Romanian_folk_music" }]
-note = "Genre split, approved by Noah"
+date = "../1821"
+sources = [{ url = "https://en.wikipedia.org/wiki/Romanian_folk_music" }, { url = "https://en.wikipedia.org/wiki/L%C4%83ut%C4%83reasc%C4%83_music", quote = "during the Phanariot period" }]
+note = "Genre split, approved by Noah. Only a latest date: the lăutari were at work by the Phanariot period; peasant music is older"
 
 [[moldovan-folk.fact]]
 role = "originated"
 place = "wd:Q217"   # Moldova
 sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Moldova", quote = "Moldovan folk is known for swift, complex rhythms" }]
-note = "Genre split, approved by Noah"
+note = "Genre split, approved by Noah. No sourced date: an old tradition with no known beginning"
 
 [[galician-folk.fact]]
 role = "originated"
 place = "wd:Q3908"   # Galicia
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Galicia", quote = "The musical traditions of the Northwest Iberian Peninsula include those of Galicia, Asturias, and Cantabria" }]
-note = "Genre split, approved by Noah"
+date = "12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Galicia", quote = "The musical traditions of the Northwest Iberian Peninsula include those of Galicia, Asturias, and Cantabria" }, { url = "https://en.wikipedia.org/wiki/Asturian_music", quote = "the gaita was already common in the 13th century" }]
+note = "Genre split, approved by Noah. The first records of the pipes; the songs may be older"
 
 [[asturian-folk.fact]]
 role = "originated"
 place = "wd:Q3934"   # Asturias
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Asturias", quote = "The musical traditions of the Northwest Iberian Peninsula include those of Galicia, Asturias, and Cantabria" }]
-note = "Genre split, approved by Noah"
+date = "12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Asturias", quote = "The musical traditions of the Northwest Iberian Peninsula include those of Galicia, Asturias, and Cantabria" }, { url = "https://en.wikipedia.org/wiki/Gaita_asturiana", quote = "dates back to the 13th century" }]
+note = "Genre split, approved by Noah. The first evidence of the pipes; the songs may be older"
 
 [[kazakh-music.fact]]
 role = "originated"
 place = "wd:Q232"   # Kazakhstan
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Kazakhstan", quote = "a wide range of musical styles and genres deriving from Kazakhstan" }]
-note = "Genre split, approved by Noah"
+date = "17XX/18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Kazakhstan", quote = "a wide range of musical styles and genres deriving from Kazakhstan" }, { url = "https://en.wikipedia.org/wiki/Dombura", quote = "took shape in the eighteenth and nineteenth centuries" }]
+note = "Genre split, approved by Noah. The dombra repertoire"
 
 [[kyrgyz-music.fact]]
 role = "originated"
 place = "wd:Q813"   # Kyrgyzstan
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan", quote = "Kyrgyz music is nomadic and rural" }]
-note = "Genre split, approved by Noah"
+date = "../1503"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan", quote = "Kyrgyz music is nomadic and rural" }, { url = "https://en.wikipedia.org/wiki/Epic_of_Manas" }]
+note = "Genre split, approved by Noah. Only a latest date: the first written mention of Manas, the sung epic"
 
 [[malaysian-music.fact]]
 role = "originated"
 place = "wd:Q833"   # Malaysia
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Malaysia", quote = "music that has been created in various genres in Malaysia" }]
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Malaysia", quote = "music that has been created in various genres in Malaysia" }, { url = "https://en.wikipedia.org/wiki/Music_of_Malaysia", quote = "developed during the post-Portuguese period (17th century)" }]
 note = "Genre split, approved by Noah"
 
 [[singaporean-music.fact]]
 role = "originated"
 place = "wd:Q334"   # Singapore
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Singapore", quote = "Singapore has a diverse music culture" }]
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Singapore", quote = "Singapore has a diverse music culture" }, { url = "https://en.wikipedia.org/wiki/Music_of_Singapore", quote = "pop called pop yeh-yeh emerged in the 1960s" }]
 note = "Genre split, approved by Noah"
 
 # The traditions of Michael Church (ed.), The Other Classical Musics (Globalise 1)
@@ -2434,3 +2470,1121 @@ place = "wd:Q956"   # Beijing
 date = "1790"
 sources = [{ url = "https://en.wikipedia.org/wiki/Peking_opera", quote = "born when the Four Great Anhui Troupes brought Hui opera" }]
 note = "Fully formed by the mid-19th century"
+
+# Origins added 26 Dec 2026, so that every genre has a place and a date
+
+[[rock.fact]]
+role = "originated"
+place = "wd:Q49042"   # Southern United States
+date = "194X/195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music", quote = "in the late 1940s and early 1950s" }]
+
+[[rock.fact]]
+role = "originated"
+place = "wd:Q186545"   # Midwestern United States
+date = "194X/195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music", quote = "in the late 1940s and early 1950s" }]
+
+[[rock-and-roll.fact]]
+role = "originated"
+place = "wd:Q49042"   # Southern United States
+date = "194X/195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music", quote = "in the late 1940s and early 1950s" }]
+
+[[rock-and-roll.fact]]
+role = "originated"
+place = "wd:Q186545"   # Midwestern United States
+date = "194X/195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music", quote = "in the late 1940s and early 1950s" }]
+
+[[pop.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pop_music", quote = "during the mid-1950s in the United States and the United Kingdom" }]
+
+[[pop.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pop_music", quote = "during the mid-1950s in the United States and the United Kingdom" }]
+
+[[swing-big-band.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "1925/1935"
+sources = [{ url = "https://en.wikipedia.org/wiki/Swing_music", quote = "developed in the United States during the late 1920s and early 1930s" }]
+
+[[delta-blues.fact]]
+role = "originated"
+place = "wd:Q1426203"   # Mississippi Delta
+date = "1900/1930"
+sources = [{ url = "https://en.wikipedia.org/wiki/Delta_blues", quote = "It originated in the Mississippi Delta" }]
+note = "Date approximate: early 20th century"
+
+[[soul.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "1955/1964"
+sources = [{ url = "https://en.wikipedia.org/wiki/Soul_music", quote = "in the late 1950s and early 1960s" }]
+
+[[funk.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Funk", quote = "originated in African-American communities in the mid-1960s" }]
+
+[[disco.fact]]
+role = "originated"
+place = "wd:Q60"   # New York City
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Disco" }]
+note = "Late 1960s to early 1970s"
+
+[[disco.fact]]
+role = "originated"
+place = "wd:Q1345"   # Philadelphia
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Disco" }]
+note = "Late 1960s to early 1970s"
+
+[[gospel.fact]]
+role = "originated"
+place = "wd:Q1297"   # Chicago
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Gospel_music", quote = "In the 1930s, in Chicago, Thomas A. Dorsey turned to gospel music" }]
+note = "Modern Black gospel; its roots in spirituals and hymns are older"
+
+[[hip-hop.fact]]
+role = "originated"
+place = "wd:Q18426"   # the Bronx
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Hip-hop", quote = "emerged in the early 1970s alongside an associated subculture in New York City" }]
+
+[[country.fact]]
+role = "originated"
+place = "wd:Q49042"   # Southern United States
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Country_music", quote = "Country music was first developed in the South" }]
+
+[[folk-anglo-american.fact]]
+role = "originated"
+place = "wd:Q60"   # New York City
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/American_folk_music_revival", quote = "began during the 1940s and peaked in popularity in the mid-1960s" }]
+note = "The folk revival; the songs themselves are older and have no single birthplace"
+
+[[heavy-metal.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Heavy_metal_music", quote = "developed in the late 1960s and early 1970s" }]
+
+[[heavy-metal.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Heavy_metal_music", quote = "developed in the late 1960s and early 1970s" }]
+
+[[punk-rock.fact]]
+role = "originated"
+place = "wd:Q60"   # New York City
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Punk_rock", quote = "By the mid-1970s" }]
+
+[[punk-rock.fact]]
+role = "originated"
+place = "wd:Q84"   # London
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Punk_rock", quote = "By the mid-1970s" }]
+
+[[indie-alternative-rock.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "197X/198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Alternative_rock" }]
+note = "Late 1970s to early 1980s"
+
+[[indie-alternative-rock.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "197X/198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Alternative_rock" }]
+note = "Late 1970s to early 1980s"
+
+[[electronic.fact]]
+role = "originated"
+place = "wd:Q142"   # France
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Electronic_music", quote = "electroacoustic tape music in the 1940s in Egypt and France" }]
+note = "Tape music; the first purely electronic music followed in Germany in 1953"
+
+[[electronic.fact]]
+role = "originated"
+place = "wd:Q79"   # Egypt
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Electronic_music", quote = "electroacoustic tape music in the 1940s in Egypt and France" }]
+note = "Tape music; the first purely electronic music followed in Germany in 1953"
+
+[[house.fact]]
+role = "originated"
+place = "wd:Q1297"   # Chicago
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/House_music", quote = "It was created in Chicago by DJs and music producers" }]
+
+[[techno.fact]]
+role = "originated"
+place = "wd:Q12439"   # Detroit
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Techno" }]
+note = "Mid-1980s"
+
+[[musical-theatre.fact]]
+role = "originated"
+place = "wd:Q142"   # France
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Musical_theatre", quote = "modern Western musical theatre emerged during the 19th century" }]
+
+[[musical-theatre.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Musical_theatre", quote = "modern Western musical theatre emerged during the 19th century" }]
+
+[[musical-theatre.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Musical_theatre", quote = "modern Western musical theatre emerged during the 19th century" }]
+
+[[film-score.fact]]
+role = "originated"
+place = "wd:Q142"   # France
+date = "1908"
+sources = [{ url = "https://fr.wikipedia.org/wiki/Musique_de_film", quote = "la première musique originale pour un film" }]
+note = "Saint-Saëns, L'Assassinat du duc de Guise: the first original score for a film"
+
+[[opera-singers.fact]]
+role = "originated"
+place = "wd:Q2044"   # Florence
+date = "1598"
+sources = [{ url = "https://en.wikipedia.org/wiki/Opera", quote = "produced in Florence in 1598" }]
+note = "Peri's Dafne, the first opera"
+
+[[chanson.fact]]
+role = "originated"
+place = "wd:Q186115"   # Montmartre
+date = "188X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Chanson", quote = "cafés-concerts and cabarets of the Montmartre district of Paris" }]
+note = "Chanson réaliste, the start of modern chanson; French song is much older"
+
+[[gypsy-jazz.fact]]
+role = "originated"
+place = "wd:Q90"   # Paris
+date = "1934"
+sources = [{ url = "https://en.wikipedia.org/wiki/Gypsy_jazz" }]
+
+[[italian-canzone-d-autore.fact]]
+role = "originated"
+place = "wd:Q1449"   # Genoa
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Genoese_School", quote = "since the 1960s, in Genoa, Italy" }]
+
+[[fado.fact]]
+role = "originated"
+place = "wd:Q597"   # Lisbon
+date = "182X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Fado", quote = "can be traced to the 1820s in Lisbon" }]
+
+[[flamenco.fact]]
+role = "originated"
+place = "wd:Q5783"   # Andalusia
+date = "1775/1799"
+sources = [{ url = "https://en.wikipedia.org/wiki/Flamenco", quote = "at the end of the 18th century in cities and agrarian towns" }]
+note = "Lower Andalusia, with the first written trace in Jerez de la Frontera"
+
+[[irish-traditional.fact]]
+role = "originated"
+place = "wd:Q22890"   # Ireland
+date = "../1799"
+sources = [{ url = "https://en.wikipedia.org/wiki/Irish_traditional_music", quote = "several collections of Irish folk music from the 18th century" }]
+note = "Only a latest date: the first collections. The tradition itself is older"
+
+[[schlager.fact]]
+role = "originated"
+place = "wd:Q713750"   # West Germany
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Schlager_music" }]
+note = "The word was already used of music in Vienna in 1867"
+
+[[schlager.fact]]
+role = "originated"
+place = "wd:Q40"   # Austria
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Schlager_music" }]
+note = "The word was already used of music in Vienna in 1867"
+
+[[rebetiko.fact]]
+role = "originated"
+place = "wd:Q41"   # Greece
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rebetiko" }]
+note = "Late 19th century, Greece and Asia Minor"
+
+[[rebetiko.fact]]
+role = "originated"
+place = "wd:Q51614"   # Anatolia
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rebetiko" }]
+note = "Late 19th century, Greece and Asia Minor"
+
+[[laiko-entekhno.fact]]
+role = "originated"
+place = "wd:Q41"   # Greece
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/%C3%89ntekhno", quote = "Éntekhno arose in the late 1950s" }]
+
+[[romani-music.fact]]
+role = "originated"
+place = "wd:Q1437"   # Rajasthan
+date = "04XX"
+sources = [{ url = "https://fr.wikipedia.org/wiki/Musique_tzigane", quote = "Originaires du nord de l'Inde, en particulier du Rajasthan" }, { url = "https://en.wikipedia.org/wiki/History_of_the_Romani_people", quote = "Their subsequent northwestward migration began in the 5th century" }]
+note = "Approximate: the date is the migration out of India, not of any one style"
+
+[[klezmer.fact]]
+role = "originated"
+place = "wd:Q36"   # Poland
+date = "1550/1699"
+sources = [{ url = "https://en.wikipedia.org/wiki/Klezmer", quote = "in the second half of the sixteenth century and then in Poland" }]
+note = "The first Jewish musicians called klezmer"
+
+[[klezmer.fact]]
+role = "originated"
+place = "wd:Q39193"   # Bohemia
+date = "1550/1699"
+sources = [{ url = "https://en.wikipedia.org/wiki/Klezmer", quote = "in the second half of the sixteenth century and then in Poland" }]
+note = "The first Jewish musicians called klezmer"
+
+[[russian-bard-song.fact]]
+role = "originated"
+place = "wd:Q2184"   # Russian SFSR
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Bard_(Soviet_Union)" }]
+
+[[nordic-folk.fact]]
+role = "originated"
+place = "wd:Q52062"   # Nordic countries
+sources = [{ url = "https://en.wikipedia.org/wiki/Nordic_folk_music" }]
+note = "No sourced date: an old tradition with no known beginning"
+
+[[reggae.fact]]
+role = "originated"
+place = "wd:Q34692"   # Kingston
+date = "1965/1969"
+sources = [{ url = "https://en.wikipedia.org/wiki/Reggae", quote = "originated in Jamaica in the late 1960s" }]
+
+[[dancehall.fact]]
+role = "originated"
+place = "wd:Q34692"   # Kingston
+date = "1975/1979"
+sources = [{ url = "https://en.wikipedia.org/wiki/Dancehall" }]
+note = "Late 1970s"
+
+[[son-cubano.fact]]
+role = "originated"
+place = "wd:Q1500652"   # Oriente Province
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Son_cubano", quote = "originated in the highlands of eastern Cuba during the late 19th century" }]
+
+[[salsa.fact]]
+role = "originated"
+place = "wd:Q60"   # New York City
+date = "1960/1975"
+sources = [{ url = "https://es.wikipedia.org/wiki/Salsa_(g%C3%A9nero_musical)", quote = "surgió en Nueva York" }, { url = "https://en.m.wikipedia.org/wiki/Music_of_Latin_America", quote = "New York City in the late 1960s and early 1970s" }]
+note = "Made by Cuban and Puerto Rican musicians out of son and other Cuban styles"
+
+[[bolero.fact]]
+role = "originated"
+place = "wd:Q117040"   # Santiago de Cuba
+date = "1883"
+sources = [{ url = "https://en.wikipedia.org/wiki/Bolero", quote = "the author of the first bolero, \"Tristezas\", written in 1883" }]
+
+[[merengue.fact]]
+role = "originated"
+place = "wd:Q2257629"   # Cibao
+date = "1840/1860"
+sources = [{ url = "https://en.wikipedia.org/wiki/Merengue_music", quote = "Dominican Merengue was developed in the middle of the 19th century" }]
+
+[[reggaeton.fact]]
+role = "originated"
+place = "wd:Q804"   # Panama
+date = "1985/1989"
+sources = [{ url = "https://en.wikipedia.org/wiki/Reggaeton", quote = "arose from the Spanish reggae of Panama during the late 1980s" }]
+
+[[reggaeton.fact]]
+role = "originated"
+place = "wd:Q1183"   # Puerto Rico
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/wiki/Reggaeton", quote = "evolved in Puerto Rico during the early 1990s" }]
+
+[[tango.fact]]
+role = "originated"
+place = "wd:Q1486"   # Buenos Aires
+date = "188X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Tango", quote = "originated in the 1880s along the Río de la Plata" }]
+note = "The two port cities of the Río de la Plata"
+
+[[tango.fact]]
+role = "originated"
+place = "wd:Q1335"   # Montevideo
+date = "188X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Tango", quote = "originated in the 1880s along the Río de la Plata" }]
+note = "The two port cities of the Río de la Plata"
+
+[[nueva-cancion.fact]]
+role = "originated"
+place = "wd:Q298"   # Chile
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Nueva_canci%C3%B3n" }]
+
+[[andean-music.fact]]
+role = "originated"
+place = "wd:Q419"   # Peru
+date = "../1532"
+sources = [{ url = "https://en.wikipedia.org/wiki/Andean_music", quote = "the area of the Inca Empire prior to European contact" }]
+note = "Only a latest date: the music was there before the Spanish conquest"
+
+[[andean-music.fact]]
+role = "originated"
+place = "wd:Q750"   # Bolivia
+date = "../1532"
+sources = [{ url = "https://en.wikipedia.org/wiki/Andean_music", quote = "the area of the Inca Empire prior to European contact" }]
+note = "Only a latest date: the music was there before the Spanish conquest"
+
+[[cumbia.fact]]
+role = "originated"
+place = "wd:Q130185"   # Caribbean region of Colombia
+sources = [{ url = "https://en.wikipedia.org/wiki/Cumbia_(Colombia)" }]
+note = "No sourced date: the beginnings are disputed"
+
+[[vallenato.fact]]
+role = "originated"
+place = "wd:Q376903"   # Valledupar
+date = "190X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Vallenato", quote = "the city where this genre originated: Valledupar" }]
+
+[[latin-jazz.fact]]
+role = "originated"
+place = "wd:Q60"   # New York City
+date = "1943"
+sources = [{ url = "https://en.wikipedia.org/wiki/Latin_jazz", quote = "the first true Latin jazz piece, was \"Tanga\" (1943)" }]
+note = "Mario Bauzá and Machito, with Cuban roots"
+
+[[samba.fact]]
+role = "originated"
+place = "wd:Q36947"   # Salvador
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Samba", quote = "originated in the Afro-Brazilian communities of Bahia in the late 19th century" }]
+
+[[samba.fact]]
+role = "originated"
+place = "wd:Q8678"   # Rio de Janeiro
+date = "1917"
+sources = [{ url = "https://en.wikipedia.org/wiki/Samba", quote = "\"Pelo Telefone\", launched in 1917" }]
+note = "Urban samba, established as a genre in the 1910s"
+
+[[mpb.fact]]
+role = "originated"
+place = "wd:Q8678"   # Rio de Janeiro
+date = "1966"
+sources = [{ url = "https://pt.wikipedia.org/wiki/MPB", quote = "surgiu a partir de 1966 na cidade do Rio de Janeiro" }]
+
+[[sertanejo.fact]]
+role = "originated"
+place = "wd:Q175"   # São Paulo (state)
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Sertanejo_music", quote = "it is the folk music of São Paulo" }]
+note = "Popularised in the 1920s; the rural caipira tradition is older"
+
+[[rai.fact]]
+role = "originated"
+place = "wd:Q131818"   # Oran
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ra%C3%AF", quote = "origins in the port city of Oran go back to the 1920s" }]
+
+[[turkish-arabesk-folk-pop.fact]]
+role = "originated"
+place = "wd:Q43"   # Turkey
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Arabesque_(Turkish_music)", quote = "popular in Turkey from the 1960s through the 2000s" }]
+note = "The date is arabesk"
+
+[[highlife.fact]]
+role = "originated"
+place = "wd:Q117"   # Ghana
+date = "187X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Highlife", quote = "originated along the coastal cities of present-day Ghana in the 19th century" }]
+
+[[juju.fact]]
+role = "originated"
+place = "wd:Q8673"   # Lagos
+date = "1932"
+sources = [{ url = "https://en.wikipedia.org/wiki/J%C3%B9j%C3%BA_music", quote = "Jùjú music emerged in Lagos in 1932" }]
+
+[[fuji.fact]]
+role = "originated"
+place = "wd:Q8673"   # Lagos
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Fuji_music", quote = "emerged in Nigeria in the 1960s" }]
+
+[[senegalese-music-mbalax-and-more.fact]]
+role = "originated"
+place = "wd:Q1041"   # Senegal
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Mbalax", quote = "developed in urban Senegal in the early 1970s" }]
+note = "The date is mbalax"
+
+[[malian-music.fact]]
+role = "originated"
+place = "wd:Q912"   # Mali
+date = "12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/List_of_inventions_in_the_medieval_Islamic_world", quote = "originates from the Islamic Mali Empire" }]
+note = "The date is the griot tradition of the Mali Empire"
+
+[[south-african-music.fact]]
+role = "originated"
+place = "wd:Q34647"   # Johannesburg
+date = "1890/1929"
+sources = [{ url = "https://en.wikipedia.org/wiki/Marabi", quote = "emerged in South Africa between the 1890s and 1920s" }, { url = "https://en.wikipedia.org/wiki/Township_music", quote = "in the Johannesburg slumyards of South Africa" }]
+note = "The date is marabi, the first urban style"
+
+[[east-african-popular-music.fact]]
+role = "originated"
+place = "wd:Q3870"   # Nairobi
+date = "194X/196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Benga_music", quote = "It evolved between the late 1940s and late 1960s" }]
+note = "The date is benga"
+
+[[morna.fact]]
+role = "originated"
+place = "wd:Q110440"   # Boa Vista
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Morna_(music)", quote = "the morna appeared in the Boa Vista Island in the 18th century" }]
+note = "By oral tradition; there is no written proof"
+
+[[filmi-indian-film-music.fact]]
+role = "originated"
+place = "wd:Q1156"   # Mumbai
+date = "1931"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Bollywood", quote = "right from the first sound film Alam Ara (1931)" }]
+note = "Shown first in Mumbai"
+
+[[qawwali.fact]]
+role = "originated"
+place = "wd:Q1353"   # Delhi
+date = "12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Qawwali", quote = "the 13th-century Sufi poet and musician Amir Khusrau" }]
+
+[[ghazal.fact]]
+role = "originated"
+place = "wd:Q1353"   # Delhi
+date = "11XX/12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ghazal", quote = "introduced to the Indian subcontinent in the 12th century" }]
+note = "The South Asian ghazal; the poetic form began in 7th-century Arabia"
+
+[[k-pop.fact]]
+role = "originated"
+place = "wd:Q884"   # South Korea
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/K-pop", quote = "emerged in the 1990s as a form of youth subculture" }]
+
+[[j-pop.fact]]
+role = "originated"
+place = "wd:Q17"   # Japan
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/J-pop" }]
+note = "1980s to early 1990s"
+
+[[enka.fact]]
+role = "originated"
+place = "wd:Q17"   # Japan
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Enka" }]
+note = "The modern style; the word goes back to political songs of the Meiji period"
+
+[[dangdut.fact]]
+role = "originated"
+place = "wd:Q3757"   # Java
+date = "1965/1969"
+sources = [{ url = "https://en.wikipedia.org/wiki/Dangdut" }]
+note = "Late 1960s"
+
+[[luk-thung.fact]]
+role = "originated"
+place = "wd:Q190829"   # Central Thailand
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Luk_thung", quote = "for Kamron Samboonnanon in 1938" }]
+note = "First recording; the style and its name were set after the war"
+
+[[opm-filipino-music.fact]]
+role = "originated"
+place = "wd:Q1461"   # Manila
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Manila_sound", quote = "began in the mid-1970s in Metro Manila" }]
+
+[[hawaiian-music.fact]]
+role = "originated"
+place = "wd:Q782"   # Hawaii
+date = "../1778"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Hawaii", quote = "From 1778 onward, Hawaii began a period of acculturation" }]
+note = "Only a latest date: native chant and dance came before European contact"
+
+[[r-b-contemporary.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Contemporary_R&B", quote = "originating from African American musicians in the early 1980s" }]
+
+[[motown.fact]]
+role = "originated"
+place = "wd:Q12439"   # Detroit
+date = "1959"
+sources = [{ url = "https://en.wikipedia.org/wiki/Motown", quote = "as Tamla Records on January 12, 1959" }]
+
+[[grunge.fact]]
+role = "originated"
+place = "wd:Q5083"   # Seattle
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Grunge" }]
+note = "Mid-1980s"
+
+[[progressive-rock.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "1965/1969"
+sources = [{ url = "https://fr.wikipedia.org/wiki/Rock_progressif" }]
+note = "Late 1960s"
+
+[[glam-rock.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Glam_rock" }]
+note = "Early 1970s"
+
+[[psychedelic-rock.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "196X"
+sources = [{ url = "https://es.wikipedia.org/wiki/Rock_psicod%C3%A9lico" }]
+note = "Mid-1960s"
+
+[[psychedelic-rock.fact]]
+role = "originated"
+place = "wd:Q145"   # United Kingdom
+date = "196X"
+sources = [{ url = "https://es.wikipedia.org/wiki/Rock_psicod%C3%A9lico" }]
+note = "Mid-1960s"
+
+[[grime.fact]]
+role = "originated"
+place = "wd:Q122607"   # Bow, London
+date = "200X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Grime_music", quote = "emerged in London in the early 2000s" }, { url = "https://fr.wikipedia.org/wiki/Grime", quote = "dans le quartier de Bow" }]
+
+[[drum-and-bass.fact]]
+role = "originated"
+place = "wd:Q84"   # London
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Drum_and_bass", quote = "emerged in the United Kingdom in the early 1990s" }, { url = "https://fr.wikipedia.org/wiki/Drum_and_bass" }]
+
+[[trance.fact]]
+role = "originated"
+place = "wd:Q1794"   # Frankfurt
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Trance_music", quote = "in Frankfurt, Germany, in the late 1980s and early 1990s" }]
+
+[[trip-hop.fact]]
+role = "originated"
+place = "wd:Q23154"   # Bristol
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Trip_hop", quote = "the Bristol sound scene of the late 1980s and early 1990s" }]
+
+[[free-jazz.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Free_jazz", quote = "developed in the late 1950s and early 1960s" }]
+
+[[traditional-pop-crooners.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Traditional_pop" }]
+note = "1920s–1930s"
+
+[[doo-wop.fact]]
+role = "originated"
+place = "wd:Q4268"   # East Coast of the United States
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Doo-wop" }]
+
+[[native-american-music.fact]]
+role = "originated"
+place = "wd:Q30"   # United States
+date = "../1492"
+sources = [{ url = "https://en.wikipedia.org/wiki/Indigenous_music_of_North_America", quote = "the earliest documentation of Native American music came with the arrival of European explorers" }]
+note = "Only a latest date: far older than European contact"
+
+[[native-american-music.fact]]
+role = "originated"
+place = "wd:Q16"   # Canada
+date = "../1492"
+sources = [{ url = "https://en.wikipedia.org/wiki/Indigenous_music_of_North_America", quote = "the earliest documentation of Native American music came with the arrival of European explorers" }]
+note = "Only a latest date: far older than European contact"
+
+[[quebecois-music.fact]]
+role = "originated"
+place = "wd:Q176"   # Quebec
+date = "1608"
+sources = [{ url = "https://fr.wikipedia.org/wiki/Musique_du_Qu%C3%A9bec", quote = "l'arrivée des premiers colons français en 1608" }]
+note = "The date is the arrival of the first French settlers, who brought the songs"
+
+[[contemporary-classical-20th-century.fact]]
+role = "originated"
+place = "wd:Q1741"   # Vienna
+date = "190X"
+sources = [{ url = "https://en.wikipedia.org/wiki/20th_century_classical_music", quote = "In Vienna, Arnold Schoenberg developed atonality" }, { url = "https://en.wikipedia.org/wiki/Neue_Musik" }]
+note = "The break with tonality, 1907–09"
+
+[[tropicalia.fact]]
+role = "originated"
+place = "wd:Q36947"   # Salvador
+date = "1967/1968"
+sources = [{ url = "https://en.wikipedia.org/wiki/Tropic%C3%A1lia", quote = "the group moved from Salvador (the capital of Bahia) to São Paulo" }]
+note = "Begun by musicians from Bahia; the manifesto album is of 1968"
+
+[[tropicalia.fact]]
+role = "originated"
+place = "wd:Q174"   # São Paulo
+date = "1967/1968"
+sources = [{ url = "https://en.wikipedia.org/wiki/Tropic%C3%A1lia", quote = "the group moved from Salvador (the capital of Bahia) to São Paulo" }]
+note = "Begun by musicians from Bahia; the manifesto album is of 1968"
+
+[[brazilian-rock.fact]]
+role = "originated"
+place = "wd:Q155"   # Brazil
+date = "1957"
+sources = [{ url = "https://en.wikipedia.org/wiki/Brazilian_rock", quote = "the first original Brazilian rock and roll song" }]
+
+[[pagode.fact]]
+role = "originated"
+place = "wd:Q8678"   # Rio de Janeiro
+date = "1975/1979"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pagode", quote = "originated in Rio de Janeiro" }]
+
+[[frevo-maracatu-manguebeat.fact]]
+role = "originated"
+place = "wd:Q48344"   # Recife
+date = "16XX/199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Frevo", quote = "originating from Recife, Pernambuco, Brazil" }]
+note = "Three genres of different ages: maracatu 17th century, frevo by 1907, manguebeat from 1991"
+
+[[funk-carioca.fact]]
+role = "originated"
+place = "wd:Q8678"   # Rio de Janeiro
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Funk_carioca" }]
+note = "Mid-1980s"
+
+[[rock-en-espanol.fact]]
+role = "originated"
+place = "wd:Q96"   # Mexico
+date = "1956"
+sources = [{ url = "https://es.wikipedia.org/wiki/Rock_en_espa%C3%B1ol", quote = "se publicaron alrededor de 1956" }]
+note = "The first recordings with Spanish vocals; it began in several countries at once"
+
+[[rock-en-espanol.fact]]
+role = "originated"
+place = "wd:Q414"   # Argentina
+date = "1956"
+sources = [{ url = "https://es.wikipedia.org/wiki/Rock_en_espa%C3%B1ol", quote = "se publicaron alrededor de 1956" }]
+note = "The first recordings with Spanish vocals; it began in several countries at once"
+
+[[rock-en-espanol.fact]]
+role = "originated"
+place = "wd:Q29"   # Spain
+date = "1956"
+sources = [{ url = "https://es.wikipedia.org/wiki/Rock_en_espa%C3%B1ol", quote = "se publicaron alrededor de 1956" }]
+note = "The first recordings with Spanish vocals; it began in several countries at once"
+
+[[latin-pop.fact]]
+role = "originated"
+place = "wd:Q29"   # Spain
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Latin_pop", quote = "Julio Iglesias or Roberto Carlos produced in the 1970s" }]
+note = "Approximate: many places at once; these are the countries of the two singers who defined it"
+
+[[latin-pop.fact]]
+role = "originated"
+place = "wd:Q155"   # Brazil
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Latin_pop", quote = "Julio Iglesias or Roberto Carlos produced in the 1970s" }]
+note = "Approximate: many places at once; these are the countries of the two singers who defined it"
+
+[[joropo-musica-llanera.fact]]
+role = "originated"
+place = "wd:Q141501"   # Llanos
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Joropo", quote = "It originated in the Llanos of Colombia and Venezuela 300 years ago" }]
+
+[[uruguayan-candombe-murga-song.fact]]
+role = "originated"
+place = "wd:Q1335"   # Montevideo
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Uruguayan_Carnival", quote = "to the rhythm of the drums of Candombe music" }]
+note = "The date is candombe, the oldest part"
+
+[[murga.fact]]
+role = "originated"
+place = "wd:Q1335"   # Montevideo
+date = "1906"
+sources = [{ url = "https://es.wikipedia.org/wiki/Murga", quote = "la primera murga en tierras sudamericanas" }]
+note = "Derived from the chirigota of Cádiz"
+
+[[timba-cuban-rumba.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Cuban_rumba", quote = "mainly in urban Havana and Matanzas, during the late 19th century" }]
+note = "The date is rumba; timba is of the late 1980s"
+
+[[timba-cuban-rumba.fact]]
+role = "originated"
+place = "wd:Q272471"   # Matanzas
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Cuban_rumba", quote = "mainly in urban Havana and Matanzas, during the late 19th century" }]
+note = "The date is rumba; timba is of the late 1980s"
+
+[[steelpan.fact]]
+role = "originated"
+place = "wd:Q128323"   # Trinidad
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Steelpan", quote = "developed in Trinidad and Tobago during the 1930s and 1940s" }]
+
+[[ye-ye-french-pop.fact]]
+role = "originated"
+place = "wd:Q142"   # France
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/French_pop_music", quote = "which originated in France during the 1960s" }]
+
+[[copla.fact]]
+role = "originated"
+place = "wd:Q5783"   # Andalusia
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Copla_(music)", quote = "it flourished in the 1930s and 1940s" }]
+
+[[scottish-traditional.fact]]
+role = "originated"
+place = "wd:Q22"   # Scotland
+date = "14XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Scotland", quote = "The earliest mention of bagpipes in Scotland dates to the 15th century" }]
+note = "The first mention of the pipes; the songs may be older"
+
+[[english-folk-revival.fact]]
+role = "originated"
+place = "wd:Q21"   # England
+date = "189X"
+sources = [{ url = "https://en.wikipedia.org/wiki/English_folk_song", quote = "From the late 19th century there were a series of movements" }]
+note = "The first revival; the second followed after 1945"
+
+[[krautrock.fact]]
+role = "originated"
+place = "wd:Q713750"   # West Germany
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Krautrock" }]
+
+[[russian-rock.fact]]
+role = "originated"
+place = "wd:Q15180"   # Soviet Union
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music_in_Russia", quote = "originated in the Soviet Union in the 1960s" }]
+
+[[soviet-estrada.fact]]
+role = "originated"
+place = "wd:Q15180"   # Soviet Union
+date = "193X"
+sources = [{ url = "https://www.wikidata.org/wiki/Q107539904" }]
+
+[[ukrainian-music.fact]]
+role = "originated"
+place = "wd:Q1899"   # Kyiv
+date = "10XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ukraine", quote = "Starting from the mid-11th century" }]
+note = "The date is Kyivan chant, the first local school; folk song may be older"
+
+[[hungarian-folk-tanchaz.fact]]
+role = "originated"
+place = "wd:Q1781"   # Budapest
+date = "1972"
+sources = [{ url = "https://hu.wikipedia.org/wiki/T%C3%A1nch%C3%A1zmozgalom", quote = "megnyílt Budapesten az első táncház" }]
+note = "The dance-house revival; the village music is older"
+
+[[turbo-folk-novokomponovana.fact]]
+role = "originated"
+place = "wd:Q403"   # Serbia
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Turbo-folk", quote = "initially developed in Serbia during the 1990s" }]
+
+[[novokomponovana.fact]]
+role = "originated"
+place = "wd:Q403"   # Serbia
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Serbia", quote = "During the 70s Serbian folk music started to use elements from oriental music" }, { url = "https://sr.wikipedia.org/sr-el/%D0%9D%D0%BE%D0%B2%D0%BE%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0_%D0%BC%D1%83%D0%B7%D0%B8%D0%BA%D0%B0" }]
+
+[[sevdah.fact]]
+role = "originated"
+place = "wd:Q225"   # Bosnia and Herzegovina
+date = "1475~"
+sources = [{ url = "https://en.wikipedia.org/wiki/Sevdalinka", quote = "believed to date to around 1475" }]
+note = "The earliest song; the genre took shape under Ottoman rule"
+
+[[georgian-polyphony-song.fact]]
+role = "originated"
+place = "wd:Q230"   # Georgia
+date = "../03XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Georgia_(country)", quote = "polyphony in Georgian music predates the introduction of Christianity in Georgia" }]
+note = "Only a latest date: before the 4th century"
+
+[[egyptian-popular-music.fact]]
+role = "originated"
+place = "wd:Q85"   # Cairo
+date = "192X/194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Shaabi_(Egyptian_musical_style)", quote = "Shaabi originated in Cairo from the 1920s to the 1940s" }]
+note = "The date is shaabi"
+
+[[khaleeji-gulf-music.fact]]
+role = "originated"
+place = "wd:Q817"   # Kuwait
+date = "1850/1903"
+sources = [{ url = "https://en.wikipedia.org/wiki/Sawt_(music)", quote = "established in Kuwait by the poet, composer, singer and oud player" }, { url = "https://en.wikipedia.org/wiki/Kuwaiti_music", quote = "Kuwait pioneered contemporary Khaliji music" }]
+note = "The date is sawt, credited to Abdallah al-Faraj (1836–1901/03)"
+
+[[iraqi-maqam-iraqi-music.fact]]
+role = "originated"
+place = "wd:Q1530"   # Baghdad
+date = "07XX/12XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Iraqi_maqam", quote = "can be traced as far back as the Abbasid Caliphate" }]
+
+[[mizrahi-music.fact]]
+role = "originated"
+place = "wd:Q801"   # Israel
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Mizrahi_music", quote = "The Muzika Mizrahit movement started in the 1950s" }]
+
+[[kurdish-music.fact]]
+role = "originated"
+place = "wd:Q41470"   # Kurdistan
+sources = [{ url = "https://en.wikipedia.org/wiki/Dengb%C3%AAj" }]
+note = "No sourced date: an old sung tradition with no known beginning"
+
+[[kabyle-music.fact]]
+role = "originated"
+place = "wd:Q46178"   # Kabylia
+sources = [{ url = "https://fr.wikipedia.org/wiki/Musique_kabyle", quote = "La musique traditionnelle de Kabylie est l'achewiq" }]
+note = "No sourced date for the tradition; modern groups date from the 1970s"
+
+[[moroccan-popular-music.fact]]
+role = "originated"
+place = "wd:Q7903"   # Casablanca
+date = "1969"
+sources = [{ url = "https://en.wikipedia.org/wiki/Nass_El_Ghiwane", quote = "a musical group established in 1969 in Casablanca, Morocco" }]
+note = "The date is Nass El Ghiwane, who began the modern style; older chaabi is undated"
+
+[[gnawa.fact]]
+role = "originated"
+place = "wd:Q1028"   # Morocco
+date = "15XX/16XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Gnawa_music", quote = "Emerging in the 16th and 17th centuries" }]
+note = "From enslaved West Africans"
+
+[[afghan-music.fact]]
+role = "originated"
+place = "wd:Q5838"   # Kabul
+date = "186X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Classical_music_of_Afghanistan", quote = "the royal court in Kabul in the 1860s" }]
+note = "The date is the court music; folk music is older"
+
+[[kwaito.fact]]
+role = "originated"
+place = "wd:Q217426"   # Soweto
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Kwaito", quote = "emerged in Soweto, Johannesburg, South Africa, between the late 1980s and 1990s" }]
+
+[[zimbabwean-music.fact]]
+role = "originated"
+place = "wd:Q954"   # Zimbabwe
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Chimurenga_music", quote = "popular music genre coined and popularized by Thomas Mapfumo" }]
+note = "The date is chimurenga; mbira music is much older"
+
+[[ivorian-music.fact]]
+role = "originated"
+place = "wd:Q1515"   # Abidjan
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ivory_Coast", quote = "comes from the early 1990s when university students" }]
+note = "The date is zouglou"
+
+[[cameroonian-music.fact]]
+role = "originated"
+place = "wd:Q132830"   # Douala
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Makossa", quote = "The style began to take shape in the 1950s" }]
+note = "The date is makossa"
+
+[[hiplife-ghanaian-pop.fact]]
+role = "originated"
+place = "wd:Q117"   # Ghana
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Hiplife" }]
+
+[[angolan-music.fact]]
+role = "originated"
+place = "wd:Q3897"   # Luanda
+date = "1947"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ngola_Ritmos", quote = "was a musical group created in 1947" }]
+note = "The date is Ngola Ritmos, who began modern Angolan music"
+
+[[marrabenta-mozambican-music.fact]]
+role = "originated"
+place = "wd:Q3889"   # Maputo
+date = "193X/194X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Marrabenta", quote = "during the 1930s and 1940s" }]
+
+[[malagasy-music.fact]]
+role = "originated"
+place = "wd:Q1019"   # Madagascar
+date = "../05XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Madagascar", quote = "Over 1500 years ago, the earliest settlers from Indonesia" }]
+note = "Approximate: the date is the first settlers, who brought the valiha"
+
+[[tuareg-desert-blues.fact]]
+role = "originated"
+place = "wd:Q6583"   # Sahara
+date = "1979"
+sources = [{ url = "https://en.wikipedia.org/wiki/Desert_blues", quote = "who formed their group in 1979" }]
+note = "Tinariwen, formed in exile in Libya and Algeria"
+
+[[bongo-flava.fact]]
+role = "originated"
+place = "wd:Q1960"   # Dar es Salaam
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Bongo_Flava", quote = "The genre was developed in the 1990s" }]
+
+[[taarab.fact]]
+role = "originated"
+place = "wd:Q1774"   # Zanzibar
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Taarab" }]
+note = "Late 19th century"
+
+[[nubian-music.fact]]
+role = "originated"
+place = "wd:Q135028"   # Nubia
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Sudan" }]
+note = "No sourced date: an old tradition with no known beginning"
+
+[[tamil-film-music.fact]]
+role = "originated"
+place = "wd:Q1352"   # Chennai
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Kalidas_(film)", quote = "with some Tamil songs featured in the beginning, middle, and end" }]
+note = "The first Tamil songs in a film, 1931, shot in Bombay; the industry settled in Madras"
+
+[[pakistani-pop-rock.fact]]
+role = "originated"
+place = "wd:Q843"   # Pakistan
+date = "1966"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pakistani_popular_music", quote = "sang the first South Asian pop song \"Ko-Ko-Korina\"" }]
+
+[[nepali-music.fact]]
+role = "originated"
+place = "wd:Q3037"   # Kathmandu
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Adhunik_Geet", quote = "a genre of Nepali music, which emerged in the 1950s" }]
+note = "The date is adhunik geet, spread by Radio Nepal; folk music is older"
+
+[[chinese-traditional-instrumental.fact]]
+role = "originated"
+place = "wd:Q956"   # Beijing
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Guoyue", quote = "Institute for the Improvement of National Music" }, { url = "https://en.wikipedia.org/wiki/Erhu", quote = "in the 1920s, Liu Tianhua introduced the erhu to Beijing" }]
+note = "The modern solo tradition; the instruments are much older"
+
+[[japanese-traditional-taiko-shamisen-koto-shakuhachi.fact]]
+role = "originated"
+place = "wd:Q34600"   # Kyoto
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Koto_(instrument)", quote = "Yatsuhashi was a gifted blind musician from Kyoto" }]
+note = "The date is solo koto music; group taiko dates from 1951"
+
+[[okinawan-music.fact]]
+role = "originated"
+place = "wd:Q608415"   # Shuri
+date = "13XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Ryukyuan_music", quote = "omoro was derived from the kwēna form in the 14th century" }]
+note = "The court of the Ryukyu Kingdom"
+
+[[korean-traditional-pansori-gugak.fact]]
+role = "originated"
+place = "wd:Q18097"   # Korea
+date = "1650/1699"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pansori", quote = "originated in the late 17th century during the Joseon Dynasty" }]
+note = "The date is pansori, which grew up in the Honam region; court music is older"
+
+[[trot.fact]]
+role = "originated"
+place = "wd:Q18097"   # Korea
+date = "192X/193X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Trot_(music)", quote = "Originating during the Japanese occupation of Korea" }, { url = "https://fr.wikipedia.org/wiki/Trot_(genre_musical)" }]
+
+[[vietnamese-music.fact]]
+role = "originated"
+place = "wd:Q1858"   # Hanoi
+date = "1938"
+sources = [{ url = "https://vi.wikipedia.org/wiki/T%C3%A2n_nh%E1%BA%A1c", quote = "đánh dấu sự hình thành của Tân nhạc Việt Nam" }]
+note = "The date is modern song (tân nhạc)"
+
+[[gamelan-java-bali.fact]]
+role = "originated"
+place = "wd:Q3757"   # Java
+date = "17XX"
+sources = [{ ref = "church-other-classical-musics", locator = "chapter 2", quote = "The documented history of the modern gamelan begins" }]
+note = "The modern gamelan; ensembles are carved at Borobudur in the 8th century"
+
+[[cambodian-music.fact]]
+role = "originated"
+place = "wd:Q1850"   # Phnom Penh
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Cambodia", quote = "Starting in the late 1950s, Head of State Norodom Sihanouk" }]
+note = "Modern song; court music has its own genre"
+
+[[maori-music.fact]]
+role = "originated"
+place = "wd:Q664"   # New Zealand
+date = "../17XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/M%C4%81ori_music", quote = "since the 19th-century European colonisation of New Zealand" }]
+note = "Only a latest date: older than European contact"
+
+[[australian-country-bush-ballad.fact]]
+role = "originated"
+place = "wd:Q408"   # Australia
+date = "1788"
+sources = [{ url = "https://en.wikipedia.org/wiki/Australian_country_music", quote = "the songs sung by the convicts" }]
+note = "Bush song; the modern country style began with Tex Morton in the 1930s"
+
+[[new-zealand-pop-rock.fact]]
+role = "originated"
+place = "wd:Q23661"   # Wellington
+date = "1955"
+sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music_in_New_Zealand", quote = "Rock music began in New Zealand in 1955" }]
