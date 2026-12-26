@@ -139,6 +139,9 @@ def main(out=None):
             need |= {c["artist"][3:] for c in a.get("connection", []) if str(c.get("artist", "")).startswith("wd:")}
     for g in cur.genres.values():
         need |= {f["place"][3:] for f in g.get("fact", []) if str(f.get("place", "")).startswith("wd:")}
+    for pid, p in cur.places.items():         # our own places (a demolished house) lie in Wikidata ones
+        if pid.startswith("mm:"):
+            need |= {x["place"][3:] for x in p.get("parent", []) if str(x.get("place", "")).startswith("wd:")}
     I.items(cache, sorted(need))
     anc = I.all_ancestors(cache, sorted({f["qid"] for r in ident.values() for f in r["facts"]
                                          if f["kind"] == "place" and f["qid"] and not f["qid"].startswith("osm:")} |
@@ -167,6 +170,25 @@ def main(out=None):
                     d.x("INSERT OR IGNORE INTO place_parent (place_id, parent_id, relation) VALUES (?,?,?)",
                         pid, par, "country" if p in items.get(p, {}).get("up", []) else "admin")
         return pid
+
+    def own_place(pid):
+        """A place of our own, from curation/places/ (mm:…); None when it has no file or no coordinates."""
+        p = cur.places.get(pid)
+        if pid in d.places or not p or "lat" not in p:
+            return pid if pid in d.places else None
+        d.places.add(pid)
+        d.x("INSERT INTO place (id, name, precision, precision_origin, lat, lon, radius_m, exists_edtf, note) "
+            "VALUES (?,?,?,'curated',?,?,?,?,?)", pid, p["name"], p["precision"], p["lat"], p["lon"], p.get("radius_m"),
+            p.get("exists"), p.get("note"))
+        for x in p.get("parent", []):
+            par = place(x["place"][3:]) if x["place"].startswith("wd:") else own_place(x["place"])
+            if par:
+                d.x("INSERT OR IGNORE INTO place_parent (place_id, parent_id, relation) VALUES (?,?,?)",
+                    pid, par, x.get("relation", "admin"))
+        return pid
+
+    def curated_place(p):
+        return place(p[3:]) if p.startswith("wd:") else own_place(p) if p.startswith("mm:") else p if p in d.places else None
 
     def artist(qid=None, name=None):
         aid = "wd:" + qid if qid else "mm:" + slug(name)
@@ -220,7 +242,7 @@ def main(out=None):
             continue
         for f in a.get("fact", []):
             p = str(f.get("place", ""))
-            pid = place(p[3:]) if p.startswith("wd:") else (p if p in d.places else None)
+            pid = curated_place(p)
             if not pid or f.get("role") not in CU.ROLES:
                 continue
             fid = hid("fact", aid, f["role"], pid)
@@ -277,7 +299,7 @@ def main(out=None):
             gid, g.get("name", key), g.get("region"), g.get("origin"))
         for f in g.get("fact", []):
             p = str(f.get("place", ""))
-            pid = place(p[3:]) if p.startswith("wd:") else None
+            pid = curated_place(p)
             if not pid:
                 continue
             edtf = f.get("date")
@@ -290,6 +312,10 @@ def main(out=None):
                 if s.get("url"):
                     d.x("INSERT OR IGNORE INTO fact_source (fact_id, source_id, quote) VALUES (?,?,?)",
                         fid, d.source(s["url"], "wikidata" if "wikidata.org" in s["url"] else "wikipedia"), s.get("quote"))
+                elif s.get("ref") in cur.sources:                             # a book in curation/sources.toml
+                    b = cur.sources[s["ref"]]
+                    d.x("INSERT OR IGNORE INTO fact_source (fact_id, source_id, locator, quote) VALUES (?,?,?,?)",
+                        fid, d.source(b["citation"], b.get("kind", "publication")), s.get("locator", ""), s.get("quote"))
     # genres of the musicians read, from the seed list (by Wikidata id or by name)
     names = {r["subject"].lower(): q for q, r in ident.items()}
     for s in cur.seed:
