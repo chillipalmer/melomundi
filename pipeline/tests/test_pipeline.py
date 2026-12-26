@@ -1562,3 +1562,27 @@ def test_no_musician_facts_on_whole_continents():
     import build_v2 as B
     assert {"Q46", "Q15", "Q48", "Q49", "Q18"} <= B.CONTINENTS
     assert not {"Q408", "Q51", "Q21195"} & B.CONTINENTS   # Australia the country, Antarctica, Scandinavia
+
+
+def test_vague_regions_give_way_to_precise_places():
+    import build_v2 as B
+    with tempfile.TemporaryDirectory() as t:
+        d = B.DB(os.path.join(t, "x.sqlite"))
+        d.db.execute("PRAGMA foreign_keys = OFF")
+        for fid, who, role, place, status, origin in [
+                ("a", "wd:Q1", "performed", "wd:Q21195", "accepted", "harvest"),    # Scandinavia, and Oslo
+                ("b", "wd:Q1", "performed", "wd:Q585", "accepted", "harvest"),
+                ("c", "wd:Q1", "lived", "wd:Q21195", "accepted", "harvest"),        # another role: all there is
+                ("d", "wd:Q2", "performed", "wd:Q21195", "accepted", "harvest"),    # two regions, nothing finer
+                ("e", "wd:Q2", "performed", "wd:Q12585", "accepted", "harvest"),
+                ("f", "wd:Q3", "performed", "wd:Q21195", "accepted", "harvest"),    # the finer one is rejected
+                ("g", "wd:Q3", "performed", "wd:Q585", "rejected", "harvest"),
+                ("h", "wd:Q4", "performed", "wd:Q21195", "accepted", "curated"),    # confirmed by hand
+                ("i", "wd:Q4", "performed", "wd:Q585", "accepted", "harvest"),
+                ("j", "wd:Q5", "performed", "wd:Q21195", "accepted", "harvest"),    # London is not in Scandinavia
+                ("k", "wd:Q5", "performed", "wd:Q84", "accepted", "harvest")]:
+            d.x("INSERT INTO fact (id, subject_kind, subject_id, role, place_id, status, origin) VALUES (?,'artist',?,?,?,?,?)",
+                fid, who, role, place, status, origin)
+        assert B.vague(d, {"Q585": {"Q20"}, "Q84": {"Q145"}}) == 1
+        assert {i for i, in d.x("SELECT id FROM fact")} == set("bcdefghijk")
+        d.db.close()

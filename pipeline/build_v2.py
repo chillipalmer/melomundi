@@ -36,11 +36,112 @@ TYPES = dict(CU.CONNECTION_TYPES, family=("related", "sym"))
 # Americas, Africa, Oceania, Eurasia, the Australian continent. A genre can still originate in one. Antarctica
 # stays: it has no country or town to name instead.
 CONTINENTS = {"Q46", "Q49", "Q18", "Q48", "Q828", "Q15", "Q55643", "Q5401", "Q3960"}
+# regions of several countries, with the countries in them: a musician's fact there goes when the same musician has a
+# more precise place inside it in the same role (Scandinavia and Oslo), and stays when it is all there is of it
+# ("toured Scandinavia", and a concert in London). Ireland, Korea and Palestine are not vague.
+REGIONS = {k: set(v.split()) for k, v in {
+    "Q12585":  # Latin America
+        "Q414 Q298 Q739 Q77 Q419 Q750 Q736 Q733 Q717 Q96 Q241 Q786 Q1183 Q800 Q804 Q774 Q811 Q783 Q792 Q155 "
+        "Q790",
+    "Q653884":  # Hispanic America
+        "Q414 Q298 Q739 Q77 Q419 Q750 Q736 Q733 Q717 Q96 Q241 Q786 Q1183 Q800 Q804 Q774 Q811 Q783 Q792",
+    "Q27611":  # Central America
+        "Q800 Q804 Q774 Q811 Q783 Q792 Q242",
+    "Q664609":  # the Caribbean
+        "Q766 Q241 Q786 Q790 Q754 Q244 Q778 Q769 Q757 Q760 Q784 Q781 Q763 Q1183 Q17054 Q17012 Q25279 Q21203 "
+        "Q5785",
+    "Q166131":  # the Antilles
+        "Q766 Q241 Q786 Q790 Q754 Q244 Q778 Q769 Q757 Q760 Q784 Q781 Q763 Q1183 Q17054 Q17012 Q25279 Q21203 "
+        "Q5785",
+    "Q21195":  # Scandinavia
+        "Q34 Q20 Q35",
+    "Q52062":  # the Nordic countries
+        "Q34 Q20 Q35 Q33 Q189 Q223 Q4628",
+    "Q39731":  # the Baltic states
+        "Q191 Q211 Q37",
+    "Q805727":  # the Baltics
+        "Q191 Q211 Q37",
+    "Q23522":  # the Balkans
+        "Q403 Q225 Q224 Q219 Q41 Q221 Q222 Q1246 Q236 Q215 Q218",
+    "Q18869":  # the Caucasus
+        "Q399 Q227 Q230",
+    "Q466039":  # continental Europe
+        "Q142 Q31 Q55 Q32 Q183 Q40 Q39 Q347 Q235 Q28 Q36 Q213 Q214 Q215 Q218 Q219 Q212 Q184 Q217 Q159 Q191 "
+        "Q211 Q37 Q38 Q29 Q45 Q41 Q233 Q229 Q228 Q238 Q237 Q222 Q221 Q236 Q403 Q225 Q224 Q1246 Q34 Q20 Q35 "
+        "Q33",
+    "Q27468":  # Eastern Europe
+        "Q36 Q213 Q214 Q28 Q218 Q219 Q212 Q184 Q217 Q159 Q191 Q211 Q37",
+    "Q27496":  # Western Europe
+        "Q142 Q31 Q55 Q32 Q183 Q40 Q39 Q347 Q235 Q145 Q27",
+    "Q27509":  # Central Europe
+        "Q183 Q40 Q39 Q347 Q28 Q36 Q213 Q214 Q215",
+    "Q27479":  # Northern Europe
+        "Q34 Q20 Q35 Q33 Q189 Q223 Q4628 Q191 Q211 Q37 Q145 Q27",
+    "Q27449":  # Southern Europe
+        "Q38 Q29 Q45 Q41 Q233 Q229 Q228 Q238 Q237 Q222 Q221 Q236 Q403 Q225 Q224 Q1246 Q215 Q219",
+    "Q7204":  # the Middle East
+        "Q79 Q801 Q822 Q858 Q810 Q219060 Q796 Q794 Q43 Q851 Q878 Q817 Q846 Q398 Q842 Q805 Q229",
+    "Q48214":  # the Near East
+        "Q79 Q801 Q822 Q858 Q810 Q219060 Q796 Q794 Q43 Q851 Q878 Q817 Q846 Q398 Q842 Q805 Q229",
+    "Q143487":  # the Arab world
+        "Q79 Q822 Q858 Q810 Q219060 Q796 Q851 Q878 Q817 Q846 Q398 Q842 Q805 Q1028 Q262 Q948 Q1016 Q1049 "
+        "Q40362",
+    "Q27381":  # North Africa
+        "Q1028 Q262 Q948 Q1016 Q79 Q1049 Q40362",
+    "Q4412":  # West Africa
+        "Q1033 Q117 Q1041 Q1008 Q1014 Q1006 Q1032 Q912 Q945 Q962 Q965 Q1005 Q1011 Q1007 Q1044 Q1025",
+    "Q27407":  # East Africa
+        "Q114 Q924 Q1036 Q1037 Q967 Q115 Q986 Q977 Q1045 Q958 Q1020 Q1019 Q1027 Q1042 Q970 Q1029 Q953 Q954",
+    "Q27394":  # Southern Africa
+        "Q258 Q1013 Q1030 Q1050 Q963 Q954 Q953 Q1029 Q916 Q1020",
+    "Q27433":  # Central Africa
+        "Q974 Q971 Q1000 Q1009 Q983 Q929 Q657 Q1039 Q916",
+    "Q132959":  # sub-Saharan Africa
+        "Q1033 Q117 Q1041 Q1008 Q1014 Q1006 Q1032 Q912 Q945 Q962 Q965 Q1005 Q1011 Q1007 Q1044 Q1025 Q114 Q924 "
+        "Q1036 Q1037 Q967 Q115 Q986 Q977 Q1045 Q958 Q1020 Q1019 Q1027 Q1042 Q970 Q1029 Q953 Q954 Q258 Q1013 "
+        "Q1030 Q1050 Q963 Q916 Q974 Q971 Q1000 Q1009 Q983 Q929 Q657 Q1039 Q1049",
+    "Q11708":  # Southeast Asia
+        "Q252 Q928 Q869 Q833 Q334 Q836 Q574 Q819 Q881 Q424 Q921",
+    "Q27231":  # East Asia
+        "Q17 Q148 Q884 Q423 Q865 Q711 Q8646 Q14773",
+    "Q27275":  # Central Asia
+        "Q232 Q265 Q813 Q874 Q863",
+    "Q771405":  # South Asia
+        "Q668 Q843 Q902 Q854 Q837 Q917 Q826 Q889",
+    "Q45256":  # Australasia
+        "Q408 Q664 Q691",
+    "Q35942":  # Polynesia
+        "Q664 Q683 Q672 Q678 Q30971 Q782",
+    "Q98":  # the Pacific
+        "Q664 Q683 Q672 Q678 Q30971 Q782 Q691 Q685 Q686 Q712 Q695 Q710",
+}.items()}
 GROUP = {"Q215380", "Q2088357", "Q5741069", "Q9212979", "Q281643"}
 
 
 def hid(*parts):
     return hashlib.sha1("|".join(str(p) for p in parts).encode()).hexdigest()[:16]
+
+
+def vague(d, anc):
+    """Drop a musician's fact in one of REGIONS when a fact in the same role names a place inside that region. As in
+    redundant(), a fact confirmed in curation stays, and a rejected precise one counts for nothing."""
+    facts = {}
+    for fid, sub, role, pid, status, origin in d.x("SELECT id, subject_id, role, place_id, status, origin FROM fact "
+                                                   "WHERE subject_kind = 'artist' AND place_id IS NOT NULL"):
+        facts.setdefault((sub, role), []).append((fid, pid[3:] if pid.startswith("wd:") else pid, status, origin))
+    drop = []
+    for fs in facts.values():
+        wide = [(fid, q) for fid, q, _, origin in fs if q in REGIONS and origin == "harvest"]
+        if wide:
+            inside = set()                        # every precise place, with all it lies in
+            for _, q, status, _ in fs:
+                if q not in REGIONS and status != "rejected":
+                    inside |= {q} | set(anc.get(q, ()))
+            drop += [fid for fid, q in wide if REGIONS[q] & inside]
+    for fid in drop:
+        d.x("DELETE FROM fact_source WHERE fact_id = ?", fid)
+        d.x("DELETE FROM fact WHERE id = ?", fid)
+    return len(drop)
 
 
 def misplaced(db, known, km=50):
@@ -290,6 +391,7 @@ def main(out=None):
                             "(from_id = ? AND to_id = ? AND ? = 'sym'))", ctype, x, y, y, x, direction).rowcount
 
     nred = redundant(d, anc)
+    nvague = vague(d, anc)
 
     # genres and their checked origins
     for key, g in cur.genres.items():
@@ -329,7 +431,7 @@ def main(out=None):
                              f"  {name} ({pid}): {dist} km off, {n} facts" for dist, pid, name, n in wrong))
     n = lambda t: d.x(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
     print(f"database: {len(ident)} musicians read; {n('artist')} artists, {n('place')} places, {n('fact')} facts, "
-          f"{n('connection')} connections ({nred} facts dropped as a wider place of another, {ncont} on whole continents, {ncf} curated facts, {ncc} curated links, {nrej} rejected by curation)",
+          f"{n('connection')} connections ({nred} facts dropped as a wider place of another, {ncont} on whole continents, {nvague} in vague regions with a place inside them, {ncf} curated facts, {ncc} curated links, {nrej} rejected by curation)",
           flush=True)
 
 
