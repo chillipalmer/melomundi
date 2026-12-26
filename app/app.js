@@ -72,7 +72,8 @@ const fold = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase
 const nameOf = id => (D.A.get(id) || D.O.get(id) || D.G.get(id) || D.P.get(id) || {}).name || (D.W.get(id) || {}).title || id;
 
 // ---------------------------------------------------------------- filters
-const inTime = (lo, hi) => (lo == null && hi == null) ? S.undated : (hi ?? lo) >= S.y0 && (lo ?? hi) <= S.y1;
+// the slider starts at 1400: at its lowest it takes in everything earlier too
+const inTime = (lo, hi) => (lo == null && hi == null) ? S.undated : (S.y0 <= DEF.y0 || (hi ?? lo) >= S.y0) && (lo ?? hi) <= S.y1;
 const inGenre = id => !S.genre || (D.A.get(id)?.genres || []).includes(S.genre);
 const ROLE_COLOR = { born: "--born", died: "--died", lived: "--lived", performed: "--performed", formed: "--born", based: "--lived",
                      originated: "--genre", about: "--song", origin: "--lived", active: "--lived", dissolved: "--died" };
@@ -249,7 +250,7 @@ $("#layers").addEventListener("click", e => { const k = e.target.dataset.sub; if
 
 function years() {
   let a = +$("#y0").value, b = +$("#y1").value; if (a > b) [a, b] = [b, a];
-  S.y0 = a; S.y1 = b; $("#yrs").textContent = `${a} – ${b}`;
+  S.y0 = a; S.y1 = b; $("#yrs").textContent = `${a <= DEF.y0 ? "before " : ""}${a} – ${b}`;
 }
 for (const id of ["#y0", "#y1"]) $(id).addEventListener("input", () => { years(); refreshSoon(); });
 let rt = null; const refreshSoon = () => { clearTimeout(rt); rt = setTimeout(refresh, 60); };
