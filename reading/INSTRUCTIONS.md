@@ -18,6 +18,19 @@ List **every fact the article states about S** of the kinds below, one JSON obje
 - `date`: as written in or near that sentence, or "".
 - Only what the article states. Do not add what you know from elsewhere. When unsure, leave it out: a missing fact costs less than a wrong one.
 
+## Who counts as a musician
+
+Melomundi maps people known mainly as musicians (they have performed music live), and people who wrote the
+music or the words that others perform. An actor who sometimes sings on Broadway or in a film is not a
+musician (Meryl Streep); a singer who also acts is (Julie Andrews, Yves Montand). Do not be strict: when in
+doubt, they count.
+
+- If the article shows that S is plainly not one (an actor, a cleric, an aristocrat, a novelist), write an
+  empty output file.
+- Leave out people links to someone who is plainly not one: an actor in the cast, a television host, a
+  footballer singing one duet, a politician, S's acting or drawing teacher. Librettists, lyricists and poets
+  whose words were set or sung stay, and so do choreographers and impresarios who made works with S.
+
 ## Places (kind "place")
 
 Only named geographic places where **S** was: a country, region, city, town, neighbourhood, street or address, or a building or venue (concert hall, theatre, club, church, school, conservatory, studio, hospital, house). Give the most specific place the sentence names, and if it names both a venue and its city, give both as separate lines.
