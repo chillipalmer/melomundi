@@ -7,6 +7,7 @@ For each fact:
 - otherwise Wikidata's search, in the sentence's language then in English; the first result of the
   right kind is taken (a place has coordinates; a person is a human; a band is a group), and the
   fact is marked "searched" so the check page can show it was a guess;
+- no match, but the same article ties the musician to someone of that name: that person ("same name");
 - no match: kept with its name as written, marked "unidentified".
 
 Then the checks that need the identity:
@@ -311,6 +312,51 @@ def kind_ok(fact, it, searched=False):
     return human or group
 
 
+def same_name(facts, cache):
+    """A name that found nothing is whoever the same article already ties to the musician under that name:
+    J Dilla linked in one sentence of Bilal's article and only named in another is one person, not a second
+    entry mm:j-dilla. The search misses them when the plain name is another article's title (Nirvana, the
+    belief), or when the person is no musician (Mina's guest Javier Zanetti). Names count both ways: someone
+    only named here, whose own article links this musician, is that person too. Two people of one name (Violeta
+    Parra's son and grandson, both Angel Parra) are left as they are. Returns how many facts it matched."""
+    known = {}                                    # musician -> {folded name: items}
+
+    def names(q, sure, *read):
+        it = cache["items"].get(q, {})
+        own = {C.fold(x) for x in [it.get("label") or "", *(it.get("labels") or {}).values()] if x and x != q}
+        if not sure:                              # itself a search result: only by its full name ("Stan",
+            return {n for n in own if " " in n}   # Carl Perkins' son, is not MC Stan)
+        # a name as read counts only if the item carries it: links can lead elsewhere (a drummer to his band)
+        return own | {C.fold(n) for n in read if n and name_ok({"kind": "person", "name": n}, it)}
+
+    def add(s, q, ns):
+        for n in ns - {""}:
+            known.setdefault(s, {}).setdefault(n, set()).add(q)
+
+    subject = {f["_s"]: f["subject"] for f in facts}
+    for f in facts:
+        if f["kind"] == "person" and f["qid"] and not f.get("drop") and f["qid"] != f["_s"]:
+            sure = f["how"] != "searched"
+            add(f["_s"], f["qid"], names(f["qid"], sure, f["name"], f.get("latin")))
+            if f["qid"] in subject:
+                add(f["qid"], f["_s"], names(f["_s"], sure, subject[f["_s"]]))
+    n = 0
+    for f in facts:
+        if f["kind"] != "person" or f["qid"] or f["how"] != "unidentified" or f.get("drop"):
+            continue
+        k = known.get(f["_s"], {})
+        hits = k.get(C.fold(f["name"]), set()) | (k.get(C.fold(f["latin"]), set()) if f.get("latin") else set())
+        if len(hits) != 1:
+            continue
+        q = next(iter(hits))
+        if f["role"] == "family" and q not in cache["items"].get(f["_s"], {}).get("kin", []):
+            continue                              # relatives share names: Nana Caymmi's son João Gilberto is
+            # not the singer she performed with; only a relative Wikidata records
+        f["qid"], f["how"] = q, "same name"
+        n += 1
+    return n
+
+
 def main(path=None, prefix="core"):
     """prefix names the outputs: <prefix>_identified.json and <prefix>_dropped.jsonl (books: "book")."""
     path = path or os.path.join(C.OUT, "core_facts.jsonl")
@@ -572,20 +618,30 @@ def main(path=None, prefix="core"):
     # a teacher who died before they were five
     TOGETHER = {"collaborated", "played_with", "teacher_of", "student_of", "member_of", "has_member"}
     items(cache, sorted({f["_s"] for f in facts} | {f["qid"] for f in facts if f["qid"] and f["kind"] == "person"}))
-    for f in facts:
+
+    def apart(f):                                 # never alive at the same time, or not at the fact's date
         if f["kind"] != "person" or f["role"] not in TOGETHER or not f["qid"] or f.get("drop"):
-            continue
+            return False
         b1, d1 = (cache["items"].get(f["_s"], {}).get("life") or [None, None])
         b2, d2 = (cache["items"].get(f["qid"], {}).get("life") or [None, None])
         y = re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", f.get("date") or "")
         y = int(y.group(1)) if y else None
-        if (d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or \
-           (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or \
-           (y and ((d1 and y > d1) or (d2 and y > d2))):
+        return bool((d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or
+                    (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or
+                    (y and ((d1 and y > d1) or (d2 and y > d2))))
+
+    for f in facts:
+        if apart(f):
             if f["how"] == "searched":           # the person is real, the match is not (Shankar's teacher
                 f["qid"], f["how"] = None, "unidentified"   # "Khan" is not Genghis Khan): keep the name
             else:
                 f["drop"] = "not alive at the same time"
+    # after that check, so that only facts that stand say who a name is, and nobody loses their last link
+    n = same_name(facts, cache)
+    print(f"{n} names are people the same musician is already tied to", flush=True)
+    for f in facts:
+        if f["how"] == "same name" and apart(f):
+            f["drop"] = "not alive at the same time"
 
     # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
     # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
