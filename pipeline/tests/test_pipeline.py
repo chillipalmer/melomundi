@@ -1518,7 +1518,8 @@ def test_borrowed_coordinates():
     def it(coord, up=(), p31=()):
         return {"label": "x", "coord": coord, "up": list(up), "p31": list(p31), "life": [None, None]}
     london, wessex, uk = [51.50722, -0.1275], [51.2, -2], [51.50722, -0.1275]
-    wikidata = {"Q84": it(london, ["Q105313", "Q174193"])}
+    wikidata = {"Q84": it(london, ["Q105313", "Q174193"]), "Q142": it([47, 2], ["Q142"]), "Q1": it(None, ["Q105313", "Q84"]),
+                "Q2": it(None, ["Q105313"])}
     asked = []
 
     def fake(cache, qids):
@@ -1530,14 +1531,16 @@ def test_borrowed_coordinates():
     def world(london_now):
         return {"items": {"Q84": it(london_now, ["Q105313", "Q174193"]),
                           "Q105313": it(wessex, p31=["Q3024240"]), "Q174193": it(uk, ["Q174193"], ["Q3024240"]),
-                          "Q1": it(None, ["Q105313", "Q84"]), "Q2": it(None, ["Q105313"])}}
+                          "Q1": it(None, ["Q105313", "Q84"]), "Q2": it(None, ["Q105313"]),
+                          "Q142": it(None, ["Q142"])}}      # France, its own country, had lost its coordinates
     real, I.items = I.items, fake
     try:
         for now in (london, wessex):              # right in the lookups, and as it was on the site
             c = world(now)
-            fs = [{"kind": "place", "wd_fix": q} for q in ("Q84", "Q1", "Q2")]
+            fs = [{"kind": "place", "wd_fix": q} for q in ("Q84", "Q142", "Q1", "Q2")]
             I.town_coordinates(c, fs)
             assert c["items"]["Q84"]["coord"] == london
+            assert c["items"]["Q142"]["coord"] == [47, 2]
             assert c["items"]["Q1"]["coord"] == london and c["items"]["Q1"]["borrowed"] == "Q84"
             assert c["items"]["Q2"]["coord"] is None      # a former kingdom's middle is no place at all
             n = len(asked)
