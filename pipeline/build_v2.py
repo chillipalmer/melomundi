@@ -32,11 +32,27 @@ import edtf as ED                 # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TYPES = dict(CU.CONNECTION_TYPES, family=("related", "sym"))
+# "toured Europe" says too little to put on the map (26 Dec 2026): Europe, North America, South America, Asia, the
+# Americas, Africa, Oceania, Eurasia, the Australian continent. A genre can still originate in one. Antarctica
+# stays: it has no country or town to name instead.
+CONTINENTS = {"Q46", "Q49", "Q18", "Q48", "Q828", "Q15", "Q55643", "Q5401", "Q3960"}
 GROUP = {"Q215380", "Q2088357", "Q5741069", "Q9212979", "Q281643"}
 
 
 def hid(*parts):
     return hashlib.sha1("|".join(str(p) for p in parts).encode()).hexdigest()[:16]
+
+
+def misplaced(db, known, km=50):
+    """Places drawn more than km from where the harvest has them (curation/place_coords.json, Wikidata's own
+    coordinates on 22 Dec 2026): [(distance, id, name, facts)], furthest first."""
+    out = []
+    for pid, name, lat, lon, n in db.execute(
+            "SELECT p.id, p.name, p.lat, p.lon, (SELECT COUNT(*) FROM fact f WHERE f.place_id = p.id) FROM place p"):
+        k = known.get(pid[3:]) if pid.startswith("wd:") else None
+        if k and lat is not None and I.km((lat, lon), k) > km:
+            out.append((round(I.km((lat, lon), k)), pid, name, n))
+    return sorted(out, reverse=True)
 
 
 def slug(s):
@@ -178,12 +194,15 @@ def main(out=None):
                 aid, kind, (it.get("label") if qid else None) or name or qid)
         return aid
 
-    nf = nc = 0
+    nf = nc = ncont = 0
     for q, r in ident.items():
         me = artist(q, r["subject"])
         for f in r["facts"]:
             edtf, lo, hi = years(f.get("dates", []))
             if f["kind"] == "place":
+                if f["qid"] in CONTINENTS:
+                    ncont += 1
+                    continue
                 pid = place(f["qid"], f["label"] if f["qid"].startswith("osm:") else None) if f["qid"] else None
                 if not pid:
                     continue
@@ -220,6 +239,8 @@ def main(out=None):
             continue
         for f in a.get("fact", []):
             p = str(f.get("place", ""))
+            if p[3:] in CONTINENTS:
+                continue
             pid = place(p[3:]) if p.startswith("wd:") else (p if p in d.places else None)
             if not pid or f.get("role") not in CU.ROLES:
                 continue
@@ -300,9 +321,15 @@ def main(out=None):
                     d.x("INSERT OR IGNORE INTO artist_genre (artist_id, genre_id) VALUES (?,?)", "wd:" + q, "mm:" + g)
 
     d.db.commit()
+    known = json.load(open(os.path.join(ROOT, "curation", "place_coords.json"), encoding="utf-8"))["places"]
+    wrong = misplaced(d.db, known)
+    if wrong:                                    # nothing is published: the site keeps its last good data
+        raise SystemExit("places far from where the harvest has them (if Wikidata is right now, correct "
+                         "curation/place_coords.json):\n" + "\n".join(
+                             f"  {name} ({pid}): {dist} km off, {n} facts" for dist, pid, name, n in wrong))
     n = lambda t: d.x(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
     print(f"database: {len(ident)} musicians read; {n('artist')} artists, {n('place')} places, {n('fact')} facts, "
-          f"{n('connection')} connections ({nred} facts dropped as a wider place of another, {ncf} curated facts, {ncc} curated links, {nrej} rejected by curation)",
+          f"{n('connection')} connections ({nred} facts dropped as a wider place of another, {ncont} on whole continents, {ncf} curated facts, {ncc} curated links, {nrej} rejected by curation)",
           flush=True)
 
 
