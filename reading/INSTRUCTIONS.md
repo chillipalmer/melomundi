@@ -81,6 +81,23 @@ Not place facts: success, fame or popularity in a place; a work of S performed, 
 
 Not people links: actors who only appeared in a film with S, film directors S scored for, friends, acquaintances, meetings, rivals, lovers (unless spouse/partner — then family), patrons, employers, officials, dedicatees, critics, people S played FOR (a pope, a president), people only linked to S's relatives or teachers, and S themself.
 
+## Mistakes the checks found most often (avoid them)
+
+These come from Claude's check of the whole database (Dec 2026), where about 2,000 facts were wrong readings:
+
+- **Names: write the name as the sentence gives it, in full.** Never shorten "Charlie Palmieri" to "Charlie"; if the sentence gives only a first name or surname ("Charlie", "Sass", "Metcalfe"), give the fullest form the article gives that person (an earlier sentence that names them in full), and leave the fact out if the article never says who they are. Do not complete a name from your own knowledge.
+- **A person, not their group (and the reverse).** "Bruno Cardoso sang on it" is Bruno Cardoso, not his band Sorriso Maroto; "Panos Katsimihas wrote the lyrics" is Panos, not the Katsimihas Brothers.
+- **The most specific place the sentence names.** "Cala d'Or, Mallorca" → Cala d'Or (and Mallorca only as its own line if the sentence says something about Mallorca); "the suburbs of Pontiac and Rochester Hills" are not Detroit; "near Bucharest" is not Bucharest (leave it out); "Brentwood Park" not "Brentwood". A neighbourhood of a city is better than the city.
+- **"America", "Amerika", "Αμερική", "в Америке" alone means the United States** when the sentence is about one country (beside Canada, a US tour, a US city). Write `"latin": "United States"`. "Latin America", "South America" stay as they are.
+- **A venue is a venue.** "the Olympia" (Paris), "the Apollo" (London, Glasgow or New York — say which from the sentence), a club called "Hong Kong" or "Assírio": give the venue's name as written and, as a separate line, the city the sentence or the paragraph puts it in. Never write a venue's name as if it were a town or a country.
+- **Not `performed_work_by`:** remixing, sampling, borrowing a tune, writing new words or variations on it (that is S's own work), only being on the same record. A remix is not a performance of the song.
+- **Not `played_with`:** arranging or producing for them (`work_arranged_by`/`collaborated` when credited), sharing a bill or a festival, opening for or supporting them, a guest spot on their radio or TV show, being listed in the same group's history at another time, a tribute.
+- **Not `collaborated`:** separate pieces in one collection or album, arranging (that is `arranged_work_by`), a song written for S by a lyricist who had died (that is `set_text_by`).
+- **Not `influenced_by`/`influenced`:** listening to, admiring a person (not their music), sounding similar, a reviewer's comparison, being "the last of a line" of composers. Only a stated influence on the music.
+- **Not `performed`:** visiting, holidays, receiving a degree or award there, attending a gathering, hearing someone else perform there. **Not `composed` there:** being inspired by a place, writing about it.
+- **Not `lived`:** a stay during a siege, a tour, a hospital stay, a summer.
+- **The fact must be in sentence `n`.** If the sentence that names the place or person does not itself state the fact (it only lists names, or is a title), find the sentence that does, or leave it out.
+
 ## Output
 
 Do not use scripts or keyword searches to find facts: read every sentence. If a file yields no facts, still create its output file, empty.
