@@ -31,6 +31,10 @@ G fetch -q --depth 1 origin identified && git checkout -q FETCH_HEAD || git chec
 for f in core_identified.json core_dropped.jsonl core_facts.jsonl; do gzip -9 -c "$SNAP/w/output/$f" > "$f.gz"; done
 gzip -9 -c "$SNAP/w/output/build/melomundi.sqlite" > melomundi.sqlite.gz
 rm -rf app-data && cp -r "$SNAP/w/output/build/app-data" app-data
+# flag checks: facts no check has seen that look suspicious (a list to look at: it never holds up the site)
+if [ -f flags.json ]; then cp flags.json "$SNAP/w/output/build/flags-before.json"; fi
+(cd "$SNAP/w" && python pipeline/db_sweep.py flags output/build) || echo "== flag checks failed"
+for f in flags.md flags.json; do if [ -f "$SNAP/w/output/build/$f" ]; then cp "$SNAP/w/output/build/$f" .; fi; done
 git add -A && { git commit -qm "Identified facts ($(date -u "+%F %H:%M"))" && G push -q origin HEAD:identified; } || true
 
 git checkout -q --orphan site-data-tmp

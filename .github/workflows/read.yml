@@ -185,6 +185,14 @@ jobs:
           python pipeline/build_v2.py output/build
           python pipeline/export_app.py output/build/melomundi.sqlite output/build/app-data
 
+      - name: Flag checks (facts no check has seen that look suspicious)
+        if: steps.mode.outputs.all != 'true'
+        continue-on-error: true          # a list to look at: it never holds up the site
+        run: |
+          git fetch -q --depth 1 origin identified && git show FETCH_HEAD:flags.json > output/build/flags-before.json 2>/dev/null \
+            || rm -f output/build/flags-before.json
+          python pipeline/db_sweep.py flags output/build
+
       - name: Keep the results on branch identified
         if: steps.mode.outputs.all != 'true'
         run: |
@@ -195,6 +203,7 @@ jobs:
           for f in core_identified.json core_dropped.jsonl core_facts.jsonl; do gzip -9 -c "$GITHUB_WORKSPACE/output/$f" > "$f.gz"; done
           gzip -9 -c "$GITHUB_WORKSPACE/output/build/melomundi.sqlite" > melomundi.sqlite.gz
           rm -rf app-data && cp -r "$GITHUB_WORKSPACE/output/build/app-data" app-data
+          for f in flags.md flags.json; do [ -f "$GITHUB_WORKSPACE/output/build/$f" ] && cp "$GITHUB_WORKSPACE/output/build/$f" . || true; done
           git config user.name "chillipalmer"
           git config user.email "chillipalmer@users.noreply.github.com"
           git add -A && git commit -qm "Identified facts ($(date -u +%F))" || exit 0
