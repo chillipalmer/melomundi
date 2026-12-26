@@ -4,7 +4,7 @@ name: Database check
 on:
   push:
     branches: [checks/db-sweep]
-    paths: [.github/workflows/db-check.yml, pipeline/db_sweep.py, sweep/deadline, sweep/usage_cap]
+    paths: [.github/workflows/db-check.yml, sweep/round, sweep/deadline, sweep/usage_cap]
 permissions:
   contents: write
 jobs:
@@ -23,10 +23,16 @@ jobs:
           git config user.email chillipalmer@users.noreply.github.com
           git fetch -q origin identified lookups
           python pipeline/lookups.py get || true
-          if ! ls sweep/in/*.json >/dev/null 2>&1; then
+          # a new round (sweep/round changed): the facts not yet checked, by the pipeline branch's list
+          if [ "$(cat sweep/round 2>/dev/null)" != "$(cat sweep/in/.round 2>/dev/null)" ]; then
+            git fetch -q origin pilot/llm-readings
+            git show FETCH_HEAD:curation/core_claude/checked.json > curation/core_claude/checked.json
+            git show FETCH_HEAD:curation/reading_queue.json > curation/reading_queue.json
+            rm -rf sweep/in sweep/out sweep/usage-*.log sweep/stop
             python pipeline/db_sweep.py prepare
-            git add sweep/in
-            git commit -qm "Database check: facts to check"
+            cp sweep/round sweep/in/.round
+            git add -A sweep
+            git commit -qm "Database check: facts to check, round $(cat sweep/round)"
             git push -q origin HEAD:checks/db-sweep
           fi
   check:

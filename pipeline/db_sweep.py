@@ -133,7 +133,10 @@ def apply():
             print(f"  {os.path.basename(p)}: not usable", flush=True)
     done = [cases[i] for i in verdicts]
     wrong = [c for c in done if verdicts[c["id"]].get("verdict") == "wrong"]
-    marked = sum(A.mark(c, verdicts[c["id"]].get("why", "")) for c in wrong if c["wikidata"])
+    # review = false: the facts leave the map at the next build; Claude's re-matching (review_wrong.py) runs
+    # afterwards, when these are set to true (python pipeline/db_sweep.py review)
+    marked = sum(A.mark(c, "database check: " + verdicts[c["id"]].get("why", ""), review=False)
+                 for c in wrong if c["wikidata"])
     seen = set(json.load(open(A.SEEN, encoding="utf-8"))) if os.path.exists(A.SEEN) else set()
     json.dump(sorted(seen | set(verdicts)), open(A.SEEN, "w", encoding="utf-8"), indent=0)
 
@@ -165,5 +168,17 @@ def apply():
     print("\n".join(lines[:14]), flush=True)
 
 
+def review():
+    """The database check's Wrong marks, set aside at first, go to Claude's review."""
+    n = 0
+    for p in glob.glob(os.path.join(ROOT, "curation", "artists", "*.toml")):
+        t = open(p, encoding="utf-8").read()
+        u = re.sub(r'(reason = "Claude\'s stage check: database check: [^\n]*\n)review = false', r"\1review = true", t)
+        if u != t:
+            n += t.count("review = false") - u.count("review = false")
+            open(p, "w", encoding="utf-8").write(u)
+    print(f"{n} marks of the database check sent to Claude's review")
+
+
 if __name__ == "__main__":
-    {"prepare": prepare, "apply": apply}[sys.argv[1]]()
+    {"prepare": prepare, "apply": apply, "review": review}[sys.argv[1]]()

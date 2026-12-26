@@ -104,7 +104,7 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60] or "artist"
 
 
-def mark(case, why):
+def mark(case, why, review=True):
     """A Wrong mark in the musician's curation file, as the app writes it, for Claude's review."""
     q = case["musician_qid"]
     files = glob.glob(os.path.join(ROOT, "curation", "artists", f"*--{q}.toml"))
@@ -113,13 +113,14 @@ def mark(case, why):
     ref = target if ":" in target else f"wd:{target}"
     reason = json.dumps(f"Claude's stage check: {why}", ensure_ascii=False)
     if case["kind"] == "place":
-        body = f'\n[[reject]]\nrole = "{case["role"]}"\nplace = "{ref}"   # {case["target"]}\nreason = {reason}\nreview = true\n'
-    else:
-        body = f'\n[[reject_connection]]\ntype = "{case["role"]}"\nartist = "{ref}"   # {case["target"]}\nreason = {reason}\nreview = true\n'
+        body = f'\n[[reject]]\nrole = "{case["role"]}"\nplace = "{ref}"   # {case["target"]}\nreason = {reason}\nreview = {"true" if review else "false"}\n'
+    else:                                        # the readings' "family" is curation's "related"
+        body = f'\n[[reject_connection]]\ntype = "{"related" if case["role"] == "family" else case["role"]}"\nartist = "{ref}"   # {case["target"]}\nreason = {reason}\nreview = {"true" if review else "false"}\n'
     if os.path.exists(p):
         t = tomllib.load(open(p, "rb"))
         dup = [r for r in t.get("reject", []) + t.get("reject_connection", [])
-               if (r.get("place") or r.get("artist")) == ref and (r.get("role") or r.get("type")) == case["role"]]
+               if (r.get("place") or r.get("artist")) == ref and
+               (r.get("role") or r.get("type")) in (case["role"], "related" if case["role"] == "family" else None)]
         if dup:
             return False
     head = "" if os.path.exists(p) else f"# {case['musician']}\nartist = \"wd:{q}\"\n"   # before open() creates the file
