@@ -1419,3 +1419,40 @@ def test_language_model_readings():
     assert readings.as_link({**r, "relation": "played_with", "status": "uncertain"})[3] == "disputed"
     assert readings.as_link({**r, "relation": "none"}) is None
     assert readings.candidate_id("wd:Q1", "wd:Q2", "x") == readings.candidate_id("wd:Q2", "wd:Q1", "x")
+
+
+def test_same_name_is_the_same_person():
+    """A name nothing was found for is the person the same article already ties to the musician under
+    that name (duplicates found 26 Dec 2026), but never a guess between namesakes."""
+    import core_identify as I
+    person = lambda label, kin=(): {"label": label, "labels": {"en": label}, "p31": ["Q5"], "p106": [], "kin": list(kin)}
+    cache = {"items": {"Q1": person("Bilal"), "Q2": person("J Dilla"), "Q3": person("Ángel Parra"),
+                       "Q4": person("Ángel Parra"), "Q5": person("MC Stan"), "Q6": person("João Gilberto"),
+                       "Q7": person("Debby Boone"), "Q8": person("Rosemary Clooney", ["Q7"]),
+                       "Q9": dict(person("Duran Duran"), p31=["Q215380"]), "Q10": person("Aníbal Troilo")}}
+    subj = {"Q1": "Bilal", "Q8": "Rosemary Clooney", "Q10": "Aníbal Troilo"}
+
+    def fact(s, name, qid=None, how=None, role="collaborated"):
+        return {"_s": s, "subject": subj.get(s, s), "kind": "person", "role": role, "name": name, "qid": qid,
+                "how": how or ("link" if qid else "unidentified")}
+
+    def match(*facts):
+        I.same_name(list(facts), cache)
+        return facts[-1]["qid"], facts[-1]["how"]
+
+    # linked in one sentence, only named in another; accents and capitals don't matter
+    assert match(fact("Q1", "J Dilla", "Q2"), fact("Q1", "j dilla")) == ("Q2", "same name")
+    # another musician's article says nothing about this one
+    assert match(fact("Q8", "J Dilla", "Q2"), fact("Q1", "J Dilla")) == (None, "unidentified")
+    # the other way round: Troilo's own article links Bilal, whose article only names Troilo
+    assert match(fact("Q10", "Bilal", "Q1"), fact("Q1", "Aníbal Troilo")) == ("Q10", "same name")
+    # father and son of one name: not guessed
+    assert match(fact("Q1", "Ángel Parra", "Q3"), fact("Q1", "Ángel Parra", "Q4"), fact("Q1", "Ángel Parra"))[0] is None
+    # a search result is known only by its full name; a linked one also by the name as read
+    assert match(fact("Q1", "Stan", "Q5", "searched"), fact("Q1", "Stan"))[0] is None
+    assert match(fact("Q1", "Gilberto", "Q6"), fact("Q1", "Gilberto"))[0] == "Q6"
+    # a link that leads elsewhere (a drummer to his band) names nobody
+    assert match(fact("Q1", "Chris Vatalaro", "Q9"), fact("Q1", "Chris Vatalaro"))[0] is None
+    # relatives share names: only one that Wikidata records
+    assert match(fact("Q1", "João Gilberto", "Q6"), fact("Q1", "João Gilberto", role="family"))[0] is None
+    assert match(fact("Q8", "Debby Boone", "Q7"), fact("Q8", "Debby Boone", role="family"))[0] == "Q7"
