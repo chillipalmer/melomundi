@@ -307,17 +307,35 @@ $("#expand").addEventListener("click", () => { $("#side").hidden = false; $("#ex
 
 // ---------------------------------------------------------------- details
 const hist = [];
+let bodyY = 0;                                        // where the card was scrolled to when it was minimised
+const minimised = () => $("#info").classList.contains("min");
+// minimised: only a bar with the name is left, and the selection stays on the globe
+function minimise(on) {
+  if (on === minimised()) return;
+  if (on) bodyY = $("#body").scrollTop;
+  $("#info").classList.toggle("min", on);
+  if (!on) $("#body").scrollTop = bodyY;
+  const b = $("#min"); b.textContent = on ? "+" : "–"; b.title = on ? "Show details" : "Minimise";
+  b.setAttribute("aria-label", b.title); b.setAttribute("aria-expanded", String(!on));
+  crumb();
+}
+function crumb() {
+  const v = hist[hist.length - 1]; if (!v) return;
+  $("#crumb").textContent = minimised() ? [...$("#body").querySelectorAll(".title")].map(t => t.textContent.trim()).join(" – ") || TYPE[v.t] || v.t : TYPE[v.t] || v.t;
+}
 function open(v, push = true) {
-  if (push) hist.push(v);
+  if (push) { hist.push(v); minimise(false); }        // a new selection shows its card; a redraw leaves it minimised
   $("#info").hidden = false; $("#back").hidden = hist.length < 2;
   const r = { artist: viewArtist, place: viewPlace, genre: viewGenre, org: viewOrg, conn: viewConn, work: viewWork }[v.t];
   $("#body").innerHTML = r ? r(v.id) : `<p class="empty">Nothing here.</p>`;
-  $("#crumb").textContent = TYPE[v.t] || v.t;
+  crumb();
   $("#body").scrollTop = 0;
   if (location.hash !== "#" + v.t + ":" + v.id) history.replaceState(null, "", "#" + v.t + ":" + v.id);
 }
 $("#back").addEventListener("click", () => { hist.pop(); const v = hist[hist.length - 1]; if (v) open(v, false); });
-$("#close").addEventListener("click", () => { $("#info").hidden = true; hist.length = 0; highlight(null); history.replaceState(null, "", location.pathname); });
+$("#min").addEventListener("click", e => { e.stopPropagation(); minimise(!minimised()); });
+$(".infobar").addEventListener("click", e => { if (minimised() && !e.target.closest("button")) minimise(false); });
+$("#close").addEventListener("click", () => { minimise(false); $("#info").hidden = true; hist.length = 0; highlight(null); history.replaceState(null, "", location.pathname); });
 $("#body").addEventListener("click", e => {
   const b = e.target.closest("[data-go]");
   if (b) { const [t, ...id] = b.dataset.go.split(":"); return open({ t, id: id.join(":") }); }
@@ -491,7 +509,7 @@ function fit(coords) {
   const b = coords.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
   const w = map.getContainer().clientWidth, h = map.getContainer().clientHeight;
   const pad = w < 800 ? { top: 40, bottom: 40, left: 20, right: 20 }      // a phone: the panel lies over the map
-    : { top: 80, bottom: 80, left: $("#side").hidden ? 60 : 340, right: 420 };
+    : { top: 80, bottom: 80, left: $("#side").hidden ? 60 : 340, right: $("#info").hidden || minimised() ? 60 : 420 };
   if (pad.left + pad.right >= w || pad.top + pad.bottom >= h) return map.flyTo({ center: b.getCenter(), zoom: 3, essential: true });
   try { map.fitBounds(b, { padding: pad, maxZoom: 7, duration: 1200 }); }
   catch { map.flyTo({ center: b.getCenter(), zoom: 3, essential: true }); }
