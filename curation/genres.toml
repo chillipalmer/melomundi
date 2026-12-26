@@ -379,6 +379,11 @@ name = "Samba"
 region = "Brazil"
 origin = "Brazil"
 
+[samba-de-roda]
+name = "Samba de roda"
+region = "Brazil"
+origin = "Brazil (Bahia)"
+
 [choro]
 name = "Choro"
 region = "Brazil"
@@ -2882,16 +2887,24 @@ note = "Mario Bauzá and Machito, with Cuban roots"
 
 [[samba.fact]]
 role = "originated"
-place = "wd:Q36947"   # Salvador
-date = "1870/1899"
-sources = [{ url = "https://en.wikipedia.org/wiki/Samba", quote = "originated in the Afro-Brazilian communities of Bahia in the late 19th century" }]
+place = "wd:Q3676550"   # Cidade Nova, Rio de Janeiro
+date = "1916"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pelo_Telefone", quote = "composed in 1916, in the backyard of Tia Ciata" }, { url = "https://en.wikipedia.org/wiki/Samba" }]
+note = "Samba is Rio's, not Bahia's (Noah, 26 Dec 2026). The first urban samba, around Tia Ciata's house at Praça Onze"
 
 [[samba.fact]]
 role = "originated"
-place = "wd:Q8678"   # Rio de Janeiro
-date = "1917"
-sources = [{ url = "https://en.wikipedia.org/wiki/Samba", quote = "\"Pelo Telefone\", launched in 1917" }]
-note = "Urban samba, established as a genre in the 1910s"
+place = "wd:Q453462"   # Estácio, Rio de Janeiro
+date = "1925/1929"
+sources = [{ url = "https://en.wikipedia.org/wiki/Samba", quote = "only in the late 1920s from the neighborhood of Estácio" }]
+note = "Modern samba, as the Estácio composers shaped it"
+
+[[samba-de-roda.fact]]
+role = "originated"
+place = "wd:Q2135871"   # Recôncavo, Bahia
+date = "186X"
+sources = [{ url = "http://portal.iphan.gov.br/pagina/detalhes/56", quote = "datam dos anos 1860" }, { url = "https://pt.wikipedia.org/wiki/Samba_de_roda" }]
+note = "The first records under this name"
 
 [[mpb.fact]]
 role = "originated"
