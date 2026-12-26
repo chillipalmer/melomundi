@@ -6,9 +6,12 @@
 :root {
   --space: #070a12; --panel: rgba(12, 16, 28, .86); --line: rgba(255, 255, 255, .09);
   --ink: #e9ecf3; --dim: #8f97ab; --brass: #e3b456;
-  --born: #f2a93b; --died: #a98bf0; --lived: #3cc6b4; --performed: #ef6f8e;
-  --genre: #ff5fa2; --org: #59c36a; --event: #f5e05a; --song: #64a8ff;
-  --taught: #f28c3b; --member: #6aa8ff; --influenced: #b9bfcc;
+  /* the colour code: one meaning per hue, shared by dots, rings and lines
+     (blue = learning, rose = playing, lime = pieces of music, green = groups and organisations) */
+  --born: #f5a623; --died: #9a78f2; --lived: #17b8a6; --performed: #f0567f; --studied: #3f8cff; --made: #a4d43a;
+  --genre: #d0693a; --org: #35a853; --event: #ffe23d; --song: #e055e0;
+  --taught: var(--studied); --member: var(--org); --influenced: #ff7a1a; --played: var(--performed); --works: var(--made);
+  --other: #8f97ab; --neutral: #ffffff;
   color-scheme: dark;
 }
 * { box-sizing: border-box; min-width: 0; }
@@ -59,6 +62,24 @@ input:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-
 .chip.strong { background: var(--brass); color: #1b1404; border-color: var(--brass); font-weight: 600; }
 .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; }
 .check { display: flex; gap: 6px; align-items: center; font-size: 13px; color: var(--dim); cursor: pointer; }
+
+.dot.ring { background: transparent; box-shadow: none; border: 3px solid var(--c); }
+.layer.off .dot.ring { border-width: 0; }
+.dot.area { background: color-mix(in srgb, var(--c) 35%, transparent); box-shadow: none; border: 1.5px solid var(--c); }
+.dot.line { height: 3px; border-radius: 2px; box-shadow: none; }
+.layer .dot.multi { background: conic-gradient(var(--born) 0 25%, var(--died) 0 50%, var(--lived) 0 75%, var(--performed) 0); box-shadow: none; }
+.layer.off .dot.multi { background: transparent; }
+
+/* the key on the globe: only what is showing */
+#key { position: fixed; left: 324px; bottom: 12px; z-index: 2; max-width: 230px; max-height: 60vh; overflow-y: auto; font-size: 12.5px;
+  background: var(--panel); backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 10px; }
+body:has(#side[hidden]) #key { left: 12px; }
+#key summary { padding: 7px 12px; cursor: pointer; color: var(--dim); font-weight: 600; }
+#key ul { list-style: none; margin: 0; padding: 0 12px 9px; }
+#key li { display: grid; grid-template-columns: 16px 1fr; gap: 8px; align-items: center; padding: 2px 0; }
+#key li.head { display: block; color: var(--dim); margin-top: 6px; }
+#key .dot { box-shadow: none; justify-self: center; }
+#key .dot.line { width: 16px; }
 
 /* two-handle year range */
 .range { position: relative; height: 28px; }
@@ -119,6 +140,10 @@ dialog p { margin: 6px 0; font-size: 14px; }
 .maplibregl-ctrl-attrib a { color: var(--dim); }
 
 @media (max-width: 760px) {
+  #key { left: 12px; max-width: 200px; max-height: 40vh; }
+  body:has(#info:not([hidden])) #key { bottom: calc(52vh + 20px); }
+  body:has(#info.min:not([hidden])) #key { bottom: 74px; }
+  body:has(#info:not([hidden]):not(.min)):has(#side:not([hidden])) #key { display: none; }   /* no globe left to explain */
   #side { width: auto; right: 12px; bottom: auto; max-height: 46vh; }
   #info { left: 12px; width: auto; top: auto; height: 52vh; }
   #info.min { bottom: 12px; height: auto; }

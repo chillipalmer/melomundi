@@ -8,12 +8,12 @@ const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ==
 
 // ---------------------------------------------------------------- state
 const LAYERS = [
-  { k: "mus", label: "Musicians", c: "--born", subs: [["born", "born", "--born"], ["died", "died", "--died"], ["lived", "lived", "--lived"], ["performed", "performed", "--performed"]] },
-  { k: "genre", label: "Genre origins", c: "--genre" },
-  { k: "conn", label: "Connections", c: "--taught", subs: [["taught", "teachers", "--taught"], ["member_of", "members", "--member"], ["influenced", "influences", "--influenced"]] },
-  { k: "org", label: "Schools, clubs, labels", c: "--org" },
-  { k: "event", label: "Landmark gigs", c: "--event" },
-  { k: "song", label: "Songs about places", c: "--song" },
+  { k: "mus", label: "Musicians", c: "--born", mark: "multi", subs: [["born", "born", "--born"], ["died", "died", "--died"], ["lived", "lived", "--lived"], ["performed", "performed", "--performed"]] },
+  { k: "genre", label: "Genre origins", c: "--genre", mark: "area" },
+  { k: "conn", label: "Connections", c: "--neutral", mark: "line", subs: [["taught", "teachers", "--taught"], ["member_of", "members", "--member"], ["influenced", "influences", "--influenced"]] },
+  { k: "org", label: "Schools, clubs, labels", c: "--org", mark: "ring" },
+  { k: "event", label: "Landmark gigs", c: "--event", mark: "ring" },
+  { k: "song", label: "Songs about places", c: "--song", mark: "ring" },
 ];
 // the view saved on this device, laid over the defaults key by key: a view saved by an older version
 // (missing layers or sub-layers) must not hide the map
@@ -75,13 +75,16 @@ const nameOf = id => (D.A.get(id) || D.O.get(id) || D.G.get(id) || D.P.get(id) |
 const inTime = (lo, hi) => (lo == null && hi == null) ? S.undated : (hi ?? lo) >= S.y0 && (lo ?? hi) <= S.y1;
 const inGenre = id => !S.genre || (D.A.get(id)?.genres || []).includes(S.genre);
 const ROLE_COLOR = { born: "--born", died: "--died", lived: "--lived", performed: "--performed", formed: "--born", based: "--lived",
-                     originated: "--genre", about: "--song", origin: "--lived", active: "--lived", dissolved: "--died" };
+                     originated: "--genre", about: "--song", origin: "--lived", active: "--lived", dissolved: "--died",
+                     studied: "--studied", recorded: "--made", composed: "--made" };
+const EVENT_ROLES = ["born", "died", "lived", "performed"];      // a dot takes the first of these switched on that happened there
 const CONN = { taught: ["teacher of", "student of", "--taught"], member_of: ["member of", "has member", "--member"],
                influenced: ["influenced", "influenced by", "--influenced"],
-               collaborated: ["collaborated with", "collaborated with", "--dim"], played_with: ["played with", "played with", "--dim"],
-               performed_work: ["performed works by", "works performed by", "--dim"],
-               arranged_work: ["arranged works by", "works arranged by", "--dim"],
-               text_setting: ["set texts by", "texts set by", "--dim"] };
+               collaborated: ["collaborated with", "collaborated with", "--played"], played_with: ["played with", "played with", "--played"],
+               performed_work: ["performed works by", "works performed by", "--works"],
+               arranged_work: ["arranged works by", "works arranged by", "--works"],
+               text_setting: ["set texts by", "texts set by", "--works"] };
+const connVar = type => CONN[type]?.[2] || "--other";
 
 function pointFC(groups) {   // groups: Map pid -> [items]
   const feats = [];
@@ -116,10 +119,16 @@ function layerData() {
     if (!a || !b || a === b) continue;
     lines.push({ type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: { cid: c.id, type: c.type } });
   }
+  const musFC = pointFC(mus);
+  for (const f of musFC.features) {
+    const n = {}; for (const x of mus.get(f.properties.pid)) n[x.role] = (n[x.role] || 0) + 1;
+    const roles = EVENT_ROLES.filter(r => n[r]);
+    f.properties.role = roles[0]; f.properties.what = roles.map(r => `${n[r]} ${r}`).join(", ");
+  }
   const connpt = pointFC(ends);
   for (const f of connpt.features) { const xs = ends.get(f.properties.pid);
     f.properties.aid = xs.length === 1 ? xs[0] : ""; f.properties.who = xs.slice(0, 3).map(nameOf).join(", ") + (xs.length > 3 ? ` +${xs.length - 3}` : ""); }
-  return { mus: pointFC(mus), org: pointFC(org), song: pointFC(song), event: pointFC(ev), genre, conn: { type: "FeatureCollection", features: lines },
+  return { mus: musFC, org: pointFC(org), song: pointFC(song), event: pointFC(ev), genre, conn: { type: "FeatureCollection", features: lines },
            connpt, groups: { mus, org, song, event: ev } };
 }
 function arc(a, b, n = 40) {        // great circle, longitudes kept continuous
@@ -157,6 +166,8 @@ function addLayers() {
   for (const k of ["genre", "conn", "connpt", "org", "song", "event", "mus"]) map.addSource(k, { type: "geojson", data: d[k] });
   map.addSource("hl", { type: "geojson", data: empty() });
   map.addSource("hlpath", { type: "geojson", data: empty() });
+  map.addSource("hlconn", { type: "geojson", data: empty() });
+  const connColor = ["match", ["get", "type"], ...Object.keys(CONN).flatMap(t => [t, css(connVar(t))]), css("--other")];
   const m = 78271.517;     // metres per pixel at zoom 0 (512-px tiles), at the equator
   map.addLayer({ id: "genre-area", type: "circle", source: "genre", paint: {
     "circle-color": css("--genre"), "circle-opacity": ["interpolate", ["linear"], ["zoom"], 2, .14, 6, .05],
@@ -164,20 +175,35 @@ function addLayers() {
     "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 0, ["max", 6, ["/", ["*", ["get", "km"], 1000], m]], 22, ["/", ["*", ["get", "km"], 1000 * 4194304], m]],
     "circle-pitch-alignment": "map" } });
   map.addLayer({ id: "conn", type: "line", source: "conn", layout: { "line-cap": "round" }, paint: {
-    "line-color": ["match", ["get", "type"], "taught", css("--taught"), "member_of", css("--member"), css("--influenced")],
-    "line-width": ["interpolate", ["linear"], ["zoom"], 1, 1, 8, 2.4], "line-opacity": .55 } });
+    "line-color": connColor,
+    "line-width": ["interpolate", ["linear"], ["zoom"], 1, 1.1, 8, 2.4], "line-opacity": .7 } });
   const circle = (id, src, color, base) => map.addLayer({ id, type: "circle", source: src, paint: {
     "circle-color": color, "circle-radius": radiusByZoom(base), "circle-opacity": .82,
     "circle-stroke-color": "#070a12", "circle-stroke-width": .8, "circle-blur": .15 } });
-  circle("org", "org", css("--org"), 2.5);
-  circle("song", "song", css("--song"), 2.5);
-  circle("event", "event", css("--event"), 2.5);
-  circle("mus", "mus", css("--born"), 2.2);
-  circle("connpt", "connpt", css("--taught"), 2.6);       // musicians in the connections shown
+  // organisations, gigs and songs are rings, so that they never pass for a musician's dot
+  const ring = (id, color) => {
+    map.addLayer({ id: id + "-edge", type: "circle", source: id, paint: { "circle-radius": radiusByZoom(2.5), "circle-opacity": 0,
+      "circle-stroke-color": "#070a12", "circle-stroke-width": 4.4, "circle-stroke-opacity": .85 } });
+    map.addLayer({ id, type: "circle", source: id, paint: { "circle-color": "#070a12", "circle-opacity": .35, "circle-radius": radiusByZoom(2.5),
+      "circle-stroke-color": color, "circle-stroke-width": 3 } });
+  };
+  // a musician in a connection: a small white dot, under the coloured dots, which say more
+  map.addLayer({ id: "connpt", type: "circle", source: "connpt", paint: { "circle-color": css("--neutral"),
+    "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 2.4, 8, 5], "circle-stroke-color": "#070a12", "circle-stroke-width": 1.2 } });
+  ring("org", css("--org")); ring("song", css("--song")); ring("event", css("--event"));
+  circle("mus", "mus", ["match", ["get", "role"], ...EVENT_ROLES.flatMap(r => [r, css(ROLE_COLOR[r])]), css("--other")], 2.2);
   map.addLayer({ id: "genre-label", type: "symbol", source: "genre", minzoom: 2.2, layout: {
     "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": 13, "text-offset": [0, 1.1], "text-optional": true },
     paint: { "text-color": "#ffd0e4", "text-halo-color": "#070a12", "text-halo-width": 1.4 } });
-  map.addLayer({ id: "hlpath", type: "line", source: "hlpath", paint: { "line-color": "#ffffff", "line-width": 2.2, "line-dasharray": [1.5, 1.2], "line-opacity": .85 } });
+  // the selection: thin lines to people in the connection's colour, a solid white line from place to place;
+  // dark edges keep both readable on the light base map
+  const line = (id, source, color, width, opacity = 1) => map.addLayer({ id, type: "line", source, layout: { "line-cap": "round" },
+    paint: { "line-color": color, "line-width": width, "line-opacity": opacity } });
+  line("hlconn-edge", "hlconn", "#070a12", 2.8, .45);
+  line("hlconn", "hlconn", connColor, 1.5);
+  line("hlpath-edge", "hlpath", "#070a12", 5, .8);
+  line("hlpath", "hlpath", "#ffffff", 2.6);
+  map.addLayer({ id: "hl-edge", type: "circle", source: "hl", paint: { "circle-color": "#070a12", "circle-radius": 11.5 } });
   map.addLayer({ id: "hl", type: "circle", source: "hl", paint: {
     "circle-color": ["get", "color"], "circle-radius": 8, "circle-stroke-color": "#ffffff", "circle-stroke-width": 2 } });
   map.addLayer({ id: "hl-label", type: "symbol", source: "hl", layout: {
@@ -195,7 +221,7 @@ function addLayers() {
     if (!f) return tip.remove();
     const p = f.properties, L = f.layer.id;
     const t = L === "genre-area" || L === "genre-label" ? `${p.name} <span class="dim">originated in ${esc(nameOf(p.pid))}</span>`
-      : L === "hl" ? esc(p.label) : L === "connpt" ? `${esc(p.who)} <span class="dim">· ${esc(p.name)}</span>` : `${esc(p.name)} <span class="dim">· ${p.n} ${({ mus: "musician facts", org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
+      : L === "hl" ? esc(p.label) : L === "connpt" ? `${esc(p.who)} <span class="dim">· ${esc(p.name)}</span>` : `${esc(p.name)} <span class="dim">· ${L === "mus" ? esc(p.what) : p.n + " " + ({ org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
     tip.setLngLat(e.lngLat).setHTML(t).addTo(map);
   });
   map.on("click", e => {
@@ -226,9 +252,36 @@ function refresh() {
   applyVisibility(); stats(); saveView();
 }
 function applyVisibility() {
-  const vis = { mus: ["mus"], genre: ["genre-area", "genre-label"], conn: ["conn", "connpt"], org: ["org"], event: ["event"], song: ["song"] };
+  const vis = { mus: ["mus"], genre: ["genre-area", "genre-label"], conn: ["conn", "connpt"], org: ["org", "org-edge"], event: ["event", "event-edge"], song: ["song", "song-edge"] };
   for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] ? "visible" : "none");
+  drawKey();
 }
+// ---------------------------------------------------------------- key: only what is showing
+const CONN_KEY = { taught: "teacher and student", member_of: "member of a group", influenced: "influence",
+  played_with: "played together", collaborated: "collaborated", performed_work: "performed their works", arranged_work: "arranged their works", text_setting: "set their texts" };
+let sel = { roles: [], path: false, conns: [], people: false };      // what the selection has drawn
+function drawKey() {
+  if (!current) return;
+  const row = (mark, c, label) => `<li><span class="dot ${mark}" style="--c:var(${c})"></span><span>${esc(label)}</span></li>`;
+  const byColour = (keys, colour, label) => { const m = new Map(); for (const k of keys) push(m, colour(k), label(k)); return [...m]; };
+  const has = fc => fc.features.length > 0, all = [], one = [];
+  if (S.on.mus) for (const r of EVENT_ROLES) if (current.mus.features.some(f => f.properties.role === r)) all.push(row("", ROLE_COLOR[r], r));
+  if (S.on.genre && has(current.genre)) all.push(row("area", "--genre", "genre origin"));
+  if (S.on.conn) {
+    for (const t of ["taught", "member_of", "influenced"]) if (current.conn.features.some(f => f.properties.type === t)) all.push(row("line", connVar(t), CONN_KEY[t]));
+    if (has(current.connpt)) all.push(row("", "--neutral", "musician in a connection"));
+  }
+  if (S.on.org && has(current.org)) all.push(row("ring", "--org", "school, club or label"));
+  if (S.on.event && has(current.event)) all.push(row("ring", "--event", "landmark gig"));
+  if (S.on.song && has(current.song)) all.push(row("ring", "--song", "song about a place"));
+  for (const [c, ls] of byColour(sel.roles, r => ROLE_COLOR[r] || "--other", r => r)) one.push(row("", c, ls.join(", ")));
+  if (sel.people) one.push(row("", "--neutral", "the two musicians"));
+  if (sel.path) one.push(row("line", "--neutral", "from place to place"));
+  for (const [c, ls] of byColour(sel.conns, connVar, t => CONN_KEY[t] || "other link")) one.push(row("line", c, ls.join(", ")));
+  $("#keylist").innerHTML = all.join("") + (one.length ? (all.length ? `<li class="head">Selected</li>` : "") + one.join("") : "");
+  $("#key").hidden = !all.length && !one.length;
+}
+function selected(o = {}) { sel = { roles: [], path: false, conns: [], people: false, ...o }; drawKey(); }
 function stats() {
   if (!current) return;
   const n = [...current.groups.mus.values()].reduce((s, a) => s + a.length, 0);
@@ -239,7 +292,7 @@ function stats() {
 function renderLayers() {
   $("#layers").innerHTML = LAYERS.map(L => `
     <label class="layer ${S.on[L.k] ? "" : "off"}" style="--c:var(${L.c})">
-      <input type="checkbox" data-layer="${L.k}" ${S.on[L.k] ? "checked" : ""}><span class="dot"></span><span>${L.label}</span>
+      <input type="checkbox" data-layer="${L.k}" ${S.on[L.k] ? "checked" : ""}><span class="dot ${L.mark}"></span><span>${L.label}</span>
     </label>
     ${L.subs && S.on[L.k] ? `<div class="subs">${L.subs.map(([k, lab, c]) =>
       `<button class="chip ${S.sub[k] ? "on" : "off"}" style="--c:var(${c})" data-sub="${k}">${lab}</button>`).join("")}</div>` : ""}`).join("");
@@ -393,7 +446,7 @@ function viewArtist(id) {
       ${pendingAdds(id).map(e => `<div class="item pending"><div class="l"><span class="role" style="--c:var(${ROLE_COLOR[e.add.role] || "--dim"})">${esc(e.add.role)}</span>
         ${e.add.pname ? esc(e.add.pname) : ""}<span class="date">${esc(fmt(e.add.edtf))}</span></div><div class="src">added: ${esc(e.st)}</div></div>`).join("")}
       ${fs.length ? fs.map(f => factRow(f)).join("") : pendingAdds(id).length ? "" : `<p class="empty">No places yet.</p>`}</div>
-    ${cs.length ? `<div class="sect"><h3>Connections</h3>${cs.map(c => { const out = c.from === id, [o, i, col] = CONN[c.type] || [c.type, c.type, "--dim"];
+    ${cs.length ? `<div class="sect"><h3>Connections</h3>${cs.map(c => { const out = c.from === id, [o, i, col] = CONN[c.type] || [c.type, c.type, "--other"];
       return `<div class="item"><div class="l"><span class="role" style="--c:var(${col})">${out ? o : i}</span>${go("artist", out ? c.to : c.from)}<span class="date">${esc(fmt(c.edtf))}</span></div>
       <button class="srcbtn" data-src="${esc(c.id)}">sources</button>
       <span class="dev-only"><button class="mini" data-dev="wrongconn" data-cid="${esc(c.id)}" data-id="${esc(id)}">Wrong</button></span></div>`; }).join("")}</div>` : ""}
@@ -454,8 +507,8 @@ function viewWork(wid) {
 }
 function viewConn(cid) {
   const c = D.C.find(x => x.id === cid); if (!c) return "";
-  const [o, , col] = CONN[c.type] || [c.type, "", "--dim"];
-  highlightConn(c, col);
+  const [o, , col] = CONN[c.type] || [c.type, "", "--other"];
+  highlightConn(c);
   return `<h2 class="title">${go("artist", c.from)}</h2><div class="kicker" style="color:var(${col})">${esc(o)}</div><h2 class="title">${go("artist", c.to)}</h2>
     <div class="kicker">${esc(fmt(c.edtf))}</div><button class="srcbtn" style="padding-left:0" data-src="${esc(c.id)}">sources</button>`;
 }
@@ -478,31 +531,36 @@ async function showSources(btn) {
 const ptFeat = (pid, label, color) => { const p = D.P.get(pid); return p && { type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] }, properties: { label, color } }; };
 function highlight(id) {
   if (!map.getSource("hl")) return;
-  if (!id) { map.getSource("hl").setData(empty()); map.getSource("hlpath").setData(empty()); return; }
+  if (!id) { map.getSource("hl").setData(empty()); map.getSource("hlpath").setData(empty()); map.getSource("hlconn").setData(empty()); selected(); return; }
   const fs = (D.bySubj.get(id) || []).filter(f => f.pid).sort(byDate);
   highlightFacts(fs, true);
-  const lines = D.C.filter(c => c.from === id || c.to === id).map(c => { const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
-    return a && b && a !== b && { type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: {} }; }).filter(Boolean);
-  const path = []; for (const f of fs) { const p = D.P.get(f.pid); if (p && (!path.length || path[path.length - 1].id !== p.id)) path.push(p); }
+  const people = D.C.filter(c => c.from === id || c.to === id).map(c => { const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
+    return a && b && a !== b && { type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: { type: c.type } }; }).filter(Boolean);
+  const lines = [], path = []; for (const f of fs) { const p = D.P.get(f.pid); if (p && (!path.length || path[path.length - 1].id !== p.id)) path.push(p); }
   for (let i = 1; i < path.length; i++) lines.push({ type: "Feature", geometry: { type: "LineString", coordinates: arc(path[i - 1], path[i]) }, properties: {} });
   map.getSource("hlpath").setData({ type: "FeatureCollection", features: lines });
+  map.getSource("hlconn").setData({ type: "FeatureCollection", features: people });
+  selected({ roles: sel.roles, path: lines.length > 0, conns: [...new Set(people.map(f => f.properties.type))] });
 }
 function highlightFacts(fs, keepPath) {
-  const feats = fs.filter(f => f.pid).map(f => ptFeat(f.pid, `${f.role} · ${D.P.get(f.pid)?.name}`, css(ROLE_COLOR[f.role] || "--brass"))).filter(Boolean);
+  const feats = fs.filter(f => f.pid).map(f => ptFeat(f.pid, `${f.role} · ${D.P.get(f.pid)?.name}`, css(ROLE_COLOR[f.role] || "--other"))).filter(Boolean);
   map.getSource("hl")?.setData({ type: "FeatureCollection", features: feats });
-  if (!keepPath) map.getSource("hlpath")?.setData(empty());
+  if (!keepPath) { map.getSource("hlpath")?.setData(empty()); map.getSource("hlconn")?.setData(empty()); }
+  selected({ roles: [...new Set(fs.filter(f => D.P.get(f.pid)).map(f => f.role))] });
   fit(feats.map(f => f.geometry.coordinates));
 }
 // both musicians of a connection, at the places the connection arcs join, with the arc between them
-function highlightConn(c, col) {
-  const feats = [c.from, c.to].map(a => D.loc.get(a) && ptFeat(D.loc.get(a), nameOf(a), css(col))).filter(Boolean);
+function highlightConn(c) {
+  const feats = [c.from, c.to].map(a => D.loc.get(a) && ptFeat(D.loc.get(a), nameOf(a), css("--neutral"))).filter(Boolean);
   map.getSource("hl")?.setData({ type: "FeatureCollection", features: feats });
   const a = D.P.get(D.loc.get(c.from)), b = D.P.get(D.loc.get(c.to));
-  map.getSource("hlpath")?.setData(a && b && a !== b ? { type: "FeatureCollection",
-    features: [{ type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: {} }] } : empty());
+  map.getSource("hlpath")?.setData(empty());
+  map.getSource("hlconn")?.setData(a && b && a !== b ? { type: "FeatureCollection",
+    features: [{ type: "Feature", geometry: { type: "LineString", coordinates: arc(a, b) }, properties: { type: c.type } }] } : empty());
+  selected({ people: feats.length > 0, conns: a && b && a !== b ? [c.type] : [] });
   fit(feats.map(f => f.geometry.coordinates));
 }
-function highlightPlace(p) { map.getSource("hl")?.setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--brass"))] }); map.getSource("hlpath")?.setData(empty()); }
+function highlightPlace(p) { map.getSource("hl")?.setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--neutral"))] }); map.getSource("hlpath")?.setData(empty()); map.getSource("hlconn")?.setData(empty()); selected(); }
 function fit(coords) {
   if (!coords.length) return;
   if (coords.length === 1) return map.flyTo({ center: coords[0], zoom: Math.max(map.getZoom(), 4), essential: true });
@@ -707,6 +765,8 @@ $("#traysave").addEventListener("click", async () => {
 });
 
 // ---------------------------------------------------------------- start
+$("#key").open = store.get("mm.key", innerWidth > 760);
+$("#key").addEventListener("toggle", () => store.set("mm.key", $("#key").open));
 renderLayers(); $("#y0").value = S.y0; $("#y1").value = S.y1; $("#undated").checked = S.undated; years(); setDevUI();
 // progress and any failure show under Play as well, where they are seen on a phone with the panel open
 const status = (t, frac) => { $("#stats").innerHTML = frac == null ? esc(t) :
