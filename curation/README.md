@@ -50,6 +50,12 @@ What a change costs:
   ask: GitHub → Actions → Melomundi build → Run workflow → mode `refresh`. Changes to the harvest
   code don't trigger a download on their own.
 
+## Who is left out
+
+`not_musicians.json` lists people who do not belong in a map of musicians (Meryl Streep). `people` and
+`names` leave the map altogether; `article_only` keeps musicians' links to a writer (Borges) but not the
+facts of the writer's own article. It is applied each time the readings are matched.
+
 ## Candidates from Wikipedia
 
 Each build also publishes suggestions to the `pilot-results` branch: `candidates.md` (a

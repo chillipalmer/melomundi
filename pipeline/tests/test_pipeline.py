@@ -1456,3 +1456,30 @@ def test_same_name_is_the_same_person():
     # relatives share names: only one that Wikidata records
     assert match(fact("Q1", "João Gilberto", "Q6"), fact("Q1", "João Gilberto", role="family"))[0] is None
     assert match(fact("Q8", "Debby Boone", "Q7"), fact("Q8", "Debby Boone", role="family"))[0] == "Q7"
+
+
+def test_people_who_are_not_musicians_are_left_out():
+    """curation/not_musicians.json (26 Dec 2026): Meryl Streep is neither read nor linked; Borges stays as a
+    link from Piazzolla, without his own article; a list entry never touches a namesake with another item."""
+    import core_identify as I
+    out = {"people": {"Q873": {"label": "Meryl Streep", "why": "actor"}},
+           "article_only": {"Q909": {"label": "Borges", "why": "writer"}}, "names": {"kofi annan"}}
+
+    def kept(s, qid, name, kind="person"):
+        f = {"_s": s, "kind": kind, "qid": qid, "name": name}
+        I.leave_out([f], out)
+        return "drop" not in f
+
+    assert not kept("Q873", "Q5", "Summit", "place")          # her own article
+    assert not kept("Q18", "Q873", "Meryl Streep")            # The Chieftains' link to her
+    assert kept("Q18", "Q1", "Van Morrison")
+    assert not kept("Q909", "Q5", "Geneva", "place")          # Borges's own article
+    assert kept("Q2", "Q909", "Jorge Luis Borges")            # Piazzolla's link to him
+    assert not kept("Q3", None, "Kofi Annan")                 # a name with no item
+    assert kept("Q3", "Q4", "Kofi Annan")                     # a namesake with an item of his own
+
+    d = I.left_out()                                          # the real list
+    assert "Q873" in d["people"] and "Q909" in d["article_only"]
+    assert not set(d["people"]) & set(d["article_only"])
+    assert all(v["label"] and v["why"] for k in ("people", "article_only") for v in d[k].values())
+    assert I.not_musician({"items": {}}, "Q873") == "left out by hand: actor"     # so she is never queued again

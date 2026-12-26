@@ -29,6 +29,8 @@ A fact is **wrong** if any of these holds:
    `python pipeline/wd_lookup.py "name" es` searches.
 3. The place is garbled (a wrong house number, a fragment) or less specific than the sentence states for
    that place (the sentence says "Mt. Lambert, Trinidad" and the fact says only Trinidad).
+4. A people link to someone who is plainly not a musician, by "Who counts as a musician" in
+   `reading/INSTRUCTIONS.md` (an actor in the cast, a footballer singing one duet). When in doubt, it is right.
 
 Judge from the sentences only. Use your own knowledge solely to recognise which place or person a name
 means and whether the item fits, not to add facts the sentences do not state.

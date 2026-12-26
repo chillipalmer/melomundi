@@ -209,9 +209,37 @@ def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
 READ_ROOTS = MUSIC_ROOTS | {"Q822146", "Q753110"}       # lyricist, songwriter
 
 
+def left_out():
+    """curation/not_musicians.json: people judged by hand, since Wikidata calls Meryl Streep a singer and a
+    lyricist a poet. people and names: no part of the map; article_only: not read, but links to them stay."""
+    p = os.path.join(C.ROOT, "curation", "not_musicians.json")
+    d = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    return {"people": d.get("people", {}), "article_only": d.get("article_only", {}),
+            "names": {C.fold(n) for n in d.get("names", {})}}
+
+
+def leave_out(facts, out):
+    """Drop every fact of, and every link to, someone who is not a musician. Returns how many."""
+    n = 0
+    for f in facts:
+        if f["_s"] in out["people"] or f["_s"] in out["article_only"]:
+            why = "the article is not about a musician"
+        elif f["kind"] == "person" and (f["qid"] in out["people"] if f["qid"] else C.fold(f["name"]) in out["names"]):
+            why = "a link to someone who is not a musician"
+        else:
+            continue
+        n += not f.get("drop")
+        f["drop"] = why
+    return n
+
+
 def not_musician(cache, qid):
     """Why the queue's Wikidata item is not someone to read, or None: a namesake item for a surname
     ("Schumann" Q65558563), a poet, an actor."""
+    out = left_out()
+    hand = out["people"].get(qid) or out["article_only"].get(qid)
+    if hand:
+        return "left out by hand: " + hand["why"]
     items(cache, [qid])
     it = cache["items"].get(qid)
     if not it:
@@ -642,6 +670,8 @@ def main(path=None, prefix="core"):
     for f in facts:
         if f["how"] == "same name" and apart(f):
             f["drop"] = "not alive at the same time"
+
+    print(f"{leave_out(facts, left_out())} facts left out: not about musicians", flush=True)
 
     # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
     # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
