@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q2640843"   # Vega Alta
 reason = "Claude's stage check: database check: A month each year with his grandparents is a regular visit, not a home there."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5973792"   # Leslie Grace
+reason = "Claude's stage check: database check: The sentence only says they acted alongside each other in the film, not that they sang or played together."
+review = false

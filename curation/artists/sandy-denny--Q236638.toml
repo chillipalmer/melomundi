@@ -47,3 +47,9 @@ type = "work_performed_by"
 artist = "wd:Q5602580"   # Green Gartside
 reason = "Claude's stage check: database check: The sentence only names Gartside in a line-up and does not say he performed a work by Denny."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q17017227"   # Sam Carter
+reason = "Claude's stage check: database check: The sentence only lists Sam Carter among acts performing and does not say he sang a work by Denny."
+review = false

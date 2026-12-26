@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q5605220"   # Greg & Steve
 reason = "Claude's stage check: database check: Greg & Steve are named only as creators of the series, not as working on the theme song with the group."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q540533"   # Eddie Hazel
+reason = "Claude's stage check: database check: He only played instruments on one track, which is session work and not a shared credit."
+review = false

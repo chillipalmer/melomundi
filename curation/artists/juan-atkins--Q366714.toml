@@ -24,3 +24,9 @@ type = "arranged_work_by"
 artist = "wd:Q3200953"   # Kym Mazelle
 reason = "Claude's stage check: database check: Atkins remixed a single performed by Mazelle; the sentence does not say he arranged a work she wrote."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q1759222"   # The Blow Monkeys
+reason = "Claude's stage check: database check: The sentence credits Robert Howard with Kym Mazelle, but the item is the band The Blow Monkeys."
+review = false

@@ -1,0 +1,8 @@
+# Eva Ayllón
+artist = "wd:Q3061231"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q5979795"   # Los Hijos del Sol
+reason = "Claude's stage check: database check: The sentences only list albums made with Los Hijos del Sol and do not say she was a member."
+review = false

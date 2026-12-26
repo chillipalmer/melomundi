@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q22044898"   # Sofi Tukker
 reason = "Claude's stage check: database check: The sentence means the solo singer Sofi, but the item is the duo Sofi Tukker."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q129401940"   # Rezzmau5
+reason = "Claude's stage check: database check: The person named is Rezz, but the item is Rezzmau5, the duo Deadmau5 himself formed with Rezz."
+review = false

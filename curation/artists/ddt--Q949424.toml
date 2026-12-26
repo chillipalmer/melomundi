@@ -30,3 +30,15 @@ role = "performed"
 place = "wd:Q11996510"   # Art-Center 'Pushkinskaya, 10'
 reason = "Claude's stage check: database check: The concert was dedicated to the art centre's birthday, but the sentence does not say it took place there."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q771"   # Massachusetts
+reason = "Claude's stage check: database check: The sentence names Long View Farm as the recording place, but the fact gives only the state."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5187"   # Chechnya
+reason = "Claude's stage check: database check: The sentence says Shevchuk went and performed there himself, not the band DDT."
+review = false

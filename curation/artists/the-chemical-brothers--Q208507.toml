@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q1395950"   # Schoolly D
 reason = "Claude's stage check: database check: The sentence says only that the track contained a Schoolly D vocal sample, not that they performed his work."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q216262"   # 23 Skidoo
+reason = "Claude's stage check: database check: They re-worked a bass-line in their own track, which is not performing a 23 Skidoo work."
+review = false

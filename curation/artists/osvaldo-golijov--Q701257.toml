@@ -6,3 +6,15 @@ type = "work_performed_by"
 artist = "wd:Q4951274"   # María Guinand
 reason = "Claude's stage check: database check: The sentence only says he often worked with Guinand; it credits performing his work to Upshaw, not to her."
 review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q12404543"   # Buchmann-Mehta School of Music
+reason = "Claude's stage check: database check: The sentence means the Rubin Academy in Jerusalem, but the item is the music school in Tel Aviv."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q972261"   # David Krakauer
+reason = "Claude's stage check: database check: The sentence only says he often worked with Krakauer, not that Krakauer performed a work of his."
+review = false

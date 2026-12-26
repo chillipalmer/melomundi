@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q961966"   # La Marina Elche -Alicante-
 reason = "Claude's stage check: database check: La Marina is a barrio of Matanzas, Cuba, but the item is a settlement in Spain."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q272471"   # Matanzas
+reason = "Claude's stage check: database check: The sentence on the founding names the barrio of La Marina, so the city alone is less specific."
+review = false

@@ -12,3 +12,9 @@ type = "related"
 artist = "wd:Q75789"   # Cosima Wagner
 reason = "Claude's stage check: database check: Cosima was his wife, but the sentences do not show her as a musician, so no family link counts."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6396911"   # Blandine Gravina
+reason = "Claude's stage check: database check: Blandine is his daughter, but nothing shows she was a musician."
+review = false

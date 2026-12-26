@@ -6,3 +6,9 @@ role = "recorded"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: She was filming a chocolate commercial in London, not recording music."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q4481038"   # Yuriy Falyosa
+reason = "Claude's stage check: database check: The sentences only call Falyosa her producer, not a relative or partner."
+review = false

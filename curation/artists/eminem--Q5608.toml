@@ -1,0 +1,14 @@
+# Eminem
+artist = "wd:Q5608"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q154543"   # D12
+reason = "Claude's stage check: database check: The sentence says Eminem boosted D12's career, not that he taught or mentored the group."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q574919"   # Slaughterhouse
+reason = "Claude's stage check: database check: The sentence says he boosted the group's career, not that he taught or mentored them."
+review = false

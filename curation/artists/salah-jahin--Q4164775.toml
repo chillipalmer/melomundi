@@ -12,3 +12,15 @@ role = "born"
 place = "wd:Q7504605"   # Shobra
 reason = "Claude's stage check: database check: The sentence names Jamil Pasha Street in Shubra, so the district alone is less specific than stated."
 review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q85"   # Cairo
+reason = "Claude's stage check: database check: The sentence gives the Shobra district of Cairo, but the fact says only Cairo."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3474723"   # Sayed Mekawy
+reason = "Claude's stage check: database check: The sentence says only that Mekawy set Jahin's quatrains to music, which is text_set_by, not collaboration."
+review = false

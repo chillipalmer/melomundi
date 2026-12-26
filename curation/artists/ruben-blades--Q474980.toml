@@ -6,3 +6,15 @@ type = "set_text_by"
 artist = "wd:Q5878"   # Gabriel García Márquez
 reason = "Claude's stage check: database check: The songs were based on or inspired by his stories; his text was not set to music."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q984104"   # Pete "El Conde" Rodríguez
+reason = "Claude's stage check: database check: The Pete Rodriguez Orchestra was led by the boogaloo pianist Pete Rodriguez (Q3376398), not the singer \"El Conde\"."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q984104"   # Pete "El Conde" Rodríguez
+reason = "Claude's stage check: database check: The Pete Rodriguez Orchestra of this 1970 album was led by the boogaloo pianist Pete Rodriguez (Q3376398), not Pete El Conde Rodríguez."
+review = false

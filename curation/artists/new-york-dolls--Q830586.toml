@@ -12,3 +12,15 @@ role = "performed"
 place = "wd:Q988554"   # Hyde Park
 reason = "Claude's stage check: database check: The sentence means Hyde Park in London, but the item is a town in New York State."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q202741"   # Blondie
+reason = "Claude's stage check: database check: The sentence only says Blondie was on the same bill, not that the two played music together."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q205001"   # Talking Heads
+reason = "Claude's stage check: database check: Talking Heads are only named as part of the New York scene; the stated influence is on British punk bands."
+review = false

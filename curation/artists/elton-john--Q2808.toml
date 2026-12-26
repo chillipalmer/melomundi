@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q29250"   # Bill Murray
 reason = "Claude's stage check: database check: Murray here is the Elton John Band's bassist Dee Murray, not the actor Bill Murray."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3846032"   # Alice Tully Hall
+reason = "Claude's stage check: database check: He only made an appearance at the premiere of his documentary, with no performance stated."
+review = false

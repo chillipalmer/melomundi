@@ -30,3 +30,15 @@ type = "played_with"
 artist = "wd:Q1689431"   # Jimmy Rushing
 reason = "Claude's stage check: database check: The sentence only says Rushing called her unprofessional, not that they performed together."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q349357"   # Woody Herman
+reason = "Claude's stage check: database check: The sentence only says they starred together in a film, not that they made music together."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1691444"   # Joe Guy
+reason = "Claude's stage check: database check: Joe Guy is described only as a lover she became involved with, not a spouse or partner, so he is not family."
+review = false

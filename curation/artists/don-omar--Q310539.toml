@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q1183"   # Puerto Rico
 reason = "Claude's stage check: database check: The sentences name Santurce in San Juan, while the fact gives only Puerto Rico."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q739675"   # Bayamón
+reason = "Claude's stage check: database check: He was a church member who occasionally offered sermons, which is not a job, post or residency there."
+review = false

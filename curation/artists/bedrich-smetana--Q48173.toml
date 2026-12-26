@@ -12,3 +12,9 @@ role = "studied"
 place = "wd:Q368929"   # Jindřichův Hradec
 reason = "Claude's stage check: database check: The sentence only says the family moved there; no study is stated."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q57257"   # Peter Cornelius
+reason = "Claude's stage check: database check: Smetana was only introduced to Cornelius's music; no influence or admiration is stated."
+review = false

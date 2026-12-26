@@ -48,3 +48,21 @@ type = "influenced"
 artist = "wd:Q130311"   # George Michael
 reason = "Claude's stage check: database check: The sentence only says George Michael used G-funk instrumentation, not that Dr. Dre influenced the song."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1069140"   # Luis Miguel
+reason = "Claude's stage check: database check: The sentence says only that Luis Miguel used G-funk instrumentation and states no influence from Dr. Dre."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q41076"   # Mariah Carey
+reason = "Claude's stage check: database check: The sentence says Carey used G-funk instrumentation, not that Dr. Dre influenced her."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q357327"   # Adina Howard
+reason = "Claude's stage check: database check: The sentence only says Howard's song used G-funk instrumentation, not that Dr. Dre influenced her."
+review = false

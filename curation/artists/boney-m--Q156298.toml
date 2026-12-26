@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q668"   # India
 reason = "Claude's stage check: database check: The sentence only recalls visits to India and does not state a performance."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4838123"   # Baby's Gang
+reason = "Claude's stage check: database check: The sentence only says Baby's Gang had the original hit, not that they wrote the song."
+review = false

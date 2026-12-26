@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q887993"   # Bob Hite
 reason = "Claude's stage check: database check: Hite in 1940 is the bandleader Les Hite, not Bob Hite of Canned Heat."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16557"   # Dallas
+reason = "Claude's stage check: database check: The sentence says he began his career in Dallas but does not state a performance there."
+review = false

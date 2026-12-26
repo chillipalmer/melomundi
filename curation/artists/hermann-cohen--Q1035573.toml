@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q168700"   # Spandau Prison
 reason = "Claude's stage check: database check: The sentence only says he heard of prisoners held there, not that he worked there."
 review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q158083"   # Spandau
+reason = "Claude's stage check: database check: The sentence says only that he heard of prisoners held at Spandau, not that he worked there."
+review = false

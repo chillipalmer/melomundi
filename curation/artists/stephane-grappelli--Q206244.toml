@@ -1,0 +1,8 @@
+# Stéphane Grappelli
+artist = "wd:Q206244"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q592440"   # Daniel Humair
+reason = "Claude's stage check: database check: Humair is only listed as the drummer backing Grappelli, which is played_with rather than shared credit."
+review = false

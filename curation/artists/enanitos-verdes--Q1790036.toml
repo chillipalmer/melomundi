@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q6078521"   # Playa Silencio
 reason = "Claude's stage check: database check: The beach is in Lima, Peru, but the item is a beach in Spain."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2755519"   # Nigel Walker
+reason = "Claude's stage check: database check: The item is the British hurdler Nigel Walker, not the record producer."
+review = false

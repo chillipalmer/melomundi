@@ -36,3 +36,15 @@ role = "lived"
 place = "wd:Q804016"   # Baixada Fluminense
 reason = "Claude's stage check: database check: The sentence says she grew up in Duque de Caxias, and the fact gives only the wider region."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2801238"   # Sorriso Maroto
+reason = "Claude's stage check: database check: The sentence names the singer Bruno Cardoso, but the item is the band Sorriso Maroto."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q438512"   # Alcione
+reason = "Claude's stage check: database check: The sentence only says it is a cover of a song by Alcione, a singer, not that she wrote it."
+review = false

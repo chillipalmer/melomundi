@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q26339"   # Jersey City
 reason = "Claude's stage check: database check: The sentence says only 'Jersey' and does not name Jersey City."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q216608"   # Bob Geldof
+reason = "Claude's stage check: database check: The sentence only says Geldof pitched his charity single to the label and states no joint work with the group."
+review = false

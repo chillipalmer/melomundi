@@ -53,3 +53,21 @@ role = "performed"
 place = "wd:Q34713"   # Salzburg
 reason = "Claude's stage check: database check: The sentence only describes a journey through Salzburg with Vogl and does not say he performed there."
 review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q257780"   # Alsergrund
+reason = "Claude's stage check: database check: It was Schubert's father, not Schubert, who gained the post in Rossau."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q41967"   # Upper Austria
+reason = "Claude's stage check: database check: The sentence only describes a holiday in Upper Austria and mentions no composing there."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q257780"   # Alsergrund
+reason = "Claude's stage check: database check: The sentences say Himmelpfortgrund, which has its own item, while the fact gives only the larger district Alsergrund."
+review = false

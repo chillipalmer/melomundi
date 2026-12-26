@@ -125,3 +125,9 @@ role = "performed"
 place = "wd:Q45604"   # Kandahar
 reason = "Claude's stage check: database check: The sentence only lists places on his route and does not say he performed there."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2497882"   # Shindand
+reason = "Claude's stage check: database check: The sentence only lists Shindand on his route between guard posts and does not say he performed there."
+review = false

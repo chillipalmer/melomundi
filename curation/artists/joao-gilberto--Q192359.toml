@@ -162,3 +162,21 @@ type = "influenced"
 artist = "wd:Q465191"   # Roberto Carlos
 reason = "Claude's stage check: database check: The sentence only lists young people and states no influence by Gilberto."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5297751"   # Dori Caymmi
+reason = "Claude's stage check: database check: Caymmi only wrote arrangements for the show's orchestra, and arranging is not collaboration."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10293197"   # Guto Graça Mello
+reason = "Claude's stage check: database check: He is named only as an arranger for the show, and arranging is not collaboration."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q333632"   # Chico Buarque
+reason = "Claude's stage check: database check: The sentence only lists Buarque among \"the young people\" and states no influence."
+review = false

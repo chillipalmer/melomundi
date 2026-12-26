@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q766"   # Jamaica
 reason = "Claude's stage check: database check: Jamaica here is a venue where Salgan played, not the country."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q16606357"   # Mercado de Abasto de Buenos Aires
+reason = "Claude's stage check: database check: He was born in Buenos Aires near the Mercado de Abasto, not in the market itself."
+review = false

@@ -24,3 +24,21 @@ type = "influenced_by"
 artist = "wd:Q153358"   # Fanny Brice
 reason = "Claude's stage check: database check: The sentence only says she saw Fanny Brice perform, not that Brice influenced her."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1363692"   # Jerry Herman
+reason = "Claude's stage check: database check: The sentence says Merman declined Herman's Hello, Dolly!, not that she performed it."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q4928444"   # Blossom Seeley
+reason = "Claude's stage check: database check: The sentence only says Merman saw Seeley in vaudeville, with no influence or admiration stated."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q441730"   # Nora Bayes
+reason = "Claude's stage check: database check: The sentence says only that Merman saw Bayes perform, not that Bayes influenced her."
+review = false

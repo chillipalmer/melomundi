@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q5205393"   # Nelson Díaz Martinez
 reason = "Claude's stage check: database check: The item is a Puerto Rican producer, not the DJ Garnier started out with."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1390959"   # The Haçienda
+reason = "Claude's stage check: database check: The sentence says he discovered the club and met its resident DJ, not that he performed there."
+review = false

@@ -18,3 +18,9 @@ type = "teacher_of"
 artist = "wd:Q208546"   # César Cui
 reason = "Claude's stage check: database check: The sentences name Cui as a member of Balakirev's circle, not as his pupil."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1268"   # Frédéric Chopin
+reason = "Claude's stage check: database check: The sentence only says he wrote in the same genres as Chopin with comparable charm; it does not state influence."
+review = false

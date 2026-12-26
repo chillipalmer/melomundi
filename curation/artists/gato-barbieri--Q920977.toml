@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q3445726"   # Sandra Mihanovich
 reason = "Claude's stage check: database check: The film composer is Sergio Mihanovich, not the singer Sandra Mihanovich."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1396268"   # Paul Haines
+reason = "Claude's stage check: database check: The item is a poet and lyricist, and a bare album heading does not show him performing music with Barbieri."
+review = false

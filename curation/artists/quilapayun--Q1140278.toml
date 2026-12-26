@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q657461"   # Cartagena
 reason = "Claude's stage check: database check: The sentence says Cartagena in Spain; the item is the Colombian city."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q232141"   # University of Chile
+reason = "Claude's stage check: database check: The sentence places the performances at the university in Valparaíso, but the match puts them in Santiago."
+review = false

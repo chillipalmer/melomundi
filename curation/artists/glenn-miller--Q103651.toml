@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q355592"   # Ray McKinley
 reason = "Claude's stage check: database check: The sentence only describes McKinley and does not say he played with Miller."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q5567832"   # Glen Island Park
+reason = "Claude's stage check: database check: The sentence names the Glen Island Casino, but the match is the whole park."
+review = false

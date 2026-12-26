@@ -18,3 +18,15 @@ type = "played_with"
 artist = "wd:Q2908015"   # Bobby Taylor & the Vancouvers
 reason = "Claude's stage check: database check: The name read is Bobby Taylor the singer, while the matched item is his group."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q153312"   # Robert F. Kennedy Memorial Stadium
+reason = "Claude's stage check: database check: The sentence only says Jackson helped organize the concert at the stadium, not that he performed there."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4980223"   # Bryan Loren
+reason = "Claude's stage check: database check: The sentence only disputes who wrote the song and does not say Jackson performed it."
+review = false

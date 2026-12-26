@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q7417596"   # Sanford-Townsend Band
 reason = "Claude's stage check: database check: The sentence means the organist Ed Sanford, but the item is a band."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q188969"   # B. B. King
+reason = "Claude's stage check: database check: Going steady as a teenager is a romance, not a spouse or partner, so it is not a family link."
+review = false

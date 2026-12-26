@@ -12,3 +12,15 @@ role = "lived"
 place = "osm:way:1290724751"   # Avenida Itzáes #587
 reason = "Claude's stage check: database check: The address is a hotel with a gallery about Infante; the sentence does not say he lived there."
 review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q60176"   # Yucatán
+reason = "Claude's stage check: database check: The sentences state the more specific place Mérida, Yucatán, while the fact gives only the state."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q951330"   # Luis Aguilar
+reason = "Claude's stage check: database check: Aguilar is named only as co-star of the film, with no statement that they sang or played together."
+review = false

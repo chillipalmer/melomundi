@@ -6,3 +6,15 @@ role = "studied"
 place = "wd:Q4671500"   # Academy of Music Theatre
 reason = "Claude's stage check: database check: The item is a theatre in Massachusetts, not the Dominican municipal music academy."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q693487"   # Puerto Plata Province
+reason = "Claude's stage check: database check: The sentence says he was born in Altamira, so the province alone is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q21087"   # DJ Laz
+reason = "Claude's stage check: database check: The sentence only says a song from his album was the basis for DJ Laz's hit, not that DJ Laz performed a work Vargas wrote."
+review = false

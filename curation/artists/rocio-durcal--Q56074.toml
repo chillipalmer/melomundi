@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q1228384"   # Los Brincos
 reason = "Claude's stage check: database check: Los Brincos wrote songs for the film, but the sentences do not say she performed them."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q11695197"   # Nazaret (Valencia)
+reason = "Claude's stage check: database check: The sentence says she moved to Valencia, near Nazaret, not to Nazaret itself."
+review = false

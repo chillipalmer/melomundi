@@ -24,3 +24,9 @@ type = "influenced_by"
 artist = "wd:Q4783603"   # Aracy de Almeida
 reason = "Claude's stage check: database check: He only learned to play songs that Aracy sang on the radio; no influence or admiration is stated."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q236361"   # Gal Costa
+reason = "Claude's stage check: database check: He arranged albums by Gal Costa; the sentences do not say she wrote the works."
+review = false

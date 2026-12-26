@@ -66,3 +66,15 @@ type = "influenced_by"
 artist = "wd:Q2087642"   # Luis Mariano
 reason = "Claude's stage check: database check: Mariano is only named among her first musical memories, not as an influence or someone she admired."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q359026"   # Tino Rossi
+reason = "Claude's stage check: database check: Tino Rossi is only among her earliest musical memories; no influence or imitation is stated."
+review = false
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q1382688"   # Saint-Preux
+reason = "Claude's stage check: database check: Saint-Preux is named as an arranger on the album, but the sentence does not say he arranged a work written by Hardy."
+review = false

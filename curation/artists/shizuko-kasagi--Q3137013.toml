@@ -66,3 +66,9 @@ role = "performed"
 place = "wd:Q1297"   # Chicago
 reason = "Claude's stage check: database check: The sentence says the party crossed America via Chicago and met show people, not that she performed there."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11479012"   # Yoshio Kawada
+reason = "Claude's stage check: database check: She only appeared in a stage show starring Kawada; making music together is not stated."
+review = false

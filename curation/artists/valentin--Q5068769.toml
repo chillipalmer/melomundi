@@ -42,3 +42,15 @@ role = "born"
 place = "wd:Q80252"   # Sinaloa
 reason = "Claude's stage check: database check: The sentences name Las Flechas in El Guayabo, Sinaloa, but the fact gives only the state."
 review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q6463858"   # La Mesa Prison
+reason = "Claude's stage check: database check: The sentences say he was jailed there, not that he composed there."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q12603"   # Pacific Northwest
+reason = "Claude's stage check: database check: The sentence only says he worked on farms across the region, not that he made a home there."
+review = false

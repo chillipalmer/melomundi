@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q1995861"   # Charles-Wilfrid de Bériot
 reason = "Claude's stage check: database check: The concert partner is the violinist Charles-Auguste de Bériot, not his son Charles-Wilfrid."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q18546487"   # Zare Thalberg
+reason = "Claude's stage check: database check: The sentence says she was his student and was misidentified as his daughter."
+review = false

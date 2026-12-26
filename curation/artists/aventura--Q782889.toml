@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q1190382"   # R.K.M. & Ken-Y
 reason = "Claude's stage check: database check: The sentence names only the singer Ken-Y, but the item is the duo R.K.M. & Ken-Y."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1190382"   # R.K.M. & Ken-Y
+reason = "Claude's stage check: database check: The sentence means the singer Ken-Y alone, but the item is the duo R.K.M. & Ken-Y."
+review = false

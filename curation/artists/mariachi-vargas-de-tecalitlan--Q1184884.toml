@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q2634227"   # Tamazula de Victoria
 reason = "Claude's stage check: database check: The Tamazula near Tecalitlán is in Jalisco, not Tamazula de Victoria in Durango."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q61309"   # Colima
+reason = "Claude's stage check: database check: The sentence lists Colima among cities near Tecalitlán, but the matched item is the state of Colima."
+review = false

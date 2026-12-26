@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q1152840"   # João Cabral de Melo Neto
 reason = "Claude's stage check: database check: The sentence is only the poet's name in a list and does not state any collaboration."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q333856"   # Vinícius de Moraes
+reason = "Claude's stage check: database check: The sentence is only a bare list entry with the name and states no collaboration."
+review = false

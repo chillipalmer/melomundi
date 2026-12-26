@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q16554"   # Denver
 reason = "Claude's stage check: database check: The sentence only says he arrived in Denver and recorded there, not that he made a home or stayed for months."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16555"   # Houston
+reason = "Claude's stage check: database check: The sentence only lists cities including Houston and does not say he performed there."
+review = false

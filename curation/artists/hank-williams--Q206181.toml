@@ -78,3 +78,15 @@ type = "text_set_by"
 artist = "wd:Q183092"   # Merle Haggard
 reason = "Claude's stage check: database check: The sentence only credits Haggard with a recording on the album, not with setting Williams's words to music."
 review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q555426"   # Jakob Dylan
+reason = "Claude's stage check: database check: The sentence only says Dylan made a recording for the album, not that he set Williams's words to music."
+review = false
+
+[[reject_connection]]
+type = "text_set_by"
+artist = "wd:Q200586"   # Sheryl Crow
+reason = "Claude's stage check: database check: The sentence mentions only Crow's recording on the album, not that she set his text to music."
+review = false

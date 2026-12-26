@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q34"   # Sweden
 reason = "Claude's stage check: database check: The sentences place the orchestra in Norrköping, so Sweden alone is less specific than stated."
 review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q39"   # Switzerland
+reason = "Claude's stage check: database check: The sentence states Winterthur in Switzerland, and the fact gives only the country."
+review = false

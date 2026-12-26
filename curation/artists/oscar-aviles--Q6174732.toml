@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q2634400"   # Constitutional Province of Callao
 reason = "Claude's stage check: database check: The sentence gives calle Zepita in Callao as the birthplace, and the fact gives only the province."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2482813"   # La Victoria
+reason = "Claude's stage check: database check: The sentence names the street, jirón Huascarán, and the fact gives only the district."
+review = false

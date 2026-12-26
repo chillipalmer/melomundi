@@ -66,3 +66,27 @@ type = "work_performed_by"
 artist = "wd:Q152505"   # Leonard Bernstein
 reason = "Claude's stage check: database check: The sentence says Bernstein claimed to have rescued Mahler from oblivion, not that he performed his work."
 review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q664432"   # Maria Wörth
+reason = "Claude's stage check: database check: The sentences name Maiernigg, but the fact gives Maria Wörth, a different place on the same lake."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q664432"   # Maria Wörth
+reason = "Claude's stage check: database check: The sentences mean Maiernigg, which has its own item (Q203356), not the separate municipality of Maria Wörth."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q78475"   # Alban Berg
+reason = "Claude's stage check: database check: Berg is called a disciple of Mahler but a pupil of Schoenberg, with no sign that Mahler taught him."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q267248"   # Leipzig Opera House
+reason = "Claude's stage check: database check: The sentence only reports a premiere at the Stadttheater and does not say Mahler performed."
+review = false

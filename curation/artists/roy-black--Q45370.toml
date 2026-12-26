@@ -1,0 +1,8 @@
+# Roy Black
+artist = "wd:Q45370"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: The sentences say he covered Presley's hits, which makes Presley the earlier performer and not the writer."
+review = false

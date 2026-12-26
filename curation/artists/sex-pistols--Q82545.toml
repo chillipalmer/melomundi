@@ -12,3 +12,15 @@ role = "performed"
 place = "wd:Q746071"   # Notre Dame
 reason = "Claude's stage check: database check: Notre Dame Hall is a venue in London, not Notre Dame in Indiana."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q22079895"   # Frank Carter & The Rattlesnakes
+reason = "Claude's stage check: database check: The sentence means the singer Frank Carter, but the match is his band The Rattlesnakes."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q222628"   # Small Faces
+reason = "Claude's stage check: database check: The Small Faces recorded the song first, but others wrote it."
+review = false

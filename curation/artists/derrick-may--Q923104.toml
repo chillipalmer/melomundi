@@ -24,3 +24,9 @@ type = "teacher_of"
 artist = "wd:Q3495427"   # Stacey Pullen
 reason = "Claude's stage check: database check: The sentence only reports Pullen's view of May's labels and says nothing of teaching or mentoring."
 review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q962197"   # Carl Craig
+reason = "Claude's stage check: database check: The sentence only has Craig comparing May's labels and says nothing of May teaching or mentoring him."
+review = false

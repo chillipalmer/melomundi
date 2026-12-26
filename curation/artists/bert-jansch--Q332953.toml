@@ -42,3 +42,9 @@ type = "played_with"
 artist = "wd:Q7172063"   # Pete Kirtley
 reason = "Claude's stage check: database check: The sentence means the guitarist Peter Kirtley, but the item appears to be the namesake musician Pete Kirtley."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q23436"   # Edinburgh
+reason = "Claude's stage check: database check: The sentence names the more specific area of West Pilton, not just Edinburgh."
+review = false

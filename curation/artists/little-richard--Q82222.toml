@@ -54,3 +54,9 @@ type = "influenced"
 artist = "wd:Q295919"   # Sam Cooke
 reason = "Claude's stage check: database check: Cooke credits him with contributing to the soul genre's development, not with influencing Cooke's own music."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q299881"   # Clara Ward
+reason = "Claude's stage check: database check: The sentence credits the group, the Clara Ward Singers, but the item is Clara Ward the person."
+review = false

@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q202730"   # Copacabana
 reason = "Claude's stage check: database check: The sentence says Copacabana Beach, which has its own item, but the match is the wider neighbourhood."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2808"   # Elton John
+reason = "Claude's stage check: database check: They only appeared on the same festival bill; no playing together is stated."
+review = false

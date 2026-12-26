@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q99357313"   # Kathryn Farmer
 reason = "Claude's stage check: database check: The singer on the album is meant, not the American businesswoman."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3473386"   # Sarah Lee Guthrie & Johnny Irion
+reason = "Claude's stage check: database check: The sentence means Sarah Lee Guthrie herself, but the item is the duo Sarah Lee Guthrie & Johnny Irion."
+review = false

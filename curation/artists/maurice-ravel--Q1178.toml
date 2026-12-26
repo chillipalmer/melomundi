@@ -77,3 +77,9 @@ type = "performed_work_by"
 artist = "wd:Q313374"   # Emmanuel Chabrier
 reason = "Claude's stage check: database check: Ravel orchestrated Chabrier's piano work, which is arranging it, not performing it."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7351"   # Robert Schumann
+reason = "Claude's stage check: database check: Ravel orchestrated Schumann's piano works, which is arranging, not performing."
+review = false

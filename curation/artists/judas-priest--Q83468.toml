@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q745608"   # Las Vegas Strip
 reason = "Claude's stage check: database check: The sentence says a ceremony was held in Las Vegas, Nevada, not on the Strip, and does not say the band performed."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q213465"   # Guildford
+reason = "Claude's stage check: database check: Recording was at Silvermere Studios near Guildford, not in Guildford, and the named studio is more specific."
+review = false

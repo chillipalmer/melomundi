@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q146246"   # Francia
 reason = "Claude's stage check: database check: The sentence means modern France, not the early medieval Frankish kingdom."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1407435"   # Fernán Silva Valdés
+reason = "Claude's stage check: database check: The entry only credits the poet of a text he set, with no sign that the poet took part."
+review = false

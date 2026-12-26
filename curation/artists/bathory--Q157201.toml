@@ -24,3 +24,9 @@ type = "work_performed_by"
 artist = "wd:Q1257488"   # Gaahl
 reason = "Claude's stage check: database check: The sentence only lists a line-up of musicians and does not say they performed Bathory's work."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2575825"   # Ole Moe
+reason = "Claude's stage check: database check: The sentence only gives a lineup including Apollyon and says nothing about performing Bathory's music."
+review = false

@@ -6,3 +6,9 @@ role = "recorded"
 place = "wd:Q1028"   # Morocco
 reason = "Claude's stage check: database check: The sentence states the sessions were in Fez, Morocco, and the fact gives only the country."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7608499"   # Stephen's Green Shopping Centre
+reason = "Claude's stage check: database check: They played at the Dandelion Market, but the item is the shopping centre later built there."
+review = false

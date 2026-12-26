@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q804"   # Panama
 reason = "Claude's stage check: database check: The sentence states the birthplace as Colón, Panama, and the fact gives only the country."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1789258"   # Om
+reason = "Claude's stage check: database check: The name read is Thomas Pridgen, a drummer, but it is matched to the band Om."
+review = false

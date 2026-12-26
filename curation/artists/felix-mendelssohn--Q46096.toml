@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q4131483"   # Axel Gade
 reason = "Claude's stage check: database check: The Gade whose new music Mendelssohn conducted is Niels Gade, not Axel Gade, born in 1860."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q57285"   # Wilhelm Furtwängler
+reason = "Claude's stage check: database check: The sentence breaks off before saying what Furtwängler did, so it states no performance of a Mendelssohn work."
+review = false

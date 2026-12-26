@@ -42,3 +42,9 @@ type = "collaborated"
 artist = "wd:Q13476301"   # Anitta
 reason = "Claude's stage check: database check: Anitta sang as a guest at a live show, which is played_with; no shared credited work is stated."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10344640"   # Parangolé
+reason = "Claude's stage check: database check: The guest was the singer Tony Salles, but the item is his band Parangolé."
+review = false

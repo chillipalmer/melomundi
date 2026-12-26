@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q1804"   # Barbara
 reason = "Claude's stage check: database check: Barbara only sang his film song, which is work_performed_by rather than collaboration."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q87"   # Alexandria
+reason = "Claude's stage check: database check: The sentence only says that 'they' owned a bookshop in Alexandria, not that Moustaki lived there."
+review = false

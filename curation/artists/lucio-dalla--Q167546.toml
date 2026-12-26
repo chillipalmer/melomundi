@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q1119005"   # Seconda Roman New Orleans Jazz Band
 reason = "Claude's stage check: database check: The sentence only says he got noticed by the band, not that he played with it."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q7311"   # Giacomo Puccini
+reason = "Claude's stage check: database check: Dalla composed an original work based on Puccini's Tosca, which is not arranging Puccini's work."
+review = false

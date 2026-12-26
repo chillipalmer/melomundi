@@ -6,3 +6,9 @@ type = "teacher_of"
 artist = "wd:Q28532956"   # Oliver Jones
 reason = "Claude's stage check: database check: The item is a visual effects artist, not the pianist Oliver Jones."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q967165"   # University of York
+reason = "Claude's stage check: database check: Peterson's post was at York University in Toronto, not the University of York in England."
+review = false

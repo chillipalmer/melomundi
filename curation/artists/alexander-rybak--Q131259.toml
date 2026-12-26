@@ -18,3 +18,9 @@ type = "influenced_by"
 artist = "wd:Q720005"   # Jahn Teigen
 reason = "Claude's stage check: database check: Teigen is named as the inspiration for entering the contest, not as an influence on Rybak's music."
 review = false
+
+[[reject]]
+role = "studied"
+place = "wd:Q2032304"   # Belarusian State Academy of Music
+reason = "Claude's stage check: database check: The sentence says he studied at a school attached to the academy, not at the academy itself."
+review = false

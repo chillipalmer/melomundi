@@ -24,3 +24,9 @@ type = "work_performed_by"
 artist = "wd:Q332635"   # Johnny Winter
 reason = "Claude's stage check: database check: The sentence is only a quote praising Johnson and does not say Winter performed his work."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q61363"   # Logan County
+reason = "Claude's stage check: database check: The sentence says Lucas, Arkansas, but the match is the whole of Logan County."
+review = false

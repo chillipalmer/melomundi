@@ -70,3 +70,21 @@ type = "influenced"
 artist = "wd:Q41555"   # Jacques Offenbach
 reason = "Claude's stage check: database check: The sentence only says a Meyerbeer character foreshadows one of Offenbach's, not that he influenced Offenbach."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q433856"   # Maurizio Arena
+reason = "Claude's stage check: database check: The item is an Italian actor who died in 1979, not the conductor of the 1988 L'Africaine."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q297717"   # Ambroise Thomas
+reason = "Claude's stage check: database check: The sentence says a character foreshadows later roles, not that Meyerbeer influenced Thomas."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q39791"   # Rüdersdorf bei Berlin
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Tasdorf, a village with its own item, but the fact gives only the municipality of Rüdersdorf."
+review = false

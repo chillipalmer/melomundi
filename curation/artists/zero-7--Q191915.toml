@@ -1,0 +1,8 @@
+# Zero 7
+artist = "wd:Q191915"
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q14541"   # Terry Callier
+reason = "Claude's stage check: database check: Love Theme From Spartacus was not written by Callier, who only recorded a version of it."
+review = false

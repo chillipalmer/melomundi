@@ -48,3 +48,21 @@ type = "collaborated"
 artist = "wd:Q10289230"   # Germano Mathias
 reason = "Claude's stage check: database check: The album was completed with old recordings by Mathias, so the two did not work together on it."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q205666"   # Hampton Court Palace
+reason = "Claude's stage check: database check: He moved to the Hampton Court area, not into the royal palace."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q10304645"   # Jabaquara District
+reason = "Claude's stage check: database check: The sentence says Cidade Vargas, a neighbourhood with its own item, but the match is the larger Jabaquara district."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2383714"   # Jardim Botânico
+reason = "Claude's stage check: database check: The sentence means the botanical garden, but the item is the neighbourhood of the same name."
+review = false

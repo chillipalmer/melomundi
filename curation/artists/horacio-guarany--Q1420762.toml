@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q5671089"   # Alto Verde
 reason = "Claude's stage check: database check: The sentence means the Alto Verde district of the provincial capital Santa Fe, not a locality in Tucumán."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1062857"   # Oscar Palavecino
+reason = "Claude's stage check: database check: The sentence only shows them together live at a festival, which is played_with and not a shared credited work."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q1190556"   # General Obligado Department
+reason = "Claude's stage check: database check: He was born in the town of Las Garzas, but the item is the whole General Obligado Department."
+review = false

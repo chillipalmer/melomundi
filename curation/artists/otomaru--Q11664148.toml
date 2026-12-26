@@ -10,3 +10,9 @@ reason = "Birthplace: wider than Azabu (checked 25 Dec 2026, Noah asked to keep 
 role = "born"
 place = "wd:Q265071"   # Roppongi
 reason = "Birthplace: not named in the sentence (Azabu Tansu-machi) (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q11379955"   # Kazuo Itō
+reason = "Claude's stage check: database check: The matched item is an English teacher, not the lyricist of the song."
+review = false

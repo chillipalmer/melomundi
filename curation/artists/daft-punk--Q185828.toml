@@ -72,3 +72,9 @@ type = "work_performed_by"
 artist = "wd:Q59185"   # Busta Rhymes
 reason = "Claude's stage check: database check: Technologic was only sampled for the song, so Busta Rhymes did not perform Daft Punk's work."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1713550"   # Junior Kimbrough
+reason = "Claude's stage check: database check: Providing a mix of Kimbrough's songs for a fashion show is not performing or recording his work."
+review = false

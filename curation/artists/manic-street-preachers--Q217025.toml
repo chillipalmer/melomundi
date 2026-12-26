@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q220730"   # The Killers
 reason = "Claude's stage check: database check: The band only opened for the Killers on tour; no playing together is stated."
 review = false
+
+[[reject]]
+role = "formed"
+place = "wd:Q1286223"   # South Wales
+reason = "Claude's stage check: database check: The sentence names a school in Blackwood; South Wales alone is less specific."
+review = false

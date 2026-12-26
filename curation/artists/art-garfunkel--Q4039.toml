@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q464213"   # Amy Grant
 reason = "Claude's stage check: database check: The sentence is about a Simon & Garfunkel Grammy and does not mention Amy Grant."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q310300"   # James Taylor
+reason = "Claude's stage check: database check: The James who is family is Garfunkel's son, not the guest musician James Taylor."
+review = false

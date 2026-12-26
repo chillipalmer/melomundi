@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: New York is named only for his following there; the concerts are said to be in other places."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34820"   # Santo Domingo
+reason = "Claude's stage check: database check: The sentence describes an incident at Romeo Santos's concert in Santo Domingo and does not say Rodríguez performed there."
+review = false

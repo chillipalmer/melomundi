@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q355301"   # Adelphi Edizioni
 reason = "Claude's stage check: database check: The Adelphi is a London theatre, not the Italian publisher Adelphi Edizioni."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q1371399"   # Herman Hupfeld
+reason = "Claude's stage check: database check: The sentence says Steiner wanted to replace Hupfeld's song, not that he arranged it."
+review = false

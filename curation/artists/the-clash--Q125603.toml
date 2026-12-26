@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q7926901"   # Victoria Park
 reason = "Claude's stage check: database check: The concert was in Victoria Park, London, but the item is a park in Adelaide."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q888539"   # Bobby Fuller
+reason = "Claude's stage check: database check: \"I Fought the Law\" was written by Sonny Curtis; Fuller recorded the version covered."
+review = false

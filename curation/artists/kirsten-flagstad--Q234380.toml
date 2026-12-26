@@ -48,3 +48,9 @@ role = "performed"
 place = "wd:Q6819864"   # Mermaid Theatre
 reason = "Claude's stage check: database check: The sentence means the first Mermaid Theatre of 1951, but the item is the later theatre at Puddle Dock."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1777060"   # NBC Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence only shows the orchestra playing at her farewell concert, which is played_with, not a shared credit."
+review = false

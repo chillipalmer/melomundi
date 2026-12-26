@@ -48,3 +48,21 @@ role = "performed"
 place = "wd:Q158236"   # Bophuthatswana
 reason = "Claude's stage check: database check: The sentence states the more specific arena in Sun City, and the fact says only Bophuthatswana."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1888848"   # Michelob Ultra Arena
+reason = "Claude's stage check: database check: The sentence only says Queen received an award there, not that they performed."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q438688"   # Neil Murray
+reason = "Claude's stage check: database check: The line only lists Murray on bass and does not show that he was a member of Queen."
+review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q843535"   # De Lane Lea Studios
+reason = "Claude's stage check: database check: The sentence means the studio's Wembley premises, but the item is placed in Soho."
+review = false

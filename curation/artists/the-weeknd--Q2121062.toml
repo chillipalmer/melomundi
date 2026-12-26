@@ -36,3 +36,21 @@ type = "influenced"
 artist = "wd:Q18353558"   # Tory Lanez
 reason = "Claude's stage check: database check: A reviewer only notes a similar style and does not state that The Weeknd influenced Lanez."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q83287"   # Selena Gomez
+reason = "Claude's stage check: database check: They only dated for some months; the sentences do not call her a spouse or partner."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q104771175"   # Sault
+reason = "Claude's stage check: database check: The sentence says Sault adopted elements of the mixtape's early mystique, not that their music was influenced by The Weeknd."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q30639849"   # H.E.R.
+reason = "Claude's stage check: database check: The sentence says H.E.R. adopted elements of the mixtape's mystique, set apart from artists it influenced musically."
+review = false

@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: The show was at the municipal theatre of the city of São Paulo, but the item is the state."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: \"Holanda\" here is a country in a list of countries, the Netherlands, but the match is the region of Holland."
+review = false

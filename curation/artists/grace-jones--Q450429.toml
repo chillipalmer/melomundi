@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q174"   # São Paulo
 reason = "Claude's stage check: database check: The sentence says she joined others at a fundraising gala, not that she performed there."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q449200"   # Candi Staton
+reason = "Claude's stage check: database check: \"Victim\" is a song Staton recorded, and nothing says she wrote it; it was written by someone else."
+review = false

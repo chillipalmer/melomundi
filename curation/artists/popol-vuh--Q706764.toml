@@ -1,0 +1,8 @@
+# Popol Vuh
+artist = "wd:Q706764"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q693453"   # Munich Philharmonic
+reason = "Claude's stage check: database check: Only some members of the Munich Philharmonic played on the recording, not the orchestra."
+review = false

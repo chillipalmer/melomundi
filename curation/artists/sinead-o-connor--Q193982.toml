@@ -41,3 +41,9 @@ type = "collaborated"
 artist = "wd:Q1385043"   # In Tua Nua
 reason = "Claude's stage check: database check: The sentence only says the band's drummer heard her sing, not that they worked together."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5147670"   # Colm Farrelly
+reason = "Claude's stage check: database check: The sentence only says she met Farrelly, not that they made music together."
+review = false

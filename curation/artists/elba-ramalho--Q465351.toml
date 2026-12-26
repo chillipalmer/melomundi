@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q76967141"   # Chico Chico
 reason = "Claude's stage check: database check: The sentence means Chico Buarque, but the item is Chico Chico."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1394"   # Vladimir Lenin
+reason = "Claude's stage check: database check: \"Lenine\" is the Brazilian songwriter, not Vladimir Lenin."
+review = false

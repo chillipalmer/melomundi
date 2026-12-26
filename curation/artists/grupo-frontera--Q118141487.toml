@@ -6,3 +6,9 @@ type = "has_member"
 artist = "wd:Q28518608"   # Carlos Guerrero
 reason = "Claude's stage check: database check: The item is a Peruvian singer, not the member of the Texas band Grupo Frontera."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q119069"   # Vicente Fernández
+reason = "Claude's stage check: database check: The sentence names Fernández only as the singer covered; \"Estos Celos\" was written by Joan Sebastian."
+review = false

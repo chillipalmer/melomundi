@@ -18,3 +18,21 @@ type = "collaborated"
 artist = "wd:Q142555708"   # Jade Baraldo
 reason = "Claude's stage check: database check: The sentence describes a guest appearance in a live show, which is played_with rather than a shared credit."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q21178706"   # Suricato
+reason = "Claude's stage check: database check: The member is the singer Rodrigo Suricato, but the match is his band Suricato."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1072227"   # Chico César
+reason = "Claude's stage check: database check: He was a special guest at a live show, which is playing together and not a work with shared credit."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q268288"   # Bezerra da Silva
+reason = "Claude's stage check: database check: The song is only known through Bezerra da Silva's recording; it was written by others and the sentence does not say he wrote it."
+review = false

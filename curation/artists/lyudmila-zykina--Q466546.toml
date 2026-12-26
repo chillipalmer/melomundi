@@ -36,3 +36,9 @@ type = "student_of"
 artist = "wd:Q4399500"   # Anya Rudneva
 reason = "Claude's stage check: database check: The item is a guitarist and composer called Anya Rudneva, not the choir leader Anna Rudneva."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4519623"   # Anatoliy Shalaev
+reason = "Claude's stage check: database check: The sentence only says she met the accordion duo, not that they performed together."
+review = false

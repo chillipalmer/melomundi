@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence only says he sailed to New York City when emigrating, not that he lived there."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q790554"   # Avenue C
+reason = "Claude's stage check: database check: The sentence means Pitt Street on the Lower East Side, but the item and its pin are Avenue C."
+review = false

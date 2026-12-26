@@ -66,3 +66,27 @@ type = "teacher_of"
 artist = "wd:Q4718906"   # Alexander Frey
 reason = "Claude's stage check: database check: The sentence says Bernstein influenced Frey, not that he taught or mentored him."
 review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q734930"   # Edo de Waart
+reason = "Claude's stage check: database check: The sentence says only that Bernstein influenced him, not that he taught him."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q151608"   # Claudio Abbado
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced Abbado, not that he taught him."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q2916097"   # JoAnn Falletta
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced these conductors, not that he taught Falletta."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1040676"   # Carl St.Clair
+reason = "Claude's stage check: database check: The sentence says Bernstein influenced St. Clair, not that he taught him."
+review = false

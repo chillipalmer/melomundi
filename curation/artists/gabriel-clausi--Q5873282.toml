@@ -12,3 +12,15 @@ role = "performed"
 place = "wd:Q781245"   # General San Martín
 reason = "Claude's stage check: database check: The item is a city in Greater Buenos Aires, not the San Martín cinema in the Flores district."
 review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q3273108"   # Eduardo Arolas
+reason = "Claude's stage check: database check: Clausi wrote new lyrics for Derecho viejo; the sentence does not say he arranged or orchestrated Arolas's music."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16145077"   # Alberto Gómez
+reason = "Claude's stage check: database check: The sentence only says he had a working relationship with Gómez, not that they performed music together."
+review = false

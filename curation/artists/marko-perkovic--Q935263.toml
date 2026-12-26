@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The shows were only scheduled and met protests; the sentence does not say he performed."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1022"   # Stuttgart
+reason = "Claude's stage check: database check: The sentence only says authorities threatened to block the concert, not that he performed it."
+review = false

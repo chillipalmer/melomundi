@@ -18,3 +18,9 @@ type = "student_of"
 artist = "wd:Q3122109"   # Guy Roberty
 reason = "Claude's stage check: database check: Roberty is Fréhel's husband, who gave singing lessons, not the botanist Guy Roberty."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3212072"   # Théâtre de la Potinière
+reason = "Claude's stage check: database check: The sentence means the Pépinière-Opéra café-concert of 1911, not the Théâtre de la Potinière, a different theatre that opened later."
+review = false

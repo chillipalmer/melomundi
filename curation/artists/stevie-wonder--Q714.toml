@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q1454"   # North Carolina
 reason = "Claude's stage check: database check: The sentence only reports a car accident while on tour in North Carolina; it states no performance there."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3443493"   # Shaw University
+reason = "Claude's stage check: database check: The benefit was for Shaw University; the sentence does not say Wonder played at the university."
+review = false

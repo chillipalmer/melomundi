@@ -258,3 +258,39 @@ role = "lived"
 place = "wd:Q1167752"   # Montville
 reason = "Claude's stage check: database check: The sentence mentions only stays at a friend's house, not a home."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q586142"   # Église de la Sainte-Trinité
+reason = "Claude's stage check: database check: The sentence says Berlioz married in this church, not that he lived there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q193819"   # Vincennes
+reason = "Claude's stage check: database check: The sentence is about an attempted elopement that turned back at Vincennes, not a performance."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q437228"   # Marie Pleyel
+reason = "Claude's stage check: database check: The sentence only says Berlioz fell in love with her, not that she was a spouse, partner or relative."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q467294"   # Néris-les-Bains
+reason = "Claude's stage check: database check: His doctor sent him to Néris-les-Bains for a cure; no performance is stated."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q130759"   # Christoph Willibald von Gluck
+reason = "Claude's stage check: database check: Berlioz was asked to stage and supervised Gluck revivals; the sentences do not say he performed or conducted them."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q151330"   # Sanssouci
+reason = "Claude's stage check: database check: He was only invited to dinner at Sanssouci, and no performance is stated."
+review = false

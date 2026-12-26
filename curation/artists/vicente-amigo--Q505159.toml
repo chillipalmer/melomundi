@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q5492371"   # Nyno Vargas
 reason = "Claude's stage check: database check: Potito is a different flamenco singer, already recording in 1990, not Nyno Vargas."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q501467"   # Medina Azahara
+reason = "Claude's stage check: database check: The sentence is only the band's name and states no relation to Amigo."
+review = false

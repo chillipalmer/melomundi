@@ -66,3 +66,15 @@ type = "performed_work_by"
 artist = "wd:Q385841"   # The McCoys
 reason = "Claude's stage check: database check: The sentence only says he covered the McCoys's Sorrow, a song the group did not write."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q291679"   # Dana Gillespie
+reason = "Claude's stage check: database check: The sentence mentions only a past relationship, not a spouse or settled partner."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1326522"   # Martha and the Vandellas
+reason = "Claude's stage check: database check: The Vandellas recorded Dancing in the Street first, but others wrote it."
+review = false

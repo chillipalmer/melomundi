@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q19705466"   # Délcio Luiz
 reason = "Claude's stage check: database check: The sentence means Délcio Gama of Raul Seixas's early band, not the musician Délcio Luiz."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10317242"   # Leno e Lílian
+reason = "Claude's stage check: database check: The sentence means the singer Leno himself, but the item is the duo Leno e Lílian."
+review = false

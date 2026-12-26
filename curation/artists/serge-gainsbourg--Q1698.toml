@@ -41,3 +41,15 @@ type = "collaborated"
 artist = "wd:Q971889"   # Michel Gaudry
 reason = "Claude's stage check: database check: Gaudry was an accompanying bassist on stage and in the studio, which is played_with and not a shared credit."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2525354"   # Bob Marley & The Wailers
+reason = "Claude's stage check: database check: The sentence means the backing trio The I-Threes, but the item is the band Bob Marley & The Wailers."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q6602"   # Strasbourg
+reason = "Claude's stage check: database check: The sentence says he was due to perform in Strasbourg and the hall was invaded; it does not say he performed."
+review = false

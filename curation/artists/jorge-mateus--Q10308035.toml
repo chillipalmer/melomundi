@@ -18,3 +18,9 @@ role = "based"
 place = "wd:Q193350"   # Itumbiara
 reason = "Claude's stage check: database check: The sentence says the two members come from Itumbiara, not that the duo is based there."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2166850"   # Triple Frontier
+reason = "Claude's stage check: database check: The recording was at the Espaço das Américas venue in São Paulo, not the Triple Frontier at Foz do Iguaçu."
+review = false

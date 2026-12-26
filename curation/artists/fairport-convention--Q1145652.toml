@@ -12,3 +12,9 @@ role = "recorded"
 place = "wd:Q3645409"   # Broughton Castle
 reason = "Claude's stage check: database check: The sentence describes a reunion concert at the castle, not a recording."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2331"   # Led Zeppelin
+reason = "Claude's stage check: database check: Led Zeppelin only headlined the same festival; no playing together or shared tour is stated."
+review = false

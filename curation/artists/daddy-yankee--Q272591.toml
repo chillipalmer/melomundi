@@ -36,3 +36,9 @@ role = "lived"
 place = "wd:Q41211"   # San Juan
 reason = "Claude's stage check: database check: The sentence names the Villa Kennedy housing project as his neighbourhood, and the fact gives only San Juan."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q23768"   # Las Vegas
+reason = "Claude's stage check: database check: The sentences report only ticket sales for an announced tour, not a performance."
+review = false

@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q60823362"   # Javier Molina
 reason = "Claude's stage check: database check: The sentence means a guitarist active in 1930, but the item is a Spanish drummer."
 review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q95088"   # Province of Seville
+reason = "Claude's stage check: database check: The sentence gives the city of Sevilla as the place of death, but the match is the whole province."
+review = false

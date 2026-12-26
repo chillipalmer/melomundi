@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q71"   # Geneva
 reason = "Claude's stage check: database check: Both sentences name the Chemin de Tavernay as his home, so Geneva alone is less specific than stated."
 review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q47141"   # Atacama Desert
+reason = "Claude's stage check: database check: The sentence places the job at the María Elena nitrate office, so the whole Atacama desert is less specific than stated."
+review = false

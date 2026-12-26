@@ -42,3 +42,9 @@ type = "played_with"
 artist = "wd:Q20870946"   # Hugo Baralis
 reason = "Claude's stage check: database check: The sentence means the double bassist, father of the violinist of the same name, and the item is the violinist."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1462481"   # Luna Park Stadium
+reason = "Claude's stage check: database check: The sentence only says leading orchestras competed at Luna Park, not that De Caro's did."
+review = false

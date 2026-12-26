@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q964460"   # Colony Club
 reason = "Claude's stage check: database check: The club was in Brooklyn, but the item is the Colony Club clubhouse in Manhattan."
 review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7889452"   # United States Army Band
+reason = "Claude's stage check: database check: The Fifth U.S. Army Band at Fort Sheridan is a different ensemble from the United States Army Band."
+review = false

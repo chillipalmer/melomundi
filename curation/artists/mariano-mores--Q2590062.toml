@@ -42,3 +42,21 @@ role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holanda here means the country, the Netherlands, not the region of Holland."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q60736707"   # Pablo Moreno
+reason = "Claude's stage check: database check: The item is a Spanish footballer, not the tango singer Pablo Moreno who recorded the song."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1622565"   # Lanús
+reason = "Claude's stage check: database check: The sentence says Lanús Oeste, a distinct locality, but the fact gives only Lanús."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5991669"   # Manolo Galván
+reason = "Claude's stage check: database check: The sentence means the leader of an orchestra in an Argentine tango film, but the item is a Spanish singer and songwriter of the same name."
+review = false

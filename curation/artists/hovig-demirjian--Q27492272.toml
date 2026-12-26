@@ -12,3 +12,9 @@ type = "performed_work_by"
 artist = "wd:Q467057"   # Eleftheria Arvanitaki
 reason = "Claude's stage check: database check: Arvanitaki is the singer of the song he covered, not its writer."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q190076"   # Joe Cocker
+reason = "Claude's stage check: database check: The songs are ones Cocker recorded but others wrote, so Hovig did not perform a work written by Cocker."
+review = false

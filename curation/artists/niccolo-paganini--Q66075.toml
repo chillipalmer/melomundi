@@ -246,3 +246,33 @@ type = "influenced"
 artist = "wd:Q80135"   # Dmitri Shostakovich
 reason = "Claude's stage check: database check: The sentence sets Shostakovich's compositions apart as different, not as influenced by Paganini."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q379560"   # Mauro Giuliani
+reason = "Claude's stage check: database check: The sentence says Paganini wrote his own small caprices on themes borrowed from Giuliani, not that he arranged a work of his."
+review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q2044"   # Florence
+reason = "Claude's stage check: database check: The sentence only says Baciocchi's court moved to Florence, not that Paganini held a post there."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q193397"   # Steve Vai
+reason = "Claude's stage check: database check: The sentence only names a Vai piece from a film and states no influence by Paganini."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q762623"   # Marilyn Shrude
+reason = "Claude's stage check: database check: The line only lists a piece by Shrude and states no influence from Paganini's music."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q13364"   # Ravenna
+reason = "Claude's stage check: database check: The sentence places the concert at Cappi di Piangipane, but the fact gives only Ravenna."
+review = false

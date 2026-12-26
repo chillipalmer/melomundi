@@ -42,3 +42,15 @@ role = "performed"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The sentence only says he moved on to Paris, not that he performed there."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q2807"   # Madrid
+reason = "Claude's stage check: database check: The sentence only says he went on to Madrid, not that he performed there."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q77"   # Uruguay
+reason = "Claude's stage check: database check: The sentence says only that he travelled to Uruguay, not that he performed."
+review = false

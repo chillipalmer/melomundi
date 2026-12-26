@@ -162,3 +162,75 @@ type = "related"
 artist = "wd:Q1493426"   # Rosalie Wagner
 reason = "Claude's stage check: database check: Rosalie is described only as a stage actress, not a musician, so the family link does not count."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2751"   # Siena
+reason = "Claude's stage check: database check: The sentence only says Wagner stayed in Siena among several places on a ten-month trip, not that he lived there or stayed months."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q362639"   # Ferdinand Hérold
+reason = "Claude's stage check: database check: The sentence only lists opera composers worth mentioning and does not say Wagner performed Hérold's work."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q57226"   # Louis Spohr
+reason = "Claude's stage check: database check: The sentence only lists Spohr among opera composers to be named and does not say Wagner performed his work."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q20721"   # Luigi Cherubini
+reason = "Claude's stage check: database check: The sentence only lists composers and does not say Wagner performed a work by Cherubini."
+review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q8611"   # La Spezia
+reason = "Claude's stage check: database check: Only the idea for the prelude came to him in La Spezia; no writing there is stated."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q594113"   # Anton Seidl
+reason = "Claude's stage check: database check: Seidl is only named as one of the assistants, with no statement that Wagner taught or trained him."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q57713"   # Winifred Wagner
+reason = "Claude's stage check: database check: Winifred is a daughter-in-law shown only as festival director, not as a musician, so the family link does not count."
+review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q996919"   # Brühl
+reason = "Claude's stage check: database check: The sentence gives the inn at Brühl Nr. 3, but the fact gives only the street."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q60452"   # Wolfgang Wagner
+reason = "Claude's stage check: database check: The grandson is shown only as a festival director, not a musician."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q5731485"   # Franz Fischer
+reason = "Claude's stage check: database check: The sentence calls Franz Fischer an assistant and does not say Wagner taught him."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1040"   # Karlsruhe
+reason = "Claude's stage check: database check: The sentence only says he stayed for a while in Karlsruhe and Vienna, not that he made a home there."
+review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q60465"   # Wieland Wagner
+reason = "Claude's stage check: database check: Wieland is shown only as a director of the Bayreuth Festival, not as a musician."
+review = false

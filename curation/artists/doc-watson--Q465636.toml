@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q2452637"   # Jack Lawrence
 reason = "Claude's stage check: database check: The item is the songwriter Jack Lawrence (1912-2009), not the guitarist who played with Doc Watson."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q170042"   # Bill Monroe
+reason = "Claude's stage check: database check: The sentence names the Monroe Brothers duo as the source of the songs, not Bill Monroe as their writer."
+review = false

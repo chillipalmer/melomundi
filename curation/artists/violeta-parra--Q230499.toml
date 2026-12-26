@@ -78,3 +78,15 @@ type = "work_performed_by"
 artist = "wd:Q377956"   # Silvio Rodríguez
 reason = "Claude's stage check: database check: The sentence is a bare list of names under Cuba and does not say he performed her work."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q983920"   # Issac Delgado
+reason = "Claude's stage check: database check: The sentence is only a list of Cuban names and does not say they performed her works."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q560953"   # Pablo Milanés
+reason = "Claude's stage check: database check: The sentence is only a list of names under Cuba and does not state that he performed her work."
+review = false

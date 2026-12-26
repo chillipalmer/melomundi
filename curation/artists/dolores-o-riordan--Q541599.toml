@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q483810"   # The Cranberries
 reason = "Claude's stage check: database check: The name read is the drummer Fergal Lawler, but the item is the whole band."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q295948"   # Brian Johnson
+reason = "Claude's stage check: database check: They only considered the idea of working together; no joint work is stated."
+review = false

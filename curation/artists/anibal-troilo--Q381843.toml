@@ -23,3 +23,15 @@ type = "collaborated"
 artist = "wd:Q3719848"   # Eduardo Rovira
 reason = "Claude's stage check: database check: Rovira only wrote arrangements for Troilo's orchestra, which is not collaboration under the rules."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5836775"   # Ernesto Baffa
+reason = "Claude's stage check: database check: Baffa was a bandoneonist and arranger in Troilo's orchestra, which is playing together and not shared-credit collaboration."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2036252"   # Osvaldo Bellinghieri
+reason = "Claude's stage check: database check: Berlingieri was the pianist and an arranger in Troilo's orchestra, which is playing together and not a shared-credit collaboration."
+review = false

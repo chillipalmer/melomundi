@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: The sentence means the city of São Paulo, but the item is the state."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: He moved to Rio to study law, not music, and no school there is named."
+review = false

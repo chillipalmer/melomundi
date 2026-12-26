@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q2220704"   # East London
 reason = "Claude's stage check: database check: The sentence says only that he is from Forest Gate, East London, so birth is not stated and the more specific place is dropped."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1656032"   # Forest Gate
+reason = "Claude's stage check: database check: The sentence only says he is from Forest Gate and does not state he was born there."
+review = false

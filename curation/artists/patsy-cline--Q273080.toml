@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q6908585"   # Loyal Order of Moose
 reason = "Claude's stage check: database check: The item is the national fraternal organization, placed in Illinois, not the lodge in Brunswick, Maryland."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3302436"   # Ralph Stanley
+reason = "Claude's stage check: database check: The sentence names the Clinch Mountain Boys, but the match is Ralph Stanley, who is not named."
+review = false

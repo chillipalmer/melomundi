@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q7689142"   # Tavito Nanao
 reason = "Claude's stage check: database check: Tavito is the Brazilian songwriter of Casa no Campo, not the Japanese singer Tavito Nanao."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4384447"   # Universidade Federal de São Paulo
+reason = "Claude's stage check: database check: The show was produced for the school's students, and the sentence does not say it took place at the school."
+review = false

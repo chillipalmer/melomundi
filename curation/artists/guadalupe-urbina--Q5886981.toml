@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q1074610"   # Callejeros
 reason = "Claude's stage check: database check: The item is the Argentine rock band Callejeros, not the group on this Costa Rican singer's 1995 and 1996 albums."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q131725"   # Joan Baez
+reason = "Claude's stage check: database check: The sentence only says she listened to Joan Baez and states no influence or admiration."
+review = false

@@ -24,3 +24,21 @@ type = "performed_work_by"
 artist = "wd:Q1661305"   # Jodeci
 reason = "Claude's stage check: database check: A remix of Jodeci's track is a rearrangement of their work, not a performance of it."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5590943"   # Grace
+reason = "Claude's stage check: database check: Bukem remixed Grace's track, which is not performing a work written by Grace."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q346285"   # David Arnold
+reason = "Claude's stage check: database check: The credit is a remix of Arnold's recording, not a performance of a work written by him."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q587713"   # The Shamen
+reason = "Claude's stage check: database check: Bukem remixed the Shamen's track, which is reworking it, not performing it."
+review = false

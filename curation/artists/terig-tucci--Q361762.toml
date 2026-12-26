@@ -30,3 +30,9 @@ type = "played_with"
 artist = "wd:Q11627"   # Black Francis
 reason = "Claude's stage check: database check: The sentence means the NBC conductor Frank Black of the 1930s, not the Pixies singer."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q709499"   # Mitch Miller
+reason = "Claude's stage check: database check: Tucci worked as the radio orchestra's arranger under these conductors; the sentence does not say he played music with Miller."
+review = false

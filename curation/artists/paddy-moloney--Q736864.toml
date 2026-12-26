@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q1761"   # Dublin
 reason = "Claude's stage check: database check: The sentence names Domhnach Cearna (Donnycarney) in north Dublin, but the fact gives only Dublin."
 review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q1761"   # Dublin
+reason = "Claude's stage check: database check: The sentence names the more specific area of Donnycarney, not just Dublin."
+review = false

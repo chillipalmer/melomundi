@@ -18,3 +18,9 @@ sources = [{ url = "https://www.wikidata.org/wiki/Q1226603", quote = "" }]
 role = "born"
 place = "wd:Q8678"   # Rio de Janeiro
 reason = "Birthplace: wider than rua Orestes (checked 25 Dec 2026, Noah asked to keep the correct, more precise one)"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q9694306"   # Canhoto
+reason = "Claude's stage check: database check: The sentence means the cavaquinho player Waldiro Tramontano, not the guitarist Canhoto who died in 1928."
+review = false

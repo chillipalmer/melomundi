@@ -143,3 +143,33 @@ role = "performed"
 place = "wd:Q11341861"   # Mewe Hashimoto
 reason = "Claude's stage check: database check: The sentence names the concert hall Mori no Hall Hashimoto, but the item is the shopping centre that houses it."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q329588"   # Sadao Watanabe
+reason = "Claude's stage check: database check: The sentence only lists Watanabe's group on the same festival bill, not making music with Kisugi."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q80434"   # Aichi Prefecture
+reason = "Claude's stage check: database check: The sentences place the concerts at named venues in Nagoya, Kariya and Inazawa, so the prefecture alone is less specific than stated."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q44843"   # Tochigi Prefecture
+reason = "Claude's stage check: database check: The sentences name specific halls and towns, but the fact gives only the prefecture."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7678153"   # Takeshi Terauchi
+reason = "Claude's stage check: database check: The sentence names the band Takeshi Terauchi and the Blue Jeans, which has its own item (Q11457706), not the guitarist alone."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q129499"   # Gunma Prefecture
+reason = "Claude's stage check: database check: The sentences name the halls and towns, but the fact gives only the prefecture."
+review = false

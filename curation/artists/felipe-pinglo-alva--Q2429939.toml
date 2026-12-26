@@ -6,3 +6,15 @@ role = "composed"
 place = "osm:way:52967816"   # Calle Mercedarias
 reason = "Claude's stage check: database check: The point is in southern Lima, not on the street that is now Jirón Áncash in the old centre."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5253893"   # Delia Vallejos
+reason = "Claude's stage check: database check: The sentence only says she acted in a leading role in a production and does not say she performed a work by Pinglo."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5980488"   # Los Troveros Criollos
+reason = "Claude's stage check: database check: The sentence is only a bare list item and does not say they performed Pinglo's work."
+review = false

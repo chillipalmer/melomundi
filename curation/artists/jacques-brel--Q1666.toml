@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q1126"   # Luxembourg Province
 reason = "Claude's stage check: database check: The sentence places the recital at the Halles d'Arlon, so the province alone is less specific than stated."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q48280"   # Marianne Faithfull
+reason = "Claude's stage check: database check: The source is only a bare name in a list and does not say she performed his songs."
+review = false

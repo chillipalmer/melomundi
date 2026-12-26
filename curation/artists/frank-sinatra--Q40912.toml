@@ -60,3 +60,9 @@ type = "related"
 artist = "wd:Q104000"   # Lauren Bacall
 reason = "Claude's stage check: database check: A broken engagement is not a spouse or partner link, and nothing shows Bacall as a musician."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q731437"   # Shrine Auditorium and Expo Hall
+reason = "Claude's stage check: database check: The event was a tribute where others sang his songs; Sinatra is not said to have performed."
+review = false

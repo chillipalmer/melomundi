@@ -30,3 +30,21 @@ type = "played_with"
 artist = "wd:Q105349"   # Oscar Peterson
 reason = "Claude's stage check: database check: Ogerman worked with Peterson as arranger and producer, which does not show they played together."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q356140"   # Ben E. King
+reason = "Claude's stage check: database check: \"With Ben E. King\" reads as the heading of the next discography list, not a credit on this album, so playing together is not supported."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q192359"   # João Gilberto
+reason = "Claude's stage check: database check: The text describes his work with Gilberto as arranger and producer, not as performing with him."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q30587"   # Stan Getz
+reason = "Claude's stage check: database check: The sentences say Ogerman worked with Getz as arranger and producer, not that he performed with him."
+review = false

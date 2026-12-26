@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q1017"   # Aachen
 reason = "Claude's stage check: database check: The sentence only says Richter would like to play in Aachen, not that he did."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q154895"   # Herbert von Karajan
+reason = "Claude's stage check: database check: The sentence only says a recording under Karajan was planned and does not state that Richter played with him."
+review = false

@@ -42,3 +42,9 @@ type = "collaborated"
 artist = "wd:Q7416573"   # Sandra Church
 reason = "Claude's stage check: database check: The match is the American actress Sandra Church, not the instrumentalist who recorded this chamber music with Previn."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7416573"   # Sandra Church
+reason = "Claude's stage check: database check: The item is an American actress, not the musician on this chamber recording."
+review = false

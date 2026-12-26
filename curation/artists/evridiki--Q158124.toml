@@ -6,3 +6,9 @@ role = "studied"
 place = "wd:Q1575428"   # National Conservatory of Athens
 reason = "Claude's stage check: database check: The match is the conservatory in Athens, while the sentence says the National Conservatory of Cyprus."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1106823"   # Antonis Vardis
+reason = "Claude's stage check: database check: The sentence only lists Vardis among unspecified people and does not say she performed a work of his."
+review = false

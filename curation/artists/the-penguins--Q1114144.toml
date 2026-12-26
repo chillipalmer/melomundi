@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q516037"   # Randy Jones
 reason = "Claude's stage check: database check: The item is the disco singer of the Village People, an unsafe name match for the guest of this doo-wop group."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q595550"   # El Monte
+reason = "Claude's stage check: database check: The sentence only says El Monte spawned popular performers, not that the group was founded there."
+review = false

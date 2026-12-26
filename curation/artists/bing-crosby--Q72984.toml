@@ -6,3 +6,9 @@ type = "member_of"
 artist = "wd:Q1073499"   # The Delta Rhythm Boys
 reason = "Claude's stage check: database check: Crosby's Rhythm Boys were the Paul Whiteman vocal trio, not The Delta Rhythm Boys."
 review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q487679"   # Alcobendas
+reason = "Claude's stage check: database check: The sentence says only that he played golf there, not that he died."
+review = false

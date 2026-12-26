@@ -12,3 +12,15 @@ type = "performed_work_by"
 artist = "wd:Q28937302"   # George Katsaros
 reason = "Claude's stage check: database check: The composer meant is Giorgos Katsaros (Q5563539), not the Greek-American rebetiko musician."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q913099"   # Herodium
+reason = "Claude's stage check: database check: The concert was at the Herodeion theatre in Athens, not Herodium in the West Bank."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q913099"   # Herodium
+reason = "Claude's stage check: database check: The sentence means the Odeon of Herodes Atticus in Athens, not Herodium in the West Bank."
+review = false

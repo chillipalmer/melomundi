@@ -30,3 +30,15 @@ type = "played_with"
 artist = "wd:Q48700342"   # Paul Moran
 reason = "Claude's stage check: database check: The sentence means a drummer, while the item appears to be the keyboard player Paul Moran."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3247179"   # Brídín Brennan
+reason = "Claude's stage check: database check: The sentence says she was only a touring-band and studio guest musician, not a member."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7731156"   # The Duggans
+reason = "Claude's stage check: database check: The sentences mean Noel Duggan the person, but the item is the duo The Duggans."
+review = false

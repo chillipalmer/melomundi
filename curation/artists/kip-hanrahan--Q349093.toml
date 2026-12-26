@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q7197981"   # Piri Thomas
 reason = "Claude's stage check: database check: The sentence is a bare release listing for Piri Thomas and states no shared work with Hanrahan."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1154636"   # DNA
+reason = "Claude's stage check: database check: The line is only a catalogue entry for a DNA record and states no shared work with Hanrahan."
+review = false

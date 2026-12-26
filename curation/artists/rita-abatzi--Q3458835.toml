@@ -30,3 +30,15 @@ type = "performed_work_by"
 artist = "wd:Q12874355"   # Vaggelis Papazoglou
 reason = "Claude's stage check: database check: The sentence only says she worked with Papazoglou, not that she performed a work he wrote."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1500297"   # Vasilis Tsitsanis
+reason = "Claude's stage check: database check: The sentence only says she collaborated with him among composers and musicians, not that she performed a work he wrote."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q510704"   # Markos Vamvakaris
+reason = "Claude's stage check: database check: The sentence only says she collaborated with a mixed list of composers and musicians, not that she performed his works."
+review = false

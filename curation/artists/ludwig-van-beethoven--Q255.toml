@@ -40,3 +40,21 @@ type = "teacher_of"
 artist = "wd:Q1708395"   # Josephine Brunsvik
 reason = "Claude's stage check: database check: The sentence says only that he fell in love with Josephine, not that he taught her."
 review = false
+
+[[reject]]
+role = "composed"
+place = "wd:Q6877935"   # Baden
+reason = "Claude's stage check: database check: The sentence means Baden near Vienna, but the item is the historical territory of Baden in Germany."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q15627563"   # Helene von Breuning
+reason = "Claude's stage check: database check: Beethoven taught piano to Helene von Breuning's children, not to her."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q202303"   # Giovanni Paisiello
+reason = "Claude's stage check: database check: The sentence says only that he became familiar with operas by Paisiello, not that he performed them."
+review = false

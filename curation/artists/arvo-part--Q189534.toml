@@ -1,0 +1,8 @@
+# Arvo Pärt
+artist = "wd:Q189534"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q61919"   # Manfred Eicher
+reason = "Claude's stage check: database check: Eicher signed Pärt and recorded him as the label's producer, not as a performer of his works."
+review = false

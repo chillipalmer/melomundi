@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q478518"   # Kallithea
 reason = "Claude's stage check: database check: The sentence places his performing in the Tzitzifies area of Kallithea, which is more specific than Kallithea."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q478518"   # Kallithea
+reason = "Claude's stage check: database check: The sentence gives a more specific place, Tzitzifies, but the fact says only Kallithea."
+review = false

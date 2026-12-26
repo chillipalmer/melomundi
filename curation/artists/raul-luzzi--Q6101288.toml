@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q10750565"   # José Luis Rodríguez
 reason = "Claude's stage check: database check: The sentence is a bare list item with a name and does not say they played together."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5888542"   # Guillermo Fernández
+reason = "Claude's stage check: database check: The sentence is only a bare name and does not say they played together."
+review = false

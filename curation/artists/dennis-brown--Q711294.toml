@@ -37,3 +37,9 @@ role = "recorded"
 place = "wd:Q7628209"   # Studio One
 reason = "Claude's stage check: database check: The item is an American studio near Atlanta, not Coxsone Dodd's Studio One in Kingston, Jamaica."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q968938"   # Johnnie Taylor
+reason = "Claude's stage check: database check: Taylor is named as the singer known for the song, which was written by others."
+review = false

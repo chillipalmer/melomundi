@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q1156521"   # Tackey & Tsubasa
 reason = "Claude's stage check: database check: The sentence describes Johnny's Jr. members taking part as dancers, not making music with her."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1322032"   # Tokio
+reason = "Claude's stage check: database check: TOKIO only danced as backing dancers; the sentence does not say they made music with her."
+review = false

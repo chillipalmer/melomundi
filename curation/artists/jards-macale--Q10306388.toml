@@ -72,3 +72,9 @@ type = "performed_work_by"
 artist = "wd:Q303"   # Elvis Presley
 reason = "Claude's stage check: database check: The sentence only calls it a cover of Elvis Presley, a performer; it does not say he wrote the song."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q333632"   # Chico Buarque
+reason = "Claude's stage check: database check: They are only among many names on the same album, with no joint work stated."
+review = false

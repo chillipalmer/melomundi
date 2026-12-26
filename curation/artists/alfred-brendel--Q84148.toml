@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q219551"   # Ferruccio Busoni
 reason = "Claude's stage check: database check: The works named are Bach's, as the BWV numbers show; Busoni only transcribed them."
 review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q191077"   # Kingdom of Yugoslavia
+reason = "Claude's stage check: database check: The sentence places the family on the island of Krk, so the country alone is less specific than stated."
+review = false

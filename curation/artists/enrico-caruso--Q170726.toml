@@ -30,3 +30,9 @@ role = "recorded"
 place = "wd:Q901259"   # Trinity Church
 reason = "Claude's stage check: database check: The studio was in Trinity Church in Camden, New Jersey, not the church in Boston."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2044"   # Florence
+reason = "Claude's stage check: database check: He bought a villa near Florence, which is not stated as living there and is not in the city."
+review = false

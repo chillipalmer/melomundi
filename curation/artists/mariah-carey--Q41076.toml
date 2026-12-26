@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q36290"   # Diana Ross
 reason = "Claude's stage check: database check: Endless Love was written by Lionel Richie; Diana Ross only sang the original duet."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q43267"   # The Jackson Five
+reason = "Claude's stage check: database check: The Jackson 5 recorded I'll Be There but did not write it."
+review = false

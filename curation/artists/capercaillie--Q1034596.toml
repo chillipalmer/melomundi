@@ -1,0 +1,8 @@
+# Capercaillie
+artist = "wd:Q1034596"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q284537"   # Shooglenifty
+reason = "Claude's stage check: database check: The sentence names the drummer James Mackintosh, but the match is the band Shooglenifty."
+review = false

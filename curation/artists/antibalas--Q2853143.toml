@@ -18,3 +18,9 @@ type = "has_member"
 artist = "wd:Q3288013"   # Sharon Jones & The Dap-Kings
 reason = "Claude's stage check: database check: The sentences name individual players, not the band Sharon Jones & The Dap-Kings."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1563726"   # Anomie Belle
+reason = "Claude's stage check: database check: The sentence only credits Anomie Belle with a remix, which is not playing together."
+review = false

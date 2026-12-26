@@ -12,3 +12,21 @@ type = "played_with"
 artist = "wd:Q1652205"   # Geraldo Azevedo
 reason = "Claude's stage check: database check: She was only invited to open Azevedo's show; they did not make music together."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q58362223"   # Melim
+reason = "Claude's stage check: database check: The song was written by Rodrigo and Diogo Melim, but the item is the trio Melim, not Diogo Melim."
+review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3034280"   # Dolores Duran
+reason = "Claude's stage check: database check: The sentence says these artists introduced her to music as a child, not that they influenced her music."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q43148140"   # Iza
+reason = "Claude's stage check: database check: The sentence only says Iza was an announced guest, not that they shared credit on a work."
+review = false

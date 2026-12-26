@@ -1,0 +1,8 @@
+# Prince Royce
+artist = "wd:Q2636976"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5318792"   # Dyland & Lenny
+reason = "Claude's stage check: database check: The sentence means the singer Lenny Tavárez, but the item is the duo Dyland & Lenny."
+review = false

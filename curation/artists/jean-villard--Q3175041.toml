@@ -24,3 +24,9 @@ role = "performed"
 place = "osm:way:67028565"   # théâtre de l'Avenue
 reason = "Claude's stage check: database check: The geocoded point is by avenue Gabriel, not at the théâtre de l'Avenue in rue du Colisée."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q212549"   # Charles Trenet
+reason = "Claude's stage check: database check: The sentence names the duo Charles et Johnny, but the item is Charles Trenet alone."
+review = false

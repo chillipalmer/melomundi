@@ -114,3 +114,9 @@ role = "active"
 place = "wd:Q68103"   # Interlaken
 reason = "Claude's stage check: database check: Sentence only says he joined her and her children there, with no job or post stated."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q72543"   # Charles Koechlin
+reason = "Claude's stage check: database check: Koechlin completed the orchestration of Khamma, which is arranging Debussy's work and not a collaboration."
+review = false

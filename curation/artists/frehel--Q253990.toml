@@ -48,3 +48,9 @@ type = "performed_work_by"
 artist = "wd:Q297831"   # Rick Ross
 reason = "Claude's stage check: database check: The Rick credited on a French chanson is a period songwriter, not the rapper Rick Ross."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q166640"   # Levallois-Perret
+reason = "Claude's stage check: database check: The sentence gives the street address 14 rue Vallier, but the fact says only Levallois-Perret."
+review = false

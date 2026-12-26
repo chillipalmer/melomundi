@@ -42,3 +42,9 @@ type = "influenced_by"
 artist = "wd:Q131422"   # The Animals
 reason = "Claude's stage check: database check: The influence stated is Chas Chandler's connections, not the music of The Animals."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q600311"   # Cock Sparrer
+reason = "Claude's stage check: database check: The sentence only lists other artists and does not say they were influenced by Slade."
+review = false

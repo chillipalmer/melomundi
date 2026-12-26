@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q106775"   # Richard Harris
 reason = "Claude's stage check: database check: 'Гарис' is a credited author of a Soviet song, not the Irish actor Richard Harris."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1991393"   # Nicholas Brodzsky
+reason = "Claude's stage check: database check: The item is the American film composer, apparently a namesake of the Soviet songwriter meant here."
+review = false

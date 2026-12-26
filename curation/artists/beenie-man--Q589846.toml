@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q71040765"   # Dave Mills
 reason = "Claude's stage check: database check: The sentence means a Jamaican record producer; the item is an English-Australian singer born in 1935."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q48803417"   # D'Angel
+reason = "Claude's stage check: database check: The sentence only says they married, not that they worked on music together."
+review = false

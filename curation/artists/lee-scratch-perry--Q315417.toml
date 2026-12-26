@@ -18,3 +18,9 @@ type = "collaborated"
 artist = "wd:Q1246237"   # Freddie Gibbs
 reason = "Claude's stage check: database check: Gibbs is a producer from early in Perry's career, not the rapper Freddie Gibbs."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q27983466"   # Mr. Green
+reason = "Claude's stage check: database check: Mr. Green only announced a record made from Perry's existing audio stems, which does not show the two working together."
+review = false

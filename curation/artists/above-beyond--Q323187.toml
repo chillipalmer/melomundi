@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q33332218"   # Praia da Barra
 reason = "Claude's stage check: database check: The sentence means Barra Beach in Rio de Janeiro, but the item is in Mozambique."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q184355"   # Mojave Desert
+reason = "Claude's stage check: database check: The sentence says only that an event took place there and does not state that the group performed."
+review = false

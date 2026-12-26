@@ -36,3 +36,9 @@ role = "born"
 place = "wd:Q2073"   # Komi Republic
 reason = "Claude's stage check: database check: The sentence gives the village of Ust-Usa as the birthplace, so the Komi Republic is less specific than stated."
 review = false
+
+[[reject]]
+role = "active"
+place = "wd:Q133356"   # Ukrainian Soviet Socialist Republic
+reason = "Claude's stage check: database check: The sentence places the job at the Voroshilovgrad (Luhansk) Philharmonic, so the Ukrainian SSR alone is less specific than stated."
+review = false

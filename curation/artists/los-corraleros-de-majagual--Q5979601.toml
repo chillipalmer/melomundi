@@ -24,3 +24,9 @@ type = "has_member"
 artist = "wd:Q16257941"   # Aniceto Molina
 reason = "Claude's stage check: database check: The sentence credits a joint album, Molina and Los Corraleros, and does not say he was a member."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q492045"   # Fruko y sus Teso
+reason = "Claude's stage check: database check: The sentence names the person Julio Ernesto Estrada, but the item is the band Fruko y sus Tesos."
+review = false

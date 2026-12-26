@@ -78,3 +78,21 @@ type = "influenced"
 artist = "wd:Q145514"   # Wanessa Camargo
 reason = "Claude's stage check: database check: The sentence is a bare list of names and states no influence by Shakira."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q5644523"   # Camilo
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not state any influence by Shakira."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1374560"   # Nicky Jam
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no influence by Shakira."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q26876"   # Taylor Swift
+reason = "Claude's stage check: database check: The sentence is a bare list of names and never says Shakira influenced Taylor Swift."
+review = false

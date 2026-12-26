@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q930795"   # Sans-Souci Palace
 reason = "Claude's stage check: database check: The sentence means the Sans Souci cabaret in Havana, not the palace in Haiti."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q312753"   # Joan Manuel Serrat
+reason = "Claude's stage check: database check: The sentence says he directed Serrat's tours, not that he performed music with him."
+review = false

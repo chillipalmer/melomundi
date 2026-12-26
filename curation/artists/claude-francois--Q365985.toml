@@ -12,3 +12,9 @@ type = "related"
 artist = "wd:Q3161929"   # Janet Woollacott
 reason = "Claude's stage check: database check: The sentences name an orchestra and its conductor Louis Frosio, not Janet Woollacott or any relative."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q657"   # Chad
+reason = "Claude's stage check: database check: The sentence names Fort Lamy (Tchad), so the country alone is less specific than stated."
+review = false

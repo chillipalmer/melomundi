@@ -60,3 +60,9 @@ role = "lived"
 place = "wd:Q1410741"   # Westside
 reason = "Claude's stage check: database check: The sentence says the Palms neighborhood; the fact gives only the wider West Los Angeles region."
 review = false
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q216856"   # N.W.A.
+reason = "Claude's stage check: database check: The sentence is only a numbered album title fragment and states no influence."
+review = false

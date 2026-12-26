@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q175"   # São Paulo
 reason = "Claude's stage check: database check: The sentence means the city, at the AeroAnta concert house, but the item is the state of São Paulo."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence only says the band travelled to Rio each week and mentions no recording."
+review = false

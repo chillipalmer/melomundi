@@ -54,3 +54,9 @@ role = "studied"
 place = "wd:Q3236113"   # Seattle Public Schools
 reason = "Claude's stage check: database check: The item is the whole Seattle school district, not Washington Junior High School."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q1247544"   # University of Westminster
+reason = "Claude's stage check: database check: The sentence says he was brought there and met Clapton, not that he performed."
+review = false

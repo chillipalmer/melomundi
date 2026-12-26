@@ -47,3 +47,9 @@ role = "performed"
 place = "wd:Q72"   # Zurich
 reason = "Claude's stage check: database check: Zurich is named only as a point on the way home, not as a place where he performed."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q79022"   # Aloysia Weber
+reason = "Claude's stage check: database check: The sentence says only that Mozart had wooed her and states no family relation."
+review = false

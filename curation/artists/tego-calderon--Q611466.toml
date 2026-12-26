@@ -36,3 +36,9 @@ type = "collaborated"
 artist = "wd:Q205352"   # Zion & Lennox
 reason = "Claude's stage check: database check: The sentence names only the singer Zion, but the item is the duo Zion & Lennox."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1543804"   # Jowell & Randy
+reason = "Claude's stage check: database check: The song features only Randy, while the match is the duo Jowell & Randy."
+review = false

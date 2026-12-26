@@ -24,3 +24,9 @@ type = "work_performed_by"
 artist = "wd:Q1802"   # Daniel Balavoine
 reason = "Claude's stage check: database check: The sentence says Lyngstad sang a duet with Balavoine, not that he performed a work written by ABBA."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q826740"   # Berns Salonger
+reason = "Claude's stage check: database check: The sentence says only that the four appeared together at a private party, not that they performed."
+review = false

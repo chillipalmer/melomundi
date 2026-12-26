@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q192359"   # João Gilberto
 reason = "Claude's stage check: database check: This João Gilberto is Nana Caymmi's son, not the bossa nova musician."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q942392"   # Anhembi
+reason = "Claude's stage check: database check: The festival was at the Anhembi venue in São Paulo city, not the municipality of Anhembi."
+review = false

@@ -30,3 +30,21 @@ role = "performed"
 place = "wd:Q185156"   # Guantánamo
 reason = "Claude's stage check: database check: The sentence means the US base at Guantánamo, but the item is the Cuban city."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q186080"   # Crypto.com Arena
+reason = "Claude's stage check: database check: The sentence only says the first Latin Grammys were held at the Staples Center, not that Cruz performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q186125"   # Madison Square Garden
+reason = "Claude's stage check: database check: The sentences say she received a tribute there, not that she performed."
+review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q753529"   # Yankee Stadium
+reason = "Claude's stage check: database check: The Fania concert was in the old, demolished Yankee Stadium (Q675214), but the item is the new stadium."
+review = false

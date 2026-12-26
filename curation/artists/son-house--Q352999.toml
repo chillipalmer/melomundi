@@ -42,3 +42,9 @@ type = "student_of"
 artist = "wd:Q4708077"   # Alan Wilson
 reason = "Claude's stage check: database check: The sentence means the young blues musician Alan Wilson, but the item is an American politician."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2201335"   # Lula
+reason = "Claude's stage check: database check: The sentence only says he took a train to Lula, not that he lived there."
+review = false

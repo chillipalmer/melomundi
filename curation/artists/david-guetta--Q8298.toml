@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q273055"   # R. Kelly
 reason = "Claude's stage check: database check: Forever and a Day is a Kelly Rowland single, so Kelly here is not R. Kelly."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q13205"   # Stade de France
+reason = "Claude's stage check: database check: The sentence says only that he planned an event there, not that he performed."
+review = false

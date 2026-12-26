@@ -30,3 +30,9 @@ type = "collaborated"
 artist = "wd:Q464534"   # Robert Charlebois
 reason = "Claude's stage check: database check: They only shared the stage at live concerts, which is played_with; no jointly credited work is stated."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q594644"   # Félix Leclerc
+reason = "Claude's stage check: database check: They appeared in the same concert, which is playing together, not a jointly credited work."
+review = false

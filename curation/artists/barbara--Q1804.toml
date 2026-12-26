@@ -71,3 +71,21 @@ role = "performed"
 place = "wd:Q321621"   # Latin Quarter
 reason = "Claude's stage check: database check: The sentence says her fans were students from the Latin Quarter, not that she sang there."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q47371377"   # Daphne
+reason = "Claude's stage check: database check: The item is a Cameroonian singer, not the French chanson singer Daphné, and the sentence states no influence from Barbara."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q182991"   # Benjamin Biolay
+reason = "Claude's stage check: database check: The sentence calls Biolay an exponent of Nouvelle Chanson and does not mention influence from Barbara."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q273913"   # Coralie Barbier
+reason = "Claude's stage check: database check: The sentence only lists Coralie Clement as an exponent of Nouvelle Chanson and states no influence from Barbara; the item is also described as a stylist."
+review = false

@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q523240"   # Concord
 reason = "Claude's stage check: database check: The item is Concord, Massachusetts, but the West Coast tour stop means Concord, California."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence names the Coliseo José M. Agrelot, so Puerto Rico alone is less specific than stated."
+review = false

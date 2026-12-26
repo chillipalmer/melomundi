@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q872901"   # Mödrath
 reason = "Claude's stage check: database check: The sentence gives the birthplace as the castle Burg Mödrath, but the match is only the village of Mödrath."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1299"   # The Beatles
+reason = "Claude's stage check: database check: The sentence says only that the Beatles put his face on an album cover, not that he influenced their music."
+review = false

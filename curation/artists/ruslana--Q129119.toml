@@ -24,3 +24,15 @@ role = "performed"
 place = "wd:Q8684"   # Seoul
 reason = "Claude's stage check: database check: She was only an invited guest attending the festival, and no performance is stated."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence only says the album was mixed at the studio, not that she recorded there."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q531287"   # Peter Maffay
+reason = "Claude's stage check: database check: They joined forces for a charity project, but the sentence does not say they performed music together."
+review = false

@@ -102,3 +102,9 @@ type = "played_with"
 artist = "wd:Q154662"   # Nana Mouskouri
 reason = "Claude's stage check: database check: The sentences are only album titles and do not mention Nana Mouskouri."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q388743"   # Lavapiés
+reason = "Claude's stage check: database check: The item is the Lavapiés metro station, not the neighbourhood where he was born (Q2566034)."
+review = false

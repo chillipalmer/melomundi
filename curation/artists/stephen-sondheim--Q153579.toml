@@ -78,3 +78,9 @@ type = "teacher_of"
 artist = "wd:Q6828695"   # Michael Bland
 reason = "Claude's stage check: database check: The item is the American musician of that name, known as a drummer, not the student in Sondheim's 1989 class."
 review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1377663"   # Stephen Clarke
+reason = "Claude's stage check: database check: The item is a British author, not the student in Sondheim's class whom the sentence means."
+review = false

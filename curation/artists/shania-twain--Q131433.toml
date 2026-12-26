@@ -12,3 +12,15 @@ role = "lived"
 place = "wd:Q23768"   # Las Vegas
 reason = "Claude's stage check: database check: She only owns property in Las Vegas; the sentence gives Corseaux as her residence."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q569978"   # Caesars Palace
+reason = "Claude's stage check: database check: The sentence only reports an announcement that she would headline there, not that she performed."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q206112"   # Willie Nelson
+reason = "Claude's stage check: database check: Blue Eyes Crying in the Rain was written by Fred Rose; Nelson only made it famous."
+review = false

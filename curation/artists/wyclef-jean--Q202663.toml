@@ -6,3 +6,9 @@ type = "related"
 artist = "wd:Q6183524"   # Jerry Duplessis
 reason = "Claude's stage check: database check: The sentences show Duplessis only as a co-composer and state no family relation."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2525354"   # Bob Marley & The Wailers
+reason = "Claude's stage check: database check: The sentence means the I Threes, the backing vocal trio, not Bob Marley & The Wailers."
+review = false

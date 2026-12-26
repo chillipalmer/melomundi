@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q22890"   # Ireland
 reason = "Claude's stage check: database check: The sentence is only a track-listing link and states no performance in Ireland."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2198713"   # Beoga
+reason = "Claude's stage check: database check: The guest was Seán Óg Graham himself, but the item is the band Beoga."
+review = false

@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q123947"   # Highgate
 reason = "Claude's stage check: database check: The sentence gives the exact address, 2 The Grove, but the fact says only Highgate."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q644392"   # Malcolm Williamson
+reason = "Claude's stage check: database check: The sentence says Williamson wrote a concerto for Menuhin, not that Menuhin performed it."
+review = false

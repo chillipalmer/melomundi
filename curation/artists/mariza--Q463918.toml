@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q10231"   # Rivoli
 reason = "Claude's stage check: database check: The sentence means the Rivoli theatre in Portugal, not the Italian town of Rivoli."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q103759"   # Cesária Évora
+reason = "Claude's stage check: database check: \"Sodade\" is a song Évora made famous, but it was written by Armando Zeferino Soares."
+review = false

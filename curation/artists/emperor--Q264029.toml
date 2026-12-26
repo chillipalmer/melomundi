@@ -23,3 +23,9 @@ role = "performed"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence only announces planned concerts, not that they were performed."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q893858"   # Borknagar
+reason = "Claude's stage check: database check: The member named is Jan Erik \"Tyr\" Torgersen, but the item is the band Borknagar."
+review = false

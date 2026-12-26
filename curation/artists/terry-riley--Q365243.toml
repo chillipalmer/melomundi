@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q840610"   # Yamanashi
 reason = "Claude's stage check: database check: Yamanashi in Japan means the prefecture where Riley lives, but the item is Yamanashi city."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q915308"   # Paul Dresher
+reason = "Claude's stage check: database check: The sentence names the Paul Dresher Ensemble, but the item is Paul Dresher the individual composer."
+review = false

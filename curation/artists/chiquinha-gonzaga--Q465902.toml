@@ -18,3 +18,15 @@ type = "collaborated"
 artist = "wd:Q9638022"   # Augusto de Castro Sampaio Corte-Real
 reason = "Claude's stage check: database check: The sentence means an established librettist in 1885, but the item is a man born in 1883."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q3615313"   # Andaraí
+reason = "Claude's stage check: database check: The sentence says only that she lived in Andaraí, not that she composed a work there."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q2408175"   # São Cristóvão
+reason = "Claude's stage check: database check: The sentence gives a specific street, rua da Aurora (now General Bruce), but the fact gives only the district."
+review = false

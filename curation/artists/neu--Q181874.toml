@@ -36,3 +36,9 @@ type = "work_performed_by"
 artist = "wd:Q944871"   # Khan
 reason = "Claude's stage check: database check: The item is the British rock group Khan, not the electronic artist Khan meant on this 1999 tribute album."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2604348"   # School of Seven Bells
+reason = "Claude's stage check: database check: The sentence only lists the band on a compilation and states no influence by Neu!."
+review = false

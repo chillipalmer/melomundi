@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q56733980"   # Steve Lacy
 reason = "Claude's stage check: database check: The item is a singer-songwriter born in 1998, not the jazz saxophonist."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q14706366"   # Highline Ballroom
+reason = "Claude's stage check: database check: The sentence says the trio was nominated for an award at the Highline Ballroom, not that he performed there."
+review = false

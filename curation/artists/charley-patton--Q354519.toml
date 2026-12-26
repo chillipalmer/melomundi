@@ -40,3 +40,21 @@ role = "born"
 place = "wd:Q1925376"   # Edwards
 reason = "Claude's stage check: database check: He was born in Hinds County near Edwards, not in the town itself."
 review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q965179"   # Tommy Johnson
+reason = "Claude's stage check: database check: The sentence says only that Johnson lived and performed in the area, not that Patton taught him."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q1426203"   # Mississippi Delta
+reason = "Claude's stage check: database check: The sentence names Sunflower County, more specific than the Mississippi Delta."
+review = false
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1411162"   # Fiddlin' Joe Martin
+reason = "Claude's stage check: database check: The sentence only says Martin lived and performed in the area, not that Patton taught him."
+review = false

@@ -30,3 +30,9 @@ role = "recorded"
 place = "wd:Q202973"   # Kingston
 reason = "Claude's stage check: database check: The sentence means Kingston, Jamaica, not Kingston in Canada."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q6990066"   # Villa Nellcote
+reason = "Claude's stage check: database check: The sentence says only that Richards rented the villa, not that the band recorded there."
+review = false

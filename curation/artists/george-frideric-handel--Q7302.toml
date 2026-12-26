@@ -42,3 +42,9 @@ type = "influenced"
 artist = "wd:Q154770"   # Arnold Schoenberg
 reason = "Claude's stage check: database check: The sentence describes one concerto reworked from a Handel work, which is an arrangement, not a stated influence on Schoenberg's music."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2943229"   # Élisabeth Duparc
+reason = "Claude's stage check: database check: The sentence says only that Handel worked with Duparc, not that she performed the work."
+review = false

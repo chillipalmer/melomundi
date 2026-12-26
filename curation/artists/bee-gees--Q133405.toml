@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q337089"   # Peter Frampton
 reason = "Claude's stage check: database check: The sentence only says they co-starred in a film, not that they sang or played together."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q23083"   # West Yorkshire
+reason = "Claude's stage check: database check: The sentence places the show at the variety club in Batley, so West Yorkshire is less specific than what it states."
+review = false

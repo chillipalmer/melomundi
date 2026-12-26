@@ -54,3 +54,9 @@ type = "played_with"
 artist = "wd:Q1288444"   # UMA2RMAN
 reason = "Claude's stage check: database check: The sentence is only a fragment naming the band and does not say they performed together."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q32361154"   # Moya Mishel
+reason = "Claude's stage check: database check: The sentence is a fragment naming bands and does not state any collaboration."
+review = false

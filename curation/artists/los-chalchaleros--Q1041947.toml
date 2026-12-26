@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q5699952"   # Antonio Tarragó Ros
 reason = "Claude's stage check: database check: The song is by the father, Tarragó Ros (Q6139056), but the match is his son Antonio, a guest on the album."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q206859"   # Walt Disney World Resort
+reason = "Claude's stage check: database check: They performed for Walt Disney in person, so the park must be Disneyland in California, not the Florida resort opened after his death."
+review = false

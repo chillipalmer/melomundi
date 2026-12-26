@@ -18,3 +18,15 @@ type = "has_member"
 artist = "wd:Q4229872"   # Kommunizm
 reason = "Claude's stage check: database check: The sentences mean the musician Konstantin Ryabinov, but the item is the band Kommunizm."
 review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4388697"   # Raznyie Lyudi
+reason = "Claude's stage check: database check: The sentence only lists participants in something from 2010 and does not say they performed the band's work."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4402361"   # Konstantin Ryabinov
+reason = "Claude's stage check: database check: The sentence names the band Кузьма и ВиртУОзы, but the match is the person Konstantin Ryabinov."
+review = false

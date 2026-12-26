@@ -24,3 +24,9 @@ type = "has_member"
 artist = "wd:Q1291701"   # Steven Adler
 reason = "Claude's stage check: database check: The Adler who played with Lamb of God and Megadeth is Chris Adler, not Steven Adler."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q233937"   # Nancy Sinatra
+reason = "Claude's stage check: database check: Nancy Sinatra sang the original but did not write it, and the sentence does not say she did."
+review = false

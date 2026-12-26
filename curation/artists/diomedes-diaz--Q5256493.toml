@@ -72,3 +72,9 @@ role = "lived"
 place = "wd:Q1256394"   # San Juan del Cesar
 reason = "Claude's stage check: database check: The sentence places his childhood in rural Carrizal, La Junta, so the municipality is less specific than stated."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q337053"   # Raphael Diaz
+reason = "Claude's stage check: database check: The sentence means a songwriter, but the item is a Swiss ice hockey player."
+review = false

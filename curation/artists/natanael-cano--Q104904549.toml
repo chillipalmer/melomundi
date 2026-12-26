@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
 reason = "Claude's stage check: database check: The item is a Romanian-Norwegian singer, not the Cuban urban singer Ovi."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6096"   # Snoop Dogg
+reason = "Claude's stage check: database check: The collaborations are those of the label Rancho Humilde, not of Cano himself."
+review = false

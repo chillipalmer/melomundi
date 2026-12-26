@@ -12,3 +12,15 @@ role = "performed"
 place = "wd:Q773318"   # Quartier de Bercy
 reason = "Claude's stage check: database check: Bercy here means the Paris arena where she toured, but the match is the administrative quarter."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q176"   # Quebec
+reason = "Claude's stage check: database check: The sentences place the birth in Charlemagne, Quebec, so the bare province is less specific than stated."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q468815"   # Peter Cetera
+reason = "Claude's stage check: database check: Cetera is named as directing the recording with David Foster, not as performing music with Dion."
+review = false

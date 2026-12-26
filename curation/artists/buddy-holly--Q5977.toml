@@ -42,3 +42,15 @@ type = "played_with"
 artist = "wd:Q309725"   # Ritchie Valens
 reason = "Claude's stage check: database check: The sentence only describes a coin flip for a seat, not the two playing together."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q366207"   # The Big Bopper
+reason = "Claude's stage check: database check: The sentence only concerns a seat given up to The Big Bopper and does not say they performed together."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q205380"   # Greenwich Village
+reason = "Claude's stage check: database check: The sentence gives a precise home, the Brevoort Apartments at 11 Fifth Avenue, and the fact says only Greenwich Village."
+review = false

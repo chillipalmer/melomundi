@@ -54,3 +54,15 @@ role = "performed"
 place = "wd:Q7114028"   # Overton Park
 reason = "Claude's stage check: database check: The sentence names the Overton Park Shell, a specific venue, but the item is only Overton Park."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1060576"   # The Drifters
+reason = "Claude's stage check: database check: The Drifters recorded the original, and the sentence does not say they wrote the song."
+review = false
+
+[[reject]]
+role = "lived"
+place = "wd:Q16105"   # Bad Nauheim
+reason = "Claude's stage check: database check: The sentence only says he met Priscilla while in Bad Nauheim, not that he lived or stayed there for months."
+review = false

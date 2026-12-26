@@ -6,3 +6,9 @@ role = "active"
 place = "wd:Q4743519"   # American Conservatory of Music
 reason = "Claude's stage check: database check: The sentence means the American Conservatory in Fontainebleau, France, not the Chicago school."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q83259"   # École Normale Supérieure
+reason = "Claude's stage check: database check: The orchestra belonged to the École Normale de Musique de Paris, not the École Normale Supérieure."
+review = false

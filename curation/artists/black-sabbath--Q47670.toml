@@ -54,3 +54,15 @@ role = "composed"
 place = "wd:Q902997"   # Forest of Dean
 reason = "Claude's stage check: database check: The sentence only says they rented Clearwell Castle there, not that they wrote anything, and the castle is the more specific place."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q319458"   # Machine Head
+reason = "Claude's stage check: database check: The sentence is about Heaven & Hell touring with Machine Head, not Black Sabbath."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q271576"   # Rob Halford
+reason = "Claude's stage check: database check: Halford only stepped in for two nights and was not a member of the band."
+review = false

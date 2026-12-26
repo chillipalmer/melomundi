@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q11306870"   # Theater BRAVA!
 reason = "Claude's stage check: database check: The sentence lists a fan gathering at the theatre and does not say she performed."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q22502"   # Taiwan Island
+reason = "Claude's stage check: database check: The sentence names the Tianmu baseball stadium in Taipei, so Taiwan alone is less specific."
+review = false

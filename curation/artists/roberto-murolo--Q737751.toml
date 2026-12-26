@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q3902749"   # Piedigrotta
 reason = "Claude's stage check: database check: Piedigrotta here is the song festival, but the item is a section of a Naples quarter."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q84090"   # Archbasilica of Saint John Lateran
+reason = "Claude's stage check: database check: The sentence means the square piazza San Giovanni, not the basilica."
+review = false

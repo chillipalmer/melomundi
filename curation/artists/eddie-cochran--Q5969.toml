@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q763765"   # Seals and Crofts
 reason = "Claude's stage check: database check: The sentence names saxophonist Jim Seals, but the item is the duo Seals and Crofts."
 review = false
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q274209"   # Sharon Sheeley
+reason = "Claude's stage check: database check: The sentence says only that they dated, not that she was a spouse, partner or relative."
+review = false

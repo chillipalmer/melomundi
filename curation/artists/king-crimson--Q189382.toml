@@ -42,3 +42,15 @@ type = "work_performed_by"
 artist = "wd:Q2716130"   # ProjeKcts
 reason = "Claude's stage check: database check: The Crimson ProjeKCt is a separate 2011-2014 touring band, not the ProjeKcts family of groups."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q905984"   # The Lounge Lizards
+reason = "Claude's stage check: database check: The Lounge Lizards were only the support act; the sentence does not say they played together."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q273171"   # Emerson, Lake & Palmer
+reason = "Claude's stage check: database check: The member meant is Greg Lake, but the match is the band Emerson, Lake & Palmer."
+review = false

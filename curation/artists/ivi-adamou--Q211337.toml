@@ -36,3 +36,21 @@ type = "performed_work_by"
 artist = "wd:Q229606"   # Anna Vissi
 reason = "Claude's stage check: database check: The songs are named as Vissi's as a singer, and nothing says she wrote them."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q384"   # Skopje
+reason = "Claude's stage check: database check: In this list of countries Σκόπια is the Greek name for North Macedonia, not the city of Skopje."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q102385"   # The Pussycat Dolls
+reason = "Claude's stage check: database check: The sentence only calls Hush Hush a Pussycat Dolls song; it does not say they wrote it, and others did."
+review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3557119"   # Stavento
+reason = "Claude's stage check: database check: The sentence credits the person Meth, while the item is the group Stavento."
+review = false

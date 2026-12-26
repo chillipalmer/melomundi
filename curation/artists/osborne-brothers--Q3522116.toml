@@ -42,3 +42,15 @@ role = "performed"
 place = "wd:Q7955220"   # WROL
 reason = "Claude's stage check: database check: The item is a Boston radio station, while the sentence means WROL in Knoxville, Tennessee."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1541282"   # Grady Martin
+reason = "Claude's stage check: database check: A bare \"guitar\" credit does not show membership, and the item is a Nashville session guitarist."
+review = false
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7737563"   # The Grascals
+reason = "Claude's stage check: database check: The sentences name Terry Eldredge and Jimmy Mattingly, but the item is the band The Grascals."
+review = false

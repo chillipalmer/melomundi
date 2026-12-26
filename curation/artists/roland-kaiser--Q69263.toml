@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q205707"   # Bradley Cooper
 reason = "Claude's stage check: database check: Cooper is named as the original duet singer of Shallow, not as its writer."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q316250"   # Ricky King
+reason = "Claude's stage check: database check: Verde was recorded by Ricky King but written by others, so King is not the author of the work."
+review = false

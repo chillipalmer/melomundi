@@ -42,3 +42,9 @@ type = "work_performed_by"
 artist = "wd:Q45188"   # Coldplay
 reason = "Claude's stage check: database check: Coldplay used the melody of \"Computer Love\" within their own song \"Talk\", which is not performing Kraftwerk's work."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q365"   # Cologne
+reason = "Claude's stage check: database check: The sentence only mentions Plank's studio near Cologne and does not say Kraftwerk recorded in the city."
+review = false

@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q11987165"   # Lysefjorden
 reason = "Claude's stage check: database check: The family moved to Drange, but the match is Lysefjorden, a different place named only as nearby."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q208507"   # The Chemical Brothers
+reason = "Claude's stage check: database check: The sentence names Tom Rowlands as her partner in Tomora, but the match is the duo The Chemical Brothers."
+review = false

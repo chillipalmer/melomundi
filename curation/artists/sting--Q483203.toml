@@ -36,3 +36,9 @@ type = "collaborated"
 artist = "wd:Q285966"   # Hawkwind
 reason = "Claude's stage check: database check: The sentence says members of Hawkwind took part as the Radio Actors, not the band Hawkwind."
 review = false
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1256786"   # Sarm East Studios
+reason = "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios."
+review = false

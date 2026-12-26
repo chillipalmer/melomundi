@@ -30,3 +30,9 @@ role = "studied"
 place = "wd:Q7073733"   # Oak Street School
 reason = "Claude's stage check: database check: The school meant is in the Basking Ridge area of New Jersey, not in Fulton, New York."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q4893992"   # Bernards Township School District
+reason = "Claude's stage check: database check: The sentence names Cedar Hill Elementary School, but the match is the whole school district."
+review = false

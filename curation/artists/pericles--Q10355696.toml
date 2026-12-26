@@ -12,3 +12,15 @@ role = "performed"
 place = "wd:Q206105"   # Matinhos
 reason = "Claude's stage check: database check: The sentence says Pico de Matinhos, a more specific place than the municipality."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5683047"   # Paulo Sérgio
+reason = "Claude's stage check: database check: The co-author with Eduardo Lages is the lyricist Paulo Sérgio Valle (Q10346844), not the singer Paulo Sérgio matched here."
+review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1383367"   # Exaltasamba
+reason = "Claude's stage check: database check: The sentence names the singer Izaías, but the match is the group Exaltasamba."
+review = false

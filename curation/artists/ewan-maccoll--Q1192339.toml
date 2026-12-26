@@ -12,3 +12,15 @@ type = "played_with"
 artist = "wd:Q180975"   # Andrew Lloyd Webber
 reason = "Claude's stage check: database check: The Lloyd at the Singers' Club is the folk singer A. L. Lloyd, not Andrew Lloyd Webber."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3281937"   # Archie Fisher
+reason = "Claude's stage check: database check: The sentence names the Fisher Family as a group, not Archie Fisher."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3281937"   # Archie Fisher
+reason = "Claude's stage check: database check: The sentence names the group the Fisher Family, but the item is Archie Fisher alone."
+review = false

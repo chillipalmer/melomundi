@@ -1,0 +1,8 @@
+# Rodgers and Hammerstein
+artist = "wd:Q1275079"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q725828"   # Lorenz Hart
+reason = "Claude's stage check: database check: Hart wrote with Rodgers alone, not with the duo Rodgers and Hammerstein."
+review = false

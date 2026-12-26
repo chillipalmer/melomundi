@@ -42,3 +42,9 @@ role = "lived"
 place = "wd:Q1043326"   # East Village
 reason = "Claude's stage check: database check: The sentence gives the exact address, 151 Avenue B, but the fact gives only the neighbourhood."
 review = false
+
+[[reject]]
+role = "died"
+place = "wd:Q290724"   # 995 Fifth Avenue
+reason = "Claude's stage check: database check: The sentence only says Parker visited the hotel in ill health, not that Parker died there."
+review = false

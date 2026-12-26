@@ -48,3 +48,9 @@ type = "played_with"
 artist = "wd:Q236318"   # Faith Evans
 reason = "Claude's stage check: database check: The Evans meant is Gil Evans (and Bill Evans the saxophonist), not the singer Faith Evans."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q256347"   # Birdland
+reason = "Claude's stage check: database check: The sentence mentions a recording session at Birdland, which supports recorded rather than performed."
+review = false

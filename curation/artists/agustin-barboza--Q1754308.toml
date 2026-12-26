@@ -24,3 +24,9 @@ type = "member_of"
 artist = "wd:Q731323"   # Los Paraguayos
 reason = "Claude's stage check: database check: The sentence means Los Guaireños, a separate group (Q137825294), not Los Paraguayos."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1486"   # Buenos Aires
+reason = "Claude's stage check: database check: He went to Buenos Aires to work as a seaman aboard a ship, and no home or long stay there is stated."
+review = false

@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q210891"   # Glastonbury
 reason = "Claude's stage check: database check: The sentence means the Glastonbury festival, not the town of Glastonbury that was matched."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1020217"   # Minehead
+reason = "Claude's stage check: database check: The band is said to have curated the festival; performing there is not stated."
+review = false

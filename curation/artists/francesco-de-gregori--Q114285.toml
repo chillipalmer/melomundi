@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q1645600"   # piazza Unità d'Italia
 reason = "Claude's stage check: database check: The concert was in a square in Assisi, but the item is the square in Trieste."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q99309"   # Pantheon
+reason = "Claude's stage check: database check: He played in the square outside the Pantheon, not in the temple the item stands for."
+review = false

@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q6433511"   # Kostas Mountakis
 reason = "Claude's stage check: database check: The sentence says she took part in Mountakis's own album, which is working together rather than performing his work without him."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q274562"   # Loreena McKennitt
+reason = "Claude's stage check: database check: She wrote a lyric to McKennitt's music; the sentence does not say she performed it."
+review = false

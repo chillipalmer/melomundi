@@ -12,3 +12,9 @@ role = "active"
 place = "wd:Q55019"   # Covent Garden
 reason = "Claude's stage check: database check: The sentence means the Covent Garden opera house where he conducted, but the item is the London district."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q155540"   # Hans von Bülow
+reason = "Claude's stage check: database check: Richter only assisted Bülow in preparing the opera premiere; the sentence does not say they performed together."
+review = false

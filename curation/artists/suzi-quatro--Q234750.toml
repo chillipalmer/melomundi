@@ -18,3 +18,9 @@ type = "member_of"
 artist = "wd:Q487479"   # Cradle of Filth
 reason = "Claude's stage check: database check: Cradle is the Quatro sisters' band, not the metal band Cradle of Filth."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q188713"   # The Kinks
+reason = "Claude's stage check: database check: The sentence says she worked with unnamed members of the Kinks, not with the band."
+review = false

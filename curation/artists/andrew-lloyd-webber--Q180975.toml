@@ -24,3 +24,15 @@ type = "arranged_work_by"
 artist = "wd:Q66075"   # Niccolò Paganini
 reason = "Claude's stage check: database check: Variations is an original composition based on a Paganini caprice, not an arrangement or orchestration of it."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5241354"   # David Yazbek
+reason = "Claude's stage check: database check: The line only says Yazbek made later revisions to an unnamed work, not that he worked together with Lloyd Webber."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3911045"   # Lee Mead
+reason = "Claude's stage check: database check: The sentence only says Mead won a contest, not that he performed a work by Lloyd Webber."
+review = false

@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q2859435"   # Aragon Ballroom
 reason = "Claude's stage check: database check: The sentence only says a DJ battle was held at the Aragon Ballroom, not that Knuckles performed there."
 review = false
+
+[[reject]]
+role = "performed"
+place = "wd:Q3521621"   # The Loft
+reason = "Claude's stage check: database check: The sentence says only that their DJing led them to the Loft, not that he performed there."
+review = false

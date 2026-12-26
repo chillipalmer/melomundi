@@ -36,3 +36,9 @@ type = "work_performed_by"
 artist = "wd:Q1089237"   # Chuckie
 reason = "Claude's stage check: database check: Chuckie remixed a Pendulum track, which is not performing or recording their work."
 review = false
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7256860"   # The Prodigy
+reason = "Claude's stage check: database check: Pendulum remixed the track, which is reworking a recording rather than performing the work."
+review = false

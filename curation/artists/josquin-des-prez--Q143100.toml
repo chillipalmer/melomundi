@@ -52,3 +52,9 @@ type = "arranged_work_by"
 artist = "wd:Q455101"   # Antoine Brumel
 reason = "Claude's stage check: database check: Basing a new mass on Brumel's motet is original composition, not an arrangement of his work."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q321631"   # Robert Morton
+reason = "Claude's stage check: database check: Josquin based a new mass on Morton's chanson; that is borrowing a tenor, not arranging Morton's work."
+review = false

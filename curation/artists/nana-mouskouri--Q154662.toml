@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q38888"   # Olympia
 reason = "Claude's stage check: database check: The sentence means the Olympia concert hall in Paris, but the item is ancient Olympia in Greece."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q913099"   # Herodium
+reason = "Claude's stage check: database check: The sentence means the Odeon of Herodes Atticus in Athens, but the item is Herodium in the West Bank."
+review = false

@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q234916"   # Cesar Department
 reason = "Claude's stage check: database check: The sentences name Tocaimo and San Diego as his homes, but the fact says only the Cesar department."
 review = false
+
+[[reject]]
+role = "born"
+place = "wd:Q272747"   # La Guajira Department
+reason = "Claude's stage check: database check: The sentences give the town of Barrancas, and the fact says only La Guajira."
+review = false

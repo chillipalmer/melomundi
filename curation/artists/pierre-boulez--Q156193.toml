@@ -12,3 +12,21 @@ type = "performed_work_by"
 artist = "wd:Q301818"   # Aaron Carter
 reason = "Claude's stage check: database check: Carter among Boulez's contemporaries is the composer Elliott Carter, not the pop singer Aaron Carter."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q456"   # Lyon
+reason = "Claude's stage check: database check: He took mathematics classes at the Cours Sogno, so Lyon is not a city where he studied music and the named school is more specific."
+review = false
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q5527929"   # Gautier le Leu
+reason = "Claude's stage check: database check: Gautier beside Baudelaire and Rilke means Théophile Gautier, not the medieval writer Gautier le Leu."
+review = false
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q795630"   # BBC Symphony Orchestra
+reason = "Claude's stage check: database check: He was the orchestra's chief conductor, which is not being a member of it."
+review = false

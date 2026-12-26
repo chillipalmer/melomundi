@@ -6,3 +6,9 @@ type = "performed_work_by"
 artist = "wd:Q41142"   # Jane Fonda
 reason = "Claude's stage check: database check: Jane here is a psychoanalyst and occasional composer, not the actress Jane Fonda."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q364873"   # Bill Berry
+reason = "Claude's stage check: database check: The item is the R.E.M. drummer, not the jazz trumpeter of the Merv Griffin Show orchestra in 1963."
+review = false

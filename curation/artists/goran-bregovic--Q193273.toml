@@ -18,3 +18,15 @@ role = "performed"
 place = "wd:Q3107151"   # Košutnjak
 reason = "Claude's stage check: database check: The sentence names Hajdučka Česma, but the item is the whole Košutnjak park and neighbourhood, which is less specific."
 review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16087022"   # Miligram
+reason = "Claude's stage check: database check: The sentence means the singer Alen Ademović, but the item is the band Miligram."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4813521"   # Athens Symphony Orchestra
+reason = "Claude's stage check: database check: The matched item is a US orchestra, while the album on the Greek label FM Records means the orchestra of Athens, Greece."
+review = false

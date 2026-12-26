@@ -48,3 +48,15 @@ type = "played_with"
 artist = "wd:Q289569"   # Elizabeth Fraser
 reason = "Claude's stage check: database check: The sentence states only an intense relationship, not music made together."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q936538"   # Alim Qasimov
+reason = "Claude's stage check: database check: The sentence describes only a duet sung live at a festival, which is played_with and not a shared credit."
+review = false
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q13561912"   # Inger Lorre
+reason = "Claude's stage check: database check: The sentence says only that they met and became friends, not that they made music together."
+review = false

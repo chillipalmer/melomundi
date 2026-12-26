@@ -31,3 +31,15 @@ type = "work_arranged_by"
 artist = "wd:Q509029"   # Maurane
 reason = "Claude's stage check: database check: Maurane added lyrics to Bach's music; that is not arranging or orchestrating it."
 review = false
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q311571"   # Antonio Caldara
+reason = "Claude's stage check: database check: The sentence says Bach copied, transcribed, expanded or programmed several composers' music, not that he arranged Caldara's."
+review = false
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q310894"   # Bobby McFerrin
+reason = "Claude's stage check: database check: The sentence only says McFerrin recommends and demonstrates a practice; it names no Bach work he performed."
+review = false

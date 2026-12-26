@@ -30,3 +30,21 @@ type = "influenced"
 artist = "wd:Q5281517"   # Disco Biscuits
 reason = "Claude's stage check: database check: The sentence lists the band as part of the jam scene and does not state influence by the Grateful Dead."
 review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q6889949"   # moe.
+reason = "Claude's stage check: database check: The sentence only associates Moe with the jam scene and does not say the Grateful Dead influenced them."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q921267"   # Phish
+reason = "Claude's stage check: database check: Phish is only named as part of the jam scene; influence by the Grateful Dead is not stated."
+review = false
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q886047"   # Blues Traveler
+reason = "Claude's stage check: database check: The sentence only lists the band as part of the jam scene and states no influence by the Grateful Dead."
+review = false

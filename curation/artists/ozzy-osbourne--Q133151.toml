@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q271576"   # Rob Halford
 reason = "Claude's stage check: database check: Halford here is the opening band of that name, a separate item, not the singer Rob Halford."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2256"   # Birmingham
+reason = "Claude's stage check: database check: The sentence says he grew up in Aston, so Birmingham alone is less specific."
+review = false

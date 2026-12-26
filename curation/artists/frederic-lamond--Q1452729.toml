@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q721925"   # Eugène Goossens
 reason = "Claude's stage check: database check: The item is the elder Belgian-French Goossens, but the conductor of the 1920s HMV recording was his son, Eugene Aynsley Goossens (Q945833)."
 review = false
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q721925"   # Eugène Goossens
+reason = "Claude's stage check: database check: The conductor meant is Sir Eugene Goossens (Q945833, 1893-1962), not his father of the same name."
+review = false

@@ -5,3 +5,9 @@ type = "performed_work_by"
 artist = "wd:Q3027429"   # Diego Ortiz de Zúñiga
 reason = "Claude's stage check: The item is the historian Diego Ortiz de Zúñiga, not the composer Diego Ortiz whose music Savall recorded."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q749514"   # Church of Sant Vicenç de Cardona
+reason = "Claude's stage check: database check: The sentence calls the church a favourite sanctuary and says nothing of recording there."
+review = false
