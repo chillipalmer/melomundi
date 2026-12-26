@@ -1,0 +1,35 @@
+{
+ "key": "Q349357|link|performed_work_by|wd:Q7314",
+ "musician": "Woody Herman",
+ "musician_qid": "Q349357",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q7314",
+  "reason": "Claude's stage check: database check: The sentence says Stravinsky wrote the concerto for Herman's band on commission, not that Herman performed it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7314",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Igor Stravinsky"
+   ],
+   "matched_label": "Igor Stravinsky",
+   "how": "link",
+   "dates": [
+    "1945"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392483317",
+     "n": 45,
+     "sentence": "Classical composer Igor Stravinsky wrote the Ebony Concerto, one in a series of compositions commissioned by Herman with solo clarinet, for this band in 1945.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

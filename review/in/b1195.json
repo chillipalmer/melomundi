@@ -1,0 +1,33 @@
+{
+ "key": "Q6174732|fact|born|wd:Q2634400|",
+ "musician": "Óscar Avilés",
+ "musician_qid": "Q6174732",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2634400",
+  "reason": "Claude's stage check: database check: The sentence gives calle Zepita in Callao as the birthplace, and the fact gives only the province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2634400",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Provincia Constitucional del Callao"
+   ],
+   "matched_label": "Constitutional Province of Callao",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176436283",
+     "n": 7,
+     "sentence": "Al salir de Chile, la familia Avilés Arcos se afincó primero en Arequipa, donde don José tuvo un estudio de fotografía; más tarde se trasladó a en la Provincia Constitucional del Callao (donde nació Óscar, en la calle Zepita); luego se muda a Chacra Colorada (actualmente el distrito de Breña) para después retornar al Callao, a la calle Teatro.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

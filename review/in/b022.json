@@ -1,0 +1,33 @@
+{
+ "key": "Q131259|fact|studied|wd:Q2032304|",
+ "musician": "Alexander Rybak",
+ "musician_qid": "Q131259",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q2032304",
+  "reason": "Claude's stage check: database check: The sentence says he studied at a school attached to the academy, not at the academy itself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2032304",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Беларуская дзяржаўная акадэмія музыкі"
+   ],
+   "matched_label": "Belarusian State Academy of Music",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "be",
+     "url": "https://be.wikipedia.org/w/index.php?oldid=5085417",
+     "n": 5,
+     "sentence": "На паўгода вярнуўся ў Мінск, пачаў вучыцца ў школе пры Беларускай дзяржаўнай акадэміі музыкі.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

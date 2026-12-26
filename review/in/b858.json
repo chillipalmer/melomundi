@@ -1,0 +1,33 @@
+{
+ "key": "Q159976|fact|performed|wd:Q4416300|",
+ "musician": "Joseph Joachim",
+ "musician_qid": "Q159976",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4416300",
+  "reason": "Claude's stage check: database check: The sentence only describes the hall and its concert series and does not say Joachim performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4416300",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "St. James's Hall"
+   ],
+   "matched_label": "St James's Hall",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380912845",
+     "n": 81,
+     "sentence": "St. James's Hall, London, which opened in 1858, hosted a series of \"Popular Concerts\" of chamber music, of which programmes from 1867 through 1904 are preserved.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

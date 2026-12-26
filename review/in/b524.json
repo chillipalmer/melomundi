@@ -1,0 +1,35 @@
+{
+ "key": "Q40912|link|related|wd:Q202725",
+ "musician": "Frank Sinatra",
+ "musician_qid": "Q40912",
+ "mark": {
+  "type": "related",
+  "artist": "wd:Q202725",
+  "reason": "Claude's stage check: database check: Farrow was his wife but is an actress, and nothing in the sentence shows a musician.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q202725",
+ "facts": [
+  {
+   "role": "family",
+   "names_as_read": [
+    "Mia Farrow"
+   ],
+   "matched_label": "Mia Farrow",
+   "how": "link",
+   "dates": [
+    "July 19, 1966"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392094369",
+     "n": 433,
+     "sentence": "Sinatra and Mia Farrow were married on July 19, 1966, and the couple divorced in August 1968.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

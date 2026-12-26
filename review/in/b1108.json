@@ -1,0 +1,60 @@
+{
+ "key": "Q185040|link|influenced_by|wd:Q1268",
+ "musician": "Mily Alexeyevich Balakirev",
+ "musician_qid": "Q185040",
+ "mark": {
+  "type": "influenced_by",
+  "artist": "wd:Q1268",
+  "reason": "Claude's stage check: database check: The sentence only says he wrote in the same genres as Chopin with comparable charm; it does not state influence.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1268",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "Frédéric Chopin"
+   ],
+   "matched_label": "Frédéric Chopin",
+   "how": "searched",
+   "dates": [
+    "1909"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242583055",
+     "n": 96,
+     "sentence": "* Suite en ré mineur sur 4 pièces de Chopin (1909)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Frédéric Chopin"
+   ],
+   "matched_label": "Frédéric Chopin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370779281",
+     "n": 214,
+     "sentence": "He wrote in all the genres cultivated by Frédéric Chopin except the Ballade, cultivating a comparable charm.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242583055",
+     "n": 39,
+     "sentence": "Il a écrit dans tous les genres cultivés par Frédéric Chopin, à l'exception de la Ballade, cultivant un charme comparable.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

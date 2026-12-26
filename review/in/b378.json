@@ -1,0 +1,35 @@
+{
+ "key": "Q908848|fact|performed|wd:Q648501|",
+ "musician": "Devo",
+ "musician_qid": "Q908848",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q648501",
+  "reason": "Claude's stage check: database check: The sentence says only that Devo received an award in Asheville, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q648501",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Asheville, North Carolina"
+   ],
+   "matched_label": "Asheville",
+   "how": "link",
+   "dates": [
+    "2010"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391708872",
+     "n": 147,
+     "sentence": "Devo was awarded the first Moog Innovator Award on October 29, during Moogfest 2010 in Asheville, North Carolina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

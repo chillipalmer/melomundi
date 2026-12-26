@@ -1,0 +1,33 @@
+{
+ "key": "Q56074|fact|lived|wd:Q11695197|",
+ "musician": "Rocío Dúrcal",
+ "musician_qid": "Q56074",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q11695197",
+  "reason": "Claude's stage check: database check: The sentence says she moved to Valencia, near Nazaret, not to Nazaret itself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11695197",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Nazaret"
+   ],
+   "matched_label": "Nazaret (Valencia)",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176799188",
+     "n": 22,
+     "sentence": "Posteriormente se trasladó a Valencia, cerca de Nazaret.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

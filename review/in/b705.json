@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q33959|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q33959",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled to Nice and was hurt in a fall there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q33959",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Nice"
+   ],
+   "matched_label": "Nice",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 126,
+     "sentence": "Après une tournée triomphale en Russie, au cours de laquelle il va influencer les jeunes Moussorgski, Rimski-Korsakov et Borodine, il fait un voyage à Nice en , où il se blesse en faisant une chute.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q908|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q908",
+  "reason": "Claude's stage check: database check: He travelled to hear the famous bells, not to perform, and those are in Rostov Veliky, not Rostov-on-Don.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q908",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rostow"
+   ],
+   "matched_label": "Rostov-on-Don",
+   "how": "link",
+   "dates": [
+    "1868"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 641,
+     "sentence": "1868 reiste er eigens nach Rostow, um die verschiedenen Melodien des großen Geläuts, für das die Rostower Glöckner weltberühmt waren, mit eigenen Ohren zu erleben.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

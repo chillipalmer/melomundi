@@ -1,0 +1,33 @@
+{
+ "key": "Q229613|fact|performed|wd:Q5062830|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5062830",
+  "reason": "Claude's stage check: database check: The sentence says only Puerto Rico, but the item is a single building in Ponce.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5062830",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Centro Español de Ponce",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392000788",
+     "n": 30,
+     "sentence": "Gardel went on tour through Argentina, Uruguay, Chile, Brazil, Puerto Rico, Venezuela and Colombia, as well as making appearances in Paris, New York, Barcelona and Madrid.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

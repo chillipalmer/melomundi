@@ -1,0 +1,41 @@
+{
+ "key": "Q131861|fact|composed|wd:Q220|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: The sentences describe a stay in Rome but do not say he composed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q220",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Rome",
+    "Roma"
+   ],
+   "matched_label": "Rome",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
+     "n": 175,
+     "sentence": "They left after one month for Rome for a visit that became a particularly tranquil and influential period for the composer, who lived alone in a small apartment on Piazza di Spagna while his family stayed at a boardinghouse.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
+     "n": 150,
+     "sentence": "Se fueron después de un mes a Roma para una visita que se convirtió en un período particularmente tranquilo e influyente para el compositor, quien vivía solo en un pequeño apartamento en la Plaza de España mientras su familia se hospedaba en una pensión.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

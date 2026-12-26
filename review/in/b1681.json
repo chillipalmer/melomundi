@@ -1,0 +1,33 @@
+{
+ "key": "Q254|fact|performed|wd:Q72|",
+ "musician": "Wolfgang Amadeus Mozart",
+ "musician_qid": "Q254",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q72",
+  "reason": "Claude's stage check: database check: Zurich is named only as a point on the way home, not as a place where he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q72",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Zurich"
+   ],
+   "matched_label": "Zurich",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588787",
+     "n": 49,
+     "sentence": "A long concert tour followed, spanning three and a half years, taking the family to the courts of Munich, Mannheim, Paris, London, The Hague, Amsterdam, Utrecht, again to Paris, and back home via Zurich, Donaueschingen and Munich.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

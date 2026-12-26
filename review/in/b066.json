@@ -1,0 +1,35 @@
+{
+ "key": "Q13476301|fact|performed|wd:Q10333874|",
+ "musician": "Anitta",
+ "musician_qid": "Q13476301",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10333874",
+  "reason": "Claude's stage check: database check: The sentence says only that she participated in the award ceremony, not that she performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10333874",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Museum of Tomorrow"
+   ],
+   "matched_label": "Museum of Tomorrow",
+   "how": "link",
+   "dates": [
+    "5 November"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392803265",
+     "n": 362,
+     "sentence": "On 5 November, she participated in the Earthshot Prize, held at the Museum of Tomorrow in Rio de Janeiro, marking the first time the award ceremony was hosted in Latin America.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

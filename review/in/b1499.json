@@ -1,0 +1,35 @@
+{
+ "key": "Q714|fact|performed|wd:Q1454|",
+ "musician": "Stevie Wonder",
+ "musician_qid": "Q714",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1454",
+  "reason": "Claude's stage check: database check: The sentence only reports a car accident while on tour in North Carolina; it states no performance there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1454",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "North Carolina"
+   ],
+   "matched_label": "North Carolina",
+   "how": "link",
+   "dates": [
+    "August 6, 1973"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393114127",
+     "n": 95,
+     "sentence": "On August 6, 1973, three days after the release of Innervisions, Wonder was seriously injured in an automobile accident while on tour in North Carolina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

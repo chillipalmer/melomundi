@@ -1,0 +1,43 @@
+{
+ "key": "Q3780177|fact|born|wd:Q2868|",
+ "musician": "Nicomedes Santa Cruz",
+ "musician_qid": "Q3780177",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2868",
+  "reason": "Claude's stage check: database check: The English sentence gives the birthplace as La Victoria District in Lima, and the fact says only Lima.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2868",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Lima"
+   ],
+   "matched_label": "Lima",
+   "how": "link",
+   "dates": [
+    "June 4, 1925",
+    "4 de junio de 1925"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371026247",
+     "n": 3,
+     "sentence": "Santa Cruz was born in La Victoria District, Lima, Peru, to Nicomedes Santa Cruz Aparicio and Victoria Gamarra Ramírez, and was the ninth of ten siblings.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174901595",
+     "n": 0,
+     "sentence": "Nicomedes Santa Cruz Gamarra (Lima, 4 de junio de 1925 - Madrid, 5 de febrero de 1992) fue un decimista peruano que llevó la cultura de su país por distintos lugares del mundo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

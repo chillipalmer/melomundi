@@ -1,0 +1,43 @@
+{
+ "key": "Q7256860|link|has_member|wd:Q522043",
+ "musician": "The Prodigy",
+ "musician_qid": "Q7256860",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q522043",
+  "reason": "Claude's stage check: database check: The sentences name the members Rev and Snell, but the match is a band, Towers of London.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q522043",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Rev",
+    "Snell"
+   ],
+   "matched_label": "Towers of London",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391681953",
+     "n": 223,
+     "sentence": "* Rev (Paul Mayers) – guitars (2007) * Snell (Neal Eldridge) – drums, percussion (2007)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391681953",
+     "n": 224,
+     "sentence": "* Snell (Neal Eldridge) – drums, percussion (2007) * Brian Fairbairn – drums, percussion (2007)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

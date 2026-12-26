@@ -1,0 +1,35 @@
+{
+ "key": "Q53939|fact|born|wd:Q90|",
+ "musician": "Françoise Hardy",
+ "musician_qid": "Q53939",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence gives the 9th arrondissement of Paris, so Paris alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "link",
+   "dates": [
+    "17 January 1944"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392061413",
+     "n": 6,
+     "sentence": "Born and raised in the 9th arrondissement of Paris, Hardy made her musical debut in 1962 on French label Disques Vogue and found immediate success through the song \"Tous les garçons et les filles\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q128121|link|member_of|wd:Q886036",
+ "musician": "Mick Jagger",
+ "musician_qid": "Q128121",
+ "mark": {
+  "type": "member_of",
+  "artist": "wd:Q886036",
+  "reason": "Claude's stage check: database check: The sentence only says Blues Incorporated performed at the Ealing Club and never mentions Jagger as a member.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q886036",
+ "facts": [
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Blues Incorporated"
+   ],
+   "matched_label": "Blues Incorporated",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388960154",
+     "n": 42,
+     "sentence": "Brian Jones, using the name Elmo Lewis, began working at the Ealing Club, where a loose music ensemble known as Blues Incorporated was performing, under the leadership of Alexis Korner.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

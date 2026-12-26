@@ -1,0 +1,35 @@
+{
+ "key": "Q15862|fact|performed|wd:Q158236|",
+ "musician": "Queen",
+ "musician_qid": "Q15862",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q158236",
+  "reason": "Claude's stage check: database check: The sentence states the more specific arena in Sun City, and the fact says only Bophuthatswana.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q158236",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bophuthatswana"
+   ],
+   "matched_label": "Bophuthatswana",
+   "how": "link",
+   "dates": [
+    "October"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391901265",
+     "n": 268,
+     "sentence": "The tour featured nine sold-out dates in October in Bophuthatswana, South Africa, at the arena in Sun City.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

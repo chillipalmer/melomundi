@@ -1,0 +1,52 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q131320|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q131320",
+  "reason": "Claude's stage check: database check: The sentences name venues in Gotemba and Fuji, but the fact gives only the prefecture.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q131320",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "静岡県"
+   ],
+   "matched_label": "Shizuoka Prefecture",
+   "how": "link",
+   "dates": [
+    "9月12日",
+    "5月12日 - 14日",
+    "12月13日",
+    "10月15日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 801,
+     "sentence": ": 9月12日：クローズドイベント（静岡県・御殿場市民会館）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 956,
+     "sentence": ": 12月13日：めざましクラシックスin Fuji（静岡県・富士ロゼシアター大ホール/出演：高嶋ちさ子、軽部真一 他）＊",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 979,
+     "sentence": ": 10月15日 - ：30th Anniversary Concert Tour 2005 avantage アヴァンタージュ（静岡県・御殿場市民会館 - /9公演〈※クリスマス公演は除外〉）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

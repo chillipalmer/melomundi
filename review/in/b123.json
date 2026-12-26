@@ -1,0 +1,37 @@
+{
+ "key": "Q2880876|fact|born|wd:Q85|",
+ "musician": "Baligh Hamdi",
+ "musician_qid": "Q2880876",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q85",
+  "reason": "Claude's stage check: database check: The sentence gives the Shubra district of Cairo, and the fact says only Cairo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q85",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "القاهرة",
+    "Cairo"
+   ],
+   "matched_label": "Cairo",
+   "how": "link",
+   "dates": [
+    "7 أكتوبر 1931",
+    "7 October 1931"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385466735",
+     "n": 2,
+     "sentence": "Baligh Abdel Hamid Hamdi Morsi was born on 7 October 1931 in the Shubra district of Cairo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

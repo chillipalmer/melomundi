@@ -1,0 +1,35 @@
+{
+ "key": "Q893231|fact|born|wd:Q864106|",
+ "musician": "Boozoo Chavis",
+ "musician_qid": "Q893231",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q864106",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, the settlement Pied des Chiens (Dog Hill), than Lake Charles.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q864106",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Lake Charles, Louisiana"
+   ],
+   "matched_label": "Lake Charles",
+   "how": "link",
+   "dates": [
+    "October 23, 1930"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371000340",
+     "n": 2,
+     "sentence": "Chavis was born to parents Arthur and Marceline Chavis in a Creole settlement called Pied des Chiens (Dog Hill), in Lake Charles, Louisiana.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

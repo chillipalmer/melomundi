@@ -1,0 +1,37 @@
+{
+ "key": "Q6701187|fact|born|wd:Q592624|",
+ "musician": "Luis Vargas",
+ "musician_qid": "Q6701187",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q592624",
+  "reason": "Claude's stage check: database check: The sentence gives Santa María as the birthplace, and the fact keeps only the province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q592624",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Monte Cristi",
+    "Provincia de Monte Cristi"
+   ],
+   "matched_label": "Monte Cristi Province",
+   "how": "link",
+   "dates": [
+    "1961",
+    "23 de mayo de 1961"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175786486",
+     "n": 0,
+     "sentence": "Luis Rafael Valdez Vargas (Santa María, Provincia de Monte Cristi; 23 de mayo de 1961), conocido como Luis Vargas es un autor y compositor de bachata dominicano.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

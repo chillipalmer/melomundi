@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q193819|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q193819",
+  "reason": "Claude's stage check: database check: The sentence is about an attempted elopement that turned back at Vincennes, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q193819",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vincennes"
+   ],
+   "matched_label": "Vincennes",
+   "how": "link",
+   "dates": [
+    "Juni 1830"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 178,
+     "sentence": "Juni 1830 versuchten sie durchzubrennen, machten aber bereits im Pariser Vorort Vincennes kehrt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

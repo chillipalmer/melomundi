@@ -1,0 +1,35 @@
+{
+ "key": "Q83468|fact|performed|wd:Q745608|",
+ "musician": "Judas Priest",
+ "musician_qid": "Q83468",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q745608",
+  "reason": "Claude's stage check: database check: The sentence says a ceremony was held in Las Vegas, Nevada, not on the Strip, and does not say the band performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q745608",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Las Vegas"
+   ],
+   "matched_label": "Las Vegas Strip",
+   "how": "link",
+   "dates": [
+    "25 May 2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392744277",
+     "n": 206,
+     "sentence": "The ceremony took place on 25 May 2006 in Las Vegas, Nevada, and first aired on 31 May.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

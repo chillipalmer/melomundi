@@ -1,0 +1,51 @@
+{
+ "key": "Q392|link|influenced|wd:Q117249",
+ "musician": "Bob Dylan",
+ "musician_qid": "Q392",
+ "mark": {
+  "type": "influenced",
+  "artist": "wd:Q117249",
+  "reason": "Claude's stage check: database check: The sentence only says that Robertson wrote something and states no influence.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q117249",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Robbie Robertson"
+   ],
+   "matched_label": "Robbie Robertson",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393079704",
+     "n": 570,
+     "sentence": "Robbie Robertson wrote:",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Robbie Robertson"
+   ],
+   "matched_label": "Robbie Robertson",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393079704",
+     "n": 142,
+     "sentence": "At Dylan's insistence, Robertson and Kooper came from New York City to play on the sessions.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

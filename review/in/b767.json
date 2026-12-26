@@ -1,0 +1,36 @@
+{
+ "key": "Q538810|fact|performed|wd:Q52607|",
+ "musician": "Jairo",
+ "musician_qid": "Q538810",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q52607",
+  "reason": "Claude's stage check: database check: The sentence says an award was given by a body in Mar del Plata, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q52607",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mar del Plata"
+   ],
+   "matched_label": "Mar del Plata",
+   "how": "link",
+   "dates": [
+    "2023",
+    "1997"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173497149",
+     "n": 57,
+     "sentence": "* 1997: Premio \"José María Vilches\" otorgado por el Ente de Cultura de la Municipalidad de General Pueyrredón, en Mar del Plata por su espectáculo \"Atahualpa por Jairo\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

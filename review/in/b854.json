@@ -1,0 +1,35 @@
+{
+ "key": "Q485165|fact|lived|wd:Q1486|",
+ "musician": "José Carreras",
+ "musician_qid": "Q485165",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1486",
+  "reason": "Claude's stage check: database check: The sentence says he lived in Villa Ballester, and the fact gives only Buenos Aires.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1486",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Buenos Aires"
+   ],
+   "matched_label": "Buenos Aires",
+   "how": "link",
+   "dates": [
+    "1951"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175855662",
+     "n": 5,
+     "sentence": "Cantaba a los pasajeros del buque en el cual se trasladó a Buenos Aires, donde vivió con su familia en 1951, en la ciudad de Villa Ballester.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

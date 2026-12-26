@@ -1,0 +1,36 @@
+{
+ "key": "Q311672|fact|performed|wd:Q60|",
+ "musician": "Roger Daltrey",
+ "musician_qid": "Q311672",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: New York City appears only in the name of a benefit concert, not as the place where he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York City"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [
+    "2002",
+    "1994"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391023581",
+     "n": 55,
+     "sentence": "After the success of the Quadrophenia tour, the band returned as the Who with a five-piece line-up for tours in 1999–2000, and they made a major impact at the Concert for New York City in 2002.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

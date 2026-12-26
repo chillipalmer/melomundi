@@ -1,0 +1,37 @@
+{
+ "key": "Q4164775|fact|born|wd:Q85|",
+ "musician": "Salah Jahin",
+ "musician_qid": "Q4164775",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q85",
+  "reason": "Claude's stage check: database check: The sentence gives the Shobra district of Cairo, but the fact says only Cairo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q85",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "القاهرة",
+    "Cairo"
+   ],
+   "matched_label": "Cairo",
+   "how": "link",
+   "dates": [
+    "25 ديسمبر 1930",
+    "1930"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371555755",
+     "n": 1,
+     "sentence": "Jaheen was born in Shobra district, Cairo in 1930 to a middle-class family.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q8298|fact|performed|wd:Q13205|",
+ "musician": "David Guetta",
+ "musician_qid": "Q8298",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q13205",
+  "reason": "Claude's stage check: database check: The sentence says only that he planned an event there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q13205",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stade de France"
+   ],
+   "matched_label": "Stade de France",
+   "how": "link",
+   "dates": [
+    "5 July 2008"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392648293",
+     "n": 73,
+     "sentence": "In the same year, he and his wife Cathy also planned a new event which took place in the Stade de France on 5 July 2008.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

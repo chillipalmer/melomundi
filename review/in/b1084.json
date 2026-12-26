@@ -1,0 +1,33 @@
+{
+ "key": "Q873|fact|studied|wd:Q4893992|",
+ "musician": "Meryl Streep",
+ "musician_qid": "Q873",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q4893992",
+  "reason": "Claude's stage check: database check: The sentence names Cedar Hill Elementary School, but the match is the whole school district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4893992",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Cedar Hill Elementary School"
+   ],
+   "matched_label": "Bernards Township School District",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392191836",
+     "n": 21,
+     "sentence": "Streep was raised as a Presbyterian in Basking Ridge, New Jersey, and attended Cedar Hill Elementary School and the Oak Street School, which was a junior high school at that time.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

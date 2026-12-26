@@ -1,0 +1,35 @@
+{
+ "key": "Q123829|fact|composed|wd:Q5464816|",
+ "musician": "George Gershwin",
+ "musician_qid": "Q123829",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q5464816",
+  "reason": "Claude's stage check: database check: The sentence says he spent the summer there but not that he composed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5464816",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Folly Island"
+   ],
+   "matched_label": "Folly Island",
+   "how": "link",
+   "dates": [
+    "summer of 1934"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391939891",
+     "n": 77,
+     "sentence": "Gershwin spent the summer of 1934 on South Carolina's Folly Island after he was invited to visit by DuBose Heyward, author of the novel Porgy.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

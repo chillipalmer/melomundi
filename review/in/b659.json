@@ -1,0 +1,35 @@
+{
+ "key": "Q7304|fact|performed|wd:Q267248|",
+ "musician": "Gustav Mahler",
+ "musician_qid": "Q7304",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q267248",
+  "reason": "Claude's stage check: database check: The sentence only reports a premiere at the Stadttheater and does not say Mahler performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q267248",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stadttheater"
+   ],
+   "matched_label": "Leipzig Opera House",
+   "how": "link",
+   "dates": [
+    "20 January 1888"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392795320",
+     "n": 85,
+     "sentence": "The premiere at the Stadttheater, on 20 January 1888, was an important occasion at which several heads of various German opera houses were present.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

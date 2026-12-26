@@ -1,0 +1,35 @@
+{
+ "key": "Q396|fact|performed|wd:Q7608499|",
+ "musician": "U2",
+ "musician_qid": "Q396",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7608499",
+  "reason": "Claude's stage check: database check: They played at the Dandelion Market, but the item is the shopping centre later built there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7608499",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Dandelion Market"
+   ],
+   "matched_label": "Stephen's Green Shopping Centre",
+   "how": "link",
+   "dates": [
+    "mid-1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392985166",
+     "n": 51,
+     "sentence": "The band continued to build their fanbase with performances across Ireland, the most famous of which were a series of weekend afternoon shows at Dublin's Dandelion Market in mid-1979.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

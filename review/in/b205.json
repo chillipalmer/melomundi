@@ -1,0 +1,33 @@
+{
+ "key": "Q36268|fact|died|wd:Q3210271|",
+ "musician": "Brigitte Bardot",
+ "musician_qid": "Q36268",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q3210271",
+  "reason": "Claude's stage check: database check: The sentence says she returned to La Madrague after hospital, not that she died there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3210271",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "La Madrague"
+   ],
+   "matched_label": "La Madrague",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242528260",
+     "n": 556,
+     "sentence": "L'actrice est admise à l'hôpital Saint-Jean de Toulon fin pour une opération chirurgicale et regagne La Madrague mi-octobre.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

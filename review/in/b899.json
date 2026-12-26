@@ -1,0 +1,51 @@
+{
+ "key": "Q923090|link|collaborated|wd:Q1663959",
+ "musician": "Kevin Saunderson",
+ "musician_qid": "Q923090",
+ "mark": {
+  "type": "collaborated",
+  "artist": "wd:Q1663959",
+  "reason": "Claude's stage check: database check: The sentence names the singer Paris Grey, but the item is Inner City, his own group.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1663959",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Paris Grey"
+   ],
+   "matched_label": "Inner City",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355526647",
+     "n": 32,
+     "sentence": "His Inner City productions however, consisted of much slicker, house-inspired tracks underpinning the vocal workouts by Paris Grey -- and later, his wife Ann.\"",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Inner City"
+   ],
+   "matched_label": "Inner City",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355526647",
+     "n": 16,
+     "sentence": "Inner City is a Saunderson collaboration that came about \"by accident,\" according to Saunderson.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

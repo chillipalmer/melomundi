@@ -1,0 +1,33 @@
+{
+ "key": "Q663116|fact|performed|wd:Q2497882|",
+ "musician": "Alexander Rosenbaum",
+ "musician_qid": "Q663116",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2497882",
+  "reason": "Claude's stage check: database check: The sentence only lists Shindand on his route between guard posts and does not say he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2497882",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Шинданд"
+   ],
+   "matched_label": "Shindand",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
+     "n": 97,
+     "sentence": "С самых первых дней сложился его афганский поря­док — от одного сторожевого поста к другому: Гиндукуш, Саленг, Кандагар, Шинданд, Баграм.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

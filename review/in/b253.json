@@ -1,0 +1,33 @@
+{
+ "key": "Q474045|fact|performed|wd:Q753529|",
+ "musician": "Celia Cruz",
+ "musician_qid": "Q474045",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q753529",
+  "reason": "Claude's stage check: database check: The Fania concert was in the old, demolished Yankee Stadium (Q675214), but the item is the new stadium.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q753529",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Yankee Stadium"
+   ],
+   "matched_label": "Yankee Stadium",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176564920",
+     "n": 67,
+     "sentence": "Posteriormente, participó en un legendario concierto grabado en vivo en el Yankee Stadium con Fania All-Stars, un conjunto integrado por líderes de grupos latinos que grababan para el sello Fania.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

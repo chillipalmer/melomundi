@@ -1,0 +1,33 @@
+{
+ "key": "Q12194578|fact|born|wd:Q309469|",
+ "musician": "Elhadi Adam",
+ "musician_qid": "Q12194578",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q309469",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as El-Helaleliha City, but the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q309469",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Al Jazirah state"
+   ],
+   "matched_label": "Gezira",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1351792350",
+     "n": 1,
+     "sentence": "Born in El-Helaleliha City, Al Jazirah state in central Sudan on the bank of the Blue Nile, Adam continued his later studies at the Scientific Institute (now Omdurman Islamic University) in Omdurman and afterwards worked for several Sudanese newspapers.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

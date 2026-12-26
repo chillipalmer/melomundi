@@ -1,0 +1,33 @@
+{
+ "key": "Q255|link|performed_work_by|wd:Q202303",
+ "musician": "Ludwig van Beethoven",
+ "musician_qid": "Q255",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q202303",
+  "reason": "Claude's stage check: database check: The sentence says only that he became familiar with operas by Paisiello, not that he performed them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q202303",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Paisiello"
+   ],
+   "matched_label": "Giovanni Paisiello",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392391895",
+     "n": 73,
+     "sentence": "This familiarised him with a variety of operas, including works by Mozart, Gluck and Paisiello.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

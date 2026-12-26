@@ -1,0 +1,35 @@
+{
+ "key": "Q47122|fact|performed|wd:Q27394|",
+ "musician": "Enrique Iglesias",
+ "musician_qid": "Q47122",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q27394",
+  "reason": "Claude's stage check: database check: \"África del Sur\" as the tour's last stop means the country South Africa, not the region Southern Africa.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q27394",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "África del Sur"
+   ],
+   "matched_label": "Southern Africa",
+   "how": "link",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176154994",
+     "n": 116,
+     "sentence": "Terminó la gira en África del Sur en 2004.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q93341|fact|performed|wd:Q256347|",
+ "musician": "Miles Davis",
+ "musician_qid": "Q93341",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q256347",
+  "reason": "Claude's stage check: database check: The sentence mentions a recording session at Birdland, which supports recorded rather than performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q256347",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Birdland"
+   ],
+   "matched_label": "Birdland",
+   "how": "link",
+   "dates": [
+    "August 1959"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 206,
+     "sentence": "In August 1959, during a break in a recording session at the Birdland nightclub in New York City, Davis was escorting a blonde-haired woman to a taxi outside the club when policeman Gerald Kilduff told him to \"move on\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

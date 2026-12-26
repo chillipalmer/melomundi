@@ -1,0 +1,35 @@
+{
+ "key": "Q124179|fact|performed|wd:Q72912|",
+ "musician": "Kiss",
+ "musician_qid": "Q124179",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q72912",
+  "reason": "Claude's stage check: database check: The Academy of Music where Kiss opened for Blue Öyster Cult was the Manhattan theatre on 14th Street, not the Brooklyn Academy of Music.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q72912",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Academy of Music"
+   ],
+   "matched_label": "Brooklyn Academy of Music",
+   "how": "link",
+   "dates": [
+    "December 31"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393155175",
+     "n": 52,
+     "sentence": "On December 31, the band had its official industry premiere at the Academy of Music in New York City, opening for Blue Öyster Cult.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

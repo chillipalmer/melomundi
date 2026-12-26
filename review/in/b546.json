@@ -1,0 +1,53 @@
+{
+ "key": "Q1268|link|work_performed_by|wd:Q434328",
+ "musician": "Frédéric Chopin",
+ "musician_qid": "Q1268",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q434328",
+  "reason": "Claude's stage check: database check: The sentence is only a name and dates and does not say he performed Chopin.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q434328",
+ "facts": [
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "Leopold Godowsky"
+   ],
+   "matched_label": "Leopold Godowsky",
+   "how": "link",
+   "dates": [
+    "entre 1893 et 1914"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242070910",
+     "n": 966,
+     "sentence": "Leopold Godowsky a réalisé 53 Études sur les Études de Chopin (entre 1893 et 1914).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Leopold Godowsky"
+   ],
+   "matched_label": "Leopold Godowsky",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242070910",
+     "n": 859,
+     "sentence": "Leopold Godowsky (1870-1938).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

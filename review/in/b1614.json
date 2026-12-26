@@ -1,0 +1,53 @@
+{
+ "key": "Q313529|link|played_with|wd:Q1138796",
+ "musician": "Tommy Dorsey",
+ "musician_qid": "Q313529",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q1138796",
+  "reason": "Claude's stage check: database check: The sentence only says Dorsey hired him as an arranger, not that they performed together.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1138796",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Sy Oliver"
+   ],
+   "matched_label": "Sy Oliver",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391998630",
+     "n": 30,
+     "sentence": "Sy Oliver's arrangements include \"On the Sunny Side of the Street\" and \"T.D.'s Boogie Woogie\"; Oliver also composed two of the new band's signature instrumentals, \"Well, Git It\" and \"Opus One\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sy Oliver"
+   ],
+   "matched_label": "Sy Oliver",
+   "how": "link",
+   "dates": [
+    "1939"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391998630",
+     "n": 29,
+     "sentence": "He hired arranger Sy Oliver away from the Jimmie Lunceford band.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

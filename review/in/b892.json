@@ -1,0 +1,33 @@
+{
+ "key": "Q154556|fact|born|wd:Q872901|",
+ "musician": "Karlheinz Stockhausen",
+ "musician_qid": "Q154556",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q872901",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as the castle Burg Mödrath, but the match is only the village of Mödrath.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q872901",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Burg Mödrath"
+   ],
+   "matched_label": "Mödrath",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387906018",
+     "n": 10,
+     "sentence": "Stockhausen was born in Burg Mödrath, the \"castle\" of the village of Mödrath.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "key": "Q7312|fact|born|wd:Q257780|",
+ "musician": "Franz Schubert",
+ "musician_qid": "Q7312",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q257780",
+  "reason": "Claude's stage check: database check: The sentences say Himmelpfortgrund, which has its own item, while the fact gives only the larger district Alsergrund.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q257780",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Himmelpfortgrund"
+   ],
+   "matched_label": "Alsergrund",
+   "how": "link",
+   "dates": [
+    "31 January 1797"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391179761",
+     "n": 3,
+     "sentence": "Born in the Himmelpfortgrund suburb of Vienna, Schubert showed uncommon gifts for music from an early age.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391179761",
+     "n": 14,
+     "sentence": "Franz Peter Schubert was born in Himmelpfortgrund (now a part of Alsergrund), Vienna, Archduchy of Austria, on 31 January 1797, and baptized in the Catholic Church the following day.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

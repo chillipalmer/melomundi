@@ -1,0 +1,36 @@
+{
+ "key": "Q192465|fact|born|wd:Q771|",
+ "musician": "Chick Corea",
+ "musician_qid": "Q192465",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q771",
+  "reason": "Claude's stage check: database check: The sentence states Chelsea, Massachusetts, but the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q771",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Massachusetts"
+   ],
+   "matched_label": "Massachusetts",
+   "how": "link",
+   "dates": [
+    "June 12, 1941",
+    "12 de junio de 1941"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392910609",
+     "n": 7,
+     "sentence": "Armando Corea was born in Chelsea, Massachusetts, to parents Anna () and Armando J. Corea.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

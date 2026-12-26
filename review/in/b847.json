@@ -1,0 +1,33 @@
+{
+ "key": "Q981505|fact|performed|wd:Q1966637|",
+ "musician": "Jorge Cafrune",
+ "musician_qid": "Q981505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1966637",
+  "reason": "Claude's stage check: database check: The sentence says only that he met and promoted Larralde in Huanguelén, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1966637",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Huanguelén"
+   ],
+   "matched_label": "Huanguelén",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173446295",
+     "n": 22,
+     "sentence": "Fue en uno de esos pueblitos, Huanguelén, en la provincia de Buenos Aires, donde conoció y promovió a un joven cantor llamado José Larralde.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

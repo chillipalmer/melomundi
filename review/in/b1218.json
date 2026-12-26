@@ -1,0 +1,35 @@
+{
+ "key": "Q179516|fact|performed|wd:Q5471|",
+ "musician": "Paolo Conte",
+ "musician_qid": "Q179516",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5471",
+  "reason": "Claude's stage check: database check: The sentence only mentions an announced concert that Conte was urged not to give, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5471",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro alla Scala"
+   ],
+   "matched_label": "La Scala",
+   "how": "link",
+   "dates": [
+    "febbraio 2023"
+   ],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153501019",
+     "n": 264,
+     "sentence": "Nel febbraio 2023, in seguito al suo annunciato concerto al Teatro alla Scala di Milano, l'editore musicale Piero Maranghi invita il cantautore a non esibirsi.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

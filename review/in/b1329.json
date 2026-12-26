@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|performed_work_by|wd:Q9726",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q9726",
+  "reason": "Claude's stage check: database check: The sentence only lists Rossini among composers to be mentioned; it does not say Wagner performed his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q9726",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Gioachino Rossini"
+   ],
+   "matched_label": "Gioachino Rossini",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 869,
+     "sentence": "Neben französischen und italienischen Komponisten wie Daniel-François-Esprit Auber, Ferdinand Hérold, Vincenzo Bellini, Gioachino Rossini und Luigi Cherubini sind deutsche Opernkomponisten wie Louis Spohr, Heinrich Marschner, Giacomo Meyerbeer und vor allem Carl Maria von Weber zu nennen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q399102|fact|performed|wd:Q90|",
+ "musician": "Agustín Barrios",
+ "musician_qid": "Q399102",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence only says he moved on to Paris, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "París"
+   ],
+   "matched_label": "Paris",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
+     "n": 63,
+     "sentence": "De Bruselas pasó a París, Berlín y Madrid.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

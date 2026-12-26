@@ -1,0 +1,33 @@
+{
+ "key": "Q206466|fact|performed|wd:Q200959|",
+ "musician": "Mahalia Jackson",
+ "musician_qid": "Q206466",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q200959",
+  "reason": "Claude's stage check: database check: The sentence only says a promoter approached her to perform at Carnegie Hall, not that she did.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q200959",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Carnegie Hall"
+   ],
+   "matched_label": "Carnegie Hall",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389141892",
+     "n": 184,
+     "sentence": "The next year promoter Joe Bostic approached her to perform in a gospel music revue at Carnegie Hall, a venue most often reserved for classical and well established artists such as Benny Goodman and Duke Ellington.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

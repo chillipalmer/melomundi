@@ -1,0 +1,35 @@
+{
+ "key": "Q185040|fact|performed|wd:Q1085|",
+ "musician": "Mily Alexeyevich Balakirev",
+ "musician_qid": "Q185040",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1085",
+  "reason": "Claude's stage check: database check: He travelled to Prague to arrange opera productions; the sentence does not say he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1085",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Prague"
+   ],
+   "matched_label": "Prague",
+   "how": "link",
+   "dates": [
+    "1866"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370779281",
+     "n": 107,
+     "sentence": "At her behest, he travelled to Prague in 1866 to arrange the production of Glinka's operas there.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q103767|fact|died|wd:Q290724|",
+ "musician": "Charlie Parker",
+ "musician_qid": "Q103767",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q290724",
+  "reason": "Claude's stage check: database check: The sentence only says Parker visited the hotel in ill health, not that Parker died there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q290724",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Stanhope Hotel"
+   ],
+   "matched_label": "995 Fifth Avenue",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392280645",
+     "n": 95,
+     "sentence": "Parker became drunk and, a few days later, visited the suite of Baroness Pannonica at the Stanhope Hotel in New York City in ill health.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

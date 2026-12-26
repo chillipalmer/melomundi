@@ -1,0 +1,35 @@
+{
+ "key": "Q2831|fact|performed|wd:Q153312|",
+ "musician": "Michael Jackson",
+ "musician_qid": "Q2831",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q153312",
+  "reason": "Claude's stage check: database check: The sentence only says Jackson helped organize the concert at the stadium, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q153312",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Robert F. Kennedy Memorial Stadium"
+   ],
+   "matched_label": "Robert F. Kennedy Memorial Stadium",
+   "how": "link",
+   "dates": [
+    "October 21, 2001"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391565824",
+     "n": 326,
+     "sentence": "After the September 11 attacks, which Jackson narrowly avoided death by oversleeping and missing a scheduled meeting at the World Trade Center, he helped organize the United We Stand: What More Can I Give benefit concert at Robert F. Kennedy Memorial Stadium in Washington, D.C., on October 21, 2001.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

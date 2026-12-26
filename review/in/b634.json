@@ -1,0 +1,35 @@
+{
+ "key": "Q103651|fact|performed|wd:Q5567832|",
+ "musician": "Glenn Miller",
+ "musician_qid": "Q103651",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5567832",
+  "reason": "Claude's stage check: database check: The sentence names the Glen Island Casino, but the match is the whole park.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5567832",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glen Island Casino"
+   ],
+   "matched_label": "Glen Island Park",
+   "how": "link",
+   "dates": [
+    "spring of 1939"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709982",
+     "n": 91,
+     "sentence": "In the spring of 1939, the band's fortunes improved with a date at the Meadowbrook Ballroom in Cedar Grove, New Jersey, and more dramatically at the Glen Island Casino in New Rochelle, New York.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

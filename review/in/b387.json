@@ -1,0 +1,33 @@
+{
+ "key": "Q49575|fact|performed|wd:Q7127710|",
+ "musician": "Dizzy Gillespie",
+ "musician_qid": "Q49575",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7127710",
+  "reason": "Claude's stage check: database check: The match is the 14th Street concert hall and nightclub, not the Palladium Ballroom dance club that is meant.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7127710",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Palladium"
+   ],
+   "matched_label": "Palladium",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389251862",
+     "n": 89,
+     "sentence": "Gillespie also worked with Bauzá in New York jazz clubs on 52nd Street and several famous dance clubs such as the Palladium and the Apollo Theater in Harlem.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

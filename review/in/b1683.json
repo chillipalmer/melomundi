@@ -1,0 +1,68 @@
+{
+ "key": "Q254|link|student_of|wd:Q106641",
+ "musician": "Wolfgang Amadeus Mozart",
+ "musician_qid": "Q254",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q106641",
+  "reason": "Claude's stage check: database check: The sentence says he met Bach and was marked by him, not that he studied with him.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q106641",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Johann Christian Bach",
+    "J.&nbsp;C. Bach"
+   ],
+   "matched_label": "Johann Christian Bach",
+   "how": "link",
+   "dates": [
+    "1764 and 1765"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588787",
+     "n": 51,
+     "sentence": "A particularly significant influence was Johann Christian Bach, whom he visited in London in 1764 and 1765.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588787",
+     "n": 283,
+     "sentence": "Others mimic the works of J.&nbsp;C. Bach and others show the simple rounded binary forms turned out by Viennese composers.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241709800",
+     "n": 44,
+     "sentence": "Il rencontre deux musiciens qui vont le marquer définitivement : Johann Schobert à Paris et à Londres Johann Christian Bach, fils cadet de Jean-Sébastien Bach.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Johann Christian Bach"
+   ],
+   "matched_label": "Johann Christian Bach",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241709800",
+     "n": 44,
+     "sentence": "Il rencontre deux musiciens qui vont le marquer définitivement : Johann Schobert à Paris et à Londres Johann Christian Bach, fils cadet de Jean-Sébastien Bach.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

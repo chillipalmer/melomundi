@@ -1,0 +1,44 @@
+{
+ "key": "Q206939|fact|born|wd:Q84|",
+ "musician": "Elvis Costello",
+ "musician_qid": "Q206939",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentences give Paddington in London, so London alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "London",
+    "Londain"
+   ],
+   "matched_label": "London",
+   "how": "link",
+   "dates": [
+    "25 August 1954",
+    "25 Lúnasa, 1954"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 23,
+     "sentence": "Elvis Costello was born Declan Patrick MacManus on 25 August 1954, at St Mary's Hospital in Paddington, west London, the only child of a record shop worker and a jazz musician.",
+     "status": "settled"
+    },
+    {
+     "lang": "ga",
+     "url": "https://ga.wikipedia.org/w/index.php?oldid=1072744",
+     "n": 1,
+     "sentence": "Rugadh é i Paddington, Londain ar an 25 Lúnasa, 1954.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

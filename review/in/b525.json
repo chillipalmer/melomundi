@@ -1,0 +1,35 @@
+{
+ "key": "Q205322|fact|performed|wd:Q2859435|",
+ "musician": "Frankie Knuckles",
+ "musician_qid": "Q205322",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2859435",
+  "reason": "Claude's stage check: database check: The sentence only says a DJ battle was held at the Aragon Ballroom, not that Knuckles performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2859435",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Aragon Ballroom"
+   ],
+   "matched_label": "Aragon Ballroom",
+   "how": "link",
+   "dates": [
+    "1980"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387109295",
+     "n": 62,
+     "sentence": "* Chicago's second annual \"Great Battle of the DJs\" was held at the Aragon Ballroom in 1980.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

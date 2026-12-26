@@ -1,0 +1,35 @@
+{
+ "key": "Q1339|fact|performed|wd:Q1711|",
+ "musician": "Johann Sebastian Bach",
+ "musician_qid": "Q1339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1711",
+  "reason": "Claude's stage check: database check: The sentence only says Bach visited the court in Potsdam, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1711",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Potsdam"
+   ],
+   "matched_label": "Potsdam",
+   "how": "link",
+   "dates": [
+    "May 1747"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391768039",
+     "n": 157,
+     "sentence": "In May 1747, Bach visited the court of King Frederick the Great in Potsdam.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1351126|fact|lived|wd:Q60|",
+ "musician": "Naftule Brandwein",
+ "musician_qid": "Q1351126",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence only says he sailed to New York City when emigrating, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "New York City"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [
+    "April 1909"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1357895391",
+     "n": 7,
+     "sentence": "Brandwein emigrated to the United States in April 1909 (although some sources say 1908), sailing from Hamburg to New York City.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

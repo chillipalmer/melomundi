@@ -1,0 +1,35 @@
+{
+ "key": "Q4949471|fact|performed|wd:Q18419|",
+ "musician": "Destra Garcia",
+ "musician_qid": "Q4949471",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q18419",
+  "reason": "Claude's stage check: database check: The sentence says she won the Road March title at the Brooklyn carnival, not that she performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q18419",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Brooklyn"
+   ],
+   "matched_label": "Brooklyn",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377279669",
+     "n": 15,
+     "sentence": "Destra won the Carnival Road March title in 2003 at Brooklyn's Labour Day Carnival.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

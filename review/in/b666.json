@@ -1,0 +1,44 @@
+{
+ "key": "Q254333|fact|active|wd:Q2983958|",
+ "musician": "György Cziffra",
+ "musician_qid": "Q254333",
+ "mark": {
+  "role": "active",
+  "place": "wd:Q2983958",
+  "reason": "Claude's stage check: database check: The sentence only says he bought the abandoned chapel, not that he held a post or worked there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2983958",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Saint-Frambourg",
+    "chapelle royale Saint-Frambourg"
+   ],
+   "matched_label": "collégiale Saint-Frambourg de Senlis",
+   "how": "link",
+   "dates": [
+    "1973",
+    "1975"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=263815233",
+     "n": 34,
+     "sentence": "1973 kaufte Cziffra die Ruine der Stiftskirche Saint-Frambourg, die Kapelle der Kapetinger aus dem 10.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239349219",
+     "n": 54,
+     "sentence": "Il achète alors l'ancienne chapelle royale Saint-Frambourg à Senlis, laissée à l'abandon et tombée en totale décrépitude.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

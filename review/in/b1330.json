@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|teacher_of|wd:Q66467",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q66467",
+  "reason": "Claude's stage check: database check: The sentence calls Zumpe an assistant, not a pupil.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q66467",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Hermann Zumpe"
+   ],
+   "matched_label": "Hermann Zumpe",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 889,
+     "sentence": "Zu den Assistenten gehörten später auch Anton Seidl, Franz Fischer und Hermann Zumpe.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

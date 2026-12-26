@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|performed_work_by|wd:Q362639",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q362639",
+  "reason": "Claude's stage check: database check: The sentence only lists opera composers worth mentioning and does not say Wagner performed Hérold's work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q362639",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Ferdinand Hérold"
+   ],
+   "matched_label": "Ferdinand Hérold",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 869,
+     "sentence": "Neben französischen und italienischen Komponisten wie Daniel-François-Esprit Auber, Ferdinand Hérold, Vincenzo Bellini, Gioachino Rossini und Luigi Cherubini sind deutsche Opernkomponisten wie Louis Spohr, Heinrich Marschner, Giacomo Meyerbeer und vor allem Carl Maria von Weber zu nennen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

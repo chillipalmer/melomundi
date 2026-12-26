@@ -1,0 +1,60 @@
+{
+ "key": "Q22001324|link|performed_work_by|wd:Q23543",
+ "musician": "Karol G",
+ "musician_qid": "Q22001324",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q23543",
+  "reason": "Claude's stage check: database check: The sentence says S performed Selena's hits, not that Selena wrote them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q23543",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Selena"
+   ],
+   "matched_label": "Selena",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390958486",
+     "n": 118,
+     "sentence": "Karol G cites the global appeal of singers Rihanna, Beyoncé, Selena and Shakira as major influences on her work and the level of global recognition she hopes to achieve, with Rihanna being a \"dream\" collaboration.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176863608",
+     "n": 166,
+     "sentence": "Karol G cita el atractivo mundial de las cantantes Beyoncé, Selena y Shakira como las principales influencias en su trabajo y el nivel de reconocimiento mundial que espera alcanzar.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Selena Quintanilla"
+   ],
+   "matched_label": "Selena",
+   "how": "link",
+   "dates": [
+    "2022"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176863608",
+     "n": 142,
+     "sentence": "En 2022, vistió los colores de la bandera colombiana y realizó un medley de éxitos de Shakira, Selena Quintanilla, Celia Cruz, Ricky Martin, Daddy Yankee y otros, lo que la convirtió en tendencia en redes sociales con el hashtag #Bichotella.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

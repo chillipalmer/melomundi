@@ -1,0 +1,35 @@
+{
+ "key": "Q768410|fact|born|wd:Q34692|",
+ "musician": "Ken Boothe",
+ "musician_qid": "Q768410",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence says Denham Town, Kingston, and the fact gives only Kingston.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34692",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kingston"
+   ],
+   "matched_label": "Kingston",
+   "how": "link",
+   "dates": [
+    "22 March 1948"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1338804551",
+     "n": 2,
+     "sentence": "Ken Boothe was born in Denham Town, Kingston.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

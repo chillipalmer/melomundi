@@ -1,0 +1,35 @@
+{
+ "key": "Q316102|fact|born|wd:Q234200|",
+ "musician": "Compay Segundo",
+ "musician_qid": "Q316102",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q234200",
+  "reason": "Claude's stage check: database check: The sentence says Siboney, Santiago de Cuba, but the fact gives only the province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q234200",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Santiago de Cuba"
+   ],
+   "matched_label": "Santiago de Cuba Province",
+   "how": "link",
+   "dates": [
+    "18 de noviembre de 1907"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=164855807",
+     "n": 0,
+     "sentence": "Máximo Francisco Repilado Muñoz (Siboney, Santiago de Cuba, 18 de noviembre de 1907-La Habana, 14 de julio de 2003), conocido artísticamente por el seudónimo de Compay Segundo, fue un músico y compositor cubano de amplia trayectoria mundial.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

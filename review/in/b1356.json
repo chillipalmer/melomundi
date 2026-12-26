@@ -1,0 +1,35 @@
+{
+ "key": "Q737751|fact|performed|wd:Q84090|",
+ "musician": "Roberto Murolo",
+ "musician_qid": "Q737751",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q84090",
+  "reason": "Claude's stage check: database check: The sentence means the square piazza San Giovanni, not the basilica.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84090",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "piazza San Giovanni"
+   ],
+   "matched_label": "Archbasilica of Saint John Lateran",
+   "how": "link",
+   "dates": [
+    "1993"
+   ],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153588317",
+     "n": 30,
+     "sentence": "Murolo e De André cantano insieme Don Raffaè al concertone del Primo maggio 1993 in piazza San Giovanni, a Roma.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

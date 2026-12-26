@@ -1,0 +1,35 @@
+{
+ "key": "Q488916|fact|performed|wd:Q210891|",
+ "musician": "The Verve",
+ "musician_qid": "Q488916",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival and its Pyramid Stage, but the item is the town of Glastonbury.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q210891",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glastonbury"
+   ],
+   "matched_label": "Glastonbury",
+   "how": "link",
+   "dates": [
+    "29 June"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375359705",
+     "n": 100,
+     "sentence": "They performed at the coveted Sunday night slot on the Pyramid Stage at Glastonbury on 29 June, closing the show with the new song.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

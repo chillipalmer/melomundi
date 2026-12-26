@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|fact|lived|wd:Q1040|",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1040",
+  "reason": "Claude's stage check: database check: The sentence only says he stayed for a while in Karlsruhe and Vienna, not that he made a home there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1040",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Karlsruhe"
+   ],
+   "matched_label": "Karlsruhe",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 262,
+     "sentence": "Er verließ Paris und hielt sich in Karlsruhe und Wien auf.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

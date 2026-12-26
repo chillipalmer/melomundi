@@ -1,0 +1,33 @@
+{
+ "key": "Q783578|fact|performed|wd:Q2839118|",
+ "musician": "Los Prisioneros",
+ "musician_qid": "Q783578",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2839118",
+  "reason": "Claude's stage check: database check: The sentence says only Vicuña Mackenna, most likely the avenue, while the item is a square of that name.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2839118",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vicuña Mackenna"
+   ],
+   "matched_label": "Plaza Benjamín Vicuña Mackenna",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176548467",
+     "n": 95,
+     "sentence": "A pesar de eso y del acoso de la CNI, el grupo actuó gratuitamente en tres concentraciones a favor del «no», en La Bandera, Vicuña Mackenna y el cierre en avenida Departamental.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1276|fact|lived|wd:Q60|",
+ "musician": "Leonard Cohen",
+ "musician_qid": "Q1276",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence only says the children spent time with their father in New York, not that Cohen had a home there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "New York"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392871932",
+     "n": 368,
+     "sentence": "They spent time with their father in New York, Los Angeles and on the Greek island of Hydra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

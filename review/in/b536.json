@@ -1,0 +1,35 @@
+{
+ "key": "Q7312|fact|composed|wd:Q41967|",
+ "musician": "Franz Schubert",
+ "musician_qid": "Q7312",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q41967",
+  "reason": "Claude's stage check: database check: The sentence only describes a holiday in Upper Austria and mentions no composing there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q41967",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Upper Austria"
+   ],
+   "matched_label": "Upper Austria",
+   "how": "link",
+   "dates": [
+    "1825"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391179761",
+     "n": 137,
+     "sentence": "Publication had been moving more rapidly, the stress of poverty was for a time lightened, and in the summer he had a pleasant holiday in Upper Austria where he was welcomed with enthusiasm.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q127643|fact|lived|wd:Q27108025|",
+ "musician": "Estrellita Castro",
+ "musician_qid": "Q127643",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q27108025",
+  "reason": "Claude's stage check: database check: The sentence gives number 17 of the street, but the fact gives only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q27108025",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "calle de Silva"
+   ],
+   "matched_label": "calle de Silva",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176409728",
+     "n": 46,
+     "sentence": "Residió muchos años en el número 17 (antiguo 21) de la calle de Silva, en Madrid, justo al lado de la iglesia de la Buena Dicha.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

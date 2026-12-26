@@ -1,0 +1,42 @@
+{
+ "key": "Q981505|fact|born|wd:Q579869|",
+ "musician": "Jorge Cafrune",
+ "musician_qid": "Q981505",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q579869",
+  "reason": "Claude's stage check: database check: The sentences state La Matilde in El Sunchal, near El Carmen, and the fact says only El Carmen.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q579869",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "El Carmen"
+   ],
+   "matched_label": "El Carmen",
+   "how": "link",
+   "dates": [
+    "August 8, 1937"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388182591",
+     "n": 1,
+     "sentence": "Jorge Cafrune was born in the estancia \"La Matilde\" of El Sunchal, El Carmen, Jujuy in a family of Syrian&ndash;Lebanese origin.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173446295",
+     "n": 6,
+     "sentence": "Nació en la finca «La Matilde» de El Sunchal, cerca de El Carmen, provincia de Jujuy.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

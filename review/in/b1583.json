@@ -1,0 +1,33 @@
+{
+ "key": "Q218837|fact|performed|wd:Q1987935|",
+ "musician": "The Supremes",
+ "musician_qid": "Q218837",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1987935",
+  "reason": "Claude's stage check: database check: The sentence says only that they frequented the Hitsville studio, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1987935",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hitsville U.S.A."
+   ],
+   "matched_label": "Hitsville U.S.A.",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
+     "n": 30,
+     "sentence": "Determined to leave an impression on Gordy and join the stable of rising Motown stars, the Primettes frequented his Hitsville U.S.A. recording studio.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

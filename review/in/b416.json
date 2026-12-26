@@ -1,0 +1,43 @@
+{
+ "key": "Q235549|fact|born|wd:Q1780|",
+ "musician": "Edita Gruberová",
+ "musician_qid": "Q235549",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1780",
+  "reason": "Claude's stage check: database check: The English sentence gives the more specific Rača, Bratislava, but the fact says only Bratislava.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1780",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Bratislava"
+   ],
+   "matched_label": "Bratislava",
+   "how": "link",
+   "dates": [
+    "23 December 1946",
+    "23. december 1946"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392981398",
+     "n": 6,
+     "sentence": "Edita Gruberová was born on 23 December 1946 in Rača, Bratislava, to a German father and a Hungarian mother.",
+     "status": "settled"
+    },
+    {
+     "lang": "sk",
+     "url": "https://sk.wikipedia.org/w/index.php?oldid=8390099",
+     "n": 0,
+     "sentence": "Edita Gruberová (* 23. december 1946, Bratislava – † 18. október 2021, Zürich, Švajčiarsko) bola slovenská sopranistka.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

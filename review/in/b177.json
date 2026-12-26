@@ -1,0 +1,33 @@
+{
+ "key": "Q47670|fact|composed|wd:Q902997|",
+ "musician": "Black Sabbath",
+ "musician_qid": "Q47670",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q902997",
+  "reason": "Claude's stage check: database check: The sentence only says they rented Clearwell Castle there, not that they wrote anything, and the castle is the more specific place.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q902997",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "The Forest of Dean"
+   ],
+   "matched_label": "Forest of Dean",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 120,
+     "sentence": "They rented Clearwell Castle in The Forest of Dean.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

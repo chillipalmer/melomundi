@@ -1,0 +1,33 @@
+{
+ "key": "Q356552|fact|performed|wd:Q827401|",
+ "musician": "Ariel Ramírez",
+ "musician_qid": "Q356552",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q827401",
+  "reason": "Claude's stage check: database check: The sentence says a work was performed at the theatre, not that Ramírez performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q827401",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Colón"
+   ],
+   "matched_label": "Colón Theater",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176685093",
+     "n": 48,
+     "sentence": "Se ejecutó por primera vez en el Teatro Colón de Buenos Aires con versión escénica a cargo de Roberto Oswald y Aníbal Lápiz, y quince días después en el Avery Fisher Hall en el Lincoln Center de Nueva York, y en la catedral de San Patricio de la misma ciudad.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

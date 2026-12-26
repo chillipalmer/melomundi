@@ -1,0 +1,35 @@
+{
+ "key": "Q504464|fact|performed|wd:Q7370424|",
+ "musician": "Pulp",
+ "musician_qid": "Q504464",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7370424",
+  "reason": "Claude's stage check: database check: The gig was at Rotherham Arts Centre, but the matched item is Rotherham College, a different institution.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7370424",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rotherham Arts Centre"
+   ],
+   "matched_label": "Rotherham College",
+   "how": "link",
+   "dates": [
+    "July 1980"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393068675",
+     "n": 18,
+     "sentence": "The band played their first public gig at Rotherham Arts Centre in July 1980.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

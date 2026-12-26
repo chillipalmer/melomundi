@@ -1,0 +1,35 @@
+{
+ "key": "Q273171|fact|recorded|wd:Q209651|",
+ "musician": "Emerson, Lake & Palmer",
+ "musician_qid": "Q273171",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q209651",
+  "reason": "Claude's stage check: database check: The sentence means EMI Studios in Paris, but the match is Abbey Road Studios in London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q209651",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "EMI Studios"
+   ],
+   "matched_label": "Abbey Road Studios",
+   "how": "link",
+   "dates": [
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391010796",
+     "n": 104,
+     "sentence": "They regrouped in 1976 to record Works Volume 1 at Mountain Studios in Montreux, Switzerland and EMI Studios in Paris, France.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

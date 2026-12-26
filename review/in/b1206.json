@@ -1,0 +1,33 @@
+{
+ "key": "Q133151|fact|lived|wd:Q2256|",
+ "musician": "Ozzy Osbourne",
+ "musician_qid": "Q133151",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2256",
+  "reason": "Claude's stage check: database check: The sentence says he grew up in Aston, so Birmingham alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2256",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Birmingham"
+   ],
+   "matched_label": "Birmingham",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389375107",
+     "n": 21,
+     "sentence": "Osbourne grew up in the Aston (also then in Warwickshire) area of North-Central Birmingham.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q156814|link|performed_work_by|wd:Q644392",
+ "musician": "Yehudi Menuhin",
+ "musician_qid": "Q156814",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q644392",
+  "reason": "Claude's stage check: database check: The sentence says Williamson wrote a concerto for Menuhin, not that Menuhin performed it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q644392",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Malcolm Williamson"
+   ],
+   "matched_label": "Malcolm Williamson",
+   "how": "link",
+   "dates": [
+    "1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392821473",
+     "n": 44,
+     "sentence": "In the same year, Australian composer Malcolm Williamson wrote a violin concerto for Menuhin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "Q213558|fact|studied|wd:Q1741|",
+ "musician": "Ferdinand Ries",
+ "musician_qid": "Q213558",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q1741",
+  "reason": "Claude's stage check: database check: The sentences only say Ries moved to and reached Vienna, not that he studied there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1741",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Wien",
+    "Vienna"
+   ],
+   "matched_label": "Vienna",
+   "how": "link",
+   "dates": [
+    "1803"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271601717",
+     "n": 8,
+     "sentence": "Es entstand offenbar für seine bevorstehende Übersiedlung nach Wien.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380408005",
+     "n": 11,
+     "sentence": "The French dissolved the Electoral court of Bonn and disbanded its orchestra, but in the early months of 1803 the penniless Ries managed to reach Vienna, with a letter of introduction written by the Munich-based composer Carl Cannabich on 29 December 1802.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q399102|fact|performed|wd:Q64|",
+ "musician": "Agustín Barrios",
+ "musician_qid": "Q399102",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q64",
+  "reason": "Claude's stage check: database check: The sentence only says he went on to Berlin and does not state that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q64",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berlín"
+   ],
+   "matched_label": "Berlin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
+     "n": 63,
+     "sentence": "De Bruselas pasó a París, Berlín y Madrid.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q180975|link|work_performed_by|wd:Q3911045",
+ "musician": "Andrew Lloyd Webber",
+ "musician_qid": "Q180975",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q3911045",
+  "reason": "Claude's stage check: database check: The sentence only says Mead won a contest, not that he performed a work by Lloyd Webber.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q3911045",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Lee Mead"
+   ],
+   "matched_label": "Lee Mead",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392809990",
+     "n": 131,
+     "sentence": "Lee Mead won the contest.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

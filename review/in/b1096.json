@@ -1,0 +1,35 @@
+{
+ "key": "Q512015|fact|performed|wd:Q32653910|",
+ "musician": "Mikhail Pletnev",
+ "musician_qid": "Q512015",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q32653910",
+  "reason": "Claude's stage check: database check: The sentence is a fragment naming the hall and does not say that Pletnev performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q32653910",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berliner Philharmonie"
+   ],
+   "matched_label": "Berliner Philharmonie",
+   "how": "link",
+   "dates": [
+    "1995"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272668314",
+     "n": 105,
+     "sentence": "Jahrestages des Abzugs der Alliierten in der Berliner Philharmonie.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

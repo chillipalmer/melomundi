@@ -1,0 +1,33 @@
+{
+ "key": "Q7302|link|work_performed_by|wd:Q2943229",
+ "musician": "George Frideric Handel",
+ "musician_qid": "Q7302",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q2943229",
+  "reason": "Claude's stage check: database check: The sentence says only that Handel worked with Duparc, not that she performed the work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q2943229",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Elisabeth Duparc"
+   ],
+   "matched_label": "Élisabeth Duparc",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393137124",
+     "n": 183,
+     "sentence": "On Boxing Day he began the composition of Serse, the only comic opera that Handel ever wrote and worked with Elisabeth Duparc.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

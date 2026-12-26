@@ -1,0 +1,35 @@
+{
+ "key": "Q1785|fact|lived|wd:Q3449962|",
+ "musician": "Charles Aznavour",
+ "musician_qid": "Q1785",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3449962",
+  "reason": "Claude's stage check: database check: The sentence gives the address 18 Saint-Rustique, but the match is only the whole street without the house number.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3449962",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "18 Saint-Rustique"
+   ],
+   "matched_label": "rue Saint-Rustique",
+   "how": "link",
+   "dates": [
+    "1954"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242560558",
+     "n": 247,
+     "sentence": "En 1954, Charles Aznavour trouve une chambre à acheter à Montmartre, au 18 Saint-Rustique.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

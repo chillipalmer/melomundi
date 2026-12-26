@@ -1,0 +1,33 @@
+{
+ "key": "Q462983|fact|lived|wd:Q1069687|",
+ "musician": "Machito",
+ "musician_qid": "Q462983",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1069687",
+  "reason": "Claude's stage check: database check: The sentence gives the home as 112th Street and Second Avenue, and the fact says only East Harlem.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1069687",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Spanish Harlem"
+   ],
+   "matched_label": "East Harlem",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373824845",
+     "n": 80,
+     "sentence": "The family lived in Spanish Harlem at 112th Street and Second Avenue, where Machito enjoyed cooking for his children, writing the occasional song such as \"Sopa de Pichón\" while working in the kitchen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

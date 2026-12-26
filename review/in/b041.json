@@ -1,0 +1,33 @@
+{
+ "key": "Q3247454|fact|performed|wd:Q16555|",
+ "musician": "Álvaro Torres",
+ "musician_qid": "Q3247454",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16555",
+  "reason": "Claude's stage check: database check: The sentence only lists cities including Houston and does not say he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16555",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Houston"
+   ],
+   "matched_label": "Houston",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175409096",
+     "n": 38,
+     "sentence": "Asimismo en múltiples ciudades dentro de los Estados Unidos (principalmente donde existe mayor conglomeración de comunidad latinoamericana), especialmente en Miami, Las Vegas, Houston, Washington&nbsp;D.&nbsp;C. y Los Ángeles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

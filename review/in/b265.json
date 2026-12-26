@@ -1,0 +1,35 @@
+{
+ "key": "Q1785|fact|performed|wd:Q55019|",
+ "musician": "Charles Aznavour",
+ "musician_qid": "Q1785",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q55019",
+  "reason": "Claude's stage check: database check: The sentence describes a production starring Te Kanawa at the Royal Opera House and does not say Aznavour performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q55019",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Covent Garden"
+   ],
+   "matched_label": "Covent Garden",
+   "how": "link",
+   "dates": [
+    "1984"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392462164",
+     "n": 110,
+     "sentence": "This version stars Kiri Te Kanawa and was directed by Plácido Domingo in the Royal Opera House at Covent Garden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

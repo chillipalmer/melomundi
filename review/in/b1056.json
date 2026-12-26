@@ -1,0 +1,35 @@
+{
+ "key": "Q463918|fact|performed|wd:Q10231|",
+ "musician": "Mariza",
+ "musician_qid": "Q463918",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q10231",
+  "reason": "Claude's stage check: database check: The sentence means the Rivoli theatre in Portugal, not the Italian town of Rivoli.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10231",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rivoli"
+   ],
+   "matched_label": "Rivoli",
+   "how": "link",
+   "dates": [
+    "27 de Setembro"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73574771",
+     "n": 67,
+     "sentence": "Depois retornou a Portugal onde atuou para sala cheia, no Rivoli, a 27 de Setembro, e no Grande Auditório do CCB, a 1 de Outubro, duas das grandes salas portuguesas de espetáculos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

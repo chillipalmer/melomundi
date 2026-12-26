@@ -1,0 +1,42 @@
+{
+ "key": "Q56074|link|performed_work_by|wd:Q1228384",
+ "musician": "Rocío Dúrcal",
+ "musician_qid": "Q56074",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q1228384",
+  "reason": "Claude's stage check: database check: Los Brincos wrote songs for the film, but the sentences do not say she performed them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1228384",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Los Brincos"
+   ],
+   "matched_label": "Los Brincos",
+   "how": "link",
+   "dates": [
+    "1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384605783",
+     "n": 24,
+     "sentence": "In 1965 she filmed ; the band Los Brincos wrote some songs for the movie.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176799188",
+     "n": 82,
+     "sentence": "En 1965, durante el rodaje de Más bonita que ninguna, Rocío Dúrcal conoció al conjunto Los Brincos, que se encargaron de componer algunas canciones para esta película, entablando una amistad especial con dos de sus integrantes, Juan Pardo y Antonio Morales Junior (1943-2014), que poco después se separarían del grupo y formarían el dúo Juan y Junior.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

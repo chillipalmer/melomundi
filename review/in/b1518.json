@@ -1,0 +1,33 @@
+{
+ "key": "Q211770|fact|performed|wd:Q65|",
+ "musician": "T. Rex",
+ "musician_qid": "Q211770",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q65",
+  "reason": "Claude's stage check: database check: The quoted remark about Los Angeles going quiet does not state that T. Rex performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q65",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Los Angeles"
+   ],
+   "matched_label": "Los Angeles",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384459468",
+     "n": 36,
+     "sentence": "With a belt, y'know, a bit of blood and the whole of Los Angeles shuts up.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

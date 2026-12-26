@@ -1,0 +1,33 @@
+{
+ "key": "Q203736|link|performed_work_by|wd:Q44780",
+ "musician": "Cream",
+ "musician_qid": "Q203736",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q44780",
+  "reason": "Claude's stage check: database check: \"Sitting on Top of the World\" was not written by Howlin' Wolf, who had recorded an earlier version.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q44780",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Howlin' Wolf"
+   ],
+   "matched_label": "Howlin' Wolf",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389026565",
+     "n": 66,
+     "sentence": "However, the band did record Howlin' Wolf's \"Sitting on Top of the World\" and Albert King's \"Born Under a Bad Sign\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q736864|fact|lived|wd:Q1761|",
+ "musician": "Paddy Moloney",
+ "musician_qid": "Q736864",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1761",
+  "reason": "Claude's stage check: database check: The sentence names Domhnach Cearna (Donnycarney) in north Dublin, but the fact gives only Dublin.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1761",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Baile Átha Cliath"
+   ],
+   "matched_label": "Dublin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ga",
+     "url": "https://ga.wikipedia.org/w/index.php?oldid=1214049",
+     "n": 5,
+     "sentence": "B'as Domhnach Cearna i i dtuaisceart chathair Bhaile Átha Cliath é Paddy Moloney.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

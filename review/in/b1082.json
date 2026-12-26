@@ -1,0 +1,33 @@
+{
+ "key": "Q83431|link|performed_work_by|wd:Q233937",
+ "musician": "Megadeth",
+ "musician_qid": "Q83431",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q233937",
+  "reason": "Claude's stage check: database check: Nancy Sinatra sang the original but did not write it, and the sentence does not say she did.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q233937",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Nancy Sinatra"
+   ],
+   "matched_label": "Nancy Sinatra",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393050509",
+     "n": 59,
+     "sentence": "The album also included a cover of Nancy Sinatra's \"These Boots Are Made for Walkin'\", at a faster tempo and with altered lyrics.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

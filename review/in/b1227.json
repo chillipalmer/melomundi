@@ -1,0 +1,35 @@
+{
+ "key": "Q321339|fact|performed|wd:Q2048307|",
+ "musician": "Paul Oakenfold",
+ "musician_qid": "Q321339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2048307",
+  "reason": "Claude's stage check: database check: The sentence names Rain Nightclub, but the fact gives only the casino resort that housed it.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2048307",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rain Nightclub"
+   ],
+   "matched_label": "Palms Casino Resort",
+   "how": "link",
+   "dates": [
+    "2010"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392860559",
+     "n": 162,
+     "sentence": "In 2010, Oakenfold returned to the US as a DJ at Rain Nightclub.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

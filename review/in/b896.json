@@ -1,0 +1,42 @@
+{
+ "key": "Q516349|fact|lived|wd:Q90|",
+ "musician": "Károly Aggházy",
+ "musician_qid": "Q516349",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentences only say he arrived in Paris, not that he lived or stayed there for months.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Párizs"
+   ],
+   "matched_label": "Paris",
+   "how": "link",
+   "dates": [
+    "1878 őszén"
+   ],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29231792",
+     "n": 6,
+     "sentence": "Aggházy 1878 őszén Liszt Ferenc ajánlólevelével érkezett Párizsba.",
+     "status": "settled"
+    },
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29231792",
+     "n": 40,
+     "sentence": "Aggházy 1878 őszén Liszt Ferenc ajánlólevelével megérkezett Párizsba.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

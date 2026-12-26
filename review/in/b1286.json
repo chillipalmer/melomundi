@@ -1,0 +1,33 @@
+{
+ "key": "Q1140278|fact|performed|wd:Q232141|",
+ "musician": "Quilapayún",
+ "musician_qid": "Q1140278",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q232141",
+  "reason": "Claude's stage check: database check: The sentence places the performances at the university in Valparaíso, but the match puts them in Santiago.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q232141",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Universidad de Chile"
+   ],
+   "matched_label": "University of Chile",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378667399",
+     "n": 7,
+     "sentence": "Their first public performances were at the Universidad de Chile in Valparaíso, organized by their first musical director, Ángel Parra (son of Violeta Parra).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

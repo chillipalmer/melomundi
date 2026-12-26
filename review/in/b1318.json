@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|fact|lived|wd:Q642615|",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q642615",
+  "reason": "Claude's stage check: database check: The sentence refers to a stay at a hotel, not a home or a stay of months.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q642615",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Hotel Danieli"
+   ],
+   "matched_label": "Hotel Danieli",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 1302,
+     "sentence": "Das Paar verbringt zwei Tage im Hotel Danieli in Venedig, in dem auch Wagner residierte, zieht sich dann aber in die Abgeschiedenheit einer Einsiedelei an der Steilküste von San Vito Chietino zurück.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

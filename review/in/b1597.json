@@ -1,0 +1,33 @@
+{
+ "key": "Q93346|link|played_with|wd:Q1278069",
+ "musician": "The Who",
+ "musician_qid": "Q93346",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q1278069",
+  "reason": "Claude's stage check: database check: The sentence names the violinist Dave Arbus, but the item is the band East of Eden.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1278069",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Dave Arbus"
+   ],
+   "matched_label": "East of Eden",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391072928",
+     "n": 209,
+     "sentence": "The synthesizer intro to \"Baba O'Riley\" was programmed based on Meher Baba's vital stats, and the track featured a violin solo by Dave Arbus.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

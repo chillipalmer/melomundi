@@ -1,0 +1,33 @@
+{
+ "key": "Q255|link|performed_work_by|wd:Q130759",
+ "musician": "Ludwig van Beethoven",
+ "musician_qid": "Q255",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q130759",
+  "reason": "Claude's stage check: database check: The sentence says only that he became familiar with Gluck's operas, not that he performed them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q130759",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Gluck"
+   ],
+   "matched_label": "Christoph Willibald von Gluck",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392391895",
+     "n": 73,
+     "sentence": "This familiarised him with a variety of operas, including works by Mozart, Gluck and Paisiello.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

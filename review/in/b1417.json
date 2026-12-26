@@ -1,0 +1,40 @@
+{
+ "key": "Q2273190|link|performed_work_by|wd:Q158753",
+ "musician": "Sergio Vargas",
+ "musician_qid": "Q2273190",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q158753",
+  "reason": "Claude's stage check: database check: The sentence says the song was performed by Luis Miguel, not by Vargas.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q158753",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Juan Luis Guerra"
+   ],
+   "matched_label": "Juan Luis Guerra",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387509225",
+     "n": 114,
+     "sentence": "*Until you forget me (performed by Luis Miguel and written by Juan Luis Guerra)",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175366157",
+     "n": 116,
+     "sentence": "*Hasta que me olvides (interpretada por Luis Miguel y escrita por Juan Luis Guerra)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

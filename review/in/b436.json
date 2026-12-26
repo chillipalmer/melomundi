@@ -1,0 +1,33 @@
+{
+ "key": "Q206939|link|performed_work_by|wd:Q1545232",
+ "musician": "Elvis Costello",
+ "musician_qid": "Q206939",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q1545232",
+  "reason": "Claude's stage check: database check: Sam and Dave recorded the song but did not write it, so it is not a work written by them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1545232",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Sam and Dave"
+   ],
+   "matched_label": "Sam & Dave",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 196,
+     "sentence": "The single, \"I Can't Stand Up for Falling Down\", was a cover of a Sam and Dave song.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

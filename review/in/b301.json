@@ -1,0 +1,33 @@
+{
+ "key": "Q4700|fact|lived|wd:Q649|",
+ "musician": "Claude Debussy",
+ "musician_qid": "Q4700",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q649",
+  "reason": "Claude's stage check: database check: The sentence only says he joined them in Moscow, not that he made a home or long stay there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q649",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Moscou"
+   ],
+   "matched_label": "Moscow",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 153,
+     "sentence": "Celle-ci ne refusa pas et c’est ainsi que cette fois Debussy les rejoignit directement à Moscou.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

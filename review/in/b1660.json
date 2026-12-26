@@ -1,0 +1,33 @@
+{
+ "key": "Q34389|fact|lived|wd:Q790541|",
+ "musician": "Whitney Houston",
+ "musician_qid": "Q34389",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q790541",
+  "reason": "Claude's stage check: database check: The sentence places the condo at Williams Island in Aventura, but the fact gives only Aventura.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q790541",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Aventura, Florida"
+   ],
+   "matched_label": "Aventura",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393140848",
+     "n": 499,
+     "sentence": "Houston also owned a condo at Williams Island in Aventura, Florida, a suburb of Miami.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

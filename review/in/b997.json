@@ -1,0 +1,35 @@
+{
+ "key": "Q255|fact|composed|wd:Q6877935|",
+ "musician": "Ludwig van Beethoven",
+ "musician_qid": "Q255",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q6877935",
+  "reason": "Claude's stage check: database check: The sentence means Baden near Vienna, but the item is the historical territory of Baden in Germany.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6877935",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Baden"
+   ],
+   "matched_label": "Baden",
+   "how": "link",
+   "dates": [
+    "1825"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392391895",
+     "n": 341,
+     "sentence": "Recuperating in Baden, he included in the quartet its slow movement to which he gave the title \"Holy song of thanks (Heiliger Dankgesang) to the Divinity, from a convalescent, in the Lydian mode\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

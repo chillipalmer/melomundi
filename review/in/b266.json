@@ -1,0 +1,35 @@
+{
+ "key": "Q1785|fact|performed|wd:Q16481675|",
+ "musician": "Charles Aznavour",
+ "musician_qid": "Q1785",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16481675",
+  "reason": "Claude's stage check: database check: The match is a theatre in Brussels, while the sentence means the Alhambra in Paris.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16481675",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Alhambra"
+   ],
+   "matched_label": "Alhambra Theatre",
+   "how": "link",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242560558",
+     "n": 78,
+     "sentence": "Retournant saluer une dernière fois, il voit alors la salle de l'Alhambra crouler sous un tonnerre d'applaudissements.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

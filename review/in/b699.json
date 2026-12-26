@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|lived|wd:Q3145797|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3145797",
+  "reason": "Claude's stage check: database check: The sentence only says his wedding took place there, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3145797",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "hôtel de Charost"
+   ],
+   "matched_label": "Hôtel de Charost",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 91,
+     "sentence": "Le mariage a lieu le à l'hôtel de Charost avec comme témoin Franz Liszt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

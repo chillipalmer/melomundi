@@ -1,0 +1,35 @@
+{
+ "key": "Q130311|fact|performed|wd:Q597906|",
+ "musician": "George Michael",
+ "musician_qid": "Q130311",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q597906",
+  "reason": "Claude's stage check: database check: The sentence means the Earls Court concert venue, which has its own item, but the match is the London district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q597906",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Earls Court"
+   ],
+   "matched_label": "Earl's Court",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73703853",
+     "n": 13,
+     "sentence": "Ele fez seu último concerto no Earls Court, em Londres, em 2012.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

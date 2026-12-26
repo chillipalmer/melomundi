@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|fact|born|wd:Q996919|",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q996919",
+  "reason": "Claude's stage check: database check: The sentence gives the inn at Brühl Nr. 3, but the fact gives only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q996919",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Brühl"
+   ],
+   "matched_label": "Brühl",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 29,
+     "sentence": "Wagners Geburtshaus war der Gasthof Zum Roten und Weißen Löwen auf dem Brühl Nr. 3.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

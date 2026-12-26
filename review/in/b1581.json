@@ -1,0 +1,33 @@
+{
+ "key": "Q211583|fact|performed|wd:Q772529|",
+ "musician": "The Strokes",
+ "musician_qid": "Q211583",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q772529",
+  "reason": "Claude's stage check: database check: The sentence only says they frequented the club, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q772529",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mercury Lounge"
+   ],
+   "matched_label": "Mercury Lounge",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393020262",
+     "n": 24,
+     "sentence": "They soon frequented Manhattan's rock clubs including HiFi Bar and the Luna Lounge on the Lower East Side of New York, and later Manhattan's popular Mercury Lounge.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

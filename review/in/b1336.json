@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|performed_work_by|wd:Q57226",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q57226",
+  "reason": "Claude's stage check: database check: The sentence only lists Spohr among opera composers to be named and does not say Wagner performed his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q57226",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Louis Spohr"
+   ],
+   "matched_label": "Louis Spohr",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 869,
+     "sentence": "Neben französischen und italienischen Komponisten wie Daniel-François-Esprit Auber, Ferdinand Hérold, Vincenzo Bellini, Gioachino Rossini und Luigi Cherubini sind deutsche Opernkomponisten wie Louis Spohr, Heinrich Marschner, Giacomo Meyerbeer und vor allem Carl Maria von Weber zu nennen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

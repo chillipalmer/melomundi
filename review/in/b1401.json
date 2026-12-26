@@ -1,0 +1,43 @@
+{
+ "key": "Q926422|fact|born|wd:Q1486|",
+ "musician": "Sebastián Piana",
+ "musician_qid": "Q926422",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1486",
+  "reason": "Claude's stage check: database check: The sentence says he was born in the Almagro neighbourhood, but the fact gives only Buenos Aires.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1486",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Buenos Aires"
+   ],
+   "matched_label": "Buenos Aires",
+   "how": "link",
+   "dates": [
+    "November 26, 1903",
+    "26 de noviembre de 1903"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173870483",
+     "n": 0,
+     "sentence": "Sebastián Piana (Buenos Aires, 26 de noviembre de 1903-Buenos Aires, 17 de julio de 1994) fue un músico, compositor, director de orquesta y pianista argentino, dedicado a la música de tango.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173870483",
+     "n": 5,
+     "sentence": "Nació en Buenos Aires el 26 de noviembre de 1903 en el barrio de Almagro, en el hogar de una familia de inmigrantes italianos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q121507|fact|performed|wd:Q12501|",
+ "musician": "Alicia Keys",
+ "musician_qid": "Q121507",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q12501",
+  "reason": "Claude's stage check: database check: The sentence names the Juyongguan section, but the fact gives only the whole Great Wall, placed elsewhere.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12501",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Great Wall of China"
+   ],
+   "matched_label": "Great Wall of China",
+   "how": "link",
+   "dates": [
+    "September 25"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392545603",
+     "n": 212,
+     "sentence": "September 25, Alicia Keys headlined The Great Wall Concert, initially called the Wall of Hope concert, on the Northern Gate Juyongguan section of the Great Wall of China, commemorating the 20th anniversary of the wall's restoration project that was part of a series of benefit concerts.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

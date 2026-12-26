@@ -1,0 +1,35 @@
+{
+ "key": "Q358538|fact|performed|wd:Q16557|",
+ "musician": "T-Bone Walker",
+ "musician_qid": "Q358538",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16557",
+  "reason": "Claude's stage check: database check: The sentence says he began his career in Dallas but does not state a performance there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16557",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Dallas"
+   ],
+   "matched_label": "Dallas",
+   "how": "link",
+   "dates": [
+    "1920s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390236222",
+     "n": 5,
+     "sentence": "Walker began his career as a teenager in Dallas in the 1920s.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

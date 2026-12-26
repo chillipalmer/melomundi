@@ -1,0 +1,35 @@
+{
+ "key": "Q343627|fact|performed|wd:Q658437|",
+ "musician": "Giorgos Dalaras",
+ "musician_qid": "Q343627",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q658437",
+  "reason": "Claude's stage check: database check: The sentence places the concert in Schoinoudi, a village on Imbros, but the fact gives only the island.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q658437",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ίμβρος"
+   ],
+   "matched_label": "Imbros",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
+     "n": 272,
+     "sentence": "Το 1996 πραγματοποίησε μία ιστορική συναυλία για τους εναπομείναντες Έλληνες στο Σχοινούδι στην Ίμβρο, απέναντι από τα γκρεμισμένα σπίτια.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "key": "Q1511|link|performed_work_by|wd:Q160063",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q160063",
+  "reason": "Claude's stage check: database check: The sentence only lists Marschner among composers to be named and does not say Wagner performed his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q160063",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Heinrich Marschner"
+   ],
+   "matched_label": "Heinrich August Marschner",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 482,
+     "sentence": "Hier knüpfte Wagner an die romantischen Opern Heinrich Marschners und Carl Maria von Webers an, setzte mit dem Motiv der Erlösung aber einen eigenen Schwerpunkt.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Heinrich Marschner"
+   ],
+   "matched_label": "Heinrich August Marschner",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 869,
+     "sentence": "Neben französischen und italienischen Komponisten wie Daniel-François-Esprit Auber, Ferdinand Hérold, Vincenzo Bellini, Gioachino Rossini und Luigi Cherubini sind deutsche Opernkomponisten wie Louis Spohr, Heinrich Marschner, Giacomo Meyerbeer und vor allem Carl Maria von Weber zu nennen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

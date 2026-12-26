@@ -1,0 +1,50 @@
+{
+ "key": "Q974970|fact|born|wd:Q1335|",
+ "musician": "Ruben Rada",
+ "musician_qid": "Q974970",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1335",
+  "reason": "Claude's stage check: database check: The sentences state the Palermo neighborhood of Montevideo, and the fact gives only the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1335",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Montevideo"
+   ],
+   "matched_label": "Montevideo",
+   "how": "link",
+   "dates": [
+    "16 July 1943",
+    "16 de julio de 1943"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387928704",
+     "n": 4,
+     "sentence": "Rada was born on 16 July 1943, in the Palermo neighborhood of Montevideo to a humble Afro-Uruguayan family.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 0,
+     "sentence": "Omar Ruben Rada Silva (Montevideo, 16 de julio de 1943-Montevideo, 26 de agosto de 2026),conocido como Ruben Rada, fue un músico, compositor, percusionista, cantante, actor y presentador de televisión uruguayo.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 4,
+     "sentence": "Nació el 16 de julio de 1943 en el barrio Palermo de la ciudad de Montevideo en el seno de una familia humilde.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

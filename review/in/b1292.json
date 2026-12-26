@@ -1,0 +1,53 @@
+{
+ "key": "Q193645|link|played_with|wd:Q229139",
+ "musician": "Quincy Jones",
+ "musician_qid": "Q193645",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q229139",
+  "reason": "Claude's stage check: database check: The sentence only says Jones worked as an arranger for Peggy Lee, not that they performed together.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q229139",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Peggy Lee"
+   ],
+   "matched_label": "Peggy Lee",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176429643",
+     "n": 17,
+     "sentence": "En la compañía produjo a artistas como Peggy Lee, Tony Bennett y Sarah Vaughan.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Peggy Lee"
+   ],
+   "matched_label": "Peggy Lee",
+   "how": "link",
+   "dates": [
+    "1960s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390544512",
+     "n": 82,
+     "sentence": "In the 1960s, Jones worked as an arranger for Billy Eckstine, Ella Fitzgerald, Shirley Horn, Peggy Lee, Nana Mouskouri, Frank Sinatra, Sarah Vaughan, and Dinah Washington.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

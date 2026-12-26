@@ -1,0 +1,35 @@
+{
+ "key": "Q80399|fact|lived|wd:Q2191|",
+ "musician": "Edita Piekha",
+ "musician_qid": "Q80399",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2191",
+  "reason": "Claude's stage check: database check: The sentence names the village of Severnaya Samarka, but the fact gives only the whole Leningrad Oblast.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2191",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Ленинградская область"
+   ],
+   "matched_label": "Leningrad Oblast",
+   "how": "link",
+   "dates": [
+    "В настоящее время"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156625927",
+     "n": 95,
+     "sentence": "В настоящее время Эдита Пьеха живёт в собственном доме в деревне Северная Самарка в Ленинградской области.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

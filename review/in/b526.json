@@ -1,0 +1,33 @@
+{
+ "key": "Q205322|fact|performed|wd:Q3521621|",
+ "musician": "Frankie Knuckles",
+ "musician_qid": "Q205322",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3521621",
+  "reason": "Claude's stage check: database check: The sentence says only that their DJing led them to the Loft, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3521621",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Loft"
+   ],
+   "matched_label": "The Loft",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387109295",
+     "n": 6,
+     "sentence": "Their DJing led them to the Loft and the Gallery, with Levan becoming the main DJ at the Continental Baths.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

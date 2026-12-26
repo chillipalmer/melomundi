@@ -1,0 +1,33 @@
+{
+ "key": "Q559658|fact|studied|wd:Q12273|",
+ "musician": "Hevia",
+ "musician_qid": "Q559658",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q12273",
+  "reason": "Claude's stage check: database check: The sentence only says he took the bus to Gijón, not that he studied there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12273",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Gijón"
+   ],
+   "matched_label": "Gijón",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356487988",
+     "n": 12,
+     "sentence": "Three times a week, after school, he took the bus to Gijón.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

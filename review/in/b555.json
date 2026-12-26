@@ -1,0 +1,33 @@
+{
+ "key": "Q1268|link|work_performed_by|wd:Q1220637",
+ "musician": "Frédéric Chopin",
+ "musician_qid": "Q1268",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q1220637",
+  "reason": "Claude's stage check: database check: The sentence says only that he was a pupil of Moscheles, not that he performed Chopin.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1220637",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Aleksander Michałowski"
+   ],
+   "matched_label": "Aleksander Michałowski",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242070910",
+     "n": 773,
+     "sentence": "Aleksander Michałowski (1851-1938) : un des élèves d’Ignaz Moscheles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

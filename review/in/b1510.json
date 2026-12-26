@@ -1,0 +1,62 @@
+{
+ "key": "Q354508|link|played_with|wd:Q65548769",
+ "musician": "Sun Ra",
+ "musician_qid": "Q354508",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q65548769",
+  "reason": "Claude's stage check: database check: The sentence names the drummer Luqman Ali, but the item is the Sun Ra Arkestra.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q65548769",
+ "facts": [
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "The Arkestra"
+   ],
+   "matched_label": "The Sun Ra Arkestra",
+   "how": "searched",
+   "dates": [
+    "mid-1950s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390631385",
+     "n": 1,
+     "sentence": "For much of his career, Ra led The Arkestra, an ensemble with an ever-changing name and flexible line-up.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390631385",
+     "n": 7,
+     "sentence": "From the mid-1950s until his death, Ra led the musical collective The Arkestra, which featured artists such as Marshall Allen, John Gilmore and June Tyson throughout its various iterations.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Luqman Ali"
+   ],
+   "matched_label": "The Sun Ra Arkestra",
+   "how": "link",
+   "dates": [
+    "1960, 1977–?"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390631385",
+     "n": 246,
+     "sentence": "* Luqman Ali (Edward Skinner), drums (1960, 1977–?)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

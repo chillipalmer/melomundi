@@ -1,0 +1,33 @@
+{
+ "key": "Q66075|fact|performed|wd:Q1794|",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1794",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled on to Frankfurt; the stage appearance is tied to Warsaw.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1794",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Frankfurt am Main"
+   ],
+   "matched_label": "Frankfurt",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29462823",
+     "n": 162,
+     "sentence": "Ezek után továbbutazott Frankfurt am Mainba, majd Posenbe és Varsóba, ahol ismét az ünnepelt Lipinskivel együtt lépett színpadra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q244441|fact|performed|wd:Q16552|",
+ "musician": "Pete Seeger",
+ "musician_qid": "Q244441",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q16552",
+  "reason": "Claude's stage check: database check: The sentence only says the school board would bar a scheduled concert unless he signed an oath, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16552",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "San Diego"
+   ],
+   "matched_label": "San Diego",
+   "how": "link",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392732002",
+     "n": 152,
+     "sentence": "In 1960, the San Diego school board told him that he could not play a scheduled concert at a high school unless he signed an oath pledging that the concert would not be used to promote a communist agenda or an overthrow of the government.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

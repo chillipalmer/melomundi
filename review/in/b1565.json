@@ -1,0 +1,33 @@
+{
+ "key": "Q1209252|fact|performed|wd:Q5092419|",
+ "musician": "The Clancy Brothers",
+ "musician_qid": "Q1209252",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5092419",
+  "reason": "Claude's stage check: database check: The sentence says only that two members organised concerts at the theatre they rented, not that the group performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5092419",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cherry Lane Theatre"
+   ],
+   "matched_label": "Cherry Lane Theatre",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386746041",
+     "n": 21,
+     "sentence": "To help raise money for the company, Paddy and Tom organised late-night concerts of folk songs called the 'Swapping Song Fair' (later renamed the 'Midnight Special') every Saturday night at the Cherry Lane Theatre, which they were renting at the time to produce Irish plays.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

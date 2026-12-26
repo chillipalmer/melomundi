@@ -1,0 +1,33 @@
+{
+ "key": "Q217613|fact|born|wd:Q593230|",
+ "musician": "Stanisław Moniuszko",
+ "musician_qid": "Q217613",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q593230",
+  "reason": "Claude's stage check: database check: Sentence states Ubiel in Minsk Governorate, and the fact gives only the governorate.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q593230",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Minsk Governorate"
+   ],
+   "matched_label": "Minsk Governorate",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384419671",
+     "n": 4,
+     "sentence": "Moniuszko was born into a noble landowning family in Ubiel, Minsk Governorate (Russian Empire, now Belarus).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q4700|fact|lived|wd:Q952990|",
+ "musician": "Claude Debussy",
+ "musician_qid": "Q4700",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q952990",
+  "reason": "Claude's stage check: database check: The sentence gives the address 42 rue de Londres, but the fact has only the street without the number.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q952990",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "rue de Londres"
+   ],
+   "matched_label": "rue de Londres",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 178,
+     "sentence": "Ils vivront ensemble pendant près de dix ans au 42 rue de Londres, Debussy choisissant la vie de bohème de 1884 à 1892.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

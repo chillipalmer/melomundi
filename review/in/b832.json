@@ -1,0 +1,51 @@
+{
+ "key": "Q7294|link|influenced_by|wd:Q34624",
+ "musician": "Johannes Brahms",
+ "musician_qid": "Q7294",
+ "mark": {
+  "type": "influenced_by",
+  "artist": "wd:Q34624",
+  "reason": "Claude's stage check: database check: The sentence says only that Brahms studied Gabrieli's music, not that it influenced his own.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q34624",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Giovanni Gabrieli"
+   ],
+   "matched_label": "Giovanni Gabrieli",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 221,
+     "sentence": "He studied the music of pre-classical composers, including Giovanni Pierluigi da Palestrina, Giovanni Gabrieli, Johann Adolph Hasse, Heinrich Schütz, Domenico Scarlatti, George Frideric Handel, and Johann Sebastian Bach.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Giovanni Gabrieli"
+   ],
+   "matched_label": "Giovanni Gabrieli",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393052958",
+     "n": 103,
+     "sentence": "He surprised his audiences by programming many works by the early German masters such as Heinrich Schütz and J. S. Bach, and other early composers such as Giovanni Gabrieli; more recent music was represented by works of Beethoven and Felix Mendelssohn.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

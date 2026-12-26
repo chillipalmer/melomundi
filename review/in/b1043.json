@@ -1,0 +1,35 @@
+{
+ "key": "Q2590062|fact|lived|wd:Q1622565|",
+ "musician": "Mariano Mores",
+ "musician_qid": "Q2590062",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1622565",
+  "reason": "Claude's stage check: database check: The sentence says Lanús Oeste, a distinct locality, but the fact gives only Lanús.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1622565",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Lanús Oeste"
+   ],
+   "matched_label": "Lanús",
+   "how": "link",
+   "dates": [
+    "1928"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175767599",
+     "n": 21,
+     "sentence": "En 1928 la familia Martínez se radica en Lanús Oeste, donde los padres volvieron a comprar un piano y Mariano comenzó a estudiar en el conservatorio D’Andrea con la profesora Amelia Faguada de Alcami, recibéndose en un año de profesor de teoría musical, solfeo y armonía.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|lived|wd:Q586142|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q586142",
+  "reason": "Claude's stage check: database check: The sentence says Berlioz married in this church, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q586142",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Église de la Sainte-Trinité de Paris"
+   ],
+   "matched_label": "Église de la Sainte-Trinité",
+   "how": "link",
+   "dates": [
+    "Oktober 1854"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 511,
+     "sentence": "Oktober 1854 heirateten Berlioz und Marie Recio in der Église de la Sainte-Trinité de Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

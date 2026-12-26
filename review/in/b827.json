@@ -1,0 +1,35 @@
+{
+ "key": "Q1339|fact|lived|wd:Q1796771|",
+ "musician": "Johann Sebastian Bach",
+ "musician_qid": "Q1339",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1796771",
+  "reason": "Claude's stage check: database check: The sentence only mentions a journey starting from Köthen and does not state that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1796771",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Köthen"
+   ],
+   "matched_label": "Köthen",
+   "how": "link",
+   "dates": [
+    "1719"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176781931",
+     "n": 94,
+     "sentence": "En 1719 Johann Sebastian realizó un viaje de unos treinta kilómetros desde Köthen hasta Halle con la intención de conocer a Händel, pero este había abandonado recientemente la ciudad.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

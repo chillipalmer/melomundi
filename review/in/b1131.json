@@ -1,0 +1,33 @@
+{
+ "key": "Q220707|link|work_performed_by|wd:Q392",
+ "musician": "Muddy Waters",
+ "musician_qid": "Q220707",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q392",
+  "reason": "Claude's stage check: database check: The sentence does not say Waters wrote the song, which is the older \"Rollin' and Tumblin'\".",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q392",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Bob Dylan"
+   ],
+   "matched_label": "Bob Dylan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391176753",
+     "n": 149,
+     "sentence": "Canned Heat also covered the song at the Monterey Pop Festival and later Bob Dylan played it on his album Modern Times.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

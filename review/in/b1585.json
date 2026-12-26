@@ -1,0 +1,35 @@
+{
+ "key": "Q487919|fact|performed|wd:Q686|",
+ "musician": "The Sweet",
+ "musician_qid": "Q487919",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q686",
+  "reason": "Claude's stage check: database check: The sentence only says the cruise ship called at Vanuatu, not that the band performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q686",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Vanuatu"
+   ],
+   "matched_label": "Vanuatu",
+   "how": "link",
+   "dates": [
+    "2014"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391242294",
+     "n": 241,
+     "sentence": "This was a cruise aboard the ship Rhapsody of the Seas which departed Sydney and took in New Caledonia and Vanuatu.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

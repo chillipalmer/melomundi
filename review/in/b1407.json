@@ -1,0 +1,33 @@
+{
+ "key": "Q1698|fact|performed|wd:Q6602|",
+ "musician": "Serge Gainsbourg",
+ "musician_qid": "Q1698",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6602",
+  "reason": "Claude's stage check: database check: The sentence says he was due to perform in Strasbourg and the hall was invaded; it does not say he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6602",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Strasbourg"
+   ],
+   "matched_label": "Strasbourg",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242248767",
+     "n": 169,
+     "sentence": "En effet, la salle de concert de Strasbourg où il doit se produire est investie par des membres d'une association d'anciens parachutistes militaires, qui désapprouvent sa version de La Marseillaise, mais Gainsbourg garde tout son sang-froid.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

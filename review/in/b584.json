@@ -1,0 +1,35 @@
+{
+ "key": "Q2643|link|played_with|wd:Q203736",
+ "musician": "George Harrison",
+ "musician_qid": "Q2643",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q203736",
+  "reason": "Claude's stage check: database check: The sentence says only that Harrison co-wrote a song on Cream's album, not that he played with them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q203736",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Cream"
+   ],
+   "matched_label": "Cream",
+   "how": "link",
+   "dates": [
+    "1969"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392466322",
+     "n": 320,
+     "sentence": "Harrison co-wrote the song \"Badge\" with Clapton, which was included on Cream's 1969 album, Goodbye.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q449|link|set_text_by|wd:Q510114",
+ "musician": "Georges Brassens",
+ "musician_qid": "Q449",
+ "mark": {
+  "type": "set_text_by",
+  "artist": "wd:Q510114",
+  "reason": "Claude's stage check: database check: The sentence says the music of La Chanson tendre is by Jacques Larmanjat, so Brassens did not set Carco's text.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q510114",
+ "facts": [
+  {
+   "role": "set_text_by",
+   "names_as_read": [
+    "Francis Carco"
+   ],
+   "matched_label": "Francis Carco",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242546366",
+     "n": 303,
+     "sentence": "* Francis Carco : La Chanson tendre (sur une musique de Jacques Larmanjat)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

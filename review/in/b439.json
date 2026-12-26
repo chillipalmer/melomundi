@@ -1,0 +1,33 @@
+{
+ "key": "Q303|fact|lived|wd:Q16105|",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q16105",
+  "reason": "Claude's stage check: database check: The sentence only says he met Priscilla while in Bad Nauheim, not that he lived or stayed there for months.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q16105",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Bad Nauheim"
+   ],
+   "matched_label": "Bad Nauheim",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 271,
+     "sentence": "While in Bad Nauheim, Presley, aged 24, met 14-year-old Priscilla Beaulieu.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

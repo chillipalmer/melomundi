@@ -1,0 +1,44 @@
+{
+ "key": "Q555195|fact|performed|wd:Q2918692|",
+ "musician": "Héctor Lavoe",
+ "musician_qid": "Q555195",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2918692",
+  "reason": "Claude's stage check: database check: The sentences only say he was scheduled to perform there, not that he did.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2918692",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rubén Rodríguez Coliseum",
+    "Coliseo Rubén Rodríguez de Bayamón"
+   ],
+   "matched_label": "Coliseo Rubén Rodríguez",
+   "how": "link",
+   "dates": [
+    "June 25, 1988",
+    "junio de 1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392661029",
+     "n": 101,
+     "sentence": "One year later, Héctor was scheduled to perform at the Rubén Rodríguez Coliseum in Bayamón, Puerto Rico, on the night of Saturday, June 25, 1988.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176819230",
+     "n": 216,
+     "sentence": "En junio de 1988, Héctor daría un concierto que marcaría el reinicio de su carrera en Puerto Rico, en el Coliseo Rubén Rodríguez de Bayamón.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

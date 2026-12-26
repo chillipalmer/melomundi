@@ -1,0 +1,35 @@
+{
+ "key": "Q930112|fact|performed|wd:Q1049632|",
+ "musician": "The Decemberists",
+ "musician_qid": "Q930112",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1049632",
+  "reason": "Claude's stage check: database check: The sentence names the Prospect Park Bandshell, but the match is only the whole park.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1049632",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Prospect Park Bandshell"
+   ],
+   "matched_label": "Prospect Park",
+   "how": "link",
+   "dates": [
+    "August 14"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392496195",
+     "n": 120,
+     "sentence": "On August 14, the band's concert at Prospect Park Bandshell (part of the BRIC Celebrate Brooklyn Festival) was broadcast live on WFUV.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1299|link|has_member|wd:Q239177",
+ "musician": "The Beatles",
+ "musician_qid": "Q1299",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q239177",
+  "reason": "Claude's stage check: database check: The sentence means John Lennon, but the match is the Lennon-McCartney songwriting partnership.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q239177",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Lennon"
+   ],
+   "matched_label": "Lennon-McCartney",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393075993",
+     "n": 6,
+     "sentence": "Led by primary songwriters Lennon and McCartney, the Beatles evolved from Lennon's previous group, the Quarrymen, and built their reputation by playing clubs in Liverpool and Hamburg, West Germany, starting in 1960.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

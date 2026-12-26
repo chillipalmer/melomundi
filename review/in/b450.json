@@ -1,0 +1,44 @@
+{
+ "key": "Q290485|fact|performed|wd:Q821761|",
+ "musician": "Engenheiros do Hawaii",
+ "musician_qid": "Q290485",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q821761",
+  "reason": "Claude's stage check: database check: The sentence only says the festival took place at Morumbi, not that the band performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q821761",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Estádio do Morumbi",
+    "Morumbi"
+   ],
+   "matched_label": "Estádio do Morumbi",
+   "how": "link",
+   "dates": [
+    "janeiro de 1990",
+    "16 de janeiro de 1993"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72800373",
+     "n": 129,
+     "sentence": "Em janeiro de 1990, aconteceu em São Paulo e no Rio de Janeiro — no Estádio do Morumbi e na Praça da Apoteose, respectivamente — a terceira edição do festival Hollywood Rock.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72800373",
+     "n": 192,
+     "sentence": "O episódio mais emblemático da turnê foram os shows no quinto Hollywood Rock, em 16 de janeiro de 1993 - no Morumbi - e no dia 23 - na Praça da Apoteose.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

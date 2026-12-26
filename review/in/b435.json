@@ -1,0 +1,35 @@
+{
+ "key": "Q206939|fact|performed|wd:Q172|",
+ "musician": "Elvis Costello",
+ "musician_qid": "Q206939",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q172",
+  "reason": "Claude's stage check: database check: The sentence says the festival was near Toronto, not in the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q172",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Toronto"
+   ],
+   "matched_label": "Toronto",
+   "how": "link",
+   "dates": [
+    "1980"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 198,
+     "sentence": "His only North American appearance in 1980 was at the Heatwave festival near Toronto.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1511|link|performed_work_by|wd:Q309709",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q309709",
+  "reason": "Claude's stage check: database check: Wagner composed an overture transcribing Arne's ode, which is arranging it, not performing it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q309709",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Thomas Arne"
+   ],
+   "matched_label": "Thomas Arne",
+   "how": "link",
+   "dates": [
+    "1836"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242325760",
+     "n": 185,
+     "sentence": "* L'ouverture Rule Britannia, composée en 1836 et consistant en la transcription de l'ode en l'honneur de la Grande-Bretagne de Thomas Arne.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

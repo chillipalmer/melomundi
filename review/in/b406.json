@@ -1,0 +1,33 @@
+{
+ "key": "Q4030|fact|lived|wd:Q34857876|",
+ "musician": "Duke Ellington",
+ "musician_qid": "Q4030",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q34857876",
+  "reason": "Claude's stage check: database check: The sentence gives the address 333 Riverside Drive, but the match is only the surrounding historic district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34857876",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "333 Riverside Drive"
+   ],
+   "matched_label": "Riverside-West 105th Street Historic District",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392793447",
+     "n": 304,
+     "sentence": "Ellington lived out his final years in Manhattan, in a townhouse at 333 Riverside Drive, near West 106th Street.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

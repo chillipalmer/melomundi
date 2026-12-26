@@ -1,0 +1,51 @@
+{
+ "key": "Q44122|link|influenced_by|wd:Q1779",
+ "musician": "Django Reinhardt",
+ "musician_qid": "Q44122",
+ "mark": {
+  "type": "influenced_by",
+  "artist": "wd:Q1779",
+  "reason": "Claude's stage check: database check: The sentence only says Armstrong was in an acquaintance's record collection, not that he influenced Reinhardt.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1779",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Louis Armstrong"
+   ],
+   "matched_label": "Louis Armstrong",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389041826",
+     "n": 49,
+     "sentence": "After having played a broad spectrum of music, he was introduced to American jazz by an acquaintance, Émile Savitry, whose record collection included such musical luminaries as Louis Armstrong, Duke Ellington, Joe Venuti, Eddie Lang, and Lonnie Johnson.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Louis Armstrong"
+   ],
+   "matched_label": "Louis Armstrong",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389041826",
+     "n": 65,
+     "sentence": "He participated in a jam session and radio performance with Louis Armstrong.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q714|fact|performed|wd:Q3443493|",
+ "musician": "Stevie Wonder",
+ "musician_qid": "Q714",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3443493",
+  "reason": "Claude's stage check: database check: The benefit was for Shaw University; the sentence does not say Wonder played at the university.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3443493",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Shaw University"
+   ],
+   "matched_label": "Shaw University",
+   "how": "link",
+   "dates": [
+    "November"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393114127",
+     "n": 100,
+     "sentence": "Despite orders from his doctor to refrain from performing, Wonder made a surprise appearance at an Elton John concert in Boston Garden on September 25, and in November played at a homecoming benefit for Shaw University in Raleigh, North Carolina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

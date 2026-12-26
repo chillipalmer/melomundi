@@ -1,0 +1,33 @@
+{
+ "key": "Q11036|fact|recorded|wd:Q6990066|",
+ "musician": "The Rolling Stones",
+ "musician_qid": "Q11036",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q6990066",
+  "reason": "Claude's stage check: database check: The sentence says only that Richards rented the villa, not that the band recorded there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6990066",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Villa Nellcôte"
+   ],
+   "matched_label": "Villa Nellcote",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392410996",
+     "n": 270,
+     "sentence": "Richards rented Villa Nellcôte on the Côte d'Azur, where he sublet rooms to bandmates and their entourage.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

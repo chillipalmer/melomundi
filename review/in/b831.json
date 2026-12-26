@@ -1,0 +1,33 @@
+{
+ "key": "Q1339|link|work_performed_by|wd:Q310894",
+ "musician": "Johann Sebastian Bach",
+ "musician_qid": "Q1339",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q310894",
+  "reason": "Claude's stage check: database check: The sentence only says McFerrin recommends and demonstrates a practice; it names no Bach work he performed.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q310894",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Bobby McFerrin"
+   ],
+   "matched_label": "Bobby McFerrin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242324466",
+     "n": 273,
+     "sentence": "Bobby McFerrin conseille d'ailleurs cette pratique aux chanteurs pour travailler l'intonation et en fait régulièrement la démonstration.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

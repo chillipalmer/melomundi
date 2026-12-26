@@ -1,0 +1,35 @@
+{
+ "key": "Q1282931|fact|performed|wd:Q581044|",
+ "musician": "Eddie Palmieri",
+ "musician_qid": "Q1282931",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q581044",
+  "reason": "Claude's stage check: database check: The sentence names Avery Fisher Hall, a more specific venue than Lincoln Center.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q581044",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Lincoln Center for the Performing Arts"
+   ],
+   "matched_label": "Lincoln Center",
+   "how": "link",
+   "dates": [
+    "November 6, 2004"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392969803",
+     "n": 34,
+     "sentence": "On November 6, 2004, Palmieri directed a \"Big Band Tribute\" to his late brother Charlie at Avery Fisher Hall at the Lincoln Center for the Performing Arts.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

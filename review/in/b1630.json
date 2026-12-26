@@ -1,0 +1,37 @@
+{
+ "key": "Q32927|fact|born|wd:Q2073|",
+ "musician": "Valery Leontiev",
+ "musician_qid": "Q32927",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2073",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Ust-Usa as the birthplace, so the Komi Republic is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2073",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Komi Republic",
+    "Республика Коми"
+   ],
+   "matched_label": "Komi Republic",
+   "how": "link",
+   "dates": [
+    "19 March 1949",
+    "19 марта 1949 года"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391079773",
+     "n": 6,
+     "sentence": "Valery Yakovlevich Leontiev was born on 19 March 1949, in Ust-Usa, a village in what is now Russia's Komi Republic.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

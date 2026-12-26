@@ -1,0 +1,35 @@
+{
+ "key": "Q488916|fact|performed|wd:Q920393|",
+ "musician": "The Verve",
+ "musician_qid": "Q488916",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q920393",
+  "reason": "Claude's stage check: database check: The item is the village of Haigh, less specific than Haigh Hall & Country Park named in the sentence.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q920393",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Haigh Hall & Country Park"
+   ],
+   "matched_label": "Haigh",
+   "how": "link",
+   "dates": [
+    "24 May"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375359705",
+     "n": 63,
+     "sentence": "On 24 May, The Verve played a homecoming concert in front of 33,000 fans in the grounds of Haigh Hall & Country Park, Aspull, supported by Beck and John Martyn.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

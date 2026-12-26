@@ -1,0 +1,33 @@
+{
+ "key": "Q44892|link|work_performed_by|wd:Q45752",
+ "musician": "Kraftwerk",
+ "musician_qid": "Q44892",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q45752",
+  "reason": "Claude's stage check: database check: LCD Soundsystem built its own song on a sample of \"The Robots\", which is not performing or recording Kraftwerk's work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q45752",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "LCD Soundsystem"
+   ],
+   "matched_label": "LCD Soundsystem",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393183777",
+     "n": 282,
+     "sentence": "LCD Soundsystem's \"Get Innocuous!\" is built on a sample of \"The Robots\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

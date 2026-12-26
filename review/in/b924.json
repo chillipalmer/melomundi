@@ -1,0 +1,33 @@
+{
+ "key": "Q44892|link|work_performed_by|wd:Q45188",
+ "musician": "Kraftwerk",
+ "musician_qid": "Q44892",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q45188",
+  "reason": "Claude's stage check: database check: Coldplay used the melody of \"Computer Love\" within their own song \"Talk\", which is not performing Kraftwerk's work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q45188",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Coldplay"
+   ],
+   "matched_label": "Coldplay",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393183777",
+     "n": 249,
+     "sentence": "Chris Martin of Coldplay recalled in a 2007 article in Q magazine the process of requesting permission to use the melody from the track \"Computer Love\" on \"Talk\" from the album X&Y.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

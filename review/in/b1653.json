@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|performed|wd:Q501027|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q501027",
+  "reason": "Claude's stage check: database check: The sentence means the city of Zarafshan on the tour route, but the item is the Zeravshan river.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q501027",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Зеравшан"
+   ],
+   "matched_label": "Zeravshan",
+   "how": "link",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 687,
+     "sentence": "Афанасьева вылетела в Ташкент, оттуда добралась до Зеравшана и вместе с Высоцким и его друзьями доехала до следующего города, входившего в гастрольный маршрут, — до Бухары.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

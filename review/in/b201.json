@@ -1,0 +1,35 @@
+{
+ "key": "Q569003|fact|lived|wd:Q321381|",
+ "musician": "Brian Eno",
+ "musician_qid": "Q569003",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q321381",
+  "reason": "Claude's stage check: database check: The sentence says he lived near Abingdon in Oxfordshire, not in Abingdon itself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q321381",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Abingdon"
+   ],
+   "matched_label": "Abingdon-on-Thames",
+   "how": "link",
+   "dates": [
+    "2008"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393146531",
+     "n": 589,
+     "sentence": "As of 2008, Eno lived in Oxfordshire, near Abingdon.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

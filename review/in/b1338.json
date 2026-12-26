@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|teacher_of|wd:Q594113",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q594113",
+  "reason": "Claude's stage check: database check: Seidl is only named as one of the assistants, with no statement that Wagner taught or trained him.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q594113",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Anton Seidl"
+   ],
+   "matched_label": "Anton Seidl",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 889,
+     "sentence": "Zu den Assistenten gehörten später auch Anton Seidl, Franz Fischer und Hermann Zumpe.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

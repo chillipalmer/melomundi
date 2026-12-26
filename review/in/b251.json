@@ -1,0 +1,35 @@
+{
+ "key": "Q474045|fact|performed|wd:Q186080|",
+ "musician": "Celia Cruz",
+ "musician_qid": "Q474045",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q186080",
+  "reason": "Claude's stage check: database check: The sentence only says the first Latin Grammys were held at the Staples Center, not that Cruz performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q186080",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Staples Center"
+   ],
+   "matched_label": "Crypto.com Arena",
+   "how": "link",
+   "dates": [
+    "2000"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176564920",
+     "n": 100,
+     "sentence": "En ese mismo año, la Academia Latina de Artes y Ciencias de la Grabación inauguró la primera edición de los Grammy Latinos en el Staples Center de Los Ángeles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

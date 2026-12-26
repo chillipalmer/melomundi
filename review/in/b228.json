@@ -1,0 +1,53 @@
+{
+ "key": "Q983479|link|work_performed_by|wd:Q1703902",
+ "musician": "Carlos do Carmo",
+ "musician_qid": "Q983479",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q1703902",
+  "reason": "Claude's stage check: database check: The song's lyric was written by Palma himself at do Carmo's request, so it is not shown to be a work by do Carmo.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1703902",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Jorge Palma"
+   ],
+   "matched_label": "Jorge Palma",
+   "how": "searched",
+   "dates": [
+    "2021"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73601100",
+     "n": 79,
+     "sentence": "Intitulado \"E ainda...\", nele sao interpretados poemas e/ ou letras de Herberto Helder, José Saramago, Sophia de Mello Breyner, Vasco Graca Moura, Mia Couto, Hélia Correia, Júlio Pomar e Jorge Palma.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Palma"
+   ],
+   "matched_label": "Jorge Palma",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73601100",
+     "n": 80,
+     "sentence": "A letra assinada por Jorge Palma a seu pedido, \"Canção de Vida\", seria depois por reinterpretada por Palma no seu álbum \"Vida\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

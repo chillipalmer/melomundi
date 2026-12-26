@@ -1,0 +1,33 @@
+{
+ "key": "Q7315|link|work_performed_by|wd:Q1289468",
+ "musician": "Pyotr Ilyich Tchaikovsky",
+ "musician_qid": "Q7315",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q1289468",
+  "reason": "Claude's stage check: database check: The sentence only lists him among other artists and does not say he performed Tchaikovsky's works.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1289468",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Eduard Nápravník"
+   ],
+   "matched_label": "Eduard Nápravník",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390909710",
+     "n": 99,
+     "sentence": "Other artists included Adele aus der Ohe, Max Erdmannsdörfer, Eduard Nápravník and Sergei Taneyev.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

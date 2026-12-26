@@ -1,0 +1,33 @@
+{
+ "key": "Q125133|fact|studied|wd:Q232141|",
+ "musician": "Víctor Jara",
+ "musician_qid": "Q125133",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q232141",
+  "reason": "Claude's stage check: database check: The sentence only says he joined the university's choir, not that he studied there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q232141",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "University of Chile"
+   ],
+   "matched_label": "University of Chile",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389827080",
+     "n": 31,
+     "sentence": "After completing his military service, Jara joined the choir of the University of Chile in Santiago, where he was convinced by a fellow chorus member to pursue theater.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

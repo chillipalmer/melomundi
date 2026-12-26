@@ -1,0 +1,43 @@
+{
+ "key": "Q466102|fact|born|wd:Q238079|",
+ "musician": "Luzmila Carpio",
+ "musician_qid": "Q466102",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q238079",
+  "reason": "Claude's stage check: database check: The sentences give the community of Qala Qala, but the fact says only Potosí Department.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q238079",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Department of Potosi",
+    "Departamento de Potosí"
+   ],
+   "matched_label": "Potosí Department",
+   "how": "link",
+   "dates": [
+    "1949"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368942675",
+     "n": 2,
+     "sentence": "Luzmila Carpio was born in 1949, in Qala Qala, a community near Ayllu Panacachi, in the northern region of Department of Potosi.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174139842",
+     "n": 1,
+     "sentence": "Nació en la comunidad de Qala Qala, Ayllu Panacachi, situada en el Departamento de Potosí.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

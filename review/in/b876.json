@@ -1,0 +1,43 @@
+{
+ "key": "Q158753|fact|performed|wd:Q248970|",
+ "musician": "Juan Luis Guerra",
+ "musician_qid": "Q158753",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q248970",
+  "reason": "Claude's stage check: database check: Performed at an event for Berklee's anniversary; the sentences do not say it was held at the college.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q248970",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berklee"
+   ],
+   "matched_label": "Berklee College of Music",
+   "how": "link",
+   "dates": [
+    "January 2006",
+    "enero de 2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391553901",
+     "n": 49,
+     "sentence": "In January 2006, Guerra performed at Berklee's 60th anniversary, along with other artists such as Paul Simon, Herbie Hancock, Michel Camilo and Chiara Civello.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176533670",
+     "n": 81,
+     "sentence": "En enero de 2006, Juan Luis Guerra se presentó en el 60 aniversario de Berklee, junto con otros artistas como Paul Simon, Herbie Hancock, Michel Camilo y Chiara Civello.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

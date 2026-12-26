@@ -1,0 +1,35 @@
+{
+ "key": "Q6078|fact|performed|wd:Q868482|",
+ "musician": "Dr. Dre",
+ "musician_qid": "Q6078",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q868482",
+  "reason": "Claude's stage check: database check: The sentence says Eminem honoured Dre before the crowd, not that Dre performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q868482",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Comerica Park"
+   ],
+   "matched_label": "Comerica Park",
+   "how": "link",
+   "dates": [
+    "September 3"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388589983",
+     "n": 134,
+     "sentence": "Sporting an \"R.I.P. Proof\" shirt, Dre was honored by Eminem telling Detroit's Comerica Park to do the same.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

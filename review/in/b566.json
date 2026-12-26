@@ -1,0 +1,40 @@
+{
+ "key": "Q1494414|fact|performed|wd:Q12439|",
+ "musician": "Garoto",
+ "musician_qid": "Q1494414",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q12439",
+  "reason": "Claude's stage check: database check: The sentences only say Miranda and her musicians travelled to Detroit, not that they performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q12439",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Detroit"
+   ],
+   "matched_label": "Detroit",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384279502",
+     "n": 31,
+     "sentence": "Miranda and her musicians traveled to New York, Washington, Toronto, Pittsburgh, Detroit, Chicago, St. Louis, and San Francisco.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72676492",
+     "n": 35,
+     "sentence": "Carmen Miranda e seus músicos viajaram por Nova York, Washington, Toronto, Pittsburgh, Detroit, Chicago, St. Louis e São Francisco.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

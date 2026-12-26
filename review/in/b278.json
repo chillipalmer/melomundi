@@ -1,0 +1,35 @@
+{
+ "key": "Q103767|fact|lived|wd:Q1043326|",
+ "musician": "Charlie Parker",
+ "musician_qid": "Q103767",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1043326",
+  "reason": "Claude's stage check: database check: The sentence gives the exact address, 151 Avenue B, but the fact gives only the neighbourhood.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1043326",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "East Village"
+   ],
+   "matched_label": "East Village",
+   "how": "link",
+   "dates": [
+    "From 1950 to 1954"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392280645",
+     "n": 148,
+     "sentence": "From 1950 to 1954, Parker lived with Chan Berg on the basement of the townhouse at 151 Avenue B, across from Tompkins Square Park in Manhattan's East Village.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

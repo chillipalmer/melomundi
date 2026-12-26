@@ -1,0 +1,35 @@
+{
+ "key": "Q935263|fact|performed|wd:Q1022|",
+ "musician": "Marko Perković",
+ "musician_qid": "Q935263",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1022",
+  "reason": "Claude's stage check: database check: The sentence only says authorities threatened to block the concert, not that he performed it.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1022",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stuttgart"
+   ],
+   "matched_label": "Stuttgart",
+   "how": "link",
+   "dates": [
+    "21 May"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389894929",
+     "n": 55,
+     "sentence": "Local authorities threatened to block his 21 May concert in Stuttgart, Germany.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

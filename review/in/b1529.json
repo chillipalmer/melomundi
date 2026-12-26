@@ -1,0 +1,44 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q681144|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q681144",
+  "reason": "Claude's stage check: database check: The sentences mean Zepp Nagoya and Zepp Sendai, but the item is the whole chain, placed in Sapporo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q681144",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Zepp Nagoya",
+    "Zepp Sendai"
+   ],
+   "matched_label": "Zepp",
+   "how": "link",
+   "dates": [
+    "12月9日・23日・24日・26日",
+    "2月16日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 981,
+     "sentence": ": 12月9日・23日・24日・26日：30th Anniversary X'mas Concert Tour 2005 avantage アヴァンタージュ（神奈川県・神奈川県民ホール/愛知県・Zepp Nagoya/大阪府・大阪厚生年金会館芸術ホール/東京都・中野サンプラザ）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 997,
+     "sentence": ": 2月16日 - ：来生たかおソロライブ Stand Alone 2008（宮城県・Zepp Sendai - /11公演〈※クリスマス公演は除外〉）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

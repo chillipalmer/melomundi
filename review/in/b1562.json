@@ -1,0 +1,35 @@
+{
+ "key": "Q211526|fact|performed|wd:Q4804381|",
+ "musician": "The Byrds",
+ "musician_qid": "Q211526",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q4804381",
+  "reason": "Claude's stage check: database check: The sentence says three former members appeared at the concert, not the Byrds as a group.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4804381",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ash Grove"
+   ],
+   "matched_label": "Ash Grove",
+   "how": "link",
+   "dates": [
+    "June 1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388619718",
+     "n": 375,
+     "sentence": "In June 1988, McGuinn, Crosby and Hillman appeared at a concert celebrating the reopening of the Ash Grove folk club in Los Angeles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "key": "Q467895|fact|born|wd:Q85|",
+ "musician": "Mohammed Abdel Wahab",
+ "musician_qid": "Q467895",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q85",
+  "reason": "Claude's stage check: database check: Both sentences give the Bab al-Sha'riya neighbourhood, so Cairo alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q85",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "القاهرة",
+    "Cairo"
+   ],
+   "matched_label": "Cairo",
+   "how": "link",
+   "dates": [
+    "13 مارس 1898",
+    "1902"
+   ],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78643951",
+     "n": 5,
+     "sentence": "تصغير|يسار|280بك|تمثال محمد عبد الوهاب في دار الأوبرا، القاهرة، مصر وُلد محمد عبد الوهاب في 13 مارس 1898 في حي باب الشعرية بالقاهرة بعد انتقال أسرته من قريتهم بمحافظة الشرقية، وكان والده هو الشيخ محمد أبو عيسى المؤذن والقارئ في جامع سيدي الشعراني بباب الشعرية، ووالدته هي فاطمة حجازي التي أنجبت ثلاثة أولاد منهم محمد وبنتين.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389837876",
+     "n": 3,
+     "sentence": "Mohamed Abdel Wahab was born in 1902 in Cairo, Egypt, in a neighborhood called Bab El-Sheriyah, where there is now a statue of him.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

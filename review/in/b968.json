@@ -1,0 +1,33 @@
+{
+ "key": "Q1041947|fact|performed|wd:Q206859|",
+ "musician": "Los Chalchaleros",
+ "musician_qid": "Q1041947",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q206859",
+  "reason": "Claude's stage check: database check: They performed for Walt Disney in person, so the park must be Disneyland in California, not the Florida resort opened after his death.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q206859",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Disney World"
+   ],
+   "matched_label": "Walt Disney World Resort",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175904811",
+     "n": 36,
+     "sentence": "Como parte del premio, viajaron a Disney World y se entrevistaron con el propio Walt Disney y actuaron para él.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

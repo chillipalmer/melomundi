@@ -1,0 +1,49 @@
+{
+ "key": "Q4733825|fact|born|wd:Q8678|",
+ "musician": "Almir Guineto",
+ "musician_qid": "Q4733825",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q8678",
+  "reason": "Claude's stage check: database check: The sentences say he was born on Morro do Salgueiro in Rio, but the fact gives only the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8678",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Rio de Janeiro"
+   ],
+   "matched_label": "Rio de Janeiro",
+   "how": "link",
+   "dates": [
+    "12 de julho de 1946"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375087519",
+     "n": 2,
+     "sentence": "Born on the Salgueiro hills in Rio de Janeiro in a family of musicians, he is credited as the man who introduced the banjo to samba, and is recognized as one of the main fathers of pagode.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
+     "n": 0,
+     "sentence": "Almir de Souza Serra (Rio de Janeiro, 12 de julho de 1946 – Rio de Janeiro, 5 de maio de 2017), mais conhecido como Almir Guineto, foi um sambista e compositor brasileiro.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
+     "n": 5,
+     "sentence": "Nascido e criado no Morro do Salgueiro, na cidade do Rio de Janeiro, Almir Guineto teve contato direto com o samba desde a infância, já que havia vários músicos em sua família.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

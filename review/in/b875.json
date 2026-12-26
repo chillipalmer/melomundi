@@ -1,0 +1,42 @@
+{
+ "key": "Q738404|fact|performed|wd:Q543429|",
+ "musician": "Juan Gabriel",
+ "musician_qid": "Q738404",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q543429",
+  "reason": "Claude's stage check: database check: The item is the Rose Bowl college football game, not the stadium where he sang.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q543429",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rose Bowl"
+   ],
+   "matched_label": "Rose Bowl Game",
+   "how": "link",
+   "dates": [
+    "1993"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176828097",
+     "n": 12,
+     "sentence": "También era conocido por sus conciertos masivos; en 1993 fue capaz de llenar el Rose Bowl de Pasadena con 75 mil asistentes, hasta la fecha es el único artista de origen hispano en presentarse en dicho escenario.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176828097",
+     "n": 63,
+     "sentence": "En 1993, realizó un concierto en el Rose Bowl ubicado en Pasadena, California, el cual contó con la asistencia con 75&nbsp;000 personas.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q26625|link|performed_work_by|wd:Q2608238",
+ "musician": "Marc Anthony",
+ "musician_qid": "Q26625",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q2608238",
+  "reason": "Claude's stage check: database check: José José is named as an artist whose songs are covered, and the sentence does not say he wrote them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q2608238",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "José José"
+   ],
+   "matched_label": "José José",
+   "how": "link",
+   "dates": [
+    "May 2010"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392348384",
+     "n": 56,
+     "sentence": "In May 2010 he released Iconos, a tribute to old Latin songs by artists such as José Luis Perales, Juan Gabriel and José José.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

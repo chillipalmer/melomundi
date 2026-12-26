@@ -1,0 +1,67 @@
+{
+ "key": "Q7304|link|work_performed_by|wd:Q152505",
+ "musician": "Gustav Mahler",
+ "musician_qid": "Q7304",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q152505",
+  "reason": "Claude's stage check: database check: The sentence says Bernstein claimed to have rescued Mahler from oblivion, not that he performed his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q152505",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Leonard Bernstein"
+   ],
+   "matched_label": "Leonard Bernstein",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "cs",
+     "url": "https://cs.wikipedia.org/w/index.php?oldid=26513855",
+     "n": 411,
+     "sentence": "Mahlerovou tvorbou byli ovlivněni i američtí skladatelé Leonard Bernstein a Samuel Barber.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392795320",
+     "n": 350,
+     "sentence": "The American composers Leonard Bernstein and Samuel Barber were also influenced by Mahler's work.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Leonard Bernstein"
+   ],
+   "matched_label": "Leonard Bernstein",
+   "how": "link",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "cs",
+     "url": "https://cs.wikipedia.org/w/index.php?oldid=26513855",
+     "n": 390,
+     "sentence": "Podle amerického skladatele Davida Schiffa jeho krajan Leonard Bernstein rád naznačoval, že roku 1960 po 50 letech zanedbávání zachránil Mahlera před zapomněním sám.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392795320",
+     "n": 331,
+     "sentence": "According to American composer David Schiff, his compatriot Leonard Bernstein used to imply that he had single-handedly rescued Mahler from oblivion in 1960, after 50&nbsp;years of neglect.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

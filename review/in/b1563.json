@@ -1,0 +1,33 @@
+{
+ "key": "Q211526|link|work_performed_by|wd:Q557",
+ "musician": "The Byrds",
+ "musician_qid": "Q211526",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q557",
+  "reason": "Claude's stage check: database check: The sentence names the Patti Smith Group, which has its own item (Q12043957), not Patti Smith herself.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q557",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "the Patti Smith Group"
+   ],
+   "matched_label": "Patti Smith",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388619718",
+     "n": 149,
+     "sentence": "Despite this relatively poor chart showing, \"So You Want to Be a Rock 'n' Roll Star\" has become one of the Byrds' best-known songs in the years since its initial release, inspiring cover versions by the likes of Tom Petty and the Heartbreakers and the Patti Smith Group among others.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

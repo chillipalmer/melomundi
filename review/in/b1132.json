@@ -1,0 +1,33 @@
+{
+ "key": "Q220707|link|work_performed_by|wd:Q339088",
+ "musician": "Muddy Waters",
+ "musician_qid": "Q220707",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q339088",
+  "reason": "Claude's stage check: database check: The sentence only says they covered \"the song\" and does not show that Waters wrote it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q339088",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Canned Heat"
+   ],
+   "matched_label": "Canned Heat",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391176753",
+     "n": 149,
+     "sentence": "Canned Heat also covered the song at the Monterey Pop Festival and later Bob Dylan played it on his album Modern Times.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

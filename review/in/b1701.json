@@ -1,0 +1,35 @@
+{
+ "key": "Q750943|fact|active|wd:Q993|",
+ "musician": "Yuliy Kim",
+ "musician_qid": "Q750943",
+ "mark": {
+  "role": "active",
+  "place": "wd:Q993",
+  "reason": "Claude's stage check: database check: The sentence names the settlement of Ilpyrsky, but the fact gives only Kamchatka.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q993",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Камчатка"
+   ],
+   "matched_label": "Kamchatka Peninsula",
+   "how": "link",
+   "dates": [
+    "до 1962"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156818327",
+     "n": 10,
+     "sentence": "До 1962 года по распределению работал в школе на Камчатке (посёлок Ильпырский Карагинского района).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

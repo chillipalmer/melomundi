@@ -1,0 +1,51 @@
+{
+ "key": "Q7677221|fact|performed|wd:Q83273|",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q83273",
+  "reason": "Claude's stage check: database check: The sentences name the towns and halls of the concerts, but the fact gives only the prefecture.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q83273",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "茨城県"
+   ],
+   "matched_label": "Ibaraki Prefecture",
+   "how": "link",
+   "dates": [
+    "11月23日",
+    "7月8日",
+    "10月14日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 829,
+     "sentence": ": 11月23日 - ：Concert Tour '94〜'95 Another Story（茨城県・神栖町文化センター - /26公演）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 908,
+     "sentence": ": 7月8日：公演名不明（茨城県・ゆうゆう十王Jホール）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 915,
+     "sentence": ": 10月14日：平成12年度音楽鑑賞の集い 来生たかおコンサート（茨城県・協和町体育館）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

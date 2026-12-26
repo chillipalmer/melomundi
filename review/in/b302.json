@@ -1,0 +1,40 @@
+{
+ "key": "Q4700|fact|lived|wd:Q2044|",
+ "musician": "Claude Debussy",
+ "musician_qid": "Q4700",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2044",
+  "reason": "Claude's stage check: database check: Florence is a stop on the von Mecks' travels, and the sentences state no home or months-long stay there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2044",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Florence"
+   ],
+   "matched_label": "Florence",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 133,
+     "sentence": "La famille von Meck se lassa d'Arcachon et partit à nouveau pour un long périple, passant par Paris, Nice, Gênes, Naples, avec Debussy « dans ses bagages », avant de s’arrêter finalement le à Florence, à la villa Oppenheim.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242581082",
+     "n": 155,
+     "sentence": "Il y passa deux mois avant de se rendre avec les von Meck à Florence en passant par Vienne, Rome, Trieste et Venise, en voyageant notamment dans des wagons-salons de luxe.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

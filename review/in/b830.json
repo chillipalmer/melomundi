@@ -1,0 +1,61 @@
+{
+ "key": "Q1339|link|arranged_work_by|wd:Q311571",
+ "musician": "Johann Sebastian Bach",
+ "musician_qid": "Q1339",
+ "mark": {
+  "type": "arranged_work_by",
+  "artist": "wd:Q311571",
+  "reason": "Claude's stage check: database check: The sentence says Bach copied, transcribed, expanded or programmed several composers' music, not that he arranged Caldara's.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q311571",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "Caldara"
+   ],
+   "matched_label": "Antonio Caldara",
+   "how": "link",
+   "dates": [
+    "1740 to 1748",
+    "1740 a 1748"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391768039",
+     "n": 149,
+     "sentence": "From 1740 to 1748 Bach copied, transcribed, expanded or programmed music in an older polyphonic style (stile antico) by, among others, Palestrina (BNB I/P/2), Kerll (BWV 241), Torri (BWV Anh. 30), Bassani (BWV 1081), Gasparini (Missa Canonica), and Caldara (BWV 1082).",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176781931",
+     "n": 158,
+     "sentence": "30), Bassani (BWV 1081), Gasparini (Missa Canonica) y Caldara (BWV 1082).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Antonio Caldara"
+   ],
+   "matched_label": "Antonio Caldara",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391768039",
+     "n": 194,
+     "sentence": "Representative influences included the Frenchmen Nicolas de Grigny, Jean-Baptiste Lully, Marin Marais, and André Raison; the Italians and Girolamo Frescobaldi; the proponents of the so-called stile antico, Tomaso Albinoni, Antonio Caldara, and Antonio Lotti; and the latter group's Renaissance forebear Giovanni Pierluigi da Palestrina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

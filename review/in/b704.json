@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q151330|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q151330",
+  "reason": "Claude's stage check: database check: He was only invited to dinner at Sanssouci, and no performance is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q151330",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sanssouci"
+   ],
+   "matched_label": "Sanssouci",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 409,
+     "sentence": "König Friedrich Wilhelm IV. verlieh ihm das Kreuz des Roten Adlerordens und lud ihn zum Diner auf Sanssouci ein.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

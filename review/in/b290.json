@@ -1,0 +1,33 @@
+{
+ "key": "Q333632|fact|composed|wd:Q38|",
+ "musician": "Chico Buarque",
+ "musician_qid": "Q333632",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q38",
+  "reason": "Claude's stage check: database check: The sentence only says the family moved to Italy, not that he composed anything there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Itália"
+   ],
+   "matched_label": "Italy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73620382",
+     "n": 20,
+     "sentence": "A família Buarque de Hollanda, então, muda-se para a Itália.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

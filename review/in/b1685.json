@@ -1,0 +1,33 @@
+{
+ "key": "Q4061|fact|lived|wd:Q109951|",
+ "musician": "Woody Guthrie",
+ "musician_qid": "Q4061",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q109951",
+  "reason": "Claude's stage check: database check: The sentence says Central Park West, but the match is the whole of Eighth Avenue, with a point up in Harlem.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q109951",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Central Park West"
+   ],
+   "matched_label": "Eighth Avenue",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393122408",
+     "n": 90,
+     "sentence": "He also brought her and the children to New York, where the family lived briefly in an apartment on Central Park West.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

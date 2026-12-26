@@ -1,0 +1,35 @@
+{
+ "key": "Q1804|fact|performed|wd:Q321621|",
+ "musician": "Barbara",
+ "musician_qid": "Q1804",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q321621",
+  "reason": "Claude's stage check: database check: The sentence says her fans were students from the Latin Quarter, not that she sang there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q321621",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Latin Quarter"
+   ],
+   "matched_label": "Latin Quarter",
+   "how": "link",
+   "dates": [
+    "1950s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368961315",
+     "n": 32,
+     "sentence": "In the 1950s, she sang at some of the smaller clubs and began building a fan base, particularly with the young students from the Latin Quarter.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q467294|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q467294",
+  "reason": "Claude's stage check: database check: His doctor sent him to Néris-les-Bains for a cure; no performance is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q467294",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Néris-les-Bains"
+   ],
+   "matched_label": "Néris-les-Bains",
+   "how": "link",
+   "dates": [
+    "August 1867"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 615,
+     "sentence": "Anfang August schickte ihn sein Arzt, alarmiert durch Berlioz’ Gesundheitszustand, zur Kur nach Néris-les-Bains.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

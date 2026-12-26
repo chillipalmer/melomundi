@@ -1,0 +1,35 @@
+{
+ "key": "Q18233|fact|performed|wd:Q826740|",
+ "musician": "ABBA",
+ "musician_qid": "Q18233",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q826740",
+  "reason": "Claude's stage check: database check: The sentence says only that the four appeared together at a private party, not that they performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q826740",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Berns Salonger"
+   ],
+   "matched_label": "Berns Salonger",
+   "how": "link",
+   "dates": [
+    "6 June 2016"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391332045",
+     "n": 411,
+     "sentence": "On 6 June 2016, the quartet appeared together at a private party at Berns Salonger in Stockholm, which was held to celebrate the 50th anniversary of Andersson and Ulvaeus's first meeting.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

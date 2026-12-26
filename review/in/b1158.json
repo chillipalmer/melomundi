@@ -1,0 +1,35 @@
+{
+ "key": "Q66075|fact|performed|wd:Q13364|",
+ "musician": "Niccolò Paganini",
+ "musician_qid": "Q66075",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q13364",
+  "reason": "Claude's stage check: database check: The sentence places the concert at Cappi di Piangipane, but the fact gives only Ravenna.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q13364",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ravenna"
+   ],
+   "matched_label": "Ravenna",
+   "how": "link",
+   "dates": [
+    "1810"
+   ],
+   "sentences": [
+    {
+     "lang": "hu",
+     "url": "https://hu.wikipedia.org/w/index.php?oldid=29462823",
+     "n": 83,
+     "sentence": "1810-ben tizenkét nagyobb hangversenyt adott, amelyeknek színhelyei Livorno, Lucca, Cesena, Forlì, Cappi di Piangipane (Ravenna) és Rimini voltak.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

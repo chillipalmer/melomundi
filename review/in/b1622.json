@@ -1,0 +1,35 @@
+{
+ "key": "Q1155641|fact|performed|wd:Q1139888|",
+ "musician": "Tsunku",
+ "musician_qid": "Q1155641",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1139888",
+  "reason": "Claude's stage check: database check: The sentence names the Harumi Passenger Ship Terminal, a specific venue, while the item is the whole Port of Tokyo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1139888",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "晴海客船ターミナル"
+   ],
+   "matched_label": "Port of Tokyo",
+   "how": "link",
+   "dates": [
+    "2012年6月3日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111765286",
+     "n": 67,
+     "sentence": "会場は東京・晴海客船ターミナル特設会場。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

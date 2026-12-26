@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|performed_work_by|wd:Q20721",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q20721",
+  "reason": "Claude's stage check: database check: The sentence only lists composers and does not say Wagner performed a work by Cherubini.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q20721",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Luigi Cherubini"
+   ],
+   "matched_label": "Luigi Cherubini",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 869,
+     "sentence": "Neben französischen und italienischen Komponisten wie Daniel-François-Esprit Auber, Ferdinand Hérold, Vincenzo Bellini, Gioachino Rossini und Luigi Cherubini sind deutsche Opernkomponisten wie Louis Spohr, Heinrich Marschner, Giacomo Meyerbeer und vor allem Carl Maria von Weber zu nennen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

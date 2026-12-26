@@ -1,0 +1,53 @@
+{
+ "key": "Q5976948|link|work_performed_by|wd:Q754549",
+ "musician": "Lisandro Meza",
+ "musician_qid": "Q5976948",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q754549",
+  "reason": "Claude's stage check: database check: The sentence says only that they recorded \"Baracunatana\", not that Meza wrote it; the author was Leonidas Plaza.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q754549",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Aterciopelados"
+   ],
+   "matched_label": "Aterciopelados",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372905420",
+     "n": 8,
+     "sentence": "His music was inspired by many famous artists and musicians such as Los del Río, Aterciopelados, Alberto Barros, Aniceto Molina, and many more artists.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Aterciopelados"
+   ],
+   "matched_label": "Aterciopelados",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=171438947",
+     "n": 125,
+     "sentence": "* Baracunatana: grabada por Aterciopelados en 1996.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

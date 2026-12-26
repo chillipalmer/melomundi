@@ -1,0 +1,33 @@
+{
+ "key": "Q560969|fact|performed|wd:Q622830|",
+ "musician": "Hermeto Pascoal",
+ "musician_qid": "Q560969",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q622830",
+  "reason": "Claude's stage check: database check: The sentence says he and his family moved to and from Caruaru, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q622830",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Caruaru"
+   ],
+   "matched_label": "Caruaru",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384141919",
+     "n": 9,
+     "sentence": "He and his family moved between Recife and Caruaru several times.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

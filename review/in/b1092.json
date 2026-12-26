@@ -1,0 +1,35 @@
+{
+ "key": "Q2831|link|performed_work_by|wd:Q4980223",
+ "musician": "Michael Jackson",
+ "musician_qid": "Q2831",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q4980223",
+  "reason": "Claude's stage check: database check: The sentence only disputes who wrote the song and does not say Jackson performed it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q4980223",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Bryan Loren"
+   ],
+   "matched_label": "Bryan Loren",
+   "how": "link",
+   "dates": [
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391565824",
+     "n": 204,
+     "sentence": "Matt Groening, the creator of The Simpsons, said Jackson wrote the song but went uncredited, which the show's producer James L. Brooks and the credited songwriter, Bryan Loren, both denied.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q354508|fact|born|wd:Q173|",
+ "musician": "Sun Ra",
+ "musician_qid": "Q354508",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q173",
+  "reason": "Claude's stage check: database check: The second sentence gives Birmingham, Alabama, so the state alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q173",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Alabama"
+   ],
+   "matched_label": "Alabama",
+   "how": "link",
+   "dates": [
+    "May 22, 1914"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390631385",
+     "n": 2,
+     "sentence": "Born and raised in Alabama, Ra became involved in the Chicago jazz scene during the late 1940s.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

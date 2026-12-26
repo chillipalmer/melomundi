@@ -1,0 +1,35 @@
+{
+ "key": "Q134969|fact|performed|wd:Q1123997|",
+ "musician": "R.E.M.",
+ "musician_qid": "Q134969",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1123997",
+  "reason": "Claude's stage check: database check: The sentence only places the induction ceremony there and does not say the band performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1123997",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Waldorf-Astoria Hotel"
+   ],
+   "matched_label": "Waldorf-Astoria Hotel (New York, N.Y.)",
+   "how": "link",
+   "dates": [
+    "March 2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393141366",
+     "n": 202,
+     "sentence": "The band was one of five nominees accepted into the Hall that year, and the induction ceremony took place in March 2007 at New York's Waldorf-Astoria Hotel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

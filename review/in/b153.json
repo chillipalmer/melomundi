@@ -1,0 +1,35 @@
+{
+ "key": "Q46755|link|played_with|wd:Q343903",
+ "musician": "Benny Goodman",
+ "musician_qid": "Q46755",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q343903",
+  "reason": "Claude's stage check: database check: The sentence only says Crow published an account of the tour, not that he played with Goodman.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q343903",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bill Crow"
+   ],
+   "matched_label": "Bill Crow",
+   "how": "link",
+   "dates": [
+    "1962"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392616895",
+     "n": 173,
+     "sentence": "Bassist Bill Crow published a very colorful view of the tour and Goodman's conduct during it under the title \"To Russia Without Love\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q5981294|fact|performed|wd:Q753529|",
+ "musician": "Los Ángeles Azules",
+ "musician_qid": "Q5981294",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q753529",
+  "reason": "Claude's stage check: database check: The item is the stadium opened in 2009, but the 2004 show was at the old Yankee Stadium (Q675214).",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q753529",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Yankee Stadium"
+   ],
+   "matched_label": "Yankee Stadium",
+   "how": "link",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176144048",
+     "n": 59,
+     "sentence": "En 2004 se presentaron durante una gira por los Estados Unidos en el Yankee Stadium para abrir el juego del equipo de fútbol soccer MetroStars (Hoy New York Red Bulls).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

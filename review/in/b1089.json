@@ -1,0 +1,33 @@
+{
+ "key": "Q15920|link|influenced|wd:Q123453344",
+ "musician": "Metallica",
+ "musician_qid": "Q15920",
+ "mark": {
+  "type": "influenced",
+  "artist": "wd:Q123453344",
+  "reason": "Claude's stage check: database check: The sentence only says Sky News ran an article on Osprey V and states no influence from Metallica.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q123453344",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Osprey V"
+   ],
+   "matched_label": "Osprey V",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393022961",
+     "n": 450,
+     "sentence": "In late 2024, Sky News ran an article on Gaza's first rock group, Osprey V.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

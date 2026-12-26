@@ -1,0 +1,53 @@
+{
+ "key": "Q2831|link|played_with|wd:Q2908015",
+ "musician": "Michael Jackson",
+ "musician_qid": "Q2831",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q2908015",
+  "reason": "Claude's stage check: database check: The name read is Bobby Taylor the singer, while the matched item is his group.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q2908015",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Bobby Taylor"
+   ],
+   "matched_label": "Bobby Taylor & the Vancouvers",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391565824",
+     "n": 46,
+     "sentence": "Taylor produced some of their early Motown recordings, including a version of \"Who's Lovin' You\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bobby Taylor"
+   ],
+   "matched_label": "Bobby Taylor & the Vancouvers",
+   "how": "link",
+   "dates": [
+    "1968"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391565824",
+     "n": 45,
+     "sentence": "Bobby Taylor of Bobby Taylor & the Vancouvers brought the group to Motown after they opened for him at Chicago's Regal Theater that year.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

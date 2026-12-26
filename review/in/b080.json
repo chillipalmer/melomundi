@@ -1,0 +1,35 @@
+{
+ "key": "Q603123|fact|died|wd:Q95088|",
+ "musician": "Antonio Mairena",
+ "musician_qid": "Q603123",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q95088",
+  "reason": "Claude's stage check: database check: The sentence gives the city of Sevilla as the place of death, but the match is the whole province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q95088",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Sevilla"
+   ],
+   "matched_label": "Province of Seville",
+   "how": "link",
+   "dates": [
+    "5 de septiembre de 1983"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174694763",
+     "n": 0,
+     "sentence": "Antonio Cruz García, más conocido como Antonio Mairena y también como el Niño de Mairena, (Mairena del Alcor, Sevilla, 7 de septiembre de 1909-Sevilla, 5 de septiembre de 1983) fue un cantaor de flamenco.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

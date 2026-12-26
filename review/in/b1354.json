@@ -1,0 +1,35 @@
+{
+ "key": "Q7351|fact|lived|wd:Q2259354|",
+ "musician": "Robert Schumann",
+ "musician_qid": "Q7351",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2259354",
+  "reason": "Claude's stage check: database check: The sentence gives the house, Nr. 679 (now 7a), but the fact gives only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2259354",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Schönlaterngasse"
+   ],
+   "matched_label": "Schönlaterngasse",
+   "how": "link",
+   "dates": [
+    "Oktober 1838 bis April 1839"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272839988",
+     "n": 197,
+     "sentence": "April 1839 lebte Schumann in Wien, wo er ein Zimmer in der Schönlaterngasse Nr. 679 (heute Nr. 7a) im 1.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

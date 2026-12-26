@@ -1,0 +1,50 @@
+{
+ "key": "Q1069140|fact|born|wd:Q1183|",
+ "musician": "Luis Miguel",
+ "musician_qid": "Q1069140",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: A source sentence states San Juan, Puerto Rico, so the fact is less specific than the source.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1183",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Puerto Rico",
+   "how": "link",
+   "dates": [
+    "19 April 1970",
+    "19 de abril de 1970"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390146296",
+     "n": 1,
+     "sentence": "Born in Puerto Rico to an Italian mother and a Spanish father, he is often referred to as \"El Sol de México\" (\"The Sun of Mexico\").",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176664522",
+     "n": 1,
+     "sentence": "Nacido en Puerto Rico, es hijo de madre italiana y padre español.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176664522",
+     "n": 16,
+     "sentence": "Nació en San Juan, Puerto Rico, el 19 de abril de 1970, siendo hijo del cantautor español Luisito Rey y la italiana Marcella Basteri, radicados posteriormente en México.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

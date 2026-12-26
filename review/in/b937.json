@@ -1,0 +1,35 @@
+{
+ "key": "Q152505|fact|performed|wd:Q186125|",
+ "musician": "Leonard Bernstein",
+ "musician_qid": "Q152505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q186125",
+  "reason": "Claude's stage check: database check: The sentence says he participated in a fundraiser there, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q186125",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Madison Square Garden"
+   ],
+   "matched_label": "Madison Square Garden",
+   "how": "link",
+   "dates": [
+    "April 30, 1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389453989",
+     "n": 414,
+     "sentence": "On April 30, 1983, at Madison Square Garden in New York City, Bernstein participated in one of the earliest HIV / AIDS fundraisers, which raised over $250,000 for the Gay Men's Health Crisis (GMHC).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

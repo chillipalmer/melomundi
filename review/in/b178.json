@@ -1,0 +1,35 @@
+{
+ "key": "Q47670|fact|performed|wd:Q193740|",
+ "musician": "Black Sabbath",
+ "musician_qid": "Q47670",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q193740",
+  "reason": "Claude's stage check: database check: They played the Philadelphia show, but the match is the Live Aid event placed at Wembley, London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q193740",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Philadelphia"
+   ],
+   "matched_label": "Live Aid",
+   "how": "link",
+   "dates": [
+    "13 July 1985"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 289,
+     "sentence": "While working on new material, the original Sabbath line-up agreed to a spot at Bob Geldof's Live Aid on 13 July 1985, performing at the Philadelphia show.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

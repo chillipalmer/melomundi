@@ -1,0 +1,35 @@
+{
+ "key": "Q560505|fact|performed|wd:Q190005|",
+ "musician": "Benny Moré",
+ "musician_qid": "Q560505",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q190005",
+  "reason": "Claude's stage check: database check: The performance was in Palmira, Cienfuegos, but the fact gives only the city of Cienfuegos.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q190005",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cienfuegos"
+   ],
+   "matched_label": "Cienfuegos",
+   "how": "link",
+   "dates": [
+    "17 de febrero de 1963"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
+     "n": 62,
+     "sentence": "Su última presentación ocurrió el domingo 17 de febrero de 1963, en Palmira, Cienfuegos, a unos kilómetros de Santa Isabel de las Lajas, su pueblo natal.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

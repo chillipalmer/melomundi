@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q81720|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q81720",
+  "reason": "Claude's stage check: database check: The sentence only mentions a journey through Silesia during which he resumed a project, not a performance there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q81720",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Silésie"
+   ],
+   "matched_label": "Silesia",
+   "how": "link",
+   "dates": [
+    "1845"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 214,
+     "sentence": "C'est en 1845, lors d'un voyage en Autriche, en Hongrie, en Bohème et en Silésie que Berlioz reprit son projet de 1828.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

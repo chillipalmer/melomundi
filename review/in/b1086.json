@@ -1,0 +1,33 @@
+{
+ "key": "Q15920|fact|based|wd:Q213205|",
+ "musician": "Metallica",
+ "musician_qid": "Q15920",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q213205",
+  "reason": "Claude's stage check: database check: The sentence names El Cerrito as the place the band was to move to, so the Bay Area alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q213205",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "San Francisco Bay Area"
+   ],
+   "matched_label": "San Francisco Bay Area",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393022961",
+     "n": 37,
+     "sentence": "Hetfield and Mustaine wanted McGovney to leave because they thought he \"didn't contribute anything, he just followed.\" Although Burton initially declined the offer, by the end of the year, he had accepted on the condition that the band move to El Cerrito in the San Francisco Bay Area.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

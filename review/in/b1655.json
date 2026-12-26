@@ -1,0 +1,35 @@
+{
+ "key": "Q512|fact|performed|wd:Q1770|",
+ "musician": "Vladimir Vysotsky",
+ "musician_qid": "Q512",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1770",
+  "reason": "Claude's stage check: database check: The sentence only says he was invited to Tallinn to film a programme about him, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1770",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Таллин"
+   ],
+   "matched_label": "Tallinn",
+   "how": "link",
+   "dates": [
+    "1972 году"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156492881",
+     "n": 649,
+     "sentence": "В 1972 году режиссёр Эстонского телевидения Мати Тальвик и оператор Марк Сохар пригласили Высоцкого в Таллин на съёмки телевизионной передачи о нём.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

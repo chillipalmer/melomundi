@@ -1,0 +1,44 @@
+{
+ "key": "Q467940|fact|performed|wd:Q790459|",
+ "musician": "Charly García",
+ "musician_qid": "Q467940",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q790459",
+  "reason": "Claude's stage check: database check: The concert was at the Astral Theatre; the avenue is only the theatre's location and is less specific than the venue named.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q790459",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Avenida Corrientes",
+    "avenida Corrientes"
+   ],
+   "matched_label": "Corrientes Avenue",
+   "how": "link",
+   "dates": [
+    "April",
+    "abril"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392565235",
+     "n": 162,
+     "sentence": "In March, they gave a concert at the Lasalle College (of which there is a recorded version) and in April, Sui Generis surprised everyone with a massive turnout of teenagers at their first solo concert at the Astral Theatre, one of the most important in Buenos Aires, located on Avenida Corrientes.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176851571",
+     "n": 176,
+     "sentence": "En marzo dieron un recital en el Colegio Lasalle (del que existe una versión grabada) y en abril, Sui Generis sorprendió a propios y extraños con una multitudinaria convocatoria de adolescentes al realizar su primer recital solos en el teatro Astral, uno de los más importantes de Buenos Aires, ubicado en la avenida Corrientes.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

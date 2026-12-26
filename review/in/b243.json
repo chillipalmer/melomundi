@@ -1,0 +1,35 @@
+{
+ "key": "Q242023|fact|performed|wd:Q6139794|",
+ "musician": "Carmen Amaya",
+ "musician_qid": "Q242023",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6139794",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro Maravillas in Buenos Aires, but the item is the theatre of that name in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6139794",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Maravillas"
+   ],
+   "matched_label": "Teatro Maravillas",
+   "how": "link",
+   "dates": [
+    "12 de diciembre de 1936"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176398676",
+     "n": 44,
+     "sentence": "Coincidiendo con la temporada veraniega (austral) en Buenos Aires, su compañía fue contratada para actuar en el Teatro Maravillas, estrenando espectáculo el 12 de diciembre de 1936.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

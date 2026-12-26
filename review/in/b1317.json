@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|fact|lived|wd:Q309243|",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q309243",
+  "reason": "Claude's stage check: database check: The sentence says he lived in the Palazzo Vendramin-Calergi, but the fact gives only the canal it stands on.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q309243",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Canal Grande"
+   ],
+   "matched_label": "Grand Canal",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 449,
+     "sentence": "Er bezog den am Canal Grande gelegenen Palazzo Vendramin-Calergi, der im mittleren Stockwerk über 15 Zimmer verfügte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

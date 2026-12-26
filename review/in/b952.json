@@ -1,0 +1,58 @@
+{
+ "key": "Q184933|link|work_performed_by|wd:Q535547",
+ "musician": "Leoš Janáček",
+ "musician_qid": "Q184933",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q535547",
+  "reason": "Claude's stage check: database check: The sentence names the Talich Quartet, but the item is the conductor Václav Talich.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q535547",
+ "facts": [
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "Václav Talich"
+   ],
+   "matched_label": "Václav Talich",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373621220",
+     "n": 217,
+     "sentence": "Janáček's friend and collaborator Václav Talich, former chief-conductor of the Czech Philharmonic, sometimes adjusted Janáček's scores, mainly for their instrumentation and dynamics; some critics sharply attacked him for doing so.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373621220",
+     "n": 218,
+     "sentence": "Talich re-orchestrated Taras Bulba and the Suite from Cunning Little Vixen justifying the latter with the claim that \"it was not possible to perform it in the Prague National Theatre unless it was entirely re-orchestrated\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Talichovo kvarteto"
+   ],
+   "matched_label": "Václav Talich",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "cs",
+     "url": "https://cs.wikipedia.org/w/index.php?oldid=26481186",
+     "n": 115,
+     "sentence": "* String Quartet No. 1 „Kreutzer Sonata“, String Quartet No. 2 „Intimate Letters“, Talichovo kvarteto",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

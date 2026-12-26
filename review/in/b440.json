@@ -1,0 +1,35 @@
+{
+ "key": "Q303|fact|studied|wd:Q7853523|",
+ "musician": "Elvis Presley",
+ "musician_qid": "Q303",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q7853523",
+  "reason": "Claude's stage check: database check: The sentence means the Milam school, but the item is the whole Tupelo school district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7853523",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Milam"
+   ],
+   "matched_label": "Tupelo Public School District",
+   "how": "link",
+   "dates": [
+    "September 1946"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392723416",
+     "n": 33,
+     "sentence": "In September 1946, Presley entered a new school, Milam, for sixth grade.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

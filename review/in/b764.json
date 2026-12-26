@@ -1,0 +1,35 @@
+{
+ "key": "Q382570|fact|performed|wd:Q804|",
+ "musician": "Jaime Roos",
+ "musician_qid": "Q382570",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q804",
+  "reason": "Claude's stage check: database check: The sentence says he represented Uruguay at a youth gathering, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q804",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Panamá"
+   ],
+   "matched_label": "Panama",
+   "how": "link",
+   "dates": [
+    "2001"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176298531",
+     "n": 38,
+     "sentence": "En el 2001 representa a Uruguay en el Encuentro Mundial de la Juventud realizado en Panamá.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

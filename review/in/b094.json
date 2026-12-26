@@ -1,0 +1,33 @@
+{
+ "key": "Q705530|fact|performed|wd:Q131252|",
+ "musician": "Art Ensemble of Chicago",
+ "musician_qid": "Q705530",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q131252",
+  "reason": "Claude's stage check: database check: The sentence names Mandel Hall, but the item is the whole University of Chicago.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q131252",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mandel Hall"
+   ],
+   "matched_label": "University of Chicago",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085435",
+     "n": 78,
+     "sentence": "* Art Ensemble of Chicago return to Mandel Hall after 32 years – report by Seth Sanders in the University of Chicago Chronicle, April 29, 2004, retrieved January 11, 2005",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

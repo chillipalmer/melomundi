@@ -1,0 +1,35 @@
+{
+ "key": "Q1768|fact|lived|wd:Q1748|",
+ "musician": "Ella Fitzgerald",
+ "musician_qid": "Q1768",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q1748",
+  "reason": "Claude's stage check: database check: The sentence places the house in the Klampenborg district, so Copenhagen alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1748",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Copenhagen"
+   ],
+   "matched_label": "Copenhagen",
+   "how": "link",
+   "dates": [
+    "1961"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389523506",
+     "n": 93,
+     "sentence": "In 1961, Fitzgerald bought a house in the Klampenborg district of Copenhagen, Denmark, after she began a relationship with a Danish man.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

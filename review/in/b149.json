@@ -1,0 +1,33 @@
+{
+ "key": "Q133405|fact|performed|wd:Q23083|",
+ "musician": "Bee Gees",
+ "musician_qid": "Q133405",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23083",
+  "reason": "Claude's stage check: database check: The sentence places the show at the variety club in Batley, so West Yorkshire is less specific than what it states.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23083",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "West Yorkshire"
+   ],
+   "matched_label": "West Yorkshire",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
+     "n": 154,
+     "sentence": "As Barry joked, \"We ended up in, have you ever heard of Batley's the variety club in (West Yorkshire) England?\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

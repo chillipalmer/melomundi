@@ -1,0 +1,35 @@
+{
+ "key": "Q966845|fact|performed|wd:Q38|",
+ "musician": "J Balvin",
+ "musician_qid": "Q966845",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q38",
+  "reason": "Claude's stage check: database check: The sentence places the performance at the Sanremo festival, so Italy alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q38",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Italia"
+   ],
+   "matched_label": "Italy",
+   "how": "link",
+   "dates": [
+    "2016"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176624018",
+     "n": 66,
+     "sentence": "Balvin se convirtió en el primer colombiano en presentarse en el Festival de la Canción de Sanremo en Italia, esto en 2016, en donde interpretó «Ginza».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

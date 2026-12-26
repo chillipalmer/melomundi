@@ -1,0 +1,35 @@
+{
+ "key": "Q170726|fact|lived|wd:Q2044|",
+ "musician": "Enrico Caruso",
+ "musician_qid": "Q170726",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2044",
+  "reason": "Claude's stage check: database check: He bought a villa near Florence, which is not stated as living there and is not in the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2044",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Florence"
+   ],
+   "matched_label": "Florence",
+   "how": "link",
+   "dates": [
+    "1904"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385095915",
+     "n": 60,
+     "sentence": "In 1904, Caruso purchased the Villa Bellosguardo, a palatial estate near Florence.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

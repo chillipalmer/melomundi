@@ -1,0 +1,33 @@
+{
+ "key": "Q474045|fact|performed|wd:Q185156|",
+ "musician": "Celia Cruz",
+ "musician_qid": "Q474045",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q185156",
+  "reason": "Claude's stage check: database check: The sentence means the US base at Guantánamo, but the item is the Cuban city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q185156",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Guantánamo"
+   ],
+   "matched_label": "Guantánamo",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176564920",
+     "n": 89,
+     "sentence": "Es invitada a realizar una presentación en la base estadounidense de Guantánamo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

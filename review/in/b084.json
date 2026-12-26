@@ -1,0 +1,35 @@
+{
+ "key": "Q200791|fact|active|wd:Q1140241|",
+ "musician": "Archie Shepp",
+ "musician_qid": "Q200791",
+ "mark": {
+  "role": "active",
+  "place": "wd:Q1140241",
+  "reason": "Claude's stage check: database check: The sentence means SUNY in Buffalo, but the item is the statewide system, placed in Albany.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1140241",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "SUNY"
+   ],
+   "matched_label": "State University of New York",
+   "how": "link",
+   "dates": [
+    "late 1960s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392766024",
+     "n": 23,
+     "sentence": "In the late 1960s, Shepp began his teaching career as a professor of African-American Studies at SUNY in Buffalo, New York.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

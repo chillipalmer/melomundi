@@ -1,0 +1,35 @@
+{
+ "key": "Q3474723|fact|born|wd:Q85|",
+ "musician": "Sayed Mekawy",
+ "musician_qid": "Q3474723",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q85",
+  "reason": "Claude's stage check: database check: The sentence names Al-Nasriya in the Sayeda Zeinab district, but the fact gives only Cairo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q85",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Cairo"
+   ],
+   "matched_label": "Cairo",
+   "how": "link",
+   "dates": [
+    "May 8, 1927"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384295221",
+     "n": 3,
+     "sentence": "Mekawy was born in Cairo Sayeda Zeinab district of Al-Nasriya on May 8, 1927.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q106057|fact|performed|wd:Q2352779|",
+ "musician": "Yves Montand",
+ "musician_qid": "Q106057",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2352779",
+  "reason": "Claude's stage check: database check: The sentence says only that a play was first presented at the theatre and does not say Montand performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2352779",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Théâtre Sarah-Bernhardt"
+   ],
+   "matched_label": "Théâtre de la Ville",
+   "how": "link",
+   "dates": [
+    "1955"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242571070",
+     "n": 116,
+     "sentence": "Traduite et adaptée en français par Marcel Aymé, elle est présentée pour la première fois au Théâtre Sarah-Bernhardt à Paris, dans une mise en scène de Raymond Rouleau.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

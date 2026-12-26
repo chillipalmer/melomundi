@@ -1,0 +1,43 @@
+{
+ "key": "Q5256493|fact|born|wd:Q272747|",
+ "musician": "Diomedes Díaz",
+ "musician_qid": "Q5256493",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q272747",
+  "reason": "Claude's stage check: database check: The sentences give the town of Carrizal, but the fact says only La Guajira.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q272747",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "La Guajira"
+   ],
+   "matched_label": "La Guajira Department",
+   "how": "link",
+   "dates": [
+    "26 May 1957",
+    "26 de mayo de 1957"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387723022",
+     "n": 149,
+     "sentence": "Diomedes was born on 26 May 1957, in the town of Carrizal, La Guajira, in the home of Rafael María Díaz and Elvira Maestre Hinojosa \"Mamá Vila\", from whose union ten children were born; five men and five women.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176747663",
+     "n": 194,
+     "sentence": "Diomedes nació el 26 de mayo de 1957 en el corregimiento de Carrizal, en La Junta (La Guajira), en el hogar de Rafael María Díaz Cataño y Elvira Maestre Hinojosa \"Mamá Vila\", de cuya unión nacieron diez hijos; cinco hombres y cinco mujeres.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

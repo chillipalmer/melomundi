@@ -1,0 +1,35 @@
+{
+ "key": "Q47122|fact|performed|wd:Q60|",
+ "musician": "Enrique Iglesias",
+ "musician_qid": "Q47122",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: New York is where the attacks took place; the sentence does not say the tribute performance was held there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Nueva York"
+   ],
+   "matched_label": "New York City",
+   "how": "link",
+   "dates": [
+    "22 de octubre de 2001"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176154994",
+     "n": 86,
+     "sentence": "El tema fue interpretado por el cantante el 22 de octubre de 2001 en el homenaje a las víctimas de los atentados del 11 de septiembre en Nueva York.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

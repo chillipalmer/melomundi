@@ -1,0 +1,79 @@
+{
+ "key": "Q5608|link|teacher_of|wd:Q154543",
+ "musician": "Eminem",
+ "musician_qid": "Q5608",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q154543",
+  "reason": "Claude's stage check: database check: The sentence says Eminem boosted D12's career, not that he taught or mentored the group.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q154543",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "D12"
+   ],
+   "matched_label": "D12",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392919324",
+     "n": 312,
+     "sentence": "Eminem was the executive producer of D12's first two albums (Devil's Night and D12 World), Obie Trice's Cheers and Second Round's on Me and 50 Cent's Get Rich or Die Tryin and The Massacre.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "D12",
+    "The Dirty Dozen (D12)"
+   ],
+   "matched_label": "D12",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392919324",
+     "n": 8,
+     "sentence": "Eminem was also a member of the hip-hop groups New Jacks, Soul Intent, Outsidaz, and D12, as well as the duo Bad Meets Evil with Royce da 5'9\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392919324",
+     "n": 53,
+     "sentence": "Later in 1996, Eminem and Proof teamed up with four other rappers to form The Dirty Dozen (D12), who released The Underground E.P. in 1997 and their first album Devil's Night in 2001.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "D12"
+   ],
+   "matched_label": "D12",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392919324",
+     "n": 344,
+     "sentence": "Eminem has been credited with boosting the careers of hip-hop protégés such as 50 Cent, Yelawolf, Stat Quo, Royce da 5'9\", Cashis, Obie Trice, Bobby Creekwater, and Boogie, and hip-hop groups such as D12 and Slaughterhouse.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

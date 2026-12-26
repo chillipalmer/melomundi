@@ -1,0 +1,33 @@
+{
+ "key": "Q1339|fact|performed|wd:Q151330|",
+ "musician": "Johann Sebastian Bach",
+ "musician_qid": "Q1339",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q151330",
+  "reason": "Claude's stage check: database check: The sentence says only that Bach visited the court at Sanssouci, not that he performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q151330",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "palacio de Sanssouci"
+   ],
+   "matched_label": "Sanssouci",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176781931",
+     "n": 172,
+     "sentence": "Ese mismo año Bach visitó la corte de Federico II el Grande en el palacio de Sanssouci (Potsdam), donde uno de sus hijos, Carl Philipp Emanuel, estaba al servicio del monarca como clavecinista de la corte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

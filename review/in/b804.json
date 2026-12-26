@@ -1,0 +1,40 @@
+{
+ "key": "Q1385721|fact|lived|wd:Q734547|",
+ "musician": "Jme",
+ "musician_qid": "Q1385721",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q734547",
+  "reason": "Claude's stage check: database check: The sentences state the more specific Tottenham, but the fact gives only North London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q734547",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "North London"
+   ],
+   "matched_label": "North London",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391249207",
+     "n": 4,
+     "sentence": "Adenuga grew up in Tottenham, North London.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391249207",
+     "n": 8,
+     "sentence": "He grew up in Tottenham, North London where he lived in a council house and attended St. Paul's and All Hallows' School and later Winchmore School in Winchmore Hill, Enfield along with his younger brother Jason, elder brother Joseph and sister Julie.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

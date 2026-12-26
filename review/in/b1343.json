@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|influenced|wd:Q123164",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "influenced",
+  "artist": "wd:Q123164",
+  "reason": "Claude's stage check: database check: The sentence says only that Honegger illustrated 'this' in a quartet and does not state Wagner's influence.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q123164",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Arthur Honegger"
+   ],
+   "matched_label": "Arthur Honegger",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 1147,
+     "sentence": "Arthur Honegger etwa verdeutlichte dies in seinem ersten Streichquartett.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

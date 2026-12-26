@@ -1,0 +1,35 @@
+{
+ "key": "Q192359|fact|lived|wd:Q40269|",
+ "musician": "João Gilberto",
+ "musician_qid": "Q192359",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q40269",
+  "reason": "Claude's stage check: database check: The sentence only says he went to Porto Alegre, not that he lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q40269",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Porto Alegre"
+   ],
+   "matched_label": "Porto Alegre",
+   "how": "link",
+   "dates": [
+    "1955"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73493826",
+     "n": 38,
+     "sentence": "Em 1955, João dirigiu-se a Porto Alegre, no Rio Grande do Sul, com seu amigo Luís Telles.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q7312|fact|performed|wd:Q430449|",
+ "musician": "Franz Schubert",
+ "musician_qid": "Q7312",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q430449",
+  "reason": "Claude's stage check: database check: The sentence describes a summer journey to Gmunden and does not say he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q430449",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Gmunden"
+   ],
+   "matched_label": "Gmunden",
+   "how": "link",
+   "dates": [
+    "été de 1825"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242120288",
+     "n": 83,
+     "sentence": "L'été de 1825 est consacré, en compagnie de Vogl, à un grand voyage à Linz, Steyr, Salzbourg, Gastein et Gmunden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

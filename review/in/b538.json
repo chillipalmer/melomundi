@@ -1,0 +1,33 @@
+{
+ "key": "Q7312|link|work_performed_by|wd:Q66717",
+ "musician": "Franz Schubert",
+ "musician_qid": "Q7312",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q66717",
+  "reason": "Claude's stage check: database check: The line only lists two names and does not state any Schubert work or performance.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q66717",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Andreas Staier"
+   ],
+   "matched_label": "Andreas Staier",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242120288",
+     "n": 227,
+     "sentence": "* Andreas Staier, Alexandr Melnikov.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

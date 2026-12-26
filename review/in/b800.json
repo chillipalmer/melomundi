@@ -1,0 +1,35 @@
+{
+ "key": "Q5928|fact|studied|wd:Q3236113|",
+ "musician": "Jimi Hendrix",
+ "musician_qid": "Q5928",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q3236113",
+  "reason": "Claude's stage check: database check: The item is the whole Seattle school district, not Washington Junior High School.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3236113",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Washington Junior High School"
+   ],
+   "matched_label": "Seattle Public Schools",
+   "how": "link",
+   "dates": [
+    "1958"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389600573",
+     "n": 53,
+     "sentence": "In 1958, Hendrix completed his studies at Washington Junior High School and began attending, but did not graduate from, Garfield High School.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

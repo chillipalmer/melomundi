@@ -1,0 +1,35 @@
+{
+ "key": "Q241835|fact|performed|wd:Q3516773|",
+ "musician": "Milva",
+ "musician_qid": "Q241835",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3516773",
+  "reason": "Claude's stage check: database check: The sentence only says the musical premiered at the Teatro Sistina, not that Milva performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3516773",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Sistina"
+   ],
+   "matched_label": "Teatro Sistina",
+   "how": "link",
+   "dates": [
+    "20 October"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391887939",
+     "n": 40,
+     "sentence": "The musical was written by Italian playwrights Pietro Garinei and Sandro Giovannini and featured music by Bruno Canfora and premiered on 20 October, at the Teatro Sistina, in Rome, Italy.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

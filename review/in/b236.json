@@ -1,0 +1,58 @@
+{
+ "key": "Q229613|link|played_with|wd:Q16494060",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q16494060",
+  "reason": "Claude's stage check: database check: Battistella is named as a composer and author in Gardel's team, with no statement that they performed together.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q16494060",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Mario Battistella"
+   ],
+   "matched_label": "Mario Battistella",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 244,
+     "sentence": "Los otros tres temas son «Estudiante», «Me da pena confesarlo» y «Criollita de mis ensueños», de Gardel, Le Pera y Battistella.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 248,
+     "sentence": "En cuanto terminó la filmación de Espérame, la Paramount convocó a la famosa actriz argentino-española Imperio Argentina para encarar la siguiente película, Melodía de arrabal, otra vez con dirección de Gasnier y guion de Le Pera, que incluiría canciones fundamentales del cancionero de Gardel, como el tango «Melodía de arrabal» («Barrio plateado por la luna, rumores de milonga»), de Gardel, Le Pera y Battistella, y «Silencio», de Gardel, Le Pera y Pettorossi.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mario Battistella"
+   ],
+   "matched_label": "Mario Battistella",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 239,
+     "sentence": "El equipo musical organizado por Gardel estaba integrado por el brillante pianista Juan Cruz Mateo, con quien ya venía actuando y grabando discos, José Sentis (alias Teruel), uno de los argentinos que había instalado el tango en París, el compositor francés Marcel Lattès, que sería asesinado por los nazis en Auschwitz, el director de orquesta cubano Don Aspiazú, el guitarrista Héctor Pettorossi, quien lo acompañara años atrás en Juan Moreira, y el compositor Mario Battistella, que se volvería un autor crucial para Gardel.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

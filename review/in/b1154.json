@@ -1,0 +1,53 @@
+{
+ "key": "Q830586|link|played_with|wd:Q202741",
+ "musician": "New York Dolls",
+ "musician_qid": "Q830586",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q202741",
+  "reason": "Claude's stage check: database check: The sentence only says Blondie was on the same bill, not that the two played music together.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q202741",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Blondie"
+   ],
+   "matched_label": "Blondie",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385294182",
+     "n": 140,
+     "sentence": "The New York Dolls were the catalyst for New York's early punk rock scene, which included Television, Talking Heads, Patti Smith, the Ramones, Blondie, and Richard Hell and the Voidoids, in addition to being one of the most influential bands to the development of British punk rock, particularly the Sex Pistols, the Clash and the Damned.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Blondie"
+   ],
+   "matched_label": "Blondie",
+   "how": "link",
+   "dates": [
+    "December 30, 1976"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385294182",
+     "n": 60,
+     "sentence": "The group played its last show December 30, 1976 at Max's Kansas City; on the same bill as Blondie.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

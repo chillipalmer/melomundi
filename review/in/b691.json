@@ -1,0 +1,35 @@
+{
+ "key": "Q1151|fact|performed|wd:Q173882|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q173882",
+  "reason": "Claude's stage check: database check: Berlioz only heard a choir sing at St Paul's; he did not perform there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q173882",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "St Paul's Cathedral"
+   ],
+   "matched_label": "St Paul's Cathedral",
+   "how": "link",
+   "dates": [
+    "1851"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391042058",
+     "n": 304,
+     "sentence": "By that time the composer had added to its two choruses a part for massed children's voices, inspired by hearing a choir of 6,500 children singing in St Paul's Cathedral during his London trip in 1851.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

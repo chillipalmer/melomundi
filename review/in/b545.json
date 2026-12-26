@@ -1,0 +1,33 @@
+{
+ "key": "Q1268|fact|composed|wd:Q8826|",
+ "musician": "Frédéric Chopin",
+ "musician_qid": "Q1268",
+ "mark": {
+  "role": "composed",
+  "place": "wd:Q8826",
+  "reason": "Claude's stage check: database check: The sentence means the island of Majorca, but the match is the city of Palma.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8826",
+ "facts": [
+  {
+   "role": "composed",
+   "names_as_read": [
+    "Majorque"
+   ],
+   "matched_label": "Palma de Mallorca",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242070910",
+     "n": 539,
+     "sentence": "Pendant la période de Majorque, durant laquelle il composa ses Préludes, Chopin mit à contribution son fidèle ami Fontana qui s'occupait de ses affaires à Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

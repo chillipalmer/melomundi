@@ -1,0 +1,35 @@
+{
+ "key": "Q560953|fact|died|wd:Q3297837|",
+ "musician": "Pablo Milanés",
+ "musician_qid": "Q560953",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q3297837",
+  "reason": "Claude's stage check: database check: The sentence says the clinic in Madrid, but the matched item is the hospital in Pamplona.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3297837",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Clínica Universidad de Navarra"
+   ],
+   "matched_label": "Clínica Universidad de Navarra",
+   "how": "link",
+   "dates": [
+    "22 de noviembre de 2022"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176698658",
+     "n": 39,
+     "sentence": "Falleció en la Clínica Universidad de Navarra en Madrid, en la madrugada del 22 de noviembre de 2022, debido al síndrome mielodisplásico, un tipo de cáncer que disminuye la respuesta inmunitaria.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

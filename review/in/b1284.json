@@ -1,0 +1,33 @@
+{
+ "key": "Q15862|link|performed_work_by|wd:Q82238",
+ "musician": "Queen",
+ "musician_qid": "Q15862",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q82238",
+  "reason": "Claude's stage check: database check: The sentence only names Cliff Richard and the Shadows as the act whose song was covered, and Richard did not write \"Please Don't Tease\".",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q82238",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Cliff Richard and the Shadows"
+   ],
+   "matched_label": "Cliff Richard",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391901265",
+     "n": 43,
+     "sentence": "The early set consisted of material that later appeared on the first two albums, along with various rock and roll covers, such as Cliff Richard and the Shadows' \"Please Don't Tease\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "Q1511|link|teacher_of|wd:Q5731485",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q5731485",
+  "reason": "Claude's stage check: database check: The sentence calls Franz Fischer an assistant and does not say Wagner taught him.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q5731485",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Franz Fischer"
+   ],
+   "matched_label": "Franz Fischer",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 889,
+     "sentence": "Zu den Assistenten gehörten später auch Anton Seidl, Franz Fischer und Hermann Zumpe.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

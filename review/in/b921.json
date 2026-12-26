@@ -1,0 +1,33 @@
+{
+ "key": "Q44892|fact|performed|wd:Q430682|",
+ "musician": "Kraftwerk",
+ "musician_qid": "Q44892",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q430682",
+  "reason": "Claude's stage check: database check: The sentence says an exhibit toured to the Tate Gallery, not that the group performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q430682",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Tate Gallery"
+   ],
+   "matched_label": "Tate",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393183777",
+     "n": 167,
+     "sentence": "The exhibit later toured to the Tate Gallery as well as to K20 in Düsseldorf.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

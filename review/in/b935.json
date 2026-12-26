@@ -1,0 +1,33 @@
+{
+ "key": "Q454933|fact|studied|wd:Q747053|",
+ "musician": "Leo Brouwer",
+ "musician_qid": "Q454933",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q747053",
+  "reason": "Claude's stage check: database check: The sentence names the Hartt College of Music, and the fact gives only the wider university.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q747053",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "University of Hartford"
+   ],
+   "matched_label": "University of Hartford",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387040857",
+     "n": 6,
+     "sentence": "Brouwer went to the United States to study music at the Hartt College of Music of the University of Hartford, and later at the Juilliard School, where he studied under Vincent Persichetti and took composition classes with Stefan Wolpe.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

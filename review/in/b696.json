@@ -1,0 +1,57 @@
+{
+ "key": "Q1151|fact|performed|wd:Q1289|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1289",
+  "reason": "Claude's stage check: database check: The sentences describe visits and judging a choral festival in Grenoble, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1289",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Grenoble"
+   ],
+   "matched_label": "Grenoble",
+   "how": "link",
+   "dates": [
+    "September 1864",
+    "August 1868"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 592,
+     "sentence": "Im September 1864 reiste er zunächst in die Dauphiné zu seinen Nichten, dann nach Grenoble und Meylan und schließlich nach Lyon, wo Estelle lebte.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069008",
+     "n": 625,
+     "sentence": "Zu dieser Zeit reiste er nach Grenoble zur Enthüllung eines Denkmals zum 99.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391042058",
+     "n": 223,
+     "sentence": "In August 1868, he felt able to travel briefly to Grenoble to judge a choral festival.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 127,
+     "sentence": "En , il effectue son dernier voyage à Grenoble, la ville de résidence de sa sœur et de sa famille.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

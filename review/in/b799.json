@@ -1,0 +1,35 @@
+{
+ "key": "Q5928|fact|performed|wd:Q3258938|",
+ "musician": "Jimi Hendrix",
+ "musician_qid": "Q5928",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3258938",
+  "reason": "Claude's stage check: database check: The 31 March 1967 show was at the Finsbury Park Astoria (later the Rainbow), not this Charing Cross Road venue.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3258938",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "London Astoria"
+   ],
+   "matched_label": "London Astoria",
+   "how": "link",
+   "dates": [
+    "March 31, 1967"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389600573",
+     "n": 167,
+     "sentence": "On March 31, 1967, while the Experience waited to perform at the London Astoria, Hendrix and Chandler discussed ways in which they could increase the band's media exposure.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

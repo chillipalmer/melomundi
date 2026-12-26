@@ -1,0 +1,35 @@
+{
+ "key": "Q46096|link|work_performed_by|wd:Q57285",
+ "musician": "Felix Mendelssohn",
+ "musician_qid": "Q46096",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q57285",
+  "reason": "Claude's stage check: database check: The sentence breaks off before saying what Furtwängler did, so it states no performance of a Mendelssohn work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q57285",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Wilhelm Furtwängler"
+   ],
+   "matched_label": "Wilhelm Furtwängler",
+   "how": "link",
+   "dates": [
+    "Februar 1934"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273069015",
+     "n": 340,
+     "sentence": "Ein Gegenbeispiel hierzu stellte Wilhelm Furtwängler dar, der im Februar 1934 anlässlich Mendelssohns 125.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

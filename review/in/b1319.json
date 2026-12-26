@@ -1,0 +1,35 @@
+{
+ "key": "Q1511|fact|lived|wd:Q2751|",
+ "musician": "Richard Wagner",
+ "musician_qid": "Q1511",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q2751",
+  "reason": "Claude's stage check: database check: The sentence only says Wagner stayed in Siena among several places on a ten-month trip, not that he lived there or stayed months.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2751",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Siena"
+   ],
+   "matched_label": "Siena",
+   "how": "link",
+   "dates": [
+    "1880"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273224591",
+     "n": 432,
+     "sentence": "Am 31.&nbsp;Dezember 1879 begab Wagner sich mit seiner Familie für weitere zehn Monate nach Italien, wo er sich überwiegend in Neapel, Ravello, Siena und Venedig aufhielt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

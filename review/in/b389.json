@@ -1,0 +1,35 @@
+{
+ "key": "Q192108|fact|performed|wd:Q181185|",
+ "musician": "DJ BoBo",
+ "musician_qid": "Q192108",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q181185",
+  "reason": "Claude's stage check: database check: The European tour ended at Disneyland in Paris, but the match is the Disneyland park in California.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q181185",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Disneyland"
+   ],
+   "matched_label": "Disneyland",
+   "how": "link",
+   "dates": [
+    "April 2005"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385279375",
+     "n": 74,
+     "sentence": "They took off in Switzerland, followed by Germany and Poland, which concluded with two concerts in Disneyland and Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

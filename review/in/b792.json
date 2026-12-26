@@ -1,0 +1,33 @@
+{
+ "key": "Q714185|link|performed_work_by|wd:Q23543",
+ "musician": "Jenni Rivera",
+ "musician_qid": "Q714185",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q23543",
+  "reason": "Claude's stage check: database check: The sentence only calls it a tribute album to the singer Selena and does not say Rivera performed works written by her.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q23543",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Selena"
+   ],
+   "matched_label": "Selena",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390562495",
+     "n": 38,
+     "sentence": "She then released the albums La Maestra, Poco a Poco, Por Un Amor, La Chacalosa, and Adios a Selena, the latter a tribute album to Tejano music singer Selena, who was murdered in 1995.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

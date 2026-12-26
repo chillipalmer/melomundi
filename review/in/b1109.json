@@ -1,0 +1,89 @@
+{
+ "key": "Q185040|link|teacher_of|wd:Q132682",
+ "musician": "Mily Alexeyevich Balakirev",
+ "musician_qid": "Q185040",
+ "mark": {
+  "type": "teacher_of",
+  "artist": "wd:Q132682",
+  "reason": "Claude's stage check: database check: The sentences only place Mussorgsky in Balakirev's circle of self-taught musicians and state no teaching.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q132682",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Modest Mussorgsky",
+    "Modeste Moussorgski"
+   ],
+   "matched_label": "Modest Petrovich Mussorgsky",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370779281",
+     "n": 235,
+     "sentence": "The opening of Mussorgsky's Boris Godunov bears a close resemblance to the first theme of Balakirev's Second Overture, while Borodin's In the Steppes of Central Asia begins with a dominant pedal extending over 90 bars in the upper register of the violins, a device Balakirev used in his First Overture.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242583055",
+     "n": 61,
+     "sentence": "L'ouverture de Boris Godounov de Moussorgski ressemble beaucoup au premier thème de la Deuxième ouverture de Balakirev, tandis que Dans les steppes d'Asie centrale de Borodine commence par une pédale de dominante qui s'étend sur 90 mesures dans le registre supérieur des violons, un procédé que Balakirev a utilisé dans sa Première ouverture.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Modest Mussorgsky"
+   ],
+   "matched_label": "Modest Petrovich Mussorgsky",
+   "how": "searched",
+   "dates": [
+    "March 1867"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370779281",
+     "n": 117,
+     "sentence": "He also conducted the first performance of Mussorgsky's The Destruction of Sennacherib in March 1867 and the Polonaise from Boris Godunov in April 1872.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Modest Mussorgsky",
+    "Modeste Moussorgski"
+   ],
+   "matched_label": "Modest Petrovich Mussorgsky",
+   "how": "link",
+   "dates": [
+    "1858"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370779281",
+     "n": 49,
+     "sentence": "These included Modest Mussorgsky in 1858, Nikolai Rimsky-Korsakov in November 1861 and Alexander Borodin in November or December 1862.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242583055",
+     "n": 12,
+     "sentence": "Fort de toutes ces connaissances, il gagne Saint-Pétersbourg et s'entoure d'un groupe de musiciens autodidactes comme lui qui deviendra le Groupe des Cinq composé de César Cui, Modeste Moussorgski, Alexandre Borodine et Nikolaï Rimski-Korsakov.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

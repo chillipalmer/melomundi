@@ -1,0 +1,36 @@
+{
+ "key": "Q17635809|fact|born|wd:Q60123|",
+ "musician": "Julión Álvarez",
+ "musician_qid": "Q17635809",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q60123",
+  "reason": "Claude's stage check: database check: The sentence gives La Concordia, Chiapas, so Chiapas alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q60123",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Chiapas"
+   ],
+   "matched_label": "Chiapas",
+   "how": "link",
+   "dates": [
+    "11 April 1983",
+    "11 de abril de 1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389670070",
+     "n": 1,
+     "sentence": "Julión Álvarez was born and raised in La Concordia, Chiapas, México.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

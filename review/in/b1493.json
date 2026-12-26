@@ -1,0 +1,35 @@
+{
+ "key": "Q153579|link|work_performed_by|wd:Q2322261",
+ "musician": "Stephen Sondheim",
+ "musician_qid": "Q153579",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q2322261",
+  "reason": "Claude's stage check: database check: The sentence lists performers at an unnamed event and does not say they performed Sondheim's work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q2322261",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Rob Brydon"
+   ],
+   "matched_label": "Rob Brydon",
+   "how": "link",
+   "dates": [
+    "2022"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393123513",
+     "n": 479,
+     "sentence": "Performers at the event included Helena Bonham Carter, Rob Brydon, Petula Clark, Judi Dench, Damian Lewis, Julia McKenzie, Bernadette Peters, and Imelda Staunton.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

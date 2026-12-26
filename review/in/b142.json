@@ -1,0 +1,36 @@
+{
+ "key": "Q498745|fact|born|wd:Q1649|",
+ "musician": "Barney Kessel",
+ "musician_qid": "Q498745",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1649",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Muskogee, Oklahoma, so the state alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1649",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Oklahoma"
+   ],
+   "matched_label": "Oklahoma",
+   "how": "link",
+   "dates": [
+    "1923",
+    "17 de octubre de 1923"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392821539",
+     "n": 3,
+     "sentence": "Kessel was born in Muskogee, Oklahoma in 1923 to a Jewish family.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

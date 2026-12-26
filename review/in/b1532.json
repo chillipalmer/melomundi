@@ -1,0 +1,43 @@
+{
+ "key": "Q7677221|link|played_with|wd:Q7190531",
+ "musician": "Takao Kisugi",
+ "musician_qid": "Q7677221",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q7190531",
+  "reason": "Claude's stage check: database check: The sentence lists the concert's performers and Kisugi is not among them.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q7190531",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "ピカソ"
+   ],
+   "matched_label": "Picasso",
+   "how": "link",
+   "dates": [
+    "8月31日",
+    "12月21日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 753,
+     "sentence": ": 8月31日：KACファン感謝コンサート（東京都・中野サンプラザ/出演：島津冴子、杉山佳寿子、千葉繁、島本須美、青木和代、ピカソ、南翔子、松永夏代子、成清加奈子、村下孝蔵）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
+     "n": 756,
+     "sentence": ": 12月21日：ピカソのコンサート（東京都・TOKYO FMホール）",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

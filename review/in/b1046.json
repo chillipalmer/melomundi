@@ -1,0 +1,35 @@
+{
+ "key": "Q1229856|fact|performed|wd:Q3212072|",
+ "musician": "Marie-Louise Damien",
+ "musician_qid": "Q1229856",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3212072",
+  "reason": "Claude's stage check: database check: The sentence means the Pépinière-Opéra café-concert of 1911, not the Théâtre de la Potinière, a different theatre that opened later.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3212072",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Pépinière-Opéra"
+   ],
+   "matched_label": "Théâtre de la Potinière",
+   "how": "link",
+   "dates": [
+    "1911"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 17,
+     "sentence": "À son retour d’Angleterre en 1911, elle débute comme chanteuse et commence à se produire sur la scène de cafés-concerts tels que la Pépinière-Opéra, le Petit Casino et l'Alhambra.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q973166|link|work_performed_by|wd:Q21087",
+ "musician": "Wilfrido Vargas",
+ "musician_qid": "Q973166",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q21087",
+  "reason": "Claude's stage check: database check: The sentence only says a song from his album was the basis for DJ Laz's hit, not that DJ Laz performed a work Vargas wrote.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q21087",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "DJ Laz"
+   ],
+   "matched_label": "DJ Laz",
+   "how": "link",
+   "dates": [
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391027914",
+     "n": 15,
+     "sentence": "The song from his 1983 album was the basis for the 1991 hit single, by Cuban-American rapper DJ Laz.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

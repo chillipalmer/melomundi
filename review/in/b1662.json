@@ -1,0 +1,35 @@
+{
+ "key": "Q936479|fact|born|wd:Q2220704|",
+ "musician": "Wiley",
+ "musician_qid": "Q936479",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2220704",
+  "reason": "Claude's stage check: database check: The sentence says Bow, East London, and the fact gives only East London.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2220704",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "East London"
+   ],
+   "matched_label": "East London",
+   "how": "link",
+   "dates": [
+    "19 January 1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387316989",
+     "n": 10,
+     "sentence": "Wiley was born as Richard Kylea Cowie Jr. on 19 January 1979 in Bow, East London.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

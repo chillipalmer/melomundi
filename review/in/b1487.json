@@ -1,0 +1,35 @@
+{
+ "key": "Q30587|link|played_with|wd:Q728722",
+ "musician": "Stan Getz",
+ "musician_qid": "Q30587",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q728722",
+  "reason": "Claude's stage check: database check: The sentence only says Getz discovered the trio playing in Paris, not that he played with Thomas.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q728722",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "René Thomas"
+   ],
+   "matched_label": "René Thomas",
+   "how": "link",
+   "dates": [
+    "June 1970"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391687438",
+     "n": 60,
+     "sentence": "In June 1970, he discovered the trio Eddy Louiss on Hammond organ, René Thomas on guitar, and Bernard Lubat on drums playing at the Apollo in Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

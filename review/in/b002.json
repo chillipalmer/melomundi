@@ -1,0 +1,35 @@
+{
+ "key": "Q323187|fact|performed|wd:Q184355|",
+ "musician": "Above & Beyond",
+ "musician_qid": "Q323187",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q184355",
+  "reason": "Claude's stage check: database check: The sentence says only that an event took place there and does not state that the group performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q184355",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mojave Desert"
+   ],
+   "matched_label": "Mojave Desert",
+   "how": "link",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391400629",
+     "n": 40,
+     "sentence": "The event took place in the Mojave Desert and was hosted by Sir Richard Branson and attended by Arnold Schwarzenegger.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

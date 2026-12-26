@@ -1,0 +1,33 @@
+{
+ "key": "Q1151|fact|performed|wd:Q1284|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1284",
+  "reason": "Claude's stage check: database check: Berlioz only recalls wandering in the Abruzzi; no performance is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1284",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Abruzzo"
+   ],
+   "matched_label": "Abruzzo",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391042058",
+     "n": 97,
+     "sentence": "Berlioz himself wrote that Harold in Italy drew on \"the poetic memories formed from my wanderings in Abruzzi\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q229613|fact|performed|wd:Q815569|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q815569",
+  "reason": "Claude's stage check: database check: The sentence says Bajo Belgrano, which has its own item, not the wider Belgrano.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q815569",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bajo Belgrano"
+   ],
+   "matched_label": "Belgrano",
+   "how": "link",
+   "dates": [
+    "1903"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859477",
+     "n": 49,
+     "sentence": "En 1903, siendo todavía desconocido para el público, cantó una noche para una tertulia habitual de jockeys y cuidadores de caballos de pura sangre en la confitería La Frazenda, en el Bajo Belgrano, con motivo de haberle apostado a una yegua que ganó la carrera, obteniendo una importante ganancia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

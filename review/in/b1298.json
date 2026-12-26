@@ -1,0 +1,33 @@
+{
+ "key": "Q6101288|fact|performed|wd:Q37951|",
+ "musician": "Raúl Luzzi",
+ "musician_qid": "Q6101288",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q37951",
+  "reason": "Claude's stage check: database check: The sentence says only that they travelled through cities such as Sapporo, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q37951",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sapporo"
+   ],
+   "matched_label": "Sapporo",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=165691460",
+     "n": 25,
+     "sentence": "Recorren varias ciudades tales como Osaka, Sapporo y Tokio, entre otras.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

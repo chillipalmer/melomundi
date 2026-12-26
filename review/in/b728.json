@@ -1,0 +1,35 @@
+{
+ "key": "Q5670628|fact|performed|wd:Q1201889|",
+ "musician": "Hugo Fattoruso",
+ "musician_qid": "Q5670628",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1201889",
+  "reason": "Claude's stage check: database check: The sentence means the New National Theatre Tokyo (Q1056064), not the Tokyo Opera City Tower.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1201889",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Nuevo Teatro Nacional de Tokio"
+   ],
+   "matched_label": "Tokyo Opera City Tower",
+   "how": "link",
+   "dates": [
+    "noviembre"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176032836",
+     "n": 50,
+     "sentence": "En noviembre del mismo año, Hugo volvió a Japón para representar a Uruguay en el evento La noche del Mercosur que tuvo lugar en el Nuevo Teatro Nacional de Tokio, donde actuó acompañado por el coro de niños Shinjuku-ku Shonen Shojo Gasshodan de Shinjuku.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

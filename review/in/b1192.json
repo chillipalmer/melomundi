@@ -1,0 +1,33 @@
+{
+ "key": "Q2701611|fact|performed|wd:Q212248|",
+ "musician": "Os Paralamas do Sucesso",
+ "musician_qid": "Q2701611",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q212248",
+  "reason": "Claude's stage check: database check: Sentence says Ibirapuera Stadium, the gymnasium (Q3106847), but the item is the park.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q212248",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ibirapuera Stadium"
+   ],
+   "matched_label": "Ibirapuera Park",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378466067",
+     "n": 32,
+     "sentence": "In 1988 Brazilian filmmaker Sandra Kogut directed a documentary honoring the group by sharing interviews with the musicians and their fans, and scenes of live shows at Ibirapuera Stadium in São Paulo and at Montreux, Switzerland.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

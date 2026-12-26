@@ -1,0 +1,35 @@
+{
+ "key": "Q1492998|fact|performed|wd:Q202163|",
+ "musician": "Mashina Vremeni",
+ "musician_qid": "Q1492998",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q202163",
+  "reason": "Claude's stage check: database check: The concert was on the square outside the Luzhniki sports complex, not in the stadium matched.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q202163",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Лужники"
+   ],
+   "matched_label": "Luzhniki Stadium",
+   "how": "link",
+   "dates": [
+    "31 мая 2014"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
+     "n": 377,
+     "sentence": "31 мая 2014 года на площадке перед спорткомплексом «Лужники» состоялся большой благотворительный концерт группы, приуроченный к её 45-летию.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

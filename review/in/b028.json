@@ -1,0 +1,35 @@
+{
+ "key": "Q2080507|fact|performed|wd:Q52607|",
+ "musician": "Alfredo Alcón",
+ "musician_qid": "Q2080507",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q52607",
+  "reason": "Claude's stage check: database check: The sentence says only that the play had a summer season in Mar del Plata and does not say Alcón performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q52607",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mar del Plata"
+   ],
+   "matched_label": "Mar del Plata",
+   "how": "link",
+   "dates": [
+    "2005"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175694898",
+     "n": 33,
+     "sentence": "La obra se estrenó en el Paseo La Plaza de Buenos Aires y, al año siguiente, hizo temporada de verano en Mar del Plata.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

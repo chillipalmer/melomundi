@@ -1,0 +1,35 @@
+{
+ "key": "Q487919|fact|performed|wd:Q33788|",
+ "musician": "The Sweet",
+ "musician_qid": "Q487919",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q33788",
+  "reason": "Claude's stage check: database check: New Caledonia is only a stop on the cruise; no performance there is stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q33788",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New Caledonia"
+   ],
+   "matched_label": "New Caledonia",
+   "how": "link",
+   "dates": [
+    "2014"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391242294",
+     "n": 241,
+     "sentence": "This was a cruise aboard the ship Rhapsody of the Seas which departed Sydney and took in New Caledonia and Vanuatu.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

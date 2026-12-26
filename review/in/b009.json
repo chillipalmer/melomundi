@@ -1,0 +1,59 @@
+{
+ "key": "Q2749410|link|performed_work_by|wd:Q50037",
+ "musician": "Akira Mitake",
+ "musician_qid": "Q2749410",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q50037",
+  "reason": "Claude's stage check: database check: The sentences credit Mitake only as arranger of the Culture Club song, not as its performer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q50037",
+ "facts": [
+  {
+   "role": "arranged_work_by",
+   "names_as_read": [
+    "CULTURE CLUB"
+   ],
+   "matched_label": "Culture Club",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111847812",
+     "n": 17,
+     "sentence": "* 『君は完璧さ』（日本語詞：竜真知子 作詞・作曲：CULTURE CLUB 編曲：見岳章）",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "CULTURE CLUB",
+    "カルチャー・クラブ"
+   ],
+   "matched_label": "Culture Club",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111847812",
+     "n": 17,
+     "sentence": "* 『君は完璧さ』（日本語詞：竜真知子 作詞・作曲：CULTURE CLUB 編曲：見岳章）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111847812",
+     "n": 18,
+     "sentence": "** カルチャー・クラブの『Do You Really Want To Hurt Me』のカバー。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

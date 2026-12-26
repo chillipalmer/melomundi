@@ -1,0 +1,35 @@
+{
+ "key": "Q19848|fact|performed|wd:Q202730|",
+ "musician": "Lady Gaga",
+ "musician_qid": "Q19848",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q202730",
+  "reason": "Claude's stage check: database check: The sentence says Copacabana Beach, but the item is the neighbourhood, and the beach has its own item (Q63894).",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q202730",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Copacabana Beach"
+   ],
+   "matched_label": "Copacabana",
+   "how": "link",
+   "dates": [
+    "2025"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392549105",
+     "n": 254,
+     "sentence": "The former included a free concert at Copacabana Beach, Rio de Janeiro, as part of the \"Todo Mundo no Rio\" initiative, which became the most-attended concert by a female artist with an estimated audience of around 2.1 to 2.5 million.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

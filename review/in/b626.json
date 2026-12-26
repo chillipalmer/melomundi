@@ -1,0 +1,50 @@
+{
+ "key": "Q331263|fact|born|wd:Q1925381|",
+ "musician": "Giorgos Batis",
+ "musician_qid": "Q331263",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1925381",
+  "reason": "Claude's stage check: database check: A sentence gives the birthplace as Palaia Loutra in Methana, so Methana alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1925381",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Μέθανα",
+    "Methana"
+   ],
+   "matched_label": "Methana",
+   "how": "link",
+   "dates": [
+    "1885"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11922872",
+     "n": 0,
+     "sentence": "Ο Γιώργος Μπάτης (πραγματικό όνομα: Γιώργος Τσώρος, Μέθανα, 1885 - Πειραιάς, 10 Μαρτίου 1967), γνωστός και ως Γιώργος Αμπάτης, ήταν Έλληνας μουσικός.",
+     "status": "settled"
+    },
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11922872",
+     "n": 4,
+     "sentence": "Γεννήθηκε το 1885 στα Παλαιά Λουτρά, στα Μέθανα και σε ηλικία 8 ετών μετακόμισε οικογενειακώς στον Πειραιά.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386495008",
+     "n": 1,
+     "sentence": "He was born in Methana in 1885 and moved to Piraeus when he was very young.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

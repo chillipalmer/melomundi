@@ -1,0 +1,42 @@
+{
+ "key": "Q18639928|fact|born|wd:Q11194|",
+ "musician": "Emina Zečaj",
+ "musician_qid": "Q18639928",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q11194",
+  "reason": "Claude's stage check: database check: Both sentences give Sarajevo's Old Town (Stari Grad), but the fact says only Sarajevo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11194",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Sarajevo"
+   ],
+   "matched_label": "Sarajevo",
+   "how": "link",
+   "dates": [
+    "17 March 1929"
+   ],
+   "sentences": [
+    {
+     "lang": "bs",
+     "url": "https://bs.wikipedia.org/w/index.php?oldid=3506003",
+     "n": 3,
+     "sentence": "Rođena je u bošnjačkoj porodici Avdije i Melče Ahmedhodžić u sarajevskom Starom Gradu.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1300845555",
+     "n": 2,
+     "sentence": "Emina was born in Sarajevo's Old Town, in what is today Bosnia and Herzegovina on 17 March 1929.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

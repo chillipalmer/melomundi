@@ -1,0 +1,33 @@
+{
+ "key": "Q192506|fact|lived|wd:Q3451432|",
+ "musician": "Vladimir Horowitz",
+ "musician_qid": "Q192506",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3451432",
+  "reason": "Claude's stage check: database check: The sentence says rue Kléber, but the item is rue de la Fédération, a different Paris street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3451432",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "rue Kléber"
+   ],
+   "matched_label": "rue de la Fédération",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242333196",
+     "n": 61,
+     "sentence": "Il a un petit appartement rue Kléber à Paris.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

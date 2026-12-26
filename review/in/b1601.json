@@ -1,0 +1,33 @@
+{
+ "key": "Q93346|link|performed_work_by|wd:Q731231",
+ "musician": "The Who",
+ "musician_qid": "Q93346",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q731231",
+  "reason": "Claude's stage check: database check: \"I'm the Face\" only borrowed from Harpo's song; the band is not said to have performed the song itself.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q731231",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Slim Harpo"
+   ],
+   "matched_label": "Slim Harpo",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391072928",
+     "n": 69,
+     "sentence": "The tune for \"Zoot Suit\" was \"Misery\" by the Dynamics, and \"I'm the Face\" borrowed from Slim Harpo's \"I Got Love If You Want It\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

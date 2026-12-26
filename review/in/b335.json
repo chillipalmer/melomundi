@@ -1,0 +1,40 @@
+{
+ "key": "Q272591|fact|performed|wd:Q23768|",
+ "musician": "Daddy Yankee",
+ "musician_qid": "Q272591",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q23768",
+  "reason": "Claude's stage check: database check: The sentences report only ticket sales for an announced tour, not a performance.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q23768",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Las Vegas"
+   ],
+   "matched_label": "Las Vegas",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390514681",
+     "n": 148,
+     "sentence": "The tour announcement left many fans in disbelief as it sold out in minutes in major cities like Las Vegas, Orlando, Los Angeles, New York.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176870197",
+     "n": 82,
+     "sentence": "El anuncio de la gira dejó a muchos fanáticos incrédulos ya que se agotó en minutos en las principales ciudades como Las Vegas, Orlando, Los Ángeles, Nueva York.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

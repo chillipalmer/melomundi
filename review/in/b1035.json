@@ -1,0 +1,40 @@
+{
+ "key": "Q293092|link|work_performed_by|wd:Q122852760",
+ "musician": "Marguerite Monnot",
+ "musician_qid": "Q293092",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q122852760",
+  "reason": "Claude's stage check: database check: The sentence means the singer, but the item is described as a French Resistance member and a separate item exists under the same name.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q122852760",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Annette Lajon"
+   ],
+   "matched_label": "Annette Lajon",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378807014",
+     "n": 33,
+     "sentence": "Annette Lajon had sung the song originally, and Piaf wanted to acquire the rights to perform it.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234710903",
+     "n": 17,
+     "sentence": "Chanté au début par Annette Lajon, L'étranger a été adopté par une jeune chanteuse de cabaret alors en pleine ascension, Édith Piaf, qui a fait sa connaissance par l'intermédiaire de Raymond Asso.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}
