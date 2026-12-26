@@ -6,7 +6,9 @@ Each batch: download and pin the articles (read_prepare.py), store them on branc
 read them (claude -p, on the Claude plan token), keep and commit the readings. After each commit,
 pipeline/publish.sh (identify, build, publish, deploy) starts in the background unless one is already
 running; one more runs at the end. Stops when the queue is empty, when a batch reads nothing (a usage
-limit), or when reading/stop is on the branch (pushed by hand to stop the run after the current batch).
+limit), when the plan's 7-day usage reaches reading/usage_cap (0-1, read again from the branch after every
+batch; usage that can't be read also stops the run), or when reading/stop is on the branch (pushed by hand
+to stop the run after the current batch).
 """
 import glob
 import json
@@ -43,6 +45,22 @@ def stop_requested():
     git("fetch", "-q", "origin", BRANCH)
     return subprocess.run(["git", "cat-file", "-e", f"FETCH_HEAD:reading/stop"], cwd=ROOT,
                           capture_output=True).returncode == 0
+
+
+def usage_cap():
+    """The cap on the branch now, so it can be changed while a run is going; None if there is none."""
+    git("fetch", "-q", "origin", BRANCH)
+    r = subprocess.run(["git", "show", "FETCH_HEAD:reading/usage_cap"], cwd=ROOT, capture_output=True, text=True)
+    return float(r.stdout.split()[0]) if r.returncode == 0 and r.stdout.strip() else None
+
+
+def over_cap(log):
+    """Whether the plan usage reported in Claude's log has reached the cap."""
+    week, hours, status = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", "usage.py"), log],
+                                         capture_output=True, text=True, check=True).stdout.split()
+    cap = usage_cap()
+    print(f"plan usage: 7-day {week}, 5-hour {hours}, {status}; cap {cap}", flush=True)
+    return cap is not None and (float(week) < 0 or float(week) >= cap or status == "rejected")
 
 
 def keep():
@@ -87,8 +105,9 @@ def main(size=30, most=99):
         sh("git add -A && (git commit -qm 'Articles for the next reading batch' || true)", cwd=docs)
         git("push", "-q", "origin", "HEAD:articles", cwd=docs)
         t = time.time()
+        log = os.path.join(ROOT, "output", "read_run.jsonl")
         sh(f'claude -p "$(cat <<\'EOF\'\n{PROMPT}\nEOF\n)" --model sonnet --max-turns 600 --allowedTools "{TOOLS}" '
-           f'| tail -5', check=False)
+           f'--output-format stream-json --verbose > "{log}"', check=False)
         kept = keep()
         print(f"batch {b}: {kept} of {len(files)} articles read in {int(time.time() - t)} s", flush=True)
         sh("git add curation/core_claude && (git commit -qm 'Readings: next batch' || true)")
@@ -106,6 +125,9 @@ def main(size=30, most=99):
             pending = False
         if kept == 0:
             print("nothing read in this batch (usage limit?): stopping", flush=True)
+            break
+        if over_cap(log):
+            print("the usage cap is reached, or usage can't be read: stopping", flush=True)
             break
     if publisher and publisher.wait():
         FAILED.append(publisher.returncode)
