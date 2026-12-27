@@ -11,3 +11,15 @@ role = "died"
 place = "wd:Q597"   # Lisbon
 reason = "Claude's stage check: database check: The sentence gives the parish of Coração de Jesus in Lisbon, so Lisbon alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1026670"   # Coração de Jesus
+reason = "Claude's stage check: database check: The sentence says only the fado houses of Lisbon and never names Coração de Jesus."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1026670"   # Coração de Jesus
+reason = "Claude's stage check: database check: She was born in Socorro, at the Hospital de São José, and Coração de Jesus is where she died."
+review = true

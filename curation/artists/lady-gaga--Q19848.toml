@@ -47,3 +47,9 @@ type = "played_with"
 artist = "wd:Q192668"   # Nick Cave
 reason = "Claude's stage check: database check: The soundtrack album has songs by each singer, and nothing says Gaga and Cave performed together."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q205707"   # Bradley Cooper
+reason = "Claude's stage check: database check: Bradley Cooper is plainly an actor, not a musician, despite the songs for this film."
+review = true

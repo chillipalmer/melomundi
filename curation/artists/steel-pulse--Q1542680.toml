@@ -30,3 +30,9 @@ type = "has_member"
 artist = "wd:Q16247210"   # Bleachers
 reason = "Claude's stage check: database check: The item is the band Bleachers, not the saxophonist Zem Audu."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5647672"   # Handsworth
+reason = "Claude's stage check: database check: The sentence speaks of performing in Birmingham and does not mention Handsworth."
+review = true

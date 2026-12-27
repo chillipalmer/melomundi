@@ -24,3 +24,9 @@ role = "recorded"
 place = "wd:Q60"   # New York City
 reason = "Claude's stage check: database check: The sentence says he built a studio in New York, not that he recorded there."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q106271947"   # Robert Israel
+reason = "Claude's stage check: database check: Robert Israel is a set designer, plainly not a musician."
+review = true

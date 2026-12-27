@@ -1,0 +1,14 @@
+# Matias Damásio
+artist = "wd:Q30931149"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10311020"   # João Alexandre
+reason = "Claude's stage check: database check: The item is a Brazilian composer, while the sentence means a musician in an Angolan contest."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10324868"   # Mara Maravilha
+reason = "Claude's stage check: database check: The sentence means a band called Maravilha, not the Brazilian singer Mara Maravilha."
+review = true

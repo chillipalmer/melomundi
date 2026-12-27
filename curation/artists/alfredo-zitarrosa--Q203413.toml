@@ -30,3 +30,9 @@ role = "lived"
 place = "osm:way:47259058"   # calle Dante
 reason = "Claude's stage check: database check: The street between Paullier and Requena is in Montevideo, but the point is in Greater Buenos Aires."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q862508"   # Trinidad
+reason = "Claude's stage check: database check: He spent only summer holidays in Trinidad, which is not living there."
+review = true

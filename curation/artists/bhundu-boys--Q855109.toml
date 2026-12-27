@@ -1,0 +1,14 @@
+# Bhundu Boys
+artist = "wd:Q855109"
+
+[[reject]]
+role = "based"
+place = "wd:Q147120"   # Kensal Green
+reason = "Claude's stage check: database check: The sentence says Kensal Rise, a separate area with its own item (Q124463532), not Kensal Green."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4906919"   # Biggie Tembo Jnr
+reason = "Claude's stage check: database check: The band's singer was Biggie Tembo (Rodwell Marasha, died 1995), while the item is Biggie Tembo Jnr, a different musician."
+review = true

@@ -42,3 +42,15 @@ type = "influenced_by"
 artist = "wd:Q769803"   # Fania All-Stars
 reason = "Claude's stage check: database check: The sentence says the CDs made him appreciate Puerto Rican culture, not that they influenced his music."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q41211"   # San Juan
+reason = "Claude's stage check: database check: The sentence says only that he returned to Puerto Rico and never names San Juan."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q41211"   # San Juan
+reason = "Claude's stage check: database check: The sentence says only Puerto Rico and never names San Juan."
+review = true

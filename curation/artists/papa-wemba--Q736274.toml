@@ -1,0 +1,26 @@
+# Papa Wemba
+artist = "wd:Q736274"
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2165655"   # martyrs' stadium
+reason = "Claude's stage check: database check: The sentence says he organized a festival there, not that he performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: An American tour beside a European one means the US or North America, not the whole Americas."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: Only a nickname came from Presley; the stated influence is American R&B."
+review = true

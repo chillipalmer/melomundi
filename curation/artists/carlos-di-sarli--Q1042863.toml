@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q44795"   # La Pampa Province
 reason = "Claude's stage check: database check: The sentence says he moved to Santa Rosa in La Pampa, but the fact gives only the province."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q44215"   # Santa Rosa
+reason = "Claude's stage check: database check: The sentences name the province of La Pampa, not the city of Santa Rosa."
+review = true

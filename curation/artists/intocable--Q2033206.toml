@@ -6,3 +6,9 @@ role = "based"
 place = "wd:Q1439"   # Texas
 reason = "Claude's stage check: database check: The sentence gives Zapata, Texas, so Texas alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q967558"   # Zapata
+reason = "Claude's stage check: database check: The sentence places the show in Poteet, Texas, not Zapata."
+review = true

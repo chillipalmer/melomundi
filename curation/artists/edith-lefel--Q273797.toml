@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q42735"   # Olympia
 reason = "Claude's stage check: database check: The sentence means the Olympia concert hall in Paris, not Olympia, Washington."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q160506"   # Saint-Denis
+reason = "Claude's stage check: database check: The recording was made at the Olympia in Paris, not in Saint-Denis."
+review = true

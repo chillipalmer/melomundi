@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q10333178"   # Mundo Livre S/A
 reason = "Claude's stage check: database check: The person named is Fred 04, not his band Mundo Livre S/A."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3817587"   # Fred 04
+reason = "Claude's stage check: database check: The sentence names the band Mundo Livre S/A, not its singer Fred 04."
+review = true

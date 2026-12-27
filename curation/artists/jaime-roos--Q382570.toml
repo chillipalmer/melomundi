@@ -42,3 +42,9 @@ type = "played_with"
 artist = "wd:Q1709075"   # José Carbajal
 reason = "Claude's stage check: database check: The sentence sets the group's shows beside Carbajal's own and does not say they played together."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q17"   # Japan
+reason = "Claude's stage check: database check: The sentence gives one show at the start of a World Cup held in Korea and Japan and does not say it was in Japan."
+review = true

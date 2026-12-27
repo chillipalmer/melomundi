@@ -30,3 +30,9 @@ role = "formed"
 place = "wd:Q272471"   # Matanzas
 reason = "Claude's stage check: database check: The sentence on the founding names the barrio of La Marina, so the city alone is less specific."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q115438"   # Matanzas Province
+reason = "Claude's stage check: database check: The sentence says the barrio of La Marina in the city of Matanzas, but the item is the whole province."
+review = true

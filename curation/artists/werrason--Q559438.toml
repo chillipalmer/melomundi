@@ -1,0 +1,32 @@
+# Werrason
+artist = "wd:Q559438"
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentences mean the city of Brussels, but the item is the wider Brussels metropolitan area."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q22958593"   # Akil Borneo
+reason = "Claude's stage check: database check: Akil, listed with French-scene artists in Paris, is not the Trinidadian DJ Akil Borneo."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q330564"   # La Madeleine
+reason = "Claude's stage check: database check: The concert was at La Madeleine in Brussels, but the item is the church in Paris."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q974"   # Democratic Republic of the Congo
+reason = "Claude's stage check: database check: The sentence names Kikwit as the birthplace, and the fact gives only the country."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3838"   # Kinshasa
+reason = "Claude's stage check: database check: The sentence says only that five youths practised music in Kinshasa during holidays, not that he performed there."
+review = true

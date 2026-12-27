@@ -1,0 +1,20 @@
+# Ildo Lobo
+artist = "wd:Q486879"
+
+[[reject]]
+role = "lived"
+place = "wd:Q408217"   # Santiago Island
+reason = "Claude's stage check: database check: The sentence means Santiago in Cape Verde, but the item is the island in the Galapagos."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2721003"   # Sal
+reason = "Claude's stage check: database check: The sentence gives the more specific Pedra de Lume, on Sal."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q111989"   # Sal
+reason = "Claude's stage check: database check: The sentences give the town of Pedra de Lume, and the fact says only the island of Sal."
+review = true

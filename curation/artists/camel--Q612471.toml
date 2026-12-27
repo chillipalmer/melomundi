@@ -12,3 +12,15 @@ type = "has_member"
 artist = "wd:Q325389"   # David A. Stewart
 reason = "Claude's stage check: database check: The item is the Eurythmics guitarist, not the drummer Dave Stewart who played with Camel."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q364869"   # Mel Collins
+reason = "Claude's stage check: database check: The sentence names Phil Collins as the guest percussionist, not Mel Collins."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q364869"   # Mel Collins
+reason = "Claude's stage check: database check: The sentence names Phil Collins, not Mel Collins."
+review = true

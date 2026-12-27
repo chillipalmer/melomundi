@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q1987935"   # Hitsville U.S.A.
 reason = "Claude's stage check: database check: The sentence says only that they frequented the Hitsville studio, not that they performed there."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q313013"   # Brian Wilson
+reason = "Claude's stage check: database check: Wilson is Mary Wilson of the Supremes, not Brian Wilson of the Beach Boys."
+review = true

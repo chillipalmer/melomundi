@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q7598749"   # Stanford Hall
 reason = "Claude's stage check: database check: The festival was at Stanford Hall in Leicestershire, but the item is the house in Nottinghamshire."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7598748"   # Stanford Hall, Leicestershire
+reason = "Claude's stage check: database check: The sentence only says the festival was held at Stanford Hall, not that the band performed there."
+review = true

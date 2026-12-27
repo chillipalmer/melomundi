@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q1400"   # Pennsylvania
 reason = "Claude's stage check: database check: The sentence describes holiday seasons on a farm, not a home in Pennsylvania."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q81637"   # Calvin Harris
+reason = "Claude's stage check: database check: The sentence names Emmylou Harris, but the item is Calvin Harris."
+review = true

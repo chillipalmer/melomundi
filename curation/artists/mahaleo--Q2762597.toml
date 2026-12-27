@@ -1,0 +1,26 @@
+# Mahaleo
+artist = "wd:Q2762597"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q135426298"   # Nono la Grinta
+reason = "Claude's stage check: database check: The member is Nono (Rakotobe Andrianabelina) of Mahaleo, not the French rapper Nono la Grinta."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The Olympia is the Paris concert hall, not the city of Olympia in Washington."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q160451"   # Luigi Nono
+reason = "Claude's stage check: database check: Nono is Andrianabela Rakotobe of Mahaleo, not the Italian composer Luigi Nono."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2852604"   # Antanimena
+reason = "Claude's stage check: database check: The sentence means a neighbourhood of Antananarivo, but the item is a place in Atsimo-Andrefana in the southwest."
+review = true

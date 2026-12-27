@@ -1,0 +1,26 @@
+# Daddy Lumba
+artist = "wd:Q5208021"
+
+[[reject]]
+role = "died"
+place = "wd:Q3761"   # Accra
+reason = "Claude's stage check: database check: The sentence places the death at The Bank Hospital in Cantonments, so Accra alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q20119837"   # Atimatim
+reason = "Claude's stage check: database check: The sentence means the Atimatim in Kumasi, but the matched item's coordinates lie about 150 km away in the Eastern Region."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q182059"   # Kumasi
+reason = "Claude's stage check: database check: The sentence places his residence in Atimatim, but the fact says only Kumasi."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q25999591"   # Ofori Amponsah
+reason = "Claude's stage check: database check: The sentence only says they met and that Amponsah was looking for a producer, not that they worked together."
+review = true

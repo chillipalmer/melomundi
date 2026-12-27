@@ -72,3 +72,21 @@ role = "performed"
 place = "wd:Q193740"   # Live Aid
 reason = "Claude's stage check: database check: They played the Philadelphia show, but the match is the Live Aid event placed at Wembley, London."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q272012"   # Eddie Van Halen
+reason = "Claude's stage check: database check: Van Halen were only the opening act, and the sentence means the band rather than Eddie Van Halen."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5576916"   # Godspeed
+reason = "Claude's stage check: database check: Godspeed only shared the tour bill, which is not playing together."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q272012"   # Eddie Van Halen
+reason = "Claude's stage check: database check: The list names bands, so Van Halen means the band, not Eddie Van Halen the person."
+review = true

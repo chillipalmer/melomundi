@@ -24,3 +24,15 @@ role = "lived"
 place = "wd:Q550"   # avenue des Champs-Élysées
 reason = "Claude's stage check: database check: The home was the Champs-Elysées building in Copacabana, not the avenue in Paris."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3375901"   # Avenida Atlântica
+reason = "Claude's stage check: database check: The venue was in Copacabana, and the sentence never mentions Avenida Atlântica."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3375901"   # Avenida Atlântica
+reason = "Claude's stage check: database check: The academy was on rua Sá Ferreira in Copacabana, not Avenida Atlântica."
+review = true

@@ -1,0 +1,20 @@
+# Abdel Aziz El Mubarak
+artist = "wd:Q307758"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6893148"   # Mohammed Jabarah
+reason = "Claude's stage check: database check: The item is a Kuwaiti-Canadian terrorist, not the musician who shared the album."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q20407776"   # Thunā'i al-'Āṣima
+reason = "Claude's stage check: database check: The melody is by Al-Sunni Al-Dawi himself, but the item is the duo Thuna'i al-Asima."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6893148"   # Mohammed Jabarah
+reason = "Claude's stage check: database check: The item is a Kuwaiti-Canadian terrorist, not the Sudanese singer who shared the album."
+review = true

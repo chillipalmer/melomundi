@@ -12,3 +12,9 @@ type = "work_performed_by"
 artist = "wd:Q535547"   # Václav Talich
 reason = "Claude's stage check: database check: The sentence names the Talich Quartet, but the item is the conductor Václav Talich."
 review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q1979728"   # Talich Quartet
+reason = "Claude's stage check: database check: The sentence means the conductor Václav Talich, not the Talich Quartet."
+review = true

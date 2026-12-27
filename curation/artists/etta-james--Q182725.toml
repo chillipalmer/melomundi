@@ -18,3 +18,9 @@ type = "related"
 artist = "wd:Q188969"   # B. B. King
 reason = "Claude's stage check: database check: Going steady as a teenager is a romance, not a spouse or partner, so it is not a family link."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q726315"   # Johnny Otis
+reason = "Claude's stage check: database check: One sentence says only that Otis wanted the song recorded, and the other concerns Otis Redding, not Johnny Otis."
+review = true

@@ -72,3 +72,9 @@ role = "performed"
 place = "wd:Q507065"   # Smallingerland
 reason = "Claude's stage check: database check: The sentence names the town of Drachten, but the match is the wider municipality of Smallingerland."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: Roma here is a theatre in the Buenos Aires area, not the city of Rome."
+review = true

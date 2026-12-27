@@ -12,3 +12,9 @@ role = "performed"
 place = "wd:Q1257195"   # Capitólio
 reason = "Claude's stage check: database check: The Capitólio meant is the venue in Lisbon, not the town in Brazil."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10378812"   # Teatro Capitólio
+reason = "Claude's stage check: database check: The sentence reports the cost of a concert at the Capitólio but does not say Moura performed."
+review = true

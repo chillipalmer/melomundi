@@ -89,3 +89,9 @@ role = "performed"
 place = "wd:Q202163"   # Luzhniki Stadium
 reason = "Claude's stage check: database check: The concert was on the square outside the Luzhniki sports complex, not in the stadium matched."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q179387"   # Pechora
+reason = "Claude's stage check: database check: The sentence reports only an offer to perform in Pechora, not a performance."
+review = true

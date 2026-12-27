@@ -1,0 +1,14 @@
+# Magic System
+artist = "wd:Q1663028"
+
+[[reject]]
+role = "performed"
+place = "wd:Q323399"   # Gravelines
+reason = "Claude's stage check: database check: The sentence names Petit-Fort-Philippe, a locality in Gravelines, and the fact gives only Gravelines."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q359026"   # Tino Rossi
+reason = "Claude's stage check: database check: Tino is a member of the Ivorian group, not the Corsican singer Tino Rossi."
+review = true

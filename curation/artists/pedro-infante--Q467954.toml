@@ -24,3 +24,9 @@ type = "played_with"
 artist = "wd:Q951330"   # Luis Aguilar
 reason = "Claude's stage check: database check: Aguilar is named only as co-star of the film, with no statement that they sang or played together."
 review = true
+
+[[reject]]
+role = "lived"
+place = "osm:way:1419664284"   # Avenida Itzáes #587
+reason = "Claude's stage check: database check: The address is that of a hotel with a gallery about him, and no home is stated there."
+review = true

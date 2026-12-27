@@ -18,3 +18,9 @@ type = "work_performed_by"
 artist = "wd:Q1550716"   # Robert Randolph & The Family Band
 reason = "Claude's stage check: database check: The sentence means Robert Randolph himself, who has his own item, but the match is his Family Band."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q30"   # United States
+reason = "Claude's stage check: database check: The sentence is about Sly Stone touring with various backup acts, not the group."
+review = true

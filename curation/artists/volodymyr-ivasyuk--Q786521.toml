@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q12102972"   # Levko Dutkіvsky
 reason = "Claude's stage check: database check: The sentence names the ensemble Smerichka, but the item is the individual composer Levko Dutkivsky."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4424332"   # Q4424332
+reason = "Claude's stage check: database check: The sentence says only that he co-operated with Smerichka, not that he performed with them."
+review = true

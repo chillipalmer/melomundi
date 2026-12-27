@@ -18,3 +18,15 @@ type = "has_member"
 artist = "wd:Q238822"   # Thorns
 reason = "Claude's stage check: database check: The sentence means the guitarist Snorre W. Ruch, but the item is his band Thorns."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q370323"   # Jan Axel Blomberg
+reason = "Claude's stage check: database check: Hellhammer here is the Swiss band in a list of bands, not Mayhem's own drummer."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2255817"   # Snorre Westvold Ruch
+reason = "Claude's stage check: database check: The sentence calls Ruch an additional session musician for the album, not a member."
+review = true

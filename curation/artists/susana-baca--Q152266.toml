@@ -43,3 +43,9 @@ role = "lived"
 place = "wd:Q3824798"   # San Luis
 reason = "Claude's stage check: database check: The sentence places her house more specifically in the locality of Santa Bárbara, within San Luis de Cañete."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1431156"   # Cañete Province
+reason = "Claude's stage check: database check: The sentence says Santa Bárbara, Cañete, so the province alone is less specific than stated."
+review = true

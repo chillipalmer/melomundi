@@ -1,0 +1,14 @@
+# Miriam Makeba
+artist = "wd:Q146256"
+
+[[reject]]
+role = "lived"
+place = "wd:Q49243"   # Riverside
+reason = "Claude's stage check: database check: Her grandmother's Riverside is in South Africa, not Riverside, California."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q7338634"   # Riverside Township
+reason = "Claude's stage check: database check: The sentence means a township outside Pretoria, not Riverside Township in Illinois."
+review = true

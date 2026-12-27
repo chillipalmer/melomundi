@@ -1,0 +1,26 @@
+# Richard Bona
+artist = "wd:Q25679"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q985460"   # Pat Metheny Group
+reason = "Claude's stage check: database check: The sentence only says he toured with the group, not that he was a member."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1009"   # Cameroon
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Minta, so Cameroon alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q259254"   # Bon Jovi
+reason = "Claude's stage check: database check: Jovi here is the Cameroonian rapper, not the band Bon Jovi."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q211136"   # Jaco Pastorius
+reason = "Claude's stage check: database check: The sentence names the Jaco Pastorius Big Band, a group, not Pastorius himself playing with Bona."
+review = true

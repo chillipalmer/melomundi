@@ -36,3 +36,9 @@ role = "performed"
 place = "wd:Q41428"   # Rio de Janeiro
 reason = "Claude's stage check: database check: The shows were at Vivo Rio in the city of Rio de Janeiro, but the item is the state."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q10392213"   # Vivo Rio
+reason = "Claude's stage check: database check: The recording was made at the venue Olimpo, not at Vivo Rio."
+review = true

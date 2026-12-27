@@ -42,3 +42,9 @@ type = "related"
 artist = "wd:Q1691444"   # Joe Guy
 reason = "Claude's stage check: database check: Joe Guy is described only as a lover she became involved with, not a spouse or partner, so he is not family."
 review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q320065"   # Artie Shaw
+reason = "Claude's stage check: database check: She joined Shaw's band, but the item is the person Artie Shaw, not a band."
+review = true

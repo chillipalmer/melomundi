@@ -1,0 +1,14 @@
+# Baaba Maal
+artist = "wd:Q684021"
+
+[[reject]]
+role = "performed"
+place = "wd:Q128468"   # Wembley Stadium
+reason = "Claude's stage check: database check: The 1996 show was at the old Wembley Stadium (Q43279), not the present stadium that replaced it."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3269062"   # Lycee Francais Charles de Gaulle
+reason = "Claude's stage check: database check: The sentence means a lycée in Senegal, not the French school in London."
+review = true

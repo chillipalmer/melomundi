@@ -6,3 +6,9 @@ type = "has_member"
 artist = "wd:Q105460"   # John Denver
 reason = "Claude's stage check: database check: The sentence names bassist Dick Kniss, not John Denver."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q110566543"   # Dick Kniss
+reason = "Claude's stage check: database check: The sentence says the song was written by John Denver, not Dick Kniss."
+review = true

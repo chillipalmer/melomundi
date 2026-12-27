@@ -18,3 +18,9 @@ role = "lived"
 place = "osm:way:24288791"   # calle Alfarería
 reason = "Claude's stage check: database check: The coordinates are in Madrid, not on the calle Alfarería in Triana, Seville, and the house number 89 is missing."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q122803786"   # Calle Alfarería, Seville
+reason = "Claude's stage check: database check: The sentence gives the house at number 89, Calle Alfarería, and the fact gives only the street."
+review = true

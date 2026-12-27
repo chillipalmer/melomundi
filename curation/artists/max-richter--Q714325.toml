@@ -30,3 +30,15 @@ role = "lived"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence says Islington, London, so London alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q125163"   # Islington
+reason = "Claude's stage check: database check: The sentence names the Barbican, which is in the City of London, not Islington."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q125163"   # Islington
+reason = "Claude's stage check: database check: The sentence places the Royal Academy of Music in London and never mentions Islington."
+review = true

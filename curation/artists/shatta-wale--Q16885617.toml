@@ -1,0 +1,14 @@
+# Shatta Wale
+artist = "wd:Q16885617"
+
+[[reject]]
+role = "born"
+place = "wd:Q3761"   # Accra
+reason = "Claude's stage check: database check: The sentence names Korle Gonno and the Police Hospital, so Accra alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1121950"   # The O2
+reason = "Claude's stage check: database check: The sentence names the venue Indigo at The O2, but the item is the whole O2 district."
+review = true

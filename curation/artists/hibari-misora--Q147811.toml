@@ -1,0 +1,8 @@
+# Hibari Misora
+artist = "wd:Q147811"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q11287200"   # Iruka
+reason = "Claude's stage check: database check: The sentence only says Iruka made a version of the song, not that Hibari Misora wrote it."
+review = true

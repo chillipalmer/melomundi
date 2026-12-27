@@ -36,3 +36,9 @@ role = "lived"
 place = "wd:Q23154"   # Bristol
 reason = "Claude's stage check: database check: The sentence names the suburb of St. Andrews, so Bristol alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q129397251"   # St Andrews, Bristol
+reason = "Claude's stage check: database check: The sentence is about a charity football match in Bristol, not a musical performance in St Andrews."
+review = true

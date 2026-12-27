@@ -1,0 +1,14 @@
+# Mafikizolo
+artist = "wd:Q3843061"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q804260"   # Black Uhuru
+reason = "Claude's stage check: database check: The sentence means the South African group Uhuru, not the Jamaican Black Uhuru."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q804260"   # Black Uhuru
+reason = "Claude's stage check: database check: The Uhuru featured on \"Khona\" is the South African group, not the Jamaican reggae band Black Uhuru."
+review = true

@@ -84,3 +84,21 @@ type = "influenced"
 artist = "wd:Q1225"   # Bruce Springsteen
 reason = "Claude's stage check: database check: Costello's critical comments, not his music, are said to have prompted Springsteen's darker songs."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3495342"   # St Mary's Hospital
+reason = "Claude's stage check: database check: The sentences speak of London clubs and pubs, not of St Mary's Hospital."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3740854"   # Everton
+reason = "Claude's stage check: database check: The sentences place his performances in and around Liverpool and never mention Everton."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3740854"   # Everton
+reason = "Claude's stage check: database check: The sentences only say Liverpool and do not name Everton."
+review = true

@@ -1,0 +1,20 @@
+# Sarkodie
+artist = "wd:Q7424230"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7654075"   # Sway Calloway
+reason = "Claude's stage check: database check: The Sway on this Ghanaian rap album is the British rapper Sway (Q2372231), not the American journalist Sway Calloway."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7727222"   # The Composers Quartet
+reason = "Claude's stage check: database check: The item is an American string quartet, not the band The Composers that backed Sarkodie in London."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7654075"   # Sway Calloway
+reason = "Claude's stage check: database check: Sway on a Ghanaian rap album is most likely the British-Ghanaian rapper Sway DaSafo, not Sway Calloway."
+review = true

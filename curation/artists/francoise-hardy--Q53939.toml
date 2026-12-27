@@ -78,3 +78,15 @@ type = "work_arranged_by"
 artist = "wd:Q1382688"   # Saint-Preux
 reason = "Claude's stage check: database check: Saint-Preux is named as an arranger on the album, but the sentence does not say he arranged a work written by Hardy."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q275118"   # 9th arrondissement of Paris
+reason = "Claude's stage check: database check: The sentence says only Paris, not the 9th arrondissement, and the study was astrology, not music."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q275118"   # 9th arrondissement of Paris
+reason = "Claude's stage check: database check: The sentences say only Paris; nothing in them places the death in the 9th arrondissement."
+review = true

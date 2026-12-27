@@ -1,0 +1,8 @@
+# Orchestra Marrabenta Star de Moçambique
+artist = "wd:Q18960277"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16296"   # Patrick Stewart
+reason = "Claude's stage check: database check: The item is the actor Patrick Stewart, not the band's percussionist called Stewart."
+review = true

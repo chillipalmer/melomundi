@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q23083"   # West Yorkshire
 reason = "Claude's stage check: database check: The sentence places the show at the variety club in Batley, so West Yorkshire is less specific than what it states."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2914843"   # Maroubra
+reason = "Claude's stage check: database check: The concert was in the Olympic Stadium in Sydney, which is not in Maroubra."
+review = true

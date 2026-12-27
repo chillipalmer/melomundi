@@ -1,0 +1,14 @@
+# Siti binti Saad
+artist = "wd:Q1775216"
+
+[[reject]]
+role = "lived"
+place = "wd:Q844417"   # Stone Town
+reason = "Claude's stage check: database check: The sentence says Zanzibar Town, the whole city, but the item is only its old quarter."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4358038"   # Ali Muhsin al-Barwani
+reason = "Claude's stage check: database check: Her teacher Muhsin Ali is a different man from the politician al-Barwani, born in 1919."
+review = true

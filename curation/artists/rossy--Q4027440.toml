@@ -1,0 +1,20 @@
+# Rossy
+artist = "wd:Q4027440"
+
+[[reject]]
+role = "performed"
+place = "wd:Q125732018"   # Mahamasina
+reason = "Claude's stage check: database check: The item is a town in Ambilobe in northern Madagascar, not the Mahamasina quarter of Antananarivo with the École Sainte Famille."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q291908"   # île-Grande
+reason = "Claude's stage check: database check: \"La Grande Ile\" here means Madagascar, not the Breton island of Île-Grande."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2129178"   # Mahamasina Municipal Stadium
+reason = "Claude's stage check: database check: The sentences only locate an arts centre in the stadium complex and state no post held by Rossy at the stadium."
+review = true

@@ -30,3 +30,9 @@ role = "born"
 place = "wd:Q23140"   # Warwickshire
 reason = "Claude's stage check: database check: The sentence names Marston Green as the birthplace, and the fact gives only the county of Warwickshire."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2264949"   # Halford
+reason = "Claude's stage check: database check: Halford was only an opening act on the same bill, which is not playing together."
+review = true

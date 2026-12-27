@@ -60,3 +60,9 @@ type = "played_with"
 artist = "wd:Q75579"   # Edith Peters
 reason = "Claude's stage check: database check: The sentence names the trio The Peters Sisters, which has its own item, but the match is the single member Edith Peters."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q29018050"   # The Peters Sisters
+reason = "Claude's stage check: database check: They were only other acts on the same concert bill, which is not playing together."
+review = true

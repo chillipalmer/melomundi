@@ -24,3 +24,15 @@ role = "born"
 place = "wd:Q1335"   # Montevideo
 reason = "Claude's stage check: database check: The sentences state the Palermo neighborhood of Montevideo, and the fact gives only the city."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q984385"   # Palermo
+reason = "Claude's stage check: database check: The sentence says the record was made in Montevideo and never names the Palermo neighbourhood."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q984385"   # Palermo
+reason = "Claude's stage check: database check: The sentences name the Teatro Solís and Espacio Guambia in Montevideo, never the Palermo neighbourhood."
+review = true

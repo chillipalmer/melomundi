@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q3302436"   # Ralph Stanley
 reason = "Claude's stage check: database check: The sentence names the Clinch Mountain Boys, but the match is Ralph Stanley, who is not named."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q98639301"   # The Clinch Mountain Boys
+reason = "Claude's stage check: database check: They were only on the same bill, which is not playing together."
+review = true

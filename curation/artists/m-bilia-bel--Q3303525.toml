@@ -1,0 +1,26 @@
+# M'bilia Bel
+artist = "wd:Q3303525"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q7333839"   # Rigo Star
+reason = "Claude's stage check: database check: The sentence says Rigo Star composed Désolé himself, so it is not her work that he arranged."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5755105"   # Museo de Oro Tairona
+reason = "Claude's stage check: database check: The sentence means Plaza de la Aduana in Cartagena, not a gold museum in Santa Marta."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q801480"   # Stratford railway station
+reason = "Claude's stage check: database check: The performance was at the Upper Cut Club in Stratford, but the item is the railway station."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3078952"   # Gombe
+reason = "Claude's stage check: database check: The sentence names the venue Halle de la Gombe, but the item is the whole commune of Gombe."
+review = true

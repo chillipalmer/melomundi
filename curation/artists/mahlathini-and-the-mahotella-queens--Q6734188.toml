@@ -1,0 +1,14 @@
+# Mahlathini and the Mahotella Queens
+artist = "wd:Q6734188"
+
+[[reject]]
+role = "based"
+place = "wd:Q258"   # South Africa
+reason = "Claude's stage check: database check: The sentence names Johannesburg, South Africa, so South Africa alone is less specific than what it states."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, held several miles away, but the item is the town."
+review = true

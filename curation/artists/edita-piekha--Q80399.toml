@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q2191"   # Leningrad Oblast
 reason = "Claude's stage check: database check: The sentence names the village of Severnaya Samarka, but the fact gives only the whole Leningrad Oblast."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4096922"   # Aleksandr Bronevitsky
+reason = "Claude's stage check: database check: The sentence only says she met Bronevitsky, not that they played together."
+review = true

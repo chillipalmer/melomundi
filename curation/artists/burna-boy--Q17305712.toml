@@ -1,0 +1,14 @@
+# Burna Boy
+artist = "wd:Q17305712"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q108489502"   # Chloe Bailey
+reason = "Claude's stage check: database check: The sentence reports only rumours of a relationship, not a spouse or partner."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2062030"   # Southern Nigeria Protectorate
+reason = "Claude's stage check: database check: The sentence means the south of modern Nigeria, but the item is the colonial protectorate of 1900-1914."
+review = true

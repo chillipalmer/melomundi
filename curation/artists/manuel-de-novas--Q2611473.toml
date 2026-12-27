@@ -1,0 +1,14 @@
+# Manuel de Novas
+artist = "wd:Q2611473"
+
+[[reject]]
+role = "lived"
+place = "wd:Q112031"   # São Vicente
+reason = "Claude's stage check: database check: The sentences say he lived in Mindelo, which is more specific than the island of São Vicente."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q440127"   # Rui Machado
+reason = "Claude's stage check: database check: The matched item is the Portuguese tennis player Rui Machado, not the songwriter."
+review = true

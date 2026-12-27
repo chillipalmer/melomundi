@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q1486"   # Buenos Aires
 reason = "Claude's stage check: database check: The sentence says he was born in the Almagro neighbourhood, but the fact gives only Buenos Aires."
 review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q2064433"   # Almagro
+reason = "Claude's stage check: database check: The sentences say a clinic in Buenos Aires and never name Almagro."
+review = true

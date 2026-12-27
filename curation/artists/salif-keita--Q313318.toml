@@ -1,0 +1,20 @@
+# Salif Keita
+artist = "wd:Q313318"
+
+[[reject]]
+role = "performed"
+place = "wd:Q21"   # England
+reason = "Claude's stage check: database check: The sentence names Charlton Park, so England alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2746097"   # Fana
+reason = "Claude's stage check: database check: The concert was in Fana, Mali, but the item is a place in Norway."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q912"   # Mali
+reason = "Claude's stage check: database check: The sentence gives the town of Fana, but the fact says only Mali."
+review = true

@@ -54,3 +54,15 @@ role = "performed"
 place = "wd:Q256347"   # Birdland
 reason = "Claude's stage check: database check: The sentence mentions a recording session at Birdland, which supports recorded rather than performed."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q348477"   # Gil Evans
+reason = "Claude's stage check: database check: The Evans with an impressionistic approach to piano is Bill Evans, not Gil Evans."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q353943"   # John Lewis
+reason = "Claude's stage check: database check: The sentence credits John Lewis only with arrangements, which is not collaboration."
+review = true

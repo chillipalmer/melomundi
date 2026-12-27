@@ -24,3 +24,9 @@ role = "recorded"
 place = "wd:Q771"   # Massachusetts
 reason = "Claude's stage check: database check: The sentence says Cambridge, Massachusetts, and the fact gives only Massachusetts."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q985543"   # Grenada
+reason = "Claude's stage check: database check: The sentence says he was raised in Avalon, Mississippi, not Grenada."
+review = true

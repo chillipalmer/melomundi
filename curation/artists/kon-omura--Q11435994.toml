@@ -18,3 +18,27 @@ role = "performed"
 place = "wd:Q751156"   # HEP
 reason = "Claude's stage check: database check: The Kitano Theatre was a cinema and stage in Umeda, while the item is the later HEP shopping mall."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11577550"   # Tōru Yuri
+reason = "Claude's stage check: database check: Toru Yuri was an actor guesting on one theme song, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11632912"   # Kan'ichi Tani
+reason = "Claude's stage check: database check: Kan'ichi Tani was an actor guesting on television theme songs, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11383124"   # Shunji Sayama
+reason = "Claude's stage check: database check: Shunji Sayama is a comic actor in the film's cast, not a musician."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11584905"   # Kin Ishii
+reason = "Claude's stage check: database check: Kin Ishii was a comic actor sharing one programme's theme song, plainly not a musician."
+review = true

@@ -61,3 +61,9 @@ type = "performed_work_by"
 artist = "wd:Q254"   # Wolfgang Amadeus Mozart
 reason = "Claude's stage check: database check: The only sentence is the composer's bare name, which does not state that she performed his work."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q10583424"   # The Metropolitan Opera
+reason = "Claude's stage check: database check: The sentence names the opera house building, but the item is the opera company."
+review = true

@@ -185,3 +185,15 @@ role = "performed"
 place = "wd:Q681144"   # Zepp
 reason = "Claude's stage check: database check: The sentences mean Zepp Nagoya and Zepp Sendai, but the item is the whole chain, placed in Sapporo."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q11457706"   # Terry & Blue Jeans
+reason = "Claude's stage check: database check: The sentence says he liked listening to the band's instrumentals, not that they influenced his music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11351964"   # Virgin VS
+reason = "Claude's stage check: database check: They were only on the same festival bill, which is not playing together."
+review = true

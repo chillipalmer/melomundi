@@ -1,0 +1,8 @@
+# Getatchew Mekurya
+artist = "wd:Q2740796"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q6588215"   # Israel Police Orchestra
+reason = "Claude's stage check: database check: The orchestra is the Ethiopian Police Orchestra in Addis Ababa, not the Israeli one."
+review = true

@@ -24,3 +24,9 @@ role = "born"
 place = "wd:Q272747"   # La Guajira Department
 reason = "Claude's stage check: database check: The sentences give the town of Barrancas, and the fact says only La Guajira."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q739"   # Colombia
+reason = "Claude's stage check: database check: The sentence names Barrancas, La Guajira, so Colombia alone is less specific than stated."
+review = true

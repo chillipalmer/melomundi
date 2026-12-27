@@ -12,3 +12,15 @@ role = "lived"
 place = "wd:Q8678"   # Rio de Janeiro
 reason = "Claude's stage check: database check: The sentence names Itaipava as the place they moved to, while the fact gives only the city of Rio de Janeiro."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3155835"   # Itaipava
+reason = "Claude's stage check: database check: The sentences speak of shows in the city of Rio de Janeiro, not Itaipava in Petrópolis."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q3155835"   # Itaipava
+reason = "Claude's stage check: database check: The sentence gives the RCA studio in Rio de Janeiro, not Itaipava."
+review = true

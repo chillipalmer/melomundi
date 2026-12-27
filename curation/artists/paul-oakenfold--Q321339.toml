@@ -42,3 +42,9 @@ type = "arranged_work_by"
 artist = "wd:Q11975"   # Britney Spears
 reason = "Claude's stage check: database check: He remixed a hit she sang, and the sentences do not say she wrote it."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q30"   # United States
+reason = "Claude's stage check: database check: The sentence only describes where a festival took place and does not say Oakenfold performed."
+review = true

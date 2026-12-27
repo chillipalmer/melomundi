@@ -24,3 +24,15 @@ role = "recorded"
 place = "wd:Q1439"   # Texas
 reason = "Claude's stage check: database check: The sentence says San Benito, Texas, and the fact gives only Texas."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q981827"   # San Benito
+reason = "Claude's stage check: database check: The sentence says he learned around Bishop, Texas, not San Benito."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q981827"   # San Benito
+reason = "Claude's stage check: database check: The sentence says he was raised in La Paloma, Texas, not San Benito."
+review = true

@@ -49,3 +49,15 @@ role = "performed"
 place = "wd:Q219330"   # Pietrasanta
 reason = "Claude's stage check: database check: The sentence says Marina di Pietrasanta, a separate seaside locality, but the item is the whole comune of Pietrasanta."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q247435"   # Alberto Lupo
+reason = "Claude's stage check: database check: Lupo is a film and television actor with one duet, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3638023"   # Benedetta Mazzini
+reason = "Claude's stage check: database check: Benedetta Mazzini is an actress who only sang a duet with her, not a musician."
+review = true

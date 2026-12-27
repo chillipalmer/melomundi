@@ -114,3 +114,9 @@ type = "played_with"
 artist = "wd:Q12882747"   # Panagiotis Petrakis
 reason = "Claude's stage check: database check: The sentence only says Petrakis co-starred in an acting role; no singing or playing together is stated."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q915915"   # Goin’ Through
+reason = "Claude's stage check: database check: The song features the lead singer of Goin' Through, not the band."
+review = true

@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q1183"   # Puerto Rico
 reason = "Claude's stage check: database check: A source sentence states San Juan, Puerto Rico, so the fact is less specific than the source."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q41211"   # San Juan
+reason = "Claude's stage check: database check: The sentence says only Puerto Rico and does not name San Juan."
+review = true

@@ -1,0 +1,14 @@
+# Orchestra Super Mazembe
+artist = "wd:Q7100247"
+
+[[reject]]
+role = "formed"
+place = "wd:Q3503"   # Congo River
+reason = "Claude's stage check: database check: The sentence means the country Congo (later Zaire), but the item is the Congo River."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q104834120"   # Lovy Elias
+reason = "Claude's stage check: database check: The singer who left the band in 1981 is the elder Lovy Longomba, not his son Lovy Elias."
+review = true

@@ -6,3 +6,15 @@ type = "member_of"
 artist = "wd:Q6978793"   # National Symphony Orchestra
 reason = "Claude's stage check: database check: The item is Peru's National Symphony Orchestra, while the sentence means the Argentine one."
 review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2590062"   # Mariano Mores
+reason = "Claude's stage check: database check: Mariano Mores is a person in a bare list of names, not a band the sentence says he belonged to."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q172505"   # Astor Piazzolla
+reason = "Claude's stage check: database check: The sentence is a bare list of names, and Piazzolla is a person, not a band he could be a member of."
+review = true

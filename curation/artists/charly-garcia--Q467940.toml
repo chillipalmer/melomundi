@@ -96,3 +96,9 @@ role = "performed"
 place = "wd:Q19960845"   # Libertad Palace, Domingo Faustino Sarmiento Cultural Center
 reason = "Claude's stage check: database check: The centre celebrated García's birthday with music, but the sentence does not say he performed."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q194333"   # Billy Joel
+reason = "Claude's stage check: database check: The Billy who produced the disc and had them sign a contract is the Argentine rock producer Billy Bond, not Billy Joel."
+review = true

@@ -12,3 +12,15 @@ role = "lived"
 place = "wd:Q2016119"   # Wahiawa
 reason = "Claude's stage check: database check: Strait was stationed at Schofield Barracks, which is only adjacent to Wahiawa."
 review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q101050912"   # Bob Wills & His Texas Playboys
+reason = "Claude's stage check: database check: The sentence names the singer Bob Wills, but the item is his band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q101050912"   # Bob Wills & His Texas Playboys
+reason = "Claude's stage check: database check: The band only opened for the Texas Playboys, which is not playing with them."
+review = true

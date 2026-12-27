@@ -6,3 +6,15 @@ role = "born"
 place = "wd:Q176"   # Quebec
 reason = "Claude's stage check: database check: The sentence says Newport, Quebec, and the fact gives only Quebec."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3339134"   # Newport
+reason = "Claude's stage check: database check: None of the sentences names Newport; they speak of tours across Quebec."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3339134"   # Newport
+reason = "Claude's stage check: database check: The sentence says she lived in Montreal, not Newport."
+review = true

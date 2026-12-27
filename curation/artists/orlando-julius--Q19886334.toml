@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q3509424"   # Ijebu-Jesa
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387283807", quote = "In 2019 or 2020, Julius moved to Ijebu-Jesa with his wife, Latoya Ekemode." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q246594"   # Hugh Masekela
+reason = "Claude's stage check: database check: The sentence only says Masekela attended a rehearsal, not that they worked together."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says he went to London to collaborate, not that he recorded there."
+review = true

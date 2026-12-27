@@ -24,3 +24,27 @@ role = "performed"
 place = "wd:Q4384447"   # Universidade Federal de São Paulo
 reason = "Claude's stage check: database check: The show was produced for the school's students, and the sentence does not say it took place at the school."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3368397"   # Passo d'Areia
+reason = "Claude's stage check: database check: The sentences say she was born at a hospital in Porto Alegre and do not mention Passo d'Areia."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3368397"   # Passo d'Areia
+reason = "Claude's stage check: database check: The sentence gives the more specific Vila do IAPI, within Passo d'Areia."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q3368397"   # Passo d'Areia
+reason = "Claude's stage check: database check: The sentence says she worked in radio in Porto Alegre and does not mention the Passo d'Areia neighbourhood."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3368397"   # Passo d'Areia
+reason = "Claude's stage check: database check: The sentences place her singing in Porto Alegre and never mention Passo d'Areia."
+review = true

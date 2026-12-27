@@ -36,3 +36,9 @@ role = "lived"
 place = "wd:Q1486"   # Buenos Aires
 reason = "Claude's stage check: database check: The sentence says he lived in Villa Ballester, and the fact gives only Buenos Aires."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2226347"   # Villa Ballester
+reason = "Claude's stage check: database check: The sentence means the Teatro Colón in the city of Buenos Aires, not Villa Ballester."
+review = true

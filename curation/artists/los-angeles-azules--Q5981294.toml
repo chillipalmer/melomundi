@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q753529"   # Yankee Stadium
 reason = "Claude's stage check: database check: The item is the stadium opened in 2009, but the 2004 show was at the old Yankee Stadium (Q675214)."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q60130"   # Veracruz
+reason = "Claude's stage check: database check: The sentence lists cities, so it means the city of Veracruz, not the state matched here."
+review = true

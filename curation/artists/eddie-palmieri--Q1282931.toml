@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q581044"   # Lincoln Center
 reason = "Claude's stage check: database check: The sentence names Avery Fisher Hall, a more specific venue than Lincoln Center."
 review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q11299"   # Manhattan
+reason = "Claude's stage check: database check: The sentence says only the New York City public school system and never mentions Manhattan."
+review = true

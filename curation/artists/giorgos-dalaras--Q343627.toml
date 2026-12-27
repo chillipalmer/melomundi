@@ -168,3 +168,9 @@ type = "collaborated"
 artist = "wd:Q12880379"   # Manos Eleutheriou
 reason = "Claude's stage check: database check: Eleutheriou only wrote the lyrics Dalaras sings, which is performed_work_by and not collaborated."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16327507"   # Alkis Alkaios
+reason = "Claude's stage check: database check: The sentence only says the album has lyrics by Alkaios, so Dalaras performed his words rather than working with him."
+review = true

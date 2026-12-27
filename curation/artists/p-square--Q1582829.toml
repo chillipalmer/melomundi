@@ -1,0 +1,14 @@
+# P-Square
+artist = "wd:Q1582829"
+
+[[reject]]
+role = "performed"
+place = "wd:Q4780361"   # Apollo Theatre
+reason = "Claude's stage check: database check: The concert was at the Apollo in Hammersmith, not the Shaftesbury Avenue playhouse matched here."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1028"   # Morocco
+reason = "Claude's stage check: database check: The sentence only reports an announcement that they would headline, not that they performed in Morocco."
+review = true

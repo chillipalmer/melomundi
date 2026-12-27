@@ -6,3 +6,9 @@ type = "played_with"
 artist = "wd:Q1699208"   # Ras Cory
 reason = "Claude's stage check: database check: The item is Ras Cory, a herbalist, not the reggae band Midnite named in the sentence."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q25095267"   # Akae Beka
+reason = "Claude's stage check: database check: Midnite only shared a festival bill with him, which is not playing together."
+review = true

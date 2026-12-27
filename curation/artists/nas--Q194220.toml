@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q769259"   # Capone-N-Noreaga
 reason = "Claude's stage check: database check: The sentence names the rapper Capone alone, but the item is the duo Capone-N-Noreaga."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2366744"   # Capone
+reason = "Claude's stage check: database check: The sentence only lists both among the rappers on a compilation, not working on the same track."
+review = true

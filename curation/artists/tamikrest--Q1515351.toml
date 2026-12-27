@@ -1,0 +1,20 @@
+# Tamikrest
+artist = "wd:Q1515351"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1408575"   # Festival au Désert
+reason = "Claude's stage check: database check: The sentences only say they met Dirtmusic at the festival, not that they performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q288319"   # Essakane
+reason = "Claude's stage check: database check: The sentences only state a meeting with Dirtmusic at the festival, not that Tamikrest performed there."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2143368"   # The Walkabouts
+reason = "Claude's stage check: database check: The producer was Chris Eckman himself, not his band The Walkabouts."
+review = true

@@ -300,3 +300,9 @@ role = "performed"
 place = "wd:Q33959"   # Nice
 reason = "Claude's stage check: database check: The sentence only says he travelled to Nice and was hurt in a fall there, not that he performed."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1436962"   # Saint-Roch, Paris
+reason = "Claude's stage check: database check: Berlioz had his Messe solennelle performed at Saint-Roch; the sentence does not say he performed himself."
+review = true

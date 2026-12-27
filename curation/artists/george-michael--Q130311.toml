@@ -41,3 +41,9 @@ role = "died"
 place = "wd:Q23169"   # Oxfordshire
 reason = "Claude's stage check: database check: The sentence says he died in Goring-on-Thames, but the fact gives only the county of Oxfordshire."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q147127"   # Kingsbury
+reason = "Claude's stage check: database check: The sentences name several London venues but never Kingsbury."
+review = true

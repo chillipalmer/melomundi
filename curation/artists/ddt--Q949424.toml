@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q5187"   # Chechnya
 reason = "Claude's stage check: database check: The sentence says Shevchuk went and performed there himself, not the band DDT."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2062788"   # SKAI
+reason = "Claude's stage check: database check: Skai only opened for DDT, which is not playing together."
+review = true

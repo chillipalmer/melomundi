@@ -42,3 +42,9 @@ type = "performed_work_by"
 artist = "wd:Q229295"   # Gigliola Cinquetti
 reason = "Claude's stage check: database check: The sentence names Cinquetti as the singer of the original song, not as its writer."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3300432"   # Maurice Biraud
+reason = "Claude's stage check: database check: Maurice Biraud is a film actor who only sang one duet with her, not a musician."
+review = true

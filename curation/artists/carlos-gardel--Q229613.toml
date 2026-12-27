@@ -138,3 +138,9 @@ type = "played_with"
 artist = "wd:Q16494060"   # Mario Battistella
 reason = "Claude's stage check: database check: Battistella is named as a composer and author in Gardel's team, with no statement that they performed together."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q30"   # United States
+reason = "Claude's stage check: database check: The sentence says he made films in the U.S., not that he recorded music there."
+review = true

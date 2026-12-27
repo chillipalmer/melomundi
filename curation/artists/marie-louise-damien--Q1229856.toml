@@ -24,3 +24,21 @@ role = "performed"
 place = "wd:Q3212072"   # Théâtre de la Potinière
 reason = "Claude's stage check: database check: The sentence means the Pépinière-Opéra café-concert of 1911, not the Théâtre de la Potinière, a different theatre that opened later."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3448550"   # rue Jeanne-d'Arc
+reason = "Claude's stage check: database check: The sentence says she performed at the Olympia in Paris, not in rue Jeanne-d'Arc."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3448550"   # rue Jeanne-d'Arc
+reason = "Claude's stage check: database check: These sentences say only Paris, not rue Jeanne-d'Arc."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q3448550"   # rue Jeanne-d'Arc
+reason = "Claude's stage check: database check: The sentences only say recorded for radio in Paris; none names rue Jeanne-d'Arc."
+review = true

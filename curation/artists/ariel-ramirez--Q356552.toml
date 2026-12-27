@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q624556"   # St. Patrick's Cathedral
 reason = "Claude's stage check: database check: The sentence says the work was performed in the cathedral, not that Ramírez performed there."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q44244"   # Santa Fe
+reason = "Claude's stage check: database check: The sentence speaks of tours across Argentina, not of the city of Santa Fe."
+review = true

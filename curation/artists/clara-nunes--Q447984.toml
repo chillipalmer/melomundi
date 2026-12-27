@@ -41,3 +41,9 @@ type = "performed_work_by"
 artist = "wd:Q10327676"   # Maurício Tapajós
 reason = "Claude's stage check: database check: The songs appeared on Tapajós's own posthumous album, and nothing says Clara Nunes performed them."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10346612"   # Paulo Gracindo
+reason = "Claude's stage check: database check: Paulo Gracindo was an actor in the stage show, plainly not a musician."
+review = true

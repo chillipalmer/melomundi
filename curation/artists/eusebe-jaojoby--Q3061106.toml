@@ -1,0 +1,38 @@
+# Eusèbe Jaojoby
+artist = "wd:Q3061106"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2831"   # Michael Jackson
+reason = "Claude's stage check: database check: Jackson here is Jaojoby's son who plays in his band, not Michael Jackson."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q23703825"   # Nigerian Institute of Journalism
+reason = "Claude's stage check: database check: The institute meant was in East Berlin, not the Nigerian Institute of Journalism."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3264095"   # Lova Moor
+reason = "Claude's stage check: database check: Lova is a Malagasy rap artist in France, not the French singer Lova Moor."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q313749"   # Jon Anderson
+reason = "Claude's stage check: database check: The sentence means Jaojoby's son Anderson, not Jon Anderson of Yes."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3264095"   # Lova Moor
+reason = "Claude's stage check: database check: Lova is a Malagasy rap artist in France, not the singer and dancer Lova Moor."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2842273"   # Ambohipo
+reason = "Claude's stage check: database check: The sentence means a neighbourhood of Antananarivo, but the item is a place in Amoron'i Mania."
+review = true

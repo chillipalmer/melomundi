@@ -48,3 +48,21 @@ type = "played_with"
 artist = "wd:Q10289628"   # Gilmelândia
 reason = "Claude's stage check: database check: Netinho relaunched the band and chose her as its singer, but no shared performance is stated."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q36947"   # Salvador
+reason = "Claude's stage check: database check: He was born in Santo Antônio de Jesus; Salvador is only where he sang in bars."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1787655"   # Três Rios
+reason = "Claude's stage check: database check: The album was recorded in Rio de Janeiro, not the separate town of Três Rios."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q36947"   # Salvador
+reason = "Claude's stage check: database check: The recording was made on the southern coast of Bahia, not in Salvador."
+review = true

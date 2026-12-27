@@ -24,3 +24,21 @@ role = "performed"
 place = "wd:Q12721824"   # Cărămidarii de Jos Church
 reason = "Claude's stage check: database check: She made her debut at a high school in the Cărămidarii de Jos area, not at the church."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q7808097"   # Tineretului
+reason = "Claude's stage check: database check: The sentence only says a studio in Bucharest and does not name Tineretului."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7808097"   # Tineretului
+reason = "Claude's stage check: database check: The sentence says only that the festival was in Bucharest and does not name the Tineretului neighbourhood."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q7808097"   # Tineretului
+reason = "Claude's stage check: database check: The sentences name a music school in Bucharest and never mention the Tineretului neighbourhood."
+review = true

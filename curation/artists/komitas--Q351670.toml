@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q1294648"   # Etchmiadzin Cathedral
 reason = "Claude's stage check: database check: The sentence means Etchmiadzin, the town and religious center he was taken to, not the cathedral building."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q128466"   # Villejuif
+reason = "Claude's stage check: database check: The sentence says he moved to Paris; Villejuif is only where he died in a clinic."
+review = true

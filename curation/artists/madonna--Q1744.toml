@@ -91,3 +91,9 @@ role = "lived"
 place = "wd:Q1043326"   # East Village
 reason = "Claude's stage check: database check: The sentence names the more specific Alphabet City area, but the fact gives only the East Village."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18685609"   # Dan Gilroy
+reason = "Claude's stage check: database check: The sentence says only that she moved to where Gilroy lived and practised, not that they played together."
+review = true

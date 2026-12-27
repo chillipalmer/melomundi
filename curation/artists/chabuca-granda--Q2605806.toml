@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q6071034"   # Pelo Madueño
 reason = "Claude's stage check: database check: The match is the later singer Pelo Madueño, not the Jorge Madueño who recorded with her in 1969."
 review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q30"   # United States
+reason = "Claude's stage check: database check: The sentence says she died in Fort Lauderdale, so United States alone is less specific than stated."
+review = true

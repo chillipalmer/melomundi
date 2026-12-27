@@ -14,3 +14,9 @@ place = "wd:Q492528"   # Brava
 date = "1867-10-18"
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=55393640", quote = "Vila Nova Sintra, Ilha Brava" }]
 note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject]]
+role = "born"
+place = "wd:Q492528"   # Brava
+reason = "Claude's stage check: database check: The Portuguese sentence gives the town Vila Nova Sintra as the birthplace, but the fact says only the island."
+review = true

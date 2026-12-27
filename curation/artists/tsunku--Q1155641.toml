@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q1139888"   # Port of Tokyo
 reason = "Claude's stage check: database check: The sentence names the Harumi Passenger Ship Terminal, a specific venue, while the item is the whole Port of Tokyo."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q50839811"   # Harumi Passenger Terminal
+reason = "Claude's stage check: database check: The sentence only names the venue of an event and does not say that Tsunku performed."
+review = true

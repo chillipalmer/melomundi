@@ -18,3 +18,9 @@ type = "influenced"
 artist = "wd:Q512"   # Vladimir Vysotsky
 reason = "Claude's stage check: database check: The sentence as given only names Vysotsky alongside Okudzhava and states no influence."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4206795"   # Aleksandr Kavalerov
+reason = "Claude's stage check: database check: Kavalerov is an actor, and the film credit line does not say the two made music together."
+review = true

@@ -30,3 +30,9 @@ type = "collaborated"
 artist = "wd:Q216608"   # Bob Geldof
 reason = "Claude's stage check: database check: The sentence only says Geldof pitched his charity single to the label and states no joint work with the group."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q1408"   # New Jersey
+reason = "Claude's stage check: database check: The sentences give Jersey City, so New Jersey alone is less specific."
+review = true

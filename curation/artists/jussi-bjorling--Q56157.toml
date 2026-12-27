@@ -30,3 +30,9 @@ type = "influenced"
 artist = "wd:Q37615"   # Luciano Pavarotti
 reason = "Claude's stage check: database check: The sentence only introduces an interview quote by Pavarotti and does not state any influence."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q21743132"   # Stora Tuna
+reason = "Claude's stage check: database check: The sentence says only throughout Sweden and never names Stora Tuna."
+review = true

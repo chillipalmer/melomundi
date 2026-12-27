@@ -18,3 +18,9 @@ type = "work_performed_by"
 artist = "wd:Q5980488"   # Los Troveros Criollos
 reason = "Claude's stage check: database check: The sentence is only a bare list item and does not say they performed Pinglo's work."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q5640516"   # Jirón Áncash
+reason = "Claude's stage check: database check: The street is described as his place of gathering and inspiration, not as where he wrote a work."
+review = true

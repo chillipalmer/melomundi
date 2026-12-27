@@ -30,3 +30,21 @@ type = "related"
 artist = "wd:Q18546487"   # Zare Thalberg
 reason = "Claude's stage check: database check: The sentence says she was his student and was misidentified as his daughter."
 review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q385217"   # Charles Auguste de Bériot
+reason = "Claude's stage check: database check: The sentence means the son, Charles-Wilfrid de Bériot, but the item is his father."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7351"   # Robert Schumann
+reason = "Claude's stage check: database check: The sentences name Clara Schumann as the performer, but the item is Robert Schumann."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7351"   # Robert Schumann
+reason = "Claude's stage check: database check: The sentence says Thalberg made music with Clara Wieck, not Robert Schumann."
+review = true

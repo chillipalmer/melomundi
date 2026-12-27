@@ -1,0 +1,14 @@
+# Justin Vali
+artist = "wd:Q17107849"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q636"   # Kate Bush
+reason = "Claude's stage check: database check: The sentence means Paddy Bush, not his sister Kate Bush."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q636"   # Kate Bush
+reason = "Claude's stage check: database check: The collaboration was with Paddy Bush, not Kate Bush."
+review = true

@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q10461933"   # Crosby, Stills, Nash & Young
 reason = "Claude's stage check: database check: The sentence means David Crosby the person, but the match is the group Crosby, Stills, Nash & Young."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q370560"   # David Crosby
+reason = "Claude's stage check: database check: Paul Kantner, not the group, cowrote Wooden Ships with Crosby."
+review = true

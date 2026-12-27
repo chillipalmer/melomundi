@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q180194"   # Third World
 reason = "Claude's stage check: database check: The sentence means the reggae band; the item is the political concept of the Third World."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1816034"   # Third World
+reason = "Claude's stage check: database check: They only shared a joint bill with Third World, which does not count as playing together."
+review = true

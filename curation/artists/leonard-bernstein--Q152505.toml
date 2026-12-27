@@ -90,3 +90,9 @@ type = "teacher_of"
 artist = "wd:Q1040676"   # Carl St.Clair
 reason = "Claude's stage check: database check: The sentence says Bernstein influenced St. Clair, not that he taught him."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q470082"   # Fontainebleau Schools
+reason = "Claude's stage check: database check: The sentence says he celebrated an anniversary there, not that he performed."
+review = true

@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q84"   # London
 reason = "Claude's stage check: database check: The sentence gives the more specific Forest Gate, London, but the fact says only London."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1656032"   # Forest Gate
+reason = "Claude's stage check: database check: The sentence says the London Olympics opening ceremony, not Forest Gate."
+review = true

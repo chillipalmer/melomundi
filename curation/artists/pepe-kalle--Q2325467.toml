@@ -6,3 +6,27 @@ type = "student_of"
 artist = "wd:Q3113632"   # Le Grand Kallé
 date = "1967"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389542957", quote = "Alongside Papy Tex, he joined the group African Choc, where they were mentored by Le Grand Kallé of African Jazz, to whom they also submitted compositions, including \"Pardon Papi\", written by Papy Tex in 1967 and later recorded in the studio." }]
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q594374"   # Dressy Bessy
+reason = "Claude's stage check: database check: Bessy is a backing singer on the album, not the American indie band Dressy Bessy."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7517383"   # Simaro Masiya
+reason = "Claude's stage check: database check: The sentence says Simaro Lutumba directed the album, not that he wrote the works performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7296"   # Mount Kilimanjaro
+reason = "Claude's stage check: database check: The Kilimanjaro is a club on West 19th Street in New York City, not the mountain."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7401097"   # Saint Charles Preparatory School
+reason = "Claude's stage check: database check: The item is a school in Columbus, Ohio, while the sentence means a primary school in Kinshasa."
+review = true

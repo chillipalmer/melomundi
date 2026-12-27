@@ -30,3 +30,9 @@ type = "performed_work_by"
 artist = "wd:Q4766925"   # Anna Clyne
 reason = "Claude's stage check: database check: The sentence only describes Clyne's concerto and does not say Laredo performed it."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q159232"   # Santa Cruz
+reason = "Claude's stage check: database check: The sentence means Santa Cruz in Bolivia, but the item is Santa Cruz, California."
+review = true

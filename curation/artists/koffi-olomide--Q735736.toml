@@ -1,0 +1,32 @@
+# Koffi Olomide
+artist = "wd:Q735736"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q3069697"   # Ferre Gola
+reason = "Claude's stage check: database check: The sentence only lists Ferre Gola among those who left, with no teaching stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q24049161"   # Soleil Wanga
+reason = "Claude's stage check: database check: The sentence only lists Soleil Wanga among those who left; no teaching is stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16638791"   # Geco Bourro Mpela
+reason = "Claude's stage check: database check: The sentence only lists him among those who left; no teaching is stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q3064804"   # Fally Ipupa
+reason = "Claude's stage check: database check: The sentence only lists him among those who left and says nothing of teaching."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q24049159"   # Montana Kamenga
+reason = "Claude's stage check: database check: The sentence only lists Montana Kamenga among those who left, with no teaching stated."
+review = true

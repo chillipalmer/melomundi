@@ -11,3 +11,9 @@ role = "lived"
 place = "wd:Q8652"   # Miami
 reason = "Claude's stage check: database check: The sentence gives the more specific Key Biscayne."
 review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2689037"   # Key Biscayne
+reason = "Claude's stage check: database check: The sentence says the New World Center in Miami, which is not in Key Biscayne."
+review = true

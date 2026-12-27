@@ -18,3 +18,9 @@ role = "born"
 place = "wd:Q234200"   # Santiago de Cuba Province
 reason = "Claude's stage check: database check: The sentence says Siboney, Santiago de Cuba, but the fact gives only the province."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q7507250"   # Siboney
+reason = "Claude's stage check: database check: The place read is Santiago de Cuba, where he moved at nine, but the match is Siboney, his birthplace."
+review = true

@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q558709"   # Roberto Goyeneche
 reason = "Claude's stage check: database check: The sentence means a pianist active in 1924 who died soon after, but the item is the tango singer born in 1926."
 review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q55460604"   # Roberto Emilio Goyeneche
+reason = "Claude's stage check: database check: The sentence means the tango singer Roberto Goyeneche, but the item is the pianist Roberto Emilio Goyeneche."
+review = true

@@ -54,3 +54,9 @@ type = "has_member"
 artist = "wd:Q273171"   # Emerson, Lake & Palmer
 reason = "Claude's stage check: database check: The member meant is Greg Lake, but the match is the band Emerson, Lake & Palmer."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q184827"   # Tool
+reason = "Claude's stage check: database check: They only shared double bills with Tool, which is not playing together."
+review = true

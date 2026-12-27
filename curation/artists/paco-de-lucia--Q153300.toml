@@ -36,3 +36,9 @@ type = "collaborated"
 artist = "wd:Q5390766"   # José Luis Torregrosa
 reason = "Claude's stage check: database check: The item is a singer named José Luis Torregrosa; the producer José Torregrosa has his own item, Q55993763."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4891628"   # Julio Vallejo Ruiloba
+reason = "Claude's stage check: database check: The item is a psychiatrist matched only by name, not shown to be the guitarist on this record."
+review = true

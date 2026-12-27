@@ -1,0 +1,14 @@
+# Omar Pene
+artist = "wd:Q2023132"
+
+[[reject]]
+role = "born"
+place = "wd:Q3718"   # Dakar
+reason = "Claude's stage check: database check: The sentence gives the more specific neighbourhood of Derkle, in Dakar."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q135479569"   # Jean-Christophe Maillard
+reason = "Claude's stage check: database check: The sentence means the guitarist, but the item is a flautist and bagpiper of the same name (the guitarist is Q61875298)."
+review = true

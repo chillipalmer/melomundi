@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q102911"   # Holland
 reason = "Claude's stage check: database check: Holland stands here for the country among other countries, but the match is the western region of Holland."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q896509"   # Lichtental
+reason = "Claude's stage check: database check: She only spent holiday months in Lichtenthal, which does not count as lived."
+review = true

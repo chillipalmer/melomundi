@@ -1,0 +1,32 @@
+# Mingas
+artist = "wd:Q6864700"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q252931"   # João Domingos Bomtempo
+reason = "Claude's stage check: database check: The sentence means João Domingos, a bandleader of the 1970s, not the Portuguese composer who died in 1842."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q36687"   # Victoria
+reason = "Claude's stage check: database check: The sentence means Victoria in Canada, but the item is the Australian state."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q237387"   # Dulce María
+reason = "Claude's stage check: database check: The Dulce of this group is the Mozambican singer, not the Mexican actress Dulce María."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q680119"   # Armação dos Búzios
+reason = "Claude's stage check: database check: Buzios here is a venue in Mozambique, not the Brazilian town."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q18960277"   # Orchestra Marrabenta Star de Moçambique
+reason = "Claude's stage check: database check: The line only credits a recording with the orchestra and does not say she was a member."
+review = true

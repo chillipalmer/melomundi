@@ -1,0 +1,20 @@
+# Rokia Traoré
+artist = "wd:Q256065"
+
+[[reject]]
+role = "performed"
+place = "wd:Q12804"   # Vienne
+reason = "Claude's stage check: database check: The show was in Vienne en Autriche, that is Vienna, not the French department of Vienne."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q40"   # Austria
+reason = "Claude's stage check: database check: The sentence places the show in Vienna, Austria, but the fact gives only Austria."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q912"   # Mali
+reason = "Claude's stage check: database check: The sentence says she was born in Kati, so Mali is less specific than stated."
+review = true

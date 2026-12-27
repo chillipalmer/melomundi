@@ -43,3 +43,15 @@ type = "performed_work_by"
 artist = "wd:Q968938"   # Johnnie Taylor
 reason = "Claude's stage check: database check: Taylor is named as the singer known for the song, which was written by others."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4546141"   # 100 King Street
+reason = "Claude's stage check: database check: The sentence means King Street in Kingston, Jamaica, not a building in Manchester."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q34692"   # Kingston
+reason = "Claude's stage check: database check: The sentence says he was rushed to University Hospital in Kingston but does not state his death, and it names the hospital, not just the city."
+review = true

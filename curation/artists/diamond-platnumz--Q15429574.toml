@@ -1,0 +1,8 @@
+# Diamond Platnumz
+artist = "wd:Q15429574"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7517745"   # Simi Sernaker
+reason = "Claude's stage check: database check: The sentence means the Nigerian singer Simi (Q23899788), not the American musician Simi Sernaker."
+review = true

@@ -1,0 +1,14 @@
+# Professor Jay
+artist = "wd:Q519965"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6985411"   # Necessary Noize
+reason = "Claude's stage check: database check: The sentence names the singer Nazizi, but the item is the group Necessary Noize."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6985411"   # Necessary Noize
+reason = "Claude's stage check: database check: The featured artist is Nazizi herself, but the item is her group Necessary Noize."
+review = true

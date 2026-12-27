@@ -1,0 +1,14 @@
+# Bombino
+artist = "wd:Q891919"
+
+[[reject]]
+role = "born"
+place = "wd:Q1032"   # Niger
+reason = "Claude's stage check: database check: The sentences give the birthplace as Tidene, so Niger alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q320049"   # Agadez
+reason = "Claude's stage check: database check: The sentence says a concert was organized at the Grand Mosque but not that Bombino performed."
+review = true

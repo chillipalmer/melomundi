@@ -24,3 +24,9 @@ type = "influenced"
 artist = "wd:Q1573029"   # Veil of Maya
 reason = "Claude's stage check: database check: The sentence names the singer Lukas Magyar, but the item is his band Veil of Maya."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q216936"   # Sean Combs
+reason = "Claude's stage check: database check: Only a spot on Puffy's tour is stated, which is a support slot and not playing together."
+review = true

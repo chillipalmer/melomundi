@@ -1,0 +1,20 @@
+# Debordo Leekunfa
+artist = "wd:Q3020898"
+
+[[reject]]
+role = "performed"
+place = "wd:Q143487"   # Arab world
+reason = "Claude's stage check: database check: \"Monde Arabe\" is a maquis (bar) on Rue Princesse in Abidjan, not the Arab world."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10461933"   # Crosby, Stills, Nash & Young
+reason = "Claude's stage check: database check: The sentence means Nash of the Ivorian group Gbonhi, not Crosby, Stills, Nash & Young."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10461933"   # Crosby, Stills, Nash & Young
+reason = "Claude's stage check: database check: The sentence means Nash du Gbonhi, not the band Crosby, Stills, Nash & Young."
+review = true

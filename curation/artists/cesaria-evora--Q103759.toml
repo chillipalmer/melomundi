@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q90"   # Paris
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=71477273", quote = "Desde então fixou residência na capital francesa." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q961959"   # Lombo
+reason = "Claude's stage check: database check: The sentence means the Lombo quarter of her home city in Cape Verde, not a parish in Portugal."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5017262"   # Hotel Café Royal
+reason = "Claude's stage check: database check: The Café Royal is in Mindelo, Cape Verde, not the London hotel."
+review = true

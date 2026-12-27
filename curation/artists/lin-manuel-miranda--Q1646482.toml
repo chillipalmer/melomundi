@@ -30,3 +30,9 @@ type = "played_with"
 artist = "wd:Q5973792"   # Leslie Grace
 reason = "Claude's stage check: database check: The sentence only says they acted alongside each other in the film, not that they sang or played together."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q41211"   # San Juan
+reason = "Claude's stage check: database check: The sentence names Vega Alta, Puerto Rico, not San Juan."
+review = true

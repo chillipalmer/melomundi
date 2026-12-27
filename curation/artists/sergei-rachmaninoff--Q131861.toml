@@ -54,3 +54,9 @@ role = "composed"
 place = "wd:Q220"   # Rome
 reason = "Claude's stage check: database check: The sentences describe a stay in Rome but do not say he composed there."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2589766"   # Riverside Drive
+reason = "Claude's stage check: database check: The sentence gives 33 Riverside Drive, but the fact has only the long street, placed miles from that address."
+review = true

@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q1123997"   # Waldorf-Astoria Hotel (New York, N.Y.)
 reason = "Claude's stage check: database check: The sentence only places the induction ceremony there and does not say the band performed."
 review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q62024568"   # Oconee Street School
+reason = "Claude's stage check: database check: The band rehearsed in St. Mary's Episcopal Church on Oconee Street, not in the Oconee Street School."
+review = true

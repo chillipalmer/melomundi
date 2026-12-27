@@ -48,3 +48,9 @@ type = "influenced"
 artist = "wd:Q272517"   # Kasabian
 reason = "Claude's stage check: database check: The sentence only lists Kasabian among artists on a compilation; it does not state that Neu! influenced them."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1279159"   # Eberhard Kranemann
+reason = "Claude's stage check: database check: The sentence names the band Kraftwerk on a shared bill, not Eberhard Kranemann."
+review = true

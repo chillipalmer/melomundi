@@ -1,0 +1,14 @@
+# Mahmoud Ahmed
+artist = "wd:Q2915163"
+
+[[reject]]
+role = "active"
+place = "wd:Q3624"   # Addis Ababa
+reason = "Claude's stage check: database check: The sentence places his store in the Piazza district, and the fact gives only Addis Ababa."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3624"   # Addis Ababa
+reason = "Claude's stage check: database check: The sentence gives the Mercato district of Addis Ababa, and the fact says only the city."
+review = true

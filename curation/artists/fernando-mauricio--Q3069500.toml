@@ -29,3 +29,9 @@ role = "born"
 place = "wd:Q597"   # Lisbon
 reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Mouraria, Lisbon, and the fact says only Lisbon."
 review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q987548"   # Mouraria
+reason = "Claude's stage check: database check: The sentences say he died in Lisbon; Mouraria is given only as his birthplace."
+review = true

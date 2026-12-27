@@ -1,0 +1,14 @@
+# Fadhili William
+artist = "wd:Q3064379"
+
+[[reject]]
+role = "composed"
+place = "wd:Q7259868"   # Pumwani
+reason = "Claude's stage check: database check: The sentence says he fell in love while at Pumwani, not that he composed the song there."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3870"   # Nairobi
+reason = "Claude's stage check: database check: The sentence names Pumwani in Nairobi, so Nairobi alone is less specific than stated."
+review = true

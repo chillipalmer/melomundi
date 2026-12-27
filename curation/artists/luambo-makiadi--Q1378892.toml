@@ -6,3 +6,15 @@ role = "lived"
 place = "osm:way:4638378"   # Avenue Opala
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389542594", quote = "Luambo was raised in Léopoldville (now Kinshasa) on Opala Avenue, in Dendale (now Kasa-Vubu commune)." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q397705"   # Moerbeke
+reason = "Claude's stage check: database check: The sentence means Moerbeke at Kwilu Ngongo in Bas-Congo, not the Belgian town."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3606248"   # African Fiesta
+reason = "Claude's stage check: database check: The sentence means Orchestre Afrisa International, which has its own item, not the earlier band African Fiesta."
+review = true

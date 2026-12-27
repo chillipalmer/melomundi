@@ -6,3 +6,9 @@ type = "related"
 artist = "wd:Q16490119"   # Anastácia
 reason = "Claude's stage check: database check: The sentences describe a songwriting partner and state no family tie."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q34584"   # Anastacia
+reason = "Claude's stage check: database check: The item is the American pop singer Anastacia, not the Brazilian forró singer Anastácia (Q16490119)."
+review = true

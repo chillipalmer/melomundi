@@ -1,0 +1,8 @@
+# Them Mushrooms
+artist = "wd:Q4006836"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q313868"   # Fela Kuti
+reason = "Claude's stage check: database check: The sentence names the band Egypt 80, but the matched item is the person Fela Kuti."
+review = true

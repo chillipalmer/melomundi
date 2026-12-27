@@ -61,3 +61,9 @@ role = "performed"
 place = "wd:Q151330"   # Sanssouci
 reason = "Claude's stage check: database check: The sentence says only that Bach visited the court at Sanssouci, not that he performed."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q61587"   # Heinrich Bach
+reason = "Claude's stage check: database check: The sentence means Bach's son Gottfried Heinrich (Q710996), not the older organist Heinrich Bach."
+review = true

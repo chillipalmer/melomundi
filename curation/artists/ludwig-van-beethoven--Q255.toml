@@ -58,3 +58,9 @@ type = "performed_work_by"
 artist = "wd:Q202303"   # Giovanni Paisiello
 reason = "Claude's stage check: database check: The sentence says only that he became familiar with operas by Paisiello, not that he performed them."
 review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q379531"   # Heiligenstadt
+reason = "Claude's stage check: database check: The Heiligenstadt Testament is a written document, not a musical work."
+review = true

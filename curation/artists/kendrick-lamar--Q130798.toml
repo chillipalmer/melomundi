@@ -6,3 +6,9 @@ type = "collaborated"
 artist = "wd:Q125867376"   # Infinity Song
 reason = "Claude's stage check: database check: The sentence names the singer Momo Boyd, but the matched item is the band Infinity Song."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q33240"   # Drake
+reason = "Claude's stage check: database check: He only opened for Drake on tour, which is not playing together."
+review = true

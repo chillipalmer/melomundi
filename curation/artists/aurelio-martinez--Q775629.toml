@@ -12,3 +12,9 @@ type = "collaborated"
 artist = "wd:Q278024"   # Andy Palacio
 reason = "Claude's stage check: database check: The sentence credits the album only to Palacio and the Garifuna Collective, with no shared credit for Martínez."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q112247944"   # The Garifuna Collective
+reason = "Claude's stage check: database check: The album is credited to Andy Palacio and the Collective, with no shared credit stated for Martínez."
+review = true

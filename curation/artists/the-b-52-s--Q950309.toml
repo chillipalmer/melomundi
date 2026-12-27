@@ -30,3 +30,9 @@ type = "played_with"
 artist = "wd:Q12003"   # Cher
 reason = "Claude's stage check: database check: The band only opened for Cher; the sentence does not say they made music together."
 review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q313013"   # Brian Wilson
+reason = "Claude's stage check: database check: Wilson is Cindy Wilson of the B-52's, not Brian Wilson of the Beach Boys."
+review = true

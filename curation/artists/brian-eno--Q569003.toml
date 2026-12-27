@@ -90,3 +90,9 @@ type = "played_with"
 artist = "wd:Q151231"   # Annie Lennox
 reason = "Claude's stage check: database check: The sentence only lists Lennox as an attendee and does not say they made music together."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3005257"   # Melton
+reason = "Claude's stage check: database check: The sentence says he bought a house in Woodbridge to use as a studio and never names Melton."
+review = true

@@ -1,0 +1,14 @@
+# Lura
+artist = "wd:Q271036"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1264533"   # Shaura
+reason = "Claude's stage check: database check: Juka is the male singer who asked Lura for a duet, not the Japanese singer Shaura."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1264533"   # Shaura
+reason = "Claude's stage check: database check: Juka is the male singer who asked Lura for a duet, not the Japanese singer Shaura."
+review = true

@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q7135375"   # Paramount Theatre
 reason = "Claude's stage check: database check: The 1993 run was at the Paramount Theater at Madison Square Garden, not the former movie palace in Times Square."
 review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q313013"   # Brian Wilson
+reason = "Claude's stage check: database check: The producer Wilson who worked with Dylan is Tom Wilson, not Brian Wilson."
+review = true

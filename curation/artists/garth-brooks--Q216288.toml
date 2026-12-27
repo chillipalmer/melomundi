@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q2009"   # Yukon
 reason = "Claude's stage check: database check: The home was in Yukon, Oklahoma, not the Canadian territory."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1750255"   # Tiger Stadium
+reason = "Claude's stage check: database check: The sentence means the stadium at Louisiana State University in Baton Rouge, but the item is the one in Detroit."
+review = true

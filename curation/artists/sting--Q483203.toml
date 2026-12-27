@@ -48,3 +48,9 @@ type = "related"
 artist = "wd:Q509248"   # Joe Sumner
 reason = "Claude's stage check: database check: The sentence names Joe Sumner only as a special guest on tour and states no family link."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q30"   # United States
+reason = "Claude's stage check: database check: The sentence is about founding the Rainforest Foundation and states no US performance."
+review = true

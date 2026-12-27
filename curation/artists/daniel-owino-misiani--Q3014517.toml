@@ -1,0 +1,14 @@
+# Daniel Owino Misiani
+artist = "wd:Q3014517"
+
+[[reject]]
+role = "born"
+place = "wd:Q924"   # Tanzania
+reason = "Claude's stage check: database check: The sentence gives the village of Nyamagongo in Mara, but the fact says only Tanzania."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q458406"   # Mara Region
+reason = "Claude's stage check: database check: The sentence gives the birthplace as the village of Nyamagongo, not just Mara Region."
+review = true

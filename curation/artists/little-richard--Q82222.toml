@@ -60,3 +60,9 @@ type = "influenced_by"
 artist = "wd:Q299881"   # Clara Ward
 reason = "Claude's stage check: database check: The sentence credits the group, the Clara Ward Singers, but the item is Clara Ward the person."
 review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q588392"   # Roy Brown
+reason = "Claude's stage check: database check: The sentences name James Brown, but the item is the blues singer Roy Brown."
+review = true

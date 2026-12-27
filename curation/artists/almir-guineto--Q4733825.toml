@@ -30,3 +30,9 @@ role = "born"
 place = "wd:Q8678"   # Rio de Janeiro
 reason = "Claude's stage check: database check: The sentences say he was born on Morro do Salgueiro in Rio, but the fact gives only the city."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10332518"   # Morro do Salgueiro
+reason = "Claude's stage check: database check: The shows were at Bar Supimpa and Teatro João Caetano in Rio, not at Morro do Salgueiro."
+review = true

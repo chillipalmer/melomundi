@@ -1,0 +1,14 @@
+# Régis Gizavo
+artist = "wd:Q2216546"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2762597"   # Mahaleo
+reason = "Claude's stage check: database check: The sentence means the person Dama Mahaleo, but the match is the band Mahaleo."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2762597"   # Mahaleo
+reason = "Claude's stage check: database check: The sentence means the singer Dama Mahaleo, but the item is the band Mahaleo."
+review = true

@@ -1,0 +1,26 @@
+# Sayed Khalifa
+artist = "wd:Q6803642"
+
+[[reject]]
+role = "performed"
+place = "wd:Q34675"   # Persian Gulf
+reason = "Claude's stage check: database check: The sentence only quotes how he greets people in the Gulf region, states no performance, and the item is the sea."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3624"   # Addis Ababa
+reason = "Claude's stage check: database check: The sentence only says how he greets people in Addis Ababa and does not state a performance."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5033663"   # Le Méridien Indianapolis Hotel
+reason = "Claude's stage check: database check: The concert was at the Méridien hotel in Abu Dhabi, not the one in Indianapolis."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12241125"   # Muḥammad Yūsuf Mūsá
+reason = "Claude's stage check: database check: The item is an Egyptian philosopher, but the sentence means a Sudanese poet of the same name."
+review = true

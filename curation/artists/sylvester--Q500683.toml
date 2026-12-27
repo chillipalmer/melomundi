@@ -42,3 +42,9 @@ type = "performed_work_by"
 artist = "wd:Q364131"   # Bob Seger
 reason = "Claude's stage check: database check: He only plays a film character singing along to Seger's song in one scene, which is not a performance or recording of the work by him."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1687279"   # Watts
+reason = "Claude's stage check: database check: The club named is on West Pico Avenue in Los Angeles, not in Watts."
+review = true

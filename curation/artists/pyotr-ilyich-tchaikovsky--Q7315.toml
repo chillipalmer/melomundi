@@ -30,3 +30,9 @@ type = "work_performed_by"
 artist = "wd:Q1289468"   # Eduard Nápravník
 reason = "Claude's stage check: database check: The sentence only lists him among other artists and does not say he performed Tchaikovsky's works."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2306644"   # Modest Tchaikovsky
+reason = "Claude's stage check: database check: The sentence only says Modest was commissioned to write a libretto and states no family tie."
+review = true

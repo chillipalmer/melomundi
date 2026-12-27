@@ -78,3 +78,15 @@ type = "performed_work_by"
 artist = "wd:Q1326522"   # Martha and the Vandellas
 reason = "Claude's stage check: database check: The Vandellas recorded Dancing in the Street first, but others wrote it."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q146690"   # Brixton
+reason = "Claude's stage check: database check: None of the sentences names Brixton; the venues they give are elsewhere in London."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q146690"   # Brixton
+reason = "Claude's stage check: database check: The sentence only says London; it does not name Brixton as the couple's home."
+review = true

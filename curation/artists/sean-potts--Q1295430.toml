@@ -6,3 +6,15 @@ role = "born"
 place = "wd:Q1761"   # Dublin
 reason = "Claude's stage check: database check: The sentence gives the more specific The Liberties, Dublin."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3776828"   # The Liberties
+reason = "Claude's stage check: database check: The sentence says only that they played around Dublin and never mentions The Liberties."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q3776828"   # The Liberties
+reason = "Claude's stage check: database check: The sentence only says Dublin and nothing about The Liberties."
+review = true

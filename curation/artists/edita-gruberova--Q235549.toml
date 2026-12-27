@@ -6,3 +6,15 @@ role = "born"
 place = "wd:Q1780"   # Bratislava
 reason = "Claude's stage check: database check: The English sentence gives the more specific Rača, Bratislava, but the fact says only Bratislava."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1025249"   # Rača
+reason = "Claude's stage check: database check: The sentences name Bratislava and its National Theatre, not the borough of Rača."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q1025249"   # Rača
+reason = "Claude's stage check: database check: The sentence says studied in Bratislava, not in its borough Rača."
+review = true

@@ -1,0 +1,20 @@
+# Toumani Diabaté
+artist = "wd:Q380711"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q30728239"   # Lamomali
+reason = "Claude's stage check: database check: The name read is the musician -M-, but the matched item is the group Lamomali that he formed."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2365459"   # Matthieu Chedid
+reason = "Claude's stage check: database check: The sentence names his brother Mamadou Sidiki Diabaté, not Matthieu Chedid, who is no relative."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q30728239"   # Lamomali
+reason = "Claude's stage check: database check: The name read is the musician -M-, but the item is the group Lamomali."
+review = true

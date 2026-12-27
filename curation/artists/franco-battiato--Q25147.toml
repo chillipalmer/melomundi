@@ -60,3 +60,9 @@ role = "performed"
 place = "wd:Q3895415"   # Parco Lambro
 reason = "Claude's stage check: database check: The sentence says only that he was present at the festival (\"presenzia\"), not that he performed."
 review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q17151383"   # The Four Voices
+reason = "Claude's stage check: database check: The Four Voices are named as performers of the original song, not as its writers."
+review = true

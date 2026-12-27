@@ -1,0 +1,8 @@
+# Tyler ICU
+artist = "wd:Q121820034"
+
+[[reject]]
+role = "born"
+place = "wd:Q133083"   # Gauteng
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Kempton Park, so Gauteng alone is less specific."
+review = true

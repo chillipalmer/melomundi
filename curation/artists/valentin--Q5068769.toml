@@ -54,3 +54,15 @@ role = "lived"
 place = "wd:Q12603"   # Pacific Northwest
 reason = "Claude's stage check: database check: The sentence only says he worked on farms across the region, not that he made a home there."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q61300740"   # Las Flechas
+reason = "Claude's stage check: database check: The concert was in Culiacán, Sinaloa, not in the locality of Las Flechas."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q61300740"   # Las Flechas
+reason = "Claude's stage check: database check: The sentence only says a rural area of Sinaloa and does not name Las Flechas."
+review = true

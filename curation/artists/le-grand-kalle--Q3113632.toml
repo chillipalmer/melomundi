@@ -1,0 +1,14 @@
+# Le Grand Kallé
+artist = "wd:Q3113632"
+
+[[reject]]
+role = "born"
+place = "wd:Q1043494"   # Kongo Central
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Pala Bala, near Matadi, and the fact gives only the province."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q376241"   # Gombe State
+reason = "Claude's stage check: database check: The sentence means Gombe in Kinshasa, but the item is Gombe State in Nigeria."
+review = true
