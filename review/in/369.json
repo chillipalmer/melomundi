@@ -1,32 +1,30 @@
 {
- "key": "Q860283|link|collaborated|wd:Q15615",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q262317|fact|based|wd:Q262|",
+ "musician": "Tinariwen",
+ "musician_qid": "Q262317",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q15615",
-  "reason": "Claude's stage check: database check: The sentence does not mention Lil Wayne, only Ghostface Killah and Prodigy.",
+  "role": "based",
+  "place": "wd:Q262",
+  "reason": "Claude's stage check: database check: The sentence speaks of some members' exile in Algeria, not of the group being based there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15615",
+ "matched_to": "Q262",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "based",
    "names_as_read": [
-    "Lil Wayne"
+    "Algérie"
    ],
-   "matched_label": "Lil Wayne",
-   "how": "searched",
-   "dates": [
-    "2011"
-   ],
+   "matched_label": "Algeria",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 146,
-     "sentence": "*Ghostface Killah & Prodigy of Mobb Deep on \"Trials of Life\" off an unknown DJ Green Lantern mixtape.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240663466",
+     "n": 9,
+     "sentence": "Après cette période d'exil en Algérie, Ibrahim, Intayeden, Alhassan rencontrent Abdellah ag Alhousseini, Kedhou ag Ossad, Mohammed (dit « Japonais ») dans les camps d'entraînement en Libye.",
      "status": "settled"
     }
    ]

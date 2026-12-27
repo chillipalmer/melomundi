@@ -1,32 +1,37 @@
 {
- "key": "Q58608|link|has_member|wd:Q40096",
- "musician": "Arcade Fire",
- "musician_qid": "Q58608",
+ "key": "Q30931149|link|played_with|wd:Q10311020",
+ "musician": "Matias Damásio",
+ "musician_qid": "Q30931149",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q40096",
-  "reason": "Claude's stage check: database check: \"Will\" is band member Will Butler, not the actor Will Smith.",
+  "type": "played_with",
+  "artist": "wd:Q10311020",
+  "reason": "Claude's stage check: database check: The item is a Brazilian composer, while the sentence means a musician in an Angolan contest.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q40096",
+ "matched_to": "Q10311020",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Will"
+    "João Alexandre"
    ],
-   "matched_label": "Will Smith",
-   "how": "searched",
-   "dates": [
-    "2012"
-   ],
+   "matched_label": "João Alexandre",
+   "how": "same name",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391862328",
-     "n": 155,
-     "sentence": "On May 19, 2012, Arcade Fire (minus members Will and Tim) made their third appearance on Saturday Night Live, playing as a backup band for musical guest and host Mick Jagger.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379097527",
+     "n": 5,
+     "sentence": "Later he took part with the band Maravilha and João Alexandre in the contest Domingão Coca-Cola finishing runner-up.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71728196",
+     "n": 3,
+     "sentence": "Posteriormente participou juntamente com a banda Maravilha e João Alexandre no concurso Domingão Coca-Cola, conseguindo o segundo lugar.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q36153|fact|performed|wd:Q210891|",
- "musician": "Beyoncé",
- "musician_qid": "Q36153",
+ "key": "Q7686075|link|has_member|wd:Q730082",
+ "musician": "Tarika",
+ "musician_qid": "Q7686075",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q210891",
-  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at Pilton, not the town of Glastonbury.",
+  "type": "has_member",
+  "artist": "wd:Q730082",
+  "reason": "Claude's stage check: database check: Noro is Hanitra's sister in the Malagasy band, not the Japanese guitarist Issei Noro.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q210891",
+ "matched_to": "Q730082",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Glastonbury"
+    "Noro"
    ],
-   "matched_label": "Glastonbury",
+   "matched_label": "Issei Noro",
    "how": "searched",
-   "dates": [
-    "June 26, 2011"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392666917",
-     "n": 130,
-     "sentence": "On June 26, 2011, Beyoncé became the first solo female artist in over two decades to headline the main Pyramid Stage at the Glastonbury Festival.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355195759",
+     "n": 6,
+     "sentence": "Tarika is led by two sisters, Hanitra and Noro.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,46 @@
 {
- "key": "Q468356|link|played_with|wd:Q16987871",
- "musician": "Ali Akbar Khan",
- "musician_qid": "Q468356",
+ "key": "Q465877|fact|born|wd:Q3368397|",
+ "musician": "Elis Regina",
+ "musician_qid": "Q465877",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q16987871",
-  "reason": "Claude's stage check: database check: The duets were with the violinist L. Subramaniam, but the item is Bindu Subramaniam.",
+  "role": "born",
+  "place": "wd:Q3368397",
+  "reason": "Claude's stage check: database check: The sentences say she was born at a hospital in Porto Alegre and do not mention Passo d'Areia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16987871",
+ "matched_to": "Q3368397",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "সুব্রমনিয়ম"
+    "Porto Alegre"
    ],
-   "matched_label": "Bindu Subramaniam",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Passo d'Areia",
+   "how": "correction",
+   "dates": [
+    "17 de março de 1945"
+   ],
    "sentences": [
     {
-     "lang": "bn",
-     "url": "https://bn.wikipedia.org/w/index.php?oldid=9287266",
-     "n": 52,
-     "sentence": "সুব্রমনিয়মের সাথে আলি আকবরের অসংখ্যও যুগলবন্দী রয়েছে, যেগুলি যথেষ্ট জনপ্রিয়তা লাভ করেছিল।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391232851",
+     "n": 6,
+     "sentence": "Elis Regina was born in Porto Alegre, where she began her career as a singer at an early age on the children's radio show Clube de Guri.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
+     "n": 0,
+     "sentence": "Elis Regina Carvalho Costa (Porto Alegre, 17 de março de 1945 – São Paulo, 19 de janeiro de 1982) foi uma cantora brasileira.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
+     "n": 20,
+     "sentence": "Filha de Romeu de Oliveira Costa e de Ercy Carvalho, Elis Regina nasceu no Hospital da Beneficência Portuguesa, em Porto Alegre, capital do Rio Grande do Sul.",
      "status": "settled"
     }
    ]

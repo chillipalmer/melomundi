@@ -1,30 +1,39 @@
 {
- "key": "Q511817|link|student_of|wd:Q4458236",
- "musician": "Andris Nelsons",
- "musician_qid": "Q511817",
+ "key": "Q850290|fact|formed|wd:Q1408|",
+ "musician": "Kool & The Gang",
+ "musician_qid": "Q850290",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4458236",
-  "reason": "Claude's stage check: database check: The item is a rock musician, not the Saint Petersburg conductor who taught Nelsons.",
+  "role": "formed",
+  "place": "wd:Q1408",
+  "reason": "Claude's stage check: database check: The sentences give Jersey City, so New Jersey alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4458236",
+ "matched_to": "Q1408",
  "facts": [
   {
-   "role": "student_of",
+   "role": "formed",
    "names_as_read": [
-    "Alexander Titov"
+    "Jersey City"
    ],
-   "matched_label": "Alexander Titov",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "New Jersey",
+   "how": "correction",
+   "dates": [
+    "1964"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392755469",
-     "n": 13,
-     "sentence": "Nelsons studied conducting with Alexander Titov in Saint Petersburg, Russia, and participated in conducting master classes with Neeme Järvi, Roberto Carnevale and Jorma Panula.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390269730",
+     "n": 0,
+     "sentence": "Kool & the Gang is an American R&B, soul and funk band formed in Jersey City, New Jersey, in 1964.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390269730",
+     "n": 17,
+     "sentence": "The band formed in Jersey City, New Jersey, in 1964 when seven school friends decided to perform together as an instrumental jazz and soul group named the Jazziacs.",
      "status": "settled"
     }
    ]

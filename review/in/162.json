@@ -1,30 +1,66 @@
 {
- "key": "Q85971923|fact|lived|wd:Q21044636|",
- "musician": "Ana Soklič",
- "musician_qid": "Q85971923",
+ "key": "Q189382|link|played_with|wd:Q184827",
+ "musician": "King Crimson",
+ "musician_qid": "Q189382",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q21044636",
-  "reason": "Claude's stage check: database check: She comes from Savica, a settlement, but the item is the Savica waterfall.",
+  "type": "played_with",
+  "artist": "wd:Q184827",
+  "reason": "Claude's stage check: database check: They only shared double bills with Tool, which is not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q21044636",
+ "matched_to": "Q184827",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced",
    "names_as_read": [
-    "Savica"
+    "Tool"
    ],
-   "matched_label": "Savica Falls",
-   "how": "searched",
+   "matched_label": "Tool",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "sl",
-     "url": "https://sl.wikipedia.org/w/index.php?oldid=6772021",
-     "n": 2,
-     "sentence": "Prihaja s Savice, sedaj pa živi v Lescah.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393172180",
+     "n": 398,
+     "sentence": "Tool are known to be heavily influenced by King Crimson, with vocalist Maynard James Keenan joking on a tour with them: \"Now you know who we ripped off.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Tool"
+   ],
+   "matched_label": "Tool",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393172180",
+     "n": 226,
+     "sentence": "Fripp was inspired by Tool's album Undertow during the writing process of The ConstruKction of Light.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tool"
+   ],
+   "matched_label": "Tool",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393172180",
+     "n": 233,
+     "sentence": "King Crimson toured to support both albums, including double bill shows with Tool.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,46 @@
 {
- "key": "Q7298|link|student_of|wd:Q4764732",
- "musician": "Antonín Dvořák",
- "musician_qid": "Q7298",
+ "key": "Q2762597|link|has_member|wd:Q135426298",
+ "musician": "Mahaleo",
+ "musician_qid": "Q2762597",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4764732",
-  "reason": "Claude's stage check: database check: The match is a Czech architect, not the music theorist František Blažek.",
+  "type": "has_member",
+  "artist": "wd:Q135426298",
+  "reason": "Claude's stage check: database check: The member is Nono (Rakotobe Andrianabelina) of Mahaleo, not the French rapper Nono la Grinta.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4764732",
+ "matched_to": "Q135426298",
  "facts": [
   {
-   "role": "student_of",
+   "role": "has_member",
    "names_as_read": [
-    "František Blažek"
+    "Nono"
    ],
-   "matched_label": "František Blažek",
+   "matched_label": "Nono la Grinta",
    "how": "searched",
    "dates": [
-    "1857"
+    "1972 – 2014"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384524505",
-     "n": 37,
-     "sentence": "After leaving for Prague in September 1857, Dvořák entered the city's Prague Organ School, studying singing with Josef Zvonař, theory with František Blažek, and organ with .",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242586434",
+     "n": 2,
+     "sentence": "Au début des années 1970, au moment de la vague de manifestations et de soulèvements étudiants qui ont abouti à la fin du pouvoir pro-francais, les sept musiciens, Dama (Zafimahaleo Rasolofondraosolo), Dadah (Rakotobe Andrianabela), Bekoto (Honoré Rabekoto), Fafah (Famantanantsoa Rajaonarison), Nono (Rakotobe Andrianabelina), Charle (Charles Bert Andrianaivo) et Raoul (Razafindranoa Raosolosolofo) se sont ainsi rencontrés à partir de , au gré des actions lancées dans le cadre de la grève générale, l'animant de leurs chants et de leurs instruments.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242586434",
+     "n": 21,
+     "sentence": "Les membres de Mahaleo ne sont plus que deux après le décès de Raoul le , de Nono le , de Fafah le , de Dadah Rabel le et de celui de Charle le .",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242586434",
+     "n": 32,
+     "sentence": "* Nono - guitare basse, guitare acoustique, chant (1972 – 2014) †",
      "status": "settled"
     }
    ]

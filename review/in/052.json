@@ -1,32 +1,30 @@
 {
- "key": "Q438512|link|performed_work_by|wd:Q1377218",
- "musician": "Alcione",
- "musician_qid": "Q438512",
+ "key": "Q229613|fact|recorded|wd:Q30|",
+ "musician": "Carlos Gardel",
+ "musician_qid": "Q229613",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1377218",
-  "reason": "Claude's stage check: database check: The sentence means the Brazilian songwriter Edson, not the American actor Richard Edson.",
+  "role": "recorded",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence says he made films in the U.S., not that he recorded music there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1377218",
+ "matched_to": "Q30",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "recorded",
    "names_as_read": [
-    "Edson"
+    "United States"
    ],
-   "matched_label": "Richard Edson",
+   "matched_label": "United States",
    "how": "searched",
-   "dates": [
-    "1975"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377806326",
-     "n": 16,
-     "sentence": "The most successful songs were \"Não Deixe o Samba Morrer\", written by Edson and Aloiso, and \"O Surdo\", written by Totonho and Paulinho Resende.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392000788",
+     "n": 32,
+     "sentence": "As his popularity grew, he made a number of films for Paramount in France and the U.S. While sentimental films such as Cuesta abajo (1934) and El día que me quieras (1935) lack lasting dramatic value, they were outstanding showcases of his tremendous singing talents and movie star looks.",
      "status": "settled"
     }
    ]

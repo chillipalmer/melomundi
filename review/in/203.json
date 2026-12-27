@@ -1,32 +1,52 @@
 {
- "key": "Q2853143|link|has_member|wd:Q58381",
- "musician": "Antibalas",
- "musician_qid": "Q2853143",
+ "key": "Q3843061|link|played_with|wd:Q804260",
+ "musician": "Mafikizolo",
+ "musician_qid": "Q3843061",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q58381",
-  "reason": "Claude's stage check: database check: The name read is drummer Chris Vatalaro, but the item is the band Duran Duran.",
+  "type": "played_with",
+  "artist": "wd:Q804260",
+  "reason": "Claude's stage check: database check: The Uhuru featured on \"Khona\" is the South African group, not the Jamaican reggae band Black Uhuru.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q58381",
+ "matched_to": "Q804260",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Chris Vatalaro"
+    "Uhuru"
    ],
-   "matched_label": "Duran Duran",
+   "matched_label": "Black Uhuru",
    "how": "searched",
    "dates": [
-    "2006–2010"
+    "2013"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388626514",
-     "n": 82,
-     "sentence": "*Chris Vatalaro&nbsp;– drums (2006–2010)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391081109",
+     "n": 13,
+     "sentence": "They resumed work as a group in 2013 when they released their internationally acclaimed single \"Khona\" featuring Uhuru.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Uhuru"
+   ],
+   "matched_label": "Black Uhuru",
+   "how": "searched",
+   "dates": [
+    "2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391081109",
+     "n": 13,
+     "sentence": "They resumed work as a group in 2013 when they released their internationally acclaimed single \"Khona\" featuring Uhuru.",
      "status": "settled"
     }
    ]

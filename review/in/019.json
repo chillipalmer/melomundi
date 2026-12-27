@@ -1,37 +1,68 @@
 {
- "key": "Q199943|fact|performed|wd:Q522074|",
- "musician": "Adriano Celentano",
- "musician_qid": "Q199943",
+ "key": "Q229606|link|collaborated|wd:Q915915",
+ "musician": "Anna Vissi",
+ "musician_qid": "Q229606",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q522074",
-  "reason": "Claude's stage check: database check: The Santa Tecla meant is a club in Milan, not the village in Sicily.",
+  "type": "collaborated",
+  "artist": "wd:Q915915",
+  "reason": "Claude's stage check: database check: The song features the lead singer of Goin' Through, not the band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q522074",
+ "matched_to": "Q915915",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Santa Tecla"
+    "Goin' Through"
    ],
-   "matched_label": "Santa Tecla",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Goin’ Through",
+   "how": "same name",
+   "dates": [
+    "2005"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153946394",
-     "n": 19,
-     "sentence": "Con questa formazione, dopo aver preparato alcuni brani di rock and roll americano, a cui Celentano, non sapendo l'inglese, cambia le parole, il gruppo esordisce nel 1956 all'Àncora, locale di Milano e poco tempo dopo inizia a esibirsi nel noto club Santa Tecla, nonché in altri teatri dell'hinterland milanese.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
+     "n": 147,
+     "sentence": "In the album, there is a song featuring the lead singer of the Greek hip-hop band Goin' Through called \"Erota I Polemo\" (\"Love or War\").",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Goin’ Through",
+    "Goin' Through"
+   ],
+   "matched_label": "Goin’ Through",
+   "how": "searched",
+   "dates": [
+    "24 November 2005",
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
+     "n": 156,
+     "sentence": "Επιπλέον, εμφανίστηκε στον Βοτανικό με τους Goin’ Through, Δημήτρη Κοργιαλά και Δέσποινα Ολυμπίου.",
      "status": "settled"
     },
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153946394",
-     "n": 31,
-     "sentence": "Il festival è altresì affiancato dal \"trofeo Oransoda\", una competizione per coppie di ballerini dilettanti di rock and roll supportati dai tre suddetti complessi di musicisti: tra questi ultimi l'unico guidato da un cantante è quello appunto di Celentano, invitato dallo stesso Dossena che lo ha ascoltato al Santa Tecla di Milano e lo ritiene l'unico vero interprete rock dell'ambiente milanese.Poco prima dell'inizio della manifestazione Jack La Cayenne, alias Torquato il Molleggiato, esce dal Palazzo del Ghiaccio per una pausa-caffè, ma è impossibilitato a rientrarvi poiché nel frattempo la polizia ne blocca gli ingressi a causa della folla incontenibile; Celentano, che canta dei brani in un personalissimo inglese e balla in modo simile a quello di La Cayenne, diviene così per tutti quanti il \"Molleggiato\": perciò La Cayenne stesso decide di non adoperare più quello pseudonimo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
+     "n": 148,
+     "sentence": "On 24 November 2005, Vissi started performances at \"Votanikos\" club in Athens, Greece with Goin' Through, Dimitris Korgialas and Despina Olympiou, which lasted until March 2006.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
+     "n": 176,
+     "sentence": "In the fall of 2006, she embarked on a Greek mini-tour, performing around Greece in sold-out concerts, as well as Cyprus with Goin' Through.",
      "status": "settled"
     }
    ]

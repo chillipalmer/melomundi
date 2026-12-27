@@ -1,50 +1,30 @@
 {
- "key": "Q199943|link|work_arranged_by|wd:Q3706229",
- "musician": "Adriano Celentano",
- "musician_qid": "Q199943",
+ "key": "Q704705|fact|performed|wd:Q12891392|",
+ "musician": "Arsenio Rodríguez",
+ "musician_qid": "Q704705",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q3706229",
-  "reason": "Claude's stage check: database check: He is only named as the official arranger; no work written by Celentano is said to be arranged.",
+  "role": "performed",
+  "place": "wd:Q12891392",
+  "reason": "Claude's stage check: database check: The sentence says he played in Matanzas and Güines, not in Güira de Macurijes.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3706229",
+ "matched_to": "Q12891392",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Detto Mariano"
+    "Matanzas"
    ],
-   "matched_label": "Detto Mariano",
-   "how": "link",
-   "dates": [
-    "1961"
-   ],
-   "sentences": [
-    {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153946394",
-     "n": 77,
-     "sentence": "Più avanti il gruppo si amplierà ulteriormente finché, nel 1961, sarà composto da Natale Massara al sassofono, Detto Mariano al pianoforte, Giannino Zinzone al basso elettrico oltre a Gianni Dall'Aglio batteria, Gino Santercole chitarra elettrica; a inizio 1962, subito dopo la nascita dell'etichetta Clan Celentano, a costoro si aggiungerà il genovese Giorgio Benacchio, anch'egli alla chitarra elettrica.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_arranged_by",
-   "names_as_read": [
-    "Detto Mariano"
-   ],
-   "matched_label": "Detto Mariano",
-   "how": "searched",
+   "matched_label": "Güira de Macurijes",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153946394",
-     "n": 95,
-     "sentence": "Contemporaneamente si dedica alla ricerca di nuovi talenti: ricontatta il vecchio amico e compagno nei Rock Boys, Ico Cerutti, che incide alcuni 45 giri, chiama il suo amico conosciuto durante il servizio militare, Detto Mariano, come arrangiatore ufficiale, e mette sotto contratto giovani sconosciuti, come Don Backy, Lorenzo Pilat (noto anche con lo pseudonimo di Pilade), Natale Massara, Ugolino; spesso questi artisti vengono fatti incidere con pseudonimi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382065219",
+     "n": 16,
+     "sentence": "The young brothers began playing the tumbadora at rumba performances in Matanzas and Güines, and became also immersed in the traditions of Palo Monte and its secular counterpart, yuka.",
      "status": "settled"
     }
    ]

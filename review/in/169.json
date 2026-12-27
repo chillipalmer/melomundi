@@ -1,52 +1,48 @@
 {
- "key": "Q155712|link|collaborated|wd:Q2839247",
- "musician": "André Previn",
- "musician_qid": "Q155712",
+ "key": "Q735736|link|teacher_of|wd:Q24049159",
+ "musician": "Koffi Olomide",
+ "musician_qid": "Q735736",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2839247",
-  "reason": "Claude's stage check: database check: Gunn is a singer in the cast of Previn's opera, which is performing his work, not shared authorship.",
+  "type": "teacher_of",
+  "artist": "wd:Q24049159",
+  "reason": "Claude's stage check: database check: The sentence only lists Montana Kamenga among those who left, with no teaching stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2839247",
+ "matched_to": "Q24049159",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Nathan Gunn"
+    "Montana Kamenga"
    ],
-   "matched_label": "Nathan Gunn",
+   "matched_label": "Montana Kamenga",
    "how": "searched",
-   "dates": [
-    "2011"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 249,
-     "sentence": "* Brief Encounter (2011, with Elizabeth Futral, Nathan Gunn, Kim Josephson, Houston Grand Opera Orchestra, Patrick Summers)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 105,
+     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "work_performed_by",
+   "role": "teacher_of",
    "names_as_read": [
-    "Nathan Gunn"
+    "Montana Kamenga"
    ],
-   "matched_label": "Nathan Gunn",
-   "how": "searched",
-   "dates": [
-    "2011"
-   ],
+   "matched_label": "Montana Kamenga",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 249,
-     "sentence": "* Brief Encounter (2011, with Elizabeth Futral, Nathan Gunn, Kim Josephson, Houston Grand Opera Orchestra, Patrick Summers)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
+     "n": 24,
+     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
      "status": "settled"
     }
    ]

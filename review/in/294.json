@@ -1,30 +1,30 @@
 {
- "key": "Q2880876|link|work_performed_by|wd:Q125106",
- "musician": "Baligh Hamdi",
- "musician_qid": "Q2880876",
+ "key": "Q7315|link|related|wd:Q2306644",
+ "musician": "Pyotr Ilyich Tchaikovsky",
+ "musician_qid": "Q7315",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q125106",
-  "reason": "Claude's stage check: database check: The sentence means an Arab singer called Salma, not the actress Salma Hayek.",
+  "type": "related",
+  "artist": "wd:Q2306644",
+  "reason": "Claude's stage check: database check: The sentence only says Modest was commissioned to write a libretto and states no family tie.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q125106",
+ "matched_to": "Q2306644",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "family",
    "names_as_read": [
-    "سلمى"
+    "Modest"
    ],
-   "matched_label": "Salma Hayek",
-   "how": "searched",
+   "matched_label": "Modest Tchaikovsky",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77800502",
-     "n": 192,
-     "sentence": "* سلمى: (الا إذا حبيت)، (يا مروح بلدى)، (أدى عنوانه وادى مكانه)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390909710",
+     "n": 272,
+     "sentence": "He was aided in this by Ivan Vsevolozhsky, who commissioned The Sleeping Beauty from Tchaikovsky and the libretto for The Queen of Spades from Modest with their use of 18th-century settings stipulated firmly.",
      "status": "settled"
     }
    ]

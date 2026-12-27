@@ -1,32 +1,30 @@
 {
- "key": "Q704705|fact|born|wd:Q272471|",
- "musician": "Arsenio Rodríguez",
- "musician_qid": "Q704705",
+ "key": "Q146256|fact|lived|wd:Q7338634|",
+ "musician": "Miriam Makeba",
+ "musician_qid": "Q146256",
  "mark": {
-  "role": "born",
-  "place": "wd:Q272471",
-  "reason": "Claude's stage check: database check: The birthplace is Güira de Macurijes in Matanzas province, but the item is the city of Matanzas.",
+  "role": "lived",
+  "place": "wd:Q7338634",
+  "reason": "Claude's stage check: database check: The sentence means a township outside Pretoria, not Riverside Township in Illinois.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q272471",
+ "matched_to": "Q7338634",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Matanzas"
+    "Riverside Township"
    ],
-   "matched_label": "Matanzas",
-   "how": "link",
-   "dates": [
-    "30 de agosto de 1911"
-   ],
+   "matched_label": "Riverside Township",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176763556",
-     "n": 0,
-     "sentence": "Ignacio de Loyola Rodríguez Scull, conocido como Arsenio Rodríguez (Güira de Macurijes, Matanzas, Cuba, 30 de agosto de 1911 - Los Ángeles, California, Estados Unidos, 31 de diciembre de 1970) fue un compositor e intérprete de tres cubano con un importante papel en el desarrollo del llamado son montuno.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392935512",
+     "n": 34,
+     "sentence": "After her father's death she moved to the house of her maternal grandmother in Riverside Township outside of Pretoria, along with her siblings and cousins, while her mother worked for white families in Johannesburg to support the family.",
      "status": "settled"
     }
    ]

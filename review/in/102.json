@@ -1,30 +1,39 @@
 {
- "key": "Q484255|link|influenced|wd:Q1094052",
- "musician": "Alice in Chains",
- "musician_qid": "Q484255",
+ "key": "Q206939|fact|lived|wd:Q3740854|",
+ "musician": "Elvis Costello",
+ "musician_qid": "Q206939",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q1094052",
-  "reason": "Claude's stage check: database check: The sentence means the musician Dallas Green, who has his own item (Q3012447), not his project City and Colour.",
+  "role": "lived",
+  "place": "wd:Q3740854",
+  "reason": "Claude's stage check: database check: The sentences only say Liverpool and do not name Everton.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1094052",
+ "matched_to": "Q3740854",
  "facts": [
   {
-   "role": "influenced",
+   "role": "lived",
    "names_as_read": [
-    "Dallas Green"
+    "Liverpool"
    ],
-   "matched_label": "City and Colour",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Everton",
+   "how": "correction",
+   "dates": [
+    "1970"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392582133",
-     "n": 443,
-     "sentence": "Other bands that have been influenced by Alice in Chains include 10 Years, Avenged Sevenfold, Breaking Benjamin, Bush, Creed, Dallas Green, Days of the New, Disturbed, Hoobastank, Incubus, Korn, Manic Street Preachers, Mudvayne, Nickelback, A Pale Horse Named Death, Puddle of Mudd, Queens of the Stone Age, Rains, Seether, Skunk Anansie, Smile Empty Soul, Stone Sour, Tantric, Taproot, and Theory of a Deadman.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 43,
+     "sentence": "Costello spent most of his childhood in Twickenham, in western Greater London, before moving to Liverpool with his mother in 1970.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 77,
+     "sentence": "He played these clubs regularly in London and continued in similar clubs when he moved to Liverpool at age 16, although folk music venues that welcomed original songs were scarcer in Liverpool.",
      "status": "settled"
     }
    ]

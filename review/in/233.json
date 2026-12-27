@@ -1,32 +1,32 @@
 {
- "key": "Q356552|link|collaborated|wd:Q16583766",
- "musician": "Ariel Ramírez",
- "musician_qid": "Q356552",
+ "key": "Q297137|fact|lived|wd:Q3114651|",
+ "musician": "Mikalojus Konstantinas Čiurlionis",
+ "musician_qid": "Q297137",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q16583766",
-  "reason": "Claude's stage check: database check: The sentence means the Argentine musician Ramón Navarro, but the item is a Spanish judge.",
+  "role": "lived",
+  "place": "wd:Q3114651",
+  "reason": "Claude's stage check: database check: The sentence says only that they came back to Lithuania and does not mention Senoji Varėna.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16583766",
+ "matched_to": "Q3114651",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Ramón Navarro"
+    "Lithuania"
    ],
-   "matched_label": "José Ramón Navarro",
-   "how": "link",
+   "matched_label": "Senoji Varėna",
+   "how": "correction",
    "dates": [
-    "1965"
+    "March, 1909"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176685093",
-     "n": 27,
-     "sentence": "En 1965 grabó con Ramón Navarro la cantata épica Los&nbsp;Caudillos escrita en colaboración con el historiador y poeta Luna.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388220669",
+     "n": 69,
+     "sentence": "In March, 1909, Sofija and M. K. Čiurlionis came back to Lithuania, where they helped organize the Third Art Exhibition of Lithuanian Art, painted the \"Rūta\" Society hall curtain, and wrote the critique essay book In Lithuania.",
      "status": "settled"
     }
    ]

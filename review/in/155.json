@@ -1,52 +1,30 @@
 {
- "key": "Q461770|link|collaborated|wd:Q5054209",
- "musician": "Amelita Baltar",
- "musician_qid": "Q461770",
+ "key": "Q43189|fact|recorded|wd:Q2689037|",
+ "musician": "Juanes",
+ "musician_qid": "Q43189",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5054209",
-  "reason": "Claude's stage check: database check: The featured singer is Fernando Ruiz Díaz himself, not his band Catupecu Machu.",
+  "role": "recorded",
+  "place": "wd:Q2689037",
+  "reason": "Claude's stage check: database check: The sentence says the New World Center in Miami, which is not in Key Biscayne.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5054209",
+ "matched_to": "Q2689037",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "Fernando Ruiz Díaz"
+    "Miami"
    ],
-   "matched_label": "Catupecu Machu",
-   "how": "searched",
-   "dates": [
-    "2012"
-   ],
+   "matched_label": "Key Biscayne",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1319493473",
-     "n": 14,
-     "sentence": "In 2012 she released the CD “El nuevo rumbo” featuring the famous rock singers Fito Páez, Pedro Aznar, Fernando Ruiz Díaz from Catupecu Machu and specially Luis Alberto Spinetta in one of his last recordings before dying.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Fernando Ruiz Díaz"
-   ],
-   "matched_label": "Catupecu Machu",
-   "how": "searched",
-   "dates": [
-    "2012"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1319493473",
-     "n": 14,
-     "sentence": "In 2012 she released the CD “El nuevo rumbo” featuring the famous rock singers Fito Páez, Pedro Aznar, Fernando Ruiz Díaz from Catupecu Machu and specially Luis Alberto Spinetta in one of his last recordings before dying.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176274739",
+     "n": 77,
+     "sentence": "El álbum fue lanzado por la cadena MTV como parte de las grabaciones en vivo MTV Unplugged y se grabó en el New World Center en Miami, Florida, bajo la dirección de Juan Luis Guerra.",
      "status": "settled"
     }
    ]

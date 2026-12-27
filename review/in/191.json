@@ -1,32 +1,32 @@
 {
- "key": "Q229606|fact|performed|wd:Q138783768|",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q1378892|link|collaborated|wd:Q3606248",
+ "musician": "Luambo Makiadi",
+ "musician_qid": "Q1378892",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q138783768",
-  "reason": "Claude's stage check: database check: The sentence means a club called Central, but the item is a mixed-use development in Bangkok.",
+  "type": "collaborated",
+  "artist": "wd:Q3606248",
+  "reason": "Claude's stage check: database check: The sentence means Orchestre Afrisa International, which has its own item, not the earlier band African Fiesta.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q138783768",
+ "matched_to": "Q3606248",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Central"
+    "Orchestre Afrisa International"
    ],
-   "matched_label": "CenTRal cENtrAL",
+   "matched_label": "African Fiesta",
    "how": "searched",
    "dates": [
-    "2005"
+    "1983"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
-     "n": 136,
-     "sentence": "Some of the clubs included \"Central\", \"Mirage\", \"DNA\", \"The Sound Garden\" and \"Studio 9\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393107464",
+     "n": 21,
+     "sentence": "Despite the dispersion, the band remained remarkably productive and released a series of hits: \"12 600 Lettres\" (1984); \"Lettre à Mr. Le Directeur Général\" (1983), a collaboration with Tabu Ley Rochereau and his Orchestre Afrisa International; and \"Non\" (1983).",
      "status": "settled"
     }
    ]

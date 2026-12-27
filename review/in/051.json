@@ -1,30 +1,37 @@
 {
- "key": "Q560788|fact|performed|wd:Q10325357|",
- "musician": "Alceu Valença",
- "musician_qid": "Q560788",
+ "key": "Q1042863|fact|performed|wd:Q44215|",
+ "musician": "Carlos di Sarli",
+ "musician_qid": "Q1042863",
  "mark": {
   "role": "performed",
-  "place": "wd:Q10325357",
-  "reason": "Claude's stage check: database check: The item is a monument in Macapa, while the show was at Marco Zero in Recife.",
+  "place": "wd:Q44215",
+  "reason": "Claude's stage check: database check: The sentences name the province of La Pampa, not the city of Santa Rosa.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10325357",
+ "matched_to": "Q44215",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "marco zero"
+    "La Pampa"
    ],
-   "matched_label": "Marco Zero",
-   "how": "searched",
+   "matched_label": "Santa Rosa",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73507413",
-     "n": 33,
-     "sentence": "O convite, feito com o figurino do filme utilizado por ele e pela banda, viria a ser divulgado boca-a-boca por todos os que assistiram o show no marco zero e pela internet.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369605117",
+     "n": 11,
+     "sentence": "The orchestra also did tours in the provinces La Pampa, Córdoba, Mendoza, San Juan and Salta.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176002989",
+     "n": 14,
+     "sentence": "También hicieron giras por La Pampa, Córdoba, Mendoza, San Juan y Salta.",
      "status": "settled"
     }
    ]

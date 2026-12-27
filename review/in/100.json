@@ -1,30 +1,39 @@
 {
- "key": "Q332032|link|member_of|wd:Q1346522",
- "musician": "Alice Cooper",
- "musician_qid": "Q332032",
+ "key": "Q206939|fact|performed|wd:Q3495342|",
+ "musician": "Elvis Costello",
+ "musician_qid": "Q206939",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q1346522",
-  "reason": "Claude's stage check: database check: The item is another American band called Nazz, not the early name of Alice Cooper's own group.",
+  "role": "performed",
+  "place": "wd:Q3495342",
+  "reason": "Claude's stage check: database check: The sentences speak of London clubs and pubs, not of St Mary's Hospital.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1346522",
+ "matched_to": "Q3495342",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Nazz"
+    "London"
    ],
-   "matched_label": "Nazz",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "St Mary's Hospital",
+   "how": "correction",
+   "dates": [
+    "1975"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393090409",
-     "n": 31,
-     "sentence": "They soon renamed themselves Nazz and released the single \"Wonder Who's Lovin' Her Now\", backed with future Alice Cooper track \"Lay Down and Die, Goodbye\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 77,
+     "sentence": "He played these clubs regularly in London and continued in similar clubs when he moved to Liverpool at age 16, although folk music venues that welcomed original songs were scarcer in Liverpool.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
+     "n": 92,
+     "sentence": "The group played the London pub rock circuit until the end of 1975, occasionally opening for more prominent bands such as Dr. Feelgood, but generally making little money and attracting little notice.",
      "status": "settled"
     }
    ]

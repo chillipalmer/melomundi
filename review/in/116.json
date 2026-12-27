@@ -1,30 +1,37 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q707968",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q3064379|fact|studied|wd:Q3870|",
+ "musician": "Fadhili William",
+ "musician_qid": "Q3064379",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q707968",
-  "reason": "Claude's stage check: database check: The sentence is an unrelated live compilation entry and does not mention Unheilig.",
+  "role": "studied",
+  "place": "wd:Q3870",
+  "reason": "Claude's stage check: database check: The sentence names Pumwani in Nairobi, so Nairobi alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q707968",
+ "matched_to": "Q3870",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "studied",
    "names_as_read": [
-    "Unheilig"
+    "Nairobi"
    ],
-   "matched_label": "Unheilig",
-   "how": "searched",
+   "matched_label": "Nairobi",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 271,
-     "sentence": "* 1996 — «Live Радио 101» (1 песня)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352668932",
+     "n": 5,
+     "sentence": "He went on to Government African School, in Pumwani in Nairobi.",
+     "status": "settled"
+    },
+    {
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1483553",
+     "n": 4,
+     "sentence": "Aliendelea na Shule ya Serikali ya Afrika, Pumwani jijini Nairobi .",
      "status": "settled"
     }
    ]

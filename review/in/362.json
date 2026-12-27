@@ -1,32 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q47526003",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q361762|link|played_with|wd:Q17232011",
+ "musician": "Terig Tucci",
+ "musician_qid": "Q361762",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q47526003",
-  "reason": "Claude's stage check: database check: The sentence is only an album title and does not mention Grenique.",
+  "type": "played_with",
+  "artist": "wd:Q17232011",
+  "reason": "Claude's stage check: database check: He worked for the conductor Frank Black as an arranger, which is not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q47526003",
+ "matched_to": "Q17232011",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Grenique"
+    "Frank Black"
    ],
-   "matched_label": "Grenique",
-   "how": "searched",
+   "matched_label": "Frank Black",
+   "how": "correction",
    "dates": [
-    "2000"
+    "1930-1941"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 101,
-     "sentence": "*The Retrospection (2012)",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=170089305",
+     "n": 12,
+     "sentence": "En 1930 ingresó como arreglador a la National Broadcasting Company (NBC), como arreglador de la orquesta de la radio, trabajando hasta 1941 con los directores Hugo Mariani, Frank Black, Leopoldo Spitalny, Ernie Rappee, Andrée Kostelanetz, Percy Faith y Mitch Miller, entre otros.",
      "status": "settled"
     }
    ]

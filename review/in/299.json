@@ -1,30 +1,52 @@
 {
- "key": "Q806246|link|has_member|wd:Q10298734",
- "musician": "Banda Eva",
- "musician_qid": "Q806246",
+ "key": "Q2216546|link|collaborated|wd:Q2762597",
+ "musician": "Régis Gizavo",
+ "musician_qid": "Q2216546",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q10298734",
-  "reason": "Claude's stage check: database check: The item appears to be a Portuguese jazz trumpeter of the same name, not the band's percussionist.",
+  "type": "collaborated",
+  "artist": "wd:Q2762597",
+  "reason": "Claude's stage check: database check: The sentence means the singer Dama Mahaleo, but the item is the band Mahaleo.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10298734",
+ "matched_to": "Q2762597",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Hugo Alves"
+    "Dama Mahaleo"
    ],
-   "matched_label": "Hugo Alves",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mahaleo",
+   "how": "link",
+   "dates": [
+    "2009"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73508329",
-     "n": 166,
-     "sentence": "* Hugo Alves – percussão",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241077569",
+     "n": 49,
+     "sentence": "En 2009, il enregistre à Antananarivo le disque Madagascar All Stars avec Marius Fenoamby, Erick Manana, Justin Vali, Dama Mahaleo et Olombelo Ricky.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Dama Mahaleo"
+   ],
+   "matched_label": "Mahaleo",
+   "how": "link",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241077569",
+     "n": 49,
+     "sentence": "En 2009, il enregistre à Antananarivo le disque Madagascar All Stars avec Marius Fenoamby, Erick Manana, Justin Vali, Dama Mahaleo et Olombelo Ricky.",
      "status": "settled"
     }
    ]

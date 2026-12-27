@@ -1,30 +1,32 @@
 {
- "key": "Q4443262|link|arranged_work_by|wd:Q83309",
- "musician": "August Stradal",
- "musician_qid": "Q4443262",
+ "key": "Q7100247|fact|formed|wd:Q3503|",
+ "musician": "Orchestra Super Mazembe",
+ "musician_qid": "Q7100247",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q83309",
-  "reason": "Claude's stage check: database check: Dorfschwalben aus Österreich is by Josef Strauss, not Johann Strauss II.",
+  "role": "formed",
+  "place": "wd:Q3503",
+  "reason": "Claude's stage check: database check: The sentence means the country Congo (later Zaire), but the item is the Congo River.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q83309",
+ "matched_to": "Q3503",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "formed",
    "names_as_read": [
-    "Johann Strauss"
+    "Kongo"
    ],
-   "matched_label": "Johann Strauss II",
+   "matched_label": "Congo River",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1967"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351862224",
-     "n": 39,
-     "sentence": "* Strauss J – Concert paraphrase on the waltz \"Dorfschwalben aus Österreich\"",
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1376350",
+     "n": 1,
+     "sentence": "Bendi ilianza na jina la Super Vox , bendi iliyoundwa mwaka 1967 nchini Kongo (kisha Zaire) na kuongozwa na Mutonkole Longwa Didos.",
      "status": "settled"
     }
    ]

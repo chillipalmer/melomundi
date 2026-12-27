@@ -1,30 +1,48 @@
 {
- "key": "Q860283|link|collaborated|wd:Q14313",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q662577|link|played_with|wd:Q7468",
+ "musician": "The Chieftains",
+ "musician_qid": "Q662577",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q14313",
-  "reason": "Claude's stage check: database check: The sentence names Jermaine Dupri and does not mention Pharrell Williams.",
+  "type": "played_with",
+  "artist": "wd:Q7468",
+  "reason": "Claude's stage check: database check: Catherine Coleman is an astronaut who played one flute guest spot, plainly not a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q14313",
+ "matched_to": "Q7468",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Pharrell Williams"
+    "Catherine Coleman"
    ],
-   "matched_label": "Pharrell Williams",
-   "how": "searched",
+   "matched_label": "Catherine Coleman",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 120,
-     "sentence": "*Jermaine Dupri on \"Supafly\" from Instructions",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382340288",
+     "n": 17,
+     "sentence": "It also included a collaboration with NASA astronaut Catherine Coleman playing the flute aboard the International Space Station as it orbited the Earth.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Catherine Coleman"
+   ],
+   "matched_label": "Catherine Coleman",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382340288",
+     "n": 17,
+     "sentence": "It also included a collaboration with NASA astronaut Catherine Coleman playing the flute aboard the International Space Station as it orbited the Earth.",
      "status": "settled"
     }
    ]

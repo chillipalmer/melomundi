@@ -1,30 +1,32 @@
 {
- "key": "Q284017|fact|lived|wd:Q135004008|",
- "musician": "Atahualpa Yupanqui",
- "musician_qid": "Q284017",
+ "key": "Q983221|fact|born|wd:Q3921|",
+ "musician": "Oliver Mtukudzi",
+ "musician_qid": "Q983221",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q135004008",
-  "reason": "Claude's stage check: database check: The house was at Cerro Colorado in Córdoba, Argentina, not at a mine in Chile.",
+  "role": "born",
+  "place": "wd:Q3921",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Highfield, in Salisbury.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q135004008",
+ "matched_to": "Q3921",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Cerro Colorado"
+    "Salisbury"
    ],
-   "matched_label": "Cerro Colorado mine",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Harare",
+   "how": "link",
+   "dates": [
+    "September 22 1952"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382933588",
-     "n": 24,
-     "sentence": "With Nenette, they constructed their house on Cerro Colorado (Córdoba).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392965333",
+     "n": 1,
+     "sentence": "Oliver Dairai Mtukudzi was born on September 22 1952 in Highfield, in Salisbury (modern-day Harare) in Southern Rhodesia.",
      "status": "settled"
     }
    ]

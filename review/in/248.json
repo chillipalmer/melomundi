@@ -1,32 +1,30 @@
 {
- "key": "Q4039|fact|performed|wd:Q264186|",
- "musician": "Art Garfunkel",
- "musician_qid": "Q4039",
+ "key": "Q1963378|fact|performed|wd:Q30|",
+ "musician": "Nadka Karadjova",
+ "musician_qid": "Q1963378",
  "mark": {
   "role": "performed",
-  "place": "wd:Q264186",
-  "reason": "Claude's stage check: database check: The sentence says Simon and his band re-opened the theatre and does not say Garfunkel performed.",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence lists America beside Europe and Asia, so it means the continent, not the United States.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q264186",
+ "matched_to": "Q30",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Beacon Theatre"
+    "United States"
    ],
-   "matched_label": "Beacon Theatre",
+   "matched_label": "United States",
    "how": "searched",
-   "dates": [
-    "February 13, 2009"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
-     "n": 136,
-     "sentence": "On February 13, 2009, Simon and his band re-opened New York's Beacon Theatre, which had been closed for seven months for renovation.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375377146",
+     "n": 3,
+     "sentence": "She remained a soloist with the ensemble for 40 years, performing across Europe, Asia, and America.",
      "status": "settled"
     }
    ]

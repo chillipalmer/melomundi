@@ -1,30 +1,32 @@
 {
- "key": "Q2080507|fact|lived|wd:Q1826778|",
- "musician": "Alfredo Alcón",
- "musician_qid": "Q2080507",
+ "key": "Q366506|fact|performed|wd:Q1656032|",
+ "musician": "Dizzee Rascal",
+ "musician_qid": "Q366506",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1826778",
-  "reason": "Claude's stage check: database check: The sentence names the street pasaje El Carpintero, but the fact says only the Liniers neighbourhood.",
+  "role": "performed",
+  "place": "wd:Q1656032",
+  "reason": "Claude's stage check: database check: The sentence says the London Olympics opening ceremony, not Forest Gate.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1826778",
+ "matched_to": "Q1656032",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Liniers"
+    "London"
    ],
-   "matched_label": "Liniers",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Forest Gate",
+   "how": "correction",
+   "dates": [
+    "2012"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175694898",
-     "n": 6,
-     "sentence": "Tras la muerte de su padre cuando Alfredo tenía cinco años, la familia se mudó a una casa en el pasaje El Carpintero, en el barrio porteño de Liniers.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392462379",
+     "n": 97,
+     "sentence": "Dizzee performed during the opening ceremony of the 2012 London Olympics.",
      "status": "settled"
     }
    ]

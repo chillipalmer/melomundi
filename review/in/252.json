@@ -1,30 +1,32 @@
 {
- "key": "Q557478|fact|lived|wd:Q84|",
- "musician": "Arthur Friedheim",
- "musician_qid": "Q557478",
+ "key": "Q940848|fact|studied|wd:Q3375901|",
+ "musician": "Nara Leão",
+ "musician_qid": "Q940848",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q84",
-  "reason": "Claude's stage check: database check: The sentence says only that he spent some time in London, not that he made a home or stayed for months.",
+  "role": "studied",
+  "place": "wd:Q3375901",
+  "reason": "Claude's stage check: database check: The academy was on rua Sá Ferreira in Copacabana, not Avenida Atlântica.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q84",
+ "matched_to": "Q3375901",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "London"
+    "Copacabana"
    ],
-   "matched_label": "London",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Avenida Atlântica",
+   "how": "correction",
+   "dates": [
+    "1956"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375168987",
-     "n": 19,
-     "sentence": "After that he spent some time in London and until 1904 taught at the Royal Manchester College of Music.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73603632",
+     "n": 5,
+     "sentence": "Aos 14 anos, em 1956, resolveu estudar violão na academia de Carlos Lyra e Roberto Menescal, que funcionava em um quarto-e-sala na rua Sá Ferreira, em Copacabana.",
      "status": "settled"
     }
    ]

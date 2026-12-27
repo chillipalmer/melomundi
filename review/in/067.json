@@ -1,41 +1,32 @@
 {
- "key": "Q663116|fact|performed|wd:Q656|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q5208021|fact|died|wd:Q3761|",
+ "musician": "Daddy Lumba",
+ "musician_qid": "Q5208021",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q656",
-  "reason": "Claude's stage check: database check: The sentences are a venue-name fragment and a medal entry, and neither states a performance.",
+  "role": "died",
+  "place": "wd:Q3761",
+  "reason": "Claude's stage check: database check: The sentence places the death at The Bank Hospital in Cantonments, so Accra alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q656",
+ "matched_to": "Q3761",
  "facts": [
   {
-   "role": "performed",
+   "role": "died",
    "names_as_read": [
-    "Ленинград",
-    "Санкт-Петербург"
+    "Accra"
    ],
-   "matched_label": "Saint Petersburg",
+   "matched_label": "Accra",
    "how": "searched",
    "dates": [
-    "14 октября 1983",
-    "9 марта 2001"
+    "26 July 2025"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 60,
-     "sentence": "Дзержинского в Ленинграде.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 483,
-     "sentence": "* Юбилейная медаль «300 лет Российскому флоту» (1996)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379831691",
+     "n": 85,
+     "sentence": "In the early morning hours of 26 July 2025, Lumba died suddenly at The Bank Hospital, located in Cantonments, Accra.",
      "status": "settled"
     }
    ]

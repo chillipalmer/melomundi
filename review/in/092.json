@@ -1,40 +1,39 @@
 {
- "key": "Q203413|fact|lived|wd:Q128323|",
- "musician": "Alfredo Zitarrosa",
- "musician_qid": "Q203413",
+ "key": "Q235549|fact|performed|wd:Q1025249|",
+ "musician": "Edita Gruberová",
+ "musician_qid": "Q235549",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q128323",
-  "reason": "Claude's stage check: database check: The sentence means the city of Trinidad in Flores, Uruguay, not the Caribbean island.",
+  "role": "performed",
+  "place": "wd:Q1025249",
+  "reason": "Claude's stage check: database check: The sentences name Bratislava and its National Theatre, not the borough of Rača.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q128323",
+ "matched_to": "Q1025249",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Trinidad"
+    "Bratislava"
    ],
-   "matched_label": "Trinidad",
-   "how": "searched",
+   "matched_label": "Rača",
+   "how": "correction",
    "dates": [
-    "until I was 12 years old",
-    "hasta los 12 años"
+    "1968"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376221065",
-     "n": 60,
-     "sentence": "He said: \"\". In my vacations, in the summertime, I always went to the heart of the country, to the city of Trinidad, capital of the department of Flores, who is perhaps the most backward of these interior departments of the country, an area which depends predominantly on cattle breeding and growing, of large estates [...] As far as I remember I spent there the three summer months, from my childhood until I was 12 years old, from.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392981398",
+     "n": 1,
+     "sentence": "She made her stage debut in Bratislava in 1968 as Rosina in Rossini's Il barbiere di Siviglia, and successfully auditioned at the Vienna State Opera the following year, which became her base.",
      "status": "settled"
     },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176340086",
-     "n": 213,
-     "sentence": "Dijo él al respecto: «Todas las vacaciones, en el tiempo de verano, yo me iba al centro mismo del país, a la ciudad de Trinidad, capital del departamento de Flores, que -tal vez- es el más atrasado de estos departamentos del interior del país; una zona eminentemente ganadera, de grandes latifundios […] Allí yo he pasado los tres meses de verano, desde que recuerdo hasta los 12 años, desde muy pequeño hasta los 12 años.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392981398",
+     "n": 15,
+     "sentence": "In 1968, Gruberová made her operatic debut at the National Theatre in Bratislava as Rosina in Rossini's Il barbiere di Siviglia.",
      "status": "settled"
     }
    ]

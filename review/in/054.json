@@ -1,32 +1,71 @@
 {
- "key": "Q276170|link|played_with|wd:Q6299728",
- "musician": "Alejandro Sanz",
- "musician_qid": "Q276170",
+ "key": "Q5105|fact|performed|wd:Q142017|",
+ "musician": "Céline Dion",
+ "musician_qid": "Q5105",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6299728",
-  "reason": "Claude's stage check: database check: The sentence says Velasco joined an initiative, not that he and Sanz made music together.",
+  "role": "performed",
+  "place": "wd:Q142017",
+  "reason": "Claude's stage check: database check: The sentences speak of Québec, the province and the city, not of her birthplace Charlemagne.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6299728",
+ "matched_to": "Q142017",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Juan Fernando Velasco"
+    "Québec"
    ],
-   "matched_label": "Juan Fernando Velasco",
-   "how": "searched",
+   "matched_label": "Charlemagne",
+   "how": "correction",
    "dates": [
-    "2008"
+    "1985",
+    "1981 - 1982",
+    "1984",
+    "22 août 2008",
+    "2016"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73429410",
-     "n": 53,
-     "sentence": "Juan Luis Guerra, Juan Fernando Velasco, Ricardo Montaner e Carlos Vives também se juntaram à iniciativa dos impulsores, principalmente Juanes.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242582849",
+     "n": 57,
+     "sentence": "Elle sort un huitième album au Québec, C'est pour toi, et y effectue sa première vraie tournée (de laquelle sortira son premier album live Céline Dion en concert, contenant plusieurs reprises de chansons en anglais).",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242582849",
+     "n": 80,
+     "sentence": "En parallèle, elle continue la tournée Incognito au Québec jusqu'en .",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242582849",
+     "n": 94,
+     "sentence": "En , tout juste après avoir entamé la tournée Unison Tour au Québec, elle perd sa voix et on lui diagnostique des nodules.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242582849",
+     "n": 219,
+     "sentence": "En , à l'occasion du de Québec, elle donne un spectacle, Céline sur les plaines, devant , juste après avoir reçu le titre de Docteure d'université honoris causa de l'Université Laval à Québec.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242582849",
+     "n": 248,
+     "sentence": "La chanteuse se produit lors d'un concert unique sur les plaines d'Abraham à Québec le , Céline Dion… une seule fois, ainsi qu'en France et en Belgique lors de neuf représentations entre le et le .",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242582849",
+     "n": 263,
+     "sentence": "Après une tournée estivale en France à Bercy, en Belgique à Anvers, et au Canada à Montréal, à Québec et à Trois-Rivières, est publié l'album Encore un soir, qui présente des titres signés Zaho, Grand Corps Malade, Francis Cabrel ou encore Vianney (Goldman ne signant que le single éponyme).",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q356552|fact|performed|wd:Q102911|",
- "musician": "Ariel Ramírez",
- "musician_qid": "Q356552",
+ "key": "Q485116|link|has_member|wd:Q2255817",
+ "musician": "Mayhem",
+ "musician_qid": "Q485116",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: The sentence lists the country Holanda, the Netherlands, but the item is only the region of Holland.",
+  "type": "has_member",
+  "artist": "wd:Q2255817",
+  "reason": "Claude's stage check: database check: The sentence calls Ruch an additional session musician for the album, not a member.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q2255817",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Holanda"
+    "Snorre W. Ruch"
    ],
-   "matched_label": "Holland",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Snorre Westvold Ruch",
+   "how": "correction",
+   "dates": [
+    "1992"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176685093",
-     "n": 13,
-     "sentence": "En 1950 viajó a Europa, donde permaneció alrededor de cuatro años con residencia permanente en Roma, pero efectuando numerosas giras como intérprete de música argentina en distintas salas de conciertos y teatros de Italia, Austria, Alemania, Holanda, Bélgica e Inglaterra.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
+     "n": 66,
+     "sentence": "In late 1992, recording for Mayhem's upcoming album resumed, leading Aarseth to enlist three additional session musicians: Burzum's Varg Vikernes (stage name \"Count Grishnackh\"), Thorns' Snorre W. Ruch (\"Blackthorn\"), who handled bass guitar and rhythm guitar respectively, and vocalist Attila Csihar, of the Hungarian black metal band Tormentor.",
      "status": "settled"
     }
    ]

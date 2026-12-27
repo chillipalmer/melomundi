@@ -1,30 +1,30 @@
 {
- "key": "Q663116|link|student_of|wd:Q1930339",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q5383|fact|lived|wd:Q146690|",
+ "musician": "David Bowie",
+ "musician_qid": "Q5383",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q1930339",
-  "reason": "Claude's stage check: database check: The teacher was a guitarist neighbour, but the item is a Soviet soldier who lived 1922-2008.",
+  "role": "lived",
+  "place": "wd:Q146690",
+  "reason": "Claude's stage check: database check: The sentence only says London; it does not name Brixton as the couple's home.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1930339",
+ "matched_to": "Q146690",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Михаил Александрович Минин"
+    "London"
    ],
-   "matched_label": "Mikhail Minin",
-   "how": "searched",
+   "matched_label": "Brixton",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 25,
-     "sentence": "Соседом его бабушки был гитарист Михаил Александрович Минин, у которого научился азам, игре на гитаре обучался сам.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 437,
+     "sentence": "The couple resided primarily in New York City and London and owned an apartment in Sydney's Elizabeth Bay and Britannia Bay House on the island of Mustique.",
      "status": "settled"
     }
    ]

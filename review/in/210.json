@@ -1,32 +1,30 @@
 {
- "key": "Q603123|link|played_with|wd:Q6075750",
- "musician": "Antonio Mairena",
- "musician_qid": "Q603123",
+ "key": "Q6734188|fact|based|wd:Q258|",
+ "musician": "Mahlathini and the Mahotella Queens",
+ "musician_qid": "Q6734188",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6075750",
-  "reason": "Claude's stage check: database check: Pilar López led a ballet company; the item is the pianist Pilar Bayona.",
+  "role": "based",
+  "place": "wd:Q258",
+  "reason": "Claude's stage check: database check: The sentence names Johannesburg, South Africa, so South Africa alone is less specific than what it states.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6075750",
+ "matched_to": "Q258",
  "facts": [
   {
-   "role": "played_with",
+   "role": "based",
    "names_as_read": [
-    "Pilar López"
+    "South Africa"
    ],
-   "matched_label": "Pilar Bayona López de Ansó",
-   "how": "searched",
-   "dates": [
-    "1944"
-   ],
+   "matched_label": "South Africa",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174694763",
-     "n": 37,
-     "sentence": "Su figura artística cobró más relevancia tras esta grabación y empezó a formar parte de diferentes compañías, como la de Juanita Reina en 1943 y la de ballet de Pilar López en 1944.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362908077",
+     "n": 0,
+     "sentence": "Mahlathini and the Mahotella Queens (also known as Mahlathini Nezintombi Zomgqashiyo and Mahlathini and the Girls of Mgqashiyo) were a South African mbaqanga supergroup made up of the three musical acts linked together by talent scout and record producer Rupert Bopape at the Gallo Recording Company in Johannesburg, South Africa in 1964.",
      "status": "settled"
     }
    ]

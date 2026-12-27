@@ -1,32 +1,66 @@
 {
- "key": "Q663116|fact|studied|wd:Q1962613|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q447984|link|played_with|wd:Q10346612",
+ "musician": "Clara Nunes",
+ "musician_qid": "Q447984",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1962613",
-  "reason": "Claude's stage check: database check: The sentence means the First Medical Institute in Leningrad, but the item is the Sechenov university in Moscow.",
+  "type": "played_with",
+  "artist": "wd:Q10346612",
+  "reason": "Claude's stage check: database check: Paulo Gracindo was an actor in the stage show, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1962613",
+ "matched_to": "Q10346612",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Первый медицинский институт"
+    "Paulo Gracindo"
    ],
-   "matched_label": "I.M. Sechenov First Moscow State Medical University",
-   "how": "searched",
+   "matched_label": "Paulo Gracindo",
+   "how": "link",
    "dates": [
-    "1968—1974"
+    "1974"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 29,
-     "sentence": "В 1968—1974 годах учился в Первом медицинском институте в Ленинграде.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371026467",
+     "n": 64,
+     "sentence": "*1974 Brasileiro Profissão Esperança (with Paulo Gracindo)",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72707859",
+     "n": 70,
+     "sentence": "Ainda em 1974, a cantora atuou (ao lado de Paulo Gracindo), em \"Brasileiro Profissão Esperança\", espetáculo de Paulo Pontes, referente à vida da cantora e compositora Dolores Duran e do compositor e jornalista Antônio Maria.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Paulo Gracindo"
+   ],
+   "matched_label": "Paulo Gracindo",
+   "how": "same name",
+   "dates": [
+    "1974"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371026467",
+     "n": 64,
+     "sentence": "*1974 Brasileiro Profissão Esperança (with Paulo Gracindo)",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72707859",
+     "n": 70,
+     "sentence": "Ainda em 1974, a cantora atuou (ao lado de Paulo Gracindo), em \"Brasileiro Profissão Esperança\", espetáculo de Paulo Pontes, referente à vida da cantora e compositora Dolores Duran e do compositor e jornalista Antônio Maria.",
      "status": "settled"
     }
    ]

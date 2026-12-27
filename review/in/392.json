@@ -1,30 +1,37 @@
 {
- "key": "Q860283|link|collaborated|wd:Q4051253",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q96219108|link|played_with|wd:Q55624615",
+ "musician": "Zuchu",
+ "musician_qid": "Q96219108",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4051253",
-  "reason": "Claude's stage check: database check: The sentence shown credits Tweet on \"Best Friend\" and does not mention The Randy Watson Experience.",
+  "type": "played_with",
+  "artist": "wd:Q55624615",
+  "reason": "Claude's stage check: database check: They only auditioned at the same event; making music together is not stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4051253",
+ "matched_to": "Q55624615",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "The Randy Watson Experience"
+    "Nandy"
    ],
-   "matched_label": "The Randy Watson Experience",
-   "how": "searched",
+   "matched_label": "Nandy",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 126,
-     "sentence": "*Tweet on \"Best Friend\" from Southern Hummingbird",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392555145",
+     "n": 11,
+     "sentence": "She performed amongst others in the first edition of TECNO OWN THE STAGE in Lagos, Nigeria, at which she auditioned together with Tanzanian singer, Nandy.",
+     "status": "settled"
+    },
+    {
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1649571",
+     "n": 16,
+     "sentence": "Alitumbuiza miongoni mwa wasanii wengine katika toleo la kwanza la TECNO OWN THE STAGE lililofanyika Lagos, Nigeria, ambapo alifanya majaribio (audition) pamoja na msanii wa Tanzania, Nandy.",
      "status": "settled"
     }
    ]

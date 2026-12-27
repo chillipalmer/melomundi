@@ -1,71 +1,32 @@
 {
- "key": "Q4733825|link|played_with|wd:Q1320656",
- "musician": "Almir Guineto",
- "musician_qid": "Q4733825",
+ "key": "Q1078152|fact|performed|wd:Q875920|",
+ "musician": "Hisaya Morishige",
+ "musician_qid": "Q1078152",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1320656",
-  "reason": "Claude's stage check: database check: The sentence names the musician Ubirany, but the item is the whole band Fundo de Quintal.",
+  "role": "performed",
+  "place": "wd:Q875920",
+  "reason": "Claude's stage check: database check: The item is the film company Toho, not the Tokyo Takarazuka Theater (Q1134652).",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1320656",
+ "matched_to": "Q875920",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Fundo de Quintal"
+    "東京宝塚劇場"
    ],
-   "matched_label": "Grupo Fundo de Quintal",
-   "how": "link",
+   "matched_label": "Toho",
+   "how": "correction",
    "dates": [
-    "início dos anos oitenta"
+    "1962年1月"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375087519",
-     "n": 1,
-     "sentence": "Guineto was director of the samba school Salgueiro, a founder of the Fundo de Quintal samba group, and was a member of Os Originais do Samba for 10 years before leaving for a solo career.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375087519",
-     "n": 4,
-     "sentence": "A frequenter of the Cacique de Ramos roda de samba, he took part in the first record of Fundo de Quintal, but by the time of their second album he had already left the group to guide his talent through solo career.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
-     "n": 1,
-     "sentence": "Membro fundador do Fundo de Quintal, foi um dos maiores representantes do samba de raiz, inovando no gênero ao introduzir o banjo adaptado com um braço de cavaquinho (o banjo-cavaquinho).",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
-     "n": 14,
-     "sentence": "No início dos anos oitenta, ele ajudou a fundar o grupo Fundo de Quintal junto com os sambistas Bira, Jorge Aragão, Neoci, Sereno, Sombrinha e Ubirany.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Ubirany"
-   ],
-   "matched_label": "Grupo Fundo de Quintal",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
-     "n": 14,
-     "sentence": "No início dos anos oitenta, ele ajudou a fundar o grupo Fundo de Quintal junto com os sambistas Bira, Jorge Aragão, Neoci, Sereno, Sombrinha e Ubirany.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112156953",
+     "n": 90,
+     "sentence": "東京宝塚劇場で自ら演出した『南の島に雪が降る』で旗揚げした。",
      "status": "settled"
     }
    ]

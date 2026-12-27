@@ -1,32 +1,30 @@
 {
- "key": "Q2837199|fact|performed|wd:Q1971579|",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q1356737|link|played_with|wd:Q3377226",
+ "musician": "Ernesto Djédjé",
+ "musician_qid": "Q1356737",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1971579",
-  "reason": "Claude's stage check: database check: The sentence means the Palace of Sports in Kyiv, not Luzhniki in Moscow.",
+  "type": "played_with",
+  "artist": "wd:Q3377226",
+  "reason": "Claude's stage check: database check: The item is Petit Yodé, a later zouglou singer, not the Yodé in Djédjé's group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1971579",
+ "matched_to": "Q3377226",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Дворец спорта"
+    "Yodé"
    ],
-   "matched_label": "Luzhniki Palace of Sports",
+   "matched_label": "Petit Yodé",
    "how": "searched",
-   "dates": [
-    "1988"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 62,
-     "sentence": "Летом того же года «Алиса» отыграла выступление на VI фестивале ленинградского рок-клуба, снятом компаний «Русское видео», и на рок-концерте во Дворце Спорта в Киеве, в котором также принимали участие «ДДТ», «Чёрный кофе», Ольга Кормухина и «Наутилус Помпилиус».",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242239611",
+     "n": 59,
+     "sentence": "Le groupe est aussi constitué de Léon Sina, Eugène Gba, Yodé, Tagus, Assalé Best, Abou et Youbla.",
      "status": "settled"
     }
    ]

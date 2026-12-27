@@ -1,52 +1,30 @@
 {
- "key": "Q4738789|link|collaborated|wd:Q6497592",
- "musician": "Alyth",
- "musician_qid": "Q4738789",
+ "key": "Q207269|fact|recorded|wd:Q10583424|",
+ "musician": "Joan Sutherland",
+ "musician_qid": "Q207269",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6497592",
-  "reason": "Claude's stage check: database check: The album featured members of Lau, not the band itself, and no shared credit with the band is stated.",
+  "role": "recorded",
+  "place": "wd:Q10583424",
+  "reason": "Claude's stage check: database check: The sentence names the opera house building, but the item is the opera company.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6497592",
+ "matched_to": "Q10583424",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "Lau"
+    "Metropolitan Opera House"
    ],
-   "matched_label": "Lau",
-   "how": "link",
-   "dates": [
-    "2009"
-   ],
+   "matched_label": "The Metropolitan Opera",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1341992262",
-     "n": 12,
-     "sentence": "In 2009, she released her second solo album, People Like Me, which featured members of the Scottish band Lau.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Lau"
-   ],
-   "matched_label": "Lau",
-   "how": "link",
-   "dates": [
-    "2009"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1341992262",
-     "n": 12,
-     "sentence": "In 2009, she released her second solo album, People Like Me, which featured members of the Scottish band Lau.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392180103",
+     "n": 186,
+     "sentence": "* Lucia di Lammermoor—Joan Sutherland (Lucia), Richard Tucker (Edgardo), Frank Guarrera (Enrico), Nicola Moscona (Raimondo), Robert Nagy (Normanno), Thelma Votipka (Alisa), Charles Anthony (Arturo), Metropolitan Opera House, conductor: Silvio Varviso.",
      "status": "settled"
     }
    ]

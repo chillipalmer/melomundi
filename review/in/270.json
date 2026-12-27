@@ -1,32 +1,30 @@
 {
- "key": "Q775629|link|collaborated|wd:Q5220625",
- "musician": "Aurelio Martínez",
- "musician_qid": "Q775629",
+ "key": "Q1325248|fact|recorded|wd:Q3155835|",
+ "musician": "Os Mutantes",
+ "musician_qid": "Q1325248",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5220625",
-  "reason": "Claude's stage check: database check: The sentence names The Garifuna Collective, not the Canadian musician Danny Michel.",
+  "role": "recorded",
+  "place": "wd:Q3155835",
+  "reason": "Claude's stage check: database check: The sentence gives the RCA studio in Rio de Janeiro, not Itaipava.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5220625",
+ "matched_to": "Q3155835",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "The Garifuna Collective"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Danny Michel",
-   "how": "searched",
-   "dates": [
-    "2007"
-   ],
+   "matched_label": "Itaipava",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380261375",
-     "n": 13,
-     "sentence": "* 2007: Wátina – Andy Palacio & The Garifuna Collective (Stonetree Records / Cumbancha)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
+     "n": 309,
+     "sentence": "Com a saída de Liminha, foi convidado Antônio Pedro de Medeiros em seu lugar, amigo de Túlio e Rui Motta.O quarteto gravou Tudo Foi Feito pelo Sol no estúdio RCA, no Rio de Janeiro, com composições de Sérgio e Liminha e contribuições dos novos membros do grupo.",
      "status": "settled"
     }
    ]

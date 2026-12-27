@@ -1,30 +1,32 @@
 {
- "key": "Q13476301|fact|performed|wd:Q942235|",
- "musician": "Anitta",
- "musician_qid": "Q13476301",
+ "key": "Q3113632|fact|born|wd:Q1043494|",
+ "musician": "Le Grand Kallé",
+ "musician_qid": "Q3113632",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q942235",
-  "reason": "Claude's stage check: database check: The sentence means a church in Honório Gurgel, Rio de Janeiro, not the town of Santa Luzia in Minas Gerais.",
+  "role": "born",
+  "place": "wd:Q1043494",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Pala Bala, near Matadi, and the fact gives only the province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q942235",
+ "matched_to": "Q1043494",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Igreja Santa Luzia"
+    "Bas-Congo"
    ],
-   "matched_label": "Santa Luzia",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kongo Central",
+   "how": "link",
+   "dates": [
+    "16 December 1930"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73779808",
-     "n": 19,
-     "sentence": "Começou a carreira aos 8 anos de idade cantando no coral da Igreja Santa Luzia, no bairro Honório Gurgel, no Rio de Janeiro, por intervenção de seus avós maternos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392966372",
+     "n": 10,
+     "sentence": "Le Grand Kallé was born Joseph Athanase Tshamala Kabasele on 16 December 1930, in Pala Bala, near Matadi in Bas-Congo, then part of the Belgian Congo (now the Democratic Republic of the Congo).",
      "status": "settled"
     }
    ]

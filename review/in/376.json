@@ -1,38 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q7395449",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q1934800|fact|born|wd:Q605583|",
+ "musician": "Tunde King",
+ "musician_qid": "Q1934800",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7395449",
-  "reason": "Claude's stage check: database check: The cited sentences credit other artists and do not mention Sa-Ra.",
+  "role": "born",
+  "place": "wd:Q605583",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, the Olowogbowo area, not just Lagos Island.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7395449",
+ "matched_to": "Q605583",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Sa-Ra",
-    "Shafiq Husayn"
+    "Lagos Island"
    ],
-   "matched_label": "Sa-Ra K",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Lagos Island",
+   "how": "link",
+   "dates": [
+    "24 August 1910"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 124,
-     "sentence": "*Da Ranjahz & Ras Kass on \"Da Dopest\"",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 137,
-     "sentence": "*Clipse and Pharrell Williams, on \"Nightmares\" from Hell Hath No Fury",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372481823",
+     "n": 7,
+     "sentence": "Abdulrafiu Babatunde King was born in the Saro-dominated Olowogbowo area of Lagos Island on 24 August 1910.",
      "status": "settled"
     }
    ]

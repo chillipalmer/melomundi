@@ -1,32 +1,30 @@
 {
- "key": "Q276170|link|played_with|wd:Q965888",
- "musician": "Alejandro Sanz",
- "musician_qid": "Q276170",
+ "key": "Q103759|fact|performed|wd:Q961959|",
+ "musician": "Cesária Évora",
+ "musician_qid": "Q103759",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q965888",
-  "reason": "Claude's stage check: database check: The sentence says only that Vives joined an initiative, not that he and Sanz performed together.",
+  "role": "performed",
+  "place": "wd:Q961959",
+  "reason": "Claude's stage check: database check: The sentence means the Lombo quarter of her home city in Cape Verde, not a parish in Portugal.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q965888",
+ "matched_to": "Q961959",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Carlos Vives"
+    "Lombo"
    ],
-   "matched_label": "Carlos Vives",
+   "matched_label": "Lombo",
    "how": "searched",
-   "dates": [
-    "2008"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73429410",
-     "n": 53,
-     "sentence": "Juan Luis Guerra, Juan Fernando Velasco, Ricardo Montaner e Carlos Vives também se juntaram à iniciativa dos impulsores, principalmente Juanes.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71477273",
+     "n": 9,
+     "sentence": "Mas a vida está intrinsecamente ligada ao bairro do Lombo, nas imediações do quartel do exército português, onde cantou com compositores como Gregório Gonçalves.",
      "status": "settled"
     }
    ]

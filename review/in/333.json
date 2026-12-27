@@ -1,30 +1,37 @@
 {
- "key": "Q560505|fact|lived|wd:Q2227269|",
- "musician": "Benny Moré",
- "musician_qid": "Q560505",
+ "key": "Q131861|fact|lived|wd:Q2589766|",
+ "musician": "Sergei Rachmaninoff",
+ "musician_qid": "Q131861",
  "mark": {
   "role": "lived",
-  "place": "wd:Q2227269",
-  "reason": "Claude's stage check: database check: The item is a sanctuary in Colombia, not the Cuban Las Lajas where Moré cut cane.",
+  "place": "wd:Q2589766",
+  "reason": "Claude's stage check: database check: The sentence gives 33 Riverside Drive, but the fact has only the long street, placed miles from that address.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2227269",
+ "matched_to": "Q2589766",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Las Lajas"
+    "Upper West Side"
    ],
-   "matched_label": "Las Lajas Sanctuary",
-   "how": "searched",
+   "matched_label": "Riverside Drive",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
+     "n": 233,
+     "sentence": "After leaving the hospital, he purchased an apartment on 33 Riverside Drive on the Upper West Side of Manhattan, overlooking the Hudson River.",
+     "status": "settled"
+    },
+    {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
-     "n": 14,
-     "sentence": "Seis meses más tarde, regresó a Las Lajas, donde trabajó cortando caña con su hermano Teodoro.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
+     "n": 204,
+     "sentence": "Después de salir del hospital, compró un apartamento en 33 Riverside Drive en el Upper West Side de Manhattan, con vistas al río Hudson.",
      "status": "settled"
     }
    ]

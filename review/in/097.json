@@ -1,32 +1,38 @@
 {
- "key": "Q332032|fact|performed|wd:Q1025016|",
- "musician": "Alice Cooper",
- "musician_qid": "Q332032",
+ "key": "Q465877|fact|lived|wd:Q3368397|",
+ "musician": "Elis Regina",
+ "musician_qid": "Q465877",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1025016",
-  "reason": "Claude's stage check: database check: CoopersTown is a venue in Phoenix, not the village in New York State.",
+  "role": "lived",
+  "place": "wd:Q3368397",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Vila do IAPI, within Passo d'Areia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1025016",
+ "matched_to": "Q3368397",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "CoopersTown"
+    "Porto Alegre",
+    "Passo d'Areia"
    ],
-   "matched_label": "Cooperstown",
-   "how": "searched",
-   "dates": [
-    "October 23, 1999"
-   ],
+   "matched_label": "Passo d'Areia",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393090409",
-     "n": 128,
-     "sentence": "While occasionally performing with one another and Glen Buxton, they did not reunite with Alice until October 23, 1999, at the second Glen Buxton Memorial Weekend for a show at CoopersTown in Phoenix.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
+     "n": 28,
+     "sentence": "Em Porto Alegre, sua família morava em um apartamento na chamada Vila do IAPI, no bairro Passo d'Areia, na zona norte da cidade.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
+     "n": 28,
+     "sentence": "Em Porto Alegre, sua família morava em um apartamento na chamada Vila do IAPI, no bairro Passo d'Areia, na zona norte da cidade.",
      "status": "settled"
     }
    ]

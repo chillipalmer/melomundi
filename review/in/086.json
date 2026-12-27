@@ -1,30 +1,32 @@
 {
- "key": "Q2080507|fact|lived|wd:Q1486|",
- "musician": "Alfredo Alcón",
- "musician_qid": "Q2080507",
+ "key": "Q5290443|link|collaborated|wd:Q34584",
+ "musician": "Dominguinhos",
+ "musician_qid": "Q5290443",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1486",
-  "reason": "Claude's stage check: database check: The family moved to Ciudadela, a more specific place than the Buenos Aires given in the fact.",
+  "type": "collaborated",
+  "artist": "wd:Q34584",
+  "reason": "Claude's stage check: database check: The item is the American pop singer Anastacia, not the Brazilian forró singer Anastácia (Q16490119).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1486",
+ "matched_to": "Q34584",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Buenos Aires"
+    "Anastácia"
    ],
-   "matched_label": "Buenos Aires",
+   "matched_label": "Anastacia",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1967"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378823712",
-     "n": 7,
-     "sentence": "His father died soon after his birth, and so the family moved to Ciudadela, Buenos Aires.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379989689",
+     "n": 15,
+     "sentence": "In 1967, during one of these tours, he meets the Forró singer Anastácia (artistic name of Lucinete Ferreira), who he marries and went on to form an artistic partnership with, which lasted eleven years.",
      "status": "settled"
     }
    ]

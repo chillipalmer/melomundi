@@ -1,30 +1,39 @@
 {
- "key": "Q1754308|link|student_of|wd:Q4532742",
- "musician": "Agustín Barboza",
- "musician_qid": "Q1754308",
+ "key": "Q469834|fact|lived|wd:Q115|",
+ "musician": "Aster Aweke",
+ "musician_qid": "Q469834",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4532742",
-  "reason": "Claude's stage check: database check: The orchestra leader Juan Escobar is meant, but the item is a Colombian footballer.",
+  "role": "lived",
+  "place": "wd:Q115",
+  "reason": "Claude's stage check: database check: The sentences describe a return welcomed by fans and do not state that she made a home there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4532742",
+ "matched_to": "Q115",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Juan Escobar"
+    "Ethiopia"
    ],
-   "matched_label": "Juan Carlos Escobar",
+   "matched_label": "Ethiopia",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1997"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176165333",
-     "n": 6,
-     "sentence": "Actuó como solista en las orquestas de Francisco Alvarenja, Juan Escobar y Julián Alarcón, recibiendo lecciones de los dos últimos citados.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382055492",
+     "n": 9,
+     "sentence": "In 1997, she returned to Ethiopia, showcasing her unique musical versatility.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382055492",
+     "n": 27,
+     "sentence": "In 1997, after more than 15 years abroad, Aster returned to Ethiopia, where she was warmly welcomed by thousands of fans awaiting her at Addis Ababa airport.",
      "status": "settled"
     }
    ]

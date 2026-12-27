@@ -1,32 +1,32 @@
 {
- "key": "Q27593|fact|recorded|wd:Q619124|",
- "musician": "AC/DC",
- "musician_qid": "Q27593",
+ "key": "Q4733825|fact|performed|wd:Q10332518|",
+ "musician": "Almir Guineto",
+ "musician_qid": "Q4733825",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q619124",
-  "reason": "Claude's stage check: database check: The sentence means the Apollo in Glasgow, but the item is the Apollo Theater in New York.",
+  "role": "performed",
+  "place": "wd:Q10332518",
+  "reason": "Claude's stage check: database check: The shows were at Bar Supimpa and Teatro João Caetano in Rio, not at Morro do Salgueiro.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q619124",
+ "matched_to": "Q10332518",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "The Apollo"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Apollo Theater",
-   "how": "searched",
+   "matched_label": "Morro do Salgueiro",
+   "how": "correction",
    "dates": [
-    "1978"
+    "2002"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392726828",
-     "n": 119,
-     "sentence": "An appearance at The Apollo, Glasgow, during the Powerage Tour was recorded and released as If You Want Blood You've Got It (1978).",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
+     "n": 31,
+     "sentence": "Naquele mesmo ano, Almir Guineto participou de \"Bum-bum-baticum-Beto\" e \"Tributo a Beto Sem Braço\", dois shows em homenagem a este sambista carioca, que ocorreram respectivamente no Bar Supimpa e Teatro João Caetano, ambos na cidade do Rio de Janeiro.",
      "status": "settled"
     }
    ]

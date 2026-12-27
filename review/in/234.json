@@ -1,70 +1,108 @@
 {
- "key": "Q2194161|link|played_with|wd:Q1320656",
- "musician": "Arlindo Cruz",
- "musician_qid": "Q2194161",
+ "key": "Q93341|link|influenced_by|wd:Q348477",
+ "musician": "Miles Davis",
+ "musician_qid": "Q93341",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1320656",
-  "reason": "Claude's stage check: database check: The sentence names the person Ubirany, but the item is the group Fundo de Quintal.",
+  "type": "influenced_by",
+  "artist": "wd:Q348477",
+  "reason": "Claude's stage check: database check: The Evans with an impressionistic approach to piano is Bill Evans, not Gil Evans.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1320656",
+ "matched_to": "Q348477",
  "facts": [
   {
-   "role": "member_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Grupo Fundo de Quintal",
-    "Fundo de Quintal"
+    "Gil Evans",
+    "Evans"
    ],
-   "matched_label": "Grupo Fundo de Quintal",
+   "matched_label": "Gil Evans",
    "how": "link",
    "dates": [
-    "1993",
-    "1981",
-    "1986"
+    "August 1948",
+    "1957 to 1962",
+    "1963"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376211181",
-     "n": 1,
-     "sentence": "Cruz took part in the most important formation of Grupo Fundo de Quintal, and was considered one of the most important figures of the pagode movement.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 10,
+     "sentence": "During this period, he alternated between orchestral jazz collaborations with arranger Gil Evans, such as the Spanish music–influenced Sketches of Spain (1960), and band recordings, such as Milestones (1958) and Kind of Blue (1959).",
      "status": "settled"
     },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376211181",
-     "n": 7,
-     "sentence": "With Jorge Aragão exiting Grupo Fundo de Quintal, Cruz was invited to join the group, an invitation which he accepted happily, dedicating himself during 12 years of success.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 92,
+     "sentence": "In August 1948, Davis declined an offer to join Duke Ellington's orchestra, as he had entered rehearsals with a nine-piece band featuring baritone saxophonist Gerry Mulligan and arrangements by Gil Evans, taking an active role on what soon became his own project.",
      "status": "settled"
     },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376211181",
-     "n": 11,
-     "sentence": "After leaving Grupo Fundo de Quintal in 1993, Cruz released one solo record.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 98,
+     "sentence": "Arrangements by Gil Evans, John Lewis and Gerry Mulligan\".",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73612530",
-     "n": 1,
-     "sentence": "Após integrar o conjunto Fundo de Quintal, Arlindo construiu uma bem-sucedida carreira solo, tornando-se um dos principais nomes do samba e pagode e uma figura proeminente no cenário do carnaval carioca, tendo composto sambas-enredo para diversas escolas, como Império Serrano e Acadêmicos do Grande Rio.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 187,
+     "sentence": "Davis accepted and worked with Gil Evans in what became a five-album collaboration from 1957 to 1962.",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73612530",
-     "n": 5,
-     "sentence": "Com o tempo, passou a cantar as próprias composições e, em 1981, foi convidado a entrar no grupo Fundo de Quintal.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 192,
+     "sentence": "The classical musicians had trouble improvising, while the jazz musicians could not handle the difficult arrangements, but the album was a critical success, selling more than 120,000 copies in the U.S. Davis performed with an orchestra conducted by Evans at Carnegie Hall in May 1961 to raise money for charity. The pair's final album was Quiet Nights (1963), a collection of bossa nova songs, released against their wishes.",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73612530",
-     "n": 11,
-     "sentence": "Em trinta e seis anos de carreira lançou vinte e três álbuns, sendo nove enquanto integrante do Fundo de Quintal, cinco em parceria com o sambista Sombrinha e nove em carreira solo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 458,
+     "sentence": "A BBC Proms concert in July 2026 celebrated the music of Davis, especially his collaborations with Gil Evans.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Evans"
+   ],
+   "matched_label": "Gil Evans",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 179,
+     "sentence": "Evans had an impressionistic approach to piano. His ideas greatly influenced Davis.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Evans"
+   ],
+   "matched_label": "Gil Evans",
+   "how": "correction",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 191,
+     "sentence": "Sketches of Spain (1960) contained music by Joaquín Rodrigo and Manuel de Falla as well as originals by Evans.",
      "status": "settled"
     }
    ]
@@ -72,19 +110,26 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Ubirany"
+    "Evans"
    ],
-   "matched_label": "Grupo Fundo de Quintal",
-   "how": "searched",
+   "matched_label": "Gil Evans",
+   "how": "correction",
    "dates": [
-    "início da década de 1980"
+    "May 1961"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73612530",
-     "n": 28,
-     "sentence": "Ainda no início da década de 1980, abandona a aeronáutica e passa a frequentar a roda de samba do Cacique de Ramos, onde aprendia ao lado de Jorge Aragão, Beth Carvalho, Beto sem Braço, Ubirany e Almir Guineto, além de Zeca Pagodinho e Sombrinha — que viria a ser seu parceiro —, que também estavam aprendendo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 192,
+     "sentence": "The classical musicians had trouble improvising, while the jazz musicians could not handle the difficult arrangements, but the album was a critical success, selling more than 120,000 copies in the U.S. Davis performed with an orchestra conducted by Evans at Carnegie Hall in May 1961 to raise money for charity.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 333,
+     "sentence": "With a seven-piece band that included Scofield, Evans, Irving, Foster and Darryl Jones, he played a series of European performances that were positively received.",
      "status": "settled"
     }
    ]

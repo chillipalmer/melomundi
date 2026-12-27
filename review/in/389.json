@@ -1,32 +1,30 @@
 {
- "key": "Q860283|link|collaborated|wd:Q152330",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q210734|fact|lived|wd:Q3718|",
+ "musician": "Youssou N’Dour",
+ "musician_qid": "Q210734",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q152330",
-  "reason": "Claude's stage check: database check: The sentence does not mention James Fauntleroy at all.",
+  "role": "lived",
+  "place": "wd:Q3718",
+  "reason": "Claude's stage check: database check: The sentence states the Médina neighbourhood of Dakar, but the fact gives only Dakar.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q152330",
+ "matched_to": "Q3718",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "James Fauntleroy"
+    "Dakar"
    ],
-   "matched_label": "James Fauntleroy II",
-   "how": "searched",
-   "dates": [
-    "2011"
-   ],
+   "matched_label": "Dakar",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 146,
-     "sentence": "*Ghostface Killah & Prodigy of Mobb Deep on \"Trials of Life\" off an unknown DJ Green Lantern mixtape.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241063990",
+     "n": 3,
+     "sentence": "Aîné de sa famille, Youssou Madjiguène Ndour a grandi dans le quartier de Médina à Dakar.",
      "status": "settled"
     }
    ]

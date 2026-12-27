@@ -1,32 +1,32 @@
 {
- "key": "Q38361|link|has_member|wd:Q516704",
- "musician": "Barão Vermelho",
- "musician_qid": "Q38361",
+ "key": "Q25679|link|played_with|wd:Q259254",
+ "musician": "Richard Bona",
+ "musician_qid": "Q25679",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q516704",
-  "reason": "Claude's stage check: database check: The sentence means guitarist Sérgio Serra, but the item is the band Ultraje a Rigor.",
+  "type": "played_with",
+  "artist": "wd:Q259254",
+  "reason": "Claude's stage check: database check: Jovi here is the Cameroonian rapper, not the band Bon Jovi.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q516704",
+ "matched_to": "Q259254",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Sérgio Serra"
+    "Jovi"
    ],
-   "matched_label": "Ultraje a Rigor",
+   "matched_label": "Bon Jovi",
    "how": "searched",
    "dates": [
-    "1981–1982"
+    "2012"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73704295",
-     "n": 116,
-     "sentence": "* Sérgio Serra – guitarra (1981–1982)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242382226",
+     "n": 99,
+     "sentence": "* 2012 : chant, chœurs pour le titre KO Palu Malaria Anthem sur le projet Malaria No More avec Petit Pays, Lady Ponce, Siné, Jovi et bien d'autres.",
      "status": "settled"
     }
    ]

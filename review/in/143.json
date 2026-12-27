@@ -1,30 +1,30 @@
 {
- "key": "Q443886|fact|studied|wd:Q2312269|",
- "musician": "Alton Ellis",
- "musician_qid": "Q443886",
+ "key": "Q3154632|fact|performed|wd:Q6332481|",
+ "musician": "Iry LeJeune",
+ "musician_qid": "Q3154632",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q2312269",
-  "reason": "Claude's stage check: database check: Boys' Town is a school the Jamaican singer attended, but the item is a village in Nebraska.",
+  "role": "performed",
+  "place": "wd:Q6332481",
+  "reason": "Claude's stage check: database check: He only asked to perform on the air; the sentence does not say that he did.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2312269",
+ "matched_to": "Q6332481",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Boys' Town"
+    "KPLC"
    ],
-   "matched_label": "Boys Town",
-   "how": "searched",
+   "matched_label": "KLCL",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376109503",
-     "n": 5,
-     "sentence": "He attended Ebeneezer and Boys' Town schools, where he excelled in both music and sport.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372119398",
+     "n": 23,
+     "sentence": "Upon returning to Lacassine, LeJeune went to radio station KPLC in Lake Charles and asked to perform on the air.",
      "status": "settled"
     }
    ]

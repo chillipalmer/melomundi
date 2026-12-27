@@ -1,32 +1,30 @@
 {
- "key": "Q332953|fact|performed|wd:Q1454|",
- "musician": "Bert Jansch",
- "musician_qid": "Q332953",
+ "key": "Q1775216|link|student_of|wd:Q4358038",
+ "musician": "Siti binti Saad",
+ "musician_qid": "Q1775216",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1454",
-  "reason": "Claude's stage check: database check: The sentence says Durham, North Carolina, but the fact gives only the state.",
+  "type": "student_of",
+  "artist": "wd:Q4358038",
+  "reason": "Claude's stage check: database check: Her teacher Muhsin Ali is a different man from the politician al-Barwani, born in 1919.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1454",
+ "matched_to": "Q4358038",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "North Carolina"
+    "Muhsin Ali"
    ],
-   "matched_label": "North Carolina",
+   "matched_label": "Ali Muhsin al-Barwani",
    "how": "searched",
-   "dates": [
-    "15 April"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389381097",
-     "n": 115,
-     "sentence": "Jansch again opened for Young's 2011 tour, beginning on 15 April in Durham, North Carolina, and having a final solo performance in Chicago on 7 May.",
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1488833",
+     "n": 12,
+     "sentence": "Muhsin Ali aligundua kipaji cha Siti na akaamua kumfundisha kuimba kwa kufuata vyombo vya muziki na lugha ya Kiarabu.",
      "status": "settled"
     }
    ]

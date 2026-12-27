@@ -1,32 +1,32 @@
 {
- "key": "Q307185|fact|active|wd:Q15214464|",
- "musician": "Abdulaziz Al Sheikh",
- "musician_qid": "Q307185",
+ "key": "Q2890515|link|collaborated|wd:Q25411107",
+ "musician": "Alejo Durán",
+ "musician_qid": "Q2890515",
  "mark": {
-  "role": "active",
-  "place": "wd:Q15214464",
-  "reason": "Claude's stage check: database check: The sentence means Dukhna in Riyadh, not a village in Iran.",
+  "type": "collaborated",
+  "artist": "wd:Q25411107",
+  "reason": "Claude's stage check: database check: A split album holds separate pieces by each artist, which is not collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15214464",
+ "matched_to": "Q25411107",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Dukhna"
+    "Martínez"
    ],
-   "matched_label": "Dohneh",
-   "how": "searched",
+   "matched_label": "Luis Enrique Martínez Argote",
+   "how": "correction",
    "dates": [
-    "1969–70"
+    "1969"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392323085",
-     "n": 5,
-     "sentence": "In 1969–70, he assumed leadership at the Sheikh Muhammad bin Ibrahim Mosque in Dukhna, Riyadh.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359478651",
+     "n": 25,
+     "sentence": "That same year Discos Fuentes released Los Campeones el Festival Vallenato!, a split album between Durán and Martínez.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q663116|fact|lived|wd:Q382500|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q316102|fact|lived|wd:Q7507250|",
+ "musician": "Compay Segundo",
+ "musician_qid": "Q316102",
  "mark": {
   "role": "lived",
-  "place": "wd:Q382500",
-  "reason": "Claude's stage check: database check: The sentence gives house 102 on Nevsky Prospect, but the fact gives only the avenue.",
+  "place": "wd:Q7507250",
+  "reason": "Claude's stage check: database check: The place read is Santiago de Cuba, where he moved at nine, but the match is Siboney, his birthplace.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q382500",
+ "matched_to": "Q7507250",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Невский проспект"
+    "Santiago de Cuba"
    ],
-   "matched_label": "Nevsky Prospect",
-   "how": "link",
+   "matched_label": "Siboney",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 20,
-     "sentence": "Семья жила в доме № 102 на Невском проспекте.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1363333116",
+     "n": 1,
+     "sentence": "Compay (meaning compadre) Segundo, so called because he was always second voice in his musical partnerships, was born in Siboney, Cuba, and moved to Santiago de Cuba at the age of nine.",
      "status": "settled"
     }
    ]

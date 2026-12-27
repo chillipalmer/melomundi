@@ -1,30 +1,52 @@
 {
- "key": "Q29416402|fact|performed|wd:Q671427|",
- "musician": "Andrés Landero",
- "musician_qid": "Q29416402",
+ "key": "Q11435994|link|played_with|wd:Q11383124",
+ "musician": "Kon Ōmura",
+ "musician_qid": "Q11435994",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q671427",
-  "reason": "Claude's stage check: database check: The sentence says only that he was proclaimed king in Arjona, not that he performed there.",
+  "type": "played_with",
+  "artist": "wd:Q11383124",
+  "reason": "Claude's stage check: database check: Shunji Sayama is a comic actor in the film's cast, not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q671427",
+ "matched_to": "Q11383124",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Arjona"
+    "佐山俊二"
    ],
-   "matched_label": "Arjona",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Shunji Sayama",
+   "how": "link",
+   "dates": [
+    "1964年11月"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174855258",
-     "n": 14,
-     "sentence": "Ha sido proclamado «Rey de la cumbia» en El Banco, Magdalena, «Rey sabanero» en Sincelejo, «Rey» en Arjona, Bolívar (1969) y «Rey del festival bolivarense del acordeón» (1968).",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
+     "n": 304,
+     "sentence": "* ゴッツイ節／こぼんちゃん（1964年11月）※A面共演かしまし娘、佐々十郎、佐山俊二、由利徹、B面共演かしまし娘 - 日活映画「大日本シリーズ」主題歌",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "佐山俊二"
+   ],
+   "matched_label": "Shunji Sayama",
+   "how": "same name",
+   "dates": [
+    "1964年11月"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
+     "n": 304,
+     "sentence": "* ゴッツイ節／こぼんちゃん（1964年11月）※A面共演かしまし娘、佐々十郎、佐山俊二、由利徹、B面共演かしまし娘 - 日活映画「大日本シリーズ」主題歌",
      "status": "settled"
     }
    ]

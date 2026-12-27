@@ -1,32 +1,39 @@
 {
- "key": "Q529340|link|performed_work_by|wd:Q331263",
- "musician": "Anestos Delias",
- "musician_qid": "Q529340",
+ "key": "Q19848|link|played_with|wd:Q205707",
+ "musician": "Lady Gaga",
+ "musician_qid": "Q19848",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q331263",
-  "reason": "Claude's stage check: database check: The sentence shows Batis playing on the record with him, not that he wrote the song.",
+  "type": "played_with",
+  "artist": "wd:Q205707",
+  "reason": "Claude's stage check: database check: Bradley Cooper is plainly an actor, not a musician, despite the songs for this film.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q331263",
+ "matched_to": "Q205707",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Yiorgos Batis"
+    "Bradley Cooper"
    ],
-   "matched_label": "Giorgos Batis",
-   "how": "searched",
+   "matched_label": "Bradley Cooper",
+   "how": "link",
    "dates": [
-    "1933"
+    "2018"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386495524",
-     "n": 27,
-     "sentence": "From acknowledgements between the musicians during the song, heard on the live studio recording, those playing on the record can be identified as Pagioumtzis (vocalist), Delias (bouzouki), Vamvakaris (bouzouki) and Batis (baglamas).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392549105",
+     "n": 182,
+     "sentence": "Gaga and Cooper co-wrote and produced most of the songs on the soundtrack for A Star Is Born, which she insisted they perform live in the film.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242591335",
+     "n": 662,
+     "sentence": "* 2018 : A Star Is Born (avec Bradley Cooper)",
      "status": "settled"
     }
    ]
@@ -34,35 +41,26 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Γιώργος Μπάτης",
-    "Yiorgos Batis"
+    "Bradley Cooper"
    ],
-   "matched_label": "Giorgos Batis",
-   "how": "link",
+   "matched_label": "Bradley Cooper",
+   "how": "same name",
    "dates": [
-    "1934",
-    "1933"
+    "2018"
    ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11922942",
-     "n": 6,
-     "sentence": "Το 1934, μαζί με τον Μάρκο Βαμβακάρη, τον Στράτο Παγιουμτζή και τον Γιώργο Μπάτη δημιούργησαν την πρώτη επίσημη ρεμπέτικη κομπανία στην Ελλάδα.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392549105",
+     "n": 182,
+     "sentence": "Gaga and Cooper co-wrote and produced most of the songs on the soundtrack for A Star Is Born, which she insisted they perform live in the film.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386495524",
-     "n": 19,
-     "sentence": "In about 1933, he joined with fellow musicians Yiorgos Batis, Stratos Pagioumtzis and Markos Vamvakaris, to form the first professional rebetiko orchestra called I Tetras i Xakousti tou Peiraios (, literally The Famous Quartet of Piraeus).",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386495524",
-     "n": 27,
-     "sentence": "From acknowledgements between the musicians during the song, heard on the live studio recording, those playing on the record can be identified as Pagioumtzis (vocalist), Delias (bouzouki), Vamvakaris (bouzouki) and Batis (baglamas).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242591335",
+     "n": 662,
+     "sentence": "* 2018 : A Star Is Born (avec Bradley Cooper)",
      "status": "settled"
     }
    ]

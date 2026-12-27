@@ -1,59 +1,30 @@
 {
- "key": "Q4039|link|played_with|wd:Q6735227",
- "musician": "Art Garfunkel",
- "musician_qid": "Q4039",
+ "key": "Q447032|fact|performed|wd:Q981094|",
+ "musician": "Nanci Griffith",
+ "musician_qid": "Q447032",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6735227",
-  "reason": "Claude's stage check: database check: The sentence concerns a Simon & Garfunkel Grammy and does not mention Maia Sharp.",
+  "role": "performed",
+  "place": "wd:Q981094",
+  "reason": "Claude's stage check: database check: The gig was at the Red Lion Cabaret in downtown Austin, not in the separate city of Rollingwood.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6735227",
+ "matched_to": "Q981094",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Maia Sharp"
+    "Austin"
    ],
-   "matched_label": "Maia Sharp",
-   "how": "link",
-   "dates": [
-    "2002"
-   ],
+   "matched_label": "Rollingwood",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
-     "n": 129,
-     "sentence": "Working with singer-songwriters Maia Sharp and Buddy Mondlock, the album contained several songs which were originally poems written by Garfunkel.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
-     "n": 211,
-     "sentence": "* 1970 Grammy Awards, Album of the Year, for Bridge over Troubled Water (Simon & Garfunkel)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Maia Sharp"
-   ],
-   "matched_label": "Maia Sharp",
-   "how": "searched",
-   "dates": [
-    "2002"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
-     "n": 211,
-     "sentence": "* 1970 Grammy Awards, Album of the Year, for Bridge over Troubled Water (Simon & Garfunkel)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392072613",
+     "n": 11,
+     "sentence": "At 14, she performed her first professional gig at the Red Lion Cabaret in downtown Austin.",
      "status": "settled"
     }
    ]

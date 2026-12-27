@@ -1,30 +1,30 @@
 {
- "key": "Q1937096|fact|born|wd:Q5058709|",
- "musician": "Abe Schwartz",
- "musician_qid": "Q1937096",
+ "key": "Q2840713|link|played_with|wd:Q6588215",
+ "musician": "Alemayehu Eshete",
+ "musician_qid": "Q2840713",
  "mark": {
-  "role": "born",
-  "place": "wd:Q5058709",
-  "reason": "Claude's stage check: database check: Several places are called Mihăileni; the item is a commune in Harghita, and nothing in the sentence supports that one.",
+  "type": "played_with",
+  "artist": "wd:Q6588215",
+  "reason": "Claude's stage check: database check: The sentence means the Police Orchestra of Addis Ababa, not the Israel Police Orchestra.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5058709",
+ "matched_to": "Q6588215",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Mihăileni"
+    "Police Orchestra"
    ],
-   "matched_label": "Mihăileni",
+   "matched_label": "Israel Police Orchestra",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382260297",
-     "n": 3,
-     "sentence": "In immigration documents he gave his birthplace as \"Mihaleni\" (Mihăileni).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380869413",
+     "n": 11,
+     "sentence": "Alemayehu’s talent was recognized by Colonel Retta Demeqe, who invited him to perform with Addis Ababa's Police Orchestra.",
      "status": "settled"
     }
    ]

@@ -1,39 +1,30 @@
 {
- "key": "Q458663|fact|performed|wd:Q80344|",
- "musician": "Beth Carvalho",
- "musician_qid": "Q458663",
+ "key": "Q2743754|link|influenced|wd:Q3512332",
+ "musician": "Tabu Ley Rochereau",
+ "musician_qid": "Q2743754",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q80344",
-  "reason": "Claude's stage check: database check: Olimpo is a venue in Rio de Janeiro, not Mount Olympus in Greece.",
+  "type": "influenced",
+  "artist": "wd:Q3512332",
+  "reason": "Claude's stage check: database check: The style these bands adopted was developed by Faugus, not by Tabu Ley.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q80344",
+ "matched_to": "Q3512332",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Olimpo"
+    "TPOK Jazz"
    ],
-   "matched_label": "Mount Olympus",
-   "how": "searched",
-   "dates": [
-    "2000"
-   ],
+   "matched_label": "TPOK Jazz",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
-     "n": 210,
-     "sentence": "* 2000 - convidada para participar do Show de Jorge Aragão - no Olimpo, Rio de Janeiro",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
-     "n": 211,
-     "sentence": "* 2000 - Beth Carvalho e a bateria da Mangueira - no Olimpo, Rio de Janeiro.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389766174",
+     "n": 83,
+     "sentence": "Faugus developed the style, which was subsequently adopted by influential bands such as Orchestre Bella Bella, Les Grands Maquisards, Orchestre Continental, TPOK Jazz, and Zaïko Langa Langa.",
      "status": "settled"
     }
    ]

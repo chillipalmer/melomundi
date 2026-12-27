@@ -1,50 +1,30 @@
 {
- "key": "Q150767|link|performed_work_by|wd:Q444380",
- "musician": "Benjamin Britten",
- "musician_qid": "Q150767",
+ "key": "Q6803642|fact|performed|wd:Q34675|",
+ "musician": "Sayed Khalifa",
+ "musician_qid": "Q6803642",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q444380",
-  "reason": "Claude's stage check: database check: The sentence says only Holst, which means Gustav Holst, not Imogen.",
+  "role": "performed",
+  "place": "wd:Q34675",
+  "reason": "Claude's stage check: database check: The sentence only quotes how he greets people in the Gulf region, states no performance, and the item is the sea.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q444380",
+ "matched_to": "Q34675",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Imogen Holst"
+    "الخليج"
    ],
-   "matched_label": "Imogen Holst",
-   "how": "searched",
-   "dates": [
-    "1951"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390570753",
-     "n": 248,
-     "sentence": "The same can already be said today, as far as the modern British – perhaps not only British – field goes, of Britten.\" In addition to his own original operas, Britten, together with Imogen Holst, extensively revised Purcell's Dido and Aeneas (1951) and The Fairy-Queen (1967).",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Imogen Holst"
-   ],
-   "matched_label": "Imogen Holst",
-   "how": "searched",
+   "matched_label": "Persian Gulf",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390570753",
-     "n": 355,
-     "sentence": "Among his studio collaborations with Pears are sets of Schubert's Winterreise and Die schöne Müllerin, Schumann's Dichterliebe, and songs by Haydn, Mozart, Bridge, Ireland, Holst, Tippett and Richard Rodney Bennett.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75614911",
+     "n": 17,
+     "sentence": "ففي منطقة الخليج يقول: «إزيكم..إيش لونكم» وفي أديس أبابا يقول «إندمن نانتشو» باللغة الأمهرية.",
      "status": "settled"
     }
    ]

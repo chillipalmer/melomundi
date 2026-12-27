@@ -1,30 +1,30 @@
 {
- "key": "Q313260|link|played_with|wd:Q953895",
- "musician": "Al Green",
- "musician_qid": "Q313260",
+ "key": "Q4935625|fact|performed|wd:Q55299|",
+ "musician": "Bobby Tench",
+ "musician_qid": "Q4935625",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q953895",
-  "reason": "Claude's stage check: database check: Palmer James was a member of Al Green's early group, not the English musician Richard Palmer-James.",
+  "role": "performed",
+  "place": "wd:Q55299",
+  "reason": "Claude's stage check: database check: The sentence says a tour of Ireland, not County Laois.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q953895",
+ "matched_to": "Q55299",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Palmer James"
+    "Ireland"
    ],
-   "matched_label": "Richard Palmer-James",
-   "how": "searched",
+   "matched_label": "County Laois",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388675764",
-     "n": 20,
-     "sentence": "Two of the group's members, Curtis Rodgers and Palmer James, formed an independent label called Hot Line Music Journal.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379613082",
+     "n": 121,
+     "sentence": "The band played a tour of Ireland.",
      "status": "settled"
     }
    ]

@@ -1,40 +1,48 @@
 {
- "key": "Q229606|fact|performed|wd:Q828|",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q184933|link|work_arranged_by|wd:Q1979728",
+ "musician": "Leoš Janáček",
+ "musician_qid": "Q184933",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q828",
-  "reason": "Claude's stage check: database check: America here means the United States, while the item is the whole of the Americas.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q1979728",
+  "reason": "Claude's stage check: database check: The sentence means the conductor Václav Talich, not the Talich Quartet.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q828",
+ "matched_to": "Q1979728",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Αμερική"
+    "Václav Talich"
    ],
-   "matched_label": "Americas",
-   "how": "searched",
-   "dates": [
-    "Μάιο 2011",
-    "2014"
-   ],
+   "matched_label": "Talich Quartet",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 195,
-     "sentence": "Το Μάιο πραγματοποίησε περιοδεία στην Αμερική.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373621220",
+     "n": 217,
+     "sentence": "Janáček's friend and collaborator Václav Talich, former chief-conductor of the Czech Philharmonic, sometimes adjusted Janáček's scores, mainly for their instrumentation and dynamics; some critics sharply attacked him for doing so.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Talichovo kvarteto"
+   ],
+   "matched_label": "Talich Quartet",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 246,
-     "sentence": "Τον Μάιο και τον Ιούνιο της ίδιας χρονιάς η Βίσση ταξίδεψε σε Νότιο Αφρική, Κύπρο, Αμερική και Γερμανία, δίνοντας sold-out συναυλίες, ενώ εμφανίστηκε και στην εκδήλωση Loukoumi Friends Concert, η οποία διοργανώθηκε από τους Έλληνες ομογενείς της Νέας Υόρκης στις 23 Ιουνίου.",
+     "lang": "cs",
+     "url": "https://cs.wikipedia.org/w/index.php?oldid=26481186",
+     "n": 115,
+     "sentence": "* String Quartet No. 1 „Kreutzer Sonata“, String Quartet No. 2 „Intimate Letters“, Talichovo kvarteto",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q663116|fact|performed|wd:Q5472|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q3014517|fact|born|wd:Q924|",
+ "musician": "Daniel Owino Misiani",
+ "musician_qid": "Q3014517",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5472",
-  "reason": "Claude's stage check: database check: The sentence only lists outposts on his Afghan route and does not state a performance in the Hindu Kush.",
+  "role": "born",
+  "place": "wd:Q924",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Nyamagongo in Mara, but the fact says only Tanzania.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5472",
+ "matched_to": "Q924",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Гиндукуш"
+    "Tanzania"
    ],
-   "matched_label": "Hindu Kush",
-   "how": "link",
+   "matched_label": "Tanzania",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 97,
-     "sentence": "С самых первых дней сложился его афганский поря­док — от одного сторожевого поста к другому: Гиндукуш, Саленг, Кандагар, Шинданд, Баграм.",
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1646464",
+     "n": 2,
+     "sentence": "Misiani alizaliwa katika kijiji cha Nyamagongo kilicho kaskazini kidogo ya Shirati mkoani Mara, Tanzania, karibu na ufukwe wa mashariki wa Ziwa Viktoria na mpaka wa Kenya.",
      "status": "settled"
     }
    ]

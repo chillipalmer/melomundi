@@ -1,52 +1,32 @@
 {
- "key": "Q199943|link|collaborated|wd:Q20688186",
- "musician": "Adriano Celentano",
- "musician_qid": "Q199943",
+ "key": "Q356552|fact|performed|wd:Q44244|",
+ "musician": "Ariel Ramírez",
+ "musician_qid": "Q356552",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q20688186",
-  "reason": "Claude's stage check: database check: The sentence means the Italian singer Mina, but the item is Mina Myoi of Twice.",
+  "role": "performed",
+  "place": "wd:Q44244",
+  "reason": "Claude's stage check: database check: The sentence speaks of tours across Argentina, not of the city of Santa Fe.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20688186",
+ "matched_to": "Q44244",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Mina"
+    "Argentina"
    ],
-   "matched_label": "Mina Myoi",
-   "how": "searched",
+   "matched_label": "Santa Fe",
+   "how": "correction",
    "dates": [
-    "1998"
+    "década de 1960"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386881546",
-     "n": 65,
-     "sentence": "* Mina Celentano (with Mina) (1998)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Mina"
-   ],
-   "matched_label": "Mina Myoi",
-   "how": "searched",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386881546",
-     "n": 65,
-     "sentence": "* Mina Celentano (with Mina) (1998)",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176685093",
+     "n": 22,
+     "sentence": "En la década de 1960 realizó innumerables giras por Argentina y comenzó a grabar para Philips una serie de LP con sus obras, y piano solo o en colaboración con otros músicos, y también una colección que constituye una antología de la música de algunas regiones argentinas (pampeana, litoraleña o mesopotámica) y de algunos géneros musicales (el vals criollo, la zamba y el tango).",
      "status": "settled"
     }
    ]

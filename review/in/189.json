@@ -1,32 +1,39 @@
 {
- "key": "Q229606|fact|performed|wd:Q546634|",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q3259792|fact|formed|wd:Q115438|",
+ "musician": "Los Muñequitos de Matanzas",
+ "musician_qid": "Q3259792",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q546634",
-  "reason": "Claude's stage check: database check: The sentence names Nea Smyrni Square, but the match is only the suburb.",
+  "role": "formed",
+  "place": "wd:Q115438",
+  "reason": "Claude's stage check: database check: The sentence says the barrio of La Marina in the city of Matanzas, but the item is the whole province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q546634",
+ "matched_to": "Q115438",
  "facts": [
   {
-   "role": "performed",
+   "role": "formed",
    "names_as_read": [
-    "Πλατεία Νέας Σμύρνης"
+    "Matanzas"
    ],
-   "matched_label": "Nea Smyrni",
-   "how": "searched",
+   "matched_label": "Matanzas Province",
+   "how": "correction",
    "dates": [
-    "8 Μαΐου 2019"
+    "October 9, 1952"
    ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 296,
-     "sentence": "Στις 8 Μαΐου 2019, εμφανίζεται σε συναυλία στην πλατεία Νέας Σμύρνης, παρουσία 10.000 θεατών.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1292173011",
+     "n": 0,
+     "sentence": "Los Muñequitos de Matanzas is a Cuban rumba ensemble from the city of Matanzas.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1292173011",
+     "n": 3,
+     "sentence": "On October 9, 1952 in the barrio of La Marina, city of Matanzas, Cuba, a group of young rumberos stopped off at their local tavern El Gallo after work.",
      "status": "settled"
     }
    ]

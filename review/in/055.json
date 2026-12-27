@@ -1,32 +1,85 @@
 {
- "key": "Q276170|link|played_with|wd:Q629888",
- "musician": "Alejandro Sanz",
- "musician_qid": "Q276170",
+ "key": "Q50187|link|played_with|wd:Q11929012",
+ "musician": "César Franck",
+ "musician_qid": "Q50187",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q629888",
-  "reason": "Claude's stage check: database check: The sentence says Montaner joined an initiative and does not state that he and Sanz made music together.",
+  "artist": "wd:Q11929012",
+  "reason": "Claude's stage check: database check: The sentence only says that the brothers were taken to Paris to study, not that they played together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q629888",
+ "matched_to": "Q11929012",
  "facts": [
   {
-   "role": "played_with",
+   "role": "family",
    "names_as_read": [
-    "Ricardo Montaner"
+    "Joseph"
    ],
-   "matched_label": "Ricardo Macaco",
-   "how": "searched",
+   "matched_label": "Joseph Franck",
+   "how": "link",
    "dates": [
-    "2008"
+    "1862"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73429410",
-     "n": 53,
-     "sentence": "Juan Luis Guerra, Juan Fernando Velasco, Ricardo Montaner e Carlos Vives também se juntaram à iniciativa dos impulsores, principalmente Juanes.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362775913",
+     "n": 15,
+     "sentence": "In 1835, his father resolved that the time had come for wider audiences, and brought César-Auguste and his younger brother Joseph to Paris, to study privately: harmony and counterpoint with Anton Reicha, piano with Pierre Zimmerman, and solfège with Hippolyte-Raymond Colet.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241687866",
+     "n": 4,
+     "sentence": "Doué pour le dessin, le jeune César désire faire une carrière dans les Beaux-Arts, mais son père préfère l'inscrire en 1830 au Conservatoire de Liège : César y étudie le piano et son frère cadet Joseph le violon, tous deux les seuls des cinq enfants de Nicolas-Joseph Franck non morts en bas âge.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241687866",
+     "n": 19,
+     "sentence": "En , Franck est invité à jouer ses premières compositions, dont le premier Trio, dans le salon privé du célèbre facteur de piano Erard, et en , il interprète son nouveau Trio en fa dièse mineur (dédié à Liszt) dans les salons de Pape : César y est au piano, son frère Joseph au violon et François-Émile Rignault au violoncelle.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241687866",
+     "n": 19,
+     "sentence": "En , Franck est invité à jouer ses premières compositions, dont le premier Trio, dans le salon privé du célèbre facteur de piano Erard, et en , il interprète son nouveau Trio en fa dièse mineur (dédié à Liszt) dans les salons de Pape : César y est au piano, son frère Joseph au violon et François-Émile Rignault au violoncelle.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241687866",
+     "n": 26,
+     "sentence": "En compagnie de son frère Joseph, César Franck donne aussi une série de concerts en Belgique, en Allemagne et en France, assistés par leur père qui fait également office d’impresario.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241687866",
+     "n": 26,
+     "sentence": "En compagnie de son frère Joseph, César Franck donne aussi une série de concerts en Belgique, en Allemagne et en France, assistés par leur père qui fait également office d’impresario.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Joseph"
+   ],
+   "matched_label": "Joseph Franck",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362775913",
+     "n": 15,
+     "sentence": "In 1835, his father resolved that the time had come for wider audiences, and brought César-Auguste and his younger brother Joseph to Paris, to study privately: harmony and counterpoint with Anton Reicha, piano with Pierre Zimmerman, and solfège with Hippolyte-Raymond Colet.",
      "status": "settled"
     }
    ]

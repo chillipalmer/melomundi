@@ -1,32 +1,32 @@
 {
- "key": "Q434372|link|collaborated|wd:Q362824",
- "musician": "Altan",
- "musician_qid": "Q434372",
+ "key": "Q1068887|fact|performed|wd:Q142|",
+ "musician": "Inti-Illimani",
+ "musician_qid": "Q1068887",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q362824",
-  "reason": "Claude's stage check: database check: The album guest is a musician, but the item is the film director Todd Phillips.",
+  "role": "performed",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The tour was by Inti-Illimani Histórico, a separate group from Inti-Illimani.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q362824",
+ "matched_to": "Q142",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Todd Phillips"
+    "Francia"
    ],
-   "matched_label": "Todd Phillips",
-   "how": "link",
+   "matched_label": "France",
+   "how": "correction",
    "dates": [
-    "2014"
+    "2008"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393053287",
-     "n": 76,
-     "sentence": "On 19 December 2014, Altan revealed the names of the final guests who had participated in the recording of the new album: Mary Chapin Carpenter, Todd Phillips, Garry West, Julee Glaub Weems, Kenny Malone and Stuart Duncan and offered (for listening and downloading) a (very) short audio excerpt (18 seconds) of one new instrumental titled \"Buffalo Gals\".",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=171487023",
+     "n": 86,
+     "sentence": "Durante junio y julio, tras un concierto realizado en el Teatro Caupolicán ante 4.000 personas, Inti-Illimani Histórico realizó un gira por Francia, Bélgica, Alemania e Italia, en el marco de la cual se conmemoraron los 100 años del natalicio de Allende.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q188969|link|played_with|wd:Q7966451",
- "musician": "B. B. King",
- "musician_qid": "Q188969",
+ "key": "Q273080|link|played_with|wd:Q98639301",
+ "musician": "Patsy Cline",
+ "musician_qid": "Q273080",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q7966451",
-  "reason": "Claude's stage check: database check: The item is an American actor who died in 1984, not King's former band member.",
+  "artist": "wd:Q98639301",
+  "reason": "Claude's stage check: database check: They were only on the same bill, which is not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7966451",
+ "matched_to": "Q98639301",
  "facts": [
   {
    "role": "played_with",
    "names_as_read": [
-    "Walter King"
+    "Clinch Mountain Boys"
    ],
-   "matched_label": "Walter Woolf King",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "The Clinch Mountain Boys",
+   "how": "correction",
+   "dates": [
+    "March 3, 1963"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390111745",
-     "n": 133,
-     "sentence": "After King's death Brewer produced and directed B.B. King: On the Road (2018), in which former band members like Ron Levy, Calvin Owens, Floyd Newman, Duke Jethro, Tony Coleman, Walter King and James \"Boogaloo\" Bolden remember his life and music, alongside archival footage of concerts, touring etc., interviews with King, his second wife Sue Evans, managers (Sidney A. Seidenberg and Tina France), producers (Joe Bihari, Bill Szymczyk, Stewart Levine) and statements of other musicians who had played with him, such as Bobby Bland, Buddy Guy, Eric Clapton, Johnny Winter, Ringo Starr and Susan Tedeschi.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387921282",
+     "n": 324,
+     "sentence": "Also performing in the show were George Jones, George Riddle and The Jones Boys, Billy Walker, Dottie West, Wilma Lee and Stoney Cooper, George McCormick, the Clinch Mountain Boys, Cowboy Copas, and Hawkshaw Hawkins.",
      "status": "settled"
     }
    ]

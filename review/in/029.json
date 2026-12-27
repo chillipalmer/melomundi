@@ -1,32 +1,30 @@
 {
- "key": "Q399102|fact|studied|wd:Q2039033|",
- "musician": "Agustín Barrios",
- "musician_qid": "Q399102",
+ "key": "Q684021|fact|studied|wd:Q3269062|",
+ "musician": "Baaba Maal",
+ "musician_qid": "Q684021",
  "mark": {
   "role": "studied",
-  "place": "wd:Q2039033",
-  "reason": "Claude's stage check: database check: He attended the Colegio Nacional, a different institution from the Universidad Nacional de Asunción.",
+  "place": "wd:Q3269062",
+  "reason": "Claude's stage check: database check: The sentence means a lycée in Senegal, not the French school in London.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2039033",
+ "matched_to": "Q3269062",
  "facts": [
   {
    "role": "studied",
    "names_as_read": [
-    "Colegio Nacional de Asunción"
+    "lycée Charles de Gaulle"
    ],
-   "matched_label": "Universidad Nacional de Asunción",
+   "matched_label": "Lycee Francais Charles de Gaulle",
    "how": "searched",
-   "dates": [
-    "1900"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389275550",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241278120",
      "n": 5,
-     "sentence": "He went to Asunción in 1900, at the age of fifteen, to attend Colegio Nacional de Asunción, thus becoming one of the youngest university students in Paraguayan history.",
+     "sentence": "Il fit ses études primaires à Podor puis au lycée Charles de Gaulle (olel dande mayoo) où il obtiendra son baccalauréat en candidature libre.",
      "status": "settled"
     }
    ]

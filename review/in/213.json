@@ -1,30 +1,32 @@
 {
- "key": "Q4776839|fact|studied|wd:Q5150407|",
- "musician": "Antonio Nóbrega",
- "musician_qid": "Q4776839",
+ "key": "Q2915163|fact|born|wd:Q3624|",
+ "musician": "Mahmoud Ahmed",
+ "musician_qid": "Q2915163",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5150407",
-  "reason": "Claude's stage check: database check: The item is a specific São Paulo school, a different Marist school from Nóbrega's in Recife.",
+  "role": "born",
+  "place": "wd:Q3624",
+  "reason": "Claude's stage check: database check: The sentence gives the Mercato district of Addis Ababa, and the fact says only the city.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5150407",
+ "matched_to": "Q3624",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Colégio Marista"
+    "Addis Ababa"
    ],
-   "matched_label": "Colégio Marista Arquidiocesano",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Addis Ababa",
+   "how": "link",
+   "dates": [
+    "8 May 1941"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371029126",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362382368",
      "n": 2,
-     "sentence": "His father was a doctor and he studied in a Catholic school, Colégio Marista.",
+     "sentence": "Born in Addis Ababa, Mercato district, Mahmoud was enthralled with the music he heard on Ethiopian radio from an early age.",
      "status": "settled"
     }
    ]

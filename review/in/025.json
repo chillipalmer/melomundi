@@ -1,30 +1,32 @@
 {
- "key": "Q1754308|link|played_with|wd:Q9051329",
- "musician": "Agustín Barboza",
- "musician_qid": "Q1754308",
+ "key": "Q775629|link|collaborated|wd:Q112247944",
+ "musician": "Aurelio Martínez",
+ "musician_qid": "Q775629",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q9051329",
-  "reason": "Claude's stage check: database check: The match is a Catalan woman singer, not the Feliu of the Paraguayan trio.",
+  "type": "collaborated",
+  "artist": "wd:Q112247944",
+  "reason": "Claude's stage check: database check: The album is credited to Andy Palacio and the Collective, with no shared credit stated for Martínez.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q9051329",
+ "matched_to": "Q112247944",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Feliu"
+    "The Garifuna Collective"
    ],
-   "matched_label": "Núria Feliu",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "The Garifuna Collective",
+   "how": "correction",
+   "dates": [
+    "2007"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372100052",
-     "n": 4,
-     "sentence": "They formed a duo and later formed the trio of Melgarejo-Barboza-Feliu.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380261375",
+     "n": 13,
+     "sentence": "* 2007: Wátina – Andy Palacio & The Garifuna Collective (Stonetree Records / Cumbancha)",
      "status": "settled"
     }
    ]

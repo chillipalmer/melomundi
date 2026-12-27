@@ -1,32 +1,30 @@
 {
- "key": "Q58608|fact|performed|wd:Q16559|",
- "musician": "Arcade Fire",
- "musician_qid": "Q58608",
+ "key": "Q521949|fact|lived|wd:Q122803786|",
+ "musician": "Marifé de Triana",
+ "musician_qid": "Q521949",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q16559",
-  "reason": "Claude's stage check: database check: The sentence says the performance was outside of Austin, not in the city.",
+  "role": "lived",
+  "place": "wd:Q122803786",
+  "reason": "Claude's stage check: database check: The sentence gives the house at number 89, Calle Alfarería, and the fact gives only the street.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16559",
+ "matched_to": "Q122803786",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Austin"
+    "calle Alfarería"
    ],
-   "matched_label": "Austin",
-   "how": "searched",
-   "dates": [
-    "March 2025"
-   ],
+   "matched_label": "Calle Alfarería, Seville",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391862328",
-     "n": 250,
-     "sentence": "In March 2025, members of Arcade Fire performed at Luck Reunion, outside of Austin, where they debuted new songs from their forthcoming album.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175629843",
+     "n": 4,
+     "sentence": "Vivía en el número 89 de la calle Alfarería (esa casa fue derribada en el año 2022 y la casa museo se trasladó al número 94 en dicha calle).",
      "status": "settled"
     }
    ]

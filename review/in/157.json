@@ -1,32 +1,52 @@
 {
- "key": "Q1319707|link|has_member|wd:Q62888298",
- "musician": "Amon Düül II",
- "musician_qid": "Q1319707",
+ "key": "Q17107849|link|played_with|wd:Q636",
+ "musician": "Justin Vali",
+ "musician_qid": "Q17107849",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q62888298",
-  "reason": "Claude's stage check: database check: The band's member was Daniel Fichelscher, and the item is a different musician, Toby Fichelscher.",
+  "type": "played_with",
+  "artist": "wd:Q636",
+  "reason": "Claude's stage check: database check: The sentence means Paddy Bush, not his sister Kate Bush.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q62888298",
+ "matched_to": "Q636",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Fichelscher"
+    "Paddy Bush"
    ],
-   "matched_label": "Toby Fichelscher",
-   "how": "searched",
+   "matched_label": "Kate Bush",
+   "how": "link",
    "dates": [
-    "1973"
+    "1999"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273159205",
-     "n": 44,
-     "sentence": "Im Herbst 1973 meldete Sounds, Fichelscher sei ausgeschieden und dafür Robert Heibl (Bass, Geige) hinzugekommen.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
+     "n": 4,
+     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Paddy Bush"
+   ],
+   "matched_label": "Kate Bush",
+   "how": "link",
+   "dates": [
+    "1999"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
+     "n": 4,
+     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
      "status": "settled"
     }
    ]

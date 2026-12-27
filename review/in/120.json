@@ -1,50 +1,30 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q127888",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q25147|link|performed_work_by|wd:Q17151383",
+ "musician": "Franco Battiato",
+ "musician_qid": "Q25147",
  "mark": {
   "type": "performed_work_by",
-  "artist": "wd:Q127888",
-  "reason": "Claude's stage check: database check: The sentence only lists a compilation and says nothing of a Nautilus Pompilius work.",
+  "artist": "wd:Q17151383",
+  "reason": "Claude's stage check: database check: The Four Voices are named as performers of the original song, not as its writers.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q127888",
+ "matched_to": "Q17151383",
  "facts": [
   {
    "role": "performed_work_by",
    "names_as_read": [
-    "Наутилус Помпилиус"
+    "Four Voices"
    ],
-   "matched_label": "Nautilus Pompilius",
-   "how": "searched",
+   "matched_label": "The Four Voices",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 263,
-     "sentence": "* 1991 — «10 лет Питерскому рок-клубу» (1 песня)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Наутилус Помпилиус"
-   ],
-   "matched_label": "Nautilus Pompilius",
-   "how": "link",
-   "dates": [
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 62,
-     "sentence": "Летом того же года «Алиса» отыграла выступление на VI фестивале ленинградского рок-клуба, снятом компаний «Русское видео», и на рок-концерте во Дворце Спорта в Киеве, в котором также принимали участие «ДДТ», «Чёрный кофе», Ольга Кормухина и «Наутилус Помпилиус».",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153963694",
+     "n": 265,
+     "sentence": "Sigillata con un bacio è la versione italiana di un brano degli statunitensi Four Voices intitolato Sealed with a Kiss.",
      "status": "settled"
     }
    ]

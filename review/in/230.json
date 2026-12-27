@@ -1,30 +1,73 @@
 {
- "key": "Q356552|fact|performed|wd:Q790654|",
- "musician": "Ariel Ramírez",
- "musician_qid": "Q356552",
+ "key": "Q485116|link|influenced_by|wd:Q370323",
+ "musician": "Mayhem",
+ "musician_qid": "Q485116",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q790654",
-  "reason": "Claude's stage check: database check: The sentence says the work was performed there, not that Ramírez performed.",
+  "type": "influenced_by",
+  "artist": "wd:Q370323",
+  "reason": "Claude's stage check: database check: Hellhammer here is the Swiss band in a list of bands, not Mayhem's own drummer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q790654",
+ "matched_to": "Q370323",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Avery Fisher Hall"
+    "Jan Axel Blomberg",
+    "Hellhammer"
    ],
-   "matched_label": "David Geffen Hall",
-   "how": "searched",
+   "matched_label": "Jan Axel Blomberg",
+   "how": "link",
+   "dates": [
+    "1995",
+    "1988–1993, 1995–present"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
+     "n": 6,
+     "sentence": "In 1995, Mayhem reformed with new guitarist Rune Eriksen (\"Blasphemer\") and three members from earlier incarnations: drummer Jan Axel Blomberg (\"Hellhammer\"), bassist Jørn Stubberud (\"Necrobutcher\"), and vocalist Sven Erik Kristiansen (\"Maniac\").",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
+     "n": 25,
+     "sentence": "After two brief replacements, the roles of vocalist and drummer in Mayhem were filled by Swedish vocalist Pelle Yngve Ohlin (\"Dead\") and local drummer Jan Axel Blomberg (\"Hellhammer\").",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
+     "n": 91,
+     "sentence": "Around this time, Hellhammer, Maniac, and Necrobutcher reformed the band with new guitarist Rune Eriksen (\"Blasphemer\") in place of Euronymous.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
+     "n": 157,
+     "sentence": "* Hellhammer – drums (1988–1993, 1995–present)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Hellhammer"
+   ],
+   "matched_label": "Jan Axel Blomberg",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176685093",
-     "n": 48,
-     "sentence": "Se ejecutó por primera vez en el Teatro Colón de Buenos Aires con versión escénica a cargo de Roberto Oswald y Aníbal Lápiz, y quince días después en el Avery Fisher Hall en el Lincoln Center de Nueva York, y en la catedral de San Patricio de la misma ciudad.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
+     "n": 14,
+     "sentence": "Other significant influences include Sarcófago, Parabellum, Hellhammer, Amebix, GBH, the Exploited, Discharge, the Misfits, Dead Kennedys, Sodom, Destruction, Tormentor, Tangerine Dream, Pink Floyd and Marillion.",
      "status": "settled"
     }
    ]

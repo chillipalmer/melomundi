@@ -1,32 +1,30 @@
 {
- "key": "Q7298|link|related|wd:Q60467653",
- "musician": "Antonín Dvořák",
- "musician_qid": "Q7298",
+ "key": "Q2762597|fact|performed|wd:Q42735|",
+ "musician": "Mahaleo",
+ "musician_qid": "Q2762597",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q60467653",
-  "reason": "Claude's stage check: database check: Otýlie is Dvořák's daughter, but the item is his wife Anna Čermáková.",
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The Olympia is the Paris concert hall, not the city of Olympia in Washington.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q60467653",
+ "matched_to": "Q42735",
  "facts": [
   {
-   "role": "family",
+   "role": "performed",
    "names_as_read": [
-    "Otýlie"
+    "Olympia"
    ],
-   "matched_label": "Anna Čermáková",
+   "matched_label": "Olympia",
    "how": "searched",
-   "dates": [
-    "1898"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384524505",
-     "n": 60,
-     "sentence": "In 1898 Otýlie, a composer in her own right, married Dvorak's student, the composer Josef Suk, but died only seven years later.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
+     "n": 81,
+     "sentence": "Mahaleo was the first Malagasy group invited to perform at the Olympia, an honor later extended to compatriots Jaojoby in 2008 and Erick Manana in 2013.",
      "status": "settled"
     }
    ]

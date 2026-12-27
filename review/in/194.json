@@ -1,32 +1,48 @@
 {
- "key": "Q229606|fact|performed|wd:Q200036|",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q271036|link|collaborated|wd:Q1264533",
+ "musician": "Lura",
+ "musician_qid": "Q271036",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q200036",
-  "reason": "Claude's stage check: database check: The sentence names the Volos Symphony Orchestra but does not say the concert was in Volos.",
+  "type": "collaborated",
+  "artist": "wd:Q1264533",
+  "reason": "Claude's stage check: database check: Juka is the male singer who asked Lura for a duet, not the Japanese singer Shaura.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q200036",
+ "matched_to": "Q1264533",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Βόλος"
+    "Juka"
    ],
-   "matched_label": "Volos",
+   "matched_label": "Shaura",
    "how": "searched",
-   "dates": [
-    "30 Νοεμβρίου 2021"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 337,
-     "sentence": "Η Βίσση τραγούδησε με την Συμφωνική Ορχήστρα του Βόλου, παρουσία χιλιάδων θεατών.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72450553",
+     "n": 11,
+     "sentence": "“Eu tinha dezassete anos e era suposto eu fazer apenas coros mas, no final, Juka pediu-me para cantar um dueto com ele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Juka"
+   ],
+   "matched_label": "Shaura",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72450553",
+     "n": 11,
+     "sentence": "“Eu tinha dezassete anos e era suposto eu fazer apenas coros mas, no final, Juka pediu-me para cantar um dueto com ele.",
      "status": "settled"
     }
    ]

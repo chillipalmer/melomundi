@@ -1,32 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q43432",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q7810465|fact|born|wd:Q815913|",
+ "musician": "Tiwa Savage",
+ "musician_qid": "Q7810465",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q43432",
-  "reason": "Claude's stage check: database check: The sentence does not mention Justin Timberlake.",
+  "role": "born",
+  "place": "wd:Q815913",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Isale Eko, while the fact says only Lagos State.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q43432",
+ "matched_to": "Q815913",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Justin Timberlake"
+    "Lagos State"
    ],
-   "matched_label": "Justin Timberlake",
-   "how": "searched",
+   "matched_label": "Lagos State",
+   "how": "link",
    "dates": [
-    "2011"
+    "5 February 1980"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 146,
-     "sentence": "*Ghostface Killah & Prodigy of Mobb Deep on \"Trials of Life\" off an unknown DJ Green Lantern mixtape.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384604968",
+     "n": 19,
+     "sentence": "Tiwatope Savage was born on 5 February 1980, in Isale Eko, Lagos State, Nigeria.",
      "status": "settled"
     }
    ]

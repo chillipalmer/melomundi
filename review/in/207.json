@@ -1,30 +1,32 @@
 {
- "key": "Q7298|link|student_of|wd:Q450803",
- "musician": "Antonín Dvořák",
- "musician_qid": "Q7298",
+ "key": "Q2762597|fact|recorded|wd:Q2852604|",
+ "musician": "Mahaleo",
+ "musician_qid": "Q2762597",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q450803",
-  "reason": "Claude's stage check: database check: The teacher was the elder Josef Foerster (1833-1907), not his son Josef Bohuslav, born in 1859.",
+  "role": "recorded",
+  "place": "wd:Q2852604",
+  "reason": "Claude's stage check: database check: The sentence means a neighbourhood of Antananarivo, but the item is a place in Atsimo-Andrefana in the southwest.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q450803",
+ "matched_to": "Q2852604",
  "facts": [
   {
-   "role": "student_of",
+   "role": "recorded",
    "names_as_read": [
-    "Josef Foerster"
+    "Antanimena"
    ],
-   "matched_label": "Josef Bohuslav Foerster",
+   "matched_label": "Antanimena",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384524505",
-     "n": 79,
-     "sentence": "On leaving the National Theater Orchestra after his marriage, Dvořák secured the job of organist at , also called St. Adalbert's Church in Prague under Josef Foerster, his former teacher at the Organ School.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
+     "n": 57,
+     "sentence": "He had heard their single \"Adin-tsaina\" (\"Troubles\") and suggested the band record it at the Comarmond studio in the Antanimena neighborhood of Antananarivo; \"Raosy Vony\" (\"Yellow Rose\") was also recorded as the album's B-side.",
      "status": "settled"
     }
    ]

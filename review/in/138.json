@@ -1,32 +1,30 @@
 {
- "key": "Q16142152|fact|lived|wd:Q175|",
- "musician": "Almir Sater",
- "musician_qid": "Q16142152",
+ "key": "Q486879|fact|lived|wd:Q408217|",
+ "musician": "Ildo Lobo",
+ "musician_qid": "Q486879",
  "mark": {
   "role": "lived",
-  "place": "wd:Q175",
-  "reason": "Claude's stage check: database check: The sentence means the city of São Paulo, but the item is the state.",
+  "place": "wd:Q408217",
+  "reason": "Claude's stage check: database check: The sentence means Santiago in Cape Verde, but the item is the island in the Galapagos.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q175",
+ "matched_to": "Q408217",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "São Paulo"
+    "Santiago Island"
    ],
-   "matched_label": "São Paulo",
-   "how": "link",
-   "dates": [
-    "1979"
-   ],
+   "matched_label": "Santiago Island",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73438037",
-     "n": 12,
-     "sentence": "Em 1979 foi para São Paulo, onde iniciou um trabalho com sua conterrânea Tetê Espíndola, acompanhando também a cantora Diana Pequeno.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382391764",
+     "n": 10,
+     "sentence": "Lobo, as an adult, moved to Praia, Santiago Island (Cape Verde's capital) where he attended Liceu Domingos Ramos and later began his career as vocalist of the band Os Tubarões (\"The Sharks\").",
      "status": "settled"
     }
    ]

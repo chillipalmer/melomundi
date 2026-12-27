@@ -1,30 +1,32 @@
 {
- "key": "Q461770|fact|performed|wd:Q897768|",
- "musician": "Amelita Baltar",
- "musician_qid": "Q461770",
+ "key": "Q485165|fact|performed|wd:Q2226347|",
+ "musician": "José Carreras",
+ "musician_qid": "Q485165",
  "mark": {
   "role": "performed",
-  "place": "wd:Q897768",
-  "reason": "Claude's stage check: database check: The venue is the Cocoanut Grove in Los Angeles, but the item is a 1942 nightclub fire in Boston.",
+  "place": "wd:Q2226347",
+  "reason": "Claude's stage check: database check: The sentence means the Teatro Colón in the city of Buenos Aires, not Villa Ballester.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q897768",
+ "matched_to": "Q2226347",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Cocoanut Grove"
+    "Buenos Aires"
    ],
-   "matched_label": "Cocoanut Grove fire",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Villa Ballester",
+   "how": "correction",
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1319493473",
-     "n": 2,
-     "sentence": "She starred in places such as Olympia (Paris), De Kleine Komedie (Amsterdam), Cemal Reşit Rey Concert Hall (Istanbul, Turkey), Cocoanut Grove at Ambassador Hotel (Los Angeles) or Ginásio do Maracanãzinho (Rio de Janeiro) and shared the stage with celebrities such as Charles Aznavour, Franck Pourcel, Henry Mancini, Gerry Mulligan, Gary Burton and Chick Corea.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175855662",
+     "n": 18,
+     "sentence": "En 1973 debutó en el Teatro Colón de Buenos Aires como Alfredo en La traviata; volvió al Colón en 1987 para un recital junto a Agnes Baltsa.",
      "status": "settled"
     }
    ]

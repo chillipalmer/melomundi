@@ -1,32 +1,30 @@
 {
- "key": "Q589846|link|collaborated|wd:Q71040765",
- "musician": "Beenie Man",
- "musician_qid": "Q589846",
+ "key": "Q7408959|link|played_with|wd:Q13123138",
+ "musician": "Samba Mapangala",
+ "musician_qid": "Q7408959",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q71040765",
-  "reason": "Claude's stage check: database check: The sentence means a Jamaican record producer; the item is an English-Australian singer born in 1935.",
+  "type": "played_with",
+  "artist": "wd:Q13123138",
+  "reason": "Claude's stage check: database check: The Jean Bosco of the Kinshasa band Super Bella Bella is not the Katangan guitarist Jean Bosco Mwenda.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q71040765",
+ "matched_to": "Q13123138",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Dave Mills"
+    "Jean Bosco"
    ],
-   "matched_label": "Dave Mills",
+   "matched_label": "Jean Bosco Mwenda",
    "how": "searched",
-   "dates": [
-    "1993"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390274899",
-     "n": 14,
-     "sentence": "Beenie Man had his first number one single in Jamaica in 1993 with \"Matie\" (Produced by Ephraim Barrett, Donovan and Dave Mills on the Shelly Power Records label) and he won the DJ of the Year Award the same year, the first of eight consecutive awards.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1351189409",
+     "n": 3,
+     "sentence": "After finishing school he was a member of several 1970s Kinshasa bands: he sang with Super Tukina who recorded his first hit, \"Satonge,\" then he joined Super Bella Bella alongside Jean Bosco and Mongoley, a guitarist formerly of Orchestre Lipua Lipua, and he also played with Bariza and Saka Saka.",
      "status": "settled"
     }
    ]

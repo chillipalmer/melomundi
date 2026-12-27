@@ -1,32 +1,76 @@
 {
- "key": "Q464993|fact|performed|wd:Q10378921|",
- "musician": "Baden Powell",
- "musician_qid": "Q464993",
+ "key": "Q13140824|link|influenced|wd:Q3510184",
+ "musician": "Prince Adekunle",
+ "musician_qid": "Q13140824",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q10378921",
-  "reason": "Claude's stage check: database check: The item is a theatre in João Pessoa, while the live album was made at the Teatro Santa Rosa in Rio de Janeiro.",
+  "type": "influenced",
+  "artist": "wd:Q3510184",
+  "reason": "Claude's stage check: database check: The sentence says Afrobeat influenced Shina Peters, not that Adekunle's music did.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q10378921",
+ "matched_to": "Q3510184",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Teatro Santa Rosa"
+    "Sir Shina Peters"
    ],
-   "matched_label": "Santa Rosa Theater",
+   "matched_label": "Sir Shina Peters",
    "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
+     "n": 11,
+     "sentence": "Afrobeat also influenced Adekunle's protégé Sir Shina Peters who created a unique high-speed \"Afro juju\" sound.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sir Shina Peters",
+    "Shina Peters"
+   ],
+   "matched_label": "Sir Shina Peters",
+   "how": "link",
    "dates": [
-    "1966"
+    "mid-1970s"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73505079",
-     "n": 54,
-     "sentence": "*1966 — Baden Powell ao Vivo no Teatro Santa Rosa",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
+     "n": 3,
+     "sentence": "Famous musicians such as Sir Shina Peters and Segun Adewale started their careers playing with his band, the Western Brothers.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
+     "n": 15,
+     "sentence": "Shina Peters and Segun Adewale, who became two of the biggest stars of the 1980s, both started their careers performing in the mid-1970s with Prince Adekunle.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Sir Shina Peters"
+   ],
+   "matched_label": "Sir Shina Peters",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
+     "n": 11,
+     "sentence": "Afrobeat also influenced Adekunle's protégé Sir Shina Peters who created a unique high-speed \"Afro juju\" sound.",
      "status": "settled"
     }
    ]

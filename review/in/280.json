@@ -1,32 +1,30 @@
 {
- "key": "Q181844|fact|performed|wd:Q1136776|",
- "musician": "Aya Matsuura",
- "musician_qid": "Q181844",
+ "key": "Q736274|link|influenced_by|wd:Q303",
+ "musician": "Papa Wemba",
+ "musician_qid": "Q736274",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1136776",
-  "reason": "Claude's stage check: database check: The item is the Cotton Club in New York, but the sentence means the one in Marunouchi, Tokyo.",
+  "type": "influenced_by",
+  "artist": "wd:Q303",
+  "reason": "Claude's stage check: database check: Only a nickname came from Presley; the stated influence is American R&B.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1136776",
+ "matched_to": "Q303",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "コットンクラブ"
+    "Elvis Presley"
    ],
-   "matched_label": "Cotton Club",
-   "how": "searched",
-   "dates": [
-    "12月20日〜21日"
-   ],
+   "matched_label": "Elvis Presley",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112205089",
-     "n": 199,
-     "sentence": "*12月20日〜21日、東京・丸の内にあるライブレストラン・コットンクラブにて、「松浦亜弥 - ラグジュアリー・クリスマス・ナイト2013」を開催。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390522426",
+     "n": 27,
+     "sentence": "Influenced by American R&B, he also earned the childhood nickname \"Presley\" after Elvis Presley.",
      "status": "settled"
     }
    ]

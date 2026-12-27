@@ -1,32 +1,30 @@
 {
- "key": "Q505476|link|work_arranged_by|wd:Q47455688",
- "musician": "Avicii",
- "musician_qid": "Q505476",
+ "key": "Q736274|fact|performed|wd:Q2165655|",
+ "musician": "Papa Wemba",
+ "musician_qid": "Q736274",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q47455688",
-  "reason": "Claude's stage check: database check: Jaded is a remixing dance act, not the rock supergroup The Jaded Hearts Club.",
+  "role": "performed",
+  "place": "wd:Q2165655",
+  "reason": "Claude's stage check: database check: The sentence says he organized a festival there, not that he performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q47455688",
+ "matched_to": "Q2165655",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "performed",
    "names_as_read": [
-    "Jaded"
+    "Stade des Martyrs"
    ],
-   "matched_label": "The Jaded Hearts Club",
-   "how": "searched",
-   "dates": [
-    "November"
-   ],
+   "matched_label": "martyrs' stadium",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388957627",
-     "n": 114,
-     "sentence": "In November, a remix package for \"Lonely Together\" was released, featuring remixes by Alan Walker, DJ Licious, Jaded, and Dexter.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390522426",
+     "n": 129,
+     "sentence": "Back in Congo, Wemba organized the Festival Fula Ngenge, a six-day festival at the Stade des Martyrs in Kinshasa, to celebrate this anniversary.",
      "status": "settled"
     }
    ]

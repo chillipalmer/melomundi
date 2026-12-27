@@ -1,40 +1,32 @@
 {
- "key": "Q663116|fact|performed|wd:Q649|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q107008|link|played_with|wd:Q29018050",
+ "musician": "Count Basie",
+ "musician_qid": "Q107008",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q649",
-  "reason": "Claude's stage check: database check: The sentences do not mention Moscow or any performance.",
+  "type": "played_with",
+  "artist": "wd:Q29018050",
+  "reason": "Claude's stage check: database check: They were only other acts on the same concert bill, which is not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q649",
+ "matched_to": "Q29018050",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Москва"
+    "The Peters Sisters"
    ],
-   "matched_label": "Moscow",
-   "how": "searched",
+   "matched_label": "The Peters Sisters",
+   "how": "correction",
    "dates": [
-    "1991",
-    "4 мая"
+    "September 23, 1945"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 464,
-     "sentence": "* Дорога длиною в жизнь.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 478,
-     "sentence": "* Полковник медицинской службы запаса (ВМФ) в отставке",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391532842",
+     "n": 111,
+     "sentence": "Count Basie was the featured artist at the first Cavalcade of Jazz concert held at Wrigley Field on September 23, 1945, which was produced by Leon Hefflin Sr. Al Jarvis was the Emcee and other artists to appear on stage were Joe Liggins and his Honeydrippers, The Peters Sisters, Slim and Bam, Valaida Snow, and Big Joe Turner.",
      "status": "settled"
     }
    ]

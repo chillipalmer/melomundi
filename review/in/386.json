@@ -1,32 +1,33 @@
 {
- "key": "Q860283|link|collaborated|wd:Q2702027",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q559438|fact|performed|wd:Q3838|",
+ "musician": "Werrason",
+ "musician_qid": "Q559438",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2702027",
-  "reason": "Claude's stage check: database check: The sentence is a fragment that does not mention Salaam Remi or any work with Bilal.",
+  "role": "performed",
+  "place": "wd:Q3838",
+  "reason": "Claude's stage check: database check: The sentence says only that five youths practised music in Kinshasa during holidays, not that he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2702027",
+ "matched_to": "Q3838",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Salaam Remi"
+    "Kinshasa"
    ],
-   "matched_label": "Salaam Remi",
-   "how": "searched",
+   "matched_label": "Kinshasa",
+   "how": "link",
    "dates": [
-    "2025"
+    "July 18",
+    "2006"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 164,
-     "sentence": "Lil Wayne, Justin Timberlake, James Fauntleroy\" from Last Train to Paris 2011",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241047962",
+     "n": 29,
+     "sentence": "Ces 5 jeunes ont tous moins de et pratiquent la musique pendant les vacances à Kinshasa.",
      "status": "settled"
     }
    ]

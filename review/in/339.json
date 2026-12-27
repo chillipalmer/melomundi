@@ -1,30 +1,40 @@
 {
- "key": "Q283152|link|has_member|wd:Q5888542",
- "musician": "Berrogüetto",
- "musician_qid": "Q283152",
+ "key": "Q484918|link|collaborated|wd:Q313013",
+ "musician": "Simon & Garfunkel",
+ "musician_qid": "Q484918",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q5888542",
-  "reason": "Claude's stage check: database check: The item is an Argentine singer, not the guitarist of the Galician band Berrogüetto.",
+  "type": "collaborated",
+  "artist": "wd:Q313013",
+  "reason": "Claude's stage check: database check: The producer Wilson who worked with Dylan is Tom Wilson, not Brian Wilson.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5888542",
+ "matched_to": "Q313013",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Guillermo Fernández"
+    "Wilson"
    ],
-   "matched_label": "Guillermo Fernández",
+   "matched_label": "Brian Wilson",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "March 1964",
+    "September 1965"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175049350",
-     "n": 7,
-     "sentence": "* Guillermo Fernández: guitarras",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393148254",
+     "n": 55,
+     "sentence": "Simon & Garfunkel's debut studio album, Wednesday Morning, 3 A.M., produced by Wilson, was recorded over three sessions in March 1964 and released in October.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393148254",
+     "n": 78,
+     "sentence": "When Wilson heard about this new wave of interest, he took inspiration from the success of the folk-rock hybrid that he had created with Dylan in \"Like a Rolling Stone\" and crafted a rock remix of \"Sound of Silence\" using studio musicians.",
      "status": "settled"
     }
    ]

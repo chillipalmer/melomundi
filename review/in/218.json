@@ -1,30 +1,32 @@
 {
- "key": "Q223161|link|influenced|wd:Q17151701",
- "musician": "Aphex Twin",
- "musician_qid": "Q223161",
+ "key": "Q255725|fact|performed|wd:Q7808097|",
+ "musician": "Maria Tănase",
+ "musician_qid": "Q255725",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q17151701",
-  "reason": "Claude's stage check: database check: The sentence means the person Nick Zammuto of the Books, but the item is the band Zammuto.",
+  "role": "performed",
+  "place": "wd:Q7808097",
+  "reason": "Claude's stage check: database check: The sentence says only that the festival was in Bucharest and does not name the Tineretului neighbourhood.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17151701",
+ "matched_to": "Q7808097",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Nick Zammuto"
+    "București"
    ],
-   "matched_label": "Zammuto",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Tineretului",
+   "how": "correction",
+   "dates": [
+    "1953"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391661961",
-     "n": 199,
-     "sentence": "Other artists to have expressed admiration or cited Aphex Twin as an influence include Steve Reich, Wes Borland of Limp Bizkit, Skrillex, Mike Shinoda of Linkin Park, Red Hot Chili Peppers guitarist John Frusciante, Matty Healy of the 1975, Kevin Parker of Tame Impala, C418, Nick Zammuto of the Books, Grimes and Charli XCX.",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=17945306",
+     "n": 39,
+     "sentence": "Lansează cu mare succes cântecele Dragi mi-s cântecele mele (aranjament revuistic de Henry Mălineanu) și Aseară vântul bătea (cântec popular din Ardeal) la Concertul popoarelor organizat cu prilejul celui de-al IV-lea Festival Mondial al Tineretului și Studenților pentru Pace și Prietenie din vara anului 1953, desfășurat în București.",
      "status": "settled"
     }
    ]

@@ -1,37 +1,32 @@
 {
- "key": "Q133405|link|has_member|wd:Q83338",
- "musician": "Bee Gees",
- "musician_qid": "Q133405",
+ "key": "Q313318|fact|performed|wd:Q21|",
+ "musician": "Salif Keita",
+ "musician_qid": "Q313318",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q83338",
-  "reason": "Claude's stage check: database check: The Robin meant is Robin Gibb, not the actor Robin Williams.",
+  "role": "performed",
+  "place": "wd:Q21",
+  "reason": "Claude's stage check: database check: The sentence names Charlton Park, so England alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q83338",
+ "matched_to": "Q21",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Robin"
+    "Angleterre"
    ],
-   "matched_label": "Robin Williams",
+   "matched_label": "England",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2010"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 19,
-     "sentence": "Robin died in 2012, aged 62, and Petersen died in 2024, aged 78, leaving Barry, Melouney, and Bridgford as the surviving members of the group.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 143,
-     "sentence": "The resulting three-piece lineup of Barry, Robin and Maurice would remain unbroken for the remainder of the band's active years.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242355436",
+     "n": 42,
+     "sentence": "vignette|Salif Keïta au festival Womad 2010 - Au Charlton Park en Angleterre.",
      "status": "settled"
     }
    ]

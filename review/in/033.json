@@ -1,32 +1,30 @@
 {
- "key": "Q2827653|fact|studied|wd:Q7691246|",
- "musician": "Ahmed Rami",
- "musician_qid": "Q2827653",
+ "key": "Q855109|fact|based|wd:Q147120|",
+ "musician": "Bhundu Boys",
+ "musician_qid": "Q855109",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7691246",
-  "reason": "Claude's stage check: database check: The sentence means the Higher Teachers' College in Egypt, but the item is Teachers College in New York.",
+  "role": "based",
+  "place": "wd:Q147120",
+  "reason": "Claude's stage check: database check: The sentence says Kensal Rise, a separate area with its own item (Q124463532), not Kensal Green.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7691246",
+ "matched_to": "Q147120",
  "facts": [
   {
-   "role": "studied",
+   "role": "based",
    "names_as_read": [
-    "كلية المعلمين العليا"
+    "Kensal Rise"
    ],
-   "matched_label": "Teachers College",
+   "matched_label": "Kensal Green",
    "how": "searched",
-   "dates": [
-    "1914"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78358374",
-     "n": 14,
-     "sentence": "بعد تخرجه من كلية المعلمين العليا عام 1914، عُيِّن رامي مدرسًا للجغرافيا واللغة الإنجليزية في المدارس الخاصة في السيدة زينب ثم في الغربية والمنيرة.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391925538",
+     "n": 23,
+     "sentence": "Controversially, much of their £80,000 advance from WEA was spent buying a house in Kensal Rise, West London that as of 2006 was still a source of dispute.",
      "status": "settled"
     }
    ]

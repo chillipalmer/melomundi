@@ -1,32 +1,32 @@
 {
- "key": "Q128532|link|influenced|wd:Q182655",
- "musician": "Al Jolson",
- "musician_qid": "Q128532",
+ "key": "Q4943439|fact|performed|wd:Q4701674|",
+ "musician": "Boom Shaka",
+ "musician_qid": "Q4943439",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q182655",
-  "reason": "Claude's stage check: database check: Stewart only names Jolson as his first musical memory; no influence is stated.",
+  "role": "performed",
+  "place": "wd:Q4701674",
+  "reason": "Claude's stage check: database check: The South African group's Civic Theatre is the one in Johannesburg, not the one in Akron, Ohio.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q182655",
+ "matched_to": "Q4701674",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Rod Stewart"
+    "Civic Theatre"
    ],
-   "matched_label": "Rod Stewart",
+   "matched_label": "Akron Civic Theatre",
    "how": "searched",
    "dates": [
-    "2003"
+    "1997"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392002901",
-     "n": 347,
-     "sentence": ":British singer and songwriter Rod Stewart, during an interview in 2003, was asked, \"What is your first musical memory?\" Stewart replied: \"Al Jolson, from when we used to have house parties around Christmas or birthdays.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392232540",
+     "n": 23,
+     "sentence": "For example, journalist Vukile Pokwane described the performance as free from male-dominated stereotypes, though \"the group executed the anthem with supple energy coupled with flexible choreography, leaving those with stiffer waists aghast.\" The Mail & Guardian said of the performance: \"Stylishly clad in the deepest of blue velvet suits over lacy bras and flimsy white blouses held in place by at least one button — Boom Shaka's Thembi and Lebo had walked slowly to the front of the large Civic Theatre Stage and then stopped, each raising a clenched fist in the air.",
      "status": "settled"
     }
    ]

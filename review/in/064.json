@@ -1,32 +1,30 @@
 {
- "key": "Q663116|fact|lived|wd:Q2139924|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q2998861|link|collaborated|wd:Q3286695",
+ "musician": "Coumba Gawlo",
+ "musician_qid": "Q2998861",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2139924",
-  "reason": "Claude's stage check: database check: The sentence says only that his parents went to live in Zyryanovsk, not that he did.",
+  "type": "collaborated",
+  "artist": "wd:Q3286695",
+  "reason": "Claude's stage check: database check: Lima is credited only with arrangements, which is not collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2139924",
+ "matched_to": "Q3286695",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Зыряновск"
+    "Manu Lima"
    ],
-   "matched_label": "Altai",
-   "how": "link",
-   "dates": [
-    "1952"
-   ],
+   "matched_label": "Manu Lima",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 16,
-     "sentence": "В 1952 году его родители окончили институт, а затем отправились жить в Восточный Казахстан, в город Зыряновск.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239929376",
+     "n": 6,
+     "sentence": "Un titre éponyme avec aux arrangements, Manu Lima et certains morceaux composés par Thione Seck, et aux percussions Thio Mbaye.",
      "status": "settled"
     }
    ]

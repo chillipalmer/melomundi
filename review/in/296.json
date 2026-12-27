@@ -1,32 +1,37 @@
 {
- "key": "Q4854311|link|has_member|wd:Q20724915",
- "musician": "Banda El Recodo",
- "musician_qid": "Q4854311",
+ "key": "Q3418072|fact|lived|wd:Q3915|",
+ "musician": "Rakoto Frah",
+ "musician_qid": "Q3418072",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q20724915",
-  "reason": "Claude's stage check: database check: The item is a Colombian singer, not the Mexican band's snare drummer.",
+  "role": "lived",
+  "place": "wd:Q3915",
+  "reason": "Claude's stage check: database check: The sentences name the neighbourhood, Anatihazo-Isotry, so the city alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20724915",
+ "matched_to": "Q3915",
  "facts": [
   {
-   "role": "has_member",
+   "role": "lived",
    "names_as_read": [
-    "Felipe Santos"
+    "Antananarivo"
    ],
-   "matched_label": "Felipe Santos",
-   "how": "searched",
-   "dates": [
-    "1981-1995"
-   ],
+   "matched_label": "Antananarivo",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=172923563",
-     "n": 154,
-     "sentence": "* Felipe Santos (tarolas) (1981-1995)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1313394588",
+     "n": 53,
+     "sentence": "Throughout his career as a professional musician he lived in the poor neighborhood of Anatihazo-Isotry in Antananarivo with 30&nbsp;members of his family.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=238998670",
+     "n": 6,
+     "sentence": "Connu pour ses qualités humaines et sa grande humilité, il n'a jamais, malgré sa renommée, quitté sa demeure installée dans le quartier d'Isotry, le plus populaire d'Antananarivo.",
      "status": "settled"
     }
    ]

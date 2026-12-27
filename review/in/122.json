@@ -1,32 +1,40 @@
 {
- "key": "Q371782|link|performed_work_by|wd:Q5217728",
- "musician": "Alison Krauss",
- "musician_qid": "Q371782",
+ "key": "Q53939|fact|died|wd:Q275118|",
+ "musician": "Françoise Hardy",
+ "musician_qid": "Q53939",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q5217728",
-  "reason": "Claude's stage check: database check: Baby, Now That I've Found You was written by Tony Macaulay and John MacLeod; Schafer only recorded a version.",
+  "role": "died",
+  "place": "wd:Q275118",
+  "reason": "Claude's stage check: database check: The sentences say only Paris; nothing in them places the death in the 9th arrondissement.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5217728",
+ "matched_to": "Q275118",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "died",
    "names_as_read": [
-    "Dan Schafer"
+    "Paris"
    ],
-   "matched_label": "Daniel Joseph Schafer",
-   "how": "link",
+   "matched_label": "9th arrondissement of Paris",
+   "how": "correction",
    "dates": [
-    "1995"
+    "June 2024",
+    "11 June 2024"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390498529",
-     "n": 54,
-     "sentence": "Some of these covers include Bad Company's \"Oh Atlanta\", the Foundations' & Dan Schafer's \"Baby, Now That I've Found You\", which was used in the Australian hit comedy movie The Castle, and the Beatles' \"I Will\" with Tony Furtado.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392061413",
+     "n": 23,
+     "sentence": "Hardy died of cancer in Paris in June 2024, aged 80.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392061413",
+     "n": 429,
+     "sentence": "Hardy died of laryngeal cancer in Paris, on 11 June 2024, at the age of 80.",
      "status": "settled"
     }
    ]

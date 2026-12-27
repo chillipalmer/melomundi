@@ -1,30 +1,32 @@
 {
- "key": "Q320065|link|work_arranged_by|wd:Q13358595",
- "musician": "Artie Shaw",
- "musician_qid": "Q320065",
+ "key": "Q6965628|fact|studied|wd:Q981827|",
+ "musician": "Narciso Martínez",
+ "musician_qid": "Q6965628",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q13358595",
-  "reason": "Claude's stage check: database check: The match is an American football player, not the arranger Jerry Gray.",
+  "role": "studied",
+  "place": "wd:Q981827",
+  "reason": "Claude's stage check: database check: The sentence says he learned around Bishop, Texas, not San Benito.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q13358595",
+ "matched_to": "Q981827",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "studied",
    "names_as_read": [
-    "Jerry Gray"
+    "Texas"
    ],
-   "matched_label": "Jerry Gray",
-   "how": "link",
-   "dates": [],
+   "matched_label": "San Benito",
+   "how": "correction",
+   "dates": [
+    "1928"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387744750",
-     "n": 116,
-     "sentence": "It was a collection of music arranged by some of the foremost composer/arrangers of the period, much of which was sketched out by Shaw himself and filled in and completed by his orchestrator/arranger collaborators, among them Jerry Gray, William Grant Still, Lennie Hayton, Ray Conniff, Eddie Sauter, and Jimmy Mundy, among others.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1305103641",
+     "n": 9,
+     "sentence": "In 1928, he got married and learned how to play the one-row diatonic accordion from the local German and Czech families around Bishop, Texas.",
      "status": "settled"
     }
    ]

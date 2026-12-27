@@ -1,37 +1,40 @@
 {
- "key": "Q399102|link|teacher_of|wd:Q109519702",
- "musician": "Agustín Barrios",
- "musician_qid": "Q399102",
+ "key": "Q4853750|fact|born|wd:Q495547|",
+ "musician": "Bana",
+ "musician_qid": "Q4853750",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q109519702",
-  "reason": "Claude's stage check: database check: The item is a Cuban baseball player, not Barrios's guitar pupil in El Salvador.",
+  "role": "born",
+  "place": "wd:Q495547",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, Morguin Street in Mindelo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q109519702",
+ "matched_to": "Q495547",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "born",
    "names_as_read": [
-    "Cándido Morales"
+    "Mindelo"
    ],
-   "matched_label": "Cándido Morales",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mindelo",
+   "how": "link",
+   "dates": [
+    "5 March 1932",
+    "5 de março de 1932"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
-     "n": 104,
-     "sentence": "En su libro Agustín Barrios Mangoré: genio de la guitarra, su autor, el Prof. Cándido Morales (el guardián de su escuela tras su muerte), uno de los doce discípulos de Mangoré, señala que fue recibido como un gran artista y maestro, aclamado y vitoreado por grandes multitudes.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380736144",
+     "n": 1,
+     "sentence": "He was born in Morguin Street, Mindelo on 5 March 1932, some sources said he was born on 11 March.",
      "status": "settled"
     },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
-     "n": 105,
-     "sentence": "El Maestro Cándido Morales fue el guardián de la guitarra de Mangoré hasta el último día de su vida, ya que perpetuó la escuela mangoreana en El Salvador, haciendo honor a lo que Mangoré le trasmitió y formando nuevos jóvenes talentos.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=67980263",
+     "n": 0,
+     "sentence": "Adriano Gonçalves, mais conhecido por Bana (Nossa Senhora da Luz, Mindelo, Cabo Verde, 5 de março de 1932 – Loures, 13 de julho de 2013), foi um intérprete, cantor e baladeiro Cabo Verdiano.",
      "status": "settled"
     }
    ]

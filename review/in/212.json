@@ -1,32 +1,32 @@
 {
- "key": "Q185546|link|work_performed_by|wd:Q298388",
- "musician": "Antonio Molina",
- "musician_qid": "Q185546",
+ "key": "Q2915163|fact|active|wd:Q3624|",
+ "musician": "Mahmoud Ahmed",
+ "musician_qid": "Q2915163",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q298388",
-  "reason": "Claude's stage check: database check: The sentence means Molina's own child Noel, not Noël Coward.",
+  "role": "active",
+  "place": "wd:Q3624",
+  "reason": "Claude's stage check: database check: The sentence places his store in the Piazza district, and the fact gives only Addis Ababa.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q298388",
+ "matched_to": "Q3624",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "active",
    "names_as_read": [
-    "Noel"
+    "Addis Ababa"
    ],
-   "matched_label": "Noël Coward",
+   "matched_label": "Addis Ababa",
    "how": "searched",
    "dates": [
-    "2012"
+    "1980s"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176806514",
-     "n": 35,
-     "sentence": "En 2012, sus hijos Mónica y Noel publicaron el disco-homenaje Mar blanca, en el que actualizan e interpretan algunas de las canciones más representativas de Antonio Molina.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362382368",
+     "n": 10,
+     "sentence": "In the 1980s, Mahmoud operated his own music store in Addis Ababa's Piazza district while continuing his singing career.",
      "status": "settled"
     }
    ]

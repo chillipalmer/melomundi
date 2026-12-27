@@ -1,30 +1,32 @@
 {
- "key": "Q4703640|link|student_of|wd:Q472829",
- "musician": "Al Caiola",
- "musician_qid": "Q4703640",
+ "key": "Q47670|link|played_with|wd:Q5576916",
+ "musician": "Black Sabbath",
+ "musician_qid": "Q47670",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q472829",
-  "reason": "Claude's stage check: database check: The sentence means a guitarist in Jersey City, but the item is an Italian-American mobster.",
+  "type": "played_with",
+  "artist": "wd:Q5576916",
+  "reason": "Claude's stage check: database check: Godspeed only shared the tour bill, which is not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q472829",
+ "matched_to": "Q5576916",
  "facts": [
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "Peter Milano"
+    "Godspeed"
    ],
-   "matched_label": "Peter Milano",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Godspeed",
+   "how": "correction",
+   "dates": [
+    "June 1994"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362549806",
-     "n": 7,
-     "sentence": "By the age of 11, he emerged as a child prodigy on the guitar and undertook formal studies with Anthony Antone in New York City and subsequently with the guitarist Peter Milano in Jersey City.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 390,
+     "sentence": "After the European tour with Cathedral and Godspeed in June 1994, drummer Bobby Rondinelli quit the band and was replaced by original Black Sabbath drummer Ward for five shows in South America.",
      "status": "settled"
     }
    ]

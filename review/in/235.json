@@ -1,30 +1,58 @@
 {
- "key": "Q1453045|fact|lived|wd:Q165204|",
- "musician": "Armando Manzanero",
- "musician_qid": "Q1453045",
+ "key": "Q93341|link|collaborated|wd:Q353943",
+ "musician": "Miles Davis",
+ "musician_qid": "Q93341",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q165204",
-  "reason": "Claude's stage check: database check: The sentence states the La Cruz de Gálvez neighbourhood of Mérida, so Mérida alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q353943",
+  "reason": "Claude's stage check: database check: The sentence credits John Lewis only with arrangements, which is not collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q165204",
+ "matched_to": "Q353943",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Mérida"
+    "John Lewis"
    ],
-   "matched_label": "Mérida",
-   "how": "searched",
+   "matched_label": "John Lewis",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176197528",
-     "n": 11,
-     "sentence": "Creció en el barrio de La Cruz de Gálvez de Mérida, en donde fue educado por su abuela materna Rita Baqueiro Chi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 98,
+     "sentence": "Arrangements by Gil Evans, John Lewis and Gerry Mulligan\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "John Lewis",
+    "Lewis"
+   ],
+   "matched_label": "John Lewis",
+   "how": "link",
+   "dates": [
+    "August 1947"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 90,
+     "sentence": "Davis's first session as a leader followed in August 1947, playing as the Miles Davis All Stars that included Parker, pianist John Lewis and bassist Nelson Boyd; they recorded \"Milestones\", \"Half Nelson\" and \"Sippin' at Bells\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392408539",
+     "n": 123,
+     "sentence": "Davis chose Lewis, trombonist Bennie Green, bassist Percy Heath, saxophonist Sonny Rollins and drummer Roy Haynes; they recorded what became part of Miles Davis and Horns (1956).",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q332953|fact|active|wd:Q7740747|",
- "musician": "Bert Jansch",
- "musician_qid": "Q332953",
+ "key": "Q1413921|fact|performed|wd:Q7598748|",
+ "musician": "Steeleye Span",
+ "musician_qid": "Q1413921",
  "mark": {
-  "role": "active",
-  "place": "wd:Q7740747",
-  "reason": "Claude's stage check: database check: The Howff here is a folk club where he slept and played; the item is a cemetery in Dundee.",
+  "role": "performed",
+  "place": "wd:Q7598748",
+  "reason": "Claude's stage check: database check: The sentence only says the festival was held at Stanford Hall, not that the band performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7740747",
+ "matched_to": "Q7598748",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "The Howff"
+    "Stanford Hall"
    ],
-   "matched_label": "The Howff",
-   "how": "searched",
-   "dates": [
-    "1960"
-   ],
+   "matched_label": "Stanford Hall, Leicestershire",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389381097",
-     "n": 17,
-     "sentence": "He appointed himself as an unofficial caretaker at The Howff and, as well as sleeping there, he may have received some pay to supplement his income as a novice performer who did not own his own guitar.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389899159",
+     "n": 137,
+     "sentence": "As Kentwell Hall declined to hold the festival again, it was held at Stanford Hall in Leicestershire.",
      "status": "settled"
     }
    ]

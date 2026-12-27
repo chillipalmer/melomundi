@@ -1,32 +1,53 @@
 {
- "key": "Q3616567|fact|studied|wd:Q150907|",
- "musician": "Andy Statman",
- "musician_qid": "Q3616567",
+ "key": "Q3206727|fact|performed|wd:Q3339134|",
+ "musician": "La Bolduc",
+ "musician_qid": "Q3206727",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q150907",
-  "reason": "Claude's stage check: database check: The sentence means Franconia, New Hampshire, not the region in Germany.",
+  "role": "performed",
+  "place": "wd:Q3339134",
+  "reason": "Claude's stage check: database check: None of the sentences names Newport; they speak of tours across Quebec.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q150907",
+ "matched_to": "Q3339134",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Franconia"
+    "Quebec"
    ],
-   "matched_label": "Franconia",
-   "how": "searched",
+   "matched_label": "Newport",
+   "how": "correction",
    "dates": [
-    "1969"
+    "1931"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383520922",
-     "n": 5,
-     "sentence": "In 1969 he attended Franconia College in Franconia, New Hampshire, but eventually dropped out to pursue a musical career.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "n": 53,
+     "sentence": "From this, she embarked on a three-month tour of Quebec with Juliette d'Argère.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "n": 54,
+     "sentence": "Starting in Hull in May 1931, they travelled western Quebec and Montreal, finishing in Sept-Îles in July.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "n": 60,
+     "sentence": "The tours were a great success in Quebec with Bolduc earning $2000 from her first tour, compared to $500&nbsp;– $1000 annually she got from royalties.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "n": 62,
+     "sentence": "They toured across Quebec, and in 1935 toured the French speaking areas of northern Ontario.",
      "status": "settled"
     }
    ]

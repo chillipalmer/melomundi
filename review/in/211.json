@@ -1,32 +1,32 @@
 {
- "key": "Q603123|link|played_with|wd:Q60823362",
- "musician": "Antonio Mairena",
- "musician_qid": "Q603123",
+ "key": "Q6734188|fact|performed|wd:Q210891|",
+ "musician": "Mahlathini and the Mahotella Queens",
+ "musician_qid": "Q6734188",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q60823362",
-  "reason": "Claude's stage check: database check: The sentence means a guitarist active in 1930, but the item is a Spanish drummer.",
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, held several miles away, but the item is the town.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q60823362",
+ "matched_to": "Q210891",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Javier Molina"
+    "Glastonbury"
    ],
-   "matched_label": "Javier Molina",
-   "how": "searched",
+   "matched_label": "Glastonbury",
+   "how": "link",
    "dates": [
-    "1930"
+    "1989"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174694763",
-     "n": 26,
-     "sentence": "En 1930 actuó en el cabaret Kursaal de Sevilla, acompañado por la guitarra de Javier Molina.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362908077",
+     "n": 54,
+     "sentence": "In England 1989 they performed at Glastonbury and collaborated with the Art of Noise, an avant-garde synthpop group, featuring on three tracks on the English band's Below The Waste album.",
      "status": "settled"
     }
    ]

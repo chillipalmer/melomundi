@@ -1,30 +1,32 @@
 {
- "key": "Q560505|fact|performed|wd:Q8773463|",
- "musician": "Benny Moré",
- "musician_qid": "Q560505",
+ "key": "Q16885617|fact|born|wd:Q3761|",
+ "musician": "Shatta Wale",
+ "musician_qid": "Q16885617",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q8773463",
-  "reason": "Claude's stage check: database check: The sentence means a bar called El Templete, but the item is a commemorative chapel in Havana.",
+  "role": "born",
+  "place": "wd:Q3761",
+  "reason": "Claude's stage check: database check: The sentence names Korle Gonno and the Police Hospital, so Accra alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8773463",
+ "matched_to": "Q3761",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "El Templete"
+    "Accra"
    ],
-   "matched_label": "El Templete",
+   "matched_label": "Accra",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "17 October 1984"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176818758",
-     "n": 26,
-     "sentence": "Siro Rodríguez, del Trío Matamoros, oyó cantar a Benny Moré en el bar El Templete y quedó gratamente impresionado.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391910931",
+     "n": 1,
+     "sentence": "Charles Nii Armah Mensah Jr. was born in Korle Gonno from Accra, Ghana at the Police Hospital on 17 October 1984 to Charles Nii Armah Mensah Snr and Elsie Evelyn Avemegah.",
      "status": "settled"
     }
    ]

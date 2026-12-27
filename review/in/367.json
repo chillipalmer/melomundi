@@ -1,30 +1,30 @@
 {
- "key": "Q860283|link|collaborated|wd:Q7256860",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q4006836|link|influenced_by|wd:Q313868",
+ "musician": "Them Mushrooms",
+ "musician_qid": "Q4006836",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7256860",
-  "reason": "Claude's stage check: database check: The sentence names John Ellis and other songs, not Prodigy, and The Prodigy is a different act.",
+  "type": "influenced_by",
+  "artist": "wd:Q313868",
+  "reason": "Claude's stage check: database check: The sentence names the band Egypt 80, but the matched item is the person Fela Kuti.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7256860",
+ "matched_to": "Q313868",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Prodigy"
+    "Egypt 80"
    ],
-   "matched_label": "The Prodigy",
-   "how": "searched",
+   "matched_label": "Fela Kuti",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 128,
-     "sentence": "*John Ellis, on \"John Brown's Gun\", \"Nowny Dreams\" and \"The Lonely Jesus\" from Roots, Branches & Leaves 2003",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352987399",
+     "n": 12,
+     "sentence": "African influences included Franco of TPOK Jazz from Congo, Egypt 80 and Manu Dibango of Cameroon while in the international front it was Otis Redding, James Brown, Wilson Pickett, Kool and the Gang, Earth, Wind and Fire, and also Madonna.",
      "status": "settled"
     }
    ]

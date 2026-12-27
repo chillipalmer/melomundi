@@ -1,30 +1,39 @@
 {
- "key": "Q128532|fact|studied|wd:Q5038550|",
- "musician": "Al Jolson",
- "musician_qid": "Q128532",
+ "key": "Q891919|fact|born|wd:Q1032|",
+ "musician": "Bombino",
+ "musician_qid": "Q891919",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5038550",
-  "reason": "Claude's stage check: database check: The item is a later private school, not St. Mary's Industrial School for Boys.",
+  "role": "born",
+  "place": "wd:Q1032",
+  "reason": "Claude's stage check: database check: The sentences give the birthplace as Tidene, so Niger alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5038550",
+ "matched_to": "Q1032",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "St. Mary's Industrial School for Boys"
+    "Niger"
    ],
-   "matched_label": "Cardinal Gibbons School",
+   "matched_label": "Niger",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392002901",
-     "n": 20,
-     "sentence": "He spent time at the St. Mary's Industrial School for Boys, a progressive reformatory/home for orphans run by the Xaverian Brothers in Baltimore.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352592511",
+     "n": 3,
+     "sentence": "Bombino was born in 1980 in Tidene, Niger, a Tuareg encampment about 80 kilometers northeast of Agadez.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240096894",
+     "n": 2,
+     "sentence": "Bombino nait à Tidene, un campement touareg dans les environs d'Agadez, au Niger.",
      "status": "settled"
     }
    ]

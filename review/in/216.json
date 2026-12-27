@@ -1,32 +1,37 @@
 {
- "key": "Q1340|fact|performed|wd:Q6221|",
- "musician": "Antonio Vivaldi",
- "musician_qid": "Q1340",
+ "key": "Q2611473|link|collaborated|wd:Q440127",
+ "musician": "Manuel de Novas",
+ "musician_qid": "Q2611473",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6221",
-  "reason": "Claude's stage check: database check: The sentence says his Stabat Mater was played there, not that Vivaldi himself performed.",
+  "type": "collaborated",
+  "artist": "wd:Q440127",
+  "reason": "Claude's stage check: database check: The matched item is the Portuguese tennis player Rui Machado, not the songwriter.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6221",
+ "matched_to": "Q440127",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Brescia"
+    "Rui Machado"
    ],
-   "matched_label": "Brescia",
+   "matched_label": "Rui Machado",
    "how": "link",
-   "dates": [
-    "February 1711"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392791062",
-     "n": 57,
-     "sentence": "In February 1711, Vivaldi and his father traveled to Brescia, where his setting of the Stabat Mater (RV 621) was played as part of a religious festival.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381134027",
+     "n": 14,
+     "sentence": "* Lisboa, capital di sôdade (done with Rui Machado)",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=59245402",
+     "n": 19,
+     "sentence": "* Lisboa, capital di sôdade (em conjunto com Rui Machado)",
      "status": "settled"
     }
    ]

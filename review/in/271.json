@@ -1,32 +1,32 @@
 {
- "key": "Q775629|link|collaborated|wd:Q278024",
- "musician": "Aurelio Martínez",
- "musician_qid": "Q775629",
+ "key": "Q2007584|fact|performed|wd:Q4777516|",
+ "musician": "Oscar D'León",
+ "musician_qid": "Q2007584",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q278024",
-  "reason": "Claude's stage check: database check: The sentence credits the album only to Palacio and the Garifuna Collective, with no shared credit for Martínez.",
+  "role": "performed",
+  "place": "wd:Q4777516",
+  "reason": "Claude's stage check: database check: The sentence places the festival only in Caracas; nothing points to the Antímano parish.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q278024",
+ "matched_to": "Q4777516",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Andy Palacio"
+    "Caracas"
    ],
-   "matched_label": "Andy Palacio",
-   "how": "searched",
+   "matched_label": "Antímano",
+   "how": "correction",
    "dates": [
-    "2007"
+    "1980"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380261375",
-     "n": 13,
-     "sentence": "* 2007: Wátina – Andy Palacio & The Garifuna Collective (Stonetree Records / Cumbancha)",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176585407",
+     "n": 20,
+     "sentence": "Paralelamente a su Orquesta, forma \"La Crítica\", donde unido al talento de pianista, compositor y cantante Mauricio Silva, quien le compuso expresamente el tema \"Se necesita rumbero\" y quien le daría un matiz musical especial a su sonido, tanto que lo haría referencia obligada y acompañante ideal de soneros internacionales con los que alternó en Venezuela y otras partes del continente, destacándose en el \"Festival de Soneros\" (Caracas, 1980) al lado de Johnny Pacheco y Pete \"Conde\" Rodríguez, Daniel Santos y otros, que ya reconocían la calidad musical del intérprete venezolano.",
      "status": "settled"
     }
    ]

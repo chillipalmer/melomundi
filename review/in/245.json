@@ -1,30 +1,30 @@
 {
- "key": "Q704705|link|work_performed_by|wd:Q7290570",
- "musician": "Arsenio Rodríguez",
- "musician_qid": "Q704705",
+ "key": "Q382962|fact|lived|wd:Q985543|",
+ "musician": "Mississippi John Hurt",
+ "musician_qid": "Q382962",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q7290570",
-  "reason": "Claude's stage check: database check: The item is a Mexican comic actor, not the singer Valdés who sang the song.",
+  "role": "lived",
+  "place": "wd:Q985543",
+  "reason": "Claude's stage check: database check: The sentence says he was raised in Avalon, Mississippi, not Grenada.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7290570",
+ "matched_to": "Q985543",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Valdés"
+    "Mississippi"
    ],
-   "matched_label": "Ramón Gómez valdes",
-   "how": "searched",
+   "matched_label": "Grenada",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382065219",
-     "n": 28,
-     "sentence": "The song, featuring Valdés on vocals, became an international hit and Rodríguez's breakthrough composition.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389943331",
+     "n": 1,
+     "sentence": "John Hurt was born in Teoc, Carroll County, Mississippi and raised in Avalon, Mississippi.",
      "status": "settled"
     }
    ]

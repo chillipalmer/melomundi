@@ -1,30 +1,48 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q650555",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q3069500|fact|died|wd:Q987548|",
+ "musician": "Fernando Maurício",
+ "musician_qid": "Q3069500",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q650555",
-  "reason": "Claude's stage check: database check: The sentence is only a release title and does not mention Kino or a work of theirs.",
+  "role": "died",
+  "place": "wd:Q987548",
+  "reason": "Claude's stage check: database check: The sentences say he died in Lisbon; Mouraria is given only as his birthplace.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q650555",
+ "matched_to": "Q987548",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "died",
    "names_as_read": [
-    "Кино"
+    "Lisbon",
+    "Lisboa"
    ],
-   "matched_label": "Kino",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mouraria",
+   "how": "correction",
+   "dates": [
+    "July 15, 2003",
+    "15 de Julho de 2003"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 261,
-     "sentence": "* 1991 — «Однажды в Рок-клубе» (1 песня)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1298477229",
+     "n": 0,
+     "sentence": "Fernando Maurício (November 21, 1933, Mouraria, Lisbon, Portugal – July 15, 2003, Lisbon, Portugal) was a Portuguese singer and fadista.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73274516",
+     "n": 0,
+     "sentence": "Fernando da Silva Maurício ComM (Mouraria, Lisboa, 21 de Novembro de 1933 — Lisboa, 15 de Julho de 2003) foi um fadista português.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73274516",
+     "n": 19,
+     "sentence": "Fernando Maurício faleceu em Lisboa no dia 15 de Julho de 2003.",
      "status": "settled"
     }
    ]

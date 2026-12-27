@@ -1,52 +1,32 @@
 {
- "key": "Q4039|link|played_with|wd:Q464213",
- "musician": "Art Garfunkel",
- "musician_qid": "Q4039",
+ "key": "Q940848|fact|performed|wd:Q3375901|",
+ "musician": "Nara Leão",
+ "musician_qid": "Q940848",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q464213",
-  "reason": "Claude's stage check: database check: The sentence is about a Simon & Garfunkel Grammy and does not mention Amy Grant.",
+  "role": "performed",
+  "place": "wd:Q3375901",
+  "reason": "Claude's stage check: database check: The venue was in Copacabana, and the sentence never mentions Avenida Atlântica.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q464213",
+ "matched_to": "Q3375901",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Amy Grant"
+    "Copacabana"
    ],
-   "matched_label": "Amy Grant",
-   "how": "searched",
+   "matched_label": "Avenida Atlântica",
+   "how": "correction",
    "dates": [
-    "1986"
+    "28 de março de 1963"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
-     "n": 209,
-     "sentence": "* 1969 Grammy Awards, Record of the Year, for \"Mrs. Robinson\" as part of (Simon & Garfunkel)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Amy Grant"
-   ],
-   "matched_label": "Amy Grant",
-   "how": "searched",
-   "dates": [
-    "1986"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392695982",
-     "n": 209,
-     "sentence": "* 1969 Grammy Awards, Record of the Year, for \"Mrs. Robinson\" as part of (Simon & Garfunkel)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73603632",
+     "n": 38,
+     "sentence": "Em 28 de março de 1963, lança-se profissionalmente no show Trailer do que seria o musical Pobre Menina Rica, de Carlos Lyra e Vinicius de Moraes, na boate Au Bon Gourmet, em Copacabana.",
      "status": "settled"
     }
    ]

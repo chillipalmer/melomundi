@@ -1,32 +1,32 @@
 {
- "key": "Q700817|link|played_with|wd:Q7764880",
- "musician": "Ash Ra Tempel",
- "musician_qid": "Q700817",
+ "key": "Q194220|link|collaborated|wd:Q2366744",
+ "musician": "Nas",
+ "musician_qid": "Q194220",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7764880",
-  "reason": "Claude's stage check: database check: The person is Shags Chamberlain, but the item is the band The Smallgoods.",
+  "type": "collaborated",
+  "artist": "wd:Q2366744",
+  "reason": "Claude's stage check: database check: The sentence only lists both among the rappers on a compilation, not working on the same track.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7764880",
+ "matched_to": "Q2366744",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Shags Chamberlain"
+    "Capone"
    ],
-   "matched_label": "The Smallgoods",
-   "how": "searched",
+   "matched_label": "Capone",
+   "how": "correction",
    "dates": [
-    "ab 2015"
+    "2000"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268885910",
-     "n": 23,
-     "sentence": "Unter dem Namen Ash Ra Tempel Experience spielte Göttsching ab 2015 Konzerte mit Oren Ambarchi (Schlagzeug, E-Gitarre), Shags Chamberlain (Synthesizer, Keyboard, Bass, Gesang) und teilweise mit Ariel Pink (Bass, Gesang) im Arts Centre Melbourne, auf dem Bad Bonn Kilbi Festival in der Schweiz, im Barbican Centre in London und zuletzt in der Hamburger Elbphilharmonie 2018.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388804670",
+     "n": 88,
+     "sentence": "QB's Finest is a compilation album that featured Nas and a number of other rappers from Queensbridge projects, including Mobb Deep, Nature, Capone, the Bravehearts, Tragedy Khadafi, Millennium Thug and Cormega, who had briefly reconciled with Nas.",
      "status": "settled"
     }
    ]

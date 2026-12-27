@@ -1,30 +1,39 @@
 {
- "key": "Q860283|link|collaborated|wd:Q349434",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q7256860|fact|performed|wd:Q30|",
+ "musician": "The Prodigy",
+ "musician_qid": "Q7256860",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q349434",
-  "reason": "Claude's stage check: database check: The sentence only gives a song's chart positions and does not mention Dupri.",
+  "role": "performed",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: Neither sentence says the band performed in the United States.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q349434",
+ "matched_to": "Q30",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Jermaine Dupri"
+    "US"
    ],
-   "matched_label": "Jermaine Dupri",
+   "matched_label": "United States",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1997"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 103,
-     "sentence": "*\"Soul Sista\"; No. 71 US, No. 18 R&B",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391681953",
+     "n": 53,
+     "sentence": "Much of the new material was written in response to the Criminal Justice Act as exemplified by \"Their Law\", co-written and performed with alternative rock band Pop Will Eat Itself. The album opens with a spoken introduction: \"So I've decided to take my work back underground to stop it falling into the wrong hands\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391681953",
+     "n": 87,
+     "sentence": "At the 1998 MTV Video Music Awards, \"Smack My Bitch Up\" won two awards—Best Dance Video and Breakthrough Video.",
      "status": "settled"
     }
    ]

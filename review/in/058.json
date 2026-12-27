@@ -1,30 +1,32 @@
 {
- "key": "Q164004|fact|active|wd:Q1935177|",
- "musician": "Alexander Borodin",
- "musician_qid": "Q164004",
+ "key": "Q2605806|fact|died|wd:Q30|",
+ "musician": "Chabuca Granda",
+ "musician_qid": "Q2605806",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1935177",
-  "reason": "Claude's stage check: database check: He taught at a Russian military academy, not the Prussian Military Academy in Berlin.",
+  "role": "died",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence says she died in Fort Lauderdale, so United States alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1935177",
+ "matched_to": "Q30",
  "facts": [
   {
-   "role": "active",
+   "role": "died",
    "names_as_read": [
-    "Académie militaire de chimie"
+    "United States"
    ],
-   "matched_label": "Prussian Military Academy",
+   "matched_label": "United States",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1983"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236434935",
-     "n": 16,
-     "sentence": "Après six ans d’études, il est engagé en 1856 à l'hôpital de l'armée territoriale, mais, trop sensible aux blessures, il obtient un poste de professeur à l'Académie militaire de chimie où il deviendra un grand savant et collabore avec Nikolaï Zinine.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390727753",
+     "n": 21,
+     "sentence": "She died of heart problems in a clinic in Fort Lauderdale, in the United States, in 1983.",
      "status": "settled"
     }
    ]

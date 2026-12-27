@@ -1,30 +1,153 @@
 {
- "key": "Q229606|link|played_with|wd:Q6249043",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q3303525|link|work_arranged_by|wd:Q7333839",
+ "musician": "M'bilia Bel",
+ "musician_qid": "Q3303525",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6249043",
-  "reason": "Claude's stage check: database check: The sentence only says they co-starred in a show, not that they sang or played together.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q7333839",
+  "reason": "Claude's stage check: database check: The sentence says Rigo Star composed Désolé himself, so it is not her work that he arranged.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6249043",
+ "matched_to": "Q7333839",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Rigo Star",
+    "Rigo star"
+   ],
+   "matched_label": "Rigo Star",
+   "how": "link",
+   "dates": [
+    "1989",
+    "1993"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 63,
+     "sentence": "In 1989, she teamed up with Rigo Star and Madilu System for a trio album project called Exploration, which blended Congolese rumba, soukous, and rap.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 70,
+     "sentence": "The nine-track album was produced by Celluloid, with Rigo Star handling the production and musical arrangement.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 184,
+     "sentence": "* Exploration (with Madilu System, Rigo Star) (1989)",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236512864",
+     "n": 49,
+     "sentence": "* 1993 : Ironie (avec Rigo star)",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236512864",
+     "n": 68,
+     "sentence": "* 1993: Ironie (avec Rigo Star)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Rigo Star"
+   ],
+   "matched_label": "Rigo Star",
+   "how": "searched",
+   "dates": [
+    "1991",
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 67,
+     "sentence": "Désolé!!! was composed, arranged, and programmed by Rigo Star, who included drums, percussion, and synthesizers.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 73,
+     "sentence": "The record, which contains ten tracks, was written and arranged by Rigo Star and included a guest appearance by Vivick Matoua.",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Τζον Μοδινός"
+    "Rigo Star Bamundele",
+    "Rigo Star"
    ],
-   "matched_label": "John Modinos",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Rigo Star",
+   "how": "link",
+   "dates": [
+    "1989",
+    "1993"
+   ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 98,
-     "sentence": "Η παράσταση σκηνοθετήθηκε από τον Ρότζερ Γουίλιαμς και πρωταγωνιστούσαν οι Άννα Βίσση, Γιάννης Σαμσιάρης, Μαριάνθη Σοντάκη/ Μπέσυ Μάλφα (τη δεύτερη χρονιά) και Τζον Μοδινός/ Γιώργος Μούτσιος (τη δεύτερη χρονιά).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 56,
+     "sentence": "She briefly collaborated with a Gabonese producer in Libreville before relocating to Paris, where she joined forces with guitarist Rigo Star Bamundele.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 63,
+     "sentence": "In 1989, she teamed up with Rigo Star and Madilu System for a trio album project called Exploration, which blended Congolese rumba, soukous, and rap.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 67,
+     "sentence": "Désolé!!! was composed, arranged, and programmed by Rigo Star, who included drums, percussion, and synthesizers. He played all guitar and bass parts and contributed to the backing vocals.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 70,
+     "sentence": "The nine-track album was produced by Celluloid, with Rigo Star handling the production and musical arrangement.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "Rigo Star"
+   ],
+   "matched_label": "Rigo Star",
+   "how": "searched",
+   "dates": [
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 67,
+     "sentence": "Désolé!!! was composed, arranged, and programmed by Rigo Star, who included drums, percussion, and synthesizers.",
      "status": "settled"
     }
    ]

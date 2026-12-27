@@ -1,32 +1,30 @@
 {
- "key": "Q46755|fact|performed|wd:Q5061610|",
- "musician": "Benny Goodman",
- "musician_qid": "Q46755",
+ "key": "Q6803642|fact|performed|wd:Q3624|",
+ "musician": "Sayed Khalifa",
+ "musician_qid": "Q6803642",
  "mark": {
   "role": "performed",
-  "place": "wd:Q5061610",
-  "reason": "Claude's stage check: database check: The Naumburg Bandshell has its own item; this one is the Central Park Mall.",
+  "place": "wd:Q3624",
+  "reason": "Claude's stage check: database check: The sentence only says how he greets people in Addis Ababa and does not state a performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5061610",
+ "matched_to": "Q3624",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Naumburg Bandshell"
+    "أديس أبابا"
    ],
-   "matched_label": "Central Park Mall",
-   "how": "searched",
-   "dates": [
-    "1972"
-   ],
+   "matched_label": "Addis Ababa",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392616895",
-     "n": 123,
-     "sentence": "In 1972, he was a soloist with the Naumburg Orchestral Concerts, in the Naumburg Bandshell, Central Park, in the summer series.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75614911",
+     "n": 17,
+     "sentence": "ففي منطقة الخليج يقول: «إزيكم..إيش لونكم» وفي أديس أبابا يقول «إندمن نانتشو» باللغة الأمهرية.",
      "status": "settled"
     }
    ]

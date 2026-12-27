@@ -1,32 +1,32 @@
 {
- "key": "Q663116|fact|performed|wd:Q29389279|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q5208021|fact|lived|wd:Q20119837|",
+ "musician": "Daddy Lumba",
+ "musician_qid": "Q5208021",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q29389279",
-  "reason": "Claude's stage check: database check: The sentence lists a jubilee medal and mentions neither a performance nor this venue.",
+  "role": "lived",
+  "place": "wd:Q20119837",
+  "reason": "Claude's stage check: database check: The sentence means the Atimatim in Kumasi, but the matched item's coordinates lie about 150 km away in the Eastern Region.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q29389279",
+ "matched_to": "Q20119837",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Дом культуры имени Дзержинского"
+    "Atimatim"
    ],
-   "matched_label": "Q29389279",
-   "how": "searched",
+   "matched_label": "Atimatim",
+   "how": "link",
    "dates": [
-    "9 марта 2001"
+    "11 January 2009"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 483,
-     "sentence": "* Юбилейная медаль «300 лет Российскому флоту» (1996)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379831691",
+     "n": 48,
+     "sentence": "On 11 January 2009, three armed military personnel stormed into Lumba's residence in Atimatim, Kumasi.",
      "status": "settled"
     }
    ]

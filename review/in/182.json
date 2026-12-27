@@ -1,30 +1,30 @@
 {
- "key": "Q19997813|fact|performed|wd:Q983779|",
- "musician": "Anna Falk-Mehlig",
- "musician_qid": "Q19997813",
+ "key": "Q11150439|fact|born|wd:Q739|",
+ "musician": "Leandro Díaz",
+ "musician_qid": "Q11150439",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q983779",
-  "reason": "Claude's stage check: database check: A concert stop around 1870 beside Wheeling and Philadelphia means Titusville, Pennsylvania, not the Florida town.",
+  "role": "born",
+  "place": "wd:Q739",
+  "reason": "Claude's stage check: database check: The sentence names Barrancas, La Guajira, so Colombia alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q983779",
+ "matched_to": "Q739",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Titusville"
+    "Colombia"
    ],
-   "matched_label": "Titusville",
-   "how": "searched",
+   "matched_label": "Colombia",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380443318",
-     "n": 14,
-     "sentence": "This led her to perform in New York, Boston, Philadelphia, Wheeling, Titusville, Portland, Chicago, Baltimore, Providence, Worcester, St. Louis, Louisville and Washington D.C. At one of her concerts in 1870 the author Henry Wadsworth Longfellow heard her playing, which he recorded in his diary.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176264654",
+     "n": 3,
+     "sentence": "Leandro José Duarte Díaz nació en Barrancas, La Guajira, Colombia, fue hijo de María Ignacia Díaz y de Abel Rafael Duarte.",
      "status": "settled"
     }
    ]

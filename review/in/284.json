@@ -1,30 +1,32 @@
 {
- "key": "Q23942898|fact|performed|wd:Q195397|",
- "musician": "Bachicha",
- "musician_qid": "Q23942898",
+ "key": "Q467954|fact|lived|osm:way:1419664284|",
+ "musician": "Pedro Infante",
+ "musician_qid": "Q467954",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q195397",
-  "reason": "Claude's stage check: database check: The item is a town in the Philippines, but the sentence means a cafe on Avenida de Mayo in Buenos Aires.",
+  "role": "lived",
+  "place": "osm:way:1419664284",
+  "reason": "Claude's stage check: database check: The address is that of a hotel with a gallery about him, and no home is stated there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q195397",
+ "matched_to": "osm:way:1419664284",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "La Castellana"
+    "Avenida Itzáes #587"
    ],
-   "matched_label": "La Castellana",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Avenida Itzáes #587",
+   "how": "address",
+   "dates": [
+    "1954"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=160050100",
-     "n": 6,
-     "sentence": "En 1911 Firpo y Bachicha realizaron sus primeras presentaciones juntos en el Café Centenario, más conocido por Taka Taka, luego en La Castellana, sito en la Avenida de Mayo al igual que el anterior, y finalmente en el Armenonville, el Palais de Glace y otros locales del barrio de Palermo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384477911",
+     "n": 72,
+     "sentence": "* Hotel Boulevard Infante, Mérida, Yucatan, Mexico – Located at Avenida Itzáes #587 in Mérida, Yucatan, Mexico there is a small gallery dedicated to Infante's life and career called \"Amorcito Corazon\" in the Hotel Boulevard Infante.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q860283|link|collaborated|wd:Q3110109",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q121820034|fact|born|wd:Q133083|",
+ "musician": "Tyler ICU",
+ "musician_qid": "Q121820034",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3110109",
-  "reason": "Claude's stage check: database check: The sentence is about Common and does not mention Nottz.",
+  "role": "born",
+  "place": "wd:Q133083",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Kempton Park, so Gauteng alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3110109",
+ "matched_to": "Q133083",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Nottz"
+    "Gauteng"
    ],
-   "matched_label": "Nottz",
-   "how": "searched",
+   "matched_label": "Gauteng",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 144,
-     "sentence": "*Common on \"Play Your Cards Right\" from Smokin' Aces soundtrack.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385873304",
+     "n": 0,
+     "sentence": "Austin Khulani Baloyi, professionally known under the alias of Tyler ICU, is a South African DJ and record producer born and raised in Kempton park, Gauteng.",
      "status": "settled"
     }
    ]

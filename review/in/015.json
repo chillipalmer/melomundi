@@ -1,32 +1,52 @@
 {
- "key": "Q27593|fact|performed|wd:Q21030032|",
- "musician": "AC/DC",
- "musician_qid": "Q27593",
+ "key": "Q323213|link|played_with|wd:Q1479403",
+ "musician": "Alpha Blondy",
+ "musician_qid": "Q323213",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q21030032",
-  "reason": "Claude's stage check: database check: The sentence means Victoria Park in Sydney, but the item is a park in Brisbane.",
+  "type": "played_with",
+  "artist": "wd:Q1479403",
+  "reason": "Claude's stage check: database check: The sentence names the group Saian Supa Crew, but the item is one rapper, Féfé.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q21030032",
+ "matched_to": "Q1479403",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Victoria Park"
+    "Saian Supa Crew"
    ],
-   "matched_label": "Victoria Park, Brisbane",
-   "how": "searched",
+   "matched_label": "Féfé",
+   "how": "link",
    "dates": [
-    "April 1974"
+    "2002"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392726828",
-     "n": 42,
-     "sentence": "Angus first&nbsp;wore his characteristic school-uniform stage outfit in April 1974 at Victoria Park, Sydney; the idea was Margaret's.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
+     "n": 39,
+     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Saian Supa Crew"
+   ],
+   "matched_label": "Féfé",
+   "how": "link",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
+     "n": 39,
+     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
      "status": "settled"
     }
    ]

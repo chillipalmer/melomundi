@@ -1,32 +1,30 @@
 {
- "key": "Q154770|fact|lived|wd:Q909975|",
- "musician": "Arnold Schoenberg",
- "musician_qid": "Q154770",
+ "key": "Q6864700|link|played_with|wd:Q237387",
+ "musician": "Mingas",
+ "musician_qid": "Q6864700",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q909975",
-  "reason": "Claude's stage check: database check: The sentence gives the home at 116 North Rockingham, Brentwood Park, but the fact says only Brentwood.",
+  "type": "played_with",
+  "artist": "wd:Q237387",
+  "reason": "Claude's stage check: database check: The Dulce of this group is the Mozambican singer, not the Mexican actress Dulce María.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q909975",
+ "matched_to": "Q237387",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Brentwood Park"
+    "Dulce"
    ],
-   "matched_label": "Brentwood",
-   "how": "link",
-   "dates": [
-    "1937"
-   ],
+   "matched_label": "Dulce María",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393077817",
-     "n": 196,
-     "sentence": "In 1937, he bought an $18,000 Spanish Colonial home at 116 North Rockingham in Brentwood Park, near the UCLA campus.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
+     "n": 12,
+     "sentence": "She becomes one of the female leaders of the group together with Dulce.",
      "status": "settled"
     }
    ]

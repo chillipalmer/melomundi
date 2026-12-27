@@ -1,32 +1,48 @@
 {
- "key": "Q229789|fact|studied|wd:Q42755307|",
- "musician": "Aurela Gaçe",
- "musician_qid": "Q229789",
+ "key": "Q1325248|fact|performed|wd:Q3155835|",
+ "musician": "Os Mutantes",
+ "musician_qid": "Q1325248",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q42755307",
-  "reason": "Claude's stage check: database check: The item is an art gallery in Tirana, not the Academy of Arts where she studied.",
+  "role": "performed",
+  "place": "wd:Q3155835",
+  "reason": "Claude's stage check: database check: The sentences speak of shows in the city of Rio de Janeiro, not Itaipava in Petrópolis.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42755307",
+ "matched_to": "Q3155835",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Akademia e Arteve"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Galeria e Arteve Figurative (Tirana, Albania)",
-   "how": "searched",
+   "matched_label": "Itaipava",
+   "how": "correction",
    "dates": [
-    "2000"
+    "dezembro de 1968",
+    "julho de 1969",
+    "1973"
    ],
    "sentences": [
     {
-     "lang": "sq",
-     "url": "https://sq.wikipedia.org/w/index.php?oldid=3001330",
-     "n": 16,
-     "sentence": "Në vitin 2000 Aurela provoi se “Akademia e Arteve” ishte zgjedhja e duhur për të dhe u diplomua atë vit në Dramë.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
+     "n": 114,
+     "sentence": "Em dezembro de 1968, na boate carioca Sucata, em um show de Caetano e Gil com participação dos Mutantes, houve, supostamente, um desrespeito aos símbolos nacionais por parte dos artistas, com uma reprodução do Hino Nacional, tocado por Sérgio Dias em sua guitarra.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
+     "n": 148,
+     "sentence": "Em julho de 1969, a banda estreou o espetáculo Planeta dos Mutantes, com o roteiro feito pela banda em parceria com o produtor artístico José Agrippino de Paula, sob direção da coreógrafa Maria Esther Stockler, exibido no Teatro Casa Grande, no Rio de Janeiro.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
+     "n": 289,
+     "sentence": "Entre fevereiro e abril, a banda percorreu grande parte do país, tocando em capitais como Salvador, Rio de Janeiro, Porto Alegre, Florianópolis e Belo Horizonte.",
      "status": "settled"
     }
    ]

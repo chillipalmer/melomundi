@@ -1,39 +1,32 @@
 {
- "key": "Q811015|link|has_member|wd:Q844000",
- "musician": "Battlefield Band",
- "musician_qid": "Q811015",
+ "key": "Q4027440|fact|performed|wd:Q125732018|",
+ "musician": "Rossy",
+ "musician_qid": "Q4027440",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q844000",
-  "reason": "Claude's stage check: database check: The item is a Hong Kong singer and actress, not the Strathclyde student who became the author Alex Gray.",
+  "role": "performed",
+  "place": "wd:Q125732018",
+  "reason": "Claude's stage check: database check: The item is a town in Ambilobe in northern Madagascar, not the Mahamasina quarter of Antananarivo with the École Sainte Famille.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q844000",
+ "matched_to": "Q125732018",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Sandra Lang"
+    "Mahamasina"
    ],
-   "matched_label": "Sandra Lang",
+   "matched_label": "Mahamasina",
    "how": "searched",
    "dates": [
-    "1969"
+    "1983"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381593878",
-     "n": 7,
-     "sentence": "Battlefield Band was formed in 1969 by five student friends from Strathclyde University (Brian McNeill, Jim Thomson, Alan Reid, Eddie Morgan and Sandra Lang, who became crime fiction author Alex Gray) and took its name from the area in the south of Glasgow where McNeill was living at the time.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=165607524",
-     "n": 2,
-     "sentence": "La banda se formó en 1969 en el suburbio glasguano de Battlefield, integrada inicialmente por cinco estudiantes de la Universidad de Strathclyde: Brian McNeill, Jim Thomson, Alan Reid, Eddie Morgan y Sandra Lang, quien abandonó el grupo al poco tiempo.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241901553",
+     "n": 14,
+     "sentence": "La représentation s'est déroulée dans la cour de l'historique École Sainte Famille située à Mahamasina en présence de l'animateur de télévision locale Tsilavina Ralaindimby, qui a reconnu le talent du jeune homme.",
      "status": "settled"
     }
    ]

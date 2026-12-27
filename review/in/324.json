@@ -1,30 +1,32 @@
 {
- "key": "Q150767|fact|lived|wd:Q1041612|",
- "musician": "Benjamin Britten",
- "musician_qid": "Q150767",
+ "key": "Q7424230|link|played_with|wd:Q7727222",
+ "musician": "Sarkodie",
+ "musician_qid": "Q7424230",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1041612",
-  "reason": "Claude's stage check: database check: The match is a Toronto subway station, not the Old Mill in Snape, Suffolk.",
+  "type": "played_with",
+  "artist": "wd:Q7727222",
+  "reason": "Claude's stage check: database check: The item is an American string quartet, not the band The Composers that backed Sarkodie in London.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1041612",
+ "matched_to": "Q7727222",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Old Mill"
+    "The Composers"
    ],
-   "matched_label": "Old Mill",
+   "matched_label": "The Composers Quartet",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "11 March 2016"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390570753",
-     "n": 110,
-     "sentence": "After the death of his mother in 1937 he had used money she bequeathed him to buy the Old Mill in Snape, Suffolk which became his country home.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391433045",
+     "n": 65,
+     "sentence": "On 11 March 2016, Sarkodie performed with the music band, The Composers at the O2's Indigo venue; the event was hosted by DJ Abrantee.",
      "status": "settled"
     }
    ]

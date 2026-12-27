@@ -1,30 +1,54 @@
 {
- "key": "Q860283|link|collaborated|wd:Q6410655",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q218837|link|has_member|wd:Q313013",
+ "musician": "The Supremes",
+ "musician_qid": "Q218837",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6410655",
-  "reason": "Claude's stage check: database check: The source sentence names only The Game and does not mention Kindred the Family Soul.",
+  "type": "has_member",
+  "artist": "wd:Q313013",
+  "reason": "Claude's stage check: database check: Wilson is Mary Wilson of the Supremes, not Brian Wilson of the Beach Boys.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6410655",
+ "matched_to": "Q313013",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Kindred the Family Soul"
+    "Wilson"
    ],
-   "matched_label": "Kindred the Family Soul",
+   "matched_label": "Brian Wilson",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "early 1962",
+    "1977"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 148,
-     "sentence": "*The Game (rapper) on \"Cali Sunshine\" from LAX",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
+     "n": 8,
+     "sentence": "Martin left the group in early 1962, and Ross, Ballard, and Wilson continued as a trio.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
+     "n": 13,
+     "sentence": "Ross is the sole surviving original member, with the deaths of Ballard in 1976, McGlown in 2008, and Wilson in 2021.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
+     "n": 152,
+     "sentence": "On June 12, 1977, the Supremes performed their farewell concert at the Drury Lane Theater in London as Wilson made her exit for a solo career, with Payne and Greene selecting Joyce Vincent to round out the trio as a new third member.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
+     "n": 170,
+     "sentence": "The group (Ross, Wilson and Ballard) was named as one of eight recipients to receive a Grammy Lifetime Achievement Award at the 65th Annual Grammy Awards in 2023.",
      "status": "settled"
     }
    ]

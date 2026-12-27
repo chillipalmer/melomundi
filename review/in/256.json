@@ -1,32 +1,47 @@
 {
- "key": "Q172505|fact|performed|wd:Q2208978|",
- "musician": "Astor Piazzolla",
- "musician_qid": "Q172505",
+ "key": "Q2141319|fact|born|wd:Q36947|",
+ "musician": "Netinho",
+ "musician_qid": "Q2141319",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2208978",
-  "reason": "Claude's stage check: database check: Alemania means Germany, but the item is the historical territory of Alamannia.",
+  "role": "born",
+  "place": "wd:Q36947",
+  "reason": "Claude's stage check: database check: He was born in Santo Antônio de Jesus; Salvador is only where he sang in bars.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2208978",
+ "matched_to": "Q36947",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Alemania"
+    "Bahia"
    ],
-   "matched_label": "Alamannia",
-   "how": "searched",
+   "matched_label": "Salvador",
+   "how": "correction",
    "dates": [
-    "1977"
+    "July 12, 1966",
+    "1966"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176484410",
-     "n": 497,
-     "sentence": "La segunda formación del Octeto Electrónico tuvo que cumplir una serie de actuaciones pactadas en Francia, Italia y Alemania a comienzos de 1977.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382857709",
+     "n": 1,
+     "sentence": "Ernesto de Souza Andrade Júnior was born in Santo Antônio de Jesus, Bahia, Brazil on July 12, 1966.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
+     "n": 2,
+     "sentence": "Nascido em Santo Antônio de Jesus, na Bahia, em 1966, começou a cantar MPB e bossa nova em bares de Salvador antes de estrear no carnaval baiano como vocalista da Banda Beijo, em 1988.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
+     "n": 10,
+     "sentence": "Netinho nasceu em Santo Antônio de Jesus, no interior da Bahia, e ganhou da mãe seu primeiro violão aos quatorze anos.",
      "status": "settled"
     }
    ]

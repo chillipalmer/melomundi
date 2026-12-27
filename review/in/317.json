@@ -1,40 +1,40 @@
 {
- "key": "Q133405|fact|lived|wd:Q18125|",
- "musician": "Bee Gees",
- "musician_qid": "Q133405",
+ "key": "Q7399579|link|collaborated|wd:Q1718067",
+ "musician": "Saheed Osupa",
+ "musician_qid": "Q7399579",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q18125",
-  "reason": "Claude's stage check: database check: The sentences give the more specific Chorlton(-cum-Hardy), Manchester, but the fact says only Manchester.",
+  "type": "collaborated",
+  "artist": "wd:Q1718067",
+  "reason": "Claude's stage check: database check: The sentence means the producer of a Nigerian single, but the item is an American rapper.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18125",
+ "matched_to": "Q1718067",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Manchester"
+    "K-Solo"
    ],
-   "matched_label": "Manchester",
+   "matched_label": "K-Solo",
    "how": "searched",
    "dates": [
-    "until the late 1950s",
-    "1955"
+    "20 December 2014",
+    "13 April 2015"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 7,
-     "sentence": "Born on the Isle of Man to English parents, the Gibb brothers lived in Chorlton, Manchester, England, until the late 1950s.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377496949",
+     "n": 12,
+     "sentence": "On 20 December 2014, Osupa released a hip hop single titled \"Vanakula\" produced by K-Solo.",
      "status": "settled"
     },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 21,
-     "sentence": "Born on the Isle of Man in the mid-late 1940s, the Gibb brothers moved to their father Hugh Gibb's home town Chorlton-cum-Hardy, Manchester, England, in 1955.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377496949",
+     "n": 13,
+     "sentence": "On 13 April 2015, he released another K-Solo-produced single titled \"African Beauty\" with vocals from Yetunde Omobadan.",
      "status": "settled"
     }
    ]

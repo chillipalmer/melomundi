@@ -1,30 +1,52 @@
 {
- "key": "Q27593|link|has_member|wd:Q136558196",
- "musician": "AC/DC",
- "musician_qid": "Q27593",
+ "key": "Q323213|link|collaborated|wd:Q1479403",
+ "musician": "Alpha Blondy",
+ "musician_qid": "Q323213",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q136558196",
-  "reason": "Claude's stage check: database check: The AC/DC bassist Neil Smith of the 1970s is not Neil Amin-Smith.",
+  "type": "collaborated",
+  "artist": "wd:Q1479403",
+  "reason": "Claude's stage check: database check: The sentence names the group Saian Supa Crew, but the item is the rapper Féfé.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q136558196",
+ "matched_to": "Q1479403",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Neil Smith"
+    "Saian Supa Crew"
    ],
-   "matched_label": "Neil Amin-Smith",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Féfé",
+   "how": "link",
+   "dates": [
+    "2002"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392726828",
-     "n": 50,
-     "sentence": "Their replacements, Neil Smith on bass guitar and Noel Taylor on drums, lasted six&nbsp;weeks, replaced in turn by Rob Bailey and Peter Clack, respectively.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
+     "n": 39,
+     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Saian Supa Crew"
+   ],
+   "matched_label": "Féfé",
+   "how": "link",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
+     "n": 39,
+     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
      "status": "settled"
     }
    ]

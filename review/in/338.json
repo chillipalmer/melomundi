@@ -1,30 +1,67 @@
 {
- "key": "Q296804|link|performed_work_by|wd:Q190231",
- "musician": "Bernard Herrmann",
- "musician_qid": "Q296804",
+ "key": "Q347871|link|played_with|wd:Q7351",
+ "musician": "Sigismond Thalberg",
+ "musician_qid": "Q347871",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q190231",
-  "reason": "Claude's stage check: database check: The Lambert meant is the British composer Constant Lambert, not the pop singer Adam Lambert.",
+  "type": "played_with",
+  "artist": "wd:Q7351",
+  "reason": "Claude's stage check: database check: The sentence says Thalberg made music with Clara Wieck, not Robert Schumann.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q190231",
+ "matched_to": "Q7351",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Lambert"
+    "Clara Wieck"
    ],
-   "matched_label": "Adam Lambert",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Robert Schumann",
+   "how": "correction",
+   "dates": [
+    "1830"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390741041",
-     "n": 171,
-     "sentence": "As well as recording his own film music in Phase 4 Stereo, he made LPs of movie scores by others, such as Great Shakespearean Films (music by Shostakovich for Hamlet, Walton for Richard III and Rózsa for Julius Caesar), and Great British Film Music (movie scores by Lambert, Bax, Benjamin, Walton, Vaughan Williams, and Bliss).",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
+     "n": 32,
+     "sentence": "In dem Jugendtagebuch Clara Wiecks, mit der Thalberg zusammen musizierte, wird sein Klavierspiel als sehr fertig, jedoch nicht effektvoll genug beschrieben.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=228904958",
+     "n": 21,
+     "sentence": "Il rencontre également Clara Wieck, future star du piano et future femme de Schumann.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Clara Schumann"
+   ],
+   "matched_label": "Robert Schumann",
+   "how": "correction",
+   "dates": [
+    "1839",
+    "Frühjahr 1844"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
+     "n": 114,
+     "sentence": "Die Fantasie wurde schon bald nach ihrer Veröffentlichung im Frühjahr 1839 von vielen anderen Pianisten, darunter Clara Schumann, in das eigene Repertoire übernommen.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
+     "n": 127,
+     "sentence": "Die Fantasie wurde im Frühjahr 1844 von Clara Schumann einstudiert und in ihren Konzerten in Russland gespielt.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,50 @@
 {
- "key": "Q17274366|link|has_member|wd:Q164562",
- "musician": "Banda MS",
- "musician_qid": "Q17274366",
+ "key": "Q19521967|link|work_performed_by|wd:Q55460604",
+ "musician": "Ricardo Luis Brignolo",
+ "musician_qid": "Q19521967",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q164562",
-  "reason": "Claude's stage check: database check: The member is Sergio Lizárraga, but the item is the film director Sergio Leone.",
+  "type": "work_performed_by",
+  "artist": "wd:Q55460604",
+  "reason": "Claude's stage check: database check: The sentence means the tango singer Roberto Goyeneche, but the item is the pianist Roberto Emilio Goyeneche.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q164562",
+ "matched_to": "Q55460604",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Sergio"
+    "Roberto Goyeneche"
    ],
-   "matched_label": "Sergio Leone",
-   "how": "searched",
+   "matched_label": "Roberto Emilio Goyeneche",
+   "how": "correction",
+   "dates": [
+    "1924"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=167052724",
+     "n": 11,
+     "sentence": "En 1924, entre otras actuaciones, participó en el cuarteto que dirigía el pianista Roberto Goyeneche, quien falleció al poco tiempo.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Roberto Goyeneche"
+   ],
+   "matched_label": "Roberto Emilio Goyeneche",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385167823",
-     "n": 2,
-     "sentence": "It was created by brothers Sergio and Alberto Lizárraga, who are also members of the group.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=167052724",
+     "n": 57,
+     "sentence": "* Intimas, tango en la voz de Roberto Goyeneche con la orquesta de Atilio Stampone.",
      "status": "settled"
     }
    ]

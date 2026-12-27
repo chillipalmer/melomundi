@@ -1,32 +1,40 @@
 {
- "key": "Q10976337|link|collaborated|wd:Q2827653",
- "musician": "Abu al-Ila Muhammad",
- "musician_qid": "Q10976337",
+ "key": "Q648272|fact|performed|wd:Q597617|",
+ "musician": "Ali Hassan Kuban",
+ "musician_qid": "Q648272",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2827653",
-  "reason": "Claude's stage check: database check: He set a poem by Ahmed Rami, and the sentence does not say the poet took part.",
+  "role": "performed",
+  "place": "wd:Q597617",
+  "reason": "Claude's stage check: database check: The 1949 show was at the old Khedivial Opera House, but the item is the modern Cairo Opera House on another site.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2827653",
+ "matched_to": "Q597617",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "أحمد رامي"
+    "دار الأوبرا المصرية",
+    "Cairo Opera House"
    ],
-   "matched_label": "Ahmed Rami",
+   "matched_label": "Cairo Opera House",
    "how": "link",
    "dates": [
-    "1924"
+    "1949"
    ],
    "sentences": [
     {
      "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75347524",
-     "n": 5,
-     "sentence": "[[ملف:Umm-kulthoum and Abu al-ila Muhammad.jpg|تصغير|أبو العلا و أم كلثوم|يمين]] لم يبخل الشيخ أبو العلا محمد على أم كلثوم بفنه وتجاربه، وتغنت بلحنه لأول قصيدة تشدو بها لشاعر الشباب أحمد رامي والتي بعنوان الصب تفضحه عيونه وذلك في عام 1924م.",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75799416",
+     "n": 4,
+     "sentence": "وفى العام 1949 شارك كوبان في أوبريت العرس النوبى بدار الأوبرا المصرية أمام الملك فاروق والنحاس باشا بدار الأوبرا الخديوية عام 1949م، وقد نال كوبان إعجاب الملك برغم أنه دوره كان صغيرا ومنحه الملك ريال فضة مكافأة وأمر بانتدابه لتدريب فرق الكشافة الملكية في أنشاص.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372445452",
+     "n": 7,
+     "sentence": "In 1949, Coban participated in the operetta The Nubian Wedding at the Cairo Opera House in front of King Farouk and Al-Nahhas Pasha at the Khedive Opera House in 1949.",
      "status": "settled"
     }
    ]

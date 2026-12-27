@@ -1,32 +1,32 @@
 {
- "key": "Q19997813|fact|performed|wd:Q805727|",
- "musician": "Anna Falk-Mehlig",
- "musician_qid": "Q19997813",
+ "key": "Q315417|fact|lived|wd:Q30|",
+ "musician": "Lee \"Scratch\" Perry",
+ "musician_qid": "Q315417",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q805727",
-  "reason": "Claude's stage check: database check: The sentence specifies Riga and Reval (Tallinn), so the fact is less specific than what is stated.",
+  "role": "lived",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence says only that he spent time there performing and recording, not that he made a home there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q805727",
+ "matched_to": "Q30",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Baltikum"
+    "United States"
    ],
-   "matched_label": "Baltics",
-   "how": "link",
+   "matched_label": "United States",
+   "how": "searched",
    "dates": [
-    "Oktober 1878"
+    "early 1980s"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272862726",
-     "n": 53,
-     "sentence": "Nach weiteren Reisen auf die Insel gastierte sie im Oktober 1878 im Baltikum, namentlich in Riga und Reval (Tallinn).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381064601",
+     "n": 43,
+     "sentence": "After the demise of the Black Ark in the early 1980s, Perry spent time in England and the United States, performing live and making erratic records with a variety of collaborators.",
      "status": "settled"
     }
    ]

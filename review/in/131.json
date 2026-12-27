@@ -1,30 +1,50 @@
 {
- "key": "Q2837826|link|student_of|wd:Q4724578",
- "musician": "Allauddin Khan",
- "musician_qid": "Q2837826",
+ "key": "Q203514|link|student_of|wd:Q10320420",
+ "musician": "Heitor Villa-Lobos",
+ "musician_qid": "Q203514",
  "mark": {
   "type": "student_of",
-  "artist": "wd:Q4724578",
-  "reason": "Claude's stage check: database check: The teacher is the sarod player Ahmed Ali Khan, not Ali Ahmed Hussain Khan.",
+  "artist": "wd:Q10320420",
+  "reason": "Claude's stage check: database check: The sentence only says that he married her, not that he studied with her.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4724578",
+ "matched_to": "Q10320420",
  "facts": [
+  {
+   "role": "family",
+   "names_as_read": [
+    "Lucília Guimarães"
+   ],
+   "matched_label": "Lucília Villa-Lobos",
+   "how": "link",
+   "dates": [
+    "1913"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73636936",
+     "n": 12,
+     "sentence": "Em 1913 Villa-Lobos casou-se com a pianista Lucília Guimarães, indo viver no Rio de Janeiro.",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "student_of",
    "names_as_read": [
-    "अहमद अली खाँ"
+    "Lucília Guimarães"
    ],
-   "matched_label": "Ali Ahmed Hussain Khan",
-   "how": "searched",
+   "matched_label": "Lucília Villa-Lobos",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6661756",
-     "n": 26,
-     "sentence": "दुर्गा पूजा उत्सव के दौरान मुक्तगाछा के राजा जगत किशोर आचार्य के दरबार में उन्होंने अहमद अली खाँ का राग तोड़ी सुनकर उनसे शिष्यत्व ग्रहण किया और चार वर्षों तक उनकी सेवा करते हुए उनसे सरोद की शिक्षा ली।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390130555",
+     "n": 21,
+     "sentence": "On November 12, 1913, Villa-Lobos married the pianist Lucília Guimarães, ended his travels, and began his career as a serious musician.",
      "status": "settled"
     }
    ]

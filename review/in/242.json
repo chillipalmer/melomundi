@@ -1,30 +1,32 @@
 {
- "key": "Q154770|fact|active|wd:Q184478|",
- "musician": "Arnold Schoenberg",
- "musician_qid": "Q154770",
+ "key": "Q6864700|link|member_of|wd:Q18960277",
+ "musician": "Mingas",
+ "musician_qid": "Q6864700",
  "mark": {
-  "role": "active",
-  "place": "wd:Q184478",
-  "reason": "Claude's stage check: database check: The sentence means the university in Los Angeles, but the item is the whole system, placed in Oakland.",
+  "type": "member_of",
+  "artist": "wd:Q18960277",
+  "reason": "Claude's stage check: database check: The line only credits a recording with the orchestra and does not say she was a member.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q184478",
+ "matched_to": "Q18960277",
  "facts": [
   {
-   "role": "active",
+   "role": "member_of",
    "names_as_read": [
-    "Universidad de California"
+    "Orchestra Marrabenta Star de Moçambique"
    ],
-   "matched_label": "University of California",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Orchestra Marrabenta Star de Moçambique",
+   "how": "same name",
+   "dates": [
+    "1988"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174343170",
-     "n": 47,
-     "sentence": "Tras pasar un año en Boston y Nueva York, Schönberg fue profesor por varios años, al principio en la Universidad del Sur de California y luego en la Universidad de California, en Los Ángeles.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
+     "n": 36,
+     "sentence": "* 1988 - Independence (with Orchestra Marrabenta Star de Moçambique)",
      "status": "settled"
     }
    ]

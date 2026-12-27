@@ -1,55 +1,40 @@
 {
- "key": "Q458663|link|collaborated|wd:Q2194161",
- "musician": "Beth Carvalho",
- "musician_qid": "Q458663",
+ "key": "Q1515351|fact|performed|wd:Q1408575|",
+ "musician": "Tamikrest",
+ "musician_qid": "Q1515351",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2194161",
-  "reason": "Claude's stage check: database check: They were only among many participants in an awards-show DVD, with no shared work stated.",
+  "role": "performed",
+  "place": "wd:Q1408575",
+  "reason": "Claude's stage check: database check: The sentences only say they met Dirtmusic at the festival, not that they performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2194161",
+ "matched_to": "Q1408575",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Arlindo Cruz"
+    "Festival au Désert",
+    "Festival au désert"
    ],
-   "matched_label": "Arlindo Cruz",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Festival au Désert",
+   "how": "link",
+   "dates": [
+    "2008"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
-     "n": 104,
-     "sentence": "Beth participou também da gravação do DVD da 25ª Edição do Prêmio da Música Brasileira junto com Dudu Nobre, Beatriz Rabello, Péricles, Xande de Pilares, Arlindo Cruz, Mariene de Castro, Zélia Duncan e a cantora beninense Angélique Kidjo, com a atriz Cris Vianna como mestre de cerimônia.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Arlindo Cruz"
-   ],
-   "matched_label": "Arlindo Cruz",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
-     "n": 103,
-     "sentence": "Mesmo ainda se locomovendo de cadeira de rodas e aos poucos voltando a andar, Beth participou também da turnê do Prêmio, junto com Arlindo Cruz, Dudu Nobre, Altay Veloso, Zélia Duncan e Mariene de Castro.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
+     "n": 15,
+     "sentence": "A chance meeting with the American-Australian band Dirtmusic at the Festival au Désert in 2008, held in Essakane near Timbuktu, led to a friendship and musical collaboration.",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
-     "n": 104,
-     "sentence": "Beth participou também da gravação do DVD da 25ª Edição do Prêmio da Música Brasileira junto com Dudu Nobre, Beatriz Rabello, Péricles, Xande de Pilares, Arlindo Cruz, Mariene de Castro, Zélia Duncan e a cantora beninense Angélique Kidjo, com a atriz Cris Vianna como mestre de cerimônia.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240656737",
+     "n": 20,
+     "sentence": "D'une rencontre avec le groupe australo-américain Dirtmusic lors du Festival de musique touareg Festival au désert en 2008 dans la commune malienne d'Essakane, district de Goundam, à environ 70 Kilomètres à l'ouest de Tombouctou, naît une amitié et une coopération artistique.",
      "status": "settled"
     }
    ]

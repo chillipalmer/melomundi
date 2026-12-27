@@ -1,30 +1,84 @@
 {
- "key": "Q450134|link|member_of|wd:Q355609",
- "musician": "Anne Veski",
- "musician_qid": "Q450134",
+ "key": "Q1744|link|played_with|wd:Q18685609",
+ "musician": "Madonna",
+ "musician_qid": "Q1744",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q355609",
-  "reason": "Claude's stage check: database check: Union was an ensemble at the Tallinn polytechnic, not the Dutch duo Re-union.",
+  "type": "played_with",
+  "artist": "wd:Q18685609",
+  "reason": "Claude's stage check: database check: The sentence says only that she moved to where Gilroy lived and practised, not that they played together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q355609",
+ "matched_to": "Q18685609",
  "facts": [
   {
-   "role": "member_of",
+   "role": "family",
    "names_as_read": [
-    "Union"
+    "Dan Gilroy"
    ],
-   "matched_label": "Re-union",
-   "how": "searched",
+   "matched_label": "Dan Gilroy",
+   "how": "correction",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392818678",
+     "n": 45,
+     "sentence": "In 1979, Madonna entered a romantic relationship with musician Dan Gilroy.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392818678",
+     "n": 435,
+     "sentence": "During the late 1970s, she was taught drums and guitar by her then-boyfriend Dan Gilroy, later joining his band, the Breakfast Club, as a drummer.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Dan Gilroy"
+   ],
+   "matched_label": "Dan Gilroy",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
-     "lang": "et",
-     "url": "https://et.wikipedia.org/w/index.php?oldid=7298233",
-     "n": 5,
-     "sentence": "TPI päevil oli ta ansamblite Union ja Mobile vokaalsolist.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392818678",
+     "n": 48,
+     "sentence": "Madonna relocated to an abandoned synagogue in Corona, Queens, where Gilroy and his brother Ed resided and practiced.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Dan Gilroy"
+   ],
+   "matched_label": "Dan Gilroy",
+   "how": "correction",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392818678",
+     "n": 435,
+     "sentence": "During the late 1970s, she was taught drums and guitar by her then-boyfriend Dan Gilroy, later joining his band, the Breakfast Club, as a drummer.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242539628",
+     "n": 42,
+     "sentence": "En 1979, elle fait la connaissance de Dan Gilroy, qui lui apprend la guitare.",
      "status": "settled"
     }
    ]

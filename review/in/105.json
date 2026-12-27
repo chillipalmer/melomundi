@@ -1,32 +1,37 @@
 {
- "key": "Q2837199|fact|performed|wd:Q4155944|",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q127592774|fact|lived|wd:Q320049|",
+ "musician": "Etran de L'Aïr",
+ "musician_qid": "Q127592774",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4155944",
-  "reason": "Claude's stage check: database check: The sentence means the Gaza Palace of Culture, not the Gorbunov Palace of Culture in Moscow.",
+  "role": "lived",
+  "place": "wd:Q320049",
+  "reason": "Claude's stage check: database check: The sentences name the neighbourhood of Abalane in Agadez, so the city alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4155944",
+ "matched_to": "Q320049",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "ДК имени И. И. Газа"
+    "Agadez"
    ],
-   "matched_label": "Gorbunov Palace of Culture",
-   "how": "searched",
-   "dates": [
-    "весной 1984 года"
-   ],
+   "matched_label": "Agadez",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 24,
-     "sentence": "Газа и в Выборге весной 1984 года, в 1997 году был скомпилирован одноименный диск.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384693589",
+     "n": 0,
+     "sentence": "Etran de L'Aïr (\"stars of the Aïr\") is a Nigerien rock band consisting of brothers and cousins, all born and raised in the small neighborhood of Abalane in Agadez, Niger.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240780116",
+     "n": 0,
+     "sentence": "Étran de L'Aïr (« Les étoiles de l'Aïr », en tamasheq) est un groupe de rock nigérien composé de frères et de cousins ayant tous grandi à Agadez, au Niger, dans le petit quartier d'Abalane.",
      "status": "settled"
     }
    ]

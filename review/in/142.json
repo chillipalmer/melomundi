@@ -1,30 +1,32 @@
 {
- "key": "Q443886|fact|performed|wd:Q2312269|",
- "musician": "Alton Ellis",
- "musician_qid": "Q443886",
+ "key": "Q2033206|fact|performed|wd:Q967558|",
+ "musician": "Intocable",
+ "musician_qid": "Q2033206",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2312269",
-  "reason": "Claude's stage check: database check: The sentence means Boys' Town in Jamaica, but the item is a village in Nebraska.",
+  "place": "wd:Q967558",
+  "reason": "Claude's stage check: database check: The sentence places the show in Poteet, Texas, not Zapata.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2312269",
+ "matched_to": "Q967558",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Boys' Town"
+    "Texas"
    ],
-   "matched_label": "Boys Town",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Zapata",
+   "how": "correction",
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376109503",
-     "n": 6,
-     "sentence": "While at Boys' Town Ellis performed as a dancer (in a duo) in the first show that a school director called Mr Bailey had organized for Vere Johns who had been invited down to talent scout.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388186396",
+     "n": 30,
+     "sentence": "They hosted their first Drive-In show in Poteet, Texas.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q332953|fact|recorded|wd:Q23346|",
- "musician": "Bert Jansch",
- "musician_qid": "Q332953",
+ "key": "Q1133807|fact|performed|wd:Q30|",
+ "musician": "Sly and the Family Stone",
+ "musician_qid": "Q1133807",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q23346",
-  "reason": "Claude's stage check: database check: The sentence names Ticehurst, Sussex, so Sussex alone is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence is about Sly Stone touring with various backup acts, not the group.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q23346",
+ "matched_to": "Q30",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "Sussex"
+    "United States"
    ],
-   "matched_label": "Sussex",
+   "matched_label": "United States",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389381097",
-     "n": 56,
-     "sentence": "The tracks for this album were recorded on a portable tape recorder by Bill Leader at Jansch's cottage in Ticehurst, Sussex—a process which took several months, with Jansch only working when he was in the right mood.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392663496",
+     "n": 119,
+     "sentence": "Overcome by drug addictions, Sly Stone toured the United States with various backup acts.",
      "status": "settled"
     }
    ]

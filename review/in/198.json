@@ -1,40 +1,32 @@
 {
- "key": "Q229606|link|played_with|wd:Q39487067",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q3303525|fact|performed|wd:Q3078952|",
+ "musician": "M'bilia Bel",
+ "musician_qid": "Q3303525",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q39487067",
-  "reason": "Claude's stage check: database check: The sentences mean the Greek band Ble, not a Thai singer called Ble Patumrach.",
+  "role": "performed",
+  "place": "wd:Q3078952",
+  "reason": "Claude's stage check: database check: The sentence names the venue Halle de la Gombe, but the item is the whole commune of Gombe.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q39487067",
+ "matched_to": "Q3078952",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Μπλε",
-    "Ble"
+    "Halle de la Gombe"
    ],
-   "matched_label": "Ble Patumrach",
-   "how": "searched",
+   "matched_label": "Gombe",
+   "how": "link",
    "dates": [
-    "2009"
+    "23 March"
    ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 177,
-     "sentence": "Μαζί της εμφανίζονταν το συγκρότημα Μπλε, ο Γιώργος Σαμπάνης και η ρεμπέτισσα Μαριώ.",
-     "status": "settled"
-    },
-    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
-     "n": 222,
-     "sentence": "Vissi started appearances at \"Athinon Arena\" on 6 November 2009 with Greek band Ble, Yiorgos Sambanis, Mario, Vera Boufi, Elissavet Spanou, Michalis Zeis and DJ Dim Trik.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 138,
+     "sentence": "On 23 March, she was the headliner at the \"Concert de la Francophonie\" alongside Jean Goubald Kalala and Fanie Fayar at the Halle de la Gombe in Kinshasa.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,44 @@
 {
- "key": "Q38361|link|collaborated|wd:Q142555708",
- "musician": "Barão Vermelho",
- "musician_qid": "Q38361",
+ "key": "Q25679|link|played_with|wd:Q211136",
+ "musician": "Richard Bona",
+ "musician_qid": "Q25679",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q142555708",
-  "reason": "Claude's stage check: database check: The sentence describes a guest appearance in a live show, which is played_with rather than a shared credit.",
+  "type": "played_with",
+  "artist": "wd:Q211136",
+  "reason": "Claude's stage check: database check: The sentence names the Jaco Pastorius Big Band, a group, not Pastorius himself playing with Bona.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q142555708",
+ "matched_to": "Q211136",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Jade Baraldo"
+    "Jaco Pastorius"
    ],
-   "matched_label": "Jade Baraldo",
-   "how": "searched",
-   "dates": [
-    "2022"
-   ],
+   "matched_label": "Jaco Pastorius",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73704295",
-     "n": 81,
-     "sentence": "O show contou com as participações especiais de Chico César, Frejat, Jade Baraldo e Samuel Rosa.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
+     "n": 8,
+     "sentence": "The owner befriended him and helped him discover jazz music, in particular that of Jaco Pastorius, which inspired Bona to switch his focus to the electric bass.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242382226",
+     "n": 17,
+     "sentence": "Le propriétaire lui fait découvrir le jazz et notamment Jaco Pastorius.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242382226",
+     "n": 51,
+     "sentence": "Il opte pour l'instrument après avoir écouté Jaco Pastorius.",
      "status": "settled"
     }
    ]
@@ -34,19 +46,17 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Jade Baraldo"
+    "Jaco Pastorius Big Band"
    ],
-   "matched_label": "Jade Baraldo",
-   "how": "searched",
-   "dates": [
-    "2022"
-   ],
+   "matched_label": "Jaco Pastorius",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73704295",
-     "n": 81,
-     "sentence": "O show contou com as participações especiais de Chico César, Frejat, Jade Baraldo e Samuel Rosa.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
+     "n": 15,
+     "sentence": "He has also been prominently featured in Jaco Pastorius Big Band albums, as well as many other albums by various top-tier jazz musicians.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,30 @@
 {
- "key": "Q62617|link|collaborated|wd:Q116419283",
- "musician": "Armin van Buuren",
- "musician_qid": "Q62617",
+ "key": "Q6864700|link|played_with|wd:Q252931",
+ "musician": "Mingas",
+ "musician_qid": "Q6864700",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q116419283",
-  "reason": "Claude's stage check: database check: The sentence gives only the first name Alika, and nothing links this singer to the Estonian Alika Milova.",
+  "type": "played_with",
+  "artist": "wd:Q252931",
+  "reason": "Claude's stage check: database check: The sentence means João Domingos, a bandleader of the 1970s, not the Portuguese composer who died in 1842.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q116419283",
+ "matched_to": "Q252931",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Alika"
-   ],
-   "matched_label": "Alika Milova",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392282052",
-     "n": 132,
-     "sentence": "The album's release was led by \"On & On\", a collaboration with British duo Punctual and singer-songwriter Alika.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Alika"
+    "João Domingos"
    ],
-   "matched_label": "Alika Milova",
+   "matched_label": "João Domingos Bomtempo",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392282052",
-     "n": 132,
-     "sentence": "The album's release was led by \"On & On\", a collaboration with British duo Punctual and singer-songwriter Alika.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
+     "n": 8,
+     "sentence": "By the 70's the country was on the fight for independence, Mingas grew as a singer performing now additional in places like 'Buzios' and 'Zambi' and singing together with popular bands like 'Hokolókwe', 'Africa Power' and João Domingos' band.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q2837199|link|set_text_by|wd:Q36020",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q1383367|fact|recorded|wd:Q10392213|",
+ "musician": "Exaltasamba",
+ "musician_qid": "Q1383367",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q36020",
-  "reason": "Claude's stage check: database check: The sentence only lists a compilation with one song and says nothing of a text by Su Shi.",
+  "role": "recorded",
+  "place": "wd:Q10392213",
+  "reason": "Claude's stage check: database check: The recording was made at the venue Olimpo, not at Vivo Rio.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q36020",
+ "matched_to": "Q10392213",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "recorded",
    "names_as_read": [
-    "Су Ши"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Su Shi",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Vivo Rio",
+   "how": "correction",
+   "dates": [
+    "May 22, 2002"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 268,
-     "sentence": "* 1996 — «Дядя Миша In Rock» (1 песня)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358704938",
+     "n": 29,
+     "sentence": "In 2002 the group released the album Exaltasamba Ao Vivo which was one of the first discs released by EMI with anti-copy protection, but this technology was not perfect, thus giving the possibility of copying the disc, The recording of the album took place on May 22, 2002, in the show's house \"Olimpo\" in Rio de Janeiro, At the end of 2002 the vocalist \"Chrigor Lisboa\" leaves the group for being depressed for his father to have died and preferred to leave the Exaltasamba not to bring damages to the group, he stayed until the last bimestre of the year of 2002 not to harm the sales of the group And nor the schedule of shows.",
      "status": "settled"
     }
    ]

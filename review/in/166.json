@@ -1,48 +1,55 @@
 {
- "key": "Q34584|link|collaborated|wd:Q232458",
- "musician": "Anastacia",
- "musician_qid": "Q34584",
+ "key": "Q735736|link|teacher_of|wd:Q24049161",
+ "musician": "Koffi Olomide",
+ "musician_qid": "Q735736",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q232458",
-  "reason": "Claude's stage check: database check: The Natalia of Burning Star is the Belgian singer, not Natalia Oreiro.",
+  "type": "teacher_of",
+  "artist": "wd:Q24049161",
+  "reason": "Claude's stage check: database check: The sentence only lists Soleil Wanga among those who left; no teaching is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q232458",
+ "matched_to": "Q24049161",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Natalia"
+    "Soleil Wanga"
    ],
-   "matched_label": "Natalia Oreiro",
+   "matched_label": "Soleil Wanga",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176050758",
-     "n": 40,
-     "sentence": "Durante los 2010 y 2011, siguió colaborando con otros cantantes como Dima Bilan en la canción «Safety», «Burning Star» con Natalia, «What Can We Do (A deeper Love)» con Dj Tiesto elegida para el anuncio de Skoda, y «If I Was Your Boyfriend» con Dj Tony Morán.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 105,
+     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 119,
+     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "teacher_of",
    "names_as_read": [
-    "Natalia"
+    "Soleil Wanga"
    ],
-   "matched_label": "Natalia Oreiro",
-   "how": "searched",
+   "matched_label": "Soleil Wanga",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176050758",
-     "n": 40,
-     "sentence": "Durante los 2010 y 2011, siguió colaborando con otros cantantes como Dima Bilan en la canción «Safety», «Burning Star» con Natalia, «What Can We Do (A deeper Love)» con Dj Tiesto elegida para el anuncio de Skoda, y «If I Was Your Boyfriend» con Dj Tony Morán.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
+     "n": 24,
+     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
      "status": "settled"
     }
    ]

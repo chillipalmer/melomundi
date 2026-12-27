@@ -1,32 +1,30 @@
 {
- "key": "Q7298|fact|lived|wd:Q11863259|",
- "musician": "Antonín Dvořák",
- "musician_qid": "Q7298",
+ "key": "Q1663028|link|has_member|wd:Q359026",
+ "musician": "Magic System",
+ "musician_qid": "Q1663028",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q11863259",
-  "reason": "Claude's stage check: database check: The house meant is at Žitná 14 in the New Town; the match is a namesake in the Old Town.",
+  "type": "has_member",
+  "artist": "wd:Q359026",
+  "reason": "Claude's stage check: database check: Tino is a member of the Ivorian group, not the Corsican singer Tino Rossi.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11863259",
+ "matched_to": "Q359026",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "U Bílého lva"
+    "Tino"
    ],
-   "matched_label": "Dům U Bílého lva",
+   "matched_label": "Tino Rossi",
    "how": "searched",
-   "dates": [
-    "1877–1904"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "cs",
-     "url": "https://cs.wikipedia.org/w/index.php?oldid=26496591",
-     "n": 26,
-     "sentence": "V letech 1877–1904 žil v domě U Bílého lva (Žitná 14).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242441058",
+     "n": 7,
+     "sentence": "Les membres actuels font partie du groupe d'origine : A’salfo (Salif Traoré), Goude, Tino et Manadja (Adama Fany).",
      "status": "settled"
     }
    ]

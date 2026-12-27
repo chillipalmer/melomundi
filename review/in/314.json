@@ -1,32 +1,37 @@
 {
- "key": "Q48173|fact|performed|wd:Q1763605|",
- "musician": "Bedřich Smetana",
- "musician_qid": "Q48173",
+ "key": "Q4027440|fact|active|wd:Q2129178|",
+ "musician": "Rossy",
+ "musician_qid": "Q4027440",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1763605",
-  "reason": "Claude's stage check: database check: The sentence says his opera was performed there, not that Smetana himself performed.",
+  "role": "active",
+  "place": "wd:Q2129178",
+  "reason": "Claude's stage check: database check: The sentences only locate an arts centre in the stadium complex and state no post held by Rossy at the stadium.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1763605",
+ "matched_to": "Q2129178",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Provisional Theatre"
+    "Mahamasina Stadium"
    ],
-   "matched_label": "Provisional Theatre",
-   "how": "searched",
-   "dates": [
-    "5 January 1866"
-   ],
+   "matched_label": "Mahamasina Municipal Stadium",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388040570",
-     "n": 156,
-     "sentence": "Before then, on 5 January 1866, The Brandenburgers had been performed to an enthusiastic reception at the Provisional Theatre—over strong opposition from Maýr, who had refused to rehearse or conduct the piece.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385332824",
+     "n": 50,
+     "sentence": "Located in a building in the Mahamasina Stadium complex, the center hosts regular arts events and houses a school for Malagasy accordion performance.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241901553",
+     "n": 58,
+     "sentence": "Situé dans un bâtiment du complexe Mahamasina Stadium, le centre accueille régulièrement des événements artistiques et abrite une école d'interprétation d'accordéon malgache.",
      "status": "settled"
     }
    ]

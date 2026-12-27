@@ -1,30 +1,30 @@
 {
- "key": "Q229606|fact|studied|wd:Q1575428|",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q1646482|fact|lived|wd:Q41211|",
+ "musician": "Lin-Manuel Miranda",
+ "musician_qid": "Q1646482",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1575428",
-  "reason": "Claude's stage check: database check: The sentence means the National Conservatory of Cyprus, but the item is the one in Athens.",
+  "role": "lived",
+  "place": "wd:Q41211",
+  "reason": "Claude's stage check: database check: The sentence names Vega Alta, Puerto Rico, not San Juan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1575428",
+ "matched_to": "Q41211",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Εθνικό Ωδείο Κύπρου"
+    "Puerto Rico"
    ],
-   "matched_label": "National Conservatory of Athens",
-   "how": "searched",
+   "matched_label": "San Juan",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 20,
-     "sentence": "Στην ηλικία των έξι ετών ξεκίνησε να παρακολουθεί μαθήματα πιάνου στο Εθνικό Ωδείο Κύπρου.Την περίοδο αυτή έδινε συναυλίες στην κυπριακή επαρχία τραγουδώντας ενώ η αδερφή της, Λία, έπαιζε πιάνο.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390362045",
+     "n": 23,
+     "sentence": "During childhood and his teens, Miranda spent at least one month each year with his grandparents in Vega Alta, Puerto Rico.",
      "status": "settled"
     }
    ]

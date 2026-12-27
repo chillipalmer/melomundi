@@ -1,32 +1,30 @@
 {
- "key": "Q44809|fact|performed|wd:Q62|",
- "musician": "Albert King",
- "musician_qid": "Q44809",
+ "key": "Q17305712|fact|lived|wd:Q2062030|",
+ "musician": "Burna Boy",
+ "musician_qid": "Q17305712",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q62",
-  "reason": "Claude's stage check: database check: The sentence only says he was offered three nights in San Francisco, not that he played them.",
+  "role": "lived",
+  "place": "wd:Q2062030",
+  "reason": "Claude's stage check: database check: The sentence means the south of modern Nigeria, but the item is the colonial protectorate of 1900-1914.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q62",
+ "matched_to": "Q2062030",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "San Francisco"
+    "Southern Nigeria"
    ],
-   "matched_label": "San Francisco",
+   "matched_label": "Southern Nigeria Protectorate",
    "how": "searched",
-   "dates": [
-    "1968"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386242912",
-     "n": 46,
-     "sentence": "In 1968, King was performing at Ike Turner's Manhattan Club in East St. Louis when promoter Bill Graham offered him $1,600 to play three nights at the Fillmore Auditorium in San Francisco.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393173981",
+     "n": 20,
+     "sentence": "Ogulu grew up in Southern Nigeria and began making his own beats using FL Studio.",
      "status": "settled"
     }
    ]

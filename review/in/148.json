@@ -1,30 +1,30 @@
 {
- "key": "Q214813|fact|lived|wd:Q26824|",
- "musician": "Amália Rodrigues",
- "musician_qid": "Q214813",
+ "key": "Q1339|link|related|wd:Q61587",
+ "musician": "Johann Sebastian Bach",
+ "musician_qid": "Q1339",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q26824",
-  "reason": "Claude's stage check: database check: Only a holiday home is mentioned, and the whole Alentejo is less specific than the stated Alentejo coast.",
+  "type": "related",
+  "artist": "wd:Q61587",
+  "reason": "Claude's stage check: database check: The sentence means Bach's son Gottfried Heinrich (Q710996), not the older organist Heinrich Bach.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q26824",
+ "matched_to": "Q61587",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Litoral Alentejano"
+    "Gottfried Heinrich"
    ],
-   "matched_label": "Alentejo region",
-   "how": "link",
+   "matched_label": "Heinrich Bach",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73324256",
-     "n": 102,
-     "sentence": "A 6 de outubro de 1999, Amália Rodrigues morre, em sua casa, repentinamente, ao início da manhã, com 79 anos, poucas horas depois de regressar da sua casa de férias, no litoral alentejano.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176781931",
+     "n": 100,
+     "sentence": "Juntos tuvieron trece hijos más, seis de los cuales alcanzaron la edad adulta: Gottfried Heinrich, Johann Christoph Friedrich y Johann Christian, que llegaron a ser músicos destacados; Elisabeth Juliane Friederica (1726-81), quien se casó con el alumno de su padre Johann Christoph Altnickol; Johanna Carolina (1737-81) y Regina Susanna (1742-1809).",
      "status": "settled"
     }
    ]

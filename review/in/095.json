@@ -1,30 +1,32 @@
 {
- "key": "Q468356|fact|studied|wd:Q7496073|",
- "musician": "Ali Akbar Khan",
- "musician_qid": "Q468356",
+ "key": "Q273797|fact|performed|wd:Q160506|",
+ "musician": "Edith Lefel",
+ "musician_qid": "Q273797",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7496073",
-  "reason": "Claude's stage check: database check: The uncle's Shibpur is the Khan family village in Bangladesh, not the Howrah neighbourhood in India.",
+  "role": "performed",
+  "place": "wd:Q160506",
+  "reason": "Claude's stage check: database check: The recording was made at the Olympia in Paris, not in Saint-Denis.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7496073",
+ "matched_to": "Q160506",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Shibpur"
+    "Paris"
    ],
-   "matched_label": "Shibpur",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Saint-Denis",
+   "how": "correction",
+   "dates": [
+    "1996"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388386476",
-     "n": 25,
-     "sentence": "Khan also learned to play the tabla and the pakhavaj from his uncle, Aftabuddin Khan, who he visited at Shibpur.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1304702677",
+     "n": 20,
+     "sentence": "But that same year Lefel took her career in quite a different direction, with a live recording made at the famed Olympia theater in Paris.",
      "status": "settled"
     }
    ]

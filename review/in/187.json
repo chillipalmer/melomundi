@@ -1,32 +1,37 @@
 {
- "key": "Q229606|fact|performed|wd:Q3066295|",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q82222|link|influenced|wd:Q588392",
+ "musician": "Little Richard",
+ "musician_qid": "Q82222",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3066295",
-  "reason": "Claude's stage check: database check: The item is a film festival in Montreal, but the sentence means the Fantasia nightclub in Athens.",
+  "type": "influenced",
+  "artist": "wd:Q588392",
+  "reason": "Claude's stage check: database check: The sentences name James Brown, but the item is the blues singer Roy Brown.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3066295",
+ "matched_to": "Q588392",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Φαντασία"
+    "James Brown"
    ],
-   "matched_label": "Fantasia International Film Festival",
-   "how": "searched",
-   "dates": [
-    "1985"
-   ],
+   "matched_label": "Roy Brown",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 83,
-     "sentence": "Παράλληλα, τραγουδάει στο Zoom (Θεσσαλονίκη) με Βίκυ Μοσχολιού, Μαρινέλλα και Κωνσταντίνα και στο Φαντασία (Αθήνα) με την Δούκισσα, τον Μανώλη Μητσιά, την Κατερίνα Στανίση και τον Μιχάλη Μενιδιάτη.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391197772",
+     "n": 402,
+     "sentence": "Quincy Jones stated that Richard was \"an innovator whose influence spans America's musical diaspora from Gospel, the Blues & R&B, to Rock & Roll, & Hip-Hop.\" James Brown and Otis Redding both idolized him.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391197772",
+     "n": 452,
+     "sentence": "It portrays his influence and mentoring of artists James Brown, Jimi Hendrix, Prince, and later pop artists whose performances are interpreted as risqué or provocative from Lady Gaga to Lil Nas X.",
      "status": "settled"
     }
    ]

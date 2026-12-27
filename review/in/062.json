@@ -1,32 +1,32 @@
 {
- "key": "Q663116|fact|performed|wd:Q1132624|",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q132232|fact|lived|wd:Q896509|",
+ "musician": "Clara Schumann",
+ "musician_qid": "Q132232",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1132624",
-  "reason": "Claude's stage check: database check: The sentence is only a publisher's imprint and says nothing of Palace Square.",
+  "role": "lived",
+  "place": "wd:Q896509",
+  "reason": "Claude's stage check: database check: She only spent holiday months in Lichtenthal, which does not count as lived.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1132624",
+ "matched_to": "Q896509",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Дворцовая площадь"
+    "Lichtenthal"
    ],
-   "matched_label": "Palace Square",
-   "how": "searched",
+   "matched_label": "Lichtental",
+   "how": "correction",
    "dates": [
-    "9 мая 1995"
+    "spring of 1863"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 472,
-     "sentence": "— Изд.: «ПЕТРОНИЙ», 2015, 1000 экз.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392105229",
+     "n": 101,
+     "sentence": "In the meantime, beginning in the spring of 1863, Clara Schumann, accompanied by her seven children, began spending the holiday months in Lichtenthal, a town near Baden-Baden.",
      "status": "settled"
     }
    ]

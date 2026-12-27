@@ -1,30 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q708158",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q559438|fact|performed|wd:Q330564|",
+ "musician": "Werrason",
+ "musician_qid": "Q559438",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q708158",
-  "reason": "Claude's stage check: database check: The sentence names Robert Glasper and does not mention Scarface.",
+  "role": "performed",
+  "place": "wd:Q330564",
+  "reason": "Claude's stage check: database check: The concert was at La Madeleine in Brussels, but the item is the church in Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q708158",
+ "matched_to": "Q330564",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Scarface"
+    "La Madeleine"
    ],
-   "matched_label": "Scarface",
+   "matched_label": "La Madeleine",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1993"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 134,
-     "sentence": "*Robert Glasper on \"Chant\" from Canvas",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241047962",
+     "n": 48,
+     "sentence": "La même année, Wenge Musica se produit avec Kassav mais aussi avec Zaïko Langa Langa lors d'un concert à La Madeleine de Bruxelles.",
      "status": "settled"
     }
    ]

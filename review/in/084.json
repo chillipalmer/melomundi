@@ -1,30 +1,32 @@
 {
- "key": "Q2080507|fact|performed|wd:Q6139609|",
- "musician": "Alfredo Alcón",
- "musician_qid": "Q2080507",
+ "key": "Q15429574|link|collaborated|wd:Q7517745",
+ "musician": "Diamond Platnumz",
+ "musician_qid": "Q15429574",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6139609",
-  "reason": "Claude's stage check: database check: The only sentence is a bare venue name, which neither says Alcón performed there nor shows the Madrid theatre is meant.",
+  "type": "collaborated",
+  "artist": "wd:Q7517745",
+  "reason": "Claude's stage check: database check: The sentence means the Nigerian singer Simi (Q23899788), not the American musician Simi Sernaker.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6139609",
+ "matched_to": "Q7517745",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Teatro de Bellas Artes"
+    "Simi"
    ],
-   "matched_label": "Teatro Bellas Artes",
+   "matched_label": "Simi Sernaker",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2024"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175694898",
-     "n": 175,
-     "sentence": "Teatro de Bellas Artes",
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1646815",
+     "n": 32,
+     "sentence": "Pia mwaka 2024 mwezi desemba alifanya kazi na wasanii mbalimbali akiwemo Simi kutokea Nigeria na Fally Ipupa kutokea Congo.",
      "status": "settled"
     }
    ]

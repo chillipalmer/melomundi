@@ -1,32 +1,40 @@
 {
- "key": "Q434372|fact|performed|wd:Q4787942|",
- "musician": "Altan",
- "musician_qid": "Q434372",
+ "key": "Q486879|fact|born|wd:Q111989|",
+ "musician": "Ildo Lobo",
+ "musician_qid": "Q486879",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4787942",
-  "reason": "Claude's stage check: database check: The sentence means the Arden Theatre in St. Albert, Alberta, not the company in Philadelphia.",
+  "role": "born",
+  "place": "wd:Q111989",
+  "reason": "Claude's stage check: database check: The sentences give the town of Pedra de Lume, and the fact says only the island of Sal.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4787942",
+ "matched_to": "Q111989",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Arden Theatre"
+    "Sal",
+    "Ilha do Sal"
    ],
-   "matched_label": "Arden Theatre Company",
-   "how": "searched",
+   "matched_label": "Sal",
+   "how": "link",
    "dates": [
-    "18 March 2015"
+    "1953"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393053287",
-     "n": 86,
-     "sentence": "On 22 February 2015 in Charleston, WV (at Culture Center Theater, Mountain Stage Radio), Altan embarked on a 25-date Winter/Spring North American tour which ended on 3 April 2015 in Greeley, Colorado (at the Union Colony Civic Center) visiting the Canada only twice: on 18 March 2015 in St. Albert, Alberta (at the Arden Theatre) and on 19 March 2015 in North Vancouver, BC (at the Centennial Theatre Centre).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382391764",
+     "n": 3,
+     "sentence": "Lobo was born on the island of Sal in the town of Pedra de Lume, where he worked alongside his family in the local salt mines during his youth.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73517542",
+     "n": 3,
+     "sentence": "Ildo Neves de Sousa Lobo nasceu em Cabo Verde, em Pedra do Lume, na Ilha do Sal, em 1953.",
      "status": "settled"
     }
    ]

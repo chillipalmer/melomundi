@@ -1,52 +1,39 @@
 {
- "key": "Q199943|link|played_with|wd:Q20688186",
- "musician": "Adriano Celentano",
- "musician_qid": "Q199943",
+ "key": "Q175509|fact|born|wd:Q324195|",
+ "musician": "Anne Marie Nzié",
+ "musician_qid": "Q175509",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q20688186",
-  "reason": "Claude's stage check: database check: The sentence means the Italian singer Mina, not Mina Myoi of Twice.",
+  "role": "born",
+  "place": "wd:Q324195",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Bibia, in Lolodorf.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20688186",
+ "matched_to": "Q324195",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Mina"
+    "Lolodorf"
    ],
-   "matched_label": "Mina Myoi",
-   "how": "searched",
+   "matched_label": "Lolodorf",
+   "how": "link",
    "dates": [
-    "1998"
+    "1932"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386881546",
-     "n": 65,
-     "sentence": "* Mina Celentano (with Mina) (1998)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1326854571",
+     "n": 1,
+     "sentence": "Anne-Marie Nzié was born in Bibia, Lolodorf, Cameroon, in 1932.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Mina"
-   ],
-   "matched_label": "Mina Myoi",
-   "how": "searched",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386881546",
-     "n": 65,
-     "sentence": "* Mina Celentano (with Mina) (1998)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242127368",
+     "n": 0,
+     "sentence": "Anne-Marie Nzié, née en 1932 à Bibia, Lolodorf, (Circonscription de Kribi, Cameroun français), de Simon Pierre Nzie Nzouma et de Rachel Malingue Minanga et morte le à Yaoundé, est une chanteuse camerounaise, surnommée « la voix d'or du Cameroun ».",
      "status": "settled"
     }
    ]

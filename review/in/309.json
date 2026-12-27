@@ -1,30 +1,32 @@
 {
- "key": "Q1804|link|influenced|wd:Q2142219",
- "musician": "Barbara",
- "musician_qid": "Q1804",
+ "key": "Q256065|fact|performed|wd:Q40|",
+ "musician": "Rokia Traoré",
+ "musician_qid": "Q256065",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q2142219",
-  "reason": "Claude's stage check: database check: The sentence calls Delerm an exponent of Nouvelle Chanson and does not say Barbara influenced him.",
+  "role": "performed",
+  "place": "wd:Q40",
+  "reason": "Claude's stage check: database check: The sentence places the show in Vienna, Austria, but the fact gives only Austria.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2142219",
+ "matched_to": "Q40",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Vincent Delerm"
+    "Autriche"
    ],
-   "matched_label": "Vincent Delerm",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Austria",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368961315",
-     "n": 68,
-     "sentence": "A style referred to as \"Nouvelle Chanson\", or \"New Chanson\", artists such as Keren Ann, Benjamin Biolay, Coralie Clement, Emilie Simon, Daphné, Vincent Delerm and Tancrède are often cited as exponents of the updated style.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239983498",
+     "n": 15,
+     "sentence": "En 2006, elle écrit et interprète Wati, spectacle créé à Vienne en Autriche par le metteur en scène américain Peter Sellars à l’occasion de la célébration du anniversaire de la naissance de Mozart où ce dernier apparaît comme un griot, musicien de père en fils, vivant au à l'époque de l’Empire Mandingue.",
      "status": "settled"
     }
    ]

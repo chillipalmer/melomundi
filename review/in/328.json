@@ -1,32 +1,32 @@
 {
- "key": "Q46755|link|member_of|wd:Q19872033",
- "musician": "Benny Goodman",
- "musician_qid": "Q46755",
+ "key": "Q6803642|fact|performed|wd:Q5033663|",
+ "musician": "Sayed Khalifa",
+ "musician_qid": "Q6803642",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q19872033",
-  "reason": "Claude's stage check: database check: The 1928 Shilkret studio band is meant; the item is a different, orchestral music project.",
+  "role": "performed",
+  "place": "wd:Q5033663",
+  "reason": "Claude's stage check: database check: The concert was at the Méridien hotel in Abu Dhabi, not the one in Indianapolis.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q19872033",
+ "matched_to": "Q5033663",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "All-Star Orchestra"
+    "فندق المريديان"
    ],
-   "matched_label": "All-Star Orchestra",
+   "matched_label": "Le Méridien Indianapolis Hotel",
    "how": "searched",
    "dates": [
-    "1928"
+    "مايو 2001"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392616895",
-     "n": 33,
-     "sentence": "In a Victor recording session on March 21, 1928, he played alongside Miller, Tommy Dorsey, and Joe Venuti in the All-Star Orchestra directed by Nathaniel Shilkret.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75614911",
+     "n": 32,
+     "sentence": "وآخر حفل عام غنّى فيه كان ضمن منشط خيري في أبو ظبي بفندق المريديان أواخر مايو / أيار 2001 م لصالح جمعية المرأة السودانية.",
      "status": "settled"
     }
    ]

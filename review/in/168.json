@@ -1,52 +1,76 @@
 {
- "key": "Q155712|link|collaborated|wd:Q454353",
- "musician": "André Previn",
- "musician_qid": "Q155712",
+ "key": "Q735736|link|teacher_of|wd:Q3064804",
+ "musician": "Koffi Olomide",
+ "musician_qid": "Q735736",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q454353",
-  "reason": "Claude's stage check: database check: The matched singer Michael Feinstein was born in 1956, so he cannot be on a 1958 album.",
+  "type": "teacher_of",
+  "artist": "wd:Q3064804",
+  "reason": "Claude's stage check: database check: The sentence only lists him among those who left and says nothing of teaching.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q454353",
+ "matched_to": "Q3064804",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Michael Feinstein"
+    "Fally Ipupa"
    ],
-   "matched_label": "Michael Feinstein",
+   "matched_label": "Fally Ipupa",
    "how": "link",
-   "dates": [
-    "1958"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 189,
-     "sentence": "*Jazz Giant (Contemporary, 1958) with Michael Feinstein",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
+     "n": 2,
+     "sentence": "He is the founder of the Quartier Latin International orchestra with many notable artists, including Fally Ipupa and Ferré Gola \"Jesus de Nuances\".",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 3,
+     "sentence": "L'orchestre verra passer dans ses rangs de futures stars de la musique tels que Fally Ipupa ou Ferre Gola.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 97,
+     "sentence": "Enfin, le album du Quartier Latin, Force de Frappe, sort avec des chansons tels que Eternellement de Fally Ipupa, Dulcinée d'Eric Tutsi, Kompressor de Mamale Manzenza, Cotisation de Nseka Kudifelela, Aquarelle de Jordan Kusa et beaucoup d'autres...",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 105,
+     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 119,
+     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "teacher_of",
    "names_as_read": [
-    "Michael Feinstein"
+    "Fally Ipupa"
    ],
-   "matched_label": "Michael Feinstein",
+   "matched_label": "Fally Ipupa",
    "how": "link",
-   "dates": [
-    "1958"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 189,
-     "sentence": "*Jazz Giant (Contemporary, 1958) with Michael Feinstein",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
+     "n": 24,
+     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
      "status": "settled"
     }
    ]

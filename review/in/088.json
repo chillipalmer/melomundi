@@ -1,32 +1,32 @@
 {
- "key": "Q5557433|fact|performed|wd:Q9051124|",
- "musician": "Alfredo Gobbi",
- "musician_qid": "Q5557433",
+ "key": "Q727090|fact|performed|wd:Q36947|",
+ "musician": "Dorival Caymmi",
+ "musician_qid": "Q727090",
  "mark": {
   "role": "performed",
-  "place": "wd:Q9051124",
-  "reason": "Claude's stage check: database check: The Teatro Nuevo of this tango orchestra was in Buenos Aires, not the Madrid theatre matched.",
+  "place": "wd:Q36947",
+  "reason": "Claude's stage check: database check: The sentence says only Bahian radio programs and never names the city of Salvador.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9051124",
+ "matched_to": "Q36947",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Teatro Nuevo"
+    "Bahia"
    ],
-   "matched_label": "Nuevo Teatro Alcalá",
-   "how": "searched",
+   "matched_label": "Salvador",
+   "how": "correction",
    "dates": [
-    "1927"
+    "around 1930"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169584097",
-     "n": 7,
-     "sentence": "En 1926, compuso su primer tango, Perro fiel, y al año siguiente actuó en la orquesta del Teatro Nuevo, dirigida por el maestro Antonio Lozzi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379442872",
+     "n": 15,
+     "sentence": "Although he never formally studied music, Caymmi taught himself to play guitar in the late 1920s and began to compose, sing, and play his own songs on Bahian radio programs around 1930.",
      "status": "settled"
     }
    ]

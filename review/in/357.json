@@ -1,30 +1,39 @@
 {
- "key": "Q36153|fact|studied|wd:Q7590428|",
- "musician": "Beyoncé",
- "musician_qid": "Q36153",
+ "key": "Q1515351|fact|performed|wd:Q288319|",
+ "musician": "Tamikrest",
+ "musician_qid": "Q1515351",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7590428",
-  "reason": "Claude's stage check: database check: The item is a historic school building in Wilmington, Delaware, not the Montessori school Beyoncé attended.",
+  "role": "performed",
+  "place": "wd:Q288319",
+  "reason": "Claude's stage check: database check: The sentences only state a meeting with Dirtmusic at the festival, not that Tamikrest performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7590428",
+ "matched_to": "Q288319",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "St. Mary's Catholic Montessori School"
+    "Essakane"
    ],
-   "matched_label": "St. Mary's School",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Essakane",
+   "how": "link",
+   "dates": [
+    "2008"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392666917",
-     "n": 24,
-     "sentence": "Beyoncé began her education at St. Mary's Catholic Montessori School, where she also took dance classes.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
+     "n": 15,
+     "sentence": "A chance meeting with the American-Australian band Dirtmusic at the Festival au Désert in 2008, held in Essakane near Timbuktu, led to a friendship and musical collaboration.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240656737",
+     "n": 20,
+     "sentence": "D'une rencontre avec le groupe australo-américain Dirtmusic lors du Festival de musique touareg Festival au désert en 2008 dans la commune malienne d'Essakane, district de Goundam, à environ 70 Kilomètres à l'ouest de Tombouctou, naît une amitié et une coopération artistique.",
      "status": "settled"
     }
    ]

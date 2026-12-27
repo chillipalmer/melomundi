@@ -1,32 +1,30 @@
 {
- "key": "Q464993|fact|recorded|wd:Q10378921|",
- "musician": "Baden Powell",
- "musician_qid": "Q464993",
+ "key": "Q189729|link|collaborated|wd:Q106271947",
+ "musician": "Philip Glass",
+ "musician_qid": "Q189729",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q10378921",
-  "reason": "Claude's stage check: database check: The album was made at the Teatro Santa Rosa in Rio de Janeiro, not the theatre in João Pessoa.",
+  "type": "collaborated",
+  "artist": "wd:Q106271947",
+  "reason": "Claude's stage check: database check: Robert Israel is a set designer, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q10378921",
+ "matched_to": "Q106271947",
  "facts": [
   {
-   "role": "recorded",
+   "role": "collaborated",
    "names_as_read": [
-    "Teatro Santa Rosa"
+    "Robert Israel"
    ],
-   "matched_label": "Santa Rosa Theater",
-   "how": "searched",
-   "dates": [
-    "1966"
-   ],
+   "matched_label": "Robert Israel",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73505079",
-     "n": 54,
-     "sentence": "*1966 — Baden Powell ao Vivo no Teatro Santa Rosa",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391076085",
+     "n": 104,
+     "sentence": "With the commission Glass continued his work in music theater, composing his opera Satyagraha (composed in 1978–1979, premiered in 1980 at Rotterdam), based on the early life of Mahatma Gandhi in South Africa, Leo Tolstoy, Rabindranath Tagore, and Martin Luther King Jr. For Satyagraha, Glass worked in close collaboration with two \"SoHo friends\": the writer Constance deJong, who provided the libretto, and the set designer Robert Israel.",
      "status": "settled"
     }
    ]

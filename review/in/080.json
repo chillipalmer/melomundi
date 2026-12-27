@@ -1,32 +1,48 @@
 {
- "key": "Q131259|fact|performed|wd:Q597|",
- "musician": "Alexander Rybak",
- "musician_qid": "Q131259",
+ "key": "Q3020898|link|collaborated|wd:Q10461933",
+ "musician": "Debordo Leekunfa",
+ "musician_qid": "Q3020898",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q597",
-  "reason": "Claude's stage check: database check: The sentence only says he entered the Norwegian selection for Lisbon, not that he performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q10461933",
+  "reason": "Claude's stage check: database check: The sentence means Nash du Gbonhi, not the band Crosby, Stills, Nash & Young.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q597",
+ "matched_to": "Q10461933",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Lisbon"
+    "Nash"
    ],
-   "matched_label": "Lisbon",
-   "how": "link",
-   "dates": [
-    "2018"
-   ],
+   "matched_label": "Crosby, Stills, Nash & Young",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390395670",
-     "n": 120,
-     "sentence": "In January 2018, it was revealed that Rybak would be taking part in the Norwegian national selection Melodi Grand Prix 2018, to represent Norway in the Eurovision Song Contest 2018 in Lisbon, Portugal, with the song \"That's How You Write a Song\".",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
+     "n": 13,
+     "sentence": "Il sort un opus qui fera une entrée timide sur le marché malgré des featurings avec Nash du Gbonhi, Mokobé du groupe 113 sur le morceau « Colgata » et aussi avec Les Las groupe un groupe franco-ivoirien sur le morceaux Boucan classique.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Nash"
+   ],
+   "matched_label": "Crosby, Stills, Nash & Young",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
+     "n": 13,
+     "sentence": "Il sort un opus qui fera une entrée timide sur le marché malgré des featurings avec Nash du Gbonhi, Mokobé du groupe 113 sur le morceau « Colgata » et aussi avec Les Las groupe un groupe franco-ivoirien sur le morceaux Boucan classique.",
      "status": "settled"
     }
    ]

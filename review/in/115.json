@@ -1,30 +1,30 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q973400",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q3064379|fact|composed|wd:Q7259868|",
+ "musician": "Fadhili William",
+ "musician_qid": "Q3064379",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q973400",
-  "reason": "Claude's stage check: database check: The sentence does not mention Bashlachev or any work of theirs.",
+  "role": "composed",
+  "place": "wd:Q7259868",
+  "reason": "Claude's stage check: database check: The sentence says he fell in love while at Pumwani, not that he composed the song there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q973400",
+ "matched_to": "Q7259868",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "composed",
    "names_as_read": [
-    "Александр Башлачёв"
+    "Pumwani"
    ],
-   "matched_label": "Alexander Bashlachev",
-   "how": "searched",
+   "matched_label": "Pumwani",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 256,
-     "sentence": "* 1988 — «Ленинградский рок-клуб» (1 песня)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352668932",
+     "n": 7,
+     "sentence": "It was while at Pumwani, he said in an interview, that he fell in love with a beautiful girl, \"an angel,\" to whom he composed and recorded Malaika (Angel) to console her when she was given away to an older man who could pay a bride price.",
      "status": "settled"
     }
    ]

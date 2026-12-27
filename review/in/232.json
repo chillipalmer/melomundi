@@ -1,33 +1,30 @@
 {
- "key": "Q356552|fact|born|wd:Q414|",
- "musician": "Ariel Ramírez",
- "musician_qid": "Q356552",
+ "key": "Q1914898|link|student_of|wd:Q1515643",
+ "musician": "Mbaraka Mwinshehe",
+ "musician_qid": "Q1914898",
  "mark": {
-  "role": "born",
-  "place": "wd:Q414",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Santa Fe, but the fact says only Argentina.",
+  "type": "student_of",
+  "artist": "wd:Q1515643",
+  "reason": "Claude's stage check: database check: The sentence means a founder of the Morogoro Jazz Band, but the item is a German journalist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q414",
+ "matched_to": "Q1515643",
  "facts": [
   {
-   "role": "born",
+   "role": "student_of",
    "names_as_read": [
-    "Argentina"
+    "Salim Abdullah"
    ],
-   "matched_label": "Argentina",
+   "matched_label": "Muhammad Salim Abdullah",
    "how": "searched",
-   "dates": [
-    "4 September 1921",
-    "4 de septiembre de 1921"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384253132",
-     "n": 5,
-     "sentence": "Ariel Ramírez was born in Santa Fe, Argentina.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=269505764",
+     "n": 6,
+     "sentence": "Er lernte Gesang bei Salim Abdullah, einem der Gründungsväter der Morogoro Jazz Band, der er 1964 als Gitarrist beitrat.",
      "status": "settled"
     }
    ]

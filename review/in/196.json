@@ -1,32 +1,32 @@
 {
- "key": "Q229606|link|performed_work_by|wd:Q12874355",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q3303525|fact|performed|wd:Q5755105|",
+ "musician": "M'bilia Bel",
+ "musician_qid": "Q3303525",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q12874355",
-  "reason": "Claude's stage check: database check: The songwriter on this 2008 album is a modern namesake, not the rebetiko composer the item appears to be.",
+  "role": "performed",
+  "place": "wd:Q5755105",
+  "reason": "Claude's stage check: database check: The sentence means Plaza de la Aduana in Cartagena, not a gold museum in Santa Marta.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12874355",
+ "matched_to": "Q5755105",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Βαγγέλης Παπάζογλου"
+    "Plaza de la Aduana"
    ],
-   "matched_label": "Vaggelis Papazoglou",
+   "matched_label": "Museo de Oro Tairona",
    "how": "searched",
    "dates": [
-    "2008"
+    "August 2010"
    ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 166,
-     "sentence": "Συνθέτες των 15 τραγουδιών του δίσκου ήταν οι: Patrick Leonard, Kara Dioguardi, Glen Ballard, Κριστίνα Αγκιλέρα, Άννα Βίσση, Γιάννης Χριστοδουλόπουλος, Adam Cohen, Άλεξ Παπακωνσταντίνου, Adam Baptiste, Marcus Englof, Βαγγέλης Παπάζογλου, Bolero Nordico, Γρηγόρης Κόλλιας, Γιάννης Κυφωνίδης και Dan Wilson.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
+     "n": 108,
+     "sentence": "Following her Canadian tour, she graced the closing of the 3rd edition of the Afro-Colombian Champeta Festival at Plaza de la Aduana in Cartagena, Colombia, in August 2010.",
      "status": "settled"
     }
    ]

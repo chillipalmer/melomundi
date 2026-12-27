@@ -1,32 +1,30 @@
 {
- "key": "Q1804|fact|lived|wd:Q3451725|",
- "musician": "Barbara",
- "musician_qid": "Q1804",
+ "key": "Q128799|fact|lived|wd:Q41211|",
+ "musician": "Ricky Martin",
+ "musician_qid": "Q128799",
  "mark": {
   "role": "lived",
-  "place": "wd:Q3451725",
-  "reason": "Claude's stage check: database check: The sentence means the rue des Carmes in Tarbes, not the street in Paris.",
+  "place": "wd:Q41211",
+  "reason": "Claude's stage check: database check: The sentence says only that he returned to Puerto Rico and never names San Juan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3451725",
+ "matched_to": "Q41211",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "rue des Carmes"
+    "Puerto Rico"
    ],
-   "matched_label": "Rue des Carmes",
-   "how": "searched",
-   "dates": [
-    "1941"
-   ],
+   "matched_label": "San Juan",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242647820",
-     "n": 10,
-     "sentence": "En 1941, elle s’établit à Tarbes au rue des Carmes à Tarbes (Hautes-Pyrénées), puis renonce au voyage vers l’Espagne, jugé trop risqué.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894803",
+     "n": 54,
+     "sentence": "Martin returned to Puerto Rico to \"get a break from the pressures of the group, the promotional tours, and the constant stress of work.\" He graduated from high school, and 13 days after turning 18, he moved to New York City to celebrate his financial independence; since he was a minor during his time with Menudo, Martin was not allowed to access his own bank accounts.",
      "status": "settled"
     }
    ]

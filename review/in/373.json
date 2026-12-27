@@ -1,30 +1,88 @@
 {
- "key": "Q860283|link|collaborated|wd:Q2818542",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q380711|link|related|wd:Q2365459",
+ "musician": "Toumani Diabaté",
+ "musician_qid": "Q380711",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2818542",
-  "reason": "Claude's stage check: database check: The sentence is a credit of Max Herre and names neither Bilal nor 88-Keys.",
+  "type": "related",
+  "artist": "wd:Q2365459",
+  "reason": "Claude's stage check: database check: The sentence names his brother Mamadou Sidiki Diabaté, not Matthieu Chedid, who is no relative.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2818542",
+ "matched_to": "Q2365459",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "88-Keys"
+    "Mamadou Sidiki Diabaté",
+    "Matthieu Chedid"
    ],
-   "matched_label": "88-Keys",
-   "how": "searched",
+   "matched_label": "Matthieu Chedid",
+   "how": "link",
+   "dates": [
+    "2015",
+    "2017"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241037386",
+     "n": 50,
+     "sentence": "* 2017 : Lamomali avec Matthieu Chedid, Sidiki Diabaté, Fatoumata Diawara",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Mamadou Sidiki Diabaté"
+   ],
+   "matched_label": "Matthieu Chedid",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 133,
-     "sentence": "*Max Herre on \"Playground\" from Max Herre 2005",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mamadou Sidiki Diabaté",
+    "Matthieu Chedid"
+   ],
+   "matched_label": "Matthieu Chedid",
+   "how": "link",
+   "dates": [
+    "2015",
+    "2017"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241037386",
+     "n": 50,
+     "sentence": "* 2017 : Lamomali avec Matthieu Chedid, Sidiki Diabaté, Fatoumata Diawara",
      "status": "settled"
     }
    ]

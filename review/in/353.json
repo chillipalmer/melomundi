@@ -1,32 +1,30 @@
 {
- "key": "Q458663|fact|performed|wd:Q38888|",
- "musician": "Beth Carvalho",
- "musician_qid": "Q458663",
+ "key": "Q2743754|link|influenced|wd:Q7100268",
+ "musician": "Tabu Ley Rochereau",
+ "musician_qid": "Q2743754",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q38888",
-  "reason": "Claude's stage check: database check: The venue is the Olímpia concert house in São Paulo, not Olympia in Greece.",
+  "type": "influenced",
+  "artist": "wd:Q7100268",
+  "reason": "Claude's stage check: database check: The sentence credits Faugus with developing the style the band adopted, not Tabu Ley.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q38888",
+ "matched_to": "Q7100268",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Olímpia"
+    "Orchestre Bella Bella"
    ],
-   "matched_label": "Olympia",
-   "how": "searched",
-   "dates": [
-    "1991"
-   ],
+   "matched_label": "Orchestre Bella Bella",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73527903",
-     "n": 207,
-     "sentence": "* 1991 - Show de Beth Carvalho - na casa de shows Olímpia, em São Paulo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389766174",
+     "n": 83,
+     "sentence": "Faugus developed the style, which was subsequently adopted by influential bands such as Orchestre Bella Bella, Les Grands Maquisards, Orchestre Continental, TPOK Jazz, and Zaïko Langa Langa.",
      "status": "settled"
     }
    ]

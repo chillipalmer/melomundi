@@ -1,30 +1,48 @@
 {
- "key": "Q150767|fact|performed|wd:Q7332|",
- "musician": "Benjamin Britten",
- "musician_qid": "Q150767",
+ "key": "Q7424230|link|collaborated|wd:Q7654075",
+ "musician": "Sarkodie",
+ "musician_qid": "Q7424230",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7332",
-  "reason": "Claude's stage check: database check: The sentence says only what Britten saw at Belsen, not that he performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q7654075",
+  "reason": "Claude's stage check: database check: The Sway on this Ghanaian rap album is the British rapper Sway (Q2372231), not the American journalist Sway Calloway.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7332",
+ "matched_to": "Q7654075",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Belsen"
+    "Sway"
    ],
-   "matched_label": "Bergen-Belsen concentration camp",
-   "how": "link",
+   "matched_label": "Sway Calloway",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390570753",
-     "n": 117,
-     "sentence": "What they saw, at Belsen most of all, so shocked Britten that he refused to talk about it until towards the end of his life, when he told Pears that it had coloured everything he had written since.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391433045",
+     "n": 14,
+     "sentence": "The album features guest appearances from Kwaw Kese, J-Town, Sway, and Paedae of R2Bees.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sway"
+   ],
+   "matched_label": "Sway Calloway",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391433045",
+     "n": 14,
+     "sentence": "The album features guest appearances from Kwaw Kese, J-Town, Sway, and Paedae of R2Bees.",
      "status": "settled"
     }
    ]

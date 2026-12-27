@@ -1,32 +1,30 @@
 {
- "key": "Q27593|fact|performed|wd:Q619124|",
- "musician": "AC/DC",
- "musician_qid": "Q27593",
+ "key": "Q323213|link|collaborated|wd:Q348459",
+ "musician": "Alpha Blondy",
+ "musician_qid": "Q323213",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q619124",
-  "reason": "Claude's stage check: database check: The venue meant is The Apollo in Glasgow, not the Apollo Theater in New York.",
+  "type": "collaborated",
+  "artist": "wd:Q348459",
+  "reason": "Claude's stage check: database check: The Benson who offered to produce his debut is a producer namesake, not the American guitarist matched here.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q619124",
+ "matched_to": "Q348459",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "The Apollo"
+    "George Benson"
    ],
-   "matched_label": "Apollo Theater",
-   "how": "searched",
-   "dates": [
-    "1978"
-   ],
+   "matched_label": "George Benson",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392726828",
-     "n": 119,
-     "sentence": "An appearance at The Apollo, Glasgow, during the Powerage Tour was recorded and released as If You Want Blood You've Got It (1978).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242183259",
+     "n": 28,
+     "sentence": "Devant l'engouement suscité par le passage à la télévision, George Benson propose au chanteur de produire son premier album.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q125121|fact|born|wd:Q1509|",
- "musician": "Aretha Franklin",
- "musician_qid": "Q125121",
+ "key": "Q30931149|link|played_with|wd:Q10324868",
+ "musician": "Matias Damásio",
+ "musician_qid": "Q30931149",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1509",
-  "reason": "Claude's stage check: database check: The sentence gives Memphis, Tennessee, so the state alone is less specific.",
+  "type": "played_with",
+  "artist": "wd:Q10324868",
+  "reason": "Claude's stage check: database check: The sentence means a band called Maravilha, not the Brazilian singer Mara Maravilha.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1509",
+ "matched_to": "Q10324868",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Tennessee"
+    "Maravilha"
    ],
-   "matched_label": "Tennessee",
+   "matched_label": "Mara Maravilha",
    "how": "searched",
-   "dates": [
-    "March 25, 1942"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393184754",
-     "n": 18,
-     "sentence": "She was delivered at her family's home at 406 Lucy Avenue, Memphis, Tennessee.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71728196",
+     "n": 3,
+     "sentence": "Posteriormente participou juntamente com a banda Maravilha e João Alexandre no concurso Domingão Coca-Cola, conseguindo o segundo lugar.",
      "status": "settled"
     }
    ]

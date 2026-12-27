@@ -1,30 +1,32 @@
 {
- "key": "Q560505|fact|performed|wd:Q7698452|",
- "musician": "Benny Moré",
- "musician_qid": "Q560505",
+ "key": "Q16885617|fact|performed|wd:Q1121950|",
+ "musician": "Shatta Wale",
+ "musician_qid": "Q16885617",
  "mark": {
   "role": "performed",
-  "place": "wd:Q7698452",
-  "reason": "Claude's stage check: database check: The sentence means a bar called El Temple, but the item is a synagogue in Casablanca.",
+  "place": "wd:Q1121950",
+  "reason": "Claude's stage check: database check: The sentence names the venue Indigo at The O2, but the item is the whole O2 district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7698452",
+ "matched_to": "Q1121950",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "El Temple"
+    "Indigo at The O2"
    ],
-   "matched_label": "Temple Beth-El",
+   "matched_label": "The O2",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "May 3, 2024"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392321575",
-     "n": 29,
-     "sentence": "Ciro Rodríguez, of the famed Trío Matamoros, heard Moré singing in the bar El Temple and was greatly impressed.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391910931",
+     "n": 73,
+     "sentence": "On May 3, 2024, upon Wale arriving at the London airport before his performance at Indigo at The O2, Wale visibly snubbed Sheldon, who had extended his hand in greeting.",
      "status": "settled"
     }
    ]

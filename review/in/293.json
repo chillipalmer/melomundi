@@ -1,30 +1,48 @@
 {
- "key": "Q2880876|link|collaborated|wd:Q127514027",
- "musician": "Baligh Hamdi",
- "musician_qid": "Q2880876",
+ "key": "Q519965|link|collaborated|wd:Q6985411",
+ "musician": "Professor Jay",
+ "musician_qid": "Q519965",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q127514027",
-  "reason": "Claude's stage check: database check: The sentence means the lyricist Kamal Mansour, but the searched item is described as an Egyptian singer.",
+  "artist": "wd:Q6985411",
+  "reason": "Claude's stage check: database check: The featured artist is Nazizi herself, but the item is her group Necessary Noize.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q127514027",
+ "matched_to": "Q6985411",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "كمال منصور"
+    "Nazizi"
    ],
-   "matched_label": "Kamal Mansour",
-   "how": "searched",
+   "matched_label": "Necessary Noize",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77800502",
-     "n": 63,
-     "sentence": "# الجزائر كلمات كمال منصور.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393015441",
+     "n": 14,
+     "sentence": "Professor Jay's songs include Nikusaidiaje (featuring Ferooz), Nimeamini (featuring Lady Jaydee), Inatosha (featuring Sugu), Vuta raha (featuring Ferooz), Border kwa border (featuring Nazizi), Heka heka za star, Interlude, J.O.S.E.P.H., Nisamehe (featuring Banana), Wapi nimakosea, Una, Hakuna Noma, Jina Langu, Bongo Dar es Salaam, Piga Makofi, Msinitenge, Kikao cha Dharura, Zali la Mentali, Nidivyo Sivyo, Mtazamo (featuring Afande Sele and Solo Thang), Hapo Sawa.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Nazizi"
+   ],
+   "matched_label": "Necessary Noize",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393015441",
+     "n": 14,
+     "sentence": "Professor Jay's songs include Nikusaidiaje (featuring Ferooz), Nimeamini (featuring Lady Jaydee), Inatosha (featuring Sugu), Vuta raha (featuring Ferooz), Border kwa border (featuring Nazizi), Heka heka za star, Interlude, J.O.S.E.P.H., Nisamehe (featuring Banana), Wapi nimakosea, Una, Hakuna Noma, Jina Langu, Bongo Dar es Salaam, Piga Makofi, Msinitenge, Kikao cha Dharura, Zali la Mentali, Nidivyo Sivyo, Mtazamo (featuring Afande Sele and Solo Thang), Hapo Sawa.",
      "status": "settled"
     }
    ]

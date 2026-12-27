@@ -1,32 +1,52 @@
 {
- "key": "Q2853143|fact|performed|wd:Q235065|",
- "musician": "Antibalas",
- "musician_qid": "Q2853143",
+ "key": "Q3843061|link|collaborated|wd:Q804260",
+ "musician": "Mafikizolo",
+ "musician_qid": "Q3843061",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q235065",
-  "reason": "Claude's stage check: database check: The sentence names the Eugene O'Neill Theatre, and the item is a general type of theatre rather than that venue.",
+  "type": "collaborated",
+  "artist": "wd:Q804260",
+  "reason": "Claude's stage check: database check: The sentence means the South African group Uhuru, not the Jamaican Black Uhuru.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q235065",
+ "matched_to": "Q804260",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Broadway"
+    "Uhuru"
    ],
-   "matched_label": "Broadway theatre",
-   "how": "link",
+   "matched_label": "Black Uhuru",
+   "how": "searched",
    "dates": [
-    "fall of 2009"
+    "2013"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388626514",
-     "n": 18,
-     "sentence": "In the fall of 2009, Fela! opened on Broadway at the Eugene O'Neill Theatre, once again with members of Antibalas.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391081109",
+     "n": 13,
+     "sentence": "They resumed work as a group in 2013 when they released their internationally acclaimed single \"Khona\" featuring Uhuru.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Uhuru"
+   ],
+   "matched_label": "Black Uhuru",
+   "how": "searched",
+   "dates": [
+    "2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391081109",
+     "n": 13,
+     "sentence": "They resumed work as a group in 2013 when they released their internationally acclaimed single \"Khona\" featuring Uhuru.",
      "status": "settled"
     }
    ]

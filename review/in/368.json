@@ -1,30 +1,30 @@
 {
- "key": "Q860283|link|collaborated|wd:Q147186",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q2270225|fact|lived|wd:Q3921|",
+ "musician": "Thomas Mapfumo",
+ "musician_qid": "Q2270225",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q147186",
-  "reason": "Claude's stage check: database check: The sentence is about Pete Kuzma and does not mention Zap Mama.",
+  "role": "lived",
+  "place": "wd:Q3921",
+  "reason": "Claude's stage check: database check: The sentence names the Harare township of Mbare, but the fact gives only Harare.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q147186",
+ "matched_to": "Q3921",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Zap Mama"
+    "Harare"
    ],
-   "matched_label": "Zap Mama",
+   "matched_label": "Harare",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 136,
-     "sentence": "*Pete Kuzma on \"High and Dry\" from Exit Music: Radiohead Tribute",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378986389",
+     "n": 6,
+     "sentence": "He lived a traditional, rural Shona lifestyle until the age of ten, when his family moved to the Harare township of Mbare.",
      "status": "settled"
     }
    ]

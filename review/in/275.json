@@ -1,33 +1,32 @@
 {
- "key": "Q505476|fact|died|wd:Q842|",
- "musician": "Avicii",
- "musician_qid": "Q505476",
+ "key": "Q1582829|fact|performed|wd:Q1028|",
+ "musician": "P-Square",
+ "musician_qid": "Q1582829",
  "mark": {
-  "role": "died",
-  "place": "wd:Q842",
-  "reason": "Claude's stage check: database check: The sentence gives Muscat as the place of death, which is more specific than Oman.",
+  "role": "performed",
+  "place": "wd:Q1028",
+  "reason": "Claude's stage check: database check: The sentence only reports an announcement that they would headline, not that they performed in Morocco.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q842",
+ "matched_to": "Q1028",
  "facts": [
   {
-   "role": "died",
+   "role": "performed",
    "names_as_read": [
-    "Oman"
+    "Morocco"
    ],
-   "matched_label": "Oman",
+   "matched_label": "Morocco",
    "how": "searched",
    "dates": [
-    "2018",
-    "20 April 2018"
+    "2015"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388957627",
-     "n": 222,
-     "sentence": "After a worrisome conversation with Avicii, his brother reportedly flew to Oman to attempt to \"bring him home\". On 20 April 2018, at a luxury estate and private farmhouse owned by the Al Bu Said dynasty in Muscat, Avicii died by suicide at the age of 28, using a broken wine bottle to cause \"massive bleeding\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392994888",
+     "n": 123,
+     "sentence": "In March 2015, it was announced that P-Square would co-headline the annual Mawazine International Music Festival in Morocco, Alongside Jennifer Lopez, Pharrell Williams, Akon, Usher, Maroon 5, and Placebo.",
      "status": "settled"
     }
    ]

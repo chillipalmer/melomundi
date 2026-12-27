@@ -1,32 +1,78 @@
 {
- "key": "Q311389|link|collaborated|wd:Q442829",
- "musician": "Alberto Ginastera",
- "musician_qid": "Q311389",
+ "key": "Q612471|link|played_with|wd:Q364869",
+ "musician": "Camel",
+ "musician_qid": "Q612471",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q442829",
-  "reason": "Claude's stage check: database check: The sentence only shows Ocampo's name on a work, with no sign of working together.",
+  "type": "played_with",
+  "artist": "wd:Q364869",
+  "reason": "Claude's stage check: database check: The sentence names Phil Collins as the guest percussionist, not Mel Collins.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q442829",
+ "matched_to": "Q364869",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Silvina Ocampo"
+    "Phil Collins"
    ],
-   "matched_label": "Silvina Ocampo",
+   "matched_label": "Mel Collins",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
+     "n": 4,
+     "sentence": "Despite internal instability—including the eventual departure of Ward following severe health issues and a subsequent reliance on transient session musicians at Abbey Road Studios—the group secured high-profile studio collaborations with artists such as Brian Eno and Phil Collins.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Mel Collins",
+    "Collins"
+   ],
+   "matched_label": "Mel Collins",
    "how": "link",
    "dates": [
-    "1943"
+    "1976"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175858368",
-     "n": 370,
-     "sentence": "11 (Silvina Ocampo) - 1943",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
+     "n": 43,
+     "sentence": "To expand their live sound for the subsequent promotional tour, the band recruited former King Crimson saxophonist and flautist Mel Collins as a touring member.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
+     "n": 47,
+     "sentence": "Ferguson was replaced by former Caravan bassist Richard Sinclair, and Collins was integrated as an official member, expanding the band into a five-piece lineup.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Phil Collins"
+   ],
+   "matched_label": "Mel Collins",
+   "how": "correction",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
+     "n": 54,
+     "sentence": "This newly reconstituted quintet recorded I Can See Your House from Here (1979) with producer Rupert Hine, featuring guest percussion from Phil Collins.",
      "status": "settled"
     }
    ]

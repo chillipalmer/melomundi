@@ -1,30 +1,32 @@
 {
- "key": "Q4733825|link|played_with|wd:Q79426740",
- "musician": "Almir Guineto",
- "musician_qid": "Q4733825",
+ "key": "Q246594|fact|performed|wd:Q3919|",
+ "musician": "Hugh Masekela",
+ "musician_qid": "Q246594",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q79426740",
-  "reason": "Claude's stage check: database check: The item is another Bira (1934–2019), not Bira Presidente (Q16336934) of Fundo de Quintal.",
+  "role": "performed",
+  "place": "wd:Q3919",
+  "reason": "Claude's stage check: database check: The sentence reports a music school's workshop in Gaborone, not a performance by Masekela.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q79426740",
+ "matched_to": "Q3919",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Bira"
+    "Gaborone"
    ],
-   "matched_label": "Bira",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Gaborone",
+   "how": "link",
+   "dates": [
+    "1985"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
-     "n": 14,
-     "sentence": "No início dos anos oitenta, ele ajudou a fundar o grupo Fundo de Quintal junto com os sambistas Bira, Jorge Aragão, Neoci, Sereno, Sombrinha e Ubirany.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388538974",
+     "n": 37,
+     "sentence": "In 1985, Masekela founded the Botswana International School of Music (BISM), which held its first workshop in Gaborone that year.",
      "status": "settled"
     }
    ]

@@ -1,31 +1,33 @@
 {
- "key": "Q203413|fact|lived|wd:Q16579|",
- "musician": "Alfredo Zitarrosa",
- "musician_qid": "Q203413",
+ "key": "Q1283083|fact|performed|wd:Q30|",
+ "musician": "Eddy Herrera",
+ "musician_qid": "Q1283083",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q16579",
-  "reason": "Claude's stage check: database check: The sentence is only an address fragment and does not say he lived there.",
+  "role": "performed",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence says only that he travelled through US states, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16579",
+ "matched_to": "Q30",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "San José Department",
-    "departamento de San José"
+    "USA",
+    "Estados Unidos"
    ],
-   "matched_label": "San José Department",
-   "how": "link",
-   "dates": [],
+   "matched_label": "United States",
+   "how": "searched",
+   "dates": [
+    "2008"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376221065",
-     "n": 14,
-     "sentence": "29.50 of the old route to Colonia, San José Department.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175297067",
+     "n": 16,
+     "sentence": "Viajó por todo Centroamérica, más de seis países de Sudamérica, más de diez países de Europa, casi todas las islas del Caribe y más de veinte estados de Estados Unidos.",
      "status": "settled"
     }
    ]

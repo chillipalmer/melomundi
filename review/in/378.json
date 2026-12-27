@@ -1,32 +1,60 @@
 {
- "key": "Q860283|link|collaborated|wd:Q28043510",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q165911|link|played_with|wd:Q216936",
+ "musician": "Usher",
+ "musician_qid": "Q165911",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q28043510",
-  "reason": "Claude's stage check: database check: The cited sentence credits Timbo King and The Last Poets and does not mention Marv Won.",
+  "type": "played_with",
+  "artist": "wd:Q216936",
+  "reason": "Claude's stage check: database check: Only a spot on Puffy's tour is stated, which is a support slot and not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q28043510",
+ "matched_to": "Q216936",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Marvwon"
+    "Sean Combs"
    ],
-   "matched_label": "Marv Won",
+   "matched_label": "Sean Combs",
    "how": "searched",
    "dates": [
-    "2010"
+    "August 30, 1994",
+    "summer of 2002"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 140,
-     "sentence": "*Timbo King & The Last Poets on \"Trust Factor\" from Spookz Who Kicked Down The Door",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392031381",
+     "n": 49,
+     "sentence": "On August 30, 1994, LaFace released Usher's self-titled debut album behind the co-executive production of Sean Combs.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392031381",
+     "n": 81,
+     "sentence": "In the summer of 2002, Usher contributed vocals to Combs' \"I Need a Girl (Part One)\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Puffy"
+   ],
+   "matched_label": "Sean Combs",
+   "how": "correction",
+   "dates": [
+    "1997"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392031381",
+     "n": 65,
+     "sentence": "In the closing months of 1997, Usher embarked on a series of tour engagements including a spot on Puffy's No Way Out tour, dates with Mary J. Blige, and the opening spot on Janet Jackson's The Velvet Rope Tour.",
      "status": "settled"
     }
    ]

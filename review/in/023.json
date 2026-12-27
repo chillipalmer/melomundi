@@ -1,32 +1,32 @@
 {
- "key": "Q1754308|fact|studied|wd:Q586904|",
- "musician": "Agustín Barboza",
- "musician_qid": "Q1754308",
+ "key": "Q710539|fact|born|wd:Q217426|",
+ "musician": "Arthur Mafokate",
+ "musician_qid": "Q710539",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q586904",
-  "reason": "Claude's stage check: database check: The sentence names the university's Music School, and the fact gives only the whole university.",
+  "role": "born",
+  "place": "wd:Q217426",
+  "reason": "Claude's stage check: database check: The sentence only mentions a \"Mr Soweto\" title and says nothing of where he was born.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q586904",
+ "matched_to": "Q217426",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Music School of Rio de Janeiro University"
+    "Soweto"
    ],
-   "matched_label": "Federal University of Rio de Janeiro",
+   "matched_label": "Soweto",
    "how": "searched",
    "dates": [
-    "1944"
+    "10 July 1969"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372100052",
-     "n": 13,
-     "sentence": "In 1944, he continued his studies in the Music School of Rio de Janeiro University, thanks to a scholarship granted by the government.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381165030",
+     "n": 7,
+     "sentence": "Mafokate worked as a model, winning the title 'Mr Soweto' in 1992. He worked as a music producer and sound engineer for several popular South African artists.",
      "status": "settled"
     }
    ]

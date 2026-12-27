@@ -1,30 +1,52 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q4397148",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q208258|link|played_with|wd:Q3300432",
+ "musician": "France Gall",
+ "musician_qid": "Q208258",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q4397148",
-  "reason": "Claude's stage check: database check: The sentence only lists a compilation and does not mention Romanov or his work.",
+  "type": "played_with",
+  "artist": "wd:Q3300432",
+  "reason": "Claude's stage check: database check: Maurice Biraud is a film actor who only sang one duet with her, not a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4397148",
+ "matched_to": "Q3300432",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Дюша Романов"
+    "Maurice Biraud"
    ],
-   "matched_label": "Dyusha Romanov",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Maurice Biraud",
+   "how": "link",
+   "dates": [
+    "1967"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 258,
-     "sentence": "* 1989 — «De Lenine A Lennon» (1 песня)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242630148",
+     "n": 114,
+     "sentence": "France Gall aura par ailleurs du mal à retrouver la route du succès après cette polémique, enchainant des chansons dans lesquels le public entrevoit des doubles sens, qu'ils soient volontaires ou non, comme les chansons Les Leçons particulières', Bonsoir John-John dédiée à John Fitzgerald Kennedy, Jr., ou son duo avec Maurice Biraud, La Petite, sortant au début de 1967, évoquant une jeune fille convoitée par l'ami de son père ; qui éclipse son interprétation plus poétique de Néfertiti écrite par Gainsbourg.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Maurice Biraud"
+   ],
+   "matched_label": "Maurice Biraud",
+   "how": "same name",
+   "dates": [
+    "1967"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242630148",
+     "n": 114,
+     "sentence": "France Gall aura par ailleurs du mal à retrouver la route du succès après cette polémique, enchainant des chansons dans lesquels le public entrevoit des doubles sens, qu'ils soient volontaires ou non, comme les chansons Les Leçons particulières', Bonsoir John-John dédiée à John Fitzgerald Kennedy, Jr., ou son duo avec Maurice Biraud, La Petite, sortant au début de 1967, évoquant une jeune fille convoitée par l'ami de son père ; qui éclipse son interprétation plus poétique de Néfertiti écrite par Gainsbourg.",
      "status": "settled"
     }
    ]

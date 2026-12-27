@@ -1,32 +1,32 @@
 {
- "key": "Q934652|link|member_of|wd:Q85745145",
- "musician": "Abelardo Barroso",
- "musician_qid": "Q934652",
+ "key": "Q6323333|fact|born|wd:Q7079759|",
+ "musician": "Alhaji Kwabena Frimpong",
+ "musician_qid": "Q6323333",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q85745145",
-  "reason": "Claude's stage check: database check: The band of a singer working at a Havana cabaret is Cuba's police band, not Peru's.",
+  "role": "born",
+  "place": "wd:Q7079759",
+  "reason": "Claude's stage check: database check: The sentence says Ofoase in Ashanti Region, but the item is the Ofoase in Eastern Region; Q131345448 is an Ashanti one.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q85745145",
+ "matched_to": "Q7079759",
  "facts": [
   {
-   "role": "member_of",
+   "role": "born",
    "names_as_read": [
-    "National Police Band"
+    "Ofoase"
    ],
-   "matched_label": "Band of the National Police of Peru",
-   "how": "searched",
+   "matched_label": "Ofoase",
+   "how": "link",
    "dates": [
-    "1948"
+    "22 July 1939"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364759621",
-     "n": 8,
-     "sentence": "During the 1940s he worked at the cabaret Sans-Souci until 1948, when he directed and sang for the National Police Band.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356758586",
+     "n": 2,
+     "sentence": "He was born in Ofoase, Ashanti Region, Gold Coast (later Ghana).",
      "status": "settled"
     }
    ]

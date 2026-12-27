@@ -1,32 +1,55 @@
 {
- "key": "Q133405|fact|lived|wd:Q3130|",
- "musician": "Bee Gees",
- "musician_qid": "Q133405",
+ "key": "Q974970|fact|performed|wd:Q984385|",
+ "musician": "Ruben Rada",
+ "musician_qid": "Q974970",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3130",
-  "reason": "Claude's stage check: database check: The sentence gives 171 Bunnerong Road, Maroubra, and the fact says only Sydney.",
+  "role": "performed",
+  "place": "wd:Q984385",
+  "reason": "Claude's stage check: database check: The sentences name the Teatro Solís and Espacio Guambia in Montevideo, never the Palermo neighbourhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3130",
+ "matched_to": "Q984385",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Sydney"
+    "Montevideo"
    ],
-   "matched_label": "Sydney",
-   "how": "searched",
+   "matched_label": "Palermo",
+   "how": "correction",
    "dates": [
-    "1963 to 1966"
+    "setiembre de 1996",
+    "julio de 2010",
+    "18 de junio"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 37,
-     "sentence": "From 1963 to 1966, the Gibb family lived at 171 Bunnerong Road, Maroubra, in Sydney.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 61,
+     "sentence": "Fue presentado en Montevideo en el Teatro Solís, en dos fechas de setiembre de 1996, con la presencia de Hiram Bullock en guitarra, Bakithi Kumalo en bajo y Hugo Fattoruso en teclados, músicos que habían participado en la grabación.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 84,
+     "sentence": "En él recorrió buena parte de su larga carrera y fue estrenado en un ciclo en el histórico Espacio Guambia de Montevideo y luego presentado en importantes teatros de las dos orillas como el SODRE en Uruguay, y el Teatro Argentino de La Plata.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 99,
+     "sentence": "El 18 de junio se presentó en el Teatro Solís de Montevideo, y el 28 de setiembre en el Teatro Ópera de Buenos Aires.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 103,
+     "sentence": "El 18 de junio se presentó en el Teatro Solís de Montevideo, y el 28 de setiembre en el Teatro Ópera de Buenos Aires.",
      "status": "settled"
     }
    ]

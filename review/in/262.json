@@ -1,32 +1,32 @@
 {
- "key": "Q77002|fact|performed|wd:Q8652|",
- "musician": "ATB",
- "musician_qid": "Q77002",
+ "key": "Q2023132|link|played_with|wd:Q135479569",
+ "musician": "Omar Pene",
+ "musician_qid": "Q2023132",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q8652",
-  "reason": "Claude's stage check: database check: The sentence only says ATB made an announcement during the Miami event, not that he performed.",
+  "type": "played_with",
+  "artist": "wd:Q135479569",
+  "reason": "Claude's stage check: database check: The sentence means the guitarist, but the item is a flautist and bagpiper of the same name (the guitarist is Q61875298).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8652",
+ "matched_to": "Q135479569",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Miami"
+    "Jean-Christophe Maillard"
    ],
-   "matched_label": "Miami",
+   "matched_label": "Jean-Christophe Maillard",
    "how": "searched",
    "dates": [
-    "24 March 2013"
+    "2005"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375146032",
-     "n": 49,
-     "sentence": "On 24 March 2013, ATB announced during A State of Trance 600 Miami at Ultra Music Festival that he planned to release his next album during the second half of 2013.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=235600198",
+     "n": 68,
+     "sentence": "* 2005 : Myamba produit et réalisé par Olivier Bloch-Lainé avec le bassiste Laurent Verneney (Nougaro) et le guitariste Jean-Christophe Maillard (Daniel Mile).",
      "status": "settled"
     }
    ]

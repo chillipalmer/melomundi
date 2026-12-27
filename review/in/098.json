@@ -1,30 +1,30 @@
 {
- "key": "Q332032|fact|lived|wd:Q6550488|",
- "musician": "Alice Cooper",
- "musician_qid": "Q332032",
+ "key": "Q465877|fact|active|wd:Q3368397|",
+ "musician": "Elis Regina",
+ "musician_qid": "Q465877",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q6550488",
-  "reason": "Claude's stage check: database check: The street was in East Detroit, and the match is Lincoln Avenue in Chicago.",
+  "role": "active",
+  "place": "wd:Q3368397",
+  "reason": "Claude's stage check: database check: The sentence says she worked in radio in Porto Alegre and does not mention the Passo d'Areia neighbourhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6550488",
+ "matched_to": "Q3368397",
  "facts": [
   {
-   "role": "lived",
+   "role": "active",
    "names_as_read": [
-    "Lincoln Avenue"
+    "Porto Alegre"
    ],
-   "matched_label": "Lincoln Avenue",
-   "how": "searched",
+   "matched_label": "Passo d'Areia",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393090409",
-     "n": 17,
-     "sentence": "The Furnier family resided in East Detroit on Lincoln Avenue near Kelly Road, a few blocks from Eastland Mall.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
+     "n": 61,
+     "sentence": "De volta a Porto Alegre mais uma vez, Elis continuou trabalhando na rádio e fazendo apresentações esporádicas pelo sul do país.",
      "status": "settled"
     }
    ]

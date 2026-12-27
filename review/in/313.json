@@ -1,32 +1,32 @@
 {
- "key": "Q811015|link|has_member|wd:Q6721812",
- "musician": "Battlefield Band",
- "musician_qid": "Q811015",
+ "key": "Q4027440|fact|performed|wd:Q291908|",
+ "musician": "Rossy",
+ "musician_qid": "Q4027440",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q6721812",
-  "reason": "Claude's stage check: database check: The sentence names Iain MacDonald, but the item is the group MacDonald Brothers.",
+  "role": "performed",
+  "place": "wd:Q291908",
+  "reason": "Claude's stage check: database check: \"La Grande Ile\" here means Madagascar, not the Breton island of Île-Grande.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6721812",
+ "matched_to": "Q291908",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Iain MacDonald"
+    "Grande Ile"
    ],
-   "matched_label": "MacDonald Brothers",
-   "how": "link",
+   "matched_label": "île-Grande",
+   "how": "searched",
    "dates": [
-    "1991–1997"
+    "Eté 2021"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381593878",
-     "n": 61,
-     "sentence": "#Iain MacDonald [1991–1997] (bagpipes) –",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241901553",
+     "n": 43,
+     "sentence": "Eté 2021, Il entame une tournée importante initiée lors de la fête nationale qui se poursuit sur la Grande Ile.",
      "status": "settled"
     }
    ]

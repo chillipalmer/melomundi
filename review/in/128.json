@@ -1,30 +1,50 @@
 {
- "key": "Q2837826|fact|lived|wd:Q7496073|",
- "musician": "Allauddin Khan",
- "musician_qid": "Q2837826",
+ "key": "Q343627|link|collaborated|wd:Q16327507",
+ "musician": "Giorgos Dalaras",
+ "musician_qid": "Q343627",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q7496073",
-  "reason": "Claude's stage check: database check: The sentence only says he attended gatherings at a temple in Shibpur, not that he lived there.",
+  "type": "collaborated",
+  "artist": "wd:Q16327507",
+  "reason": "Claude's stage check: database check: The sentence only says the album has lyrics by Alkaios, so Dalaras performed his words rather than working with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7496073",
+ "matched_to": "Q16327507",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Shibpur"
+    "Άλκης Αλκαίος"
    ],
-   "matched_label": "Shibpur",
-   "how": "searched",
+   "matched_label": "Alkis Alkaios",
+   "how": "same name",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
+     "n": 84,
+     "sentence": "Ο δεύτερος δίσκος της σειράς \"Αξιος λόγος\" ο οποίος κυκλοφόρησε το 2007 σε στίχους του Αλκη Αλκαίου.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Άλκης Αλκαίος"
+   ],
+   "matched_label": "Alkis Alkaios",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388865824",
-     "n": 14,
-     "sentence": "However, he frequently engaged in truancy to attend religious and musical gatherings at a local Shiva temple in Shibpur.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
+     "n": 151,
+     "sentence": "Μίκης Θεοδωράκης, Μάνος Χατζιδάκις, Γιάννης Μαρκόπουλος, Σταύρος Ξαρχάκος, Απόστολος Καλδάρας, Σταύρος Κουγιουμτζής, Μάνος Λοΐζος, Γιάvvης Σπανός, Χρήστος Νικoλόπoυλoς, Άκης Πάvoυ, Μιχάλης Γενίτσαρης, Στέλιος Βαμβακάρης, Θάvoς Μικρούτσικος, Ελένη Καραΐνδρου, Μάριος Τόκας, Γιώργος Ζήκας, Βασίλης Δημητρίου, Λαυρέντης Μαχαιρίτσας, Αντώνης Μιτζέλος, Γιάννης Κότσιρας, Χάρης και Πάνος Κατσιμίχας, Στέφανος Κορκολής, Νότης Μαυρουδής, Νίκος Αντύπας, Γιώργος Καζαντζής, Λευτέρης Παπαδόπουλος, Μάvoς Ελευθερίου, Άκος Δασκαλόπουλος, Πυθαγόρας, Γιάννης Ρίτσος, Νίκος Γκάτσος, Μιχάλης Γκανάς, Κώστας Τριπολίτης, Άλκης Αλκαίος, Ηλίας Κατσούλης, Λίνα Νικολακοπούλου, είναι μερικοί μόνο από τους δημιουργούς που τoυ εμπιστεύτηκαν τα τραγούδια τους.",
      "status": "settled"
     }
    ]

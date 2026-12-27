@@ -1,48 +1,30 @@
 {
- "key": "Q754549|link|collaborated|wd:Q591445",
- "musician": "Aterciopelados",
- "musician_qid": "Q754549",
+ "key": "Q263471|fact|performed|wd:Q4412|",
+ "musician": "Orchestra Baobab",
+ "musician_qid": "Q263471",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q591445",
-  "reason": "Claude's stage check: database check: Lindsay only made a guest appearance on guitar, which is played_with, not a shared credit.",
+  "role": "performed",
+  "place": "wd:Q4412",
+  "reason": "Claude's stage check: database check: The sentence only states growing fame across West Africa, not performances there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q591445",
+ "matched_to": "Q4412",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Arto Lindsay"
+    "Afrique de l'Ouest"
    ],
-   "matched_label": "Arto Lindsay",
-   "how": "searched",
+   "matched_label": "West Africa",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1356707449",
-     "n": 18,
-     "sentence": "The following year the band released Caribe Atómico (\"Atomic Caribbean\"), recorded in Manhattan with guest appearances by guitarists Arto Lindsay and Marc Ribot, which broadened their sound with electronic influences.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Arto Lindsay"
-   ],
-   "matched_label": "Arto Lindsay",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1356707449",
-     "n": 18,
-     "sentence": "The following year the band released Caribe Atómico (\"Atomic Caribbean\"), recorded in Manhattan with guest appearances by guitarists Arto Lindsay and Marc Ribot, which broadened their sound with electronic influences.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240844540",
+     "n": 10,
+     "sentence": "Mariant avec bonheur les influences variées qu'apportent ses membres issus des multiples ethnies formant la société sénégalaise, le groupe connaîtra une célébrité croissante dans toute l'Afrique de l'Ouest, enregistrant une quinzaine d'albums jusqu'en 1985.",
      "status": "settled"
     }
    ]

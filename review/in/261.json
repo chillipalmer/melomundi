@@ -1,32 +1,39 @@
 {
- "key": "Q77002|fact|performed|wd:Q957459|",
- "musician": "ATB",
- "musician_qid": "Q77002",
+ "key": "Q2023132|fact|born|wd:Q3718|",
+ "musician": "Omar Pene",
+ "musician_qid": "Q2023132",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q957459",
-  "reason": "Claude's stage check: database check: The sentence only says he announced an album at the festival, not that he performed.",
+  "role": "born",
+  "place": "wd:Q3718",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific neighbourhood of Derkle, in Dakar.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q957459",
+ "matched_to": "Q3718",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Ultra Music Festival"
+    "Dakar"
    ],
-   "matched_label": "Ultra Music Festival",
-   "how": "searched",
+   "matched_label": "Dakar",
+   "how": "link",
    "dates": [
-    "24 March 2013"
+    "28 December 1955"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375146032",
-     "n": 49,
-     "sentence": "On 24 March 2013, ATB announced during A State of Trance 600 Miami at Ultra Music Festival that he planned to release his next album during the second half of 2013.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1351907998",
+     "n": 1,
+     "sentence": "Omar Pene was born in the working-class neighborhood of Derkle in Dakar into a wolof family.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=235600198",
+     "n": 0,
+     "sentence": "Omar Pène est un artiste musicien sénégalais né le à Dakar, engagé dans les luttes économiques et sociales de son pays.",
      "status": "settled"
     }
    ]

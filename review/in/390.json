@@ -1,30 +1,40 @@
 {
- "key": "Q860283|link|collaborated|wd:Q1130596",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q1411146|link|played_with|wd:Q3885027",
+ "musician": "Zaïko Langa Langa",
+ "musician_qid": "Q1411146",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1130596",
-  "reason": "Claude's stage check: database check: The sentence names The Randy Watson Experience and does not mention Reflection Eternal.",
+  "type": "played_with",
+  "artist": "wd:Q3885027",
+  "reason": "Claude's stage check: database check: The sentence names the singer Lita Bembo, but the item is the band Orchestre Stukas.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1130596",
+ "matched_to": "Q3885027",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Reflection Eternal"
+    "Lita Bembo"
    ],
-   "matched_label": "Reflection Eternal",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Orchestre Stukas",
+   "how": "link",
+   "dates": [
+    "24 April 2026",
+    "24 avril 2026"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 143,
-     "sentence": "*The Randy Watson Experience on \"Can't Hide Love\" from Interpretations: Celebrating the Music of Earth, Wind & Fire",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393329839",
+     "n": 315,
+     "sentence": "The concert drew over 6,000 attendees and included guest appearances by Lita Bembo and Jean-Claude Naimro from Kassav'.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240675161",
+     "n": 250,
+     "sentence": "Le concert réunit plus de 6 000 spectateurs et accueille notamment Lita Bembo et Jean-Claude Naimro, membre de Kassav'.",
      "status": "settled"
     }
    ]

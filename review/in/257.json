@@ -1,30 +1,32 @@
 {
- "key": "Q172505|link|performed_work_by|wd:Q1442690",
- "musician": "Astor Piazzolla",
- "musician_qid": "Q172505",
+ "key": "Q2141319|fact|recorded|wd:Q1787655|",
+ "musician": "Netinho",
+ "musician_qid": "Q2141319",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1442690",
-  "reason": "Claude's stage check: database check: The Franco meant is a tango composer paired with Rubinstein, not the Venezuelan singer Franco de Vita.",
+  "role": "recorded",
+  "place": "wd:Q1787655",
+  "reason": "Claude's stage check: database check: The album was recorded in Rio de Janeiro, not the separate town of Três Rios.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1442690",
+ "matched_to": "Q1787655",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "recorded",
    "names_as_read": [
-    "Franco"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Franco de Vita",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Três Rios",
+   "how": "correction",
+   "dates": [
+    "1995"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176484410",
-     "n": 235,
-     "sentence": "Allí además de la misma orquestación de esa pieza que Piazzolla había grabado en Buenos Aires un año antes, aparecía, junto a otros tangos tales como «Miedo», de Vardaro, Aroma y García, Jiminez, «Sensiblero», «Noche de amor», de Franco y Rubinstein, «La cachila» de Arolas, y cantados por Jorge Sobral, «La tarde del adiós», de López y Lambertucci y «Yo soy el negro» de Piazzolla y Gorostiza, la primera grabación de «Tres minutos con la realidad».",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
+     "n": 31,
+     "sentence": "No ano seguinte, gravou o álbum Netinho em São Paulo, no Rio de Janeiro e em Los Angeles.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,67 @@
 {
- "key": "Q860283|link|collaborated|wd:Q323463",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q786521|link|played_with|wd:Q4424332",
+ "musician": "Volodymyr Ivasyuk",
+ "musician_qid": "Q786521",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q323463",
-  "reason": "Claude's stage check: database check: The sentence is about John Ellis and does not mention Ghostface Killah.",
+  "type": "played_with",
+  "artist": "wd:Q4424332",
+  "reason": "Claude's stage check: database check: The sentence says only that he co-operated with Smerichka, not that he performed with them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q323463",
+ "matched_to": "Q4424332",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Ghostface Killah"
+    "Smerichka"
    ],
-   "matched_label": "Ghostface Killah",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Q4424332",
+   "how": "correction",
+   "dates": [
+    "1967"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 128,
-     "sentence": "*John Ellis, on \"John Brown's Gun\", \"Nowny Dreams\" and \"The Lonely Jesus\" from Roots, Branches & Leaves 2003",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370464161",
+     "n": 12,
+     "sentence": "Starting from 1967 he co-operated with Smerichka.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Смерічка"
+   ],
+   "matched_label": "Q4424332",
+   "how": "link",
+   "dates": [
+    "1972",
+    "листопад 1972"
+   ],
+   "sentences": [
+    {
+     "lang": "uk",
+     "url": "https://uk.wikipedia.org/w/index.php?oldid=49348524",
+     "n": 41,
+     "sentence": "Путівку в життя пісням дав ансамбль «Смерічка» Л.&nbsp;Дутковського (солісти Назарій Яремчук, Василь Зінкевич, М.&nbsp;Ісак, звукорежисер Василь Стріхович).",
+     "status": "settled"
+    },
+    {
+     "lang": "uk",
+     "url": "https://uk.wikipedia.org/w/index.php?oldid=49348524",
+     "n": 48,
+     "sentence": "Пісня «Водограй» у виконанні ансамблю «Смерічка» Левка Дутківського (солісти Мирослава Єжеленко та Назарій Яремчук) у Москві перемогла в телевізійному конкурсі та на фестивалі «Пісня-72».",
+     "status": "settled"
+    },
+    {
+     "lang": "uk",
+     "url": "https://uk.wikipedia.org/w/index.php?oldid=49348524",
+     "n": 50,
+     "sentence": "У листопаді 1972 року на запрошення Володимира Івасюка у Львівському театрі імені Марії Заньковецької його пісні виконав ансамбль «Смерічка» під керівництвом Левка Дутківського.",
      "status": "settled"
     }
    ]

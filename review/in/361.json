@@ -1,32 +1,46 @@
 {
- "key": "Q860283|link|collaborated|wd:Q16842912",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q611466|fact|lived|wd:Q6827272|",
+ "musician": "Tego Calderón",
+ "musician_qid": "Q611466",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q16842912",
-  "reason": "Claude's stage check: database check: The collaborator was Simon Mavin himself, not his band Hiatus Kaiyote.",
+  "role": "lived",
+  "place": "wd:Q6827272",
+  "reason": "Claude's stage check: database check: He lived in Miami; the school is where he studied, not a home.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16842912",
+ "matched_to": "Q6827272",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Simon Mavin"
+    "Miami"
    ],
-   "matched_label": "Hiatus Kaiyote",
-   "how": "searched",
+   "matched_label": "Miami Beach Senior High School",
+   "how": "correction",
    "dates": [
-    "August 2020"
+    "años 80"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 67,
-     "sentence": "He wrote, recorded, and produced one song each day, totaling 54 hours, in collaboration with producer Tariq Khan and 30 other musicians, including Erykah Badu, Robert Glasper, Tone Whitfield, Khemist, Simon Mavin (of Hiatus Kaiyote), Keyon Harrold, Madison McFerrin, Marcus Strickland, Yahzarah St. James, Raymond Angry, Ben Williams, Brandee Younger, Big Yuki, Melanie Charles, Marcus Gilmore, and Louis Cato.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382305074",
+     "n": 13,
+     "sentence": "Moving at a young age from his native Puerto Rico to Miami, Florida, Calderón attended Miami Beach Senior High.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174366890",
+     "n": 7,
+     "sentence": "Se mudó a una edad temprana de Puerto Rico a Miami, Estados Unidos, donde asistió a Beach Senior High.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174366890",
+     "n": 14,
+     "sentence": "En una entrevista con Chente Ydrach, Tego reveló que estuvo en prisión durante su estancia en Miami en los años 80 y una segunda vez en Puerto Rico en 1994.",
      "status": "settled"
     }
    ]

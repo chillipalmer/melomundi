@@ -1,32 +1,57 @@
 {
- "key": "Q463930|fact|performed|wd:Q1257195|",
- "musician": "Ana Moura",
- "musician_qid": "Q463930",
+ "key": "Q130798|link|played_with|wd:Q33240",
+ "musician": "Kendrick Lamar",
+ "musician_qid": "Q130798",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1257195",
-  "reason": "Claude's stage check: database check: The Capitólio meant is the venue in Lisbon, not the town in Brazil.",
+  "type": "played_with",
+  "artist": "wd:Q33240",
+  "reason": "Claude's stage check: database check: He only opened for Drake on tour, which is not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1257195",
+ "matched_to": "Q33240",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Capitólio"
+    "Drake"
    ],
-   "matched_label": "Capitólio",
-   "how": "searched",
+   "matched_label": "Drake",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393004021",
+     "n": 91,
+     "sentence": "Throughout the year, he appeared on the Game's The R.E.D. Album, Tech N9ne's All 6's and 7's, 9th Wonder's The Wonder Years, and Drake's Take Care.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393004021",
+     "n": 107,
+     "sentence": "He won Lyricist of the Year at the BET Hip Hop Awards, and was featured on ASAP Rocky's single \"Fuckin' Problems\" alongside Drake and 2 Chainz, which reached the top 10 in the U.S. Lamar embarked on two headlining concert tours in 2013: a national college tour with Steve Aoki and his first international tour.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Drake"
+   ],
+   "matched_label": "Drake",
+   "how": "same name",
    "dates": [
-    "12 de setembro"
+    "February to April 2012"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73447925",
-     "n": 57,
-     "sentence": "Em outubro de 2020, a Sábado noticiou que um concerto financiado pela Câmara Municipal da capital portuguesa, intitulado \"Juntos Pelo Iémen\", realizado a 12 de setembro desse ano, no Capitólio, em Lisboa, e que se destinaria à angariação de fundos para ajudar o país árabe em guerra - através da Médicos Sem Fronteiras - havia tido um custo cinco vezes maior do que total de fundos que arrecadou.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393004021",
+     "n": 93,
+     "sentence": "From February to April 2012, he opened for Drake on his Club Paradise Tour.",
      "status": "settled"
     }
    ]

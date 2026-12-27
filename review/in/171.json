@@ -1,52 +1,32 @@
 {
- "key": "Q155712|link|collaborated|wd:Q16195351",
- "musician": "André Previn",
- "musician_qid": "Q155712",
+ "key": "Q351670|fact|lived|wd:Q128466|",
+ "musician": "Komitas",
+ "musician_qid": "Q351670",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q16195351",
-  "reason": "Claude's stage check: database check: Summers conducted a recording of Previn's opera, which is performing his work, not collaborating on it.",
+  "role": "lived",
+  "place": "wd:Q128466",
+  "reason": "Claude's stage check: database check: The sentence says he moved to Paris; Villejuif is only where he died in a clinic.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16195351",
+ "matched_to": "Q128466",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Patrick Summers"
+    "Paris"
    ],
-   "matched_label": "Patrick Summers",
-   "how": "searched",
+   "matched_label": "Villejuif",
+   "how": "correction",
    "dates": [
-    "2011"
+    "1919"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 249,
-     "sentence": "* Brief Encounter (2011, with Elizabeth Futral, Nathan Gunn, Kim Josephson, Houston Grand Opera Orchestra, Patrick Summers)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Patrick Summers"
-   ],
-   "matched_label": "Patrick Summers",
-   "how": "searched",
-   "dates": [
-    "2011"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 249,
-     "sentence": "* Brief Encounter (2011, with Elizabeth Futral, Nathan Gunn, Kim Josephson, Houston Grand Opera Orchestra, Patrick Summers)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392412555",
+     "n": 80,
+     "sentence": "In the autumn of 1916, he was taken to a hospital in Constantinople, Hôpital de la paix, and then moved to Paris in 1919, where he died in a psychiatric clinic in Villejuif in 1935.",
      "status": "settled"
     }
    ]

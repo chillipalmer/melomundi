@@ -1,30 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q744772",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q5068769|fact|performed|wd:Q61300740|",
+ "musician": "valentin",
+ "musician_qid": "Q5068769",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q744772",
-  "reason": "Claude's stage check: database check: The cited sentence is about Jermaine Dupri and does not mention Clipse.",
+  "role": "performed",
+  "place": "wd:Q61300740",
+  "reason": "Claude's stage check: database check: The concert was in Culiacán, Sinaloa, not in the locality of Las Flechas.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q744772",
+ "matched_to": "Q61300740",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Clipse"
+    "Sinaloa"
    ],
-   "matched_label": "Clipse",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Las Flechas",
+   "how": "correction",
+   "dates": [
+    "15 de mayo de 1992"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 120,
-     "sentence": "*Jermaine Dupri on \"Supafly\" from Instructions",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176349286",
+     "n": 27,
+     "sentence": "El 15 de mayo de 1992, ofreció un concierto en el Salón Bugambilias en Culiacán, Sinaloa.",
      "status": "settled"
     }
    ]

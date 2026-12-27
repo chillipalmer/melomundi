@@ -1,32 +1,32 @@
 {
- "key": "Q181995|fact|lived|wd:Q9005|",
- "musician": "Adolphe Sax",
- "musician_qid": "Q181995",
+ "key": "Q323213|link|played_with|wd:Q2525354",
+ "musician": "Alpha Blondy",
+ "musician_qid": "Q323213",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
+  "type": "played_with",
+  "artist": "wd:Q2525354",
+  "reason": "Claude's stage check: database check: The 1986 backing group with Aston Barrett is The Wailers Band (Q2406165), not Bob Marley & The Wailers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9005",
+ "matched_to": "Q2525354",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Bruxelles"
+    "The Wailers"
    ],
-   "matched_label": "Brussels metropolitan area",
+   "matched_label": "Bob Marley & The Wailers",
    "how": "searched",
    "dates": [
-    "1815"
+    "1986"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240137723",
-     "n": 2,
-     "sentence": "Aîné de onze enfants, Adolphe Sax est le seul né à Dinant, ses parents s'installant à Bruxelles dès 1815.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
+     "n": 21,
+     "sentence": "In 1986, he recorded “Jerusalem” at Tuff Gong studios in Jamaica, again with The Wailers featuring Aston \"Family Man\" Barrett.",
      "status": "settled"
     }
    ]

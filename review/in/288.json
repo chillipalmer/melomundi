@@ -1,32 +1,58 @@
 {
- "key": "Q464993|fact|performed|wd:Q3434524|",
- "musician": "Baden Powell",
- "musician_qid": "Q464993",
+ "key": "Q2325467|link|performed_work_by|wd:Q7517383",
+ "musician": "Pépé Kallé",
+ "musician_qid": "Q2325467",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3434524",
-  "reason": "Claude's stage check: database check: The sentence means the Palais des Glaces (Q3361114), but the item is the Théâtre du Rond-Point.",
+  "type": "performed_work_by",
+  "artist": "wd:Q7517383",
+  "reason": "Claude's stage check: database check: The sentence says Simaro Lutumba directed the album, not that he wrote the works performed.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3434524",
+ "matched_to": "Q7517383",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Palais des glaces"
+    "Simaro Lutumba",
+    "Lutumba Simaro"
    ],
-   "matched_label": "théâtre du Rond-Point",
-   "how": "searched",
+   "matched_label": "Simaro Masiya",
+   "how": "link",
    "dates": [
-    "1981"
+    "1984"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392725130",
-     "n": 30,
-     "sentence": "In 1981, he performed on the stage of Palais des glaces in Paris as guitarist and singer for four weeks.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118630",
+     "n": 57,
+     "sentence": "In 1984, Pépé Kallé appeared alongside Carlyto Lassa on the Alia Music-produced album Likita Ya Bilima, directed by Simaro Lutumba.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242702225",
+     "n": 23,
+     "sentence": "Il collabore également avec d'autres légendes comme Lutumba Simaro et N'Yoka Longo.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Simaro Lutumba"
+   ],
+   "matched_label": "Simaro Masiya",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118630",
+     "n": 57,
+     "sentence": "In 1984, Pépé Kallé appeared alongside Carlyto Lassa on the Alia Music-produced album Likita Ya Bilima, directed by Simaro Lutumba.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,50 @@
 {
- "key": "Q3247454|fact|lived|wd:Q16554|",
- "musician": "Álvaro Torres",
- "musician_qid": "Q3247454",
+ "key": "Q488260|link|collaborated|wd:Q370560",
+ "musician": "Jefferson Airplane",
+ "musician_qid": "Q488260",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q16554",
-  "reason": "Claude's stage check: database check: The sentence only says he arrived in Denver and recorded there, not that he made a home or stayed for months.",
+  "type": "collaborated",
+  "artist": "wd:Q370560",
+  "reason": "Claude's stage check: database check: Paul Kantner, not the group, cowrote Wooden Ships with Crosby.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q16554",
+ "matched_to": "Q370560",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Denver"
+    "Crosby"
    ],
-   "matched_label": "Denver",
+   "matched_label": "David Crosby",
+   "how": "correction",
+   "dates": [
+    "1969"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393004046",
+     "n": 156,
+     "sentence": "The best-known tracks include \"Volunteers\", \"We Can Be Together\", \"Good Shepherd\" and the post-apocalyptic \"Wooden Ships\", which Kantner cowrote with Crosby and Stills, and which Crosby, Stills & Nash also recorded on their debut album.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "David Crosby"
+   ],
+   "matched_label": "David Crosby",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175409096",
-     "n": 18,
-     "sentence": "Llegó directamente a Denver, Colorado, y estando allí grabó en 1984 la producción Sin cadenas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393004046",
+     "n": 132,
+     "sentence": "\"Triad\", a David Crosby composition, had been rejected by the Byrds because they deemed its subject matter (a ménage à trois) to be too \"hot.\" Slick's searing sexual and social-commentary anthem \"Greasy Heart\" was released as a single in March 1968.",
      "status": "settled"
     }
    ]

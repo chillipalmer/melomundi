@@ -1,32 +1,30 @@
 {
- "key": "Q157201|link|work_performed_by|wd:Q438518",
- "musician": "Bathory",
- "musician_qid": "Q157201",
+ "key": "Q256065|fact|born|wd:Q912|",
+ "musician": "Rokia Traoré",
+ "musician_qid": "Q256065",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q438518",
-  "reason": "Claude's stage check: database check: The sentence only lists a lineup and does not say that Bathory's works were performed.",
+  "role": "born",
+  "place": "wd:Q912",
+  "reason": "Claude's stage check: database check: The sentence says she was born in Kati, so Mali is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q438518",
+ "matched_to": "Q912",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "born",
    "names_as_read": [
-    "Nocturno Culto"
+    "Mali"
    ],
-   "matched_label": "Nocturno Culto",
+   "matched_label": "Mali",
    "how": "link",
-   "dates": [
-    "August 2004"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388243734",
-     "n": 59,
-     "sentence": "The lineup included Abbath (Immortal), Apollyon (Aura Noir), Faust and Samoth (Emperor and Zyklon), Gaahl (Gorgoroth), Grutle Kjellson and Ivar Bjørnson (Enslaved), Nocturno Culto (Darkthrone) and Satyr (Satyricon).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239983498",
+     "n": 4,
+     "sentence": "Elle est née le à Kati, dans la banlieue de Bamako, au Mali.",
      "status": "settled"
     }
    ]

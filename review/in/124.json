@@ -1,32 +1,76 @@
 {
- "key": "Q80510|fact|performed|wd:Q19614678|",
- "musician": "Alla Pugacheva",
- "musician_qid": "Q80510",
+ "key": "Q130311|fact|performed|wd:Q147127|",
+ "musician": "George Michael",
+ "musician_qid": "Q130311",
  "mark": {
   "role": "performed",
-  "place": "wd:Q19614678",
-  "reason": "Claude's stage check: database check: The sentence means the palace in Tyumen, but the item is in Türkmenbaşy, Turkmenistan.",
+  "place": "wd:Q147127",
+  "reason": "Claude's stage check: database check: The sentences name several London venues but never Kingsbury.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q19614678",
+ "matched_to": "Q147127",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Дворец нефтяников"
+    "London",
+    "Londres"
    ],
-   "matched_label": "Oil Workers' Palace of Culture",
-   "how": "searched",
+   "matched_label": "Kingsbury",
+   "how": "correction",
    "dates": [
-    "1968"
+    "2012",
+    "13 July 1985",
+    "23 March 1991",
+    "2005",
+    "9 June 2007",
+    "17 October 2012",
+    "September 1984",
+    "2006",
+    "1988"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626916",
-     "n": 62,
-     "sentence": "В начале 1968 года певица участвовала в концертах на Ямале, затем выступила в Тюмени на открытии Дворца нефтяников, исполняла «Король, цветочница и шут» (музыка В.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
+     "n": 14,
+     "sentence": "He performed his final concert at London's Earls Court in 2012.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
+     "n": 50,
+     "sentence": "Michael sang \"Don't Let the Sun Go Down on Me\", a 1974 song by Elton John, with John at Live Aid at Wembley Stadium in London on 13 July 1985.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
+     "n": 138,
+     "sentence": "A live recording of \"Don't Let the Sun Go Down on Me\", performed by Michael and Elton John as a duet during Michael's concert at London's Wembley Arena on 23 March 1991, was released as a single at the end of 1991, and reached No. 1 in both the UK and US.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
+     "n": 180,
+     "sentence": "Michael performed a concert at Three Mills Studios, London, for MTV Unplugged.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
+     "n": 228,
+     "sentence": "During the 2005 Live 8 concert at Hyde Park, London, Michael joined Paul McCartney on stage, harmonising on The Beatles classic \"Drive My Car\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
+     "n": 234,
+     "sentence": "On 9 June 2007, Michael became the first artist to perform live at the newly renovated Wembley Stadium in London.",
      "status": "settled"
     }
    ]

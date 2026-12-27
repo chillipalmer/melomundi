@@ -1,30 +1,30 @@
 {
- "key": "Q3324896|link|member_of|wd:Q6682805",
- "musician": "Bienvenido Granda",
- "musician_qid": "Q3324896",
+ "key": "Q26876|link|influenced_by|wd:Q81637",
+ "musician": "Taylor Swift",
+ "musician_qid": "Q26876",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q6682805",
-  "reason": "Claude's stage check: database check: The sentence means the Cuban orchestra Hermanos Castro, but the item is a singing quartet from Mexico City.",
+  "type": "influenced_by",
+  "artist": "wd:Q81637",
+  "reason": "Claude's stage check: database check: The sentence names Emmylou Harris, but the item is Calvin Harris.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6682805",
+ "matched_to": "Q81637",
  "facts": [
   {
-   "role": "member_of",
+   "role": "influenced_by",
    "names_as_read": [
-    "Los Hermanos Castro"
+    "Emmylou Harris"
    ],
-   "matched_label": "Los Hermanos Castro",
-   "how": "searched",
+   "matched_label": "Calvin Harris",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173300247",
-     "n": 3,
-     "sentence": "Desde pequeño mostró aptitud hacia el canto y desde su juventud fue vocalista de afamadas orquestas como la Riverside, Los Hermanos Castro, El Conjunto Caney y con el famoso Septeto Nacional, la agrupación de Ignacio Piñeiro.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393188606",
+     "n": 231,
+     "sentence": "She credited songs by the Dixie Chicks, Jeannie C. Riley, and Kenny Chesney with influencing her approach to narrative songwriting, and listed Paul McCartney, Bruce Springsteen, Emmylou Harris, and Kris Kristofferson as career role models for their consistent and evolving songwriting.",
      "status": "settled"
     }
    ]

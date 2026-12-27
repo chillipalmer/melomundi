@@ -1,30 +1,46 @@
 {
- "key": "Q36153|fact|performed|wd:Q7588848|",
- "musician": "Beyoncé",
- "musician_qid": "Q36153",
+ "key": "Q1515351|link|collaborated|wd:Q2143368",
+ "musician": "Tamikrest",
+ "musician_qid": "Q1515351",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7588848",
-  "reason": "Claude's stage check: database check: The item is a church in Davenport, Iowa, not the church where Beyoncé sang in the choir.",
+  "type": "collaborated",
+  "artist": "wd:Q2143368",
+  "reason": "Claude's stage check: database check: The producer was Chris Eckman himself, not his band The Walkabouts.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7588848",
+ "matched_to": "Q2143368",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "St. John's United Methodist Church"
+    "Chris Eckman"
    ],
-   "matched_label": "St. John's United Methodist Church",
+   "matched_label": "The Walkabouts",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "October 2010"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392666917",
-     "n": 29,
-     "sentence": "Beyoncé was also a member of the choir at St. John's United Methodist Church, where she sang her first solo and was a soloist for two years.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
+     "n": 17,
+     "sentence": "Chris Eckman, a member of Dirtmusic and The Walkabouts, produced \"Adagh,\" Tamikrest's debut album.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
+     "n": 19,
+     "sentence": "In October 2010, Chris Eckman also produced Tamikrest's second album, \"Toumastin,\" which was released in April 2011.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240656737",
+     "n": 22,
+     "sentence": "C'est lors de ces sessions musicales que le premier album de Tamikrest Adagh voit le jour, produit par Chris Eckman (membre de Dirtmusic et des Walkabouts).",
      "status": "settled"
     }
    ]

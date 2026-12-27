@@ -1,32 +1,55 @@
 {
- "key": "Q34584|link|performed_work_by|wd:Q434724",
- "musician": "Anastacia",
- "musician_qid": "Q34584",
+ "key": "Q735736|link|teacher_of|wd:Q16638791",
+ "musician": "Koffi Olomide",
+ "musician_qid": "Q735736",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q434724",
-  "reason": "Claude's stage check: database check: \"Get Here\" was written by Brenda Russell; Oleta Adams only recorded it.",
+  "type": "teacher_of",
+  "artist": "wd:Q16638791",
+  "reason": "Claude's stage check: database check: The sentence only lists him among those who left; no teaching is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q434724",
+ "matched_to": "Q16638791",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Oleta Adams"
+    "Bouro Mpela"
    ],
-   "matched_label": "Oleta Adams",
+   "matched_label": "Geco Bourro Mpela",
    "how": "link",
-   "dates": [
-    "1992"
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 105,
+     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
+     "n": 119,
+     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Bouro Mpela"
    ],
+   "matched_label": "Geco Bourro Mpela",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388523977",
-     "n": 35,
-     "sentence": "In 1992, she gained further recognition when she appeared on D. L. Hughley's show, performing Get Here by Oleta Adams.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
+     "n": 24,
+     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,39 @@
 {
- "key": "Q332032|fact|performed|wd:Q641|",
- "musician": "Alice Cooper",
- "musician_qid": "Q332032",
+ "key": "Q465877|fact|performed|wd:Q3368397|",
+ "musician": "Elis Regina",
+ "musician_qid": "Q465877",
  "mark": {
   "role": "performed",
-  "place": "wd:Q641",
-  "reason": "Claude's stage check: database check: The sentence means Venice, Los Angeles, but the item is Venice, Italy.",
+  "place": "wd:Q3368397",
+  "reason": "Claude's stage check: database check: The sentences place her singing in Porto Alegre and never mention Passo d'Areia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q641",
+ "matched_to": "Q3368397",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Venice"
+    "Porto Alegre"
    ],
-   "matched_label": "Venice",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Passo d'Areia",
+   "how": "correction",
+   "dates": [
+    "1962"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393090409",
-     "n": 42,
-     "sentence": "One night after an unsuccessful gig at the Cheetah club in Venice, Los Angeles, where the band emptied the entire room of patrons after playing just ten minutes, they were approached and enlisted by music manager Shep Gordon, who saw the band's negative impact that night as a force that could be turned in a more productive direction.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391232851",
+     "n": 6,
+     "sentence": "Elis Regina was born in Porto Alegre, where she began her career as a singer at an early age on the children's radio show Clube de Guri.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
+     "n": 41,
+     "sentence": "Além da sua atuação profissional em rádio - e na TV Gaúcha a partir de 1962 - Elis Regina também cantava em boates atuando como \"crooner\" nos chamados \"conjuntos melódicos\" de Porto Alegre, como o de Norberto Baldauf e o Flamboyant.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,37 @@
 {
- "key": "Q603123|fact|lived|wd:Q5396586|",
- "musician": "Antonio Mairena",
- "musician_qid": "Q603123",
+ "key": "Q2762597|link|has_member|wd:Q160451",
+ "musician": "Mahaleo",
+ "musician_qid": "Q2762597",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q5396586",
-  "reason": "Claude's stage check: database check: His house was on the square in Mairena del Alcor, but the item is a square in Isla Cristina.",
+  "type": "has_member",
+  "artist": "wd:Q160451",
+  "reason": "Claude's stage check: database check: Nono is Andrianabela Rakotobe of Mahaleo, not the Italian composer Luigi Nono.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5396586",
+ "matched_to": "Q160451",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "plaza de las Flores"
+    "Nono"
    ],
-   "matched_label": "Plaza de las Flores",
+   "matched_label": "Luigi Nono",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174694763",
-     "n": 4,
-     "sentence": "Su casa estaba en la plaza de las Flores, en el centro de Mairena del Alcor.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
+     "n": 19,
+     "sentence": "Many of the band members grew up together: Dama, Dadah and Bekoto were playmates and attended the same primary school; during their secondary school studies, Dadah's older brother Nono likewise became a close friend of Raoul, the older brother of Dama.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
+     "n": 92,
+     "sentence": "Members Fafah (Famantanantsoa Andriamihaingo Rajaonarison) and Dadah (Andrianabelina Rakotobe) also played guitar and sang; Nono (Andrianabela Rakotobe) played bass, acoustic guitar and sang a little bit.",
      "status": "settled"
     }
    ]

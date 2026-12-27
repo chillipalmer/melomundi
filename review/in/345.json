@@ -1,32 +1,32 @@
 {
- "key": "Q332953|fact|performed|wd:Q23082|",
- "musician": "Bert Jansch",
- "musician_qid": "Q332953",
+ "key": "Q483203|fact|performed|wd:Q30|",
+ "musician": "Sting",
+ "musician_qid": "Q483203",
  "mark": {
   "role": "performed",
-  "place": "wd:Q23082",
-  "reason": "Claude's stage check: database check: The sentence means Durham, North Carolina, but the item is County Durham in England.",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: The sentence is about founding the Rainforest Foundation and states no US performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q23082",
+ "matched_to": "Q30",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Durham"
+    "US"
    ],
-   "matched_label": "County Durham",
+   "matched_label": "United States",
    "how": "searched",
    "dates": [
-    "15 April"
+    "June 1986"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389381097",
-     "n": 115,
-     "sentence": "Jansch again opened for Young's 2011 tour, beginning on 15 April in Durham, North Carolina, and having a final solo performance in Chicago on 7 May.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392018171",
+     "n": 223,
+     "sentence": "With his wife, Trudie Styler, and Raoni Metuktire, a Kayapo Indian leader in Brazil, Sting founded the Rainforest Foundation Fund to help save the rainforests and protect indigenous peoples there.",
      "status": "settled"
     }
    ]

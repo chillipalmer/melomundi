@@ -1,32 +1,33 @@
 {
- "key": "Q589846|link|collaborated|wd:Q317427",
- "musician": "Beenie Man",
- "musician_qid": "Q589846",
+ "key": "Q457447|fact|born|wd:Q1009|",
+ "musician": "Sally Nyolo",
+ "musician_qid": "Q457447",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q317427",
-  "reason": "Claude's stage check: database check: Donovan here is a producer on a Jamaican single, not the Scottish singer Donovan.",
+  "role": "born",
+  "place": "wd:Q1009",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Lekié region, but the fact says only Cameroon.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q317427",
+ "matched_to": "Q1009",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Donovan"
+    "Cameroon",
+    "Cameroun"
    ],
-   "matched_label": "Donovan",
-   "how": "searched",
+   "matched_label": "Cameroon",
+   "how": "link",
    "dates": [
-    "1993"
+    "1965"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390274899",
-     "n": 14,
-     "sentence": "Beenie Man had his first number one single in Jamaica in 1993 with \"Matie\" (Produced by Ephraim Barrett, Donovan and Dave Mills on the Shelly Power Records label) and he won the DJ of the Year Award the same year, the first of eight consecutive awards.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390138546",
+     "n": 2,
+     "sentence": "Born in the Lekié region of Cameroon in 1965, Sally Nyolo left her homeland at the age of 13 to settle in Paris where she has lived since.",
      "status": "settled"
     }
    ]

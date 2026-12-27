@@ -1,68 +1,32 @@
 {
- "key": "Q505476|link|work_performed_by|wd:Q8298",
- "musician": "Avicii",
- "musician_qid": "Q505476",
+ "key": "Q736274|fact|performed|wd:Q9005|",
+ "musician": "Papa Wemba",
+ "musician_qid": "Q736274",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q8298",
-  "reason": "Claude's stage check: database check: Guetta headlined a tribute concert; the sentence does not say he performed a work by Avicii.",
+  "role": "performed",
+  "place": "wd:Q9005",
+  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q8298",
+ "matched_to": "Q9005",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "David Guetta"
+    "Bruxelles"
    ],
-   "matched_label": "David Guetta",
-   "how": "link",
-   "dates": [
-    "2012",
-    "February 2012",
-    "June 2014"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388957627",
-     "n": 16,
-     "sentence": "He was nominated for a Grammy for his work on \"Sunshine\" with David Guetta in 2012 and \"Levels\" in 2013.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388957627",
-     "n": 37,
-     "sentence": "Avicii's collaboration track \"Sunshine\" with David Guetta was nominated for a Grammy Award for Best Dance Recording in February 2012 but lost to \"Scary Monsters And Nice Sprites\" by Skrillex.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388957627",
-     "n": 81,
-     "sentence": "\"Lovers on the Sun\", a track Avicii co-produced with David Guetta, was released in June 2014.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "David Guetta"
-   ],
-   "matched_label": "David Guetta",
+   "matched_label": "Brussels metropolitan area",
    "how": "searched",
    "dates": [
-    "December 2019"
+    "1999"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388957627",
-     "n": 262,
-     "sentence": "In December 2019, a sold-out tribute concert was held in Stockholm featuring David Guetta, Kygo, Dimitri Vegas & Like Mike, Nicky Romero, and Laidback Luke headlining, along with vocalists with whom Avicii had worked, playing alongside a 30-piece orchestra, fulfilling one of Avicii's dreams for his music in a live setting.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241658348",
+     "n": 32,
+     "sentence": "En 1999, il se produit au Forest National de Bruxelles.",
      "status": "settled"
     }
    ]

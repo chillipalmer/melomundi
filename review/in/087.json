@@ -1,32 +1,32 @@
 {
- "key": "Q5557433|fact|performed|wd:Q930795|",
- "musician": "Alfredo Gobbi",
- "musician_qid": "Q5557433",
+ "key": "Q310539|fact|performed|wd:Q159232|",
+ "musician": "Don Omar",
+ "musician_qid": "Q310539",
  "mark": {
   "role": "performed",
-  "place": "wd:Q930795",
-  "reason": "Claude's stage check: database check: The sentence means the Sans Souci cabaret on Avenida Corrientes in Buenos Aires, not the palace in Haiti.",
+  "place": "wd:Q159232",
+  "reason": "Claude's stage check: database check: The Tahuichi Aguilera stadium is in Santa Cruz, Bolivia, but the item is Santa Cruz, California.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q930795",
+ "matched_to": "Q159232",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Sans Souci"
+    "Santa Cruz"
    ],
-   "matched_label": "Sans-Souci Palace",
+   "matched_label": "Santa Cruz",
    "how": "searched",
    "dates": [
-    "1942"
+    "2007"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169584097",
-     "n": 14,
-     "sentence": "En 1942, formó su primera orquesta, que debutó en el cabaré Sans Souci de la avenida Corrientes.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425672",
+     "n": 76,
+     "sentence": "Omar was allowed to leave the country in order to comply with a previously scheduled appearance in Buenos Aires on Argentine television and returned the next day to hold his concert in Santa Cruz's Tahuichi Aguilera football stadium.",
      "status": "settled"
     }
    ]

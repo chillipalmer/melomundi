@@ -1,30 +1,32 @@
 {
- "key": "Q119590|link|played_with|wd:Q1479436",
- "musician": "Aquarium",
- "musician_qid": "Q119590",
+ "key": "Q1229856|fact|performed|wd:Q3448550|",
+ "musician": "Marie-Louise Damien",
+ "musician_qid": "Q1229856",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1479436",
-  "reason": "Claude's stage check: database check: The group Za meant here made music with Aquarium and is not the Japanese metal band Onmyo-Za.",
+  "role": "performed",
+  "place": "wd:Q3448550",
+  "reason": "Claude's stage check: database check: The sentence says she performed at the Olympia in Paris, not in rue Jeanne-d'Arc.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1479436",
+ "matched_to": "Q3448550",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Za"
+    "Paris"
    ],
-   "matched_label": "Onmyo-Za",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "rue Jeanne-d'Arc",
+   "how": "correction",
+   "dates": [
+    "1954"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156667627",
-     "n": 45,
-     "sentence": "Например, совместное музицирование с группой Za (даже включённое в их диск „Победа За“)».",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 61,
+     "sentence": "Elle modernise son répertoire avec des titres de jeunes auteurs et remonte sur les planches à Paris en 1954 à l’Olympia, avec en première partie Jacques Brel, alors débutant, puis Marie Dubas.",
      "status": "settled"
     }
    ]

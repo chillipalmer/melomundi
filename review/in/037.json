@@ -1,30 +1,70 @@
 {
- "key": "Q4703640|fact|studied|wd:Q7726772|",
- "musician": "Al Caiola",
- "musician_qid": "Q4703640",
+ "key": "Q47670|link|played_with|wd:Q272012",
+ "musician": "Black Sabbath",
+ "musician_qid": "Q47670",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7726772",
-  "reason": "Claude's stage check: database check: The New Jersey College of Music is not The College of New Jersey in Ewing.",
+  "type": "played_with",
+  "artist": "wd:Q272012",
+  "reason": "Claude's stage check: database check: Van Halen were only the opening act, and the sentence means the band rather than Eddie Van Halen.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7726772",
+ "matched_to": "Q272012",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "New Jersey College of Music"
+    "Eddie Van Halen"
    ],
-   "matched_label": "The College of New Jersey",
-   "how": "searched",
+   "matched_label": "Eddie Van Halen",
+   "how": "correction",
+   "dates": [
+    "1994"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 388,
+     "sentence": "The album just missed the Top 40 in the UK reaching number 41, and also reached 122 on the Billboard 200 in the US Cross Purposes contained the song \"Evil Eye\", which was co-written by Van Halen guitarist Eddie Van Halen, although uncredited because of record label restrictions.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Van Halen"
+   ],
+   "matched_label": "Eddie Van Halen",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362549806",
-     "n": 11,
-     "sentence": "After returning from military service during World War II, Caiola pursued formal musical studies at the New Jersey College of Music.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 590,
+     "sentence": "Black Sabbath have influenced many acts including Judas Priest, Iron Maiden, Diamond Head, Slayer, Metallica, Korn, Black Flag, Mayhem, Venom, Guns N' Roses, Body Count, Alice in Chains, Anthrax, Disturbed, Death, Bathory, Opeth, Pantera, Megadeth, Sepultura, the Smashing Pumpkins, Slipknot, Foo Fighters, Testament, Fear Factory, Candlemass, Godsmack, Corrosion of Conformity, and Van Halen.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Van Halen"
+   ],
+   "matched_label": "Eddie Van Halen",
+   "how": "correction",
+   "dates": [
+    "May 1978"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
+     "n": 181,
+     "sentence": "Touring in support of Never Say Die! began in May 1978 with openers Van Halen.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,37 @@
 {
- "key": "Q705530|fact|based|wd:Q90|",
- "musician": "Art Ensemble of Chicago",
- "musician_qid": "Q705530",
+ "key": "Q20422518|link|collaborated|wd:Q85874000",
+ "musician": "Mohammed al Amin",
+ "musician_qid": "Q20422518",
  "mark": {
-  "role": "based",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says only that the group traveled to Paris, not that it was based there.",
+  "type": "collaborated",
+  "artist": "wd:Q85874000",
+  "reason": "Claude's stage check: database check: The lyricist is Fadlallah Mohamed, but the item is a university teacher named Fadlallah Ahmed Abdullah.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q85874000",
  "facts": [
   {
-   "role": "based",
+   "role": "collaborated",
    "names_as_read": [
-    "Paris"
+    "فضل الله محمد"
    ],
-   "matched_label": "Paris",
-   "how": "searched",
+   "matched_label": "فضل الله أحمد عبد الله",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085435",
-     "n": 20,
-     "sentence": "After a farewell concert at the Unitarian Church in Evanston, Illinois, in fall, 1968, the remaining group traveled to Paris.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77702970",
+     "n": 13,
+     "sentence": "يعتبر محمد الأمين أول من تغنى ل ثورة أكتوبر، فبعد شهر واحد فقط من الثورة لحن نشيد للأستاذ فضل الله محمد الذي كتبه داخل السجن الحربي اثناء اعتقاله قبل انهاء الحكم العسكري لعبود.",
+     "status": "settled"
+    },
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77702970",
+     "n": 33,
+     "sentence": "# فضل الله محمد، وقد شكل معه ثنائيا رائعا فغنى له: الجريدة، أربعه سنين، الحب والظروف، الموعد، زاد الشجون، طريق الماضي.",
      "status": "settled"
     }
    ]

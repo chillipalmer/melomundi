@@ -1,39 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q318755",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q950309|link|has_member|wd:Q313013",
+ "musician": "The B-52's",
+ "musician_qid": "Q950309",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q318755",
-  "reason": "Claude's stage check: database check: The sentences given do not mention Talib Kweli.",
+  "type": "has_member",
+  "artist": "wd:Q313013",
+  "reason": "Claude's stage check: database check: Wilson is Cindy Wilson of the B-52's, not Brian Wilson of the Beach Boys.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q318755",
+ "matched_to": "Q313013",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Talib Kweli"
+    "Wilson"
    ],
-   "matched_label": "Talib Kweli",
+   "matched_label": "Brian Wilson",
    "how": "searched",
    "dates": [
-    "2018"
+    "1996"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 106,
-     "sentence": "*\"Love It\"; No. 61 R&B",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 162,
-     "sentence": "*Nottz on \"Right Here\" from You Need This Music",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392973731",
+     "n": 86,
+     "sentence": "Wilson rejoined the B-52s the same year.",
      "status": "settled"
     }
    ]

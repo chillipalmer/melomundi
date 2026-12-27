@@ -1,30 +1,41 @@
 {
- "key": "Q2837199|link|set_text_by|wd:Q512",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q1355682|fact|born|wd:Q492528|",
+ "musician": "Eugénio Tavares",
+ "musician_qid": "Q1355682",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q512",
-  "reason": "Claude's stage check: database check: The sentence is only a release title and does not mention Vysotsky or a text of his.",
+  "role": "born",
+  "place": "wd:Q492528",
+  "reason": "Claude's stage check: database check: The Portuguese sentence gives the town Vila Nova Sintra as the birthplace, but the fact says only the island.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q512",
+ "matched_to": "Q492528",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "born",
    "names_as_read": [
-    "Владимир Высоцкий"
+    "Brava",
+    "Ilha Brava"
    ],
-   "matched_label": "Vladimir Vysotsky",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Brava",
+   "how": "link",
+   "dates": [
+    "18 October 1867",
+    "18 de outubro de 1867"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 266,
-     "sentence": "Мир сказак» (1 песня)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358186211",
+     "n": 0,
+     "sentence": "Eugénio de Paula Tavares (born 18 October 1867 in the island of Brava; died 1 June 1930 in Vila Nova Sintra) was a Cape Verdean poet.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=55393640",
+     "n": 0,
+     "sentence": "Eugénio de Paula Tavares (Vila Nova Sintra, Ilha Brava, 18 de outubro de 1867 — Vila Nova Sintra, 1 de junho de 1930), foi um jornalista, escritor e poeta cabo-verdiano.",
      "status": "settled"
     }
    ]

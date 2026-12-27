@@ -1,30 +1,32 @@
 {
- "key": "Q1431969|fact|lived|wd:Q81997|",
- "musician": "Albert Préjean",
- "musician_qid": "Q1431969",
+ "key": "Q17305712|link|related|wd:Q108489502",
+ "musician": "Burna Boy",
+ "musician_qid": "Q17305712",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q81997",
-  "reason": "Claude's stage check: database check: The Boulogne meant is Boulogne-Billancourt (rue de la Tourelle), not Boulogne-sur-Mer.",
+  "type": "related",
+  "artist": "wd:Q108489502",
+  "reason": "Claude's stage check: database check: The sentence reports only rumours of a relationship, not a spouse or partner.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q81997",
+ "matched_to": "Q108489502",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Boulogne"
+    "Chloe Bailey"
    ],
-   "matched_label": "Boulogne-sur-Mer",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Chloe Bailey",
+   "how": "link",
+   "dates": [
+    "7 February 2025"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241799850",
-     "n": 18,
-     "sentence": "[[Fichier:Pabst Prejean 1931.jpg|vignette|redresse|gauche|Albert Préjean et le réalisateur Georg Wilhelm Pabst sur le tournage de L'Opéra de quat'sous (1931).]] [[Fichier:34 rue de la Tourelle Boulogne-Billancourt.jpg|vignette|redresse|gauche|Hôtel particulier édifié par Albert Préjean à Boulogne, rue de la Tourelle.]]",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393173981",
+     "n": 124,
+     "sentence": "In December 2024, rumours about Burna Boy’s relationship with American R&B singer Chloe Bailey surfaced after she spent time with him during Lagos' Detty December celebrations.",
      "status": "settled"
     }
    ]

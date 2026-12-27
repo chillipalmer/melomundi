@@ -1,30 +1,56 @@
 {
- "key": "Q2837199|link|has_member|wd:Q19907758",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q182725|link|performed_work_by|wd:Q726315",
+ "musician": "Etta James",
+ "musician_qid": "Q182725",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q19907758",
-  "reason": "Claude's stage check: database check: The sentence means a rock saxophonist, but the item is a Soviet actor who died in 1939.",
+  "type": "performed_work_by",
+  "artist": "wd:Q726315",
+  "reason": "Claude's stage check: database check: One sentence says only that Otis wanted the song recorded, and the other concerns Otis Redding, not Johnny Otis.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q19907758",
+ "matched_to": "Q726315",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Борис Борисов"
+    "Otis",
+    "Otis Redding"
    ],
-   "matched_label": "Boris Borisov",
-   "how": "searched",
+   "matched_label": "Johnny Otis",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 15,
-     "sentence": "Затем Задерий взял в группу саксофониста Бориса Борисова, что задело Петра Самойлова, который в своё время не принял Борисова в «Золотое время».",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388780024",
+     "n": 30,
+     "sentence": "Another story was that Otis spotted the Creolettes performing at a Los Angeles nightclub and sought for them to record his \"answer song\" to Hank Ballard's \"Work with Me, Annie\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388780024",
+     "n": 67,
+     "sentence": "An album of the same name was also released that year and included James' take on Otis Redding's \"Security\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Otis"
+   ],
+   "matched_label": "Johnny Otis",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388780024",
+     "n": 31,
+     "sentence": "Otis took the Creolettes under his wing and helped them sign to Modern Records, at which point they changed their name to Peaches.",
      "status": "settled"
     }
    ]

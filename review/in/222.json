@@ -1,30 +1,58 @@
 {
- "key": "Q152293|fact|lived|wd:Q16371354|",
- "musician": "Aram Khachaturian",
- "musician_qid": "Q152293",
+ "key": "Q1229856|fact|recorded|wd:Q3448550|",
+ "musician": "Marie-Louise Damien",
+ "musician_qid": "Q1229856",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q16371354",
-  "reason": "Claude's stage check: database check: The sentence means the Kojori suburb of Tbilisi (Q13637001), but the item is another settlement farther east.",
+  "role": "recorded",
+  "place": "wd:Q3448550",
+  "reason": "Claude's stage check: database check: The sentences only say recorded for radio in Paris; none names rue Jeanne-d'Arc.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16371354",
+ "matched_to": "Q3448550",
  "facts": [
   {
-   "role": "lived",
+   "role": "recorded",
    "names_as_read": [
-    "Կոջորի"
+    "Paris"
    ],
-   "matched_label": "Kojori",
-   "how": "searched",
+   "matched_label": "rue Jeanne-d'Arc",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "hy",
-     "url": "https://hy.wikipedia.org/w/index.php?oldid=11048775",
-     "n": 6,
-     "sentence": "Կազմարար Եղիայի ընտանիքը ապրում էր Թիֆլիսի Կոջորի արվարձանում։ Գեղարվեստական ավանդույթներով հարուստ այդ հինավուրց քաղաքում ստացած երաժշտական տպավորությունները լրացվում էին տանը՝ քաղցրահնչուն մեղեդիներով։ Արամի եղբայրները նույնպես շնորհալի էին։ Սուրեն Խաչատրյանը Մոսկվայում թատերական մեծ գործիչ դարձավ, Լևոնը լավ բարիտոն էր և հայտնի երգիչ դարձավ, Վաղինակը հաճախ էր հանդես գալիս սիրողական ներկայացումներում։ Նրանց զավակները նույնպես իրենց նվիրաբերեցին արվեստին։ Սուրենի որդին՝ Կարեն Խաչատրյանը անվանի կոմպոզիտոր է եղել Մոսկվայում, Վաղինակի դուստր Լեյլա Խաչատրյանը դերասանուհի է Երևանի Ռուսական թատրոնում, Լևոնի որդի Էմին Խաչատրյանը նշանավոր դիրիժոր էր։ Ապագա կոմպոզիտորը նախ ուսանում է Ա.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 105,
+     "sentence": "* La Femme à la rose (enregistrée pour la radio à Paris le )",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 107,
+     "sentence": "* Damia « Je veux entrer dans tous les bars » enregistré pour la radio à Paris le avec accompagnement de piano",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 108,
+     "sentence": "* Damia « Tu ne sauras jamais » enregistrée le à Paris pour la radio.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 111,
+     "sentence": "* Damia raconte et chante sa chanson « La Chaîne » avec piano enregistré pour la radio le à Paris",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
+     "n": 112,
+     "sentence": "* Damia « Les Goélands » enregistré à la radio à Paris le",
      "status": "settled"
     }
    ]

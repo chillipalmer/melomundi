@@ -1,32 +1,48 @@
 {
- "key": "Q80510|fact|studied|wd:Q4525182|",
- "musician": "Alla Pugacheva",
- "musician_qid": "Q80510",
+ "key": "Q366584|link|influenced_by|wd:Q101050912",
+ "musician": "George Strait",
+ "musician_qid": "Q366584",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q4525182",
-  "reason": "Claude's stage check: database check: The sentence means a Moscow music school, but the item is a school in Murmansk.",
+  "type": "influenced_by",
+  "artist": "wd:Q101050912",
+  "reason": "Claude's stage check: database check: The sentence names the singer Bob Wills, but the item is his band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4525182",
+ "matched_to": "Q101050912",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Музыкальная школа № 31"
+    "Bob Wills"
    ],
-   "matched_label": "School No 31 (Murmansk)",
-   "how": "searched",
-   "dates": [
-    "1956"
-   ],
+   "matched_label": "Bob Wills & His Texas Playboys",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626916",
-     "n": 40,
-     "sentence": "В 1956 году, в возрасте 7 лет, родители отдали дочь в музыкальную школу № 31 при музыкальном училище имени М.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
+     "n": 31,
+     "sentence": "His musical preference soon turned to country with singers Hank Thompson, Lefty Frizzell, Merle Haggard, George Jones, Bob Wills, Hank Williams, and Frank Sinatra influencing his style.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Texas Playboys"
+   ],
+   "matched_label": "Bob Wills & His Texas Playboys",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
+     "n": 46,
+     "sentence": "They gained a regional following and opened for national acts such as the Texas Playboys and Asleep at the Wheel.",
      "status": "settled"
     }
    ]

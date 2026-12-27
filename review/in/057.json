@@ -1,32 +1,30 @@
 {
- "key": "Q2890515|link|collaborated|wd:Q300479",
- "musician": "Alejo Durán",
- "musician_qid": "Q2890515",
+ "key": "Q103759|fact|performed|wd:Q5017262|",
+ "musician": "Cesária Évora",
+ "musician_qid": "Q103759",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q300479",
-  "reason": "Claude's stage check: database check: Martínez is a vallenato musician, not the American actor A Martinez.",
+  "role": "performed",
+  "place": "wd:Q5017262",
+  "reason": "Claude's stage check: database check: The Café Royal is in Mindelo, Cape Verde, not the London hotel.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q300479",
+ "matched_to": "Q5017262",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Martínez"
+    "Café Royal"
    ],
-   "matched_label": "A Martinez",
+   "matched_label": "Hotel Café Royal",
    "how": "searched",
-   "dates": [
-    "1969"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1359478651",
-     "n": 25,
-     "sentence": "That same year Discos Fuentes released Los Campeones el Festival Vallenato!, a split album between Durán and Martínez.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392146045",
+     "n": 20,
+     "sentence": "She became the headliner for Mindelo's Café Royal before achieving wider success in Cape Verde by performing on Radio Mindelo.",
      "status": "settled"
     }
    ]

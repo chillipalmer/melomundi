@@ -1,32 +1,32 @@
 {
- "key": "Q133405|fact|performed|wd:Q698140|",
- "musician": "Bee Gees",
- "musician_qid": "Q133405",
+ "key": "Q974970|fact|recorded|wd:Q984385|",
+ "musician": "Ruben Rada",
+ "musician_qid": "Q974970",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q698140",
-  "reason": "Claude's stage check: database check: The sentence means the Stadthalle in Braunschweig, not the Wiener Stadthalle.",
+  "role": "recorded",
+  "place": "wd:Q984385",
+  "reason": "Claude's stage check: database check: The sentence says the record was made in Montevideo and never names the Palermo neighbourhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q698140",
+ "matched_to": "Q984385",
  "facts": [
   {
-   "role": "performed",
+   "role": "recorded",
    "names_as_read": [
-    "Stadthalle"
+    "Montevideo"
    ],
-   "matched_label": "Wiener Stadthalle",
-   "how": "searched",
+   "matched_label": "Palermo",
+   "how": "correction",
    "dates": [
-    "1968"
+    "mediados de los '70"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 87,
-     "sentence": "As Robin's partner Molly Hullis recalls: \"Germans were wilder than the fans in England at the heights of Beatlemania.\" The tour schedule took them to 11 venues in as many days with 18 concerts played, finishing with a brace of shows at the Stadthalle, Braunschweig.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
+     "n": 42,
+     "sentence": "Después de Totem, a mediados de los '70, grabó dos discos reconocidos por la crítica: Ruben Rada y Conjunto S.O.S. en Buenos Aires y Radeces en Montevideo, además de participar como invitado en el disco Café Concert Vol. 2 de Camerata Punta del Este.",
      "status": "settled"
     }
    ]

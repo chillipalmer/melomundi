@@ -1,84 +1,32 @@
 {
- "key": "Q44333953|link|collaborated|wd:Q2504700",
- "musician": "Bad Bunny",
- "musician_qid": "Q44333953",
+ "key": "Q2325467|fact|performed|wd:Q7296|",
+ "musician": "Pépé Kallé",
+ "musician_qid": "Q2325467",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2504700",
-  "reason": "Claude's stage check: database check: The sentences name Yaviah, but the item is Héctor el Father, a different artist.",
+  "role": "performed",
+  "place": "wd:Q7296",
+  "reason": "Claude's stage check: database check: The Kilimanjaro is a club on West 19th Street in New York City, not the mountain.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2504700",
+ "matched_to": "Q7296",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Yaviah"
+    "Kilimanjaro"
    ],
-   "matched_label": "Héctor el Father",
-   "how": "link",
+   "matched_label": "Mount Kilimanjaro",
+   "how": "searched",
    "dates": [
-    "2020"
+    "30 November"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392162156",
-     "n": 52,
-     "sentence": "The album's title is an acronym for \"\" (Spanish for \"I Do What I Want\") and features collaborations with Daddy Yankee, Yaviah, Jowell & Randy, Ñengo Flow, among other artists.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176869301",
-     "n": 84,
-     "sentence": "El título significa «Yo hago lo que me da la gana» y cuenta con colaboraciones con Daddy Yankee, Yaviah, Sech, Jowell & Randy, Ñengo Flow, Mora, Myke Towers, Kendo Kaponi, Arcángel, Duki, Pablo Chill-E y Anuel AA.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Hector El Father"
-   ],
-   "matched_label": "Héctor el Father",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392162156",
-     "n": 123,
-     "sentence": "Throughout the years, Bad Bunny has listed his musical influences with a wide variety of artists from multiple genres such as Héctor Lavoe, El Gran Combo de Puerto Rico, Vico C, Romeo Santos, Aventura, Juan Luis Guerra, Antony Santos, Raulín Rodríguez, El Chaval de la Bachata, Elvis Crespo, Olga Tañón, Ricky Martin, Juan Gabriel, José Feliciano, Ismael Rivera, Frankie Ruiz, La Sonora Ponceña, Roberto Roena, Daddy Yankee, Don Omar, Ivy Queen, Tego Calderón, Wisin & Yandel, Hector El Father, Tito El Bambino, Calle 13, Rubén Blades, Víctor Manuelle, Gilberto Santa Rosa, and Marc Anthony, amongst many others.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Yaviah"
-   ],
-   "matched_label": "Héctor el Father",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392162156",
-     "n": 52,
-     "sentence": "The album's title is an acronym for \"\" (Spanish for \"I Do What I Want\") and features collaborations with Daddy Yankee, Yaviah, Jowell & Randy, Ñengo Flow, among other artists.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176869301",
-     "n": 84,
-     "sentence": "El título significa «Yo hago lo que me da la gana» y cuenta con colaboraciones con Daddy Yankee, Yaviah, Sech, Jowell & Randy, Ñengo Flow, Mora, Myke Towers, Kendo Kaponi, Arcángel, Duki, Pablo Chill-E y Anuel AA.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118630",
+     "n": 99,
+     "sentence": "On 30 November that year, Pépé Kallé and Empire Bakuba performed at the Kilimanjaro \"ethnic club\" on West 19th Street in New York City, where they were scheduled to play for the remainder of the week.",
      "status": "settled"
     }
    ]

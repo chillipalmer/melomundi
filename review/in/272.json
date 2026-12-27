@@ -1,39 +1,30 @@
 {
- "key": "Q19329827|link|collaborated|wd:Q1256129",
- "musician": "AURORA",
- "musician_qid": "Q19329827",
+ "key": "Q217839|fact|lived|wd:Q1028058|",
+ "musician": "Otis Redding",
+ "musician_qid": "Q217839",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1256129",
-  "reason": "Claude's stage check: database check: The name read is the producer Tim Bran, but the item is the band Dreadzone.",
+  "role": "lived",
+  "place": "wd:Q1028058",
+  "reason": "Claude's stage check: database check: The sentence says only a ranch in Georgia and does not name Dawson.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1256129",
+ "matched_to": "Q1028058",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Tim Bran"
+    "Georgia"
    ],
-   "matched_label": "Dreadzone",
-   "how": "searched",
-   "dates": [
-    "2018"
-   ],
+   "matched_label": "Dawson",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390701307",
-     "n": 59,
-     "sentence": "The album, recorded in France earlier that year with producers Askjell, Roy Kerr, and Tim Bran, saw Aurora deeply involved in the production process.",
-     "status": "settled"
-    },
-    {
-     "lang": "no",
-     "url": "https://no.wikipedia.org/w/index.php?oldid=26043192",
-     "n": 46,
-     "sentence": "Albumet, innspilt i Frankrike tidligere det året med produsentene Askjell, Roy Kerr og Tim Bran, hadde Aurora sterkt involvert i produksjonen.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390676270",
+     "n": 86,
+     "sentence": "Redding's success allowed him to buy a ranch in Georgia, which he called the \"Big O Ranch\".",
      "status": "settled"
     }
    ]

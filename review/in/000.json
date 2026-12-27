@@ -1,32 +1,30 @@
 {
- "key": "Q18233|fact|performed|wd:Q17|",
- "musician": "ABBA",
- "musician_qid": "Q18233",
+ "key": "Q4647546|link|member_of|wd:Q7731680",
+ "musician": "A. B. Crentsil",
+ "musician_qid": "Q4647546",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q17",
-  "reason": "Claude's stage check: database check: The sentence only says ABBA travelled to Japan and were greeted at the airport, not that they performed.",
+  "type": "member_of",
+  "artist": "wd:Q7731680",
+  "reason": "Claude's stage check: database check: The sentence means a Ghanaian band, but the item is an Australian group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q17",
+ "matched_to": "Q7731680",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "Japan"
+    "El Dorados"
    ],
-   "matched_label": "Japan",
+   "matched_label": "The El Dorados",
    "how": "searched",
-   "dates": [
-    "March 1980"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391332045",
-     "n": 256,
-     "sentence": "In March 1980, ABBA travelled to Japan, where they were greeted by thousands of fans upon their arrival at Narita International Airport.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360152795",
+     "n": 11,
+     "sentence": "Crentsil has played with the El Dorados, the Sweet Talks – which latter group in the 1970s, under the joint leadership of Crentsil and Smart Nkansah, and were the resident band at The Talk Of The Town Hotel in Tema, with Crentsil as a lead singer and then finally the Ahenfo Band.",
      "status": "settled"
     }
    ]

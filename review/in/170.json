@@ -1,52 +1,30 @@
 {
- "key": "Q155712|link|collaborated|wd:Q356715",
- "musician": "André Previn",
- "musician_qid": "Q155712",
+ "key": "Q16730967|fact|lived|wd:Q3761|",
+ "musician": "Kojo Antwi",
+ "musician_qid": "Q16730967",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q356715",
-  "reason": "Claude's stage check: database check: \"With Benny Carter\" reads as a sideman heading following the album entry, so no shared credit is shown.",
+  "role": "lived",
+  "place": "wd:Q3761",
+  "reason": "Claude's stage check: database check: The sentence says he grew up in Darkuman, so Accra is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q356715",
+ "matched_to": "Q3761",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Benny Carter"
+    "Accra"
    ],
-   "matched_label": "Benny Carter",
+   "matched_label": "Accra",
    "how": "link",
-   "dates": [
-    "1957"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 188,
-     "sentence": "*Swinging Kicks (Verve, 1957) with Benny Carter",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Benny Carter"
-   ],
-   "matched_label": "Benny Carter",
-   "how": "link",
-   "dates": [
-    "1957"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392227798",
-     "n": 188,
-     "sentence": "*Swinging Kicks (Verve, 1957) with Benny Carter",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1349036413",
+     "n": 1,
+     "sentence": "Born with the name Julius Kojo Antwi into a family of 13 siblings, he grew up in Darkuman, a suburb of Accra, Ghana.",
      "status": "settled"
     }
    ]

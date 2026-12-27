@@ -1,32 +1,72 @@
 {
- "key": "Q860283|link|collaborated|wd:Q290550",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q380711|link|played_with|wd:Q30728239",
+ "musician": "Toumani Diabaté",
+ "musician_qid": "Q380711",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q290550",
-  "reason": "Claude's stage check: database check: The sentence credits Shafiq Husayn and does not mention Chrisette Michele.",
+  "type": "played_with",
+  "artist": "wd:Q30728239",
+  "reason": "Claude's stage check: database check: The name read is the musician -M-, but the item is the group Lamomali.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q290550",
+ "matched_to": "Q30728239",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Chrisette Michele"
+    "-M-"
    ],
-   "matched_label": "Chrisette Michele",
-   "how": "searched",
+   "matched_label": "Lamomali",
+   "how": "link",
    "dates": [
-    "2014"
+    "2015"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 155,
-     "sentence": "*Shafiq Husayn on \"Cheeba\" from En' A-Free-Ka (Plug Research)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Lamomali"
+   ],
+   "matched_label": "Lamomali",
+   "how": "link",
+   "dates": [
+    "2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "-M-"
+   ],
+   "matched_label": "Lamomali",
+   "how": "link",
+   "dates": [
+    "2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
      "status": "settled"
     }
    ]

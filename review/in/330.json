@@ -1,30 +1,32 @@
 {
- "key": "Q560505|fact|performed|wd:Q27819074|",
- "musician": "Benny Moré",
- "musician_qid": "Q560505",
+ "key": "Q1295430|fact|performed|wd:Q3776828|",
+ "musician": "Seán Potts",
+ "musician_qid": "Q1295430",
  "mark": {
   "role": "performed",
-  "place": "wd:Q27819074",
-  "reason": "Claude's stage check: database check: The sentence means a Havana dance hall or cabaret, but the item is a mountain range in Mexico.",
+  "place": "wd:Q3776828",
+  "reason": "Claude's stage check: database check: The sentence says only that they played around Dublin and never mentions The Liberties.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q27819074",
+ "matched_to": "Q3776828",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "El Sierra"
+    "Dublin"
    ],
-   "matched_label": "Sierra El Aliso",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "The Liberties",
+   "how": "correction",
+   "dates": [
+    "1950s"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392321575",
-     "n": 71,
-     "sentence": "In Havana, they played at a multitude of dance halls and cabarets such as the Tropicana Club, La Campana, El Sierra, Night and Day, Alí Bar Club, and the Hotel Habana Riviera and Hotel Tryp Habana Libre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337258463",
+     "n": 5,
+     "sentence": "He was great friends with fellow band member and whistle player Paddy Moloney, and they often went around Dublin playing in sessions and gigging during the 1950s.",
      "status": "settled"
     }
    ]

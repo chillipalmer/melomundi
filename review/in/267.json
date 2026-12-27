@@ -1,30 +1,32 @@
 {
- "key": "Q229789|fact|performed|wd:Q828|",
- "musician": "Aurela Gaçe",
- "musician_qid": "Q229789",
+ "key": "Q19886334|fact|recorded|wd:Q84|",
+ "musician": "Orlando Julius",
+ "musician_qid": "Q19886334",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q828",
-  "reason": "Claude's stage check: database check: Amerikë here means the United States, not the Americas as a whole.",
+  "role": "recorded",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says he went to London to collaborate, not that he recorded there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q828",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "performed",
+   "role": "recorded",
    "names_as_read": [
-    "Amerikë"
+    "London"
    ],
-   "matched_label": "Americas",
+   "matched_label": "London",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2014"
+   ],
    "sentences": [
     {
-     "lang": "sq",
-     "url": "https://sq.wikipedia.org/w/index.php?oldid=3001330",
-     "n": 21,
-     "sentence": "Ajo menjëherë fitoi popullaritet në komunitetin shqiptar për shkak të zërit të saj të mrekullueshëm dhe performancave elektrizuese, duke filluar që nga klubet, koncertet në gjithë Amerikën e deri në eventet private.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390622865",
+     "n": 50,
+     "sentence": "He began touring internationally and, in 2014, went to London to collaborate with The Heliocentrics.",
      "status": "settled"
     }
    ]

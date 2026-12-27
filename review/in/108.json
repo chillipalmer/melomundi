@@ -1,30 +1,32 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q127866",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q3061106|fact|studied|wd:Q23703825|",
+ "musician": "Eusèbe Jaojoby",
+ "musician_qid": "Q3061106",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q127866",
-  "reason": "Claude's stage check: database check: The sentence gives only an album title and does not mention Piknik or a work by them.",
+  "role": "studied",
+  "place": "wd:Q23703825",
+  "reason": "Claude's stage check: database check: The institute meant was in East Berlin, not the Nigerian Institute of Journalism.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q127866",
+ "matched_to": "Q23703825",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "studied",
    "names_as_read": [
-    "Пикник"
+    "International Institute of Journalism"
    ],
-   "matched_label": "Piknik",
+   "matched_label": "Nigerian Institute of Journalism",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1982"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 265,
-     "sentence": "* 1994 — «Песни для Тани М.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1349667066",
+     "n": 31,
+     "sentence": "For the next three years Jaojoby spent his days at the national radio and his evenings singing at the Papillon with the exception of a short interlude in 1982 when he was sent to East Berlin to complete an advanced course at the International Institute of Journalism.",
      "status": "settled"
     }
    ]

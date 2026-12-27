@@ -1,30 +1,30 @@
 {
- "key": "Q2837826|link|member_of|wd:Q7754773",
- "musician": "Allauddin Khan",
- "musician_qid": "Q2837826",
+ "key": "Q1151|fact|performed|wd:Q1436962|",
+ "musician": "Hector Berlioz",
+ "musician_qid": "Q1151",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q7754773",
-  "reason": "Claude's stage check: database check: The State Band is an Indian court band, not the Ohio State University Marching Band.",
+  "role": "performed",
+  "place": "wd:Q1436962",
+  "reason": "Claude's stage check: database check: Berlioz had his Messe solennelle performed at Saint-Roch; the sentence does not say he performed himself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7754773",
+ "matched_to": "Q1436962",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "State Band"
+    "Saint-Roch"
    ],
-   "matched_label": "The Ohio State University Marching Band",
-   "how": "searched",
+   "matched_label": "Saint-Roch, Paris",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388865824",
-     "n": 43,
-     "sentence": "Although officially accepted, Allauddin experienced financial hardship and neglect from Wazir Khan for the first three years of his tutelage, during which he sustained himself by playing violin for the State Band under Raja Hussain and furthered his skills by learning under other local master.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
+     "n": 242,
+     "sentence": "Grâce à un emprunt de contracté auprès d'Augustin de Pons et après avoir copié lui-même les parties, Berlioz fit exécuter la nouvelle version de sa Messe solennelle à Saint-Roch le .",
      "status": "settled"
     }
    ]

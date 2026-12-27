@@ -1,32 +1,30 @@
 {
- "key": "Q93349|fact|died|wd:Q990145|",
- "musician": "Bessie Smith",
- "musician_qid": "Q93349",
+ "key": "Q152266|fact|recorded|wd:Q1431156|",
+ "musician": "Susana Baca",
+ "musician_qid": "Q152266",
  "mark": {
-  "role": "died",
-  "place": "wd:Q990145",
-  "reason": "Claude's stage check: database check: The sentence says only that she was taken to hospital and had an arm amputated, not that she died there.",
+  "role": "recorded",
+  "place": "wd:Q1431156",
+  "reason": "Claude's stage check: database check: The sentence says Santa Bárbara, Cañete, so the province alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q990145",
+ "matched_to": "Q1431156",
  "facts": [
   {
-   "role": "died",
+   "role": "recorded",
    "names_as_read": [
-    "Clarksdale"
+    "Cañete"
    ],
-   "matched_label": "Clarksdale",
-   "how": "searched",
-   "dates": [
-    "September 26, 1937"
-   ],
+   "matched_label": "Cañete Province",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391204483",
-     "n": 93,
-     "sentence": "Smith was taken to the G.&nbsp;T. Thomas Afro-American Hospital in Clarksdale, where her right arm was amputated.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176299526",
+     "n": 30,
+     "sentence": "El álbum fue grabado desde su casa en Santa Bárbara, Cañete.",
      "status": "settled"
     }
    ]

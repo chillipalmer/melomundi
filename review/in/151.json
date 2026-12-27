@@ -1,39 +1,30 @@
 {
- "key": "Q214813|fact|performed|wd:Q42735|",
- "musician": "Amália Rodrigues",
- "musician_qid": "Q214813",
+ "key": "Q41942050|fact|performed|wd:Q220|",
+ "musician": "José Ángel Trelles",
+ "musician_qid": "Q41942050",
  "mark": {
   "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The sentences mean the Olympia hall in Paris, but the item is Olympia, Washington.",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: Roma here is a theatre in the Buenos Aires area, not the city of Rome.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q220",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Olympia"
+    "Roma"
    ],
-   "matched_label": "Olympia",
+   "matched_label": "Rome",
    "how": "searched",
-   "dates": [
-    "between 1956 and 1992"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385661792",
-     "n": 24,
-     "sentence": "In France she was almost as popular as in Portugal, and she performed at the prestigious Parisian Olympia hall.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385661792",
-     "n": 29,
-     "sentence": "She performed at Olympia for ten seasons between 1956 and 1992.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176692644",
+     "n": 28,
+     "sentence": "En Argentina se presentó en los teatros El Círculo, Mateo Boz y Fundación Astengo (de la ciudad de Rosario), Santa Fe y Astral, Presidente Alvear, San&nbsp;Martín, Colón, Astros, Coliseo, Roma, entre otros de Buenos Aires.",
      "status": "settled"
     }
    ]

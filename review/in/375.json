@@ -1,30 +1,32 @@
 {
- "key": "Q860283|link|collaborated|wd:Q685595",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q1155641|fact|performed|wd:Q50839811|",
+ "musician": "Tsunku",
+ "musician_qid": "Q1155641",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q685595",
-  "reason": "Claude's stage check: database check: The sentence is about Daedelus and does not mention De La Soul.",
+  "role": "performed",
+  "place": "wd:Q50839811",
+  "reason": "Claude's stage check: database check: The sentence only names the venue of an event and does not say that Tsunku performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q685595",
+ "matched_to": "Q50839811",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "De La Soul"
+    "晴海客船ターミナル"
    ],
-   "matched_label": "De La Soul",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Harumi Passenger Terminal",
+   "how": "correction",
+   "dates": [
+    "2012年6月3日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 165,
-     "sentence": "*Daedelus on \"Overwhelmed\" from Bespoke",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111765286",
+     "n": 67,
+     "sentence": "会場は東京・晴海客船ターミナル特設会場。",
      "status": "settled"
     }
    ]

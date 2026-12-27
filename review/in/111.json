@@ -1,30 +1,48 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q1961587",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q3061106|link|played_with|wd:Q3264095",
+ "musician": "Eusèbe Jaojoby",
+ "musician_qid": "Q3061106",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1961587",
-  "reason": "Claude's stage check: database check: The sentence only lists a rock festival release and does not mention a work by Kalinov Most.",
+  "type": "played_with",
+  "artist": "wd:Q3264095",
+  "reason": "Claude's stage check: database check: Lova is a Malagasy rap artist in France, not the French singer Lova Moor.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1961587",
+ "matched_to": "Q3264095",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Калинов Мост"
+    "Lova"
    ],
-   "matched_label": "Kalinov Most",
+   "matched_label": "Lova Moor",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 260,
-     "sentence": "* 1990 — «Ленинградский фестиваль рок-музыки (6-й рок-фестиваль)» (1 песня)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
+     "n": 71,
+     "sentence": "À cette occasion, il invite sur scène Lova, un artiste malgache de France issu de la mouvance rap qui a sollicité le roi du salegy sur la chanson Mitsinjaka.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Lova"
+   ],
+   "matched_label": "Lova Moor",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
+     "n": 71,
+     "sentence": "À cette occasion, il invite sur scène Lova, un artiste malgache de France issu de la mouvance rap qui a sollicité le roi du salegy sur la chanson Mitsinjaka.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,39 @@
 {
- "key": "Q663116|link|collaborated|wd:Q946406",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q3020898|fact|performed|wd:Q143487|",
+ "musician": "Debordo Leekunfa",
+ "musician_qid": "Q3020898",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q946406",
-  "reason": "Claude's stage check: database check: The sentence only lists a film role and says nothing of Zara.",
+  "role": "performed",
+  "place": "wd:Q143487",
+  "reason": "Claude's stage check: database check: \"Monde Arabe\" is a maquis (bar) on Rue Princesse in Abidjan, not the Arab world.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q946406",
+ "matched_to": "Q143487",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Зара"
+    "Monde Arabe"
    ],
-   "matched_label": "Zara",
+   "matched_label": "Arab world",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "décembre 2009"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 343,
-     "sentence": "* — Чтобы выжить — Джафар (озвучивание — Виктор Проскурин)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
+     "n": 30,
+     "sentence": "En décembre 2009, les deux chanteurs partisans de la cité de Yopougon (opposé à Marcory dans le milieu musical ivoirien) se réconcilient et donnent pour l'occasion un concert live gratuit de 1h30 au gigantesque maquis le « Monde Arabe » sur la mythique Rue Princesse qui a fait le succès d'Arafat DJ.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
+     "n": 42,
+     "sentence": "En , les deux chanteurs partisans de la cité de Yopougon (opposé à Marcory dans le milieu musical ivoirien) se réconcilient et donnent pour l'occasion un concert live gratuit de 1h30 au gigantesque maquis le « Monde Arabe » sur la mythique Rue Princesse qui a fait le succès de Debordo .",
      "status": "settled"
     }
    ]

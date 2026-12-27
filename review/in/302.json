@@ -1,30 +1,34 @@
 {
- "key": "Q17274366|link|has_member|wd:Q5553507",
- "musician": "Banda MS",
- "musician_qid": "Q17274366",
+ "key": "Q25679|fact|born|wd:Q1009|",
+ "musician": "Richard Bona",
+ "musician_qid": "Q25679",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q5553507",
-  "reason": "Claude's stage check: database check: The item is the Uruguayan musician Gervasio (1948-1990), not the Banda MS trombonist José Viera.",
+  "role": "born",
+  "place": "wd:Q1009",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Minta, so Cameroon alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5553507",
+ "matched_to": "Q1009",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "José Viera"
+    "Cameroon",
+    "Cameroun"
    ],
-   "matched_label": "Gervasio",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Cameroon",
+   "how": "link",
+   "dates": [
+    "28 October 1967",
+    "1967"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385167823",
-     "n": 21,
-     "sentence": "* José Viera, trombone",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
+     "n": 1,
+     "sentence": "Bona Penda Nya Yuma Elolo was born in Minta, Cameroon, into a family of musicians, which enabled him to start learning music from a young age.",
      "status": "settled"
     }
    ]

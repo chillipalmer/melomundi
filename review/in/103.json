@@ -1,32 +1,32 @@
 {
- "key": "Q2837199|fact|recorded|wd:Q89895301|",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q38257|fact|born|wd:Q179424|",
+ "musician": "Enya",
+ "musician_qid": "Q38257",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q89895301",
-  "reason": "Claude's stage check: database check: The sentence means the Vyborgsky Palace of Culture in Leningrad, but the item is a building in the town of Vyborg.",
+  "role": "born",
+  "place": "wd:Q179424",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Dore, Gweedore.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q89895301",
+ "matched_to": "Q179424",
  "facts": [
   {
-   "role": "recorded",
+   "role": "born",
    "names_as_read": [
-    "Выборгский дворец культуры"
+    "County Donegal"
    ],
-   "matched_label": "Palace of Culture in Vyborg",
-   "how": "searched",
+   "matched_label": "County Donegal",
+   "how": "link",
    "dates": [
-    "зимой 1984 года"
+    "17 May 1961"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 23,
-     "sentence": "Из записей, сделанных в студии Выборгского ДК в Ленинграде зимой 1984 года и на концертах в ДК им.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392872198",
+     "n": 14,
+     "sentence": "Eithne Pádraigín Ní Bhraonáin was born on 17 May 1961 in Dore, Gaoth Dobhair (anglicised as Gweedore) in County Donegal, north-west of Ireland.",
      "status": "settled"
     }
    ]

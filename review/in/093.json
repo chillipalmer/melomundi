@@ -1,30 +1,30 @@
 {
- "key": "Q203413|fact|performed|wd:Q155|",
- "musician": "Alfredo Zitarrosa",
- "musician_qid": "Q203413",
+ "key": "Q235549|fact|studied|wd:Q1025249|",
+ "musician": "Edita Gruberová",
+ "musician_qid": "Q235549",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q155",
-  "reason": "Claude's stage check: database check: The sentence names São Paulo, and the fact gives only Brazil.",
+  "role": "studied",
+  "place": "wd:Q1025249",
+  "reason": "Claude's stage check: database check: The sentence says studied in Bratislava, not in its borough Rača.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q155",
+ "matched_to": "Q1025249",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Brasil"
+    "Bratislava"
    ],
-   "matched_label": "Brazil",
-   "how": "searched",
+   "matched_label": "Rača",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176340086",
-     "n": 171,
-     "sentence": "Allí tuvo una buena actividad artística, que incluyó una presentación en San Pablo, Brasil.",
+     "lang": "sk",
+     "url": "https://sk.wikipedia.org/w/index.php?oldid=8390099",
+     "n": 1,
+     "sentence": "Študovala na Konzervatóriu a Vysokej škole múzických umení v Bratislave.",
      "status": "settled"
     }
    ]

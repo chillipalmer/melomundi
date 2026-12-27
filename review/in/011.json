@@ -1,32 +1,32 @@
 {
- "key": "Q323187|fact|performed|wd:Q33332218|",
- "musician": "Above & Beyond",
- "musician_qid": "Q323187",
+ "key": "Q334947|fact|performed|wd:Q472|",
+ "musician": "Ali Farka Touré",
+ "musician_qid": "Q334947",
  "mark": {
   "role": "performed",
-  "place": "wd:Q33332218",
-  "reason": "Claude's stage check: database check: The sentence means Barra Beach in Rio de Janeiro, but the item is in Mozambique.",
+  "place": "wd:Q472",
+  "reason": "Claude's stage check: database check: The sentence says only that he travelled to the festival in Sofia, not that he performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q33332218",
+ "matched_to": "Q472",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Barra Beach"
+    "Sofia"
    ],
-   "matched_label": "Praia da Barra",
-   "how": "searched",
+   "matched_label": "Sofia",
+   "how": "link",
    "dates": [
-    "31 December 2007"
+    "1968"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391400629",
-     "n": 38,
-     "sentence": "On 31 December 2007, Above & Beyond unofficially hosted their largest show ever on Barra Beach, Rio de Janeiro, where they reportedly played to an estimated one million people.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241417717",
+     "n": 19,
+     "sentence": "En 1968, il effectue son premier voyage hors d’Afrique pour se rendre au festival international des arts à Sofia (Bulgarie).",
      "status": "settled"
     }
    ]

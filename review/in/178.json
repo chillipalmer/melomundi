@@ -1,32 +1,32 @@
 {
- "key": "Q529340|fact|performed|wd:Q12873520|",
- "musician": "Anestos Delias",
- "musician_qid": "Q529340",
+ "key": "Q3206727|fact|lived|wd:Q3339134|",
+ "musician": "La Bolduc",
+ "musician_qid": "Q3206727",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q12873520",
-  "reason": "Claude's stage check: database check: The sentence means Anastasi in Keratsini near Piraeus, but the item is a village in the Peloponnese.",
+  "role": "lived",
+  "place": "wd:Q3339134",
+  "reason": "Claude's stage check: database check: The sentence says she lived in Montreal, not Newport.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q12873520",
+ "matched_to": "Q3339134",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Ανάσταση"
+    "Quebec"
    ],
-   "matched_label": "Anastasi",
-   "how": "searched",
+   "matched_label": "Newport",
+   "how": "correction",
    "dates": [
-    "1934"
+    "1908"
    ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11922942",
-     "n": 7,
-     "sentence": "Η \"Τετράς η ξακουστή του Πειραιώς\", όπως ονομάστηκε, ξεκίνησε τις εμφανίσεις της το καλοκαίρι του 1934 στη Μάντρα του Σαραντόπουλου, στην Ανάσταση Κερατσινίου.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "n": 14,
+     "sentence": "In 1908, at the age of thirteen, Bolduc was sent to live with her half-sister Mary-Ann in Montreal, Quebec.",
      "status": "settled"
     }
    ]

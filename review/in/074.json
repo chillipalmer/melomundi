@@ -1,48 +1,64 @@
 {
- "key": "Q663116|link|collaborated|wd:Q4387091",
- "musician": "Alexander Rosenbaum",
- "musician_qid": "Q663116",
+ "key": "Q5383|fact|performed|wd:Q146690|",
+ "musician": "David Bowie",
+ "musician_qid": "Q5383",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4387091",
-  "reason": "Claude's stage check: database check: The cited sentence is only an ISBN and says nothing about working with Rada Rai.",
+  "role": "performed",
+  "place": "wd:Q146690",
+  "reason": "Claude's stage check: database check: None of the sentences names Brixton; the venues they give are elsewhere in London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4387091",
+ "matched_to": "Q146690",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Рада Рай"
+    "London"
    ],
-   "matched_label": "Q4387091",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Brixton",
+   "how": "correction",
+   "dates": [
+    "22 February 1970",
+    "3 July 1973",
+    "27 June",
+    "2002",
+    "29 May"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 458,
-     "sentence": "ISBN 978-5-699-30222-2",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 93,
+     "sentence": "In early 1970 Bowie formed the band The Hype, originally titled 'The David Bowie Band' for their first gig on 22 February 1970 at the Roundhouse in London, supporting Noel Redding's Fat Mattress.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Рада Рай"
-   ],
-   "matched_label": "Q4387091",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
+    },
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156815583",
-     "n": 458,
-     "sentence": "ISBN 978-5-699-30222-2",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 133,
+     "sentence": "Bowie toured and gave press conferences as Ziggy before a dramatic and abrupt on-stage \"retirement\" at London's Hammersmith Odeon on 3&nbsp;July 1973.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 284,
+     "sentence": "On 27&nbsp;June, he performed a concert at the BBC Radio Theatre in London, which was released on the compilation album Bowie at the Beeb; this also featured BBC recording sessions from 1968 to 1972.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 288,
+     "sentence": "Taking place in Europe and North America, the tour opened at London's annual Meltdown festival, for which Bowie was that year appointed artistic director.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 302,
+     "sentence": "In April, he announced, \"I'm taking a year off—no touring, no albums.\" He made a surprise guest appearance at David Gilmour's 29&nbsp;May concert at the Royal Albert Hall in London.",
      "status": "settled"
     }
    ]

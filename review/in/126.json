@@ -1,30 +1,48 @@
 {
- "key": "Q80510|fact|performed|wd:Q102217|",
- "musician": "Alla Pugacheva",
- "musician_qid": "Q80510",
+ "key": "Q366584|link|played_with|wd:Q101050912",
+ "musician": "George Strait",
+ "musician_qid": "Q366584",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102217",
-  "reason": "Claude's stage check: database check: The line only names a festival in Vitebsk and does not say she performed there.",
+  "type": "played_with",
+  "artist": "wd:Q101050912",
+  "reason": "Claude's stage check: database check: The band only opened for the Texas Playboys, which is not playing with them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102217",
+ "matched_to": "Q101050912",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Витебск"
+    "Bob Wills"
    ],
-   "matched_label": "Vitebsk",
-   "how": "searched",
+   "matched_label": "Bob Wills & His Texas Playboys",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626916",
-     "n": 387,
-     "sentence": "* Славянский базар в Витебске (Беларусь)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
+     "n": 31,
+     "sentence": "His musical preference soon turned to country with singers Hank Thompson, Lefty Frizzell, Merle Haggard, George Jones, Bob Wills, Hank Williams, and Frank Sinatra influencing his style.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Texas Playboys"
+   ],
+   "matched_label": "Bob Wills & His Texas Playboys",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
+     "n": 46,
+     "sentence": "They gained a regional following and opened for national acts such as the Texas Playboys and Asleep at the Wheel.",
      "status": "settled"
     }
    ]

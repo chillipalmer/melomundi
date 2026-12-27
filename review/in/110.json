@@ -1,32 +1,30 @@
 {
- "key": "Q2837199|link|performed_work_by|wd:Q4330520",
- "musician": "Alisa",
- "musician_qid": "Q2837199",
+ "key": "Q3061106|link|played_with|wd:Q2831",
+ "musician": "Eusèbe Jaojoby",
+ "musician_qid": "Q3061106",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q4330520",
-  "reason": "Claude's stage check: database check: The sentence only lists a compilation and does not mention Obyekt Nasmeshek.",
+  "type": "played_with",
+  "artist": "wd:Q2831",
+  "reason": "Claude's stage check: database check: Jackson here is Jaojoby's son who plays in his band, not Michael Jackson.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4330520",
+ "matched_to": "Q2831",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Объект насмешек"
+    "Jackson"
    ],
-   "matched_label": "Obyekt Nasmeshek",
+   "matched_label": "Michael Jackson",
    "how": "searched",
-   "dates": [
-    "2009"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156829084",
-     "n": 272,
-     "sentence": "* 1996 — «Maxidrom II» (1 песня)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
+     "n": 84,
+     "sentence": "Autour de lui, on trouve désormais ses fils Lucas, Jackson et Anderson, respectivement à la guitare, à la basse et aux chœurs.",
      "status": "settled"
     }
    ]

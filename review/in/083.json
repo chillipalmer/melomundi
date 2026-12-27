@@ -1,30 +1,32 @@
 {
- "key": "Q116057|link|student_of|wd:Q190602",
- "musician": "Alfred Cortot",
- "musician_qid": "Q116057",
+ "key": "Q711294|fact|died|wd:Q34692|",
+ "musician": "Dennis Brown",
+ "musician_qid": "Q711294",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q190602",
-  "reason": "Claude's stage check: database check: The sentence means Cortot's sister Annette, not the actress Annette Bening.",
+  "role": "died",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence says he was rushed to University Hospital in Kingston but does not state his death, and it names the hospital, not just the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q190602",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "student_of",
+   "role": "died",
    "names_as_read": [
-    "Annette"
+    "Kingston"
    ],
-   "matched_label": "Annette Bening",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kingston",
+   "how": "correction",
+   "dates": [
+    "1 July 1999"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242005333",
-     "n": 12,
-     "sentence": "Léa, l'aînée, se charge de l'instrument et Annette, sa cadette, de la théorie musicale.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1335179314",
+     "n": 76,
+     "sentence": "After returning to Kingston, Jamaica, on the evening of 30 June 1999, he was rushed to Kingston's University Hospital, suffering from cardiac arrest.",
      "status": "settled"
     }
    ]

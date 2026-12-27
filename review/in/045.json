@@ -1,30 +1,52 @@
 {
- "key": "Q128532|link|played_with|wd:Q215026",
- "musician": "Al Jolson",
- "musician_qid": "Q128532",
+ "key": "Q239652|link|played_with|wd:Q4206795",
+ "musician": "Bulat Okudzhava",
+ "musician_qid": "Q239652",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q215026",
-  "reason": "Claude's stage check: database check: Harry is Jolson's brother, not the singer Debbie Harry.",
+  "artist": "wd:Q4206795",
+  "reason": "Claude's stage check: database check: Kavalerov is an actor, and the film credit line does not say the two made music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q215026",
+ "matched_to": "Q4206795",
  "facts": [
   {
    "role": "played_with",
    "names_as_read": [
-    "Harry"
+    "Александр Кавалеров"
    ],
-   "matched_label": "Debbie Harry",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Aleksandr Kavalerov",
+   "how": "same name",
+   "dates": [
+    "1967"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392002901",
-     "n": 31,
-     "sentence": "Jolson and Harry formed a team with Joe Palmer.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156420702",
+     "n": 392,
+     "sentence": "* 1967 — «Женя, Женечка и „катюша“» (соавтор сценария, эпизодическая роль) — текст песни «Капли датского короля» (Александр Кавалеров, Булат Окуджава)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Александр Кавалеров"
+   ],
+   "matched_label": "Aleksandr Kavalerov",
+   "how": "link",
+   "dates": [
+    "1967"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156420702",
+     "n": 392,
+     "sentence": "* 1967 — «Женя, Женечка и „катюша“» (соавтор сценария, эпизодическая роль) — текст песни «Капли датского короля» (Александр Кавалеров, Булат Окуджава)",
      "status": "settled"
     }
    ]

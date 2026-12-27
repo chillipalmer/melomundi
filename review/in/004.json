@@ -1,32 +1,48 @@
 {
- "key": "Q307185|fact|studied|wd:Q138542794|",
- "musician": "Abdulaziz Al Sheikh",
- "musician_qid": "Q307185",
+ "key": "Q307758|link|played_with|wd:Q6893148",
+ "musician": "Abdel Aziz El Mubarak",
+ "musician_qid": "Q307758",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q138542794",
-  "reason": "Claude's stage check: database check: The sentence means the Sharia college in Riyadh, but the item is the faculty in Fez, Morocco.",
+  "type": "played_with",
+  "artist": "wd:Q6893148",
+  "reason": "Claude's stage check: database check: The item is a Kuwaiti-Canadian terrorist, not the Sudanese singer who shared the album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q138542794",
+ "matched_to": "Q6893148",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "كلية الشريعة"
+    "محمد جبارة"
    ],
-   "matched_label": "Faculty of Sharia of Fez",
-   "how": "searched",
-   "dates": [
-    "1380هـ"
-   ],
+   "matched_label": "Mohammed Jabarah",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78292520",
-     "n": 10,
-     "sentence": "التحقَ عام 1374هـ بمعهد إمام الدعوة العلمي بالرياض، ثم بعد تخرُّجه فيه التحقَ بكلِّية الشريعة بالرياض عام 1380هـ، وحصل على شهادة (ليسانس) في العلوم الشرعية واللغة العربية منها عام 1384هـ.",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
+     "n": 16,
+     "sentence": "صدرت له أسطوانة من إنتاج شركة وورلد سيركيت () في عام 1985 وقرص مدمج من إنتاج شركة جلوبوستايل ريكوردز () في عام 1987 تحتويان على 60 أغنية بعنوان «من أعماق القلب مباشرة» () وأسطوانة أخرى مشتركة مع كل من الفنانين عبد القادر سالم ومحمد جبارة بعنوان «أصوات السودان» ()، مما أدى إلى انتشار أغنياته في عدد كبير من الدول مثل الولايات المتحدة الأمريكية، واليابان، وكندا، وهولندا، وبلجيكا، وألمانيا وغيرها من البلدان الأوروبية.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "محمد جبارة"
+   ],
+   "matched_label": "Mohammed Jabarah",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
+     "n": 16,
+     "sentence": "صدرت له أسطوانة من إنتاج شركة وورلد سيركيت () في عام 1985 وقرص مدمج من إنتاج شركة جلوبوستايل ريكوردز () في عام 1987 تحتويان على 60 أغنية بعنوان «من أعماق القلب مباشرة» () وأسطوانة أخرى مشتركة مع كل من الفنانين عبد القادر سالم ومحمد جبارة بعنوان «أصوات السودان» ()، مما أدى إلى انتشار أغنياته في عدد كبير من الدول مثل الولايات المتحدة الأمريكية، واليابان، وكندا، وهولندا، وبلجيكا، وألمانيا وغيرها من البلدان الأوروبية.",
      "status": "settled"
     }
    ]

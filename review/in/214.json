@@ -1,32 +1,30 @@
 {
- "key": "Q51088|fact|performed|wd:Q5471|",
- "musician": "Antonio Salieri",
- "musician_qid": "Q51088",
+ "key": "Q445829|fact|lived|wd:Q132830|",
+ "musician": "Manu Dibango",
+ "musician_qid": "Q445829",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5471",
-  "reason": "Claude's stage check: database check: The sentence says his opera was produced for La Scala, not that Salieri performed there.",
+  "role": "lived",
+  "place": "wd:Q132830",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific home, the Yabassi encampment in Douala, not just Douala.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5471",
+ "matched_to": "Q132830",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "La Scala"
+    "Douala"
    ],
-   "matched_label": "La Scala",
+   "matched_label": "Douala",
    "how": "searched",
-   "dates": [
-    "1778"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392846269",
-     "n": 94,
-     "sentence": "Salieri's Italian tour of 1778–80 began with the production of Europa riconosciuta (Europa Recognized) for La Scala (revived in 2004 for the same opera house's re-opening following extensive renovations).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356486770",
+     "n": 16,
+     "sentence": "However, his family did live in the Yabassi encampment on the Yabassi plateau, close to the Wouri River in central Douala.",
      "status": "settled"
     }
    ]

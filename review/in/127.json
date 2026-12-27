@@ -1,32 +1,32 @@
 {
- "key": "Q80510|link|played_with|wd:Q7504360",
- "musician": "Alla Pugacheva",
- "musician_qid": "Q80510",
+ "key": "Q2740796|link|member_of|wd:Q6588215",
+ "musician": "Getatchew Mekurya",
+ "musician_qid": "Q2740796",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7504360",
-  "reason": "Claude's stage check: database check: The matched Israeli rap rock band does not fit the Russian group named in the sentence.",
+  "type": "member_of",
+  "artist": "wd:Q6588215",
+  "reason": "Claude's stage check: database check: The orchestra is the Ethiopian Police Orchestra in Addis Ababa, not the Israeli one.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7504360",
+ "matched_to": "Q6588215",
  "facts": [
   {
-   "role": "played_with",
+   "role": "member_of",
    "names_as_read": [
-    "Штар"
+    "Police Orchestra"
    ],
-   "matched_label": "Shtar",
+   "matched_label": "Israel Police Orchestra",
    "how": "searched",
    "dates": [
-    "2005"
+    "1965"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156626916",
-     "n": 361,
-     "sentence": "** 2005 — «Гадалка» (вместе с группой «Штар»), «Звезда», «Любовь как состояние», «Сердце ледяное», «Спасибо, любовь!»",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364906211",
+     "n": 5,
+     "sentence": "In 1955 he joined the house band at Addis' Haile Selassie I Theatre, and in 1965 joined the famous Police Orchestra.",
      "status": "settled"
     }
    ]

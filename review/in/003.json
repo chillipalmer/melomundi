@@ -1,30 +1,48 @@
 {
- "key": "Q18233|link|work_performed_by|wd:Q1802",
- "musician": "ABBA",
- "musician_qid": "Q18233",
+ "key": "Q307758|link|performed_work_by|wd:Q20407776",
+ "musician": "Abdel Aziz El Mubarak",
+ "musician_qid": "Q307758",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1802",
-  "reason": "Claude's stage check: database check: The sentence says Lyngstad sang a duet with Balavoine, not that he performed a work written by ABBA.",
+  "type": "performed_work_by",
+  "artist": "wd:Q20407776",
+  "reason": "Claude's stage check: database check: The melody is by Al-Sunni Al-Dawi himself, but the item is the duo Thuna'i al-Asima.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1802",
+ "matched_to": "Q20407776",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Daniel Balavoine"
+    "ثنائي العاصمة"
    ],
-   "matched_label": "Daniel Balavoine",
+   "matched_label": "Thunā'i al-'Āṣima",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391332045",
-     "n": 309,
-     "sentence": "Lyngstad, who had recently moved to Paris, participated in the French version, and recorded a single, \"Belle\", a duet with French singer Daniel Balavoine.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
+     "n": 11,
+     "sentence": "وبدأ نشاطه الفني بتقليد فنانين كبار منهم عثمان حسين، وعبد الكريم الكابلي، ومحمد وردي والطيب عبدالله، وثنائي العاصمة، وعبد العزيز محمد داؤود، وزيدان إبراهيم.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "السني الضوي"
+   ],
+   "matched_label": "Thunā'i al-'Āṣima",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
+     "n": 15,
+     "sentence": "ولاقى عبد العزيز في بدايات مشواره تعاونا من بعض الغانين الذين سبقوه في الساحة الغنية السودانية فقدم له الفنان الطيب عبد الله أغنية «طريق الشوق» كهدية وهي من كلماته وألحانه، كما أهداه ثنائي العاصمة أغنية «ليه يا قلبي ليه» من كلمات الدكتور علي شبيكة وألحان السني الضوي.",
      "status": "settled"
     }
    ]

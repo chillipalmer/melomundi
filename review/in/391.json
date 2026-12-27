@@ -1,32 +1,30 @@
 {
- "key": "Q860283|link|collaborated|wd:Q324726",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q892409|fact|lived|wd:Q217426|",
+ "musician": "Zola",
+ "musician_qid": "Q892409",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q324726",
-  "reason": "Claude's stage check: database check: The sentence is about Little Brother and Darien Brockington and does not mention Mac Miller.",
+  "role": "lived",
+  "place": "wd:Q217426",
+  "reason": "Claude's stage check: database check: The sentence says he grew up in Zola, a township of Soweto, so Soweto is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q324726",
+ "matched_to": "Q217426",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Mac Miller"
+    "Soweto"
    ],
-   "matched_label": "Mac Miller",
-   "how": "searched",
-   "dates": [
-    "2017"
-   ],
+   "matched_label": "Soweto",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 160,
-     "sentence": "*Little Brother and Darien Brockington on \"Second Chances\" from The Leftback",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381194578",
+     "n": 7,
+     "sentence": "Bonginkosi Dlamini was born on 24 April 1977 and grew up in Zola, a township of Soweto.",
      "status": "settled"
     }
    ]

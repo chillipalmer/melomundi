@@ -1,30 +1,52 @@
 {
- "key": "Q3614738|fact|studied|wd:Q64|",
- "musician": "Amy Fay",
- "musician_qid": "Q3614738",
+ "key": "Q17107849|link|collaborated|wd:Q636",
+ "musician": "Justin Vali",
+ "musician_qid": "Q17107849",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q64",
-  "reason": "Claude's stage check: database check: The sentence only states her goal of becoming Tausig's pupil in Berlin, not that she studied there.",
+  "type": "collaborated",
+  "artist": "wd:Q636",
+  "reason": "Claude's stage check: database check: The collaboration was with Paddy Bush, not Kate Bush.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q64",
+ "matched_to": "Q636",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Berlin"
+    "Paddy Bush"
    ],
-   "matched_label": "Berlin",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kate Bush",
+   "how": "link",
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1350374539",
-     "n": 9,
-     "sentence": "She had made it her goal to become a pupil of Carl Tausig who had just opened a piano class in Berlin.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
+     "n": 4,
+     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Paddy Bush"
+   ],
+   "matched_label": "Kate Bush",
+   "how": "link",
+   "dates": [
+    "1999"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
+     "n": 4,
+     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
      "status": "settled"
     }
    ]

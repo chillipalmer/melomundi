@@ -1,32 +1,30 @@
 {
- "key": "Q62617|fact|performed|wd:Q4365743|",
- "musician": "Armin van Buuren",
- "musician_qid": "Q62617",
+ "key": "Q231156|link|played_with|wd:Q3638023",
+ "musician": "Mina",
+ "musician_qid": "Q231156",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4365743",
-  "reason": "Claude's stage check: database check: The show was at Republic Square in Yerevan, but the item is the square in Almaty.",
+  "type": "played_with",
+  "artist": "wd:Q3638023",
+  "reason": "Claude's stage check: database check: Benedetta Mazzini is an actress who only sang a duet with her, not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4365743",
+ "matched_to": "Q3638023",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Republic Square"
+    "Benedetta Mazzini"
    ],
-   "matched_label": "Republic Square",
-   "how": "searched",
-   "dates": [
-    "6 October 2019"
-   ],
+   "matched_label": "Benedetta Mazzini",
+   "how": "same name",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392282052",
-     "n": 124,
-     "sentence": "On 6 October 2019, van Buuren performed at Republic Square, Yerevan, Armenia as an opening act for the World Congress on Information Technology (WCIT).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392847820",
+     "n": 240,
+     "sentence": "* With Benedetta Mazzini: \"More than Words\"",
      "status": "settled"
     }
    ]

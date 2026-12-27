@@ -1,32 +1,72 @@
 {
- "key": "Q4733825|fact|performed|wd:Q19707018|",
- "musician": "Almir Guineto",
- "musician_qid": "Q4733825",
+ "key": "Q147811|link|work_performed_by|wd:Q11287200",
+ "musician": "Hibari Misora",
+ "musician_qid": "Q147811",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q19707018",
-  "reason": "Claude's stage check: database check: The item is a metro station, not the venue Espaço Santa Clara.",
+  "type": "work_performed_by",
+  "artist": "wd:Q11287200",
+  "reason": "Claude's stage check: database check: The sentence only says Iruka made a version of the song, not that Hibari Misora wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q19707018",
+ "matched_to": "Q11287200",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Espaço Santa Clara"
+    "イルカ"
    ],
-   "matched_label": "Santa Clara (São Paulo Metro)",
-   "how": "searched",
+   "matched_label": "Iruka",
+   "how": "link",
    "dates": [
-    "julho de 2007"
+    "1985年5月"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
-     "n": 35,
-     "sentence": "Em julho de 2007, Almir Guineto comemorou seu aniversário em um show, com diversos convidados, no Espaço Santa Clara, na cidade de São Paulo.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113963",
+     "n": 563,
+     "sentence": "『夢ひとり』をイルカが作曲し、ひばりの歌唱で1985年5月にシングルがリリースされている。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "イルカ"
+   ],
+   "matched_label": "Iruka",
+   "how": "link",
+   "dates": [
+    "1985年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113963",
+     "n": 201,
+     "sentence": "岡林信康（『月の夜汽車』〈1975年〉）、来生たかお（『笑ってよムーンライト』〈1983年〉）、イルカ（『夢ひとり』〈1985年〉）、小椋佳（『愛燦燦』〈1986年〉）など、時代の話題のアーティスト・クリエイターなどとのコラボレートもしばしば行われた。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "イルカ"
+   ],
+   "matched_label": "Iruka",
+   "how": "same name",
+   "dates": [
+    "2002年5月"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113963",
+     "n": 564,
+     "sentence": "後年イルカ盤も制作され、2002年5月にマキシシングルとしてリリースされた。",
      "status": "settled"
     }
    ]

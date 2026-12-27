@@ -1,32 +1,32 @@
 {
- "key": "Q1804|fact|lived|wd:Q116771413|",
- "musician": "Barbara",
- "musician_qid": "Q1804",
+ "key": "Q128799|fact|performed|wd:Q41211|",
+ "musician": "Ricky Martin",
+ "musician_qid": "Q128799",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q116771413",
-  "reason": "Claude's stage check: database check: The house was in Précy-sur-Marne, but the item is a street in Évreux.",
+  "role": "performed",
+  "place": "wd:Q41211",
+  "reason": "Claude's stage check: database check: The sentence says only Puerto Rico and never names San Juan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q116771413",
+ "matched_to": "Q41211",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "2, rue de Verdun"
+    "Puerto Rico"
    ],
-   "matched_label": "2, rue de Verdun",
-   "how": "searched",
+   "matched_label": "San Juan",
+   "how": "correction",
    "dates": [
-    "1973"
+    "2007"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242647820",
-     "n": 137,
-     "sentence": "vignette|redresse|Barbara en 1973. En 1973, Barbara s'installe à Précy-sur-Marne (Seine-et-Marne), à trente kilomètres à l'est de Paris, dans une ancienne ferme villageoise au 2, rue de Verdun.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894803",
+     "n": 178,
+     "sentence": "The concerts in Puerto Rico were compiled into his second live album Ricky Martin... Live Black & White Tour (2007).",
      "status": "settled"
     }
    ]

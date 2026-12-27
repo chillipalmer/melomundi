@@ -1,37 +1,72 @@
 {
- "key": "Q860283|link|collaborated|wd:Q310116",
- "musician": "Bilal",
- "musician_qid": "Q860283",
+ "key": "Q380711|link|collaborated|wd:Q30728239",
+ "musician": "Toumani Diabaté",
+ "musician_qid": "Q380711",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q310116",
-  "reason": "Claude's stage check: database check: The sentences do not mention Lupe Fiasco at all.",
+  "artist": "wd:Q30728239",
+  "reason": "Claude's stage check: database check: The name read is the musician -M-, but the matched item is the group Lamomali that he formed.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q310116",
+ "matched_to": "Q30728239",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Lupe Fiasco"
+    "-M-"
    ],
-   "matched_label": "Lupe Fiasco",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Lamomali",
+   "how": "link",
+   "dates": [
+    "2015"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 153,
-     "sentence": "*J Dilla on \"Remember\" 2009",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Lamomali"
+   ],
+   "matched_label": "Lamomali",
+   "how": "link",
+   "dates": [
+    "2015"
+   ],
+   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386909376",
-     "n": 154,
-     "sentence": "*Zap Mama on \"The Way You Are\", from ReCreation",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "-M-"
+   ],
+   "matched_label": "Lamomali",
+   "how": "link",
+   "dates": [
+    "2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
+     "n": 43,
+     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
      "status": "settled"
     }
    ]

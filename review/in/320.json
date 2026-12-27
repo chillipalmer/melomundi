@@ -1,32 +1,32 @@
 {
- "key": "Q589846|fact|born|wd:Q34692|",
- "musician": "Beenie Man",
- "musician_qid": "Q589846",
+ "key": "Q313318|fact|performed|wd:Q912|",
+ "musician": "Salif Keita",
+ "musician_qid": "Q313318",
  "mark": {
-  "role": "born",
-  "place": "wd:Q34692",
-  "reason": "Claude's stage check: database check: The sentence states the Waterhouse district of Kingston, so Kingston alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q912",
+  "reason": "Claude's stage check: database check: The sentence gives the town of Fana, but the fact says only Mali.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q34692",
+ "matched_to": "Q912",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Kingston"
+    "Mali"
    ],
-   "matched_label": "Kingston",
+   "matched_label": "Mali",
    "how": "searched",
    "dates": [
-    "1972"
+    "November 2018"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390274899",
-     "n": 3,
-     "sentence": "Davis was born in the Waterhouse district of Kingston in 1972.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391499226",
+     "n": 45,
+     "sentence": "In November 2018, Keita announced his retirement from recording at a concert in Fana, Mali.",
      "status": "settled"
     }
    ]

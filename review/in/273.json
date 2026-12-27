@@ -1,30 +1,32 @@
 {
- "key": "Q782889|link|has_member|wd:Q180224",
- "musician": "Aventura",
- "musician_qid": "Q782889",
+ "key": "Q133151|link|played_with|wd:Q2264949",
+ "musician": "Ozzy Osbourne",
+ "musician_qid": "Q133151",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q180224",
-  "reason": "Claude's stage check: database check: The Lenny who co-founded Aventura is Lenny Santos, not Lenny Kravitz.",
+  "type": "played_with",
+  "artist": "wd:Q2264949",
+  "reason": "Claude's stage check: database check: Halford was only an opening act on the same bill, which is not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q180224",
+ "matched_to": "Q2264949",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Lenny"
+    "Halford"
    ],
-   "matched_label": "Lenny Kravitz",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Halford",
+   "how": "correction",
+   "dates": [
+    "2010"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176496018",
-     "n": 0,
-     "sentence": "Aventura es una agrupación estadounidense de origen dominicano de bachata, fundada por Romeo, Lenny, Max Agende y Henry Santos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389375107",
+     "n": 284,
+     "sentence": "Osbourne appeared as the headliner closing the show after opening acts Halford and Mötley Crüe.",
      "status": "settled"
     }
    ]

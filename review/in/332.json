@@ -1,30 +1,47 @@
 {
- "key": "Q560505|fact|performed|wd:Q63031|",
- "musician": "Benny Moré",
- "musician_qid": "Q560505",
+ "key": "Q926422|fact|died|wd:Q2064433|",
+ "musician": "Sebastián Piana",
+ "musician_qid": "Q926422",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q63031",
-  "reason": "Claude's stage check: database check: The sentence means the La Campana cabaret in Havana, not a municipality in Spain.",
+  "role": "died",
+  "place": "wd:Q2064433",
+  "reason": "Claude's stage check: database check: The sentences say a clinic in Buenos Aires and never name Almagro.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q63031",
+ "matched_to": "Q2064433",
  "facts": [
   {
-   "role": "performed",
+   "role": "died",
    "names_as_read": [
-    "La Campana"
+    "Buenos Aires"
    ],
-   "matched_label": "La Campana",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Almagro",
+   "how": "correction",
+   "dates": [
+    "July 17, 1994",
+    "17 de julio de 1994"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392321575",
-     "n": 71,
-     "sentence": "In Havana, they played at a multitude of dance halls and cabarets such as the Tropicana Club, La Campana, El Sierra, Night and Day, Alí Bar Club, and the Hotel Habana Riviera and Hotel Tryp Habana Libre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1298479281",
+     "n": 22,
+     "sentence": "He died in Buenos Aires on July 17, 1994.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173870483",
+     "n": 0,
+     "sentence": "Sebastián Piana (Buenos Aires, 26 de noviembre de 1903-Buenos Aires, 17 de julio de 1994) fue un músico, compositor, director de orquesta y pianista argentino, dedicado a la música de tango.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173870483",
+     "n": 29,
+     "sentence": "Murió en la clínica Bazterrica de Buenos Aires el 17 de julio de 1994.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q332953|fact|performed|wd:Q210891|",
- "musician": "Bert Jansch",
- "musician_qid": "Q332953",
+ "key": "Q1775216|fact|lived|wd:Q844417|",
+ "musician": "Siti binti Saad",
+ "musician_qid": "Q1775216",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q210891",
-  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at a site outside the town, but the item is the town of Glastonbury.",
+  "role": "lived",
+  "place": "wd:Q844417",
+  "reason": "Claude's stage check: database check: The sentence says Zanzibar Town, the whole city, but the item is only its old quarter.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q210891",
+ "matched_to": "Q844417",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Glastonbury"
+    "Zanzibar Town"
    ],
-   "matched_label": "Glastonbury",
-   "how": "searched",
+   "matched_label": "Stone Town",
+   "how": "link",
    "dates": [
-    "2011"
+    "1911"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389381097",
-     "n": 116,
-     "sentence": "That same year, a few reunion gigs also took place with Pentangle, including performances at the Glastonbury Festival and one final concert at the Royal Festival Hall in London, which was Jansch's last ever public performance.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372457953",
+     "n": 18,
+     "sentence": "Mtumwa binti Saadi relocated to Zanzibar Town in 1911, fourteen years after the abolition of slavery, in quest of better employment possibilities, more personal freedom, and a place to start over in life.",
      "status": "settled"
     }
    ]

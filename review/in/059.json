@@ -1,32 +1,30 @@
 {
- "key": "Q2459284|fact|performed|wd:Q1726|",
- "musician": "Alexander Galich",
- "musician_qid": "Q2459284",
+ "key": "Q1785|fact|lived|wd:Q2940204|",
+ "musician": "Charles Aznavour",
+ "musician_qid": "Q1785",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1726",
-  "reason": "Claude's stage check: database check: The sentence says he moved to and worked in Munich; the concerts it mentions were in Paris and London.",
+  "role": "lived",
+  "place": "wd:Q2940204",
+  "reason": "Claude's stage check: database check: The crossroads is where his bust stands; the sentence says only that he grew up in that neighborhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1726",
+ "matched_to": "Q2940204",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Мюнхен"
+    "Carrefour de l'Odéon"
    ],
-   "matched_label": "Munich",
-   "how": "searched",
-   "dates": [
-    "октябре 1974"
-   ],
+   "matched_label": "carrefour de l'Odéon",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156652748",
-     "n": 158,
-     "sentence": "слева|мини|Объявление о концертах А. Галича в Париже и Лондоне. Журнал «Посев» 1974. № 10, с. 58 В 1975 году Галич переехал в Мюнхен и возглавил культурную секцию Радио «Свобода» (по воспоминаниям В. Бетаки, Галич возглавил культурную секцию позднее, после переезда в Париж, а по другим данным, он работал на Радио «Свобода» внештатно). Эта работа не всегда была безоблачной и порой сопровождалась внутренними конфликтами, в частности с радиоведущей В. Мондич, которая обвиняла Галича в «развале культурной секции» из-за закрытия программы, посвящённой бардовской песне.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392462164",
+     "n": 223,
+     "sentence": "* At Carrefour de l'Odéon in Paris, a bust of Aznavour was unveiled in 2021, in the neighborhood where Aznavour grew up.",
      "status": "settled"
     }
    ]
