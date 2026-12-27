@@ -12,6 +12,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import core_read as C
+import extract
+import wikitext
 
 DIR = os.path.join(C.ROOT, "curation", "core_claude")
 VERSION = "claude-sonnet-1"
@@ -27,6 +29,32 @@ def named(x, text):
     return bool(words) and all(w[:max(3, len(w) - 2)] in t for w in words)
 
 
+def infobox_facts(qid, subject, title, revid, text):
+    """Birthplace, and for a group where it comes from, as the English infobox gives them: the reader sees
+    only the running text, and some articles say it nowhere else (Skepta, The Rolling Stones). One fact for
+    each place named ("Brooklyn", "New York City", "U.S."), in order; core_identify keeps the first that it
+    can match, and only for a musician with no such place from the text."""
+    box = wikitext.infobox(text[:60000], ("Infobox",))
+    out = []
+    for field, role, says in (("birth_place", "born", "Birth place"), ("origin", "formed", "Origin")):
+        value = (box[1] if box else {}).get(field) or ""
+        plain = wikitext.plain(value)
+        if len(plain) < 3 or len(plain) > 200:
+            continue
+        links = extract.spans(value, plain)
+        parts = [(lk["pos"], plain[lk["pos"]:lk["end"]], lk["title"]) for lk in links]
+        for m in re.finditer(r"[^,;()]+", plain):     # unlinked places: "Semyonovo, Russia"
+            name = m.group(0).strip(" .")
+            if len(name) > 2 and not re.search(r"\d", name) and not any(lk["pos"] < m.end() and lk["end"] > m.start() for lk in links):
+                parts.append((m.start(), name, None))
+        for rank, (_, name, link) in enumerate(sorted(parts, key=lambda x: x[0])[:4]):
+            out.append({"qid": qid, "subject": subject, "lang": "en", "url": f"https://en.wikipedia.org/w/index.php?oldid={revid}",
+                        "n": -1, "sentence": f"Infobox of the article. {says}: {plain}", "kind": "place", "role": role,
+                        "name": name, "date": "", "link": link, "latin": None, "musician": False, "status": "settled",
+                        "found_by": 1, "readings": 1, "version": "infobox-1", "box": rank})
+    return out
+
+
 def main():
     core = {k: v for k, v in json.load(open(C.CORE, encoding="utf-8")).items() if not k.startswith("_")}
     queue = json.load(open(os.path.join(C.ROOT, "curation", "reading_queue.json"), encoding="utf-8"))["queue"]
@@ -40,6 +68,9 @@ def main():
         if q not in subjects:
             continue
         sents = {s["n"]: s for s in C.sentences_of(q, lang)}
+        if lang == "en" and sents:
+            a = C.article(q, lang)
+            out += infobox_facts(q, subjects[q], *a) if a else []
         seen = set()
         for line in open(path, encoding="utf-8"):
             if not line.strip():
