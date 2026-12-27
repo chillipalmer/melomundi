@@ -86,6 +86,20 @@ def prepare():
     print(f"{len(todo)} Wrong marks to review", flush=True)
 
 
+def misread(case, f):
+    """The names of a marked fact that go to the right item. A people link can hold several names (Dick Kniss
+    and John Denver, both matched to Kniss): those that are the matched person's own stay with them."""
+    names = f.get("names_as_read") or []
+    marked = case["mark"].get("type")            # prepare() lists the person's other links too, for the reader
+    if marked and f["role"] != ("family" if marked == "related" else marked):
+        return []
+    if case["mark"]["kind"] != "link" or len(names) < 2:
+        return names
+    own = set(C.fold(f.get("matched_label") or "").split())
+    return ([n for n in names if not set(C.fold(n).split()) <= own] or
+            [n for n in names if set(C.fold(n).split()) != own] or names)
+
+
 def apply():
     done = json.load(open(REVIEWS, encoding="utf-8")) if os.path.exists(REVIEWS) else {}
     corr = json.load(open(CORR, encoding="utf-8"))
@@ -104,9 +118,10 @@ def apply():
                    "right_item": v.get("qid"), "date": datetime.date.today().isoformat()}
         if v["verdict"] == "wrong_match" and v.get("qid") and re.fullmatch(r"Q\d+", str(v["qid"])):
             town = f"@{v['town']}" if re.fullmatch(r"Q\d+", str(v.get("town") or "")) else ""
-            for f in case["facts"]:                  # every name this was read as goes to the right item
-                for name in f.get("names_as_read") or []:
-                    corr["items"][f"{case['musician_qid']}|{name}"] = f"wd:{v['qid']}{town}"
+            for f in case["facts"]:                  # only this role: the name can be right in the others
+                role = "" if f["role"] == "family" else f"|{f['role']}"   # (matching itself turns roles into family)
+                for name in misread(case, f):
+                    corr["items"][f"{case['musician_qid']}|{name}{role}"] = f"wd:{v['qid']}{town}"
             fixed += 1
         print(f"  {case['musician']}: {v['verdict']} — {v.get('why', '')[:120]}", flush=True)
     json.dump(done, open(REVIEWS, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

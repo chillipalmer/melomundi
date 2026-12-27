@@ -488,11 +488,13 @@ def main(path=None, prefix="core"):
             f["latin"] = re.sub(r"\bMt\.\s*", "Mount ", re.sub(r"\bFt\.\s*", "Fort ", re.sub(r"\bPt\.\s*", "Point ", f["name"])))
     # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", "wd:<item>",
     # "name:<full name>" (a real person with no Wikidata item: kept by name), or null (not a place or
-    # person to keep)
+    # person to keep). "<musician>|<name as read>|<role>" is for facts of that role only, and goes first:
+    # a "London" that is Abbey Road where they recorded is still London where they were born
     corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
     corr = json.load(open(corr_path, encoding="utf-8")).get("items", {}) if os.path.exists(corr_path) else {}
     for f in facts:
         k = f"{f['_s']}|{f['name']}"
+        k = f"{k}|{f['role']}" if f"{k}|{f['role']}" in corr else k
         if k in corr:
             if corr[k] is None:
                 f["drop"] = "corrected by hand: not kept"

@@ -920,6 +920,19 @@ class EndToEnd(unittest.TestCase):
             self.assertEqual(ids1, ids2 - {fact_of(lambda s, *a: db2.execute(s, a).fetchall(), "mm:test-player")})
 
 
+
+def test_a_correction_moves_only_the_fact_that_was_wrong():
+    """review_wrong.py (27 Dec 2026): Mel Collins and Camel's other links stay when Phil Collins is put right."""
+    import review_wrong as R
+    f = {"role": "played_with", "matched_label": "Mel Collins", "names_as_read": ["Mel Collins", "Collins", "Phil Collins"]}
+    link = {"mark": {"kind": "link", "type": "played_with"}}
+    assert R.misread(link, f) == ["Phil Collins"]
+    assert R.misread(link, dict(f, role="has_member")) == []
+    assert R.misread(link, dict(f, matched_label="Gil Evans", names_as_read=["Evans", "Gil Evans"])) == ["Evans"]
+    assert R.misread({"mark": {"kind": "link", "type": "related"}}, {"role": "family", "names_as_read": ["Heinrich"]}) == ["Heinrich"]
+    place = {"mark": {"kind": "fact", "role": "recorded"}}
+    assert R.misread(place, {"role": "recorded", "matched_label": "London", "names_as_read": ["London", "Londres"]}) == ["London", "Londres"]
+
 if __name__ == "__main__":
     unittest.main()
 
