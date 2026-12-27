@@ -9,12 +9,6 @@ review = true
 
 [[reject]]
 role = "born"
-place = "wd:Q7504605"   # Shobra
-reason = "Claude's stage check: database check: The sentence names Jamil Pasha Street in Shubra, so the district alone is less specific than stated."
-review = true
-
-[[reject]]
-role = "born"
 place = "wd:Q85"   # Cairo
 reason = "Claude's stage check: database check: The sentence gives the Shobra district of Cairo, but the fact says only Cairo."
 review = true

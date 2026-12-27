@@ -8,12 +8,6 @@ reason = "Claude's stage check: database check: His cousin directed the Teatro O
 review = true
 
 [[reject]]
-role = "born"
-place = "wd:Q2634"   # Naples
-reason = "Claude's stage check: database check: The sentences give the more specific birthplace Vico dei Tornieri, not just Naples."
-review = true
-
-[[reject]]
 role = "lived"
 place = "wd:Q220"   # Rome
 reason = "Claude's stage check: database check: The sentence places his home in via Flaminia Vecchia, Rome, and the fact gives only Rome."

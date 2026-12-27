@@ -1,12 +1,6 @@
 # Beenie Man
 artist = "wd:Q589846"
 
-[[reject]]
-role = "born"
-place = "wd:Q34692"   # Kingston
-reason = "Claude's stage check: database check: The sentence states the Waterhouse district of Kingston, so Kingston alone is less specific."
-review = true
-
 [[reject_connection]]
 type = "collaborated"
 artist = "wd:Q317427"   # Donovan

@@ -6,9 +6,3 @@ role = "died"
 place = "wd:Q45"   # Portugal
 reason = "Claude's stage check: database check: The sentence names the hospital in Loures, so Portugal alone is less specific than stated."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q495547"   # Mindelo
-reason = "Claude's stage check: database check: The sentence gives a more specific birthplace, Morguin Street in Mindelo."
-review = true
