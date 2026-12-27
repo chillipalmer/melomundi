@@ -1671,3 +1671,26 @@ def test_musicians_picked_by_hand_are_read(monkeypatch):
     monkeypatch.setattr(I, "hand_picked", lambda: {"Q526989", "Q873"})          # Mei Lanfang, Peking opera
     assert I.not_musician({"items": {}}, "Q526989") is None
     assert I.not_musician({"items": {}}, "Q873") == "left out by hand: actor"
+
+
+def test_the_infobox_fills_only_gaps(monkeypatch):
+    """Skepta's London is only in the infobox; a birthplace from the text is never replaced (28 Dec 2026)."""
+    import core_claude as K
+    import core_identify as I
+    box = "{{Infobox musical artist\n| name = X\n| birth_place = [[Tottenham]], London, England\n}}\nX is a rapper."
+    fs = K.infobox_facts("Q1", "X", "X", 5, box)
+    assert [(f["role"], f["name"], f["link"], f["box"]) for f in fs] == [
+        ("born", "Tottenham", "Tottenham", 0), ("born", "London", None, 1), ("born", "England", None, 2)]
+    ids = {"Tottenham": "Q10", "London": "Q11", "England": "Q12"}
+    items = {q: {"p31": ["Q515"], "coord": [1, 1]} for q in ids.values()}
+    items["Q1"] = {"p31": ["Q5"], "p19": ["Q11"]}
+
+    def left(extra, wrong=()):
+        facts = [dict(f, _s="Q1", qid=ids[f["name"]], how="link" if f["link"] else "searched") for f in fs] + extra
+        I.infobox_gaps(facts, {"items": items}, set(wrong))
+        return [f["qid"] for f in facts if not f.get("drop")]
+    text = {"_s": "Q1", "kind": "place", "role": "born", "qid": "Q12", "how": "link"}
+    assert left([]) == ["Q10"]
+    assert left([dict(text)]) == ["Q12"]
+    assert left([dict(text, role="lived")]) == ["Q10", "Q12"]
+    assert left([], [("Q1", "place", "born", "Q10")]) == ["Q11"]

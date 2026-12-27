@@ -21,11 +21,13 @@ the identified item's label and coordinates.
 """
 import collections
 import math
+import glob
 import json
 import re
 import os
 import sys
 import time
+import tomllib
 import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -436,6 +438,42 @@ def judged_wrong():
     return out
 
 
+def wrong_places():
+    """(musician, role, item) of every place marked wrong in curation/artists."""
+    out = set()
+    for p in glob.glob(os.path.join(C.ROOT, "curation", "artists", "*--Q*.toml")):
+        with open(p, "rb") as fh:
+            for r in tomllib.load(fh).get("reject", []):
+                out.add((p.rsplit("--", 1)[1][:-5], r.get("role"), str(r.get("place", "")).replace("wd:", "")))
+    return out
+
+
+def infobox_gaps(facts, cache, wrong):
+    """The infobox fills a gap, no more: a birthplace for a person, an origin for a group, when nothing from the
+    text stands (a place marked wrong does not). The first place it names that is matched is kept; one with no
+    link must be where Wikidata has them born, or it may be a namesake."""
+    good = [f for f in facts if f["kind"] == "place" and f["qid"] and not f.get("drop") and
+            (f["_s"], "place", f["role"], f["qid"]) not in wrong]
+    has = {(f["_s"], "born" if f["role"] == "born" else "formed") for f in good
+           if "box" not in f and f["role"] in ("born", "formed", "based")}
+    best = {}
+    for f in good:
+        if "box" not in f:
+            continue
+        it = cache["items"].get(f["_s"], {})
+        person = "Q5" in it.get("p31", [])
+        sure = f["how"] in ("link", "correction") or (f["role"] == "born" and it.get("p19"))
+        if (f["role"] == "born") == person and sure and (f["_s"], f["role"]) not in has and \
+                cache["items"].get(f["qid"], {}).get("coord"):
+            k = (f["_s"], f["role"])
+            best[k] = min(best.get(k, f), f, key=lambda x: x["box"])
+    keep = {id(f) for f in best.values()}
+    for f in facts:
+        if "box" in f and id(f) not in keep and not f.get("drop"):
+            f["drop"] = "the infobox only fills gaps"
+    print(f"{len(keep)} birthplaces and origins from infoboxes, where the text gives none", flush=True)
+
+
 def put_right():
     """(musician, role, item) of every place that Claude's review found to be the right one."""
     p = os.path.join(C.ROOT, "curation", "core_claude", "reviews.json")
@@ -608,6 +646,10 @@ def main(path=None, prefix="core"):
             if f["status"] != "settled":
                 f["how"] = "not looked up"
         need = [f for f in need if f["status"] == "settled"]
+    wrong = {(m, r, t) for m, r, t in wrong_places()}     # an infobox place is searched only where there is a gap
+    filled = {(f["_s"], "born" if f["role"] == "born" else "formed") for f in facts if f["kind"] == "place" and
+              "box" not in f and f["role"] in ("born", "formed", "based") and f["qid"] and (f["_s"], f["role"], f["qid"]) not in wrong}
+    need = [f for f in need if "box" not in f or (f["_s"], f["role"]) not in filled]
     # every distinct name searched once, in the sentence's language and in English
     keys = list(dict.fromkeys([(lang, f["name"]) for f in need for lang in dict.fromkeys([f["lang"], "en"])] +
                               [("en", f["latin"]) for f in need if f.get("latin")]))   # 美空ひばり -> Hibari Misora
@@ -648,11 +690,11 @@ def main(path=None, prefix="core"):
     json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
     linked = {}                                   # per musician: items its sentences identify by link
     for f in facts:
-        if f["how"] == "link" and f["qid"]:
+        if f["how"] == "link" and f["qid"] and "box" not in f:
             linked.setdefault(f["_s"], set()).add(f["qid"])
     anchors = {}                                  # per musician: where its linked places are
     for f in facts:
-        c = cache["items"].get(f["qid"] or "", {}).get("coord") if f["kind"] == "place" and f["how"] == "link" else None
+        c = cache["items"].get(f["qid"] or "", {}).get("coord") if f["kind"] == "place" and f["how"] == "link" and "box" not in f else None
         if c:
             anchors.setdefault(f["_s"], []).append(c)
 
@@ -714,7 +756,7 @@ def main(path=None, prefix="core"):
             ref = cache["items"].get(f["_s"], {}).get(own[f["role"]], [])
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
                 elsewhere.append(f)
-            else:
+            elif "box" not in f:
                 agreed.add((f["_s"], f["role"]))
     found = put_right()
     for f in elsewhere:                           # the place Claude's review found for this birth or death stands when
@@ -727,7 +769,7 @@ def main(path=None, prefix="core"):
     cities = {}
     for f in facts:
         it = cache["items"].get(f["qid"] or "", {})
-        if f["kind"] == "place" and f["qid"] and not f.get("drop") and it.get("coord") and f["qid"] not in it.get("up", []):
+        if f["kind"] == "place" and f["qid"] and not f.get("drop") and it.get("coord") and f["qid"] not in it.get("up", []) and "box" not in f:
             cities.setdefault(f["_s"], collections.Counter())[f["qid"]] += 1      # (not countries)
     for f in facts:
         if f["kind"] != "place" or f["qid"] or f.get("drop") or not STREET.search(f["name"]):
@@ -867,6 +909,7 @@ def main(path=None, prefix="core"):
     rej_path = os.path.join(C.ROOT, "curation", "core_claude", "rejections.json")
     rejected = {(r["musician"], r["kind"], r["role"], r["target"]) for r in
                 (json.load(open(rej_path, encoding="utf-8"))["rejected"] if os.path.exists(rej_path) else [])}
+    infobox_gaps(facts, cache, rejected | {(m, "place", r, t) for m, r, t in wrong_places()})
     # one entry per distinct fact and musician
     out = {}
     for f in facts:
