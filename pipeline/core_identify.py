@@ -759,6 +759,11 @@ def main(path=None, prefix="core"):
             elif "box" not in f:
                 agreed.add((f["_s"], f["role"]))
     found = put_right()
+    def beside(f):                                # an infobox birthplace is the musician's own: its link stands, and so
+        c = cache["items"].get(f["qid"], {}).get("coord")    # does a town by Wikidata's (Skepta: London, not just England)
+        refs = [cache["items"].get(r, {}).get("coord") for r in cache["items"].get(f["_s"], {}).get(own[f["role"]], [])]
+        return f["how"] == "link" or any(c and r and km(c, r) <= 50 for r in refs)
+    elsewhere = [f for f in elsewhere if not ("box" in f and beside(f))]
     for f in elsewhere:                           # the place Claude's review found for this birth or death stands when
         # it is all there is: Wikidata often leaves the city out above a suburb (Wizkid's Ojuelegba, Lagos)
         if (f["_s"], f["role"], f["qid"]) not in found or (f["_s"], f["role"]) in agreed:
