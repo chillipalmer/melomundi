@@ -1,30 +1,30 @@
 {
- "key": "Q684021|fact|studied|wd:Q3269062|",
- "musician": "Baaba Maal",
- "musician_qid": "Q684021",
+ "key": "Q1101146|fact|performed|wd:Q182625|",
+ "musician": "Agatsuma Hiromitsu",
+ "musician_qid": "Q1101146",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3269062",
-  "reason": "Claude's stage check: database check: The sentence means a lycée in Senegal, not the French school in London.",
+  "role": "performed",
+  "place": "wd:Q182625",
+  "reason": "Claude's stage check: database check: The tour was of the east coast, but the item is the inland city of Windsor, Ontario.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3269062",
+ "matched_to": "Q182625",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "lycée Charles de Gaulle"
+    "Windsor"
    ],
-   "matched_label": "Lycee Francais Charles de Gaulle",
+   "matched_label": "Windsor",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241278120",
-     "n": 5,
-     "sentence": "Il fit ses études primaires à Podor puis au lycée Charles de Gaulle (olel dande mayoo) où il obtiendra son baccalauréat en candidature libre.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1334784685",
+     "n": 10,
+     "sentence": "His five-concert tour of the east coast - New York, Boston, Windsor, and Baltimore - was a huge success.",
      "status": "settled"
     }
    ]

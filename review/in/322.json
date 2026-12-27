@@ -1,30 +1,32 @@
 {
- "key": "Q7408959|link|played_with|wd:Q13123138",
- "musician": "Samba Mapangala",
- "musician_qid": "Q7408959",
+ "key": "Q11216625|link|collaborated|wd:Q12507726",
+ "musician": "Ikke Nurjanah",
+ "musician_qid": "Q11216625",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q13123138",
-  "reason": "Claude's stage check: database check: The Jean Bosco of the Kinshasa band Super Bella Bella is not the Katangan guitarist Jean Bosco Mwenda.",
+  "type": "collaborated",
+  "artist": "wd:Q12507726",
+  "reason": "Claude's stage check: database check: The sentence is only a fragment listing names and states no collaboration with S.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q13123138",
+ "matched_to": "Q12507726",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Jean Bosco"
+    "Raisa"
    ],
-   "matched_label": "Jean Bosco Mwenda",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Raisa",
+   "how": "link",
+   "dates": [
+    "2017"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351189409",
-     "n": 3,
-     "sentence": "After finishing school he was a member of several 1970s Kinshasa bands: he sang with Super Tukina who recorded his first hit, \"Satonge,\" then he joined Super Bella Bella alongside Jean Bosco and Mongoley, a guitarist formerly of Orchestre Lipua Lipua, and he also played with Bariza and Saka Saka.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
+     "n": 42,
+     "sentence": "Ariel, Raisa, Judika, Cakra Khan, dkk.)",
      "status": "settled"
     }
    ]

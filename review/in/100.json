@@ -1,39 +1,30 @@
 {
- "key": "Q206939|fact|performed|wd:Q3495342|",
- "musician": "Elvis Costello",
- "musician_qid": "Q206939",
+ "key": "Q252734|link|student_of|wd:Q16063322",
+ "musician": "Aşık Veysel",
+ "musician_qid": "Q252734",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3495342",
-  "reason": "Claude's stage check: database check: The sentences speak of London clubs and pubs, not of St Mary's Hospital.",
+  "type": "student_of",
+  "artist": "wd:Q16063322",
+  "reason": "Claude's stage check: database check: The Ali who taught the young Veysel is a different man from Ali Izzet Ozkan, a younger contemporary.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3495342",
+ "matched_to": "Q16063322",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "London"
+    "Âşık Ali"
    ],
-   "matched_label": "St Mary's Hospital",
-   "how": "correction",
-   "dates": [
-    "1975"
-   ],
+   "matched_label": "Ali İzzet Özkan",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
-     "n": 77,
-     "sentence": "He played these clubs regularly in London and continued in similar clubs when he moved to Liverpool at age 16, although folk music venues that welcomed original songs were scarcer in Liverpool.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392641381",
-     "n": 92,
-     "sentence": "The group played the London pub rock circuit until the end of 1975, occasionally opening for more prominent bands such as Dr. Feelgood, but generally making little money and attracting little notice.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
+     "n": 95,
+     "sentence": "Regardless of the true reason, Âşık Ali took pity on Veysel. Ali made a saz and gave it to Veysel, then spent the year by Veysel's side, teaching him the basics.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q2141319|fact|recorded|wd:Q1787655|",
- "musician": "Netinho",
- "musician_qid": "Q2141319",
+ "key": "Q1569294|link|work_arranged_by|wd:Q6837137",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1787655",
-  "reason": "Claude's stage check: database check: The album was recorded in Rio de Janeiro, not the separate town of Três Rios.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q6837137",
+  "reason": "Claude's stage check: database check: Luzon arranged a song on Moshe's album, but nothing says that Moshe wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1787655",
+ "matched_to": "Q6837137",
  "facts": [
   {
-   "role": "recorded",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Rio de Janeiro"
+    "אלי לוזון"
    ],
-   "matched_label": "Três Rios",
-   "how": "correction",
+   "matched_label": "Q6837137",
+   "how": "link",
    "dates": [
-    "1995"
+    "1998"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
-     "n": 31,
-     "sentence": "No ano seguinte, gravou o álbum Netinho em São Paulo, no Rio de Janeiro e em Los Angeles.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 82,
+     "sentence": "בין שירי האלבום בלטו: שיר הנושא ו\"סניוריטה\" (בשניהם - מילים: זאב נחמה, לחן: זאב נחמה ותמיר קליסקי), \"אהבנו\" (מילים: עוזי חיטמן, לחן: יווני), \"עיישה\" (גרסה עברית של אהוד מנור לשיר של הזמר האלגיראי שאב ח'אלד), \"סערת רגשות\" (מילים: דורון דוידסקו, לחן: אבשלום צוברה), \"אני עוזב\" (מילים: דוד חלפון, לחן: אביחי מליחי), ו\"את לי שיר\" (מילים ולחן: אביחי מליחי) אריה ברקוביץ' עיבד את שירי האלבום (שניים מהם במשותף עם אבשלום צוברה), מלבד השיר ״איזה סבבה״, שעובד על ידי אלי לוזון.",
      "status": "settled"
     }
    ]

@@ -1,37 +1,55 @@
 {
- "key": "Q2762597|link|has_member|wd:Q160451",
- "musician": "Mahaleo",
- "musician_qid": "Q2762597",
+ "key": "Q1279891|link|performed_work_by|wd:Q5963653",
+ "musician": "Ebi",
+ "musician_qid": "Q1279891",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q160451",
-  "reason": "Claude's stage check: database check: Nono is Andrianabela Rakotobe of Mahaleo, not the Italian composer Luigi Nono.",
+  "type": "performed_work_by",
+  "artist": "wd:Q5963653",
+  "reason": "Claude's stage check: database check: The sentence only calls Bayat a foundation of his success and names no work of his that Ebi performed.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q160451",
+ "matched_to": "Q5963653",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Nono"
+    "بابک بیات"
    ],
-   "matched_label": "Luigi Nono",
+   "matched_label": "Babak Bayat",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
+     "n": 53,
+     "sentence": "در کارنامهٔ کاری وی، همکاری با ترانه‌سرایان برجسته‌ای چون ایرج جنتی عطایی، اردلان سرفراز، منصور تهرانی و شهیار قنبری و آهنگسازان سرشناسی چون فرید زلاند، سیاوش قمیشی، واروژان، محمد شمس، شادمهر عقیلی، حسن شماعی‌زاده، اسفندیار منفردزاده و بابک بیات به چشم می‌خورد.",
+     "status": "settled"
+    },
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
+     "n": 127,
+     "sentence": "ابی در یکی از مصاحبه‌های خود، از بابک بیات و ایرج جنتی عطایی به عنوان پایه‌های موفقیت خود یاد کرده.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "بابک بیات"
+   ],
+   "matched_label": "Babak Bayat",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
-     "n": 19,
-     "sentence": "Many of the band members grew up together: Dama, Dadah and Bekoto were playmates and attended the same primary school; during their secondary school studies, Dadah's older brother Nono likewise became a close friend of Raoul, the older brother of Dama.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
-     "n": 92,
-     "sentence": "Members Fafah (Famantanantsoa Andriamihaingo Rajaonarison) and Dadah (Andrianabelina Rakotobe) also played guitar and sang; Nono (Andrianabela Rakotobe) played bass, acoustic guitar and sang a little bit.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
+     "n": 127,
+     "sentence": "ابی در یکی از مصاحبه‌های خود، از بابک بیات و ایرج جنتی عطایی به عنوان پایه‌های موفقیت خود یاد کرده. شاید جنجالی‌ترین ترانهٔ ابی در طول دوران کاری‌اش، ترانهٔ سیاسی «راه من» با آهنگسازی فرید زلاند باشد که منجر به اختلافات دامنه‌داری بین ابی با آهنگساز و ترانه‌سرا می‌شود.",
      "status": "settled"
     }
    ]

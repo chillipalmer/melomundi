@@ -1,30 +1,32 @@
 {
- "key": "Q1295430|fact|active|wd:Q3776828|",
- "musician": "Seán Potts",
- "musician_qid": "Q1295430",
+ "key": "Q108168110|link|collaborated|wd:Q6404713",
+ "musician": "Issam Alnajjar",
+ "musician_qid": "Q108168110",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3776828",
-  "reason": "Claude's stage check: database check: The sentence only says Dublin and nothing about The Liberties.",
+  "type": "collaborated",
+  "artist": "wd:Q6404713",
+  "reason": "Claude's stage check: database check: The sentence means the singer KIDDO on Headlights, but the item is an American funk band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3776828",
+ "matched_to": "Q6404713",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Dublin"
+    "KIDDO"
    ],
-   "matched_label": "The Liberties",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Kiddo",
+   "how": "searched",
+   "dates": [
+    "6 October"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1337258463",
-     "n": 15,
-     "sentence": "He served as chairman and Honorary President of Na Píobairí Uilleann in Dublin.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384271237",
+     "n": 22,
+     "sentence": "On 6 October, Alnajjar featured on the Arabic remix of Alok and Alan Walker's \"Headlights\" which also featured KIDDO.",
      "status": "settled"
     }
    ]

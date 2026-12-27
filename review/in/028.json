@@ -1,32 +1,48 @@
 {
- "key": "Q684021|fact|performed|wd:Q128468|",
- "musician": "Baaba Maal",
- "musician_qid": "Q684021",
+ "key": "Q12177902|link|collaborated|wd:Q12240768",
+ "musician": "Abu Bakr Salem",
+ "musician_qid": "Q12177902",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q128468",
-  "reason": "Claude's stage check: database check: The 1996 show was at the old Wembley Stadium (Q43279), not the present stadium that replaced it.",
+  "type": "collaborated",
+  "artist": "wd:Q12240768",
+  "reason": "Claude's stage check: database check: He sang songs with words by Ghanem, which is performing his work, not a stated collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q128468",
+ "matched_to": "Q12240768",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "stade de Wembley"
+    "محمد عبده غانم"
    ],
-   "matched_label": "Wembley Stadium",
+   "matched_label": "Muhammad Abduh Ghanem",
    "how": "link",
-   "dates": [
-    "1996"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241278120",
-     "n": 15,
-     "sentence": "Pendant trois ans il enchaîne les tournées mondiales, dont la première partie de Santana en 1996 au stade de Wembley en Angleterre, avant d'enregistrer Nomad Soul en 1998.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77578963",
+     "n": 22,
+     "sentence": "قدم أبو بكر العديد من الألوان مثل اللون الحضرمي والدان الحضرمي مع شاعر حضرموت الكبير حسين أبو بكر المحضار وشعراء وملحنين آخرين، كما قدم بعض الأغاني ذات الطابع العدني والصنعاني من كلمات لطفي أمان ومحمد عبده غانم وآخرين.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "محمد عبده غانم"
+   ],
+   "matched_label": "Muhammad Abduh Ghanem",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77578963",
+     "n": 14,
+     "sentence": "ثم بدأ بتأليف بعض الأغاني كلمات وألحان، منها أغنية (لما ألاقي الحبيب) التي غناها لإذاعة عدن عام 1376 هـ/ 1956 م، بمصاحبة عازف العود الفنان أنور أحمد قاسم، فلاقت شهرة واسعة، ثم قدمه الفنان محمد مرشد ناجي في حفلة عرس في مدينة عدن، فغنى فيها، وزادت شهرته، مما دفعه إلى تأليف عدد من الأغاني، مثل: (خاف ربك)، و (يا حبيبي يا خفيف الروح)، و (سهران ليلي طويل)، كما لحّن وغنى عددًا من القصائد الفصحى مثل: (اسكني يا جراح) للشاعر التونسي أبي القاسم الشابي، و (ليلة شعّت لنا بالنور)، و (أقبلت تمشي رويدًا)، ولم يلبث أن تعلم العزف بعد ذلك على آلة العود، وقد التقى في هذه المرحلة بكل من الشاعرين لطفي جعفر أمان وحسين أبو بكر المحضار، فغنّى للأول (وصفوا لي الحب)، و (كانت لنا أيام)، و (أعيش لك)، وغنّى للثاني (ليلة في الطويل)، و (خذ من الهاشمي)، و (تمنيت للحب)، كما غنى في هذه الفترة عددًا من أغاني الدكتور محمد عبده غانم منها: (قولوا له)، و (قال لي باتوب)، و (من علمك يا كحيل العين).",
      "status": "settled"
     }
    ]

@@ -1,0 +1,33 @@
+{
+ "key": "Q8070159|fact|born|wd:Q148|",
+ "musician": "Zhang Chu",
+ "musician_qid": "Q8070159",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q148",
+  "reason": "Claude's stage check: database check: The sentence gives Liuyang, Hunan, but the fact says only China.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q148",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "China"
+   ],
+   "matched_label": "People's Republic of China",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390955873",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Liuyang, Hunan, China",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

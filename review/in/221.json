@@ -1,37 +1,102 @@
 {
- "key": "Q1229856|fact|lived|wd:Q3448550|",
- "musician": "Marie-Louise Damien",
- "musician_qid": "Q1229856",
+ "key": "Q10758365|link|performed_work_by|wd:Q10757154",
+ "musician": "Elvis Phương",
+ "musician_qid": "Q10758365",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3448550",
-  "reason": "Claude's stage check: database check: These sentences say only Paris, not rue Jeanne-d'Arc.",
+  "type": "performed_work_by",
+  "artist": "wd:Q10757154",
+  "reason": "Claude's stage check: database check: Duy Quang is a fellow singer on the album; the songs are by Phạm Duy.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3448550",
+ "matched_to": "Q10757154",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Paris"
+    "Duy Quang"
    ],
-   "matched_label": "rue Jeanne-d'Arc",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Duy Quang",
+   "how": "searched",
+   "dates": [
+    "1986",
+    "1984"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380760331",
-     "n": 3,
-     "sentence": "Running away from home after being sent to a reform school, Damien arrived in Paris when she was fifteen.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 45,
+     "sentence": "* Dream Studio CD032: Tình Ca Phạm Duy - Hãy Yêu Chàng, với Duy Quang, Tuấn Ngọc",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 6,
-     "sentence": "Louise Marie va souvent en vacances chez ses grands-parents maternels à Darney où ils possèdent une ferme, avant que ses parents ne s'installent à Paris où son père devient agent de police.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 110,
+     "sentence": "* Thanh Lan 111: Tứ Quý 4, với Lệ Thu, Kim Anh, Duy Quang (1988)",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 120,
+     "sentence": "* Xuân Đại CD: Tình Khúc Quan Chí Thành - Lời Trăn Trối Muộn Màng, với Ngọc Bích, Quỳnh Hương (1998)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Duy Quang"
+   ],
+   "matched_label": "Duy Quang",
+   "how": "searched",
+   "dates": [
+    "28 tháng 4 năm 2021"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 45,
+     "sentence": "* Dream Studio CD032: Tình Ca Phạm Duy - Hãy Yêu Chàng, với Duy Quang, Tuấn Ngọc",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Duy Quang"
+   ],
+   "matched_label": "Duy Quang",
+   "how": "searched",
+   "dates": [
+    "1986",
+    "1984"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 45,
+     "sentence": "* Dream Studio CD032: Tình Ca Phạm Duy - Hãy Yêu Chàng, với Duy Quang, Tuấn Ngọc",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 110,
+     "sentence": "* Thanh Lan 111: Tứ Quý 4, với Lệ Thu, Kim Anh, Duy Quang (1988)",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 120,
+     "sentence": "* Xuân Đại CD: Tình Khúc Quan Chí Thành - Lời Trăn Trối Muộn Màng, với Ngọc Bích, Quỳnh Hương (1998)",
      "status": "settled"
     }
    ]

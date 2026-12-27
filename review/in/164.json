@@ -1,32 +1,30 @@
 {
- "key": "Q1516791|fact|performed|wd:Q1034638|",
- "musician": "Kjarkas",
- "musician_qid": "Q1516791",
+ "key": "Q540516|fact|lived|wd:Q5256961|",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1034638",
-  "reason": "Claude's stage check: database check: The live DVD is from Cochabamba, not the separate town of Capinota.",
+  "role": "lived",
+  "place": "wd:Q5256961",
+  "reason": "Claude's stage check: database check: The family lived in the Dengshikou neighbourhood, but the item is a subway station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1034638",
+ "matched_to": "Q5256961",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Cochabamba"
+    "灯市口"
    ],
-   "matched_label": "Capinota",
-   "how": "correction",
-   "dates": [
-    "2001"
-   ],
+   "matched_label": "Dengshi Kou station",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176057650",
-     "n": 108,
-     "sentence": "* 2001 30 años en vivo desde Cochabamba (DVD concierto)",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
+     "n": 14,
+     "sentence": "随着崔雄济工作的调动，他的家庭先后住过幸福村、灯市口、空政文工团、空军学院，崔健的整个童年都是在父亲的军队的环境下长大的。",
      "status": "settled"
     }
    ]

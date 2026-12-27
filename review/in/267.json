@@ -1,32 +1,32 @@
 {
- "key": "Q19886334|fact|recorded|wd:Q84|",
- "musician": "Orlando Julius",
- "musician_qid": "Q19886334",
+ "key": "Q5657172|link|work_performed_by|wd:Q6108595",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q84",
-  "reason": "Claude's stage check: database check: The sentence says he went to London to collaborate, not that he recorded there.",
+  "type": "work_performed_by",
+  "artist": "wd:Q6108595",
+  "reason": "Claude's stage check: database check: The sentence only lists names on a project by Neil Prashad and does not say they performed his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q84",
+ "matched_to": "Q6108595",
  "facts": [
   {
-   "role": "recorded",
+   "role": "work_performed_by",
    "names_as_read": [
-    "London"
+    "Richa Sharma"
    ],
-   "matched_label": "London",
-   "how": "searched",
+   "matched_label": "Richa Sharma",
+   "how": "link",
    "dates": [
-    "2014"
+    "2004"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390622865",
-     "n": 50,
-     "sentence": "He began touring internationally and, in 2014, went to London to collaborate with The Heliocentrics.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

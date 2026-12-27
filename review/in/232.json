@@ -1,30 +1,32 @@
 {
- "key": "Q1914898|link|student_of|wd:Q1515643",
- "musician": "Mbaraka Mwinshehe",
- "musician_qid": "Q1914898",
+ "key": "Q983329|fact|born|wd:Q13826|",
+ "musician": "Freddie Aguilar",
+ "musician_qid": "Q983329",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q1515643",
-  "reason": "Claude's stage check: database check: The sentence means a founder of the Morogoro Jazz Band, but the item is a German journalist.",
+  "role": "born",
+  "place": "wd:Q13826",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Santo Tomas, and the fact says only Isabela.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1515643",
+ "matched_to": "Q13826",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "Salim Abdullah"
+    "Isabela"
    ],
-   "matched_label": "Muhammad Salim Abdullah",
+   "matched_label": "Isabela",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "February 5, 1953"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=269505764",
-     "n": 6,
-     "sentence": "Er lernte Gesang bei Salim Abdullah, einem der Gründungsväter der Morogoro Jazz Band, der er 1964 als Gitarrist beitrat.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383335285",
+     "n": 4,
+     "sentence": "Aguilar was born on February 5, 1953, in Santo Tomas, Isabela.",
      "status": "settled"
     }
    ]

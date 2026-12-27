@@ -1,30 +1,30 @@
 {
- "key": "Q247386|fact|performed|wd:Q1026670|",
- "musician": "Hermínia Silva",
- "musician_qid": "Q247386",
+ "key": "Q48699173|link|influenced_by|wd:Q832086",
+ "musician": "Ben&Ben",
+ "musician_qid": "Q48699173",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1026670",
-  "reason": "Claude's stage check: database check: The sentence says only the fado houses of Lisbon and never names Coração de Jesus.",
+  "type": "influenced_by",
+  "artist": "wd:Q832086",
+  "reason": "Claude's stage check: database check: The stated influence is producer Steve Lillywhite's work, not the music of Dave Matthews Band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1026670",
+ "matched_to": "Q832086",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Lisboa"
+    "Dave Matthews Band"
    ],
-   "matched_label": "Coração de Jesus",
-   "how": "correction",
+   "matched_label": "Dave Matthews Band",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73280646",
-     "n": 7,
-     "sentence": "Cedo se tornou presença notada nos retiros de Lisboa, que não hesitaram em contratá-la, pela originalidade com que cantava o fado.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
+     "n": 83,
+     "sentence": "During production of Limasawa Street, the band cited influences from producer Steve Lillywhite's work with U2 and Dave Matthews Band, having collaborated with him on the album's title track and impressed by his \"signature way of [audio] mixing\" and creative treatment.",
      "status": "settled"
     }
    ]

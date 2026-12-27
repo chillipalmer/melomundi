@@ -1,32 +1,32 @@
 {
- "key": "Q2033206|fact|performed|wd:Q967558|",
- "musician": "Intocable",
- "musician_qid": "Q2033206",
+ "key": "Q282104|fact|performed|wd:Q392086|",
+ "musician": "Big Bang",
+ "musician_qid": "Q282104",
  "mark": {
   "role": "performed",
-  "place": "wd:Q967558",
-  "reason": "Claude's stage check: database check: The sentence places the show in Poteet, Texas, not Zapata.",
+  "place": "wd:Q392086",
+  "reason": "Claude's stage check: database check: The sentence means a venue in Seoul Olympic Park, not the Olympic Main Stadium in Jamsil.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q967558",
+ "matched_to": "Q392086",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Texas"
+    "Seoul Olympic Park Stadium"
    ],
-   "matched_label": "Zapata",
-   "how": "correction",
+   "matched_label": "Seoul Olympic Main Stadium",
+   "how": "searched",
    "dates": [
-    "2020"
+    "March 2–4"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388186396",
-     "n": 30,
-     "sentence": "They hosted their first Drive-In show in Poteet, Texas.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388907372",
+     "n": 105,
+     "sentence": "The album release coincided with their annual concert, Big Show 2012, held at Seoul Olympic Park Stadium from March 2–4 to a sold-out crowd of 40,000 fans.",
      "status": "settled"
     }
    ]

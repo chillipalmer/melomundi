@@ -1,30 +1,32 @@
 {
- "key": "Q1325248|fact|recorded|wd:Q3155835|",
- "musician": "Os Mutantes",
- "musician_qid": "Q1325248",
+ "key": "Q5657172|link|work_performed_by|wd:Q1391960",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q3155835",
-  "reason": "Claude's stage check: database check: The sentence gives the RCA studio in Rio de Janeiro, not Itaipava.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1391960",
+  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say they performed a work by Hari Om Sharan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3155835",
+ "matched_to": "Q1391960",
  "facts": [
   {
-   "role": "recorded",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Shivkumar Sharma"
    ],
-   "matched_label": "Itaipava",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Shivkumar Sharma",
+   "how": "link",
+   "dates": [
+    "2004"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
-     "n": 309,
-     "sentence": "Com a saída de Liminha, foi convidado Antônio Pedro de Medeiros em seu lugar, amigo de Túlio e Rui Motta.O quarteto gravou Tudo Foi Feito pelo Sol no estúdio RCA, no Rio de Janeiro, com composições de Sérgio e Liminha e contribuições dos novos membros do grupo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q964002|fact|performed|wd:Q129397251|",
- "musician": "Roni Size",
- "musician_qid": "Q964002",
+ "key": "Q625786|link|teacher_of|wd:Q165659",
+ "musician": "Hwang Byungki",
+ "musician_qid": "Q625786",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q129397251",
-  "reason": "Claude's stage check: database check: The sentence is about a charity football match in Bristol, not a musical performance in St Andrews.",
+  "type": "teacher_of",
+  "artist": "wd:Q165659",
+  "reason": "Claude's stage check: database check: The item is a basketball player, not the traditional musician Yang Seung-hee the sentence names.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q129397251",
+ "matched_to": "Q165659",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Bristol"
+    "양승희"
    ],
-   "matched_label": "St Andrews, Bristol",
-   "how": "correction",
-   "dates": [
-    "September 2009"
-   ],
+   "matched_label": "Yang Hee-Seung",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392803404",
-     "n": 40,
-     "sentence": "Williams is an avid Bristol Rovers fan and turned out for them in the charity match vs rivals Bristol City on May Bank Holiday Monday, 2013.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42857699",
+     "n": 9,
+     "sentence": "이화여대 재직시 개인적으로 지도한 제자로는 인간문화재 양승희, 이화여대 교수 문재숙, 서원대학교 교수 박현숙, 추계예술대학 교수 이효분, 전남대학교 교수 성애순 등이 있다.",
      "status": "settled"
     }
    ]

@@ -1,70 +1,32 @@
 {
- "key": "Q47670|link|influenced|wd:Q272012",
- "musician": "Black Sabbath",
- "musician_qid": "Q47670",
+ "key": "Q6822196|fact|performed|wd:Q48821|",
+ "musician": "Ahmed Fathi",
+ "musician_qid": "Q6822196",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q272012",
-  "reason": "Claude's stage check: database check: The list names bands, so Van Halen means the band, not Eddie Van Halen the person.",
+  "role": "performed",
+  "place": "wd:Q48821",
+  "reason": "Claude's stage check: database check: The sentence means the Kennedy Center in Washington, not the Kennedy Space Center in Florida.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q272012",
+ "matched_to": "Q48821",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Eddie Van Halen"
+    "مركز كنيدي"
    ],
-   "matched_label": "Eddie Van Halen",
-   "how": "correction",
+   "matched_label": "Kennedy Space Center",
+   "how": "searched",
    "dates": [
-    "1994"
+    "13 مارس 2009"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
-     "n": 388,
-     "sentence": "The album just missed the Top 40 in the UK reaching number 41, and also reached 122 on the Billboard 200 in the US Cross Purposes contained the song \"Evil Eye\", which was co-written by Van Halen guitarist Eddie Van Halen, although uncredited because of record label restrictions.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced",
-   "names_as_read": [
-    "Van Halen"
-   ],
-   "matched_label": "Eddie Van Halen",
-   "how": "correction",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
-     "n": 590,
-     "sentence": "Black Sabbath have influenced many acts including Judas Priest, Iron Maiden, Diamond Head, Slayer, Metallica, Korn, Black Flag, Mayhem, Venom, Guns N' Roses, Body Count, Alice in Chains, Anthrax, Disturbed, Death, Bathory, Opeth, Pantera, Megadeth, Sepultura, the Smashing Pumpkins, Slipknot, Foo Fighters, Testament, Fear Factory, Candlemass, Godsmack, Corrosion of Conformity, and Van Halen.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Van Halen"
-   ],
-   "matched_label": "Eddie Van Halen",
-   "how": "correction",
-   "dates": [
-    "May 1978"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
-     "n": 181,
-     "sentence": "Touring in support of Never Say Die! began in May 1978 with openers Van Halen.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78726819",
+     "n": 2,
+     "sentence": "ألَّف وعزف الموسيقار أحمد فتحي معزوفة موسيقية خاصة أهداها رسمياً للرئيس الأمريكي باراك أوباما وقدّمها ضمن الحفل الفني الذي تم إحياؤه بمسرح الألفية بمركز كنيدي بالعاصمة الأمريكية واشنطن مساء يوم الجمعة الموافق 13 مارس 2009م، كما شارك بمعزوفة موسيقية في حفل تسليم جائزة نوبل للسلام والتى حصلت عليها الناشطه الحقوقية والأديبة اليمنية توكل كرمان .",
      "status": "settled"
     }
    ]

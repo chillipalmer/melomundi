@@ -1,0 +1,33 @@
+{
+ "key": "Q964002|fact|born|wd:Q21|",
+ "musician": "Roni Size",
+ "musician_qid": "Q964002",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q21",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Bristol, and the fact says only England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q21",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "England"
+   ],
+   "matched_label": "England",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392803404",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Bristol, England",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

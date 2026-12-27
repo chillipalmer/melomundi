@@ -1,32 +1,30 @@
 {
- "key": "Q2890515|link|collaborated|wd:Q25411107",
- "musician": "Alejo Durán",
- "musician_qid": "Q2890515",
+ "key": "Q713461|fact|lived|wd:Q713381|",
+ "musician": "A-Mei",
+ "musician_qid": "Q713461",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q25411107",
-  "reason": "Claude's stage check: database check: A split album holds separate pieces by each artist, which is not collaboration.",
+  "role": "lived",
+  "place": "wd:Q713381",
+  "reason": "Claude's stage check: database check: The hometown meant by 台東 is Taitung County, where her tribal village lies, not Taitung City.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q25411107",
+ "matched_to": "Q713381",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Martínez"
+    "台東"
    ],
-   "matched_label": "Luis Enrique Martínez Argote",
-   "how": "correction",
-   "dates": [
-    "1969"
-   ],
+   "matched_label": "Taitung City",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1359478651",
-     "n": 25,
-     "sentence": "That same year Discos Fuentes released Los Campeones el Festival Vallenato!, a split album between Durán and Martínez.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
+     "n": 31,
+     "sentence": "1992年，張惠妹首度離開故鄉台東，到台北姐姐的日本料理店打工和在路邊擺攤賣衣服，之後因父親的期望而參加台視綜藝節目《五燈獎》的「五燈之星歌唱擂台」國語組，讓她在部落裏受到矚目。",
      "status": "settled"
     }
    ]

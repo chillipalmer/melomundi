@@ -1,47 +1,112 @@
 {
- "key": "Q2141319|fact|born|wd:Q36947|",
- "musician": "Netinho",
- "musician_qid": "Q2141319",
+ "key": "Q1569294|link|work_arranged_by|wd:Q7218890",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "born",
-  "place": "wd:Q36947",
-  "reason": "Claude's stage check: database check: He was born in Santo Antônio de Jesus; Salvador is only where he sang in bars.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q7218890",
+  "reason": "Claude's stage check: database check: Brandes arranged songs that Moshe sang; the sentences credit other writers and none to Moshe.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36947",
+ "matched_to": "Q7218890",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Bahia"
+    "ננסי ברנדס"
    ],
-   "matched_label": "Salvador",
-   "how": "correction",
+   "matched_label": "Nancy Brandes",
+   "how": "searched",
    "dates": [
-    "July 12, 1966",
-    "1966"
+    "1987"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382857709",
-     "n": 1,
-     "sentence": "Ernesto de Souza Andrade Júnior was born in Santo Antônio de Jesus, Bahia, Brazil on July 12, 1966.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 43,
+     "sentence": "ננסי ברנדס הפיק מוזיקלית את שירי האלבום, מלבד השיר \"זה סימן\", שעובד על ידי יגאל חרד.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "ננסי ברנדס"
+   ],
+   "matched_label": "Nancy Brandes",
+   "how": "link",
+   "dates": [
+    "1985",
+    "1989"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 31,
+     "sentence": "על כל עיבודי האלבום (מלבד השיר \" עד כלות הנשימה\", שעובד על ידי אורי קריב) הופקד ננסי ברנדס, שגם ניגן בקלידים וסינתיסייזר, ואיתו שלישיית להקת \"ברוש\", מאיר ישראל בכלי הקשה, דני מוסקו, אברהם פלדר, ופטר ורטהיימר בכלי נשיפה, \"אריס\" נחום בבוזוקי ופליקס מזרחי בכינור.",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
-     "n": 2,
-     "sentence": "Nascido em Santo Antônio de Jesus, na Bahia, em 1966, começou a cantar MPB e bossa nova em bares de Salvador antes de estrear no carnaval baiano como vocalista da Banda Beijo, em 1988.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 62,
+     "sentence": "קרדיט משותף על העיבודים ניתן לשלמה אביעזר וננסי ברנדס שניגנו בקלידים, ואיתם אבי סינגולדה, שמוליק בודגוב, ומני אליהו בגיטרות, זיו הרפז ומיכה מיכאלי בבס, איקי לוי ורוני בוני בתופים, פליקס מזרחי בכינור, אריס נחום בבוזוקי, דני מוסקו בחצוצרה, ונגנים נוספים.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "ננסי ברנדס"
+   ],
+   "matched_label": "Nancy Brandes",
+   "how": "link",
+   "dates": [
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1989"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 23,
+     "sentence": "ננסי ברנדס עיבד את שירי האלבום, ואיתו ניגנו בין היתר להקת ברוש.",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
-     "n": 10,
-     "sentence": "Netinho nasceu em Santo Antônio de Jesus, no interior da Bahia, e ganhou da mãe seu primeiro violão aos quatorze anos.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 31,
+     "sentence": "על כל עיבודי האלבום (מלבד השיר \" עד כלות הנשימה\", שעובד על ידי אורי קריב) הופקד ננסי ברנדס, שגם ניגן בקלידים וסינתיסייזר, ואיתו שלישיית להקת \"ברוש\", מאיר ישראל בכלי הקשה, דני מוסקו, אברהם פלדר, ופטר ורטהיימר בכלי נשיפה, \"אריס\" נחום בבוזוקי ופליקס מזרחי בכינור.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 39,
+     "sentence": "עוד באותה שנה השתתף משה לראשונה בקדם-אירוויזיון 1986 עם השיר \"לחיים\" (מילים: לאה לופנפלד, לחן: אבי טולדנו, עיבוד: ננסי ברנדס) והגיע למקום השלישי.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 46,
+     "sentence": "עוד באותה שנה הוא השתתף בתחרות הקדם-אירוויזיון עם השיר \"ארץ אהובה\" (מילים: אילן גולדהירש, לחן: יאיר קלינגר, עיבוד: ננסי ברנדס), והגיע עימו למקום ה-12 מתוך 16 שירים.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 62,
+     "sentence": "קרדיט משותף על העיבודים ניתן לשלמה אביעזר וננסי ברנדס שניגנו בקלידים, ואיתם אבי סינגולדה, שמוליק בודגוב, ומני אליהו בגיטרות, זיו הרפז ומיכה מיכאלי בבס, איקי לוי ורוני בוני בתופים, פליקס מזרחי בכינור, אריס נחום בבוזוקי, דני מוסקו בחצוצרה, ונגנים נוספים.",
      "status": "settled"
     }
    ]

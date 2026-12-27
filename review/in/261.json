@@ -1,39 +1,100 @@
 {
- "key": "Q2023132|fact|born|wd:Q3718|",
- "musician": "Omar Pene",
- "musician_qid": "Q2023132",
+ "key": "Q1569294|link|work_arranged_by|wd:Q35523388",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3718",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific neighbourhood of Derkle, in Dakar.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q35523388",
+  "reason": "Claude's stage check: database check: The sentence says Ben-Moshe helped choose the songs and drove the album, not that he arranged a work by Haim Moshe.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3718",
+ "matched_to": "Q35523388",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Dakar"
+    "משה בן-משה"
    ],
-   "matched_label": "Dakar",
+   "matched_label": "Moshe Ben-Moshe",
    "how": "link",
    "dates": [
-    "28 December 1955"
+    "1981"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351907998",
-     "n": 1,
-     "sentence": "Omar Pene was born in the working-class neighborhood of Derkle in Dakar into a wolof family.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 11,
+     "sentence": "מרבית השירים בתקליט הם שירים שהיו מושרים בחפלות בעיקר בשכונת \"כרם התימנים\", ובחירת השירים נעשתה ברובה על ידי דקלון ונגן הגיטרה משה בן-משה (\"בן מוש\"), שהיו הכוח המניע מאחורי האלבום.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "משה בן-משה"
+   ],
+   "matched_label": "Moshe Ben-Moshe",
+   "how": "link",
+   "dates": [
+    "1983",
+    "1985"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 11,
+     "sentence": "מרבית השירים בתקליט הם שירים שהיו מושרים בחפלות בעיקר בשכונת \"כרם התימנים\", ובחירת השירים נעשתה ברובה על ידי דקלון ונגן הגיטרה משה בן-משה (\"בן מוש\"), שהיו הכוח המניע מאחורי האלבום.",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235600198",
-     "n": 0,
-     "sentence": "Omar Pène est un artiste musicien sénégalais né le à Dakar, engagé dans les luttes économiques et sociales de son pays.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 27,
+     "sentence": "את שיר הנושא כתב עוזי חיטמן, הלחין הגיטריסט משה בן-משה (\"בן-מוש\") ועיבד נגן כלי הנשיפה אלברט פיאמנטה.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "משה בן מוש"
+   ],
+   "matched_label": "Moshe Ben-Moshe",
+   "how": "link",
+   "dates": [
+    "אמצע שנות השבעים"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 5,
+     "sentence": "את דרכו המוזיקלית החל באמצע שנות השבעים, כשחבר לזמר דקלון ולגיטריסט משה בן מוש, ללהקת \"צלילי הכרם\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "משה בן-משה"
+   ],
+   "matched_label": "Moshe Ben-Moshe",
+   "how": "link",
+   "dates": [
+    "1983"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 11,
+     "sentence": "מרבית השירים בתקליט הם שירים שהיו מושרים בחפלות בעיקר בשכונת \"כרם התימנים\", ובחירת השירים נעשתה ברובה על ידי דקלון ונגן הגיטרה משה בן-משה (\"בן מוש\"), שהיו הכוח המניע מאחורי האלבום.",
      "status": "settled"
     }
    ]

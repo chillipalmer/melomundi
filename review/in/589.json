@@ -1,0 +1,35 @@
+{
+ "key": "Q7092163|fact|based|wd:Q875301|",
+ "musician": "Ondekoza",
+ "musician_qid": "Q7092163",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q875301",
+  "reason": "Claude's stage check: database check: The sentence means Miyajima in Fuji city, Shizuoka, not the island of Itsukushima in Hiroshima.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q875301",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "宮島"
+   ],
+   "matched_label": "Itsukushima",
+   "how": "searched",
+   "dates": [
+    "2000年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112083812",
+     "n": 30,
+     "sentence": "2000年より富士山の麓静岡県富士市の合宿場を拠点として富士山の麓、静岡県富士市宮島に移転、「富士の山 鬼太鼓座」となる。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

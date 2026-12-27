@@ -1,39 +1,30 @@
 {
- "key": "Q891919|fact|born|wd:Q1032|",
- "musician": "Bombino",
- "musician_qid": "Q891919",
+ "key": "Q12605726|link|student_of|wd:Q30337148",
+ "musician": "Ahn Sook-sun",
+ "musician_qid": "Q12605726",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1032",
-  "reason": "Claude's stage check: database check: The sentences give the birthplace as Tidene, so Niger alone is less specific than stated.",
+  "type": "student_of",
+  "artist": "wd:Q30337148",
+  "reason": "Claude's stage check: database check: The matched Kim So-hee is a singer born in 1999, not the pansori master who taught her.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1032",
+ "matched_to": "Q30337148",
  "facts": [
   {
-   "role": "born",
+   "role": "student_of",
    "names_as_read": [
-    "Niger"
+    "Kim so hee"
    ],
-   "matched_label": "Niger",
-   "how": "link",
-   "dates": [
-    "1980"
-   ],
+   "matched_label": "Kim So-hee",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352592511",
-     "n": 3,
-     "sentence": "Bombino was born in 1980 in Tidene, Niger, a Tuareg encampment about 80 kilometers northeast of Agadez.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240096894",
-     "n": 2,
-     "sentence": "Bombino nait à Tidene, un campement touareg dans les environs d'Agadez, au Niger.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385337109",
+     "n": 7,
+     "sentence": "After arriving in Seoul in her twenties, she learned more skills from Kim so hee and joined the national Changgeuk production team at age 31.",
      "status": "settled"
     }
    ]

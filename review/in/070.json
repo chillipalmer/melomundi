@@ -1,32 +1,30 @@
 {
- "key": "Q5208021|link|collaborated|wd:Q25999591",
- "musician": "Daddy Lumba",
- "musician_qid": "Q5208021",
+ "key": "Q4769025|fact|studied|wd:Q7589140|",
+ "musician": "Annesley Malewana",
+ "musician_qid": "Q4769025",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q25999591",
-  "reason": "Claude's stage check: database check: The sentence only says they met and that Amponsah was looking for a producer, not that they worked together.",
+  "role": "studied",
+  "place": "wd:Q7589140",
+  "reason": "Claude's stage check: database check: The item is a college in Tiruchirappalli, India, while the sentence means St. Joseph's College, Colombo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q25999591",
+ "matched_to": "Q7589140",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Ofori Amponsah"
+    "St. Joseph's College"
    ],
-   "matched_label": "Ofori Amponsah",
-   "how": "link",
-   "dates": [
-    "1999"
-   ],
+   "matched_label": "St Joseph's College, Tiruchirappalli",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379831691",
-     "n": 38,
-     "sentence": "Around this time, Lumba met Ofori Amponsah, who was looking for a producer to kickstart his music career.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364263699",
+     "n": 2,
+     "sentence": "Malewana was born on 13 June 1947, in Ratnapura, Sri Lanka and attended St. Joseph's College, Colombo.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,103 @@
 {
- "key": "Q271036|link|collaborated|wd:Q1264533",
- "musician": "Lura",
- "musician_qid": "Q271036",
+ "key": "Q64814|link|member_of|wd:Q1276681",
+ "musician": "Dou Wei",
+ "musician_qid": "Q64814",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1264533",
-  "reason": "Claude's stage check: database check: Juka is the male singer who asked Lura for a duet, not the Japanese singer Shaura.",
+  "type": "member_of",
+  "artist": "wd:Q1276681",
+  "reason": "Claude's stage check: database check: The item is Bruce Springsteen's E Street Band, not the Chinese band Yi (译乐队).",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1264533",
+ "matched_to": "Q1276681",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Juka"
+    "E Band",
+    "译乐队"
    ],
-   "matched_label": "Shaura",
+   "matched_label": "E Street Band",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1999",
+    "2000",
+    "2006",
+    "2011",
+    "2016",
+    "1999年",
+    "2000年",
+    "2018年7月7日"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72450553",
-     "n": 11,
-     "sentence": "“Eu tinha dezassete anos e era suposto eu fazer apenas coros mas, no final, Juka pediu-me para cantar um dueto com ele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 7,
+     "sentence": "His final two vocal albums, Acousma and Rainy Murmur—recorded with the E Band—drew influence from the British post-rock group Bark Psychosis.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 28,
+     "sentence": "* 1999 Acousma (幻听) with E Band (译)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 29,
+     "sentence": "* 2000 Rainy Murmur (雨吁) (demo) with E Band (译)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 44,
+     "sentence": "* 2006 Rainy Murmur (雨吁) with E Band (译) (recorded in 2000)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 53,
+     "sentence": "* 2011 Vocal Music (口音) with E Band (译)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 62,
+     "sentence": "* 2016 Jian Ting Jian (間聽監) with E Band (译)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "译乐队"
+   ],
+   "matched_label": "E Street Band",
+   "how": "searched",
+   "dates": [
+    "1999",
+    "1999年"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96181887",
+     "n": 1,
+     "sentence": "1988年接替丁武担任黑豹乐队主唱，1991年发行專輯《黑豹》，在大陸取得了商业成功，同年離開黑豹，先后组建做梦乐队（1991-1992）、译乐队（1999-；窦唯2000年退出）、暮良文王乐队（2002-）。",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96181887",
+     "n": 30,
+     "sentence": "1999年加入讴歌创建的译乐队，同年发行窦唯与译乐队合作的专辑《幻听》。",
      "status": "settled"
     }
    ]
@@ -32,17 +105,17 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Juka"
+    "E Band"
    ],
-   "matched_label": "Shaura",
+   "matched_label": "E Street Band",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72450553",
-     "n": 11,
-     "sentence": "“Eu tinha dezassete anos e era suposto eu fazer apenas coros mas, no final, Juka pediu-me para cantar um dueto com ele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389297821",
+     "n": 7,
+     "sentence": "His final two vocal albums, Acousma and Rainy Murmur—recorded with the E Band—drew influence from the British post-rock group Bark Psychosis.",
      "status": "settled"
     }
    ]

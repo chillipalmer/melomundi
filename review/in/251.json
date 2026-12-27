@@ -1,32 +1,32 @@
 {
- "key": "Q940848|fact|performed|wd:Q3375901|",
- "musician": "Nara Leão",
- "musician_qid": "Q940848",
+ "key": "Q2063373|fact|born|wd:Q1983932|",
+ "musician": "Habil Aliyev",
+ "musician_qid": "Q2063373",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3375901",
-  "reason": "Claude's stage check: database check: The venue was in Copacabana, and the sentence never mentions Avenida Atlântica.",
+  "role": "born",
+  "place": "wd:Q1983932",
+  "reason": "Claude's stage check: database check: He was born in the village of Üçqovaq, but the item is the city of Agdash.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3375901",
+ "matched_to": "Q1983932",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Copacabana"
+    "Üçqovaq"
    ],
-   "matched_label": "Avenida Atlântica",
-   "how": "correction",
+   "matched_label": "Agdash",
+   "how": "searched",
    "dates": [
-    "28 de março de 1963"
+    "28 may 1927"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73603632",
-     "n": 38,
-     "sentence": "Em 28 de março de 1963, lança-se profissionalmente no show Trailer do que seria o musical Pobre Menina Rica, de Carlos Lyra e Vinicius de Moraes, na boate Au Bon Gourmet, em Copacabana.",
+     "lang": "az",
+     "url": "https://az.wikipedia.org/w/index.php?oldid=9175938",
+     "n": 1,
+     "sentence": "Habil Əliyev 28 may 1927-ci ildə Ağdaş rayonunun Üçqovaq kəndində anadan olub.",
      "status": "settled"
     }
    ]

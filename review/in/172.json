@@ -1,52 +1,30 @@
 {
- "key": "Q11435994|link|played_with|wd:Q11577550",
- "musician": "Kon Ōmura",
- "musician_qid": "Q11435994",
+ "key": "Q981944|fact|lived|wd:Q1482230|",
+ "musician": "Dariush",
+ "musician_qid": "Q981944",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q11577550",
-  "reason": "Claude's stage check: database check: Toru Yuri was an actor guesting on one theme song, plainly not a musician.",
+  "role": "lived",
+  "place": "wd:Q1482230",
+  "reason": "Claude's stage check: database check: The sentence says Los Angeles, not the Tehrangeles neighbourhood.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11577550",
+ "matched_to": "Q1482230",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "由利徹"
+    "Los Angeles"
    ],
-   "matched_label": "Tōru Yuri",
+   "matched_label": "Tehrangeles",
    "how": "link",
-   "dates": [
-    "1964年11月"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
-     "n": 304,
-     "sentence": "* ゴッツイ節／こぼんちゃん（1964年11月）※A面共演かしまし娘、佐々十郎、佐山俊二、由利徹、B面共演かしまし娘 - 日活映画「大日本シリーズ」主題歌",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "由利徹"
-   ],
-   "matched_label": "Tōru Yuri",
-   "how": "same name",
-   "dates": [
-    "1964年11月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
-     "n": 304,
-     "sentence": "* ゴッツイ節／こぼんちゃん（1964年11月）※A面共演かしまし娘、佐々十郎、佐山俊二、由利徹、B面共演かしまし娘 - 日活映画「大日本シリーズ」主題歌",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388739025",
+     "n": 25,
+     "sentence": "In Los Angeles, Dariush joined other Iranian artists Hayedeh, Vigen, and Moein, as well as others who had fled into exile.",
      "status": "settled"
     }
    ]

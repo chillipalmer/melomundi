@@ -1,30 +1,32 @@
 {
- "key": "Q4006836|link|influenced_by|wd:Q313868",
- "musician": "Them Mushrooms",
- "musician_qid": "Q4006836",
+ "key": "Q3432270|fact|performed|wd:Q600614|",
+ "musician": "Kadekaru Rinsho",
+ "musician_qid": "Q3432270",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q313868",
-  "reason": "Claude's stage check: database check: The sentence names the band Egypt 80, but the matched item is the person Fela Kuti.",
+  "role": "performed",
+  "place": "wd:Q600614",
+  "reason": "Claude's stage check: database check: The sentence means venues throughout Okinawa Prefecture, but the item is the main island only.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q313868",
+ "matched_to": "Q600614",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Egypt 80"
+    "Okinawa"
    ],
-   "matched_label": "Fela Kuti",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Okinawa",
+   "how": "searched",
+   "dates": [
+    "1950s"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352987399",
-     "n": 12,
-     "sentence": "African influences included Franco of TPOK Jazz from Congo, Egypt 80 and Manu Dibango of Cameroon while in the international front it was Otis Redding, James Brown, Wilson Pickett, Kool and the Gang, Earth, Wind and Fire, and also Madonna.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371026036",
+     "n": 18,
+     "sentence": "He was featured on public radio from its beginnings in Okinawa in the 1950s, and performed in a variety of venues throughout the prefecture, including local festivals and theatrical productions.",
      "status": "settled"
     }
    ]

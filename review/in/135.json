@@ -1,32 +1,30 @@
 {
- "key": "Q1078152|fact|performed|wd:Q875920|",
- "musician": "Hisaya Morishige",
- "musician_qid": "Q1078152",
+ "key": "Q48699173|link|student_of|wd:Q3545248",
+ "musician": "Ben&Ben",
+ "musician_qid": "Q48699173",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q875920",
-  "reason": "Claude's stage check: database check: The item is the film company Toho, not the Tokyo Takarazuka Theater (Q1134652).",
+  "type": "student_of",
+  "artist": "wd:Q3545248",
+  "reason": "Claude's stage check: database check: Only one member answered an advertisement for a workshop with Gloc-9 among its mentors; the group is not said to have studied with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q875920",
+ "matched_to": "Q3545248",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "東京宝塚劇場"
+    "Gloc-9"
    ],
-   "matched_label": "Toho",
-   "how": "correction",
-   "dates": [
-    "1962年1月"
-   ],
+   "matched_label": "Gloc-9",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112156953",
-     "n": 90,
-     "sentence": "東京宝塚劇場で自ら演出した『南の島に雪が降る』で旗揚げした。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
+     "n": 25,
+     "sentence": "Around that time, Paolo answered an advertisement on Facebook for Elements Music Camp, a songwriting workshop mentored by Filipino musicians, including Gloc-9, Noel Cabangon, Joey Ayala, and Rey Valera.",
      "status": "settled"
     }
    ]

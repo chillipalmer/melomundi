@@ -1,30 +1,30 @@
 {
- "key": "Q103759|fact|performed|wd:Q961959|",
- "musician": "Cesária Évora",
- "musician_qid": "Q103759",
+ "key": "Q5211857|link|played_with|wd:Q10743268",
+ "musician": "Đàm Vĩnh Hưng",
+ "musician_qid": "Q5211857",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q961959",
-  "reason": "Claude's stage check: database check: The sentence means the Lombo quarter of her home city in Cape Verde, not a parish in Portugal.",
+  "type": "played_with",
+  "artist": "wd:Q10743268",
+  "reason": "Claude's stage check: database check: The sentence names the singer Bảo Yến, but the item is Kristine Bảo Trâm, a model.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q961959",
+ "matched_to": "Q10743268",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Lombo"
+    "Bảo Yến"
    ],
-   "matched_label": "Lombo",
-   "how": "searched",
+   "matched_label": "Kristine Bảo Trâm",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71477273",
-     "n": 9,
-     "sentence": "Mas a vida está intrinsecamente ligada ao bairro do Lombo, nas imediações do quartel do exército português, onde cantou com compositores como Gregório Gonçalves.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 80,
+     "sentence": "Liveshow có sự góp mặt của danh ca Bảo Yến, Lệ Quyên, ca sĩ Hồng Ngọc, Hồ Ngọc Hà, Phạm Thu Hà, Dương Triệu Vũ, Giang Hồng Ngọc, Quách Ngọc Ngoan.",
      "status": "settled"
     }
    ]

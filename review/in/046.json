@@ -1,30 +1,32 @@
 {
- "key": "Q17305712|fact|lived|wd:Q2062030|",
- "musician": "Burna Boy",
- "musician_qid": "Q17305712",
+ "key": "Q4724702|fact|born|wd:Q398|",
+ "musician": "Ali Bahar",
+ "musician_qid": "Q4724702",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2062030",
-  "reason": "Claude's stage check: database check: The sentence means the south of modern Nigeria, but the item is the colonial protectorate of 1900-1914.",
+  "role": "born",
+  "place": "wd:Q398",
+  "reason": "Claude's stage check: database check: The sentence names Muharraq (Fareej Al Binali), so Bahrain alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2062030",
+ "matched_to": "Q398",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Southern Nigeria"
+    "مملكة البحرين"
    ],
-   "matched_label": "Southern Nigeria Protectorate",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Bahrain",
+   "how": "link",
+   "dates": [
+    "1960"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393173981",
-     "n": 20,
-     "sentence": "Ogulu grew up in Southern Nigeria and began making his own beats using FL Studio.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77083643",
+     "n": 1,
+     "sentence": "ولد الفنان علي بحر في منطقة المحرق بمملكة البحرين وتحديدا (فريج البنعلي) ، ونشأ مع والده خميس بحر ، ووالدته من عائلة الياسي المعروفة أيضا في المحرق ، وهو من عائلة فنية تتضمن خمسة أبناء: خليفة والفنان والمذيع إبراهيم بحر ، وعلي ، والفنان عيسى ، وراشد بالإضافة إلى أربع أخوات ، وقد بدأ حبه للغناء وفنون العزف على الآلات الموسيقية منذ فترة المراهقة ، فقد أحب أغاني المغنية اللبنانية فيروز وكان يؤدي الأغاني المسموعة لمغنيي البحرين السابقين الذين كان لهم تأثير على محاولاته الأولى في الغناء، ومنهم ابن خالته محمود شمس صاحب أول فرقة روك في البحرين وكان اسمها فرقة (Roots) ، كما شارك علي بحر في أغنية حيران دايم.",
      "status": "settled"
     }
    ]

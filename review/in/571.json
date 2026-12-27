@@ -1,0 +1,33 @@
+{
+ "key": "Q7089626|fact|born|wd:Q810|",
+ "musician": "Omar Al-Abdallat",
+ "musician_qid": "Q7089626",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q810",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Al-Salt, Jordan, but the fact says only Jordan.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q810",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Jordan"
+   ],
+   "matched_label": "Jordan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389838365",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Al-Salt, Jordan",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

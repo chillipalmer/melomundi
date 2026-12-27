@@ -1,32 +1,30 @@
 {
- "key": "Q711294|fact|died|wd:Q34692|",
- "musician": "Dennis Brown",
- "musician_qid": "Q711294",
+ "key": "Q626440|fact|performed|wd:Q18097|",
+ "musician": "Arashi",
+ "musician_qid": "Q626440",
  "mark": {
-  "role": "died",
-  "place": "wd:Q34692",
-  "reason": "Claude's stage check: database check: The sentence says he was rushed to University Hospital in Kingston but does not state his death, and it names the hospital, not just the city.",
+  "role": "performed",
+  "place": "wd:Q18097",
+  "reason": "Claude's stage check: database check: The concerts were in South Korea, but the item is the historical region of Korea, placed near the border.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q34692",
+ "matched_to": "Q18097",
  "facts": [
   {
-   "role": "died",
+   "role": "performed",
    "names_as_read": [
-    "Kingston"
+    "Korea"
    ],
-   "matched_label": "Kingston",
-   "how": "correction",
-   "dates": [
-    "1 July 1999"
-   ],
+   "matched_label": "Korea",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1335179314",
-     "n": 76,
-     "sentence": "After returning to Kingston, Jamaica, on the evening of 30 June 1999, he was rushed to Kingston's University Hospital, suffering from cardiac arrest.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393342948",
+     "n": 54,
+     "sentence": "According to The Korea Times, the concerts in Korea were decided because about 1,500 Korean fans gathered at the Incheon International Airport during the group's Jet Storm Tour.",
      "status": "settled"
     }
    ]

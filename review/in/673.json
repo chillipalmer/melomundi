@@ -1,0 +1,33 @@
+{
+ "key": "Q2982405|fact|performed|wd:Q41179|",
+ "musician": "Ros Sereysothea",
+ "musician_qid": "Q2982405",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q41179",
+  "reason": "Claude's stage check: database check: Mekong here is a venue she sang at, not the Mekong River.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q41179",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Mekong"
+   ],
+   "matched_label": "Mekong River",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393060963",
+     "n": 37,
+     "sentence": "The venues she frequented were the Magasin d’état (known as the Magetat), Lotus d’Or, Mekong, and the Baler restaurant.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

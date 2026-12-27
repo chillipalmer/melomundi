@@ -1,32 +1,82 @@
 {
- "key": "Q194220|link|collaborated|wd:Q2366744",
- "musician": "Nas",
- "musician_qid": "Q194220",
+ "key": "Q1569294|link|work_arranged_by|wd:Q61126322",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2366744",
-  "reason": "Claude's stage check: database check: The sentence only lists both among the rappers on a compilation, not working on the same track.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q61126322",
+  "reason": "Claude's stage check: database check: Hared arranged albums Moshe sang; the songs named are traditional or by others, not written by Moshe.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2366744",
+ "matched_to": "Q61126322",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Capone"
+    "יגאל חרד"
    ],
-   "matched_label": "Capone",
-   "how": "correction",
+   "matched_label": "Yigal Hared",
+   "how": "link",
    "dates": [
-    "2000"
+    "1986"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388804670",
-     "n": 88,
-     "sentence": "QB's Finest is a compilation album that featured Nas and a number of other rappers from Queensbridge projects, including Mobb Deep, Nature, Capone, the Bravehearts, Tragedy Khadafi, Millennium Thug and Cormega, who had briefly reconciled with Nas.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 38,
+     "sentence": "על כל עיבודי האלבום הופקד יגאל חרד שגם ניגן בגיטרה אקוסטית, ואיתו חברי להקת \"ברוש\", חיים רומנו בבוזוקי, פליקס מזרחי בכינור ונגנים נוספים.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "יגאל חרד"
+   ],
+   "matched_label": "Yigal Hared",
+   "how": "link",
+   "dates": [
+    "1986",
+    "1987",
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 9,
+     "sentence": "באלבום זה שר משה שירי מסורת תימניים כגון \"שלום לבוא שבת\" לצד שירים שכתב לו אביהו מדינה כמו \"שיר לדרך\", \"שבח אשיר\" והלהיט הכי גדול בתקליט \"אלייך\" שבמשך השנים זכה לחידושים של אהרון ירימי ושימי תבורי, עיבודי האלבום הופקדו בידי המוזיקאי יגאל חרד.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 38,
+     "sentence": "על כל עיבודי האלבום הופקד יגאל חרד שגם ניגן בגיטרה אקוסטית, ואיתו חברי להקת \"ברוש\", חיים רומנו בבוזוקי, פליקס מזרחי בכינור ונגנים נוספים.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 43,
+     "sentence": "ננסי ברנדס הפיק מוזיקלית את שירי האלבום, מלבד השיר \"זה סימן\", שעובד על ידי יגאל חרד.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 50,
+     "sentence": "כל עיבודי האלבום הופקדו שוב בידיו של יגאל חרד.",
+     "status": "settled"
+    },
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 67,
+     "sentence": "עיבודי האלבומים נחלקו בין אריה ברקוביץ' ויגאל חרד.",
      "status": "settled"
     }
    ]

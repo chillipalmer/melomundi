@@ -1,32 +1,52 @@
 {
- "key": "Q255725|fact|recorded|wd:Q7808097|",
- "musician": "Maria Tănase",
- "musician_qid": "Q255725",
+ "key": "Q10758365|link|collaborated|wd:Q4358512",
+ "musician": "Elvis Phương",
+ "musician_qid": "Q10758365",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q7808097",
-  "reason": "Claude's stage check: database check: The sentence only says a studio in Bucharest and does not name Tineretului.",
+  "type": "collaborated",
+  "artist": "wd:Q4358512",
+  "reason": "Claude's stage check: database check: The Kim Anh on this 1988 album is an older singer, not Nhật Kim Anh, who was a small child then.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7808097",
+ "matched_to": "Q4358512",
  "facts": [
   {
-   "role": "recorded",
+   "role": "collaborated",
    "names_as_read": [
-    "Bucharest"
+    "Kim Anh"
    ],
-   "matched_label": "Tineretului",
-   "how": "correction",
+   "matched_label": "Nhật Kim Anh",
+   "how": "searched",
    "dates": [
-    "1937"
+    "1988"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383338911",
-     "n": 13,
-     "sentence": "In the fall of 1937 she recorded her first folk songs at the Columbia studio in Bucharest.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 110,
+     "sentence": "* Thanh Lan 111: Tứ Quý 4, với Lệ Thu, Kim Anh, Duy Quang (1988)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Kim Anh"
+   ],
+   "matched_label": "Nhật Kim Anh",
+   "how": "searched",
+   "dates": [
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 110,
+     "sentence": "* Thanh Lan 111: Tứ Quý 4, với Lệ Thu, Kim Anh, Duy Quang (1988)",
      "status": "settled"
     }
    ]

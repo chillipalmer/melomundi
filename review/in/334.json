@@ -1,32 +1,30 @@
 {
- "key": "Q16885617|fact|born|wd:Q3761|",
- "musician": "Shatta Wale",
- "musician_qid": "Q16885617",
+ "key": "Q4216454|fact|performed|wd:Q275784|",
+ "musician": "Jabbar Garyaghdioglu",
+ "musician_qid": "Q4216454",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3761",
-  "reason": "Claude's stage check: database check: The sentence names Korle Gonno and the Police Hospital, so Accra alone is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q275784",
+  "reason": "Claude's stage check: database check: The sentence means the settlement of Agdash, but the item is the whole district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3761",
+ "matched_to": "Q275784",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Accra"
+    "Agdash"
    ],
-   "matched_label": "Accra",
+   "matched_label": "Aghdash District",
    "how": "searched",
-   "dates": [
-    "17 October 1984"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391910931",
-     "n": 1,
-     "sentence": "Charles Nii Armah Mensah Jr. was born in Korle Gonno from Accra, Ghana at the Police Hospital on 17 October 1984 to Charles Nii Armah Mensah Snr and Elsie Evelyn Avemegah.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389322139",
+     "n": 27,
+     "sentence": "One night in the village of Agdash in the Mejlis in the caravan-sarae Garabek Sadikhjan began to play \"Garabagh shikestyasi\", and Jabbar began to sing along with him.",
      "status": "settled"
     }
    ]

@@ -1,37 +1,30 @@
 {
- "key": "Q3418072|fact|lived|wd:Q3915|",
- "musician": "Rakoto Frah",
- "musician_qid": "Q3418072",
+ "key": "Q1039647|fact|lived|wd:Q800921|",
+ "musician": "Hiroshi Itsuki",
+ "musician_qid": "Q1039647",
  "mark": {
   "role": "lived",
-  "place": "wd:Q3915",
-  "reason": "Claude's stage check: database check: The sentences name the neighbourhood, Anatihazo-Isotry, so the city alone is less specific than stated.",
+  "place": "wd:Q800921",
+  "reason": "Claude's stage check: database check: His apartment was in Higashi-Nakano, the neighbourhood; the item is a railway station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3915",
+ "matched_to": "Q800921",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Antananarivo"
+    "東中野"
    ],
-   "matched_label": "Antananarivo",
-   "how": "link",
+   "matched_label": "Higashi-Nakano Station",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1313394588",
-     "n": 53,
-     "sentence": "Throughout his career as a professional musician he lived in the poor neighborhood of Anatihazo-Isotry in Antananarivo with 30&nbsp;members of his family.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=238998670",
-     "n": 6,
-     "sentence": "Connu pour ses qualités humaines et sa grande humilité, il n'a jamais, malgré sa renommée, quitté sa demeure installée dans le quartier d'Isotry, le plus populaire d'Antananarivo.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112122571",
+     "n": 33,
+     "sentence": "机の引き出しの奥から出てきたフジテレビの食堂の食券を握り締め、東中野のアパートから河田町のフジテレビまで歩いて行ったこともある。",
      "status": "settled"
     }
    ]

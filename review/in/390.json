@@ -1,40 +1,32 @@
 {
- "key": "Q1411146|link|played_with|wd:Q3885027",
- "musician": "Zaïko Langa Langa",
- "musician_qid": "Q1411146",
+ "key": "Q5262506|fact|formed|wd:Q11141|",
+ "musician": "Koes Plus",
+ "musician_qid": "Q5262506",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3885027",
-  "reason": "Claude's stage check: database check: The sentence names the singer Lita Bembo, but the item is the band Orchestre Stukas.",
+  "role": "formed",
+  "place": "wd:Q11141",
+  "reason": "Claude's stage check: database check: Tuban is only where Atmini came from; the sentence does not say the group was formed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3885027",
+ "matched_to": "Q11141",
  "facts": [
   {
-   "role": "played_with",
+   "role": "formed",
    "names_as_read": [
-    "Lita Bembo"
+    "Tuban"
    ],
-   "matched_label": "Orchestre Stukas",
-   "how": "link",
+   "matched_label": "Tuban",
+   "how": "searched",
    "dates": [
-    "24 April 2026",
-    "24 avril 2026"
+    "1958"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393329839",
-     "n": 315,
-     "sentence": "The concert drew over 6,000 attendees and included guest appearances by Lita Bembo and Jean-Claude Naimro from Kassav'.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240675161",
-     "n": 250,
-     "sentence": "Le concert réunit plus de 6 000 spectateurs et accueille notamment Lita Bembo et Jean-Claude Naimro, membre de Kassav'.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30140488",
+     "n": 4,
+     "sentence": "Atmini yang berasal dari Tuban, Jawa Timur, mereka berlima membentuk sebuah grup musik pada tahun 1958 yang anggotanya terdiri dari mereka sendiri, yaitu:",
      "status": "settled"
     }
    ]

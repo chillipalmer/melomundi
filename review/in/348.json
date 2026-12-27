@@ -1,30 +1,30 @@
 {
- "key": "Q500683|fact|performed|wd:Q1687279|",
- "musician": "Sylvester",
- "musician_qid": "Q500683",
+ "key": "Q490192|fact|lived|wd:Q492606|",
+ "musician": "Joo Hyun-mi",
+ "musician_qid": "Q490192",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1687279",
-  "reason": "Claude's stage check: database check: The club named is on West Pico Avenue in Los Angeles, not in Watts.",
+  "role": "lived",
+  "place": "wd:Q492606",
+  "reason": "Claude's stage check: database check: The sentence means a country house near Cheonggyesan mountain, not the metro station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1687279",
+ "matched_to": "Q492606",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Los Angeles"
+    "청계산"
    ],
-   "matched_label": "Watts",
-   "how": "correction",
+   "matched_label": "Cheonggyesan Station",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391909576",
-     "n": 102,
-     "sentence": "With this new entourage, he continued to perform at a number of local venues including Jewel's Catch One, a predominantly Black gay dance club on West Pico Avenue in Los Angeles, but reviewers were unimpressed with the new line-up, most of whom abandoned Sylvester in December 1974.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42829753",
+     "n": 27,
+     "sentence": "아이들을 키우느라 청계산 쪽 전원주택에서 생활했었는데, 그런 소문이 돈 것 같았다\"고 해명했다.",
      "status": "settled"
     }
    ]

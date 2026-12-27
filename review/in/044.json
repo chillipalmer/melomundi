@@ -1,32 +1,50 @@
 {
- "key": "Q569003|fact|lived|wd:Q3005257|",
- "musician": "Brian Eno",
- "musician_qid": "Q569003",
+ "key": "Q843742|link|influenced_by|wd:Q436867",
+ "musician": "Aki Yashiro",
+ "musician_qid": "Q843742",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3005257",
-  "reason": "Claude's stage check: database check: The sentence says he bought a house in Woodbridge to use as a studio and never names Melton.",
+  "type": "influenced_by",
+  "artist": "wd:Q436867",
+  "reason": "Claude's stage check: database check: The sentence says Yashiro looked up to Merrill and invited her as a guest, not that her music influenced Yashiro's.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3005257",
+ "matched_to": "Q436867",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Suffolk"
+    "ヘレン・メリル"
    ],
-   "matched_label": "Melton",
-   "how": "correction",
+   "matched_label": "Helen Merrill",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
+     "n": 123,
+     "sentence": "八代が憧れるヘレン・メリルをゲストに招いて初共演した。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "ヘレン・メリル"
+   ],
+   "matched_label": "Helen Merrill",
+   "how": "link",
    "dates": [
-    "late 1984"
+    "2013年3月"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393146531",
-     "n": 228,
-     "sentence": "In 1987, Opal signed a worldwide distribution deal with Warner Bros. In late 1984, Eno purchased a Victorian house in his hometown of Woodbridge, Suffolk, which he converted into a studio, the Wilderness.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
+     "n": 123,
+     "sentence": "八代が憧れるヘレン・メリルをゲストに招いて初共演した。",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q135275392|fact|performed|wd:Q844417|",
- "musician": "Culture Musical Club",
- "musician_qid": "Q135275392",
+ "key": "Q5211857|link|played_with|wd:Q16158822",
+ "musician": "Đàm Vĩnh Hưng",
+ "musician_qid": "Q5211857",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q844417",
-  "reason": "Claude's stage check: database check: The sentence places the clubhouse in the Vuga neighbourhood of Stone Town, but the fact gives only Stone Town.",
+  "type": "played_with",
+  "artist": "wd:Q16158822",
+  "reason": "Claude's stage check: database check: The sentence names the singer Mỹ Dung, and the item is a differently named singer, Trang Mỹ Dung.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q844417",
+ "matched_to": "Q16158822",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Stone Town"
+    "Mỹ Dung"
    ],
-   "matched_label": "Stone Town",
+   "matched_label": "Trang My Dung",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2012"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1326293136",
-     "n": 6,
-     "sentence": "Rehearsals and performances at their clubhouse in the Vuga neighborhood of Stone Town have become tourist attractions.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 68,
+     "sentence": "Ngày 28 tháng 7 năm 2012, Đàm Vĩnh Hưng trình diễn liveshow Số phận tại Trung tâm Hội nghị Quốc gia với sự góp mặt của các ca sĩ Cẩm Ly, Thu Minh, Mỹ Dung, Dương Triệu Vũ, NSƯT Kim Xuân, NSƯT Tú Trinh, Opera Ngọc Huyền, Hương Thảo.",
      "status": "settled"
     }
    ]

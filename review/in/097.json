@@ -1,38 +1,30 @@
 {
- "key": "Q465877|fact|lived|wd:Q3368397|",
- "musician": "Elis Regina",
- "musician_qid": "Q465877",
+ "key": "Q252734|fact|performed|wd:Q134291|",
+ "musician": "Aşık Veysel",
+ "musician_qid": "Q252734",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3368397",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Vila do IAPI, within Passo d'Areia.",
+  "role": "performed",
+  "place": "wd:Q134291",
+  "reason": "Claude's stage check: database check: The sentence says he attended a minstrel meeting in Mersin, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3368397",
+ "matched_to": "Q134291",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Porto Alegre",
-    "Passo d'Areia"
+    "Mersin"
    ],
-   "matched_label": "Passo d'Areia",
+   "matched_label": "Mersin",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
-     "n": 28,
-     "sentence": "Em Porto Alegre, sua família morava em um apartamento na chamada Vila do IAPI, no bairro Passo d'Areia, na zona norte da cidade.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
-     "n": 28,
-     "sentence": "Em Porto Alegre, sua família morava em um apartamento na chamada Vila do IAPI, no bairro Passo d'Areia, na zona norte da cidade.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
+     "n": 240,
+     "sentence": "Having been denied a meeting with Atatürk in Ankara, Veysel played saz in other cities and villages to earn a living, also attending minstrel meetings in Çorum, Tokat, Yozgat, Kayseri, Konya, Mersin, Adana, and Istanbul.",
      "status": "settled"
     }
    ]

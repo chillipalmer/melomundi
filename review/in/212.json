@@ -1,32 +1,30 @@
 {
- "key": "Q2915163|fact|active|wd:Q3624|",
- "musician": "Mahmoud Ahmed",
- "musician_qid": "Q2915163",
+ "key": "Q1279891|link|collaborated|wd:Q2421754",
+ "musician": "Ebi",
+ "musician_qid": "Q1279891",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3624",
-  "reason": "Claude's stage check: database check: The sentence places his store in the Piazza district, and the fact gives only Addis Ababa.",
+  "type": "collaborated",
+  "artist": "wd:Q2421754",
+  "reason": "Claude's stage check: database check: The sentence never mentions Andy (Andranik Madadian), so it supports no collaboration with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3624",
+ "matched_to": "Q2421754",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Addis Ababa"
+    "اندی"
    ],
-   "matched_label": "Addis Ababa",
+   "matched_label": "Andranik Madadian",
    "how": "searched",
-   "dates": [
-    "1980s"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362382368",
-     "n": 10,
-     "sentence": "In the 1980s, Mahmoud operated his own music store in Addis Ababa's Piazza district while continuing his singing career.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
+     "n": 116,
+     "sentence": "برخی ترانه‌هایی را که ابی خوانده است، خوانندگان دیگر قبل یا بعد از وی نیز خوانده‌اند؛ مانند آهنگ «پاییز» با آهنگسازی سیاوش قمیشی که ابتدا خود سیاوش آن را خوانده بود، آهنگ «عسل» با اجرای ستار، آهنگ «راه من» با اجرای داریوش، آهنگ «گل‌واژه» با اجرای هایده، آهنگ «هموطن» با اجرای شهرام شب‌پره و مجموعه ترانه‌های آلبوم «تاج ترانه» که از آن گوگوش است که ابی و به یاد آهنگساز آن‌ها واروژان بازخوانی کرده است.",
      "status": "settled"
     }
    ]

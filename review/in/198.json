@@ -1,32 +1,32 @@
 {
- "key": "Q3303525|fact|performed|wd:Q3078952|",
- "musician": "M'bilia Bel",
- "musician_qid": "Q3303525",
+ "key": "Q1195268|link|work_performed_by|wd:Q232449",
+ "musician": "Dreams Come True",
+ "musician_qid": "Q1195268",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3078952",
-  "reason": "Claude's stage check: database check: The sentence names the venue Halle de la Gombe, but the item is the whole commune of Gombe.",
+  "type": "work_performed_by",
+  "artist": "wd:Q232449",
+  "reason": "Claude's stage check: database check: The sentence only says BoA took part in the special live and spoke of her feelings for the group, not that she performed a work of theirs.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3078952",
+ "matched_to": "Q232449",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Halle de la Gombe"
+    "BoA"
    ],
-   "matched_label": "Gombe",
+   "matched_label": "BoA",
    "how": "link",
    "dates": [
-    "23 March"
+    "2009年3月"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
-     "n": 138,
-     "sentence": "On 23 March, she was the headliner at the \"Concert de la Francophonie\" alongside Jean Goubald Kalala and Fanie Fayar at the Halle de la Gombe in Kinshasa.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 79,
+     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
      "status": "settled"
     }
    ]

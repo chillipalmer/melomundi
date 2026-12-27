@@ -1,32 +1,32 @@
 {
- "key": "Q313318|fact|performed|wd:Q21|",
- "musician": "Salif Keita",
- "musician_qid": "Q313318",
+ "key": "Q11216625|link|collaborated|wd:Q5747407",
+ "musician": "Ikke Nurjanah",
+ "musician_qid": "Q11216625",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q21",
-  "reason": "Claude's stage check: database check: The sentence names Charlton Park, so England alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q5747407",
+  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and states no work together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q21",
+ "matched_to": "Q5747407",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Angleterre"
+    "Candra Darusman"
    ],
-   "matched_label": "England",
-   "how": "searched",
+   "matched_label": "Candra Darusman",
+   "how": "link",
    "dates": [
-    "2010"
+    "2025"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242355436",
-     "n": 42,
-     "sentence": "vignette|Salif Keïta au festival Womad 2010 - Au Charlton Park en Angleterre.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
+     "n": 57,
+     "sentence": "Candra Darusman, Umaria)",
      "status": "settled"
     }
    ]

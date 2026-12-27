@@ -1,64 +1,30 @@
 {
- "key": "Q5383|fact|performed|wd:Q146690|",
- "musician": "David Bowie",
- "musician_qid": "Q5383",
+ "key": "Q504599|link|collaborated|wd:Q17916987",
+ "musician": "Apache Indian",
+ "musician_qid": "Q504599",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q146690",
-  "reason": "Claude's stage check: database check: None of the sentences names Brixton; the venues they give are elsewhere in London.",
+  "type": "collaborated",
+  "artist": "wd:Q17916987",
+  "reason": "Claude's stage check: database check: The item is an American country singer, not the producer of the Apache Indian album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q146690",
+ "matched_to": "Q17916987",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "London"
+    "Chris Lane"
    ],
-   "matched_label": "Brixton",
-   "how": "correction",
-   "dates": [
-    "22 February 1970",
-    "3 July 1973",
-    "27 June",
-    "2002",
-    "29 May"
-   ],
+   "matched_label": "Chris Lane",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
-     "n": 93,
-     "sentence": "In early 1970 Bowie formed the band The Hype, originally titled 'The David Bowie Band' for their first gig on 22 February 1970 at the Roundhouse in London, supporting Noel Redding's Fat Mattress.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
-     "n": 133,
-     "sentence": "Bowie toured and gave press conferences as Ziggy before a dramatic and abrupt on-stage \"retirement\" at London's Hammersmith Odeon on 3&nbsp;July 1973.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
-     "n": 284,
-     "sentence": "On 27&nbsp;June, he performed a concert at the BBC Radio Theatre in London, which was released on the compilation album Bowie at the Beeb; this also featured BBC recording sessions from 1968 to 1972.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
-     "n": 288,
-     "sentence": "Taking place in Europe and North America, the tour opened at London's annual Meltdown festival, for which Bowie was that year appointed artistic director.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
-     "n": 302,
-     "sentence": "In April, he announced, \"I'm taking a year off—no touring, no albums.\" He made a surprise guest appearance at David Gilmour's 29&nbsp;May concert at the Royal Albert Hall in London.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1346819521",
+     "n": 9,
+     "sentence": "This was followed by Make Way for the Indian (produced by Sly & Robbie, the Press, Mafia & Fluxy, Pandit Dineysh, and Chris Lane), which featured rapper Tim Dog and spawned the hit \"Boom Shack-A-Lak\".",
      "status": "settled"
     }
    ]

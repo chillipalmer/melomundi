@@ -1,48 +1,32 @@
 {
- "key": "Q307758|link|performed_work_by|wd:Q20407776",
- "musician": "Abdel Aziz El Mubarak",
- "musician_qid": "Q307758",
+ "key": "Q713461|fact|performed|wd:Q47528623|",
+ "musician": "A-Mei",
+ "musician_qid": "Q713461",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q20407776",
-  "reason": "Claude's stage check: database check: The melody is by Al-Sunni Al-Dawi himself, but the item is the duo Thuna'i al-Asima.",
+  "role": "performed",
+  "place": "wd:Q47528623",
+  "reason": "Claude's stage check: database check: The concert was at the COMMUNE A7 venue, but the item is The Sky Taipei, a different building (a skyscraper).",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20407776",
+ "matched_to": "Q47528623",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "ثنائي العاصمة"
+    "COMMUNE A7"
    ],
-   "matched_label": "Thunā'i al-'Āṣima",
+   "matched_label": "The Sky Taipei",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2月4日"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
-     "n": 11,
-     "sentence": "وبدأ نشاطه الفني بتقليد فنانين كبار منهم عثمان حسين، وعبد الكريم الكابلي، ومحمد وردي والطيب عبدالله، وثنائي العاصمة، وعبد العزيز محمد داؤود، وزيدان إبراهيم.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "السني الضوي"
-   ],
-   "matched_label": "Thunā'i al-'Āṣima",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
-     "n": 15,
-     "sentence": "ولاقى عبد العزيز في بدايات مشواره تعاونا من بعض الغانين الذين سبقوه في الساحة الغنية السودانية فقدم له الفنان الطيب عبد الله أغنية «طريق الشوق» كهدية وهي من كلماته وألحانه، كما أهداه ثنائي العاصمة أغنية «ليه يا قلبي ليه» من كلمات الدكتور علي شبيكة وألحان السني الضوي.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
+     "n": 324,
+     "sentence": "2018年，為回饋歌迷對新專輯的支持，张惠妹宣佈2月4日於台北信義區COMMUNE A7舉辦新歌演唱會，1月13日持正版《偷故事的人》專輯外框厚紙板，在指定時間於台灣北、中、南部兌票地點兌換入場券，每人限憑一張專輯兌換一張入場券，由現場工作人員在專輯外框厚紙板蓋上專屬「偷」字印章。",
      "status": "settled"
     }
    ]

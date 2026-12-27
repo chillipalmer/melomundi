@@ -1,32 +1,32 @@
 {
- "key": "Q3061106|fact|studied|wd:Q23703825|",
- "musician": "Eusèbe Jaojoby",
- "musician_qid": "Q3061106",
+ "key": "Q150186|fact|performed|wd:Q2607897|",
+ "musician": "B'z",
+ "musician_qid": "Q150186",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q23703825",
-  "reason": "Claude's stage check: database check: The institute meant was in East Berlin, not the Nigerian Institute of Journalism.",
+  "role": "performed",
+  "place": "wd:Q2607897",
+  "reason": "Claude's stage check: database check: The venue is Marine Messe Fukuoka, which has its own item (Q17210275), not the whole convention complex.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q23703825",
+ "matched_to": "Q2607897",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "International Institute of Journalism"
+    "Marine Messe Fukuoka"
    ],
-   "matched_label": "Nigerian Institute of Journalism",
-   "how": "searched",
+   "matched_label": "Fukuoka Convention Center",
+   "how": "link",
    "dates": [
-    "1982"
+    "October 1–2"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1349667066",
-     "n": 31,
-     "sentence": "For the next three years Jaojoby spent his days at the national radio and his evenings singing at the Papillon with the exception of a short interlude in 1982 when he was sent to East Berlin to complete an advanced course at the International Institute of Journalism.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356146738",
+     "n": 345,
+     "sentence": "** October 1–2, Marine Messe Fukuoka",
      "status": "settled"
     }
    ]

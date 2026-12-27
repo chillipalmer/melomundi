@@ -1,30 +1,30 @@
 {
- "key": "Q229613|fact|recorded|wd:Q30|",
- "musician": "Carlos Gardel",
- "musician_qid": "Q229613",
+ "key": "Q3633203|link|collaborated|wd:Q7488629",
+ "musician": "Ali Zafar",
+ "musician_qid": "Q3633203",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence says he made films in the U.S., not that he recorded music there.",
+  "type": "collaborated",
+  "artist": "wd:Q7488629",
+  "reason": "Claude's stage check: database check: The sentence names Shani Arshad, but the item is Shani Haider.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q30",
+ "matched_to": "Q7488629",
  "facts": [
   {
-   "role": "recorded",
+   "role": "collaborated",
    "names_as_read": [
-    "United States"
+    "Shani Arshad"
    ],
-   "matched_label": "United States",
-   "how": "searched",
+   "matched_label": "Shani Haider",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392000788",
-     "n": 32,
-     "sentence": "As his popularity grew, he made a number of films for Paramount in France and the U.S. While sentimental films such as Cuesta abajo (1934) and El día que me quieras (1935) lack lasting dramatic value, they were outstanding showcases of his tremendous singing talents and movie star looks.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
+     "n": 96,
+     "sentence": "He performed his original \"Julie\" alongside his brother Danyal Zafar on guitars under Shani Arshad's production, and \"Yo Soch\" with Natasha Khan under Strings production.",
      "status": "settled"
     }
    ]

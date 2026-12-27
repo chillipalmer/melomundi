@@ -1,37 +1,48 @@
 {
- "key": "Q3064379|fact|studied|wd:Q3870|",
- "musician": "Fadhili William",
- "musician_qid": "Q3064379",
+ "key": "Q2745300|link|performed_work_by|wd:Q4724701",
+ "musician": "Bade Ghulam Ali Khan",
+ "musician_qid": "Q2745300",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3870",
-  "reason": "Claude's stage check: database check: The sentence names Pumwani in Nairobi, so Nairobi alone is less specific than stated.",
+  "type": "performed_work_by",
+  "artist": "wd:Q4724701",
+  "reason": "Claude's stage check: database check: The sentence means his father Ali Baksh Khan of Kasur, not Ali Baksh Jarnail, the Patiala gharana founder.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3870",
+ "matched_to": "Q4724701",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Nairobi"
+    "Ali Baksh Khan"
    ],
-   "matched_label": "Nairobi",
-   "how": "link",
+   "matched_label": "Ali Baksh Jarnail",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352668932",
-     "n": 5,
-     "sentence": "He went on to Government African School, in Pumwani in Nairobi.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388538805",
+     "n": 10,
+     "sentence": "Though he started his career by singing a few compositions of his late father Ali Baksh Khan and uncle Kale Khan, Bade Ghulam amalgamated the best of three traditions into his own Kasur Patiala Gharana style:",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "अली बख्श खां"
+   ],
+   "matched_label": "Ali Baksh Jarnail",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1483553",
-     "n": 4,
-     "sentence": "Aliendelea na Shule ya Serikali ya Afrika, Pumwani jijini Nairobi .",
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6430871",
+     "n": 5,
+     "sentence": "बड़े गुलाम अली खां की संगीत की दुनिया का प्रारंभ सारंगी वादक के रूप में हुआ बाद में उन्होंने अपने पिता अली बख्श खां, चाचा काले खां और बाबा शिंदे खां से संगीत के गुर सीखे।",
      "status": "settled"
     }
    ]

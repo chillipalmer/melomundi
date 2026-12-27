@@ -1,46 +1,52 @@
 {
- "key": "Q1515351|link|collaborated|wd:Q2143368",
- "musician": "Tamikrest",
- "musician_qid": "Q1515351",
+ "key": "Q4280436|link|collaborated|wd:Q3773650",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q2143368",
-  "reason": "Claude's stage check: database check: The producer was Chris Eckman himself, not his band The Walkabouts.",
+  "artist": "wd:Q3773650",
+  "reason": "Claude's stage check: database check: The sentence means the singer Ali Noor, but the item is his band Noori.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2143368",
+ "matched_to": "Q3773650",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Chris Eckman"
+    "Ali Noor"
    ],
-   "matched_label": "The Walkabouts",
-   "how": "searched",
+   "matched_label": "Noori",
+   "how": "link",
    "dates": [
-    "October 2010"
+    "18 August"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
-     "n": 17,
-     "sentence": "Chris Eckman, a member of Dirtmusic and The Walkabouts, produced \"Adagh,\" Tamikrest's debut album.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 170,
+     "sentence": "On 18 August, Junoon produced and performed their hit song \"Sayonee\" at Coke Studio 10th season, where Salman Ahmad served as the musical director and featured renowned artists like Rahat Fateh Ali Khan and Ali Noor, from Noori on the vocals.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ali Noor"
+   ],
+   "matched_label": "Noori",
+   "how": "link",
+   "dates": [
+    "18 August"
+   ],
+   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
-     "n": 19,
-     "sentence": "In October 2010, Chris Eckman also produced Tamikrest's second album, \"Toumastin,\" which was released in April 2011.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240656737",
-     "n": 22,
-     "sentence": "C'est lors de ces sessions musicales que le premier album de Tamikrest Adagh voit le jour, produit par Chris Eckman (membre de Dirtmusic et des Walkabouts).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 170,
+     "sentence": "On 18 August, Junoon produced and performed their hit song \"Sayonee\" at Coke Studio 10th season, where Salman Ahmad served as the musical director and featured renowned artists like Rahat Fateh Ali Khan and Ali Noor, from Noori on the vocals.",
      "status": "settled"
     }
    ]

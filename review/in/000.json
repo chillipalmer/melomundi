@@ -1,30 +1,32 @@
 {
- "key": "Q4647546|link|member_of|wd:Q7731680",
- "musician": "A. B. Crentsil",
- "musician_qid": "Q4647546",
+ "key": "Q4575973|fact|performed|wd:Q7592174|",
+ "musician": "1974 AD",
+ "musician_qid": "Q4575973",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q7731680",
-  "reason": "Claude's stage check: database check: The sentence means a Ghanaian band, but the item is an Australian group.",
+  "role": "performed",
+  "place": "wd:Q7592174",
+  "reason": "Claude's stage check: database check: The concerts at St. Xavier's were in Nepal, but the item is a college in Mumbai, India.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7731680",
+ "matched_to": "Q7592174",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "El Dorados"
+    "St. Xavier's"
    ],
-   "matched_label": "The El Dorados",
+   "matched_label": "St. Xavier's College",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "winter of 2012"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360152795",
-     "n": 11,
-     "sentence": "Crentsil has played with the El Dorados, the Sweet Talks – which latter group in the 1970s, under the joint leadership of Crentsil and Smart Nkansah, and were the resident band at The Talk Of The Town Hotel in Tema, with Crentsil as a lead singer and then finally the Ahenfo Band.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385492287",
+     "n": 47,
+     "sentence": "In the winter of 2012, Phiroj returned to Nepal and performed in more concerts at St. Xavier's and in various Nepalese cities with the band.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,33 @@
+{
+ "key": "Q313081|link|performed_work_by|wd:Q82222",
+ "musician": "Kyu Sakamoto",
+ "musician_qid": "Q313081",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q82222",
+  "reason": "Claude's stage check: database check: Sakamoto sang Little Richard's recording, but the song was written by others.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q82222",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "リトル・リチャード"
+   ],
+   "matched_label": "Little Richard",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112269233",
+     "n": 32,
+     "sentence": "その時に歌ったのがエルヴィス・プレスリーの「ハウンド・ドッグ」リトル・リチャードの「Send me Some Lovin'」だった。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

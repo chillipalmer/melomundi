@@ -1,57 +1,32 @@
 {
- "key": "Q19886334|link|collaborated|wd:Q246594",
- "musician": "Orlando Julius",
- "musician_qid": "Q19886334",
+ "key": "Q5657172|link|work_performed_by|wd:Q2049494",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q246594",
-  "reason": "Claude's stage check: database check: The sentence only says Masekela attended a rehearsal, not that they worked together.",
+  "type": "work_performed_by",
+  "artist": "wd:Q2049494",
+  "reason": "Claude's stage check: database check: The sentence only lists singers on something created by Neil Prashad and does not say they performed a work by Sharan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q246594",
+ "matched_to": "Q2049494",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Hugh Masekela"
+    "Shankar Mahadevan"
    ],
-   "matched_label": "Hugh Masekela",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390622865",
-     "n": 35,
-     "sentence": "A break came when Hugh Masekela attended one of their rehearsals.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Hugh Masekela"
-   ],
-   "matched_label": "Hugh Masekela",
+   "matched_label": "Shankar Mahadevan",
    "how": "link",
    "dates": [
-    "1970s"
+    "2004"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390622865",
-     "n": 4,
-     "sentence": "In the 1970s, Julius moved to the United States, forming a band with Hugh Masekela and later working as a session musician before returning to Nigeria in 1984.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390622865",
-     "n": 35,
-     "sentence": "A break came when Hugh Masekela attended one of their rehearsals. Masekela had split with his band, Hedzolch Soundz, and formed a new group with Julius, including some members of both bands.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

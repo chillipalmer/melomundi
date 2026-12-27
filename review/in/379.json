@@ -1,32 +1,100 @@
 {
- "key": "Q5068769|fact|performed|wd:Q61300740|",
- "musician": "valentin",
- "musician_qid": "Q5068769",
+ "key": "Q1924248|link|played_with|wd:Q4358512",
+ "musician": "Khánh Ly",
+ "musician_qid": "Q1924248",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q61300740",
-  "reason": "Claude's stage check: database check: The concert was in Culiacán, Sinaloa, not in the locality of Las Flechas.",
+  "type": "played_with",
+  "artist": "wd:Q4358512",
+  "reason": "Claude's stage check: database check: The Kim Anh on these 1984 to 1991 albums is an older singer, not Nhật Kim Anh.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q61300740",
+ "matched_to": "Q4358512",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Sinaloa"
+    "Kim Anh"
    ],
-   "matched_label": "Las Flechas",
-   "how": "correction",
+   "matched_label": "Nhật Kim Anh",
+   "how": "searched",
    "dates": [
-    "15 de mayo de 1992"
+    "1984",
+    "1985",
+    "1986",
+    "1991"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176349286",
-     "n": 27,
-     "sentence": "El 15 de mayo de 1992, ofreció un concierto en el Salón Bugambilias en Culiacán, Sinaloa.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 205,
+     "sentence": "với Lệ Thu, Thanh Thúy, Hải Lý, Kim Anh",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 210,
+     "sentence": "với Lệ Thu, Kim Anh, Hương Lan",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 222,
+     "sentence": "với Elvis Phương, Hương Lan, Kim Anh",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 272,
+     "sentence": "với Lệ Thu và Kim Anh",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Kim Anh"
+   ],
+   "matched_label": "Nhật Kim Anh",
+   "how": "searched",
+   "dates": [
+    "1984",
+    "1985",
+    "1986",
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 205,
+     "sentence": "với Lệ Thu, Thanh Thúy, Hải Lý, Kim Anh",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 210,
+     "sentence": "với Lệ Thu, Kim Anh, Hương Lan",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 222,
+     "sentence": "với Elvis Phương, Hương Lan, Kim Anh",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 272,
+     "sentence": "với Lệ Thu và Kim Anh",
      "status": "settled"
     }
    ]

@@ -1,48 +1,30 @@
 {
- "key": "Q366584|link|played_with|wd:Q101050912",
- "musician": "George Strait",
- "musician_qid": "Q366584",
+ "key": "Q3595116|fact|lived|wd:Q720796|",
+ "musician": "Begum Akhtar",
+ "musician_qid": "Q3595116",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q101050912",
-  "reason": "Claude's stage check: database check: The band only opened for the Texas Playboys, which is not playing with them.",
+  "role": "lived",
+  "place": "wd:Q720796",
+  "reason": "Claude's stage check: database check: The sentence means the Thakurganj area of Lucknow, not the town in Bihar.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q101050912",
+ "matched_to": "Q720796",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Bob Wills"
+    "Thakurganj"
    ],
-   "matched_label": "Bob Wills & His Texas Playboys",
-   "how": "correction",
+   "matched_label": "Thakurganj",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
-     "n": 31,
-     "sentence": "His musical preference soon turned to country with singers Hank Thompson, Lefty Frizzell, Merle Haggard, George Jones, Bob Wills, Hank Williams, and Frank Sinatra influencing his style.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Texas Playboys"
-   ],
-   "matched_label": "Bob Wills & His Texas Playboys",
-   "how": "correction",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
-     "n": 46,
-     "sentence": "They gained a regional following and opened for national acts such as the Texas Playboys and Asleep at the Wheel.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360407977",
+     "n": 44,
+     "sentence": "Her tomb was a mango orchard within her home, 'Pasand Bagh' in Thakurganj area, of Lucknow.",
      "status": "settled"
     }
    ]

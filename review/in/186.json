@@ -1,30 +1,48 @@
 {
- "key": "Q1646482|fact|lived|wd:Q41211|",
- "musician": "Lin-Manuel Miranda",
- "musician_qid": "Q1646482",
+ "key": "Q5276830|link|influenced_by|wd:Q6373503",
+ "musician": "Diljit Dosanjh",
+ "musician_qid": "Q5276830",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q41211",
-  "reason": "Claude's stage check: database check: The sentence names Vega Alta, Puerto Rico, not San Juan.",
+  "type": "influenced_by",
+  "artist": "wd:Q6373503",
+  "reason": "Claude's stage check: database check: The item is a wrestler, not the music teacher Kartar Singh.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q41211",
+ "matched_to": "Q6373503",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Puerto Rico"
+    "Kartar Singh"
    ],
-   "matched_label": "San Juan",
-   "how": "correction",
+   "matched_label": "Kartar Singh",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390362045",
-     "n": 23,
-     "sentence": "During childhood and his teens, Miranda spent at least one month each year with his grandparents in Vega Alta, Puerto Rico.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484123",
+     "n": 142,
+     "sentence": "Dosanjh grew up learning music from Gobinder Singh Alampuri and Kartar Singh, and his initial work reflected their style.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Kartar Singh"
+   ],
+   "matched_label": "Kartar Singh",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484123",
+     "n": 142,
+     "sentence": "Dosanjh grew up learning music from Gobinder Singh Alampuri and Kartar Singh, and his initial work reflected their style.",
      "status": "settled"
     }
    ]

@@ -1,54 +1,38 @@
 {
- "key": "Q218837|link|has_member|wd:Q313013",
- "musician": "The Supremes",
- "musician_qid": "Q218837",
+ "key": "Q2051849|link|influenced_by|wd:Q156815",
+ "musician": "K. J. Yesudas",
+ "musician_qid": "Q2051849",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q313013",
-  "reason": "Claude's stage check: database check: Wilson is Mary Wilson of the Supremes, not Brian Wilson of the Beach Boys.",
+  "type": "influenced_by",
+  "artist": "wd:Q156815",
+  "reason": "Claude's stage check: database check: The sentences only say he admires Rafi, not that Rafi influenced his music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q313013",
+ "matched_to": "Q156815",
  "facts": [
   {
-   "role": "has_member",
+   "role": "influenced_by",
    "names_as_read": [
-    "Wilson"
+    "Mohammed Rafi",
+    "முகமது ரஃபி"
    ],
-   "matched_label": "Brian Wilson",
-   "how": "searched",
-   "dates": [
-    "early 1962",
-    "1977"
-   ],
+   "matched_label": "Mohammed Rafi",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
-     "n": 8,
-     "sentence": "Martin left the group in early 1962, and Ross, Ballard, and Wilson continued as a trio.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392955623",
+     "n": 57,
+     "sentence": "Mohammed Rafi, Chembai Vaidyanatha Bhagavatar and Balamurali Krishna are the ones he admires the most.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
-     "n": 13,
-     "sentence": "Ross is the sole surviving original member, with the deaths of Ballard in 1976, McGlown in 2008, and Wilson in 2021.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
-     "n": 152,
-     "sentence": "On June 12, 1977, the Supremes performed their farewell concert at the Drury Lane Theater in London as Wilson made her exit for a solo career, with Payne and Greene selecting Joyce Vincent to round out the trio as a new third member.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390305804",
-     "n": 170,
-     "sentence": "The group (Ross, Wilson and Ballard) was named as one of eight recipients to receive a Grammy Lifetime Achievement Award at the 65th Annual Grammy Awards in 2023.",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4769903",
+     "n": 69,
+     "sentence": "முகமது ரஃபி , செம்பை மருத்துவநாத பகவதர் , பாலமுரளி கிருஷ்ணா ஆகியோர் அவர் மிகவும் போற்றுகிறார்கள்.",
      "status": "settled"
     }
    ]

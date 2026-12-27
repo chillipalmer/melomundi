@@ -1,30 +1,32 @@
 {
- "key": "Q263471|fact|performed|wd:Q4412|",
- "musician": "Orchestra Baobab",
- "musician_qid": "Q263471",
+ "key": "Q1569294|link|performed_work_by|wd:Q312609",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4412",
-  "reason": "Claude's stage check: database check: The sentence only states growing fame across West Africa, not performances there.",
+  "type": "performed_work_by",
+  "artist": "wd:Q312609",
+  "reason": "Claude's stage check: database check: He sang a Hebrew version of a song known from the singer Khaled, who is not said to have written it and did not.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4412",
+ "matched_to": "Q312609",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Afrique de l'Ouest"
+    "שאב ח'אלד"
    ],
-   "matched_label": "West Africa",
+   "matched_label": "Khaled",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1998"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240844540",
-     "n": 10,
-     "sentence": "Mariant avec bonheur les influences variées qu'apportent ses membres issus des multiples ethnies formant la société sénégalaise, le groupe connaîtra une célébrité croissante dans toute l'Afrique de l'Ouest, enregistrant une quinzaine d'albums jusqu'en 1985.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 82,
+     "sentence": "בין שירי האלבום בלטו: שיר הנושא ו\"סניוריטה\" (בשניהם - מילים: זאב נחמה, לחן: זאב נחמה ותמיר קליסקי), \"אהבנו\" (מילים: עוזי חיטמן, לחן: יווני), \"עיישה\" (גרסה עברית של אהוד מנור לשיר של הזמר האלגיראי שאב ח'אלד), \"סערת רגשות\" (מילים: דורון דוידסקו, לחן: אבשלום צוברה), \"אני עוזב\" (מילים: דוד חלפון, לחן: אביחי מליחי), ו\"את לי שיר\" (מילים ולחן: אביחי מליחי) אריה ברקוביץ' עיבד את שירי האלבום (שניים מהם במשותף עם אבשלום צוברה), מלבד השיר ״איזה סבבה״, שעובד על ידי אלי לוזון.",
      "status": "settled"
     }
    ]

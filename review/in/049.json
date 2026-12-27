@@ -1,78 +1,40 @@
 {
- "key": "Q612471|link|played_with|wd:Q364869",
- "musician": "Camel",
- "musician_qid": "Q612471",
+ "key": "Q3633203|fact|studied|wd:Q5588732|",
+ "musician": "Ali Zafar",
+ "musician_qid": "Q3633203",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q364869",
-  "reason": "Claude's stage check: database check: The sentence names Phil Collins as the guest percussionist, not Mel Collins.",
+  "role": "studied",
+  "place": "wd:Q5588732",
+  "reason": "Claude's stage check: database check: The sentences mean Government College University in Lahore, not the one in Faisalabad.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q364869",
+ "matched_to": "Q5588732",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Phil Collins"
+    "Government College University",
+    "گورنمنٹ کالج یونیورسٹی"
    ],
-   "matched_label": "Mel Collins",
-   "how": "correction",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 4,
-     "sentence": "Despite internal instability—including the eventual departure of Ward following severe health issues and a subsequent reliance on transient session musicians at Abbey Road Studios—the group secured high-profile studio collaborations with artists such as Brian Eno and Phil Collins.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Mel Collins",
-    "Collins"
-   ],
-   "matched_label": "Mel Collins",
-   "how": "link",
+   "matched_label": "Government College University, Faisalabad",
+   "how": "searched",
    "dates": [
-    "1976"
+    "2002"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 43,
-     "sentence": "To expand their live sound for the subsequent promotional tour, the band recruited former King Crimson saxophonist and flautist Mel Collins as a touring member.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
+     "n": 17,
+     "sentence": "He graduated from the Government College University, Lahore and the National College of Arts, qualifying in 2002 as a painter with an honour's degree.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 47,
-     "sentence": "Ferguson was replaced by former Caravan bassist Richard Sinclair, and Collins was integrated as an official member, expanding the band into a five-piece lineup.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Phil Collins"
-   ],
-   "matched_label": "Mel Collins",
-   "how": "correction",
-   "dates": [
-    "1979"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 54,
-     "sentence": "This newly reconstituted quintet recorded I Can See Your House from Here (1979) with producer Rupert Hine, featuring guest percussion from Phil Collins.",
+     "lang": "ur",
+     "url": "https://ur.wikipedia.org/w/index.php?oldid=12463992",
+     "n": 1,
+     "sentence": "علی ظفر 18 مئی 1980ء کو پاکستان کے پنجاب کے شہر لاہور میں ایک ایسے گھرانے میں پیدا ہوئے جس کا تعلق مغل خاندان سے ہے۔ ان کے والدین، ​​محمد ظفر اللہ اور کنول آمین، جامعہ پنجاب میں پروفیسر تھے۔ علی ظفر کے دو بھائی ہیں۔ زین اور دانیال، ان میں سے ایک ماڈل ہے جس کا مقصد بھی ہے کہ جلد ہی بطور گلوکاری اور اداکاری زندگی کا آغاز کرے۔ ظفر نے ابتدائی تعلیم سی اے اے پبلک اسکول سے حاصل کی۔ انھوں نے اپنی تعلیم لاہور کے گورنمنٹ کالج یونیورسٹی اور نیشنل کالج آف آرٹس سے مکمل کی۔",
      "status": "settled"
     }
    ]

@@ -1,39 +1,30 @@
 {
- "key": "Q175509|fact|born|wd:Q324195|",
- "musician": "Anne Marie Nzié",
- "musician_qid": "Q175509",
+ "key": "Q479615|link|student_of|wd:Q4527160",
+ "musician": "Abdylas Maldybaev",
+ "musician_qid": "Q479615",
  "mark": {
-  "role": "born",
-  "place": "wd:Q324195",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Bibia, in Lolodorf.",
+  "type": "student_of",
+  "artist": "wd:Q4527160",
+  "reason": "Claude's stage check: database check: The sentence means the music teacher P. Shubin, but the item is a painter named Aleksandr Shubin.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q324195",
+ "matched_to": "Q4527160",
  "facts": [
   {
-   "role": "born",
+   "role": "student_of",
    "names_as_read": [
-    "Lolodorf"
+    "П. Шубин"
    ],
-   "matched_label": "Lolodorf",
-   "how": "link",
-   "dates": [
-    "1932"
-   ],
+   "matched_label": "Aleksandr Shubin",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1326854571",
-     "n": 1,
-     "sentence": "Anne-Marie Nzié was born in Bibia, Lolodorf, Cameroon, in 1932.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242127368",
-     "n": 0,
-     "sentence": "Anne-Marie Nzié, née en 1932 à Bibia, Lolodorf, (Circonscription de Kribi, Cameroun français), de Simon Pierre Nzie Nzouma et de Rachel Malingue Minanga et morte le à Yaoundé, est une chanteuse camerounaise, surnommée « la voix d'or du Cameroun ».",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155809150",
+     "n": 9,
+     "sentence": "Шубин, а также собиратель киргизского фольклора А. Затаевич.",
      "status": "settled"
     }
    ]

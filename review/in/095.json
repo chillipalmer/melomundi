@@ -1,32 +1,30 @@
 {
- "key": "Q273797|fact|performed|wd:Q160506|",
- "musician": "Edith Lefel",
- "musician_qid": "Q273797",
+ "key": "Q252734|fact|performed|wd:Q6578592|",
+ "musician": "Aşık Veysel",
+ "musician_qid": "Q252734",
  "mark": {
   "role": "performed",
-  "place": "wd:Q160506",
-  "reason": "Claude's stage check: database check: The recording was made at the Olympia in Paris, not in Saint-Denis.",
+  "place": "wd:Q6578592",
+  "reason": "Claude's stage check: database check: The item is a village in Biga, Çanakkale, not the Savaştepe in Balıkesir that had the village institute.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q160506",
+ "matched_to": "Q6578592",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Paris"
+    "Savaştepe"
    ],
-   "matched_label": "Saint-Denis",
-   "how": "correction",
-   "dates": [
-    "1996"
-   ],
+   "matched_label": "Savaştepe",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1304702677",
-     "n": 20,
-     "sentence": "But that same year Lefel took her career in quite a different direction, with a live recording made at the famed Olympia theater in Paris.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
+     "n": 277,
+     "sentence": "In addition to teaching, he also gave concerts at the village institutes of Savaştepe, Pulur, Akçadağ, Kepirtepe, and Düziçi, as well as at local community centers.",
      "status": "settled"
     }
    ]

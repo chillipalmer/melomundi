@@ -1,0 +1,35 @@
+{
+ "key": "Q313081|fact|performed|wd:Q34|",
+ "musician": "Kyu Sakamoto",
+ "musician_qid": "Q313081",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q34",
+  "reason": "Claude's stage check: database check: The sentence only says he visited Sweden, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sweden"
+   ],
+   "matched_label": "Sweden",
+   "how": "searched",
+   "dates": [
+    "1963"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387685622",
+     "n": 38,
+     "sentence": "Among the countries he visited were the United States (including Hawaii), Germany, and Sweden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

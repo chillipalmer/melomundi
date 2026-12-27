@@ -1,32 +1,48 @@
 {
- "key": "Q2023132|link|played_with|wd:Q135479569",
- "musician": "Omar Pene",
- "musician_qid": "Q2023132",
+ "key": "Q1569294|link|work_arranged_by|wd:Q8046985",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q135479569",
-  "reason": "Claude's stage check: database check: The sentence means the guitarist, but the item is a flautist and bagpiper of the same name (the guitarist is Q61875298).",
+  "type": "work_arranged_by",
+  "artist": "wd:Q8046985",
+  "reason": "Claude's stage check: database check: Rosenblum composed and arranged the song and another person wrote the words, so it is not a work written by Moshe.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q135479569",
+ "matched_to": "Q8046985",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Jean-Christophe Maillard"
+    "יאיר רוזנבלום"
    ],
-   "matched_label": "Jean-Christophe Maillard",
-   "how": "searched",
-   "dates": [
-    "2005"
-   ],
+   "matched_label": "Yair Rosenblum",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235600198",
-     "n": 68,
-     "sentence": "* 2005 : Myamba produit et réalisé par Olivier Bloch-Lainé avec le bassiste Laurent Verneney (Nougaro) et le guitariste Jean-Christophe Maillard (Daniel Mile).",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 57,
+     "sentence": "לגרסת הדיסק של האלבום צורפו 4 שירים נוספים, שהבולט מביניהם היה \"מישהו שר במדבר\" (מילים: רחל רוזנמן, לחן ועיבוד: יאיר רוזנבלום).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "יאיר רוזנבלום"
+   ],
+   "matched_label": "Yair Rosenblum",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 57,
+     "sentence": "לגרסת הדיסק של האלבום צורפו 4 שירים נוספים, שהבולט מביניהם היה \"מישהו שר במדבר\" (מילים: רחל רוזנמן, לחן ועיבוד: יאיר רוזנבלום).",
      "status": "settled"
     }
    ]

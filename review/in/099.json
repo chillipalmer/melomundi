@@ -1,39 +1,30 @@
 {
- "key": "Q465877|fact|performed|wd:Q3368397|",
- "musician": "Elis Regina",
- "musician_qid": "Q465877",
+ "key": "Q252734|link|student_of|wd:Q2366085",
+ "musician": "Aşık Veysel",
+ "musician_qid": "Q252734",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3368397",
-  "reason": "Claude's stage check: database check: The sentences place her singing in Porto Alegre and never mention Passo d'Areia.",
+  "type": "student_of",
+  "artist": "wd:Q2366085",
+  "reason": "Claude's stage check: database check: The item is an Azerbaijani general, not the saz teacher Ali Ağa.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3368397",
+ "matched_to": "Q2366085",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Porto Alegre"
+    "Ali Ağa"
    ],
-   "matched_label": "Passo d'Areia",
-   "how": "correction",
-   "dates": [
-    "1962"
-   ],
+   "matched_label": "Ali-Agha Shikhlinski",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391232851",
-     "n": 6,
-     "sentence": "Elis Regina was born in Porto Alegre, where she began her career as a singer at an early age on the children's radio show Clube de Guri.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
-     "n": 41,
-     "sentence": "Além da sua atuação profissional em rádio - e na TV Gaúcha a partir de 1962 - Elis Regina também cantava em boates atuando como \"crooner\" nos chamados \"conjuntos melódicos\" de Porto Alegre, como o de Norberto Baldauf e o Flamboyant.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
+     "n": 97,
+     "sentence": "Though he initially struggled with the saz, and though he felt that both Molla Hüseyin and Ali Ağa had to put considerable effort into teaching him, Veysel eventually came to enjoy it once he had learned how to tune his instrument on his own.",
      "status": "settled"
     }
    ]

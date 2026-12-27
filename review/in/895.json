@@ -1,0 +1,35 @@
+{
+ "key": "Q1387724|fact|performed|wd:Q8045949|",
+ "musician": "Yuvan Shankar Raja",
+ "musician_qid": "Q1387724",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q8045949",
+  "reason": "Claude's stage check: database check: The concert was at the YMCA Grounds in Chennai, but the item is a stadium in Northern Ireland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8045949",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "YMCA Grounds"
+   ],
+   "matched_label": "Riverside Stadium",
+   "how": "searched",
+   "dates": [
+    "16 January 2011"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393086489",
+     "n": 151,
+     "sentence": "The event, named Yuvan&nbsp;– Live in Concert, which was sponsored, organized and later telecasted on STAR Vijay, was held at the YMCA Grounds, Nandanam, Chennai, on 16 January 2011.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

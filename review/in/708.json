@@ -1,0 +1,33 @@
+{
+ "key": "Q6803642|fact|born|wd:Q541455|",
+ "musician": "Sayed Khalifa",
+ "musician_qid": "Q6803642",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q541455",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Al-Dibeiba, but the fact says only Anglo-Egyptian Sudan.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q541455",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Anglo-Egyptian Sudan"
+   ],
+   "matched_label": "Anglo-Egyptian Sudan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1259892433",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Al-Dibeiba, Anglo-Egyptian Sudan",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

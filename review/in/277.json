@@ -1,32 +1,32 @@
 {
- "key": "Q736274|fact|performed|wd:Q9005|",
- "musician": "Papa Wemba",
- "musician_qid": "Q736274",
+ "key": "Q181434|fact|performed|wd:Q11357636|",
+ "musician": "Harumi Miyako",
+ "musician_qid": "Q181434",
  "mark": {
   "role": "performed",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
+  "place": "wd:Q11357636",
+  "reason": "Claude's stage check: database check: The item is the Sanrizuka Struggle, a civil conflict, not the place Sanrizuka where the concert was held.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9005",
+ "matched_to": "Q11357636",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Bruxelles"
+    "三里塚"
    ],
-   "matched_label": "Brussels metropolitan area",
-   "how": "searched",
+   "matched_label": "Sanrizuka Struggle",
+   "how": "link",
    "dates": [
-    "1999"
+    "1991年8月"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241658348",
-     "n": 32,
-     "sentence": "En 1999, il se produit au Forest National de Bruxelles.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113986",
+     "n": 39,
+     "sentence": "1991 年8月、新東京国際空港反対派農家の庭で開かれた「三里塚の星空コンサート」に出演。",
      "status": "settled"
     }
    ]

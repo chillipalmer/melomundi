@@ -1,32 +1,32 @@
 {
- "key": "Q845465|link|played_with|wd:Q1816034",
- "musician": "Toots and the Maytals",
- "musician_qid": "Q845465",
+ "key": "Q334818|fact|active|wd:Q2750027|",
+ "musician": "Kazi Nazrul Islam",
+ "musician_qid": "Q334818",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1816034",
-  "reason": "Claude's stage check: database check: They only shared a joint bill with Third World, which does not count as playing together.",
+  "role": "active",
+  "place": "wd:Q2750027",
+  "reason": "Claude's stage check: database check: The sentence only says he went to Fort William before going on to training, not that he held a post there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1816034",
+ "matched_to": "Q2750027",
  "facts": [
   {
-   "role": "played_with",
+   "role": "active",
    "names_as_read": [
-    "Third World"
+    "ফোর্ট উইলিয়াম"
    ],
-   "matched_label": "Third World",
-   "how": "correction",
+   "matched_label": "Fort William",
+   "how": "link",
    "dates": [
-    "May 24, 1980"
+    "১৯১৭"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393016846",
-     "n": 62,
-     "sentence": "On May 24, 1980, the band performed a major concert at UCLA's Royce Hall in Los Angeles, California, appearing on a joint bill with Third World.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9322966",
+     "n": 84,
+     "sentence": "প্রথমে তিনি কলকাতার ফোর্ট উইলিয়ামে এবং পরবর্তীতে প্রশিক্ষণের জন্য সীমান্ত প্রদেশের নওশেরায় যান।",
      "status": "settled"
     }
    ]

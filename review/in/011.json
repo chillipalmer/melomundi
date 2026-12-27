@@ -1,32 +1,38 @@
 {
- "key": "Q334947|fact|performed|wd:Q472|",
- "musician": "Ali Farka Touré",
- "musician_qid": "Q334947",
+ "key": "Q590844|fact|studied|wd:Q3633212|",
+ "musician": "Abbasuddin Ahmed",
+ "musician_qid": "Q590844",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q472",
-  "reason": "Claude's stage check: database check: The sentence says only that he travelled to the festival in Sofia, not that he performed.",
+  "role": "studied",
+  "place": "wd:Q3633212",
+  "reason": "Claude's stage check: database check: The school is in the Balarampur near Cooch Behar and Tufanganj, but the item is a town in Purulia district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q472",
+ "matched_to": "Q3633212",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Sofia"
+    "বলরামপুর স্কুল",
+    "Balarampur"
    ],
-   "matched_label": "Sofia",
-   "how": "link",
-   "dates": [
-    "1968"
-   ],
+   "matched_label": "Balarampur",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241417717",
-     "n": 19,
-     "sentence": "En 1968, il effectue son premier voyage hors d’Afrique pour se rendre au festival international des arts à Sofia (Bulgarie).",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9241313",
+     "n": 6,
+     "sentence": "শৈশবে বলরামপুর স্কুলে আব্বাসউদ্দীনের শিক্ষা জীবন শুরু হয়।",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
+     "n": 26,
+     "sentence": "He attended school in Balarampur, then in Cooch Behar town and at Tufanganj, where he came first in his class.",
      "status": "settled"
     }
    ]

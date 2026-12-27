@@ -1,76 +1,52 @@
 {
- "key": "Q735736|link|teacher_of|wd:Q3064804",
- "musician": "Koffi Olomide",
- "musician_qid": "Q735736",
+ "key": "Q540516|link|collaborated|wd:Q104012678",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q3064804",
-  "reason": "Claude's stage check: database check: The sentence only lists him among those who left and says nothing of teaching.",
+  "type": "collaborated",
+  "artist": "wd:Q104012678",
+  "reason": "Claude's stage check: database check: ADO is Cui Jian's Beijing backing band, not the Japanese singer Ado.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3064804",
+ "matched_to": "Q104012678",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Fally Ipupa"
+    "ADO"
    ],
-   "matched_label": "Fally Ipupa",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Ado",
+   "how": "searched",
+   "dates": [
+    "1989年4月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
-     "n": 2,
-     "sentence": "He is the founder of the Quartier Latin International orchestra with many notable artists, including Fally Ipupa and Ferré Gola \"Jesus de Nuances\".",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 3,
-     "sentence": "L'orchestre verra passer dans ses rangs de futures stars de la musique tels que Fally Ipupa ou Ferre Gola.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 97,
-     "sentence": "Enfin, le album du Quartier Latin, Force de Frappe, sort avec des chansons tels que Eternellement de Fally Ipupa, Dulcinée d'Eric Tutsi, Kompressor de Mamale Manzenza, Cotisation de Nseka Kudifelela, Aquarelle de Jordan Kusa et beaucoup d'autres...",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 105,
-     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 119,
-     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
+     "n": 86,
+     "sentence": "1989年4月，第一張他本人認可的專輯《新長征路上的搖滾》，在中國大陸以「崔健與ADO」名義發行（中國旅遊聲像出版社），在海外（包括港台）則易名為《一無所有》，台灣於4月12日由可登唱片發行，在香港於4月20日由EMI發行。",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "teacher_of",
+   "role": "played_with",
    "names_as_read": [
-    "Fally Ipupa"
+    "ADO"
    ],
-   "matched_label": "Fally Ipupa",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Ado",
+   "how": "searched",
+   "dates": [
+    "1989年3月17日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
-     "n": 24,
-     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
+     "n": 84,
+     "sentence": "1989年3月17日，與ADO樂隊前往歐洲展開為期一個月的首次出國，3月19日於英國倫敦Royal Albert Hall參加Salem Music Awards亞洲音樂節，演唱《一無所有》；4月2日於法國巴黎參加「布日之春」國際搖滾音樂節（Printemps de Bourges），做個人首次專場演出。",
      "status": "settled"
     }
    ]

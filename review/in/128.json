@@ -1,50 +1,32 @@
 {
- "key": "Q343627|link|collaborated|wd:Q16327507",
- "musician": "Giorgos Dalaras",
- "musician_qid": "Q343627",
+ "key": "Q3595116|link|performed_work_by|wd:Q3351806",
+ "musician": "Begum Akhtar",
+ "musician_qid": "Q3595116",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q16327507",
-  "reason": "Claude's stage check: database check: The sentence only says the album has lyrics by Alkaios, so Dalaras performed his words rather than working with him.",
+  "type": "performed_work_by",
+  "artist": "wd:Q3351806",
+  "reason": "Claude's stage check: database check: The sentence says only that she was asked to act in a film Biswas scored, not that she sang his music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16327507",
+ "matched_to": "Q3351806",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Άλκης Αλκαίος"
-   ],
-   "matched_label": "Alkis Alkaios",
-   "how": "same name",
-   "dates": [
-    "2007"
-   ],
-   "sentences": [
-    {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
-     "n": 84,
-     "sentence": "Ο δεύτερος δίσκος της σειράς \"Αξιος λόγος\" ο οποίος κυκλοφόρησε το 2007 σε στίχους του Αλκη Αλκαίου.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "performed_work_by",
    "names_as_read": [
-    "Άλκης Αλκαίος"
+    "Anil Biswas"
    ],
-   "matched_label": "Alkis Alkaios",
+   "matched_label": "Anil Biswas",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1942"
+   ],
    "sentences": [
     {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11930001",
-     "n": 151,
-     "sentence": "Μίκης Θεοδωράκης, Μάνος Χατζιδάκις, Γιάννης Μαρκόπουλος, Σταύρος Ξαρχάκος, Απόστολος Καλδάρας, Σταύρος Κουγιουμτζής, Μάνος Λοΐζος, Γιάvvης Σπανός, Χρήστος Νικoλόπoυλoς, Άκης Πάvoυ, Μιχάλης Γενίτσαρης, Στέλιος Βαμβακάρης, Θάvoς Μικρούτσικος, Ελένη Καραΐνδρου, Μάριος Τόκας, Γιώργος Ζήκας, Βασίλης Δημητρίου, Λαυρέντης Μαχαιρίτσας, Αντώνης Μιτζέλος, Γιάννης Κότσιρας, Χάρης και Πάνος Κατσιμίχας, Στέφανος Κορκολής, Νότης Μαυρουδής, Νίκος Αντύπας, Γιώργος Καζαντζής, Λευτέρης Παπαδόπουλος, Μάvoς Ελευθερίου, Άκος Δασκαλόπουλος, Πυθαγόρας, Γιάννης Ρίτσος, Νίκος Γκάτσος, Μιχάλης Γκανάς, Κώστας Τριπολίτης, Άλκης Αλκαίος, Ηλίας Κατσούλης, Λίνα Νικολακοπούλου, είναι μερικοί μόνο από τους δημιουργούς που τoυ εμπιστεύτηκαν τα τραγούδια τους.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360407977",
+     "n": 23,
+     "sentence": "Subsequently, Begum Akhtar moved back to Lucknow where she was approached by the famous producer-director Mehboob Khan, to act in Roti which was released in 1942 and whose music was composed by the maestro Anil Biswas.",
      "status": "settled"
     }
    ]

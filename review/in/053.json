@@ -1,68 +1,30 @@
 {
- "key": "Q242023|fact|performed|wd:Q3753065|",
- "musician": "Carmen Amaya",
- "musician_qid": "Q242023",
+ "key": "Q2837826|fact|born|wd:Q817165|",
+ "musician": "Allauddin Khan",
+ "musician_qid": "Q2837826",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3753065",
-  "reason": "Claude's stage check: database check: The sentences describe performances in Barcelona theatres and venues and never mention Somorrostro.",
+  "role": "born",
+  "place": "wd:Q817165",
+  "reason": "Claude's stage check: database check: The birthplace stated is Shibpur; Bengal Presidency alone is far less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3753065",
+ "matched_to": "Q817165",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Barcelona"
+    "Bengal Presidency"
    ],
-   "matched_label": "Somorrostro",
-   "how": "correction",
-   "dates": [
-    "1931",
-    "1929"
-   ],
+   "matched_label": "Bengal Presidency",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380797324",
-     "n": 20,
-     "sentence": "It was only after Josep Santpere, a bright variety show businessman, showed for the first time his interest in Carmen and introduced her to more prestigious venues, that she made her debut at the Spanish Theatre in Barcelona.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380797324",
-     "n": 38,
-     "sentence": "On her return to Barcelona she danced at the Teatro Español, recommended by José Cepero.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380797324",
-     "n": 75,
-     "sentence": "She returned to dance in Spain the following year, performing at the Tivoli theatro in Barcelona after several performances in Rome.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176398676",
-     "n": 22,
-     "sentence": "En 1931, fue la primera vez que su nombre apareció en letra impresa, trabajando en Barcelona en el escenario de La Taurina gracias al crítico Sebastián Gasch, quien escribió un artículo en el seminario Mirador sobre Carmen muy elogioso, y le reportó reconocimiento general por su talento como bailaora.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176398676",
-     "n": 26,
-     "sentence": "A su regreso a Barcelona bailó en el Teatro Español, recomendada por José Cepero.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176398676",
-     "n": 27,
-     "sentence": "En 1929, actúa en los espectáculos organizados a propósito de la Exposición Internacional de Barcelona de 1929.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388865824",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Shibpur, Bengal Presidency, British India (now Shibpur, Brahmanbaria, Bangladesh)",
      "status": "settled"
     }
    ]

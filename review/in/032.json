@@ -1,32 +1,32 @@
 {
- "key": "Q133405|fact|performed|wd:Q2914843|",
- "musician": "Bee Gees",
- "musician_qid": "Q133405",
+ "key": "Q569049|fact|performed|wd:Q6508602|",
+ "musician": "Ahlam",
+ "musician_qid": "Q569049",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2914843",
-  "reason": "Claude's stage check: database check: The concert was in the Olympic Stadium in Sydney, which is not in Maroubra.",
+  "place": "wd:Q6508602",
+  "reason": "Claude's stage check: database check: The Arabic Music Institute in Cairo is matched to the separate Higher Institute of Arabic Music in Giza.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2914843",
+ "matched_to": "Q6508602",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Sydney"
+    "معهد الموسيقى العربية"
    ],
-   "matched_label": "Maroubra",
-   "how": "correction",
+   "matched_label": "Higher Institute of Arabic Music",
+   "how": "searched",
    "dates": [
-    "27 March 1999"
+    "2016"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393136987",
-     "n": 276,
-     "sentence": "The tour included playing to 56,000 people at London's Wembley Stadium on 5&nbsp;September 1998 and concluded in the newly built Olympic Stadium in Sydney, Australia, on 27&nbsp;March 1999 to 72,000 people.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
+     "n": 165,
+     "sentence": "* : حفل إطلاق ألبوم«يلازمني خيالك» بمعهد الموسيقى العربية بالقاهرة عام 2016.",
      "status": "settled"
     }
    ]

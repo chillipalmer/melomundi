@@ -1,48 +1,41 @@
 {
- "key": "Q3061106|link|collaborated|wd:Q3264095",
- "musician": "Eusèbe Jaojoby",
- "musician_qid": "Q3061106",
+ "key": "Q150186|link|performed_work_by|wd:Q2790246",
+ "musician": "B'z",
+ "musician_qid": "Q150186",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3264095",
-  "reason": "Claude's stage check: database check: Lova is a Malagasy rap artist in France, not the singer and dancer Lova Moor.",
+  "type": "performed_work_by",
+  "artist": "wd:Q2790246",
+  "reason": "Claude's stage check: database check: He is the singer of the song they covered, and the sentence credits its words to Takashi Matsumoto.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3264095",
+ "matched_to": "Q2790246",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Lova"
+    "Masahiro Kuwana",
+    "桑名正博"
    ],
-   "matched_label": "Lova Moor",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Masahiro Kuwana",
+   "how": "link",
+   "dates": [
+    "2021",
+    "2021年"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
-     "n": 71,
-     "sentence": "À cette occasion, il invite sur scène Lova, un artiste malgache de France issu de la mouvance rap qui a sollicité le roi du salegy sur la chanson Mitsinjaka.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356146738",
+     "n": 188,
+     "sentence": "B'z covered \"Sexual Violet No. 1\" by Masahiro Kuwana for 2021's Take Me to Kazemachi!, a tribute album to the song's lyricist, Takashi Matsumoto.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Lova"
-   ],
-   "matched_label": "Lova Moor",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
+    },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
-     "n": 71,
-     "sentence": "À cette occasion, il invite sur scène Lova, un artiste malgache de France issu de la mouvance rap qui a sollicité le roi du salegy sur la chanson Mitsinjaka.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112266137",
+     "n": 229,
+     "sentence": "また、松本隆の作詞活動50周年を記念したトリビュート・アルバム『風街に連れてって!』に参加し、桑名正博の「セクシャルバイオレットNo.1」をカバーした。",
      "status": "settled"
     }
    ]

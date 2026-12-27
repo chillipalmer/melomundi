@@ -1,32 +1,48 @@
 {
- "key": "Q7424230|link|played_with|wd:Q7727222",
- "musician": "Sarkodie",
- "musician_qid": "Q7424230",
+ "key": "Q2720141|link|played_with|wd:Q3115598",
+ "musician": "Ilaiyaraaja",
+ "musician_qid": "Q2720141",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q7727222",
-  "reason": "Claude's stage check: database check: The item is an American string quartet, not the band The Composers that backed Sarkodie in London.",
+  "artist": "wd:Q3115598",
+  "reason": "Claude's stage check: database check: The sentence states an influence on his music, not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7727222",
+ "matched_to": "Q3115598",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced_by",
    "names_as_read": [
-    "The Composers"
+    "M. S. Viswanathan"
    ],
-   "matched_label": "The Composers Quartet",
-   "how": "searched",
-   "dates": [
-    "11 March 2016"
-   ],
+   "matched_label": "M. S. Viswanathan",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391433045",
-     "n": 65,
-     "sentence": "On 11 March 2016, Sarkodie performed with the music band, The Composers at the O2's Indigo venue; the event was hosted by DJ Abrantee.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391677622",
+     "n": 99,
+     "sentence": "On numerous occasions, Ilaiyaraaja has credited M. S. Viswanathan as an overwhelming influence on his music.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "M. S. Viswanathan"
+   ],
+   "matched_label": "M. S. Viswanathan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391677622",
+     "n": 99,
+     "sentence": "On numerous occasions, Ilaiyaraaja has credited M. S. Viswanathan as an overwhelming influence on his music.",
      "status": "settled"
     }
    ]

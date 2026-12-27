@@ -1,30 +1,32 @@
 {
- "key": "Q855109|fact|based|wd:Q147120|",
- "musician": "Bhundu Boys",
- "musician_qid": "Q855109",
+ "key": "Q569049|fact|performed|wd:Q1261892|",
+ "musician": "Ahlam",
+ "musician_qid": "Q569049",
  "mark": {
-  "role": "based",
-  "place": "wd:Q147120",
-  "reason": "Claude's stage check: database check: The sentence says Kensal Rise, a separate area with its own item (Q124463532), not Kensal Green.",
+  "role": "performed",
+  "place": "wd:Q1261892",
+  "reason": "Claude's stage check: database check: Al Soudah only names the season; the concert was at the Talal Maddah Theatre (Al-Muftaha).",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q147120",
+ "matched_to": "Q1261892",
  "facts": [
   {
-   "role": "based",
+   "role": "performed",
    "names_as_read": [
-    "Kensal Rise"
+    "السودة"
    ],
-   "matched_label": "Kensal Green",
+   "matched_label": "Jabal Sawda",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "16 اغسطس 2019"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391925538",
-     "n": 23,
-     "sentence": "Controversially, much of their £80,000 advance from WEA was spent buying a house in Kensal Rise, West London that as of 2006 was still a source of dispute.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
+     "n": 176,
+     "sentence": "* : حفل افتتاح موسم السودة 16 اغسطس 2019 في مسرح طلال مداح ((المفتاحة)).",
      "status": "settled"
     }
    ]

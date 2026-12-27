@@ -1,37 +1,30 @@
 {
- "key": "Q2611473|link|collaborated|wd:Q440127",
- "musician": "Manuel de Novas",
- "musician_qid": "Q2611473",
+ "key": "Q10758365|fact|born|wd:Q36866|",
+ "musician": "Elvis Phương",
+ "musician_qid": "Q10758365",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q440127",
-  "reason": "Claude's stage check: database check: The matched item is the Portuguese tennis player Rui Machado, not the songwriter.",
+  "role": "born",
+  "place": "wd:Q36866",
+  "reason": "Claude's stage check: database check: The sentence gives the birth place as Thủ Dầu Một, but the fact says only the province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q440127",
+ "matched_to": "Q36866",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Rui Machado"
+    "Bình Dương"
    ],
-   "matched_label": "Rui Machado",
+   "matched_label": "Bình Dương",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381134027",
-     "n": 14,
-     "sentence": "* Lisboa, capital di sôdade (done with Rui Machado)",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=59245402",
-     "n": 19,
-     "sentence": "* Lisboa, capital di sôdade (em conjunto com Rui Machado)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358551943",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Thủ Dầu Một, Bình Dương, French Indochina",
      "status": "settled"
     }
    ]

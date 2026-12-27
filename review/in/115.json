@@ -1,30 +1,30 @@
 {
- "key": "Q3064379|fact|composed|wd:Q7259868|",
- "musician": "Fadhili William",
- "musician_qid": "Q3064379",
+ "key": "Q2745300|link|related|wd:Q7299442",
+ "musician": "Bade Ghulam Ali Khan",
+ "musician_qid": "Q2745300",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q7259868",
-  "reason": "Claude's stage check: database check: The sentence says he fell in love while at Pumwani, not that he composed the song there.",
+  "type": "related",
+  "artist": "wd:Q7299442",
+  "reason": "Claude's stage check: database check: The sentence says only that he carries on the gharana, and states no family tie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7259868",
+ "matched_to": "Q7299442",
  "facts": [
   {
-   "role": "composed",
+   "role": "family",
    "names_as_read": [
-    "Pumwani"
+    "Raza Ali Khan"
    ],
-   "matched_label": "Pumwani",
+   "matched_label": "Raza Ali Khan",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352668932",
-     "n": 7,
-     "sentence": "It was while at Pumwani, he said in an interview, that he fell in love with a beautiful girl, \"an angel,\" to whom he composed and recorded Malaika (Angel) to console her when she was given away to an older man who could pay a bride price.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388538805",
+     "n": 9,
+     "sentence": "Raza Ali Khan is carrying on the Gharana customs as well.",
      "status": "settled"
     }
    ]

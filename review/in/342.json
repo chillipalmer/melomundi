@@ -1,30 +1,41 @@
 {
- "key": "Q1133807|fact|performed|wd:Q30|",
- "musician": "Sly and the Family Stone",
- "musician_qid": "Q1133807",
+ "key": "Q491151|fact|performed|wd:Q490202|",
+ "musician": "Jang Sa-ik",
+ "musician_qid": "Q491151",
  "mark": {
   "role": "performed",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence is about Sly Stone touring with various backup acts, not the group.",
+  "place": "wd:Q490202",
+  "reason": "Claude's stage check: database check: The sentences mean the KBS halls in Ulsan and Busan, but the item is the one in Seoul.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q30",
+ "matched_to": "Q490202",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "United States"
+    "울산 KBS홀",
+    "부산 KBS홀"
    ],
-   "matched_label": "United States",
+   "matched_label": "KBS Hall",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "11월 15일",
+    "12월 19일"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392663496",
-     "n": 119,
-     "sentence": "Overcome by drug addictions, Sly Stone toured the United States with various backup acts.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42729028",
+     "n": 22,
+     "sentence": "* 장사익소리판 《찔레꽃》울산 KBS홀(11월 15일)",
+     "status": "settled"
+    },
+    {
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42729028",
+     "n": 26,
+     "sentence": "* 장사익소리판 《찔레꽃》부산 KBS홀(12월 19일)",
      "status": "settled"
     }
    ]

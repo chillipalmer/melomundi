@@ -1,40 +1,48 @@
 {
- "key": "Q559438|fact|performed|wd:Q9005|",
- "musician": "Werrason",
- "musician_qid": "Q559438",
+ "key": "Q471542|link|performed_work_by|wd:Q401467",
+ "musician": "Kishore Kumar",
+ "musician_qid": "Q471542",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The sentences mean the city of Brussels, but the item is the wider Brussels metropolitan area.",
+  "type": "performed_work_by",
+  "artist": "wd:Q401467",
+  "reason": "Claude's stage check: database check: Rushdi is named as a playback singer whose songs were sung in tribute, not as their writer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9005",
+ "matched_to": "Q401467",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Bruxelles"
+    "Ahmed Rushdi"
    ],
-   "matched_label": "Brussels metropolitan area",
-   "how": "searched",
-   "dates": [
-    "1993",
-    "4 juillet 2026"
-   ],
+   "matched_label": "Ahmed Rushdi",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241047962",
-     "n": 48,
-     "sentence": "La même année, Wenge Musica se produit avec Kassav mais aussi avec Zaïko Langa Langa lors d'un concert à La Madeleine de Bruxelles.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392532482",
+     "n": 28,
+     "sentence": "In his later career, Kumar was also heavily influenced by playback singer Ahmed Rushdi and his liking towards Rushdi was to the extent that former paid a tribute at Royal Albert Hall in London to the latter by singing some of his songs.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Ahmed Rushdi"
+   ],
+   "matched_label": "Ahmed Rushdi",
+   "how": "link",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241047962",
-     "n": 140,
-     "sentence": "Le 4 juillet 2026, Werrason se produit à Forest National, à Bruxelles.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392532482",
+     "n": 28,
+     "sentence": "In his later career, Kumar was also heavily influenced by playback singer Ahmed Rushdi and his liking towards Rushdi was to the extent that former paid a tribute at Royal Albert Hall in London to the latter by singing some of his songs.",
      "status": "settled"
     }
    ]

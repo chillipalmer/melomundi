@@ -1,32 +1,30 @@
 {
- "key": "Q351670|fact|lived|wd:Q128466|",
- "musician": "Komitas",
- "musician_qid": "Q351670",
+ "key": "Q464887|link|student_of|wd:Q6365453",
+ "musician": "D. K. Pattammal",
+ "musician_qid": "Q464887",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q128466",
-  "reason": "Claude's stage check: database check: The sentence says he moved to Paris; Villejuif is only where he died in a clinic.",
+  "type": "student_of",
+  "artist": "wd:Q6365453",
+  "reason": "Claude's stage check: database check: The sentence names her mother without saying she taught her, and the item is a film actress.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q128466",
+ "matched_to": "Q6365453",
  "facts": [
   {
-   "role": "lived",
+   "role": "student_of",
    "names_as_read": [
-    "Paris"
+    "Kanthimathi"
    ],
-   "matched_label": "Villejuif",
-   "how": "correction",
-   "dates": [
-    "1919"
-   ],
+   "matched_label": "Kanthimathi",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392412555",
-     "n": 80,
-     "sentence": "In the autumn of 1916, he was taken to a hospital in Constantinople, Hôpital de la paix, and then moved to Paris in 1919, where he died in a psychiatric clinic in Villejuif in 1935.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387996795",
+     "n": 7,
+     "sentence": "Her mother, Kanthimathi (Rajammal), although a talented singer herself, was not permitted to sing even for friends or relatives in line with strict orthodox tradition.",
      "status": "settled"
     }
    ]

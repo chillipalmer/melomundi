@@ -1,30 +1,40 @@
 {
- "key": "Q6803642|fact|performed|wd:Q3624|",
- "musician": "Sayed Khalifa",
- "musician_qid": "Q6803642",
+ "key": "Q3029094|link|member_of|wd:Q7770899",
+ "musician": "Ilham al-Madfai",
+ "musician_qid": "Q3029094",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3624",
-  "reason": "Claude's stage check: database check: The sentence only says how he greets people in Addis Ababa and does not state a performance.",
+  "type": "member_of",
+  "artist": "wd:Q7770899",
+  "reason": "Claude's stage check: database check: The item is a Canadian group, not the Iraqi band he formed in 1961.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3624",
+ "matched_to": "Q7770899",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "أديس أبابا"
+    "الأعاصير",
+    "The Twisters"
    ],
-   "matched_label": "Addis Ababa",
-   "how": "link",
-   "dates": [],
+   "matched_label": "The Twisters",
+   "how": "searched",
+   "dates": [
+    "1961"
+   ],
    "sentences": [
     {
      "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75614911",
-     "n": 17,
-     "sentence": "ففي منطقة الخليج يقول: «إزيكم..إيش لونكم» وفي أديس أبابا يقول «إندمن نانتشو» باللغة الأمهرية.",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78436803",
+     "n": 5,
+     "sentence": "بدأ نشاطة على آلة الغيتار منذ الثانية عشرة من عمره، وهو من الأوائل الذين قاموا بعمل فرقة موسيقية في العراق عرفت باسم الأعاصير.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384107569",
+     "n": 7,
+     "sentence": "He formed The Twisters in 1961, Iraq's first rock and roll band.",
      "status": "settled"
     }
    ]

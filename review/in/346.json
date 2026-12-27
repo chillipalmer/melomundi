@@ -1,32 +1,65 @@
 {
- "key": "Q385650|link|played_with|wd:Q25095267",
- "musician": "Super Cat",
- "musician_qid": "Q385650",
+ "key": "Q51101|link|performed_work_by|wd:Q34389",
+ "musician": "Jolin Tsai",
+ "musician_qid": "Q51101",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q25095267",
-  "reason": "Claude's stage check: database check: Midnite only shared a festival bill with him, which is not playing together.",
+  "type": "performed_work_by",
+  "artist": "wd:Q34389",
+  "reason": "Claude's stage check: database check: Houston is the singer of the songs Tsai covered, not stated to be their writer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q25095267",
+ "matched_to": "Q34389",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced_by",
    "names_as_read": [
-    "Midnite"
+    "Whitney Houston"
    ],
-   "matched_label": "Akae Beka",
-   "how": "correction",
+   "matched_label": "Whitney Houston",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392204653",
+     "n": 159,
+     "sentence": "Tsai has cited Madonna, Whitney Houston, Mariah Carey, and Destiny's Child as major influences on her music career.",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96169090",
+     "n": 186,
+     "sentence": "蔡依林曾表示Madonna、Whitney Houston、Mariah Carey及Destiny's Child對她的音樂事業存在顯著的影響。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Whitney Houston"
+   ],
+   "matched_label": "Whitney Houston",
+   "how": "link",
    "dates": [
-    "May 2014"
+    "1998",
+    "1998年"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385755498",
-     "n": 31,
-     "sentence": "In May 2014 he headlined the Reggae on the Bay festival in Trinidad with Maxi Priest and Midnite, and in 2016 he joined Beenie Man, Bounty Killer, Tarrus Riley and Luciano for the \"Reggae Sumfest\" in Jamaica.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392204653",
+     "n": 159,
+     "sentence": "Tsai has cited Madonna, Whitney Houston, Mariah Carey, and Destiny's Child as major influences on her music career. In 1998, she won the singing competition held by MTV Mandarin, where she performed songs by Houston and Carey.",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96169090",
+     "n": 187,
+     "sentence": "1998年，她參加歌唱比賽節目《新聲卡位戰》並獲得冠軍，當時即選唱Whitney Houston和Mariah Carey的作品參賽。",
      "status": "settled"
     }
    ]

@@ -1,72 +1,30 @@
 {
- "key": "Q380711|link|collaborated|wd:Q30728239",
- "musician": "Toumani Diabaté",
- "musician_qid": "Q380711",
+ "key": "Q334818|fact|lived|wd:Q5146558|",
+ "musician": "Kazi Nazrul Islam",
+ "musician_qid": "Q334818",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q30728239",
-  "reason": "Claude's stage check: database check: The name read is the musician -M-, but the matched item is the group Lamomali that he formed.",
+  "role": "lived",
+  "place": "wd:Q5146558",
+  "reason": "Claude's stage check: database check: The sentence gives number 32 College Street, but the fact is only the street.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q30728239",
+ "matched_to": "Q5146558",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "-M-"
+    "৩২ নম্বর কলেজ স্ট্রিট"
    ],
-   "matched_label": "Lamomali",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
+   "matched_label": "College Street",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
-     "n": 43,
-     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "member_of",
-   "names_as_read": [
-    "Lamomali"
-   ],
-   "matched_label": "Lamomali",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
-     "n": 43,
-     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "-M-"
-   ],
-   "matched_label": "Lamomali",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
-     "n": 43,
-     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9322966",
+     "n": 100,
+     "sentence": "[[চিত্র:Nazrul young in 1921.jpg|থাম্ব|ডান|200px|১৯২০-এর দশকে বাঁকুড়ার বিষ্ণুপুরে দলমাদল কামানের সামনে তরুণ কাজী নজরুল ইসলাম]] যুদ্ধ শেষে কলকাতায় ফিরে নজরুল ৩২ নম্বর কলেজ স্ট্রিটে অবস্থিত বঙ্গীয় মুসলমান সাহিত্য সমিতির কার্যালয়ে বসবাস শুরু করেন।",
      "status": "settled"
     }
    ]

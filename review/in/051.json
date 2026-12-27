@@ -1,37 +1,30 @@
 {
- "key": "Q1042863|fact|performed|wd:Q44215|",
- "musician": "Carlos di Sarli",
- "musician_qid": "Q1042863",
+ "key": "Q3633203|link|played_with|wd:Q3773650",
+ "musician": "Ali Zafar",
+ "musician_qid": "Q3633203",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q44215",
-  "reason": "Claude's stage check: database check: The sentences name the province of La Pampa, not the city of Santa Rosa.",
+  "type": "played_with",
+  "artist": "wd:Q3773650",
+  "reason": "Claude's stage check: database check: The sentence means Ali Hamza himself, not his band Noori.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q44215",
+ "matched_to": "Q3773650",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "La Pampa"
+    "Ali Hamza"
    ],
-   "matched_label": "Santa Rosa",
-   "how": "correction",
+   "matched_label": "Noori",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369605117",
-     "n": 11,
-     "sentence": "The orchestra also did tours in the provinces La Pampa, Córdoba, Mendoza, San Juan and Salta.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176002989",
-     "n": 14,
-     "sentence": "También hicieron giras por La Pampa, Córdoba, Mendoza, San Juan y Salta.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
+     "n": 97,
+     "sentence": "He also gave tribute to Master Inayat Hussain by performing \"Jaan-e-Bahaaraan\" solo under Shuja Haider's production, and to Junaid Jamshed by \"Us Rah Par\" with Ali Hamza ft.",
      "status": "settled"
     }
    ]

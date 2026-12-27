@@ -1,40 +1,30 @@
 {
- "key": "Q7399579|link|collaborated|wd:Q1718067",
- "musician": "Saheed Osupa",
- "musician_qid": "Q7399579",
+ "key": "Q11216625|fact|born|wd:Q193558|",
+ "musician": "Ikke Nurjanah",
+ "musician_qid": "Q11216625",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1718067",
-  "reason": "Claude's stage check: database check: The sentence means the producer of a Nigerian single, but the item is an American rapper.",
+  "role": "born",
+  "place": "wd:Q193558",
+  "reason": "Claude's stage check: database check: The infobox names Pademangan Timur, and the fact gives only the wider district of Pademangan.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1718067",
+ "matched_to": "Q193558",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "K-Solo"
+    "Pademangan"
    ],
-   "matched_label": "K-Solo",
-   "how": "searched",
-   "dates": [
-    "20 December 2014",
-    "13 April 2015"
-   ],
+   "matched_label": "Pademangan",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377496949",
-     "n": 12,
-     "sentence": "On 20 December 2014, Osupa released a hip hop single titled \"Vanakula\" produced by K-Solo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377496949",
-     "n": 13,
-     "sentence": "On 13 April 2015, he released another K-Solo-produced single titled \"African Beauty\" with vocals from Yetunde Omobadan.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372542589",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Pademangan Timur, Pademangan, North Jakarta, Jakarta, Indonesia",
      "status": "settled"
     }
    ]

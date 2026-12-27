@@ -1,30 +1,32 @@
 {
- "key": "Q3061106|fact|lived|wd:Q2842273|",
- "musician": "Eusèbe Jaojoby",
- "musician_qid": "Q3061106",
+ "key": "Q150186|fact|performed|wd:Q7048038|",
+ "musician": "B'z",
+ "musician_qid": "Q150186",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2842273",
-  "reason": "Claude's stage check: database check: The sentence means a neighbourhood of Antananarivo, but the item is a place in Amoron'i Mania.",
+  "role": "performed",
+  "place": "wd:Q7048038",
+  "reason": "Claude's stage check: database check: Club Nokia was a separate, smaller venue at L.A. Live, not the Nokia Theatre that became the Peacock Theater.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2842273",
+ "matched_to": "Q7048038",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Ambohipo"
+    "Club Nokia"
    ],
-   "matched_label": "Ambohipo",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Peacock Theater",
+   "how": "link",
+   "dates": [
+    "July 24"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1349667066",
-     "n": 88,
-     "sentence": "On 3 June 2011, Jaojoby opened a new cabaret venue called \"Jao's Pub\" in the Ambohipo neighborhood of Antananarivo, where the singer and his family reside.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356146738",
+     "n": 341,
+     "sentence": "** July 24&nbsp;– Club Nokia: Los Angeles, California",
      "status": "settled"
     }
    ]

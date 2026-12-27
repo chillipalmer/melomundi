@@ -1,37 +1,40 @@
 {
- "key": "Q131861|fact|lived|wd:Q2589766|",
- "musician": "Sergei Rachmaninoff",
- "musician_qid": "Q131861",
+ "key": "Q4216454|fact|born|wd:Q158903|",
+ "musician": "Jabbar Garyaghdioglu",
+ "musician_qid": "Q4216454",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2589766",
-  "reason": "Claude's stage check: database check: The sentence gives 33 Riverside Drive, but the fact has only the long street, placed miles from that address.",
+  "role": "born",
+  "place": "wd:Q158903",
+  "reason": "Claude's stage check: database check: The sentences give the more specific Seyidli neighbourhood, but the fact says only Shusha.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2589766",
+ "matched_to": "Q158903",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Upper West Side"
+    "Şuşa",
+    "Shusha"
    ],
-   "matched_label": "Riverside Drive",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Shusha",
+   "how": "link",
+   "dates": [
+    "1861"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392311100",
-     "n": 233,
-     "sentence": "After leaving the hospital, he purchased an apartment on 33 Riverside Drive on the Upper West Side of Manhattan, overlooking the Hudson River.",
+     "lang": "az",
+     "url": "https://az.wikipedia.org/w/index.php?oldid=8606175",
+     "n": 5,
+     "sentence": "Cabbar Qaryağdıoğlu 1861-ci ildə Şuşada \"Seyidli\" məhəlləsində anadan olmuşdur.",
      "status": "settled"
     },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174039607",
-     "n": 204,
-     "sentence": "Después de salir del hospital, compró un apartamento en 33 Riverside Drive en el Upper West Side de Manhattan, con vistas al río Hudson.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389322139",
+     "n": 9,
+     "sentence": "He was born in the Seyidlar neighborhood of Shusha to a family of a dyer.",
      "status": "settled"
     }
    ]

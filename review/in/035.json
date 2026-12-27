@@ -1,32 +1,32 @@
 {
- "key": "Q1775226|fact|died|wd:Q1774|",
- "musician": "Bi Kidude",
- "musician_qid": "Q1775226",
+ "key": "Q569049|link|collaborated|wd:Q20391550",
+ "musician": "Ahlam",
+ "musician_qid": "Q569049",
  "mark": {
-  "role": "died",
-  "place": "wd:Q1774",
-  "reason": "Claude's stage check: database check: The sentence gives Bububu, Zanzibar, as the place of death, but the fact says only Zanzibar.",
+  "type": "collaborated",
+  "artist": "wd:Q20391550",
+  "reason": "Claude's stage check: database check: The item is an Egyptian screenwriter, not the composer who worked on her albums.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1774",
+ "matched_to": "Q20391550",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "Zanzibar"
+    "أنور عبد الله"
    ],
-   "matched_label": "Zanzibar Islands",
+   "matched_label": "Anwar Abdullah",
    "how": "link",
    "dates": [
-    "17 Aprili 2013"
+    "1995"
    ],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1388772",
-     "n": 0,
-     "sentence": "Bi Kidude (jina halisi: Fatuma binti Baraka; amefariki Bububu, Zanzibar, 17 Aprili 2013, akikisiwa kuwa na umri wa miaka 102) alikuwa gwiji wa muziki katika bara la Afrika.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
+     "n": 11,
+     "sentence": "تصغير|شعار أحلام كانت بدايتها في إحياء حفلات الزفاف في دول الخليج وذلك في أواخر الثمانينات القرن العشرين وكان ذلك لفترة قصيرة، وكانت بدايتها الفعلية والحقيقة في عام 1995 مع الملحن أنور عبد الله الذي ساعدها حتى وقعت عقداً مع شركة فنون الإمارات حتى طرحت ألبوم «أحبك موت» في عام 1995 ويتكون من 8 أغاني الذي حقق نجاح ملحوظ في تلك الفترة، حقق ألبومها الأول مبيعات جيدة على النطاق الخليجي والعربي حيث استغلت نجاحها بطرح ألبومها الثاني بعنوان «مع السلامة» عام 1996 والذي احتوى على تعاونات أغلبها من الفريق نفسه في الألبوم الأول ومن الشعراء مثل خالد البذال وجمال إدريس ومن الملحنين أنور عبد الله وعارف الزياني، واحتوى الألبوم على 6 أغاني أهمها «تدري ليش» التي نالت شهرة واسعة ومن خلالها ازدادت شهرتها في الوطن العربي.",
      "status": "settled"
     }
    ]

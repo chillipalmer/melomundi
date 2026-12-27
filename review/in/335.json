@@ -1,32 +1,30 @@
 {
- "key": "Q16885617|fact|performed|wd:Q1121950|",
- "musician": "Shatta Wale",
- "musician_qid": "Q16885617",
+ "key": "Q4216454|link|teacher_of|wd:Q4308609",
+ "musician": "Jabbar Garyaghdioglu",
+ "musician_qid": "Q4216454",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1121950",
-  "reason": "Claude's stage check: database check: The sentence names the venue Indigo at The O2, but the item is the whole O2 district.",
+  "type": "teacher_of",
+  "artist": "wd:Q4308609",
+  "reason": "Claude's stage check: database check: The sentence means the mugham singer Mütəllim Mütəllimov, but the item is a literary scholar, Tahsin Mutallimov.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1121950",
+ "matched_to": "Q4308609",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Indigo at The O2"
+    "Mütəllim Mütəllimov"
    ],
-   "matched_label": "The O2",
+   "matched_label": "Tahsin Mutallimov",
    "how": "searched",
-   "dates": [
-    "May 3, 2024"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391910931",
-     "n": 73,
-     "sentence": "On May 3, 2024, upon Wale arriving at the London airport before his performance at Indigo at The O2, Wale visibly snubbed Sheldon, who had extended his hand in greeting.",
+     "lang": "az",
+     "url": "https://az.wikipedia.org/w/index.php?oldid=8606175",
+     "n": 74,
+     "sentence": "Seyid Şuşinski, Bülbül, Davud Səfiyarov, Zülfü Adıgözəlov, Xan Şuşinski, Cahan Talışinskaya, Yavər Kələntərli, Mütəllim Mütəllimov kimi görkəmli muğam ustaları məhz Cabbar Qaryağdıoğlunun tələbələri olmuşlar.",
      "status": "settled"
     }
    ]

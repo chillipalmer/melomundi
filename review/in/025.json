@@ -1,32 +1,30 @@
 {
- "key": "Q775629|link|collaborated|wd:Q112247944",
- "musician": "Aurelio Martínez",
- "musician_qid": "Q775629",
+ "key": "Q12177902|fact|performed|wd:Q1014010|",
+ "musician": "Abu Bakr Salem",
+ "musician_qid": "Q12177902",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q112247944",
-  "reason": "Claude's stage check: database check: The album is credited to Andy Palacio and the Collective, with no shared credit stated for Martínez.",
+  "role": "performed",
+  "place": "wd:Q1014010",
+  "reason": "Claude's stage check: database check: The sentence ties Tarim only to giving the call to prayer and Eid takbirs in mosques, not to a musical performance.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q112247944",
+ "matched_to": "Q1014010",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "The Garifuna Collective"
+    "تريم"
    ],
-   "matched_label": "The Garifuna Collective",
-   "how": "correction",
-   "dates": [
-    "2007"
-   ],
+   "matched_label": "Tarim",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380261375",
-     "n": 13,
-     "sentence": "* 2007: Wátina – Andy Palacio & The Garifuna Collective (Stonetree Records / Cumbancha)",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77578963",
+     "n": 9,
+     "sentence": "وكان يؤذن ويردد تكبيرات العيدين في بعض مساجد مدينة تريم، واشتهر في صباه كمنشد للأناشيد والموشحات الدينية، وكان يشارك بعض أعمامه في إنشاد بعض الموشحات الدينية في عدد من الحفلات، بالإضافة إلى أنه كان مُولعًا بالأدب والشعر والغناء الذي مارسه بشكل رسمي بعد الإنشاد.",
      "status": "settled"
     }
    ]

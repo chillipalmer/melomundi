@@ -1,32 +1,32 @@
 {
- "key": "Q983221|fact|born|wd:Q3921|",
- "musician": "Oliver Mtukudzi",
- "musician_qid": "Q983221",
+ "key": "Q1569294|link|work_arranged_by|wd:Q6981041",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3921",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Highfield, in Salisbury.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q6981041",
+  "reason": "Claude's stage check: database check: The song Krivoshei arranged was written and composed by Uzi Hitman, not by Moshe.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3921",
+ "matched_to": "Q6981041",
  "facts": [
   {
-   "role": "born",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Salisbury"
+    "דוד קריבושי"
    ],
-   "matched_label": "Harare",
+   "matched_label": "David Krivoshei",
    "how": "link",
    "dates": [
-    "September 22 1952"
+    "1994"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392965333",
-     "n": 1,
-     "sentence": "Oliver Dairai Mtukudzi was born on September 22 1952 in Highfield, in Salisbury (modern-day Harare) in Southern Rhodesia.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 75,
+     "sentence": "בשנת 1994 ביצע משה את \"ירוק בעיניים\", שיר האליפות הרשמי של מועדון הכדורגל \"מכבי חיפה\" אשר נכתב והולחן על ידי עוזי חיטמן, ועובד על ידי דוד קריבושי.",
      "status": "settled"
     }
    ]

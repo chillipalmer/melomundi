@@ -1,32 +1,41 @@
 {
- "key": "Q6864700|link|member_of|wd:Q18960277",
- "musician": "Mingas",
- "musician_qid": "Q6864700",
+ "key": "Q20153|link|performed_work_by|wd:Q54351",
+ "musician": "Girls' Generation",
+ "musician_qid": "Q20153",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q18960277",
-  "reason": "Claude's stage check: database check: The line only credits a recording with the orchestra and does not say she was a member.",
+  "type": "performed_work_by",
+  "artist": "wd:Q54351",
+  "reason": "Claude's stage check: database check: The sentences say Lee sang the 1989 original, not that he wrote it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q18960277",
+ "matched_to": "Q54351",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Orchestra Marrabenta Star de Moçambique"
+    "Lee Seung-cheol",
+    "이승철"
    ],
-   "matched_label": "Orchestra Marrabenta Star de Moçambique",
-   "how": "same name",
+   "matched_label": "Lee Seung-chul",
+   "how": "link",
    "dates": [
-    "1988"
+    "November 2007",
+    "1989년"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
-     "n": 36,
-     "sentence": "* 1988 - Independence (with Orchestra Marrabenta Star de Moçambique)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 35,
+     "sentence": "Girls' Generation subsequently released their self-titled debut studio album in November 2007, which was preceded by the singles \"Girls' Generation\" ()—a remake of Lee Seung-cheol's 1989 song, and \"Kissing You\".",
+     "status": "settled"
+    },
+    {
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42927795",
+     "n": 20,
+     "sentence": "타이틀곡은 〈소녀시대〉로, 1989년 가수 이승철이 불러 큰 인기를 얻은 〈소녀시대〉를 리메이크한 것이다.",
      "status": "settled"
     }
    ]

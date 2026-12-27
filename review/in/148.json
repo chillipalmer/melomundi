@@ -1,30 +1,30 @@
 {
- "key": "Q1339|link|related|wd:Q61587",
- "musician": "Johann Sebastian Bach",
- "musician_qid": "Q1339",
+ "key": "Q25056945|link|influenced|wd:Q123480242",
+ "musician": "BLACKPINK",
+ "musician_qid": "Q25056945",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q61587",
-  "reason": "Claude's stage check: database check: The sentence means Bach's son Gottfried Heinrich (Q710996), not the older organist Heinrich Bach.",
+  "type": "influenced",
+  "artist": "wd:Q123480242",
+  "reason": "Claude's stage check: database check: The sentence names Yoonchae, a member of Katseye, not the group.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q61587",
+ "matched_to": "Q123480242",
  "facts": [
   {
-   "role": "family",
+   "role": "influenced",
    "names_as_read": [
-    "Gottfried Heinrich"
+    "Yoonchae"
    ],
-   "matched_label": "Heinrich Bach",
-   "how": "correction",
+   "matched_label": "Katseye",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176781931",
-     "n": 100,
-     "sentence": "Juntos tuvieron trece hijos más, seis de los cuales alcanzaron la edad adulta: Gottfried Heinrich, Johann Christoph Friedrich y Johann Christian, que llegaron a ser músicos destacados; Elisabeth Juliane Friederica (1726-81), quien se casó con el alumno de su padre Johann Christoph Altnickol; Johanna Carolina (1737-81) y Regina Susanna (1742-1809).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392223588",
+     "n": 242,
+     "sentence": "Artists who have cited Blackpink as an influence include Ive, Babymonster, Izna, H1-Key, Tri.be, Kiss of Life, Classy, Primrose, Busters, VVUP, Kiiras, Blingone, Le Sserafim's Kazuha, Illit's Minju, Katseye's Yoonchae, Lapillus's Shana and Haeun, Fifty Fifty's Saena, Kep1er's Xiaoting and Mashiro, Mimiirose's Seo Yun-ju, and @onefive.",
      "status": "settled"
     }
    ]

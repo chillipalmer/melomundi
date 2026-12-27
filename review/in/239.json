@@ -1,30 +1,32 @@
 {
- "key": "Q6864700|fact|performed|wd:Q680119|",
- "musician": "Mingas",
- "musician_qid": "Q6864700",
+ "key": "Q20153|fact|performed|wd:Q75330|",
+ "musician": "Girls' Generation",
+ "musician_qid": "Q20153",
  "mark": {
   "role": "performed",
-  "place": "wd:Q680119",
-  "reason": "Claude's stage check: database check: Buzios here is a venue in Mozambique, not the Brazilian town.",
+  "place": "wd:Q75330",
+  "reason": "Claude's stage check: database check: The sentence means the Jamsil area, where a beach volleyball event was held, not the Jamsil metro station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q680119",
+ "matched_to": "Q75330",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Buzios"
+    "잠실"
    ],
-   "matched_label": "Armação dos Búzios",
+   "matched_label": "Jamsil Station",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2008년 5월 15일"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
-     "n": 8,
-     "sentence": "By the 70's the country was on the fight for independence, Mingas grew as a singer performing now additional in places like 'Buzios' and 'Zambi' and singing together with popular bands like 'Hokolókwe', 'Africa Power' and João Domingos' band.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42927795",
+     "n": 15,
+     "sentence": "[[파일:Girls' Generation at the 2008 beach volleyball competition in Jamsil 2.jpg|왼쪽|섬네일|2008년 5월 15일 잠실에서 열린 비치발리볼대회에서 〈Kissing You〉 공연 중의 소녀시대]] 2007년 8월 2일 소녀시대의 데뷔 싱글 〈다시 만난 세계〉가 발매되었다.",
      "status": "settled"
     }
    ]

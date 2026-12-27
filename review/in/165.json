@@ -1,63 +1,32 @@
 {
- "key": "Q735736|link|teacher_of|wd:Q3069697",
- "musician": "Koffi Olomide",
- "musician_qid": "Q735736",
+ "key": "Q540516|fact|performed|wd:Q3044487|",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q3069697",
-  "reason": "Claude's stage check: database check: The sentence only lists Ferre Gola among those who left, with no teaching stated.",
+  "role": "performed",
+  "place": "wd:Q3044487",
+  "reason": "Claude's stage check: database check: The sentence means the stadium at Seattle Center, but the fact gives only the whole complex.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3069697",
+ "matched_to": "Q3044487",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Ferré Gola",
-    "Ferre Gola"
+    "西雅圖中心體育場"
    ],
-   "matched_label": "Ferre Gola",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Seattle Center",
+   "how": "searched",
+   "dates": [
+    "1994年9月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
-     "n": 2,
-     "sentence": "He is the founder of the Quartier Latin International orchestra with many notable artists, including Fally Ipupa and Ferré Gola \"Jesus de Nuances\".",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 3,
-     "sentence": "L'orchestre verra passer dans ses rangs de futures stars de la musique tels que Fally Ipupa ou Ferre Gola.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 119,
-     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Ferre Gola"
-   ],
-   "matched_label": "Ferre Gola",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
-     "n": 24,
-     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
+     "n": 123,
+     "sentence": "1994年9月，參加美國西雅圖藝術節，在西雅圖中心體育場舉行的開幕式一場、個人演唱會一場。",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q6803642|fact|performed|wd:Q5033663|",
- "musician": "Sayed Khalifa",
- "musician_qid": "Q6803642",
+ "key": "Q580563|fact|born|wd:Q11449|",
+ "musician": "Inul Daratista",
+ "musician_qid": "Q580563",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5033663",
-  "reason": "Claude's stage check: database check: The concert was at the Méridien hotel in Abu Dhabi, not the one in Indianapolis.",
+  "role": "born",
+  "place": "wd:Q11449",
+  "reason": "Claude's stage check: database check: The sentence only says she is a singer from Pasuruan; it does not state she was born there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5033663",
+ "matched_to": "Q11449",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "فندق المريديان"
+    "Pasuruan"
    ],
-   "matched_label": "Le Méridien Indianapolis Hotel",
-   "how": "searched",
+   "matched_label": "Pasuruan",
+   "how": "link",
    "dates": [
-    "مايو 2001"
+    "21 January 1979"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75614911",
-     "n": 32,
-     "sentence": "وآخر حفل عام غنّى فيه كان ضمن منشط خيري في أبو ظبي بفندق المريديان أواخر مايو / أيار 2001 م لصالح جمعية المرأة السودانية.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
+     "n": 0,
+     "sentence": "Inul Daratista (born Ainur Rokhimah on 21 January 1979) is a dangdut singer and performance artist from Pasuruan, East Java, Indonesia.",
      "status": "settled"
     }
    ]

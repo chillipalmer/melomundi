@@ -1,32 +1,32 @@
 {
- "key": "Q366506|fact|performed|wd:Q1656032|",
- "musician": "Dizzee Rascal",
- "musician_qid": "Q366506",
+ "key": "Q704705|fact|born|wd:Q20580382|",
+ "musician": "Arsenio Rodríguez",
+ "musician_qid": "Q704705",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1656032",
-  "reason": "Claude's stage check: database check: The sentence says the London Olympics opening ceremony, not Forest Gate.",
+  "role": "born",
+  "place": "wd:Q20580382",
+  "reason": "Claude's stage check: database check: The sentence names Güira de Macurijes in Bolondrón, so Bolondrón alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1656032",
+ "matched_to": "Q20580382",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "London"
+    "Matanzas Province"
    ],
-   "matched_label": "Forest Gate",
+   "matched_label": "Bolondrón",
    "how": "correction",
    "dates": [
-    "2012"
+    "August 31, 1911"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392462379",
-     "n": 97,
-     "sentence": "Dizzee performed during the opening ceremony of the 2012 London Olympics.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382065219",
+     "n": 10,
+     "sentence": "Ignacio Arsenio Travieso Scull was born on August 31, 1911, in Güira de Macurijes in Bolondrón (Pedro Betancourt), Matanzas Province.",
      "status": "settled"
     }
    ]

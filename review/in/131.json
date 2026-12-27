@@ -1,50 +1,30 @@
 {
- "key": "Q203514|link|student_of|wd:Q10320420",
- "musician": "Heitor Villa-Lobos",
- "musician_qid": "Q203514",
+ "key": "Q48699173|link|played_with|wd:Q2687312",
+ "musician": "Ben&Ben",
+ "musician_qid": "Q48699173",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q10320420",
-  "reason": "Claude's stage check: database check: The sentence only says that he married her, not that he studied with her.",
+  "type": "played_with",
+  "artist": "wd:Q2687312",
+  "reason": "Claude's stage check: database check: The sentence names the drummer Ted Mark Cruz, but the item is the band Sponge Cola.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10320420",
+ "matched_to": "Q2687312",
  "facts": [
   {
-   "role": "family",
+   "role": "played_with",
    "names_as_read": [
-    "Lucília Guimarães"
+    "Ted Mark Cruz"
    ],
-   "matched_label": "Lucília Villa-Lobos",
-   "how": "link",
-   "dates": [
-    "1913"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73636936",
-     "n": 12,
-     "sentence": "Em 1913 Villa-Lobos casou-se com a pianista Lucília Guimarães, indo viver no Rio de Janeiro.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Lucília Guimarães"
-   ],
-   "matched_label": "Lucília Villa-Lobos",
-   "how": "same name",
+   "matched_label": "Sponge Cola",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390130555",
-     "n": 21,
-     "sentence": "On November 12, 1913, Villa-Lobos married the pianist Lucília Guimarães, ended his travels, and began his career as a serious musician.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
+     "n": 141,
+     "sentence": "*Ted Mark Cruz - drums",
      "status": "settled"
     }
    ]

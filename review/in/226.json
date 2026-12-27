@@ -1,37 +1,37 @@
 {
- "key": "Q30931149|link|played_with|wd:Q10311020",
- "musician": "Matias Damásio",
- "musician_qid": "Q30931149",
+ "key": "Q494717|link|has_member|wd:Q113818347",
+ "musician": "EXO",
+ "musician_qid": "Q494717",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10311020",
-  "reason": "Claude's stage check: database check: The item is a Brazilian composer, while the sentence means a musician in an Angolan contest.",
+  "type": "has_member",
+  "artist": "wd:Q113818347",
+  "reason": "Claude's stage check: database check: The Kai meant is the EXO singer, not the American streamer Kai Cenat.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10311020",
+ "matched_to": "Q113818347",
  "facts": [
   {
-   "role": "played_with",
+   "role": "has_member",
    "names_as_read": [
-    "João Alexandre"
+    "Kai"
    ],
-   "matched_label": "João Alexandre",
-   "how": "same name",
+   "matched_label": "Kai Cenat",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379097527",
-     "n": 5,
-     "sentence": "Later he took part with the band Maravilha and João Alexandre in the contest Domingão Coca-Cola finishing runner-up.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391449935",
+     "n": 3,
+     "sentence": "The group debuted with twelve members separated into Exo-K (Suho, Baekhyun, Chanyeol, D.O., Kai and Sehun) and Exo-M (Xiumin, Lay, Chen, Luhan, Kris and Tao).",
      "status": "settled"
     },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71728196",
-     "n": 3,
-     "sentence": "Posteriormente participou juntamente com a banda Maravilha e João Alexandre no concurso Domingão Coca-Cola, conseguindo o segundo lugar.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391449935",
+     "n": 136,
+     "sentence": "Exist is the group's first album to be promoted as a seven-member group, as member Kai had been undergoing mandatory military service, and member Lay is promoting his solo activities in China.",
      "status": "settled"
     }
    ]

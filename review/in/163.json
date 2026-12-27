@@ -1,30 +1,32 @@
 {
- "key": "Q982678|fact|lived|wd:Q8673|",
- "musician": "King Sunny Adé",
- "musician_qid": "Q982678",
+ "key": "Q540516|fact|born|wd:Q956|",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q8673",
-  "reason": "Claude's stage check: database check: The sentence only says his career began in Lagos, not that he lived there.",
+  "role": "born",
+  "place": "wd:Q956",
+  "reason": "Claude's stage check: database check: The sentence names Xingfu Village in Chaoyang District, more specific than Beijing.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8673",
+ "matched_to": "Q956",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Lagos"
+    "北京市"
    ],
-   "matched_label": "Lagos",
+   "matched_label": "Beijing",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1961年8月2日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389894359",
-     "n": 10,
-     "sentence": "It was thus in Lagos that his eclectic musical career began.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
+     "n": 9,
+     "sentence": "1961年8月2日，崔健生于北京市朝陽區幸福村。",
      "status": "settled"
     }
    ]

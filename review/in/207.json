@@ -1,32 +1,37 @@
 {
- "key": "Q2762597|fact|recorded|wd:Q2852604|",
- "musician": "Mahaleo",
- "musician_qid": "Q2762597",
+ "key": "Q1195268|link|played_with|wd:Q190076",
+ "musician": "Dreams Come True",
+ "musician_qid": "Q1195268",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q2852604",
-  "reason": "Claude's stage check: database check: The sentence means a neighbourhood of Antananarivo, but the item is a place in Atsimo-Andrefana in the southwest.",
+  "type": "played_with",
+  "artist": "wd:Q190076",
+  "reason": "Claude's stage check: database check: The sentence means JOE, the bassist of FUZZY CONTROL, not Joe Cocker.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2852604",
+ "matched_to": "Q190076",
  "facts": [
   {
-   "role": "recorded",
+   "role": "played_with",
    "names_as_read": [
-    "Antanimena"
+    "JOE"
    ],
-   "matched_label": "Antanimena",
+   "matched_label": "Joe Cocker",
    "how": "searched",
-   "dates": [
-    "1973"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
-     "n": 57,
-     "sentence": "He had heard their single \"Adin-tsaina\" (\"Troubles\") and suggested the band record it at the Comarmond studio in the Antanimena neighborhood of Antananarivo; \"Raosy Vony\" (\"Yellow Rose\") was also recorded as the album's B-side.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 1021,
+     "sentence": "* ベース：JOE（FUZZY CONTROL）",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 1028,
+     "sentence": "* パーカッション：大儀見元（元オルケスタ・デ・ラ・ルス、現SALSA SWINGOZA、松岡直也グループ）、JOE（FUZZY CONTROL）",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q7261330|fact|performed|wd:Q981112|",
+ "musician": "Purna Das Baul",
+ "musician_qid": "Q7261330",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q981112",
+  "reason": "Claude's stage check: database check: The sentence names a \"World Music Center of Los Angeles\", and nothing shows that it is the downtown Music Center.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q981112",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "World Music Center of Los Angeles"
+   ],
+   "matched_label": "Los Angeles Music Center",
+   "how": "searched",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390196884",
+     "n": 26,
+     "sentence": "*2002: Baul Samrat's troupe toured in US: California (San Diego, at World Music Center of Los Angeles, San Francisco), July to September",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

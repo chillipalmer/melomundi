@@ -1,48 +1,32 @@
 {
- "key": "Q307758|link|played_with|wd:Q6893148",
- "musician": "Abdel Aziz El Mubarak",
- "musician_qid": "Q307758",
+ "key": "Q713461|fact|performed|wd:Q105560823|",
+ "musician": "A-Mei",
+ "musician_qid": "Q713461",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6893148",
-  "reason": "Claude's stage check: database check: The item is a Kuwaiti-Canadian terrorist, not the Sudanese singer who shared the album.",
+  "role": "performed",
+  "place": "wd:Q105560823",
+  "reason": "Claude's stage check: database check: The sentence means the Howard hotel in Taipei, but the match is the one in Kaohsiung.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6893148",
+ "matched_to": "Q105560823",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "محمد جبارة"
+    "福華大飯店"
    ],
-   "matched_label": "Mohammed Jabarah",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Howard Plaza Hotel Kaohsiung",
+   "how": "searched",
+   "dates": [
+    "1995年"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
-     "n": 16,
-     "sentence": "صدرت له أسطوانة من إنتاج شركة وورلد سيركيت () في عام 1985 وقرص مدمج من إنتاج شركة جلوبوستايل ريكوردز () في عام 1987 تحتويان على 60 أغنية بعنوان «من أعماق القلب مباشرة» () وأسطوانة أخرى مشتركة مع كل من الفنانين عبد القادر سالم ومحمد جبارة بعنوان «أصوات السودان» ()، مما أدى إلى انتشار أغنياته في عدد كبير من الدول مثل الولايات المتحدة الأمريكية، واليابان، وكندا، وهولندا، وبلجيكا، وألمانيا وغيرها من البلدان الأوروبية.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "محمد جبارة"
-   ],
-   "matched_label": "Mohammed Jabarah",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
-     "n": 16,
-     "sentence": "صدرت له أسطوانة من إنتاج شركة وورلد سيركيت () في عام 1985 وقرص مدمج من إنتاج شركة جلوبوستايل ريكوردز () في عام 1987 تحتويان على 60 أغنية بعنوان «من أعماق القلب مباشرة» () وأسطوانة أخرى مشتركة مع كل من الفنانين عبد القادر سالم ومحمد جبارة بعنوان «أصوات السودان» ()، مما أدى إلى انتشار أغنياته في عدد كبير من الدول مثل الولايات المتحدة الأمريكية، واليابان، وكندا، وهولندا، وبلجيكا، وألمانيا وغيرها من البلدان الأوروبية.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
+     "n": 38,
+     "sentence": "1995年，她受表哥邀請加入其樂團「Relax」成為主唱，開始在台北各地（如犛原、Hard Rock、福華大飯店BSL等多家Pub）駐唱，累積了多元的歌唱風格及技巧。",
      "status": "settled"
     }
    ]

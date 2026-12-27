@@ -1,32 +1,40 @@
 {
- "key": "Q3206727|fact|lived|wd:Q3339134|",
- "musician": "La Bolduc",
- "musician_qid": "Q3206727",
+ "key": "Q5264822|link|member_of|wd:Q5451361",
+ "musician": "Desmond de Silva",
+ "musician_qid": "Q5264822",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3339134",
-  "reason": "Claude's stage check: database check: The sentence says she lived in Montreal, not Newport.",
+  "type": "member_of",
+  "artist": "wd:Q5451361",
+  "reason": "Claude's stage check: database check: The item is a US group, not the Sri Lankan band the Fire-Flies from Colombo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3339134",
+ "matched_to": "Q5451361",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "Quebec"
+    "Fire-Flies",
+    "ෆයර්-ෆ්ලයිස්"
    ],
-   "matched_label": "Newport",
-   "how": "correction",
+   "matched_label": "Fire Flies",
+   "how": "searched",
    "dates": [
-    "1908"
+    "1963"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372423461",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390246959",
      "n": 14,
-     "sentence": "In 1908, at the age of thirteen, Bolduc was sent to live with her half-sister Mary-Ann in Montreal, Quebec.",
+     "sentence": "\"Des\", as he was known to his fans, launched his career in popular music in Colombo in 1963; he was the lead vocalist of the Fire-Flies.",
+     "status": "settled"
+    },
+    {
+     "lang": "si",
+     "url": "https://si.wikipedia.org/w/index.php?oldid=611385",
+     "n": 14,
+     "sentence": "1963 දී කොළඹදී ජනප්‍රිය සංගීතයෙන් ඔහුගේ වෘත්තීය ජීවිතය දියත් කළ \"දෙස්\" ඔහුගේ රසිකයින් දන්නා පරිදි, ඔහු ෆයර්-ෆ්ලයිස් හි ප්‍රධාන ගායකයා විය.",
      "status": "settled"
     }
    ]

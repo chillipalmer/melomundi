@@ -1,50 +1,52 @@
 {
- "key": "Q19521967|link|work_performed_by|wd:Q55460604",
- "musician": "Ricardo Luis Brignolo",
- "musician_qid": "Q19521967",
+ "key": "Q2246954|link|played_with|wd:Q96657898",
+ "musician": "Hồ Ngọc Hà",
+ "musician_qid": "Q2246954",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q55460604",
-  "reason": "Claude's stage check: database check: The sentence means the tango singer Roberto Goyeneche, but the item is the pianist Roberto Emilio Goyeneche.",
+  "type": "played_with",
+  "artist": "wd:Q96657898",
+  "reason": "Claude's stage check: database check: The R.Tee who wrote and performed the Vietnamese rap is a Vietnamese rapper, not the South Korean producer matched.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q55460604",
+ "matched_to": "Q96657898",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Roberto Goyeneche"
+    "R.Tee"
    ],
-   "matched_label": "Roberto Emilio Goyeneche",
-   "how": "correction",
+   "matched_label": "R.Tee",
+   "how": "searched",
    "dates": [
-    "1924"
+    "2019"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=167052724",
-     "n": 11,
-     "sentence": "En 1924, entre otras actuaciones, participó en el cuarteto que dirigía el pianista Roberto Goyeneche, quien falleció al poco tiempo.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
+     "n": 178,
+     "sentence": "Phần rap được R.Tee viết lời và thể hiện.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "work_performed_by",
+   "role": "played_with",
    "names_as_read": [
-    "Roberto Goyeneche"
+    "R.Tee"
    ],
-   "matched_label": "Roberto Emilio Goyeneche",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "R.Tee",
+   "how": "searched",
+   "dates": [
+    "2019"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=167052724",
-     "n": 57,
-     "sentence": "* Intimas, tango en la voz de Roberto Goyeneche con la orquesta de Atilio Stampone.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
+     "n": 178,
+     "sentence": "Phần rap được R.Tee viết lời và thể hiện.",
      "status": "settled"
     }
    ]

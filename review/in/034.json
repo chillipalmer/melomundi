@@ -1,44 +1,32 @@
 {
- "key": "Q855109|link|has_member|wd:Q4906919",
- "musician": "Bhundu Boys",
- "musician_qid": "Q855109",
+ "key": "Q569049|link|collaborated|wd:Q3160798",
+ "musician": "Ahlam",
+ "musician_qid": "Q569049",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q4906919",
-  "reason": "Claude's stage check: database check: The band's singer was Biggie Tembo (Rodwell Marasha, died 1995), while the item is Biggie Tembo Jnr, a different musician.",
+  "type": "collaborated",
+  "artist": "wd:Q3160798",
+  "reason": "Claude's stage check: database check: The sentence means a Gulf poet, but the item is an Australian rugby league player.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4906919",
+ "matched_to": "Q3160798",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Biggie Tembo"
+    "جمال إدريس"
    ],
-   "matched_label": "Biggie Tembo Jnr",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Jamal Idris",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391925538",
-     "n": 4,
-     "sentence": "Lead singer Biggie Tembo (Biggie Rodwell Tembo Marasha) was a Bhundu boy.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391925538",
-     "n": 28,
-     "sentence": "Leader Biggie Tembo achieved some celebrity on TV and in the press, which irritated the rest of the band, especially guitarist Rise Kagona, and Tembo was asked to leave the band in 1990 following an altercation at Harare airport.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391925538",
-     "n": 104,
-     "sentence": "*Biggie Tembo - guitar, lead and backing vocals (died 1995)",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
+     "n": 11,
+     "sentence": "تصغير|شعار أحلام كانت بدايتها في إحياء حفلات الزفاف في دول الخليج وذلك في أواخر الثمانينات القرن العشرين وكان ذلك لفترة قصيرة، وكانت بدايتها الفعلية والحقيقة في عام 1995 مع الملحن أنور عبد الله الذي ساعدها حتى وقعت عقداً مع شركة فنون الإمارات حتى طرحت ألبوم «أحبك موت» في عام 1995 ويتكون من 8 أغاني الذي حقق نجاح ملحوظ في تلك الفترة، حقق ألبومها الأول مبيعات جيدة على النطاق الخليجي والعربي حيث استغلت نجاحها بطرح ألبومها الثاني بعنوان «مع السلامة» عام 1996 والذي احتوى على تعاونات أغلبها من الفريق نفسه في الألبوم الأول ومن الشعراء مثل خالد البذال وجمال إدريس ومن الملحنين أنور عبد الله وعارف الزياني، واحتوى الألبوم على 6 أغاني أهمها «تدري ليش» التي نالت شهرة واسعة ومن خلالها ازدادت شهرتها في الوطن العربي.",
      "status": "settled"
     }
    ]

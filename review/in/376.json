@@ -1,32 +1,32 @@
 {
- "key": "Q1934800|fact|born|wd:Q605583|",
- "musician": "Tunde King",
- "musician_qid": "Q1934800",
+ "key": "Q1924248|fact|lived|wd:Q2447563|",
+ "musician": "Khánh Ly",
+ "musician_qid": "Q1924248",
  "mark": {
-  "role": "born",
-  "place": "wd:Q605583",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, the Olowogbowo area, not just Lagos Island.",
+  "role": "lived",
+  "place": "wd:Q2447563",
+  "reason": "Claude's stage check: database check: She settled in Cerritos, California, but the item is a municipality in Mexico.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q605583",
+ "matched_to": "Q2447563",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Lagos Island"
+    "Cerritos"
    ],
-   "matched_label": "Lagos Island",
-   "how": "link",
+   "matched_label": "Cerritos Municipality",
+   "how": "searched",
    "dates": [
-    "24 August 1910"
+    "1975"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372481823",
-     "n": 7,
-     "sentence": "Abdulrafiu Babatunde King was born in the Saro-dominated Olowogbowo area of Lagos Island on 24 August 1910.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75892852",
+     "n": 34,
+     "sentence": "Sau năm 1975, Khánh Ly rời Việt Nam và định cư tại thành phố Cerritos, California, Hoa Kỳ.",
      "status": "settled"
     }
    ]

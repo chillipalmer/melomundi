@@ -1,37 +1,32 @@
 {
- "key": "Q96219108|link|played_with|wd:Q55624615",
- "musician": "Zuchu",
- "musician_qid": "Q96219108",
+ "key": "Q3694938|fact|born|wd:Q709319|",
+ "musician": "Kuldeep Manak",
+ "musician_qid": "Q3694938",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q55624615",
-  "reason": "Claude's stage check: database check: They only auditioned at the same event; making music together is not stated.",
+  "role": "born",
+  "place": "wd:Q709319",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Jalal village in Bathinda district, not the city of Bathinda.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q55624615",
+ "matched_to": "Q709319",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Nandy"
+    "ਬਠਿੰਡਾ"
    ],
-   "matched_label": "Nandy",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Bathinda",
+   "how": "searched",
+   "dates": [
+    "15 ਨਵੰਬਰ 1959"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392555145",
-     "n": 11,
-     "sentence": "She performed amongst others in the first edition of TECNO OWN THE STAGE in Lagos, Nigeria, at which she auditioned together with Tanzanian singer, Nandy.",
-     "status": "settled"
-    },
-    {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1649571",
-     "n": 16,
-     "sentence": "Alitumbuiza miongoni mwa wasanii wengine katika toleo la kwanza la TECNO OWN THE STAGE lililofanyika Lagos, Nigeria, ambapo alifanya majaribio (audition) pamoja na msanii wa Tanzania, Nandy.",
+     "lang": "pa",
+     "url": "https://pa.wikipedia.org/w/index.php?oldid=853655",
+     "n": 3,
+     "sentence": "ਕੁਲਦੀਪ ਮਾਣਕ ਦਾ ਜਨਮ ਬਤੌਰ ਲਤੀਫ਼ ਮੁਹੰਮਦ (ਉਰਦੂ: ‎لطیف محمد) 15 ਨਵੰਬਰ 1959 ਨੂੰ ਪਿਤਾ ਨਿੱਕਾ ਖਾਨ ਦੇ ਘਰ ਪਿੰਡ ਜਲਾਲ ਨੇੜੇ ਭਾਈ ਰੂਪਾ (ਬਠਿੰਡਾ ਜ਼ਿਲਾ) ਵਿੱਚ ਹੋਇਆ ਜਿੱਥੇ ਉਸਨੂੰ ਸੰਗੀਤ ਵਿਰਾਸਤ ਵਿੱਚ ਮਿਲ਼ਿਆ।",
      "status": "settled"
     }
    ]

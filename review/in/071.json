@@ -1,30 +1,32 @@
 {
- "key": "Q3014517|fact|born|wd:Q924|",
- "musician": "Daniel Owino Misiani",
- "musician_qid": "Q3014517",
+ "key": "Q2761128|fact|performed|wd:Q127877|",
+ "musician": "Anri",
+ "musician_qid": "Q2761128",
  "mark": {
-  "role": "born",
-  "place": "wd:Q924",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Nyamagongo in Mara, but the fact says only Tanzania.",
+  "role": "performed",
+  "place": "wd:Q127877",
+  "reason": "Claude's stage check: database check: The Nagano Olympics refers to the host city, but the item is the whole prefecture.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q924",
+ "matched_to": "Q127877",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Tanzania"
+    "長野"
    ],
-   "matched_label": "Tanzania",
+   "matched_label": "Nagano Prefecture",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1998年"
+   ],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1646464",
-     "n": 2,
-     "sentence": "Misiani alizaliwa katika kijiji cha Nyamagongo kilicho kaskazini kidogo ya Shirati mkoani Mara, Tanzania, karibu na ufukwe wa mashariki wa Ziwa Viktoria na mpaka wa Kenya.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
+     "n": 71,
+     "sentence": "長野オリンピック閉会式では唱歌「故郷」を歌った。",
      "status": "settled"
     }
    ]

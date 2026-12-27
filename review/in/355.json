@@ -1,32 +1,39 @@
 {
- "key": "Q7677221|link|played_with|wd:Q11351964",
- "musician": "Takao Kisugi",
- "musician_qid": "Q7677221",
+ "key": "Q4280436|fact|performed|wd:Q2256|",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q11351964",
-  "reason": "Claude's stage check: database check: They were only on the same festival bill, which is not playing together.",
+  "role": "performed",
+  "place": "wd:Q2256",
+  "reason": "Claude's stage check: database check: The sentence means Birmingham, Alabama, but the item is Birmingham in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11351964",
+ "matched_to": "Q2256",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "VIRGIN VS"
+    "Birmingham"
    ],
-   "matched_label": "Virgin VS",
-   "how": "correction",
+   "matched_label": "Birmingham",
+   "how": "searched",
    "dates": [
-    "7月4日"
+    "1997"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111118270",
-     "n": 724,
-     "sentence": ": 7月4日：ニューミュージック・ウェイブ'82（東京都・日比谷野外音楽堂/出演：ウエルカム、VIRGIN VS、H 2 O、川口雅代、小林みちひろ、詩織、Sugar、庄野真代、ブラッディメリー、ロブバード、山本達彦、山本コウタロー〈司会〉）＊",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 45,
+     "sentence": "Following the success of \"Inquilaab\", in 1997 Junoon went on their first full-scale tour of the United States, performing from Birmingham, Alabama, to Los Angeles where they appeared at the House of Blues and at the New York's Roosevelt Hotel, which was reviewed in the international edition of Newsweek.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 211,
+     "sentence": "As the band started to gain success after the release of their third studio album Inquilaab, Junoon went on their first full-scale tour of the United States, performing from Birmingham, Alabama, to Los Angeles where the appeared at the House of Blues and from there to New York's Roosevelt Hotel",
      "status": "settled"
     }
    ]

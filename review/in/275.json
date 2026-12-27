@@ -1,32 +1,30 @@
 {
- "key": "Q1582829|fact|performed|wd:Q1028|",
- "musician": "P-Square",
- "musician_qid": "Q1582829",
+ "key": "Q212512|link|student_of|wd:Q7289089",
+ "musician": "Hariprasad Chaurasia",
+ "musician_qid": "Q212512",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1028",
-  "reason": "Claude's stage check: database check: The sentence only reports an announcement that they would headline, not that they performed in Morocco.",
+  "type": "student_of",
+  "artist": "wd:Q7289089",
+  "reason": "Claude's stage check: database check: The sentence means his neighbour, the musician Pandit Rajaram, but the item is an Indian air marshal.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1028",
+ "matched_to": "Q7289089",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Morocco"
+    "पंडित राजाराम"
    ],
-   "matched_label": "Morocco",
+   "matched_label": "Ramaswamy Rajaram",
    "how": "searched",
-   "dates": [
-    "2015"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392994888",
-     "n": 123,
-     "sentence": "In March 2015, it was announced that P-Square would co-headline the annual Mawazine International Music Festival in Morocco, Alongside Jennifer Lopez, Pharrell Williams, Akon, Usher, Maroon 5, and Placebo.",
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6544104",
+     "n": 11,
+     "sentence": "अपने पड़ोसी पंडित राजाराम से उन्होंने संगीत की बारीकियां सीखीं।",
      "status": "settled"
     }
    ]

@@ -1,33 +1,32 @@
 {
- "key": "Q457447|fact|born|wd:Q1009|",
- "musician": "Sally Nyolo",
- "musician_qid": "Q457447",
+ "key": "Q11216625|link|collaborated|wd:Q983087",
+ "musician": "Ikke Nurjanah",
+ "musician_qid": "Q11216625",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1009",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Lekié region, but the fact says only Cameroon.",
+  "type": "collaborated",
+  "artist": "wd:Q983087",
+  "reason": "Claude's stage check: database check: The sentence is only a fragment of a list of names and does not state any collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1009",
+ "matched_to": "Q983087",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Cameroon",
-    "Cameroun"
+    "Ariel"
    ],
-   "matched_label": "Cameroon",
-   "how": "link",
+   "matched_label": "Ariel",
+   "how": "searched",
    "dates": [
-    "1965"
+    "2017"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390138546",
-     "n": 2,
-     "sentence": "Born in the Lekié region of Cameroon in 1965, Sally Nyolo left her homeland at the age of 13 to settle in Paris where she has lived since.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
+     "n": 42,
+     "sentence": "Ariel, Raisa, Judika, Cakra Khan, dkk.)",
      "status": "settled"
     }
    ]

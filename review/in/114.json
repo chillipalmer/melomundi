@@ -1,32 +1,32 @@
 {
- "key": "Q1383367|fact|recorded|wd:Q10392213|",
- "musician": "Exaltasamba",
- "musician_qid": "Q1383367",
+ "key": "Q150186|link|played_with|wd:Q686915",
+ "musician": "B'z",
+ "musician_qid": "Q150186",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q10392213",
-  "reason": "Claude's stage check: database check: The recording was made at the venue Olimpo, not at Vivo Rio.",
+  "type": "played_with",
+  "artist": "wd:Q686915",
+  "reason": "Claude's stage check: database check: The bands only shared the bill at the B'z-hosted event, which does not count as playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q10392213",
+ "matched_to": "Q686915",
  "facts": [
   {
-   "role": "recorded",
+   "role": "played_with",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Mr.Children"
    ],
-   "matched_label": "Vivo Rio",
-   "how": "correction",
+   "matched_label": "Mr. Children",
+   "how": "link",
    "dates": [
-    "May 22, 2002"
+    "9月"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1358704938",
-     "n": 29,
-     "sentence": "In 2002 the group released the album Exaltasamba Ao Vivo which was one of the first discs released by EMI with anti-copy protection, but this technology was not perfect, thus giving the possibility of copying the disc, The recording of the album took place on May 22, 2002, in the show's house \"Olimpo\" in Rio de Janeiro, At the end of 2002 the vocalist \"Chrigor Lisboa\" leaves the group for being depressed for his father to have died and preferred to leave the Exaltasamba not to bring damages to the group, he stayed until the last bimestre of the year of 2002 not to harm the sales of the group And nor the schedule of shows.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112266137",
+     "n": 230,
+     "sentence": "9月にはB'zが初の主催となるRock Project『B'z presents UNITE #01』を開催し、Mr.Children、GLAYとライブ初共演した。",
      "status": "settled"
     }
    ]

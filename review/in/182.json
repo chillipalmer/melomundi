@@ -1,30 +1,30 @@
 {
- "key": "Q11150439|fact|born|wd:Q739|",
- "musician": "Leandro Díaz",
- "musician_qid": "Q11150439",
+ "key": "Q710609|fact|studied|wd:Q1247544|",
+ "musician": "Dick Lee",
+ "musician_qid": "Q710609",
  "mark": {
-  "role": "born",
-  "place": "wd:Q739",
-  "reason": "Claude's stage check: database check: The sentence names Barrancas, La Guajira, so Colombia alone is less specific than stated.",
+  "role": "studied",
+  "place": "wd:Q1247544",
+  "reason": "Claude's stage check: database check: The sentence means the Harrow School of Art, but the match is the later University of Westminster, placed in central London.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q739",
+ "matched_to": "Q1247544",
  "facts": [
   {
-   "role": "born",
+   "role": "studied",
    "names_as_read": [
-    "Colombia"
+    "Harrow School of Art"
    ],
-   "matched_label": "Colombia",
+   "matched_label": "University of Westminster",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176264654",
-     "n": 3,
-     "sentence": "Leandro José Duarte Díaz nació en Barrancas, La Guajira, Colombia, fue hijo de María Ignacia Díaz y de Abel Rafael Duarte.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392220423",
+     "n": 54,
+     "sentence": "Having studied fashion design at Harrow School of Art in London, Lee's interest in fashion began at 16 when he designed for his mother's boutique Midteen.",
      "status": "settled"
     }
    ]

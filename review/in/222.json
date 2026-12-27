@@ -1,58 +1,62 @@
 {
- "key": "Q1229856|fact|recorded|wd:Q3448550|",
- "musician": "Marie-Louise Damien",
- "musician_qid": "Q1229856",
+ "key": "Q10758365|link|played_with|wd:Q10834328",
+ "musician": "Elvis Phương",
+ "musician_qid": "Q10758365",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q3448550",
-  "reason": "Claude's stage check: database check: The sentences only say recorded for radio in Paris; none names rue Jeanne-d'Arc.",
+  "type": "played_with",
+  "artist": "wd:Q10834328",
+  "reason": "Claude's stage check: database check: The Tuấn Anh on these albums is an older overseas singer, not Wanbi Tuấn Anh, born in 1987.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3448550",
+ "matched_to": "Q10834328",
  "facts": [
   {
-   "role": "recorded",
+   "role": "collaborated",
    "names_as_read": [
-    "Paris"
+    "Tuấn Anh"
    ],
-   "matched_label": "rue Jeanne-d'Arc",
-   "how": "correction",
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 105,
-     "sentence": "* La Femme à la rose (enregistrée pour la radio à Paris le )",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 76,
+     "sentence": "* Giáng Ngọc CD: Tôi Đi Giữa Hoàng Hôn, với Kiều Nga, Vũ Khanh, Tuấn Anh",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 107,
-     "sentence": "* Damia « Je veux entrer dans tous les bars » enregistré pour la radio à Paris le avec accompagnement de piano",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 95,
+     "sentence": "* Lệ Hằng CD002: Những Tâm Hồn Hoang Lạnh, với Ngọc Lan, Kiều Nga, Tuấn Anh",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tuấn Anh"
+   ],
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 76,
+     "sentence": "* Giáng Ngọc CD: Tôi Đi Giữa Hoàng Hôn, với Kiều Nga, Vũ Khanh, Tuấn Anh",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 108,
-     "sentence": "* Damia « Tu ne sauras jamais » enregistrée le à Paris pour la radio.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 111,
-     "sentence": "* Damia raconte et chante sa chanson « La Chaîne » avec piano enregistré pour la radio le à Paris",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 112,
-     "sentence": "* Damia « Les Goélands » enregistré à la radio à Paris le",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 95,
+     "sentence": "* Lệ Hằng CD002: Những Tâm Hồn Hoang Lạnh, với Ngọc Lan, Kiều Nga, Tuấn Anh",
      "status": "settled"
     }
    ]

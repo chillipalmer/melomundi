@@ -1,32 +1,32 @@
 {
- "key": "Q133151|link|played_with|wd:Q2264949",
- "musician": "Ozzy Osbourne",
- "musician_qid": "Q133151",
+ "key": "Q5657172|link|work_performed_by|wd:Q2722933",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2264949",
-  "reason": "Claude's stage check: database check: Halford was only an opening act on the same bill, which is not playing together.",
+  "type": "work_performed_by",
+  "artist": "wd:Q2722933",
+  "reason": "Claude's stage check: database check: The sentence only lists names and never says Sunidhi Chauhan performed a work by Hari Om Sharan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2264949",
+ "matched_to": "Q2722933",
  "facts": [
   {
-   "role": "played_with",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Halford"
+    "Sunidhi Chauhan"
    ],
-   "matched_label": "Halford",
-   "how": "correction",
+   "matched_label": "Sunidhi Chauhan",
+   "how": "link",
    "dates": [
-    "2010"
+    "2004"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389375107",
-     "n": 284,
-     "sentence": "Osbourne appeared as the headliner closing the show after opening acts Halford and Mötley Crüe.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q1775216|fact|lived|wd:Q844417|",
- "musician": "Siti binti Saad",
- "musician_qid": "Q1775216",
+ "key": "Q107067|fact|studied|wd:Q85774200|",
+ "musician": "Jagjit Singh",
+ "musician_qid": "Q107067",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q844417",
-  "reason": "Claude's stage check: database check: The sentence says Zanzibar Town, the whole city, but the item is only its old quarter.",
+  "role": "studied",
+  "place": "wd:Q85774200",
+  "reason": "Claude's stage check: database check: The Khalsa school was in Ganganagar, India, but the item is a school in British Columbia, Canada.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q844417",
+ "matched_to": "Q85774200",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Zanzibar Town"
+    "खालसा स्कूल"
    ],
-   "matched_label": "Stone Town",
-   "how": "link",
-   "dates": [
-    "1911"
-   ],
+   "matched_label": "Khalsa Secondary School",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372457953",
-     "n": 18,
-     "sentence": "Mtumwa binti Saadi relocated to Zanzibar Town in 1911, fourteen years after the abolition of slavery, in quest of better employment possibilities, more personal freedom, and a place to start over in life.",
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6597935",
+     "n": 13,
+     "sentence": "शुरूआती शिक्षा गंगानगर के खालसा स्कूल में हुई और बाद में पढ़ने के लिए जालंधर आ गए।",
      "status": "settled"
     }
    ]

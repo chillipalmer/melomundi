@@ -1,32 +1,30 @@
 {
- "key": "Q727090|fact|performed|wd:Q36947|",
- "musician": "Dorival Caymmi",
- "musician_qid": "Q727090",
+ "key": "Q580736|fact|studied|wd:Q15899019|",
+ "musician": "Aruna Lama",
+ "musician_qid": "Q580736",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q36947",
-  "reason": "Claude's stage check: database check: The sentence says only Bahian radio programs and never names the city of Salvador.",
+  "role": "studied",
+  "place": "wd:Q15899019",
+  "reason": "Claude's stage check: database check: The sentence means a school in Darjeeling, but the item is a church in Hong Kong.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q36947",
+ "matched_to": "Q15899019",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Bahia"
+    "St. Teresa's School"
    ],
-   "matched_label": "Salvador",
-   "how": "correction",
-   "dates": [
-    "around 1930"
-   ],
+   "matched_label": "St. Teresa's Church",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379442872",
-     "n": 15,
-     "sentence": "Although he never formally studied music, Caymmi taught himself to play guitar in the late 1920s and began to compose, sing, and play his own songs on Bahian radio programs around 1930.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356669875",
+     "n": 7,
+     "sentence": "Aruna Lama did her schooling at Mungpoo Primary School, Jalpahar, and St. Teresa's School, Darjeeling.",
      "status": "settled"
     }
    ]

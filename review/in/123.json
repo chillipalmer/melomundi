@@ -1,32 +1,54 @@
 {
- "key": "Q216288|fact|performed|wd:Q1750255|",
- "musician": "Garth Brooks",
- "musician_qid": "Q216288",
+ "key": "Q442656|fact|studied|wd:Q2746779|",
+ "musician": "Barış Manço",
+ "musician_qid": "Q442656",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1750255",
-  "reason": "Claude's stage check: database check: The sentence means the stadium at Louisiana State University in Baton Rouge, but the item is the one in Detroit.",
+  "role": "studied",
+  "place": "wd:Q2746779",
+  "reason": "Claude's stage check: database check: The item is the Antwerp academy, while the Belgian royal academy where he studied was in Liege.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1750255",
+ "matched_to": "Q2746779",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Tiger Stadium"
+    "Belçika Kraliyet Akademisi"
    ],
-   "matched_label": "Tiger Stadium",
-   "how": "searched",
+   "matched_label": "Royal Academy of Fine Arts",
+   "how": "link",
    "dates": [
-    "April 30, 2022"
+    "1963",
+    "1969 Haziran"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391015598",
-     "n": 199,
-     "sentence": "On April 30, 2022, Brooks performed in Tiger Stadium on the campus of Louisiana State University in Baton Rouge, Louisiana.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 30,
+     "sentence": "Şişli Terakki Lisesi'nde eğitimini tamamlayan Manço, yüksek öğrenimini Belçika Kraliyet Akademisinde, \"resim-grafik-iç mimari\" alanında tamamladı ve okulunu birincilik ile bitirdi.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 35,
+     "sentence": "Barış Manço, 1963 yılının Eylül ayında Belçika Kraliyet Akademisi'nde yüksek öğrenim görmek için Türkiye'den ayrıldı ve Belçika'ya gitmeden önce karayoluyla bir kamyonla Fransa'nın başkenti Paris'e giderek daha önce konuştuğu Fransız şarkıcı Henri Salvador'la buluştu.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 37,
+     "sentence": "Belçika Kraliyet Akademisi'nde resim, grafik ve iç mimarlık eğitimi görürken bir yandan da garsonluk, otomobil bakıcılığı işlerinde çalıştı.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 72,
+     "sentence": "Manço, 1969 Haziran'ında Belçika Kraliyet Akademisi'ni birincilikle bitirdi ve İstanbul'a nişanlısı ile döndü.",
      "status": "settled"
     }
    ]

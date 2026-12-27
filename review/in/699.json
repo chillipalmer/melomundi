@@ -1,0 +1,33 @@
+{
+ "key": "Q2333745|link|performed_work_by|wd:Q234754",
+ "musician": "Sarah Geronimo",
+ "musician_qid": "Q2333745",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q234754",
+  "reason": "Claude's stage check: database check: Shirley Bassey is named as the song's singer, not its writer.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q234754",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Shirley Bassey"
+   ],
+   "matched_label": "Shirley Bassey",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393223516",
+     "n": 25,
+     "sentence": "During her first competition, she performed Shirley Bassey's \"The Greatest Performance of My Life\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

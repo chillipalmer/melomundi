@@ -1,0 +1,33 @@
+{
+ "key": "Q7677031|fact|born|wd:Q5356761|",
+ "musician": "Takahashi Chikuzan",
+ "musician_qid": "Q7677031",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q5356761",
+  "reason": "Claude's stage check: database check: He was born in the locality of Kominato, but the item is the railway station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5356761",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "小湊"
+   ],
+   "matched_label": "Kominato Station",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112127179",
+     "n": 5,
+     "sentence": "青森県東津軽郡中平内村（現在の平内町）小湊生まれ。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,79 +1,41 @@
 {
- "key": "Q104358|link|member_of|wd:Q320065",
- "musician": "Billie Holiday",
- "musician_qid": "Q104358",
+ "key": "Q195522|fact|born|wd:Q5838|",
+ "musician": "Ahmad Zahir",
+ "musician_qid": "Q195522",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q320065",
-  "reason": "Claude's stage check: database check: She joined Shaw's band, but the item is the person Artie Shaw, not a band.",
+  "role": "born",
+  "place": "wd:Q5838",
+  "reason": "Claude's stage check: database check: The Persian sentence names the Deh Mazang neighbourhood of Kabul, but the fact says only Kabul.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q320065",
+ "matched_to": "Q5838",
  "facts": [
   {
-   "role": "member_of",
+   "role": "born",
    "names_as_read": [
-    "Artie Shaw"
+    "Kabul",
+    "کابل"
    ],
-   "matched_label": "Artie Shaw",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390518284",
-     "n": 109,
-     "sentence": "Metronome reported that the addition of Holiday to Shaw's band put it in the \"top brackets\".",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Artie Shaw"
-   ],
-   "matched_label": "Artie Shaw",
+   "matched_label": "Kabul",
    "how": "link",
    "dates": [
-    "March 1938",
-    "July 10, 1936"
+    "14 June 1946",
+    "۲۴ جوزا (خرداد) ۱۳۲۵"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390518284",
-     "n": 98,
-     "sentence": "Holiday was hired by Artie Shaw a month after being fired from the Count Basie Band.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390221641",
+     "n": 7,
+     "sentence": "Ahmad Zahir was born on 14 June 1946 (Jauza 24, 1325 of the Jalali calendar) in Kabul, Afghanistan, to an ethnic Pashtun family from Laghman Province.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390518284",
-     "n": 106,
-     "sentence": "By March 1938, Shaw and Holiday had been broadcast on New York City's powerful radio station WABC (the original WABC, now WHSQ).",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390518284",
-     "n": 119,
-     "sentence": "Because she was under contract to a different record label and possibly because of her race, Holiday was able to make only one record with Shaw, \"Any Old Time\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390518284",
-     "n": 120,
-     "sentence": "However, Shaw played clarinet on four songs she recorded in New York on July 10, 1936: \"Did I Remember?\", \"No Regrets\", \"Summertime\", and \"Billie's Blues\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390518284",
-     "n": 121,
-     "sentence": "By the late 1930s, Holiday had toured with Count Basie and Artie Shaw, scored a string of radio and retail hits with Teddy Wilson, and became an established artist in the recording industry.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45056553",
+     "n": 7,
+     "sentence": "احمد ظاهر در ۲۴ جوزا (خرداد) ۱۳۲۵ در محله ده مزنگ شهر کابل به دنیا آمد.",
      "status": "settled"
     }
    ]

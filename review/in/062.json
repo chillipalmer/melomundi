@@ -1,32 +1,32 @@
 {
- "key": "Q132232|fact|lived|wd:Q896509|",
- "musician": "Clara Schumann",
- "musician_qid": "Q132232",
+ "key": "Q5211857|link|teacher_of|wd:Q7848004",
+ "musician": "Đàm Vĩnh Hưng",
+ "musician_qid": "Q5211857",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q896509",
-  "reason": "Claude's stage check: database check: She only spent holiday months in Lichtenthal, which does not count as lived.",
+  "type": "teacher_of",
+  "artist": "wd:Q7848004",
+  "reason": "Claude's stage check: database check: The matched person is a beauty pageant contestant, not the singing show contestant Trương Diễm.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q896509",
+ "matched_to": "Q7848004",
  "facts": [
   {
-   "role": "lived",
+   "role": "teacher_of",
    "names_as_read": [
-    "Lichtenthal"
+    "Trương Diễm"
    ],
-   "matched_label": "Lichtental",
-   "how": "correction",
+   "matched_label": "Truong Tri Truc Diem",
+   "how": "searched",
    "dates": [
-    "spring of 1863"
+    "2017"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392105229",
-     "n": 101,
-     "sentence": "In the meantime, beginning in the spring of 1863, Clara Schumann, accompanied by her seven children, began spending the holiday months in Lichtenthal, a town near Baden-Baden.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 94,
+     "sentence": "Qua 15 tập của chương trình, Đàm Vĩnh Hưng chiêu mộ được 8 thí sinh xuất sắc vào đội của mình: Hellen Thủy, Hoàng Oanh, Chu Hoàng Tuấn, Trương Diễm, Hùng Cường, Võ Duy Thắng, Sỹ Hiếu, Văn Quốc.",
      "status": "settled"
     }
    ]

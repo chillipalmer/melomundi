@@ -1,39 +1,38 @@
 {
- "key": "Q7256860|fact|performed|wd:Q30|",
- "musician": "The Prodigy",
- "musician_qid": "Q7256860",
+ "key": "Q2051849|link|influenced_by|wd:Q2880506",
+ "musician": "K. J. Yesudas",
+ "musician_qid": "Q2051849",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: Neither sentence says the band performed in the United States.",
+  "type": "influenced_by",
+  "artist": "wd:Q2880506",
+  "reason": "Claude's stage check: database check: The sentences say only that he admires him, not that his music was influenced by him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q30",
+ "matched_to": "Q2880506",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "US"
+    "Balamurali Krishna",
+    "பாலமுரளி கிருஷ்ணா"
    ],
-   "matched_label": "United States",
-   "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "matched_label": "M. Balamuralikrishna",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391681953",
-     "n": 53,
-     "sentence": "Much of the new material was written in response to the Criminal Justice Act as exemplified by \"Their Law\", co-written and performed with alternative rock band Pop Will Eat Itself. The album opens with a spoken introduction: \"So I've decided to take my work back underground to stop it falling into the wrong hands\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392955623",
+     "n": 57,
+     "sentence": "Mohammed Rafi, Chembai Vaidyanatha Bhagavatar and Balamurali Krishna are the ones he admires the most.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391681953",
-     "n": 87,
-     "sentence": "At the 1998 MTV Video Music Awards, \"Smack My Bitch Up\" won two awards—Best Dance Video and Breakthrough Video.",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4769903",
+     "n": 69,
+     "sentence": "முகமது ரஃபி , செம்பை மருத்துவநாத பகவதர் , பாலமுரளி கிருஷ்ணா ஆகியோர் அவர் மிகவும் போற்றுகிறார்கள்.",
      "status": "settled"
     }
    ]

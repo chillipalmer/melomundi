@@ -1,30 +1,32 @@
 {
- "key": "Q53939|fact|studied|wd:Q275118|",
- "musician": "Françoise Hardy",
- "musician_qid": "Q53939",
+ "key": "Q442656|fact|performed|wd:Q55|",
+ "musician": "Barış Manço",
+ "musician_qid": "Q442656",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q275118",
-  "reason": "Claude's stage check: database check: The sentence says only Paris, not the 9th arrondissement, and the study was astrology, not music.",
+  "role": "performed",
+  "place": "wd:Q55",
+  "reason": "Claude's stage check: database check: The sentence is a cut-off list of countries and does not state that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q275118",
+ "matched_to": "Q55",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Paris"
+    "Hollanda"
    ],
-   "matched_label": "9th arrondissement of Paris",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Netherlands",
+   "how": "link",
+   "dates": [
+    "1979"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392061413",
-     "n": 188,
-     "sentence": "Hardy was taught traditional astrology for two years by Madame Godefroy in Paris.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 165,
+     "sentence": "Aynı yıl Hollanda, Belçika, Birleşik Krallık, Almanya'da ve Kıbrıs'ta Kıbrıs Türk Federe Devleti'nin 5.",
      "status": "settled"
     }
    ]

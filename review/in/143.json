@@ -1,30 +1,32 @@
 {
- "key": "Q3154632|fact|performed|wd:Q6332481|",
- "musician": "Iry LeJeune",
- "musician_qid": "Q3154632",
+ "key": "Q282104|fact|performed|wd:Q128186|",
+ "musician": "Big Bang",
+ "musician_qid": "Q282104",
  "mark": {
   "role": "performed",
-  "place": "wd:Q6332481",
-  "reason": "Claude's stage check: database check: He only asked to perform on the air; the sentence does not say that he did.",
+  "place": "wd:Q128186",
+  "reason": "Claude's stage check: database check: The sentence lists Saitama as one of five cities, but the item is the whole prefecture.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6332481",
+ "matched_to": "Q128186",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "KPLC"
+    "사이타마"
    ],
-   "matched_label": "KLCL",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Saitama Prefecture",
+   "how": "searched",
+   "dates": [
+    "5월부터 6월까지"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372119398",
-     "n": 23,
-     "sentence": "Upon returning to Lacassine, LeJeune went to radio station KPLC in Lake Charles and asked to perform on the air.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=43028664",
+     "n": 136,
+     "sentence": "빅뱅은 일본 (5월부터 6월까지 나고야, 요코하마, 오사카, 사이타마, 후쿠오카 5개 도시 아레나 공연), 중국 (7월부터 8월까지 상하이, 광저우, 베이징 공연), 동남 아시아 (9월부터 10월까지 태국 방콕, 인도네시아 자카르타, 대만 타이페이, 필리핀 마닐라, 말레이시아 쿠알라룸푸르 공연)와 남아메리카 (11월 미국 로스앤젤레스, 뉴저지, 페루 리마)에 이르기까지 여러 국가를 돌며 월드 투어를 진행하였다.",
      "status": "settled"
     }
    ]

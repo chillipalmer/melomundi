@@ -1,73 +1,30 @@
 {
- "key": "Q485116|link|influenced_by|wd:Q370323",
- "musician": "Mayhem",
- "musician_qid": "Q485116",
+ "key": "Q741679|fact|recorded|wd:Q33946|",
+ "musician": "Farhad Darya",
+ "musician_qid": "Q741679",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q370323",
-  "reason": "Claude's stage check: database check: Hellhammer here is the Swiss band in a list of bands, not Mayhem's own drummer.",
+  "role": "recorded",
+  "place": "wd:Q33946",
+  "reason": "Claude's stage check: database check: The sentence names Radio Prague as the recording place, so Czechoslovakia alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q370323",
+ "matched_to": "Q33946",
  "facts": [
   {
-   "role": "has_member",
+   "role": "recorded",
    "names_as_read": [
-    "Jan Axel Blomberg",
-    "Hellhammer"
+    "Czechoslovakia"
    ],
-   "matched_label": "Jan Axel Blomberg",
+   "matched_label": "Czechoslovakia",
    "how": "link",
-   "dates": [
-    "1995",
-    "1988–1993, 1995–present"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
-     "n": 6,
-     "sentence": "In 1995, Mayhem reformed with new guitarist Rune Eriksen (\"Blasphemer\") and three members from earlier incarnations: drummer Jan Axel Blomberg (\"Hellhammer\"), bassist Jørn Stubberud (\"Necrobutcher\"), and vocalist Sven Erik Kristiansen (\"Maniac\").",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
-     "n": 25,
-     "sentence": "After two brief replacements, the roles of vocalist and drummer in Mayhem were filled by Swedish vocalist Pelle Yngve Ohlin (\"Dead\") and local drummer Jan Axel Blomberg (\"Hellhammer\").",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
-     "n": 91,
-     "sentence": "Around this time, Hellhammer, Maniac, and Necrobutcher reformed the band with new guitarist Rune Eriksen (\"Blasphemer\") in place of Euronymous.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
-     "n": 157,
-     "sentence": "* Hellhammer – drums (1988–1993, 1995–present)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Hellhammer"
-   ],
-   "matched_label": "Jan Axel Blomberg",
-   "how": "correction",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
-     "n": 14,
-     "sentence": "Other significant influences include Sarcófago, Parabellum, Hellhammer, Amebix, GBH, the Exploited, Discharge, the Misfits, Dead Kennedys, Sodom, Destruction, Tormentor, Tangerine Dream, Pink Floyd and Marillion.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390474106",
+     "n": 18,
+     "sentence": "As with other artists, his songs were recorded at the Kabul RTA studios but number of his songs were recorded at Radio Prague in Czechoslovakia, including a popular song \"Do Kaftar\" (meaning Two Doves).",
      "status": "settled"
     }
    ]

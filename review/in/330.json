@@ -1,32 +1,30 @@
 {
- "key": "Q1295430|fact|performed|wd:Q3776828|",
- "musician": "Seán Potts",
- "musician_qid": "Q1295430",
+ "key": "Q580563|link|influenced_by|wd:Q34424",
+ "musician": "Inul Daratista",
+ "musician_qid": "Q580563",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3776828",
-  "reason": "Claude's stage check: database check: The sentence says only that they played around Dublin and never mentions The Liberties.",
+  "type": "influenced_by",
+  "artist": "wd:Q34424",
+  "reason": "Claude's stage check: database check: The sentence only lists Shakira as an idol and states no influence on the music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3776828",
+ "matched_to": "Q34424",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Dublin"
+    "Shakira"
    ],
-   "matched_label": "The Liberties",
-   "how": "correction",
-   "dates": [
-    "1950s"
-   ],
+   "matched_label": "Shakira",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1337258463",
-     "n": 5,
-     "sentence": "He was great friends with fellow band member and whistle player Paddy Moloney, and they often went around Dublin playing in sessions and gigging during the 1950s.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
+     "n": 12,
+     "sentence": "Inul's idols include dangdut singer Rita Sugiarto and pop singers Paramitha Rusady, Shakira, and Jennifer Lopez.",
      "status": "settled"
     }
    ]

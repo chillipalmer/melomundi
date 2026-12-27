@@ -1,33 +1,59 @@
 {
- "key": "Q1283083|fact|performed|wd:Q30|",
- "musician": "Eddy Herrera",
- "musician_qid": "Q1283083",
+ "key": "Q38393|link|performed_work_by|wd:Q103774",
+ "musician": "Asha Bhosle",
+ "musician_qid": "Q38393",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence says only that he travelled through US states, not that he performed there.",
+  "type": "performed_work_by",
+  "artist": "wd:Q103774",
+  "reason": "Claude's stage check: database check: The composer meant is the film composer Ravi, not the sitarist Ravi Shankar.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q30",
+ "matched_to": "Q103774",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "USA",
-    "Estados Unidos"
+    "Ravi",
+    "रवि"
    ],
-   "matched_label": "United States",
+   "matched_label": "Ravi Shankar",
    "how": "searched",
-   "dates": [
-    "2008"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175297067",
-     "n": 16,
-     "sentence": "Viajó por todo Centroamérica, más de seis países de Sudamérica, más de diez países de Europa, casi todas las islas del Caribe y más de veinte estados de Estados Unidos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390648512",
+     "n": 95,
+     "sentence": "Ravi got her to sing bhajans for the movies Gharana, Grahasti, Kaajal and Phool Aur Patthar, Ravi and Bhosle recorded a variety of songs, including the popular comic duet with Kishore Kumar :– \"C A T...Cat, Cat Maane Billi\" (Dilli Ka Thug).",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
+     "n": 177,
+     "sentence": "रवि:— संगीत निर्देशक रवि, आशा भोसले जी को अपनी पसंदीदा गायिका में एक मानते थे।",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
+     "n": 181,
+     "sentence": "जब अधिकांश संगीतकार आशा जी को बी-ग्रेड गीत गाने के लिए जानते थे उन दिनो रवि ने आशा जी से भजन गाने को कहा जिनमें ‘घराना’, ‘गृहस्थी’ ‘काजल’ और ‘फुल और पत्थर’ फिल्में प्रमुख है।",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
+     "n": 182,
+     "sentence": "रवि और आशा जी ने कई प्रसिद्ध गीतो का रिकार्ड किया जिनमे किशोर कुमार के साथ गाए उनके मजेदार गीत ‘सी ए टी..कैट माने बिल्ली...(दिल्ली का ठग) आदि है।",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
+     "n": 183,
+     "sentence": "रवि द्वारा संगीतबद्ध आशा जी के प्रसिद्ध भजन ‘तोरा मन दर्पण कहलाए...’(काजल) आदि है।",
      "status": "settled"
     }
    ]

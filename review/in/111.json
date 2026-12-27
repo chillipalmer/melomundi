@@ -1,48 +1,32 @@
 {
- "key": "Q3061106|link|played_with|wd:Q3264095",
- "musician": "Eusèbe Jaojoby",
- "musician_qid": "Q3061106",
+ "key": "Q150186|fact|performed|wd:Q7103971|",
+ "musician": "B'z",
+ "musician_qid": "Q150186",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3264095",
-  "reason": "Claude's stage check: database check: Lova is a Malagasy rap artist in France, not the French singer Lova Moor.",
+  "role": "performed",
+  "place": "wd:Q7103971",
+  "reason": "Claude's stage check: database check: The Orpheum in the sentence is in Vancouver, but the item is the one in San Francisco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3264095",
+ "matched_to": "Q7103971",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Lova"
+    "Orpheum Theatre"
    ],
-   "matched_label": "Lova Moor",
+   "matched_label": "Orpheum Theatre",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "September 20"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
-     "n": 71,
-     "sentence": "À cette occasion, il invite sur scène Lova, un artiste malgache de France issu de la mouvance rap qui a sollicité le roi du salegy sur la chanson Mitsinjaka.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Lova"
-   ],
-   "matched_label": "Lova Moor",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
-     "n": 71,
-     "sentence": "À cette occasion, il invite sur scène Lova, un artiste malgache de France issu de la mouvance rap qui a sollicité le roi du salegy sur la chanson Mitsinjaka.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356146738",
+     "n": 358,
+     "sentence": "** September 20&nbsp;– Orpheum Theatre: Vancouver, British Columbia, Canada",
      "status": "settled"
     }
    ]

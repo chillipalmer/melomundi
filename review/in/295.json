@@ -1,30 +1,51 @@
 {
- "key": "Q134969|fact|based|wd:Q62024568|",
- "musician": "R.E.M.",
- "musician_qid": "Q134969",
+ "key": "Q1039647|fact|lived|wd:Q1203828|",
+ "musician": "Hiroshi Itsuki",
+ "musician_qid": "Q1039647",
  "mark": {
-  "role": "based",
-  "place": "wd:Q62024568",
-  "reason": "Claude's stage check: database check: The band rehearsed in St. Mary's Episcopal Church on Oconee Street, not in the Oconee Street School.",
+  "role": "lived",
+  "place": "wd:Q1203828",
+  "reason": "Claude's stage check: database check: The sentence means Mihama in Fukui Prefecture, but the item is Mihama in Aichi.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q62024568",
+ "matched_to": "Q1203828",
  "facts": [
   {
-   "role": "based",
+   "role": "lived",
    "names_as_read": [
-    "Oconee Street"
+    "美浜町"
    ],
-   "matched_label": "Oconee Street School",
+   "matched_label": "Mihama",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393141366",
-     "n": 30,
-     "sentence": "The still-unnamed band spent a few months rehearsing in the deconsecrated St. Mary's Episcopal Church on Oconee Street in Athens.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112122571",
+     "n": 10,
+     "sentence": "その後福井県美浜町に移り、父親は鉱山技師を辞め、建築用石材を扱う会社を興す。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112122571",
+     "n": 17,
+     "sentence": "2年から3年経って長女が父に会いに行き、鳥羽市にいることを知らされたが、以降は一度も会わず、子供4人は母一人により美浜で育てられた。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112122571",
+     "n": 94,
+     "sentence": "8月には出身地の美浜町から依頼を受けて「美浜町民の歌」「若狭美浜音頭」（作詞は2曲とも森菊蔵）を「松山かずお」名義で作曲し、自ら歌唱した。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112122571",
+     "n": 193,
+     "sentence": "6月、「美浜・五木マラソン大会」を出身地の福井県三方郡美浜町で初めて開催。",
      "status": "settled"
     }
    ]

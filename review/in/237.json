@@ -1,30 +1,32 @@
 {
- "key": "Q231156|link|played_with|wd:Q3638023",
- "musician": "Mina",
- "musician_qid": "Q231156",
+ "key": "Q3595190|fact|born|wd:Q643883|",
+ "musician": "Ghulam Ali",
+ "musician_qid": "Q3595190",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3638023",
-  "reason": "Claude's stage check: database check: Benedetta Mazzini is an actress who only sang a duet with her, not a musician.",
+  "role": "born",
+  "place": "wd:Q643883",
+  "reason": "Claude's stage check: database check: The sentence says Sialkot district, while the item is the city of Sialkot.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3638023",
+ "matched_to": "Q643883",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Benedetta Mazzini"
+    "Sialkot"
    ],
-   "matched_label": "Benedetta Mazzini",
-   "how": "same name",
-   "dates": [],
+   "matched_label": "Sialkot",
+   "how": "searched",
+   "dates": [
+    "1941"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392847820",
-     "n": 240,
-     "sentence": "* With Benedetta Mazzini: \"More than Words\"",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388062489",
+     "n": 9,
+     "sentence": "Ghulam Ali was born in 1941 in the Sialkot district of present-day Pakistan and was a child during the Partition of India, an event he recalls only faintly.",
      "status": "settled"
     }
    ]

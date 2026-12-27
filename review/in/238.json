@@ -1,32 +1,30 @@
 {
- "key": "Q6864700|fact|performed|wd:Q36687|",
- "musician": "Mingas",
- "musician_qid": "Q6864700",
+ "key": "Q3595190|link|student_of|wd:Q3695020",
+ "musician": "Ghulam Ali",
+ "musician_qid": "Q3595190",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q36687",
-  "reason": "Claude's stage check: database check: The sentence means Victoria in Canada, but the item is the Australian state.",
+  "type": "student_of",
+  "artist": "wd:Q3695020",
+  "reason": "Claude's stage check: database check: The teacher is Bade Ghulam Ali Khan's brother, not the Patiala singer Amanat Ali Khan matched.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36687",
+ "matched_to": "Q3695020",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Victoria"
+    "امانت علی خان"
    ],
-   "matched_label": "Victoria",
+   "matched_label": "Amanat Ali Khan",
    "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
-     "n": 25,
-     "sentence": "Also in 1997, a tour of western USA and Canada took them to several venues in the states of California, Washington and Oregon and to Victoria and Vancouver in Canada.",
+     "lang": "ur",
+     "url": "https://ur.wikipedia.org/w/index.php?oldid=12104821",
+     "n": 2,
+     "sentence": "غلام علی کا استاد بڑے غلام علی خان صاحب سے پہلا سامنا کم عمری میں ہوا۔ بڑے خان صاحب کابل کے دورے پر تھے، جہاں غلام علی کے والد انھیں ساتھ لیے استاد بڑے خان صاحب کی خدمت میں حاضر ہوئے اور درخواست کی کہ وہ ان کے بیٹے کو اپنی شاگردی میں لے لیں۔ تاہم، خان صاحب نے کہا کہ چونکہ وہ بہت کم وقت ہی شہر میں ہوتے ہیں، اس لیے باقاعدہ تربیت ممکن نہیں ہو سکے گی۔ پیہم اصرار کے بعد، آخر استاد بڑے خان صاحب نے نوجوان غلام علی سے کچھ گاکر سنانے کو کہا۔ غلام علی نے ٹھمری ’’سیاں بولو تنک موسے رہیو نہ جائے۔۔۔ ‘‘ گاکر کر سنائی۔ جب انھوں نے گانا ختم کیا تو بڑے خان صاحب نے انھیں گلے لگایا اور اپنی شاگردی میں لے لیا۔ بعد ازاں، بڑے خان صاحب کی مصروفیات کے باعث، ان کے تین بھائیوں، استاد برکت علی خان، استاد مبارک علی خان اور امانت علی خان نے لاہور میں غلام علی کی تربیت کی۔",
      "status": "settled"
     }
    ]

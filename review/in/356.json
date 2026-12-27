@@ -1,40 +1,32 @@
 {
- "key": "Q1515351|fact|performed|wd:Q1408575|",
- "musician": "Tamikrest",
- "musician_qid": "Q1515351",
+ "key": "Q4280436|fact|performed|wd:Q1049632|",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
   "role": "performed",
-  "place": "wd:Q1408575",
-  "reason": "Claude's stage check: database check: The sentences only say they met Dirtmusic at the festival, not that they performed there.",
+  "place": "wd:Q1049632",
+  "reason": "Claude's stage check: database check: The sentence names the Prospect Park Bandshell, but the item is the whole park.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1408575",
+ "matched_to": "Q1049632",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Festival au Désert",
-    "Festival au désert"
+    "Prospect Park Bandshell"
    ],
-   "matched_label": "Festival au Désert",
-   "how": "link",
+   "matched_label": "Prospect Park",
+   "how": "searched",
    "dates": [
-    "2008"
+    "30 June"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
-     "n": 15,
-     "sentence": "A chance meeting with the American-Australian band Dirtmusic at the Festival au Désert in 2008, held in Essakane near Timbuktu, led to a friendship and musical collaboration.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240656737",
-     "n": 20,
-     "sentence": "D'une rencontre avec le groupe australo-américain Dirtmusic lors du Festival de musique touareg Festival au désert en 2008 dans la commune malienne d'Essakane, district de Goundam, à environ 70 Kilomètres à l'ouest de Tombouctou, naît une amitié et une coopération artistique.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 87,
+     "sentence": "On 30 June, Junoon performed at the Celebrate Brooklyn festival at Prospect Park Bandshell in Brooklyn, New York.",
      "status": "settled"
     }
    ]

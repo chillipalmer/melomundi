@@ -1,32 +1,30 @@
 {
- "key": "Q6965628|fact|studied|wd:Q981827|",
- "musician": "Narciso Martínez",
- "musician_qid": "Q6965628",
+ "key": "Q54738460|fact|born|wd:Q115|",
+ "musician": "Hailu Mergia",
+ "musician_qid": "Q54738460",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q981827",
-  "reason": "Claude's stage check: database check: The sentence says he learned around Bishop, Texas, not San Benito.",
+  "role": "born",
+  "place": "wd:Q115",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Debre Birhan, so Ethiopia alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q981827",
+ "matched_to": "Q115",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Texas"
+    "Ethiopia"
    ],
-   "matched_label": "San Benito",
-   "how": "correction",
-   "dates": [
-    "1928"
-   ],
+   "matched_label": "Ethiopia",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1305103641",
-     "n": 9,
-     "sentence": "In 1928, he got married and learned how to play the one-row diatonic accordion from the local German and Czech families around Bishop, Texas.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375363441",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Debre Birhan, Ethiopia",
      "status": "settled"
     }
    ]

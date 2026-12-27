@@ -1,32 +1,30 @@
 {
- "key": "Q2325467|fact|performed|wd:Q7296|",
- "musician": "Pépé Kallé",
- "musician_qid": "Q2325467",
+ "key": "Q735625|link|work_performed_by|wd:Q349194",
+ "musician": "Hasan Zirak",
+ "musician_qid": "Q735625",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7296",
-  "reason": "Claude's stage check: database check: The Kilimanjaro is a club on West 19th Street in New York City, not the mountain.",
+  "type": "work_performed_by",
+  "artist": "wd:Q349194",
+  "reason": "Claude's stage check: database check: The entry pairs his song with a different Turkish song by title, and a shared tune is not a performance of his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7296",
+ "matched_to": "Q349194",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Kilimanjaro"
+    "Ruhi Su"
    ],
-   "matched_label": "Mount Kilimanjaro",
+   "matched_label": "Ruhi Su",
    "how": "searched",
-   "dates": [
-    "30 November"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118630",
-     "n": 99,
-     "sentence": "On 30 November that year, Pépé Kallé and Empire Bakuba performed at the Kilimanjaro \"ethnic club\" on West 19th Street in New York City, where they were scheduled to play for the remainder of the week.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45286741",
+     "n": 162,
+     "sentence": "* ای نیشتمان – Ankara'nın Taşına Bak (Ruhi Su)",
      "status": "settled"
     }
    ]

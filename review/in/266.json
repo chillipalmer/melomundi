@@ -1,30 +1,32 @@
 {
- "key": "Q7100247|link|has_member|wd:Q104834120",
- "musician": "Orchestra Super Mazembe",
- "musician_qid": "Q7100247",
+ "key": "Q5657172|link|work_performed_by|wd:Q3595145",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q104834120",
-  "reason": "Claude's stage check: database check: The singer who left the band in 1981 is the elder Lovy Longomba, not his son Lovy Elias.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3595145",
+  "reason": "Claude's stage check: database check: The sentence only says Sivamani provided a percussion backdrop, not that he performed a work written by S.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q104834120",
+ "matched_to": "Q3595145",
  "facts": [
   {
-   "role": "has_member",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Lovy Longomba"
+    "Sivamani"
    ],
-   "matched_label": "Lovy Elias",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Sivamani",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1376350",
-     "n": 12,
-     "sentence": "* Lovy Longomba (mwimbaji) - Aliacha bendi mwaka 1981 na alianzisha vikundi \"Super Lovy\" na baadaye \"Bana Likasi\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 13,
+     "sentence": "Percussionist Sivamani provided the backdrop.",
      "status": "settled"
     }
    ]

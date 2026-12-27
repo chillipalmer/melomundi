@@ -1,62 +1,44 @@
 {
- "key": "Q25679|link|played_with|wd:Q211136",
- "musician": "Richard Bona",
- "musician_qid": "Q25679",
+ "key": "Q304391|link|collaborated|wd:Q2723176",
+ "musician": "Huun-Huur-Tu",
+ "musician_qid": "Q304391",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q211136",
-  "reason": "Claude's stage check: database check: The sentence names the Jaco Pastorius Big Band, a group, not Pastorius himself playing with Bona.",
+  "type": "collaborated",
+  "artist": "wd:Q2723176",
+  "reason": "Claude's stage check: database check: Angelite is a separate choir with its own item (Q535269); the match is the Bulgarian State Television choir.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q211136",
+ "matched_to": "Q2723176",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Jaco Pastorius"
+    "Angelite"
    ],
-   "matched_label": "Jaco Pastorius",
+   "matched_label": "Bulgarian State Television Female Vocal Choir",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
-     "n": 8,
-     "sentence": "The owner befriended him and helped him discover jazz music, in particular that of Jaco Pastorius, which inspired Bona to switch his focus to the electric bass.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365968813",
+     "n": 23,
+     "sentence": "Since the group's inception, Huun Huur Tu has collaborated with musicians from many genres, such as Frank Zappa, Johnny \"Guitar\" Watson, the Kodo drummers, The Moscow Art Trio, the Kronos Quartet, The Chieftains and Bulgarian women's singing group, Angelite.",
      "status": "settled"
     },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242382226",
-     "n": 17,
-     "sentence": "Le propriétaire lui fait découvrir le jazz et notamment Jaco Pastorius.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242382226",
-     "n": 51,
-     "sentence": "Il opte pour l'instrument après avoir écouté Jaco Pastorius.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Jaco Pastorius Big Band"
-   ],
-   "matched_label": "Jaco Pastorius",
-   "how": "link",
-   "dates": [],
-   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
-     "n": 15,
-     "sentence": "He has also been prominently featured in Jaco Pastorius Big Band albums, as well as many other albums by various top-tier jazz musicians.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365968813",
+     "n": 39,
+     "sentence": "With The Bulgarian Voices - Angelite & Sergey Starostin:",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365968813",
+     "n": 41,
+     "sentence": "With The Bulgarian Voices - Angelite & Moscow Art Trio:",
      "status": "settled"
     }
    ]

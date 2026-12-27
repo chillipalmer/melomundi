@@ -1,32 +1,32 @@
 {
- "key": "Q7100247|fact|formed|wd:Q3503|",
- "musician": "Orchestra Super Mazembe",
- "musician_qid": "Q7100247",
+ "key": "Q5657172|link|work_performed_by|wd:Q2051231",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q3503",
-  "reason": "Claude's stage check: database check: The sentence means the country Congo (later Zaire), but the item is the Congo River.",
+  "type": "work_performed_by",
+  "artist": "wd:Q2051231",
+  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say Hariharan performed a work by Sharan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3503",
+ "matched_to": "Q2051231",
  "facts": [
   {
-   "role": "formed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Kongo"
+    "Hariharan"
    ],
-   "matched_label": "Congo River",
-   "how": "searched",
+   "matched_label": "Hariharan",
+   "how": "link",
    "dates": [
-    "1967"
+    "2004"
    ],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1376350",
-     "n": 1,
-     "sentence": "Bendi ilianza na jina la Super Vox , bendi iliyoundwa mwaka 1967 nchini Kongo (kisha Zaire) na kuongozwa na Mutonkole Longwa Didos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

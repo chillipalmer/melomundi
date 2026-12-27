@@ -1,32 +1,32 @@
 {
- "key": "Q25679|link|played_with|wd:Q259254",
- "musician": "Richard Bona",
- "musician_qid": "Q25679",
+ "key": "Q8536372|link|performed_work_by|wd:Q12223268",
+ "musician": "Hussain Al Jasmi",
+ "musician_qid": "Q8536372",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q259254",
-  "reason": "Claude's stage check: database check: Jovi here is the Cameroonian rapper, not the band Bon Jovi.",
+  "type": "performed_work_by",
+  "artist": "wd:Q12223268",
+  "reason": "Claude's stage check: database check: Abdulqadir is a singer whose songs he covered, and the sentence does not say he wrote them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q259254",
+ "matched_to": "Q12223268",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Jovi"
+    "عبد الكريم عبد القادر"
    ],
-   "matched_label": "Bon Jovi",
-   "how": "searched",
+   "matched_label": "Abdulkareem Abdulqadir",
+   "how": "link",
    "dates": [
-    "2012"
+    "1996"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242382226",
-     "n": 99,
-     "sentence": "* 2012 : chant, chœurs pour le titre KO Palu Malaria Anthem sur le projet Malaria No More avec Petit Pays, Lady Ponce, Siné, Jovi et bien d'autres.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78485132",
+     "n": 8,
+     "sentence": "بدأ نشاطه الفني عام 1996 وكان عمره آنذاك 17 عاماً، عندما بدأ بتقديم نفسه مغنيًا لأغاني عبد الكريم عبد القادر، ثم شارك في برنامج البحث عن المواهب ضمن مهرجان دبي للتسوق، وفاز بجائزة المركز الأول عن فئة الهواة.",
      "status": "settled"
     }
    ]

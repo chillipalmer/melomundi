@@ -1,0 +1,53 @@
+{
+ "key": "Q2333745|link|performed_work_by|wd:Q5105",
+ "musician": "Sarah Geronimo",
+ "musician_qid": "Q2333745",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q5105",
+  "reason": "Claude's stage check: database check: She covered a song Celine Dion sang; the sentence does not say Dion wrote it, and others did.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q5105",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Celine Dion"
+   ],
+   "matched_label": "Céline Dion",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393223516",
+     "n": 164,
+     "sentence": "Her musical inspiration varies from classic musicians like Frank Sinatra, Tom Jones, The Beatles, Elvis Presley, and the Bee Gees, to pop and R&B singers like Whitney Houston and Celine Dion.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Celine Dion"
+   ],
+   "matched_label": "Céline Dion",
+   "how": "link",
+   "dates": [
+    "March 1, 2003"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393223516",
+     "n": 31,
+     "sentence": "She won the competition on March 1, 2003, at the PhilSports Arena in Pasig City, performing a cover of Celine Dion's \"To Love You More\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

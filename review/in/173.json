@@ -1,66 +1,32 @@
 {
- "key": "Q11435994|link|played_with|wd:Q11632912",
- "musician": "Kon Ōmura",
- "musician_qid": "Q11435994",
+ "key": "Q5383|fact|active|wd:Q146690|",
+ "musician": "David Bowie",
+ "musician_qid": "Q5383",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q11632912",
-  "reason": "Claude's stage check: database check: Kan'ichi Tani was an actor guesting on television theme songs, plainly not a musician.",
+  "role": "active",
+  "place": "wd:Q146690",
+  "reason": "Claude's stage check: database check: He directed the Meltdown festival in London; nothing places it in Brixton.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11632912",
+ "matched_to": "Q146690",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "谷幹一"
+    "London"
    ],
-   "matched_label": "Kan'ichi Tani",
-   "how": "link",
+   "matched_label": "Brixton",
+   "how": "correction",
    "dates": [
-    "1970年2月"
+    "2002"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
-     "n": 307,
-     "sentence": "* キン・コン・カン（1970年2月）※共演谷幹一、石井均‐東京12チャンネル放映「〈爆笑愚連隊〉キン・コン・カン」主題歌(キンカンソング)",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
-     "n": 309,
-     "sentence": "* 細うで繁盛記／伊豆どんと節※A面は新珠三千代の語り、B面の歌唱が大村崑、高島忠夫、谷幹一 - YTV「細うで繁盛記」より",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "谷幹一"
-   ],
-   "matched_label": "Kan'ichi Tani",
-   "how": "same name",
-   "dates": [
-    "1970年2月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
-     "n": 307,
-     "sentence": "* キン・コン・カン（1970年2月）※共演谷幹一、石井均‐東京12チャンネル放映「〈爆笑愚連隊〉キン・コン・カン」主題歌(キンカンソング)",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111988562",
-     "n": 309,
-     "sentence": "* 細うで繁盛記／伊豆どんと節※A面は新珠三千代の語り、B面の歌唱が大村崑、高島忠夫、谷幹一 - YTV「細うで繁盛記」より",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
+     "n": 288,
+     "sentence": "Taking place in Europe and North America, the tour opened at London's annual Meltdown festival, for which Bowie was that year appointed artistic director.",
      "status": "settled"
     }
    ]

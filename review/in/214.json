@@ -1,30 +1,30 @@
 {
- "key": "Q445829|fact|lived|wd:Q132830|",
- "musician": "Manu Dibango",
- "musician_qid": "Q445829",
+ "key": "Q1279891|link|influenced_by|wd:Q175195",
+ "musician": "Ebi",
+ "musician_qid": "Q1279891",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q132830",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific home, the Yabassi encampment in Douala, not just Douala.",
+  "type": "influenced_by",
+  "artist": "wd:Q175195",
+  "reason": "Claude's stage check: database check: Gabriel is only named a favourite singer, with no influence on Ebi's music stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q132830",
+ "matched_to": "Q175195",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Douala"
+    "پیتر گابریل"
    ],
-   "matched_label": "Douala",
-   "how": "searched",
+   "matched_label": "Peter Gabriel",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1356486770",
-     "n": 16,
-     "sentence": "However, his family did live in the Yabassi encampment on the Yabassi plateau, close to the Wouri River in central Douala.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
+     "n": 13,
+     "sentence": "ابی به موسیقی یونانی علاقه‌مند است و از خوانندگان محبوبش می‌توان به پیتر گابریل، فردی مرکوری، استینگ، بونو و جیم موریسون از گروه راک دورز اشاره کرد.",
      "status": "settled"
     }
    ]

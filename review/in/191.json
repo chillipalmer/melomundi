@@ -1,32 +1,30 @@
 {
- "key": "Q1378892|link|collaborated|wd:Q3606248",
- "musician": "Luambo Makiadi",
- "musician_qid": "Q1378892",
+ "key": "Q64814|fact|lived|wd:Q956|",
+ "musician": "Dou Wei",
+ "musician_qid": "Q64814",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3606248",
-  "reason": "Claude's stage check: database check: The sentence means Orchestre Afrisa International, which has its own item, not the earlier band African Fiesta.",
+  "role": "lived",
+  "place": "wd:Q956",
+  "reason": "Claude's stage check: database check: The sentence only calls him a Beijinger (北京人) and does not state that he lived there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3606248",
+ "matched_to": "Q956",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Orchestre Afrisa International"
+    "北京"
    ],
-   "matched_label": "African Fiesta",
-   "how": "searched",
-   "dates": [
-    "1983"
-   ],
+   "matched_label": "Beijing",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393107464",
-     "n": 21,
-     "sentence": "Despite the dispersion, the band remained remarkably productive and released a series of hits: \"12 600 Lettres\" (1984); \"Lettre à Mr. Le Directeur Général\" (1983), a collaboration with Tabu Ley Rochereau and his Orchestre Afrisa International; and \"Non\" (1983).",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96181887",
+     "n": 0,
+     "sentence": "窦唯（），又名暮良，北京人，中国大陸音樂人、歌手、音乐制作人，与魔岩唱片同儕张楚、何勇并称为“魔岩三杰”。",
      "status": "settled"
     }
    ]

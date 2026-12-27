@@ -1,67 +1,30 @@
 {
- "key": "Q786521|link|played_with|wd:Q4424332",
- "musician": "Volodymyr Ivasyuk",
- "musician_qid": "Q786521",
+ "key": "Q471542|fact|studied|wd:Q7585845|",
+ "musician": "Kishore Kumar",
+ "musician_qid": "Q471542",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4424332",
-  "reason": "Claude's stage check: database check: The sentence says only that he co-operated with Smerichka, not that he performed with them.",
+  "role": "studied",
+  "place": "wd:Q7585845",
+  "reason": "Claude's stage check: database check: Christian College in Indore is matched to a school in Sri Lanka.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4424332",
+ "matched_to": "Q7585845",
  "facts": [
   {
-   "role": "played_with",
+   "role": "studied",
    "names_as_read": [
-    "Smerichka"
+    "क्रिश्चियन कॉलेज"
    ],
-   "matched_label": "Q4424332",
-   "how": "correction",
-   "dates": [
-    "1967"
-   ],
+   "matched_label": "Sri Jayawardenepura Maha Vidyalaya",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370464161",
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6494073",
      "n": 12,
-     "sentence": "Starting from 1967 he co-operated with Smerichka.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Смерічка"
-   ],
-   "matched_label": "Q4424332",
-   "how": "link",
-   "dates": [
-    "1972",
-    "листопад 1972"
-   ],
-   "sentences": [
-    {
-     "lang": "uk",
-     "url": "https://uk.wikipedia.org/w/index.php?oldid=49348524",
-     "n": 41,
-     "sentence": "Путівку в життя пісням дав ансамбль «Смерічка» Л.&nbsp;Дутковського (солісти Назарій Яремчук, Василь Зінкевич, М.&nbsp;Ісак, звукорежисер Василь Стріхович).",
-     "status": "settled"
-    },
-    {
-     "lang": "uk",
-     "url": "https://uk.wikipedia.org/w/index.php?oldid=49348524",
-     "n": 48,
-     "sentence": "Пісня «Водограй» у виконанні ансамблю «Смерічка» Левка Дутківського (солісти Мирослава Єжеленко та Назарій Яремчук) у Москві перемогла в телевізійному конкурсі та на фестивалі «Пісня-72».",
-     "status": "settled"
-    },
-    {
-     "lang": "uk",
-     "url": "https://uk.wikipedia.org/w/index.php?oldid=49348524",
-     "n": 50,
-     "sentence": "У листопаді 1972 року на запрошення Володимира Івасюка у Львівському театрі імені Марії Заньковецької його пісні виконав ансамбль «Смерічка» під керівництвом Левка Дутківського.",
+     "sentence": "किशोर कुमार इन्दौर के क्रिश्चियन कॉलेज में पढ़े थे और उनकी आदत थी कॉलेज की कैंटीन से उधार लेकर खुद भी खाना और दोस्तों को भी खिलाना।",
      "status": "settled"
     }
    ]

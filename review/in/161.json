@@ -1,30 +1,30 @@
 {
- "key": "Q25618965|link|collaborated|wd:Q5587740",
- "musician": "Khadija Kopa",
- "musician_qid": "Q25618965",
+ "key": "Q4516169|fact|performed|wd:Q6563|",
+ "musician": "Chirgilchin",
+ "musician_qid": "Q4516169",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5587740",
-  "reason": "Claude's stage check: database check: Ali Star is a Tanzanian taarab singer, not the pop band Goteki.",
+  "role": "performed",
+  "place": "wd:Q6563",
+  "reason": "Claude's stage check: database check: The sentence is a cut-off address fragment that states no performance and breaks off before the settlement.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5587740",
+ "matched_to": "Q6563",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Ali Star"
+    "Красноярский край"
    ],
-   "matched_label": "Goteki",
+   "matched_label": "Krasnoyarsk Krai",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1492120",
-     "n": 18,
-     "sentence": "Khadija pia amepata kushirikiana na waimbaji wengine wa kike kama vile Mwanamtama Amir, marehemu Leila Khatib na wanaume kama akina Abdul Misambano na Ali Star, walioporomosha nyimbo ambazo zilitamba miaka hiyo katika ulimwengu wa Taarab.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=149423179",
+     "n": 26,
+     "sentence": "Красноярский край, п.",
      "status": "settled"
     }
    ]

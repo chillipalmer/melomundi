@@ -1,32 +1,30 @@
 {
- "key": "Q559438|fact|performed|wd:Q330564|",
- "musician": "Werrason",
- "musician_qid": "Q559438",
+ "key": "Q2117321|fact|lived|wd:Q1156|",
+ "musician": "Kishori Amonkar",
+ "musician_qid": "Q2117321",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q330564",
-  "reason": "Claude's stage check: database check: The concert was at La Madeleine in Brussels, but the item is the church in Paris.",
+  "role": "lived",
+  "place": "wd:Q1156",
+  "reason": "Claude's stage check: database check: The sentence names the neighbourhood of Prabhadevi, but the fact gives only Mumbai.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q330564",
+ "matched_to": "Q1156",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "La Madeleine"
+    "Mumbai"
    ],
-   "matched_label": "La Madeleine",
-   "how": "searched",
-   "dates": [
-    "1993"
-   ],
+   "matched_label": "Mumbai",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241047962",
-     "n": 48,
-     "sentence": "La même année, Wenge Musica se produit avec Kassav mais aussi avec Zaïko Langa Langa lors d'un concert à La Madeleine de Bruxelles.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387706225",
+     "n": 41,
+     "sentence": "Amonkar lived in the neighbourhood of Prabhadevi, in Mumbai.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,38 @@
 {
- "key": "Q467954|fact|lived|osm:way:1419664284|",
- "musician": "Pedro Infante",
- "musician_qid": "Q467954",
+ "key": "Q705221|link|member_of|wd:Q1121111",
+ "musician": "Haruomi Hosono",
+ "musician_qid": "Q705221",
  "mark": {
-  "role": "lived",
-  "place": "osm:way:1419664284",
-  "reason": "Claude's stage check: database check: The address is that of a hotel with a gallery about him, and no home is stated there.",
+  "type": "member_of",
+  "artist": "wd:Q1121111",
+  "reason": "Claude's stage check: database check: The item is the Tin Pan Alley music publishing scene in Manhattan, not Hosono's Japanese band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:1419664284",
+ "matched_to": "Q1121111",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "Avenida Itzáes #587"
+    "Tin Pan Alley",
+    "Tin Pan"
    ],
-   "matched_label": "Avenida Itzáes #587",
-   "how": "address",
-   "dates": [
-    "1954"
-   ],
+   "matched_label": "Tin Pan Alley",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384477911",
-     "n": 72,
-     "sentence": "* Hotel Boulevard Infante, Mérida, Yucatan, Mexico – Located at Avenida Itzáes #587 in Mérida, Yucatan, Mexico there is a small gallery dedicated to Infante's life and career called \"Amorcito Corazon\" in the Hotel Boulevard Infante.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
+     "n": 51,
+     "sentence": "The second New York show saw an appearance by current NYC resident Akiko Yano, who collaborated with Hosono in Tin Pan Alley, as a live support member of YMO, and as a solo artist; she sang Hosono's \"Ai Ai Gasa\", which she covered on her 1977 album Iroha Ni Konpeitou.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
+     "n": 70,
+     "sentence": "* Tin Pan (with Tatsuo Hayashi and Shigeru Suzuki)",
      "status": "settled"
     }
    ]

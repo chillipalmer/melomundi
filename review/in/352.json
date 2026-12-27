@@ -1,30 +1,38 @@
 {
- "key": "Q2743754|link|influenced|wd:Q3512332",
- "musician": "Tabu Ley Rochereau",
- "musician_qid": "Q2743754",
+ "key": "Q6313983|fact|lived|wd:Q323414|",
+ "musician": "Junko Yagami",
+ "musician_qid": "Q6313983",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q3512332",
-  "reason": "Claude's stage check: database check: The style these bands adopted was developed by Faugus, not by Tabu Ley.",
+  "role": "lived",
+  "place": "wd:Q323414",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Wood Ranch in Simi Valley, but the fact says only Simi Valley.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3512332",
+ "matched_to": "Q323414",
  "facts": [
   {
-   "role": "influenced",
+   "role": "lived",
    "names_as_read": [
-    "TPOK Jazz"
+    "Simi Valley",
+    "シミバレー"
    ],
-   "matched_label": "TPOK Jazz",
+   "matched_label": "Simi Valley",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389766174",
-     "n": 83,
-     "sentence": "Faugus developed the style, which was subsequently adopted by influential bands such as Orchestre Bella Bella, Les Grands Maquisards, Orchestre Continental, TPOK Jazz, and Zaïko Langa Langa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376973955",
+     "n": 70,
+     "sentence": "She moved to the United States in the fall and lives at Wood Ranch in Simi Valley, California.",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111894079",
+     "n": 101,
+     "sentence": "秋に渡米し、カリフォルニア州シミバレーのウッドランチに在住。",
      "status": "settled"
     }
    ]

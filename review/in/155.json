@@ -1,30 +1,30 @@
 {
- "key": "Q43189|fact|recorded|wd:Q2689037|",
- "musician": "Juanes",
- "musician_qid": "Q43189",
+ "key": "Q232449|link|influenced_by|wd:Q40715",
+ "musician": "BoA",
+ "musician_qid": "Q232449",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q2689037",
-  "reason": "Claude's stage check: database check: The sentence says the New World Center in Miami, which is not in Key Biscayne.",
+  "type": "influenced_by",
+  "artist": "wd:Q40715",
+  "reason": "Claude's stage check: database check: The sentence only says she likes these singers and states no influence on her music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2689037",
+ "matched_to": "Q40715",
  "facts": [
   {
-   "role": "recorded",
+   "role": "influenced_by",
    "names_as_read": [
-    "Miami"
+    "제니퍼 로페즈"
    ],
-   "matched_label": "Key Biscayne",
-   "how": "correction",
+   "matched_label": "Jennifer Lopez",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176274739",
-     "n": 77,
-     "sentence": "El álbum fue lanzado por la cadena MTV como parte de las grabaciones en vivo MTV Unplugged y se grabó en el New World Center en Miami, Florida, bajo la dirección de Juan Luis Guerra.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42961236",
+     "n": 225,
+     "sentence": "이 외에도 자넷 잭슨, 브리트니 스피어스, 제니퍼 로페즈, 제이-지, 저스틴 팀버레이크, 넬리와 같은 댄스 팝, R&B 가수들을 좋아한다고 밝혔다.",
      "status": "settled"
     }
    ]

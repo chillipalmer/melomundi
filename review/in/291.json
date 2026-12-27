@@ -1,76 +1,30 @@
 {
- "key": "Q13140824|link|influenced|wd:Q3510184",
- "musician": "Prince Adekunle",
- "musician_qid": "Q13140824",
+ "key": "Q234598|link|collaborated|wd:Q294583",
+ "musician": "Hikaru Utada",
+ "musician_qid": "Q234598",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q3510184",
-  "reason": "Claude's stage check: database check: The sentence says Afrobeat influenced Shina Peters, not that Adekunle's music did.",
+  "type": "collaborated",
+  "artist": "wd:Q294583",
+  "reason": "Claude's stage check: database check: The sentence means the producer Sam Shepherd (Floating Points), but the item is the American playwright and actor Sam Shepard.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3510184",
+ "matched_to": "Q294583",
  "facts": [
   {
-   "role": "influenced",
+   "role": "collaborated",
    "names_as_read": [
-    "Sir Shina Peters"
+    "サム・シェパード"
    ],
-   "matched_label": "Sir Shina Peters",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
-     "n": 11,
-     "sentence": "Afrobeat also influenced Adekunle's protégé Sir Shina Peters who created a unique high-speed \"Afro juju\" sound.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Sir Shina Peters",
-    "Shina Peters"
-   ],
-   "matched_label": "Sir Shina Peters",
+   "matched_label": "Sam Shepard",
    "how": "link",
-   "dates": [
-    "mid-1970s"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
-     "n": 3,
-     "sentence": "Famous musicians such as Sir Shina Peters and Segun Adewale started their careers playing with his band, the Western Brothers.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
-     "n": 15,
-     "sentence": "Shina Peters and Segun Adewale, who became two of the biggest stars of the 1980s, both started their careers performing in the mid-1970s with Prince Adekunle.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Sir Shina Peters"
-   ],
-   "matched_label": "Sir Shina Peters",
-   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345915655",
-     "n": 11,
-     "sentence": "Afrobeat also influenced Adekunle's protégé Sir Shina Peters who created a unique high-speed \"Afro juju\" sound.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112281575",
+     "n": 228,
+     "sentence": "自身初となる「バイリンガル・アルバム」である本アルバムには、スクリレックスやプー・ベア、A・G・クック、サム・シェパードなど、様々なプロデューサーとのコラボレーション楽曲が収録されている。",
      "status": "settled"
     }
    ]

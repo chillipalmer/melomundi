@@ -1,32 +1,32 @@
 {
- "key": "Q313318|fact|performed|wd:Q2746097|",
- "musician": "Salif Keita",
- "musician_qid": "Q313318",
+ "key": "Q11216625|link|collaborated|wd:Q12488127",
+ "musician": "Ikke Nurjanah",
+ "musician_qid": "Q11216625",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2746097",
-  "reason": "Claude's stage check: database check: The concert was in Fana, Mali, but the item is a place in Norway.",
+  "type": "collaborated",
+  "artist": "wd:Q12488127",
+  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and states no collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2746097",
+ "matched_to": "Q12488127",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Fana"
+    "Judika"
    ],
-   "matched_label": "Fana",
-   "how": "searched",
+   "matched_label": "Judika",
+   "how": "link",
    "dates": [
-    "November 2018"
+    "2017"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391499226",
-     "n": 45,
-     "sentence": "In November 2018, Keita announced his retirement from recording at a concert in Fana, Mali.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
+     "n": 42,
+     "sentence": "Ariel, Raisa, Judika, Cakra Khan, dkk.)",
      "status": "settled"
     }
    ]

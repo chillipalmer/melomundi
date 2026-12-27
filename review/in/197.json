@@ -1,32 +1,32 @@
 {
- "key": "Q3303525|fact|performed|wd:Q801480|",
- "musician": "M'bilia Bel",
- "musician_qid": "Q3303525",
+ "key": "Q1195268|link|work_performed_by|wd:Q710509",
+ "musician": "Dreams Come True",
+ "musician_qid": "Q1195268",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q801480",
-  "reason": "Claude's stage check: database check: The performance was at the Upper Cut Club in Stratford, but the item is the railway station.",
+  "type": "work_performed_by",
+  "artist": "wd:Q710509",
+  "reason": "Claude's stage check: database check: The sentence says only that she took part and spoke of her feelings about the group, not that she performed their work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q801480",
+ "matched_to": "Q710509",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Stratford"
+    "一青窈"
    ],
-   "matched_label": "Stratford railway station",
-   "how": "searched",
+   "matched_label": "Yō Hitoto",
+   "how": "link",
    "dates": [
-    "7 September"
+    "2009年3月"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118767",
-     "n": 46,
-     "sentence": "Later that year, on 7 September, they performed at the now-closed Upper Cut Club in Stratford, London.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 79,
+     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q3061106|link|played_with|wd:Q2831",
- "musician": "Eusèbe Jaojoby",
- "musician_qid": "Q3061106",
+ "key": "Q150186|fact|performed|wd:Q870946|",
+ "musician": "B'z",
+ "musician_qid": "Q150186",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2831",
-  "reason": "Claude's stage check: database check: Jackson here is Jaojoby's son who plays in his band, not Michael Jackson.",
+  "role": "performed",
+  "place": "wd:Q870946",
+  "reason": "Claude's stage check: database check: The shows were at Bentenjima, but the item is the railway station.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2831",
+ "matched_to": "Q870946",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Jackson"
+    "Bentenjima"
    ],
-   "matched_label": "Michael Jackson",
+   "matched_label": "Bentenjima Station",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "July 31 and August 1"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234947024",
-     "n": 84,
-     "sentence": "Autour de lui, on trouve désormais ses fils Lucas, Jackson et Anderson, respectivement à la guitare, à la basse et aux chœurs.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356146738",
+     "n": 52,
+     "sentence": "The shows took place at Bentenjima in Hamamatsu-city, Shizuoka on July 31 and August 1.",
      "status": "settled"
     }
    ]

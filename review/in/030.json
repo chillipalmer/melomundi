@@ -1,32 +1,32 @@
 {
- "key": "Q4853750|fact|died|wd:Q45|",
- "musician": "Bana",
- "musician_qid": "Q4853750",
+ "key": "Q1362169|link|work_performed_by|wd:Q24450573",
+ "musician": "Agnez Mo",
+ "musician_qid": "Q1362169",
  "mark": {
-  "role": "died",
-  "place": "wd:Q45",
-  "reason": "Claude's stage check: database check: The sentence names the hospital in Loures, so Portugal alone is less specific than stated.",
+  "type": "work_performed_by",
+  "artist": "wd:Q24450573",
+  "reason": "Claude's stage check: database check: Chloe X is Agnez Mo's niece, not the American duo Chloe x Halle.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q45",
+ "matched_to": "Q24450573",
  "facts": [
   {
-   "role": "died",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Portugal"
+    "Chloe X"
    ],
-   "matched_label": "Portugal",
-   "how": "link",
+   "matched_label": "Chloe x Halle",
+   "how": "searched",
    "dates": [
-    "2013"
+    "2015"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380736144",
-     "n": 30,
-     "sentence": "Suffering from poor health during the last years of his life, Bana died in 2013 at Hospital Beatriz Angelo in Loures in Portugal, at the age of 81, after suffering from an episode of sepsis, leaving a wife, Aquilina, and 8 children: Ademiro, Maria da Luz, Cristina, Jean Pierre, Adriana, Alcides, Luz Maria and Ricardo.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390822333",
+     "n": 115,
+     "sentence": "In 2015, Mo wrote and produced the single \"Vroom Vroom\" for her niece, Chloe X. She also produced The Freaks, a singing group which consisted of four Indonesian young stars, who released their self-titled album on 30 June 2015.",
      "status": "settled"
     }
    ]

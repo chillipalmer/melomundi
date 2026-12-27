@@ -1,32 +1,48 @@
 {
- "key": "Q1229856|fact|performed|wd:Q3448550|",
- "musician": "Marie-Louise Damien",
- "musician_qid": "Q1229856",
+ "key": "Q10758365|link|played_with|wd:Q161819",
+ "musician": "Elvis Phương",
+ "musician_qid": "Q10758365",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3448550",
-  "reason": "Claude's stage check: database check: The sentence says she performed at the Olympia in Paris, not in rue Jeanne-d'Arc.",
+  "type": "played_with",
+  "artist": "wd:Q161819",
+  "reason": "Claude's stage check: database check: The singer is Julie of the Vietnamese overseas scene, not Julie Andrews.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3448550",
+ "matched_to": "Q161819",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Paris"
+    "Julie"
    ],
-   "matched_label": "rue Jeanne-d'Arc",
-   "how": "correction",
-   "dates": [
-    "1954"
-   ],
+   "matched_label": "Julie Andrews",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240473989",
-     "n": 61,
-     "sentence": "Elle modernise son répertoire avec des titres de jeunes auteurs et remonte sur les planches à Paris en 1954 à l’Olympia, avec en première partie Jacques Brel, alors débutant, puis Marie Dubas.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 42,
+     "sentence": "* Bích Thu Vân CD016: Tình Xa Vắng, với Julie",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Julie"
+   ],
+   "matched_label": "Julie Andrews",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 42,
+     "sentence": "* Bích Thu Vân CD016: Tình Xa Vắng, với Julie",
      "status": "settled"
     }
    ]

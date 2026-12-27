@@ -1,0 +1,35 @@
+{
+ "key": "Q12247937|fact|performed|wd:Q15260575|",
+ "musician": "Nabeel Shuail",
+ "musician_qid": "Q12247937",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q15260575",
+  "reason": "Claude's stage check: database check: The sentence does not place the Mövenpick hotel in Ramallah, and the context points to Kuwait.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q15260575",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "فندق موفنبيك"
+   ],
+   "matched_label": "Mövenpick Hotel Ramallah",
+   "how": "searched",
+   "dates": [
+    "26 فبراير 2004"
+   ],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78528343",
+     "n": 77,
+     "sentence": "أقيمت هذه الحفلة في خيمة جهزت في فندق موفنبيك خصيصا لهذه السهرة التي افتتحها نبيل شعيل عند الحادية عشرة ليلا بعدما قدمه عبيد العتيبي إلى الجمهور وحلق وغنى الحب للوطن والقلوب وسط جو عائلي واستمر لغاية منتصف الليل.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

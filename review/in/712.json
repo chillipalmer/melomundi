@@ -1,0 +1,35 @@
+{
+ "key": "Q1361805|fact|performed|wd:Q120434845|",
+ "musician": "Second Hand Rose",
+ "musician_qid": "Q1361805",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q120434845",
+  "reason": "Claude's stage check: database check: The 2013 concert at 北京工体 was in the Workers Indoor Arena, not the football stadium matched.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q120434845",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "北京工体"
+   ],
+   "matched_label": "Workers' Stadium",
+   "how": "searched",
+   "dates": [
+    "2013年"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=93871713",
+     "n": 50,
+     "sentence": "2013年在黄的建议下，二手玫瑰与摩登天空签约，还在北京工体举办了“摇滚冇用”演唱会。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

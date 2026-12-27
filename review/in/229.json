@@ -1,30 +1,53 @@
 {
- "key": "Q714325|fact|studied|wd:Q125163|",
- "musician": "Max Richter",
- "musician_qid": "Q714325",
+ "key": "Q5434930|link|related|wd:Q131432894",
+ "musician": "Fareed Ayaz & Abu Muhammad",
+ "musician_qid": "Q5434930",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q125163",
-  "reason": "Claude's stage check: database check: The sentence places the Royal Academy of Music in London and never mentions Islington.",
+  "type": "related",
+  "artist": "wd:Q131432894",
+  "reason": "Claude's stage check: database check: Abu Muhammad is one of the duo itself, so he is a member of S and not a relative of it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q125163",
+ "matched_to": "Q131432894",
  "facts": [
   {
-   "role": "studied",
+   "role": "family",
    "names_as_read": [
-    "London"
+    "Abu Muhammad Qawwal",
+    "استاد ابو محمد",
+    "ابو محمد"
    ],
-   "matched_label": "Islington",
-   "how": "correction",
+   "matched_label": "Abu Muhammad Qawwal",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391860833",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384979509",
+     "n": 4,
+     "sentence": "He leads the qawwal party with his younger brother, Abu Muhammad Qawwal.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384979509",
+     "n": 13,
+     "sentence": "Fareed Ayaz & Abu Muhammad Qawwal Brothers are popular for their Sufi music performances.",
+     "status": "settled"
+    },
+    {
+     "lang": "ur",
+     "url": "https://ur.wikipedia.org/w/index.php?oldid=10679597",
+     "n": 0,
+     "sentence": "استاد غلام فرید الدین ایاز الحسینی قوال (حیدرآباد ، بھارت میں پیدا ہوئے)۔ وہ ایک پاکستانی قوال ہیں۔ ان کا تعلق دہلی کے قوال بچوں کا گھرانہ سے ہے۔ وہ اور اس کے رشتہ دار موسیقی کے اس اسکول ( گھرانہ ) کے پرچم بردار ہیں، جسے اس شہر کے نام سے دہلی گھرانہ کے نام سے بھی جانا جاتا ہے۔ وہ مختلف اصناف موسیقی جیسا کہ ہندوستانی کلاسیکی موسیقی بروپد ، خیال ، ترانا ، ٹھمری اور دادرا میں اپنا کلام پیش کرتے ہیں۔ ایاز اپنے چھوٹے بھائی استاد ابو محمد کے ساتھ قوال پارٹی کی قیادت کرتے ہیں۔",
+     "status": "settled"
+    },
+    {
+     "lang": "ur",
+     "url": "https://ur.wikipedia.org/w/index.php?oldid=10679597",
      "n": 2,
-     "sentence": "Richter is classically trained, having graduated in composition from the University of Edinburgh, the Royal Academy of Music in London, and studied with Luciano Berio in Italy.",
+     "sentence": "فرید ایاز اور ابو محمد قوال برادران اپنی صوفی پرفارمنس کے لیے مشہور ہیں۔ انھیں پاکستان کی مقبول ترین قوال جماعت اور صرف چند موجودہ بہترین قوالوں میں سے ایک سمجھا جاتا ہے۔ انھوں نے برطانیہ ، امریکہ ، کینیڈا ، فرانس ، جرمنی ، اٹلی ، ہالینڈ ، پرتگال ، آسٹریا ، بھارت ، کینیا ، نیپال ، زمبابوے ، بنگلہ دیش ، کروشیا ، ترکی ، مراکش ، یونان ، مصر ، بلغاریہ ، تیونس ، بیلجیم میں اپنے فن کا مظاہرہ کیا ہے۔ ایران ، عمان ، متحدہ عرب امارات ، سعودی عرب ، اردن ، رومانیہ ، ماریشس ، ہانگ کانگ اور جنوبی افریقہ بزم چراغ فقیر چشتی انٹرنیشنل ایک غیر منافع بخش صوفی تنظیم میں فن کا مظاہر کیا۔",
      "status": "settled"
     }
    ]

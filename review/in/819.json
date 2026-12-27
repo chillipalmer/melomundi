@@ -1,0 +1,35 @@
+{
+ "key": "Q1154190|fact|performed|wd:Q127513|",
+ "musician": "Tatsuro Yamashita",
+ "musician_qid": "Q1154190",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q127513",
+  "reason": "Claude's stage check: database check: The sentence names the Hayama Marina Emerald Pool, so Kanagawa Prefecture alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q127513",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "神奈川県"
+   ],
+   "matched_label": "Kanagawa Prefecture",
+   "how": "link",
+   "dates": [
+    "8月2日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112276258",
+     "n": 207,
+     "sentence": "* 8月2日、神奈川県の葉山マリーナ・エメラルドプールで『RIDE ON TIME CONCERT in HAYAMA』開催。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

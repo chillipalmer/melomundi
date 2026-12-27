@@ -1,32 +1,30 @@
 {
- "key": "Q486879|fact|born|wd:Q2721003|",
- "musician": "Ildo Lobo",
- "musician_qid": "Q486879",
+ "key": "Q853266|link|collaborated|wd:Q1434887",
+ "musician": "Beyond",
+ "musician_qid": "Q853266",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2721003",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Pedra de Lume, on Sal.",
+  "type": "collaborated",
+  "artist": "wd:Q1434887",
+  "reason": "Claude's stage check: database check: Small Island is a Hong Kong band, but the item is a group of developing countries.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2721003",
+ "matched_to": "Q1434887",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Sal"
+    "Small Island"
    ],
-   "matched_label": "Sal",
-   "how": "link",
-   "dates": [
-    "25 de Novembro de 1953"
-   ],
+   "matched_label": "Small Island Developing States",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73517542",
-     "n": 0,
-     "sentence": "Ildo Lobo (Pedra de Lume, Sal, 25 de Novembro de 1953 - 20 de Outubro de 2004) foi um famoso cantor e compositor cabo-verdiano.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375128385",
+     "n": 25,
+     "sentence": "At the time Small Island, Tat Ming Pair and Beyond made a recording together.",
      "status": "settled"
     }
    ]

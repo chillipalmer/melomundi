@@ -1,30 +1,39 @@
 {
- "key": "Q559438|link|played_with|wd:Q22958593",
- "musician": "Werrason",
- "musician_qid": "Q559438",
+ "key": "Q1141827|fact|born|wd:Q26600|",
+ "musician": "Kiyoshi Hikawa",
+ "musician_qid": "Q1141827",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q22958593",
-  "reason": "Claude's stage check: database check: Akil, listed with French-scene artists in Paris, is not the Trinidadian DJ Akil Borneo.",
+  "role": "born",
+  "place": "wd:Q26600",
+  "reason": "Claude's stage check: database check: The sentence says Minami-ku, Fukuoka, and the fact gives only the city of Fukuoka.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q22958593",
+ "matched_to": "Q26600",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Akil"
+    "Fukuoka"
    ],
-   "matched_label": "Akil Borneo",
+   "matched_label": "Fukuoka",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "September 6, 1977"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390930816",
-     "n": 59,
-     "sentence": "During his world tour, performed with other African artists including Manu Dibango at the Paris Olympia, Passi, Doc Gynéco, Benji and Akil.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379686312",
+     "n": 0,
+     "sentence": "or Stage name Kiina is a Japanese enka singer who was born on September 6, 1977, in Minami-ku, Fukuoka, Japan.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379686312",
+     "n": 6,
+     "sentence": "Hikawa was born on September 6, 1977, in Minami-ku, Fukuoka, Japan.",
      "status": "settled"
     }
    ]

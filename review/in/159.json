@@ -1,30 +1,30 @@
 {
- "key": "Q110966777|fact|lived|wd:Q217426|",
- "musician": "Kamo Mphela",
- "musician_qid": "Q110966777",
+ "key": "Q1131312|link|related|wd:Q112651",
+ "musician": "Bulbul",
+ "musician_qid": "Q1131312",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q217426",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific township of Emdeni, Soweto.",
+  "type": "related",
+  "artist": "wd:Q112651",
+  "reason": "Claude's stage check: database check: The sentence names the grandson Teymur Bülbül, but the item is the son Polad Bülbüloğlu.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q217426",
+ "matched_to": "Q112651",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Soweto"
+    "Teymur Polad oğlu Bülbül"
    ],
-   "matched_label": "Soweto",
-   "how": "link",
+   "matched_label": "Polad Bulbuloghlu",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387072407",
-     "n": 2,
-     "sentence": "Mphela grew up in a township Emdeni, Soweto.",
+     "lang": "az",
+     "url": "https://az.wikipedia.org/w/index.php?oldid=9234920",
+     "n": 38,
+     "sentence": "*** Nəvəsi — Teymur Polad oğlu Bülbül (d.",
      "status": "settled"
     }
    ]

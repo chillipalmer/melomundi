@@ -1,32 +1,32 @@
 {
- "key": "Q152505|fact|performed|wd:Q470082|",
- "musician": "Leonard Bernstein",
- "musician_qid": "Q152505",
+ "key": "Q710609|fact|performed|wd:Q1255631|",
+ "musician": "Dick Lee",
+ "musician_qid": "Q710609",
  "mark": {
   "role": "performed",
-  "place": "wd:Q470082",
-  "reason": "Claude's stage check: database check: The sentence says he celebrated an anniversary there, not that he performed.",
+  "place": "wd:Q1255631",
+  "reason": "Claude's stage check: database check: The item is a drama school in London, not the Drama Centre theatre in Singapore that the Singaporean singer's concert points to.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q470082",
+ "matched_to": "Q1255631",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "American Conservatory"
+    "Drama Centre"
    ],
-   "matched_label": "Fontainebleau Schools",
-   "how": "link",
+   "matched_label": "Drama Centre London",
+   "how": "searched",
    "dates": [
-    "summer 1987"
+    "2014"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389453989",
-     "n": 329,
-     "sentence": "During summer 1987, Bernstein celebrated the 100th anniversary of Nadia Boulanger at the American Conservatory in Fontainebleau.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392220423",
+     "n": 49,
+     "sentence": "In 2014, Lee held a concert, Dick Lee: Celebrating 40 Years In Music, at the Drama Centre.",
      "status": "settled"
     }
    ]

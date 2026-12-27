@@ -1,32 +1,30 @@
 {
- "key": "Q4027440|fact|performed|wd:Q291908|",
- "musician": "Rossy",
- "musician_qid": "Q4027440",
+ "key": "Q3155106|fact|born|wd:Q464953|",
+ "musician": "I. K. Dairo",
+ "musician_qid": "Q3155106",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q291908",
-  "reason": "Claude's stage check: database check: \"La Grande Ile\" here means Madagascar, not the Breton island of Île-Grande.",
+  "role": "born",
+  "place": "wd:Q464953",
+  "reason": "Claude's stage check: database check: The sentence names the town of Ofa, more specific than Kwara State.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q291908",
+ "matched_to": "Q464953",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Grande Ile"
+    "Kwara State"
    ],
-   "matched_label": "île-Grande",
-   "how": "searched",
-   "dates": [
-    "Eté 2021"
-   ],
+   "matched_label": "Kwara State",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241901553",
-     "n": 43,
-     "sentence": "Eté 2021, Il entame une tournée importante initiée lors de la fête nationale qui se poursuit sur la Grande Ile.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392654010",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Ofa, Kwara State",
      "status": "settled"
     }
    ]

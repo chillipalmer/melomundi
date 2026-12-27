@@ -1,30 +1,47 @@
 {
- "key": "Q711294|fact|lived|wd:Q4546141|",
- "musician": "Dennis Brown",
- "musician_qid": "Q711294",
+ "key": "Q626440|fact|performed|wd:Q14862239|",
+ "musician": "Arashi",
+ "musician_qid": "Q626440",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4546141",
-  "reason": "Claude's stage check: database check: The sentence means King Street in Kingston, Jamaica, not a building in Manchester.",
+  "role": "performed",
+  "place": "wd:Q14862239",
+  "reason": "Claude's stage check: database check: The 2012 and 2013 concerts were in the old National Stadium (Q330033), but the item is its replacement.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4546141",
+ "matched_to": "Q14862239",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "King Street"
+    "国立競技場"
    ],
-   "matched_label": "100 King Street",
+   "matched_label": "Japan National Stadium",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "9月20日・21日",
+    "9月21日・22日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1335179314",
-     "n": 4,
-     "sentence": "His father Arthur was a scriptwriter, actor, and journalist, and he grew up in a large tenement yard between North Street and King Street in Kingston with his parents, three elder brothers and a sister, although his mother died in the 1960s.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299801",
+     "n": 247,
+     "sentence": "* 9月20日・21日に東京・国立競技場でのコンサート「ARASHI アラフェス NATIONAL STADIUM 2012」を開催。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299801",
+     "n": 262,
+     "sentence": "* 9月21日・22日に国立競技場でのコンサート「ARASHI アラフェス'13 NATIONAL STADIUM 2013」を開催。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299801",
+     "n": 263,
+     "sentence": "2014年より国立競技場が改修工事に入るため、改修前の国立競技場最後の嵐のコンサートとなった。",
      "status": "settled"
     }
    ]

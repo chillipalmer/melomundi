@@ -1,32 +1,30 @@
 {
- "key": "Q710539|fact|born|wd:Q217426|",
- "musician": "Arthur Mafokate",
- "musician_qid": "Q710539",
+ "key": "Q2537790|link|performed_work_by|wd:Q422799",
+ "musician": "Abida Parveen",
+ "musician_qid": "Q2537790",
  "mark": {
-  "role": "born",
-  "place": "wd:Q217426",
-  "reason": "Claude's stage check: database check: The sentence only mentions a \"Mr Soweto\" title and says nothing of where he was born.",
+  "type": "performed_work_by",
+  "artist": "wd:Q422799",
+  "reason": "Claude's stage check: database check: Tara Devi is named as the song's original singer, not as its writer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q217426",
+ "matched_to": "Q422799",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Soweto"
+    "Tara Devi"
    ],
-   "matched_label": "Soweto",
-   "how": "searched",
-   "dates": [
-    "10 July 1969"
-   ],
+   "matched_label": "Tara Devi",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381165030",
-     "n": 7,
-     "sentence": "Mafokate worked as a model, winning the title 'Mr Soweto' in 1992. He worked as a music producer and sound engineer for several popular South African artists.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368221575",
+     "n": 13,
+     "sentence": "Parveen notably sang a famous song in Nepali language called \"Ukali Orali Haruma\", originally by Nepali singer Tara Devi, in a concert in Kathmandu, Nepal, and in 2017, she was designated a 'Peace Ambassador' by SAARC.",
      "status": "settled"
     }
    ]

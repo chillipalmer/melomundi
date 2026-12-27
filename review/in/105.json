@@ -1,37 +1,30 @@
 {
- "key": "Q127592774|fact|lived|wd:Q320049|",
- "musician": "Etran de L'Aïr",
- "musician_qid": "Q127592774",
+ "key": "Q562440|fact|performed|wd:Q1353|",
+ "musician": "Aziz Mian",
+ "musician_qid": "Q562440",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q320049",
-  "reason": "Claude's stage check: database check: The sentences name the neighbourhood of Abalane in Agadez, so the city alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q1353",
+  "reason": "Claude's stage check: database check: The sentence says an event made his name in Delhi, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q320049",
+ "matched_to": "Q1353",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Agadez"
+    "Delhi"
    ],
-   "matched_label": "Agadez",
-   "how": "link",
+   "matched_label": "Delhi",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384693589",
-     "n": 0,
-     "sentence": "Etran de L'Aïr (\"stars of the Aïr\") is a Nigerien rock band consisting of brothers and cousins, all born and raised in the small neighborhood of Abalane in Agadez, Niger.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240780116",
-     "n": 0,
-     "sentence": "Étran de L'Aïr (« Les étoiles de l'Aïr », en tamasheq) est un groupe de rock nigérien composé de frères et de cousins ayant tous grandi à Agadez, au Niger, dans le petit quartier d'Abalane.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393425018",
+     "n": 130,
+     "sentence": "This event marked a major breakthrough, establishing his name in Delhi and enhancing his reputation in India.",
      "status": "settled"
     }
    ]

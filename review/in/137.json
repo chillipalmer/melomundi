@@ -1,32 +1,32 @@
 {
- "key": "Q6837142|fact|born|wd:Q180921|",
- "musician": "Ibrahim Awad",
- "musician_qid": "Q6837142",
+ "key": "Q853266|fact|performed|wd:Q7676297|",
+ "musician": "Beyond",
+ "musician_qid": "Q853266",
  "mark": {
-  "role": "born",
-  "place": "wd:Q180921",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as the Al-Arab neighbourhood in west Omdurman, so Omdurman alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q7676297",
+  "reason": "Claude's stage check: database check: The sentence means the Taipei municipal gymnasium, but the item is the baseball stadium.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q180921",
+ "matched_to": "Q7676297",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "أم درمان"
+    "台北市立体育馆"
    ],
-   "matched_label": "Omdurman",
-   "how": "link",
+   "matched_label": "Taipei Municipal Baseball Stadium",
+   "how": "searched",
    "dates": [
-    "1933"
+    "8月"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73829020",
-     "n": 0,
-     "sentence": "إبراهيم عوض فنان ومطرب سوداني ولد في حي العرب بغرب أم درمان في عام 1933 وظهر كمطرب في عام 1953 وله أكثر من 150 أغنية عرف باسم الفنان الذرى.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96052693",
+     "n": 203,
+     "sentence": "8月，在台湾台北市立体育馆举办了“夏日音乐高峰会”；11月发行专辑《Good Time》；在專輯發行期間與日本鼓手合作製作了一張《Love Our Bay》的單曲；12月圣诞节举行了“Good Time”演唱会并宣布暂时解散，三人各自开始发展自己的音乐事业。",
      "status": "settled"
     }
    ]

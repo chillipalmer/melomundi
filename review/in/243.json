@@ -1,30 +1,40 @@
 {
- "key": "Q146256|fact|lived|wd:Q49243|",
- "musician": "Miriam Makeba",
- "musician_qid": "Q146256",
+ "key": "Q20153|link|has_member|wd:Q2366591",
+ "musician": "Girls' Generation",
+ "musician_qid": "Q20153",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q49243",
-  "reason": "Claude's stage check: database check: Her grandmother's Riverside is in South Africa, not Riverside, California.",
+  "type": "has_member",
+  "artist": "wd:Q2366591",
+  "reason": "Claude's stage check: database check: The sentence means the singer Sunny of Girls' Generation, not the US group Sunny & the Sunglows.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q49243",
+ "matched_to": "Q2366591",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Riverside"
+    "Sunny"
    ],
-   "matched_label": "Riverside",
+   "matched_label": "Sunny & the Sunglows",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2007",
+    "August 2018"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392935512",
-     "n": 41,
-     "sentence": "The mother stopped paying her and went to the police to accuse her of stealing, so Makeba fled back to her grandmother's home in Riverside.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 32,
+     "sentence": "In 2007, on the recommendation of Korean-Japanese singer IconiQ, Sunny moved back to S.M. Entertainment and became a member of Girls' Generation.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 159,
+     "sentence": "In August 2018, SM Entertainment formed the second subgroup of Girls' Generation named Girls' Generation-Oh!GG, composed of five members: Sunny, Taeyeon, Yoona, Yuri and Hyoyeon.",
      "status": "settled"
     }
    ]

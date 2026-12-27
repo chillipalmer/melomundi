@@ -1,30 +1,32 @@
 {
- "key": "Q2762597|fact|performed|wd:Q42735|",
- "musician": "Mahaleo",
- "musician_qid": "Q2762597",
+ "key": "Q1195268|link|work_performed_by|wd:Q691135",
+ "musician": "Dreams Come True",
+ "musician_qid": "Q1195268",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The Olympia is the Paris concert hall, not the city of Olympia in Washington.",
+  "type": "work_performed_by",
+  "artist": "wd:Q691135",
+  "reason": "Claude's stage check: database check: The sentence says only that she took part and spoke of her feelings, not that she performed the group's songs.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q691135",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Olympia"
+    "島袋寛子"
    ],
-   "matched_label": "Olympia",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Hiroko Shimabukuro",
+   "how": "link",
+   "dates": [
+    "2009年3月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345483929",
-     "n": 81,
-     "sentence": "Mahaleo was the first Malagasy group invited to perform at the Olympia, an honor later extended to compatriots Jaojoby in 2008 and Erick Manana in 2013.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 79,
+     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
      "status": "settled"
     }
    ]

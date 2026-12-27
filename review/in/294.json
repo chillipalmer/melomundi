@@ -1,30 +1,38 @@
 {
- "key": "Q7315|link|related|wd:Q2306644",
- "musician": "Pyotr Ilyich Tchaikovsky",
- "musician_qid": "Q7315",
+ "key": "Q234598|link|influenced_by|wd:Q83326",
+ "musician": "Hikaru Utada",
+ "musician_qid": "Q234598",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q2306644",
-  "reason": "Claude's stage check: database check: The sentence only says Modest was commissioned to write a libretto and states no family tie.",
+  "type": "influenced_by",
+  "artist": "wd:Q83326",
+  "reason": "Claude's stage check: database check: Bartók is only listed as a favourite artist, with no stated influence on the music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2306644",
+ "matched_to": "Q83326",
  "facts": [
   {
-   "role": "family",
+   "role": "influenced_by",
    "names_as_read": [
-    "Modest"
+    "Béla Bartók",
+    "バルトーク・ベーラ"
    ],
-   "matched_label": "Modest Tchaikovsky",
-   "how": "correction",
+   "matched_label": "Béla Bartók",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390909710",
-     "n": 272,
-     "sentence": "He was aided in this by Ivan Vsevolozhsky, who commissioned The Sleeping Beauty from Tchaikovsky and the libretto for The Queen of Spades from Modest with their use of 18th-century settings stipulated firmly.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393149103",
+     "n": 236,
+     "sentence": "Utada's official website cites 15 musicians and composers as their favorite artists: Freddie Mercury, Cocteau Twins, Nine Inch Nails, Jimi Hendrix, Prince, Édith Piaf, Chick Corea, the Blue Nile, Björk, Lenny Kravitz, Béla Bartók, Mozart, Jeff Buckley, Yutaka Ozaki, and Hibari Misora.",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112281575",
+     "n": 365,
+     "sentence": "フレディ・マーキュリー、コクトー・ツインズ、ナイン・インチ・ネイルズ、ジミ・ヘンドリックス、プリンス、エディット・ピアフ、チック・コリア、ブルー・ナイル、ビョーク、レニー・クラヴィッツ、バルトーク・ベーラ、モーツァルト、ジェフ・バックリィ、井上陽水、KOHH、GLAY、折坂悠太、尾崎豊、美空ひばり、THE BACK HORN、フランク・オーシャン、庄司紗矢香、カサンドラ・ウィルソンなどをお気に入りのアーティストとして挙げており、アリーヤやメアリー・J. ブライジなどのR&Bアーティストからも影響を受けたという。",
      "status": "settled"
     }
    ]

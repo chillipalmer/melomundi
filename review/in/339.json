@@ -1,40 +1,41 @@
 {
- "key": "Q484918|link|collaborated|wd:Q313013",
- "musician": "Simon & Garfunkel",
- "musician_qid": "Q484918",
+ "key": "Q16781|link|performed_work_by|wd:Q8980537",
+ "musician": "Jacky Cheung",
+ "musician_qid": "Q16781",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q313013",
-  "reason": "Claude's stage check: database check: The producer Wilson who worked with Dylan is Tom Wilson, not Brian Wilson.",
+  "type": "performed_work_by",
+  "artist": "wd:Q8980537",
+  "reason": "Claude's stage check: database check: Kwan is the singer of the songs Cheung covered, not their writer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q313013",
+ "matched_to": "Q8980537",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Wilson"
+    "Michael Kwan",
+    "關正傑"
    ],
-   "matched_label": "Brian Wilson",
-   "how": "searched",
+   "matched_label": "Michael Kwan",
+   "how": "link",
    "dates": [
-    "March 1964",
-    "September 1965"
+    "1984",
+    "1983"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393148254",
-     "n": 55,
-     "sentence": "Simon & Garfunkel's debut studio album, Wednesday Morning, 3 A.M., produced by Wilson, was recorded over three sessions in March 1964 and released in October.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386343435",
+     "n": 21,
+     "sentence": "His music career started when he won the Amateur 18-Hong Kong district singing contest in 1984 with the song \"Fatherland\" () by Michael Kwan.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393148254",
-     "n": 78,
-     "sentence": "When Wilson heard about this new wave of interest, he took inspiration from the success of the folk-rock hybrid that he had created with Dylan in \"Like a Rolling Stone\" and crafted a rock remix of \"Sound of Silence\" using studio musicians.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96065426",
+     "n": 18,
+     "sentence": "1983年，張學友在無綫電視（TVB）長壽節目《歡樂今宵》的〈盡顯才華Sing聲星〉比賽演唱關正傑《遲早是一對》，但沒有獲獎。",
      "status": "settled"
     }
    ]

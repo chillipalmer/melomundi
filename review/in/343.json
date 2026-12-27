@@ -1,32 +1,32 @@
 {
- "key": "Q1542680|fact|performed|wd:Q5647672|",
- "musician": "Steel Pulse",
- "musician_qid": "Q1542680",
+ "key": "Q716022|fact|performed|wd:Q10926022|",
+ "musician": "JJ Lin",
+ "musician_qid": "Q716022",
  "mark": {
   "role": "performed",
-  "place": "wd:Q5647672",
-  "reason": "Claude's stage check: database check: The sentence speaks of performing in Birmingham and does not mention Handsworth.",
+  "place": "wd:Q10926022",
+  "reason": "Claude's stage check: database check: The sentence means the Olympic sports centre stadium in Chongqing, not the centre in Beijing.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5647672",
+ "matched_to": "Q10926022",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Birmingham"
+    "重庆市奥林匹克体育中心体育场"
    ],
-   "matched_label": "Handsworth",
-   "how": "correction",
+   "matched_label": "National Olympic Sports Center",
+   "how": "searched",
    "dates": [
-    "February 2001"
+    "11月1日至3日"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391107356",
-     "n": 35,
-     "sentence": "Until February 2001, it had been many years since Pulse had performed in their hometown of Birmingham.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96227222",
+     "n": 113,
+     "sentence": "11月1日至3日，「JJ20世界巡回演唱会」在重庆市奥林匹克体育中心体育场圆满收官，历时两年，巡回40个城市，演出77场，累计动员260万观众。",
      "status": "settled"
     }
    ]

@@ -1,32 +1,62 @@
 {
- "key": "Q255725|fact|performed|wd:Q7808097|",
- "musician": "Maria Tănase",
- "musician_qid": "Q255725",
+ "key": "Q10758365|link|collaborated|wd:Q10834328",
+ "musician": "Elvis Phương",
+ "musician_qid": "Q10758365",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7808097",
-  "reason": "Claude's stage check: database check: The sentence says only that the festival was in Bucharest and does not name the Tineretului neighbourhood.",
+  "type": "collaborated",
+  "artist": "wd:Q10834328",
+  "reason": "Claude's stage check: database check: The Tuấn Anh on these overseas albums is an older Vietnamese-American singer, not Wanbi Tuấn Anh, born in 1987.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7808097",
+ "matched_to": "Q10834328",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "București"
+    "Tuấn Anh"
    ],
-   "matched_label": "Tineretului",
-   "how": "correction",
-   "dates": [
-    "1953"
-   ],
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ro",
-     "url": "https://ro.wikipedia.org/w/index.php?oldid=17945306",
-     "n": 39,
-     "sentence": "Lansează cu mare succes cântecele Dragi mi-s cântecele mele (aranjament revuistic de Henry Mălineanu) și Aseară vântul bătea (cântec popular din Ardeal) la Concertul popoarelor organizat cu prilejul celui de-al IV-lea Festival Mondial al Tineretului și Studenților pentru Pace și Prietenie din vara anului 1953, desfășurat în București.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 76,
+     "sentence": "* Giáng Ngọc CD: Tôi Đi Giữa Hoàng Hôn, với Kiều Nga, Vũ Khanh, Tuấn Anh",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 95,
+     "sentence": "* Lệ Hằng CD002: Những Tâm Hồn Hoang Lạnh, với Ngọc Lan, Kiều Nga, Tuấn Anh",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tuấn Anh"
+   ],
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 76,
+     "sentence": "* Giáng Ngọc CD: Tôi Đi Giữa Hoàng Hôn, với Kiều Nga, Vũ Khanh, Tuấn Anh",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
+     "n": 95,
+     "sentence": "* Lệ Hằng CD002: Những Tâm Hồn Hoang Lạnh, với Ngọc Lan, Kiều Nga, Tuấn Anh",
      "status": "settled"
     }
    ]

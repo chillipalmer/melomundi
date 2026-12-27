@@ -1,32 +1,30 @@
 {
- "key": "Q940848|fact|studied|wd:Q3375901|",
- "musician": "Nara Leão",
- "musician_qid": "Q940848",
+ "key": "Q3696243|link|performed_work_by|wd:Q774155",
+ "musician": "Hadiqa Kiani",
+ "musician_qid": "Q3696243",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3375901",
-  "reason": "Claude's stage check: database check: The academy was on rua Sá Ferreira in Copacabana, not Avenida Atlântica.",
+  "type": "performed_work_by",
+  "artist": "wd:Q774155",
+  "reason": "Claude's stage check: database check: She is the singer of the song that was covered, and the sentence does not say she wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3375901",
+ "matched_to": "Q774155",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Copacabana"
+    "Nancy Ajram"
    ],
-   "matched_label": "Avenida Atlântica",
-   "how": "correction",
-   "dates": [
-    "1956"
-   ],
+   "matched_label": "Nancy Ajram",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73603632",
-     "n": 5,
-     "sentence": "Aos 14 anos, em 1956, resolveu estudar violão na academia de Carlos Lyra e Roberto Menescal, que funcionava em um quarto-e-sala na rua Sá Ferreira, em Copacabana.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391370444",
+     "n": 137,
+     "sentence": "Among Kiani's setlist for the night was the Arabic song titled \"Ah W Nos\" by Nancy Ajram which Kiani covered and then sang again the following year in Pakistan.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q465877|fact|active|wd:Q3368397|",
- "musician": "Elis Regina",
- "musician_qid": "Q465877",
+ "key": "Q252734|fact|performed|wd:Q48338|",
+ "musician": "Aşık Veysel",
+ "musician_qid": "Q252734",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3368397",
-  "reason": "Claude's stage check: database check: The sentence says she worked in radio in Porto Alegre and does not mention the Passo d'Areia neighbourhood.",
+  "role": "performed",
+  "place": "wd:Q48338",
+  "reason": "Claude's stage check: database check: The sentence says he attended a minstrel meeting in Kayseri, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3368397",
+ "matched_to": "Q48338",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Porto Alegre"
+    "Kayseri"
    ],
-   "matched_label": "Passo d'Areia",
-   "how": "correction",
+   "matched_label": "Kayseri",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
-     "n": 61,
-     "sentence": "De volta a Porto Alegre mais uma vez, Elis continuou trabalhando na rádio e fazendo apresentações esporádicas pelo sul do país.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
+     "n": 240,
+     "sentence": "Having been denied a meeting with Atatürk in Ankara, Veysel played saz in other cities and villages to earn a living, also attending minstrel meetings in Çorum, Tokat, Yozgat, Kayseri, Konya, Mersin, Adana, and Istanbul.",
      "status": "settled"
     }
    ]

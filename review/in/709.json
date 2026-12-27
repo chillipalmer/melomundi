@@ -1,0 +1,33 @@
+{
+ "key": "Q326060|fact|born|wd:Q1761|",
+ "musician": "Seán Keane",
+ "musician_qid": "Q326060",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1761",
+  "reason": "Claude's stage check: database check: The sentence gives Drimnagh, Dublin, so Dublin alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1761",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Dublin"
+   ],
+   "matched_label": "Dublin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375908143",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Drimnagh, Dublin, Ireland",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

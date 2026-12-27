@@ -1,32 +1,32 @@
 {
- "key": "Q2743754|fact|performed|wd:Q801480|",
- "musician": "Tabu Ley Rochereau",
- "musician_qid": "Q2743754",
+ "key": "Q6313983|fact|performed|wd:Q1136776|",
+ "musician": "Junko Yagami",
+ "musician_qid": "Q6313983",
  "mark": {
   "role": "performed",
-  "place": "wd:Q801480",
-  "reason": "Claude's stage check: database check: The sentence means the district of Stratford in London, not its railway station.",
+  "place": "wd:Q1136776",
+  "reason": "Claude's stage check: database check: The item is the Cotton Club in New York, but the listing is of shows in Japan, so the Tokyo club is meant.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q801480",
+ "matched_to": "Q1136776",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Stratford"
+    "コットン・クラブ"
    ],
-   "matched_label": "Stratford railway station",
+   "matched_label": "Cotton Club",
    "how": "searched",
    "dates": [
-    "1985"
+    "2014年"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389766174",
-     "n": 136,
-     "sentence": "Afrisa performed at the WOMAD festival on Mersea Island, Essex, and at the Upper Cut Club in Stratford, London.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111894079",
+     "n": 199,
+     "sentence": "*2014年 『Here I am～チョコと私～』『八神純子 with 後藤次利 Night Flight（@コットン・クラブ、横浜モーション・ブルー、他）』『9/13 仙台ジャズフェス、ゲスト』『12/21 八神純子 with Swingy Jクリスマスディナーショー @フォレストイン昭和館』",
      "status": "settled"
     }
    ]

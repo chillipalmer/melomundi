@@ -1,48 +1,32 @@
 {
- "key": "Q366584|link|influenced_by|wd:Q101050912",
- "musician": "George Strait",
- "musician_qid": "Q366584",
+ "key": "Q4527444|fact|performed|wd:Q1899|",
+ "musician": "Batyrkhan Shukenov",
+ "musician_qid": "Q4527444",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q101050912",
-  "reason": "Claude's stage check: database check: The sentence names the singer Bob Wills, but the item is his band.",
+  "role": "performed",
+  "place": "wd:Q1899",
+  "reason": "Claude's stage check: database check: Kyiv is where the Eurovision contest was held, not the Russian national semifinal he took part in.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q101050912",
+ "matched_to": "Q1899",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Bob Wills"
+    "Киев"
    ],
-   "matched_label": "Bob Wills & His Texas Playboys",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Kyiv",
+   "how": "link",
+   "dates": [
+    "2005"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
-     "n": 31,
-     "sentence": "His musical preference soon turned to country with singers Hank Thompson, Lefty Frizzell, Merle Haggard, George Jones, Bob Wills, Hank Williams, and Frank Sinatra influencing his style.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Texas Playboys"
-   ],
-   "matched_label": "Bob Wills & His Texas Playboys",
-   "how": "correction",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391812840",
-     "n": 46,
-     "sentence": "They gained a regional following and opened for national acts such as the Texas Playboys and Asleep at the Wheel.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156594060",
+     "n": 32,
+     "sentence": "В 2005 году участвует в 1 полуфинале российского национального отбора на песенный конкурс Евровидение 2005, который проходил в столице Украины — Киеве.",
      "status": "settled"
     }
    ]

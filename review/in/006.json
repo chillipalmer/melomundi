@@ -1,47 +1,30 @@
 {
- "key": "Q399102|fact|performed|wd:Q530895|",
- "musician": "Agustín Barrios",
- "musician_qid": "Q399102",
+ "key": "Q713461|fact|lived|wd:Q25349524|",
+ "musician": "A-Mei",
+ "musician_qid": "Q713461",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q530895",
-  "reason": "Claude's stage check: database check: The sentences name Paraguay, Asunción and Plaza Uruguaya, never San Juan Bautista.",
+  "role": "lived",
+  "place": "wd:Q25349524",
+  "reason": "Claude's stage check: database check: The match is a Tai'an Village in Gansu, not the one in Beinan, Taitung, Taiwan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q530895",
+ "matched_to": "Q25349524",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Paraguay"
+    "泰安村"
    ],
-   "matched_label": "San Juan Bautista",
-   "how": "correction",
-   "dates": [
-    "1908",
-    "enero de 1925"
-   ],
+   "matched_label": "Tai'an Village",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
-     "n": 47,
-     "sentence": "En 1908 ya era conocido en todo el Paraguay por sus presentaciones con su hermano, el poeta Francisco Martín Barrios.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
-     "n": 56,
-     "sentence": "Luego de doce años, Agustín y su hermano Francisco retornaron al Paraguay que se encontraba en una guerra civil, a pesar de la cual realizó varias presentaciones tanto en Asunción como en el interior.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175991046",
-     "n": 57,
-     "sentence": "El musicólogo Juan Max Boettner menciona: En enero de 1925 hizo su penúltima presentación en Paraguay, en la Plaza Uruguaya, donde él mismo ayudó a construir el escenario y acarrear las sillas, porque dice cierta gente que no le dejaba el gobierno dar una presentación en el teatro municipal.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
+     "n": 502,
+     "sentence": "作為生長於台東縣卑南鄉泰安村的原住民，張惠妹在名利雙收後從未忘本，2005年就曾花500萬元在家鄉買6000多坪土地讓村民辦慶典，隔年再砸3000萬元買上萬坪土地，打造藝術村培育人才，張媽媽也在此地耕種，提供村民打工機會，她曾在台北的A Bar等3間夜店、咖啡廳，20多名聘任員工幾乎都是同族親友。",
      "status": "settled"
     }
    ]

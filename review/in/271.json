@@ -1,32 +1,32 @@
 {
- "key": "Q2007584|fact|performed|wd:Q4777516|",
- "musician": "Oscar D'León",
- "musician_qid": "Q2007584",
+ "key": "Q5657172|link|work_performed_by|wd:Q3349252",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4777516",
-  "reason": "Claude's stage check: database check: The sentence places the festival only in Caracas; nothing points to the Antímano parish.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3349252",
+  "reason": "Claude's stage check: database check: The sentence only lists singers and does not say Anup Jalota performed a work by Sharan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4777516",
+ "matched_to": "Q3349252",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Caracas"
+    "Anup Jalota"
    ],
-   "matched_label": "Antímano",
-   "how": "correction",
+   "matched_label": "Anup Jalota",
+   "how": "link",
    "dates": [
-    "1980"
+    "2004"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176585407",
-     "n": 20,
-     "sentence": "Paralelamente a su Orquesta, forma \"La Crítica\", donde unido al talento de pianista, compositor y cantante Mauricio Silva, quien le compuso expresamente el tema \"Se necesita rumbero\" y quien le daría un matiz musical especial a su sonido, tanto que lo haría referencia obligada y acompañante ideal de soneros internacionales con los que alternó en Venezuela y otras partes del continente, destacándose en el \"Festival de Soneros\" (Caracas, 1980) al lado de Johnny Pacheco y Pete \"Conde\" Rodríguez, Daniel Santos y otros, que ya reconocían la calidad musical del intérprete venezolano.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

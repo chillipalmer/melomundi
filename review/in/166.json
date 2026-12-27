@@ -1,55 +1,50 @@
 {
- "key": "Q735736|link|teacher_of|wd:Q24049161",
- "musician": "Koffi Olomide",
- "musician_qid": "Q735736",
+ "key": "Q540516|link|influenced|wd:Q16651212",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q24049161",
-  "reason": "Claude's stage check: database check: The sentence only lists Soleil Wanga among those who left; no teaching is stated.",
+  "type": "influenced",
+  "artist": "wd:Q16651212",
+  "reason": "Claude's stage check: database check: The sentence names the person Qiu Ye, but the match is the band Ziyue.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q24049161",
+ "matched_to": "Q16651212",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Soleil Wanga"
+    "Zi Yue Band"
    ],
-   "matched_label": "Soleil Wanga",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Ziyue",
+   "how": "link",
+   "dates": [
+    "1997"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 105,
-     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 119,
-     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393160183",
+     "n": 206,
+     "sentence": "In the same year, Cui served as the producer for Zi Yue Band's debut album The First Volume.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "teacher_of",
+   "role": "influenced",
    "names_as_read": [
-    "Soleil Wanga"
+    "Qiu Ye"
    ],
-   "matched_label": "Soleil Wanga",
+   "matched_label": "Ziyue",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
-     "n": 24,
-     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393160183",
+     "n": 468,
+     "sentence": "Many musicians and bands were influenced by him, such as Chang Chen-yue, Xu Wei, Liang Long, Pu Shu, Wowkie Zhang, Tang Dynasty, Black Panther, Wang Feng, Wang Leehom, Tan Weiwei, Liang Bo, Gao Xiaosong, Deserts Chang, Lin Sheng Xiang, Khalil Fong, Yaksa, Li Zhi, Tengger, Qiu Ye, Mao Amin, Gao Qi, Emil Chau, Again, Vajara, and Dantès Dailiang.",
      "status": "settled"
     }
    ]

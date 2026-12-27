@@ -1,30 +1,39 @@
 {
- "key": "Q6864700|link|played_with|wd:Q237387",
- "musician": "Mingas",
- "musician_qid": "Q6864700",
+ "key": "Q20153|link|has_member|wd:Q233886",
+ "musician": "Girls' Generation",
+ "musician_qid": "Q20153",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q237387",
-  "reason": "Claude's stage check: database check: The Dulce of this group is the Mozambican singer, not the Mexican actress Dulce María.",
+  "type": "has_member",
+  "artist": "wd:Q233886",
+  "reason": "Claude's stage check: database check: The matched person is the American singer Tiffany, not the Girls' Generation member.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q237387",
+ "matched_to": "Q233886",
  "facts": [
   {
-   "role": "played_with",
+   "role": "has_member",
    "names_as_read": [
-    "Dulce"
+    "Tiffany"
    ],
-   "matched_label": "Dulce María",
+   "matched_label": "Tiffany",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "April 2012"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
-     "n": 12,
-     "sentence": "She becomes one of the female leaders of the group together with Dulce.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 157,
+     "sentence": "In April 2012, SM Entertainment formed a subgroup of Girls' Generation named TTS (or TaeTiSeo), composed of three members: Taeyeon, Tiffany, and Seohyun.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 215,
+     "sentence": "Discussing the public's scrutiny on the group's physical image, member Tiffany remarked:",
      "status": "settled"
     }
    ]

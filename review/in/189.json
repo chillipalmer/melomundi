@@ -1,39 +1,32 @@
 {
- "key": "Q3259792|fact|formed|wd:Q115438|",
- "musician": "Los Muñequitos de Matanzas",
- "musician_qid": "Q3259792",
+ "key": "Q4161765|fact|lived|wd:Q4226874|",
+ "musician": "Dina Nurpeisova",
+ "musician_qid": "Q4161765",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q115438",
-  "reason": "Claude's stage check: database check: The sentence says the barrio of La Marina in the city of Matanzas, but the item is the whole province.",
+  "role": "lived",
+  "place": "wd:Q4226874",
+  "reason": "Claude's stage check: database check: The sentence means Kozlovo in Astrakhan oblast, but the item is in Tver oblast.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q115438",
+ "matched_to": "Q4226874",
  "facts": [
   {
-   "role": "formed",
+   "role": "lived",
    "names_as_read": [
-    "Matanzas"
+    "Козлово"
    ],
-   "matched_label": "Matanzas Province",
-   "how": "correction",
+   "matched_label": "Kozlovo",
+   "how": "searched",
    "dates": [
-    "October 9, 1952"
+    "1937"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1292173011",
-     "n": 0,
-     "sentence": "Los Muñequitos de Matanzas is a Cuban rumba ensemble from the city of Matanzas.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1292173011",
-     "n": 3,
-     "sentence": "On October 9, 1952 in the barrio of La Marina, city of Matanzas, Cuba, a group of young rumberos stopped off at their local tavern El Gallo after work.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154070010",
+     "n": 18,
+     "sentence": "В 1937 году Дину Нурпеисову по поручению известного музыковеда Ахмета Жубанова отыскал в селе Козлово Марфинского района Астраханской области и увёз в Алма-Ату домбрист Смагул Кошекбаев.",
      "status": "settled"
     }
    ]

@@ -1,50 +1,30 @@
 {
- "key": "Q20014253|link|member_of|wd:Q172505",
- "musician": "José Corriale",
- "musician_qid": "Q20014253",
+ "key": "Q232449|link|influenced_by|wd:Q131324",
+ "musician": "BoA",
+ "musician_qid": "Q232449",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q172505",
-  "reason": "Claude's stage check: database check: The sentence is a bare list of names, and Piazzolla is a person, not a band he could be a member of.",
+  "type": "influenced_by",
+  "artist": "wd:Q131324",
+  "reason": "Claude's stage check: database check: The sentence says only that she likes these singers, not that they influenced her music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q172505",
+ "matched_to": "Q131324",
  "facts": [
   {
-   "role": "member_of",
+   "role": "influenced_by",
    "names_as_read": [
-    "Astor Piazzolla"
+    "자넷 잭슨"
    ],
-   "matched_label": "Astor Piazzolla",
-   "how": "same name",
+   "matched_label": "Janet Jackson",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=171831077",
-     "n": 3,
-     "sentence": "Lucio Demare, Mariano Mores y Astor Piazzolla.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Astor Piazzolla"
-   ],
-   "matched_label": "Astor Piazzolla",
-   "how": "searched",
-   "dates": [
-    "1968"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=171831077",
-     "n": 4,
-     "sentence": "Con este ejecutó la batería en 1968, para la operita María de Buenos Aires.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42961236",
+     "n": 225,
+     "sentence": "이 외에도 자넷 잭슨, 브리트니 스피어스, 제니퍼 로페즈, 제이-지, 저스틴 팀버레이크, 넬리와 같은 댄스 팝, R&B 가수들을 좋아한다고 밝혔다.",
      "status": "settled"
     }
    ]

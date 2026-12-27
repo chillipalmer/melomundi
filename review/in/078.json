@@ -1,39 +1,39 @@
 {
- "key": "Q3020898|fact|performed|wd:Q143487|",
- "musician": "Debordo Leekunfa",
- "musician_qid": "Q3020898",
+ "key": "Q3545224|link|work_performed_by|wd:Q7718698",
+ "musician": "APO Hiking Society",
+ "musician_qid": "Q3545224",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q143487",
-  "reason": "Claude's stage check: database check: \"Monde Arabe\" is a maquis (bar) on Rue Princesse in Abidjan, not the Arab world.",
+  "type": "work_performed_by",
+  "artist": "wd:Q7718698",
+  "reason": "Claude's stage check: database check: The song was covered by the Filipino band The Bloomfields (Q60787236), but the item is an English rock band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q143487",
+ "matched_to": "Q7718698",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Monde Arabe"
+    "The Bloomfields"
    ],
-   "matched_label": "Arab world",
+   "matched_label": "The Bloomfields",
    "how": "searched",
    "dates": [
-    "décembre 2009"
+    "2007"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
-     "n": 30,
-     "sentence": "En décembre 2009, les deux chanteurs partisans de la cité de Yopougon (opposé à Marcory dans le milieu musical ivoirien) se réconcilient et donnent pour l'occasion un concert live gratuit de 1h30 au gigantesque maquis le « Monde Arabe » sur la mythique Rue Princesse qui a fait le succès d'Arafat DJ.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
+     "n": 59,
+     "sentence": "Their second volume, Kami nAPO muna Ulit, has also included their new members in the compilation album: True Faith, Silent Sanctuary, Concrete Sam, Up Dharma Down, Chilitees, The Bloomfields, Scrambled Eggs, The Spaceflower Show and Hilera.",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
-     "n": 42,
-     "sentence": "En , les deux chanteurs partisans de la cité de Yopougon (opposé à Marcory dans le milieu musical ivoirien) se réconcilient et donnent pour l'occasion un concert live gratuit de 1h30 au gigantesque maquis le « Monde Arabe » sur la mythique Rue Princesse qui a fait le succès de Debordo .",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
+     "n": 174,
+     "sentence": "* \"Love Is for Singing\" (covered by The Bloomfields)",
      "status": "settled"
     }
    ]

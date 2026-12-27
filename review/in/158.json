@@ -1,52 +1,30 @@
 {
- "key": "Q17107849|link|collaborated|wd:Q636",
- "musician": "Justin Vali",
- "musician_qid": "Q17107849",
+ "key": "Q13580495|link|influenced_by|wd:Q1159568",
+ "musician": "BTS",
+ "musician_qid": "Q13580495",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q636",
-  "reason": "Claude's stage check: database check: The collaboration was with Paddy Bush, not Kate Bush.",
+  "type": "influenced_by",
+  "artist": "wd:Q1159568",
+  "reason": "Claude's stage check: database check: The sentence names the act Danger, not the American rock band Danger Danger.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q636",
+ "matched_to": "Q1159568",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Paddy Bush"
+    "데인저"
    ],
-   "matched_label": "Kate Bush",
-   "how": "link",
-   "dates": [
-    "1999"
-   ],
+   "matched_label": "Danger Danger",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
-     "n": 4,
-     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Paddy Bush"
-   ],
-   "matched_label": "Kate Bush",
-   "how": "link",
-   "dates": [
-    "1999"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
-     "n": 4,
-     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=43011424",
+     "n": 311,
+     "sentence": "[[파일:190601 Jin Wembley Stadium Day 1 Ay-Oh Chant.webm|섬네일|2019년 6월 1일 웸블리 스타디움에서 퀸 프레디 머큐리의 \"에오\" 구호를 선보이는 진|upright=1.15|alt=BTS' Jin speaks into a microphone held over his head, pointing. Suga and Jungkook watch him.]] 방탄소년단은 서태지와 아이들, 퀸, 나스, 에미넴, 드레이크, 포스트 말론, 찰리 푸스, 데인저 등을 통해 음악적 영감을 얻었다.",
      "status": "settled"
     }
    ]

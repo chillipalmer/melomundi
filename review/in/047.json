@@ -1,32 +1,30 @@
 {
- "key": "Q17305712|link|related|wd:Q108489502",
- "musician": "Burna Boy",
- "musician_qid": "Q17305712",
+ "key": "Q334947|fact|born|wd:Q9427|",
+ "musician": "Ali Farka Touré",
+ "musician_qid": "Q334947",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q108489502",
-  "reason": "Claude's stage check: database check: The sentence reports only rumours of a relationship, not a spouse or partner.",
+  "role": "born",
+  "place": "wd:Q9427",
+  "reason": "Claude's stage check: database check: The sentence gives Timbuktu Region, but the item is the city of Timbuktu.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q108489502",
+ "matched_to": "Q9427",
  "facts": [
   {
-   "role": "family",
+   "role": "born",
    "names_as_read": [
-    "Chloe Bailey"
+    "Timbuktu"
    ],
-   "matched_label": "Chloe Bailey",
+   "matched_label": "Timbuktu",
    "how": "link",
-   "dates": [
-    "7 February 2025"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393173981",
-     "n": 124,
-     "sentence": "In December 2024, rumours about Burna Boy’s relationship with American R&B singer Chloe Bailey surfaced after she spent time with him during Lagos' Detty December celebrations.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389715389",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Timbuktu Region, Mali",
      "status": "settled"
     }
    ]

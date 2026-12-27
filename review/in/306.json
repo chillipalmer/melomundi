@@ -1,30 +1,30 @@
 {
- "key": "Q128799|fact|lived|wd:Q41211|",
- "musician": "Ricky Martin",
- "musician_qid": "Q128799",
+ "key": "Q625786|link|teacher_of|wd:Q11522545",
+ "musician": "Hwang Byungki",
+ "musician_qid": "Q625786",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q41211",
-  "reason": "Claude's stage check: database check: The sentence says only that he returned to Puerto Rico and never names San Juan.",
+  "type": "teacher_of",
+  "artist": "wd:Q11522545",
+  "reason": "Claude's stage check: database check: The student meant is a gayageum lecturer at Sookmyung, not the Go player Lee Yongshin.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q41211",
+ "matched_to": "Q11522545",
  "facts": [
   {
-   "role": "lived",
+   "role": "teacher_of",
    "names_as_read": [
-    "Puerto Rico"
+    "이영신"
    ],
-   "matched_label": "San Juan",
-   "how": "correction",
+   "matched_label": "Lee Yongshin",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894803",
-     "n": 54,
-     "sentence": "Martin returned to Puerto Rico to \"get a break from the pressures of the group, the promotional tours, and the constant stress of work.\" He graduated from high school, and 13 days after turning 18, he moved to New York City to celebrate his financial independence; since he was a minor during his time with Menudo, Martin was not allowed to access his own bank accounts.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42857699",
+     "n": 8,
+     "sentence": "1974년부터 2001년까지 이화여자대학교 음악대학 한국음악과 교수로 활동하면서 배출한 제자로 동국대학교 교수 윤소희, 단국대학교 교수 서원숙, 숙명여대 교수 김일륜, 이화여대 교수 곽은아, 서울대학교 교수 이지영, 서울대학교 강사 지애리, 목원대학교 겸임교수 이정자, 이화여대 강사 조윤정, 정순희, 대구예술대학 강사 이미경, 숙명여대 강사 이영신, 수원여대 강사 박지영 등이 있다.",
      "status": "settled"
     }
    ]

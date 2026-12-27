@@ -1,77 +1,30 @@
 {
- "key": "Q317677|link|played_with|wd:Q4030",
- "musician": "Abdullah Ibrahim",
- "musician_qid": "Q317677",
+ "key": "Q713461|fact|performed|wd:Q5508375|",
+ "musician": "A-Mei",
+ "musician_qid": "Q713461",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4030",
-  "reason": "Claude's stage check: database check: He substituted for Ellington and led his orchestra, so he did not play with Ellington himself.",
+  "role": "performed",
+  "place": "wd:Q5508375",
+  "reason": "Claude's stage check: database check: The concert was at Fulong, but the item is the Fulong railway station.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4030",
+ "matched_to": "Q5508375",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Duke Ellington"
+    "台北福隆"
    ],
-   "matched_label": "Duke Ellington",
-   "how": "link",
+   "matched_label": "Fulong",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391052252",
-     "n": 3,
-     "sentence": "Within jazz, his music particularly reflects the influence of Thelonious Monk and Duke Ellington.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391052252",
-     "n": 43,
-     "sentence": "Ibrahim worked as a solo performer, typically in unbroken concerts which echoed the unstoppable impetus of the old marabi performers, classical impressionists and snatches of his musical idols – Duke Ellington, Thelonious Monk and Fats Waller.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Duke Ellington"
-   ],
-   "matched_label": "Duke Ellington",
-   "how": "searched",
-   "dates": [
-    "July 2023"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391052252",
-     "n": 55,
-     "sentence": "Reviewing Ibrahim's July 2023 appearance with bassist Noah Jackson and flautist Cleave Guyton at the Barbican Centre in London, Kevin Le Gendre wrote: \"Ibrahim's enduring love of the founding fathers of modern jazz is made clear from the outset as the trio starts with rhapsodic versions of two timeless anthems, Ellington's \"In A Sentimental Mood\" and Coltrane's \"Giant Steps\", while later on we are treated to a spirited take (on) Monk's 'Skippy'.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Duke Ellington Orchestra"
-   ],
-   "matched_label": "Duke Ellington",
-   "how": "searched",
-   "dates": [
-    "1966"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391052252",
-     "n": 19,
-     "sentence": "Ibrahim and Benjamin married and moved to New York in 1965 and that year Ibrahim played at the Newport Jazz Festival, followed by a first tour through the United States; in 1966, he substituted for Duke Ellington on five dates, leading the Duke Ellington Orchestra.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
+     "n": 135,
+     "sentence": "《勇敢》專輯銷售創下佳績，唱片公司斥資千萬，分別在台東海濱公園、高雄西子灣與台北福隆舉辦三場「就是我想你」夏日演唱會。",
      "status": "settled"
     }
    ]

@@ -1,52 +1,40 @@
 {
- "key": "Q2216546|link|played_with|wd:Q2762597",
- "musician": "Régis Gizavo",
- "musician_qid": "Q2216546",
+ "key": "Q11383779|link|played_with|wd:Q11243722",
+ "musician": "Hiroshi Sato",
+ "musician_qid": "Q11383779",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q2762597",
-  "reason": "Claude's stage check: database check: The sentence means the person Dama Mahaleo, but the match is the band Mahaleo.",
+  "artist": "wd:Q11243722",
+  "reason": "Claude's stage check: database check: The sentences name the singer Hiroko Shigezumi, but the item is the group SMOOTH ACE.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2762597",
+ "matched_to": "Q11243722",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Dama Mahaleo"
-   ],
-   "matched_label": "Mahaleo",
-   "how": "link",
-   "dates": [
-    "2009"
-   ],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241077569",
-     "n": 49,
-     "sentence": "En 2009, il enregistre à Antananarivo le disque Madagascar All Stars avec Marius Fenoamby, Erick Manana, Justin Vali, Dama Mahaleo et Olombelo Ricky.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Dama Mahaleo"
+    "重住ひろこ"
    ],
-   "matched_label": "Mahaleo",
-   "how": "link",
+   "matched_label": "SMOOTH ACE",
+   "how": "searched",
    "dates": [
-    "2009"
+    "2000年1月23日",
+    "2000年5月30日"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241077569",
-     "n": 49,
-     "sentence": "En 2009, il enregistre à Antananarivo le disque Madagascar All Stars avec Marius Fenoamby, Erick Manana, Justin Vali, Dama Mahaleo et Olombelo Ricky.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111055251",
+     "n": 191,
+     "sentence": "メンバーは、佐藤博、鳥山雄司、青山純、伊藤広規、ペッカー、重住ひろこ。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111055251",
+     "n": 192,
+     "sentence": "5月30日の″青山CAY″メンバーは、佐藤博、村上秀一、松原秀樹、松原正樹、佐々木久美、重住ひろこ。",
      "status": "settled"
     }
    ]

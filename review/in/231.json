@@ -1,32 +1,60 @@
 {
- "key": "Q485116|link|has_member|wd:Q2255817",
- "musician": "Mayhem",
- "musician_qid": "Q485116",
+ "key": "Q464650|link|collaborated|wd:Q708923",
+ "musician": "Faye Wong",
+ "musician_qid": "Q464650",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q2255817",
-  "reason": "Claude's stage check: database check: The sentence calls Ruch an additional session musician for the album, not a member.",
+  "type": "collaborated",
+  "artist": "wd:Q708923",
+  "reason": "Claude's stage check: database check: The sentence states only a live duet at a TV gala, which is played_with, not collaborated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2255817",
+ "matched_to": "Q708923",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Snorre W. Ruch"
+    "Na Ying"
    ],
-   "matched_label": "Snorre Westvold Ruch",
-   "how": "correction",
+   "matched_label": "Na Ying",
+   "how": "link",
    "dates": [
-    "1992"
+    "1998"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392874138",
-     "n": 66,
-     "sentence": "In late 1992, recording for Mayhem's upcoming album resumed, leading Aarseth to enlist three additional session musicians: Burzum's Varg Vikernes (stage name \"Count Grishnackh\"), Thorns' Snorre W. Ruch (\"Blackthorn\"), who handled bass guitar and rhythm guitar respectively, and vocalist Attila Csihar, of the Hungarian black metal band Tormentor.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393421108",
+     "n": 106,
+     "sentence": "In 1997, singer Na Ying signed with EMI and struck a lasting friendship with Wong. Na had been a regular at the annual CCTV New Year's Gala, the most-watched TV show in mainland China and the world, and she invited Wong to do a duet with her on the upcoming show in 1998.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Na Ying"
+   ],
+   "matched_label": "Na Ying",
+   "how": "link",
+   "dates": [
+    "1998",
+    "15 February 2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393421108",
+     "n": 106,
+     "sentence": "In 1997, singer Na Ying signed with EMI and struck a lasting friendship with Wong. Na had been a regular at the annual CCTV New Year's Gala, the most-watched TV show in mainland China and the world, and she invited Wong to do a duet with her on the upcoming show in 1998.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393421108",
+     "n": 202,
+     "sentence": "On 15 February 2018, Wong and Na Ying reunited after their \"Let's Meet in 1998\" to perform the song “Years” (歲月) at the 2018 CCTV Spring Festival Gala.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,52 @@
 {
- "key": "Q2575113|fact|born|wd:Q974|",
- "musician": "Remmy Ongala",
- "musician_qid": "Q2575113",
+ "key": "Q2246954|link|collaborated|wd:Q96657898",
+ "musician": "Hồ Ngọc Hà",
+ "musician_qid": "Q2246954",
  "mark": {
-  "role": "born",
-  "place": "wd:Q974",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Kindu, and the fact says only the country.",
+  "type": "collaborated",
+  "artist": "wd:Q96657898",
+  "reason": "Claude's stage check: database check: The sentence means the rapper who wrote and performed the rap in a Vietnamese song, not the South Korean producer R.Tee.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q974",
+ "matched_to": "Q96657898",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Democratic Republic of the Congo"
+    "R.Tee"
    ],
-   "matched_label": "Democratic Republic of the Congo",
-   "how": "link",
+   "matched_label": "R.Tee",
+   "how": "searched",
    "dates": [
-    "10 February 1947"
+    "2019"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1366518046",
-     "n": 1,
-     "sentence": "Ongala was born in Kindu, in what was the Belgian Congo at the time, and now is the Democratic Republic of the Congo.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
+     "n": 178,
+     "sentence": "Phần rap được R.Tee viết lời và thể hiện.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "R.Tee"
+   ],
+   "matched_label": "R.Tee",
+   "how": "searched",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
+     "n": 178,
+     "sentence": "Phần rap được R.Tee viết lời và thể hiện.",
      "status": "settled"
     }
    ]

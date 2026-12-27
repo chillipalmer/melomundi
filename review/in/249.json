@@ -1,32 +1,30 @@
 {
- "key": "Q20088941|fact|born|wd:Q405670|",
- "musician": "Nana Ampadu",
- "musician_qid": "Q20088941",
+ "key": "Q3694931|fact|studied|wd:Q5204344|",
+ "musician": "Gurdas Maan",
+ "musician_qid": "Q3694931",
  "mark": {
-  "role": "born",
-  "place": "wd:Q405670",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Obo Kwahu, so Eastern Region alone is less specific.",
+  "role": "studied",
+  "place": "wd:Q5204344",
+  "reason": "Claude's stage check: database check: The sentence means DAV College in Malout, not the one in Chandigarh.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q405670",
+ "matched_to": "Q5204344",
  "facts": [
   {
-   "role": "born",
+   "role": "studied",
    "names_as_read": [
-    "Eastern Region"
+    "DAV college"
    ],
-   "matched_label": "Eastern Region",
-   "how": "link",
-   "dates": [
-    "31 March 1945"
-   ],
+   "matched_label": "DAV College, Chandigarh",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1346922272",
-     "n": 17,
-     "sentence": "Ampadu was born at Obo Kwahu in the Eastern Region of Ghana on 31 March 1945.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393210203",
+     "n": 6,
+     "sentence": "He did his initial schooling from Giddarbaha and completed his graduation from DAV college, Malout.",
      "status": "settled"
     }
    ]

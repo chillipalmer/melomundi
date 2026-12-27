@@ -1,48 +1,32 @@
 {
- "key": "Q271036|link|played_with|wd:Q1264533",
- "musician": "Lura",
- "musician_qid": "Q271036",
+ "key": "Q1195268|fact|performed|wd:Q10938355|",
+ "musician": "Dreams Come True",
+ "musician_qid": "Q1195268",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1264533",
-  "reason": "Claude's stage check: database check: Juka is the male singer who asked Lura for a duet, not the Japanese singer Shaura.",
+  "role": "performed",
+  "place": "wd:Q10938355",
+  "reason": "Claude's stage check: database check: The stage was in the square in front of the hall, not in the hall itself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1264533",
+ "matched_to": "Q10938355",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Juka"
+    "大阪市中央公会堂"
    ],
-   "matched_label": "Shaura",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Osaka City Central Public Hall",
+   "how": "link",
+   "dates": [
+    "12月14日"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72450553",
-     "n": 11,
-     "sentence": "“Eu tinha dezassete anos e era suposto eu fazer apenas coros mas, no final, Juka pediu-me para cantar um dueto com ele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Juka"
-   ],
-   "matched_label": "Shaura",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72450553",
-     "n": 11,
-     "sentence": "“Eu tinha dezassete anos e era suposto eu fazer apenas coros mas, no final, Juka pediu-me para cantar um dueto com ele.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 988,
+     "sentence": "* 12月14日：中之島にぎわいの森×DREAMS COME TRUE WINTER FANTASIA 2013 〜大阪LOVER〜(大阪市中央公会堂前広場 特設ステージ)",
      "status": "settled"
     }
    ]

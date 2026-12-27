@@ -1,32 +1,30 @@
 {
- "key": "Q128799|fact|performed|wd:Q41211|",
- "musician": "Ricky Martin",
- "musician_qid": "Q128799",
+ "key": "Q625786|link|teacher_of|wd:Q16082531",
+ "musician": "Hwang Byungki",
+ "musician_qid": "Q625786",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q41211",
-  "reason": "Claude's stage check: database check: The sentence says only Puerto Rico and never names San Juan.",
+  "type": "teacher_of",
+  "artist": "wd:Q16082531",
+  "reason": "Claude's stage check: database check: The item is an actress, not the Seowon University professor he taught.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q41211",
+ "matched_to": "Q16082531",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Puerto Rico"
+    "박현숙"
    ],
-   "matched_label": "San Juan",
-   "how": "correction",
-   "dates": [
-    "2007"
-   ],
+   "matched_label": "Park Hyun-sook",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894803",
-     "n": 178,
-     "sentence": "The concerts in Puerto Rico were compiled into his second live album Ricky Martin... Live Black & White Tour (2007).",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42857699",
+     "n": 9,
+     "sentence": "이화여대 재직시 개인적으로 지도한 제자로는 인간문화재 양승희, 이화여대 교수 문재숙, 서원대학교 교수 박현숙, 추계예술대학 교수 이효분, 전남대학교 교수 성애순 등이 있다.",
      "status": "settled"
     }
    ]

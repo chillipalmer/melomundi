@@ -1,31 +1,30 @@
 {
- "key": "Q891919|fact|performed|wd:Q320049|",
- "musician": "Bombino",
- "musician_qid": "Q891919",
+ "key": "Q12605726|link|student_of|wd:Q12617313",
+ "musician": "Ahn Sook-sun",
+ "musician_qid": "Q12605726",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q320049",
-  "reason": "Claude's stage check: database check: The sentence says a concert was organized at the Grand Mosque but not that Bombino performed.",
+  "type": "student_of",
+  "artist": "wd:Q12617313",
+  "reason": "Claude's stage check: database check: The item is a politician, not the pansori teacher Joo Kwang-deok.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q320049",
+ "matched_to": "Q12617313",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Grand Mosque",
-    "Agadez"
+    "주광덕"
    ],
-   "matched_label": "Agadez",
-   "how": "link",
+   "matched_label": "Joo Kwang-deok",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352592511",
-     "n": 22,
-     "sentence": "To celebrate the end of the conflict, a large concert was organized at the base of the Grand Mosque in Agadez, having received the blessing of the Sultan.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=41509249",
+     "n": 10,
+     "sentence": "9살 때 이모인 강순영의 주선으로 주광덕 문하에서 소리를 배우기 시작한 이후, 10대 때는 외당숙인 강도근에게서 판소리 다섯 바탕의 토막소리들을 두루 배웠다.",
      "status": "settled"
     }
    ]

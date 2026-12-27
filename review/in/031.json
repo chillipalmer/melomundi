@@ -1,40 +1,32 @@
 {
- "key": "Q4853750|fact|born|wd:Q495547|",
- "musician": "Bana",
- "musician_qid": "Q4853750",
+ "key": "Q569049|fact|performed|wd:Q1674179|",
+ "musician": "Ahlam",
+ "musician_qid": "Q569049",
  "mark": {
-  "role": "born",
-  "place": "wd:Q495547",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, Morguin Street in Mindelo.",
+  "role": "performed",
+  "place": "wd:Q1674179",
+  "reason": "Claude's stage check: database check: The Saudi National Day concert was at the King Fahd Cultural Centre in Saudi Arabia, not the Islamic centre in Argentina.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q495547",
+ "matched_to": "Q1674179",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Mindelo"
+    "مركز الملك فهد الثقافي"
    ],
-   "matched_label": "Mindelo",
-   "how": "link",
+   "matched_label": "King Fahd Islamic Cultural Center",
+   "how": "searched",
    "dates": [
-    "5 March 1932",
-    "5 de março de 1932"
+    "24 سبتمبر 2019"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380736144",
-     "n": 1,
-     "sentence": "He was born in Morguin Street, Mindelo on 5 March 1932, some sources said he was born on 11 March.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=67980263",
-     "n": 0,
-     "sentence": "Adriano Gonçalves, mais conhecido por Bana (Nossa Senhora da Luz, Mindelo, Cabo Verde, 5 de março de 1932 – Loures, 13 de julho de 2013), foi um intérprete, cantor e baladeiro Cabo Verdiano.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
+     "n": 178,
+     "sentence": "* : حفل اليوم الوطني السعودي 89 24 سبتمبر 2019 بمركز الملك فهد الثقافي.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,41 @@
 {
- "key": "Q382570|fact|performed|wd:Q17|",
- "musician": "Jaime Roos",
- "musician_qid": "Q382570",
+ "key": "Q2155411|fact|active|wd:Q7603582|",
+ "musician": "Bilegiin Damdinsüren",
+ "musician_qid": "Q2155411",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q17",
-  "reason": "Claude's stage check: database check: The sentence gives one show at the start of a World Cup held in Korea and Japan and does not say it was in Japan.",
+  "role": "active",
+  "place": "wd:Q7603582",
+  "reason": "Claude's stage check: database check: The item is the State Theatre in Sydney, not the State Central Theatre in Mongolia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q17",
+ "matched_to": "Q7603582",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Japón"
+    "Улсын Төв Театр",
+    "Улсын төв театр"
    ],
-   "matched_label": "Japan",
+   "matched_label": "State Theatre",
    "how": "searched",
    "dates": [
-    "mayo de 2002"
+    "1935",
+    "1941-1954"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176298531",
-     "n": 39,
-     "sentence": "En mayo de 2002, viaja al Mundial de Fútbol en Corea y Japón con todo su conjunto, como embajador musical del equipo fútbol Uruguay, dando un show en el inicio del mismo.",
+     "lang": "mn",
+     "url": "https://mn.wikipedia.org/w/index.php?oldid=855843",
+     "n": 11,
+     "sentence": "* 1935 оноос Улсын Төв Театрт хөгжимчин",
+     "status": "settled"
+    },
+    {
+     "lang": "mn",
+     "url": "https://mn.wikipedia.org/w/index.php?oldid=855843",
+     "n": 12,
+     "sentence": "* 1941-1954 онд Улсын төв театрт хөгжмийн удирдаач",
      "status": "settled"
     }
    ]

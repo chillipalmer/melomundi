@@ -1,68 +1,30 @@
 {
- "key": "Q229606|link|collaborated|wd:Q915915",
- "musician": "Anna Vissi",
- "musician_qid": "Q229606",
+ "key": "Q3548114|link|performed_work_by|wd:Q11007652",
+ "musician": "Abdul Majeed Abdullah",
+ "musician_qid": "Q3548114",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q915915",
-  "reason": "Claude's stage check: database check: The song features the lead singer of Goin' Through, not the band.",
+  "type": "performed_work_by",
+  "artist": "wd:Q11007652",
+  "reason": "Claude's stage check: database check: Sherifa Fadel is a singer whose songs he sang; the sentence does not say she wrote them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q915915",
+ "matched_to": "Q11007652",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Goin' Through"
+    "شريفة فاضل"
    ],
-   "matched_label": "Goin’ Through",
-   "how": "same name",
-   "dates": [
-    "2005"
-   ],
+   "matched_label": "Sherifa Fadel",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
-     "n": 147,
-     "sentence": "In the album, there is a song featuring the lead singer of the Greek hip-hop band Goin' Through called \"Erota I Polemo\" (\"Love or War\").",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Goin’ Through",
-    "Goin' Through"
-   ],
-   "matched_label": "Goin’ Through",
-   "how": "searched",
-   "dates": [
-    "24 November 2005",
-    "2006"
-   ],
-   "sentences": [
-    {
-     "lang": "el",
-     "url": "https://el.wikipedia.org/w/index.php?oldid=11970354",
-     "n": 156,
-     "sentence": "Επιπλέον, εμφανίστηκε στον Βοτανικό με τους Goin’ Through, Δημήτρη Κοργιαλά και Δέσποινα Ολυμπίου.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
-     "n": 148,
-     "sentence": "On 24 November 2005, Vissi started performances at \"Votanikos\" club in Athens, Greece with Goin' Through, Dimitris Korgialas and Despina Olympiou, which lasted until March 2006.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388043577",
-     "n": 176,
-     "sentence": "In the fall of 2006, she embarked on a Greek mini-tour, performing around Greece in sold-out concerts, as well as Cyprus with Goin' Through.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78189937",
+     "n": 1,
+     "sentence": "كانت البداية حين اكتشف أستاذه إبراهيم سلطان موهبتهُ في الموسيقى والنشاط المسرحي، فذهب معهُ إلى الإذاعة بجدة وغنى فيها لأول مرة في حياتهِ عدة أغانٍ منها لعبدالحليم حافظ وشريفة فاضل، وكان يغني لأصدقائه أغاني طلال مداح وعبد الحليم حافظ.",
      "status": "settled"
     }
    ]

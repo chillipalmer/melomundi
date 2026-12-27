@@ -1,52 +1,37 @@
 {
- "key": "Q2216546|link|collaborated|wd:Q2762597",
- "musician": "Régis Gizavo",
- "musician_qid": "Q2216546",
+ "key": "Q2246954|fact|lived|wd:Q135140990|",
+ "musician": "Hồ Ngọc Hà",
+ "musician_qid": "Q2246954",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2762597",
-  "reason": "Claude's stage check: database check: The sentence means the singer Dama Mahaleo, but the item is the band Mahaleo.",
+  "role": "lived",
+  "place": "wd:Q135140990",
+  "reason": "Claude's stage check: database check: The sentence means Quảng Bình province, but the item is a commune in Thanh Hóa.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2762597",
+ "matched_to": "Q135140990",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Dama Mahaleo"
+    "Quảng Bình"
    ],
-   "matched_label": "Mahaleo",
-   "how": "link",
-   "dates": [
-    "2009"
-   ],
+   "matched_label": "Quảng Bình",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241077569",
-     "n": 49,
-     "sentence": "En 2009, il enregistre à Antananarivo le disque Madagascar All Stars avec Marius Fenoamby, Erick Manana, Justin Vali, Dama Mahaleo et Olombelo Ricky.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392014065",
+     "n": 6,
+     "sentence": "She later moved to Quảng Bình province with her parents, who worked in banking.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Dama Mahaleo"
-   ],
-   "matched_label": "Mahaleo",
-   "how": "link",
-   "dates": [
-    "2009"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241077569",
-     "n": 49,
-     "sentence": "En 2009, il enregistre à Antananarivo le disque Madagascar All Stars avec Marius Fenoamby, Erick Manana, Justin Vali, Dama Mahaleo et Olombelo Ricky.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
+     "n": 8,
+     "sentence": "Hồ Ngọc Hà sinh ra tại phường An Cựu, tỉnh Bình Trị Thiên cũ (nay là thành phố Huế), nhưng lên 8 tuổi thì theo cha mẹ về quê Quảng Bình (nay là Quảng Trị) sinh sống.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q16730967|fact|lived|wd:Q3761|",
- "musician": "Kojo Antwi",
- "musician_qid": "Q16730967",
+ "key": "Q464887|link|student_of|wd:Q7285677",
+ "musician": "D. K. Pattammal",
+ "musician_qid": "Q464887",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3761",
-  "reason": "Claude's stage check: database check: The sentence says he grew up in Darkuman, so Accra is less specific than stated.",
+  "type": "student_of",
+  "artist": "wd:Q7285677",
+  "reason": "Claude's stage check: database check: The item is an Indian writer (1930-1965), not the musician daughter of Veena Dhanammal.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3761",
+ "matched_to": "Q7285677",
  "facts": [
   {
-   "role": "lived",
+   "role": "student_of",
    "names_as_read": [
-    "Accra"
+    "Rajalakshmi"
    ],
-   "matched_label": "Accra",
-   "how": "link",
+   "matched_label": "Rajalakshmi",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1349036413",
-     "n": 1,
-     "sentence": "Born with the name Julius Kojo Antwi into a family of 13 siblings, he grew up in Darkuman, a suburb of Accra, Ghana.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387996795",
+     "n": 13,
+     "sentence": "She later learnt music from her mother, some disciples of C Subramanya Pillai (popularly known as Naina Pillai), as well as Rajalakshmi, daughter of Veena Dhanammal.",
      "status": "settled"
     }
    ]

@@ -1,41 +1,30 @@
 {
- "key": "Q1355682|fact|born|wd:Q492528|",
- "musician": "Eugénio Tavares",
- "musician_qid": "Q1355682",
+ "key": "Q562440|link|student_of|wd:Q4665754",
+ "musician": "Aziz Mian",
+ "musician_qid": "Q562440",
  "mark": {
-  "role": "born",
-  "place": "wd:Q492528",
-  "reason": "Claude's stage check: database check: The Portuguese sentence gives the town Vila Nova Sintra as the birthplace, but the fact says only the island.",
+  "type": "student_of",
+  "artist": "wd:Q4665754",
+  "reason": "Claude's stage check: database check: The matched item is most likely the Kirana gharana singer who died in 1949, a namesake too early to be Aziz Mian's harmonium teacher.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q492528",
+ "matched_to": "Q4665754",
  "facts": [
   {
-   "role": "born",
+   "role": "student_of",
    "names_as_read": [
-    "Brava",
-    "Ilha Brava"
+    "Ustad Abdul Wahid Khan"
    ],
-   "matched_label": "Brava",
-   "how": "link",
-   "dates": [
-    "18 October 1867",
-    "18 de outubro de 1867"
-   ],
+   "matched_label": "Abdul Wahid Khan",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1358186211",
-     "n": 0,
-     "sentence": "Eugénio de Paula Tavares (born 18 October 1867 in the island of Brava; died 1 June 1930 in Vila Nova Sintra) was a Cape Verdean poet.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=55393640",
-     "n": 0,
-     "sentence": "Eugénio de Paula Tavares (Vila Nova Sintra, Ilha Brava, 18 de outubro de 1867 — Vila Nova Sintra, 1 de junho de 1930), foi um jornalista, escritor e poeta cabo-verdiano.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393425018",
+     "n": 18,
+     "sentence": "He trained in harmonium and vocal techniques under Ustad Abdul Wahid Khan and attended the Data Ganj Baksh School for sixteen years.",
      "status": "settled"
     }
    ]

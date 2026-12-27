@@ -1,39 +1,30 @@
 {
- "key": "Q247386|fact|born|wd:Q1026670|",
- "musician": "Hermínia Silva",
- "musician_qid": "Q247386",
+ "key": "Q48699173|link|influenced_by|wd:Q396",
+ "musician": "Ben&Ben",
+ "musician_qid": "Q48699173",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1026670",
-  "reason": "Claude's stage check: database check: She was born in Socorro, at the Hospital de São José, and Coração de Jesus is where she died.",
+  "type": "influenced_by",
+  "artist": "wd:Q396",
+  "reason": "Claude's stage check: database check: The influence cited is producer Steve Lillywhite's work and mixing, not U2's own music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1026670",
+ "matched_to": "Q396",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced_by",
    "names_as_read": [
-    "Lisboa"
+    "U2"
    ],
-   "matched_label": "Coração de Jesus",
-   "how": "correction",
-   "dates": [
-    "23 de outubro de 1907"
-   ],
+   "matched_label": "U2",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73280646",
-     "n": 0,
-     "sentence": "Hermínia Silva Leite Guerreiro (Lisboa, Socorro, Hospital de São José, 23 de outubro de 1907 — Lisboa, Coração de Jesus, 13 de junho de 1993) foi uma fadista de renome e atriz portuguesa.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73280646",
-     "n": 1,
-     "sentence": "Hermínia Silva nasceu no Hospital de São José, em Lisboa, a 23 de outubro de 1907, sendo filha de pai incógnito e de Josefina Augusta, natural de Samora Correia e viúva há cinco anos de Manuel Joaquim Lopes Ramos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
+     "n": 83,
+     "sentence": "During production of Limasawa Street, the band cited influences from producer Steve Lillywhite's work with U2 and Dave Matthews Band, having collaborated with him on the album's title track and impressed by his \"signature way of [audio] mixing\" and creative treatment.",
      "status": "settled"
     }
    ]

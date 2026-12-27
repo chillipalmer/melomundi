@@ -1,32 +1,32 @@
 {
- "key": "Q273080|link|played_with|wd:Q98639301",
- "musician": "Patsy Cline",
- "musician_qid": "Q273080",
+ "key": "Q705221|fact|recorded|wd:Q824009|",
+ "musician": "Haruomi Hosono",
+ "musician_qid": "Q705221",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q98639301",
-  "reason": "Claude's stage check: database check: They were only on the same bill, which is not playing together.",
+  "role": "recorded",
+  "place": "wd:Q824009",
+  "reason": "Claude's stage check: database check: The sentence names the more specific America-mura (アメリカ村) in Sayama, not just the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q98639301",
+ "matched_to": "Q824009",
  "facts": [
   {
-   "role": "played_with",
+   "role": "recorded",
    "names_as_read": [
-    "Clinch Mountain Boys"
+    "狭山市"
    ],
-   "matched_label": "The Clinch Mountain Boys",
-   "how": "correction",
+   "matched_label": "Sayama",
+   "how": "link",
    "dates": [
-    "March 3, 1963"
+    "1973年"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387921282",
-     "n": 324,
-     "sentence": "Also performing in the show were George Jones, George Riddle and The Jones Boys, Billy Walker, Dottie West, Wilma Lee and Stoney Cooper, George McCormick, the Clinch Mountain Boys, Cowboy Copas, and Hawkshaw Hawkins.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112163044",
+     "n": 21,
+     "sentence": "自身のソロ・アルバムでは、1stアルバム『HOSONO HOUSE』（1973年）は、当時埼玉県狭山市のアメリカ村にあった自宅で録音を行う。",
      "status": "settled"
     }
    ]

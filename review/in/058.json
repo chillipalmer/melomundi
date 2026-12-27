@@ -1,32 +1,66 @@
 {
- "key": "Q2605806|fact|died|wd:Q30|",
- "musician": "Chabuca Granda",
- "musician_qid": "Q2605806",
+ "key": "Q5211857|link|collaborated|wd:Q7798637",
+ "musician": "Đàm Vĩnh Hưng",
+ "musician_qid": "Q5211857",
  "mark": {
-  "role": "died",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence says she died in Fort Lauderdale, so United States alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q7798637",
+  "reason": "Claude's stage check: database check: The sentence only gives a song and album title and never mentions Thu Minh.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q30",
+ "matched_to": "Q7798637",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "United States"
+    "Thu Minh"
    ],
-   "matched_label": "United States",
+   "matched_label": "Thu Minh",
    "how": "searched",
    "dates": [
-    "1983"
+    "2012"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390727753",
-     "n": 21,
-     "sentence": "She died of heart problems in a clinic in Fort Lauderdale, in the United States, in 1983.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368352930",
+     "n": 221,
+     "sentence": "* Qua Cơn Mê – Dạ Khúc Cho Tình Nhân 2 (2008)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Thu Minh"
+   ],
+   "matched_label": "Thu Minh",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368352930",
+     "n": 221,
+     "sentence": "* Qua Cơn Mê – Dạ Khúc Cho Tình Nhân 2 (2008)",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 67,
+     "sentence": "HCM với sự góp mặt của các ca sĩ Lệ Quyên, Cẩm Ly, Thu Minh, Dương Triệu Vũ, NSƯT Kim Xuân, NSƯT Tú Trinh, Opera Ngọc Huyền, Hương Thảo.",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 68,
+     "sentence": "Ngày 28 tháng 7 năm 2012, Đàm Vĩnh Hưng trình diễn liveshow Số phận tại Trung tâm Hội nghị Quốc gia với sự góp mặt của các ca sĩ Cẩm Ly, Thu Minh, Mỹ Dung, Dương Triệu Vũ, NSƯT Kim Xuân, NSƯT Tú Trinh, Opera Ngọc Huyền, Hương Thảo.",
      "status": "settled"
     }
    ]

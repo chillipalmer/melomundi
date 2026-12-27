@@ -1,30 +1,32 @@
 {
- "key": "Q1963378|fact|performed|wd:Q30|",
- "musician": "Nadka Karadjova",
- "musician_qid": "Q1963378",
+ "key": "Q9283969|fact|performed|wd:Q1647779|",
+ "musician": "Gulnur Satylganova",
+ "musician_qid": "Q9283969",
  "mark": {
   "role": "performed",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence lists America beside Europe and Asia, so it means the continent, not the United States.",
+  "place": "wd:Q1647779",
+  "reason": "Claude's stage check: database check: The sentence only says a concert was organised in Toktogul and does not say she performed in it.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q30",
+ "matched_to": "Q1647779",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "United States"
+    "Токтогул"
    ],
-   "matched_label": "United States",
+   "matched_label": "Toktogul",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1986"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375377146",
-     "n": 3,
-     "sentence": "She remained a soloist with the ensemble for 40 years, performing across Europe, Asia, and America.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=153376864",
+     "n": 26,
+     "sentence": "В 1986 году в Токтогуле был организован концерт «Ыр кесе».",
      "status": "settled"
     }
    ]

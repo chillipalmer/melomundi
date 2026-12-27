@@ -1,30 +1,32 @@
 {
- "key": "Q6864700|link|played_with|wd:Q252931",
- "musician": "Mingas",
- "musician_qid": "Q6864700",
+ "key": "Q20153|fact|performed|wd:Q486694|",
+ "musician": "Girls' Generation",
+ "musician_qid": "Q20153",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q252931",
-  "reason": "Claude's stage check: database check: The sentence means João Domingos, a bandleader of the 1970s, not the Portuguese composer who died in 1842.",
+  "role": "performed",
+  "place": "wd:Q486694",
+  "reason": "Claude's stage check: database check: The sentence names the Gymnastics Arena in Olympic Park, so the park alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q252931",
+ "matched_to": "Q486694",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "João Domingos"
+    "서울 올림픽공원 체조경기장"
    ],
-   "matched_label": "João Domingos Bomtempo",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Olympic Park",
+   "how": "link",
+   "dates": [
+    "2013년 6월 8일"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380402875",
-     "n": 8,
-     "sentence": "By the 70's the country was on the fight for independence, Mingas grew as a singer performing now additional in places like 'Buzios' and 'Zambi' and singing together with popular bands like 'Hokolókwe', 'Africa Power' and João Domingos' band.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42927795",
+     "n": 109,
+     "sentence": "2013년 6월 8일 서울 올림픽공원 체조경기장에서 첫 월드 투어인 Girls' Generation World Tour - Girls & Peace를 시작했다.",
      "status": "settled"
     }
    ]

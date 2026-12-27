@@ -1,30 +1,30 @@
 {
- "key": "Q96945267|fact|performed|wd:Q555398|",
- "musician": "Wally Seck",
- "musician_qid": "Q96945267",
+ "key": "Q471542|fact|lived|wd:Q257622|",
+ "musician": "Kishore Kumar",
+ "musician_qid": "Q471542",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q555398",
-  "reason": "Claude's stage check: database check: The Grand Théâtre meant is the one in Dakar, not the opera house in Geneva.",
+  "role": "lived",
+  "place": "wd:Q257622",
+  "reason": "Claude's stage check: database check: The sentence lists places the funeral procession passed and names his house as Gauri Kunj, not a home in Bandra.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q555398",
+ "matched_to": "Q257622",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Grand théâtre"
+    "Bandra"
    ],
-   "matched_label": "Grand Théâtre de Genève",
+   "matched_label": "Bandra",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242468539",
-     "n": 24,
-     "sentence": "Pour pouvoir satisfaire ses nombreux fans, il commence à se produire dans des espaces ouverts comme les esplanades de Grand théâtre ou Cices qu'il transforme en marrée humaine en regroupant des dizaines de milliers de fans à l'occasion de son concert annuel d'anniversaire ou le Bal des faramareen\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392532482",
+     "n": 228,
+     "sentence": "Kumar's funeral procession was one of the largest for a non-political film personality, with an estimated total of around five-to-seven thousand people in various locations around Bombay, including his house in Gauri Kunj, Bandra, Santa Cruz, Linking Road, Khar, Dharavi and R.K. Studios in Chembur.",
      "status": "settled"
     }
    ]

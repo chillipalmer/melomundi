@@ -1,32 +1,30 @@
 {
- "key": "Q2915163|fact|born|wd:Q3624|",
- "musician": "Mahmoud Ahmed",
- "musician_qid": "Q2915163",
+ "key": "Q1279891|link|played_with|wd:Q56357688",
+ "musician": "Ebi",
+ "musician_qid": "Q1279891",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3624",
-  "reason": "Claude's stage check: database check: The sentence gives the Mercato district of Addis Ababa, and the fact says only the city.",
+  "type": "played_with",
+  "artist": "wd:Q56357688",
+  "reason": "Claude's stage check: database check: The sentence lists the singers on the song and Amir Aram is not among them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3624",
+ "matched_to": "Q56357688",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Addis Ababa"
+    "امیر آرام"
    ],
-   "matched_label": "Addis Ababa",
-   "how": "link",
-   "dates": [
-    "8 May 1941"
-   ],
+   "matched_label": "Amir Aram",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362382368",
-     "n": 2,
-     "sentence": "Born in Addis Ababa, Mercato district, Mahmoud was enthralled with the music he heard on Ethiopian radio from an early age.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
+     "n": 113,
+     "sentence": "در این ترانه غیر از صدای ابی، صدای خوانندگانی چون ستار، لیلا فروهر، اندی، فرشید امین، هلن، دلارام و یعقوب ظروفچی طنین‌انداز است.",
      "status": "settled"
     }
    ]

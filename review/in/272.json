@@ -1,30 +1,32 @@
 {
- "key": "Q217839|fact|lived|wd:Q1028058|",
- "musician": "Otis Redding",
- "musician_qid": "Q217839",
+ "key": "Q5657172|link|work_performed_by|wd:Q470898",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1028058",
-  "reason": "Claude's stage check: database check: The sentence says only a ranch in Georgia and does not name Dawson.",
+  "type": "work_performed_by",
+  "artist": "wd:Q470898",
+  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say Sonu Nigam performed a work by Sharan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1028058",
+ "matched_to": "Q470898",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Georgia"
+    "Sonu Nigam"
    ],
-   "matched_label": "Dawson",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Sonu Nigam",
+   "how": "link",
+   "dates": [
+    "2004"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390676270",
-     "n": 86,
-     "sentence": "Redding's success allowed him to buy a ranch in Georgia, which he called the \"Big O Ranch\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

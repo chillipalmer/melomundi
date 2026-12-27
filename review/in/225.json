@@ -1,32 +1,30 @@
 {
- "key": "Q1492998|fact|performed|wd:Q179387|",
- "musician": "Mashina Vremeni",
- "musician_qid": "Q1492998",
+ "key": "Q494717|link|collaborated|wd:Q484209",
+ "musician": "EXO",
+ "musician_qid": "Q494717",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q179387",
-  "reason": "Claude's stage check: database check: The sentence reports only an offer to perform in Pechora, not a performance.",
+  "type": "collaborated",
+  "artist": "wd:Q484209",
+  "reason": "Claude's stage check: database check: The sentence means a choreographer called Kim Tae Woo, but the item is the singer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q179387",
+ "matched_to": "Q484209",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Печора"
+    "Kim Tae Woo"
    ],
-   "matched_label": "Pechora",
-   "how": "correction",
-   "dates": [
-    "осень 1978"
-   ],
+   "matched_label": "Kim Tae-woo",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156670119",
-     "n": 133,
-     "sentence": "Осенью 1978 года от Ованеса Мелик-Пашаева «Машине времени» поступило предложение о выступлении в стройотряде в городе Печоре.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391449935",
+     "n": 208,
+     "sentence": "More recently, Exo collaborated with choreographer Kim Tae Woo.",
      "status": "settled"
     }
    ]

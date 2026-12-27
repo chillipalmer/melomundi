@@ -1,30 +1,30 @@
 {
- "key": "Q1775216|link|student_of|wd:Q4358038",
- "musician": "Siti binti Saad",
- "musician_qid": "Q1775216",
+ "key": "Q107067|fact|studied|wd:Q5204346|",
+ "musician": "Jagjit Singh",
+ "musician_qid": "Q107067",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4358038",
-  "reason": "Claude's stage check: database check: Her teacher Muhsin Ali is a different man from the politician al-Barwani, born in 1919.",
+  "role": "studied",
+  "place": "wd:Q5204346",
+  "reason": "Claude's stage check: database check: The sentence names no city, and the college he attended was in Jalandhar, not Kanpur.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4358038",
+ "matched_to": "Q5204346",
  "facts": [
   {
-   "role": "student_of",
+   "role": "studied",
    "names_as_read": [
-    "Muhsin Ali"
+    "डीएवी कॉलेज"
    ],
-   "matched_label": "Ali Muhsin al-Barwani",
+   "matched_label": "DAV College, Kanpur",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1488833",
-     "n": 12,
-     "sentence": "Muhsin Ali aligundua kipaji cha Siti na akaamua kumfundisha kuimba kwa kufuata vyombo vya muziki na lugha ya Kiarabu.",
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6597935",
+     "n": 14,
+     "sentence": "डीएवी कॉलेज से स्नातक की डिग्री ली और इसके बाद कुरूक्षेत्र विश्वविद्यालय से इतिहास में पोस्ट ग्रेजुएशन भी किया।",
      "status": "settled"
     }
    ]

@@ -1,70 +1,30 @@
 {
- "key": "Q47670|link|played_with|wd:Q272012",
- "musician": "Black Sabbath",
- "musician_qid": "Q47670",
+ "key": "Q195522|fact|studied|wd:Q853968|",
+ "musician": "Ahmad Zahir",
+ "musician_qid": "Q195522",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q272012",
-  "reason": "Claude's stage check: database check: Van Halen were only the opening act, and the sentence means the band rather than Eddie Van Halen.",
+  "role": "studied",
+  "place": "wd:Q853968",
+  "reason": "Claude's stage check: database check: The sentence means the country India, but the item is the historical region Hindustan.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q272012",
+ "matched_to": "Q853968",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Eddie Van Halen"
+    "هندوستان"
    ],
-   "matched_label": "Eddie Van Halen",
-   "how": "correction",
-   "dates": [
-    "1994"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
-     "n": 388,
-     "sentence": "The album just missed the Top 40 in the UK reaching number 41, and also reached 122 on the Billboard 200 in the US Cross Purposes contained the song \"Evil Eye\", which was co-written by Van Halen guitarist Eddie Van Halen, although uncredited because of record label restrictions.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced",
-   "names_as_read": [
-    "Van Halen"
-   ],
-   "matched_label": "Eddie Van Halen",
-   "how": "correction",
+   "matched_label": "Hindustan",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
-     "n": 590,
-     "sentence": "Black Sabbath have influenced many acts including Judas Priest, Iron Maiden, Diamond Head, Slayer, Metallica, Korn, Black Flag, Mayhem, Venom, Guns N' Roses, Body Count, Alice in Chains, Anthrax, Disturbed, Death, Bathory, Opeth, Pantera, Megadeth, Sepultura, the Smashing Pumpkins, Slipknot, Foo Fighters, Testament, Fear Factory, Candlemass, Godsmack, Corrosion of Conformity, and Van Halen.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Van Halen"
-   ],
-   "matched_label": "Eddie Van Halen",
-   "how": "correction",
-   "dates": [
-    "May 1978"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392581636",
-     "n": 181,
-     "sentence": "Touring in support of Never Say Die! began in May 1978 with openers Van Halen.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45056553",
+     "n": 11,
+     "sentence": "احمد ظاهر پس از گذراندن دوره دارالمعلمین راهی هندوستان شد تا در رشتهٔ آموزش و پرورش مدرک کارشناسی ارشد بگیرد.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,30 @@
 {
- "key": "Q519965|link|collaborated|wd:Q6985411",
- "musician": "Professor Jay",
- "musician_qid": "Q519965",
+ "key": "Q234598|link|influenced_by|wd:Q658182",
+ "musician": "Hikaru Utada",
+ "musician_qid": "Q234598",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6985411",
-  "reason": "Claude's stage check: database check: The featured artist is Nazizi herself, but the item is her group Necessary Noize.",
+  "type": "influenced_by",
+  "artist": "wd:Q658182",
+  "reason": "Claude's stage check: database check: The sentence only says Utada is a big fan of Sade, not that Sade influenced the music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6985411",
+ "matched_to": "Q658182",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Nazizi"
+    "シャーデー"
    ],
-   "matched_label": "Necessary Noize",
+   "matched_label": "Sade",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393015441",
-     "n": 14,
-     "sentence": "Professor Jay's songs include Nikusaidiaje (featuring Ferooz), Nimeamini (featuring Lady Jaydee), Inatosha (featuring Sugu), Vuta raha (featuring Ferooz), Border kwa border (featuring Nazizi), Heka heka za star, Interlude, J.O.S.E.P.H., Nisamehe (featuring Banana), Wapi nimakosea, Una, Hakuna Noma, Jina Langu, Bongo Dar es Salaam, Piga Makofi, Msinitenge, Kikao cha Dharura, Zali la Mentali, Nidivyo Sivyo, Mtazamo (featuring Afande Sele and Solo Thang), Hapo Sawa.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Nazizi"
-   ],
-   "matched_label": "Necessary Noize",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393015441",
-     "n": 14,
-     "sentence": "Professor Jay's songs include Nikusaidiaje (featuring Ferooz), Nimeamini (featuring Lady Jaydee), Inatosha (featuring Sugu), Vuta raha (featuring Ferooz), Border kwa border (featuring Nazizi), Heka heka za star, Interlude, J.O.S.E.P.H., Nisamehe (featuring Banana), Wapi nimakosea, Una, Hakuna Noma, Jina Langu, Bongo Dar es Salaam, Piga Makofi, Msinitenge, Kikao cha Dharura, Zali la Mentali, Nidivyo Sivyo, Mtazamo (featuring Afande Sele and Solo Thang), Hapo Sawa.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112281575",
+     "n": 367,
+     "sentence": "もう、何かもうシャーデーみたい」と言われたこと以来、シャーデーの大ファンでもある。",
      "status": "settled"
     }
    ]

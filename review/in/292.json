@@ -1,48 +1,32 @@
 {
- "key": "Q519965|link|played_with|wd:Q6985411",
- "musician": "Professor Jay",
- "musician_qid": "Q519965",
+ "key": "Q234598|link|collaborated|wd:Q866207",
+ "musician": "Hikaru Utada",
+ "musician_qid": "Q234598",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6985411",
-  "reason": "Claude's stage check: database check: The sentence names the singer Nazizi, but the item is the group Necessary Noize.",
+  "type": "collaborated",
+  "artist": "wd:Q866207",
+  "reason": "Claude's stage check: database check: The name read is Pharrell Williams, a person, but the item is the duo The Neptunes, which the sentence does not name.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6985411",
+ "matched_to": "Q866207",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Nazizi"
+    "Pharrell Williams"
    ],
-   "matched_label": "Necessary Noize",
+   "matched_label": "The Neptunes",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "July 31"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393015441",
-     "n": 14,
-     "sentence": "Professor Jay's songs include Nikusaidiaje (featuring Ferooz), Nimeamini (featuring Lady Jaydee), Inatosha (featuring Sugu), Vuta raha (featuring Ferooz), Border kwa border (featuring Nazizi), Heka heka za star, Interlude, J.O.S.E.P.H., Nisamehe (featuring Banana), Wapi nimakosea, Una, Hakuna Noma, Jina Langu, Bongo Dar es Salaam, Piga Makofi, Msinitenge, Kikao cha Dharura, Zali la Mentali, Nidivyo Sivyo, Mtazamo (featuring Afande Sele and Solo Thang), Hapo Sawa.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Nazizi"
-   ],
-   "matched_label": "Necessary Noize",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393015441",
-     "n": 14,
-     "sentence": "Professor Jay's songs include Nikusaidiaje (featuring Ferooz), Nimeamini (featuring Lady Jaydee), Inatosha (featuring Sugu), Vuta raha (featuring Ferooz), Border kwa border (featuring Nazizi), Heka heka za star, Interlude, J.O.S.E.P.H., Nisamehe (featuring Banana), Wapi nimakosea, Una, Hakuna Noma, Jina Langu, Bongo Dar es Salaam, Piga Makofi, Msinitenge, Kikao cha Dharura, Zali la Mentali, Nidivyo Sivyo, Mtazamo (featuring Afande Sele and Solo Thang), Hapo Sawa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393149103",
+     "n": 41,
+     "sentence": "On July 31, \"Blow My Whistle\" was released as a part of the soundtrack for Rush Hour 2. The song was a collaboration with American rapper Foxy Brown, and was written by Utada alongside producers Pharrell Williams and Chad Hugo.",
      "status": "settled"
     }
    ]

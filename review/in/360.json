@@ -1,30 +1,88 @@
 {
- "key": "Q26876|link|influenced_by|wd:Q81637",
- "musician": "Taylor Swift",
- "musician_qid": "Q26876",
+ "key": "Q4280436|link|played_with|wd:Q6590106",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q81637",
-  "reason": "Claude's stage check: database check: The sentence names Emmylou Harris, but the item is Calvin Harris.",
+  "type": "played_with",
+  "artist": "wd:Q6590106",
+  "reason": "Claude's stage check: database check: The sentence names Faisal Kapadia as guest, but the match is his band Strings.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q81637",
+ "matched_to": "Q6590106",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Emmylou Harris"
+    "Strings"
    ],
-   "matched_label": "Calvin Harris",
-   "how": "correction",
+   "matched_label": "Strings",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393188606",
-     "n": 231,
-     "sentence": "She credited songs by the Dixie Chicks, Jeannie C. Riley, and Kenny Chesney with influencing her approach to narrative songwriting, and listed Paul McCartney, Bruce Springsteen, Emmylou Harris, and Kris Kristofferson as career role models for their consistent and evolving songwriting.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 145,
+     "sentence": "The album will be featuring Strings, Farhan Saeed, Bilal Khan, Outlandish, Aag, Usman Riaz, Laal's Taimur Rahman, Momina Mustehsan, and Sajid & Zeeshan.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Strings"
+   ],
+   "matched_label": "Strings",
+   "how": "link",
+   "dates": [
+    "2000"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 199,
+     "sentence": "In an interview, internationally acclaimed pop rock band Strings have acknowledged that Junoon has been influential to the band for making a comeback in the local music industry in 2000.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Faisal Kapadia"
+   ],
+   "matched_label": "Strings",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 184,
+     "sentence": "The concert was unique in that it featured Faisal Kapadia and Goher Mumtaz during the closing set (who were in attendance during the event).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Strings"
+   ],
+   "matched_label": "Strings",
+   "how": "same name",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 200,
+     "sentence": "In 2007, Strings performed a cover of Junoon's single version of \"Lal Meri Pat\" at Oslo Mela.",
      "status": "settled"
     }
    ]

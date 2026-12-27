@@ -1,30 +1,30 @@
 {
- "key": "Q2325467|fact|studied|wd:Q7401097|",
- "musician": "Pépé Kallé",
- "musician_qid": "Q2325467",
+ "key": "Q735625|link|work_performed_by|wd:Q298146",
+ "musician": "Hasan Zirak",
+ "musician_qid": "Q735625",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7401097",
-  "reason": "Claude's stage check: database check: The item is a school in Columbus, Ohio, while the sentence means a primary school in Kinshasa.",
+  "type": "work_performed_by",
+  "artist": "wd:Q298146",
+  "reason": "Claude's stage check: database check: Aman Doktor is a traditional song, and the sentence does not say Zirak wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7401097",
+ "matched_to": "Q298146",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Saint Charles Catholic School"
+    "Candan Erçetin"
    ],
-   "matched_label": "Saint Charles Preparatory School",
+   "matched_label": "Candan Erçetin",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118630",
-     "n": 22,
-     "sentence": "He began singing in his church choir and completed his primary education at Saint Charles Catholic School and Saint Paul School in Barumbu.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45286741",
+     "n": 164,
+     "sentence": "* امان دوکتور – Aman Doktor (Candan Erçetin)",
      "status": "settled"
     }
    ]

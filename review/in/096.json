@@ -1,46 +1,30 @@
 {
- "key": "Q465877|fact|born|wd:Q3368397|",
- "musician": "Elis Regina",
- "musician_qid": "Q465877",
+ "key": "Q252734|fact|performed|wd:Q210292|",
+ "musician": "Aşık Veysel",
+ "musician_qid": "Q252734",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3368397",
-  "reason": "Claude's stage check: database check: The sentences say she was born at a hospital in Porto Alegre and do not mention Passo d'Areia.",
+  "role": "performed",
+  "place": "wd:Q210292",
+  "reason": "Claude's stage check: database check: The sentence says only that he attended minstrel meetings in Yozgat, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3368397",
+ "matched_to": "Q210292",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Porto Alegre"
+    "Yozgat"
    ],
-   "matched_label": "Passo d'Areia",
-   "how": "correction",
-   "dates": [
-    "17 de março de 1945"
-   ],
+   "matched_label": "Yozgat",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391232851",
-     "n": 6,
-     "sentence": "Elis Regina was born in Porto Alegre, where she began her career as a singer at an early age on the children's radio show Clube de Guri.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
-     "n": 0,
-     "sentence": "Elis Regina Carvalho Costa (Porto Alegre, 17 de março de 1945 – São Paulo, 19 de janeiro de 1982) foi uma cantora brasileira.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73401929",
-     "n": 20,
-     "sentence": "Filha de Romeu de Oliveira Costa e de Ercy Carvalho, Elis Regina nasceu no Hospital da Beneficência Portuguesa, em Porto Alegre, capital do Rio Grande do Sul.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
+     "n": 240,
+     "sentence": "Having been denied a meeting with Atatürk in Ankara, Veysel played saz in other cities and villages to earn a living, also attending minstrel meetings in Çorum, Tokat, Yozgat, Kayseri, Konya, Mersin, Adana, and Istanbul.",
      "status": "settled"
     }
    ]

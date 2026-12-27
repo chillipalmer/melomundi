@@ -1,62 +1,30 @@
 {
- "key": "Q1163000|link|played_with|wd:Q4711963",
- "musician": "Daniel Viglietti",
- "musician_qid": "Q1163000",
+ "key": "Q504599|fact|lived|wd:Q2256|",
+ "musician": "Apache Indian",
+ "musician_qid": "Q504599",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4711963",
-  "reason": "Claude's stage check: database check: Candeau is an actor and writer, plainly not a musician.",
+  "role": "lived",
+  "place": "wd:Q2256",
+  "reason": "Claude's stage check: database check: The sentence states the more specific Handsworth, Birmingham, and the fact gives only Birmingham.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4711963",
+ "matched_to": "Q2256",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Alberto Candeau"
+    "Birmingham"
    ],
-   "matched_label": "Alberto Candeau",
-   "how": "link",
+   "matched_label": "Birmingham",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175062426",
-     "n": 40,
-     "sentence": "Segunda parte 1815-1816 (junto a Alberto Candeau.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175062426",
-     "n": 43,
-     "sentence": "Tercera parte 1817-1820 (junto a Alberto Candeau.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Alberto Candeau"
-   ],
-   "matched_label": "Alberto Candeau",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175062426",
-     "n": 40,
-     "sentence": "Segunda parte 1815-1816 (junto a Alberto Candeau.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175062426",
-     "n": 43,
-     "sentence": "Tercera parte 1817-1820 (junto a Alberto Candeau.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1346819521",
+     "n": 2,
+     "sentence": "Born into a family of Punjabi Indians, Kapur was raised in Handsworth, Birmingham, a racially mixed area with large Black and Asian communities, and home of reggae bands such as Steel Pulse.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q103759|fact|performed|wd:Q5017262|",
- "musician": "Cesária Évora",
- "musician_qid": "Q103759",
+ "key": "Q5211857|link|played_with|wd:Q129175983",
+ "musician": "Đàm Vĩnh Hưng",
+ "musician_qid": "Q5211857",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5017262",
-  "reason": "Claude's stage check: database check: The Café Royal is in Mindelo, Cape Verde, not the London hotel.",
+  "type": "played_with",
+  "artist": "wd:Q129175983",
+  "reason": "Claude's stage check: database check: The item is an American musician, while the sentence means the Vietnamese singer Nguyên Thảo (Q10798942).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5017262",
+ "matched_to": "Q129175983",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Café Royal"
+    "Nguyên Thảo"
    ],
-   "matched_label": "Hotel Café Royal",
+   "matched_label": "Nguyên Thảo",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392146045",
-     "n": 20,
-     "sentence": "She became the headliner for Mindelo's Café Royal before achieving wider success in Cape Verde by performing on Radio Mindelo.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 59,
+     "sentence": "Điều đặc biệt của liveshow này là các ca sĩ trong chương trình đều xuất thân từ miền Trung, có thể kể đến: NSND Hồng Vân, Ánh Tuyết, Mỹ Lệ, Mỹ Tâm, Cẩm Ly, Quang Dũng, Hồ Ngọc Hà, Dương Triệu Vũ, Lê Cát Trọng Lý, Nguyên Thảo, Mỹ Hạnh, Ngọc Ánh, Hoàng Lê Vi,...",
      "status": "settled"
     }
    ]

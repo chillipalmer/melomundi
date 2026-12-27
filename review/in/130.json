@@ -1,30 +1,30 @@
 {
- "key": "Q1151|fact|performed|wd:Q1436962|",
- "musician": "Hector Berlioz",
- "musician_qid": "Q1151",
+ "key": "Q48699173|link|student_of|wd:Q5476478",
+ "musician": "Ben&Ben",
+ "musician_qid": "Q48699173",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1436962",
-  "reason": "Claude's stage check: database check: Berlioz had his Messe solennelle performed at Saint-Roch; the sentence does not say he performed himself.",
+  "type": "student_of",
+  "artist": "wd:Q5476478",
+  "reason": "Claude's stage check: database check: Only Paolo is said to have answered an advertisement for the camp; the group is not said to have studied with Ayala.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1436962",
+ "matched_to": "Q5476478",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Saint-Roch"
+    "Joey Ayala"
    ],
-   "matched_label": "Saint-Roch, Paris",
-   "how": "correction",
+   "matched_label": "Joey Ayala",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241284329",
-     "n": 242,
-     "sentence": "Grâce à un emprunt de contracté auprès d'Augustin de Pons et après avoir copié lui-même les parties, Berlioz fit exécuter la nouvelle version de sa Messe solennelle à Saint-Roch le .",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
+     "n": 25,
+     "sentence": "Around that time, Paolo answered an advertisement on Facebook for Elements Music Camp, a songwriting workshop mentored by Filipino musicians, including Gloc-9, Noel Cabangon, Joey Ayala, and Rey Valera.",
      "status": "settled"
     }
    ]

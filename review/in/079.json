@@ -1,48 +1,37 @@
 {
- "key": "Q3020898|link|played_with|wd:Q10461933",
- "musician": "Debordo Leekunfa",
- "musician_qid": "Q3020898",
+ "key": "Q3545224|link|work_performed_by|wd:Q5501176",
+ "musician": "APO Hiking Society",
+ "musician_qid": "Q3545224",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10461933",
-  "reason": "Claude's stage check: database check: The sentence means Nash of the Ivorian group Gbonhi, not Crosby, Stills, Nash & Young.",
+  "type": "work_performed_by",
+  "artist": "wd:Q5501176",
+  "reason": "Claude's stage check: database check: The cover is by the singer Top Suzara, but the item is the band Freestyle.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10461933",
+ "matched_to": "Q5501176",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Nash"
+    "Top Suzara"
    ],
-   "matched_label": "Crosby, Stills, Nash & Young",
-   "how": "searched",
+   "matched_label": "Freestyle",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
-     "n": 13,
-     "sentence": "Il sort un opus qui fera une entrée timide sur le marché malgré des featurings avec Nash du Gbonhi, Mokobé du groupe 113 sur le morceau « Colgata » et aussi avec Les Las groupe un groupe franco-ivoirien sur le morceaux Boucan classique.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
+     "n": 58,
+     "sentence": "The Filipino musical artists who did their own unique renditions of APO songs include: Imago, Orange and Lemons, Parokya ni Edgar, Kamikazee, Sandwich, Sugarfree, Itchyworms, Sponge Cola, Boldstar, Sound, Drip, Rocksteddy, Top Suzara, Barbie Almalbis, Kitchie Nadal, Shamrock, and The Dawn.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Nash"
-   ],
-   "matched_label": "Crosby, Stills, Nash & Young",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
+    },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241803228",
-     "n": 13,
-     "sentence": "Il sort un opus qui fera une entrée timide sur le marché malgré des featurings avec Nash du Gbonhi, Mokobé du groupe 113 sur le morceau « Colgata » et aussi avec Les Las groupe un groupe franco-ivoirien sur le morceaux Boucan classique.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
+     "n": 149,
+     "sentence": "* \"Anna\" (covered by Top Suzara)",
      "status": "settled"
     }
    ]

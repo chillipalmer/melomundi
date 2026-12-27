@@ -1,39 +1,30 @@
 {
- "key": "Q1515351|fact|performed|wd:Q288319|",
- "musician": "Tamikrest",
- "musician_qid": "Q1515351",
+ "key": "Q4280436|link|played_with|wd:Q15982936",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q288319",
-  "reason": "Claude's stage check: database check: The sentences only state a meeting with Dirtmusic at the festival, not that Tamikrest performed there.",
+  "type": "played_with",
+  "artist": "wd:Q15982936",
+  "reason": "Claude's stage check: database check: The sentence means the musician Mekaal Hasan himself, but the item is his band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q288319",
+ "matched_to": "Q15982936",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Essakane"
+    "Mekaal Hasan"
    ],
-   "matched_label": "Essakane",
+   "matched_label": "Mekaal Hasan Band",
    "how": "link",
-   "dates": [
-    "2008"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374744053",
-     "n": 15,
-     "sentence": "A chance meeting with the American-Australian band Dirtmusic at the Festival au Désert in 2008, held in Essakane near Timbuktu, led to a friendship and musical collaboration.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240656737",
-     "n": 20,
-     "sentence": "D'une rencontre avec le groupe australo-américain Dirtmusic lors du Festival de musique touareg Festival au désert en 2008 dans la commune malienne d'Essakane, district de Goundam, à environ 70 Kilomètres à l'ouest de Tombouctou, naît une amitié et une coopération artistique.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 118,
+     "sentence": "Since his departure, Pakistani musician Mekaal Hasan and the band's producer John Alec have been playing bass guitar for live shows in place.",
      "status": "settled"
     }
    ]

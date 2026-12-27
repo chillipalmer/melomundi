@@ -1,30 +1,30 @@
 {
- "key": "Q23540938|link|collaborated|wd:Q10336077",
- "musician": "C4 Pedro",
- "musician_qid": "Q23540938",
+ "key": "Q648272|fact|born|wd:Q79|",
+ "musician": "Ali Hassan Kuban",
+ "musician_qid": "Q648272",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q10336077",
-  "reason": "Claude's stage check: database check: The item is a Brazilian actor; the sentence means the singer Nelson Freitas (Q10336076).",
+  "role": "born",
+  "place": "wd:Q79",
+  "reason": "Claude's stage check: database check: The sentence says Qawra, Egypt, but the fact gives only Egypt.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10336077",
+ "matched_to": "Q79",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Nelson Freitas"
+    "Egypt"
    ],
-   "matched_label": "Nelson Freitas",
+   "matched_label": "Egypt",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73556402",
-     "n": 7,
-     "sentence": "A digressão deste álbum, fruto do excelente desempenho dos temas de sucesso “Dá Só”, “Calor e Frio”, “Pokémon e Picachu”, “Casamento” e “Bo Tem Mel” (tema produzido por si e cantado com parceria de Nelson Freitas) leva o músico e produtor a esgotar pela primeira vez o Coliseu dos Recreios em julho de 2013.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372445452",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Qawra, Egypt",
      "status": "settled"
     }
    ]

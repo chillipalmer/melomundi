@@ -1,32 +1,32 @@
 {
- "key": "Q5208021|fact|lived|wd:Q20119837|",
- "musician": "Daddy Lumba",
- "musician_qid": "Q5208021",
+ "key": "Q232621|fact|performed|wd:Q10285|",
+ "musician": "Anita Mui",
+ "musician_qid": "Q232621",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q20119837",
-  "reason": "Claude's stage check: database check: The sentence means the Atimatim in Kumasi, but the matched item's coordinates lie about 150 km away in the Eastern Region.",
+  "role": "performed",
+  "place": "wd:Q10285",
+  "reason": "Claude's stage check: database check: The sentence means the Hong Kong Coliseum, not the Colosseum in Rome.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q20119837",
+ "matched_to": "Q10285",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Atimatim"
+    "Coliseum"
    ],
-   "matched_label": "Atimatim",
-   "how": "link",
+   "matched_label": "Colosseum",
+   "how": "searched",
    "dates": [
-    "11 January 2009"
+    "late 1987 through early 1988"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379831691",
-     "n": 48,
-     "sentence": "On 11 January 2009, three armed military personnel stormed into Lumba's residence in Atimatim, Kumasi.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392768506",
+     "n": 45,
+     "sentence": "Beginning in late 1987 through early 1988, Mui held a series of 28 concerts at the Coliseum.",
      "status": "settled"
     }
    ]

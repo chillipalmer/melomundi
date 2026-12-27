@@ -1,30 +1,68 @@
 {
- "key": "Q3014517|fact|born|wd:Q458406|",
- "musician": "Daniel Owino Misiani",
- "musician_qid": "Q3014517",
+ "key": "Q2761128|link|collaborated|wd:Q7827686",
+ "musician": "Anri",
+ "musician_qid": "Q2761128",
  "mark": {
-  "role": "born",
-  "place": "wd:Q458406",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as the village of Nyamagongo, not just Mara Region.",
+  "type": "collaborated",
+  "artist": "wd:Q7827686",
+  "reason": "Claude's stage check: database check: Kadomatsu only provided songs for her album, which is performed_work_by rather than collaborated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q458406",
+ "matched_to": "Q7827686",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Mara Region"
+    "角松敏生"
    ],
-   "matched_label": "Mara Region",
+   "matched_label": "Toshiki Kadomatsu",
+   "how": "link",
+   "dates": [
+    "1983年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
+     "n": 33,
+     "sentence": "角松敏生や小林の他に、ブレッド&バターが作品提供して、杏里が作詞作曲したタイトル曲を含む4枚目のオリジナルアルバム『Heaven Beach』を発表して話題になり、当時の若者の心を掴んだ。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "角松敏生"
+   ],
+   "matched_label": "Toshiki Kadomatsu",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351587415",
-     "n": 2,
-     "sentence": "Misiani was born in Nyamagongo, a quiet village just north of Shirati in Mara Region, Tanzania, close to the eastern shore of Lake Victoria and the border with Kenya.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
+     "n": 33,
+     "sentence": "角松敏生や小林の他に、ブレッド&バターが作品提供して、杏里が作詞作曲したタイトル曲を含む4枚目のオリジナルアルバム『Heaven Beach』を発表して話題になり、当時の若者の心を掴んだ。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "角松敏生"
+   ],
+   "matched_label": "Toshiki Kadomatsu",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
+     "n": 46,
+     "sentence": "独立後に、当時としては珍しかった外国人ダンサーやコーラスを自身のツアーメンバーに迎え、今まで以上にダンサブルで魅せるステージ活動を行ないつつ、シンセサイザーを多用して制作された『WAVE』を発表、角松や小林などが参加したアルバムは、これが集大成となった。",
      "status": "settled"
     }
    ]

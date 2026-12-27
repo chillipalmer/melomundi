@@ -1,0 +1,35 @@
+{
+ "key": "Q16207134|fact|born|wd:Q33377|",
+ "musician": "Sukhbir",
+ "musician_qid": "Q16207134",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q33377",
+  "reason": "Claude's stage check: database check: The sentence gives Bhogpur, Jalandhar, as the birthplace, and the fact gives only Jalandhar.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q33377",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Jalandhar"
+   ],
+   "matched_label": "Jalandhar",
+   "how": "link",
+   "dates": [
+    "9 November 1969"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382782038",
+     "n": 4,
+     "sentence": "Sukhbir Singh was born in Bhogpur, Jalandhar, Punjab, India but moved with his family to Nairobi in Kenya, and was raised there He spent 20 years in Nairobi.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

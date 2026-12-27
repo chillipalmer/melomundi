@@ -1,32 +1,32 @@
 {
- "key": "Q28043525|fact|born|wd:Q398417|",
- "musician": "Pat Thomas",
- "musician_qid": "Q28043525",
+ "key": "Q705221|fact|lived|wd:Q4745722|",
+ "musician": "Haruomi Hosono",
+ "musician_qid": "Q705221",
  "mark": {
-  "role": "born",
-  "place": "wd:Q398417",
-  "reason": "Claude's stage check: database check: The sentence gives Asante Agona, so the Ashanti Region alone is less specific.",
+  "role": "lived",
+  "place": "wd:Q4745722",
+  "reason": "Claude's stage check: database check: The sentence means the America Village in Sayama, Saitama, not the Amerikamura district of Osaka.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q398417",
+ "matched_to": "Q4745722",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Ashanti Region"
+    "アメリカ村"
    ],
-   "matched_label": "Ashanti Region",
+   "matched_label": "Amerikamura",
    "how": "searched",
    "dates": [
-    "August 14, 1946"
+    "1973年"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382302074",
-     "n": 2,
-     "sentence": "Pat Thomas was born in Asante Agona in the Ashanti Region.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112163044",
+     "n": 21,
+     "sentence": "自身のソロ・アルバムでは、1stアルバム『HOSONO HOUSE』（1973年）は、当時埼玉県狭山市のアメリカ村にあった自宅で録音を行う。",
      "status": "settled"
     }
    ]

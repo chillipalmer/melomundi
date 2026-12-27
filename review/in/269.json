@@ -1,48 +1,32 @@
 {
- "key": "Q1325248|fact|performed|wd:Q3155835|",
- "musician": "Os Mutantes",
- "musician_qid": "Q1325248",
+ "key": "Q5657172|link|work_performed_by|wd:Q3346448",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3155835",
-  "reason": "Claude's stage check: database check: The sentences speak of shows in the city of Rio de Janeiro, not Itaipava in Petrópolis.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3346448",
+  "reason": "Claude's stage check: database check: The sentence only lists names and never says Shaan performed a work by Hari Om Sharan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3155835",
+ "matched_to": "Q3346448",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Shaan"
    ],
-   "matched_label": "Itaipava",
-   "how": "correction",
+   "matched_label": "Shaan",
+   "how": "link",
    "dates": [
-    "dezembro de 1968",
-    "julho de 1969",
-    "1973"
+    "2004"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
-     "n": 114,
-     "sentence": "Em dezembro de 1968, na boate carioca Sucata, em um show de Caetano e Gil com participação dos Mutantes, houve, supostamente, um desrespeito aos símbolos nacionais por parte dos artistas, com uma reprodução do Hino Nacional, tocado por Sérgio Dias em sua guitarra.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
-     "n": 148,
-     "sentence": "Em julho de 1969, a banda estreou o espetáculo Planeta dos Mutantes, com o roteiro feito pela banda em parceria com o produtor artístico José Agrippino de Paula, sob direção da coreógrafa Maria Esther Stockler, exibido no Teatro Casa Grande, no Rio de Janeiro.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73627302",
-     "n": 289,
-     "sentence": "Entre fevereiro e abril, a banda percorreu grande parte do país, tocando em capitais como Salvador, Rio de Janeiro, Porto Alegre, Florianópolis e Belo Horizonte.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

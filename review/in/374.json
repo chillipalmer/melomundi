@@ -1,72 +1,32 @@
 {
- "key": "Q380711|link|played_with|wd:Q30728239",
- "musician": "Toumani Diabaté",
- "musician_qid": "Q380711",
+ "key": "Q2427251|fact|lived|wd:Q9248|",
+ "musician": "Khan Shushinski",
+ "musician_qid": "Q2427251",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q30728239",
-  "reason": "Claude's stage check: database check: The name read is the musician -M-, but the item is the group Lamomali.",
+  "role": "lived",
+  "place": "wd:Q9248",
+  "reason": "Claude's stage check: database check: The sentence says only that he came to Baku and widened his performing, not that he made a home there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q30728239",
+ "matched_to": "Q9248",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "-M-"
+    "Bakı"
    ],
-   "matched_label": "Lamomali",
+   "matched_label": "Baku",
    "how": "link",
    "dates": [
-    "2015"
+    "1920-ci illərdə"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
-     "n": 43,
-     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "member_of",
-   "names_as_read": [
-    "Lamomali"
-   ],
-   "matched_label": "Lamomali",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
-     "n": 43,
-     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "-M-"
-   ],
-   "matched_label": "Lamomali",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348459926",
-     "n": 43,
-     "sentence": "In 2015, Diabaté joined the musical collective Lamomali, formed by French musician -M-, which also included his son Sidiki Diabaté, his brother Mamadou Sidiki Diabaté, and singer-songwriter Fatoumata Diawara, among others.",
+     "lang": "az",
+     "url": "https://az.wikipedia.org/w/index.php?oldid=9110718",
+     "n": 7,
+     "sentence": "1920-ci illərdə Xan Şuşinski Bakıya gələrək öz ifaçılıq fəaliyyətini genişləndirmişdir.",
      "status": "settled"
     }
    ]

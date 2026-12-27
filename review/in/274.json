@@ -1,30 +1,32 @@
 {
- "key": "Q1582829|fact|performed|wd:Q4780361|",
- "musician": "P-Square",
- "musician_qid": "Q1582829",
+ "key": "Q5657172|link|work_performed_by|wd:Q533341",
+ "musician": "Hari Om Sharan",
+ "musician_qid": "Q5657172",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4780361",
-  "reason": "Claude's stage check: database check: The concert was at the Apollo in Hammersmith, not the Shaftesbury Avenue playhouse matched here.",
+  "type": "work_performed_by",
+  "artist": "wd:Q533341",
+  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say she sang a work written by Sharan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4780361",
+ "matched_to": "Q533341",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Apollo Theatre"
+    "Mahalaxmi Iyer"
    ],
-   "matched_label": "Apollo Theatre",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mahalakshmi Iyer",
+   "how": "link",
+   "dates": [
+    "2004"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392994888",
-     "n": 183,
-     "sentence": "When Afrobeats was never mainstream in Europe, P-Square headlined the first afrobeats concert tagged 'Afrobeats Festival' in London at Apollo Theatre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
+     "n": 12,
+     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q256065|fact|performed|wd:Q12804|",
- "musician": "Rokia Traoré",
- "musician_qid": "Q256065",
+ "key": "Q625786|link|student_of|wd:Q12588313",
+ "musician": "Hwang Byungki",
+ "musician_qid": "Q625786",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q12804",
-  "reason": "Claude's stage check: database check: The show was in Vienne en Autriche, that is Vienna, not the French department of Vienne.",
+  "type": "student_of",
+  "artist": "wd:Q12588313",
+  "reason": "Claude's stage check: database check: The matched item is a South Korean politician, not the gayageum master Kim Yun-deok.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q12804",
+ "matched_to": "Q12588313",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Vienne"
+    "Kim Yun-deok"
    ],
-   "matched_label": "Vienne",
+   "matched_label": "Kim Yun-duck",
    "how": "searched",
    "dates": [
-    "2006"
+    "1951"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239983498",
-     "n": 15,
-     "sentence": "En 2006, elle écrit et interprète Wati, spectacle créé à Vienne en Autriche par le metteur en scène américain Peter Sellars à l’occasion de la célébration du anniversaire de la naissance de Mozart où ce dernier apparaît comme un griot, musicien de père en fils, vivant au à l'époque de l’Empire Mandingue.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386671934",
+     "n": 2,
+     "sentence": "In 1951, he began playing the gayageum at The National Center for Korean Traditional Performing Arts in Seoul, where he studied under the renowned gayageum masters Kim Yeong-yun (), Kim Yun-deok (), and Shim Sang-geon ().",
      "status": "settled"
     }
    ]

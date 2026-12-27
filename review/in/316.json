@@ -1,55 +1,30 @@
 {
- "key": "Q974970|fact|performed|wd:Q984385|",
- "musician": "Ruben Rada",
- "musician_qid": "Q974970",
+ "key": "Q15490926|fact|born|wd:Q41146|",
+ "musician": "Ignacio \"Indio\" Figueredo",
+ "musician_qid": "Q15490926",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q984385",
-  "reason": "Claude's stage check: database check: The sentences name the Teatro Solís and Espacio Guambia in Montevideo, never the Palermo neighbourhood.",
+  "role": "born",
+  "place": "wd:Q41146",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Algarrobito, but the fact says only Apure.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q984385",
+ "matched_to": "Q41146",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Montevideo"
+    "Apure"
    ],
-   "matched_label": "Palermo",
-   "how": "correction",
-   "dates": [
-    "setiembre de 1996",
-    "julio de 2010",
-    "18 de junio"
-   ],
+   "matched_label": "Apure",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
-     "n": 61,
-     "sentence": "Fue presentado en Montevideo en el Teatro Solís, en dos fechas de setiembre de 1996, con la presencia de Hiram Bullock en guitarra, Bakithi Kumalo en bajo y Hugo Fattoruso en teclados, músicos que habían participado en la grabación.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
-     "n": 84,
-     "sentence": "En él recorrió buena parte de su larga carrera y fue estrenado en un ciclo en el histórico Espacio Guambia de Montevideo y luego presentado en importantes teatros de las dos orillas como el SODRE en Uruguay, y el Teatro Argentino de La Plata.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
-     "n": 99,
-     "sentence": "El 18 de junio se presentó en el Teatro Solís de Montevideo, y el 28 de setiembre en el Teatro Ópera de Buenos Aires.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
-     "n": 103,
-     "sentence": "El 18 de junio se presentó en el Teatro Solís de Montevideo, y el 28 de setiembre en el Teatro Ópera de Buenos Aires.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348535597",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Algarrobito, Apure, Venezuela",
      "status": "settled"
     }
    ]

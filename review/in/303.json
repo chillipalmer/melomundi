@@ -1,32 +1,30 @@
 {
- "key": "Q25679|link|member_of|wd:Q985460",
- "musician": "Richard Bona",
- "musician_qid": "Q25679",
+ "key": "Q8536372|fact|performed|wd:Q953508|",
+ "musician": "Hussain Al Jasmi",
+ "musician_qid": "Q8536372",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q985460",
-  "reason": "Claude's stage check: database check: The sentence only says he toured with the group, not that he was a member.",
+  "role": "performed",
+  "place": "wd:Q953508",
+  "reason": "Claude's stage check: database check: The sentence means the eastern region of the UAE, but the item is a province of Saudi Arabia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q985460",
+ "matched_to": "Q953508",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Pat Metheny Group"
+    "المنطقة الشرقية"
    ],
-   "matched_label": "Pat Metheny Group",
-   "how": "link",
-   "dates": [
-    "2002"
-   ],
+   "matched_label": "Eastern Province",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
-     "n": 16,
-     "sentence": "In 2002 Bona went on a world tour with the Pat Metheny Group.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78485132",
+     "n": 6,
+     "sentence": "وُلِدَ حسين الجسمي في خورفكان لعائلةٍ تهوى الأعمال الفنية، وأسس مع إخوته صالح وجمال وفهد فرقةٍ موسيقيةٍ اسمها (فرقة الخليج) وكانوا يحيون بها مناسباتٍ مختلفة في المنطقة الشرقية من دولة الإمارات مثل الأفراح والحفلات.",
      "status": "settled"
     }
    ]

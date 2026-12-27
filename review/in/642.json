@@ -1,0 +1,35 @@
+{
+ "key": "Q7278668|fact|performed|wd:Q5764674|",
+ "musician": "Rabeh Saqer",
+ "musician_qid": "Q7278668",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5764674",
+  "reason": "Claude's stage check: database check: The sentence says only Hilton hotel and nothing points to the one in Kuwait.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5764674",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "فندق هيلتون"
+   ],
+   "matched_label": "Hilton Olympia Kuwait",
+   "how": "searched",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78583139",
+     "n": 186,
+     "sentence": "* حفلة فندق هيلتون 2019",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

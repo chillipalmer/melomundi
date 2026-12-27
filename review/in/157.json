@@ -1,52 +1,32 @@
 {
- "key": "Q17107849|link|played_with|wd:Q636",
- "musician": "Justin Vali",
- "musician_qid": "Q17107849",
+ "key": "Q13580495|fact|performed|wd:Q18097|",
+ "musician": "BTS",
+ "musician_qid": "Q13580495",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q636",
-  "reason": "Claude's stage check: database check: The sentence means Paddy Bush, not his sister Kate Bush.",
+  "role": "performed",
+  "place": "wd:Q18097",
+  "reason": "Claude's stage check: database check: The concerts were in South Korea, but the item is the whole Korean region, not the country meant.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q636",
+ "matched_to": "Q18097",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Paddy Bush"
+    "한국"
    ],
-   "matched_label": "Kate Bush",
-   "how": "link",
+   "matched_label": "Korea",
+   "how": "searched",
    "dates": [
-    "1999"
+    "10월 26일"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
-     "n": 4,
-     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Paddy Bush"
-   ],
-   "matched_label": "Kate Bush",
-   "how": "link",
-   "dates": [
-    "1999"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1339248469",
-     "n": 4,
-     "sentence": "In 1999 he released The Sunshine Within, a collaboration with Paddy Bush.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=43011424",
+     "n": 238,
+     "sentence": "10월 26일~10월 29일 동안 한국에서 총 3번의 《SPEAK YOURSELF : THE FINAL》콘서트를 진행했다.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q974970|fact|recorded|wd:Q984385|",
- "musician": "Ruben Rada",
- "musician_qid": "Q974970",
+ "key": "Q343394|link|performed_work_by|wd:Q5575199",
+ "musician": "İbrahim Tatlıses",
+ "musician_qid": "Q343394",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q984385",
-  "reason": "Claude's stage check: database check: The sentence says the record was made in Montevideo and never names the Palermo neighbourhood.",
+  "type": "performed_work_by",
+  "artist": "wd:Q5575199",
+  "reason": "Claude's stage check: database check: The sentence says he altered Beytocan's song into another one without permission, which is an adaptation.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q984385",
+ "matched_to": "Q5575199",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Montevideo"
+    "Beytocan"
    ],
-   "matched_label": "Palermo",
-   "how": "correction",
-   "dates": [
-    "mediados de los '70"
-   ],
+   "matched_label": "Beytocan",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176330108",
-     "n": 42,
-     "sentence": "Después de Totem, a mediados de los '70, grabó dos discos reconocidos por la crítica: Ruben Rada y Conjunto S.O.S. en Buenos Aires y Radeces en Montevideo, además de participar como invitado en el disco Café Concert Vol. 2 de Camerata Punta del Este.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38736754",
+     "n": 117,
+     "sentence": "Kürt şarkıcı Beytocan'ın 'Agir Ketiye Dile Min' şarkısını izinsiz bir şekilde 'Rındamın' olarak değişmiştir.",
      "status": "settled"
     }
    ]

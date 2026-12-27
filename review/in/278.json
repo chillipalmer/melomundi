@@ -1,30 +1,32 @@
 {
- "key": "Q736274|fact|performed|wd:Q2165655|",
- "musician": "Papa Wemba",
- "musician_qid": "Q736274",
+ "key": "Q516640|fact|performed|wd:Q29520|",
+ "musician": "Haruo Minami",
+ "musician_qid": "Q516640",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2165655",
-  "reason": "Claude's stage check: database check: The sentence says he organized a festival there, not that he performed.",
+  "place": "wd:Q29520",
+  "reason": "Claude's stage check: database check: The sentence only mentions an early case of karaoke in China and does not say Minami performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2165655",
+ "matched_to": "Q29520",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Stade des Martyrs"
+    "中国"
    ],
-   "matched_label": "martyrs' stadium",
-   "how": "link",
-   "dates": [],
+   "matched_label": "China",
+   "how": "searched",
+   "dates": [
+    "1979年"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390522426",
-     "n": 129,
-     "sentence": "Back in Congo, Wemba organized the Festival Fula Ngenge, a six-day festival at the Stade des Martyrs in Kinshasa, to celebrate this anniversary.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 308,
+     "sentence": "この形式は、後に音楽研究において中国におけるカラオケの初期的な事例として言及されることがある。",
      "status": "settled"
     }
    ]

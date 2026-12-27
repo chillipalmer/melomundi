@@ -1,48 +1,64 @@
 {
- "key": "Q662577|link|played_with|wd:Q7468",
- "musician": "The Chieftains",
- "musician_qid": "Q662577",
+ "key": "Q2051849|link|influenced_by|wd:Q3537017",
+ "musician": "K. J. Yesudas",
+ "musician_qid": "Q2051849",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7468",
-  "reason": "Claude's stage check: database check: Catherine Coleman is an astronaut who played one flute guest spot, plainly not a musician.",
+  "type": "influenced_by",
+  "artist": "wd:Q3537017",
+  "reason": "Claude's stage check: database check: The sentences only say he admires Chembai, not that Chembai's music influenced his.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7468",
+ "matched_to": "Q3537017",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Catherine Coleman"
+    "Chembai Vaidyanatha Bhagavatar",
+    "செம்பை மருத்துவநாத பகவதர்"
    ],
-   "matched_label": "Catherine Coleman",
+   "matched_label": "Chembai",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382340288",
-     "n": 17,
-     "sentence": "It also included a collaboration with NASA astronaut Catherine Coleman playing the flute aboard the International Space Station as it orbited the Earth.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392955623",
+     "n": 57,
+     "sentence": "Mohammed Rafi, Chembai Vaidyanatha Bhagavatar and Balamurali Krishna are the ones he admires the most.",
+     "status": "settled"
+    },
+    {
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4769903",
+     "n": 69,
+     "sentence": "முகமது ரஃபி , செம்பை மருத்துவநாத பகவதர் , பாலமுரளி கிருஷ்ணா ஆகியோர் அவர் மிகவும் போற்றுகிறார்கள்.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "student_of",
    "names_as_read": [
-    "Catherine Coleman"
+    "Chembai Vaidyanatha Bhagavatar",
+    "செம்பை வைத்தியநாத பாகவதர்"
    ],
-   "matched_label": "Catherine Coleman",
-   "how": "same name",
+   "matched_label": "Chembai",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382340288",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392955623",
+     "n": 19,
+     "sentence": "For a brief period, he also studied music under Vechoor Harihara Subramania Iyer, after which he took advanced training from Chembai Vaidyanatha Bhagavatar.",
+     "status": "settled"
+    },
+    {
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4769903",
      "n": 17,
-     "sentence": "It also included a collaboration with NASA astronaut Catherine Coleman playing the flute aboard the International Space Station as it orbited the Earth.",
+     "sentence": "சற்றுகாலம் வேச்சூர் அரிகர சுப்பிரமணிய அய்யரிடம் பயின்ற பின்னர் செம்பை வைத்தியநாத பாகவதரிடம் மேல்நிலைப் பயிற்சி பெற்றார்.",
      "status": "settled"
     }
    ]

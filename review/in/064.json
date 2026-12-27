@@ -1,30 +1,32 @@
 {
- "key": "Q2998861|link|collaborated|wd:Q3286695",
- "musician": "Coumba Gawlo",
- "musician_qid": "Q2998861",
+ "key": "Q5211857|link|performed_work_by|wd:Q10828877",
+ "musician": "Đàm Vĩnh Hưng",
+ "musician_qid": "Q5211857",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3286695",
-  "reason": "Claude's stage check: database check: Lima is credited only with arrangements, which is not collaboration.",
+  "type": "performed_work_by",
+  "artist": "wd:Q10828877",
+  "reason": "Claude's stage check: database check: The sentence is only a list of names and does not say he performed works by them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3286695",
+ "matched_to": "Q10828877",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Manu Lima"
+    "Trường Sa"
    ],
-   "matched_label": "Manu Lima",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Truong Sa (nhac si)",
+   "how": "link",
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239929376",
-     "n": 6,
-     "sentence": "Un titre éponyme avec aux arrangements, Manu Lima et certains morceaux composés par Thione Seck, et aux percussions Thio Mbaye.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
+     "n": 62,
+     "sentence": "Châu Kỳ, Tô Thanh Tùng, Lê Trọng Nguyễn, Hoàng Thanh Tâm, Trường Sa, Nguyễn Vũ...",
      "status": "settled"
     }
    ]

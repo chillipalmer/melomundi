@@ -1,31 +1,32 @@
 {
- "key": "Q2141319|fact|recorded|wd:Q36947|",
- "musician": "Netinho",
- "musician_qid": "Q2141319",
+ "key": "Q1569294|link|work_arranged_by|wd:Q25490404",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q36947",
-  "reason": "Claude's stage check: database check: The recording was made on the southern coast of Bahia, not in Salvador.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q25490404",
+  "reason": "Claude's stage check: database check: The song he arranged was composed by Moshe Ben-Moshe with words by Uzi Hitman, not by S.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36947",
+ "matched_to": "Q25490404",
  "facts": [
   {
-   "role": "recorded",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Salvador",
-    "Bahia"
+    "אלברט פיאמנטה"
    ],
-   "matched_label": "Salvador",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Albert Piamenta",
+   "how": "link",
+   "dates": [
+    "1985"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73270421",
-     "n": 84,
-     "sentence": "Em , lançou o audiovisual Grandeza e Simplicidade, gravado em no litoral sul da Bahia.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 27,
+     "sentence": "את שיר הנושא כתב עוזי חיטמן, הלחין הגיטריסט משה בן-משה (\"בן-מוש\") ועיבד נגן כלי הנשיפה אלברט פיאמנטה.",
      "status": "settled"
     }
    ]

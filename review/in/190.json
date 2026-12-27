@@ -1,32 +1,30 @@
 {
- "key": "Q1378892|fact|performed|wd:Q397705|",
- "musician": "Luambo Makiadi",
- "musician_qid": "Q1378892",
+ "key": "Q25706797|fact|born|wd:Q258|",
+ "musician": "DJ Maphorisa",
+ "musician_qid": "Q25706797",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q397705",
-  "reason": "Claude's stage check: database check: The sentence means Moerbeke at Kwilu Ngongo in Bas-Congo, not the Belgian town.",
+  "role": "born",
+  "place": "wd:Q258",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Soshanguwe, and the fact says only South Africa.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q397705",
+ "matched_to": "Q258",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Moerbeke"
+    "South Africa"
    ],
-   "matched_label": "Moerbeke",
+   "matched_label": "South Africa",
    "how": "searched",
-   "dates": [
-    "1952"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393107464",
-     "n": 44,
-     "sentence": "In 1952, Luambo officially joined Bandidu and toured with the band in Bas-Congo, including an extended stay in Moerbeke, Kwilu Ngongo, where they remained for several months.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383699611",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Soshanguwe, South Africa",
      "status": "settled"
     }
    ]

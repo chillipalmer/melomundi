@@ -1,0 +1,53 @@
+{
+ "key": "Q6617244|link|student_of|wd:Q97199071",
+ "musician": "Nam Jin",
+ "musician_qid": "Q6617244",
+ "mark": {
+  "type": "student_of",
+  "artist": "wd:Q97199071",
+  "reason": "Claude's stage check: database check: The item is a politician born in 1973, not the head of the music academy.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q97199071",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Han Dong-hoon"
+   ],
+   "matched_label": "Han Dong-hoon",
+   "how": "same name",
+   "dates": [
+    "1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383793652",
+     "n": 5,
+     "sentence": "Originally Nam wanted to be an actor, but he trained at Han Dong-hoon's music academy for two years. Han eventually produced Nam's pop debut album “Seoul Playboy” which was released in 1965 but was a commercial failure.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Han Dong-hoon"
+   ],
+   "matched_label": "Han Dong-hoon",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383793652",
+     "n": 5,
+     "sentence": "Originally Nam wanted to be an actor, but he trained at Han Dong-hoon's music academy for two years.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

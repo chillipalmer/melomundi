@@ -1,30 +1,30 @@
 {
- "key": "Q30931149|link|played_with|wd:Q10324868",
- "musician": "Matias Damásio",
- "musician_qid": "Q30931149",
+ "key": "Q12231682|fact|born|wd:Q404774|",
+ "musician": "Faisal Alawi",
+ "musician_qid": "Q12231682",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10324868",
-  "reason": "Claude's stage check: database check: The sentence means a band called Maravilha, not the Brazilian singer Mara Maravilha.",
+  "role": "born",
+  "place": "wd:Q404774",
+  "reason": "Claude's stage check: database check: The birthplace stated is Lahij; the Sultanate of Lahej alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10324868",
+ "matched_to": "Q404774",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Maravilha"
+    "Sultanate of Lahej"
    ],
-   "matched_label": "Mara Maravilha",
-   "how": "searched",
+   "matched_label": "Sultanate of Lahej",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71728196",
-     "n": 3,
-     "sentence": "Posteriormente participou juntamente com a banda Maravilha e João Alexandre no concurso Domingão Coca-Cola, conseguindo o segundo lugar.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384393913",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Lahij, Sultanate of Lahej",
      "status": "settled"
     }
    ]

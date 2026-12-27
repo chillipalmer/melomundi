@@ -1,32 +1,30 @@
 {
- "key": "Q1155641|fact|performed|wd:Q50839811|",
- "musician": "Tsunku",
- "musician_qid": "Q1155641",
+ "key": "Q1924248|fact|active|osm:node:12475215552|",
+ "musician": "Khánh Ly",
+ "musician_qid": "Q1924248",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q50839811",
-  "reason": "Claude's stage check: database check: The sentence only names the venue of an event and does not say that Tsunku performed.",
+  "role": "active",
+  "place": "osm:node:12475215552",
+  "reason": "Claude's stage check: database check: Tự Do Street is today's Đồng Khởi Street around 10.776, 106.703; the matched point lies about a kilometre away.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q50839811",
+ "matched_to": "osm:node:12475215552",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "晴海客船ターミナル"
+    "Tự Do Street"
    ],
-   "matched_label": "Harumi Passenger Terminal",
-   "how": "correction",
-   "dates": [
-    "2012年6月3日"
-   ],
+   "matched_label": "Tự Do Street",
+   "how": "address",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111765286",
-     "n": 67,
-     "sentence": "会場は東京・晴海客船ターミナル特設会場。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380815941",
+     "n": 31,
+     "sentence": "She opened Club Khánh Ly on Tự Do Street in Saigon along with a small shop named Hội Quán Cây Tre, a gathering place for musicians and students alike.",
      "status": "settled"
     }
    ]

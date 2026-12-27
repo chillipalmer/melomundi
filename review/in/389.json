@@ -1,30 +1,32 @@
 {
- "key": "Q210734|fact|lived|wd:Q3718|",
- "musician": "Youssou N’Dour",
- "musician_qid": "Q210734",
+ "key": "Q1518965|link|has_member|wd:Q110078366",
+ "musician": "Kodo",
+ "musician_qid": "Q1518965",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3718",
-  "reason": "Claude's stage check: database check: The sentence states the Médina neighbourhood of Dakar, but the fact gives only Dakar.",
+  "type": "has_member",
+  "artist": "wd:Q110078366",
+  "reason": "Claude's stage check: database check: The item is a jazz bassist born in 1964, a namesake of the Kodo drummer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3718",
+ "matched_to": "Q110078366",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Dakar"
+    "井上陽介"
    ],
-   "matched_label": "Dakar",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Yosuke Inoue",
+   "how": "searched",
+   "dates": [
+    "2012 - 2014 年"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241063990",
-     "n": 3,
-     "sentence": "Aîné de sa famille, Youssou Madjiguène Ndour a grandi dans le quartier de Médina à Dakar.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=108209007",
+     "n": 539,
+     "sentence": "* 井上陽介 2012 - 2014 年",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q6965628|fact|lived|wd:Q981827|",
- "musician": "Narciso Martínez",
- "musician_qid": "Q6965628",
+ "key": "Q1569294|fact|recorded|wd:Q11893364|",
+ "musician": "Haim Moshe",
+ "musician_qid": "Q1569294",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q981827",
-  "reason": "Claude's stage check: database check: The sentence says he was raised in La Paloma, Texas, not San Benito.",
+  "role": "recorded",
+  "place": "wd:Q11893364",
+  "reason": "Claude's stage check: database check: The sentence means an Israeli studio called Sigma with Israeli players, not Sigma Sound Studios in Philadelphia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q981827",
+ "matched_to": "Q11893364",
  "facts": [
   {
-   "role": "lived",
+   "role": "recorded",
    "names_as_read": [
-    "Texas"
+    "אולפני סיגמא"
    ],
-   "matched_label": "San Benito",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Sigma Sound Studios",
+   "how": "searched",
+   "dates": [
+    "1988"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1305103641",
-     "n": 6,
-     "sentence": "When Martínez was an infant his family moved to La Paloma, Texas, U.S., near Brownsville where he was raised.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
+     "n": 56,
+     "sentence": "בהקלטות באולפני \"סיגמא\" השתתפו מיטב הנגנים באותה תקופה בפופ והרוק הישראלי: אלון הלל בתופים וכלי הקשה, מיכה מיכאלי ויוראי אורון בבס, אבי סינגולדה, יצחק קלפטר ושלמה יידוב בגיטרות, שם טוב לוי בקלידים ובחלילים, איתמר ארגוב בחצוצרות, אמיר גבירצמן בסקסופון, ונגנים נוספים.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,61 @@
 {
- "key": "Q321339|fact|performed|wd:Q30|",
- "musician": "Paul Oakenfold",
- "musician_qid": "Q321339",
+ "key": "Q705221|link|collaborated|wd:Q841531",
+ "musician": "Haruomi Hosono",
+ "musician_qid": "Q705221",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence only describes where a festival took place and does not say Oakenfold performed.",
+  "type": "collaborated",
+  "artist": "wd:Q841531",
+  "reason": "Claude's stage check: database check: The credit shows separate pieces on one album, with Hosono's own tracks 3 and 4, not a work made together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q30",
+ "matched_to": "Q841531",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "United States"
+    "Masataka Matsutoya"
    ],
-   "matched_label": "United States",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Masataka Matsutoya",
+   "how": "link",
+   "dates": [
+    "1979"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392860559",
-     "n": 82,
-     "sentence": "The Mekka Electronic Music Festival, otherwise known as the \"electronic Lollapallooza\" took place in ten cities in the United States and Canada during August and September, including New York City, Los Angeles, Toronto and San Francisco.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
+     "n": 85,
+     "sentence": "**The Aegean Sea (with Masataka Matsutoya and Takahiko Ishikawa) (tracks 3 and 4 composed and performed by Hosono) (1979)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Masataka Matsutoya",
+    "松任谷正隆"
+   ],
+   "matched_label": "Masataka Matsutoya",
+   "how": "link",
+   "dates": [
+    "1973",
+    "1973年"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
+     "n": 11,
+     "sentence": "After Happy End disbanded in 1972, Hosono and Suzuki formed with Tatsuo Hayashi and Masataka Matsutoya the following year.",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112163044",
+     "n": 18,
+     "sentence": "1973年のはっぴいえんど解散後、ソロ活動と並行して鈴木茂、林立夫、松任谷正隆とキャラメル・ママ（のちにティン・パン・アレーと改名）を結成。",
      "status": "settled"
     }
    ]

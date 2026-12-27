@@ -1,0 +1,35 @@
+{
+ "key": "Q7827686|fact|performed|wd:Q681144|",
+ "musician": "Toshiki Kadomatsu",
+ "musician_qid": "Q7827686",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q681144",
+  "reason": "Claude's stage check: database check: The concert was at Zepp Tokyo, but the match is the hall chain, placed in Sapporo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q681144",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Zepp Tokyo"
+   ],
+   "matched_label": "Zepp",
+   "how": "link",
+   "dates": [
+    "2020年8月12日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112207486",
+     "n": 185,
+     "sentence": "2020年8月12日の誕生日には還暦記念のライブをZepp Tokyoで開催し、その模様は全国47都道府県、台湾を含む合計100の劇場で同時中継された。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,32 +1,30 @@
 {
- "key": "Q1068887|fact|performed|wd:Q142|",
- "musician": "Inti-Illimani",
- "musician_qid": "Q1068887",
+ "key": "Q855109|fact|based|wd:Q124463532|",
+ "musician": "Bhundu Boys",
+ "musician_qid": "Q855109",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q142",
-  "reason": "Claude's stage check: database check: The tour was by Inti-Illimani Histórico, a separate group from Inti-Illimani.",
+  "role": "based",
+  "place": "wd:Q124463532",
+  "reason": "Claude's stage check: database check: The sentence only says a house was bought in Kensal Rise, not that the group was based there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q142",
+ "matched_to": "Q124463532",
  "facts": [
   {
-   "role": "performed",
+   "role": "based",
    "names_as_read": [
-    "Francia"
+    "Kensal Rise"
    ],
-   "matched_label": "France",
+   "matched_label": "Kensal Rise",
    "how": "correction",
-   "dates": [
-    "2008"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=171487023",
-     "n": 86,
-     "sentence": "Durante junio y julio, tras un concierto realizado en el Teatro Caupolicán ante 4.000 personas, Inti-Illimani Histórico realizó un gira por Francia, Bélgica, Alemania e Italia, en el marco de la cual se conmemoraron los 100 años del natalicio de Allende.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391925538",
+     "n": 23,
+     "sentence": "Controversially, much of their £80,000 advance from WEA was spent buying a house in Kensal Rise, West London that as of 2006 was still a source of dispute.",
      "status": "settled"
     }
    ]

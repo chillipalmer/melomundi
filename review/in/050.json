@@ -1,78 +1,30 @@
 {
- "key": "Q612471|link|collaborated|wd:Q364869",
- "musician": "Camel",
- "musician_qid": "Q612471",
+ "key": "Q3633203|link|played_with|wd:Q810695",
+ "musician": "Ali Zafar",
+ "musician_qid": "Q3633203",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q364869",
-  "reason": "Claude's stage check: database check: The sentence names Phil Collins, not Mel Collins.",
+  "type": "played_with",
+  "artist": "wd:Q810695",
+  "reason": "Claude's stage check: database check: The sentence means the Natasha Khan who sang on the Pakistani show, but the item is the British act Bat for Lashes.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q364869",
+ "matched_to": "Q810695",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Phil Collins"
+    "Natasha Khan"
    ],
-   "matched_label": "Mel Collins",
-   "how": "correction",
+   "matched_label": "Bat for Lashes",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 4,
-     "sentence": "Despite internal instability—including the eventual departure of Ward following severe health issues and a subsequent reliance on transient session musicians at Abbey Road Studios—the group secured high-profile studio collaborations with artists such as Brian Eno and Phil Collins.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Mel Collins",
-    "Collins"
-   ],
-   "matched_label": "Mel Collins",
-   "how": "link",
-   "dates": [
-    "1976"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 43,
-     "sentence": "To expand their live sound for the subsequent promotional tour, the band recruited former King Crimson saxophonist and flautist Mel Collins as a touring member.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 47,
-     "sentence": "Ferguson was replaced by former Caravan bassist Richard Sinclair, and Collins was integrated as an official member, expanding the band into a five-piece lineup.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Phil Collins"
-   ],
-   "matched_label": "Mel Collins",
-   "how": "correction",
-   "dates": [
-    "1979"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390537355",
-     "n": 54,
-     "sentence": "This newly reconstituted quintet recorded I Can See Your House from Here (1979) with producer Rupert Hine, featuring guest percussion from Phil Collins.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
+     "n": 96,
+     "sentence": "He performed his original \"Julie\" alongside his brother Danyal Zafar on guitars under Shani Arshad's production, and \"Yo Soch\" with Natasha Khan under Strings production.",
      "status": "settled"
     }
    ]

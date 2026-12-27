@@ -1,55 +1,30 @@
 {
- "key": "Q735736|link|teacher_of|wd:Q16638791",
- "musician": "Koffi Olomide",
- "musician_qid": "Q735736",
+ "key": "Q540516|link|influenced|wd:Q1361805",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q16638791",
-  "reason": "Claude's stage check: database check: The sentence only lists him among those who left; no teaching is stated.",
+  "type": "influenced",
+  "artist": "wd:Q1361805",
+  "reason": "Claude's stage check: database check: The sentence names the singer Liang Long, but the item is the band Second Hand Rose.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16638791",
+ "matched_to": "Q1361805",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced",
    "names_as_read": [
-    "Bouro Mpela"
+    "Liang Long"
    ],
-   "matched_label": "Geco Bourro Mpela",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 105,
-     "sentence": "Le , le et double album du groupe, Affaire d'État, sort avec des chansons telles que Ko-Ko-Ko-Ko de Fally Ipupa, Inch'Allah de Fofo le Collégien, Calvaire de Bouro Mpela, Drapeau Blanc de Soleil Wanga, Biblia de Jpson Butukondolo, Tendrement de Lola Muana, Tous Pepele de Deo Brando, Love Story de Montana Kamenga et beaucoup d'autres...",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242664160",
-     "n": 119,
-     "sentence": "Cet album sera le dernier après les départs consécutifs de certains musiciens comme Fally Ipupa, Soleil Wanga, Ferré Gola ou bien encore Bouro Mpela.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Bouro Mpela"
-   ],
-   "matched_label": "Geco Bourro Mpela",
+   "matched_label": "Second Hand Rose",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393360972",
-     "n": 24,
-     "sentence": "Some of those who have left are Fele Mudogo, Sam Tshintu, Suzuki 4x4, Soleil Wanga, Bouro Mpela, Fally Ipupa, Montana Kamenga, Ferre Gola.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393160183",
+     "n": 468,
+     "sentence": "Many musicians and bands were influenced by him, such as Chang Chen-yue, Xu Wei, Liang Long, Pu Shu, Wowkie Zhang, Tang Dynasty, Black Panther, Wang Feng, Wang Leehom, Tan Weiwei, Liang Bo, Gao Xiaosong, Deserts Chang, Lin Sheng Xiang, Khalil Fong, Yaksa, Li Zhi, Tengger, Qiu Ye, Mao Amin, Gao Qi, Emil Chau, Again, Vajara, and Dantès Dailiang.",
      "status": "settled"
     }
    ]

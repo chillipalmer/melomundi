@@ -1,30 +1,50 @@
 {
- "key": "Q7686075|link|has_member|wd:Q730082",
- "musician": "Tarika",
- "musician_qid": "Q7686075",
+ "key": "Q4280436|link|played_with|wd:Q353007",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q730082",
-  "reason": "Claude's stage check: database check: Noro is Hanitra's sister in the Malagasy band, not the Japanese guitarist Issei Noro.",
+  "type": "played_with",
+  "artist": "wd:Q353007",
+  "reason": "Claude's stage check: database check: The sentence means the band's producer John Alec, not Alec John Such of Bon Jovi.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q730082",
+ "matched_to": "Q353007",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Noro"
+    "John Alec"
    ],
-   "matched_label": "Issei Noro",
+   "matched_label": "Alec John Such",
+   "how": "searched",
+   "dates": [
+    "1999"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 72,
+     "sentence": "The album was produced by John Alec who came from New York to work on the band's fifth studio album.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "John Alec"
+   ],
+   "matched_label": "Alec John Such",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355195759",
-     "n": 6,
-     "sentence": "Tarika is led by two sisters, Hanitra and Noro.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 118,
+     "sentence": "Since his departure, Pakistani musician Mekaal Hasan and the band's producer John Alec have been playing bass guitar for live shows in place.",
      "status": "settled"
     }
    ]

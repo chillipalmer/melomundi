@@ -1,32 +1,52 @@
 {
- "key": "Q361762|link|played_with|wd:Q17232011",
- "musician": "Terig Tucci",
- "musician_qid": "Q361762",
+ "key": "Q4280436|link|played_with|wd:Q3773650",
+ "musician": "Junoon",
+ "musician_qid": "Q4280436",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q17232011",
-  "reason": "Claude's stage check: database check: He worked for the conductor Frank Black as an arranger, which is not playing together.",
+  "artist": "wd:Q3773650",
+  "reason": "Claude's stage check: database check: The sentence means the singer Ali Noor, but the match is his band Noori.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q17232011",
+ "matched_to": "Q3773650",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Frank Black"
+    "Ali Noor"
    ],
-   "matched_label": "Frank Black",
-   "how": "correction",
+   "matched_label": "Noori",
+   "how": "link",
    "dates": [
-    "1930-1941"
+    "18 August"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=170089305",
-     "n": 12,
-     "sentence": "En 1930 ingresó como arreglador a la National Broadcasting Company (NBC), como arreglador de la orquesta de la radio, trabajando hasta 1941 con los directores Hugo Mariani, Frank Black, Leopoldo Spitalny, Ernie Rappee, Andrée Kostelanetz, Percy Faith y Mitch Miller, entre otros.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 170,
+     "sentence": "On 18 August, Junoon produced and performed their hit song \"Sayonee\" at Coke Studio 10th season, where Salman Ahmad served as the musical director and featured renowned artists like Rahat Fateh Ali Khan and Ali Noor, from Noori on the vocals.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ali Noor"
+   ],
+   "matched_label": "Noori",
+   "how": "link",
+   "dates": [
+    "18 August"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
+     "n": 170,
+     "sentence": "On 18 August, Junoon produced and performed their hit song \"Sayonee\" at Coke Studio 10th season, where Salman Ahmad served as the musical director and featured renowned artists like Rahat Fateh Ali Khan and Ali Noor, from Noori on the vocals.",
      "status": "settled"
     }
    ]

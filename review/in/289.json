@@ -1,50 +1,41 @@
 {
- "key": "Q654716|link|performed_work_by|wd:Q110566543",
- "musician": "Peter, Paul and Mary",
- "musician_qid": "Q654716",
+ "key": "Q2732205|fact|died|wd:Q1348|",
+ "musician": "Hemanta Mukherjee",
+ "musician_qid": "Q2732205",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q110566543",
-  "reason": "Claude's stage check: database check: The sentence says the song was written by John Denver, not Dick Kniss.",
+  "role": "died",
+  "place": "wd:Q1348",
+  "reason": "Claude's stage check: database check: The sentences say South Calcutta, and the fact gives only Kolkata.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q110566543",
+ "matched_to": "Q1348",
  "facts": [
   {
-   "role": "has_member",
+   "role": "died",
    "names_as_read": [
-    "Dick Kniss"
+    "দক্ষিণ কলকাতা",
+    "South Calcutta"
    ],
-   "matched_label": "Dick Kniss",
-   "how": "correction",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390076968",
-     "n": 42,
-     "sentence": "After their reunion, double-bassist Dick Kniss (who had been their bassist in their studio recordings and with their 1960s tours) rejoined the group.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "John Denver"
-   ],
-   "matched_label": "Dick Kniss",
-   "how": "correction",
+   "matched_label": "Kolkata",
+   "how": "searched",
    "dates": [
-    "December 1969"
+    "২৬ সেপ্টেম্বর",
+    "26 September 1989"
    ],
    "sentences": [
     {
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9121184",
+     "n": 219,
+     "sentence": "পরের দিন ২৬ সেপ্টেম্বর তিনি আর একটা হৃদাঘাত পেয়েছিলেন এবং দক্ষিণ কলকাতার এক নার্সিংহোমে রাত ১১:১৫টায় শেষ নিশ্বাস ত্যাগ করেন ।",
+     "status": "settled"
+    },
+    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390076968",
-     "n": 24,
-     "sentence": "In December 1969 \"Leaving on a Jet Plane\", written by the group's friend John Denver, became their only No. 1 single (as well as their final top 40 pop hit) and the group's sixth million-selling gold single.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393138021",
+     "n": 101,
+     "sentence": "Immediately after returning from this trip he suffered another heart attack on 26 September 1989 and died at 11:15 pm in a nursing home in South Calcutta.",
      "status": "settled"
     }
    ]

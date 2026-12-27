@@ -1,32 +1,30 @@
 {
- "key": "Q315417|fact|lived|wd:Q30|",
- "musician": "Lee \"Scratch\" Perry",
- "musician_qid": "Q315417",
+ "key": "Q710609|fact|studied|wd:Q60772386|",
+ "musician": "Dick Lee",
+ "musician_qid": "Q710609",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: The sentence says only that he spent time there performing and recording, not that he made a home there.",
+  "role": "studied",
+  "place": "wd:Q60772386",
+  "reason": "Claude's stage check: database check: The school meant is St. Michael's in Singapore (now SJI Junior), not the one in Llanelli, Wales.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q30",
+ "matched_to": "Q60772386",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "United States"
+    "St. Michael's School"
    ],
-   "matched_label": "United States",
+   "matched_label": "St Michael's School, Llanelli",
    "how": "searched",
-   "dates": [
-    "early 1980s"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381064601",
-     "n": 43,
-     "sentence": "After the demise of the Black Ark in the early 1980s, Perry spent time in England and the United States, performing live and making erratic records with a variety of collaborators.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392220423",
+     "n": 4,
+     "sentence": "He received his early education at St. Michael's School (now SJI Junior) and his secondary education at St. Joseph's Institution.",
      "status": "settled"
     }
    ]

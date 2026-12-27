@@ -1,32 +1,32 @@
 {
- "key": "Q5208021|fact|lived|wd:Q182059|",
- "musician": "Daddy Lumba",
- "musician_qid": "Q5208021",
+ "key": "Q175509|fact|born|wd:Q1009|",
+ "musician": "Anne Marie Nzié",
+ "musician_qid": "Q175509",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q182059",
-  "reason": "Claude's stage check: database check: The sentence places his residence in Atimatim, but the fact says only Kumasi.",
+  "role": "born",
+  "place": "wd:Q1009",
+  "reason": "Claude's stage check: database check: The sentence gives Bibia, Lolodorf as the birthplace, so Cameroon alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q182059",
+ "matched_to": "Q1009",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Kumasi"
+    "Cameroon"
    ],
-   "matched_label": "Kumasi",
+   "matched_label": "Cameroon",
    "how": "searched",
    "dates": [
-    "11 January 2009"
+    "1932"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379831691",
-     "n": 48,
-     "sentence": "On 11 January 2009, three armed military personnel stormed into Lumba's residence in Atimatim, Kumasi.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1326854571",
+     "n": 1,
+     "sentence": "Anne-Marie Nzié was born in Bibia, Lolodorf, Cameroon, in 1932.",
      "status": "settled"
     }
    ]

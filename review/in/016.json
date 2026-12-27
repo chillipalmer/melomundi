@@ -1,52 +1,39 @@
 {
- "key": "Q323213|link|collaborated|wd:Q1479403",
- "musician": "Alpha Blondy",
- "musician_qid": "Q323213",
+ "key": "Q590844|fact|studied|wd:Q5166807|",
+ "musician": "Abbasuddin Ahmed",
+ "musician_qid": "Q590844",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1479403",
-  "reason": "Claude's stage check: database check: The sentence names the group Saian Supa Crew, but the item is the rapper Féfé.",
+  "role": "studied",
+  "place": "wd:Q5166807",
+  "reason": "Claude's stage check: database check: The item is a later college founded in 1970, not the one Ahmed attended in 1921, now A. B. N. Seal College.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1479403",
+ "matched_to": "Q5166807",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Saian Supa Crew"
+    "Cooch Behar College"
    ],
-   "matched_label": "Féfé",
+   "matched_label": "Cooch Behar College",
    "how": "link",
    "dates": [
-    "2002"
+    "1921"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
-     "n": 39,
-     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
+     "n": 28,
+     "sentence": "He passed the matriculation examination in 1919 and the Intermediate in Arts at Cooch Behar College in 1921.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Saian Supa Crew"
-   ],
-   "matched_label": "Féfé",
-   "how": "link",
-   "dates": [
-    "2002"
-   ],
-   "sentences": [
+    },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
-     "n": 39,
-     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
+     "n": 31,
+     "sentence": "He read for a BA at Rangpur and Rajshahi College and at Cooch Behar College.",
      "status": "settled"
     }
    ]

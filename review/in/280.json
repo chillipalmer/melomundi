@@ -1,30 +1,80 @@
 {
- "key": "Q736274|link|influenced_by|wd:Q303",
- "musician": "Papa Wemba",
- "musician_qid": "Q736274",
+ "key": "Q516640|link|work_performed_by|wd:Q1059718",
+ "musician": "Haruo Minami",
+ "musician_qid": "Q516640",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q303",
-  "reason": "Claude's stage check: database check: Only a nickname came from Presley; the stated influence is American R&B.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1059718",
+  "reason": "Claude's stage check: database check: Minami sang as a guest at Sada's concert; nothing says Sada performed a work by Minami.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q303",
+ "matched_to": "Q1059718",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Elvis Presley"
+    "さだまさし"
    ],
-   "matched_label": "Elvis Presley",
+   "matched_label": "Masashi Sada",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1999年6月23日",
+    "1999年"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390522426",
-     "n": 27,
-     "sentence": "Influenced by American R&B, he also earned the childhood nickname \"Presley\" after Elvis Presley.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 171,
+     "sentence": "1998年（平成10年）8月6日には、さだまさしが平和への祈念を込め、長崎で開催した無料コンサート、「1998 夏 長崎から さだまさし」にゲスト出演し、「この山は、この川は」と「世界の国からこんにちは」、「大利根無情」の3曲を歌った。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 777,
+     "sentence": "* 星座（ほし）の名前 さだまさし（1999年、さだのアルバム『季節の栖』収録、作曲: さだまさし）",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "さだまさし"
+   ],
+   "matched_label": "Masashi Sada",
+   "how": "link",
+   "dates": [
+    "1998年8月6日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 171,
+     "sentence": "1998年（平成10年）8月6日には、さだまさしが平和への祈念を込め、長崎で開催した無料コンサート、「1998 夏 長崎から さだまさし」にゲスト出演し、「この山は、この川は」と「世界の国からこんにちは」、「大利根無情」の3曲を歌った。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "さだまさし"
+   ],
+   "matched_label": "Masashi Sada",
+   "how": "link",
+   "dates": [
+    "1999年6月23日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 171,
+     "sentence": "1998年（平成10年）8月6日には、さだまさしが平和への祈念を込め、長崎で開催した無料コンサート、「1998 夏 長崎から さだまさし」にゲスト出演し、「この山は、この川は」と「世界の国からこんにちは」、「大利根無情」の3曲を歌った。",
      "status": "settled"
     }
    ]

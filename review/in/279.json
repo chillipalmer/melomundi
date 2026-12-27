@@ -1,32 +1,48 @@
 {
- "key": "Q736274|fact|performed|wd:Q828|",
- "musician": "Papa Wemba",
- "musician_qid": "Q736274",
+ "key": "Q516640|link|played_with|wd:Q485275",
+ "musician": "Haruo Minami",
+ "musician_qid": "Q516640",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q828",
-  "reason": "Claude's stage check: database check: An American tour beside a European one means the US or North America, not the whole Americas.",
+  "type": "played_with",
+  "artist": "wd:Q485275",
+  "reason": "Claude's stage check: database check: Koga only composed the song; no performance together is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q828",
+ "matched_to": "Q485275",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Amérique"
+    "古賀政男"
    ],
-   "matched_label": "Americas",
-   "how": "searched",
-   "dates": [
-    "1993"
-   ],
+   "matched_label": "Masao Koga",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241658348",
-     "n": 26,
-     "sentence": "Il assure la première partie de sa tournée américaine et européenne en 1993.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 113,
+     "sentence": "元々、この作品は三橋の歌唱を前提に古賀政男が作曲したものだった。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "古賀政男"
+   ],
+   "matched_label": "Masao Koga",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
+     "n": 113,
+     "sentence": "元々、この作品は三橋の歌唱を前提に古賀政男が作曲したものだった。",
      "status": "settled"
     }
    ]

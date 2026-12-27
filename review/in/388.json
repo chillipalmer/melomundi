@@ -1,39 +1,38 @@
 {
- "key": "Q16233663|fact|born|wd:Q8673|",
- "musician": "Wizkid",
- "musician_qid": "Q16233663",
+ "key": "Q1518965|fact|based|wd:Q7080022|",
+ "musician": "Kodo",
+ "musician_qid": "Q1518965",
  "mark": {
-  "role": "born",
-  "place": "wd:Q8673",
-  "reason": "Claude's stage check: database check: The sentences say Ojuelegba, Surulere, so Lagos alone is less specific than stated.",
+  "role": "based",
+  "place": "wd:Q7080022",
+  "reason": "Claude's stage check: database check: The item is Ogi in Ōita prefecture, while the sentences mean Ogi on Sado Island, Niigata.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8673",
+ "matched_to": "Q7080022",
  "facts": [
   {
-   "role": "born",
+   "role": "based",
    "names_as_read": [
-    "Lagos"
+    "Ogi",
+    "小木"
    ],
-   "matched_label": "Lagos",
+   "matched_label": "Ogi",
    "how": "searched",
-   "dates": [
-    "16 July 1990"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393329856",
-     "n": 1,
-     "sentence": "Born in the Ojuelegba suburb of Surulere, Lagos, Wizkid is a voice in the emerging Afrobeats movement.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384647692",
+     "n": 33,
+     "sentence": "The Village is situated in Ogi on the southern part of Sado Island.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393329856",
-     "n": 19,
-     "sentence": "Ayodeji Ibrahim Balogun was born on 16 July 1990, in Ojuelegba, Surulere, Lagos.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=108209007",
+     "n": 0,
+     "sentence": "鼓童（こどう、Kodo）は、新潟県佐渡市小木を拠点に国際的な公演活動を展開するプロ和太鼓集団である。",
      "status": "settled"
     }
    ]

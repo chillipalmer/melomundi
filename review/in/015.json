@@ -1,52 +1,32 @@
 {
- "key": "Q323213|link|played_with|wd:Q1479403",
- "musician": "Alpha Blondy",
- "musician_qid": "Q323213",
+ "key": "Q590844|fact|performed|wd:Q1461|",
+ "musician": "Abbasuddin Ahmed",
+ "musician_qid": "Q590844",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1479403",
-  "reason": "Claude's stage check: database check: The sentence names the group Saian Supa Crew, but the item is one rapper, Féfé.",
+  "role": "performed",
+  "place": "wd:Q1461",
+  "reason": "Claude's stage check: database check: Leading a delegation to a music conference in Manila is not stated to be a performance.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1479403",
+ "matched_to": "Q1461",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Saian Supa Crew"
+    "Manila"
    ],
-   "matched_label": "Féfé",
+   "matched_label": "Manila",
    "how": "link",
    "dates": [
-    "2002"
+    "1955"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
-     "n": 39,
-     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Saian Supa Crew"
-   ],
-   "matched_label": "Féfé",
-   "how": "link",
-   "dates": [
-    "2002"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1330383309",
-     "n": 39,
-     "sentence": "Alpha Blondy celebrated 20 years as a recording artist with the 2002 release of CD MERCI, featuring Ophelie Winter and Saian Supa Crew, which earned him a 2003 Grammy Award nomination for \"Best Reggae Album\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
+     "n": 175,
+     "sentence": "In 1955 Ahmed led Pakistan's delegation to the first South East Asia music conference in Manila.",
      "status": "settled"
     }
    ]

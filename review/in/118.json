@@ -1,48 +1,32 @@
 {
- "key": "Q3069500|fact|died|wd:Q987548|",
- "musician": "Fernando Maurício",
- "musician_qid": "Q3069500",
+ "key": "Q12199113|link|collaborated|wd:Q4116060",
+ "musician": "Balqees",
+ "musician_qid": "Q12199113",
  "mark": {
-  "role": "died",
-  "place": "wd:Q987548",
-  "reason": "Claude's stage check: database check: The sentences say he died in Lisbon; Mouraria is given only as his birthplace.",
+  "type": "collaborated",
+  "artist": "wd:Q4116060",
+  "reason": "Claude's stage check: database check: The text is only a fragment with a name and a year and does not say what Khoury did.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q987548",
+ "matched_to": "Q4116060",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "Lisbon",
-    "Lisboa"
+    "Marwan Khoury"
    ],
-   "matched_label": "Mouraria",
-   "how": "correction",
+   "matched_label": "Marwan Khoury",
+   "how": "link",
    "dates": [
-    "July 15, 2003",
-    "15 de Julho de 2003"
+    "2024"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1298477229",
-     "n": 0,
-     "sentence": "Fernando Maurício (November 21, 1933, Mouraria, Lisbon, Portugal – July 15, 2003, Lisbon, Portugal) was a Portuguese singer and fadista.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73274516",
-     "n": 0,
-     "sentence": "Fernando da Silva Maurício ComM (Mouraria, Lisboa, 21 de Novembro de 1933 — Lisboa, 15 de Julho de 2003) foi um fadista português.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73274516",
-     "n": 19,
-     "sentence": "Fernando Maurício faleceu em Lisboa no dia 15 de Julho de 2003.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391005893",
+     "n": 80,
+     "sentence": "Marwan Khoury) (2024)",
      "status": "settled"
     }
    ]

@@ -1,37 +1,39 @@
 {
- "key": "Q4027440|fact|active|wd:Q2129178|",
- "musician": "Rossy",
- "musician_qid": "Q4027440",
+ "key": "Q343394|fact|performed|wd:Q189134|",
+ "musician": "İbrahim Tatlıses",
+ "musician_qid": "Q343394",
  "mark": {
-  "role": "active",
-  "place": "wd:Q2129178",
-  "reason": "Claude's stage check: database check: The sentences only locate an arts centre in the stadium complex and state no post held by Rossy at the stadium.",
+  "role": "performed",
+  "place": "wd:Q189134",
+  "reason": "Claude's stage check: database check: The sentences only say he was asked to sing a song at the Uşak festival and refused, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2129178",
+ "matched_to": "Q189134",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Mahamasina Stadium"
+    "Uşak"
    ],
-   "matched_label": "Mahamasina Municipal Stadium",
+   "matched_label": "Uşak",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1988"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385332824",
-     "n": 50,
-     "sentence": "Located in a building in the Mahamasina Stadium complex, the center hosts regular arts events and houses a school for Malagasy accordion performance.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381049979",
+     "n": 53,
+     "sentence": "In 1988, he was asked by businessman Mehmet Yılmaz at a cultural festival in Uşak to sing a Kurdish folk song, but refused, saying \"I am a Kurd, but the laws ban me from singing in Kurdish\".",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241901553",
-     "n": 58,
-     "sentence": "Situé dans un bâtiment du complexe Mahamasina Stadium, le centre accueille régulièrement des événements artistiques et abrite une école d'interprétation d'accordéon malgache.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38736754",
+     "n": 66,
+     "sentence": "1988 yılında, iş insanı Mehmet Yılmaz tarafından Uşak'ta düzenlenen bir kültür festivalinde bir Kürt halk şarkısı söylemesi istendi, ancak Ben bir Kürt'üm ama yasalar Kürtçe şarkı söylememi yasaklıyor diyerek reddetti.",
      "status": "settled"
     }
    ]

@@ -1,67 +1,60 @@
 {
- "key": "Q347871|link|played_with|wd:Q7351",
- "musician": "Sigismond Thalberg",
- "musician_qid": "Q347871",
+ "key": "Q16781|link|played_with|wd:Q6828299",
+ "musician": "Jacky Cheung",
+ "musician_qid": "Q16781",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q7351",
-  "reason": "Claude's stage check: database check: The sentence says Thalberg made music with Clara Wieck, not Robert Schumann.",
+  "artist": "wd:Q6828299",
+  "reason": "Claude's stage check: database check: He is a producer who worked with S on staging the concert; making music together is not stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7351",
+ "matched_to": "Q6828299",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Clara Wieck"
+    "Michael Au",
+    "歐丁玉"
    ],
-   "matched_label": "Robert Schumann",
-   "how": "correction",
+   "matched_label": "Michael Au",
+   "how": "link",
    "dates": [
-    "1830"
+    "2004"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
-     "n": 32,
-     "sentence": "In dem Jugendtagebuch Clara Wiecks, mit der Thalberg zusammen musizierte, wird sein Klavierspiel als sehr fertig, jedoch nicht effektvoll genug beschrieben.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386343435",
+     "n": 57,
+     "sentence": "In 2004, Cheung released Life Is Like A Dream, an album in which Jacky co-produced with long-time collaborative partner Michael Au, and Jacky composed the melody for all songs, and penned the lyrics for 3 of the songs.",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=228904958",
-     "n": 21,
-     "sentence": "Il rencontre également Clara Wieck, future star du piano et future femme de Schumann.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96065426",
+     "n": 32,
+     "sentence": "而當時寶麗金的幕後製作團隊亦成為張學友在樂壇生涯中長期的合作夥伴，包括歐丁玉、鄭東漢等人。",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "work_performed_by",
+   "role": "played_with",
    "names_as_read": [
-    "Clara Schumann"
+    "歐丁玉"
    ],
-   "matched_label": "Robert Schumann",
-   "how": "correction",
+   "matched_label": "Michael Au",
+   "how": "link",
    "dates": [
-    "1839",
-    "Frühjahr 1844"
+    "2004年"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
-     "n": 114,
-     "sentence": "Die Fantasie wurde schon bald nach ihrer Veröffentlichung im Frühjahr 1839 von vielen anderen Pianisten, darunter Clara Schumann, in das eigene Repertoire übernommen.",
-     "status": "settled"
-    },
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
-     "n": 127,
-     "sentence": "Die Fantasie wurde im Frühjahr 1844 von Clara Schumann einstudiert und in ihren Konzerten in Russland gespielt.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96065426",
+     "n": 111,
+     "sentence": "2004年秋，其與拍檔歐丁玉、杜自持在香港會展中心新翼合作一場公益演唱會《活出生命LIVE演唱會》。",
      "status": "settled"
     }
    ]

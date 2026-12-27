@@ -1,32 +1,30 @@
 {
- "key": "Q485165|fact|performed|wd:Q2226347|",
- "musician": "José Carreras",
- "musician_qid": "Q485165",
+ "key": "Q232449|link|influenced_by|wd:Q160009",
+ "musician": "BoA",
+ "musician_qid": "Q232449",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2226347",
-  "reason": "Claude's stage check: database check: The sentence means the Teatro Colón in the city of Buenos Aires, not Villa Ballester.",
+  "type": "influenced_by",
+  "artist": "wd:Q160009",
+  "reason": "Claude's stage check: database check: She only said she likes singers such as Pink, with no influence on her music stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2226347",
+ "matched_to": "Q160009",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Buenos Aires"
+    "핑크"
    ],
-   "matched_label": "Villa Ballester",
-   "how": "correction",
-   "dates": [
-    "1973"
-   ],
+   "matched_label": "Pink",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175855662",
-     "n": 18,
-     "sentence": "En 1973 debutó en el Teatro Colón de Buenos Aires como Alfredo en La traviata; volvió al Colón en 1987 para un recital junto a Agnes Baltsa.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42961236",
+     "n": 226,
+     "sentence": "핑크, 에이브릴 라빈과 같은 팝 록 장르의 가수들도 좋아한다고 말했다.",
      "status": "settled"
     }
    ]

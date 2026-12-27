@@ -1,52 +1,30 @@
 {
- "key": "Q239652|link|played_with|wd:Q4206795",
- "musician": "Bulat Okudzhava",
- "musician_qid": "Q239652",
+ "key": "Q468356|fact|born|wd:Q817165|",
+ "musician": "Ali Akbar Khan",
+ "musician_qid": "Q468356",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4206795",
-  "reason": "Claude's stage check: database check: Kavalerov is an actor, and the film credit line does not say the two made music together.",
+  "role": "born",
+  "place": "wd:Q817165",
+  "reason": "Claude's stage check: database check: The birthplace given is the more specific Shibpur, not only Bengal Presidency.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4206795",
+ "matched_to": "Q817165",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Александр Кавалеров"
+    "Bengal Presidency"
    ],
-   "matched_label": "Aleksandr Kavalerov",
-   "how": "same name",
-   "dates": [
-    "1967"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156420702",
-     "n": 392,
-     "sentence": "* 1967 — «Женя, Женечка и „катюша“» (соавтор сценария, эпизодическая роль) — текст песни «Капли датского короля» (Александр Кавалеров, Булат Окуджава)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Александр Кавалеров"
-   ],
-   "matched_label": "Aleksandr Kavalerov",
+   "matched_label": "Bengal Presidency",
    "how": "link",
-   "dates": [
-    "1967"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156420702",
-     "n": 392,
-     "sentence": "* 1967 — «Женя, Женечка и „катюша“» (соавтор сценария, эпизодическая роль) — текст песни «Капли датского короля» (Александр Кавалеров, Булат Окуджава)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388386476",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Shibpur, Bengal Presidency, British India",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q2743754|fact|performed|wd:Q42735|",
- "musician": "Tabu Ley Rochereau",
- "musician_qid": "Q2743754",
+ "key": "Q490192|link|performed_work_by|wd:Q43181375",
+ "musician": "Joo Hyun-mi",
+ "musician_qid": "Q490192",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: Coquatrix booked them at the Olympia hall in Paris, not in the city of Olympia in Washington.",
+  "type": "performed_work_by",
+  "artist": "wd:Q43181375",
+  "reason": "Claude's stage check: database check: The item is a singer and actor named Lee Gun-woo, not the lyricist credited on the song.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q43181375",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Olympia"
+    "이건우"
    ],
-   "matched_label": "Olympia",
+   "matched_label": "Lee Gun-woo",
    "how": "searched",
-   "dates": [
-    "12 December 1970"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389766174",
-     "n": 68,
-     "sentence": "Tabu Ley and Afrisa arranged a private show for him at the Suzanella bar, and impressed by their talent, Coquatrix agreed to book them at the Olympia.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42829753",
+     "n": 22,
+     "sentence": "주현미도 이 시기에 〈추억으로 가는 당신〉 (이호섭/임기석(임동신)/정경천 편) , 〈또 만났네요〉(이건우/김영광/김광석 편)가 대중들 사이에서 널리 알려지기는 했으나 이후 점점 공황 상태에 빠지게 되어 활동 비중이 줄었다.",
      "status": "settled"
     }
    ]

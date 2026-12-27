@@ -1,76 +1,30 @@
 {
- "key": "Q130311|fact|performed|wd:Q147127|",
- "musician": "George Michael",
- "musician_qid": "Q130311",
+ "key": "Q442656|fact|lived|wd:Q38545|",
+ "musician": "Barış Manço",
+ "musician_qid": "Q442656",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q147127",
-  "reason": "Claude's stage check: database check: The sentences name several London venues but never Kingsbury.",
+  "role": "lived",
+  "place": "wd:Q38545",
+  "reason": "Claude's stage check: database check: The sentence names Kozan in Adana as the place, so Adana alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q147127",
+ "matched_to": "Q38545",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "London",
-    "Londres"
+    "Adana"
    ],
-   "matched_label": "Kingsbury",
-   "how": "correction",
-   "dates": [
-    "2012",
-    "13 July 1985",
-    "23 March 1991",
-    "2005",
-    "9 June 2007",
-    "17 October 2012",
-    "September 1984",
-    "2006",
-    "1988"
-   ],
+   "matched_label": "Adana",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
-     "n": 14,
-     "sentence": "He performed his final concert at London's Earls Court in 2012.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
-     "n": 50,
-     "sentence": "Michael sang \"Don't Let the Sun Go Down on Me\", a 1974 song by Elton John, with John at Live Aid at Wembley Stadium in London on 13 July 1985.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
-     "n": 138,
-     "sentence": "A live recording of \"Don't Let the Sun Go Down on Me\", performed by Michael and Elton John as a duet during Michael's concert at London's Wembley Arena on 23 March 1991, was released as a single at the end of 1991, and reached No. 1 in both the UK and US.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
-     "n": 180,
-     "sentence": "Michael performed a concert at Three Mills Studios, London, for MTV Unplugged.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
-     "n": 228,
-     "sentence": "During the 2005 Live 8 concert at Hyde Park, London, Michael joined Paul McCartney on stage, harmonising on The Beatles classic \"Drive My Car\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392588818",
-     "n": 234,
-     "sentence": "On 9 June 2007, Michael became the first artist to perform live at the newly renovated Wembley Stadium in London.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 18,
+     "sentence": "Annesi Rikkat Uyanık Adana, Kozan doğumludur ve Barış, çocukluğunun üç senesini burada geçirmiştir.",
      "status": "settled"
     }
    ]

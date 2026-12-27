@@ -1,48 +1,48 @@
 {
- "key": "Q184933|link|work_arranged_by|wd:Q1979728",
- "musician": "Leoš Janáček",
- "musician_qid": "Q184933",
+ "key": "Q5276830|link|student_of|wd:Q6373503",
+ "musician": "Diljit Dosanjh",
+ "musician_qid": "Q5276830",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q1979728",
-  "reason": "Claude's stage check: database check: The sentence means the conductor Václav Talich, not the Talich Quartet.",
+  "type": "student_of",
+  "artist": "wd:Q6373503",
+  "reason": "Claude's stage check: database check: The item is a wrestler, not the music teacher Kartar Singh.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1979728",
+ "matched_to": "Q6373503",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Václav Talich"
+    "Kartar Singh"
    ],
-   "matched_label": "Talich Quartet",
-   "how": "correction",
+   "matched_label": "Kartar Singh",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373621220",
-     "n": 217,
-     "sentence": "Janáček's friend and collaborator Václav Talich, former chief-conductor of the Czech Philharmonic, sometimes adjusted Janáček's scores, mainly for their instrumentation and dynamics; some critics sharply attacked him for doing so.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484123",
+     "n": 142,
+     "sentence": "Dosanjh grew up learning music from Gobinder Singh Alampuri and Kartar Singh, and his initial work reflected their style.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "work_performed_by",
+   "role": "student_of",
    "names_as_read": [
-    "Talichovo kvarteto"
+    "Kartar Singh"
    ],
-   "matched_label": "Talich Quartet",
-   "how": "correction",
+   "matched_label": "Kartar Singh",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "cs",
-     "url": "https://cs.wikipedia.org/w/index.php?oldid=26481186",
-     "n": 115,
-     "sentence": "* String Quartet No. 1 „Kreutzer Sonata“, String Quartet No. 2 „Intimate Letters“, Talichovo kvarteto",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484123",
+     "n": 142,
+     "sentence": "Dosanjh grew up learning music from Gobinder Singh Alampuri and Kartar Singh, and his initial work reflected their style.",
      "status": "settled"
     }
    ]

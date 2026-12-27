@@ -1,32 +1,32 @@
 {
- "key": "Q950309|link|has_member|wd:Q313013",
- "musician": "The B-52's",
- "musician_qid": "Q950309",
+ "key": "Q2051849|fact|performed|wd:Q7495196|",
+ "musician": "K. J. Yesudas",
+ "musician_qid": "Q2051849",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q313013",
-  "reason": "Claude's stage check: database check: Wilson is Cindy Wilson of the B-52's, not Brian Wilson of the Beach Boys.",
+  "role": "performed",
+  "place": "wd:Q7495196",
+  "reason": "Claude's stage check: database check: The concert was at The Indian High School in Dubai, not Sherman Indian High School in California.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q313013",
+ "matched_to": "Q7495196",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Wilson"
+    "தி இந்தியன் உயர்நிலைப்பள்ளி"
    ],
-   "matched_label": "Brian Wilson",
+   "matched_label": "Sherman Indian High School",
    "how": "searched",
    "dates": [
-    "1996"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392973731",
-     "n": 86,
-     "sentence": "Wilson rejoined the B-52s the same year.",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4769903",
+     "n": 106,
+     "sentence": "ஷெட்டி துபாயின் தி இந்தியன் உயர்நிலைப்பள்ளியில் நடைபெற்ற அவரது இசை நிகழ்ச்சியைக் கேட்டபின் 1992 மாடல் ரோல்ஸ் ராய்ஸ் சில்வர் ஸ்பிரிட்டை அவருக்கு பரிசளித்தார் .",
      "status": "settled"
     }
    ]

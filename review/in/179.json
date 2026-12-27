@@ -1,66 +1,64 @@
 {
- "key": "Q19848|link|played_with|wd:Q205707",
- "musician": "Lady Gaga",
- "musician_qid": "Q19848",
+ "key": "Q5264822|link|performed_work_by|wd:Q53835066",
+ "musician": "Desmond de Silva",
+ "musician_qid": "Q5264822",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q205707",
-  "reason": "Claude's stage check: database check: Bradley Cooper is plainly an actor, not a musician, despite the songs for this film.",
+  "type": "performed_work_by",
+  "artist": "wd:Q53835066",
+  "reason": "Claude's stage check: database check: The sentences say Bastiansz led him to baila, not that he performed a work by him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q205707",
+ "matched_to": "Q53835066",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Bradley Cooper"
+    "Wally Bastiansz",
+    "වොලී බැස්ටියන්ස්"
    ],
-   "matched_label": "Bradley Cooper",
+   "matched_label": "Wally Bastiansz",
    "how": "link",
-   "dates": [
-    "2018"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392549105",
-     "n": 182,
-     "sentence": "Gaga and Cooper co-wrote and produced most of the songs on the soundtrack for A Star Is Born, which she insisted they perform live in the film.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390246959",
+     "n": 26,
+     "sentence": "He turned to Baila singing because of Wally Bastiansz.",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242591335",
-     "n": 662,
-     "sentence": "* 2018 : A Star Is Born (avec Bradley Cooper)",
+     "lang": "si",
+     "url": "https://si.wikipedia.org/w/index.php?oldid=611385",
+     "n": 26,
+     "sentence": "වොලී බැස්ටියන්ස් නිසා ඔහු බයිලා ගායනයට යොමු විය.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Bradley Cooper"
+    "Wally Bastiansz",
+    "වොලී බැස්ටියන්ස්"
    ],
-   "matched_label": "Bradley Cooper",
-   "how": "same name",
-   "dates": [
-    "2018"
-   ],
+   "matched_label": "Wally Bastiansz",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392549105",
-     "n": 182,
-     "sentence": "Gaga and Cooper co-wrote and produced most of the songs on the soundtrack for A Star Is Born, which she insisted they perform live in the film.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390246959",
+     "n": 26,
+     "sentence": "He turned to Baila singing because of Wally Bastiansz.",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242591335",
-     "n": 662,
-     "sentence": "* 2018 : A Star Is Born (avec Bradley Cooper)",
+     "lang": "si",
+     "url": "https://si.wikipedia.org/w/index.php?oldid=611385",
+     "n": 26,
+     "sentence": "වොලී බැස්ටියන්ස් නිසා ඔහු බයිලා ගායනයට යොමු විය.",
      "status": "settled"
     }
    ]

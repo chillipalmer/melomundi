@@ -1,32 +1,32 @@
 {
- "key": "Q15429574|link|collaborated|wd:Q7517745",
- "musician": "Diamond Platnumz",
- "musician_qid": "Q15429574",
+ "key": "Q4790608|fact|performed|wd:Q748557|",
+ "musician": "Arijit Singh",
+ "musician_qid": "Q4790608",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7517745",
-  "reason": "Claude's stage check: database check: The sentence means the Nigerian singer Simi (Q23899788), not the American musician Simi Sernaker.",
+  "role": "performed",
+  "place": "wd:Q748557",
+  "reason": "Claude's stage check: database check: The sentence means the Peacock Theater in Los Angeles, but the item is in London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7517745",
+ "matched_to": "Q748557",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Simi"
+    "Peacock Theatre"
    ],
-   "matched_label": "Simi Sernaker",
-   "how": "searched",
+   "matched_label": "Peacock Theatre",
+   "how": "link",
    "dates": [
-    "2024"
+    "2019"
    ],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1646815",
-     "n": 32,
-     "sentence": "Pia mwaka 2024 mwezi desemba alifanya kazi na wasanii mbalimbali akiwemo Simi kutokea Nigeria na Fally Ipupa kutokea Congo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393166641",
+     "n": 42,
+     "sentence": "Also in 2019, Singh toured North America, performing in venues such as the Prudential Center in Newark and the Peacock Theatre in Los Angeles.",
      "status": "settled"
     }
    ]

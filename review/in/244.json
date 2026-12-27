@@ -1,30 +1,39 @@
 {
- "key": "Q146256|fact|lived|wd:Q7338634|",
- "musician": "Miriam Makeba",
- "musician_qid": "Q146256",
+ "key": "Q20153|link|has_member|wd:Q168992",
+ "musician": "Girls' Generation",
+ "musician_qid": "Q20153",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q7338634",
-  "reason": "Claude's stage check: database check: The sentence means a township outside Pretoria, not Riverside Township in Illinois.",
+  "type": "has_member",
+  "artist": "wd:Q168992",
+  "reason": "Claude's stage check: database check: The member is Jessica Jung of Girls' Generation, not Jessica Simpson.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7338634",
+ "matched_to": "Q168992",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Riverside Township"
+    "Jessica"
    ],
-   "matched_label": "Riverside Township",
+   "matched_label": "Jessica Simpson",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "September 30, 2014"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392935512",
-     "n": 34,
-     "sentence": "After her father's death she moved to the house of her maternal grandmother in Riverside Township outside of Pretoria, along with her siblings and cousins, while her mother worked for white families in Johannesburg to support the family.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 116,
+     "sentence": "On September 30, 2014, member Jessica announced that she had been dismissed from the group.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
+     "n": 117,
+     "sentence": "SM Entertainment confirmed her departure, stating Jessica was no longer a member of Girls' Generation due to conflicts between her and the group's schedules.",
      "status": "settled"
     }
    ]

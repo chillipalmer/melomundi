@@ -1,32 +1,32 @@
 {
- "key": "Q4733825|fact|performed|wd:Q10332518|",
- "musician": "Almir Guineto",
- "musician_qid": "Q4733825",
+ "key": "Q590844|fact|performed|wd:Q1022|",
+ "musician": "Abbasuddin Ahmed",
+ "musician_qid": "Q590844",
  "mark": {
   "role": "performed",
-  "place": "wd:Q10332518",
-  "reason": "Claude's stage check: database check: The shows were at Bar Supimpa and Teatro João Caetano in Rio, not at Morro do Salgueiro.",
+  "place": "wd:Q1022",
+  "reason": "Claude's stage check: database check: He only attended a conference at Stuttgart; no performance is stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10332518",
+ "matched_to": "Q1022",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Stuttgart"
    ],
-   "matched_label": "Morro do Salgueiro",
-   "how": "correction",
+   "matched_label": "Stuttgart",
+   "how": "link",
    "dates": [
-    "2002"
+    "July 1956"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73083860",
-     "n": 31,
-     "sentence": "Naquele mesmo ano, Almir Guineto participou de \"Bum-bum-baticum-Beto\" e \"Tributo a Beto Sem Braço\", dois shows em homenagem a este sambista carioca, que ocorreram respectivamente no Bar Supimpa e Teatro João Caetano, ambos na cidade do Rio de Janeiro.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
+     "n": 177,
+     "sentence": "In July 1956 he attended the International Folk Music Council conference at Trossingen and Stuttgart in Germany.",
      "status": "settled"
     }
    ]

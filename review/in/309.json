@@ -1,32 +1,30 @@
 {
- "key": "Q256065|fact|performed|wd:Q40|",
- "musician": "Rokia Traoré",
- "musician_qid": "Q256065",
+ "key": "Q625786|link|teacher_of|wd:Q16176903",
+ "musician": "Hwang Byungki",
+ "musician_qid": "Q625786",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q40",
-  "reason": "Claude's stage check: database check: The sentence places the show in Vienna, Austria, but the fact gives only Austria.",
+  "type": "teacher_of",
+  "artist": "wd:Q16176903",
+  "reason": "Claude's stage check: database check: The item is a South Korean actress, not the music lecturer the sentence names.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q40",
+ "matched_to": "Q16176903",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Autriche"
+    "이미경"
    ],
-   "matched_label": "Austria",
+   "matched_label": "Lee Mi-kyung",
    "how": "searched",
-   "dates": [
-    "2006"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239983498",
-     "n": 15,
-     "sentence": "En 2006, elle écrit et interprète Wati, spectacle créé à Vienne en Autriche par le metteur en scène américain Peter Sellars à l’occasion de la célébration du anniversaire de la naissance de Mozart où ce dernier apparaît comme un griot, musicien de père en fils, vivant au à l'époque de l’Empire Mandingue.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42857699",
+     "n": 8,
+     "sentence": "1974년부터 2001년까지 이화여자대학교 음악대학 한국음악과 교수로 활동하면서 배출한 제자로 동국대학교 교수 윤소희, 단국대학교 교수 서원숙, 숙명여대 교수 김일륜, 이화여대 교수 곽은아, 서울대학교 교수 이지영, 서울대학교 강사 지애리, 목원대학교 겸임교수 이정자, 이화여대 강사 조윤정, 정순희, 대구예술대학 강사 이미경, 숙명여대 강사 이영신, 수원여대 강사 박지영 등이 있다.",
      "status": "settled"
     }
    ]

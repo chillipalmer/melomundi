@@ -1,32 +1,41 @@
 {
- "key": "Q5208021|fact|died|wd:Q3761|",
- "musician": "Daddy Lumba",
- "musician_qid": "Q5208021",
+ "key": "Q232621|fact|born|wd:Q1207691|",
+ "musician": "Anita Mui",
+ "musician_qid": "Q232621",
  "mark": {
-  "role": "died",
-  "place": "wd:Q3761",
-  "reason": "Claude's stage check: database check: The sentence places the death at The Bank Hospital in Cantonments, so Accra alone is less specific than stated.",
+  "role": "born",
+  "place": "wd:Q1207691",
+  "reason": "Claude's stage check: database check: The sentences name Fa Yuen Street in Mong Kok, but the fact gives only the neighbourhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3761",
+ "matched_to": "Q1207691",
  "facts": [
   {
-   "role": "died",
+   "role": "born",
    "names_as_read": [
-    "Accra"
+    "Mong Kok",
+    "旺角"
    ],
-   "matched_label": "Accra",
-   "how": "searched",
+   "matched_label": "Mong Kok",
+   "how": "link",
    "dates": [
-    "26 July 2025"
+    "October 1963",
+    "1963年10月10日"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379831691",
-     "n": 85,
-     "sentence": "In the early morning hours of 26 July 2025, Lumba died suddenly at The Bank Hospital, located in Cantonments, Accra.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392768506",
+     "n": 14,
+     "sentence": "Mui was born at Fa Yuen Street in Mong Kok, Kowloon, in October 1963.",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96157337",
+     "n": 20,
+     "sentence": "1963年10月10日，梅艷芳出生於旺角花園街，其兄長和姊姊都是出生於大陸，梅艷芳是唯一出生於香港的孩子。",
      "status": "settled"
     }
    ]

@@ -1,70 +1,32 @@
 {
- "key": "Q119015|link|work_performed_by|wd:Q3817587",
- "musician": "Jorge Ben",
- "musician_qid": "Q119015",
+ "key": "Q232449|fact|performed|wd:Q18097|",
+ "musician": "BoA",
+ "musician_qid": "Q232449",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3817587",
-  "reason": "Claude's stage check: database check: The sentence names the band Mundo Livre S/A, not its singer Fred 04.",
+  "role": "performed",
+  "place": "wd:Q18097",
+  "reason": "Claude's stage check: database check: The sentence means South Korea in 2018; the match is the historical region of Korea as a whole.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3817587",
+ "matched_to": "Q18097",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Fred 04"
+    "한국"
    ],
-   "matched_label": "Fred 04",
-   "how": "correction",
+   "matched_label": "Korea",
+   "how": "searched",
    "dates": [
-    "1998"
+    "10월 20일~21일"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73429777",
-     "n": 186,
-     "sentence": "* 1998 - \"Malungo\" (Chico Science e Nação Zumbi com Fred 04, Jorge Ben Jor, Marcelo D2 e Falcão) (Promo Chaos 899.553)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Fred 04"
-   ],
-   "matched_label": "Fred 04",
-   "how": "correction",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73429777",
-     "n": 186,
-     "sentence": "* 1998 - \"Malungo\" (Chico Science e Nação Zumbi com Fred 04, Jorge Ben Jor, Marcelo D2 e Falcão) (Promo Chaos 899.553)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Mundo Livre S/A"
-   ],
-   "matched_label": "Fred 04",
-   "how": "correction",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73429777",
-     "n": 6,
-     "sentence": "Influenciou o sambalanço e o samba-rock e foi regravado e homenageado por inúmeros expoentes das novas gerações da música brasileira, como Mundo Livre S/A, Os Paralamas do Sucesso, Skank, Fernanda Abreu, Racionais MC's e Belô Velloso.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42961236",
+     "n": 203,
+     "sentence": "그리고 앨범활동이 끝나고 2018년 5월부터 8월까지 이수근, 서장훈, 박성광, 태용, 유아, 니클라스 클라분데와 함께 《식량일기 닭볶음탕편》에 출연하였으며, 같은 해 10월 20일~21일에는 열리는 '그랜드 민트 페스티벌'에 참가하여, 데뷔 후 처음으로 한국에서 뮤직 페스티벌에 참가해 11곡을 소화하였다.",
      "status": "settled"
     }
    ]

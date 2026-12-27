@@ -1,34 +1,32 @@
 {
- "key": "Q25679|fact|born|wd:Q1009|",
- "musician": "Richard Bona",
- "musician_qid": "Q25679",
+ "key": "Q3916728|link|played_with|wd:Q10855849",
+ "musician": "Hong Jin-young",
+ "musician_qid": "Q3916728",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1009",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Minta, so Cameroon alone is less specific.",
+  "type": "played_with",
+  "artist": "wd:Q10855849",
+  "reason": "Claude's stage check: database check: The item is the SeeYa singer, a namesake of the SWAN member Kim Yeon-ji.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1009",
+ "matched_to": "Q10855849",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Cameroon",
-    "Cameroun"
+    "Kim Yeon-ji"
    ],
-   "matched_label": "Cameroon",
-   "how": "link",
+   "matched_label": "Kim Yeonji",
+   "how": "searched",
    "dates": [
-    "28 October 1967",
-    "1967"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375172416",
-     "n": 1,
-     "sentence": "Bona Penda Nya Yuma Elolo was born in Minta, Cameroon, into a family of musicians, which enabled him to start learning music from a young age.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383513404",
+     "n": 6,
+     "sentence": "Hong began her music career in 2007, with SWAN (스완), a Korean girl group consisting of members, Han Ji-na, Hong Jin-young, Heo Yoon-mi, and Kim Yeon-ji, with their debut song \"Call Me When You Hear This Song\" (이 노래 들으면 전화해), featuring Coolapika.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q2325467|link|played_with|wd:Q594374",
- "musician": "Pépé Kallé",
- "musician_qid": "Q2325467",
+ "key": "Q5689034|fact|performed|wd:Q13770|",
+ "musician": "He Yong",
+ "musician_qid": "Q5689034",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q594374",
-  "reason": "Claude's stage check: database check: Bessy is a backing singer on the album, not the American indie band Dressy Bessy.",
+  "role": "performed",
+  "place": "wd:Q13770",
+  "reason": "Claude's stage check: database check: The sentence only says he attended a concert held near the Helan Mountains, not that he performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q594374",
+ "matched_to": "Q13770",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Bessy"
+    "Helan Mountains"
    ],
-   "matched_label": "Dressy Bessy",
-   "how": "searched",
+   "matched_label": "Helan Mountains",
+   "how": "link",
    "dates": [
-    "1991"
+    "August 2004"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393118630",
-     "n": 110,
-     "sentence": "The album featured backing vocals by Nyboma, Likinga Magenza, Luciana Demingongo, Abby Surya, Ballou Canta, Bessy, and Leila Negrau; Boncana Maïga led the brass section; and Manu Lima managed keyboards, programming, and arrangements alongside Souzy Kasseya, while Lokassa Ya Mbongo played rhythm guitar and served as executive producer.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387449622",
+     "n": 25,
+     "sentence": "Between 6 and 8 August 2004, he attended a concert entitled the \"Glorious Road of Chinese Rock\" (中国摇滚的光辉道路) held near the Helan Mountains (贺兰山) in Ningxia.",
      "status": "settled"
     }
    ]

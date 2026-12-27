@@ -1,32 +1,30 @@
 {
- "key": "Q1663028|fact|performed|wd:Q323399|",
- "musician": "Magic System",
- "musician_qid": "Q1663028",
+ "key": "Q1195268|link|played_with|wd:Q57538649",
+ "musician": "Dreams Come True",
+ "musician_qid": "Q1195268",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q323399",
-  "reason": "Claude's stage check: database check: The sentence names Petit-Fort-Philippe, a locality in Gravelines, and the fact gives only Gravelines.",
+  "type": "played_with",
+  "artist": "wd:Q57538649",
+  "reason": "Claude's stage check: database check: The trumpeter Shirō Sasaki is meant, not the music producer and director matched.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q323399",
+ "matched_to": "Q57538649",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Gravelines"
+    "佐々木史郎"
    ],
-   "matched_label": "Gravelines",
+   "matched_label": "Shirō Sasaki",
    "how": "searched",
-   "dates": [
-    "3 aout"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242441058",
-     "n": 69,
-     "sentence": "* Samedi 3 aout : Podium de l’été à Petit-Fort-Philippe Gravelines",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
+     "n": 1023,
+     "sentence": "* トランペット：中野勇介、（元Tower of Power、現Greg Adams and East Bay Soul）、佐々木史郎（熱帯JAZZ楽団、BIG HORNS BEE他多数）、小林太、有沢建夫、川上鉄平、湯本淳希、五反田靖",
      "status": "settled"
     }
    ]

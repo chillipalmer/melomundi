@@ -1,67 +1,32 @@
 {
- "key": "Q347871|link|work_performed_by|wd:Q7351",
- "musician": "Sigismond Thalberg",
- "musician_qid": "Q347871",
+ "key": "Q16781|fact|performed|wd:Q5175282|",
+ "musician": "Jacky Cheung",
+ "musician_qid": "Q16781",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q7351",
-  "reason": "Claude's stage check: database check: The sentences name Clara Schumann as the performer, but the item is Robert Schumann.",
+  "role": "performed",
+  "place": "wd:Q5175282",
+  "reason": "Claude's stage check: database check: The sentence means the Galaxy Arena in Macau, not the Venetian Arena.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7351",
+ "matched_to": "Q5175282",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Clara Wieck"
+    "澳門銀河綜藝館"
    ],
-   "matched_label": "Robert Schumann",
-   "how": "correction",
+   "matched_label": "Venetian Arena",
+   "how": "link",
    "dates": [
-    "1830"
+    "6月9日"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
-     "n": 32,
-     "sentence": "In dem Jugendtagebuch Clara Wiecks, mit der Thalberg zusammen musizierte, wird sein Klavierspiel als sehr fertig, jedoch nicht effektvoll genug beschrieben.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=228904958",
-     "n": 21,
-     "sentence": "Il rencontre également Clara Wieck, future star du piano et future femme de Schumann.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Clara Schumann"
-   ],
-   "matched_label": "Robert Schumann",
-   "how": "correction",
-   "dates": [
-    "1839",
-    "Frühjahr 1844"
-   ],
-   "sentences": [
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
-     "n": 114,
-     "sentence": "Die Fantasie wurde schon bald nach ihrer Veröffentlichung im Frühjahr 1839 von vielen anderen Pianisten, darunter Clara Schumann, in das eigene Repertoire übernommen.",
-     "status": "settled"
-    },
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268410958",
-     "n": 127,
-     "sentence": "Die Fantasie wurde im Frühjahr 1844 von Clara Schumann einstudiert und in ihren Konzerten in Russland gespielt.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96065426",
+     "n": 158,
+     "sentence": "3月30日，張學友相隔四年，宣佈舉行第十次巡迴演唱會，取名為《張學友60+巡迴演唱會》，並於6月9日於澳門銀河綜藝館進行首場個唱。",
      "status": "settled"
     }
    ]

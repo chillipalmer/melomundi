@@ -1,32 +1,40 @@
 {
- "key": "Q3113632|fact|born|wd:Q1043494|",
- "musician": "Le Grand Kallé",
- "musician_qid": "Q3113632",
+ "key": "Q4949471|fact|born|wd:Q6502566|",
+ "musician": "Destra Garcia",
+ "musician_qid": "Q4949471",
  "mark": {
   "role": "born",
-  "place": "wd:Q1043494",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Pala Bala, near Matadi, and the fact gives only the province.",
+  "place": "wd:Q6502566",
+  "reason": "Claude's stage check: database check: The sentence states the more specific Desperlie Crescent, Laventille, and the fact says only Laventille.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1043494",
+ "matched_to": "Q6502566",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "Bas-Congo"
+    "Laventille",
+    "Port of Spain"
    ],
-   "matched_label": "Kongo Central",
+   "matched_label": "Laventille",
    "how": "link",
    "dates": [
-    "16 December 1930"
+    "10 November 1978"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392966372",
-     "n": 10,
-     "sentence": "Le Grand Kallé was born Joseph Athanase Tshamala Kabasele on 16 December 1930, in Pala Bala, near Matadi in Bas-Congo, then part of the Belgian Congo (now the Democratic Republic of the Congo).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377279669",
+     "n": 2,
+     "sentence": "Destra Garcia was born in the east Port of Spain community of Desperlie Crescent, Laventille, on the island of Trinidad to guitarist Lloyd Augustin Garcia and Debra Garcia as the eldest of four siblings.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377279669",
+     "n": 2,
+     "sentence": "Destra Garcia was born in the east Port of Spain community of Desperlie Crescent, Laventille, on the island of Trinidad to guitarist Lloyd Augustin Garcia and Debra Garcia as the eldest of four siblings.",
      "status": "settled"
     }
    ]

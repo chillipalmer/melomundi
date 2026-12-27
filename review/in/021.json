@@ -1,32 +1,32 @@
 {
- "key": "Q356552|fact|performed|wd:Q44244|",
- "musician": "Ariel Ramírez",
- "musician_qid": "Q356552",
+ "key": "Q479615|link|collaborated|wd:Q4527173",
+ "musician": "Abdylas Maldybaev",
+ "musician_qid": "Q479615",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q44244",
-  "reason": "Claude's stage check: database check: The sentence speaks of tours across Argentina, not of the city of Santa Fe.",
+  "type": "collaborated",
+  "artist": "wd:Q4527173",
+  "reason": "Claude's stage check: database check: The co-author of this 1932 theatre music is a composer P. Shubin, not the poet Pavel Shubin, born in 1914.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q44244",
+ "matched_to": "Q4527173",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Argentina"
+    "П. Шубин"
    ],
-   "matched_label": "Santa Fe",
-   "how": "correction",
+   "matched_label": "Pavel Shubin",
+   "how": "link",
    "dates": [
-    "década de 1960"
+    "1932"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176685093",
-     "n": 22,
-     "sentence": "En la década de 1960 realizó innumerables giras por Argentina y comenzó a grabar para Philips una serie de LP con sus obras, y piano solo o en colaboración con otros músicos, y también una colección que constituye una antología de la música de algunas regiones argentinas (pampeana, litoraleña o mesopotámica) y de algunos géneros musicales (el vals criollo, la zamba y el tango).",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155809150",
+     "n": 211,
+     "sentence": "* музыка к драматическим спектаклям, в том числе: «Жапалак Жатпасов» Р. Шукурбекова (в соавторстве с П. Шубиным, 1932), «Карачач» К. Джантошева (в соавторстве с П.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q38257|fact|born|wd:Q179424|",
- "musician": "Enya",
- "musician_qid": "Q38257",
+ "key": "Q755830|link|performed_work_by|wd:Q7488629",
+ "musician": "Atif Aslam",
+ "musician_qid": "Q755830",
  "mark": {
-  "role": "born",
-  "place": "wd:Q179424",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Dore, Gweedore.",
+  "type": "performed_work_by",
+  "artist": "wd:Q7488629",
+  "reason": "Claude's stage check: database check: The composer is Shani Arshad, a different person from Shani Haider.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q179424",
+ "matched_to": "Q7488629",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "County Donegal"
+    "Shani Arshad"
    ],
-   "matched_label": "County Donegal",
-   "how": "link",
-   "dates": [
-    "17 May 1961"
-   ],
+   "matched_label": "Shani Haider",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392872198",
-     "n": 14,
-     "sentence": "Eithne Pádraigín Ní Bhraonáin was born on 17 May 1961 in Dore, Gaoth Dobhair (anglicised as Gweedore) in County Donegal, north-west of Ireland.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390687639",
+     "n": 72,
+     "sentence": "\"Noor-e-Azal\" Hamd released, sung by Aslam and Abida Parveen, a composition of Shani Arshad.",
      "status": "settled"
     }
    ]

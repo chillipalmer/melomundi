@@ -1,30 +1,32 @@
 {
- "key": "Q5981294|fact|performed|wd:Q60130|",
- "musician": "Los Ángeles Azules",
- "musician_qid": "Q5981294",
+ "key": "Q25501424|fact|performed|wd:Q1370087|",
+ "musician": "Dimash Kudaibergen",
+ "musician_qid": "Q25501424",
  "mark": {
   "role": "performed",
-  "place": "wd:Q60130",
-  "reason": "Claude's stage check: database check: The sentence lists cities, so it means the city of Veracruz, not the state matched here.",
+  "place": "wd:Q1370087",
+  "reason": "Claude's stage check: database check: The concert at the \"Kremlin Palace\" means the State Kremlin Palace concert hall, not the Grand Kremlin Palace residence.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q60130",
+ "matched_to": "Q1370087",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Veracruz"
+    "Kremlin Palace"
    ],
-   "matched_label": "Veracruz",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Grand Kremlin Palace",
+   "how": "link",
+   "dates": [
+    "March"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176144048",
-     "n": 49,
-     "sentence": "Se presentaron en México en algunos ciudades de la República Mexicana; Monterrey, Veracruz, Puebla, Monclova, Cancún y Guadalajara, entre otras.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391299772",
+     "n": 53,
+     "sentence": "In March, Dimash sang with his parents at the Women's Day concert in Astana, and took part in the \"All Stars for My Beloved\" concert dedicated to International Women's Day at the Kremlin Palace in Moscow.",
      "status": "settled"
     }
    ]

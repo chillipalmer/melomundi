@@ -1,30 +1,30 @@
 {
- "key": "Q1413921|fact|performed|wd:Q7598748|",
- "musician": "Steeleye Span",
- "musician_qid": "Q1413921",
+ "key": "Q51101|fact|studied|wd:Q11081472|",
+ "musician": "Jolin Tsai",
+ "musician_qid": "Q51101",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7598748",
-  "reason": "Claude's stage check: database check: The sentence only says the festival was held at Stanford Hall, not that the band performed there.",
+  "role": "studied",
+  "place": "wd:Q11081472",
+  "reason": "Claude's stage check: database check: The name read is Xinzhuang Elementary School, but the match is the junior high school.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7598748",
+ "matched_to": "Q11081472",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Stanford Hall"
+    "臺北縣立新莊國民小學"
    ],
-   "matched_label": "Stanford Hall, Leicestershire",
-   "how": "correction",
+   "matched_label": "Xinzhuang Junior High School",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389899159",
-     "n": 137,
-     "sentence": "As Kentwell Hall declined to hold the festival again, it was held at Stanford Hall in Leicestershire.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96169090",
+     "n": 20,
+     "sentence": "蔡依林小學就讀臺北縣立新莊國民小學，後就讀臺北縣新莊國民中學及臺北市立景美女子高級中學。",
      "status": "settled"
     }
    ]

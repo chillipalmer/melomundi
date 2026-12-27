@@ -1,48 +1,32 @@
 {
- "key": "Q307758|link|collaborated|wd:Q6893148",
- "musician": "Abdel Aziz El Mubarak",
- "musician_qid": "Q307758",
+ "key": "Q713461|fact|performed|wd:Q7441843|",
+ "musician": "A-Mei",
+ "musician_qid": "Q713461",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6893148",
-  "reason": "Claude's stage check: database check: The item is a Kuwaiti-Canadian terrorist, not the musician who shared the album.",
+  "role": "performed",
+  "place": "wd:Q7441843",
+  "reason": "Claude's stage check: database check: The sentence means Seaside Park in Taitung, Taiwan, not the park in Bridgeport, Connecticut.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6893148",
+ "matched_to": "Q7441843",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "محمد جبارة"
+    "Seaside Park"
    ],
-   "matched_label": "Mohammed Jabarah",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Seaside Park",
+   "how": "searched",
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
-     "n": 16,
-     "sentence": "صدرت له أسطوانة من إنتاج شركة وورلد سيركيت () في عام 1985 وقرص مدمج من إنتاج شركة جلوبوستايل ريكوردز () في عام 1987 تحتويان على 60 أغنية بعنوان «من أعماق القلب مباشرة» () وأسطوانة أخرى مشتركة مع كل من الفنانين عبد القادر سالم ومحمد جبارة بعنوان «أصوات السودان» ()، مما أدى إلى انتشار أغنياته في عدد كبير من الدول مثل الولايات المتحدة الأمريكية، واليابان، وكندا، وهولندا، وبلجيكا، وألمانيا وغيرها من البلدان الأوروبية.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "محمد جبارة"
-   ],
-   "matched_label": "Mohammed Jabarah",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75549848",
-     "n": 16,
-     "sentence": "صدرت له أسطوانة من إنتاج شركة وورلد سيركيت () في عام 1985 وقرص مدمج من إنتاج شركة جلوبوستايل ريكوردز () في عام 1987 تحتويان على 60 أغنية بعنوان «من أعماق القلب مباشرة» () وأسطوانة أخرى مشتركة مع كل من الفنانين عبد القادر سالم ومحمد جبارة بعنوان «أصوات السودان» ()، مما أدى إلى انتشار أغنياته في عدد كبير من الدول مثل الولايات المتحدة الأمريكية، واليابان، وكندا، وهولندا، وبلجيكا، وألمانيا وغيرها من البلدان الأوروبية.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389444041",
+     "n": 154,
+     "sentence": "The commercial success of Brave convinced the record company to spend tens of millions holding three \"It's Me Who's Missing You\" summer concerts in Taitung's Seaside Park, Sizihwan and Fulong Beach.",
      "status": "settled"
     }
    ]

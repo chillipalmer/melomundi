@@ -1,30 +1,32 @@
 {
- "key": "Q486879|fact|lived|wd:Q408217|",
- "musician": "Ildo Lobo",
- "musician_qid": "Q486879",
+ "key": "Q853266|link|has_member|wd:Q5232285",
+ "musician": "Beyond",
+ "musician_qid": "Q853266",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q408217",
-  "reason": "Claude's stage check: database check: The sentence means Santiago in Cape Verde, but the item is the island in the Galapagos.",
+  "type": "has_member",
+  "artist": "wd:Q5232285",
+  "reason": "Claude's stage check: database check: Beyond's guitarist David Chan (陳時安) is not the American musician matched.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q408217",
+ "matched_to": "Q5232285",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Santiago Island"
+    "David Chan"
    ],
-   "matched_label": "Santiago Island",
+   "matched_label": "David Chan",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1984–1985"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382391764",
-     "n": 10,
-     "sentence": "Lobo, as an adult, moved to Praia, Santiago Island (Cape Verde's capital) where he attended Liceu Domingos Ramos and later began his career as vocalist of the band Os Tubarões (\"The Sharks\").",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375128385",
+     "n": 146,
+     "sentence": "* David Chan (陳時安)&nbsp;– guitars (1984–1985; died 2022)",
      "status": "settled"
     }
    ]

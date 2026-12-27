@@ -1,30 +1,32 @@
 {
- "key": "Q25147|link|performed_work_by|wd:Q17151383",
- "musician": "Franco Battiato",
- "musician_qid": "Q25147",
+ "key": "Q442656|fact|performed|wd:Q828|",
+ "musician": "Barış Manço",
+ "musician_qid": "Q442656",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q17151383",
-  "reason": "Claude's stage check: database check: The Four Voices are named as performers of the original song, not as its writers.",
+  "role": "performed",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: Amerika here means the United States, but the item is the whole Americas.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17151383",
+ "matched_to": "Q828",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Four Voices"
+    "Amerika"
    ],
-   "matched_label": "The Four Voices",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Americas",
+   "how": "searched",
+   "dates": [
+    "1982"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153963694",
-     "n": 265,
-     "sentence": "Sigillata con un bacio è la versione italiana di un brano degli statunitensi Four Voices intitolato Sealed with a Kiss.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
+     "n": 186,
+     "sentence": "1982 yılında önce Anadolu turnesi, daha sonra da Amerika konserleri ile büyük başarı elde etti.",
      "status": "settled"
     }
    ]

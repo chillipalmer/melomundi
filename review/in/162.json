@@ -1,66 +1,30 @@
 {
- "key": "Q189382|link|played_with|wd:Q184827",
- "musician": "King Crimson",
- "musician_qid": "Q189382",
+ "key": "Q5126818|fact|lived|wd:Q508753|",
+ "musician": "Clarence Wijewardena",
+ "musician_qid": "Q5126818",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q184827",
-  "reason": "Claude's stage check: database check: They only shared double bills with Tool, which is not playing together.",
+  "role": "lived",
+  "place": "wd:Q508753",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Batugedara, Ratnapura, not just Ratnapura.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q184827",
+ "matched_to": "Q508753",
  "facts": [
   {
-   "role": "influenced",
+   "role": "lived",
    "names_as_read": [
-    "Tool"
+    "Ratnapura"
    ],
-   "matched_label": "Tool",
+   "matched_label": "Ratnapura",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393172180",
-     "n": 398,
-     "sentence": "Tool are known to be heavily influenced by King Crimson, with vocalist Maynard James Keenan joking on a tour with them: \"Now you know who we ripped off.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Tool"
-   ],
-   "matched_label": "Tool",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393172180",
-     "n": 226,
-     "sentence": "Fripp was inspired by Tool's album Undertow during the writing process of The ConstruKction of Light.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Tool"
-   ],
-   "matched_label": "Tool",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393172180",
-     "n": 233,
-     "sentence": "King Crimson toured to support both albums, including double bill shows with Tool.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1346362439",
+     "n": 4,
+     "sentence": "His family moved to Batugedara, Ratnapura, and Clarence abandoned a budding career as a planter to pursue music full-time.",
      "status": "settled"
     }
    ]
