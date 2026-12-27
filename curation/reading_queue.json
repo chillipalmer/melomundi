@@ -1,5 +1,5 @@
 {
- "_note": "Musicians and groups linked from the core ten, to be read in full by Claude (.github/workflows/read.yml). langs: English plus the languages they were mentioned in; a missing article is skipped. Stage 2 (24 Dec 2026): seed-list musicians of Latin America, Brazil and the Caribbean, with their country-gap musicians. Stage 3 (25 Dec 2026): seed-list musicians of Europe, with their country-gap musicians. Stage 4 (25 Dec 2026): seed-list musicians of North America, the UK and global genres (English articles). Stage 5 (26 Dec 2026): seed-list musicians of Sub-Saharan Africa, in English plus French, Portuguese, Arabic or Swahili where there is an article; six seed names have no Wikipedia article in any language and are not listed (Dele Abiodun, Daliwonga, Mzekezeke, Lilly Tchiumba, Zuhura Swaleh, Juma Bhalo). Stage 6 (27 Dec 2026): seed-list musicians of Asia, from Turkey and the Gulf to Japan, with their country-gap musicians, in English plus one local language. seed: chosen by hand for the seed list, so read_prepare.py does not ask Wikidata whether they are musicians.",
+ "_note": "Musicians and groups linked from the core ten, to be read in full by Claude (.github/workflows/read.yml). langs: English plus the languages they were mentioned in; a missing article is skipped. Stage 2 (24 Dec 2026): seed-list musicians of Latin America, Brazil and the Caribbean, with their country-gap musicians. Stage 3 (25 Dec 2026): seed-list musicians of Europe, with their country-gap musicians. Stage 4 (25 Dec 2026): seed-list musicians of North America, the UK and global genres (English articles). Stage 5 (26 Dec 2026): seed-list musicians of Sub-Saharan Africa, in English plus French, Portuguese, Arabic or Swahili where there is an article; six seed names have no Wikipedia article in any language and are not listed (Dele Abiodun, Daliwonga, Mzekezeke, Lilly Tchiumba, Zuhura Swaleh, Juma Bhalo). Stage 6 (27 Dec 2026): seed-list musicians of Asia, from Turkey and the Gulf to Japan, with their country-gap musicians, in English plus one local language. seed: chosen by hand for the seed list, so read_prepare.py does not ask Wikidata whether they are musicians. Stage 7 (27 Dec 2026): the rest of the seed list: country-gap musicians of Africa that Stage 5 missed, North Africa and the Arab world, Oceania, and a few left over from Stages 2 to 4.",
  "queue": [
   {
    "qid": "Q381843",
@@ -22086,6 +22086,2981 @@
     "pt"
    ],
    "stage": 6,
+   "seed": true
+  },
+  {
+   "qid": "Q12797467",
+   "label": "Sergey and Tatyana Nikitin",
+   "langs": [
+    "en",
+    "ru",
+    "uk"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q9024079",
+   "label": "Los Morochucos",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16490119",
+   "label": "Anastácia",
+   "langs": [
+    "en",
+    "pt"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3247658",
+   "label": "Fairuz",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q307786",
+   "label": "Abdel Halim Hafez",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1391669",
+   "label": "Farid al-Atrash",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1766092",
+   "label": "Asmahan",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4115951",
+   "label": "Wadih El Safi",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2600118",
+   "label": "Sabah",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q268615",
+   "label": "Warda Al-Jazairia",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1208788",
+   "label": "Sayed Darwish",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q312609",
+   "label": "Khaled",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q441266",
+   "label": "Cheb Mami",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q452186",
+   "label": "Cheikha Rimitti",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q983496",
+   "label": "Cheb Hasni",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q502990",
+   "label": "Rachid Taha",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q741850",
+   "label": "Faudel",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q544096",
+   "label": "Chaba Fadela",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1753376",
+   "label": "Bellemou Messaoud",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3141230",
+   "label": "Houari Benchenet",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q253523",
+   "label": "Cheb Bilal",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q42180",
+   "label": "Israel Kamakawiwoʻole",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1488078",
+   "label": "Gabby Pahinui",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1320894",
+   "label": "Don Ho",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6382140",
+   "label": "Keali'i Reichel",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q352185",
+   "label": "Sol Hoʻopiʻi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4218780",
+   "label": "Genoa Keawe",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q933904",
+   "label": "Jake Shimabukuro",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q7720374",
+   "label": "The Brothers Cazimero",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5336179",
+   "label": "Eddie Kamae",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1590496",
+   "label": "Yothu Yindi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1400515",
+   "label": "Gurrumul",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q633977",
+   "label": "Archie Roach",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3494784",
+   "label": "Jimmy Little",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2965886",
+   "label": "Christine Anu",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q443892",
+   "label": "Jessica Mauboy",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6395640",
+   "label": "Kev Carmody",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q531666",
+   "label": "Ruby Hunter",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2364940",
+   "label": "Warumpi Band",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q46786354",
+   "label": "Baker Boy",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1761222",
+   "label": "Smokey Robinson & the Miracles",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1710284",
+   "label": "Jr. Walker & the All Stars",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q115628307",
+   "label": "Maracatu Nação Estrela Brilhante",
+   "langs": [
+    "en",
+    "pt"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q137544439",
+   "label": "Jorge Guerrero",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5659662",
+   "label": "Agarrate Catalina",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16493034",
+   "label": "Falta y Resto",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q18541271",
+   "label": "Maria Lătărețu",
+   "langs": [
+    "en",
+    "ro"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1483891",
+   "label": "Fărâmiță Lambru",
+   "langs": [
+    "en",
+    "ro"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q18547929",
+   "label": "Benone Sinulescu",
+   "langs": [
+    "en",
+    "ro"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q18543778",
+   "label": "Nicolae Botgros",
+   "langs": [
+    "en",
+    "ro"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16520276",
+   "label": "Béla Halmos",
+   "langs": [
+    "en",
+    "hu"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q19698300",
+   "label": "Vujicsics",
+   "langs": [
+    "en",
+    "hu"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q686025",
+   "label": "Csík Zenekar",
+   "langs": [
+    "en",
+    "hu"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q55869809",
+   "label": "Söndörgő",
+   "langs": [
+    "en",
+    "hu"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q11995397",
+   "label": "Petar Ralchev",
+   "langs": [
+    "en",
+    "bg"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q123200557",
+   "label": "Basiani",
+   "langs": [
+    "en",
+    "ka"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q477461",
+   "label": "Amr Diab",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q774155",
+   "label": "Nancy Ajram",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1362223",
+   "label": "Kadim Al Sahir",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1118831",
+   "label": "Elissa",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q651785",
+   "label": "Haifa Wehbe",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1391164",
+   "label": "Tamer Hosny",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q571707",
+   "label": "Mohamed Mounir",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1237110",
+   "label": "Ragheb Alama",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1197287",
+   "label": "Najwa Karam",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2353139",
+   "label": "Assala Nasri",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q593636",
+   "label": "Ahmed Adaweya",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3296942",
+   "label": "Hakim",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2920703",
+   "label": "Shaaban Abdel Rahim",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q123458147",
+   "label": "Omar Kamal",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q55640062",
+   "label": "Islam Chipsy",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q112181418",
+   "label": "Hamo Bika",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q110388398",
+   "label": "Wegz",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q730572",
+   "label": "El Hadj M'Hamed El Anka",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3011965",
+   "label": "Dahmane El Harrachi",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3049909",
+   "label": "El Hachemi Guerouabi",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2841148",
+   "label": "Amar Ezzahi",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2921492",
+   "label": "Boudjemaa El Ankis",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q289754",
+   "label": "Abdelkader Chaou",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q357680",
+   "label": "Kamel Messaoudi",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q611489",
+   "label": "Cheikh El Hasnaoui",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3277665",
+   "label": "Mahboub Bati",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2272870",
+   "label": "Idir",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q524362",
+   "label": "Lounès Matoub",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q611791",
+   "label": "Lounis Aït Menguellet",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1071259",
+   "label": "Slimane Azem",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q241270",
+   "label": "Takfarinas",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2972083",
+   "label": "Cherifa",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3032766",
+   "label": "Djamel Allam",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q25691718",
+   "label": "Hnifa",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q983028",
+   "label": "Ferhat Mehenni",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2641050",
+   "label": "Taos Amrouche",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3090329",
+   "label": "Nass El Ghiwane",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3178681",
+   "label": "Jil Jilala",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2821209",
+   "label": "Abdelwahab Doukkali",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q613778",
+   "label": "Abdelhadi Belkhayat",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q578416",
+   "label": "Samira Saïd",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2631733",
+   "label": "Najat Aatabou",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3229309",
+   "label": "Lemchaheb",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q60169418",
+   "label": "Hamid Zahir",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3461575",
+   "label": "Saida Fikri",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q22689045",
+   "label": "Fnaïre",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3277803",
+   "label": "Mahmoud Guinia",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q81120980",
+   "label": "Hamid El Kasri",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q961288",
+   "label": "Majid Bekkas",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3128141",
+   "label": "Hassan Hakmoun",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q99675196",
+   "label": "Abdellah El Gourd",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1499801",
+   "label": "Gnawa Diffusion",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q106601411",
+   "label": "Mehdi Nassouli",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q141822219",
+   "label": "Mokhtar Gania",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2783955",
+   "label": "Howard Morrison",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6472339",
+   "label": "Prince Tui Teka",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6886396",
+   "label": "Moana Maniapoto",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q13635889",
+   "label": "Herbs",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q7898700",
+   "label": "Upper Hutt Posse",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2330139",
+   "label": "Stan Walker",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q18960394",
+   "label": "Hinewehi Mohi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5769838",
+   "label": "Hirini Melbourne",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q108549267",
+   "label": "Maisey Rika",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q17004208",
+   "label": "Ria Hall",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q489801",
+   "label": "INXS",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q48284",
+   "label": "Midnight Oil",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1107765",
+   "label": "Cold Chisel",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1051182",
+   "label": "Nick Cave and the Bad Seeds",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q831111",
+   "label": "Men at Work",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1545459",
+   "label": "The Easybeats",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q952656",
+   "label": "Paul Kelly",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q9619",
+   "label": "Tame Impala",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1635619",
+   "label": "The Saints",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q157327",
+   "label": "Silverchair",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q607807",
+   "label": "Slim Dusty",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q315547",
+   "label": "Keith Urban",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1702184",
+   "label": "John Williamson",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q462221",
+   "label": "Kasey Chambers",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q952835",
+   "label": "Lee Kernaghan",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3487050",
+   "label": "Smoky Dawson",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3519313",
+   "label": "Tex Morton",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3541017",
+   "label": "Troy Cassar-Daley",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4984965",
+   "label": "Buddy Williams",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4479941",
+   "label": "Reg Lindsay",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q13476175",
+   "label": "Lorde",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1128045",
+   "label": "Crowded House",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1813605",
+   "label": "Split Enz",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1246729",
+   "label": "Fat Freddy's Drop",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q868265",
+   "label": "Flight of the Conchords",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2222883",
+   "label": "Dave Dobbyn",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q467035",
+   "label": "Bic Runga",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1634063",
+   "label": "The Chills",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2410301",
+   "label": "The Clean",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q61749159",
+   "label": "Benee",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3505879",
+   "label": "Suzanna Owíyo",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q122823",
+   "label": "Stella Mwangi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q436759",
+   "label": "Roger Whittaker",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q23541243",
+   "label": "Sanaipei Tande",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q913737",
+   "label": "Geoffrey Oryema",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4935806",
+   "label": "Bobi Wine",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5069763",
+   "label": "Jose Chameleone",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16728749",
+   "label": "Eddy Kenzo",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q539807",
+   "label": "Juliana Kanyomozi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2522309",
+   "label": "Victor Démé",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q860194",
+   "label": "Bil Aka Kora",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1824689",
+   "label": "Adama Dramé",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q55403675",
+   "label": "Hawa Boussim",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3025645",
+   "label": "Dez Altino",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2820932",
+   "label": "Abdallah ag Oumbadougou",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16855373",
+   "label": "Toulou Kiki",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q32843806",
+   "label": "Fati Mariko",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q50720645",
+   "label": "Sampa the Great",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q465199",
+   "label": "Rozalla",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q19665909",
+   "label": "Mampi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q20011599",
+   "label": "B'Flow",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q19667560",
+   "label": "Macky 2",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3325995",
+   "label": "Mounira Mitchala",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q43177891",
+   "label": "Matibeye Géneviève",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q60835628",
+   "label": "Caleb Rimtobaye",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3514507",
+   "label": "Talino Manu",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3303248",
+   "label": "Maître Gazonga",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q467774",
+   "label": "Malia",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q7344581",
+   "label": "Robert Fumulani",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q17489201",
+   "label": "Esau Mwamwaya",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16215471",
+   "label": "Erik Paliani",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q25999521",
+   "label": "Giddes Chalamanda",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q551576",
+   "label": "Mory Kanté",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q351825",
+   "label": "Sekouba Bambino",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6897387",
+   "label": "Momo Wandel Soumah",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q325263",
+   "label": "Famoudou Konaté",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1355089",
+   "label": "Mamady Keïta",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16594393",
+   "label": "Cécile Kayirebwa",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6169808",
+   "label": "Jean-Paul Samputu",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q17631505",
+   "label": "Kizito Mihigo",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16233306",
+   "label": "Butera Knowless",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16222227",
+   "label": "Miss Jojo",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q231276",
+   "label": "Angelique Kidjo",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q550663",
+   "label": "Lionel Loueke",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5574398",
+   "label": "Gnonnas Pedro",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q62566722",
+   "label": "Sagbohan Danialou",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q106462586",
+   "label": "Ayra Starr",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q16638763",
+   "label": "Gaël Faye",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q455308",
+   "label": "Jeanine Rema",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q124997592",
+   "label": "J.P. Bimeni",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q18355430",
+   "label": "Sat-B",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q51886072",
+   "label": "Canjo Amissi",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1338331",
+   "label": "Emmanuel Jal",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6779106",
+   "label": "Mary Boyoi",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4830823",
+   "label": "Ayak Thiik",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q100166303",
+   "label": "Gordon Koang",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q15632340",
+   "label": "Pepsy Jay",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q548428",
+   "label": "Anouar Brahem",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q957007",
+   "label": "Dhafer Youssef",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1395632",
+   "label": "Latifa",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3029103",
+   "label": "Saber Rebai",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q469256",
+   "label": "Emel Mathlouthi",
+   "langs": [
+    "en",
+    "ar",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q297693",
+   "label": "K'naan",
+   "langs": [
+    "en",
+    "so"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q467153",
+   "label": "Maryam Mursal",
+   "langs": [
+    "en",
+    "so"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q467157",
+   "label": "Magool",
+   "langs": [
+    "en",
+    "so"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3135162",
+   "label": "Hibo Nuura",
+   "langs": [
+    "en",
+    "so"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4118083",
+   "label": "Khadija Qalanjo",
+   "langs": [
+    "en",
+    "so"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q21064402",
+   "label": "Ngaiire",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q17319004",
+   "label": "Loujaya Toni",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6808754",
+   "label": "Megan Washington",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1379286",
+   "label": "Paul Grabowsky",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q448058",
+   "label": "Emi Maria",
+   "langs": [
+    "en",
+    "ja"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q425135",
+   "label": "Bella Bellow",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q792778",
+   "label": "King Mensah",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q29260555",
+   "label": "Jimi Hope",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q11849842",
+   "label": "Afia Mala",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q28054787",
+   "label": "Julie Akofa Akoussah",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q7387465",
+   "label": "S. E. Rogie",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4695870",
+   "label": "Ahmed Janka Nabay",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2739572",
+   "label": "Bai Kamara Jr.",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5370845",
+   "label": "Emmerson Bockarie",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q52151647",
+   "label": "Freddy Will",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q258541",
+   "label": "Hamid El Shaeri",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6967648",
+   "label": "Nasser el-Mizdawi",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q762146",
+   "label": "Ayman Alatar",
+   "langs": [
+    "en",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1057727",
+   "label": "Herbert Pagani",
+   "langs": [
+    "en",
+    "it",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1054391",
+   "label": "Franco Califano",
+   "langs": [
+    "en",
+    "it"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3082931",
+   "label": "Franklin Boukaka",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3572817",
+   "label": "Youlou Mabiala",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1832226",
+   "label": "Jean-Serge Essous",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2871915",
+   "label": "Aurlus Mabélé",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3387889",
+   "label": "Pierrette Adams",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5438025",
+   "label": "Fatu Gayflor",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q47538978",
+   "label": "Miatta Fahnbulleh",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q30131852",
+   "label": "Zelma Davis",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q65139972",
+   "label": "Jesse Markin",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q136550318",
+   "label": "Mon Rovîa",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q30729265",
+   "label": "Idylle Mamba",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q47168521",
+   "label": "Lydie Pace",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q55682703",
+   "label": "Jude Bondèze",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q12244275",
+   "label": "Malouma",
+   "langs": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3028098",
+   "label": "Dimi Mint Abba",
+   "langs": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q24049164",
+   "label": "Noura Mint Seymali",
+   "langs": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3358278",
+   "label": "Ouleya Mint Amartichitt",
+   "langs": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q47373053",
+   "label": "Tahra Mint Hembara",
+   "langs": [
+    "en",
+    "fr",
+    "ar"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3375159",
+   "label": "Helen Meles",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q42720208",
+   "label": "Tsehaytu Beraki",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q323449",
+   "label": "Abraham Afewerki",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q8052062",
+   "label": "Yemane Baria",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4891229",
+   "label": "Bereket Mengisteab",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1435087",
+   "label": "Foday Musa Suso",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q2005862",
+   "label": "Jali Nyama Suso",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q803691",
+   "label": "Bai Konte",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1799363",
+   "label": "Laba Sosseh",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q452248",
+   "label": "Amadu Bansang Jobarteh",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q104787713",
+   "label": "Vee Mampeezy",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q40748538",
+   "label": "Magdeline Lesolebe",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q41526028",
+   "label": "Ndingo Johwa",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q55384273",
+   "label": "Bokani Dyer",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q104370664",
+   "label": "Sasa Klaas",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q1677352",
+   "label": "Jackson Kaujeua",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3930359",
+   "label": "Ras Sheehama",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q791856",
+   "label": "Axali Doëseb",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q445599",
+   "label": "Juanita du Plessis",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q7640647",
+   "label": "Sunny Boy",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3624323",
+   "label": "Oliver N'Goma",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q61814973",
+   "label": "Pamela Badjogo",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q27999271",
+   "label": "Annie-Flore Batchiellilys",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q107301426",
+   "label": "Benjamin Epps",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3259378",
+   "label": "Lord Ekomy Ndong",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q134426818",
+   "label": "Tsepo Tshola",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q58298110",
+   "label": "Joshua Pulumo Mohapeloa",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q135429685",
+   "label": "Maleh",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q28942321",
+   "label": "Manecas Costa",
+   "langs": [
+    "en",
+    "pt"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3322725",
+   "label": "José Carlos Schwarz",
+   "langs": [
+    "en",
+    "pt"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5376728",
+   "label": "Eneida Marta",
+   "langs": [
+    "en",
+    "pt"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q109955217",
+   "label": "Karyna Gomes",
+   "langs": [
+    "en",
+    "pt"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q5413009",
+   "label": "Baron ya Búklu",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6059191",
+   "label": "Paloma del Sol",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q6170509",
+   "label": "Yuma",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q44540376",
+   "label": "Martiniano Abaga Ele Ndoho",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q9001284",
+   "label": "Hada d'Efak",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q574777",
+   "label": "Linley Marthe",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q3194382",
+   "label": "Kaya",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q17087600",
+   "label": "Jean Roussel",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q446077",
+   "label": "Léon Carvalho",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q18222725",
+   "label": "Jerry Léonide",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q28062345",
+   "label": "Abdo Xamar Qoodh",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q28051504",
+   "label": "Nima Djama",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q27144809",
+   "label": "Abdallah Lee",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q29052650",
+   "label": "Xabiiba Cabdilaahi",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q4724795",
+   "label": "Ali Feiruz",
+   "langs": [
+    "en",
+    "fr"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q128694020",
+   "label": "Zee Nxumalo",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
+   "seed": true
+  },
+  {
+   "qid": "Q28043269",
+   "label": "Tendaness",
+   "langs": [
+    "en"
+   ],
+   "stage": 7,
    "seed": true
   }
  ]
