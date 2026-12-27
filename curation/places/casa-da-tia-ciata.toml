@@ -1,0 +1,15 @@
+# Tia Ciata's house, where "Pelo Telefone" was made. The street is gone, so the point is worked out from
+# the streets around the old Praça Onze: near today's Av. Presidente Vargas and Rua de Santana.
+place = "mm:casa-da-tia-ciata"
+name = "Tia Ciata's house, Rua Visconde de Itaúna 117 (Praça Onze)"
+precision = "site"
+lat = -22.9068
+lon = -43.1937
+radius_m = 250
+exists = "../1944"
+note = "Pulled down for Avenida Presidente Vargas, opened in 1944. The position is approximate"
+sources = [{ url = "https://www.geledes.org.br/tia-ciata/", quote = "Rua Visconde de Itaúna, 117, em frente à Praça Onze" }, { url = "https://diariodorio.com/arquivo-geral-do-rio-encontra-foto-rara-da-casa-de-tia-ciata-na-praca-onze/" }, { url = "https://nossosvizinhosilustres.blogspot.com/2016/11/tia-ciata.html" }]
+
+[[parent]]
+place = "wd:Q3676550"
+relation = "admin"
