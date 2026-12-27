@@ -7,6 +7,7 @@ For each fact:
 - otherwise Wikidata's search, in the sentence's language then in English; the first result of the
   right kind is taken (a place has coordinates; a person is a human; a band is a group), and the
   fact is marked "searched" so the check page can show it was a guess;
+- no match, but the same article ties the musician to someone of that name: that person ("same name");
 - no match: kept with its name as written, marked "unidentified".
 
 Then the checks that need the identity:
@@ -181,6 +182,49 @@ def items(cache, qids):
                                  "kin": ids("P22") + ids("P25") + ids("P26") + ids("P40") + ids("P3373") + ids("P1038")}
 
 
+# Wikidata classes of states and divisions that no longer exist: London also "lies in" the Kingdom of Wessex
+FORMER = {"Q3024240", "Q99541706", "Q48349", "Q1790360", "Q28171280", "Q11514315", "Q1620908", "Q19953632",
+          "Q26830017", "Q47530375", "Q18867465", "Q2560551", "Q67376938"}
+
+
+def town_coordinates(cache, facts):
+    """A place put right by hand or by review may have no coordinates of its own (a school): it takes those of
+    the town it is in, and "borrowed" records which. An entry that shares its coordinates with a place it lies
+    in, with no record of why, is asked of Wikidata again, never guessed at: London has the coordinates of the
+    old United Kingdom, was taken for a country's middle, and was given those of Wessex (26 Dec 2026). So is an
+    entry with none: the same step took theirs from the United States, the United Kingdom, France, Germany and four
+    more countries, each being its own country, and every fact naming them was dropped."""
+    its = cache["items"]
+    fixed = [f for f in facts if f["kind"] == "place" and f.get("wd_fix")]
+    again = sorted({q for q in (f["wd_fix"] for f in fixed) if its.get(q)
+                    and "asked" not in its[q] and "borrowed" not in its[q]
+                    and (not its[q].get("coord") or
+                         any(u != q and its.get(u, {}).get("coord") == its[q]["coord"] for u in its[q].get("up", [])))})
+    old = {q: its.pop(q) for q in again}
+    try:
+        items(cache, again)
+    finally:                                      # Wikidata did not answer: what was there stays, to ask next time
+        for q in again:
+            its.setdefault(q, old[q])
+    for q in again:
+        if its[q] is not old[q]:
+            its[q]["asked"] = True
+    for f in fixed:
+        it = its.get(f["wd_fix"], {})
+        if not it or it.get("coord"):
+            continue
+        up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
+        for _ in range(3):
+            items(cache, up)
+            up = [u for u in up if not FORMER & set(its.get(u, {}).get("p31", []))]
+            # a town's coordinates, never a country's middle (P17 lists a country as its own)
+            u = next((u for u in up if its.get(u, {}).get("coord") and u not in its[u].get("up", [])), None)
+            if u:
+                it["coord"], it["borrowed"] = its[u]["coord"], u
+                break
+            up = [x for u in up for x in its.get(u, {}).get("up", []) if x not in its.get(x, {}).get("up", [x])]
+
+
 def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
     """The occupations (or classes) among occs that Wikidata files under one of roots, following subclass of."""
     known = {}
@@ -204,13 +248,74 @@ def musical_occupations(cache, occs, depth=5, roots=MUSIC_ROOTS):
 
 
 # who is read in full: musicians, groups, and lyricists or songwriters who write words with musicians.
-# A poet whose poems others set to music is not (they still appear as a link: texts set by)
+# A poet whose poems others set to music is not, nor is he a link (text_only_writers)
 READ_ROOTS = MUSIC_ROOTS | {"Q822146", "Q753110"}       # lyricist, songwriter
+
+
+def left_out():
+    """curation/not_musicians.json: people judged by hand, since Wikidata calls Meryl Streep a singer and a
+    lyricist a poet. people and names: no part of the map; article_only: not read, but links to them stay."""
+    p = os.path.join(C.ROOT, "curation", "not_musicians.json")
+    d = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+    return {"people": d.get("people", {}), "article_only": d.get("article_only", {}),
+            "names": {C.fold(n) for n in d.get("names", {})},
+            "worked": set(d.get("worked_with_musicians", {}).get("people", {})),
+            "worked_names": {C.fold(n) for n in d.get("worked_with_musicians", {}).get("names", {})}}
+
+
+def leave_out(facts, out):
+    """Drop every fact of, and every link to, someone who is not a musician. Returns how many."""
+    n = 0
+    for f in facts:
+        if f["_s"] in out["people"] or f["_s"] in out["article_only"]:
+            why = "the article is not about a musician"
+        elif f["kind"] == "person" and (f["qid"] in out["people"] if f["qid"] else C.fold(f["name"]) in out["names"]):
+            why = "a link to someone who is not a musician"
+        else:
+            continue
+        n += not f.get("drop")
+        f["drop"] = why
+    return n
+
+
+# links that do not show a writer working with a musician: their words set, sung or admired
+SET_ONLY = {"set_text_by", "text_set_by", "performed_work_by", "work_performed_by", "influenced", "influenced_by"}
+
+
+def text_only_writers(facts, cache, out):
+    """Drop every link to a poet or writer whose words were only set to music, without them taking part
+    (Shakespeare, Rilke): Noah, 26 Dec 2026, replacing the rule of 24 Dec that kept them as links. One who
+    worked with any musician in their lifetime stays: a collaboration in any article read, a musical
+    occupation in Wikidata, or worked_with_musicians in curation/not_musicians.json. Returns how many."""
+    who = {}
+    for f in facts:
+        if f["kind"] == "person" and not f.get("drop"):
+            who.setdefault(f["qid"] or "name:" + C.fold(f["name"]), []).append(f)
+    subjects = {f["_s"] for f in facts if not f.get("drop")}
+    found = {k: fs for k, fs in who.items() if k not in subjects and any(f["role"] == "set_text_by" for f in fs)
+             and all(f["role"] in SET_ONLY for f in fs) and k not in out.get("worked", ())
+             and not (k.startswith("name:") and k[5:] in out.get("worked_names", ()))}
+    items(cache, sorted(k for k in found if not k.startswith("name:")))
+    occ = {k: set(cache["items"].get(k, {}).get("p106", [])) for k in found}
+    music = musical_occupations(cache, set().union(*occ.values()), roots=READ_ROOTS) if occ else set()
+    n = 0
+    for k, fs in found.items():
+        it = cache["items"].get(k, {})
+        if occ[k] & music or (it.get("p31") and HUMAN not in it["p31"]):
+            continue                             # a musician or a group
+        for f in fs:
+            f["drop"] = "a writer whose words were set to music without them"
+            n += 1
+    return n
 
 
 def not_musician(cache, qid):
     """Why the queue's Wikidata item is not someone to read, or None: a namesake item for a surname
     ("Schumann" Q65558563), a poet, an actor."""
+    out = left_out()
+    hand = out["people"].get(qid) or out["article_only"].get(qid)
+    if hand:
+        return "left out by hand: " + hand["why"]
     items(cache, [qid])
     it = cache["items"].get(qid)
     if not it:
@@ -311,6 +416,65 @@ def kind_ok(fact, it, searched=False):
     return human or group
 
 
+def judged_wrong():
+    """(musician, role, item) of every link whose match Claude's review found to be the wrong person."""
+    p = os.path.join(C.ROOT, "curation", "core_claude", "reviews.json")
+    out = set()
+    for k, v in (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}).items():
+        s, kind, role, target = k.split("|")[:4]
+        if kind == "link" and v.get("verdict") == "wrong_match":
+            out.add((s, {"related": "family"}.get(role, role), target.replace("wd:", "")))
+    return out
+
+
+def same_name(facts, cache, wrong=frozenset()):
+    """A name that found nothing is whoever the same article already ties to the musician under that name:
+    J Dilla linked in one sentence of Bilal's article and only named in another is one person, not a second
+    entry mm:j-dilla. The search misses them when the plain name is another article's title (Nirvana, the
+    belief), or when the person is no musician (Mina's guest Javier Zanetti). Names count both ways: someone
+    only named here, whose own article links this musician, is that person too. Two people of one name (Violeta
+    Parra's son and grandson, both Angel Parra) are left as they are, and a match judged wrong (judged_wrong)
+    says nothing: "collaborated" with a racing cyclist, marked wrong, must not come back as "played with" her.
+    Returns how many facts it matched."""
+    known = {}                                    # musician -> {folded name: items}
+
+    def names(q, sure, *read):
+        it = cache["items"].get(q, {})
+        own = {C.fold(x) for x in [it.get("label") or "", *(it.get("labels") or {}).values()] if x and x != q}
+        if not sure:                              # itself a search result: only by its full name ("Stan",
+            return {n for n in own if " " in n}   # Carl Perkins' son, is not MC Stan)
+        # a name as read counts only if the item carries it: links can lead elsewhere (a drummer to his band)
+        return own | {C.fold(n) for n in read if n and name_ok({"kind": "person", "name": n}, it)}
+
+    def add(s, q, ns):
+        for n in ns - {""}:
+            known.setdefault(s, {}).setdefault(n, set()).add(q)
+
+    subject = {f["_s"]: f["subject"] for f in facts}
+    for f in facts:
+        if f["kind"] == "person" and f["qid"] and not f.get("drop") and f["qid"] != f["_s"] \
+                and (f["_s"], f["role"], f["qid"]) not in wrong:
+            sure = f["how"] != "searched"
+            add(f["_s"], f["qid"], names(f["qid"], sure, f["name"], f.get("latin")))
+            if f["qid"] in subject:
+                add(f["qid"], f["_s"], names(f["_s"], sure, subject[f["_s"]]))
+    n = 0
+    for f in facts:
+        if f["kind"] != "person" or f["qid"] or f["how"] != "unidentified" or f.get("drop") or f.get("by_name"):
+            continue
+        k = known.get(f["_s"], {})
+        hits = k.get(C.fold(f["name"]), set()) | (k.get(C.fold(f["latin"]), set()) if f.get("latin") else set())
+        if len(hits) != 1:
+            continue
+        q = next(iter(hits))
+        if f["role"] == "family" and q not in cache["items"].get(f["_s"], {}).get("kin", []):
+            continue                              # relatives share names: Nana Caymmi's son João Gilberto is
+            # not the singer she performed with; only a relative Wikidata records
+        f["qid"], f["how"] = q, "same name"
+        n += 1
+    return n
+
+
 def main(path=None, prefix="core"):
     """prefix names the outputs: <prefix>_identified.json and <prefix>_dropped.jsonl (books: "book")."""
     path = path or os.path.join(C.OUT, "core_facts.jsonl")
@@ -322,8 +486,9 @@ def main(path=None, prefix="core"):
     for f in facts:                               # "Mt. Lambert" is found as "Mount Lambert"
         if f["kind"] == "place" and not f.get("latin") and re.search(r"\b(Mt|Ft|Pt)\.", f["name"]):
             f["latin"] = re.sub(r"\bMt\.\s*", "Mount ", re.sub(r"\bFt\.\s*", "Fort ", re.sub(r"\bPt\.\s*", "Point ", f["name"])))
-    # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", or null (not a place
-    # or person to keep)
+    # corrections by hand: "<musician>|<name as read>" -> "<lang>:<Wikipedia title>", "wd:<item>",
+    # "name:<full name>" (a real person with no Wikidata item: kept by name), or null (not a place or
+    # person to keep)
     corr_path = os.path.join(C.ROOT, "curation", "corrections.json")
     corr = json.load(open(corr_path, encoding="utf-8")).get("items", {}) if os.path.exists(corr_path) else {}
     for f in facts:
@@ -335,6 +500,8 @@ def main(path=None, prefix="core"):
                 f["wd_fix"], f["corrected"] = corr[k][3:].split("@")[0], True
                 if "@" in corr[k]:                  # and the town it is in, for one without coordinates
                     f["wd_town"] = corr[k].split("@")[1]
+            elif corr[k].startswith("name:"):       # never looked up again: a search finds only namesakes
+                f["name"], f["link"], f["latin"], f["by_name"] = corr[k][5:], None, None, True
             else:
                 f["link_lang"], f["link"] = corr[k].split(":", 1)
                 f["corrected"] = True
@@ -349,29 +516,12 @@ def main(path=None, prefix="core"):
     # linked names first; then a search for the rest (a fact's first fitting search result)
     for f in facts:
         f["qid"] = f.get("wd_fix") or (cache["titles"].get(f"{f.get('link_lang', f['lang'])}:{f['link']}") if f.get("link") else None)
-        f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else None
+        f["how"] = ("correction" if f.get("corrected") else "link") if f["qid"] else "unidentified" if f.get("by_name") else None
     for f in facts:                                 # people cached before occupations were recorded
         if f["kind"] == "person" and f["qid"] and "p106" not in cache["items"].get(f["qid"], {"p106": 0}):
             cache["items"].pop(f["qid"], None)
     items(cache, [f["qid"] for f in facts])
-    # a place put right by hand or by review may have no coordinates of its own (a school): it takes those
-    # of the town it is in
-    for f in facts:
-        it = cache["items"].get(f.get("wd_fix") or "", {})
-        if it and it.get("coord") and any(cache["items"].get(u, {}).get("coord") == it["coord"] and
-                                          u in cache["items"].get(u, {}).get("up", []) for u in it.get("up", [])):
-            it.pop("coord")                       # a country's middle, given by an earlier version of this
-        if f["kind"] == "place" and it and not it.get("coord"):
-            up = [f["wd_town"]] if f.get("wd_town") else list(it.get("up", []))
-            for _ in range(3):
-                items(cache, up)
-                # a town's coordinates, never a country's middle (P17 lists a country as its own)
-                c = next((cache["items"][u]["coord"] for u in up if cache["items"].get(u, {}).get("coord")
-                          and u not in cache["items"][u].get("up", [])), None)
-                if c:
-                    it["coord"] = c
-                    break
-                up = [x for u in up for x in cache["items"].get(u, {}).get("up", []) if x not in cache["items"].get(x, {}).get("up", [x])]
+    town_coordinates(cache, facts)
     # family from Wikidata (parents, spouses, children, siblings, relatives): the models never say so
     subjects = sorted({f["_s"] for f in facts})
     for q in subjects:
@@ -430,7 +580,7 @@ def main(path=None, prefix="core"):
             cand = full.get((f["_s"], w[0]), set())
             if len(cand) == 1:
                 f["name"] = next(iter(cand))
-    need = [f for f in facts if not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
+    need = [f for f in facts if not f.get("by_name") and not (f["qid"] and kind_ok(f, cache["items"].get(f["qid"], {"p31": []})))]
     for f in need:
         if f["how"] == "link":                   # the name sits inside a link to something else (an album
             f["qid"], f["how"] = None, None      # titled after two artists): look the name itself up instead
@@ -572,20 +722,33 @@ def main(path=None, prefix="core"):
     # a teacher who died before they were five
     TOGETHER = {"collaborated", "played_with", "teacher_of", "student_of", "member_of", "has_member"}
     items(cache, sorted({f["_s"] for f in facts} | {f["qid"] for f in facts if f["qid"] and f["kind"] == "person"}))
-    for f in facts:
+
+    def apart(f):                                 # never alive at the same time, or not at the fact's date
         if f["kind"] != "person" or f["role"] not in TOGETHER or not f["qid"] or f.get("drop"):
-            continue
+            return False
         b1, d1 = (cache["items"].get(f["_s"], {}).get("life") or [None, None])
         b2, d2 = (cache["items"].get(f["qid"], {}).get("life") or [None, None])
         y = re.search(r"\b(1[0-9]{3}|20[0-9]{2})\b", f.get("date") or "")
         y = int(y.group(1)) if y else None
-        if (d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or \
-           (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or \
-           (y and ((d1 and y > d1) or (d2 and y > d2))):
+        return bool((d1 and b2 and b2 > d1 - (5 if f["role"] == "teacher_of" else 0)) or
+                    (d2 and b1 and b1 > d2 - (5 if f["role"] == "student_of" else 0)) or
+                    (y and ((d1 and y > d1) or (d2 and y > d2))))
+
+    for f in facts:
+        if apart(f):
             if f["how"] == "searched":           # the person is real, the match is not (Shankar's teacher
                 f["qid"], f["how"] = None, "unidentified"   # "Khan" is not Genghis Khan): keep the name
             else:
                 f["drop"] = "not alive at the same time"
+    # after that check, so that only facts that stand say who a name is, and nobody loses their last link
+    n = same_name(facts, cache, judged_wrong())
+    print(f"{n} names are people the same musician is already tied to", flush=True)
+    for f in facts:
+        if f["how"] == "same name" and apart(f):
+            f["drop"] = "not alive at the same time"
+
+    print(f"{leave_out(facts, left_out())} facts left out: not about musicians", flush=True)
+    print(f"{text_only_writers(facts, cache, left_out())} links left out: writers whose words were only set to music", flush=True)
 
     # "X in Y": a searched place followed closely by another place of the sentence, with no comma or
     # "and" between ("à l'ABC à Paris", "the German Pavilion at Expo '70 in Osaka"), must lie in it; the ABC
@@ -596,7 +759,8 @@ def main(path=None, prefix="core"):
     by_sent = {}
     for f in placed:
         by_sent.setdefault((f["_s"], f["lang"], f["n"]), []).append(f)
-    BREAK = re.compile(r"[,;:()\[\]、・，]|\b(and|et|y|e|und|en|og|och|ve|és|و|to|towards|nach|vers|para|hacia|naar|till)\b|ও|এবং|और", re.I)
+    BREAK = re.compile(r"[,;:()\[\]、・，]|\b(and|et|y|e|und|en|og|och|ve|és|و|to|towards|nach|vers|para|hacia|naar|till|"
+                       r"before|after|during|until)\b|ও|এবং|और", re.I)     # "back to Geneva before settling in the US"
 
     def countries(q):                             # a country is its own country (P17 points to itself)
         return {a for a in anc.get(q, set()) | {q} if a in cache["items"].get(a, {}).get("up", [])}
@@ -643,7 +807,7 @@ def main(path=None, prefix="core"):
             if o is f or o["qid"] == f["qid"]:
                 continue
             j = after.find(o["name"])
-            if j < 0 or BREAK.search(after[:j]):
+            if j < 0 or BREAK.search(after[:j]) or len(after[:j].split()) > 6:   # "Frome the band embarked on … France"
                 continue
             cf, co = countries(f["qid"]), countries(o["qid"])
             a, b = cache["items"].get(f["qid"], {}).get("coord"), cache["items"].get(o["qid"], {}).get("coord")
