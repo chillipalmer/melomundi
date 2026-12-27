@@ -1,0 +1,104 @@
+# Omar Al-Abdallat
+artist = "wd:Q7089626"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q258541"   # Hamid El Shaeri
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say that he arranged anything."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q12216002"   # Saadoun Jaber
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say that he performed the musician's work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12238123"   # Majid Al Mohandis
+reason = "Claude's stage check: database check: The sentence is a bare list of names and never says what they did together."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q106612537"   # Mutaib Alsaqqar
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say they performed his works."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3025713"   # Thekra
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say they sang his works."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12208886"   # حمود البغيلي
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not state shared work with this poet."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3090788"   # Fella El Djazairia
+reason = "Claude's stage check: database check: The sentence only lists singers and never states that they performed his works."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4664655"   # Abdallah Al Rowaished
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not state that they performed his work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2353139"   # Assala
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not state that she performed his work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q137887420"   # Samira El Assaly
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say that they performed his works."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q105694592"   # عمر صباغ
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not say that he arranged any work by Al-Abdallat."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q810"   # Jordan
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Al-Salt, Jordan, but the fact says only Jordan."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12198391"   # بشار السرحان
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no collaboration."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q258541"   # Hamid El Shaeri
+reason = "Claude's stage check: database check: The sentence is only a list of names and states no collaboration."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q12241601"   # Medhat Khamis
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say Khamis arranged a work by him."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5555158"   # Ghada Ragab
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say they performed his works."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3736142"   # Asma Lamnawar
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no link to his works."
+review = true

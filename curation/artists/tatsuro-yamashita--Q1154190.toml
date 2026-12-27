@@ -1,0 +1,38 @@
+# Tatsuro Yamashita
+artist = "wd:Q1154190"
+
+[[reject]]
+role = "performed"
+place = "wd:Q11305545"   # Sankei hall
+reason = "Claude's stage check: database check: The sentence means Osaka's Sankei Hall; the item is the hall in Tokyo."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11523324"   # Kunio Muramatsu
+reason = "Claude's stage check: database check: The sentence only says Muramatsu was among a group and later a bandmate, not a shared credit."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q127513"   # Kanagawa Prefecture
+reason = "Claude's stage check: database check: The sentence names the Hayama Marina Emerald Pool, so Kanagawa Prefecture alone is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q420709"   # The Bottom Line
+reason = "Claude's stage check: database check: The sentence means the Bottom Line club in Nagoya, not the New York venue."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1065624"   # Kazumasa Oda
+reason = "Claude's stage check: database check: The sentence only says Yamashita declined to appear on Oda's TV programme, not that Oda performed his work."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3266737"   # Eastern Youth
+reason = "Claude's stage check: database check: The sentence only says he is an enthusiastic fan, not that they influenced his music."
+review = true

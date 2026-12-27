@@ -1,0 +1,26 @@
+# Müslüm Gürses
+artist = "wd:Q1395064"
+
+[[reject]]
+role = "born"
+place = "wd:Q258838"   # Halfeti
+reason = "Claude's stage check: database check: The sentences name the village of Fıstıközü as the birthplace, and the fact gives only the district."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6077793"   # Onur Akın
+reason = "Claude's stage check: database check: The song was sung for Onur Akın's 25th year in art; the sentence does not say he wrote it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q719747"   # Touman
+reason = "Claude's stage check: database check: The item is Touman, an ancient Xiongnu ruler, not the singer Teoman."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6100924"   # Muhterem Nur
+reason = "Claude's stage check: database check: The sentence only says she shared the stage with him and states no family tie."
+review = true

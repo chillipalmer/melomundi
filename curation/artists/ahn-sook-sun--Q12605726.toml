@@ -1,0 +1,14 @@
+# Ahn Sook-sun
+artist = "wd:Q12605726"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q30337148"   # Kim So-hee
+reason = "Claude's stage check: database check: The matched Kim So-hee is a singer born in 1999, not the pansori master who taught her."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12617313"   # Joo Kwang-deok
+reason = "Claude's stage check: database check: The item is a politician, not the pansori teacher Joo Kwang-deok."
+review = true

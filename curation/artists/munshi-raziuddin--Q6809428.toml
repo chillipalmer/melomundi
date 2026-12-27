@@ -1,0 +1,20 @@
+# Munshi Raziuddin
+artist = "wd:Q6809428"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q468356"   # Ali Akbar Khan
+reason = "Claude's stage check: database check: The sentence means Raziuddin's own son Ali Akbar, not the sarod player Ali Akbar Khan."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7299582"   # Raziuddin Siddiqui
+reason = "Claude's stage check: database check: The teacher is his grandfather Raziuddin, a musician, not the physicist Raziuddin Siddiqui."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q6931989"   # Syedna Mufaddal Saifuddin
+reason = "Claude's stage check: database check: The pupil is a qawwal nephew of the musician, but the item is the religious leader of the Dawoodi Bohras."
+review = true

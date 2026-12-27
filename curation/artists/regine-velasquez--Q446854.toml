@@ -13,3 +13,63 @@ role = "born"
 place = "wd:Q54553"   # Balagtas
 reason = "The Wikipedia article says otherwise (conflict review)"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1390048844", quote = "Regina Encarnacion Ansong Velasquez was born on April 22, 1970, in Tondo, Manila, to Teresita (née Ansong) and Gerardo Velasquez." }]
+
+[[reject]]
+role = "born"
+place = "wd:Q928"   # Philippines
+reason = "Claude's stage check: database check: The sentence gives Tondo, Manila as the birthplace, so the Philippines alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q234695"   # Dionne Warwick
+reason = "Claude's stage check: database check: Dionne Warwick is named as the singer of the original song, not its writer."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7702294"   # Teresita Castillo
+reason = "Claude's stage check: database check: Teresita is the singer's mother, not a teacher, and the item is an unrelated Marian visionary."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1744"   # Madonna
+reason = "Claude's stage check: database check: The sentence says she covered a Madonna single, not that Madonna wrote it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q126826"   # Aerosmith
+reason = "Claude's stage check: database check: She remade a song Aerosmith recorded, but it was written by someone else and the sentence does not say they wrote it."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q25052395"   # Circuit Makati
+reason = "Claude's stage check: database check: The sentence means the Samsung Performing Arts Theater, but the item is Circuit Makati, a whole redevelopment district."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q13755"   # Bulacan
+reason = "Claude's stage check: database check: The sentences say the family moved to Balagtas, Bulacan, but the fact gives only the province."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q107178368"   # Ronnie Henares
+reason = "Claude's stage check: database check: The sentence only says Henares, a producer and talent manager, signed her to a management deal, not that they shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: Presley recorded Blue Suede Shoes but did not write it; Carl Perkins did."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3544192"   # Basil Valdez
+reason = "Claude's stage check: database check: Valdez is named as the original recording artist, not as the song's writer."
+review = true

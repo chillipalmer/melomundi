@@ -1,0 +1,26 @@
+# Ali Zafar
+artist = "wd:Q3633203"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q810695"   # Bat for Lashes
+reason = "Claude's stage check: database check: The sentence means the Natasha Khan who sang on the Pakistani show, but the item is the British act Bat for Lashes."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5588732"   # Government College University, Faisalabad
+reason = "Claude's stage check: database check: The sentences mean Government College University in Lahore, not the one in Faisalabad."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3773650"   # Noori
+reason = "Claude's stage check: database check: The sentence means Ali Hamza himself, not his band Noori."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7488629"   # Shani Haider
+reason = "Claude's stage check: database check: The sentence names Shani Arshad, but the item is Shani Haider."
+review = true

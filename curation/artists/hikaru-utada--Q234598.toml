@@ -1,0 +1,26 @@
+# Hikaru Utada
+artist = "wd:Q234598"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q294583"   # Sam Shepard
+reason = "Claude's stage check: database check: The sentence means the producer Sam Shepherd (Floating Points), but the item is the American playwright and actor Sam Shepard."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q866207"   # The Neptunes
+reason = "Claude's stage check: database check: The name read is Pharrell Williams, a person, but the item is the duo The Neptunes, which the sentence does not name."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q658182"   # Sade
+reason = "Claude's stage check: database check: The sentence only says Utada is a big fan of Sade, not that Sade influenced the music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q83326"   # Béla Bartók
+reason = "Claude's stage check: database check: Bartók is only listed as a favourite artist, with no stated influence on the music."
+review = true

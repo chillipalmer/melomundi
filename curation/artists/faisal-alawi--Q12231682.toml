@@ -1,0 +1,14 @@
+# Faisal Alawi
+artist = "wd:Q12231682"
+
+[[reject]]
+role = "born"
+place = "wd:Q404774"   # Sultanate of Lahej
+reason = "Claude's stage check: database check: The birthplace stated is Lahij; the Sultanate of Lahej alone is less specific."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q5594804"   # Grand Metropole Hotel
+reason = "Claude's stage check: database check: The hotel is in Khormaksar, Aden, but the item is a hotel in England."
+review = true

@@ -1,0 +1,32 @@
+# Leslie Cheung
+artist = "wd:Q313596"
+
+[[reject]]
+role = "performed"
+place = "wd:Q18097"   # Korea
+reason = "Claude's stage check: database check: The concerts were in South Korea, but the item is the historical region of Korea."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7591075"   # St. Paul's College
+reason = "Claude's stage check: database check: The sentence means St. Luke's College (聖璐琦書院), not St. Paul's College."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q114306"   # Wellington College
+reason = "Claude's stage check: database check: The school is Wellington College in Hong Kong, not the one in Berkshire, England."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q986434"   # Wan Chai District
+reason = "Claude's stage check: database check: The sentence gives the address 81 Wan Chai Road, but the fact gives only the district."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16"   # Canada
+reason = "Claude's stage check: database check: The sentence only says the concert was acclaimed in Canada, not that he performed there."
+review = true

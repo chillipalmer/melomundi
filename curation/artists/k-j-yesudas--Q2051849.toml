@@ -1,0 +1,26 @@
+# K. J. Yesudas
+artist = "wd:Q2051849"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3537017"   # Chembai
+reason = "Claude's stage check: database check: The sentences only say he admires Chembai, not that Chembai's music influenced his."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q2880506"   # M. Balamuralikrishna
+reason = "Claude's stage check: database check: The sentences say only that he admires him, not that his music was influenced by him."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q156815"   # Mohammed Rafi
+reason = "Claude's stage check: database check: The sentences only say he admires Rafi, not that Rafi influenced his music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7495196"   # Sherman Indian High School
+reason = "Claude's stage check: database check: The concert was at The Indian High School in Dubai, not Sherman Indian High School in California."
+review = true

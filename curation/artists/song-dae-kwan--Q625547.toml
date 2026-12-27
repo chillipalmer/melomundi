@@ -1,0 +1,8 @@
+# Song Dae-kwan
+artist = "wd:Q625547"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16178043"   # Q16178043
+reason = "Claude's stage check: database check: The song's composer was matched by name alone to an item described only as a singer, apparently a namesake."
+review = true

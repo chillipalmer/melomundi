@@ -12,3 +12,9 @@ role = "studied"
 place = "wd:Q7691246"   # Teachers College
 reason = "Claude's stage check: database check: The sentence means the Higher Teachers' College in Egypt, but the item is Teachers College in New York."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q79"   # Egypt
+reason = "Claude's stage check: database check: The infobox gives Cairo, Egypt, as the birthplace, and the fact gives only Egypt."
+review = true

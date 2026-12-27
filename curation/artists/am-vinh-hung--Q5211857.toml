@@ -1,0 +1,80 @@
+# Đàm Vĩnh Hưng
+artist = "wd:Q5211857"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q461166"   # Thanh Lam
+reason = "Claude's stage check: database check: Calling her his idol is admiration of a person, not a stated influence on his music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10743268"   # Kristine Bảo Trâm
+reason = "Claude's stage check: database check: The sentence names the singer Bảo Yến, but the item is Kristine Bảo Trâm, a model."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q129175983"   # Nguyên Thảo
+reason = "Claude's stage check: database check: The item is an American musician, while the sentence means the Vietnamese singer Nguyên Thảo (Q10798942)."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7798637"   # Thu Minh
+reason = "Claude's stage check: database check: The sentence only gives a song and album title and never mentions Thu Minh."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5005760"   # Bức Tường
+reason = "Claude's stage check: database check: The sentence is only an album title and does not mention Bức Tường."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q10831203"   # To Thanh Tung
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not state that the singer performed this person's work."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5005760"   # Bức Tường
+reason = "Claude's stage check: database check: The sentence only names an album and does not mention Bức Tường."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence gives a more specific place, the convention center in Santa Clara, California."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q7848004"   # Truong Tri Truc Diem
+reason = "Claude's stage check: database check: The matched person is a beauty pageant contestant, not the singing show contestant Trương Diễm."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2246954"   # Hồ Ngọc Hà
+reason = "Claude's stage check: database check: The cited sentence is only an album title and does not mention Hồ Ngọc Hà."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q10828877"   # Truong Sa (nhac si)
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say he performed works by them."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q10768992"   # Hoàng Oanh
+reason = "Claude's stage check: database check: The sentence means a young contestant on a talent show, but the item is the veteran singer of the same name."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16158822"   # Trang My Dung
+reason = "Claude's stage check: database check: The sentence names the singer Mỹ Dung, and the item is a differently named singer, Trang Mỹ Dung."
+review = true

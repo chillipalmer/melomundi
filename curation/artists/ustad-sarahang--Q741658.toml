@@ -1,0 +1,14 @@
+# Ustad Sarahang
+artist = "wd:Q741658"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5557596"   # Ghulam Hussain Hidayatullah
+reason = "Claude's stage check: database check: The item is a politician from Sindh, not the Afghan musician Ghulam Hussain who taught his son."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q207817"   # Amir Khusrau
+reason = "Claude's stage check: database check: The sentence says he sang Khusrow's ghazals, not that he set them to music."
+review = true

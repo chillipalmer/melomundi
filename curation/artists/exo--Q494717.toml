@@ -1,0 +1,14 @@
+# EXO
+artist = "wd:Q494717"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q484209"   # Kim Tae-woo
+reason = "Claude's stage check: database check: The sentence means a choreographer called Kim Tae Woo, but the item is the singer."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q113818347"   # Kai Cenat
+reason = "Claude's stage check: database check: The Kai meant is the EXO singer, not the American streamer Kai Cenat."
+review = true

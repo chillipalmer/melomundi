@@ -1,0 +1,14 @@
+# Abdylas Maldybaev
+artist = "wd:Q479615"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4527160"   # Aleksandr Shubin
+reason = "Claude's stage check: database check: The sentence means the music teacher P. Shubin, but the item is a painter named Aleksandr Shubin."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4527173"   # Pavel Shubin
+reason = "Claude's stage check: database check: The co-author of this 1932 theatre music is a composer P. Shubin, not the poet Pavel Shubin, born in 1914."
+review = true

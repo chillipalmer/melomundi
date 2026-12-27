@@ -1,0 +1,50 @@
+# Trịnh Công Sơn
+artist = "wd:Q513108"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3503396"   # Trần Thu Hà
+reason = "Claude's stage check: database check: The sentence only lists names and does not say she performed his songs."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q10838698"   # Ánh Tuyết
+reason = "Claude's stage check: database check: The sentence only lists names and does not say she performed his songs."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2269900"   # Cẩm Vân
+reason = "Claude's stage check: database check: The sentence only lists names and does not say she performed his songs."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7252479"   # Providence School
+reason = "Claude's stage check: database check: The school was in Huế, Vietnam, but the item is a Christian school in Jacksonville, Florida."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q10743268"   # Kristine Bảo Trâm
+reason = "Claude's stage check: database check: The item is a model and television personality, not the singer Bảo Yến."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1854"   # Ho Chi Minh City
+reason = "Claude's stage check: database check: The sentence gives the address 47C Phạm Ngọc Thạch, but the fact says only the city."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q136374920"   # Quy Nhơn
+reason = "Claude's stage check: database check: He wrote the songs in the city of Quy Nhơn, but the item is a present-day ward of Gia Lai Province, not the city."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5946136"   # Hương Trà
+reason = "Claude's stage check: database check: The sentence names the more specific village of Minh Huong in Hương Trà."
+review = true

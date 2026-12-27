@@ -1,0 +1,14 @@
+# Jagjit Singh
+artist = "wd:Q107067"
+
+[[reject]]
+role = "studied"
+place = "wd:Q85774200"   # Khalsa Secondary School
+reason = "Claude's stage check: database check: The Khalsa school was in Ganganagar, India, but the item is a school in British Columbia, Canada."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5204346"   # DAV College, Kanpur
+reason = "Claude's stage check: database check: The sentence names no city, and the college he attended was in Jalandhar, not Kanpur."
+review = true

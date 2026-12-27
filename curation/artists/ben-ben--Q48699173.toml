@@ -1,0 +1,44 @@
+# Ben&Ben
+artist = "wd:Q48699173"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5640763"   # Rey Valera
+reason = "Claude's stage check: database check: The sentence only says one member, Paolo, answered an advertisement for a camp with Valera as a mentor, not that the band studied with him."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5476478"   # Joey Ayala
+reason = "Claude's stage check: database check: Only Paolo is said to have answered an advertisement for the camp; the group is not said to have studied with Ayala."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2687312"   # Sponge Cola
+reason = "Claude's stage check: database check: The sentence names the drummer Ted Mark Cruz, but the item is the band Sponge Cola."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q832086"   # Dave Matthews Band
+reason = "Claude's stage check: database check: The stated influence is producer Steve Lillywhite's work, not the music of Dave Matthews Band."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q396"   # U2
+reason = "Claude's stage check: database check: The influence cited is producer Steve Lillywhite's work and mixing, not U2's own music."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5751528"   # KZ Tandingan
+reason = "Claude's stage check: database check: The sentence only says KZ Tandingan appeared as a guest performer, which is playing together and not a shared credit."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3545248"   # Gloc-9
+reason = "Claude's stage check: database check: Only one member answered an advertisement for a workshop with Gloc-9 among its mentors; the group is not said to have studied with him."
+review = true

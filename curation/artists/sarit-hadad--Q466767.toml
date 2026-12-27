@@ -1,0 +1,26 @@
+# Sarit Hadad
+artist = "wd:Q466767"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q111087"   # Ofra Haza
+reason = "Claude's stage check: database check: Ofra Haza was the singer of \"Shir HaFrecha\", not its writer, so it is not a work written by her."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1569294"   # Haim Moshe
+reason = "Claude's stage check: database check: She covered a hit of the singer Haim Moshe; the sentences do not say he wrote it."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q445698"   # Arisa
+reason = "Claude's stage check: database check: The sentence means the Israeli act Arisa of Tel Aviv, not the Italian singer."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q445698"   # Arisa
+reason = "Claude's stage check: database check: The item is the Italian singer Arisa, not the Israeli act that released a song with Hadad in Tel Aviv."
+review = true

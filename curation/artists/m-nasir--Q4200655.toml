@@ -1,0 +1,14 @@
+# M. Nasir
+artist = "wd:Q4200655"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q10461933"   # Crosby, Stills, Nash & Young
+reason = "Claude's stage check: database check: The sentence only says he was introduced to the group, not that it influenced his music."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4049226"   # Search
+reason = "Claude's stage check: database check: The name read is Amy, the former vocalist of Search, but the fact is matched to the band Search."
+review = true

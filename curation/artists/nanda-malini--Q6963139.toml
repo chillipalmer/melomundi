@@ -1,0 +1,20 @@
+# Nanda Malini
+artist = "wd:Q6963139"
+
+[[reject]]
+role = "born"
+place = "wd:Q4737582"   # Aluthgama
+reason = "Claude's stage check: database check: Both sentences name Lewwanduwa in Aluthgama as the birthplace, so Aluthgama alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q35381"   # Colombo
+reason = "Claude's stage check: database check: The sentence says Kotahena in Colombo, so Colombo alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7926236"   # Victor Perera
+reason = "Claude's stage check: database check: The item is a Sri Lankan police officer who died in 2023, not the music teacher B. Victor Perera."
+review = true

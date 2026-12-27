@@ -1,0 +1,14 @@
+# Mukesh
+artist = "wd:Q2367593"
+
+[[reject]]
+role = "performed"
+place = "wd:Q12439"   # Detroit
+reason = "Claude's stage check: database check: Mukesh died in Detroit where he had gone to perform, and no performance there is stated."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2342144"   # Neil Nitin Mukesh
+reason = "Claude's stage check: database check: The name read is Nitin Mukesh, the son, but the item is the grandson, an actor."
+review = true

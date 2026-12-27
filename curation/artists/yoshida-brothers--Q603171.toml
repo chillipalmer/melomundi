@@ -1,0 +1,14 @@
+# Yoshida Brothers
+artist = "wd:Q603171"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q11382409"   # Takashi Sasaki
+reason = "Claude's stage check: database check: The teacher is a Tsugaru-shamisen player, but the item is a professional wrestler."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q56253676"   # Takashi Sasaki
+reason = "Claude's stage check: database check: The match is a Japanese hispanist; the sentence means the Tsugaru shamisen player Sasaki Takashi."
+review = true

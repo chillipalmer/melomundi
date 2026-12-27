@@ -1,0 +1,14 @@
+# Issam Alnajjar
+artist = "wd:Q108168110"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6404713"   # Kiddo
+reason = "Claude's stage check: database check: The sentence means the singer KIDDO on Headlights, but the item is an American funk band."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28655149"   # Damir Kedžo
+reason = "Claude's stage check: database check: The sentence means the singer on Alok and Alan Walker's Headlights (Kiddo), not the Croatian singer Damir Kedžo."
+review = true

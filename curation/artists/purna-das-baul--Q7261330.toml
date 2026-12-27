@@ -1,0 +1,26 @@
+# Purna Das Baul
+artist = "wd:Q7261330"
+
+[[reject]]
+role = "performed"
+place = "wd:Q981112"   # Los Angeles Music Center
+reason = "Claude's stage check: database check: The sentence names a \"World Music Center of Los Angeles\", and nothing shows that it is the downtown Music Center."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q108405842"   # নবনীদাস বাউল
+reason = "Claude's stage check: database check: The sentence only says he was S's father, not that they worked together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q108405842"   # নবনীদাস বাউল
+reason = "Claude's stage check: database check: The sentence only says Nabani Das Baul was his father, not that they performed together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q600344"   # The Band
+reason = "Claude's stage check: database check: The name read is Bob Dylan, but it was matched to The Band."
+review = true

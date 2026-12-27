@@ -1,0 +1,14 @@
+# Diljit Dosanjh
+artist = "wd:Q5276830"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6373503"   # Kartar Singh
+reason = "Claude's stage check: database check: The item is a wrestler, not the music teacher Kartar Singh."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6373503"   # Kartar Singh
+reason = "Claude's stage check: database check: The item is a wrestler, not the music teacher Kartar Singh."
+review = true

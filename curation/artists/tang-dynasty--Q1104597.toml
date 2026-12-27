@@ -1,0 +1,14 @@
+# Tang Dynasty
+artist = "wd:Q1104597"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q19856276"   # Zhao years
+reason = "Claude's stage check: database check: The item is a concept relating to the Zhao era, not the drummer Zhao Nian."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15931937"   # Chaoyang Park station
+reason = "Claude's stage check: database check: The sentence means Chaoyang Park, but the item is a subway station."
+review = true

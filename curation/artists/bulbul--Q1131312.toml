@@ -1,0 +1,8 @@
+# Bulbul
+artist = "wd:Q1131312"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q112651"   # Polad Bulbuloghlu
+reason = "Claude's stage check: database check: The sentence names the grandson Teymur Bülbül, but the item is the son Polad Bülbüloğlu."
+review = true

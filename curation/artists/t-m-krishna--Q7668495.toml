@@ -1,0 +1,14 @@
+# T. M. Krishna
+artist = "wd:Q7668495"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7273765"   # R. K. Shriramkumar
+reason = "Claude's stage check: database check: The sentence calls the song S's initiative but does not say S performed it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16733171"   # Santhosh Narayanan
+reason = "Claude's stage check: database check: The sentence only names the music director and does not say Krishna sang his work."
+review = true

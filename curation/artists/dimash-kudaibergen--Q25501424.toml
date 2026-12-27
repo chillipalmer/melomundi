@@ -1,0 +1,14 @@
+# Dimash Kudaibergen
+artist = "wd:Q25501424"
+
+[[reject]]
+role = "studied"
+place = "wd:Q4208080"   # Kazakh National Academy of Arts
+reason = "Claude's stage check: database check: The sentence means the university in Astana, but the item is the academy in Almaty."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1370087"   # Grand Kremlin Palace
+reason = "Claude's stage check: database check: The concert at the \"Kremlin Palace\" means the State Kremlin Palace concert hall, not the Grand Kremlin Palace residence."
+review = true

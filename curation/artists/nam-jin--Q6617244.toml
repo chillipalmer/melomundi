@@ -1,0 +1,20 @@
+# Nam Jin
+artist = "wd:Q6617244"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q97199071"   # Han Dong-hoon
+reason = "Claude's stage check: database check: The music academy owner and producer of 1965 is matched to a politician born in 1973."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q97199071"   # Han Dong-hoon
+reason = "Claude's stage check: database check: The item is a politician born in 1973, not the head of the music academy."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q41790"   # Chung-Ang University
+reason = "Claude's stage check: database check: He entered Seorabeol Art College, a separate college with its own item, not Chung-Ang University."
+review = true

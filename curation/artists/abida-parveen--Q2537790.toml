@@ -1,0 +1,14 @@
+# Abida Parveen
+artist = "wd:Q2537790"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q691490"   # Rahat Fateh Ali Khan
+reason = "Claude's stage check: database check: The sentence only says they performed a duet, which is played_with; no shared release or credit is stated."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q422799"   # Tara Devi
+reason = "Claude's stage check: database check: Tara Devi is named as the song's original singer, not as its writer."
+review = true

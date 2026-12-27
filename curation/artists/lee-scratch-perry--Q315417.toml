@@ -30,3 +30,9 @@ role = "lived"
 place = "wd:Q30"   # United States
 reason = "Claude's stage check: database check: The sentence says only that he spent time there performing and recording, not that he made a home there."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1131779"   # Hanover Parish
+reason = "Claude's stage check: database check: The sentence names the more specific birthplace Kendal, not only Hanover Parish."
+review = true

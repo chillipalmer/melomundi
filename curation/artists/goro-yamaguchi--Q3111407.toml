@@ -1,0 +1,20 @@
+# Goro Yamaguchi
+artist = "wd:Q3111407"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q49167"   # Wesleyan University
+reason = "Claude's stage check: database check: The sentence says he recorded the LP during his time at Wesleyan, not that it was recorded there."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q11466720"   # Shirō Yamaguchi
+reason = "Claude's stage check: database check: The item is a translator born in 1919, not the shakuhachi player, and the sentence only gives parentage."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q7473516"   # Tokyo
+reason = "Claude's stage check: database check: The sentence says Hongo in Tokyo, so Tokyo alone is less specific."
+review = true

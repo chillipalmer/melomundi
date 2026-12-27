@@ -1,0 +1,32 @@
+# Barış Manço
+artist = "wd:Q442656"
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: Amerika here means the United States, but the item is the whole Americas."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q55"   # Netherlands
+reason = "Claude's stage check: database check: The sentence is a cut-off list of countries and does not state that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The Olympia here is the concert hall in Paris, not the city in Washington state."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2746779"   # Royal Academy of Fine Arts
+reason = "Claude's stage check: database check: The item is the Antwerp academy, while the Belgian royal academy where he studied was in Liege."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q38545"   # Adana
+reason = "Claude's stage check: database check: The sentence names Kozan in Adana as the place, so Adana alone is less specific."
+review = true

@@ -1,0 +1,50 @@
+# Elvis Phương
+artist = "wd:Q10758365"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4358512"   # Nhật Kim Anh
+reason = "Claude's stage check: database check: The Kim Anh on this 1988 album is an older singer, not Nhật Kim Anh, who was a small child then."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10834328"   # Wanbi Tuấn Anh
+reason = "Claude's stage check: database check: The Tuấn Anh on these overseas albums is an older Vietnamese-American singer, not Wanbi Tuấn Anh, born in 1987."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q161819"   # Julie Andrews
+reason = "Claude's stage check: database check: The Julie on this Vietnamese album is a Vietnamese singer, not Julie Andrews."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q161819"   # Julie Andrews
+reason = "Claude's stage check: database check: The singer is Julie of the Vietnamese overseas scene, not Julie Andrews."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q10757154"   # Duy Quang
+reason = "Claude's stage check: database check: Duy Quang is a fellow singer on the album; the songs are by Phạm Duy."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10834328"   # Wanbi Tuấn Anh
+reason = "Claude's stage check: database check: The Tuấn Anh on these albums is an older overseas singer, not Wanbi Tuấn Anh, born in 1987."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q36866"   # Bình Dương
+reason = "Claude's stage check: database check: The sentence gives the birth place as Thủ Dầu Một, but the fact says only the province."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4358512"   # Nhật Kim Anh
+reason = "Claude's stage check: database check: The Kim Anh on the 1988 album is an older singer, not Nhat Kim Anh, who was a small child then."
+review = true

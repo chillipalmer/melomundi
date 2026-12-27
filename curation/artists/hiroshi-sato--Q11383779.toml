@@ -1,0 +1,14 @@
+# Hiroshi Sato
+artist = "wd:Q11383779"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1299302"   # Geoff Muldaur
+reason = "Claude's stage check: database check: The sentence only lists two names and does not state that Sato played with him."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11243722"   # SMOOTH ACE
+reason = "Claude's stage check: database check: The sentences name the singer Hiroko Shigezumi, but the item is the group SMOOTH ACE."
+review = true

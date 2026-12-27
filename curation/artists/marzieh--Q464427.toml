@@ -1,0 +1,14 @@
+# Marzieh
+artist = "wd:Q464427"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4724501"   # Ali-Asghar Bahari
+reason = "Claude's stage check: database check: The sentences mean Ali Bahari, a violinist who sang the duet, not the kamancheh player Ali-Asghar Bahari."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q186125"   # Madison Square Garden
+reason = "Claude's stage check: database check: The sentence only says a celebration with booths was held there, not that Marzieh performed."
+review = true

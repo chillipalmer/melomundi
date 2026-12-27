@@ -1,0 +1,14 @@
+# Veli Mukhatov
+artist = "wd:Q323416"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2984489"   # Daniil Strakhov
+reason = "Claude's stage check: database check: The Strakhov meant is a teacher Mukhatov studied with in 1936-1941, not the present-day Russian actor."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q4146895"   # Yaushev State Music Theater
+reason = "Claude's stage check: database check: The sentence means the opera theatre in Ashgabat, not the one in Saransk, Russia."
+review = true

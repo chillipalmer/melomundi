@@ -1,0 +1,14 @@
+# Freddie Aguilar
+artist = "wd:Q983329"
+
+[[reject]]
+role = "born"
+place = "wd:Q13826"   # Isabela
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Santo Tomas, and the fact says only Isabela."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1475"   # Quezon City
+reason = "Claude's stage check: database check: The sentence places his residence in North Fairview, more specific than Quezon City."
+review = true

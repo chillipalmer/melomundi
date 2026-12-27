@@ -1,0 +1,14 @@
+# Narayan Gopal
+artist = "wd:Q425728"
+
+[[reject]]
+role = "born"
+place = "wd:Q3037"   # Kathmandu
+reason = "Claude's stage check: database check: The sentences give the more specific birthplace Kilagal Tole in Kathmandu."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4902185"   # Bhupi Sherchan
+reason = "Claude's stage check: database check: He set and sang Sherchan's poems and the sentence does not say the poet took part, so it is set_text_by."
+review = true

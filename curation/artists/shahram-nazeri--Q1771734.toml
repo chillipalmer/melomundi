@@ -1,0 +1,26 @@
+# Shahram Nazeri
+artist = "wd:Q1771734"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4215044"   # Mahmoud Karimi Sibaki
+reason = "Claude's stage check: database check: The sentence means a master of Persian music; the item is a footballer."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5956085"   # Mohammad-Reza Darvishi
+reason = "Claude's stage check: database check: The sentence means a tar player known in Kermanshah when Nazeri was seven, not the later composer Mohammad-Reza Darvishi."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1363254"   # Mahmoud Hashemi Shahroudi
+reason = "Claude's stage check: database check: The item is an Iranian ayatollah, not the setar teacher Mahmoud Hashemi."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q677952"   # Saint-Florent
+reason = "Claude's stage check: database check: The French festival is most likely that of Saint-Florent-le-Vieil on the Loire, not the Corsican commune."
+review = true

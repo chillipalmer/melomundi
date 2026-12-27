@@ -1,0 +1,20 @@
+# Shoukichi Kina
+artist = "wd:Q837482"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q6845566"   # Mikado
+reason = "Claude's stage check: database check: Mikado here is the folk club Kina ran, not a settlement in Saskatchewan."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11191623"   # Bo Gumbos
+reason = "Claude's stage check: database check: The sentence means the singer Donto himself, but the item is his band Bo Gumbos."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q11366057"   # Eiichi Nakamura
+reason = "Claude's stage check: database check: Nakamura is a radio personality and politician, plainly not a musician."
+review = true

@@ -1,0 +1,20 @@
+# Kayhan Kalhor
+artist = "wd:Q83717"
+
+[[reject]]
+role = "lived"
+place = "wd:Q5092505"   # Cherry Valley massacre
+reason = "Claude's stage check: database check: They settled in Cherry Valley, California; the item is a 1778 massacre in New York."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2352322"   # Khorasan
+reason = "Claude's stage check: database check: The sentence means the north of Iran's Khorasan province, but the item is the historical region across several countries, placed outside Iran."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence says they settled in Cherry Valley, California, and the fact says only California."
+review = true

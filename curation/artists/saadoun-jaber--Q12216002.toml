@@ -1,0 +1,14 @@
+# Saadoun Jaber
+artist = "wd:Q12216002"
+
+[[reject]]
+role = "studied"
+place = "wd:Q3339070"   # New York University Institute of Fine Arts
+reason = "Claude's stage check: database check: Nothing in the sentence points to New York University; the oud classes fit the Institute of Fine Arts in Baghdad."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16123483"   # University of Baghdad College of Fine Arts
+reason = "Claude's stage check: database check: The sentence means the Institute of Fine Arts, not the University of Baghdad's College of Fine Arts."
+review = true

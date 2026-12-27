@@ -1,0 +1,14 @@
+# Sharon Cuneta
+artist = "wd:Q466942"
+
+[[reject]]
+role = "lived"
+place = "wd:Q63110"   # Silang
+reason = "Claude's stage check: database check: The sentence names Ayala Westgrove Heights in Silang, and the fact gives only Silang."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q10971495"   # Helen Gamboa
+reason = "Claude's stage check: database check: The sentence names her mother Elaine Gamboa, but the item is Helen Gamboa, a different person."
+review = true

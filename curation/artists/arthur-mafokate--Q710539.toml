@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q217426"   # Soweto
 reason = "Claude's stage check: database check: The sentence only mentions a \"Mr Soweto\" title and says nothing of where he was born."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q133083"   # Gauteng
+reason = "Claude's stage check: database check: The sentence gives Soweto as the birthplace, so Gauteng alone is less specific than stated."
+review = true

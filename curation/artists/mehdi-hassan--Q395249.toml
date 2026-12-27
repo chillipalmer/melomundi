@@ -1,0 +1,26 @@
+# Mehdi Hassan
+artist = "wd:Q395249"
+
+[[reject]]
+role = "born"
+place = "wd:Q6124144"   # Jaipur State
+reason = "Claude's stage check: database check: The infobox gives the more specific birthplace Luna, but the fact says only Jaipur State."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q2283548"   # Ghulam Abbas
+reason = "Claude's stage check: database check: The item is the writer Ghulam Abbas (1909-1982), not the singer who was Hassan's pupil."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q3530243"   # Afzal Guru
+reason = "Claude's stage check: database check: The item is Afzal Guru, a man convicted of terrorism, not Mehdi Hassan's singing pupil."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q20609570"   # Salamat Ali Khan
+reason = "Claude's stage check: database check: The item is the Sham Chaurasia vocalist born in 1934, not Mehdi Hassan's pupil Salamat Ali."
+review = true

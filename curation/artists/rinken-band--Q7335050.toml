@@ -1,0 +1,8 @@
+# Rinken Band
+artist = "wd:Q7335050"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11269065"   # しゃかり
+reason = "Claude's stage check: database check: The sentence names the person Kazunari Uechi, but the item is his later group Shakari."
+review = true

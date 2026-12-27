@@ -1,0 +1,14 @@
+# Gurdas Maan
+artist = "wd:Q3694931"
+
+[[reject]]
+role = "studied"
+place = "wd:Q5204344"   # DAV College, Chandigarh
+reason = "Claude's stage check: database check: The sentence means DAV College in Malout, not the one in Chandigarh."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q17051416"   # DAV College, Abohar
+reason = "Claude's stage check: database check: The sentence means the DAV College in Malout, but the item is the DAV College in Abohar."
+review = true

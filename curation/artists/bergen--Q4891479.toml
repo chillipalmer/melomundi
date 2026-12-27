@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q3640"   # Ankara
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1371012302", quote = "After her parents divorced, she moved to Ankara with her mother." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "performed"
+place = "wd:Q35997"   # İzmir
+reason = "Claude's stage check: database check: The sentence says only that she was in İzmir to work when she was attacked, not that she performed there."
+review = true

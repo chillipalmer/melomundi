@@ -1,0 +1,20 @@
+# May Sweet
+artist = "wd:Q6796591"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6947492"   # Myint Myint Khin
+reason = "Claude's stage check: database check: The sentence only says her mother chose her stage name, not that they performed together."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q97356556"   # Ba Than
+reason = "Claude's stage check: database check: The matched Ba Than is a physician and educator, not a Burmese harp teacher."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6947492"   # Myint Myint Khin
+reason = "Claude's stage check: database check: The sentence only says her mother chose her stage name, not that they worked together on music."
+review = true

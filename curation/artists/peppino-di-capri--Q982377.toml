@@ -30,3 +30,9 @@ type = "performed_work_by"
 artist = "wd:Q356140"   # Ben E. King
 reason = "Claude's stage check: database check: The sentence names King only as the artist whose song was covered, not its writer, and others wrote it."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q38"   # Italy
+reason = "Claude's stage check: database check: The sentence gives Capri as the birthplace, so Italy alone is less specific than stated."
+review = true

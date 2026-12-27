@@ -1,0 +1,20 @@
+# Haruo Minami
+artist = "wd:Q516640"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q485275"   # Masao Koga
+reason = "Claude's stage check: database check: Koga only composed the song; no performance together is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q29520"   # China
+reason = "Claude's stage check: database check: The sentence only mentions an early case of karaoke in China and does not say Minami performed there."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1059718"   # Masashi Sada
+reason = "Claude's stage check: database check: Minami sang as a guest at Sada's concert; nothing says Sada performed a work by Minami."
+review = true

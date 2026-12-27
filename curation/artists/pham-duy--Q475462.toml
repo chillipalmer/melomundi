@@ -1,0 +1,68 @@
+# Phạm Duy
+artist = "wd:Q475462"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28100065"   # Phạm Duy Cường
+reason = "Claude's stage check: database check: The sentence says only that they founded a company together, not that they shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q129175983"   # Nguyên Thảo
+reason = "Claude's stage check: database check: The sentence means the Vietnamese singer Nguyên Thảo, who has her own item, but this item is an American musician."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q36399"   # Huế
+reason = "Claude's stage check: database check: The sentence only says he stayed in Huế for a while before returning to Hanoi, not a home or a stay of months."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1490"   # Tokyo
+reason = "Claude's stage check: database check: The sentence only says he went to attend a music festival in Tokyo, not that he performed."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q132177558"   # Đàm Phương Linh
+reason = "Claude's stage check: database check: The poet Linh Phương is matched to an actress named Đàm Phương Linh."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1858"   # Hanoi
+reason = "Claude's stage check: database check: The sentence gives a maternity house at 40 Rue Takou in Hoàn Kiếm, more specific than Hanoi."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q10811050"   # Quỳnh Giao
+reason = "Claude's stage check: database check: The sentence says she sang semi-classical songs but not that they were by Phạm Duy."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10800831"   # Hoa Binh Theater
+reason = "Claude's stage check: database check: The sentence says he organised a music night there, not that he performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1854"   # Ho Chi Minh City
+reason = "Claude's stage check: database check: The sentence says he organised a music night there, not that he performed."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3435778"   # Robert Lopez
+reason = "Claude's stage check: database check: The item is the American musical songwriter born in 1975, not the teacher he had in France in 1954-55."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10800186"   # Nguyễn Đức Quang
+reason = "Claude's stage check: database check: Taking part in the same du ca movement is not shared credited work."
+review = true

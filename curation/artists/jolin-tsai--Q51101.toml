@@ -1,0 +1,26 @@
+# Jolin Tsai
+artist = "wd:Q51101"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q699914"   # Nan Quan Mama
+reason = "Claude's stage check: database check: The sentences name the individual producers G-Power and Yuri Chan, not the group Nan Quan Mama."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q34389"   # Whitney Houston
+reason = "Claude's stage check: database check: Houston is the singer of the songs Tsai covered, not stated to be their writer."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q696649"   # Huang Yi
+reason = "Claude's stage check: database check: The producer 黃怡 is a Taiwanese songwriter-producer (Q114353082), not the Chinese actress matched."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q11081472"   # Xinzhuang Junior High School
+reason = "Claude's stage check: database check: The name read is Xinzhuang Elementary School, but the match is the junior high school."
+review = true

@@ -1,0 +1,32 @@
+# Lệ Thu
+artist = "wd:Q6711768"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1235554"   # Maxim's
+reason = "Claude's stage check: database check: The sentence means a Vietnamese dance hall, but the item is the Paris restaurant."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q129175983"   # Nguyên Thảo
+reason = "Claude's stage check: database check: The item is an American musician, not the Vietnamese singer Nguyên Thảo, who has a separate item."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4358512"   # Nhật Kim Anh
+reason = "Claude's stage check: database check: The Kim Anh of these 1984-1991 albums is an older singer, not Nhật Kim Anh."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7682043"   # Tan Dinh church
+reason = "Claude's stage check: database check: She studied at Les Lauriers School in the Tan Dinh area; the item is a church."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4358512"   # Nhật Kim Anh
+reason = "Claude's stage check: database check: The Kim Anh on these 1984-1991 albums is an older singer, not Nhật Kim Anh."
+review = true

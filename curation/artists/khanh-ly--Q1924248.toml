@@ -1,0 +1,32 @@
+# Khánh Ly
+artist = "wd:Q1924248"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q26252600"   # Vũ Thành An
+reason = "Claude's stage check: database check: The item is a Vietnamese fencer, not the songwriter Vũ Thành An (Q10833895)."
+review = true
+
+[[reject]]
+role = "active"
+place = "osm:node:12475215552"   # Tự Do Street
+reason = "Claude's stage check: database check: Tự Do Street is today's Đồng Khởi Street around 10.776, 106.703; the matched point lies about a kilometre away."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4358512"   # Nhật Kim Anh
+reason = "Claude's stage check: database check: The Kim Anh on these 1980s albums is an older singer, not Nhật Kim Anh."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4358512"   # Nhật Kim Anh
+reason = "Claude's stage check: database check: The Kim Anh on these 1984 to 1991 albums is an older singer, not Nhật Kim Anh."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2447563"   # Cerritos Municipality
+reason = "Claude's stage check: database check: She settled in Cerritos, California, but the item is a municipality in Mexico."
+review = true

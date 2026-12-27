@@ -1,0 +1,14 @@
+# Siriporn Ampaipong
+artist = "wd:Q4924109"
+
+[[reject]]
+role = "born"
+place = "wd:Q380752"   # Udon Thani
+reason = "Claude's stage check: database check: The sentence names the village of Dohn Kloi, but the fact gives only the province."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6633383"   # Rangsit Station
+reason = "Claude's stage check: database check: The concert was in Rangsit, the town; the item is a railway station."
+review = true

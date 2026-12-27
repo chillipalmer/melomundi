@@ -1,0 +1,14 @@
+# Parisa
+artist = "wd:Q2375711"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4215044"   # Mahmoud Karimi Sibaki
+reason = "Claude's stage check: database check: The teacher is the singer Mahmoud Karimi, but the item is an Iranian footballer."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q154145"   # Gabriel Marcel
+reason = "Claude's stage check: database check: The Marcel here produced cassettes in Tehran; the match is the French philosopher Gabriel Marcel."
+review = true

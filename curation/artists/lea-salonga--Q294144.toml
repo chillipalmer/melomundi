@@ -1,0 +1,14 @@
+# Lea Salonga
+artist = "wd:Q294144"
+
+[[reject]]
+role = "performed"
+place = "wd:Q56703671"   # Kalayaan Hall
+reason = "Claude's stage check: database check: The sentence means Kalayaan Hall at the Philippine Center in New York, but the item is the hall in Manila."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3268183"   # Suntec City
+reason = "Claude's stage check: database check: The sentence means the Suntec convention centre, which has its own item (Q20983933), not the wider Suntec City development."
+review = true

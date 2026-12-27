@@ -1,0 +1,14 @@
+# Abdul Majeed Abdullah
+artist = "wd:Q3548114"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q327886"   # Doug Sahm
+reason = "Claude's stage check: database check: The sentence means the Arab composer known as Sahm, not the American musician Doug Sahm."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q11007652"   # Sherifa Fadel
+reason = "Claude's stage check: database check: Sherifa Fadel is a singer whose songs he sang; the sentence does not say she wrote them."
+review = true

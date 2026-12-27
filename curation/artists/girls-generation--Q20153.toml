@@ -1,0 +1,38 @@
+# Girls' Generation
+artist = "wd:Q20153"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q233886"   # Tiffany
+reason = "Claude's stage check: database check: The matched person is the American singer Tiffany, not the Girls' Generation member."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q54351"   # Lee Seung-chul
+reason = "Claude's stage check: database check: The sentences say Lee sang the 1989 original, not that he wrote it."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2366591"   # Sunny & the Sunglows
+reason = "Claude's stage check: database check: The sentence means the singer Sunny of Girls' Generation, not the US group Sunny & the Sunglows."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q75330"   # Jamsil Station
+reason = "Claude's stage check: database check: The sentence means the Jamsil area, where a beach volleyball event was held, not the Jamsil metro station."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q486694"   # Olympic Park
+reason = "Claude's stage check: database check: The sentence names the Gymnastics Arena in Olympic Park, so the park alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q168992"   # Jessica Simpson
+reason = "Claude's stage check: database check: The member is Jessica Jung of Girls' Generation, not Jessica Simpson."
+review = true

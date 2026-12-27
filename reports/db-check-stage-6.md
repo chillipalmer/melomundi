@@ -1,0 +1,928 @@
+# Database check, round stage-6 (28 Dec 2026): Stage 6 (Asia) and the unchecked facts of earlier stages
+
+15025 of 15025 facts checked; 912 wrong; 911 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
+
+**Random sample (the database's error rate):** 1000 facts, 58 wrong — 5.8% (±1.4%).
+- searched matches: 285 facts, 28 wrong — 9.8% (±3.5%)
+- linked matches: 715 facts, 30 wrong — 4.2% (±1.5%)
+
+- flagged **far**: 419 checked, 47 wrong (11%)
+- flagged **namesake**: 67 checked, 12 wrong (18%)
+- flagged **musician**: 124 checked, 21 wrong (17%)
+- flagged **date**: 10 checked, 0 wrong (0%)
+- the rest, checked as time allowed: 13410, 777 wrong (5.8%)
+
+## Wrong
+
+- **1974 AD** — performed — St. Xavier's College (flag: far: 1603 km from the musician's other places): The concerts at St. Xavier's were in Nepal, but the item is a college in Mumbai, India.
+- **2Baba** — born — Nigeria: The source gives Jos, Plateau State; Nigeria alone is less specific.
+- **A-Mei** — lived — Tai'an Village: The match is a Tai'an Village in Gansu, not the one in Beinan, Taitung, Taiwan.
+- **A-Mei** — lived — Taitung City: The hometown meant by 台東 is Taitung County, where her tribal village lies, not Taitung City.
+- **A-Mei** — performed — Seaside Park: The sentence means Seaside Park in Taitung, Taiwan, not the park in Bridgeport, Connecticut.
+- **A-Mei** — performed — The Sky Taipei: The concert was at the COMMUNE A7 venue, but the item is The Sky Taipei, a different building (a skyscraper).
+- **A-Mei** — performed — Howard Plaza Hotel Kaohsiung: The sentence means the Howard hotel in Taipei, but the match is the one in Kaohsiung.
+- **A-Mei** — performed — Fulong: The concert was at Fulong, but the item is the Fulong railway station.
+- **A-Mei** — played_with — Anna: The two were only shown as images on the Taipei 101 screen, not said to perform together.
+- **A. R. Rahman** — member_of — The Roots: The item is the American hip hop band The Roots, while the sentence means a local band with Sivamani.
+- **APO Hiking Society** — performed_work_by — Rivermaya: The sentence lists other artists covering Rivermaya's song, not APO.
+- **APO Hiking Society** — performed_work_by — Eraserheads: The songs are Eraserheads originals covered by other artists, and nothing says APO Hiking Society performed them.
+- **APO Hiking Society** — work_performed_by — MYMP: The song was composed by Danny Javier and only covered by the group, so it is not a work by the group.
+- **APO Hiking Society** — work_performed_by — The Bloomfields: The song was covered by the Filipino band The Bloomfields (Q60787236), but the item is an English rock band.
+- **APO Hiking Society** — work_performed_by — Freestyle: The cover is by the singer Top Suzara, but the item is the band Freestyle.
+- **APO Hiking Society** — work_performed_by — Wise Guys: The cover is by a Filipino band called Wise Guys, not the German a cappella group.
+- **Abadi Al Johar** — student_of — Talal Maddah: He taught himself to play; meeting Talal Maddah only brought him into the arts, no teaching is stated.
+- **Abbasuddin Ahmed** — performed — Ashuganj Bazar: He sang on the river during the boat trip; Ashuganj was only the railway stop they were heading for.
+- **Abbasuddin Ahmed** — performed — Stuttgart: He only attended a conference at Stuttgart; no performance is stated.
+- **Abbasuddin Ahmed** — performed — Trossingen: He attended a conference in Trossingen; no performance is stated.
+- **Abbasuddin Ahmed** — performed — Manila (flag: far: 3306 km from the musician's other places): Leading a delegation to a music conference in Manila is not stated to be a performance.
+- **Abbasuddin Ahmed** — studied — Balarampur: The school is in the Balarampur near Cooch Behar and Tufanganj, but the item is a town in Purulia district.
+- **Abbasuddin Ahmed** — studied — Cooch Behar College: The item is a later college founded in 1970, not the one Ahmed attended in 1921, now A. B. N. Seal College.
+- **Abdallah Al Rowaished** — collaborated — عبد اللطيف البناي (flag: musician: the other person is not a musician in Wikidata): He wrote the words and another man the music of a song Al Rowaished only sang, which is performed_work_by.
+- **Abdul Majeed Abdullah** — performed_work_by — Doug Sahm: The sentence means the Arab composer known as Sahm, not the American musician Doug Sahm.
+- **Abdul Majeed Abdullah** — performed_work_by — Sherifa Fadel: Sherifa Fadel is a singer whose songs he sang; the sentence does not say she wrote them.
+- **Abdylas Maldybaev** — collaborated — Pavel Shubin (flag: musician: the other person is not a musician in Wikidata): The co-author of this 1932 theatre music is a composer P. Shubin, not the poet Pavel Shubin, born in 1914.
+- **Abdylas Maldybaev** — student_of — Aleksandr Shubin: The sentence means the music teacher P. Shubin, but the item is a painter named Aleksandr Shubin.
+- **Abida Parveen** — collaborated — Rahat Fateh Ali Khan: The sentence only says they performed a duet, which is played_with; no shared release or credit is stated.
+- **Abida Parveen** — performed_work_by — Tara Devi: Tara Devi is named as the song's original singer, not as its writer.
+- **Abrar-ul-Haq** — studied — Sir Syed College (flag: far: 2167 km from the musician's other places): The sentence means Sir Syed College in Rawalpindi, but the item is a college in Taliparamba, India.
+- **Abu Bakr Salem** — collaborated — Muhammad Abduh Ghanem: He sang songs with words by Ghanem, which is performing his work, not a stated collaboration.
+- **Abu Bakr Salem** — performed — Tarim: The sentence ties Tarim only to giving the call to prayer and Eid takbirs in mosques, not to a musical performance.
+- **Abu Bakr Salem** — performed — Tarim River (flag: far: 3620 km from the musician's other places; namesake: this name is matched to Q1014010 in 4 other facts): The sentence means the town of Tarim in Yemen, not the Tarim River in China.
+- **Abu Bakr Salem** — studied — Tangoa Island (flag: far: 10804 km from the musician's other places): The teacher training institute is matched to an island in Vanuatu.
+- **Agatsuma Hiromitsu** — performed — Windsor: The tour was of the east coast, but the item is the inland city of Windsor, Ontario.
+- **Agnez Mo** — work_performed_by — Chloe x Halle: Chloe X is Agnez Mo's niece, not the American duo Chloe x Halle.
+- **Ahlam** — collaborated — Jamal Idris (flag: musician: the other person is not a musician in Wikidata): The sentence means a Gulf poet, but the item is an Australian rugby league player.
+- **Ahlam** — collaborated — Anwar Abdullah: The item is an Egyptian screenwriter, not the composer who worked on her albums.
+- **Ahlam** — performed — King Fahd Islamic Cultural Center (flag: far: 8390 km from the musician's other places): The Saudi National Day concert was at the King Fahd Cultural Centre in Saudi Arabia, not the Islamic centre in Argentina.
+- **Ahlam** — performed — Higher Institute of Arabic Music: The Arabic Music Institute in Cairo is matched to the separate Higher Institute of Arabic Music in Giza.
+- **Ahlam** — performed — Jabal Sawda: Al Soudah only names the season; the concert was at the Talal Maddah Theatre (Al-Muftaha).
+- **Ahmad Zahir** — born — Kabul: The Persian sentence names the Deh Mazang neighbourhood of Kabul, but the fact says only Kabul.
+- **Ahmad Zahir** — studied — Hindustan (flag: far: 1832 km from the musician's other places): The sentence means the country India, but the item is the historical region Hindustan.
+- **Ahmed Bukhatir** — performed — City Hall of University City: The item is a city hall in Missouri, while the sentence means the University City hall in Sharjah.
+- **Ahmed Fathi** — performed — Kennedy Space Center: The sentence means the Kennedy Center in Washington, not the Kennedy Space Center in Florida.
+- **Ahmed Rami** — born — Egypt: The infobox gives Cairo, Egypt, as the birthplace, and the fact gives only Egypt.
+- **Ahn Sook-sun** — student_of — Kim So-hee: The matched Kim So-hee is a singer born in 1999, not the pansori master who taught her.
+- **Ahn Sook-sun** — student_of — Joo Kwang-deok: The item is a politician, not the pansori teacher Joo Kwang-deok.
+- **Aki Yashiro** — influenced_by — Helen Merrill: The sentence says Yashiro looked up to Merrill and invited her as a guest, not that her music influenced Yashiro's.
+- **Aki Yashiro** — performed — Blue Note Jazz Club: The sentences say Blue Note Tokyo, but the item is the Blue Note in New York.
+- **Ali Akbar Khan** — born — Bengal Presidency: The birthplace given is the more specific Shibpur, not only Bengal Presidency.
+- **Ali Bahar** — born — Bahrain: The sentence names Muharraq (Fareej Al Binali), so Bahrain alone is less specific than stated.
+- **Ali Farka Touré** — born — Timbuktu: The sentence gives Timbuktu Region, but the item is the city of Timbuktu.
+- **Ali Hassan Kuban** — born — Egypt: The sentence says Qawra, Egypt, but the fact gives only Egypt.
+- **Ali Zafar** — collaborated — Shani Haider: The sentence names Shani Arshad, but the item is Shani Haider.
+- **Ali Zafar** — played_with — Bat for Lashes: The sentence means the Natasha Khan who sang on the Pakistani show, but the item is the British act Bat for Lashes.
+- **Ali Zafar** — played_with — Noori: The sentence means Ali Hamza himself, not his band Noori.
+- **Ali Zafar** — studied — Government College University, Faisalabad: The sentences mean Government College University in Lahore, not the one in Faisalabad.
+- **Allauddin Khan** — born — Bengal Presidency: The birthplace stated is Shibpur; Bengal Presidency alone is far less specific.
+- **Anita Mui** — born — Mong Kok: The sentences name Fa Yuen Street in Mong Kok, but the fact gives only the neighbourhood.
+- **Anita Mui** — performed — Colosseum: The sentence means the Hong Kong Coliseum, not the Colosseum in Rome.
+- **Anne Marie Nzié** — born — Cameroon: The sentence gives Bibia, Lolodorf as the birthplace, so Cameroon alone is less specific.
+- **Annesley Malewana** — studied — St Joseph's College, Tiruchirappalli: The item is a college in Tiruchirappalli, India, while the sentence means St. Joseph's College, Colombo.
+- **Anri** — collaborated — Toshiki Kadomatsu: Kadomatsu only provided songs for her album, which is performed_work_by rather than collaborated.
+- **Anri** — performed — Nagano Prefecture: The Nagano Olympics refers to the host city, but the item is the whole prefecture.
+- **Apache Indian** — collaborated — Chris Lane: The item is an American country singer, not the producer of the Apache Indian album.
+- **Apache Indian** — collaborated — Bob Livingston: The album's producer is the Jamaican reggae producer Robert Livingston, not this American singer-songwriter.
+- **Apache Indian** — lived — Birmingham: The sentence states the more specific Handsworth, Birmingham, and the fact gives only Birmingham.
+- **Arashi** — performed — Japan National Stadium: The 2012 and 2013 concerts were in the old National Stadium (Q330033), but the item is its replacement.
+- **Arashi** — performed — Korea: The concerts were in South Korea, but the item is the historical region of Korea, placed near the border.
+- **Arijit Singh** — performed — Peacock Theatre: The sentence means the Peacock Theater in Los Angeles, but the item is in London.
+- **Arsenio Rodríguez** — born — Bolondrón: The sentence names Güira de Macurijes in Bolondrón, so Bolondrón alone is less specific than stated.
+- **Arthur Mafokate** — born — Gauteng: The sentence gives Soweto as the birthplace, so Gauteng alone is less specific than stated.
+- **Aruna Lama** — active — St. Alphonsus Rodriguez School (flag: far: 13984 km from the musician's other places): The school in the Darjeeling area is matched to a school in Brazil.
+- **Aruna Lama** — born — Ghum railway station: She was born at the family home in Ghum, Darjeeling, but the item is the railway station.
+- **Aruna Lama** — studied — St. Teresa's Church (flag: far: 2665 km from the musician's other places): The sentence means a school in Darjeeling, but the item is a church in Hong Kong.
+- **Asha Bhosle** — born — Sangli: The sentence gives the hamlet of Goar as the birthplace, not the city of Sangli.
+- **Asha Bhosle** — collaborated — Majrooh Sultanpuri: He only wrote the lyrics of songs she sang, which is performed_work_by rather than collaboration.
+- **Asha Bhosle** — family — Varsha Bhosle: The sentences are about her son Hemant Bhosle, but the item is her daughter Varsha.
+- **Asha Bhosle** — performed_work_by — Ravi Shankar (flag: namesake: this name is matched to Q3595650 in 4 other facts): The composer meant is the film composer Ravi, not the sitarist Ravi Shankar.
+- **Atif Aslam** — performed_work_by — Arko Mukhaerjee: The film composer Arko is Arko Pravo Mukherjee (Q21872621), not the singer Arko Mukhaerjee.
+- **Atif Aslam** — performed_work_by — Shani Haider: The composer is Shani Arshad, a different person from Shani Haider.
+- **Atif Aslam** — studied — Pakistan Air Force Academy: He attended PAF College in Lahore, not the Air Force Academy in Risalpur.
+- **Ayumi Hamasaki** — performed — Chiba: LaLa Arena Tokyo-Bay is in Funabashi in Chiba Prefecture, not in the city of Chiba.
+- **Aziz Mian** — performed — Delhi: The sentence says an event made his name in Delhi, not that he performed there.
+- **Aziz Mian** — performed — Gwadar: The sentence only says he travelled from Gwadar to Gilgit, not that he performed in Gwadar.
+- **Aziz Mian** — student_of — Abdul Wahid Khan: The matched item is most likely the Kirana gharana singer who died in 1949, a namesake too early to be Aziz Mian's harmonium teacher.
+- **Aşık Veysel** — active — Arifiye district: He taught at the Arifiye Village Institute, but the match is only the surrounding district.
+- **Aşık Veysel** — performed — Savaştepe: The item is a village in Biga, Çanakkale, not the Savaştepe in Balıkesir that had the village institute.
+- **Aşık Veysel** — performed — Yozgat: The sentence says only that he attended minstrel meetings in Yozgat, not that he performed there.
+- **Aşık Veysel** — performed — Mersin: The sentence says he attended a minstrel meeting in Mersin, not that he performed there.
+- **Aşık Veysel** — performed — Kayseri: The sentence says he attended a minstrel meeting in Kayseri, not that he performed there.
+- **Aşık Veysel** — student_of — Ali-Agha Shikhlinski: The item is an Azerbaijani general, not the saz teacher Ali Ağa.
+- **Aşık Veysel** — student_of — Ali İzzet Özkan: The Ali who taught the young Veysel is a different man from Ali Izzet Ozkan, a younger contemporary.
+- **B'z** — performed — Fukuoka Convention Center: The venue is Marine Messe Fukuoka, which has its own item (Q17210275), not the whole convention complex.
+- **B'z** — performed — Peacock Theater: Club Nokia was a separate, smaller venue at L.A. Live, not the Nokia Theatre that became the Peacock Theater.
+- **B'z** — performed — Bentenjima Station: The shows were at Bentenjima, but the item is the railway station.
+- **B'z** — performed — Orpheum Theatre (flag: namesake: this name is matched to Q2491086 in 2 other facts): The Orpheum in the sentence is in Vancouver, but the item is the one in San Francisco.
+- **B'z** — performed_work_by — Masahiro Kuwana: He is the singer of the song they covered, and the sentence credits its words to Takashi Matsumoto.
+- **B'z** — played_with — Mr. Children: The bands only shared the bill at the B'z-hosted event, which does not count as playing together.
+- **B'z** — recorded — Roppongi: The sentence says only that they jammed two Beatles songs in a studio in Roppongi, not that they recorded there.
+- **BLACKPINK** — influenced — Katseye: The sentence names Yoonchae, a member of Katseye, not the group.
+- **BTS** — influenced_by — Danger Danger: The sentence names the act Danger, not the American rock band Danger Danger.
+- **BTS** — performed — Korea: The concerts were in South Korea, but the item is the whole Korean region, not the country meant.
+- **Bade Ghulam Ali Khan** — family — Raza Ali Khan: The sentence says only that he carries on the gharana, and states no family tie.
+- **Bade Ghulam Ali Khan** — performed_work_by — Ali Baksh Jarnail: The sentence means his father Ali Baksh Khan of Kasur, not Ali Baksh Jarnail, the Patiala gharana founder.
+- **Bade Ghulam Ali Khan** — student_of — Ali Baksh Jarnail: The sentence means his father Ali Baksh Khan, but the item is the Patiala gharana founder Ali Baksh Jarnail.
+- **Balqees** — collaborated — Marwan Khoury: The text is only a fragment with a name and a year and does not say what Khoury did.
+- **Balqees** — collaborated — Manal (flag: namesake: this name is matched to Q43388492 in 2 other facts): The item is the Argentine rock group Manal, not the Moroccan singer Manal meant here.
+- **Barış Manço** — lived — Adana: The sentence names Kozan in Adana as the place, so Adana alone is less specific.
+- **Barış Manço** — performed — Americas (flag: far: 3960 km from the musician's other places): Amerika here means the United States, but the item is the whole Americas.
+- **Barış Manço** — performed — Netherlands: The sentence is a cut-off list of countries and does not state that he performed there.
+- **Barış Manço** — performed — Olympia (flag: far: 3960 km from the musician's other places; namesake: this name is matched to Q915451 in 72 other facts): The Olympia here is the concert hall in Paris, not the city in Washington state.
+- **Barış Manço** — studied — Royal Academy of Fine Arts: The item is the Antwerp academy, while the Belgian royal academy where he studied was in Liege.
+- **Batyrkhan Shukenov** — performed — Kyiv: Kyiv is where the Eurovision contest was held, not the Russian national semifinal he took part in.
+- **Begum Akhtar** — lived — Thakurganj: The sentence means the Thakurganj area of Lucknow, not the town in Bihar.
+- **Begum Akhtar** — performed_work_by — Anil Biswas: The sentence says only that she was asked to act in a film Biswas scored, not that she sang his music.
+- **Begum Akhtar** — student_of — Imdad Khan: The item is the sitar player who died in 1920, not the sarangi player from Patna in the sentence.
+- **Ben&Ben** — collaborated — KZ Tandingan: The sentence only says KZ Tandingan appeared as a guest performer, which is playing together and not a shared credit.
+- **Ben&Ben** — influenced_by — Dave Matthews Band: The stated influence is producer Steve Lillywhite's work, not the music of Dave Matthews Band.
+- **Ben&Ben** — influenced_by — U2: The influence cited is producer Steve Lillywhite's work and mixing, not U2's own music.
+- **Ben&Ben** — played_with — Sponge Cola: The sentence names the drummer Ted Mark Cruz, but the item is the band Sponge Cola.
+- **Ben&Ben** — student_of — Rey Valera: The sentence only says one member, Paolo, answered an advertisement for a camp with Valera as a mentor, not that the band studied with him.
+- **Ben&Ben** — student_of — Joey Ayala: Only Paolo is said to have answered an advertisement for the camp; the group is not said to have studied with Ayala.
+- **Ben&Ben** — student_of — Gloc-9: Only one member answered an advertisement for a workshop with Gloc-9 among its mentors; the group is not said to have studied with him.
+- **Bergen** — performed — İzmir: The sentence says only that she was in İzmir to work when she was attacked, not that she performed there.
+- **Beyond** — collaborated — Small Island Developing States: Small Island is a Hong Kong band, but the item is a group of developing countries.
+- **Beyond** — has_member — David Chan: Beyond's guitarist David Chan (陳時安) is not the American musician matched.
+- **Beyond** — performed — Taipei Municipal Baseball Stadium: The sentence means the Taipei municipal gymnasium, but the item is the baseball stadium.
+- **Bhimsen Joshi** — teacher_of — Shrikant Deshpande: The item is an Indian politician, not the singer who was Joshi's disciple.
+- **Bhundu Boys** — based — Kensal Rise: The sentence only says a house was bought in Kensal Rise, not that the group was based there.
+- **Big Bang** — performed — Seoul Olympic Main Stadium: The sentence means a venue in Seoul Olympic Park, not the Olympic Main Stadium in Jamsil.
+- **Big Bang** — performed — Saitama Prefecture: The sentence lists Saitama as one of five cities, but the item is the whole prefecture.
+- **Bilegiin Damdinsüren** — active — Kyrgyz Opera and Ballet Theatre: The sentence means the State Opera and Ballet Theatre of Mongolia, not the one in Bishkek.
+- **Bilegiin Damdinsüren** — active — State Theatre (flag: far: 8950 km from the musician's other places): The item is the State Theatre in Sydney, not the State Central Theatre in Mongolia.
+- **Bipul Chettri** — played_with — The Travelling Band: The sentence means his own Indian and Nepali live band, but the item is a UK group.
+- **Bismillah Khan** — teacher_of — Nayyar Hussain: The item is a Pakistani cricketer, not Bismillah Khan's son and disciple.
+- **BoA** — collaborated — Brian Kennedy: The sentence means the American producer Brian Kennedy, but the item is a Northern Irish singer.
+- **BoA** — influenced_by — Avril Lavigne: The sentence only says BoA likes such singers, not that they influenced her music.
+- **BoA** — influenced_by — Pink: She only said she likes singers such as Pink, with no influence on her music stated.
+- **BoA** — influenced_by — Britney Spears: She only says she likes Britney Spears among other singers; no influence on her music is stated.
+- **BoA** — influenced_by — Janet Jackson: The sentence says only that she likes these singers, not that they influenced her music.
+- **BoA** — influenced_by — Jennifer Lopez: The sentence only says she likes these singers and states no influence on her music.
+- **BoA** — performed — Singapore: She attended and won awards at a ceremony in Singapore; no performance is stated.
+- **BoA** — performed — Korea: The sentence means South Korea in 2018; the match is the historical region of Korea as a whole.
+- **Bulbul** — family — Polad Bulbuloghlu: The sentence names the grandson Teymur Bülbül, but the item is the son Polad Bülbüloğlu.
+- **Cheng Yanqiu** — lived — Qinglongqiao railway station: He retired to Qinglongqiao, a suburban locality, not to the Qinglongqiao railway station near Badaling.
+- **Chirgilchin** — performed — Krasnoyarsk Krai: The sentence is a cut-off address fragment that states no performance and breaks off before the settlement.
+- **Clarence Wijewardena** — lived — Ratnapura: The sentence gives the more specific Batugedara, Ratnapura, not just Ratnapura.
+- **Cui Jian** — born — Beijing: The sentence names Xingfu Village in Chaoyang District, more specific than Beijing.
+- **Cui Jian** — collaborated — Ado: ADO is Cui Jian's Beijing backing band, not the Japanese singer Ado.
+- **Cui Jian** — influenced — Ziyue: The sentence names the person Qiu Ye, but the match is the band Ziyue.
+- **Cui Jian** — influenced — Second Hand Rose: The sentence names the singer Liang Long, but the item is the band Second Hand Rose.
+- **Cui Jian** — lived — Dengshi Kou station: The family lived in the Dengshikou neighbourhood, but the item is a subway station.
+- **Cui Jian** — performed — Seattle Center: The sentence means the stadium at Seattle Center, but the fact gives only the whole complex.
+- **Cui Jian** — played_with — Ado: The sentence means the Beijing rock band ADO, but the item is the Japanese singer Ado.
+- **D. K. Pattammal** — student_of — Rajalakshmi: The item is an Indian writer (1930-1965), not the musician daughter of Veena Dhanammal.
+- **D. K. Pattammal** — student_of — Kanthimathi: The sentence names her mother without saying she taught her, and the item is a film actress.
+- **DJ Maphorisa** — born — South Africa: The sentence gives the birthplace as Soshanguwe, and the fact says only South Africa.
+- **Dariush** — lived — Tehrangeles: The sentence says Los Angeles, not the Tehrangeles neighbourhood.
+- **David Bowie** — active — Brixton: He directed the Meltdown festival in London; nothing places it in Brixton.
+- **Deepak Bajracharya** — studied — Tribhuvan University: The sentence names Patan Multiple College in Lalitpur, not Tribhuvan University in Kathmandu.
+- **Dengue Fever** — performed_work_by — Sinn Sisamouth: The sentence says only that he recorded the songs, not that he wrote them.
+- **Desmond de Silva** — member_of — Fire Flies: The item is a US group, not the Sri Lankan band the Fire-Flies from Colombo.
+- **Desmond de Silva** — performed_work_by — Wally Bastiansz: The sentences say Bastiansz led him to baila, not that he performed a work by him.
+- **Desmond de Silva** — studied — St Aloysius' College: The Sri Lankan singer boarded at a St. Aloysius College at home, but the item is a school in Sydney.
+- **Desmond de Silva** — studied — St Peter's College: The sentence means St Peter's College in Colombo, not the Oxford college.
+- **Destra Garcia** — born — Laventille (flag: far: 3529 km from the musician's other places): The sentence states the more specific Desperlie Crescent, Laventille, and the fact says only Laventille.
+- **Dewa 19** — performed — State Farm Stadium: The State Stadium meant is in Kuala Lumpur, but the item is in Glendale, Arizona.
+- **Dick Lee** — performed — Drama Centre London: The item is a drama school in London, not the Drama Centre theatre in Singapore that the Singaporean singer's concert points to.
+- **Dick Lee** — studied — University of Westminster: The sentence means the Harrow School of Art, but the match is the later University of Westminster, placed in central London.
+- **Dick Lee** — studied — St Michael's School, Llanelli: The school meant is St. Michael's in Singapore (now SJI Junior), not the one in Llanelli, Wales.
+- **Diljit Dosanjh** — influenced_by — Kartar Singh (flag: musician: the other person is not a musician in Wikidata): The item is a wrestler, not the music teacher Kartar Singh.
+- **Diljit Dosanjh** — student_of — Kartar Singh: The item is a wrestler, not the music teacher Kartar Singh.
+- **Dimash Kudaibergen** — performed — Grand Kremlin Palace: The concert at the "Kremlin Palace" means the State Kremlin Palace concert hall, not the Grand Kremlin Palace residence.
+- **Dimash Kudaibergen** — studied — Kazakh National Academy of Arts: The sentence means the university in Astana, but the item is the academy in Almaty.
+- **Dina Nurpeisova** — lived — Kozlovo (flag: far: 3201 km from the musician's other places): The sentence means Kozlovo in Astrakhan oblast, but the item is in Tver oblast.
+- **Dou Wei** — collaborated — E Street Band: The E Band (译) is Dou Wei's Chinese band, not Bruce Springsteen's E Street Band.
+- **Dou Wei** — lived — Beijing: The sentence only calls him a Beijinger (北京人) and does not state that he lived there.
+- **Dou Wei** — member_of — E Street Band: The item is Bruce Springsteen's E Street Band, not the Chinese band Yi (译乐队).
+- **Dou Wei** — played_with — E Street Band: The E Band is a Chinese group, not Bruce Springsteen's E Street Band.
+- **Dreams Come True** — collaborated — Maurice White: The line only lists a title, a name and a date, and states no shared work.
+- **Dreams Come True** — collaborated — Full of Harmony: The line only lists songs under Full Of Harmony's name and shows no shared credit with the group.
+- **Dreams Come True** — collaborated — Youssou N’Dour: The line only lists a song as sung by N'Dour, which shows no work made together.
+- **Dreams Come True** — performed — Osaka City Central Public Hall: The stage was in the square in front of the hall, not in the hall itself.
+- **Dreams Come True** — performed — Oahu: The sentence names the Aulani resort at Ko Olina, but the fact gives only the island.
+- **Dreams Come True** — played_with — Shirō Sasaki: The trumpeter Shirō Sasaki is meant, not the music producer and director matched.
+- **Dreams Come True** — played_with — Joe Cocker: The sentence means JOE, the bassist of FUZZY CONTROL, not Joe Cocker.
+- **Dreams Come True** — work_performed_by — Yō Hitoto: The sentence says only that she took part and spoke of her feelings about the group, not that she performed their work.
+- **Dreams Come True** — work_performed_by — BoA: The sentence only says BoA took part in the special live and spoke of her feelings for the group, not that she performed a work of theirs.
+- **Dreams Come True** — work_performed_by — Crystal Kay: She took part in the special live and spoke about the group; singing their work is not stated.
+- **Dreams Come True** — work_performed_by — Ayaka: The sentence only says Ayaka took part in the event and spoke of her feelings for the group, not that she performed a work of theirs.
+- **Dreams Come True** — work_performed_by — Ayaka Hirahara: The sentence says Hirahara joined the live event and spoke about the band, not that she performed their work.
+- **Dreams Come True** — work_performed_by — Hiroko Shimabukuro: The sentence says only that she took part and spoke of her feelings, not that she performed the group's songs.
+- **Dreams Come True** — work_performed_by — Hiroko Akutsu: The sentence only says hiroko took part in a special and spoke about the band, not that she performed a work of theirs.
+- **EXO** — collaborated — Kim Tae-woo: The sentence means a choreographer called Kim Tae Woo, but the item is the singer.
+- **EXO** — has_member — Kai Cenat: The Kai meant is the EXO singer, not the American streamer Kai Cenat.
+- **Ebi** — collaborated — Sattar: Sattar only sang his own separate version of a song that Ebi also sang.
+- **Ebi** — collaborated — Andranik Madadian: The sentence never mentions Andy (Andranik Madadian), so it supports no collaboration with him.
+- **Ebi** — influenced_by — Peter Gabriel: Gabriel is only named a favourite singer, with no influence on Ebi's music stated.
+- **Ebi** — performed_work_by — Babak Bayat: The sentence only calls Bayat a foundation of his success and names no work of his that Ebi performed.
+- **Ebi** — played_with — Amir Aram: The sentence lists the singers on the song and Amir Aram is not among them.
+- **Ebi** — work_performed_by — Ghasem Afshar: The sentence only says Afshar covered a song Ebi sang, not one Ebi wrote.
+- **Eida Al Menhali** — performed — Persian Gulf: The sentence means the Gulf states he toured, but the item is the sea itself.
+- **Elvis Phương** — born — Bình Dương: The sentence gives the birth place as Thủ Dầu Một, but the fact says only the province.
+- **Elvis Phương** — collaborated — Nhật Kim Anh: The Kim Anh on this 1988 album is an older singer, not Nhật Kim Anh, who was a small child then.
+- **Elvis Phương** — collaborated — Wanbi Tuấn Anh: The Tuấn Anh on these overseas albums is an older Vietnamese-American singer, not Wanbi Tuấn Anh, born in 1987.
+- **Elvis Phương** — collaborated — Julie Andrews: The Julie on this Vietnamese album is a Vietnamese singer, not Julie Andrews.
+- **Elvis Phương** — performed_work_by — Duy Quang: Duy Quang is a fellow singer on the album; the songs are by Phạm Duy.
+- **Elvis Phương** — played_with — Julie Andrews: The singer is Julie of the Vietnamese overseas scene, not Julie Andrews.
+- **Elvis Phương** — played_with — Wanbi Tuấn Anh: The Tuấn Anh on these albums is an older overseas singer, not Wanbi Tuấn Anh, born in 1987.
+- **Elvis Phương** — played_with — Nhật Kim Anh: The Kim Anh on the 1988 album is an older singer, not Nhat Kim Anh, who was a small child then.
+- **Eraserheads** — played_with — Moonstar 88: The guest was Maysh Baay in person; the match is the band Moonstar 88.
+- **Faisal Alawi** — born — Sultanate of Lahej: The birthplace stated is Lahij; the Sultanate of Lahej alone is less specific.
+- **Faisal Alawi** — died — Grand Metropole Hotel (flag: far: 6190 km from the musician's other places): The hotel is in Khormaksar, Aden, but the item is a hotel in England.
+- **Fareed Ayaz & Abu Muhammad** — family — Abu Muhammad Qawwal: Abu Muhammad is one of the duo itself, so he is a member of S and not a relative of it.
+- **Farhad Darya** — recorded — Czechoslovakia: The sentence names Radio Prague as the recording place, so Czechoslovakia alone is less specific.
+- **Faye Wong** — collaborated — Na Ying: The sentence states only a live duet at a TV gala, which is played_with, not collaborated.
+- **Freddie Aguilar** — born — Isabela: The sentence gives the birthplace as Santo Tomas, and the fact says only Isabela.
+- **Freddie Aguilar** — lived — Quezon City: The sentence places his residence in North Fairview, more specific than Quezon City.
+- **Gary Valenciano** — played_with — Michael Jeffrey Shapiro: The list of pop and jazz players points to the drummer Michael Shapiro, not this classical composer and conductor.
+- **Gesang** — lived — Surakarta: The sentence gives his home as Jalan Bedoyo 5, Kemlayan, Serengan, and the fact says only the city.
+- **Getatchew Mekurya** — born — Shewa: The infobox says Yifat, Shewa, so Shewa alone is less specific than stated.
+- **Ghulam Ali** — born — Sialkot: The sentence says Sialkot district, while the item is the city of Sialkot.
+- **Ghulam Ali** — student_of — Amanat Ali Khan: The teacher is Bade Ghulam Ali Khan's brother, not the Patiala singer Amanat Ali Khan matched.
+- **Girls' Generation** — has_member — Tiffany: The matched person is the American singer Tiffany, not the Girls' Generation member.
+- **Girls' Generation** — has_member — Sunny & the Sunglows (flag: namesake: this name is matched to Q233894 in 2 other facts): The sentence means the singer Sunny of Girls' Generation, not the US group Sunny & the Sunglows.
+- **Girls' Generation** — has_member — Jessica Simpson: The member is Jessica Jung of Girls' Generation, not Jessica Simpson.
+- **Girls' Generation** — performed — Jamsil Station: The sentence means the Jamsil area, where a beach volleyball event was held, not the Jamsil metro station.
+- **Girls' Generation** — performed — Olympic Park: The sentence names the Gymnastics Arena in Olympic Park, so the park alone is less specific than stated.
+- **Girls' Generation** — performed_work_by — Lee Seung-chul: The sentences say Lee sang the 1989 original, not that he wrote it.
+- **Goro Yamaguchi** — born — Tokyo: The sentence says Hongo in Tokyo, so Tokyo alone is less specific.
+- **Goro Yamaguchi** — recorded — Wesleyan University: The sentence says he recorded the LP during his time at Wesleyan, not that it was recorded there.
+- **Goro Yamaguchi** — student_of — Shirō Yamaguchi: The item is a translator born in 1919, not the shakuhachi player, and the sentence only gives parentage.
+- **Gulnur Satylganova** — performed — Toktogul: The sentence only says a concert was organised in Toktogul and does not say she performed in it.
+- **Gurdas Maan** — studied — DAV College, Chandigarh: The sentence means DAV College in Malout, not the one in Chandigarh.
+- **Gurdas Maan** — studied — DAV College, Abohar: The sentence means the DAV College in Malout, but the item is the DAV College in Abohar.
+- **Habil Aliyev** — born — Agdash: He was born in the village of Üçqovaq, but the item is the city of Agdash.
+- **Hadiqa Kiani** — performed_work_by — Nancy Ajram: She is the singer of the song that was covered, and the sentence does not say she wrote it.
+- **Hailu Mergia** — born — Ethiopia: The sentence gives the birthplace as Debre Birhan, so Ethiopia alone is less specific.
+- **Haim Moshe** — performed_work_by — Khaled: He sang a Hebrew version of a song known from the singer Khaled, who is not said to have written it and did not.
+- **Haim Moshe** — recorded — Sigma Sound Studios (flag: far: 9242 km from the musician's other places): The sentence means an Israeli studio called Sigma with Israeli players, not Sigma Sound Studios in Philadelphia.
+- **Haim Moshe** — work_arranged_by — Yigal Hared: Hared arranged albums Moshe sang; the songs named are traditional or by others, not written by Moshe.
+- **Haim Moshe** — work_arranged_by — Nancy Brandes: Brandes arranged songs that Moshe sang; the sentences credit other writers and none to Moshe.
+- **Haim Moshe** — work_arranged_by — Q6837137: Luzon arranged a song on Moshe's album, but nothing says that Moshe wrote it.
+- **Haim Moshe** — work_arranged_by — Albert Piamenta: The song he arranged was composed by Moshe Ben-Moshe with words by Uzi Hitman, not by S.
+- **Haim Moshe** — work_arranged_by — Rony Weiss: Weiss arranged songs that Moshe only sang; they were composed by Zvika Pick and Nurit Hirsh.
+- **Haim Moshe** — work_arranged_by — David Krivoshei: The song Krivoshei arranged was written and composed by Uzi Hitman, not by Moshe.
+- **Haim Moshe** — work_arranged_by — Moshe Ben-Moshe: The sentence says Ben-Moshe helped choose the songs and drove the album, not that he arranged a work by Haim Moshe.
+- **Haim Moshe** — work_arranged_by — Yair Rosenblum: Rosenblum composed and arranged the song and another person wrote the words, so it is not a work written by Moshe.
+- **Hari Om Sharan** — work_performed_by — Sadhana Sargam: The sentence is a fragment listing singers on something created by Neil Prashad and never says they performed a work by Sharan.
+- **Hari Om Sharan** — work_performed_by — Hariharan: The sentence is a fragment listing names and does not say Hariharan performed a work by Sharan.
+- **Hari Om Sharan** — work_performed_by — Sivamani: The sentence only says Sivamani provided a percussion backdrop, not that he performed a work written by S.
+- **Hari Om Sharan** — work_performed_by — Richa Sharma: The sentence only lists names on a project by Neil Prashad and does not say they performed his work.
+- **Hari Om Sharan** — work_performed_by — Shankar Mahadevan: The sentence only lists singers on something created by Neil Prashad and does not say they performed a work by Sharan.
+- **Hari Om Sharan** — work_performed_by — Shaan: The sentence only lists names and never says Shaan performed a work by Hari Om Sharan.
+- **Hari Om Sharan** — work_performed_by — Shivkumar Sharma: The sentence is a fragment listing names and does not say they performed a work by Hari Om Sharan.
+- **Hari Om Sharan** — work_performed_by — Anup Jalota: The sentence only lists singers and does not say Anup Jalota performed a work by Sharan.
+- **Hari Om Sharan** — work_performed_by — Sonu Nigam: The sentence is a fragment listing names and does not say Sonu Nigam performed a work by Sharan.
+- **Hari Om Sharan** — work_performed_by — Sunidhi Chauhan: The sentence only lists names and never says Sunidhi Chauhan performed a work by Hari Om Sharan.
+- **Hari Om Sharan** — work_performed_by — Mahalakshmi Iyer: The sentence is a fragment listing names and does not say she sang a work written by Sharan.
+- **Hariprasad Chaurasia** — student_of — Ramaswamy Rajaram: The sentence means his neighbour, the musician Pandit Rajaram, but the item is an Indian air marshal.
+- **Harris Jayaraj** — played_with — Shyam: The sentence says only that he worked under Shyam, not that they performed music together.
+- **Harumi Miyako** — performed — Sanrizuka Struggle: The item is the Sanrizuka Struggle, a civil conflict, not the place Sanrizuka where the concert was held.
+- **Haruo Minami** — performed — China (flag: namesake: this name is matched to Q148 in 3 other facts): The sentence only mentions an early case of karaoke in China and does not say Minami performed there.
+- **Haruo Minami** — played_with — Masao Koga: Koga only composed the song; no performance together is stated.
+- **Haruo Minami** — work_performed_by — Masashi Sada: Minami sang as a guest at Sada's concert; nothing says Sada performed a work by Minami.
+- **Haruomi Hosono** — collaborated — Masataka Matsutoya: The credit shows separate pieces on one album, with Hosono's own tracks 3 and 4, not a work made together.
+- **Haruomi Hosono** — lived — Amerikamura: The sentence means the America Village in Sayama, Saitama, not the Amerikamura district of Osaka.
+- **Haruomi Hosono** — member_of — Tin Pan Alley (flag: namesake: this name is matched to Q11319013 in 5 other facts): The item is the Tin Pan Alley music publishing scene in Manhattan, not Hosono's Japanese band.
+- **Haruomi Hosono** — recorded — Sayama: The sentence names the more specific America-mura (アメリカ村) in Sayama, not just the city.
+- **Hasan Zirak** — work_performed_by — Ruhi Su: The entry pairs his song with a different Turkish song by title, and a shared tune is not a performance of his work.
+- **Hasan Zirak** — work_performed_by — Candan Erçetin: Aman Doktor is a traditional song, and the sentence does not say Zirak wrote it.
+- **He Yong** — performed — Helan Mountains: The sentence only says he attended a concert held near the Helan Mountains, not that he performed.
+- **Hemanta Mukherjee** — died — Kolkata: The sentences say South Calcutta, and the fact gives only Kolkata.
+- **Hemanta Mukherjee** — performed_work_by — Amar Nath: The item is the Indian classical vocalist Amar Nath, a namesake, not the film composer who scored Irada in 1944.
+- **Hemanta Mukherjee** — studied — Mitra Institution (Main): The sentences mean the Bhowanipore branch, but the item is the main school in north Kolkata.
+- **Hikaru Utada** — collaborated — Sam Shepard: The sentence means the producer Sam Shepherd (Floating Points), but the item is the American playwright and actor Sam Shepard.
+- **Hikaru Utada** — collaborated — The Neptunes: The name read is Pharrell Williams, a person, but the item is the duo The Neptunes, which the sentence does not name.
+- **Hikaru Utada** — influenced_by — Sade: The sentence only says Utada is a big fan of Sade, not that Sade influenced the music.
+- **Hikaru Utada** — influenced_by — Béla Bartók: Bartók is only listed as a favourite artist, with no stated influence on the music.
+- **Hiroshi Itsuki** — lived — Mihama: The sentence means Mihama in Fukui Prefecture, but the item is Mihama in Aichi.
+- **Hiroshi Itsuki** — lived — Higashi-Nakano Station: His apartment was in Higashi-Nakano, the neighbourhood; the item is a railway station.
+- **Hiroshi Sato** — played_with — Geoff Muldaur: The sentence only lists two names and does not state that Sato played with him.
+- **Hiroshi Sato** — played_with — SMOOTH ACE: The sentences name the singer Hiroko Shigezumi, but the item is the group SMOOTH ACE.
+- **Hong Jin-young** — played_with — Kim Yeonji: The item is the SeeYa singer, a namesake of the SWAN member Kim Yeon-ji.
+- **Hussain Al Jasmi** — performed — Eastern Province: The sentence means the eastern region of the UAE, but the item is a province of Saudi Arabia.
+- **Hussain Al Jasmi** — performed_work_by — Abdulkareem Abdulqadir: Abdulqadir is a singer whose songs he covered, and the sentence does not say he wrote them.
+- **Huun-Huur-Tu** — collaborated — Bulgarian State Television Female Vocal Choir: Angelite is a separate choir with its own item (Q535269); the match is the Bulgarian State Television choir.
+- **Hwang Byungki** — student_of — Kim Yun-duck: The matched item is a South Korean politician, not the gayageum master Kim Yun-deok.
+- **Hwang Byungki** — teacher_of — Lee Yongshin: The student meant is a gayageum lecturer at Sookmyung, not the Go player Lee Yongshin.
+- **Hwang Byungki** — teacher_of — Park Hyun-sook: The item is an actress, not the Seowon University professor he taught.
+- **Hwang Byungki** — teacher_of — Lee Mi-kyung: The item is a South Korean actress, not the music lecturer the sentence names.
+- **Hwang Byungki** — teacher_of — Yoon So-hee: The item is a South Korean actress, not the Dongguk University professor he taught.
+- **Hwang Byungki** — teacher_of — Yang Hee-Seung: The item is a basketball player, not the traditional musician Yang Seung-hee the sentence names.
+- **Hwang Byungki** — teacher_of — Park Ji-young: The item is an actress born in 1968, not the gayageum lecturer Park Ji-young.
+- **Hồ Ngọc Hà** — collaborated — R.Tee: The sentence means the rapper who wrote and performed the rap in a Vietnamese song, not the South Korean producer R.Tee.
+- **Hồ Ngọc Hà** — lived — Quảng Bình: The sentence means Quảng Bình province, but the item is a commune in Thanh Hóa.
+- **Hồ Ngọc Hà** — played_with — R.Tee: The R.Tee who wrote and performed the Vietnamese rap is a Vietnamese rapper, not the South Korean producer matched.
+- **I. K. Dairo** — born — Kwara State: The sentence names the town of Ofa, more specific than Kwara State.
+- **Ignacio "Indio" Figueredo** — born — Apure: The sentence gives the more specific birthplace Algarrobito, but the fact says only Apure.
+- **Ikke Nurjanah** — born — Pademangan: The infobox names Pademangan Timur, and the fact gives only the wider district of Pademangan.
+- **Ikke Nurjanah** — collaborated — Candra Darusman: The sentence is a fragment listing names and states no work together.
+- **Ikke Nurjanah** — collaborated — Judika: The sentence is a fragment listing names and states no collaboration.
+- **Ikke Nurjanah** — collaborated — Cakra Khan: The sentence is only a fragment listing names and states no work with her.
+- **Ikke Nurjanah** — collaborated — Ariel: The sentence is only a fragment of a list of names and does not state any collaboration.
+- **Ikke Nurjanah** — collaborated — Raisa: The sentence is only a fragment listing names and states no collaboration with S.
+- **Ilaiyaraaja** — influenced_by — G. K. Venkatesh: He only calls G. K. Venkatesh a great master; no influence on his music is stated.
+- **Ilaiyaraaja** — influenced_by — Roshan: He only called Roshan one of the great masters; no influence on his music is stated.
+- **Ilaiyaraaja** — played_with — M. S. Viswanathan: The sentence states an influence on his music, not playing together.
+- **Ilham al-Madfai** — lived — Adhamiyah: The sentence gives the home more precisely, on Taha Street in Adhamiyah.
+- **Ilham al-Madfai** — member_of — The Twisters: The item is a Canadian group, not the Iraqi band he formed in 1961.
+- **Inul Daratista** — born — Pasuruan: The sentence only says she is a singer from Pasuruan; it does not state she was born there.
+- **Inul Daratista** — influenced_by — Paramitha Rusady: The sentence only calls her an idol of Inul's, not an influence on the music.
+- **Inul Daratista** — influenced_by — Shakira: The sentence only lists Shakira as an idol and states no influence on the music.
+- **Issam Alnajjar** — collaborated — Kiddo: The sentence means the singer KIDDO on Headlights, but the item is an American funk band.
+- **Issam Alnajjar** — collaborated — Damir Kedžo: The sentence means the singer on Alok and Alan Walker's Headlights (Kiddo), not the Croatian singer Damir Kedžo.
+- **JJ Lin** — performed — National Olympic Sports Center: The sentence means the Olympic sports centre stadium in Chongqing, not the centre in Beijing.
+- **Jabbar Garyaghdioglu** — born — Shusha: The sentences give the more specific Seyidli neighbourhood, but the fact says only Shusha.
+- **Jabbar Garyaghdioglu** — performed — Aghdash District: The sentence means the settlement of Agdash, but the item is the whole district.
+- **Jabbar Garyaghdioglu** — teacher_of — Tahsin Mutallimov: The sentence means the mugham singer Mütəllim Mütəllimov, but the item is a literary scholar, Tahsin Mutallimov.
+- **Jacky Cheung** — born — British Hong Kong: The sentence gives the more specific Quarry Bay, but the fact says only British Hong Kong.
+- **Jacky Cheung** — performed — Venetian Arena: The sentence means the Galaxy Arena in Macau, not the Venetian Arena.
+- **Jacky Cheung** — performed_work_by — Michael Kwan: Kwan is the singer of the songs Cheung covered, not their writer.
+- **Jacky Cheung** — played_with — Michael Au: He is a producer who worked with S on staging the concert; making music together is not stated.
+- **Jagjit Singh** — studied — Khalsa Secondary School (flag: far: 7576 km from the musician's other places): The Khalsa school was in Ganganagar, India, but the item is a school in British Columbia, Canada.
+- **Jagjit Singh** — studied — DAV College, Kanpur: The sentence names no city, and the college he attended was in Jalandhar, not Kanpur.
+- **Jang Sa-ik** — performed — KBS Hall: The sentences mean the KBS halls in Ulsan and Busan, but the item is the one in Seoul.
+- **Jolin Tsai** — collaborated — Nan Quan Mama: The sentences name the individual producers G-Power and Yuri Chan, not the group Nan Quan Mama.
+- **Jolin Tsai** — collaborated — Huang Yi: The producer 黃怡 is a Taiwanese songwriter-producer (Q114353082), not the Chinese actress matched.
+- **Jolin Tsai** — performed_work_by — Whitney Houston: Houston is the singer of the songs Tsai covered, not stated to be their writer.
+- **Jolin Tsai** — studied — Xinzhuang Junior High School: The name read is Xinzhuang Elementary School, but the match is the junior high school.
+- **Joo Hyun-mi** — lived — Cheonggyesan Station: The sentence means a country house near Cheonggyesan mountain, not the metro station.
+- **Joo Hyun-mi** — performed_work_by — Lee Gun-woo: The item is a singer and actor named Lee Gun-woo, not the lyricist credited on the song.
+- **Junko Yagami** — collaborated — Arthur C. Brooks: The producer is Brooks Arthur, but the item is Arthur C. Brooks, a policy analyst.
+- **Junko Yagami** — lived — Simi Valley: The sentence gives the more specific Wood Ranch in Simi Valley, but the fact says only Simi Valley.
+- **Junko Yagami** — performed — Cotton Club: The item is the Cotton Club in New York, but the listing is of shows in Japan, so the Tokyo club is meant.
+- **Junko Yagami** — performed — Tsumagoi: The contest final was at the Tsumagoi resort in Kakegawa, Shizuoka, not Tsumagoi village in Gunma.
+- **Junko Yagami** — work_performed_by — Yoshiko Miyazaki: Yoshiko Miyazaki is an actress, not mainly a musician.
+- **Junoon** — collaborated — Noori: The sentence means the singer Ali Noor, but the item is his band Noori.
+- **Junoon** — collaborated — Alec John Such: The producer John Alec is not Alec John Such, the Bon Jovi bassist.
+- **Junoon** — performed — Birmingham: The sentence means Birmingham, Alabama, but the item is Birmingham in England.
+- **Junoon** — performed — Prospect Park: The sentence names the Prospect Park Bandshell, but the item is the whole park.
+- **Junoon** — played_with — Mekaal Hasan Band: The sentence means the musician Mekaal Hasan himself, but the item is his band.
+- **Junoon** — played_with — Alec John Such: The sentence means the band's producer John Alec, not Alec John Such of Bon Jovi.
+- **Junoon** — played_with — Strings: The sentence names Faisal Kapadia as guest, but the match is his band Strings.
+- **Junoon** — played_with — Noori: The sentence means the singer Ali Noor, but the match is his band Noori.
+- **K. J. Yesudas** — influenced_by — Chembai: The sentences only say he admires Chembai, not that Chembai's music influenced his.
+- **K. J. Yesudas** — influenced_by — M. Balamuralikrishna: The sentences say only that he admires him, not that his music was influenced by him.
+- **K. J. Yesudas** — influenced_by — Mohammed Rafi: The sentences only say he admires Rafi, not that Rafi influenced his music.
+- **K. J. Yesudas** — performed — Sherman Indian High School (flag: far: 1916 km from the musician's other places): The concert was at The Indian High School in Dubai, not Sherman Indian High School in California.
+- **Kadekaru Rinsho** — performed — Okinawa: The sentence means venues throughout Okinawa Prefecture, but the item is the main island only.
+- **Kayhan Kalhor** — lived — Cherry Valley massacre: They settled in Cherry Valley, California; the item is a 1778 massacre in New York.
+- **Kayhan Kalhor** — lived — California (flag: far: 3771 km from the musician's other places): The sentence says they settled in Cherry Valley, California, and the fact says only California.
+- **Kayhan Kalhor** — studied — Khorasan: The sentence means the north of Iran's Khorasan province, but the item is the historical region across several countries, placed outside Iran.
+- **Kazi Nazrul Islam** — active — Fort William: The sentence only says he went to Fort William before going on to training, not that he held a post there.
+- **Kazi Nazrul Islam** — lived — College Street: The sentence gives number 32 College Street, but the fact is only the street.
+- **Kazi Nazrul Islam** — played_with — Basudeb Das Baul: The item is a modern Baul singer, not the kabiyal Basudeb whose troupe the young Nazrul joined.
+- **Khan Shushinski** — lived — Baku: The sentence says only that he came to Baku and widened his performing, not that he made a home there.
+- **Khánh Ly** — active — Tự Do Street: Tự Do Street is today's Đồng Khởi Street around 10.776, 106.703; the matched point lies about a kilometre away.
+- **Khánh Ly** — collaborated — Nhật Kim Anh: The Kim Anh on these 1980s albums is an older singer, not Nhật Kim Anh.
+- **Khánh Ly** — lived — Cerritos Municipality (flag: far: 2135 km from the musician's other places): She settled in Cerritos, California, but the item is a municipality in Mexico.
+- **Khánh Ly** — performed_work_by — Vũ Thành An (flag: namesake: this name is matched to Q10833895 in 3 other facts): The item is a Vietnamese fencer, not the songwriter Vũ Thành An (Q10833895).
+- **Khánh Ly** — played_with — Nhật Kim Anh: The Kim Anh on these 1984 to 1991 albums is an older singer, not Nhật Kim Anh.
+- **Kim So-hee** — student_of — Kim Gi-jong: The gayageum teacher Kim Jong-gi is meant, but the item is Kim Gi-jong, a North Korean sports shooter.
+- **Kishore Kumar** — lived — Bandra: The sentence lists places the funeral procession passed and names his house as Gauri Kunj, not a home in Bandra.
+- **Kishore Kumar** — performed_work_by — Ahmed Rushdi: Rushdi is named as a playback singer whose songs were sung in tribute, not as their writer.
+- **Kishore Kumar** — studied — Sri Jayawardenepura Maha Vidyalaya (flag: far: 1546 km from the musician's other places): Christian College in Indore is matched to a school in Sri Lanka.
+- **Kishori Amonkar** — lived — Mumbai: The sentence names the neighbourhood of Prabhadevi, but the fact gives only Mumbai.
+- **Kishori Amonkar** — student_of — Anwer Hossain Khan: The matched person is a Bangladeshi politician, not the Agra gharana singer.
+- **Kiyoshi Hikawa** — born — Fukuoka: The sentence says Minami-ku, Fukuoka, and the fact gives only the city of Fukuoka.
+- **Kiyoshi Hikawa** — lived — Nishi-Shinjuku: The sentence says he did part-time jobs in Nishi-Shinjuku, not that he lived there.
+- **Kodo** — based — Ogi: The item is Ogi in Ōita prefecture, while the sentences mean Ogi on Sado Island, Niigata.
+- **Kodo** — has_member — Yosuke Inoue: The item is a jazz bassist born in 1964, a namesake of the Kodo drummer.
+- **Koes Plus** — formed — Tuban: Tuban is only where Atmini came from; the sentence does not say the group was formed there.
+- **Kuldeep Manak** — born — Bathinda: The sentence gives the birthplace as Jalal village in Bathinda district, not the city of Bathinda.
+- **Kuldeep Manak** — born — Bathinda District: The sentence names the village of Jalal, but the fact says only Bathinda district.
+- **Kuldeep Manak** — played_with — Surinder Shinda: The sentence is a fragment listing singers and does not say they performed together.
+- **Kuldeep Manak** — played_with — Jazzy B: The sentence is only a list of singers and does not say they performed together.
+- **Kuldeep Manak** — studied — Sri Muktsar Sahib: The sentence names the village Bhuttiwala, and the fact gives only Muktsar.
+- **Kurmangazy Sagyrbayuly** — born — Bokey Orda District: The sentence gives Zhideli village as the birthplace, so the district alone is less specific than stated.
+- **Kurmangazy Sagyrbayuly** — teacher_of — Shora Nogmov: The Shora meant is a Kazakh dombra player, not the Kabardian linguist Shora Nogmov.
+- **Kwabena Kwabena** — born — Ghana: The infobox gives Bubuashie, Ghana, so Ghana alone is less specific than stated.
+- **Kyu Sakamoto** — performed — Sweden: The sentence only says he visited Sweden, not that he performed there.
+- **Kyu Sakamoto** — performed — Hawaii (flag: far: 5985 km from the musician's other places): The sentence only says he visited the United States including Hawaii, not that he performed there.
+- **Kyu Sakamoto** — performed_work_by — Elvis Presley: He sang "Hound Dog", which Presley recorded but did not write.
+- **Kyu Sakamoto** — performed_work_by — Little Richard: Sakamoto sang Little Richard's recording, but the song was written by others.
+- **Kōsaku Yamada** — born — Japan: The infobox gives Tokyo, Japan, so Japan alone is less specific than what is stated.
+- **LTJ Bukem** — born — England: The sentence gives Watford, England as the birthplace, and the fact says only England.
+- **Lalgudi Jayaraman** — born — Madras Presidency: The infobox names Edayathumangalam in Trichinopoly District, far more specific than Madras Presidency.
+- **Lamya** — family — Nile Rodgers: Only a brief relationship is stated, not a spouse or partner, so it is not a family link.
+- **Lata Mangeshkar** — performed_work_by — Husnlal Bhagatram: The name read is Amarnath, a separate composer in the list, but the item is the duo Husnlal Bhagatram.
+- **Lata Mangeshkar** — performed_work_by — Anne Murray: Anne Murray sang You Needed Me but it was written by someone else, Randy Goodrum.
+- **Lea Salonga** — performed — Kalayaan Hall: The sentence means Kalayaan Hall at the Philippine Center in New York, but the item is the hall in Manila.
+- **Lea Salonga** — performed — Suntec City: The sentence means the Suntec convention centre, which has its own item (Q20983933), not the wider Suntec City development.
+- **Lee "Scratch" Perry** — born — Hanover Parish: The sentence names the more specific birthplace Kendal, not only Hanover Parish.
+- **Leonardo Paniagua** — born — La Vega Province: The sentence names Las Yayas, but the fact gives only La Vega Province.
+- **Leslie Cheung** — lived — Wan Chai District: The sentence gives the address 81 Wan Chai Road, but the fact gives only the district.
+- **Leslie Cheung** — performed — Korea: The concerts were in South Korea, but the item is the historical region of Korea.
+- **Leslie Cheung** — performed — Canada: The sentence only says the concert was acclaimed in Canada, not that he performed there.
+- **Leslie Cheung** — studied — St. Paul's College: The sentence means St. Luke's College (聖璐琦書院), not St. Paul's College.
+- **Leslie Cheung** — studied — Wellington College: The school is Wellington College in Hong Kong, not the one in Berkshire, England.
+- **Liu Dehai** — teacher_of — Yang Wei: The pupil is a pipa player, but the item is an artistic gymnast.
+- **Lou Harrison** — influenced_by — Henry Cowell: The sentence only says he took Cowell's course, which is study and not a stated influence.
+- **Lou Harrison** — performed_work_by — Charles Ives: The sentence only says he met and befriended Ives, not that he performed his work.
+- **Lou Harrison** — teacher_of — Dee Richard: The item is an American state legislator, not Harrison's student Richard Dee.
+- **Lệ Thu** — collaborated — Nhật Kim Anh: The Kim Anh on these 1984-1991 albums is an older singer, not Nhật Kim Anh.
+- **Lệ Thu** — performed — Maxim's (flag: far: 8084 km from the musician's other places): The sentence means a Vietnamese dance hall, but the item is the Paris restaurant.
+- **Lệ Thu** — played_with — Nguyên Thảo: The item is an American musician, not the Vietnamese singer Nguyên Thảo, who has a separate item.
+- **Lệ Thu** — played_with — Nhật Kim Anh: The Kim Anh of these 1984-1991 albums is an older singer, not Nhật Kim Anh.
+- **Lệ Thu** — studied — Tan Dinh church: She studied at Les Lauriers School in the Tan Dinh area; the item is a church.
+- **M. Balamuralikrishna** — performed_work_by — Billy Joel: The Joel who composed this music is not the American singer Billy Joel.
+- **M. L. Vasanthakumari** — collaborated — Ghantasala Venkateswara Rao: The sentence is only a list of names ("Others are ...") and does not state any shared work.
+- **M. L. Vasanthakumari** — collaborated — T. R. Mahalingam: The sentence only lists names ('Others are...') and states no collaboration.
+- **M. L. Vasanthakumari** — collaborated — P. A. Periyanayaki (flag: musician: the other person is not a musician in Wikidata): The sentence is only a list of names beginning "Others are" and does not state any collaboration.
+- **M. L. Vasanthakumari** — collaborated — G. K. Venkatesh: The sentence is only a list of names and does not state any collaboration.
+- **M. L. Vasanthakumari** — collaborated — Bhanumati Ramakrishna: The sentence only lists names after "Others are" and never says they worked together.
+- **M. L. Vasanthakumari** — collaborated — T. V. Rathinam: The sentence only lists names and does not state any shared work with S.
+- **M. L. Vasanthakumari** — collaborated — Jamuna Rani: The sentence only lists names after "Others are" and does not state any work together.
+- **M. L. Vasanthakumari** — collaborated — P. B. Sreenivas: The sentence is only a list of names and states no work together.
+- **M. L. Vasanthakumari** — collaborated — V. Dakshinamoorthy: The sentence only lists names after "Others are" and does not state any collaboration.
+- **M. L. Vasanthakumari** — collaborated — K. J. Yesudas: The sentence is only a list of names ('Others are ...') and does not state any shared work.
+- **M. L. Vasanthakumari** — collaborated — Radha Jayalakshmi: The sentence only lists names after "Others are" and states no collaboration.
+- **M. L. Vasanthakumari** — collaborated — T. M. Soundararajan: The sentence only lists names after "Others are" and does not state any collaboration.
+- **M. L. Vasanthakumari** — collaborated — Jikki: The sentence only lists names and never says what they did with her.
+- **M. L. Vasanthakumari** — collaborated — Soolamangalam Sisters: The sentence names Soolamangalam Rajalakshmi, but the match is the sisters' duo.
+- **M. L. Vasanthakumari** — collaborated — A. P. Komala: The sentence only lists names after "Others are" and states no shared work.
+- **M. L. Vasanthakumari** — collaborated — A. G. Rathnamala: The sentence only says 'Others are' and lists names, without stating any collaboration.
+- **M. L. Vasanthakumari** — collaborated — C. R. Subburaman: The sentence only lists names after "Others are" and states no collaboration.
+- **M. L. Vasanthakumari** — collaborated — M. K. Thyagaraja Bhagavathar: The sentence only lists names after "Others are" and states no collaboration.
+- **M. L. Vasanthakumari** — collaborated — V. N. Sundaram: The sentence only lists names after "Others are" and states no collaboration.
+- **M. L. Vasanthakumari** — collaborated — C. S. Jayaraman: The sentence only lists names after "Others are" and never states any work with her.
+- **M. L. Vasanthakumari** — played_with — Jikki: The sentence only lists names after "Others are" and does not say they sang together.
+- **M. L. Vasanthakumari** — played_with — A. P. Komala: The sentence only lists names after "Others are" and does not say she sang with them.
+- **M. L. Vasanthakumari** — played_with — T. V. Rathinam: The sentence is a bare list of singers and does not say she sang or played with T. V. Rathnam.
+- **M. L. Vasanthakumari** — played_with — P. A. Periyanayaki (flag: musician: the other person is not a musician in Wikidata): The sentence only lists names and does not say that she performed with this singer.
+- **M. L. Vasanthakumari** — played_with — Radha Jayalakshmi: The sentence is only a list of names ("Others are...") and does not state that she performed with them.
+- **M. L. Vasanthakumari** — played_with — T. R. Mahalingam: The sentence only lists names after "Others are" and does not say she performed with him.
+- **M. L. Vasanthakumari** — played_with — Jamuna Rani: The sentence only lists names after "Others are" and does not say they performed with S.
+- **M. L. Vasanthakumari** — played_with — Ghantasala Venkateswara Rao: The sentence only lists names and does not say they sang together.
+- **M. L. Vasanthakumari** — played_with — Soolamangalam Sisters: The sentence names Soolamangalam Rajalakshmi, one person, but the match is the duo.
+- **M. L. Vasanthakumari** — played_with — T. M. Soundararajan: The sentence only lists names after 'Others are' and does not say they sang or played together.
+- **M. L. Vasanthakumari** — played_with — K. J. Yesudas: The sentence only lists names after "Others are" and does not say they performed together.
+- **M. L. Vasanthakumari** — played_with — M. K. Thyagaraja Bhagavathar: The sentence only lists names after "Others are" and does not say they performed together.
+- **M. L. Vasanthakumari** — played_with — G. K. Venkatesh: The sentence is only a list of names ("Others are...") and does not state that she performed with him.
+- **M. L. Vasanthakumari** — played_with — C. R. Subburaman: The sentence only lists names after "Others are" and never says they performed together.
+- **M. L. Vasanthakumari** — played_with — P. B. Sreenivas: The sentence only lists names and never states that they sang or played with her.
+- **M. L. Vasanthakumari** — played_with — C. S. Jayaraman: The sentence only lists names and never states that they sang or played with her.
+- **M. Nasir** — collaborated — Search: The name read is Amy, the former vocalist of Search, but the fact is matched to the band Search.
+- **M. Nasir** — influenced_by — Crosby, Stills, Nash & Young: The sentence only says he was introduced to the group, not that it influenced his music.
+- **Ma Lianliang** — teacher_of — Zhou Xiaotian: The item is a Chinese poet, not the Peking opera performer who was Ma Lianliang's disciple.
+- **Mahwash** — student_of — Muhammad Hashim Isfahani: The Afghan music teacher is matched to an Iranian calligrapher.
+- **Malkit Singh** — born — Hussainpur: Matched Hussainpur lies far south near Malerkotla, not the village in the Nakodar/Jalandhar area that is meant.
+- **Mar Mar Aye** — active — Myanmar Radio and Television: The item is today's broadcaster placed near Naypyidaw, not where the Burma Broadcasting Service was in 1961.
+- **Margalit Tzan'ani** — collaborated — Hamutal Ben Ze'ev: She only wrote the words of a song Tzan'ani sang, which is performed_work_by and not collaborated.
+- **Margalit Tzan'ani** — collaborated — Yossi Gispan: Gispan only wrote the words of a song Tzan'ani sang, which is performed_work_by, not collaborated.
+- **Margalit Tzan'ani** — collaborated — Nurit Bat-Shahar-Zafrir: She only wrote the words of songs the singer recorded, which is performed_work_by, not collaborated.
+- **Margalit Tzan'ani** — collaborated — Hana Goldberg: Goldberg only wrote the words of a song the singer performed, which is performed_work_by, not collaborated.
+- **Margalit Tzan'ani** — played_with — Ofira & Ravit Yosefi: The sentence means Ofira Yosefi herself, but the item is the duo Ofira & Ravit Yosefi.
+- **Mariya Takeuchi** — born — Izumo: The sentence names Kizukiminami in Taisha-machi, more specific than the city of Izumo.
+- **Mariya Takeuchi** — work_performed_by — The Carpenters: The sentence only says the Carpenters recorded the song, not that Takeuchi wrote it; Karen Carpenter's last recording was a Nichols/Pitchford song.
+- **Marzieh** — collaborated — Ali-Asghar Bahari: The sentences mean Ali Bahari, a violinist who sang the duet, not the kamancheh player Ali-Asghar Bahari.
+- **Marzieh** — performed — Madison Square Garden (flag: far: 3936 km from the musician's other places): The sentence only says a celebration with booths was held there, not that Marzieh performed.
+- **Masao Koga** — born — Fukuoka Prefecture: The source names Taguchi, Mizuma District, and the fact gives only the prefecture.
+- **May Sweet** — collaborated — Myint Myint Khin: The sentence only says her mother chose her stage name, not that they worked together on music.
+- **May Sweet** — played_with — Myint Myint Khin: The sentence only says her mother chose her stage name, not that they performed together.
+- **May Sweet** — student_of — Ba Than: The matched Ba Than is a physician and educator, not a Burmese harp teacher.
+- **Mazhar Khaleghi** — student_of — The Kamkars: The teacher was Hassan Kamkar, the father, not the group The Kamkars.
+- **Medeniyet Shahberdiyeva** — studied — Turkmen State Pedagogical Institute: The sentence means the pedagogical institute in Ashgabat, but the item is in Turkmenabat.
+- **Mehdi Hassan** — born — Jaipur State: The infobox gives the more specific birthplace Luna, but the fact says only Jaipur State.
+- **Mehdi Hassan** — teacher_of — Ghulam Abbas: The item is the writer Ghulam Abbas (1909-1982), not the singer who was Hassan's pupil.
+- **Mehdi Hassan** — teacher_of — Afzal Guru: The item is Afzal Guru, a man convicted of terrorism, not Mehdi Hassan's singing pupil.
+- **Mehdi Hassan** — teacher_of — Salamat Ali Khan: The item is the Sham Chaurasia vocalist born in 1934, not Mehdi Hassan's pupil Salamat Ali.
+- **Mei Lanfang** — lived — Huguosi Street: The sentence gives the exact address, 1 Huguosi Street, but the fact gives only the street.
+- **Mei Lanfang** — played_with — Yan Huizhu: The sentence only lists Yan Huizhu among his students; it does not say they performed together.
+- **Mieko Hirota** — born — Setagaya: The infobox says Ikejiri, Setagaya, so Setagaya alone is less specific than stated.
+- **Mike Piromporn** — performed — Rangsit Station: The sentence means the town of Rangsit, but the match is a railway station.
+- **Miki Matsubara** — lived — Hiraokacho: The sentence means Hiraoka-cho in Sakai, Osaka, but the item is a place in Hyogo.
+- **Miki Matsubara** — performed — Birdland (flag: far: 3936 km from the musician's other places): The Birdland in Roppongi, Tokyo is matched to the New York club.
+- **Min Huifen** — student_of — You Yi-Wen Wang: The teacher is the erhu educator Wang Yi (王乙), but the item is a Taiwanese basketball player.
+- **Misako Oshiro** — collaborated — Shuken Maekawa: The sentence only says they performed together (共演), with no shared credit on a work.
+- **Misako Oshiro** — collaborated — Nēnēs: The sentence only says they performed together (共演), which is played_with, not a shared credit.
+- **Misako Oshiro** — collaborated — Sadao China: The sentence says only that they performed together (共演), which is played_with, with no shared credit stated.
+- **Misako Oshiro** — collaborated — Kazufumi Miyazawa: The sentence only lists co-performers (共演), which is played_with, not a shared credit on a work.
+- **Misako Oshiro** — influenced_by — Rinshō Kadekaru: She was only an ardent fan, with no influence on her music stated.
+- **Miserable Faith** — based — Beijing: The sentence names the more specific Shucun village in Beijing, while the fact gives only Beijing.
+- **Mohammed Abdu** — performed — Damascus: Here al-Sham stands beside the Gulf and North Africa and means the Levant region, not the city of Damascus.
+- **Mohammed Abdu** — performed — Persian Gulf: The sentence means the Arab Gulf region and its stages, but the item is the body of water.
+- **Mohammed Abdu** — performed_work_by — Muhammad Shafeeq Chughtai: The sentences mean the composer Mohammed Shafiq, but the item is an unrelated Muhammad Shafeeq Chughtai.
+- **Mohammed Abdu** — performed_work_by — Ali al-Hadi: The item is the ninth-century Shia imam, not the modern composer Ali bin Mohammed credited with the melody.
+- **Mohammed Rafi** — performed_work_by — Ravi Shankar (flag: namesake: this name is matched to Q3595650 in 4 other facts): The sentences mean the film composer Ravi, not the sitarist Ravi Shankar.
+- **Mohammed Rafi** — performed_work_by — Jayadeva: The sentence means the film composer Jaidev, but the item is the 12th-century Sanskrit poet.
+- **Momoko Kikuchi** — performed — Yebisu Garden Place: The sentences name the venue The Garden Hall, but the item is the whole Yebisu Garden Place complex, which is less specific.
+- **Momtaz Begum** — lived — Dhaka: The sentence says she lives in Mohakhali DOHS, more specific than Dhaka.
+- **Momtaz Begum** — student_of — Abdur Rashid Sarkar: The item is a Bangladeshi politician, not the folk singer who taught her.
+- **Mr. Children** — collaborated — 桑田佳祐&Mr.Children: The name read is Keisuke Kuwata, but the item is the joint unit "Keisuke Kuwata & Mr. Children".
+- **Mr. Children** — influenced_by — Kai Band: The sentence only lists Japanese acts and does not state any influence on Mr. Children.
+- **Mr. Children** — influenced_by — Motoharu Sano: The sentence is only a list of names and does not state any influence.
+- **Mr. Children** — influenced_by — Yellow Magic Orchestra: The sentence is a bare list of Japanese acts and does not state any influence.
+- **Mr. Children** — performed — La MaMa Experimental Theatre Club (flag: far: 10046 km from the musician's other places): The sentence means a music club where the Japanese band auditioned, not the La MaMa theatre in New York.
+- **Mr. Children** — performed — Taiwan Island: The sentence places the concerts at Taipei Arena, so Taiwan alone is less specific.
+- **Mukesh** — family — Neil Nitin Mukesh: The name read is Nitin Mukesh, the son, but the item is the grandson, an actor.
+- **Mukesh** — performed — Detroit: Mukesh died in Detroit where he had gone to perform, and no performance there is stated.
+- **Munir Bashir** — active — Académie des beaux-arts: The sentence means the academy in Baghdad, but the item is the learned society in Paris.
+- **Munir Bashir** — studied — University of Baghdad College of Fine Arts: The sentence means the Institute of Fine Arts, a different institution from the university's College of Fine Arts.
+- **Munshi Raziuddin** — student_of — Raziuddin Siddiqui: The teacher is his grandfather Raziuddin, a musician, not the physicist Raziuddin Siddiqui.
+- **Munshi Raziuddin** — teacher_of — Ali Akbar Khan: The sentence means Raziuddin's own son Ali Akbar, not the sarod player Ali Akbar Khan.
+- **Munshi Raziuddin** — teacher_of — Syedna Mufaddal Saifuddin: The pupil is a qawwal nephew of the musician, but the item is the religious leader of the Dawoodi Bohras.
+- **Müslüm Gürses** — born — Halfeti: The sentences name the village of Fıstıközü as the birthplace, and the fact gives only the district.
+- **Müslüm Gürses** — family — Muhterem Nur: The sentence only says she shared the stage with him and states no family tie.
+- **Müslüm Gürses** — performed_work_by — Onur Akın: The song was sung for Onur Akın's 25th year in art; the sentence does not say he wrote it.
+- **Müslüm Gürses** — performed_work_by — Touman: The item is Touman, an ancient Xiongnu ruler, not the singer Teoman.
+- **Mỹ Tâm** — performed — South Korea: The sentence names Jangchung stadium, but the fact gives only the country.
+- **Mỹ Tâm** — performed_work_by — Quoc Anh: The songwriter Quốc An is matched to a singer with another name, Quoc Anh.
+- **Nabeel Shuail** — collaborated — سعد الخريجي: He sang a song with words by Al-Khuraiji, which is performing his work, not a stated collaboration.
+- **Nabeel Shuail** — collaborated — عبد اللطيف البناي (flag: musician: the other person is not a musician in Wikidata): He sang songs with this poet's words set by other composers, which is performed_work_by, not collaborated.
+- **Nabeel Shuail** — collaborated — Michèl Jeha (flag: musician: the other person is not a musician in Wikidata): The match is a university teacher, while the sentence means a song lyricist of the same name.
+- **Nabeel Shuail** — collaborated — Ya'qub al-Subai'i (flag: musician: the other person is not a musician in Wikidata): He sang a song with this poet's words set by Yusuf al-Muhanna, which is performed_work_by, not collaborated.
+- **Nabeel Shuail** — collaborated — Seoud Bin Abdallah (flag: musician: the other person is not a musician in Wikidata): The prince only wrote the words of a song Shuail sang, which is performed_work_by, not collaborated.
+- **Nabeel Shuail** — performed — Mövenpick Hotel Ramallah: The sentence does not place the Mövenpick hotel in Ramallah, and the context points to Kuwait.
+- **Nabeel Shuail** — performed_work_by — Joseph Geha: The sentence means the composer of a Lebanese song, but the item is an author of the same name.
+- **Nabeel Shuail** — performed_work_by — Mohammed Al Balushi: The item is an Omani footballer, not the composer Mohammed Al Balushi.
+- **Nabeel Shuail** — studied — Higher Institute of Theatrical Arts: The sentence means the Higher Institute of Musical Arts, not the theatrical arts institute in Egypt.
+- **Nam Jin** — collaborated — Han Dong-hoon (flag: musician: the other person is not a musician in Wikidata): The music academy owner and producer of 1965 is matched to a politician born in 1973.
+- **Nam Jin** — student_of — Han Dong-hoon: The item is a politician born in 1973, not the head of the music academy.
+- **Nam Jin** — studied — Chung-Ang University: He entered Seorabeol Art College, a separate college with its own item, not Chung-Ang University.
+- **Namie Amuro** — played_with — Ai: They were both on the bill of the MTV concert, but performing together is not stated.
+- **Nanda Malini** — born — Aluthgama: Both sentences name Lewwanduwa in Aluthgama as the birthplace, so Aluthgama alone is less specific than stated.
+- **Nanda Malini** — lived — Colombo: The sentence says Kotahena in Colombo, so Colombo alone is less specific.
+- **Nanda Malini** — student_of — Victor Perera: The item is a Sri Lankan police officer who died in 2023, not the music teacher B. Victor Perera.
+- **Narayan Gopal** — born — Kathmandu: The sentences give the more specific birthplace Kilagal Tole in Kathmandu.
+- **Narayan Gopal** — collaborated — Bhupi Sherchan (flag: musician: the other person is not a musician in Wikidata): He set and sang Sherchan's poems and the sentence does not say the poet took part, so it is set_text_by.
+- **Narendra Chanchal** — born — Amritsar: The sentence names Namak Mandi in Amritsar, but the fact gives only the city.
+- **Naseer Shamma** — active — Higher Institute of Arabic Music: The Higher Institute of Music in Tunis is meant, but the item is an institute in Egypt.
+- **Naseer Shamma** — influenced_by — Munir Baschir: Following in his footsteps in taking up the oud is not a stated influence on S's music.
+- **Naseer Shamma** — performed — Cairo Opera House: The sentence describes sung poems performed there by other singers and does not say Shamma performed.
+- **Naseer Shamma** — played_with — Yasmine Ammari: The sentence means a Tunisian musician, but the match is the Algerian actress Yasmine Ammari.
+- **Naseer Shamma** — played_with — Wynton Marsalis: The sentence is only a name, a description and a year, and states no playing together.
+- **Naser Mestarihi** — influenced_by — Eddie Van Halen: He only names him as a favourite guitarist; no influence on his music is stated.
+- **Naser Mestarihi** — influenced_by — Randy Rhoads: He only names Rhoads among his favourite guitarists, with no influence stated.
+- **Nashenas** — lived — Hindustan: The sentence names the city of Delhi, so Hindustan is less specific than stated.
+- **Nasser Razazi** — born — Sanandaj: The sentence gives the Jurabad neighbourhood of Sanandaj, but the fact says only Sanandaj.
+- **Nawal El Kuwaitia** — born — Rumaithiya: The sentence says the Sharq district of Kuwait; the item is Rumaithiya, a different district.
+- **Nawal El Kuwaitia** — performed — al-Andalus Cinema: The item is a cinema in Tulkarm, Palestine, not the al-Andalus Cinema where the Kuwaiti singer gave concerts.
+- **Nazem al-Ghazali** — born — Baghdad: Both sentences name the Haydar-Khana quarter of Baghdad as the birthplace, so Baghdad alone is less specific.
+- **Nazem al-Ghazali** — studied — University of Baghdad College of Fine Arts: The sentences mean the Baghdad Institute of Fine Arts, a different institution from the university's College of Fine Arts.
+- **Nazia Hassan** — work_performed_by — Meesha Shafi: The sentence only calls Boom Boom her single, not her composition; others wrote it.
+- **Neşet Ertaş** — born — Kırşehir Province: The sentence names the village of Kırtıllar, but the fact gives only Kırşehir Province.
+- **Neşet Ertaş** — performed_work_by — Muharrem Ertaş: The sentence says he played folk songs with his father and was influenced by him, not that he performed works his father wrote.
+- **Ni Ni Khin Zaw** — collaborated — Nine One One: The sentence means the rapper Nine One, but the item is the Taiwanese group Nine One One.
+- **Ni Ni Khin Zaw** — played_with — Nine One One: The sentence means the rapper Nine One, not the Taiwanese group Nine One One.
+- **Ninety One** — has_member — ZAQ: The Kazakh boy band member ZAQ is not the Japanese singer-songwriter matched.
+- **Noah** — influenced_by — Radiohead: The sentence only says Ariel mentions Radiohead, not that they influenced the band.
+- **Nury Halmammedov** — born — Turkmen Soviet Socialist Republic: The sentence names Dayna village in Kara-Kala district, but the fact gives only the Turkmen SSR.
+- **Nusrat Fateh Ali Khan** — collaborated — Johnny Haynes (flag: musician: the other person is not a musician in Wikidata): The item is the English footballer Johnny Haynes, not the record producer.
+- **Nusrat Fateh Ali Khan** — teacher_of — Elias Hossain: The sentence means a member of his qawwali party; the item is a Bangladeshi footballer.
+- **Omar Al-Abdallat** — born — Jordan: The sentence gives the birthplace as Al-Salt, Jordan, but the fact says only Jordan.
+- **Omar Al-Abdallat** — collaborated — Majid Al Mohandis: The sentence is a bare list of names and never says what they did together.
+- **Omar Al-Abdallat** — collaborated — حمود البغيلي (flag: musician: the other person is not a musician in Wikidata): The sentence is only a list of names and does not state shared work with this poet.
+- **Omar Al-Abdallat** — collaborated — بشار السرحان: The sentence is a bare list of names and states no collaboration.
+- **Omar Al-Abdallat** — collaborated — Hamid El Shaeri: The sentence is only a list of names and states no collaboration.
+- **Omar Al-Abdallat** — work_arranged_by — Hamid El Shaeri: The sentence is only a list of names and does not say that he arranged anything.
+- **Omar Al-Abdallat** — work_arranged_by — عمر صباغ: The sentence is a bare list of names and does not say that he arranged any work by Al-Abdallat.
+- **Omar Al-Abdallat** — work_arranged_by — Medhat Khamis: The sentence is only a list of names and does not say Khamis arranged a work by him.
+- **Omar Al-Abdallat** — work_performed_by — Saadoun Jaber: The sentence is only a list of names and does not say that he performed the musician's work.
+- **Omar Al-Abdallat** — work_performed_by — Mutaib Alsaqqar: The sentence is only a list of names and does not say they performed his works.
+- **Omar Al-Abdallat** — work_performed_by — Thekra: The sentence is only a list of names and does not say they sang his works.
+- **Omar Al-Abdallat** — work_performed_by — Fella El Djazairia: The sentence only lists singers and never states that they performed his works.
+- **Omar Al-Abdallat** — work_performed_by — Abdallah Al Rowaished: The sentence is only a list of names and does not state that they performed his work.
+- **Omar Al-Abdallat** — work_performed_by — Assala: The sentence is only a list of names and does not state that she performed his work.
+- **Omar Al-Abdallat** — work_performed_by — Samira El Assaly: The sentence is only a list of names and does not say that they performed his works.
+- **Omar Al-Abdallat** — work_performed_by — Ghada Ragab: The sentence is only a list of names and does not say they performed his works.
+- **Omar Al-Abdallat** — work_performed_by — Asma Lamnawar: The sentence is a bare list of names and states no link to his works.
+- **Ondekoza** — based — Mount Unzen: The group moved to the town of Unzen, but the item is the mountain.
+- **Ondekoza** — based — Itsukushima: The sentence means Miyajima in Fuji city, Shizuoka, not the island of Itsukushima in Hiroshima.
+- **Ondekoza** — based — Ikusaka: The sentence says the group was formed again in Ikusaka, not that it was based there.
+- **Ondekoza** — performed — Chicago: The sentence only traces a travel route through Chicago and does not say they performed there.
+- **Ondekoza** — performed — Saidai-ji Temple: The sentence means Saidaiji in Okayama, but the item is the temple in Nara.
+- **Ondekoza** — performed — Florida: The sentence only gives a travel route through Florida and does not say that they performed there.
+- **Ondekoza** — performed — San Diego (flag: far: 1711 km from the musician's other places): The sentence only lists San Diego as a stop on a route and does not say the group performed there.
+- **Ondekoza** — performed — New Orleans: The sentence only gives a travel route through New Orleans and states no performance there.
+- **P. Ramlee** — studied — Imperial Japanese Naval Academy (flag: far: 4599 km from the musician's other places): The wartime school he attended while in Penang was not the officers' academy at Etajima, Japan, that the item describes.
+- **P. Susheela** — studied — Maharaja's College: The sentence means the music college in Vizianagaram, but the item is a college in Ernakulam, Kerala.
+- **PSY** — born — Seoul: The sentence says Banpo-dong, Seocho-gu, Seoul, so Seoul alone is less specific than stated.
+- **PSY** — lived — Korea: The sentence means South Korea, but the item is the historical region of the whole peninsula.
+- **PSY** — studied — Banpo Middle School: The match is a school in Gongju, not the Banpo Middle School in Seoul.
+- **PSY** — studied — Sehwa Girls' High School: The item is the girls' school, while he attended Sehwa High School.
+- **Pankaj Udhas** — born — Gujarat: The sentences name Rajkot and Charkhadi-Jetpur, so Gujarat alone is less specific than stated.
+- **Pankaj Udhas** — born — Jetpur: The sentence gives the more specific Navagadh village of Jetpur, not just Jetpur.
+- **Pankaj Udhas** — student_of — Ghulam Qadir Khan: The item is a Pakistani politician, not the classical singing teacher.
+- **Pankaj Udhas** — studied — Ranchi: The sentence means St. Xavier's College in Mumbai, not Ranchi.
+- **Parisa** — collaborated — Gabriel Marcel: The Marcel here produced cassettes in Tehran; the match is the French philosopher Gabriel Marcel.
+- **Parisa** — student_of — Mahmoud Karimi Sibaki (flag: namesake: this name is matched to Q3277808 in 3 other facts): The teacher is the singer Mahmoud Karimi, but the item is an Iranian footballer.
+- **Park Dong-jin** — died — Gongju: The sentence gives the more specific Mureung-dong in Gongju, but the fact says only Gongju.
+- **Park Dong-jin** — played_with — Kim Dong-jun: The pansori drummer Kim Dong-jun is meant, not the pop singer and actor matched.
+- **Park Dong-jin** — student_of — Cho Hak-jin: The teacher was a pansori master, but the item is a South Korean baseball player.
+- **Park Dong-jin** — student_of — Son Byeong-du: The item is a South Korean economist, not the pansori teacher.
+- **Park Dong-jin** — student_of — Yu Seong-jun: The item is a Korean bureaucrat (1860-1934), not the pansori master.
+- **Park Dong-jin** — student_of — Park Ji-hong: The sentence means the pansori master Park Ji-hong, but the match is an actor.
+- **Pen Ran** — performed_work_by — Santana: Well All Right was written by Buddy Holly and others; Santana only covered it.
+- **Pen Ran** — performed_work_by — Nancy Sinatra: Nancy Sinatra only sang Bang Bang and did not write it.
+- **Pen Ran** — work_performed_by — Kak Channthy: The sentence says the band Cambodian Space Project covered the songs, but the item is one singer, Kak Channthy.
+- **Pendulum** — performed — New Zealand: The sentence says Gisborne, New Zealand, and the fact gives only New Zealand.
+- **Pendulum** — performed — Gisborne (flag: far: 2685 km from the musician's other places): The item is Gisborne in Victoria, Australia, but the sentence says Gisborne, New Zealand.
+- **Peppino di Capri** — born — Italy: The sentence gives Capri as the birthplace, so Italy alone is less specific than stated.
+- **Phai Phongsathon** — collaborated — Klear: The item is an American rock band, not the Thai band KLEAR.
+- **Phai Phongsathon** — performed — Rangsit Station: The concert was in Rangsit, the town; the item is a railway station.
+- **Phai Phongsathon** — performed — Ayutthaya Railway Station: The sentence means Ayutthaya the city or province as a tour stop, not its railway station.
+- **Phai Phongsathon** — played_with — Klear: The item is an American rock band, while the sentence means the Thai band Klear.
+- **Phạm Duy** — born — Hanoi: The sentence gives a maternity house at 40 Rue Takou in Hoàn Kiếm, more specific than Hanoi.
+- **Phạm Duy** — collaborated — Phạm Duy Cường: The sentence says only that they founded a company together, not that they shared credit on a work.
+- **Phạm Duy** — collaborated — Nguyễn Đức Quang: Taking part in the same du ca movement is not shared credited work.
+- **Phạm Duy** — lived — Huế: The sentence only says he stayed in Huế for a while before returning to Hanoi, not a home or a stay of months.
+- **Phạm Duy** — performed — Tokyo (flag: far: 3452 km from the musician's other places): The sentence only says he went to attend a music festival in Tokyo, not that he performed.
+- **Phạm Duy** — performed — Hoa Binh Theater: The sentence says he organised a music night there, not that he performed.
+- **Phạm Duy** — performed — Ho Chi Minh City: The sentence says he organised a music night there, not that he performed.
+- **Phạm Duy** — set_text_by — Đàm Phương Linh: The poet Linh Phương is matched to an actress named Đàm Phương Linh.
+- **Phạm Duy** — student_of — Robert Lopez: The item is the American musical songwriter born in 1975, not the teacher he had in France in 1954-55.
+- **Phạm Duy** — work_performed_by — Nguyên Thảo: The sentence means the Vietnamese singer Nguyên Thảo, who has her own item, but this item is an American musician.
+- **Phạm Duy** — work_performed_by — Quỳnh Giao: The sentence says she sang semi-classical songs but not that they were by Phạm Duy.
+- **Pumpuang Duangjan** — born — Chai Nat: A source sentence names the village, Ban Nong Nok Khao in Hankha district, so the province alone is less specific than stated.
+- **Purna Das Baul** — collaborated — নবনীদাস বাউল: The sentence only says he was S's father, not that they worked together.
+- **Purna Das Baul** — performed — Los Angeles Music Center: The sentence names a "World Music Center of Los Angeles", and nothing shows that it is the downtown Music Center.
+- **Purna Das Baul** — played_with — নবনীদাস বাউল: The sentence only says Nabani Das Baul was his father, not that they performed together.
+- **Purna Das Baul** — played_with — The Band: The name read is Bob Dylan, but it was matched to The Band.
+- **Qiu Shengrong** — collaborated — Wang Zengqi (flag: musician: the other person is not a musician in Wikidata): He performed in an opera scripted by Wang Zengqi, which is performed_work_by, not collaborated.
+- **Rabeh Saqer** — collaborated — Mohammed Al Balushi (flag: musician: the other person is not a musician in Wikidata): The item is an Omani footballer, not the singer Mohammed Al Balushi he worked with.
+- **Rabeh Saqer** — collaborated — سعد بن سعود بن محمد آل سعود (flag: musician: the other person is not a musician in Wikidata): Saqer only sang an existing song with his words and another man's music, which is performed_work_by.
+- **Rabeh Saqer** — collaborated — Hattan: The sentences mean the poetess Hattan, not the Malaysian singer and actor.
+- **Rabeh Saqer** — performed — Al Rayyan Municipality: The sentence names the Al Rayyan club, not the municipality matched.
+- **Rabeh Saqer** — performed — Hilton Olympia Kuwait: The sentence says only Hilton hotel and nothing points to the one in Kuwait.
+- **Rabeh Saqer** — performed_work_by — Doug Sahm: The composer is the Gulf songwriter Sahm (سهم), not the American Doug Sahm.
+- **Rabindranath Tagore** — influenced — Buddhadeb Dasgupta: The item is the film director Buddhadeb Dasgupta, not the sarod player.
+- **Rabindranath Tagore** — lived — Naogaon District: The sentence means the village of Patisar, but the match is the whole district.
+- **Rahat Fateh Ali Khan** — collaborated — Noori: He sang with Ali Noor himself; the item is the band Noori.
+- **Rahat Fateh Ali Khan** — family — Fateh Ali Khan: The name read is Nusrat Fateh Ali Khan, but the item is a different singer, Fateh Ali Khan.
+- **Rahat Fateh Ali Khan** — played_with — Noori: The sentence means Ali Noor himself, but the match is his band Noori.
+- **Rahim AlHaj** — collaborated — Amjad Ali Khan: The sentence is only a name and description and states no work together.
+- **Rashed Al-Majed** — student_of — Hamed Al-Hamed: The match is a footballer; the sentence means the teacher who composed and wrote songs for him.
+- **Regine Velasquez** — born — Philippines: The sentence gives Tondo, Manila as the birthplace, so the Philippines alone is less specific than stated.
+- **Regine Velasquez** — collaborated — Ronnie Henares: The sentence only says Henares, a producer and talent manager, signed her to a management deal, not that they shared credit on a work.
+- **Regine Velasquez** — lived — Bulacan: The sentences say the family moved to Balagtas, Bulacan, but the fact gives only the province.
+- **Regine Velasquez** — performed — Circuit Makati: The sentence means the Samsung Performing Arts Theater, but the item is Circuit Makati, a whole redevelopment district.
+- **Regine Velasquez** — performed_work_by — Dionne Warwick: Dionne Warwick is named as the singer of the original song, not its writer.
+- **Regine Velasquez** — performed_work_by — Madonna: The sentence says she covered a Madonna single, not that Madonna wrote it.
+- **Regine Velasquez** — performed_work_by — Aerosmith: She remade a song Aerosmith recorded, but it was written by someone else and the sentence does not say they wrote it.
+- **Regine Velasquez** — performed_work_by — Elvis Presley: Presley recorded Blue Suede Shoes but did not write it; Carl Perkins did.
+- **Regine Velasquez** — performed_work_by — Basil Valdez: Valdez is named as the original recording artist, not as the song's writer.
+- **Regine Velasquez** — student_of — Teresita Castillo: Teresita is the singer's mother, not a teacher, and the item is an unrelated Marian visionary.
+- **Rhoma Irama** — collaborated — Virgil Donati: The sentence is only two names and states no work together.
+- **Rhoma Irama** — influenced_by — Elvis Presley: The sentence only says Elvis's songs reached Indonesia, not that they influenced Rhoma Irama.
+- **Rhoma Irama** — performed_work_by — Andy Williams: His bands covered music known from Andy Williams, a singer; nothing says Williams wrote it.
+- **Rimi Natsukawa** — family — TUBE: The sentence means her husband, the percussionist 玉木正昭, but the item is the band TUBE.
+- **Rinken Band** — has_member — しゃかり: The sentence names the person Kazunari Uechi, but the item is his later group Shakari.
+- **Rivermaya** — performed — Tambo (flag: far: 5151 km from the musician's other places): The item is Tambo in Queensland, Australia, not Tambo in Parañaque, Philippines.
+- **Roaring Lion** — born — Trinidad and Tobago: The sentence gives the more specific birthplace Aroquita, but the fact says only Trinidad and Tobago.
+- **Robert Greenidge** — born — Laventille: The sentence gives Success Laventille, a more specific place than Laventille.
+- **Roni Size** — born — England: The sentence gives the birthplace as Bristol, and the fact says only England.
+- **Ros Sereysothea** — performed — Mekong River (flag: far: 2447 km from the musician's other places): Mekong here is a venue she sang at, not the Mekong River.
+- **Ros Sereysothea** — played_with — National Radio Orchestra of Romania: The Cambodian National Radio orchestra is meant, not the Romanian one.
+- **Ros Sereysothea** — work_performed_by — Kak Channthy: The sentence names the band Cambodian Space Project, but the item is its singer Kak Channthy.
+- **S. Janaki** — born — Madras Presidency: The source names Pallapatla, and the fact gives only Madras Province.
+- **S. P. Balasubrahmanyam** — born — Sri Potti Sri Ramulu Nellore district: The sentences name the village Konetammapeta within the district, so the district is less specific than stated.
+- **S. P. Balasubrahmanyam** — performed_work_by — K. V. Mahadevan: The sentence says who composed the soundtrack but not that Balasubrahmanyam sang on it.
+- **S. P. Balasubrahmanyam** — studied — Sri Venkateswara College (flag: far: 1562 km from the musician's other places): The college in the sentence is in Tirupati, but the item is a Delhi University college.
+- **Saadoun Jaber** — studied — New York University Institute of Fine Arts (flag: far: 5568 km from the musician's other places): Nothing in the sentence points to New York University; the oud classes fit the Institute of Fine Arts in Baghdad.
+- **Saadoun Jaber** — studied — University of Baghdad College of Fine Arts: The sentence means the Institute of Fine Arts, not the University of Baghdad's College of Fine Arts.
+- **Sabri Brothers** — has_member — Mahmud of Ghazni (flag: musician: the other person is not a musician in Wikidata): The member is Mehmood Ghaznavi Sabri, not the medieval sultan Mahmud of Ghazni.
+- **Sabri Brothers** — has_member — Abdul Karim: The item is Queen Victoria's Indian servant, not the group's dholak player.
+- **Sabri Brothers** — performed — Symphony Hall: Symphony Hall in Birmingham is meant, but the item is the hall in Boston.
+- **Sabri Brothers** — performed — KALL (flag: far: 3168 km from the musician's other places): The item is KALL, at coordinates in Utah, not the town of Kall in Germany.
+- **Sabri Brothers** — performed — Myles Building (flag: far: 1527 km from the musician's other places): The performance was at the Midway Hotel near Karachi airport, not a building in Florida.
+- **Sabri Brothers** — performed_work_by — Jami: The sentence only says an album of Jami's poetry was an ambition of Ghulam Farid Sabri, not that they performed it.
+- **Sabri Brothers** — recorded — India: The sentence only says "during that tour" and never states that the recording was made in India.
+- **Saburō Kitajima** — teacher_of — Seiji Wada: The sentence only says Wada left Kitajima's agency in 2012 and states no teaching.
+- **Saburō Kitajima** — work_performed_by — Mitsuru Nagai: The item is a pianist born in 1934, not the singer who was Kitajima's attendant and debuted in 2012.
+- **Sai Sai Kham Leng** — lived — University Avenue (flag: far: 12841 km from the musician's other places): The University Avenue road in Yangon is matched to a street in Toronto.
+- **Sai Sai Kham Leng** — performed — Inya Lake: The show was at the venue Inya Lake Garden, but the item is the lake itself.
+- **Sainkho Namtchylak** — active — London School of Dramatic Art: The item is a school in London, but the sentence means Anatoly Vasiliev's theatre in Moscow.
+- **Sainkho Namtchylak** — collaborated — MINIM: The albums with Minim came out in Poland, but the item is an industrial rock band from Spain.
+- **Sainkho Namtchylak** — collaborated — Tuxedomoon: The sentence names Steven Brown himself, not his band Tuxedomoon.
+- **Sainkho Namtchylak** — studied — Gnessin Russian Academy of Music: The sentences name the Gnessin State Musical College, which has its own item (Q4146678), not the Academy.
+- **Salim Rashid Suri** — born — Oman: The sentence gives Sur, Oman, so Oman alone is less specific than stated.
+- **Sarah Geronimo** — born — Philippines: The sentence names Manila as the birthplace, so the Philippines alone is less specific.
+- **Sarah Geronimo** — performed_work_by — Shirley Bassey: Shirley Bassey is named as the song's singer, not its writer.
+- **Sarah Geronimo** — performed_work_by — Céline Dion: She covered a song Celine Dion sang; the sentence does not say Dion wrote it, and others did.
+- **Sarah Geronimo** — performed_work_by — Michael Martin Murphey: The sentence only says Murphey originally performed the song, not that he wrote it.
+- **Sarantuya** — performed — Palace of Culture (flag: far: 5676 km from the musician's other places): The Mongolian cultural palace is matched to the Palace of Culture in Iași, Romania.
+- **Sarantuya** — studied — District School No. 9 (flag: far: 7530 km from the musician's other places): The sentence means a Soviet school in Mongolia, not a historic schoolhouse in New York State.
+- **Sarit Hadad** — collaborated — Arisa: The sentence means the Israeli act Arisa of Tel Aviv, not the Italian singer.
+- **Sarit Hadad** — performed_work_by — Ofra Haza: Ofra Haza was the singer of "Shir HaFrecha", not its writer, so it is not a work written by her.
+- **Sarit Hadad** — performed_work_by — Haim Moshe: She covered a hit of the singer Haim Moshe; the sentences do not say he wrote it.
+- **Sarit Hadad** — played_with — Arisa: The item is the Italian singer Arisa, not the Israeli act that released a song with Hadad in Tel Aviv.
+- **Sayed Khalifa** — born — Anglo-Egyptian Sudan: The sentence gives the more specific birthplace Al-Dibeiba, but the fact says only Anglo-Egyptian Sudan.
+- **Search** — performed — New York (flag: far: 4912 km from the musician's other places; namesake: this name is matched to Q60 in 15 other facts): The sentence says New York City, but the item is the state of New York.
+- **Search** — performed — Zepp (flag: far: 4724 km from the musician's other places): The concert was at Zepp Kuala Lumpur, but the item is the whole Zepp chain, placed in Sapporo.
+- **Second Hand Rose** — performed — Workers' Stadium: The 2013 concert at 北京工体 was in the Workers Indoor Arena, not the football stadium matched.
+- **Semmangudi Srinivasa Iyer** — born — Madras Presidency: The sentence names Tirukkodikaval in Tanjore District, so Madras Presidency is far less specific than stated.
+- **Semmangudi Srinivasa Iyer** — student_of — K. S. Narayanaswamy: The teacher is an older Narayanaswamy Iyer, not the younger veena player K. S. Narayanaswamy.
+- **Semmangudi Srinivasa Iyer** — teacher_of — Palai C.K. Ramachandran: The sentence is a bare list of names and does not say they were his pupils.
+- **Semmangudi Srinivasa Iyer** — teacher_of — Parassala B. Ponnammal: The sentence is a bare list of names and does not say they were his pupils.
+- **Semmangudi Srinivasa Iyer** — teacher_of — K. J. Yesudas: The sentence is a bare fragment of a list of names and does not state that he taught Yesudas.
+- **Semmangudi Srinivasa Iyer** — teacher_of — V. R. Krishnan Ezhuthachan: The item is an author and journalist, not the Carnatic musician V. R. Krishnan.
+- **Sevara Nazarkhan** — set_text_by — Boris Grebenshchikov: Grebenshchikov contributed a song as one of the authors; nothing says she set his text to music.
+- **Seyid Shushinski** — born — Fuzuli District: The sentence names the village of Horadiz, but the fact gives only the district.
+- **Sezen Aksu** — family — Uzay Heparı: The sentence describes a love affair apart from her marriages, not a spouse or family tie.
+- **Sezen Aksu** — performed — Volkswagen Arena: The item is the football stadium in Wolfsburg, not the Volkswagen Arena in Istanbul.
+- **Sezen Aksu** — teacher_of — Yıldız Tilbe: The sentence says she brought Tilbe into the music business, not that she taught or mentored her.
+- **Sezen Aksu** — teacher_of — Hande Yener: The sentence says Aksu launched and supported Hande Yener in the music business, not that she taught her.
+- **Sezen Aksu** — teacher_of — Işın Karaca: Says she brought Karaca into the music market and supported artists, not that she taught her.
+- **Sezen Aksu** — teacher_of — Aşkın Nur Yengi: The sentence says Aksu introduced the singer to the music business, not that she taught her.
+- **Sezen Aksu** — teacher_of — Harun Kolçak: The sentence says she brought Harun Kolçak into the music business, not that she taught or trained him.
+- **Seán Keane** — born — Dublin: The sentence gives Drimnagh, Dublin, so Dublin alone is less specific than stated.
+- **Shabnam Surayyo** — born — Tajik Soviet Socialist Republic: The infobox names Kulob, but the fact gives only the Tajik SSR.
+- **Shah Abdul Karim** — student_of — Awa Khaled Rashid Uddin Ahmad: The teacher is the Baul singer Rashid Uddin, but the item is an Islamic scholar.
+- **Shah Abdul Karim** — work_performed_by — Mūza Rubackytė: The sentence means a Bangladeshi artist called Muza, but the item is a Lithuanian pianist.
+- **Shahram Nazeri** — performed — Saint-Florent: The French festival is most likely that of Saint-Florent-le-Vieil on the Loire, not the Corsican commune.
+- **Shahram Nazeri** — played_with — Mohammad-Reza Darvishi: The sentence means a tar player known in Kermanshah when Nazeri was seven, not the later composer Mohammad-Reza Darvishi.
+- **Shahram Nazeri** — student_of — Mahmoud Karimi Sibaki: The sentence means a master of Persian music; the item is a footballer.
+- **Shahram Nazeri** — student_of — Mahmoud Hashemi Shahroudi: The item is an Iranian ayatollah, not the setar teacher Mahmoud Hashemi.
+- **Shahzoda** — played_with — De'Adre Aziza: The item is an American performer, not the Aziza who was in Shahzoda's band.
+- **Sharifah Aini** — lived — Johor Bahru: The sentence gives the more specific Kampung Majidee as where she grew up.
+- **Sharon Cuneta** — family — Helen Gamboa: The sentence names her mother Elaine Gamboa, but the item is Helen Gamboa, a different person.
+- **Sharon Cuneta** — lived — Silang: The sentence names Ayala Westgrove Heights in Silang, and the fact gives only Silang.
+- **Sheila on 7** — performed — Jakarta: The sentence only says where Soundrenaline 2002 was held, not that the band played there.
+- **Sheila on 7** — played_with — KLa Project: The sentence means the drummer Harry Goro, not his former band KLa Project.
+- **Shivkumar Sharma** — lived — Srinagar: The Sharma who spent his early years in Srinagar is the father, who had his son play the instrument.
+- **Shoukichi Kina** — played_with — Bo Gumbos: The sentence means the singer Donto himself, but the item is his band Bo Gumbos.
+- **Shoukichi Kina** — recorded — Mikado (flag: far: 1917 km from the musician's other places): Mikado here is the folk club Kina ran, not a settlement in Saskatchewan.
+- **Shoukichi Kina** — work_performed_by — Eiichi Nakamura: Nakamura is a radio personality and politician, plainly not a musician.
+- **Shreya Ghoshal** — born — West Bengal: The birth place names Berhampore, so West Bengal is less specific than stated.
+- **Shreya Ghoshal** — collaborated — Ajay-Atul: The duet was with Ajay Gogawale himself, but the item is the duo Ajay-Atul.
+- **Shreya Ghoshal** — collaborated — Sajid-Wajid: The duet was with Sajid alone, but the match is the duo Sajid-Wajid.
+- **Shreya Ghoshal** — played_with — Ajay-Atul: The duet was with Ajay Gogawale himself, not the duo Ajay-Atul.
+- **Shreya Ghoshal** — played_with — Sajid-Wajid: The sentence names Sajid alone, but the match is the duo Sajid-Wajid.
+- **Shreya Ghoshal** — student_of — Mahesh Chandra Sharma Gautam: The item is a scholar and novelist, not the classical music teacher in Kota.
+- **Sinn Sisamouth** — performed_work_by — The Searchers: Love Potion No. 9 was only recorded by The Searchers; it was written by Leiber and Stoller.
+- **Siriporn Ampaipong** — born — Udon Thani: The sentence names the village of Dohn Kloi, but the fact gives only the province.
+- **Siriporn Ampaipong** — performed — Rangsit Station: The concert was in Rangsit, the town; the item is a railway station.
+- **Siti Nurhaliza** — born — Temerloh District: The sentence names Kampung Awah in Temerloh as the birthplace, so the district alone is less specific.
+- **Siti Nurhaliza** — born — Temerloh: The sentence names Kampung Awah in Temerloh, more specific than Temerloh.
+- **Siti Nurhaliza** — collaborated — Damian Mikhail: He is named only as a composer for her album, which is performed_work_by.
+- **Siti Nurhaliza** — collaborated — Yasin: The item is a Swedish rapper, not the Malaysian producer Yasin.
+- **Siti Nurhaliza** — collaborated — Too Phat: The sentence names the rapper Joe Flizzow, but the item is his duo Too Phat.
+- **Siti Nurhaliza** — performed — Chichester Festival Theatre: The Festival Theatre meant is in Adelaide, Australia, not in Chichester, England.
+- **Siti Nurhaliza** — studied — Temerloh: The sentence names Kampung Awah in Temerloh, so Temerloh alone is less specific than stated.
+- **Skepta** — born — England: The sentence gives the birthplace as London, so England alone is less specific.
+- **Slank** — formed — Jakarta: The sentence gives a more specific place, Gang Potlot in Jakarta.
+- **Slank** — has_member — Abah Lala: The item is Abah Lala, a different Indonesian musician, not the Lala who left Slank in 1986.
+- **Slank** — has_member — Kiki Dee: Slank's guitarist Kiki is not the British singer Kiki Dee.
+- **Slank** — has_member — Anto Hoed: The sentence means Anto, the early Slank member who formed Cross Blood, not the musician Anto Hoed.
+- **Slank** — has_member — Denny Caknan: The Denny meant is Slank's 1983 bassist, not the much younger singer Denny Caknan.
+- **Slank** — performed — Husein Sastranegara Airport: The airport is named only as a partner in organising the concert, not as its venue.
+- **Slank** — performed — Southorn Playground (flag: far: 1893 km from the musician's other places): Southorn Stadium has its own Wikidata item, and the match is the neighbouring playground.
+- **Song Dae-kwan** — performed_work_by — Q16178043: The song's composer was matched by name alone to an item described only as a singer, apparently a namesake.
+- **Song Ga-in** — student_of — パク・クミ: The teacher is a pansori singer, but the item is a North Korean professor and politician.
+- **Stefanie Sun** — student_of — Paul Sun-Hyung Lee: The Paul Lee meant is her music mentor in Singapore, not the Korean-Canadian actor.
+- **Stray Kids** — has_member — Han Han: The item is the Chinese writer and racing driver Han Han, not Han of Stray Kids.
+- **Stray Kids** — has_member — Han Ji-sung: Stray Kids' Han is Q60994278; the item matched is a different person described as a singer and actress.
+- **Strings** — performed — Birla Institute of Technology and Science: The concert was at the Hyderabad campus, but the item is the institute in Pilani, Rajasthan.
+- **Sudirman** — born — Temerloh District: The sentence gives an address in the town of Temerloh, but the item is the whole district.
+- **Sudirman** — died — Kuala Lumpur: The sentence gives a full address in Bangsar Park, so Kuala Lumpur alone is less specific than stated.
+- **Sudirman** — performed — National Stadium: The 1987 concert was in the old National Stadium, since demolished, and the match is its replacement.
+- **Sudirman** — played_with — Broery: The sentence only says Broery was another artist involved, not that they made music together.
+- **Sudirman** — played_with — Sheena Easton: The backup singer is Sheena, daughter of Orkid Abdullah, not Sheena Easton.
+- **Sudirman** — played_with — Halil Chik: The sentence only lists Halil Chik among other artists involved, without saying in what or that they made music together.
+- **Sudirman** — work_performed_by — KRU: KRU sang Terasing as a tribute to Sudirman, but nothing says he wrote it.
+- **Sugam Pokharel** — born — Mangalbare: The sentence means Mangalbare in Morang, but the item is the Mangalbare in Deumai, Mechi Zone, a different place.
+- **Sukhbir** — born — Jalandhar: The sentence gives Bhogpur, Jalandhar, as the birthplace, and the fact gives only Jalandhar.
+- **Sunil Perera** — lived — A2 highway: The house was on Galle Road in Ratmalana, but the item is the whole A2 highway, placed outside Ratmalana.
+- **Sunil Perera** — studied — St Peter's College (flag: far: 8803 km from the musician's other places): The sentence means St Peter's College in Colombo, but the item is the Oxford college.
+- **Suraphol Sombatcharoen** — played_with — Bill Haley & His Comets: The sentence means the Thai band Mambo Rock of Chuea Rangraengchit, not Bill Haley & His Comets.
+- **Suraphol Sombatcharoen** — studied — Wat Pak Khlong Mon: The naval nursing school was at Pak Khlong Mon in Bangkok, not at a temple in Samut Prakan.
+- **Surinder Shinda** — born — Ludhiana district: The sentence gives Choti Ayali as the birthplace, so the district alone is less specific than stated.
+- **Sơn Tùng M-TP** — performed — Q141267044: The sentence means Thái Bình at large, but the item is a single ward in Hưng Yên province.
+- **Sơn Tùng M-TP** — played_with — Tóc Tiên: The sentence names Tiên Tiên, a different singer from Tóc Tiên.
+- **Sơn Tùng M-TP** — played_with — Rhymastic: Rhymastic was a guest act in the first half, separate from Tùng's solo set, so playing together is not stated.
+- **Sơn Tùng M-TP** — recorded — Q141267044: The item is a ward in Hưng Yên, while the sentence means the wider Thái Bình, their home city or province.
+- **T. M. Krishna** — performed_work_by — R. K. Shriramkumar: The sentence calls the song S's initiative but does not say S performed it.
+- **T. M. Krishna** — performed_work_by — Santhosh Narayanan: The sentence only names the music director and does not say Krishna sang his work.
+- **T. M. Soundararajan** — collaborated — Bharathi Vishnuvardhan (flag: musician: the other person is not a musician in Wikidata): Bharathi is an actress named among singing actors, known for acting and not as a musician.
+- **T. M. Soundararajan** — collaborated — Soolamangalam Sisters: The sentence names Soolamangalam Jayalakshmi, one person, but the match is the duo Soolamangalam Sisters.
+- **T. M. Soundararajan** — played_with — M. K. Muthu: The sentence names the singer M. M. Muthu, but the item is the actor M. K. Muthu.
+- **T. M. Soundararajan** — played_with — Soolamangalam Sisters: The sentence names Soolamangalam Jayalakshmi, one person, not the duo Soolamangalam Sisters.
+- **T. N. Krishnan** — student_of — Q20572031: The item has only a bare name with no description, so nothing ties it to the violin teacher Parthasarathy.
+- **T. N. Krishnan** — student_of — G. N. Ramachandran: The sentence means his father Narayana Iyer, not the scientist G. N. Ramachandran.
+- **T. N. Krishnan** — teacher_of — Sriram Krishnan: The item is an Indian-American investor, not Krishnan's musician son.
+- **Tae Jin-ah** — collaborated — Lee Gun-woo: The co-lyricist Lee Geon-woo (Q105706106) is meant, not the singer and actor matched.
+- **Tae Jin-ah** — collaborated — Maya civilization: The featured artist is the Korean singer Maya, not the Maya civilization.
+- **Tae Jin-ah** — performed_work_by — Lee Gun-woo: The sentence means the lyricist Lee Gun-woo, but the item is a singer and actor of the same name.
+- **Tae Jin-ah** — played_with — Maya civilization: The sentence means the Korean singer Maya, not the Maya civilization.
+- **Tae Jin-ah** — teacher_of — Q12602129: Tae Jin-ah signed him as head of his agency; no teaching or training is stated.
+- **Taeko Ohnuki** — collaborated — Yūko Asano: The lyricist is 浅野裕子, but the item is the actress Yūko Asano (浅野ゆう子).
+- **Taeko Ohnuki** — played_with — Off Course: The sentence is only the title of an Off Course album and does not say she performed with them.
+- **Tai Orathai** — born — Ubon Ratchathani: The sentence gives a village and subdistrict in Na Chaluai district as the birthplace, not just the province.
+- **Tai Orathai** — born — Na Chaluai: The sentence names the village of Khum San Chani in Tambon Pohn Swan, but the fact gives only the district.
+- **Takahashi Chikuzan** — born — Kominato Station: He was born in the locality of Kominato, but the item is the railway station.
+- **Talal Maddah** — collaborated — صالح عبد السيد: The sentence names Saleh Al-Sayed in a passage on Egyptian composers, but the item is a Sudanese poet with a different name, Saleh Abdel Sayed.
+- **Talal Maddah** — collaborated — Muhammad Shafeeq Chughtai: The Saudi composer Mohammed Shafiq is not the unrelated Muhammad Shafeeq Chughtai.
+- **Talal Maddah** — performed — Persian Gulf: The sentence means the Gulf countries, but the item is the body of water.
+- **Tang Dynasty** — has_member — Zhao years (flag: musician: the other person is not a musician in Wikidata): The item is a concept relating to the Zhao era, not the drummer Zhao Nian.
+- **Tang Dynasty** — performed — Chaoyang Park station: The sentence means Chaoyang Park, but the item is a subway station.
+- **Tatsuro Yamashita** — collaborated — Kunio Muramatsu: The sentence only says Muramatsu was among a group and later a bandmate, not a shared credit.
+- **Tatsuro Yamashita** — influenced_by — Eastern Youth: The sentence only says he is an enthusiastic fan, not that they influenced his music.
+- **Tatsuro Yamashita** — performed — Sankei hall: The sentence means Osaka's Sankei Hall; the item is the hall in Tokyo.
+- **Tatsuro Yamashita** — performed — Kanagawa Prefecture: The sentence names the Hayama Marina Emerald Pool, so Kanagawa Prefecture alone is less specific.
+- **Tatsuro Yamashita** — performed — The Bottom Line: The sentence means the Bottom Line club in Nagoya, not the New York venue.
+- **Tatsuro Yamashita** — work_performed_by — Kazumasa Oda: The sentence only says Yamashita declined to appear on Oda's TV programme, not that Oda performed his work.
+- **Teresa Teng** — influenced — Junko Akimoto: The sentence only lists names after "These include" and does not state an influence on her music.
+- **Teresa Teng** — influenced — Jay Chou: The sentence is only a list of names and does not state any influence on the music.
+- **Teresa Teng** — influenced — Jane Zhang: The sentence only lists names after "These include" and states no influence.
+- **Teresa Teng** — lived — Luzhou Township: The item is a township in Jiangxi, China, while the sentence means Luzhou in Taipei County, Taiwan.
+- **Teresa Teng** — lived — San Francisco: San Francisco was only a first stop before she went on to Los Angeles, not a stated home.
+- **Teresa Teng** — performed — Happy Valley Racecourse: The sentence only gives the attendance of the concert and does not say that Teng performed.
+- **The Hu** — collaborated — From Ashes to New: The featured vocalist is Danny Case himself, but the match is his band From Ashes to New.
+- **Toktogul Satylganov** — born — Khanate of Kokand: The birth place is given as Kushchusu, so the Khanate of Kokand alone is less specific than stated.
+- **Toktogul Satylganov** — composed — Karasu: The matched Karasu is a village in Kostanay, Kazakhstan; the sentence means a locality in Aksy, Kyrgyzstan.
+- **Toktogul Satylganov** — performed — Karasu: The Karasu meant is near Aksy in Kyrgyzstan, not the village in Kostanay Region, Kazakhstan.
+- **Toma Zdravković** — born — Kingdom of Yugoslavia: The infobox names Aleksinac as the birthplace, so the Kingdom of Yugoslavia alone is less specific than stated.
+- **Toshiki Kadomatsu** — collaborated — Chiaki: The duet partner is Chiaki of the Okinawan group Shakari, not the TV personality and comedian Chiaki.
+- **Toshiki Kadomatsu** — performed — Zepp: The concert was at Zepp Tokyo, but the match is the hall chain, placed in Sapporo.
+- **Toshiki Kadomatsu** — performed — Nagano Prefecture: The Nagano of the Olympics closing ceremony is the city, but the item is the whole prefecture.
+- **Toshiki Kadomatsu** — played_with — Chiaki: The item is a TV personality named Chiaki, not Chiaki of the Okinawan group Shakari.
+- **Trịnh Công Sơn** — composed — Quy Nhơn: He wrote the songs in the city of Quy Nhơn, but the item is a present-day ward of Gia Lai Province, not the city.
+- **Trịnh Công Sơn** — lived — Ho Chi Minh City: The sentence gives the address 47C Phạm Ngọc Thạch, but the fact says only the city.
+- **Trịnh Công Sơn** — lived — Hương Trà: The sentence names the more specific village of Minh Huong in Hương Trà.
+- **Trịnh Công Sơn** — studied — Providence School (flag: far: 14721 km from the musician's other places): The school was in Huế, Vietnam, but the item is a Christian school in Jacksonville, Florida.
+- **Trịnh Công Sơn** — work_performed_by — Trần Thu Hà: The sentence only lists names and does not say she performed his songs.
+- **Trịnh Công Sơn** — work_performed_by — Ánh Tuyết: The sentence only lists names and does not say she performed his songs.
+- **Trịnh Công Sơn** — work_performed_by — Cẩm Vân: The sentence only lists names and does not say she performed his songs.
+- **Trịnh Công Sơn** — work_performed_by — Kristine Bảo Trâm: The item is a model and television personality, not the singer Bảo Yến.
+- **Ustad Sarahang** — set_text_by — Amir Khusrau: The sentence says he sang Khusrow's ghazals, not that he set them to music.
+- **Ustad Sarahang** — student_of — Ghulam Hussain Hidayatullah: The item is a politician from Sindh, not the Afghan musician Ghulam Hussain who taught his son.
+- **Uzeyir Hajibeyov** — active — National Conservatory of Azerbaijan: The sentence means the Azerbaijan State Conservatoire of the 1920s (now Baku Academy of Music), not the later National Conservatory.
+- **Uzeyir Hajibeyov** — performed — Bandar-e Anzali: He managed the opera artists' tour to Anzali; the sentence does not say he performed.
+- **Uzeyir Hajibeyov** — performed — Rasht: The sentence says he managed the opera artists' tour there, not that he performed.
+- **Vani Jairam** — student_of — R. V. S. Mani: The item is a civil servant and author, not the Carnatic music teacher R. S. Mani.
+- **Veli Mukhatov** — active — Yaushev State Music Theater: The sentence means the opera theatre in Ashgabat, not the one in Saransk, Russia.
+- **Veli Mukhatov** — student_of — Daniil Strakhov: The Strakhov meant is a teacher Mukhatov studied with in 1936-1941, not the present-day Russian actor.
+- **Via Vallen** — collaborated — Dadali: The sentence names the person Dyrga Dadali, but the match is the band Dadali.
+- **Via Vallen** — lived — Tanggulangin railway station: She grew up in Tanggulangin, Sidoarjo, but the match is a railway station.
+- **Via Vallen** — played_with — Dadali: The duet was with the singer Dyrga, but the match is the band Dadali.
+- **Victor Ratnayake** — student_of — Cyril C. Perera: The musician Cyril Perera is meant, but the item is a Sri Lankan translator.
+- **W. D. Amaradeva** — born — Moratuwa: The sentence names Koralawella in Moratuwa, so Moratuwa alone is less specific than stated.
+- **Wang Feng** — member_of — Firebird Youth Chinese Orchestra: The Chinese Youth Orchestra is not the Firebird Youth Chinese Orchestra.
+- **Wang Feng** — performed — Qujiang District: The sentence means Qujiang in Xi'an, but the item is a district in Zhejiang.
+- **Wang Feng** — played_with — Long Long: The sentence means the rock guitarist of Baojia Street 43, but the item is an operatic tenor.
+- **Wang Leehom** — influenced_by — Jacky Cheung: The sentence only calls Cheung his idol and concert guest, with no influence on his music stated.
+- **Wang Leehom** — performed — Taipei Dome: The Taipei Dome opened only in 2023, so the 2006 and 2008 concerts were at another venue, Taipei Arena.
+- **Wang Leehom** — recorded — People's Republic of China: The sentence says he collected sounds in villages in China, not that he recorded there.
+- **Wang Su-bok** — member_of — National Symphony Orchestra: The sentence means the Korean national orchestra, but the item is the one in Washington, DC.
+- **Wasiu Ayinde Marshal** — born — Lagos State (flag: far: 4709 km from the musician's other places): The sentence gives Agarawu, Lagos State, so Lagos State alone is less specific than stated.
+- **Wings** — has_member — Eddie Fisher: The item is the American singer Eddie Fisher, not the bassist Eddie of the Malaysian band.
+- **Wings** — has_member — Joe Pesci: The Joe meant is a member of the Malaysian band Wings, not the American actor Joe Pesci.
+- **Wings** — has_member — Joe Flizzow: The Joe meant is the rock guitarist of Wings, formerly of Scandals, not the rapper Joe Flizzow.
+- **Wings** — has_member — Zul Norizan: The sentences name only a bassist 'Zul' of 1985; nothing identifies him as the composer and producer Zul Norizan.
+- **Wings** — has_member — Mel Brooks: The item is the American comedian Mel Brooks, not the Malaysian singer Mel of Wings.
+- **Wings** — played_with — Exists: The sentence means the singer Ujang of Exist, one person, but the match is the whole band.
+- **Wings** — played_with — Zahid Baharuddin: The sentence means the drummer Zahid Ahmad, but the item is the singer and actor Zahid Baharuddin.
+- **Wings** — played_with — J. Sham: The sentence means a guest lead guitarist called Sham, but the item is the singer J. Sham.
+- **Wings** — played_with — Lefthanded: The sentence means the musician Man Kidal, not his band Lefthanded.
+- **Wings** — played_with — Small Kid: The sentence means Kid of the band Search, who has his own item, not Small Kid.
+- **Wings** — played_with — Blues Gang: The sentence means the singer Ito, but the match is his band Blues Gang.
+- **Wu Man** — played_with — Robert Schulz: The sentence means a percussionist, but the item is a Dixieland jazz cornetist of the same name.
+- **Wu Man** — student_of — Chen Zemin: The item is a Hong Kong businessman, not the pipa teacher at the conservatory.
+- **Wu Man** — work_arranged_by — Col Joye: The item is the Australian entertainer Col Joye, not Colin Jacobsen of The Knights.
+- **Yasukatsu Oshima** — collaborated — Kiroro: The sentence means the singer Ayano Kinjo herself, not her group Kiroro.
+- **Yodrak Salakjai** — collaborated — Sayan Sanya: The sentences call them rivals and list compilations pairing their separate hits, not work made together.
+- **Yodrak Salakjai** — performed_work_by — Praiwan Lookphet: Praiwan is the singer whose repertoire he sang; the text does not say he wrote the songs.
+- **Yodrak Salakjai** — played_with — Sayan Sanya: The sentences describe a rival and list albums pairing their names, without saying they performed together.
+- **Yoshida Brothers** — student_of — Takashi Sasaki: The teacher is a Tsugaru-shamisen player, but the item is a professional wrestler.
+- **Yoshida Brothers** — student_of — Takashi Sasaki: The match is a Japanese hispanist; the sentence means the Tsugaru shamisen player Sasaki Takashi.
+- **Yulduz Usmonova** — collaborated — Fatih Erkoç: The sentence breaks off after 'feat.' and never names Fatih Erkoç, and its year, 2005, does not match the fact's 2009.
+- **Yumi Matsutoya** — played_with — Tin Pan Alley: This is the Japanese band Tin Pan Alley, not the New York music publishing district.
+- **Yumi Matsutoya** — played_with — Original Love: The sentence names the singer Takao Tajima, but the item is the band Original Love.
+- **Yuna** — collaborated — Derez De'Shon: The sentence means a Vietnamese rapper called Derez, but the item is the American rapper Derez De'Shon.
+- **Yuna** — collaborated — Joe Flizzow: The sentence only lists singers involved in something and does not state shared work with Yuna.
+- **Yuna** — family — Qi Razali: The sentence describes a past romance, not a spouse or life partner, so it is not a family link.
+- **Yuna** — played_with — Derez De'Shon: The sentence means a Vietnamese rapper called Derez, not the American Derez De'Shon.
+- **Yuvan Shankar Raja** — performed — Riverside Stadium (flag: far: 5998 km from the musician's other places): The concert was at the YMCA Grounds in Chennai, but the item is a stadium in Northern Ireland.
+- **Zade Dirani** — collaborated — Ghassan Rahbani: The sentence names Jad Rahbani, but the item is Ghassan Rahbani.
+- **Zade Dirani** — collaborated — David Santisteban (flag: musician: the other person is not a musician in Wikidata): The item is a Spanish footballer, not the music producer David Santisteban.
+- **Zade Dirani** — performed — Temple of Hercules Victor: The sentence means the Temple of Hercules on the Amman Citadel, not the one in Rome.
+- **Zade Dirani** — performed — Port of Beirut: The performance was near Beirut Port, not at the port itself.
+- **Zade Dirani** — performed_work_by — Charles Aznavour: The sentences describe early piano studies of the songs, not a performance or recording.
+- **Zade Dirani** — performed_work_by — Édith Piaf: The sentence says his early piano studies were of songs of Piaf, not that he performed a work she wrote.
+- **Zade Dirani** — played_with — Natalie Merchant: The garbled list seems to give Natalie Merchant as an act tied to a guest player, not as a guest herself.
+- **Zade Dirani** — played_with — Fairuz: The list is misread: Fairouz is among the acts credited to the guest players (as Alanis Morissette is to Chris Chaney), not a guest on the CD.
+- **Zeki Müren** — studied — Tahtakale: The sentence puts this Tahtakale in Bursa; the match is the quarter in Istanbul.
+- **Zhang Chu** — born — People's Republic of China: The sentence gives Liuyang, Hunan, but the fact says only China.
+- **Zhou Xinfang** — teacher_of — Chen Tan: The sentence means the Peking opera actor Chen Hefeng, but the item is a Ming dynasty person called Chen Tan.
+- **Zohar Argov** — family — Gili Argov: The sentence only names both on an album and does not state any family relation.
+- **Zohar Argov** — lived — Rishon LeZion: The sentence says Shikun HaMizrach in Rishon LeZion, and the fact gives only the city.
+- **Zohar Argov** — performed — Lebanon: The sentence names a specific spot in Lebanon, Tzomet HaMayim (צומת המים), and the fact gives only the country.
+- **Zohar Argov** — performed — Rabin Square: He was invited to a memorial rally in the square; no performance is stated.
+- **Đàm Vĩnh Hưng** — collaborated — Thu Minh: The sentence only gives a song and album title and never mentions Thu Minh.
+- **Đàm Vĩnh Hưng** — collaborated — Bức Tường: The sentence is only an album title and does not mention Bức Tường.
+- **Đàm Vĩnh Hưng** — collaborated — Hồ Ngọc Hà: The cited sentence is only an album title and does not mention Hồ Ngọc Hà.
+- **Đàm Vĩnh Hưng** — influenced_by — Thanh Lam: Calling her his idol is admiration of a person, not a stated influence on his music.
+- **Đàm Vĩnh Hưng** — performed — California: The sentence gives a more specific place, the convention center in Santa Clara, California.
+- **Đàm Vĩnh Hưng** — performed_work_by — To Thanh Tung: The sentence is a bare list of names and does not state that the singer performed this person's work.
+- **Đàm Vĩnh Hưng** — performed_work_by — Truong Sa (nhac si): The sentence is only a list of names and does not say he performed works by them.
+- **Đàm Vĩnh Hưng** — played_with — Kristine Bảo Trâm: The sentence names the singer Bảo Yến, but the item is Kristine Bảo Trâm, a model.
+- **Đàm Vĩnh Hưng** — played_with — Nguyên Thảo: The item is an American musician, while the sentence means the Vietnamese singer Nguyên Thảo (Q10798942).
+- **Đàm Vĩnh Hưng** — played_with — Bức Tường: The sentence only names an album and does not mention Bức Tường.
+- **Đàm Vĩnh Hưng** — played_with — Trang My Dung: The sentence names the singer Mỹ Dung, and the item is a differently named singer, Trang Mỹ Dung.
+- **Đàm Vĩnh Hưng** — teacher_of — Truong Tri Truc Diem: The matched person is a beauty pageant contestant, not the singing show contestant Trương Diễm.
+- **Đàm Vĩnh Hưng** — teacher_of — Hoàng Oanh: The sentence means a young contestant on a talent show, but the item is the veteran singer of the same name.
+- **İbrahim Tatlıses** — performed — Uşak: The sentences only say he was asked to sing a song at the Uşak festival and refused, not that he performed there.
+- **İbrahim Tatlıses** — performed_work_by — Beytocan: The sentence says he altered Beytocan's song into another one without permission, which is an adaptation.
+- **Şivan Perwer** — born — Turkey: The sentence gives the more specific Viranşehir, Şanlıurfa, but the fact says only Turkey.

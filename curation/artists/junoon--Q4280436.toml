@@ -1,0 +1,50 @@
+# Junoon
+artist = "wd:Q4280436"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15982936"   # Mekaal Hasan Band
+reason = "Claude's stage check: database check: The sentence means the musician Mekaal Hasan himself, but the item is his band."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3773650"   # Noori
+reason = "Claude's stage check: database check: The sentence means the singer Ali Noor, but the item is his band Noori."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q353007"   # Alec John Such
+reason = "Claude's stage check: database check: The sentence means the band's producer John Alec, not Alec John Such of Bon Jovi."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2256"   # Birmingham
+reason = "Claude's stage check: database check: The sentence means Birmingham, Alabama, but the item is Birmingham in England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1049632"   # Prospect Park
+reason = "Claude's stage check: database check: The sentence names the Prospect Park Bandshell, but the item is the whole park."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6590106"   # Strings
+reason = "Claude's stage check: database check: The sentence names Faisal Kapadia as guest, but the match is his band Strings."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q353007"   # Alec John Such
+reason = "Claude's stage check: database check: The producer John Alec is not Alec John Such, the Bon Jovi bassist."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3773650"   # Noori
+reason = "Claude's stage check: database check: The sentence means the singer Ali Noor, but the match is his band Noori."
+review = true

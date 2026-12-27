@@ -1,0 +1,14 @@
+# Mei Lanfang
+artist = "wd:Q526989"
+
+[[reject]]
+role = "lived"
+place = "wd:Q11076611"   # Huguosi Street
+reason = "Claude's stage check: database check: The sentence gives the exact address, 1 Huguosi Street, but the fact gives only the street."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15904423"   # Yan Huizhu
+reason = "Claude's stage check: database check: The sentence only lists Yan Huizhu among his students; it does not say they performed together."
+review = true

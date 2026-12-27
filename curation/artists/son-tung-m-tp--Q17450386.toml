@@ -1,0 +1,26 @@
+# Sơn Tùng M-TP
+artist = "wd:Q17450386"
+
+[[reject]]
+role = "performed"
+place = "wd:Q141267044"   # Q141267044
+reason = "Claude's stage check: database check: The sentence means Thái Bình at large, but the item is a single ward in Hưng Yên province."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q141267044"   # Q141267044
+reason = "Claude's stage check: database check: The item is a ward in Hưng Yên, while the sentence means the wider Thái Bình, their home city or province."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6147802"   # Tóc Tiên
+reason = "Claude's stage check: database check: The sentence names Tiên Tiên, a different singer from Tóc Tiên."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q109016462"   # Rhymastic
+reason = "Claude's stage check: database check: Rhymastic was a guest act in the first half, separate from Tùng's solo set, so playing together is not stated."
+review = true

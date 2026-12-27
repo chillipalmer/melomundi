@@ -1,0 +1,32 @@
+# Tae Jin-ah
+artist = "wd:Q490719"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q43181375"   # Lee Gun-woo
+reason = "Claude's stage check: database check: The sentence means the lyricist Lee Gun-woo, but the item is a singer and actor of the same name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q43181375"   # Lee Gun-woo
+reason = "Claude's stage check: database check: The co-lyricist Lee Geon-woo (Q105706106) is meant, not the singer and actor matched."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q12602129"   # Q12602129
+reason = "Claude's stage check: database check: Tae Jin-ah signed him as head of his agency; no teaching or training is stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q28567"   # Maya civilization
+reason = "Claude's stage check: database check: The sentence means the Korean singer Maya, not the Maya civilization."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28567"   # Maya civilization
+reason = "Claude's stage check: database check: The featured artist is the Korean singer Maya, not the Maya civilization."
+review = true

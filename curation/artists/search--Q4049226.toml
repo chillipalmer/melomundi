@@ -1,0 +1,14 @@
+# Search
+artist = "wd:Q4049226"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1384"   # New York
+reason = "Claude's stage check: database check: The sentence says New York City, but the item is the state of New York."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q681144"   # Zepp
+reason = "Claude's stage check: database check: The concert was at Zepp Kuala Lumpur, but the item is the whole Zepp chain, placed in Sapporo."
+review = true

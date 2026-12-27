@@ -1,0 +1,14 @@
+# Anita Mui
+artist = "wd:Q232621"
+
+[[reject]]
+role = "born"
+place = "wd:Q1207691"   # Mong Kok
+reason = "Claude's stage check: database check: The sentences name Fa Yuen Street in Mong Kok, but the fact gives only the neighbourhood."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10285"   # Colosseum
+reason = "Claude's stage check: database check: The sentence means the Hong Kong Coliseum, not the Colosseum in Rome."
+review = true

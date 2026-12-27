@@ -48,3 +48,9 @@ type = "performed_work_by"
 artist = "wd:Q1396177"   # Michelle Gayle
 reason = "Claude's stage check: database check: This is a remix of a Michelle Gayle single; the sentence does not say she wrote it or that he performed a work of hers."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q21"   # England
+reason = "Claude's stage check: database check: The sentence gives Watford, England as the birthplace, and the fact says only England."
+review = true

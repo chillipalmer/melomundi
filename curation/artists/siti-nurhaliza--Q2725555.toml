@@ -1,0 +1,44 @@
+# Siti Nurhaliza
+artist = "wd:Q2725555"
+
+[[reject]]
+role = "studied"
+place = "wd:Q2437966"   # Temerloh
+reason = "Claude's stage check: database check: The sentence names Kampung Awah in Temerloh, so Temerloh alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q4476713"   # Temerloh District
+reason = "Claude's stage check: database check: The sentence names Kampung Awah in Temerloh as the birthplace, so the district alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20451450"   # Damian Mikhail
+reason = "Claude's stage check: database check: He is named only as a composer for her album, which is performed_work_by."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q67525952"   # Yasin
+reason = "Claude's stage check: database check: The item is a Swedish rapper, not the Malaysian producer Yasin."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2437966"   # Temerloh
+reason = "Claude's stage check: database check: The sentence names Kampung Awah in Temerloh, more specific than Temerloh."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5095994"   # Chichester Festival Theatre
+reason = "Claude's stage check: database check: The Festival Theatre meant is in Adelaide, Australia, not in Chichester, England."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1976867"   # Too Phat
+reason = "Claude's stage check: database check: The sentence names the rapper Joe Flizzow, but the item is his duo Too Phat."
+review = true

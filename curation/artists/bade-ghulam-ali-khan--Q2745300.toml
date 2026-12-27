@@ -6,3 +6,21 @@ role = "lived"
 place = "wd:Q11739"   # Lahore
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388538805", quote = "He lived at various times in Lahore, Bombay, Calcutta, and finally to Hyderabad." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q7299442"   # Raza Ali Khan
+reason = "Claude's stage check: database check: The sentence says only that he carries on the gharana, and states no family tie."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4724701"   # Ali Baksh Jarnail
+reason = "Claude's stage check: database check: The sentence means his father Ali Baksh Khan of Kasur, not Ali Baksh Jarnail, the Patiala gharana founder."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4724701"   # Ali Baksh Jarnail
+reason = "Claude's stage check: database check: The sentence means his father Ali Baksh Khan, but the item is the Patiala gharana founder Ali Baksh Jarnail."
+review = true

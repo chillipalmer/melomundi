@@ -1,0 +1,14 @@
+# Joo Hyun-mi
+artist = "wd:Q490192"
+
+[[reject]]
+role = "lived"
+place = "wd:Q492606"   # Cheonggyesan Station
+reason = "Claude's stage check: database check: The sentence means a country house near Cheonggyesan mountain, not the metro station."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q43181375"   # Lee Gun-woo
+reason = "Claude's stage check: database check: The item is a singer and actor named Lee Gun-woo, not the lyricist credited on the song."
+review = true

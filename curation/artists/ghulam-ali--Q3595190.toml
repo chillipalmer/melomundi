@@ -5,3 +5,15 @@ artist = "wd:Q3595190"
 type = "student_of"
 artist = "wd:Q2745300"   # Bade Ghulam Ali Khan
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388062489", quote = "He is a disciple of Bade Ghulam Ali Khan." }]
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3695020"   # Amanat Ali Khan
+reason = "Claude's stage check: database check: The teacher is Bade Ghulam Ali Khan's brother, not the Patiala singer Amanat Ali Khan matched."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q643883"   # Sialkot
+reason = "Claude's stage check: database check: The sentence says Sialkot district, while the item is the city of Sialkot."
+review = true

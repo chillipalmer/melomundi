@@ -1,0 +1,14 @@
+# Kiyoshi Hikawa
+artist = "wd:Q1141827"
+
+[[reject]]
+role = "lived"
+place = "wd:Q430349"   # Nishi-Shinjuku
+reason = "Claude's stage check: database check: The sentence says he did part-time jobs in Nishi-Shinjuku, not that he lived there."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q26600"   # Fukuoka
+reason = "Claude's stage check: database check: The sentence says Minami-ku, Fukuoka, and the fact gives only the city of Fukuoka."
+review = true

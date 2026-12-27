@@ -1,0 +1,20 @@
+# Aziz Mian
+artist = "wd:Q562440"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1353"   # Delhi
+reason = "Claude's stage check: database check: The sentence says an event made his name in Delhi, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4665754"   # Abdul Wahid Khan
+reason = "Claude's stage check: database check: The matched item is most likely the Kirana gharana singer who died in 1949, a namesake too early to be Aziz Mian's harmonium teacher."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q580533"   # Gwadar
+reason = "Claude's stage check: database check: The sentence only says he travelled from Gwadar to Gilgit, not that he performed in Gwadar."
+review = true

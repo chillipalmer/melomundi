@@ -1,0 +1,8 @@
+# BLACKPINK
+artist = "wd:Q25056945"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q123480242"   # Katseye
+reason = "Claude's stage check: database check: The sentence names Yoonchae, a member of Katseye, not the group."
+review = true

@@ -1,0 +1,68 @@
+# Wings
+artist = "wd:Q12524597"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q363708"   # Eddie Fisher
+reason = "Claude's stage check: database check: The item is the American singer Eddie Fisher, not the bassist Eddie of the Malaysian band."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20178"   # Joe Pesci
+reason = "Claude's stage check: database check: The Joe meant is a member of the Malaysian band Wings, not the American actor Joe Pesci."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5420371"   # Exists
+reason = "Claude's stage check: database check: The sentence means the singer Ujang of Exist, one person, but the match is the whole band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12682158"   # Zahid Baharuddin
+reason = "Claude's stage check: database check: The sentence means the drummer Zahid Ahmad, but the item is the singer and actor Zahid Baharuddin."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12688320"   # J. Sham
+reason = "Claude's stage check: database check: The sentence means a guest lead guitarist called Sham, but the item is the singer J. Sham."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20456573"   # Joe Flizzow
+reason = "Claude's stage check: database check: The Joe meant is the rock guitarist of Wings, formerly of Scandals, not the rapper Joe Flizzow."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12695781"   # Lefthanded
+reason = "Claude's stage check: database check: The sentence means the musician Man Kidal, not his band Lefthanded."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q111190713"   # Zul Norizan
+reason = "Claude's stage check: database check: The sentences name only a bassist 'Zul' of 1985; nothing identifies him as the composer and producer Zul Norizan."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q104266"   # Mel Brooks
+reason = "Claude's stage check: database check: The item is the American comedian Mel Brooks, not the Malaysian singer Mel of Wings."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12690929"   # Small Kid
+reason = "Claude's stage check: database check: The sentence means Kid of the band Search, who has his own item, not Small Kid."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20464410"   # Blues Gang
+reason = "Claude's stage check: database check: The sentence means the singer Ito, but the match is his band Blues Gang."
+review = true

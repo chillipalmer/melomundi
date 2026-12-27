@@ -1,0 +1,32 @@
+# Junko Yagami
+artist = "wd:Q6313983"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1136776"   # Cotton Club
+reason = "Claude's stage check: database check: The item is the Cotton Club in New York, but the listing is of shows in Japan, so the Tokyo club is meant."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1203321"   # Tsumagoi
+reason = "Claude's stage check: database check: The contest final was at the Tsumagoi resort in Kakegawa, Shizuoka, not Tsumagoi village in Gunma."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q323414"   # Simi Valley
+reason = "Claude's stage check: database check: The sentence gives the more specific Wood Ranch in Simi Valley, but the fact says only Simi Valley."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3543627"   # Yoshiko Miyazaki
+reason = "Claude's stage check: database check: Yoshiko Miyazaki is an actress, not mainly a musician."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4798155"   # Arthur C. Brooks
+reason = "Claude's stage check: database check: The producer is Brooks Arthur, but the item is Arthur C. Brooks, a policy analyst."
+review = true

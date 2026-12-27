@@ -1,0 +1,14 @@
+# Stray Kids
+artist = "wd:Q46134670"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q470841"   # Han Han
+reason = "Claude's stage check: database check: The item is the Chinese writer and racing driver Han Han, not Han of Stray Kids."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q63997686"   # Han Ji-sung
+reason = "Claude's stage check: database check: Stray Kids' Han is Q60994278; the item matched is a different person described as a singer and actress."
+review = true

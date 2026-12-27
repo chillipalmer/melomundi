@@ -1,0 +1,14 @@
+# Sheila on 7
+artist = "wd:Q5162428"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q280805"   # KLa Project
+reason = "Claude's stage check: database check: The sentence means the drummer Harry Goro, not his former band KLa Project."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3630"   # Jakarta
+reason = "Claude's stage check: database check: The sentence only says where Soundrenaline 2002 was held, not that the band played there."
+review = true

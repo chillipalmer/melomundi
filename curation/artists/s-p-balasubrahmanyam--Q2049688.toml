@@ -1,0 +1,20 @@
+# S. P. Balasubrahmanyam
+artist = "wd:Q2049688"
+
+[[reject]]
+role = "studied"
+place = "wd:Q17083617"   # Sri Venkateswara College
+reason = "Claude's stage check: database check: The college in the sentence is in Tirupati, but the item is a Delhi University college."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3536748"   # K. V. Mahadevan
+reason = "Claude's stage check: database check: The sentence says who composed the soundtrack but not that Balasubrahmanyam sang on it."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q15383"   # Sri Potti Sri Ramulu Nellore district
+reason = "Claude's stage check: database check: The sentences name the village Konetammapeta within the district, so the district is less specific than stated."
+review = true

@@ -1,0 +1,26 @@
+# Toshiki Kadomatsu
+artist = "wd:Q7827686"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1017066"   # Chiaki
+reason = "Claude's stage check: database check: The duet partner is Chiaki of the Okinawan group Shakari, not the TV personality and comedian Chiaki."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q681144"   # Zepp
+reason = "Claude's stage check: database check: The concert was at Zepp Tokyo, but the match is the hall chain, placed in Sapporo."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q127877"   # Nagano Prefecture
+reason = "Claude's stage check: database check: The Nagano of the Olympics closing ceremony is the city, but the item is the whole prefecture."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1017066"   # Chiaki
+reason = "Claude's stage check: database check: The item is a TV personality named Chiaki, not Chiaki of the Okinawan group Shakari."
+review = true

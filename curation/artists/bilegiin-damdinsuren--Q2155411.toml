@@ -1,0 +1,14 @@
+# Bilegiin Damdinsüren
+artist = "wd:Q2155411"
+
+[[reject]]
+role = "active"
+place = "wd:Q12109885"   # Kyrgyz Opera and Ballet Theatre
+reason = "Claude's stage check: database check: The sentence means the State Opera and Ballet Theatre of Mongolia, not the one in Bishkek."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q7603582"   # State Theatre
+reason = "Claude's stage check: database check: The item is the State Theatre in Sydney, not the State Central Theatre in Mongolia."
+review = true

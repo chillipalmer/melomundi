@@ -1,0 +1,20 @@
+# Ros Sereysothea
+artist = "wd:Q2982405"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q50971018"   # Kak Channthy
+reason = "Claude's stage check: database check: The sentence names the band Cambodian Space Project, but the item is its singer Kak Channthy."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2082003"   # National Radio Orchestra of Romania
+reason = "Claude's stage check: database check: The Cambodian National Radio orchestra is meant, not the Romanian one."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q41179"   # Mekong River
+reason = "Claude's stage check: database check: Mekong here is a venue she sang at, not the Mekong River."
+review = true

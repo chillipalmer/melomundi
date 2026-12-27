@@ -1,0 +1,8 @@
+# Noah
+artist = "wd:Q1379338"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q44190"   # Radiohead
+reason = "Claude's stage check: database check: The sentence only says Ariel mentions Radiohead, not that they influenced the band."
+review = true

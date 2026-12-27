@@ -1,0 +1,44 @@
+# Cui Jian
+artist = "wd:Q540516"
+
+[[reject]]
+role = "born"
+place = "wd:Q956"   # Beijing
+reason = "Claude's stage check: database check: The sentence names Xingfu Village in Chaoyang District, more specific than Beijing."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q16651212"   # Ziyue
+reason = "Claude's stage check: database check: The sentence names the person Qiu Ye, but the match is the band Ziyue."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1361805"   # Second Hand Rose
+reason = "Claude's stage check: database check: The sentence names the singer Liang Long, but the item is the band Second Hand Rose."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q104012678"   # Ado
+reason = "Claude's stage check: database check: ADO is Cui Jian's Beijing backing band, not the Japanese singer Ado."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5256961"   # Dengshi Kou station
+reason = "Claude's stage check: database check: The family lived in the Dengshikou neighbourhood, but the item is a subway station."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3044487"   # Seattle Center
+reason = "Claude's stage check: database check: The sentence means the stadium at Seattle Center, but the fact gives only the whole complex."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q104012678"   # Ado
+reason = "Claude's stage check: database check: The sentence means the Beijing rock band ADO, but the item is the Japanese singer Ado."
+review = true

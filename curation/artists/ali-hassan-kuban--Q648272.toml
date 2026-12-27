@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q597617"   # Cairo Opera House
 reason = "Claude's stage check: database check: The 1949 show was at the old Khedivial Opera House, but the item is the modern Cairo Opera House on another site."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q79"   # Egypt
+reason = "Claude's stage check: database check: The sentence says Qawra, Egypt, but the fact gives only Egypt."
+review = true

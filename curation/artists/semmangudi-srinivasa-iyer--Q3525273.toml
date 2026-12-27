@@ -1,0 +1,38 @@
+# Semmangudi Srinivasa Iyer
+artist = "wd:Q3525273"
+
+[[reject]]
+role = "born"
+place = "wd:Q1772596"   # Madras Presidency
+reason = "Claude's stage check: database check: The sentence names Tirukkodikaval in Tanjore District, so Madras Presidency is far less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q133871380"   # Palai C.K. Ramachandran
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not say they were his pupils."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6323948"   # K. S. Narayanaswamy
+reason = "Claude's stage check: database check: The teacher is an older Narayanaswamy Iyer, not the younger veena player K. S. Narayanaswamy."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16134032"   # Parassala B. Ponnammal
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not say they were his pupils."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q2051849"   # K. J. Yesudas
+reason = "Claude's stage check: database check: The sentence is a bare fragment of a list of names and does not state that he taught Yesudas."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q7906186"   # V. R. Krishnan Ezhuthachan
+reason = "Claude's stage check: database check: The item is an author and journalist, not the Carnatic musician V. R. Krishnan."
+review = true

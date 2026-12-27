@@ -1,0 +1,14 @@
+# Yumi Matsutoya
+artist = "wd:Q267471"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1121111"   # Tin Pan Alley
+reason = "Claude's stage check: database check: This is the Japanese band Tin Pan Alley, not the New York music publishing district."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10864039"   # Original Love
+reason = "Claude's stage check: database check: The sentence names the singer Takao Tajima, but the item is the band Original Love."
+review = true

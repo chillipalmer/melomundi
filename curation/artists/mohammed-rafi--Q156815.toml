@@ -1,0 +1,14 @@
+# Mohammed Rafi
+artist = "wd:Q156815"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q103774"   # Ravi Shankar
+reason = "Claude's stage check: database check: The sentences mean the film composer Ravi, not the sitarist Ravi Shankar."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q335015"   # Jayadeva
+reason = "Claude's stage check: database check: The sentence means the film composer Jaidev, but the item is the 12th-century Sanskrit poet."
+review = true

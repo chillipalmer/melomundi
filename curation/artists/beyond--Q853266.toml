@@ -1,0 +1,20 @@
+# Beyond
+artist = "wd:Q853266"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7676297"   # Taipei Municipal Baseball Stadium
+reason = "Claude's stage check: database check: The sentence means the Taipei municipal gymnasium, but the item is the baseball stadium."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5232285"   # David Chan
+reason = "Claude's stage check: database check: Beyond's guitarist David Chan (陳時安) is not the American musician matched."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1434887"   # Small Island Developing States
+reason = "Claude's stage check: database check: Small Island is a Hong Kong band, but the item is a group of developing countries."
+review = true

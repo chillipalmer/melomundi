@@ -1,0 +1,14 @@
+# İbrahim Tatlıses
+artist = "wd:Q343394"
+
+[[reject]]
+role = "performed"
+place = "wd:Q189134"   # Uşak
+reason = "Claude's stage check: database check: The sentences only say he was asked to sing a song at the Uşak festival and refused, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5575199"   # Beytocan
+reason = "Claude's stage check: database check: The sentence says he altered Beytocan's song into another one without permission, which is an adaptation."
+review = true

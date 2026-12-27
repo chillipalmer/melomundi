@@ -6,3 +6,15 @@ role = "born"
 place = "wd:Q6441953"   # Kugayama
 sources = [{ url = "https://ja.wikipedia.org/w/index.php?oldid=111855695", quote = "1953年、東京都杉並区久我山に生まれる。" }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4209079"   # Yūko Asano
+reason = "Claude's stage check: database check: The lyricist is 浅野裕子, but the item is the actress Yūko Asano (浅野ゆう子)."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1006517"   # Off Course
+reason = "Claude's stage check: database check: The sentence is only the title of an Off Course album and does not say she performed with them."
+review = true

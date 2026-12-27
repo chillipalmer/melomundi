@@ -1,0 +1,14 @@
+# Sarantuya
+artist = "wd:Q847306"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2522104"   # Palace of Culture
+reason = "Claude's stage check: database check: The Mongolian cultural palace is matched to the Palace of Culture in Iași, Romania."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5283377"   # District School No. 9
+reason = "Claude's stage check: database check: The sentence means a Soviet school in Mongolia, not a historic schoolhouse in New York State."
+review = true

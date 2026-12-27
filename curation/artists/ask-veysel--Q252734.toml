@@ -1,0 +1,44 @@
+# Aşık Veysel
+artist = "wd:Q252734"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2366085"   # Ali-Agha Shikhlinski
+reason = "Claude's stage check: database check: The item is an Azerbaijani general, not the saz teacher Ali Ağa."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q16063322"   # Ali İzzet Özkan
+reason = "Claude's stage check: database check: The Ali who taught the young Veysel is a different man from Ali Izzet Ozkan, a younger contemporary."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q3696167"   # Arifiye district
+reason = "Claude's stage check: database check: He taught at the Arifiye Village Institute, but the match is only the surrounding district."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6578592"   # Savaştepe
+reason = "Claude's stage check: database check: The item is a village in Biga, Çanakkale, not the Savaştepe in Balıkesir that had the village institute."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q210292"   # Yozgat
+reason = "Claude's stage check: database check: The sentence says only that he attended minstrel meetings in Yozgat, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q134291"   # Mersin
+reason = "Claude's stage check: database check: The sentence says he attended a minstrel meeting in Mersin, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q48338"   # Kayseri
+reason = "Claude's stage check: database check: The sentence says he attended a minstrel meeting in Kayseri, not that he performed there."
+review = true

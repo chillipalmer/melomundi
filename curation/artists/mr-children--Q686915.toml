@@ -1,0 +1,38 @@
+# Mr. Children
+artist = "wd:Q686915"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11113136"   # 桑田佳祐&Mr.Children
+reason = "Claude's stage check: database check: The name read is Keisuke Kuwata, but the item is the joint unit \"Keisuke Kuwata & Mr. Children\"."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q11577845"   # Kai Band
+reason = "Claude's stage check: database check: The sentence only lists Japanese acts and does not state any influence on Mr. Children."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3119375"   # La MaMa Experimental Theatre Club
+reason = "Claude's stage check: database check: The sentence means a music club where the Japanese band auditioned, not the La MaMa theatre in New York."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q22502"   # Taiwan Island
+reason = "Claude's stage check: database check: The sentence places the concerts at Taipei Arena, so Taiwan alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6918007"   # Motoharu Sano
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not state any influence."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q854590"   # Yellow Magic Orchestra
+reason = "Claude's stage check: database check: The sentence is a bare list of Japanese acts and does not state any influence."
+review = true

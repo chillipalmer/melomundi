@@ -24,3 +24,9 @@ type = "collaborated"
 artist = "wd:Q63313993"   # D-Block Europe
 reason = "Claude's stage check: database check: The sentence names the rapper Young Adz (Q130045759), but the item is his group D-Block Europe."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q21"   # England
+reason = "Claude's stage check: database check: The sentence gives the birthplace as London, so England alone is less specific."
+review = true

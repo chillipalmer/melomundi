@@ -1,0 +1,14 @@
+# Mariya Takeuchi
+artist = "wd:Q1143704"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q223495"   # The Carpenters
+reason = "Claude's stage check: database check: The sentence only says the Carpenters recorded the song, not that Takeuchi wrote it; Karen Carpenter's last recording was a Nichols/Pitchford song."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q825166"   # Izumo
+reason = "Claude's stage check: database check: The sentence names Kizukiminami in Taisha-machi, more specific than the city of Izumo."
+review = true

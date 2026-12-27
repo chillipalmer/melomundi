@@ -1,0 +1,20 @@
+# Hồ Ngọc Hà
+artist = "wd:Q2246954"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q96657898"   # R.Tee
+reason = "Claude's stage check: database check: The sentence means the rapper who wrote and performed the rap in a Vietnamese song, not the South Korean producer R.Tee."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q96657898"   # R.Tee
+reason = "Claude's stage check: database check: The R.Tee who wrote and performed the Vietnamese rap is a Vietnamese rapper, not the South Korean producer matched."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q135140990"   # Quảng Bình
+reason = "Claude's stage check: database check: The sentence means Quảng Bình province, but the item is a commune in Thanh Hóa."
+review = true

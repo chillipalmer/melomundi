@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q324195"   # Lolodorf
 reason = "Claude's stage check: database check: The sentence gives the more specific Bibia, in Lolodorf."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1009"   # Cameroon
+reason = "Claude's stage check: database check: The sentence gives Bibia, Lolodorf as the birthplace, so Cameroon alone is less specific."
+review = true

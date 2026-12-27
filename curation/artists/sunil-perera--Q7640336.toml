@@ -1,0 +1,14 @@
+# Sunil Perera
+artist = "wd:Q7640336"
+
+[[reject]]
+role = "studied"
+place = "wd:Q2487322"   # St Peter's College
+reason = "Claude's stage check: database check: The sentence means St Peter's College in Colombo, but the item is the Oxford college."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4649104"   # A2 highway
+reason = "Claude's stage check: database check: The house was on Galle Road in Ratmalana, but the item is the whole A2 highway, placed outside Ratmalana."
+review = true

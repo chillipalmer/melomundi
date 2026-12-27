@@ -1,0 +1,44 @@
+# B'z
+artist = "wd:Q150186"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2790246"   # Masahiro Kuwana
+reason = "Claude's stage check: database check: He is the singer of the song they covered, and the sentence credits its words to Takashi Matsumoto."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2607897"   # Fukuoka Convention Center
+reason = "Claude's stage check: database check: The venue is Marine Messe Fukuoka, which has its own item (Q17210275), not the whole convention complex."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7048038"   # Peacock Theater
+reason = "Claude's stage check: database check: Club Nokia was a separate, smaller venue at L.A. Live, not the Nokia Theatre that became the Peacock Theater."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q870946"   # Bentenjima Station
+reason = "Claude's stage check: database check: The shows were at Bentenjima, but the item is the railway station."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q686915"   # Mr. Children
+reason = "Claude's stage check: database check: The bands only shared the bill at the B'z-hosted event, which does not count as playing together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7103971"   # Orpheum Theatre
+reason = "Claude's stage check: database check: The Orpheum in the sentence is in Vancouver, but the item is the one in San Francisco."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q265071"   # Roppongi
+reason = "Claude's stage check: database check: The sentence says only that they jammed two Beatles songs in a studio in Roppongi, not that they recorded there."
+review = true

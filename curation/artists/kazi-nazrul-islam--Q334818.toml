@@ -7,3 +7,21 @@ place = "wd:Q1348"   # Kolkata
 date = "1920"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389883156", quote = "Nazrul Islam left the British Indian army in 1920, when the 49th Bengal Regiment was disbanded, and settled in Calcutta." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56690367"   # Basudeb Das Baul
+reason = "Claude's stage check: database check: The item is a modern Baul singer, not the kabiyal Basudeb whose troupe the young Nazrul joined."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2750027"   # Fort William
+reason = "Claude's stage check: database check: The sentence only says he went to Fort William before going on to training, not that he held a post there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5146558"   # College Street
+reason = "Claude's stage check: database check: The sentence gives number 32 College Street, but the fact is only the street."
+review = true

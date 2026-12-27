@@ -1,0 +1,14 @@
+# Nusrat Fateh Ali Khan
+artist = "wd:Q299073"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q113669892"   # Elias Hossain
+reason = "Claude's stage check: database check: The sentence means a member of his qawwali party; the item is a Bangladeshi footballer."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q319193"   # Johnny Haynes
+reason = "Claude's stage check: database check: The item is the English footballer Johnny Haynes, not the record producer."
+review = true

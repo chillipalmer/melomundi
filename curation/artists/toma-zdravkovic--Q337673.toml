@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q97192383"   # Q97192383
 reason = "Claude's stage check: database check: The hotel is in Zrenjanin, but the item lies near Pančevo, about 60 km away."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q191077"   # Kingdom of Yugoslavia
+reason = "Claude's stage check: database check: The infobox names Aleksinac as the birthplace, so the Kingdom of Yugoslavia alone is less specific than stated."
+review = true

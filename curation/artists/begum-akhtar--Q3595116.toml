@@ -1,0 +1,20 @@
+# Begum Akhtar
+artist = "wd:Q3595116"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q762696"   # Imdad Khan
+reason = "Claude's stage check: database check: The item is the sitar player who died in 1920, not the sarangi player from Patna in the sentence."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q720796"   # Thakurganj
+reason = "Claude's stage check: database check: The sentence means the Thakurganj area of Lucknow, not the town in Bihar."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3351806"   # Anil Biswas
+reason = "Claude's stage check: database check: The sentence says only that she was asked to act in a film Biswas scored, not that she sang his music."
+review = true

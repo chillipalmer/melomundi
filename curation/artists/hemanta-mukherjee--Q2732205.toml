@@ -1,0 +1,20 @@
+# Hemanta Mukherjee
+artist = "wd:Q2732205"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4740027"   # Amar Nath
+reason = "Claude's stage check: database check: The item is the Indian classical vocalist Amar Nath, a namesake, not the film composer who scored Irada in 1944."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q50892513"   # Mitra Institution (Main)
+reason = "Claude's stage check: database check: The sentences mean the Bhowanipore branch, but the item is the main school in north Kolkata."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1348"   # Kolkata
+reason = "Claude's stage check: database check: The sentences say South Calcutta, and the fact gives only Kolkata."
+review = true

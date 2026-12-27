@@ -1,0 +1,14 @@
+# Aki Yashiro
+artist = "wd:Q843742"
+
+[[reject]]
+role = "performed"
+place = "wd:Q885822"   # Blue Note Jazz Club
+reason = "Claude's stage check: database check: The sentences say Blue Note Tokyo, but the item is the Blue Note in New York."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q436867"   # Helen Merrill
+reason = "Claude's stage check: database check: The sentence says Yashiro looked up to Merrill and invited her as a guest, not that her music influenced Yashiro's."
+review = true

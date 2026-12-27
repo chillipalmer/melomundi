@@ -6,3 +6,39 @@ role = "born"
 place = "wd:Q193558"   # Pademangan
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1372542589", quote = "She was born in Pademangan Timur, Pademangan, North Jakarta." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5747407"   # Candra Darusman
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and states no work together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12488127"   # Judika
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and states no collaboration."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q193558"   # Pademangan
+reason = "Claude's stage check: database check: The infobox names Pademangan Timur, and the fact gives only the wider district of Pademangan."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10859808"   # Cakra Khan
+reason = "Claude's stage check: database check: The sentence is only a fragment listing names and states no work with her."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q983087"   # Ariel
+reason = "Claude's stage check: database check: The sentence is only a fragment of a list of names and does not state any collaboration."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12507726"   # Raisa
+reason = "Claude's stage check: database check: The sentence is only a fragment listing names and states no collaboration with S."
+review = true

@@ -1,0 +1,14 @@
+# Arashi
+artist = "wd:Q626440"
+
+[[reject]]
+role = "performed"
+place = "wd:Q14862239"   # Japan National Stadium
+reason = "Claude's stage check: database check: The 2012 and 2013 concerts were in the old National Stadium (Q330033), but the item is its replacement."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18097"   # Korea
+reason = "Claude's stage check: database check: The concerts were in South Korea, but the item is the historical region of Korea, placed near the border."
+review = true

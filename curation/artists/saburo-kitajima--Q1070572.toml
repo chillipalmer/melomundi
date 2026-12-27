@@ -5,3 +5,15 @@ artist = "wd:Q1070572"
 type = "student_of"
 artist = "wd:Q11614112"   # Tōru Funamura
 sources = [{ url = "https://ja.wikipedia.org/w/index.php?oldid=111954562", quote = "作曲家・船村徹門下出身で、門下生で作る「船村徹同門会」（会長・鳥羽一郎）では名誉相談役を務める。" }]
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q11418150"   # Seiji Wada
+reason = "Claude's stage check: database check: The sentence only says Wada left Kitajima's agency in 2012 and states no teaching."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q113567611"   # Mitsuru Nagai
+reason = "Claude's stage check: database check: The item is a pianist born in 1934, not the singer who was Kitajima's attendant and debuted in 2012."
+review = true

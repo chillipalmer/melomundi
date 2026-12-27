@@ -1,0 +1,44 @@
+# Hwang Byungki
+artist = "wd:Q625786"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q11522545"   # Lee Yongshin
+reason = "Claude's stage check: database check: The student meant is a gayageum lecturer at Sookmyung, not the Go player Lee Yongshin."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16082531"   # Park Hyun-sook
+reason = "Claude's stage check: database check: The item is an actress, not the Seowon University professor he taught."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12588313"   # Kim Yun-duck
+reason = "Claude's stage check: database check: The matched item is a South Korean politician, not the gayageum master Kim Yun-deok."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16176903"   # Lee Mi-kyung
+reason = "Claude's stage check: database check: The item is a South Korean actress, not the music lecturer the sentence names."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q15285465"   # Yoon So-hee
+reason = "Claude's stage check: database check: The item is a South Korean actress, not the Dongguk University professor he taught."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q165659"   # Yang Hee-Seung
+reason = "Claude's stage check: database check: The item is a basketball player, not the traditional musician Yang Seung-hee the sentence names."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q12597193"   # Park Ji-young
+reason = "Claude's stage check: database check: The item is an actress born in 1968, not the gayageum lecturer Park Ji-young."
+review = true

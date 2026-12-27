@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q5456385"   # Prabhadevi
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387706225", quote = "Amonkar lived in the neighbourhood of Prabhadevi, in Mumbai." }]
 note = "Confirmed in link review"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1156"   # Mumbai
+reason = "Claude's stage check: database check: The sentence names the neighbourhood of Prabhadevi, but the fact gives only Mumbai."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q66141584"   # Anwer Hossain Khan
+reason = "Claude's stage check: database check: The matched person is a Bangladeshi politician, not the Agra gharana singer."
+review = true

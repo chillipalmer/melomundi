@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q12241125"   # Muḥammad Yūsuf Mūsá
 reason = "Claude's stage check: database check: The item is an Egyptian philosopher, but the sentence means a Sudanese poet of the same name."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q541455"   # Anglo-Egyptian Sudan
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Al-Dibeiba, but the fact says only Anglo-Egyptian Sudan."
+review = true

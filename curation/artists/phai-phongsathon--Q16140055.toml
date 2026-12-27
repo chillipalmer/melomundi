@@ -1,0 +1,26 @@
+# Phai Phongsathon
+artist = "wd:Q16140055"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6420028"   # Klear
+reason = "Claude's stage check: database check: The item is an American rock band, not the Thai band KLEAR."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6420028"   # Klear
+reason = "Claude's stage check: database check: The item is an American rock band, while the sentence means the Thai band Klear."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6633383"   # Rangsit Station
+reason = "Claude's stage check: database check: The concert was in Rangsit, the town; the item is a railway station."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3648131"   # Ayutthaya Railway Station
+reason = "Claude's stage check: database check: The sentence means Ayutthaya the city or province as a tour stop, not its railway station."
+review = true

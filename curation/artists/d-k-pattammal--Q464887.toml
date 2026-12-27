@@ -1,0 +1,14 @@
+# D. K. Pattammal
+artist = "wd:Q464887"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7285677"   # Rajalakshmi
+reason = "Claude's stage check: database check: The item is an Indian writer (1930-1965), not the musician daughter of Veena Dhanammal."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6365453"   # Kanthimathi
+reason = "Claude's stage check: database check: The sentence names her mother without saying she taught her, and the item is a film actress."
+review = true

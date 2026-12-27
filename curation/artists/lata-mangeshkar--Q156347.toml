@@ -1,0 +1,14 @@
+# Lata Mangeshkar
+artist = "wd:Q156347"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5949450"   # Husnlal Bhagatram
+reason = "Claude's stage check: database check: The name read is Amarnath, a separate composer in the list, but the item is the duo Husnlal Bhagatram."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q236543"   # Anne Murray
+reason = "Claude's stage check: database check: Anne Murray sang You Needed Me but it was written by someone else, Randy Goodrum."
+review = true

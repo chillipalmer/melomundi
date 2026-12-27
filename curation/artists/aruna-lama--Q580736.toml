@@ -1,0 +1,20 @@
+# Aruna Lama
+artist = "wd:Q580736"
+
+[[reject]]
+role = "active"
+place = "wd:Q26258564"   # St. Alphonsus Rodriguez School
+reason = "Claude's stage check: database check: The school in the Darjeeling area is matched to a school in Brazil."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q15899019"   # St. Teresa's Church
+reason = "Claude's stage check: database check: The sentence means a school in Darjeeling, but the item is a church in Hong Kong."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q60181073"   # Ghum railway station
+reason = "Claude's stage check: database check: She was born at the family home in Ghum, Darjeeling, but the item is the railway station."
+review = true

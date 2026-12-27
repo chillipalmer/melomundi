@@ -1,0 +1,14 @@
+# Munir Bashir
+artist = "wd:Q1398923"
+
+[[reject]]
+role = "studied"
+place = "wd:Q16123483"   # University of Baghdad College of Fine Arts
+reason = "Claude's stage check: database check: The sentence means the Institute of Fine Arts, a different institution from the university's College of Fine Arts."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q337531"   # Académie des beaux-arts
+reason = "Claude's stage check: database check: The sentence means the academy in Baghdad, but the item is the learned society in Paris."
+review = true

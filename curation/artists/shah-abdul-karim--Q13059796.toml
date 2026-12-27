@@ -1,0 +1,14 @@
+# Shah Abdul Karim
+artist = "wd:Q13059796"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q85967325"   # Awa Khaled Rashid Uddin Ahmad
+reason = "Claude's stage check: database check: The teacher is the Baul singer Rashid Uddin, but the item is an Islamic scholar."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2745408"   # Mūza Rubackytė
+reason = "Claude's stage check: database check: The sentence means a Bangladeshi artist called Muza, but the item is a Lithuanian pianist."
+review = true

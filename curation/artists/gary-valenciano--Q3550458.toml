@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q7419776"   # Santa Mesa
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388690329", quote = "Edgardo Jose Santiago Valenciano was born in the Santa Mesa district of the City of Manila on August 6, 1964." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4520209"   # Michael Jeffrey Shapiro
+reason = "Claude's stage check: database check: The list of pop and jazz players points to the drummer Michael Shapiro, not this classical composer and conductor."
+review = true

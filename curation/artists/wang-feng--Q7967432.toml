@@ -1,0 +1,20 @@
+# Wang Feng
+artist = "wd:Q7967432"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1334566"   # Qujiang District
+reason = "Claude's stage check: database check: The sentence means Qujiang in Xi'an, but the item is a district in Zhejiang."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3072824"   # Firebird Youth Chinese Orchestra
+reason = "Claude's stage check: database check: The Chinese Youth Orchestra is not the Firebird Youth Chinese Orchestra."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q141468835"   # Long Long
+reason = "Claude's stage check: database check: The sentence means the rock guitarist of Baojia Street 43, but the item is an operatic tenor."
+review = true

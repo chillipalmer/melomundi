@@ -1,0 +1,14 @@
+# Hiroshi Itsuki
+artist = "wd:Q1039647"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1203828"   # Mihama
+reason = "Claude's stage check: database check: The sentence means Mihama in Fukui Prefecture, but the item is Mihama in Aichi."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q800921"   # Higashi-Nakano Station
+reason = "Claude's stage check: database check: His apartment was in Higashi-Nakano, the neighbourhood; the item is a railway station."
+review = true

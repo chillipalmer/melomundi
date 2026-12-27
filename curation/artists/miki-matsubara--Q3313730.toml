@@ -1,0 +1,14 @@
+# Miki Matsubara
+artist = "wd:Q3313730"
+
+[[reject]]
+role = "performed"
+place = "wd:Q256347"   # Birdland
+reason = "Claude's stage check: database check: The Birdland in Roppongi, Tokyo is matched to the New York club."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q17177166"   # Hiraokacho
+reason = "Claude's stage check: database check: The sentence means Hiraoka-cho in Sakai, Osaka, but the item is a place in Hyogo."
+review = true

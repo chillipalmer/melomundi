@@ -1,0 +1,14 @@
+# Ilham al-Madfai
+artist = "wd:Q3029094"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7770899"   # The Twisters
+reason = "Claude's stage check: database check: The item is a Canadian group, not the Iraqi band he formed in 1961."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3348058"   # Adhamiyah
+reason = "Claude's stage check: database check: The sentence gives the home more precisely, on Taha Street in Adhamiyah."
+review = true

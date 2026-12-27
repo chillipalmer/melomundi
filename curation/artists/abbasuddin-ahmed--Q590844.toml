@@ -1,0 +1,38 @@
+# Abbasuddin Ahmed
+artist = "wd:Q590844"
+
+[[reject]]
+role = "studied"
+place = "wd:Q3633212"   # Balarampur
+reason = "Claude's stage check: database check: The school is in the Balarampur near Cooch Behar and Tufanganj, but the item is a town in Purulia district."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3349852"   # Ashuganj Bazar
+reason = "Claude's stage check: database check: He sang on the river during the boat trip; Ashuganj was only the railway stop they were heading for."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1022"   # Stuttgart
+reason = "Claude's stage check: database check: He only attended a conference at Stuttgart; no performance is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q505529"   # Trossingen
+reason = "Claude's stage check: database check: He attended a conference in Trossingen; no performance is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1461"   # Manila
+reason = "Claude's stage check: database check: Leading a delegation to a music conference in Manila is not stated to be a performance."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5166807"   # Cooch Behar College
+reason = "Claude's stage check: database check: The item is a later college founded in 1970, not the one Ahmed attended in 1921, now A. B. N. Seal College."
+review = true

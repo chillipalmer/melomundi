@@ -1,0 +1,44 @@
+# Slank
+artist = "wd:Q5114093"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q120202739"   # Abah Lala
+reason = "Claude's stage check: database check: The item is Abah Lala, a different Indonesian musician, not the Lala who left Slank in 1986."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q447101"   # Kiki Dee
+reason = "Claude's stage check: database check: Slank's guitarist Kiki is not the British singer Kiki Dee."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q49249"   # Husein Sastranegara Airport
+reason = "Claude's stage check: database check: The airport is named only as a partner in organising the concert, not as its venue."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q12472261"   # Anto Hoed
+reason = "Claude's stage check: database check: The sentence means Anto, the early Slank member who formed Cross Blood, not the musician Anto Hoed."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q3630"   # Jakarta
+reason = "Claude's stage check: database check: The sentence gives a more specific place, Gang Potlot in Jakarta."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7570922"   # Southorn Playground
+reason = "Claude's stage check: database check: Southorn Stadium has its own Wikidata item, and the match is the neighbouring playground."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q97257905"   # Denny Caknan
+reason = "Claude's stage check: database check: The Denny meant is Slank's 1983 bassist, not the much younger singer Denny Caknan."
+review = true

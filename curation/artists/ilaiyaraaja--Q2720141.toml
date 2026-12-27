@@ -1,0 +1,20 @@
+# Ilaiyaraaja
+artist = "wd:Q2720141"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3764242"   # G. K. Venkatesh
+reason = "Claude's stage check: database check: He only calls G. K. Venkatesh a great master; no influence on his music is stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3115598"   # M. S. Viswanathan
+reason = "Claude's stage check: database check: The sentence states an influence on his music, not playing together."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7368804"   # Roshan
+reason = "Claude's stage check: database check: He only called Roshan one of the great masters; no influence on his music is stated."
+review = true

@@ -14,3 +14,27 @@ place = "wd:Q1054923"   # British Hong Kong
 date = "1961-07-10"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1386343435", quote = "Quarry Bay, British Hong Kong" }]
 note = "Conflict settled from the Wikipedia article (review)"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6828299"   # Michael Au
+reason = "Claude's stage check: database check: He is a producer who worked with S on staging the concert; making music together is not stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1054923"   # British Hong Kong
+reason = "Claude's stage check: database check: The sentence gives the more specific Quarry Bay, but the fact says only British Hong Kong."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5175282"   # Venetian Arena
+reason = "Claude's stage check: database check: The sentence means the Galaxy Arena in Macau, not the Venetian Arena."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q8980537"   # Michael Kwan
+reason = "Claude's stage check: database check: Kwan is the singer of the songs Cheung covered, not their writer."
+review = true

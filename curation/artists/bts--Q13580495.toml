@@ -1,0 +1,14 @@
+# BTS
+artist = "wd:Q13580495"
+
+[[reject]]
+role = "performed"
+place = "wd:Q18097"   # Korea
+reason = "Claude's stage check: database check: The concerts were in South Korea, but the item is the whole Korean region, not the country meant."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1159568"   # Danger Danger
+reason = "Claude's stage check: database check: The sentence names the act Danger, not the American rock band Danger Danger."
+review = true

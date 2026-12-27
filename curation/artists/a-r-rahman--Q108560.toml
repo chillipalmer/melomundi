@@ -1,0 +1,8 @@
+# A. R. Rahman
+artist = "wd:Q108560"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1052139"   # The Roots
+reason = "Claude's stage check: database check: The item is the American hip hop band The Roots, while the sentence means a local band with Sivamani."
+review = true

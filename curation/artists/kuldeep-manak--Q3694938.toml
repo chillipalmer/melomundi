@@ -1,0 +1,32 @@
+# Kuldeep Manak
+artist = "wd:Q3694938"
+
+[[reject]]
+role = "born"
+place = "wd:Q709319"   # Bathinda
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Jalal village in Bathinda district, not the city of Bathinda."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7646359"   # Surinder Shinda
+reason = "Claude's stage check: database check: The sentence is a fragment listing singers and does not say they performed together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6168478"   # Jazzy B
+reason = "Claude's stage check: database check: The sentence is only a list of singers and does not say they performed together."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q172488"   # Bathinda District
+reason = "Claude's stage check: database check: The sentence names the village of Jalal, but the fact says only Bathinda district."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2087676"   # Sri Muktsar Sahib
+reason = "Claude's stage check: database check: The sentence names the village Bhuttiwala, and the fact gives only Muktsar."
+review = true

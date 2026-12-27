@@ -1,0 +1,26 @@
+# Asha Bhosle
+artist = "wd:Q38393"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q103774"   # Ravi Shankar
+reason = "Claude's stage check: database check: The composer meant is the film composer Ravi, not the sitarist Ravi Shankar."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q429215"   # Sangli
+reason = "Claude's stage check: database check: The sentence gives the hamlet of Goar as the birthplace, not the city of Sangli."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1715105"   # Majrooh Sultanpuri
+reason = "Claude's stage check: database check: He only wrote the lyrics of songs she sang, which is performed_work_by rather than collaboration."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2216799"   # Varsha Bhosle
+reason = "Claude's stage check: database check: The sentences are about her son Hemant Bhosle, but the item is her daughter Varsha."
+review = true

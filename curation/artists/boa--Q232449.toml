@@ -1,0 +1,50 @@
+# BoA
+artist = "wd:Q232449"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q30449"   # Avril Lavigne
+reason = "Claude's stage check: database check: The sentence only says BoA likes such singers, not that they influenced her music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q334"   # Singapore
+reason = "Claude's stage check: database check: She attended and won awards at a ceremony in Singapore; no performance is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18097"   # Korea
+reason = "Claude's stage check: database check: The sentence means South Korea in 2018; the match is the historical region of Korea as a whole."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q160009"   # Pink
+reason = "Claude's stage check: database check: She only said she likes singers such as Pink, with no influence on her music stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q11975"   # Britney Spears
+reason = "Claude's stage check: database check: She only says she likes Britney Spears among other singers; no influence on her music is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q131324"   # Janet Jackson
+reason = "Claude's stage check: database check: The sentence says only that she likes these singers, not that they influenced her music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q40715"   # Jennifer Lopez
+reason = "Claude's stage check: database check: The sentence only says she likes these singers and states no influence on her music."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q685603"   # Brian Kennedy
+reason = "Claude's stage check: database check: The sentence means the American producer Brian Kennedy, but the item is a Northern Irish singer."
+review = true

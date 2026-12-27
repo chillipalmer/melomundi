@@ -1,0 +1,20 @@
+# Uzeyir Hajibeyov
+artist = "wd:Q317397"
+
+[[reject]]
+role = "active"
+place = "wd:Q12836485"   # National Conservatory of Azerbaijan
+reason = "Claude's stage check: database check: The sentence means the Azerbaijan State Conservatoire of the 1920s (now Baku Academy of Music), not the later National Conservatory."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q210885"   # Bandar-e Anzali
+reason = "Claude's stage check: database check: He managed the opera artists' tour to Anzali; the sentence does not say he performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q178373"   # Rasht
+reason = "Claude's stage check: database check: The sentence says he managed the opera artists' tour there, not that he performed."
+review = true

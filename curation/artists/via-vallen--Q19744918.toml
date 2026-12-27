@@ -1,0 +1,20 @@
+# Via Vallen
+artist = "wd:Q19744918"
+
+[[reject]]
+role = "lived"
+place = "wd:Q12516350"   # Tanggulangin railway station
+reason = "Claude's stage check: database check: She grew up in Tanggulangin, Sidoarjo, but the match is a railway station."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16173039"   # Dadali
+reason = "Claude's stage check: database check: The duet was with the singer Dyrga, but the match is the band Dadali."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16173039"   # Dadali
+reason = "Claude's stage check: database check: The sentence names the person Dyrga Dadali, but the match is the band Dadali."
+review = true

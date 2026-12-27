@@ -36,3 +36,9 @@ type = "played_with"
 artist = "wd:Q1142290"   # Takashi Asahina
 reason = "Claude's stage check: database check: The sentence says Asahina did the actual conducting in Yamada's place, not that they played together."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q17"   # Japan
+reason = "Claude's stage check: database check: The infobox gives Tokyo, Japan, so Japan alone is less specific than what is stated."
+review = true

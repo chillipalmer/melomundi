@@ -1,0 +1,8 @@
+# Qiu Shengrong
+artist = "wd:Q15933641"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7967756"   # Wang Zengqi
+reason = "Claude's stage check: database check: He performed in an opera scripted by Wang Zengqi, which is performed_work_by, not collaborated."
+review = true

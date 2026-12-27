@@ -1,0 +1,26 @@
+# Kyu Sakamoto
+artist = "wd:Q313081"
+
+[[reject]]
+role = "performed"
+place = "wd:Q34"   # Sweden
+reason = "Claude's stage check: database check: The sentence only says he visited Sweden, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q782"   # Hawaii
+reason = "Claude's stage check: database check: The sentence only says he visited the United States including Hawaii, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: He sang \"Hound Dog\", which Presley recorded but did not write."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q82222"   # Little Richard
+reason = "Claude's stage check: database check: Sakamoto sang Little Richard's recording, but the song was written by others."
+review = true

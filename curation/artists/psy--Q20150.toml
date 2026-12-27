@@ -1,0 +1,26 @@
+# PSY
+artist = "wd:Q20150"
+
+[[reject]]
+role = "lived"
+place = "wd:Q18097"   # Korea
+reason = "Claude's stage check: database check: The sentence means South Korea, but the item is the historical region of the whole peninsula."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16094963"   # Banpo Middle School
+reason = "Claude's stage check: database check: The match is a school in Gongju, not the Banpo Middle School in Seoul."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16096058"   # Sehwa Girls' High School
+reason = "Claude's stage check: database check: The item is the girls' school, while he attended Sehwa High School."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q8684"   # Seoul
+reason = "Claude's stage check: database check: The sentence says Banpo-dong, Seocho-gu, Seoul, so Seoul alone is less specific than stated."
+review = true

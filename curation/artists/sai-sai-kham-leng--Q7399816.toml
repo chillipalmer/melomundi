@@ -1,0 +1,14 @@
+# Sai Sai Kham Leng
+artist = "wd:Q7399816"
+
+[[reject]]
+role = "lived"
+place = "wd:Q3551335"   # University Avenue
+reason = "Claude's stage check: database check: The University Avenue road in Yangon is matched to a street in Toronto."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q864297"   # Inya Lake
+reason = "Claude's stage check: database check: The show was at the venue Inya Lake Garden, but the item is the lake itself."
+review = true

@@ -1,0 +1,20 @@
+# Wu Man
+artist = "wd:Q436236"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q5141820"   # Col Joye
+reason = "Claude's stage check: database check: The item is the Australian entertainer Col Joye, not Colin Jacobsen of The Knights."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q10565583"   # Chen Zemin
+reason = "Claude's stage check: database check: The item is a Hong Kong businessman, not the pipa teacher at the conservatory."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7349632"   # Robert Schulz
+reason = "Claude's stage check: database check: The sentence means a percussionist, but the item is a Dixieland jazz cornetist of the same name."
+review = true

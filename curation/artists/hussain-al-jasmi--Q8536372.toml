@@ -1,0 +1,14 @@
+# Hussain Al Jasmi
+artist = "wd:Q8536372"
+
+[[reject]]
+role = "performed"
+place = "wd:Q953508"   # Eastern Province
+reason = "Claude's stage check: database check: The sentence means the eastern region of the UAE, but the item is a province of Saudi Arabia."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12223268"   # Abdulkareem Abdulqadir
+reason = "Claude's stage check: database check: Abdulqadir is a singer whose songs he covered, and the sentence does not say he wrote them."
+review = true

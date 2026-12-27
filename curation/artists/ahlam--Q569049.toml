@@ -1,0 +1,32 @@
+# Ahlam
+artist = "wd:Q569049"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3160798"   # Jamal Idris
+reason = "Claude's stage check: database check: The sentence means a Gulf poet, but the item is an Australian rugby league player."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1674179"   # King Fahd Islamic Cultural Center
+reason = "Claude's stage check: database check: The Saudi National Day concert was at the King Fahd Cultural Centre in Saudi Arabia, not the Islamic centre in Argentina."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6508602"   # Higher Institute of Arabic Music
+reason = "Claude's stage check: database check: The Arabic Music Institute in Cairo is matched to the separate Higher Institute of Arabic Music in Giza."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1261892"   # Jabal Sawda
+reason = "Claude's stage check: database check: Al Soudah only names the season; the concert was at the Talal Maddah Theatre (Al-Muftaha)."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20391550"   # Anwar Abdullah
+reason = "Claude's stage check: database check: The item is an Egyptian screenwriter, not the composer who worked on her albums."
+review = true

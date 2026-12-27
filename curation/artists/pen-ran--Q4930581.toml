@@ -1,0 +1,20 @@
+# Pen Ran
+artist = "wd:Q4930581"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q50971018"   # Kak Channthy
+reason = "Claude's stage check: database check: The sentence says the band Cambodian Space Project covered the songs, but the item is one singer, Kak Channthy."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q873384"   # Santana
+reason = "Claude's stage check: database check: Well All Right was written by Buddy Holly and others; Santana only covered it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q233937"   # Nancy Sinatra
+reason = "Claude's stage check: database check: Nancy Sinatra only sang Bang Bang and did not write it."
+review = true

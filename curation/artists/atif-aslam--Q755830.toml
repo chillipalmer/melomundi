@@ -1,0 +1,20 @@
+# Atif Aslam
+artist = "wd:Q755830"
+
+[[reject]]
+role = "studied"
+place = "wd:Q3696005"   # Pakistan Air Force Academy
+reason = "Claude's stage check: database check: He attended PAF College in Lahore, not the Air Force Academy in Risalpur."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q96070800"   # Arko Mukhaerjee
+reason = "Claude's stage check: database check: The film composer Arko is Arko Pravo Mukherjee (Q21872621), not the singer Arko Mukhaerjee."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7488629"   # Shani Haider
+reason = "Claude's stage check: database check: The composer is Shani Arshad, a different person from Shani Haider."
+review = true

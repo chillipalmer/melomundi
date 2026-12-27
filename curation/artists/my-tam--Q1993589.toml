@@ -1,0 +1,14 @@
+# Mỹ Tâm
+artist = "wd:Q1993589"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q105627376"   # Quoc Anh
+reason = "Claude's stage check: database check: The songwriter Quốc An is matched to a singer with another name, Quoc Anh."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q884"   # South Korea
+reason = "Claude's stage check: database check: The sentence names Jangchung stadium, but the fact gives only the country."
+review = true

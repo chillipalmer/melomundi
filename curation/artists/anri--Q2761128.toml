@@ -1,0 +1,14 @@
+# Anri
+artist = "wd:Q2761128"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7827686"   # Toshiki Kadomatsu
+reason = "Claude's stage check: database check: Kadomatsu only provided songs for her album, which is performed_work_by rather than collaborated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q127877"   # Nagano Prefecture
+reason = "Claude's stage check: database check: The Nagano Olympics refers to the host city, but the item is the whole prefecture."
+review = true

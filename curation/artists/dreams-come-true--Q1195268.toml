@@ -1,0 +1,86 @@
+# Dreams Come True
+artist = "wd:Q1195268"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q710509"   # Yō Hitoto
+reason = "Claude's stage check: database check: The sentence says only that she took part and spoke of her feelings about the group, not that she performed their work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q232449"   # BoA
+reason = "Claude's stage check: database check: The sentence only says BoA took part in the special live and spoke of her feelings for the group, not that she performed a work of theirs."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q237345"   # Crystal Kay
+reason = "Claude's stage check: database check: She took part in the special live and spoke about the group; singing their work is not stated."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q239348"   # Ayaka
+reason = "Claude's stage check: database check: The sentence only says Ayaka took part in the event and spoke of her feelings for the group, not that she performed a work of theirs."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1377827"   # Ayaka Hirahara
+reason = "Claude's stage check: database check: The sentence says Hirahara joined the live event and spoke about the band, not that she performed their work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1295870"   # Maurice White
+reason = "Claude's stage check: database check: The line only lists a title, a name and a date, and states no shared work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10938355"   # Osaka City Central Public Hall
+reason = "Claude's stage check: database check: The stage was in the square in front of the hall, not in the hall itself."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11200576"   # Full of Harmony
+reason = "Claude's stage check: database check: The line only lists songs under Full Of Harmony's name and shows no shared credit with the group."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q57538649"   # Shirō Sasaki
+reason = "Claude's stage check: database check: The trumpeter Shirō Sasaki is meant, not the music producer and director matched."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q131347"   # Oahu
+reason = "Claude's stage check: database check: The sentence names the Aulani resort at Ko Olina, but the fact gives only the island."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q210734"   # Youssou N’Dour
+reason = "Claude's stage check: database check: The line only lists a song as sung by N'Dour, which shows no work made together."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q691135"   # Hiroko Shimabukuro
+reason = "Claude's stage check: database check: The sentence says only that she took part and spoke of her feelings, not that she performed the group's songs."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q190076"   # Joe Cocker
+reason = "Claude's stage check: database check: The sentence means JOE, the bassist of FUZZY CONTROL, not Joe Cocker."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3136260"   # Hiroko Akutsu
+reason = "Claude's stage check: database check: The sentence only says hiroko took part in a special and spoke about the band, not that she performed a work of theirs."
+review = true

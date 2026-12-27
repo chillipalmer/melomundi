@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q129397251"   # St Andrews, Bristol
 reason = "Claude's stage check: database check: The sentence is about a charity football match in Bristol, not a musical performance in St Andrews."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q21"   # England
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Bristol, and the fact says only England."
+review = true

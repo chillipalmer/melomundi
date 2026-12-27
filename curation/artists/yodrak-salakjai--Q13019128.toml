@@ -1,0 +1,20 @@
+# Yodrak Salakjai
+artist = "wd:Q13019128"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q13022627"   # Sayan Sanya
+reason = "Claude's stage check: database check: The sentences describe a rival and list albums pairing their names, without saying they performed together."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16140422"   # Praiwan Lookphet
+reason = "Claude's stage check: database check: Praiwan is the singer whose repertoire he sang; the text does not say he wrote the songs."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q13022627"   # Sayan Sanya
+reason = "Claude's stage check: database check: The sentences call them rivals and list compilations pairing their separate hits, not work made together."
+review = true

@@ -1,0 +1,20 @@
+# Wang Leehom
+artist = "wd:Q251068"
+
+[[reject]]
+role = "performed"
+place = "wd:Q858333"   # Taipei Dome
+reason = "Claude's stage check: database check: The Taipei Dome opened only in 2023, so the 2006 and 2008 concerts were at another venue, Taipei Arena."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q16781"   # Jacky Cheung
+reason = "Claude's stage check: database check: The sentence only calls Cheung his idol and concert guest, with no influence on his music stated."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q148"   # People's Republic of China
+reason = "Claude's stage check: database check: The sentence says he collected sounds in villages in China, not that he recorded there."
+review = true

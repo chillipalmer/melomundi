@@ -1,0 +1,38 @@
+# Teresa Teng
+artist = "wd:Q463945"
+
+[[reject]]
+role = "performed"
+place = "wd:Q837662"   # Happy Valley Racecourse
+reason = "Claude's stage check: database check: The sentence only gives the attendance of the concert and does not say that Teng performed."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q14580386"   # Luzhou Township
+reason = "Claude's stage check: database check: The item is a township in Jiangxi, China, while the sentence means Luzhou in Taipei County, Taiwan."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q62"   # San Francisco
+reason = "Claude's stage check: database check: San Francisco was only a first stop before she went on to Los Angeles, not a stated home."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1091972"   # Junko Akimoto
+reason = "Claude's stage check: database check: The sentence only lists names after \"These include\" and does not state an influence on her music."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q238819"   # Jay Chou
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not state any influence on the music."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q51169"   # Jane Zhang
+reason = "Claude's stage check: database check: The sentence only lists names after \"These include\" and states no influence."
+review = true

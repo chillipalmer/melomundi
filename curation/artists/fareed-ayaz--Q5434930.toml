@@ -6,3 +6,9 @@ type = "student_of"
 artist = "wd:Q207817"   # Amir Khusrau
 reason = "Rejected in link review"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1384979509", quote = "Their roots can be traced to the family tree of one of the earliest disciples of Amir Khusro." }]
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q131432894"   # Abu Muhammad Qawwal
+reason = "Claude's stage check: database check: Abu Muhammad is one of the duo itself, so he is a member of S and not a relative of it."
+review = true

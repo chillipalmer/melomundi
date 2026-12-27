@@ -1,0 +1,14 @@
+# Rabindranath Tagore
+artist = "wd:Q7241"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2744009"   # Buddhadeb Dasgupta
+reason = "Claude's stage check: database check: The item is the film director Buddhadeb Dasgupta, not the sarod player."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2094277"   # Naogaon District
+reason = "Claude's stage check: database check: The sentence means the village of Patisar, but the match is the whole district."
+review = true

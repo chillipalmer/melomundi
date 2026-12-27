@@ -1,0 +1,38 @@
+# Rabeh Saqer
+artist = "wd:Q7278668"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6892935"   # Mohammed Al Balushi
+reason = "Claude's stage check: database check: The item is an Omani footballer, not the singer Mohammed Al Balushi he worked with."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q85202140"   # سعد بن سعود بن محمد آل سعود
+reason = "Claude's stage check: database check: Saqer only sang an existing song with his words and another man's music, which is performed_work_by."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q311272"   # Al Rayyan Municipality
+reason = "Claude's stage check: database check: The sentence names the Al Rayyan club, not the municipality matched."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12687610"   # Hattan
+reason = "Claude's stage check: database check: The sentences mean the poetess Hattan, not the Malaysian singer and actor."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q327886"   # Doug Sahm
+reason = "Claude's stage check: database check: The composer is the Gulf songwriter Sahm (سهم), not the American Doug Sahm."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5764674"   # Hilton Olympia Kuwait
+reason = "Claude's stage check: database check: The sentence says only Hilton hotel and nothing points to the one in Kuwait."
+review = true

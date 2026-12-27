@@ -1,0 +1,26 @@
+# Dou Wei
+artist = "wd:Q64814"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1276681"   # E Street Band
+reason = "Claude's stage check: database check: The E Band (译) is Dou Wei's Chinese band, not Bruce Springsteen's E Street Band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1276681"   # E Street Band
+reason = "Claude's stage check: database check: The E Band is a Chinese group, not Bruce Springsteen's E Street Band."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q956"   # Beijing
+reason = "Claude's stage check: database check: The sentence only calls him a Beijinger (北京人) and does not state that he lived there."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1276681"   # E Street Band
+reason = "Claude's stage check: database check: The item is Bruce Springsteen's E Street Band, not the Chinese band Yi (译乐队)."
+review = true

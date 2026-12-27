@@ -1,0 +1,20 @@
+# Dick Lee
+artist = "wd:Q710609"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1247544"   # University of Westminster
+reason = "Claude's stage check: database check: The sentence means the Harrow School of Art, but the match is the later University of Westminster, placed in central London."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q60772386"   # St Michael's School, Llanelli
+reason = "Claude's stage check: database check: The school meant is St. Michael's in Singapore (now SJI Junior), not the one in Llanelli, Wales."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1255631"   # Drama Centre London
+reason = "Claude's stage check: database check: The item is a drama school in London, not the Drama Centre theatre in Singapore that the Singaporean singer's concert points to."
+review = true

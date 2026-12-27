@@ -1,0 +1,32 @@
+# Margalit Tzan'ani
+artist = "wd:Q2910639"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12407539"   # Hamutal Ben Ze'ev
+reason = "Claude's stage check: database check: She only wrote the words of a song Tzan'ani sang, which is performed_work_by and not collaborated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7068168"   # Yossi Gispan
+reason = "Claude's stage check: database check: Gispan only wrote the words of a song Tzan'ani sang, which is performed_work_by, not collaborated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7019984"   # Nurit Bat-Shahar-Zafrir
+reason = "Claude's stage check: database check: She only wrote the words of songs the singer recorded, which is performed_work_by, not collaborated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7056519"   # Hana Goldberg
+reason = "Claude's stage check: database check: Goldberg only wrote the words of a song the singer performed, which is performed_work_by, not collaborated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6972063"   # Ofira & Ravit Yosefi
+reason = "Claude's stage check: database check: The sentence means Ofira Yosefi herself, but the item is the duo Ofira & Ravit Yosefi."
+review = true

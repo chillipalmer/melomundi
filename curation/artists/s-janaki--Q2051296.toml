@@ -20,3 +20,9 @@ role = "born"
 place = "wd:Q2483836"   # Repalle
 reason = "The Wikipedia article says otherwise (conflict review)"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388070705", quote = "Janaki was born in the Pallapatla village of Madras Province, British Raj (now in Bapatla district, Andhra Pradesh, India) on 23 April 1938." }]
+
+[[reject]]
+role = "born"
+place = "wd:Q1772596"   # Madras Presidency
+reason = "Claude's stage check: database check: The source names Pallapatla, and the fact gives only Madras Province."
+review = true

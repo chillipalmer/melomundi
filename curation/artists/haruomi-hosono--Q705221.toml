@@ -1,0 +1,26 @@
+# Haruomi Hosono
+artist = "wd:Q705221"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4745722"   # Amerikamura
+reason = "Claude's stage check: database check: The sentence means the America Village in Sayama, Saitama, not the Amerikamura district of Osaka."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q824009"   # Sayama
+reason = "Claude's stage check: database check: The sentence names the more specific America-mura (アメリカ村) in Sayama, not just the city."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q841531"   # Masataka Matsutoya
+reason = "Claude's stage check: database check: The credit shows separate pieces on one album, with Hosono's own tracks 3 and 4, not a work made together."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1121111"   # Tin Pan Alley
+reason = "Claude's stage check: database check: The item is the Tin Pan Alley music publishing scene in Manhattan, not Hosono's Japanese band."
+review = true

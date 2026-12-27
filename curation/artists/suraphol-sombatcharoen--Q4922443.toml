@@ -1,0 +1,14 @@
+# Suraphol Sombatcharoen
+artist = "wd:Q4922443"
+
+[[reject]]
+role = "studied"
+place = "wd:Q100715930"   # Wat Pak Khlong Mon
+reason = "Claude's stage check: database check: The naval nursing school was at Pak Khlong Mon in Bangkok, not at a temple in Samut Prakan."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2914477"   # Bill Haley & His Comets
+reason = "Claude's stage check: database check: The sentence means the Thai band Mambo Rock of Chuea Rangraengchit, not Bill Haley & His Comets."
+review = true

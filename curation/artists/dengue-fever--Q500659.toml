@@ -1,0 +1,8 @@
+# Dengue Fever
+artist = "wd:Q500659"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3485020"   # Sinn Sisamouth
+reason = "Claude's stage check: database check: The sentence says only that he recorded the songs, not that he wrote them."
+review = true

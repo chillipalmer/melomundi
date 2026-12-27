@@ -1,0 +1,68 @@
+# Hari Om Sharan
+artist = "wd:Q5657172"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2050056"   # Sadhana Sargam
+reason = "Claude's stage check: database check: The sentence is a fragment listing singers on something created by Neil Prashad and never says they performed a work by Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2051231"   # Hariharan
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not say Hariharan performed a work by Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3595145"   # Sivamani
+reason = "Claude's stage check: database check: The sentence only says Sivamani provided a percussion backdrop, not that he performed a work written by S."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6108595"   # Richa Sharma
+reason = "Claude's stage check: database check: The sentence only lists names on a project by Neil Prashad and does not say they performed his work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2049494"   # Shankar Mahadevan
+reason = "Claude's stage check: database check: The sentence only lists singers on something created by Neil Prashad and does not say they performed a work by Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3346448"   # Shaan
+reason = "Claude's stage check: database check: The sentence only lists names and never says Shaan performed a work by Hari Om Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1391960"   # Shivkumar Sharma
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not say they performed a work by Hari Om Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3349252"   # Anup Jalota
+reason = "Claude's stage check: database check: The sentence only lists singers and does not say Anup Jalota performed a work by Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q470898"   # Sonu Nigam
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not say Sonu Nigam performed a work by Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2722933"   # Sunidhi Chauhan
+reason = "Claude's stage check: database check: The sentence only lists names and never says Sunidhi Chauhan performed a work by Hari Om Sharan."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q533341"   # Mahalakshmi Iyer
+reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not say she sang a work written by Sharan."
+review = true

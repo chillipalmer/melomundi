@@ -1,0 +1,26 @@
+# Mohammed Abdu
+artist = "wd:Q76796"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q35367762"   # Muhammad Shafeeq Chughtai
+reason = "Claude's stage check: database check: The sentences mean the composer Mohammed Shafiq, but the item is an unrelated Muhammad Shafeeq Chughtai."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3766"   # Damascus
+reason = "Claude's stage check: database check: Here al-Sham stands beside the Gulf and North Africa and means the Levant region, not the city of Damascus."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34675"   # Persian Gulf
+reason = "Claude's stage check: database check: The sentence means the Arab Gulf region and its stages, but the item is the body of water."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q315377"   # Ali al-Hadi
+reason = "Claude's stage check: database check: The item is the ninth-century Shia imam, not the modern composer Ali bin Mohammed credited with the melody."
+review = true

@@ -1,0 +1,14 @@
+# Ahmad Zahir
+artist = "wd:Q195522"
+
+[[reject]]
+role = "born"
+place = "wd:Q5838"   # Kabul
+reason = "Claude's stage check: database check: The Persian sentence names the Deh Mazang neighbourhood of Kabul, but the fact says only Kabul."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q853968"   # Hindustan
+reason = "Claude's stage check: database check: The sentence means the country India, but the item is the historical region Hindustan."
+review = true

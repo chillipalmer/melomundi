@@ -1,0 +1,38 @@
+# Ebi
+artist = "wd:Q1279891"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5963653"   # Babak Bayat
+reason = "Claude's stage check: database check: The sentence only calls Bayat a foundation of his success and names no work of his that Ebi performed."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2915252"   # Sattar
+reason = "Claude's stage check: database check: Sattar only sang his own separate version of a song that Ebi also sang."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q25432755"   # Ghasem Afshar
+reason = "Claude's stage check: database check: The sentence only says Afshar covered a song Ebi sang, not one Ebi wrote."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2421754"   # Andranik Madadian
+reason = "Claude's stage check: database check: The sentence never mentions Andy (Andranik Madadian), so it supports no collaboration with him."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56357688"   # Amir Aram
+reason = "Claude's stage check: database check: The sentence lists the singers on the song and Amir Aram is not among them."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q175195"   # Peter Gabriel
+reason = "Claude's stage check: database check: Gabriel is only named a favourite singer, with no influence on Ebi's music stated."
+review = true

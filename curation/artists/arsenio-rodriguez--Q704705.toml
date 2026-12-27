@@ -30,3 +30,9 @@ role = "performed"
 place = "wd:Q12891392"   # Güira de Macurijes
 reason = "Claude's stage check: database check: The sentence says he played in Matanzas and Güines, not in Güira de Macurijes."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q20580382"   # Bolondrón
+reason = "Claude's stage check: database check: The sentence names Güira de Macurijes in Bolondrón, so Bolondrón alone is less specific than stated."
+review = true

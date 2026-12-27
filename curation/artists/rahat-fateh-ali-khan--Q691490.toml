@@ -1,0 +1,20 @@
+# Rahat Fateh Ali Khan
+artist = "wd:Q691490"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3773650"   # Noori
+reason = "Claude's stage check: database check: The sentence means Ali Noor himself, but the match is his band Noori."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q5437383"   # Fateh Ali Khan
+reason = "Claude's stage check: database check: The name read is Nusrat Fateh Ali Khan, but the item is a different singer, Fateh Ali Khan."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3773650"   # Noori
+reason = "Claude's stage check: database check: He sang with Ali Noor himself; the item is the band Noori."
+review = true

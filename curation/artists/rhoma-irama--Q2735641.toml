@@ -1,0 +1,20 @@
+# Rhoma Irama
+artist = "wd:Q2735641"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q214548"   # Andy Williams
+reason = "Claude's stage check: database check: His bands covered music known from Andy Williams, a singer; nothing says Williams wrote it."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1342264"   # Virgil Donati
+reason = "Claude's stage check: database check: The sentence is only two names and states no work together."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q303"   # Elvis Presley
+reason = "Claude's stage check: database check: The sentence only says Elvis's songs reached Indonesia, not that they influenced Rhoma Irama."
+review = true

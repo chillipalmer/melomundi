@@ -1,0 +1,62 @@
+# Haim Moshe
+artist = "wd:Q1569294"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q11893364"   # Sigma Sound Studios
+reason = "Claude's stage check: database check: The sentence means an Israeli studio called Sigma with Israeli players, not Sigma Sound Studios in Philadelphia."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q61126322"   # Yigal Hared
+reason = "Claude's stage check: database check: Hared arranged albums Moshe sang; the songs named are traditional or by others, not written by Moshe."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q7218890"   # Nancy Brandes
+reason = "Claude's stage check: database check: Brandes arranged songs that Moshe sang; the sentences credit other writers and none to Moshe."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q6837137"   # Q6837137
+reason = "Claude's stage check: database check: Luzon arranged a song on Moshe's album, but nothing says that Moshe wrote it."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q25490404"   # Albert Piamenta
+reason = "Claude's stage check: database check: The song he arranged was composed by Moshe Ben-Moshe with words by Uzi Hitman, not by S."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q21993848"   # Rony Weiss
+reason = "Claude's stage check: database check: Weiss arranged songs that Moshe only sang; they were composed by Zvika Pick and Nurit Hirsh."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q6981041"   # David Krivoshei
+reason = "Claude's stage check: database check: The song Krivoshei arranged was written and composed by Uzi Hitman, not by Moshe."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q35523388"   # Moshe Ben-Moshe
+reason = "Claude's stage check: database check: The sentence says Ben-Moshe helped choose the songs and drove the album, not that he arranged a work by Haim Moshe."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q8046985"   # Yair Rosenblum
+reason = "Claude's stage check: database check: Rosenblum composed and arranged the song and another person wrote the words, so it is not a work written by Moshe."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q312609"   # Khaled
+reason = "Claude's stage check: database check: He sang a Hebrew version of a song known from the singer Khaled, who is not said to have written it and did not."
+review = true

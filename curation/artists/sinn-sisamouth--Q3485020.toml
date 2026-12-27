@@ -1,0 +1,8 @@
+# Sinn Sisamouth
+artist = "wd:Q3485020"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1132434"   # The Searchers
+reason = "Claude's stage check: database check: Love Potion No. 9 was only recorded by The Searchers; it was written by Leiber and Stoller."
+review = true

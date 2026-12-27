@@ -1,0 +1,20 @@
+# Talal Maddah
+artist = "wd:Q4165378"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q79402532"   # صالح عبد السيد
+reason = "Claude's stage check: database check: The sentence names Saleh Al-Sayed in a passage on Egyptian composers, but the item is a Sudanese poet with a different name, Saleh Abdel Sayed."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q35367762"   # Muhammad Shafeeq Chughtai
+reason = "Claude's stage check: database check: The Saudi composer Mohammed Shafiq is not the unrelated Muhammad Shafeeq Chughtai."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34675"   # Persian Gulf
+reason = "Claude's stage check: database check: The sentence means the Gulf countries, but the item is the body of water."
+review = true

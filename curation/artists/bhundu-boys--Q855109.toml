@@ -12,3 +12,9 @@ type = "has_member"
 artist = "wd:Q4906919"   # Biggie Tembo Jnr
 reason = "Claude's stage check: database check: The band's singer was Biggie Tembo (Rodwell Marasha, died 1995), while the item is Biggie Tembo Jnr, a different musician."
 review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q124463532"   # Kensal Rise
+reason = "Claude's stage check: database check: The sentence only says a house was bought in Kensal Rise, not that the group was based there."
+review = true

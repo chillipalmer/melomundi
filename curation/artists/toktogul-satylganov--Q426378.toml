@@ -1,0 +1,20 @@
+# Toktogul Satylganov
+artist = "wd:Q426378"
+
+[[reject]]
+role = "composed"
+place = "wd:Q1956509"   # Karasu
+reason = "Claude's stage check: database check: The matched Karasu is a village in Kostanay, Kazakhstan; the sentence means a locality in Aksy, Kyrgyzstan."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1956509"   # Karasu
+reason = "Claude's stage check: database check: The Karasu meant is near Aksy in Kyrgyzstan, not the village in Kostanay Region, Kazakhstan."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q696241"   # Khanate of Kokand
+reason = "Claude's stage check: database check: The birth place is given as Kushchusu, so the Khanate of Kokand alone is less specific than stated."
+review = true

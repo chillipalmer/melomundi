@@ -1,0 +1,44 @@
+# Sezen Aksu
+artist = "wd:Q298139"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q541724"   # Yıldız Tilbe
+reason = "Claude's stage check: database check: The sentence says she brought Tilbe into the music business, not that she taught or mentored her."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q82199"   # Hande Yener
+reason = "Claude's stage check: database check: The sentence says Aksu launched and supported Hande Yener in the music business, not that she taught her."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q465605"   # Işın Karaca
+reason = "Claude's stage check: database check: Says she brought Karaca into the music market and supported artists, not that she taught her."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q155603"   # Volkswagen Arena
+reason = "Claude's stage check: database check: The item is the football stadium in Wolfsburg, not the Volkswagen Arena in Istanbul."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q546014"   # Aşkın Nur Yengi
+reason = "Claude's stage check: database check: The sentence says Aksu introduced the singer to the music business, not that she taught her."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q6083533"   # Harun Kolçak
+reason = "Claude's stage check: database check: The sentence says she brought Harun Kolçak into the music business, not that she taught or trained him."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6091436"   # Uzay Heparı
+reason = "Claude's stage check: database check: The sentence describes a love affair apart from her marriages, not a spouse or family tie."
+review = true

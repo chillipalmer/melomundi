@@ -1,0 +1,26 @@
+# Yuna
+artist = "wd:Q606702"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q93644673"   # Derez De'Shon
+reason = "Claude's stage check: database check: The sentence means a Vietnamese rapper called Derez, but the item is the American rapper Derez De'Shon."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q12701568"   # Qi Razali
+reason = "Claude's stage check: database check: The sentence describes a past romance, not a spouse or life partner, so it is not a family link."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20456573"   # Joe Flizzow
+reason = "Claude's stage check: database check: The sentence only lists singers involved in something and does not state shared work with Yuna."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q93644673"   # Derez De'Shon
+reason = "Claude's stage check: database check: The sentence means a Vietnamese rapper called Derez, not the American Derez De'Shon."
+review = true

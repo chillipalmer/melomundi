@@ -1,0 +1,38 @@
+# APO Hiking Society
+artist = "wd:Q3545224"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3548093"   # Rivermaya
+reason = "Claude's stage check: database check: The sentence lists other artists covering Rivermaya's song, not APO."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q9026420"   # MYMP
+reason = "Claude's stage check: database check: The song was composed by Danny Javier and only covered by the group, so it is not a work by the group."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7718698"   # The Bloomfields
+reason = "Claude's stage check: database check: The song was covered by the Filipino band The Bloomfields (Q60787236), but the item is an English rock band."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5501176"   # Freestyle
+reason = "Claude's stage check: database check: The cover is by the singer Top Suzara, but the item is the band Freestyle."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q448458"   # Wise Guys
+reason = "Claude's stage check: database check: The cover is by a Filipino band called Wise Guys, not the German a cappella group."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5384910"   # Eraserheads
+reason = "Claude's stage check: database check: The songs are Eraserheads originals covered by other artists, and nothing says APO Hiking Society performed them."
+review = true

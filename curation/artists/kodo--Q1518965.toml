@@ -1,0 +1,14 @@
+# Kodo
+artist = "wd:Q1518965"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q110078366"   # Yosuke Inoue
+reason = "Claude's stage check: database check: The item is a jazz bassist born in 1964, a namesake of the Kodo drummer."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q7080022"   # Ogi
+reason = "Claude's stage check: database check: The item is Ogi in Ōita prefecture, while the sentences mean Ogi on Sado Island, Niigata."
+review = true

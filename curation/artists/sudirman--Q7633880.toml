@@ -1,0 +1,44 @@
+# Sudirman
+artist = "wd:Q7633880"
+
+[[reject]]
+role = "performed"
+place = "wd:Q4201688"   # National Stadium
+reason = "Claude's stage check: database check: The 1987 concert was in the old National Stadium, since demolished, and the match is its replacement."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1865"   # Kuala Lumpur
+reason = "Claude's stage check: database check: The sentence gives a full address in Bangsar Park, so Kuala Lumpur alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4200660"   # Broery
+reason = "Claude's stage check: database check: The sentence only says Broery was another artist involved, not that they made music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q465977"   # Sheena Easton
+reason = "Claude's stage check: database check: The backup singer is Sheena, daughter of Orkid Abdullah, not Sheena Easton."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q65031408"   # Halil Chik
+reason = "Claude's stage check: database check: The sentence only lists Halil Chik among other artists involved, without saying in what or that they made music together."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q4476713"   # Temerloh District
+reason = "Claude's stage check: database check: The sentence gives an address in the town of Temerloh, but the item is the whole district."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6337245"   # KRU
+reason = "Claude's stage check: database check: KRU sang Terasing as a tribute to Sudirman, but nothing says he wrote it."
+review = true

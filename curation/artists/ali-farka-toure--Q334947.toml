@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q472"   # Sofia
 reason = "Claude's stage check: database check: The sentence says only that he travelled to the festival in Sofia, not that he performed."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q9427"   # Timbuktu
+reason = "Claude's stage check: database check: The sentence gives Timbuktu Region, but the item is the city of Timbuktu."
+review = true

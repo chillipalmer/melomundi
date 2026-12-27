@@ -1,0 +1,26 @@
+# Sarah Geronimo
+artist = "wd:Q2333745"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q234754"   # Shirley Bassey
+reason = "Claude's stage check: database check: Shirley Bassey is named as the song's singer, not its writer."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5105"   # Céline Dion
+reason = "Claude's stage check: database check: She covered a song Celine Dion sang; the sentence does not say Dion wrote it, and others did."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q928"   # Philippines
+reason = "Claude's stage check: database check: The sentence names Manila as the birthplace, so the Philippines alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1928543"   # Michael Martin Murphey
+reason = "Claude's stage check: database check: The sentence only says Murphey originally performed the song, not that he wrote it."
+review = true

@@ -1,0 +1,14 @@
+# Neşet Ertaş
+artist = "wd:Q1653946"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4831868"   # Muharrem Ertaş
+reason = "Claude's stage check: database check: The sentence says he played folk songs with his father and was influenced by him, not that he performed works his father wrote."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q134187"   # Kırşehir Province
+reason = "Claude's stage check: database check: The sentence names the village of Kırtıllar, but the fact gives only Kırşehir Province."
+review = true

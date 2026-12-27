@@ -1,0 +1,8 @@
+# M. Balamuralikrishna
+artist = "wd:Q2880506"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q194333"   # Billy Joel
+reason = "Claude's stage check: database check: The Joel who composed this music is not the American singer Billy Joel."
+review = true

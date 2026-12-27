@@ -1,0 +1,14 @@
+# Ni Ni Khin Zaw
+artist = "wd:Q20687656"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q24021134"   # Nine One One
+reason = "Claude's stage check: database check: The sentence means the rapper Nine One, but the item is the Taiwanese group Nine One One."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q24021134"   # Nine One One
+reason = "Claude's stage check: database check: The sentence means the rapper Nine One, not the Taiwanese group Nine One One."
+review = true

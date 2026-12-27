@@ -1,0 +1,50 @@
+# Ondekoza
+artist = "wd:Q7092163"
+
+[[reject]]
+role = "based"
+place = "wd:Q620860"   # Mount Unzen
+reason = "Claude's stage check: database check: The group moved to the town of Unzen, but the item is the mountain."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q875301"   # Itsukushima
+reason = "Claude's stage check: database check: The sentence means Miyajima in Fuji city, Shizuoka, not the island of Itsukushima in Hiroshima."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1297"   # Chicago
+reason = "Claude's stage check: database check: The sentence only traces a travel route through Chicago and does not say they performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1203935"   # Saidai-ji Temple
+reason = "Claude's stage check: database check: The sentence means Saidaiji in Okayama, but the item is the temple in Nara."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q812"   # Florida
+reason = "Claude's stage check: database check: The sentence only gives a travel route through Florida and does not say that they performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16552"   # San Diego
+reason = "Claude's stage check: database check: The sentence only lists San Diego as a stop on a route and does not say the group performed there."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q1347517"   # Ikusaka
+reason = "Claude's stage check: database check: The sentence says the group was formed again in Ikusaka, not that it was based there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34404"   # New Orleans
+reason = "Claude's stage check: database check: The sentence only gives a travel route through New Orleans and states no performance there."
+review = true

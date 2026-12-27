@@ -1,0 +1,26 @@
+# Abu Bakr Salem
+artist = "wd:Q12177902"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1014010"   # Tarim
+reason = "Claude's stage check: database check: The sentence ties Tarim only to giving the call to prayer and Eid takbirs in mosques, not to a musical performance."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3980852"   # Tangoa Island
+reason = "Claude's stage check: database check: The teacher training institute is matched to an island in Vanuatu."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q237901"   # Tarim River
+reason = "Claude's stage check: database check: The sentence means the town of Tarim in Yemen, not the Tarim River in China."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12240768"   # Muhammad Abduh Ghanem
+reason = "Claude's stage check: database check: He sang songs with words by Ghanem, which is performing his work, not a stated collaboration."
+review = true

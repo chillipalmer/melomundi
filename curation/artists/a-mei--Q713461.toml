@@ -1,0 +1,44 @@
+# A-Mei
+artist = "wd:Q713461"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q48936047"   # Anna
+reason = "Claude's stage check: database check: The two were only shown as images on the Taipei 101 screen, not said to perform together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7441843"   # Seaside Park
+reason = "Claude's stage check: database check: The sentence means Seaside Park in Taitung, Taiwan, not the park in Bridgeport, Connecticut."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q47528623"   # The Sky Taipei
+reason = "Claude's stage check: database check: The concert was at the COMMUNE A7 venue, but the item is The Sky Taipei, a different building (a skyscraper)."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q105560823"   # Howard Plaza Hotel Kaohsiung
+reason = "Claude's stage check: database check: The sentence means the Howard hotel in Taipei, but the match is the one in Kaohsiung."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5508375"   # Fulong
+reason = "Claude's stage check: database check: The concert was at Fulong, but the item is the Fulong railway station."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q25349524"   # Tai'an Village
+reason = "Claude's stage check: database check: The match is a Tai'an Village in Gansu, not the one in Beinan, Taitung, Taiwan."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q713381"   # Taitung City
+reason = "Claude's stage check: database check: The hometown meant by 台東 is Taitung County, where her tribal village lies, not Taitung City."
+review = true

@@ -1,0 +1,14 @@
+# Tai Orathai
+artist = "wd:Q467624"
+
+[[reject]]
+role = "born"
+place = "wd:Q629024"   # Ubon Ratchathani
+reason = "Claude's stage check: database check: The sentence gives a village and subdistrict in Na Chaluai district as the birthplace, not just the province."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q476120"   # Na Chaluai
+reason = "Claude's stage check: database check: The sentence names the village of Khum San Chani in Tambon Pohn Swan, but the fact gives only the district."
+review = true

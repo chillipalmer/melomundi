@@ -1,0 +1,50 @@
+# Zade Dirani
+artist = "wd:Q8064147"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q238215"   # Natalie Merchant
+reason = "Claude's stage check: database check: The garbled list seems to give Natalie Merchant as an act tied to a guest player, not as a guest herself."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1785"   # Charles Aznavour
+reason = "Claude's stage check: database check: The sentences describe early piano studies of the songs, not a performance or recording."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q576929"   # Temple of Hercules Victor
+reason = "Claude's stage check: database check: The sentence means the Temple of Hercules on the Amman Citadel, not the one in Rome."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5555862"   # Ghassan Rahbani
+reason = "Claude's stage check: database check: The sentence names Jad Rahbani, but the item is Ghassan Rahbani."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2975999"   # Port of Beirut
+reason = "Claude's stage check: database check: The performance was near Beirut Port, not at the port itself."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3247658"   # Fairuz
+reason = "Claude's stage check: database check: The list is misread: Fairouz is among the acts credited to the guest players (as Alanis Morissette is to Chris Chaney), not a guest on the CD."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1631"   # Édith Piaf
+reason = "Claude's stage check: database check: The sentence says his early piano studies were of songs of Piaf, not that he performed a work she wrote."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q105713039"   # David Santisteban
+reason = "Claude's stage check: database check: The item is a Spanish footballer, not the music producer David Santisteban."
+review = true

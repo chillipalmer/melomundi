@@ -1,0 +1,14 @@
+# Momtaz Begum
+artist = "wd:Q3449498"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1354"   # Dhaka
+reason = "Claude's stage check: database check: The sentence says she lives in Mohakhali DOHS, more specific than Dhaka."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q97251384"   # Abdur Rashid Sarkar
+reason = "Claude's stage check: database check: The item is a Bangladeshi politician, not the folk singer who taught her."
+review = true

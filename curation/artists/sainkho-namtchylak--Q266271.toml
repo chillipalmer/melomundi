@@ -1,0 +1,26 @@
+# Sainkho Namtchylak
+artist = "wd:Q266271"
+
+[[reject]]
+role = "active"
+place = "wd:Q6670740"   # London School of Dramatic Art
+reason = "Claude's stage check: database check: The item is a school in London, but the sentence means Anatoly Vasiliev's theatre in Moscow."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6716155"   # MINIM
+reason = "Claude's stage check: database check: The albums with Minim came out in Poland, but the item is an industrial rock band from Spain."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q372040"   # Gnessin Russian Academy of Music
+reason = "Claude's stage check: database check: The sentences name the Gnessin State Musical College, which has its own item (Q4146678), not the Academy."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1474525"   # Tuxedomoon
+reason = "Claude's stage check: database check: The sentence names Steven Brown himself, not his band Tuxedomoon."
+review = true

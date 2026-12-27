@@ -1,0 +1,20 @@
+# Lou Harrison
+artist = "wd:Q590911"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16186864"   # Dee Richard
+reason = "Claude's stage check: database check: The item is an American state legislator, not Harrison's student Richard Dee."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q309648"   # Charles Ives
+reason = "Claude's stage check: database check: The sentence only says he met and befriended Ives, not that he performed his work."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q434610"   # Henry Cowell
+reason = "Claude's stage check: database check: The sentence only says he took Cowell's course, which is study and not a stated influence."
+review = true

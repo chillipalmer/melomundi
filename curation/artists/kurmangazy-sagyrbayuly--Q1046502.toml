@@ -1,0 +1,14 @@
+# Kurmangazy Sagyrbayuly
+artist = "wd:Q1046502"
+
+[[reject]]
+role = "born"
+place = "wd:Q2736647"   # Bokey Orda District
+reason = "Claude's stage check: database check: The sentence gives Zhideli village as the birthplace, so the district alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q4181277"   # Shora Nogmov
+reason = "Claude's stage check: database check: The Shora meant is a Kazakh dombra player, not the Kabardian linguist Shora Nogmov."
+review = true

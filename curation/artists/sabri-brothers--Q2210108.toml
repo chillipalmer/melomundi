@@ -1,0 +1,44 @@
+# Sabri Brothers
+artist = "wd:Q2210108"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q668"   # India
+reason = "Claude's stage check: database check: The sentence only says \"during that tour\" and never states that the recording was made in India."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3045309"   # Symphony Hall
+reason = "Claude's stage check: database check: Symphony Hall in Birmingham is meant, but the item is the hall in Boston."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6325056"   # KALL
+reason = "Claude's stage check: database check: The item is KALL, at coordinates in Utah, not the town of Kall in Germany."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6947657"   # Myles Building
+reason = "Claude's stage check: database check: The performance was at the Midway Hotel near Karachi airport, not a building in Florida."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q189271"   # Mahmud of Ghazni
+reason = "Claude's stage check: database check: The member is Mehmood Ghaznavi Sabri, not the medieval sultan Mahmud of Ghazni."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q317320"   # Abdul Karim
+reason = "Claude's stage check: database check: The item is Queen Victoria's Indian servant, not the group's dholak player."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q312458"   # Jami
+reason = "Claude's stage check: database check: The sentence only says an album of Jami's poetry was an ambition of Ghulam Farid Sabri, not that they performed it."
+review = true

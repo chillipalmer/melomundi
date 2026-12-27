@@ -1,0 +1,56 @@
+# Nabeel Shuail
+artist = "wd:Q12247937"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16106633"   # Joseph Geha
+reason = "Claude's stage check: database check: The sentence means the composer of a Lebanese song, but the item is an author of the same name."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6892935"   # Mohammed Al Balushi
+reason = "Claude's stage check: database check: The item is an Omani footballer, not the composer Mohammed Al Balushi."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q79401803"   # سعد الخريجي
+reason = "Claude's stage check: database check: He sang a song with words by Al-Khuraiji, which is performing his work, not a stated collaboration."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12223282"   # عبد اللطيف البناي
+reason = "Claude's stage check: database check: He sang songs with this poet's words set by other composers, which is performed_work_by, not collaborated."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q6862164"   # Higher Institute of Theatrical Arts
+reason = "Claude's stage check: database check: The sentence means the Higher Institute of Musical Arts, not the theatrical arts institute in Egypt."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q86458096"   # Michèl Jeha
+reason = "Claude's stage check: database check: The match is a university teacher, while the sentence means a song lyricist of the same name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q22690834"   # Ya'qub al-Subai'i
+reason = "Claude's stage check: database check: He sang a song with this poet's words set by Yusuf al-Muhanna, which is performed_work_by, not collaborated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15260575"   # Mövenpick Hotel Ramallah
+reason = "Claude's stage check: database check: The sentence does not place the Mövenpick hotel in Ramallah, and the context points to Kuwait."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12216046"   # Seoud Bin Abdallah
+reason = "Claude's stage check: database check: The prince only wrote the words of a song Shuail sang, which is performed_work_by, not collaborated."
+review = true

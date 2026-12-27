@@ -1,0 +1,32 @@
+# Naseer Shamma
+artist = "wd:Q330884"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q30082407"   # Yasmine Ammari
+reason = "Claude's stage check: database check: The sentence means a Tunisian musician, but the match is the Algerian actress Yasmine Ammari."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q273076"   # Wynton Marsalis
+reason = "Claude's stage check: database check: The sentence is only a name, a description and a year, and states no playing together."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q6508602"   # Higher Institute of Arabic Music
+reason = "Claude's stage check: database check: The Higher Institute of Music in Tunis is meant, but the item is an institute in Egypt."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q597617"   # Cairo Opera House
+reason = "Claude's stage check: database check: The sentence describes sung poems performed there by other singers and does not say Shamma performed."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1398923"   # Munir Baschir
+reason = "Claude's stage check: database check: Following in his footsteps in taking up the oud is not a stated influence on S's music."
+review = true

@@ -1,0 +1,14 @@
+# Big Bang
+artist = "wd:Q282104"
+
+[[reject]]
+role = "performed"
+place = "wd:Q392086"   # Seoul Olympic Main Stadium
+reason = "Claude's stage check: database check: The sentence means a venue in Seoul Olympic Park, not the Olympic Main Stadium in Jamsil."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q128186"   # Saitama Prefecture
+reason = "Claude's stage check: database check: The sentence lists Saitama as one of five cities, but the item is the whole prefecture."
+review = true

@@ -29,3 +29,15 @@ type = "teacher_of"
 artist = "wd:Q1110560"   # Umm Kulthum
 reason = "Rejected in link review"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1389838325", quote = "He started his career as an actor and taught himself at the same time as a singer, listening to Umm Kulthum, Mohammed Abdul Wahab, Farid Al-Atrash, Asmahan, and Leila Mourad." }]
+
+[[reject]]
+role = "studied"
+place = "wd:Q16123483"   # University of Baghdad College of Fine Arts
+reason = "Claude's stage check: database check: The sentences mean the Baghdad Institute of Fine Arts, a different institution from the university's College of Fine Arts."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1530"   # Baghdad
+reason = "Claude's stage check: database check: Both sentences name the Haydar-Khana quarter of Baghdad as the birthplace, so Baghdad alone is less specific."
+review = true

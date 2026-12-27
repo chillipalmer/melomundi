@@ -1,0 +1,8 @@
+# Wang Su-bok
+artist = "wd:Q12608449"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2744749"   # National Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence means the Korean national orchestra, but the item is the one in Washington, DC."
+review = true

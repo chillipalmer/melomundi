@@ -1,0 +1,26 @@
+# Zohar Argov
+artist = "wd:Q258991"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6829913"   # Gili Argov
+reason = "Claude's stage check: database check: The sentence only names both on an album and does not state any family relation."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q201051"   # Rishon LeZion
+reason = "Claude's stage check: database check: The sentence says Shikun HaMizrach in Rishon LeZion, and the fact gives only the city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q822"   # Lebanon
+reason = "Claude's stage check: database check: The sentence names a specific spot in Lebanon, Tzomet HaMayim (צומת המים), and the fact gives only the country."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2915104"   # Rabin Square
+reason = "Claude's stage check: database check: He was invited to a memorial rally in the square; no performance is stated."
+review = true

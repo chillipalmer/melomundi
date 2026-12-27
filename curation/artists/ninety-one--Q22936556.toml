@@ -1,0 +1,8 @@
+# Ninety One
+artist = "wd:Q22936556"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2811954"   # ZAQ
+reason = "Claude's stage check: database check: The Kazakh boy band member ZAQ is not the Japanese singer-songwriter matched."
+review = true

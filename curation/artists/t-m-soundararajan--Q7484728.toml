@@ -1,0 +1,26 @@
+# T. M. Soundararajan
+artist = "wd:Q7484728"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3534673"   # M. K. Muthu
+reason = "Claude's stage check: database check: The sentence names the singer M. M. Muthu, but the item is the actor M. K. Muthu."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3764281"   # Bharathi Vishnuvardhan
+reason = "Claude's stage check: database check: Bharathi is an actress named among singing actors, known for acting and not as a musician."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7562666"   # Soolamangalam Sisters
+reason = "Claude's stage check: database check: The sentence names Soolamangalam Jayalakshmi, one person, not the duo Soolamangalam Sisters."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7562666"   # Soolamangalam Sisters
+reason = "Claude's stage check: database check: The sentence names Soolamangalam Jayalakshmi, one person, but the match is the duo Soolamangalam Sisters."
+review = true

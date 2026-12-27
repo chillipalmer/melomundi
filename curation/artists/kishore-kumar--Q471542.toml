@@ -1,0 +1,20 @@
+# Kishore Kumar
+artist = "wd:Q471542"
+
+[[reject]]
+role = "studied"
+place = "wd:Q7585845"   # Sri Jayawardenepura Maha Vidyalaya
+reason = "Claude's stage check: database check: Christian College in Indore is matched to a school in Sri Lanka."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q257622"   # Bandra
+reason = "Claude's stage check: database check: The sentence lists places the funeral procession passed and names his house as Gauri Kunj, not a home in Bandra."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q401467"   # Ahmed Rushdi
+reason = "Claude's stage check: database check: Rushdi is named as a playback singer whose songs were sung in tribute, not as their writer."
+review = true

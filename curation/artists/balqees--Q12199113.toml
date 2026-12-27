@@ -1,0 +1,14 @@
+# Balqees
+artist = "wd:Q12199113"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4116060"   # Marwan Khoury
+reason = "Claude's stage check: database check: The text is only a fragment with a name and a year and does not say what Khoury did."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6746818"   # Manal
+reason = "Claude's stage check: database check: The item is the Argentine rock group Manal, not the Moroccan singer Manal meant here."
+review = true
