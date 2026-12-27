@@ -1,15 +1,26 @@
 # Flag checks after the build
 
-14819 facts no check has seen; 608 of them flagged, 579 new since the last build.
+15025 facts no check has seen; 615 of them flagged, 8 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
-- **far**: 413
-- **namesake**: 66
+- **far**: 419
+- **namesake**: 67
 - **musician**: 124
 - **date**: 10
 
 ## New since the last build
+
+- **Faisal Alawi** — died — Grand Metropole Hotel (Q5594804): far: 6190 km from the musician's other places
+- **Gregory Isaacs** — born — Kingston (Q34692): far: 7522 km from the musician's other places
+- **Junko Yagami** — performed — Shibuya (Q595153): namesake: this name is matched to Q193638 in 2 other facts
+- **Krishna Das** — composed — Utah (Q829): far: 3229 km from the musician's other places
+- **Malavoi** — formed — Martinique (Q17054): far: 1643 km from the musician's other places
+- **Pendulum** — performed — Gisborne (Q3107752): far: 2685 km from the musician's other places
+- **Trio Matamoros** — formed — Santiago de Cuba (Q117040): far: 1531 km from the musician's other places
+- **Wasiu Ayinde Marshal** — born — Lagos State (Q815913): far: 4709 km from the musician's other places
+
+## Flagged earlier
 
 - **1974 AD** — performed — Baltimore (Q5092): far: 12333 km from the musician's other places
 - **1974 AD** — performed — St. Xavier's College (Q7592174): far: 1603 km from the musician's other places
@@ -97,6 +108,9 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **BTS** — performed — São Paulo (Q174): far: 2583 km from the musician's other places
 - **BTS** — performed — Wembley Stadium (Q128468): namesake: this name is matched to Q43279 in 20 other facts
 - **Balqees** — collaborated — Manal (Q6746818): namesake: this name is matched to Q43388492 in 2 other facts
+- **Barış Manço** — performed — Americas (Q828): far: 3960 km from the musician's other places
+- **Barış Manço** — performed — Cyprus (Q644636): namesake: this name is matched to Q229 in 14 other facts
+- **Barış Manço** — performed — Olympia (Q42735): far: 3960 km from the musician's other places; namesake: this name is matched to Q915451 in 72 other facts
 - **Begum Akhtar** — performed — Balaramapuram (Q4850088): far: 1697 km from the musician's other places
 - **Ben&Ben** — performed — London (Q84): far: 5711 km from the musician's other places
 - **Ben&Ben** — performed — North America (Q49): far: 1753 km from the musician's other places
@@ -106,6 +120,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Beyond** — performed — Toronto (Q172): far: 2026 km from the musician's other places
 - **Beyond** — recorded — Los Angeles (Q65): far: 1737 km from the musician's other places
 - **Beyond** — recorded — Tokyo (Q1490): far: 2092 km from the musician's other places
+- **Bhimsen Joshi** — performed — New York City (Q60): far: 12038 km from the musician's other places
 - **Big Bang** — collaborated — Parris Goebel (Q22958100): musician: the other person is not a musician in Wikidata
 - **Big Bang** — collaborated — Shaun Evaristo (Q7490841): musician: the other person is not a musician in Wikidata
 - **Big Bang** — performed — China (Q29520): namesake: this name is matched to Q148 in 23 other facts
@@ -116,6 +131,9 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Bilegiin Damdinsüren** — active — State Theatre (Q7603582): far: 8950 km from the musician's other places
 - **Bilegiin Damdinsüren** — collaborated — Chimid Choijil (Q65406997): musician: the other person is not a musician in Wikidata
 - **Bilegiin Damdinsüren** — collaborated — Donrovyn Namdag (Q1242108): musician: the other person is not a musician in Wikidata
+- **Bismillah Khan** — performed — Montreal (Q340): far: 2404 km from the musician's other places
+- **Bismillah Khan** — performed — North America (Q49): far: 2404 km from the musician's other places
+- **Bismillah Khan** — performed — Osaka (Q35765): far: 4747 km from the musician's other places
 - **Black Panther** — formed — Beijing (Q956): far: 1942 km from the musician's other places
 - **Black Panther** — performed — Shenzhen (Q15174): far: 1942 km from the musician's other places
 - **Black Panther** — performed — Tibet Autonomous Region (Q17269): far: 2794 km from the musician's other places
@@ -138,8 +156,10 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Daler Mehndi** — performed — East Africa (Q27407): far: 4995 km from the musician's other places
 - **Daler Mehndi** — performed — Hong Kong (Q8646): far: 2966 km from the musician's other places
 - **Daler Mehndi** — performed — West Indies (Q669037): far: 12721 km from the musician's other places
+- **Dariush** — collaborated — Ahmad Shamloo (Q366521): musician: the other person is not a musician in Wikidata
 - **Desmond de Silva** — performed — Athens (Q1524): far: 2391 km from the musician's other places
 - **Desmond de Silva** — performed — Tokyo (Q1490): far: 6850 km from the musician's other places
+- **Destra Garcia** — born — Laventille (Q6502566): far: 3529 km from the musician's other places
 - **Dewa 19** — performed — Boston (Q100): far: 2582 km from the musician's other places
 - **Dewa 19** — performed — Houston (Q16555): far: 1649 km from the musician's other places
 - **Dick Lee** — collaborated — Zoo (Q1027418): namesake: this name is matched to Q1467736 in 2 other facts
@@ -148,6 +168,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Diljit Dosanjh** — performed — Vancouver (Q24639): far: 1823 km from the musician's other places
 - **Dimash Kudaibergen** — performed — Axiata Arena (Q2326215): far: 2048 km from the musician's other places
 - **Dina Nurpeisova** — lived — Kozlovo (Q4226874): far: 3201 km from the musician's other places
+- **Don Omar** — performed — Estadio Ramón Tahuichi Aguilera (Q2628469): far: 1888 km from the musician's other places
 - **Dos-Mukasan** — has_member — Q48956177 (Q48956177): musician: the other person is not a musician in Wikidata
 - **Dreams Come True** — played_with — yuri (Q624552): namesake: this name is matched to Q2508214 in 9 other facts
 - **Dreams Come True** — recorded — New York City (Q60): far: 7978 km from the musician's other places
@@ -157,6 +178,9 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **EXO** — performed — Los Angeles (Q65): far: 1737 km from the musician's other places
 - **EXO** — performed — Tokyo (Q7473516): namesake: this name is matched to Q1490 in 102 other facts
 - **EXO** — performed — Vancouver (Q24639): far: 1737 km from the musician's other places
+- **Ebi** — lived — Marbella (Q484799): far: 1707 km from the musician's other places
+- **Ebi** — performed — Istanbul (Q406): far: 1997 km from the musician's other places
+- **Ebi** — performed — Scotiabank Arena (Q406972): far: 3135 km from the musician's other places
 - **Ella** — performed — London (Q84): far: 9558 km from the musician's other places
 - **Ella** — performed — Tokyo (Q1490): far: 5239 km from the musician's other places
 - **Ella** — performed_work_by — Ella & The Boys (Q12686049): namesake: this name is matched to Q3520083 in 2 other facts
@@ -262,12 +286,14 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Jo Amar** — born — Settat (Q818019): far: 2232 km from the musician's other places
 - **Jo Amar** — lived — Los Angeles (Q65): far: 3935 km from the musician's other places
 - **Jo Amar** — lived — Yad Rambam (Q2889514): far: 2848 km from the musician's other places
+- **Joanne Shenandoah** — died — Scottsdale (Q49221): far: 1644 km from the musician's other places
 - **Junko Yagami** — performed — Viña del Mar (Q184345): far: 8208 km from the musician's other places
 - **Junoon** — collaborated — Farhan Saeed (Q5435177): musician: the other person is not a musician in Wikidata
 - **Junoon** — performed — Los Angeles (Q65): far: 2804 km from the musician's other places
 - **K. J. Yesudas** — lived — Dallas (Q16557): far: 1916 km from the musician's other places
 - **K. J. Yesudas** — performed — Sherman Indian High School (Q7495196): far: 1916 km from the musician's other places
 - **Kamkars** — performed — Oslo (Q585): far: 3769 km from the musician's other places
+- **Kayhan Kalhor** — lived — California (Q99): far: 3771 km from the musician's other places
 - **Kazue Sawai** — performed — Europe (Q46): far: 7625 km from the musician's other places
 - **Kazue Sawai** — performed — North America (Q49): far: 7625 km from the musician's other places
 - **Khánh Ly** — active — Ho Chi Minh City (Q1854): namesake: this name is matched to Q27950398 in 5 other facts
@@ -311,9 +337,12 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Lệ Thu** — performed — Houston (Q16555): far: 2090 km from the musician's other places
 - **Lệ Thu** — performed — Maxim's (Q1235554): far: 8084 km from the musician's other places
 - **Lệ Thu** — played_with — Kim Anh (Q55935760): namesake: this name is matched to Q4358512 in 6 other facts
+- **M. Balamuralikrishna** — performed — Middle East (Q7204): far: 3001 km from the musician's other places
 - **M. L. Vasanthakumari** — collaborated — P. A. Periyanayaki (Q19547719): musician: the other person is not a musician in Wikidata
 - **M. L. Vasanthakumari** — played_with — P. A. Periyanayaki (Q19547719): musician: the other person is not a musician in Wikidata
 - **M. Nasir** — lived — Singapore (Q334): date: 1950–1970 against a life of 1957–None
+- **M. S. Subbulakshmi** — performed — Carnegie Hall (Q200959): far: 5238 km from the musician's other places
+- **M. S. Subbulakshmi** — performed — Moscow (Q649): far: 2500 km from the musician's other places
 - **Mahwash** — born — Kabul (Q5838): far: 5089 km from the musician's other places
 - **Mahwash** — performed — Europe (Q46): far: 5089 km from the musician's other places
 - **Malkit Singh** — lived — Birmingham (Q2256): far: 6485 km from the musician's other places
@@ -322,6 +351,8 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Mar Mar Aye** — performed — Birmingham (Q2256): far: 6102 km from the musician's other places
 - **Margalit Tzan'ani** — born — Aden (Q131694): far: 2285 km from the musician's other places
 - **Mariya Takeuchi** — performed — Sanremo (Q33962): far: 7446 km from the musician's other places
+- **Marzieh** — performed — Los Angeles (Q65): far: 3936 km from the musician's other places
+- **Marzieh** — performed — Madison Square Garden (Q186125): far: 3936 km from the musician's other places
 - **May Sweet** — lived — Delaware (Q1393): far: 13518 km from the musician's other places
 - **Medeniyet Shahberdiyeva** — active — Tianjin Conservatory of Music (Q7800189): far: 4466 km from the musician's other places
 - **Mehdi Hassan** — performed — Europe (Q46): far: 5620 km from the musician's other places
@@ -419,6 +450,8 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **PSY** — performed — George Town (Q61092): far: 4403 km from the musician's other places
 - **PSY** — performed — Ōsaka (Q11439906): namesake: this name is matched to Q35765 in 42 other facts
 - **Pandit Jasraj** — active — Europe (Q46): far: 5948 km from the musician's other places
+- **Parisa** — performed — North America (Q49): far: 1763 km from the musician's other places
+- **Parisa** — student_of — Mahmoud Karimi Sibaki (Q4215044): namesake: this name is matched to Q3277808 in 3 other facts
 - **Phạm Duy** — lived — Midway City (Q3313488): far: 8854 km from the musician's other places
 - **Phạm Duy** — performed — Tokyo (Q1490): far: 3452 km from the musician's other places
 - **Preap Sovath** — performed — Olympic Stadium (Q2021522): namesake: this name is matched to Q285467 in 3 other facts
@@ -483,9 +516,15 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Search** — performed — New York (Q1384): far: 4912 km from the musician's other places; namesake: this name is matched to Q60 in 15 other facts
 - **Search** — performed — Zepp (Q681144): far: 4724 km from the musician's other places
 - **Second Hand Rose** — performed — Amsterdam (Q727): far: 7776 km from the musician's other places
-- **Shabnam Surayyo** — performed — Dushanbe (Q9365): far: 4459 km from the musician's other places
+- **Sezen Aksu** — collaborated — Meral Okay (Q3306251): musician: the other person is not a musician in Wikidata
+- **Sezen Aksu** — collaborated — Pakize Barışta (Q6033471): musician: the other person is not a musician in Wikidata
+- **Shahram Nazeri** — performed — Dolby Theatre (Q180615): far: 3943 km from the musician's other places
+- **Shahram Nazeri** — performed — São Paulo (Q174): far: 7677 km from the musician's other places
+- **Shahram Nazeri** — performed — Tokyo (Q1490): far: 6974 km from the musician's other places
 - **Sharifah Aini** — performed — Hong Kong (Q8646): far: 2312 km from the musician's other places
 - **Sheila on 7** — based — Yogyakarta (Q7568): namesake: this name is matched to Q3741 in 6 other facts
+- **Shivkumar Sharma** — performed — Los Angeles (Q65): far: 12316 km from the musician's other places
+- **Shivkumar Sharma** — performed — Mumbai (Q1156): far: 1531 km from the musician's other places
 - **Shoukichi Kina** — performed — Baghdad (Q1530): far: 3160 km from the musician's other places
 - **Shoukichi Kina** — performed — Cần Giờ (Q10752329): far: 1963 km from the musician's other places
 - **Shoukichi Kina** — recorded — Mikado (Q6845566): far: 1917 km from the musician's other places
@@ -590,35 +629,3 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Zhang Junqiu** — played_with — Zhenfei Yu (Q10887827): musician: the other person is not a musician in Wikidata
 - **Zohar Argov** — performed — Los Angeles (Q65): far: 9085 km from the musician's other places
 - **Zohar Argov** — performed — Paris (Q90): far: 3278 km from the musician's other places
-
-## Flagged earlier
-
-- **Barış Manço** — performed — Americas (Q828): far: 3960 km from the musician's other places
-- **Barış Manço** — performed — Cyprus (Q644636): namesake: this name is matched to Q229 in 14 other facts
-- **Barış Manço** — performed — Olympia (Q42735): far: 3960 km from the musician's other places; namesake: this name is matched to Q915451 in 72 other facts
-- **Bhimsen Joshi** — performed — New York City (Q60): far: 12038 km from the musician's other places
-- **Bismillah Khan** — performed — Montreal (Q340): far: 2404 km from the musician's other places
-- **Bismillah Khan** — performed — North America (Q49): far: 2404 km from the musician's other places
-- **Bismillah Khan** — performed — Osaka (Q35765): far: 4747 km from the musician's other places
-- **Dariush** — collaborated — Ahmad Shamloo (Q366521): musician: the other person is not a musician in Wikidata
-- **Destra Garcia** — born — Laventille (Q6502566): far: 3529 km from the musician's other places
-- **Don Omar** — performed — Estadio Ramón Tahuichi Aguilera (Q2628469): far: 1888 km from the musician's other places
-- **Ebi** — lived — Marbella (Q484799): far: 1707 km from the musician's other places
-- **Ebi** — performed — Istanbul (Q406): far: 1997 km from the musician's other places
-- **Ebi** — performed — Scotiabank Arena (Q406972): far: 3135 km from the musician's other places
-- **Joanne Shenandoah** — died — Scottsdale (Q49221): far: 1644 km from the musician's other places
-- **Kayhan Kalhor** — lived — California (Q99): far: 3771 km from the musician's other places
-- **M. Balamuralikrishna** — performed — Middle East (Q7204): far: 3001 km from the musician's other places
-- **M. S. Subbulakshmi** — performed — Carnegie Hall (Q200959): far: 5238 km from the musician's other places
-- **M. S. Subbulakshmi** — performed — Moscow (Q649): far: 2500 km from the musician's other places
-- **Marzieh** — performed — Los Angeles (Q65): far: 3936 km from the musician's other places
-- **Marzieh** — performed — Madison Square Garden (Q186125): far: 3936 km from the musician's other places
-- **Parisa** — performed — North America (Q49): far: 1763 km from the musician's other places
-- **Parisa** — student_of — Mahmoud Karimi Sibaki (Q4215044): namesake: this name is matched to Q3277808 in 3 other facts
-- **Sezen Aksu** — collaborated — Meral Okay (Q3306251): musician: the other person is not a musician in Wikidata
-- **Sezen Aksu** — collaborated — Pakize Barışta (Q6033471): musician: the other person is not a musician in Wikidata
-- **Shahram Nazeri** — performed — Dolby Theatre (Q180615): far: 3943 km from the musician's other places
-- **Shahram Nazeri** — performed — São Paulo (Q174): far: 7677 km from the musician's other places
-- **Shahram Nazeri** — performed — Tokyo (Q1490): far: 6974 km from the musician's other places
-- **Shivkumar Sharma** — performed — Los Angeles (Q65): far: 12316 km from the musician's other places
-- **Shivkumar Sharma** — performed — Mumbai (Q1156): far: 1531 km from the musician's other places
