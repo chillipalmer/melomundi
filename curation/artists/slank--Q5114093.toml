@@ -26,12 +26,6 @@ reason = "Claude's stage check: database check: The sentence means Anto, the ear
 review = true
 
 [[reject]]
-role = "formed"
-place = "wd:Q3630"   # Jakarta
-reason = "Claude's stage check: database check: The sentence gives a more specific place, Gang Potlot in Jakarta."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q7570922"   # Southorn Playground
 reason = "Claude's stage check: database check: Southorn Stadium has its own Wikidata item, and the match is the neighbouring playground."

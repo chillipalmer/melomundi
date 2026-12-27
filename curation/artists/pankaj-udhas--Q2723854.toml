@@ -13,12 +13,6 @@ place = "wd:Q1061"   # Gujarat
 reason = "Claude's stage check: database check: The sentences name Rajkot and Charkhadi-Jetpur, so Gujarat alone is less specific than stated."
 review = true
 
-[[reject]]
-role = "born"
-place = "wd:Q968713"   # Jetpur
-reason = "Claude's stage check: database check: The sentence gives the more specific Navagadh village of Jetpur, not just Jetpur."
-review = true
-
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q5557656"   # Ghulam Qadir Khan

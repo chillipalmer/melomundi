@@ -6,9 +6,3 @@ type = "work_performed_by"
 artist = "wd:Q349194"   # Ruhi Su
 reason = "Claude's stage check: database check: The entry pairs his song with a different Turkish song by title, and a shared tune is not a performance of his work."
 review = true
-
-[[reject_connection]]
-type = "work_performed_by"
-artist = "wd:Q298146"   # Candan Erçetin
-reason = "Claude's stage check: database check: Aman Doktor is a traditional song, and the sentence does not say Zirak wrote it."
-review = true

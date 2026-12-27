@@ -1694,3 +1694,27 @@ def test_the_infobox_fills_only_gaps(monkeypatch):
     assert left([dict(text)]) == ["Q12"]
     assert left([dict(text, role="lived")]) == ["Q10", "Q12"]
     assert left([], [("Q1", "place", "born", "Q10")]) == ["Q11"]
+
+
+def test_marks_the_review_takes_back(tmp_path, monkeypatch):
+    """A fact the review finds right goes back on the map, and so does the wider birthplace when the exact one
+    has no item; a link to an actress does not, and a mark of Noah's is never touched (28 Dec 2026)."""
+    import review_wrong as R
+    less = "Claude's stage check: database check: The sentence names Zhideli, so the district is less specific."
+    born = {"musician_qid": "Q1", "matched_to": "Q2", "mark": {"kind": "fact", "role": "born", "reason": less}}
+    assert R.stands(born, {"verdict": "wrong_match", "qid": None})
+    assert not R.stands(born, {"verdict": "wrong_match", "qid": "Q9"})
+    assert not R.stands(dict(born, mark=dict(born["mark"], role="performed")), {"verdict": "wrong_match", "qid": None})
+    link = {"mark": {"kind": "link", "type": "played_with", "reason": "database check: She is an actress, not mainly a musician."}}
+    assert not R.stands(link, {"verdict": "right"})
+    assert R.stands({"mark": dict(link["mark"], reason="database check: not stated.")}, {"verdict": "right"})
+    d = tmp_path / "curation" / "artists"
+    d.mkdir(parents=True)
+    block = '[[reject]]\nrole = "{}"\nplace = "wd:Q2"\nreason = "{}"\nreview = true\n'
+    f = d / "x--Q1.toml"
+    f.write_text('artist = "wd:Q1"\n\n' + block.format("born", less) + "\n" + block.format("lived", less))
+    monkeypatch.setattr(R.C, "ROOT", str(tmp_path))
+    assert R.unmark(born)
+    assert 'role = "born"' not in f.read_text() and 'role = "lived"' in f.read_text()
+    f.write_text(block.format("born", "Noah: wrong"))
+    assert not R.unmark(born)

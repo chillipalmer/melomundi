@@ -27,18 +27,6 @@ review = true
 
 [[reject_connection]]
 type = "work_performed_by"
-artist = "wd:Q2049494"   # Shankar Mahadevan
-reason = "Claude's stage check: database check: The sentence only lists singers on something created by Neil Prashad and does not say they performed a work by Sharan."
-review = true
-
-[[reject_connection]]
-type = "work_performed_by"
-artist = "wd:Q3346448"   # Shaan
-reason = "Claude's stage check: database check: The sentence only lists names and never says Shaan performed a work by Hari Om Sharan."
-review = true
-
-[[reject_connection]]
-type = "work_performed_by"
 artist = "wd:Q1391960"   # Shivkumar Sharma
 reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not say they performed a work by Hari Om Sharan."
 review = true
@@ -59,10 +47,4 @@ review = true
 type = "work_performed_by"
 artist = "wd:Q2722933"   # Sunidhi Chauhan
 reason = "Claude's stage check: database check: The sentence only lists names and never says Sunidhi Chauhan performed a work by Hari Om Sharan."
-review = true
-
-[[reject_connection]]
-type = "work_performed_by"
-artist = "wd:Q533341"   # Mahalakshmi Iyer
-reason = "Claude's stage check: database check: The sentence is a fragment listing names and does not say she sang a work written by Sharan."
 review = true

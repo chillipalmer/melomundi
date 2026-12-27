@@ -45,12 +45,6 @@ review = true
 
 [[reject_connection]]
 type = "work_performed_by"
-artist = "wd:Q4664655"   # Abdallah Al Rowaished
-reason = "Claude's stage check: database check: The sentence is only a list of names and does not state that they performed his work."
-review = true
-
-[[reject_connection]]
-type = "work_performed_by"
 artist = "wd:Q2353139"   # Assala
 reason = "Claude's stage check: database check: The sentence is only a list of names and does not state that she performed his work."
 review = true
@@ -83,12 +77,6 @@ review = true
 type = "collaborated"
 artist = "wd:Q258541"   # Hamid El Shaeri
 reason = "Claude's stage check: database check: The sentence is only a list of names and states no collaboration."
-review = true
-
-[[reject_connection]]
-type = "work_arranged_by"
-artist = "wd:Q12241601"   # Medhat Khamis
-reason = "Claude's stage check: database check: The sentence is only a list of names and does not say Khamis arranged a work by him."
 review = true
 
 [[reject_connection]]

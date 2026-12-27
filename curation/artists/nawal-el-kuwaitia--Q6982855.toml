@@ -2,12 +2,6 @@
 artist = "wd:Q6982855"
 
 [[reject]]
-role = "born"
-place = "wd:Q7490451"   # Rumaithiya
-reason = "Claude's stage check: database check: The sentence says the Sharq district of Kuwait; the item is Rumaithiya, a different district."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q82280358"   # al-Andalus Cinema
 reason = "Claude's stage check: database check: The item is a cinema in Tulkarm, Palestine, not the al-Andalus Cinema where the Kuwaiti singer gave concerts."

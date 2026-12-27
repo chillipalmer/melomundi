@@ -8,12 +8,6 @@ reason = "Claude's stage check: database check: The sentence means the mugham si
 review = true
 
 [[reject]]
-role = "born"
-place = "wd:Q158903"   # Shusha
-reason = "Claude's stage check: database check: The sentences give the more specific Seyidli neighbourhood, but the fact says only Shusha."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q275784"   # Aghdash District
 reason = "Claude's stage check: database check: The sentence means the settlement of Agdash, but the item is the whole district."

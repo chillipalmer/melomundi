@@ -18,9 +18,3 @@ type = "played_with"
 artist = "wd:Q3773650"   # Noori
 reason = "Claude's stage check: database check: The sentence means Ali Hamza himself, not his band Noori."
 review = true
-
-[[reject_connection]]
-type = "collaborated"
-artist = "wd:Q7488629"   # Shani Haider
-reason = "Claude's stage check: database check: The sentence names Shani Arshad, but the item is Shani Haider."
-review = true

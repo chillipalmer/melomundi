@@ -12,9 +12,3 @@ role = "lived"
 place = "wd:Q128323"   # Trinidad
 reason = "Claude's stage check: database check: The sentence says Success Village, Laventille, Trinidad, and the fact gives only Trinidad."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q6502566"   # Laventille
-reason = "Claude's stage check: database check: The sentence gives Success Laventille, a more specific place than Laventille."
-review = true

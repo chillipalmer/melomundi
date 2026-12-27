@@ -19,12 +19,6 @@ artist = "wd:Q12602692"   # Son Byeong-du
 reason = "Claude's stage check: database check: The item is a South Korean economist, not the pansori teacher."
 review = true
 
-[[reject]]
-role = "died"
-place = "wd:Q42062"   # Gongju
-reason = "Claude's stage check: database check: The sentence gives the more specific Mureung-dong in Gongju, but the fact says only Gongju."
-review = true
-
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q12609846"   # Yu Seong-jun
