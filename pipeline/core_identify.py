@@ -427,6 +427,14 @@ def judged_wrong():
     return out
 
 
+def put_right():
+    """(musician, role, item) of every place that Claude's review found to be the right one."""
+    p = os.path.join(C.ROOT, "curation", "core_claude", "reviews.json")
+    return {(*k.split("|")[0:3:2], v["right_item"])
+            for k, v in (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}).items()
+            if k.split("|")[1] == "fact" and v.get("verdict") == "wrong_match" and v.get("right_item")}
+
+
 def same_name(facts, cache, wrong=frozenset()):
     """A name that found nothing is whoever the same article already ties to the musician under that name:
     J Dilla linked in one sentence of Bilal's article and only named in another is one person, not a second
@@ -691,11 +699,19 @@ def main(path=None, prefix="core"):
     pl = sorted({f["qid"] for f in facts if f["kind"] == "place" and f["role"] in own and f["qid"]} |
                 {p for q in subjects for k in own.values() for p in cache["items"].get(q, {}).get(k, [])})
     anc0 = all_ancestors(cache, pl)
+    elsewhere, agreed = [], set()
     for f in facts:
         if f["kind"] == "place" and f["role"] in own and f["qid"] and not f.get("drop"):
             ref = cache["items"].get(f["_s"], {}).get(own[f["role"]], [])
             if ref and not any(f["qid"] == r or r in anc0.get(f["qid"], ()) or f["qid"] in anc0.get(r, ()) for r in ref):
-                f["drop"] = f"not where Wikidata says they were {f['role']}"
+                elsewhere.append(f)
+            else:
+                agreed.add((f["_s"], f["role"]))
+    found = put_right()
+    for f in elsewhere:                           # the place Claude's review found for this birth or death stands when
+        # it is all there is: Wikidata often leaves the city out above a suburb (Wizkid's Ojuelegba, Lagos)
+        if (f["_s"], f["role"], f["qid"]) not in found or (f["_s"], f["role"]) in agreed:
+            f["drop"] = f"not where Wikidata says they were {f['role']}"
 
     # street addresses ("Rua Conde de Bonfim, 634", "105 rue Orfila") have no Wikidata item: OpenStreetMap
     # finds them inside a city the sentence names, or else the city of the musician's other facts there
