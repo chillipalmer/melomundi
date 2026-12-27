@@ -309,6 +309,13 @@ def text_only_writers(facts, cache, out):
     return n
 
 
+def hand_picked():
+    """Queue entries marked seed: chosen by hand as musicians, so Wikidata's occupations don't decide."""
+    p = os.path.join(C.ROOT, "curation", "reading_queue.json")
+    return {m["qid"] for m in (json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {"queue": []})["queue"]
+            if m.get("seed")}
+
+
 def not_musician(cache, qid):
     """Why the queue's Wikidata item is not someone to read, or None: a namesake item for a surname
     ("Schumann" Q65558563), a poet, an actor."""
@@ -316,6 +323,8 @@ def not_musician(cache, qid):
     hand = out["people"].get(qid) or out["article_only"].get(qid)
     if hand:
         return "left out by hand: " + hand["why"]
+    if qid in hand_picked():                      # Ibrahim Awad, only an "artist" to Wikidata, was skipped once
+        return None
     items(cache, [qid])
     it = cache["items"].get(qid)
     if not it:

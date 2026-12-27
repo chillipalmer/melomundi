@@ -1663,3 +1663,11 @@ def test_put_right_gives_the_reviewed_place_for_that_role_only(tmp_path, monkeyp
         "Q1|link|played_with|wd:Q5": {"verdict": "wrong_match", "right_item": "Q6"}}))
     monkeypatch.setattr(I.C, "ROOT", str(tmp_path))
     assert I.put_right() == {("Q1", "born", "Q3")}
+
+
+def test_musicians_picked_by_hand_are_read(monkeypatch):
+    """A queue entry marked seed is read whatever Wikidata calls them; the by-hand list still comes first."""
+    import core_identify as I
+    monkeypatch.setattr(I, "hand_picked", lambda: {"Q526989", "Q873"})          # Mei Lanfang, Peking opera
+    assert I.not_musician({"items": {}}, "Q526989") is None
+    assert I.not_musician({"items": {}}, "Q873") == "left out by hand: actor"
