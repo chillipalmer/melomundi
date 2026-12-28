@@ -460,6 +460,12 @@ def main(out=None):
             for g in s.get("genres", []):
                 if g in cur.genres:
                     d.x("INSERT OR IGNORE INTO artist_genre (artist_id, genre_id) VALUES (?,?)", "wd:" + q, "mm:" + g)
+    # and from Wikipedia's infoboxes and Wikidata, for everyone in the database
+    more = os.path.join(ROOT, "curation", "artist_genres.json")
+    for g, by in (json.load(open(more, encoding="utf-8"))["genres"] if os.path.exists(more) else {}).items():
+        for q in (x for xs in by.values() for x in xs) if g in cur.genres else ():
+            if "wd:" + q in d.artists:
+                d.x("INSERT OR IGNORE INTO artist_genre (artist_id, genre_id) VALUES (?,?)", "wd:" + q, "mm:" + g)
 
     d.db.commit()
     known = json.load(open(os.path.join(ROOT, "curation", "place_coords.json"), encoding="utf-8"))["places"]
