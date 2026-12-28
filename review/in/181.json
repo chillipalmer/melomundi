@@ -1,14 +1,35 @@
 {
- "key": "Q124997592|link|played_with|wd:Q921809",
- "musician": "Q124997592",
- "musician_qid": "Q124997592",
+ "key": "Q464531|fact|performed|wd:Q11695631|",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q921809",
-  "reason": "Claude's stage check: database check: He jammed with Roots Manuva's band, and the sentence does not say Roots Manuva himself played.",
+  "role": "performed",
+  "place": "wd:Q11695631",
+  "reason": "Claude's stage check: database check: The concert was in Wrocław's Old Town, but the item is Kraków's.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q921809",
- "facts": []
+ "matched_to": "Q11695631",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Stare Miasto"
+   ],
+   "matched_label": "Old Town",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 202,
+     "sentence": "Przeglądu Piosenki Aktorskiej we Wrocławiu oraz w koncercie „Dwa kolory” na Starym Mieście we Wrocławiu z okazji Święta Barw Narodowych.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

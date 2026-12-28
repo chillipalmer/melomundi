@@ -1,14 +1,33 @@
 {
- "key": "Q1054391|fact|performed|wd:Q84090|",
- "musician": "Q1054391",
- "musician_qid": "Q1054391",
+ "key": "Q365555|fact|active|wd:Q1169370|",
+ "musician": "Josef Rheinberger",
+ "musician_qid": "Q365555",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q84090",
-  "reason": "Claude's stage check: database check: The concert was in the square, piazza San Giovanni in Laterano, not in the basilica.",
+  "role": "active",
+  "place": "wd:Q1169370",
+  "reason": "Claude's stage check: database check: The sentence means the Court Theatre in Munich, but the item is the Royal Court Theatre in London.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q84090",
- "facts": []
+ "matched_to": "Q1169370",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Court Theatre"
+   ],
+   "matched_label": "Royal Court Theatre",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385235030",
+     "n": 8,
+     "sentence": "When this first version of the Munich Conservatorium was dissolved, he was appointed répétiteur at the Court Theatre, from which he resigned in 1867.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,32 +1,30 @@
 {
- "key": "Q1395064|fact|born|wd:Q388469|",
- "musician": "Müslüm Gürses",
- "musician_qid": "Q1395064",
+ "key": "Q7456036|fact|lived|wd:Q2218140|",
+ "musician": "Sesenne",
+ "musician_qid": "Q7456036",
  "mark": {
-  "role": "born",
-  "place": "wd:Q388469",
-  "reason": "Claude's stage check: database check: The sentence names the village of Fıstıközü in Halfeti, so the province is less specific than stated.",
+  "role": "lived",
+  "place": "wd:Q2218140",
+  "reason": "Claude's stage check: database check: The item is La Pointe in Wisconsin, not the La Pointe at Mon Repos in Saint Lucia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q388469",
+ "matched_to": "Q2218140",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Şanlıurfa Province"
+    "La Pointe"
    ],
-   "matched_label": "Şanlıurfa Province",
-   "how": "link",
-   "dates": [
-    "7 May 1953"
-   ],
+   "matched_label": "La Pointe",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1347868239",
-     "n": 1,
-     "sentence": "He was born on 7 May 1953 in an adobe hut in the Turkmen village of Fıstıközü in Halfeti district of Şanlıurfa Province, southeastern Turkey.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1341129814",
+     "n": 34,
+     "sentence": "They made their home in Mon Repos, La Pointe.",
      "status": "settled"
     }
    ]

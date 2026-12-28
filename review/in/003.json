@@ -1,14 +1,35 @@
 {
- "key": "Q27144809|fact|born|wd:Q977|",
- "musician": "Q27144809",
- "musician_qid": "Q27144809",
+ "key": "Q4119501|fact|born|wd:Q30786|",
+ "musician": "Abdu al-Hamuli",
+ "musician_qid": "Q4119501",
  "mark": {
   "role": "born",
-  "place": "wd:Q977",
-  "reason": "Claude's stage check: database check: The sentence says Djibouti the city, but the item is the country.",
+  "place": "wd:Q30786",
+  "reason": "Claude's stage check: database check: The sentence names the village of al-Hamul, and the fact gives only the governorate.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q977",
- "facts": []
+ "matched_to": "Q30786",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "محافظة المنوفية"
+   ],
+   "matched_label": "Monufia Governorate",
+   "how": "link",
+   "dates": [
+    "1836"
+   ],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77140749",
+     "n": 1,
+     "sentence": "ولد عبده بقرية الحامول التابعة لمركز منوف بمحافظة المنوفية سنة 1262 هـ / 1836، ذاع صيته فانتقل للقاهرة حيث التقى مصادفة بالشيخ محمد عبد الرحيم المسلوب، فتلقى على يديه أصول الغناء، وحقق شهرة واسعة في عالم الغناء، وكوّن تختا موسيقيا خاصا به، وتولّى محمد عثمان والشيخ محمد عبد الرحيم المسلوب مهمة تلحين أغانيه.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

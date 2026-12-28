@@ -1,14 +1,33 @@
 {
- "key": "Q17631505|link|influenced_by|wd:Q7302",
- "musician": "Q17631505",
- "musician_qid": "Q17631505",
+ "key": "Q109439865|link|teacher_of|wd:Q30921556",
+ "musician": "Năm Cơ",
+ "musician_qid": "Q109439865",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q7302",
-  "reason": "Claude's stage check: database check: The sentences only call him an admirer of Handel, with no stated influence on his music.",
+  "type": "teacher_of",
+  "artist": "wd:Q30921556",
+  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say that he taught them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7302",
- "facts": []
+ "matched_to": "Q30921556",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Thanh Kim Huệ"
+   ],
+   "matched_label": "Thanh Kim Huệ",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
+     "n": 73,
+     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q48284|link|has_member|wd:Q56248241",
- "musician": "Q48284",
- "musician_qid": "Q48284",
+ "key": "Q2000237|link|collaborated|wd:Q240523",
+ "musician": "Rupee",
+ "musician_qid": "Q2000237",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q56248241",
-  "reason": "Claude's stage check: database check: The item is an English musician born in 1941, not the short-term keyboardist of the Australian band Farm.",
+  "type": "collaborated",
+  "artist": "wd:Q240523",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names and states no work with Rupee.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q56248241",
- "facts": []
+ "matched_to": "Q240523",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Swizz Beatz"
+   ],
+   "matched_label": "Swizz Beatz",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359518902",
+     "n": 69,
+     "sentence": "Pitbull, Nina Sky & Swizz Beatz",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

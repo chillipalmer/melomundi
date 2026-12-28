@@ -1,14 +1,33 @@
 {
- "key": "Q5336179|link|played_with|wd:Q1488078",
- "musician": "Q5336179",
- "musician_qid": "Q5336179",
+ "key": "Q294568|fact|active|wd:Q7281636|",
+ "musician": "Henryk Górecki",
+ "musician_qid": "Q294568",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1488078",
-  "reason": "Claude's stage check: database check: The sentence says only that they were introduced and that Pahinui showed Kamae a technique, not that they performed together.",
+  "role": "active",
+  "place": "wd:Q7281636",
+  "reason": "Claude's stage check: database check: The school was in the Radoszowy by Rydułtowy, but the item is a village in Opole province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1488078",
- "facts": []
+ "matched_to": "Q7281636",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Radoszowy"
+   ],
+   "matched_label": "Radoszowy",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81543551",
+     "n": 10,
+     "sentence": "Henryk Górecki po ukończeniu rydułtowskiego liceum ogólnokształcącego zaczął zarabiać jako nauczyciel przedmiotów ogólnych w szkole w Radoszowach.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

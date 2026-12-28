@@ -1,14 +1,63 @@
 {
- "key": "Q357680|fact|lived|wd:Q2673474|",
- "musician": "Q357680",
- "musician_qid": "Q357680",
+ "key": "Q1264766|link|played_with|wd:Q56733980",
+ "musician": "Misha Mengelberg",
+ "musician_qid": "Q1264766",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2673474",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific neighbourhood of Gai Soleil in El Biar.",
+  "type": "played_with",
+  "artist": "wd:Q56733980",
+  "reason": "Claude's stage check: database check: The item is the American singer-songwriter born in 1998, not the jazz saxophonist Steve Lacy.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2673474",
- "facts": []
+ "matched_to": "Q56733980",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Steve Lacy"
+   ],
+   "matched_label": "Steve Lacy",
+   "how": "searched",
+   "dates": [
+    "1991"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380409592",
+     "n": 35,
+     "sentence": "* 1991: Dutch Masters (Soul Note), with Steve Lacy, George Lewis, Ernst Reijseger, and Han Bennink",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Steve Lacy"
+   ],
+   "matched_label": "Steve Lacy",
+   "how": "searched",
+   "dates": [
+    "1991",
+    "1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380409592",
+     "n": 35,
+     "sentence": "* 1991: Dutch Masters (Soul Note), with Steve Lacy, George Lewis, Ernst Reijseger, and Han Bennink",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380409592",
+     "n": 87,
+     "sentence": "* 1983: Regeneration (Soul Note), with Steve Lacy, Kent Carter, and Han Bennink",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

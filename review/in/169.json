@@ -1,14 +1,33 @@
 {
- "key": "Q25691718|fact|lived|wd:Q262|",
- "musician": "Q25691718",
- "musician_qid": "Q25691718",
+ "key": "Q3281834|fact|lived|wd:Q16565|",
+ "musician": "Malek Jandali",
+ "musician_qid": "Q3281834",
  "mark": {
   "role": "lived",
-  "place": "wd:Q262",
-  "reason": "Claude's stage check: database check: The sentence means the city of Algiers, not the country Algeria.",
+  "place": "wd:Q16565",
+  "reason": "Claude's stage check: database check: The sentence says only the Charlotte area, with a post in Concord, not a home in Charlotte itself.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q262",
- "facts": []
+ "matched_to": "Q16565",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Charlotte"
+   ],
+   "matched_label": "Charlotte",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388359797",
+     "n": 14,
+     "sentence": "While in the Charlotte area, he was an organist and choir director for St. James Catholic Church in Concord, North Carolina.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

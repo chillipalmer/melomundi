@@ -1,14 +1,35 @@
 {
- "key": "Q1400515|fact|born|wd:Q1325494|",
- "musician": "Q1400515",
- "musician_qid": "Q1400515",
+ "key": "Q4308156|fact|born|wd:Q863|",
+ "musician": "Jurabek Murodov",
+ "musician_qid": "Q4308156",
  "mark": {
   "role": "born",
-  "place": "wd:Q1325494",
-  "reason": "Claude's stage check: database check: The sentence names the town of Galiwin'ku, but the item is the whole of Elcho Island.",
+  "place": "wd:Q863",
+  "reason": "Claude's stage check: database check: The sentence gives Ayni district as birthplace, so Tajikistan alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1325494",
- "facts": []
+ "matched_to": "Q863",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Tojikiston"
+   ],
+   "matched_label": "Tajikistan",
+   "how": "searched",
+   "dates": [
+    "1942.24.12"
+   ],
+   "sentences": [
+    {
+     "lang": "uz",
+     "url": "https://uz.wikipedia.org/w/index.php?oldid=6117243",
+     "n": 2,
+     "sentence": "Murodov Joʻrabek (1942.24.12, Tojikiston, Ayniy tumani) — tojik xonandasi (lirik tenor) va bastakor.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

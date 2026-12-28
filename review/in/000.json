@@ -1,14 +1,33 @@
 {
- "key": "Q2820932|fact|born|wd:Q389944|",
- "musician": "Q2820932",
- "musician_qid": "Q2820932",
+ "key": "Q307786|fact|born|wd:Q124943|",
+ "musician": "Abdel Halim Hafez",
+ "musician_qid": "Q307786",
  "mark": {
   "role": "born",
-  "place": "wd:Q389944",
-  "reason": "Claude's stage check: database check: The sentence names the village of Tchimoumounème near In-Gall, more specific than Agadez Region.",
+  "place": "wd:Q124943",
+  "reason": "Claude's stage check: database check: The sentence gives El-Halawat, El Sharqia, so the country alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q389944",
- "facts": []
+ "matched_to": "Q124943",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kingdom of Egypt"
+   ],
+   "matched_label": "Kingdom of Egypt",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392795205",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: El-Halawat, El Sharqia, Kingdom of Egypt",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

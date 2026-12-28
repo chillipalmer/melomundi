@@ -1,14 +1,33 @@
 {
- "key": "Q1435087|fact|lived|wd:Q600022|",
- "musician": "Q1435087",
- "musician_qid": "Q1435087",
+ "key": "Q45909|link|work_performed_by|wd:Q192725",
+ "musician": "John Cale",
+ "musician_qid": "Q45909",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q600022",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Pasamasi in Wuli District, so the district alone is less specific.",
+  "type": "work_performed_by",
+  "artist": "wd:Q192725",
+  "reason": "Claude's stage check: database check: The sentence says they covered Velvet Underground songs, not works written by Cale.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q600022",
- "facts": []
+ "matched_to": "Q192725",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Yardbirds"
+   ],
+   "matched_label": "The Yardbirds",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393410394",
+     "n": 35,
+     "sentence": "As a result, the Deviants, the Yardbirds and David Bowie had all covered Velvet Underground songs prior to the release of their debut studio album in 1967.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

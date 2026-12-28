@@ -1,14 +1,74 @@
 {
- "key": "Q1362223|fact|performed|wd:Q5566904|",
- "musician": "Q1362223",
- "musician_qid": "Q1362223",
+ "key": "Q18345498|link|performed_work_by|wd:Q16471478",
+ "musician": "Mirga Gražinytė-Tyla",
+ "musician_qid": "Q18345498",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5566904",
-  "reason": "Claude's stage check: database check: The sentence means a royal hall in Amsterdam, not the one in Glasgow.",
+  "type": "performed_work_by",
+  "artist": "wd:Q16471478",
+  "reason": "Claude's stage check: database check: The sentence is only a fragment listing two names and does not state that she performed his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5566904",
- "facts": []
+ "matched_to": "Q16471478",
+ "facts": [
+  {
+   "role": "family",
+   "names_as_read": [
+    "Romualdas Gražinis",
+    "Sigutė Gražinienė",
+    "Onutė Gražinytė"
+   ],
+   "matched_label": "Romualdas Gražinis",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392756795",
+     "n": 2,
+     "sentence": "Her father, Romualdas Gražinis, is a choir conductor affiliated with the Aidija Chamber Choir in Vilnius.",
+     "status": "settled"
+    },
+    {
+     "lang": "lt",
+     "url": "https://lt.wikipedia.org/w/index.php?oldid=7914214",
+     "n": 6,
+     "sentence": "Jos tėvas, Romualdas Gražinis – choro dirigentas, mama – Sigutė Gražinienė – pianistė bei dainininkė.",
+     "status": "settled"
+    },
+    {
+     "lang": "lt",
+     "url": "https://lt.wikipedia.org/w/index.php?oldid=7914214",
+     "n": 6,
+     "sentence": "Jos tėvas, Romualdas Gražinis – choro dirigentas, mama – Sigutė Gražinienė – pianistė bei dainininkė.",
+     "status": "settled"
+    },
+    {
+     "lang": "lt",
+     "url": "https://lt.wikipedia.org/w/index.php?oldid=7914214",
+     "n": 8,
+     "sentence": "Turi jaunesniąją seserį, pianistę Onutę Gražinytę bei jaunesnį brolį Adomą Gražinį.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Romualdas Gražinis"
+   ],
+   "matched_label": "Romualdas Gražinis",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392756795",
+     "n": 35,
+     "sentence": "Mikalojus Konstantinas Čiurlionis and Romualdas Gražinis.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

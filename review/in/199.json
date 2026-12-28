@@ -1,14 +1,33 @@
 {
- "key": "Q1362223|fact|performed|wd:Q185157|",
- "musician": "Q1362223",
- "musician_qid": "Q1362223",
+ "key": "Q5935478|fact|active|wd:Q5939601|",
+ "musician": "Mirza Abdollah",
+ "musician_qid": "Q5935478",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q185157",
-  "reason": "Claude's stage check: database check: The concert was at M'diq, a town near Tétouan, so Tétouan is less specific than the sentence.",
+  "role": "active",
+  "place": "wd:Q5939601",
+  "reason": "Claude's stage check: database check: The sentence means the Imamzadeh Yahya quarter of Tehran, not the shrine in Varamin.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q185157",
- "facts": []
+ "matched_to": "Q5939601",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "امامزاده یحیی"
+   ],
+   "matched_label": "Imamzadeh Yahya (Varamin)",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44501410",
+     "n": 8,
+     "sentence": "میرزا عبدالله در تهران در محله امامزاده یحیی کلاس درسی ترتیب داد که جوانان و متجددین دورش جمع شدند؛ ولی بر اثر تحریکات، مخالفان به خانه‌اش ریختند و با شکستن وسایل تعلیم بساط درسش را تعطیل کردند.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

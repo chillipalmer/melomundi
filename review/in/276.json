@@ -1,14 +1,33 @@
 {
- "key": "Q551576|fact|performed|wd:Q23666|",
- "musician": "Q551576",
- "musician_qid": "Q551576",
+ "key": "Q4164780|fact|performed|wd:Q597617|",
+ "musician": "Salama Hijazi",
+ "musician_qid": "Q4164780",
  "mark": {
   "role": "performed",
-  "place": "wd:Q23666",
-  "reason": "Claude's stage check: database check: The sentence says Reading in Great Britain, so Great Britain alone is less specific than stated.",
+  "place": "wd:Q597617",
+  "reason": "Claude's stage check: database check: Around 1905 the opera house was the old Khedivial Opera House, not the modern Cairo Opera House this item describes.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q23666",
- "facts": []
+ "matched_to": "Q597617",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "دار الأوبرا"
+   ],
+   "matched_label": "Cairo Opera House",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=73888098",
+     "n": 11,
+     "sentence": "وفي عام 1905 كون فرقته الشهيرة التي حملت اسمه وافتتحت عروضها على مسرح «سانتي» بحديقة الأزبكية، كما قام بتمثيل الروايات المسرحية في دار الأوبرا وشارك فيها بألحانه وصوته ومن هذه المسرحيات «هارون الرشيد» و«المظلوم» و«ليلي» و«القضاء والقدر» و«شهداء الغرام» و«البرج الهائل».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

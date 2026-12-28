@@ -1,14 +1,35 @@
 {
- "key": "Q18222725|link|student_of|wd:Q2363983",
- "musician": "Q18222725",
- "musician_qid": "Q18222725",
+ "key": "Q3302607|fact|performed|wd:Q579087|",
+ "musician": "Maxime Laope",
+ "musician_qid": "Q3302607",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2363983",
-  "reason": "Claude's stage check: database check: The sentence only mentions a first something with Ernest Wiehe and does not say he taught Léonide.",
+  "role": "performed",
+  "place": "wd:Q579087",
+  "reason": "Claude's stage check: database check: The sentence means the radio house in Saint-Denis, Réunion, not the Maison de la Radio in Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2363983",
- "facts": []
+ "matched_to": "Q579087",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Maison de la Radio"
+   ],
+   "matched_label": "Maison de la Radio",
+   "how": "searched",
+   "dates": [
+    "1947"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
+     "n": 21,
+     "sentence": "En 1947, inscrit par un ami au radio-crochet de la Maison de la Radio à Saint-Denis, Maxime Laope décroche la seconde place.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

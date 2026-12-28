@@ -1,14 +1,35 @@
 {
- "key": "Q6808754|link|played_with|wd:Q2572399",
- "musician": "Q6808754",
- "musician_qid": "Q6808754",
+ "key": "Q36844|fact|born|wd:Q244|",
+ "musician": "Rihanna",
+ "musician_qid": "Q36844",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2572399",
-  "reason": "Claude's stage check: database check: The item is a Canadian voice actor, not the double bassist Sam Vincent.",
+  "role": "born",
+  "place": "wd:Q244",
+  "reason": "Claude's stage check: database check: The sentence says she was born in Saint Michael, Barbados, so Barbados alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2572399",
- "facts": []
+ "matched_to": "Q244",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Barbados"
+   ],
+   "matched_label": "Barbados",
+   "how": "searched",
+   "dates": [
+    "February 20, 1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393313575",
+     "n": 17,
+     "sentence": "Robyn Rihanna Fenty was born on February 20, 1988, in Saint Michael, Barbados.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

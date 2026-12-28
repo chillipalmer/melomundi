@@ -1,14 +1,55 @@
 {
- "key": "Q452248|fact|born|wd:Q1005|",
- "musician": "Q452248",
- "musician_qid": "Q452248",
+ "key": "Q4727094|link|collaborated|wd:Q6243136",
+ "musician": "Alison Hinds",
+ "musician_qid": "Q4727094",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1005",
-  "reason": "Claude's stage check: database check: The sentence names the village of Tambasansang, but the fact gives only The Gambia.",
+  "type": "collaborated",
+  "artist": "wd:Q6243136",
+  "reason": "Claude's stage check: database check: The duet partner is a singer at the Barbados Song Contest, not the American musician John King.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1005",
- "facts": []
+ "matched_to": "Q6243136",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "John King"
+   ],
+   "matched_label": "John King",
+   "how": "searched",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393528596",
+     "n": 7,
+     "sentence": "Hinds won the Barbados Song Contest in 1992 with the duet with John King \"Hold You in a Song\", the Road March in 1996 and 1997, and the Party Monarch competition in Barbados in 1997.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "John King"
+   ],
+   "matched_label": "John King",
+   "how": "searched",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393528596",
+     "n": 7,
+     "sentence": "Hinds won the Barbados Song Contest in 1992 with the duet with John King \"Hold You in a Song\", the Road March in 1996 and 1997, and the Party Monarch competition in Barbados in 1997.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

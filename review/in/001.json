@@ -1,14 +1,33 @@
 {
- "key": "Q2820932|fact|born|wd:Q1032|",
- "musician": "Q2820932",
- "musician_qid": "Q2820932",
+ "key": "Q2821120|link|student_of|wd:Q31076397",
+ "musician": "Abdelkrim Rais",
+ "musician_qid": "Q2821120",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1032",
-  "reason": "Claude's stage check: database check: The sentence gives Tchimoumouneme near Ingall, so Niger alone is less specific than stated.",
+  "type": "student_of",
+  "artist": "wd:Q31076397",
+  "reason": "Claude's stage check: database check: The matched item is an association football player, not the Andalusian music master.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1032",
- "facts": []
+ "matched_to": "Q31076397",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "محمد البحيري"
+   ],
+   "matched_label": "محمد البحيري",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=73888544",
+     "n": 4,
+     "sentence": "شجعته أخته على تعلم الموسيقى الأندلسية، فالتحق منذ سنوات شبابه الأولى بجوق الأستاذ محمد البحيري، واكتسب عنده عدة خبرات وتجارب في مجال موسيقى الآلة.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

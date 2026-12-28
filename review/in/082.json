@@ -1,14 +1,33 @@
 {
- "key": "Q2965886|link|member_of|wd:Q7759343",
- "musician": "Q2965886",
- "musician_qid": "Q2965886",
+ "key": "Q28531431|link|performed_work_by|wd:Q3247658",
+ "musician": "Faia Younan",
+ "musician_qid": "Q28531431",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q7759343",
-  "reason": "Claude's stage check: database check: The match is an American band, not Neil Murray's Australian Rainmakers.",
+  "type": "performed_work_by",
+  "artist": "wd:Q3247658",
+  "reason": "Claude's stage check: database check: Fairuz is the singer of those songs, and the sentence does not say she wrote them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7759343",
- "facts": []
+ "matched_to": "Q3247658",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Fairuz"
+   ],
+   "matched_label": "Fairuz",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839082",
+     "n": 6,
+     "sentence": "The video, which addresses the political reality of the Middle East and features Younan's rendition of several songs by Lebanese diva Fairuz, went viral on YouTube and received exceptional attention, encouraging Younan to continue pursuing a career in music.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

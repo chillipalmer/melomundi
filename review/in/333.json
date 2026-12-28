@@ -1,14 +1,33 @@
 {
- "key": "Q2600118|fact|performed|wd:Q1969289|",
- "musician": "Q2600118",
- "musician_qid": "Q2600118",
+ "key": "Q8070236|fact|performed|wd:Q220|",
+ "musician": "Zhang Jiqing",
+ "musician_qid": "Q8070236",
  "mark": {
   "role": "performed",
-  "place": "wd:Q1969289",
-  "reason": "Claude's stage check: database check: The sentence means the Paris Expo Porte de Versailles venue, but the item is a metro station.",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: The sentence only says the troupe returned to Rome, not that she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1969289",
- "facts": []
+ "matched_to": "Q220",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rome"
+   ],
+   "matched_label": "Rome",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375037772",
+     "n": 32,
+     "sentence": "After Venice, the troupe went to Florence, and finally returned to Rome, Italy.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

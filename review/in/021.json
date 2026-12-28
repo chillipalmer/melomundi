@@ -1,14 +1,35 @@
 {
- "key": "Q27999271|link|influenced|wd:Q24951223",
- "musician": "Q27999271",
- "musician_qid": "Q27999271",
+ "key": "Q519588|fact|performed|wd:Q1535378|",
+ "musician": "André Hazes",
+ "musician_qid": "Q519588",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q24951223",
-  "reason": "Claude's stage check: database check: Opening the way for a new generation of singers is not a stated influence on SeBa's music.",
+  "role": "performed",
+  "place": "wd:Q1535378",
+  "reason": "Claude's stage check: database check: The sentence only says he celebrated his fiftieth birthday at Paradiso, not that he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q24951223",
- "facts": []
+ "matched_to": "Q1535378",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Paradiso"
+   ],
+   "matched_label": "Paradiso",
+   "how": "link",
+   "dates": [
+    "juni 2001"
+   ],
+   "sentences": [
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
+     "n": 99,
+     "sentence": "In juni 2001 vierde Hazes zijn vijftigste verjaardag in het Amsterdamse Paradiso.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q933904|link|member_of|wd:Q1582767",
- "musician": "Q933904",
- "musician_qid": "Q933904",
+ "key": "Q464531|link|performed_work_by|wd:Q131422",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q1582767",
-  "reason": "Claude's stage check: database check: Pure Heart is a Hawaiian trio, not the American indie band The Pains of Being Pure at Heart.",
+  "type": "performed_work_by",
+  "artist": "wd:Q131422",
+  "reason": "Claude's stage check: database check: The sentence says her band played hits from the group's repertoire, not that The Animals wrote them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1582767",
- "facts": []
+ "matched_to": "Q131422",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "The Animals"
+   ],
+   "matched_label": "The Animals",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 328,
+     "sentence": "Karierę muzyczną zaczynała w bigbitowym zespole Szejtany, który grał przeboje z repertuaru brytyjskich grup The Animals, The Beatles i The Hollies, a następnie także i Boba Dylana.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

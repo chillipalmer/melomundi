@@ -1,14 +1,35 @@
 {
- "key": "Q574777|fact|born|wd:Q2656389|",
- "musician": "Q574777",
- "musician_qid": "Q574777",
+ "key": "Q292972|fact|recorded|wd:Q189|",
+ "musician": "Ólafur Arnalds",
+ "musician_qid": "Q292972",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2656389",
-  "reason": "Claude's stage check: database check: The sentence gives Tranquebar, so the whole island is less specific than stated.",
+  "role": "recorded",
+  "place": "wd:Q189",
+  "reason": "Claude's stage check: database check: The sentence speaks of travelling and collaborating in Iceland but does not state any recording there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2656389",
- "facts": []
+ "matched_to": "Q189",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Iceland"
+   ],
+   "matched_label": "Iceland",
+   "how": "searched",
+   "dates": [
+    "2016"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
+     "n": 59,
+     "sentence": "In June 2016 Ólafur announced his Island Songs project, which would involve him working with director Baldvin Z and travelling to seven different locations in Iceland over seven weeks, collaborating with seven different artists.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

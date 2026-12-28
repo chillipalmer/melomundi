@@ -1,14 +1,43 @@
 {
- "key": "Q425135|link|work_performed_by|wd:Q122190506",
- "musician": "Q425135",
- "musician_qid": "Q425135",
+ "key": "Q322211|fact|performed|wd:Q55019|",
+ "musician": "Bryn Terfel",
+ "musician_qid": "Q322211",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q122190506",
-  "reason": "Claude's stage check: database check: The sentences only compare Vanessa Worou to Bella Bellow and do not say she performed her work.",
+  "role": "performed",
+  "place": "wd:Q55019",
+  "reason": "Claude's stage check: database check: The sentences mean the opera house (Royal Opera House), but the item is the London district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q122190506",
- "facts": []
+ "matched_to": "Q55019",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Covent Garden"
+   ],
+   "matched_label": "Covent Garden",
+   "how": "searched",
+   "dates": [
+    "1994",
+    "September to November 2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386454058",
+     "n": 23,
+     "sentence": "In 1994, Terfel sang Figaro at Covent Garden and made his Metropolitan Opera and Teatro Nacional de São Carlos debuts in the same role.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386454058",
+     "n": 42,
+     "sentence": "But he sang the role of Wotan in Covent Garden's revival of Der Ring from September to November 2012.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

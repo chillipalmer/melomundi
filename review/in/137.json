@@ -1,14 +1,35 @@
 {
- "key": "Q3082931|fact|performed|wd:Q923329|",
- "musician": "Q3082931",
- "musician_qid": "Q3082931",
+ "key": "Q365555|fact|active|wd:Q83634621|",
+ "musician": "Josef Rheinberger",
+ "musician_qid": "Q365555",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q923329",
-  "reason": "Claude's stage check: database check: The item is an ocean liner, not the city of Leopoldville.",
+  "role": "active",
+  "place": "wd:Q83634621",
+  "reason": "Claude's stage check: database check: The item is a church in Oberau, but the sentence means the parish church of St. Ludwig in Munich.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q923329",
- "facts": []
+ "matched_to": "Q83634621",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Pfarrkirche St. Ludwig"
+   ],
+   "matched_label": "St. Ludwig",
+   "how": "searched",
+   "dates": [
+    "1854"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=269972299",
+     "n": 11,
+     "sentence": "1854 wurde Rheinberger Vizeorganist an der Pfarrkirche St. Ludwig und 1857 Hoforganist an der Theatinerkirche (St. Kajetan).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

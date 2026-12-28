@@ -1,14 +1,35 @@
 {
- "key": "Q983496|link|collaborated|wd:Q99600461",
- "musician": "Q983496",
- "musician_qid": "Q983496",
+ "key": "Q443436|fact|lived|wd:Q472621|",
+ "musician": "Ewa Demarczyk",
+ "musician_qid": "Q443436",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q99600461",
-  "reason": "Claude's stage check: database check: The duet partner is the Algerian singer Chaba Zohra, not the Afghan all-female Zohra Orchestra.",
+  "role": "lived",
+  "place": "wd:Q472621",
+  "reason": "Claude's stage check: database check: The sentence names the Krzyszkowice district, so Wieliczka alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q99600461",
- "facts": []
+ "matched_to": "Q472621",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Wieliczka"
+   ],
+   "matched_label": "Wieliczka",
+   "how": "link",
+   "dates": [
+    "Od 1981"
+   ],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81518658",
+     "n": 66,
+     "sentence": "Od 1981 mieszkała w Wieliczce (na Krzyszkowicach) razem z Pawłem Rynkiewiczem, jej życiowym partnerem.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

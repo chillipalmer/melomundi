@@ -1,30 +1,30 @@
 {
- "key": "Q38393|fact|born|wd:Q2221701|",
- "musician": "Asha Bhosle",
- "musician_qid": "Q38393",
+ "key": "Q4801800|link|played_with|wd:Q2073270",
+ "musician": "Arturo Tappin",
+ "musician_qid": "Q4801800",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2221701",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Goar, and the fact gives only Sangli State.",
+  "type": "played_with",
+  "artist": "wd:Q2073270",
+  "reason": "Claude's stage check: database check: The item is a British musician who lived 1958-1987, not the jazz Pete King this list of jazz players points to.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2221701",
+ "matched_to": "Q2073270",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Sangli State"
+    "Pete King"
    ],
-   "matched_label": "Sangli State",
+   "matched_label": "Pete King",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390648512",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Goar, Sangli State, British India (present-day Maharashtra, India)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386694374",
+     "n": 9,
+     "sentence": "Tappin has played and recorded with many artists including Luther Vandross, Eddy Grant, Red Rodney, Milt Hilton, Monty Alexander, Ernest Ranglin, Jacky Terrasson, Courtney Pine, Al Harewood, Roy Haynes, Ellis Marsalis, Oliver Jones, Doc Cheatham, Pete King, Mutabaruka, The Wailers Band, Earl Brooks Jr., Frederick \"Toots\" Hibbert, Third World, Mikey Bennet, Dennis Bovell, Sandra Cross, Luther François, Maxi Priest, Bongo Herman and Dean Fraser.",
      "status": "settled"
     }
    ]

@@ -1,14 +1,35 @@
 {
- "key": "Q952656|link|collaborated|wd:Q5125404",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q1501348|fact|performed|wd:Q210891|",
+ "musician": "The Undertones",
+ "musician_qid": "Q1501348",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5125404",
-  "reason": "Claude's stage check: database check: Clairy Browne herself contributed, not her band the Bangin' Rackettes.",
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival (Q309066), but the item is the town of Glastonbury.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5125404",
- "facts": []
+ "matched_to": "Q210891",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glastonbury"
+   ],
+   "matched_label": "Glastonbury",
+   "how": "searched",
+   "dates": [
+    "June 2005 and 2022"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385304632",
+     "n": 105,
+     "sentence": "Noteworthy gigs by the Undertones since their 1999 reformation include performing at the Glastonbury Festival in June 2005 and 2022, providing pre-match entertainment prior to kick-off at Celtic Park in the UEFA Champions League play-off between Celtic and Arsenal in August 2009 and, in March and April 2011, performing a series of UK gigs in which they played their debut album, The Undertones, in its entirety as part of each show.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q315547|fact|performed|wd:Q597906|",
- "musician": "Q315547",
- "musician_qid": "Q315547",
+ "key": "Q109439865|link|teacher_of|wd:Q10788680",
+ "musician": "Năm Cơ",
+ "musician_qid": "Q109439865",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q597906",
-  "reason": "Claude's stage check: database check: The sentence means the Earls Court concert venue, but the match is the London district.",
+  "type": "teacher_of",
+  "artist": "wd:Q10788680",
+  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say he taught them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q597906",
- "facts": []
+ "matched_to": "Q10788680",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Lệ Thủy"
+   ],
+   "matched_label": "Lệ Thủy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
+     "n": 73,
+     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

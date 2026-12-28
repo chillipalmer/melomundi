@@ -1,14 +1,35 @@
 {
- "key": "Q952656|link|played_with|wd:Q30602759",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q19853639|fact|born|wd:Q42664|",
+ "musician": "Tsar Teh-yun",
+ "musician_qid": "Q19853639",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q30602759",
-  "reason": "Claude's stage check: database check: The sentence names the fiddler Mick Albeck, but the item is the band The Wheel.",
+  "role": "born",
+  "place": "wd:Q42664",
+  "reason": "Claude's stage check: database check: The sentence states Shuanglin Town, Nanxun District, but the fact says only Huzhou.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q30602759",
- "facts": []
+ "matched_to": "Q42664",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Huzhou"
+   ],
+   "matched_label": "Huzhou",
+   "how": "link",
+   "dates": [
+    "26 November 1905"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366627368",
+     "n": 1,
+     "sentence": "Tsar Teh-Yun was born on 26 November 1905 in Shuanglin Town (双林镇), Nanxun District, Huzhou, northern Zhejiang province, and moved with her parents to Shanghai at the age of 2.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

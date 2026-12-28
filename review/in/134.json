@@ -1,14 +1,35 @@
 {
- "key": "Q1054391|fact|died|wd:Q220|",
- "musician": "Q1054391",
- "musician_qid": "Q1054391",
+ "key": "Q45909|link|played_with|wd:Q602638",
+ "musician": "John Cale",
+ "musician_qid": "Q45909",
  "mark": {
-  "role": "died",
-  "place": "wd:Q220",
-  "reason": "Claude's stage check: database check: The sentence says he died in Acilia, a quarter of Rome, so Rome is less specific.",
+  "type": "played_with",
+  "artist": "wd:Q602638",
+  "reason": "Claude's stage check: database check: The sentence names the group Trash Palace, not its member Dimitri Tikovoi.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q220",
- "facts": []
+ "matched_to": "Q602638",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Trash Palace"
+   ],
+   "matched_label": "Dimitri Tikovoi",
+   "how": "searched",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "cy",
+     "url": "https://cy.wikipedia.org/w/index.php?oldid=15622585",
+     "n": 142,
+     "sentence": "*2002 : Trash Palace, Positions, lais",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

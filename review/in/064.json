@@ -1,14 +1,33 @@
 {
- "key": "Q860194|fact|performed|wd:Q142|",
- "musician": "Q860194",
- "musician_qid": "Q860194",
+ "key": "Q2972083|fact|born|wd:Q262|",
+ "musician": "Cherifa",
+ "musician_qid": "Q2972083",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q142",
-  "reason": "Claude's stage check: database check: The sentence says only that his career extended to France, not that he performed there.",
+  "role": "born",
+  "place": "wd:Q262",
+  "reason": "Claude's stage check: database check: The sentence gives Aït Halla, El-Maïn as the birthplace, and the fact says only Algeria.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q142",
- "facts": []
+ "matched_to": "Q262",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Algeria"
+   ],
+   "matched_label": "Algeria",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366530525",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Aït Halla, El-Maïn, Algeria",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

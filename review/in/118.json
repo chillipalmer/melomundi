@@ -1,30 +1,32 @@
 {
- "key": "Q12231682|fact|born|wd:Q388318|",
- "musician": "Faisal Alawi",
- "musician_qid": "Q12231682",
+ "key": "Q3157402|fact|died|wd:Q36168|",
+ "musician": "Jackie Opel",
+ "musician_qid": "Q3157402",
  "mark": {
-  "role": "born",
-  "place": "wd:Q388318",
-  "reason": "Claude's stage check: database check: The sentence means the town of Lahij in the Sultanate of Lahej, but the item is the modern Lahij Governorate.",
+  "role": "died",
+  "place": "wd:Q36168",
+  "reason": "Claude's stage check: database check: The sentence names Lower Bay Street, Bridgetown, so the city alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q388318",
+ "matched_to": "Q36168",
  "facts": [
   {
-   "role": "born",
+   "role": "died",
    "names_as_read": [
-    "Lahij"
+    "Bridgetown"
    ],
-   "matched_label": "Lahij Governorate",
+   "matched_label": "Bridgetown",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "9 March, 1970"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384393913",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Lahij, Sultanate of Lahej",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1350551996",
+     "n": 10,
+     "sentence": "On 9 March, 1970, he died in a car crash on Lower Bay Street, Bridgetown, Barbados.",
      "status": "settled"
     }
    ]

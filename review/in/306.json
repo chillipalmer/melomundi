@@ -1,14 +1,33 @@
 {
- "key": "Q1379286|link|played_with|wd:Q633977",
- "musician": "Q1379286",
- "musician_qid": "Q1379286",
+ "key": "Q257505|link|played_with|wd:Q6058131",
+ "musician": "Tatyos Efendi",
+ "musician_qid": "Q257505",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q633977",
-  "reason": "Claude's stage check: database check: The sentence says he brought Archie Roach along, not that they played music together.",
+  "artist": "wd:Q6058131",
+  "reason": "Claude's stage check: database check: The name read is Civan, but the item is his brother Andon.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q633977",
- "facts": []
+ "matched_to": "Q6058131",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Civan"
+   ],
+   "matched_label": "Lavtacı Andon",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38767697",
+     "n": 16,
+     "sentence": "Ünlendikten sonra Ahmet Rasim Bey, Civan ve Andon kardeşler, Şevki Bey, Kemençeci Vasilaki, Tanburi Cemil Bey ile arkadaşlık yaptı ve beraber çaldı.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

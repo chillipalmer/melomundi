@@ -1,14 +1,33 @@
 {
- "key": "Q477461|link|work_arranged_by|wd:Q6888948",
- "musician": "Q477461",
- "musician_qid": "Q477461",
+ "key": "Q2843494|link|teacher_of|wd:Q33190063",
+ "musician": "Amir Khan",
+ "musician_qid": "Q2843494",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q6888948",
-  "reason": "Claude's stage check: database check: Shenouda composed as well as arranged these songs, so they are not works written by Diab.",
+  "type": "teacher_of",
+  "artist": "wd:Q33190063",
+  "reason": "Claude's stage check: database check: The sentence means a singer and disciple named Munir Khan, but the item is a Pakistani politician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6888948",
- "facts": []
+ "matched_to": "Q33190063",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "मुनीर खान"
+   ],
+   "matched_label": "Munir Khan Orakzai",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6460261",
+     "n": 70,
+     "sentence": "कानन, अजीत सिंह पेंटल, अख्तर सदमानी, अमरजीत कौर, भीमसेन शर्मा, गजेंद्र बख्शी, हृदयनाथ मंगेशकर, कमल बोस, कंकना बनर्जी, मुकुंद गोस्वामी, मुनीर खान, प्रद्युम्न कुमुद मुखर्जी और पूरबी मुखर्जी, कमल बंधोपाध्याय, शंकर मजूमदार, शंकर लाल मिश्रा, सिंह ब्रदर्स, श्रीकांत बकरे और थॉमस रॉस शामिल हैं।",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

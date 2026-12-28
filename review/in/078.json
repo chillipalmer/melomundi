@@ -1,14 +1,67 @@
 {
- "key": "Q441266|fact|born|wd:Q233640|",
- "musician": "Q441266",
- "musician_qid": "Q441266",
+ "key": "Q12231205|link|played_with|wd:Q52063793",
+ "musician": "Fahd Ballan",
+ "musician_qid": "Q12231205",
  "mark": {
-  "role": "born",
-  "place": "wd:Q233640",
-  "reason": "Claude's stage check: database check: The sentence says he was born in the city of Saïda, but the item is the province.",
+  "type": "played_with",
+  "artist": "wd:Q52063793",
+  "reason": "Claude's stage check: database check: The duet was with a singer named Sahar in Syria, not the American actress Hailie Sahar.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q233640",
- "facts": []
+ "matched_to": "Q52063793",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "سحر",
+    "Sahar"
+   ],
+   "matched_label": "Hailie Sahar",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=74726081",
+     "n": 2,
+     "sentence": "بعد ذلك في دمشق تقدّم إلى الإذاعة السورية وعمل في كورس الإذاعة إلى حين كانت أغنيته الأولى مع سحر (آه يا قليبي) وبعدها (آه يا غزال الربى) التي لُحّنت من قبل رجل غير موسيقي على إيقاع عزف من قبله على الطاولة.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369173825",
+     "n": 12,
+     "sentence": "Barikhan would go on to compose for Ballan numerous songs including Aah Ya Gleby (\"Oh, my heart\"), a duetto with singer Sahar.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "سحر",
+    "Sahar"
+   ],
+   "matched_label": "Hailie Sahar",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=74726081",
+     "n": 2,
+     "sentence": "بعد ذلك في دمشق تقدّم إلى الإذاعة السورية وعمل في كورس الإذاعة إلى حين كانت أغنيته الأولى مع سحر (آه يا قليبي) وبعدها (آه يا غزال الربى) التي لُحّنت من قبل رجل غير موسيقي على إيقاع عزف من قبله على الطاولة.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369173825",
+     "n": 12,
+     "sentence": "Barikhan would go on to compose for Ballan numerous songs including Aah Ya Gleby (\"Oh, my heart\"), a duetto with singer Sahar.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q2841148|fact|born|wd:Q262|",
- "musician": "Q2841148",
- "musician_qid": "Q2841148",
+ "key": "Q2844559|fact|born|wd:Q508014|",
+ "musician": "Ami Koita",
+ "musician_qid": "Q2844559",
  "mark": {
   "role": "born",
-  "place": "wd:Q262",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Ain El Hammam in Kabylie, more specific than Algeria.",
+  "place": "wd:Q508014",
+  "reason": "Claude's stage check: database check: The sentence gives Mandé, Kati Cercle, so French Sudan alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q262",
- "facts": []
+ "matched_to": "Q508014",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "French Sudan"
+   ],
+   "matched_label": "French Sudan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894847",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Mandé, Kati Cercle, French Sudan",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,35 @@
 {
- "key": "Q489801|link|performed_work_by|wd:Q7749010",
- "musician": "Q489801",
- "musician_qid": "Q489801",
+ "key": "Q464531|fact|performed|wd:Q7667305|",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q7749010",
-  "reason": "Claude's stage check: database check: The item is an American punk band, not the 1960s Australian group the Loved Ones.",
+  "role": "performed",
+  "place": "wd:Q7667305",
+  "reason": "Claude's stage check: database check: The St Zygmunt parish is in the Słomczyn of Konstancin-Jeziorna (Q7667307), not the Grójec-area namesake matched here.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7749010",
- "facts": []
+ "matched_to": "Q7667305",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Słomczyn"
+   ],
+   "matched_label": "Słomczyn",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 224,
+     "sentence": "Zygmunta w Słomczynie.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,35 @@
 {
- "key": "Q651785|fact|lived|wd:Q154748|",
- "musician": "Q651785",
- "musician_qid": "Q651785",
+ "key": "Q295400|fact|lived|wd:Q9171221|",
+ "musician": "Karol Szymanowski",
+ "musician_qid": "Q295400",
  "mark": {
   "role": "lived",
-  "place": "wd:Q154748",
-  "reason": "Claude's stage check: database check: The sentence means the Verdun quarter of Beirut, not Verdun in France.",
+  "place": "wd:Q9171221",
+  "reason": "Claude's stage check: database check: The sentence gives the address Kozietulskiego 5, more specific than the Bielawy district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q154748",
- "facts": []
+ "matched_to": "Q9171221",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Bielawy"
+   ],
+   "matched_label": "Bielawy",
+   "how": "link",
+   "dates": [
+    "1921–1924"
+   ],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81427110",
+     "n": 42,
+     "sentence": "Kozietulskiego 5 na bydgoskim osiedlu Bielawy) mieszkał wraz z matką Anną Szymanowską, siostrą Stanisławą i bratem Feliksem.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

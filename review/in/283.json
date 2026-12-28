@@ -1,14 +1,35 @@
 {
- "key": "Q1197287|fact|performed|wd:Q816|",
- "musician": "Q1197287",
- "musician_qid": "Q1197287",
+ "key": "Q234754|fact|performed|wd:Q1384|",
+ "musician": "Shirley Bassey",
+ "musician_qid": "Q234754",
  "mark": {
   "role": "performed",
-  "place": "wd:Q816",
-  "reason": "Claude's stage check: database check: The sentence names Glendale, Arizona, and the fact gives only the state.",
+  "place": "wd:Q1384",
+  "reason": "Claude's stage check: database check: Cabaret in New York means New York City, but the item is New York State.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q816",
- "facts": []
+ "matched_to": "Q1384",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "New York"
+   ],
+   "matched_label": "New York",
+   "how": "searched",
+   "dates": [
+    "1961"
+   ],
+   "sentences": [
+    {
+     "lang": "cy",
+     "url": "https://cy.wikipedia.org/w/index.php?oldid=15723630",
+     "n": 35,
+     "sentence": "Ar ôl 1964, cafodd y sengl \"Goldfinger\" ddylanwad hir-dymor ar ei gyrfa; pan yn ysgrifennu nodiadau ar gyfer clawr yr albwm Bassey's 25th Anniversary Album ym 1978, dywed Clayton fod: \"Acceptance in America was considerably helped by the enormous popularity of (Goldfinger)...But she had actually established herself there as early as 1961, in cabaret in New York.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

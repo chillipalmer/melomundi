@@ -1,32 +1,30 @@
 {
- "key": "Q4724702|fact|born|wd:Q270500|",
- "musician": "Ali Bahar",
- "musician_qid": "Q4724702",
+ "key": "Q546057|link|teacher_of|wd:Q5763208",
+ "musician": "Ali-Naqi Vaziri",
+ "musician_qid": "Q546057",
  "mark": {
-  "role": "born",
-  "place": "wd:Q270500",
-  "reason": "Claude's stage check: database check: The sentence specifies the Al Binali quarter within Muharraq, more specific than the city.",
+  "type": "teacher_of",
+  "artist": "wd:Q5763208",
+  "reason": "Claude's stage check: database check: The sentence only lists him as a pupil of the school, not as taught by Vaziri.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q270500",
+ "matched_to": "Q5763208",
  "facts": [
   {
-   "role": "born",
+   "role": "teacher_of",
    "names_as_read": [
-    "مملكة البحرين"
+    "حسین گل‌گلاب"
    ],
-   "matched_label": "Al-Muharraq",
-   "how": "correction",
-   "dates": [
-    "1960"
-   ],
+   "matched_label": "Hossein Gol-e-Golab",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77083643",
-     "n": 1,
-     "sentence": "ولد الفنان علي بحر في منطقة المحرق بمملكة البحرين وتحديدا (فريج البنعلي) ، ونشأ مع والده خميس بحر ، ووالدته من عائلة الياسي المعروفة أيضا في المحرق ، وهو من عائلة فنية تتضمن خمسة أبناء: خليفة والفنان والمذيع إبراهيم بحر ، وعلي ، والفنان عيسى ، وراشد بالإضافة إلى أربع أخوات ، وقد بدأ حبه للغناء وفنون العزف على الآلات الموسيقية منذ فترة المراهقة ، فقد أحب أغاني المغنية اللبنانية فيروز وكان يؤدي الأغاني المسموعة لمغنيي البحرين السابقين الذين كان لهم تأثير على محاولاته الأولى في الغناء، ومنهم ابن خالته محمود شمس صاحب أول فرقة روك في البحرين وكان اسمها فرقة (Roots) ، كما شارك علي بحر في أغنية حيران دايم.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45138048",
+     "n": 81,
+     "sentence": "از جمله اولین شاگردان این مدرسه می‌توان به اسماعیل مهرتاش، مهدی برکشلی، حسین سنجری، حسین گل‌گلاب و عبدالعلی وزیری (برادرزادهٔ علینقی وزیری) اشاره کرد.",
      "status": "settled"
     }
    ]

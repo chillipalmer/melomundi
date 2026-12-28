@@ -1,14 +1,35 @@
 {
- "key": "Q357680|fact|performed|wd:Q46178|",
- "musician": "Q357680",
- "musician_qid": "Q357680",
+ "key": "Q1264766|link|played_with|wd:Q4293479",
+ "musician": "Misha Mengelberg",
+ "musician_qid": "Q1264766",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q46178",
-  "reason": "Claude's stage check: database check: The sentence places the concerts in Tizi Ouzou, but the fact says only Kabylia.",
+  "type": "played_with",
+  "artist": "wd:Q4293479",
+  "reason": "Claude's stage check: database check: The item is an opera singer, not the improvising musician of this name on Five Facings.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q46178",
- "facts": []
+ "matched_to": "Q4293479",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Vladimir Miller"
+   ],
+   "matched_label": "Vladimir Miller",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380409592",
+     "n": 91,
+     "sentence": "* 1996: Five Facings (FMP), with Marilyn Crispell, Ulrich Gumpert, Fred Van Hove, Vladimir Miller",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

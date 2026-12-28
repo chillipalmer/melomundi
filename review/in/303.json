@@ -1,14 +1,33 @@
 {
- "key": "Q24049164|link|collaborated|wd:Q3028098",
- "musician": "Q24049164",
- "musician_qid": "Q24049164",
+ "key": "Q3514773|link|student_of|wd:Q19610835",
+ "musician": "Tanburi Cemil Bey",
+ "musician_qid": "Q3514773",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3028098",
-  "reason": "Claude's stage check: database check: The sentence only says she is a relative by marriage and a singer, not that they worked together.",
+  "type": "student_of",
+  "artist": "wd:Q19610835",
+  "reason": "Claude's stage check: database check: The item is an Ottoman politician, not the musician's elder brother Ahmet Bey.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3028098",
- "facts": []
+ "matched_to": "Q19610835",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Ahmet Bey"
+   ],
+   "matched_label": "Boşnakzade Ahmet Resai Bey",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38775478",
+     "n": 4,
+     "sentence": "İlk müzik bilgilerini orta okul sıralarında ağabeyi Ahmet Bey'den almıştır.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

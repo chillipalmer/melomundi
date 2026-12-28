@@ -1,14 +1,33 @@
 {
- "key": "Q25999521|fact|performed|wd:Q279890|",
- "musician": "Q25999521",
- "musician_qid": "Q25999521",
+ "key": "Q3395608|fact|studied|wd:Q270920|",
+ "musician": "Joseph Parry",
+ "musician_qid": "Q3395608",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q279890",
-  "reason": "Claude's stage check: database check: The sentence says Germantown, Maryland, but the item is the Philadelphia neighbourhood.",
+  "role": "studied",
+  "place": "wd:Q270920",
+  "reason": "Claude's stage check: database check: Parry studied at the Royal Academy of Music, not the Royal Academy of Arts.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q279890",
- "facts": []
+ "matched_to": "Q270920",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Royal Academy"
+   ],
+   "matched_label": "Royal Academy of Arts",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
+     "n": 50,
+     "sentence": "During his last year of study at the Royal Academy, Parry appeared before Queen Victoria three times, each time by her special request.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

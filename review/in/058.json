@@ -1,14 +1,33 @@
 {
- "key": "Q61749159|link|performed_work_by|wd:Q235182",
- "musician": "Q61749159",
- "musician_qid": "Q61749159",
+ "key": "Q5034332|fact|lived|wd:Q10761337|",
+ "musician": "Cao Văn Lầu",
+ "musician_qid": "Q5034332",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q235182",
-  "reason": "Claude's stage check: database check: Somebody That I Used to Know was written by Gotye, and Kimbra only sings on it.",
+  "role": "lived",
+  "place": "wd:Q10761337",
+  "reason": "Claude's stage check: database check: The sentence means Gia Hội in Bạc Liêu, but the item is a commune in Lào Cai province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q235182",
- "facts": []
+ "matched_to": "Q10761337",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Gia Hội"
+   ],
+   "matched_label": "Gia Hội",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75775678",
+     "n": 3,
+     "sentence": "Buổi đầu, ông Chín Giỏi đến tá túc trên đất của một người bà con ở Gia Hội (Bạc Liêu).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

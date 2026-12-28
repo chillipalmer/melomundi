@@ -1,14 +1,35 @@
 {
- "key": "Q2631733|fact|born|wd:Q1740735|",
- "musician": "Q2631733",
- "musician_qid": "Q2631733",
+ "key": "Q7456036|fact|died|wd:Q760|",
+ "musician": "Sesenne",
+ "musician_qid": "Q7456036",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1740735",
-  "reason": "Claude's stage check: database check: The sentence names the more specific birthplace Oulmes, but the fact gives only Khemisset Province.",
+  "role": "died",
+  "place": "wd:Q760",
+  "reason": "Claude's stage check: database check: The sentence gives Mon Repos, Saint Lucia, which is more specific than the country.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1740735",
- "facts": []
+ "matched_to": "Q760",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Saint Lucia"
+   ],
+   "matched_label": "Saint Lucia",
+   "how": "searched",
+   "dates": [
+    "11 August 2010"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1341129814",
+     "n": 41,
+     "sentence": "Sesenne died on 11 August 2010 in Mon Repos, Saint Lucia, at the age of 96.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q108549267|link|collaborated|wd:Q44833",
- "musician": "Q108549267",
- "musician_qid": "Q108549267",
+ "key": "Q7266399|link|influenced_by|wd:Q464427",
+ "musician": "Qamar-ol-Moluk Vaziri",
+ "musician_qid": "Q7266399",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q44833",
-  "reason": "Claude's stage check: database check: JJ is her brother and collaborator, not the American musician J.J. Cale.",
+  "type": "influenced_by",
+  "artist": "wd:Q464427",
+  "reason": "Claude's stage check: database check: The sentence states Qamar's fondness for Marzieh and her voice, not an influence on Qamar's music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q44833",
- "facts": []
+ "matched_to": "Q464427",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "مرضیه"
+   ],
+   "matched_label": "Marzieh",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45389537",
+     "n": 256,
+     "sentence": "همچنین در مطلبی در مجلهٔ خواندنی‌ها به تاریخ ۲۵ خرداد ۱۳۳۶ به علاقهٔ قمر به مرضیه اشاره شده و از قول قمر آمده که «من در صدای نرم و لطف مرضیه گذشته‌های تابناک زندگی خودم را می‌بینم… مرضیه امید موسیقی ایران است، ولی به شرطی که عاقبت کارش مثل من نباشد».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

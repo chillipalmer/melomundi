@@ -1,14 +1,53 @@
 {
- "key": "Q868265|link|played_with|wd:Q7756971",
- "musician": "Q868265",
- "musician_qid": "Q868265",
+ "key": "Q45909|link|work_performed_by|wd:Q5383",
+ "musician": "John Cale",
+ "musician_qid": "Q45909",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7756971",
-  "reason": "Claude's stage check: database check: The sentence names Luke Buda himself, not his band The Phoenix Foundation.",
+  "type": "work_performed_by",
+  "artist": "wd:Q5383",
+  "reason": "Claude's stage check: database check: The sentence says Bowie covered Velvet Underground songs, not a work written by Cale.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7756971",
- "facts": []
+ "matched_to": "Q5383",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "David Bowie"
+   ],
+   "matched_label": "David Bowie",
+   "how": "searched",
+   "dates": [
+    "July 2016"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393410394",
+     "n": 190,
+     "sentence": "In July 2016, Cale performed the songs \"Valentine's Day\", \"Sorrow\" and \"Space Oddity\" at a late-night BBC Prom concert at the Royal Albert Hall in London, celebrating the music of David Bowie who had died earlier that year.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "David Bowie"
+   ],
+   "matched_label": "David Bowie",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393410394",
+     "n": 35,
+     "sentence": "As a result, the Deviants, the Yardbirds and David Bowie had all covered Velvet Underground songs prior to the release of their debut studio album in 1967.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

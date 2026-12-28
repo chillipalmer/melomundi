@@ -1,14 +1,33 @@
 {
- "key": "Q61749159|fact|lived|wd:Q37100|",
- "musician": "Q61749159",
- "musician_qid": "Q61749159",
+ "key": "Q182605|link|teacher_of|wd:Q5247841",
+ "musician": "Buddhadev Dasgupta",
+ "musician_qid": "Q182605",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q37100",
-  "reason": "Claude's stage check: database check: The sentence gives the suburb of Grey Lynn, so Auckland alone is less specific than stated.",
+  "type": "teacher_of",
+  "artist": "wd:Q5247841",
+  "reason": "Claude's stage check: database check: The pupil of this sarod guru is a namesake, not the slide guitarist matched here.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q37100",
- "facts": []
+ "matched_to": "Q5247841",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Debashish Bhattacharya"
+   ],
+   "matched_label": "Debashish Bhattacharya",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382219680",
+     "n": 15,
+     "sentence": "Buddhadev Das Gupta was the Guru of many established and prominent musicians like Bhabanisankar Dasgupta, Anirban Dasgupta, Abanindra Maitra, Joydeep Ghosh, Atanu Raksit, Debashish Bhattacharya, Debasmita Bhattacharya, Prattyush Banerjee, Sugato Nag, Abir Hossain, Soumik Datta, Swarnendu Mandal, Arka Roy, Shounak Roy and many more.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q5336179|link|collaborated|wd:Q1488078",
- "musician": "Q5336179",
- "musician_qid": "Q5336179",
+ "key": "Q719447|fact|lived|wd:Q727|",
+ "musician": "Herman Brood",
+ "musician_qid": "Q719447",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1488078",
-  "reason": "Claude's stage check: database check: The sentence only says they were introduced and Pahinui showed him a technique, no shared work.",
+  "role": "lived",
+  "place": "wd:Q727",
+  "reason": "Claude's stage check: database check: The sentence gives the address Jan van Eijckstraat 45, which is more specific than Amsterdam.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1488078",
- "facts": []
+ "matched_to": "Q727",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Amsterdam"
+   ],
+   "matched_label": "Amsterdam",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=71989759",
+     "n": 64,
+     "sentence": "Hoewel hij enkele jaren niet bij zijn gezin woonde, maar in zijn atelier aan de Jan van Eijckstraat 45 in Amsterdam en vaak vreemdging, is hij nooit van Xandra Jansen gescheiden.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

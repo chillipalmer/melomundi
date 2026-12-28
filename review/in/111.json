@@ -1,14 +1,44 @@
 {
- "key": "Q1338331|fact|studied|wd:Q6485576|",
- "musician": "Q1338331",
- "musician_qid": "Q1338331",
+ "key": "Q5979721|fact|performed|wd:Q30|",
+ "musician": "I Wayan Suweca",
+ "musician_qid": "Q5979721",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q6485576",
-  "reason": "Claude's stage check: database check: The sentence names Brookhouse International School, but the item is only the Lang'ata area.",
+  "role": "performed",
+  "place": "wd:Q30",
+  "reason": "Claude's stage check: database check: America stands beside Asia and Europe as a continent here, not as the United States.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6485576",
- "facts": []
+ "matched_to": "Q30",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "United States",
+    "Amerika"
+   ],
+   "matched_label": "United States",
+   "how": "searched",
+   "dates": [
+    "since the 1970s",
+    "sejak tahun 1970-an"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390033076",
+     "n": 1,
+     "sentence": "Since the 1970s, he has taught and performed extensively throughout Asia, Europe, and America.",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29435106",
+     "n": 1,
+     "sentence": "Sejak tahun 1970-an, ia mengajar dan tampil secara luas di seluruh Asia, Eropa dan Amerika.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

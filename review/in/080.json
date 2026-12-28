@@ -1,14 +1,51 @@
 {
- "key": "Q611489|fact|lived|wd:Q185678|",
- "musician": "Q611489",
- "musician_qid": "Q611489",
+ "key": "Q12231205|link|played_with|wd:Q1391669",
+ "musician": "Fahd Ballan",
+ "musician_qid": "Q12231205",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q185678",
-  "reason": "Claude's stage check: database check: The sentence means Saint-Pierre in Réunion, not the commune in Saint-Pierre-et-Miquelon.",
+  "type": "played_with",
+  "artist": "wd:Q1391669",
+  "reason": "Claude's stage check: database check: The sentence only says he worked with Farid al-Atrash, not that they performed music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q185678",
- "facts": []
+ "matched_to": "Q1391669",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "فريد الأطرش"
+   ],
+   "matched_label": "Farid al-Atrash",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=74726081",
+     "n": 1,
+     "sentence": "ولد في السويداء في سوريا لعائلة درزية سورية، مقابل المجلس الغربي وكان والده حمود من مشاهير القوة الجسدية والكرم ولكن بعد تفتت أسرة فهد بلان غادر مع والدته من قرية ملح، وعمل فهد بلان في كثير من الأعمال الجسدية، ومن أحد الأعمال أن عمل مرافق سائق باص من وإلى دمشق، اشترك في مسابقة فنية وأدّى أغنية الفنان الكبير فريد الأطرش في أغنية (تطلع يا قمر بالليل) ونجح بشكل كبير.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Farid al-Atrash"
+   ],
+   "matched_label": "Farid al-Atrash",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369173825",
+     "n": 1,
+     "sentence": "Fahd Ballan traveled to Egypt and worked with Farid al-Atrash.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

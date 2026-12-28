@@ -1,14 +1,35 @@
 {
- "key": "Q2841148|fact|lived|wd:Q3561|",
- "musician": "Q2841148",
- "musician_qid": "Q2841148",
+ "key": "Q2843494|fact|born|wd:Q668|",
+ "musician": "Amir Khan",
+ "musician_qid": "Q2843494",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3561",
-  "reason": "Claude's stage check: database check: The sentence says he grew up in the Casbah of Algiers, so Algiers alone is less specific.",
+  "role": "born",
+  "place": "wd:Q668",
+  "reason": "Claude's stage check: database check: The sentence says Kalanaur, India, and the fact gives only India.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3561",
- "facts": []
+ "matched_to": "Q668",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "India"
+   ],
+   "matched_label": "India",
+   "how": "link",
+   "dates": [
+    "15 August 1912"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387448592",
+     "n": 2,
+     "sentence": "Amir Khan was born in a family of musicians in Kalanaur, India.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

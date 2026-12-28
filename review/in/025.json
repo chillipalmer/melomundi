@@ -1,14 +1,33 @@
 {
- "key": "Q633977|fact|died|wd:Q705867|",
- "musician": "Q633977",
- "musician_qid": "Q633977",
+ "key": "Q278024|fact|born|wd:Q506049|",
+ "musician": "Andy Palacio",
+ "musician_qid": "Q278024",
  "mark": {
-  "role": "died",
-  "place": "wd:Q705867",
-  "reason": "Claude's stage check: database check: The sentence names Warrnambool Base Hospital, but the match is only the city of Warrnambool.",
+  "role": "born",
+  "place": "wd:Q506049",
+  "reason": "Claude's stage check: database check: The sentence gives Barranco, so Toledo District alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q705867",
- "facts": []
+ "matched_to": "Q506049",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Toledo District"
+   ],
+   "matched_label": "Toledo District",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391086097",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Barranco, Toledo District, British Honduras",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

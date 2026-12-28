@@ -1,14 +1,33 @@
 {
- "key": "Q2600118|fact|recorded|wd:Q822|",
- "musician": "Q2600118",
- "musician_qid": "Q2600118",
+ "key": "Q1267054|fact|lived|wd:Q622855|",
+ "musician": "Ziryab",
+ "musician_qid": "Q1267054",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q822",
-  "reason": "Claude's stage check: database check: The sentence says her first song was released in Lebanon, not that it was recorded there.",
+  "role": "lived",
+  "place": "wd:Q622855",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Kairouan as where he lived, and the fact says only Ifriqiya.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q822",
- "facts": []
+ "matched_to": "Q622855",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Ifriqiya"
+   ],
+   "matched_label": "Ifriqiya",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382262384",
+     "n": 18,
+     "sentence": "He then traveled first to Syria and then Ifriqiya (Tunisia) in Kairouan, where he lived at the Aghlabid court of Ziyadat Allah (ruled 816–837).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

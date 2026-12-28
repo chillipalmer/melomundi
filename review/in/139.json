@@ -1,14 +1,47 @@
 {
- "key": "Q52151647|fact|born|wd:Q3780|",
- "musician": "Q52151647",
- "musician_qid": "Q52151647",
+ "key": "Q3395608|fact|active|wd:Q577334|",
+ "musician": "Joseph Parry",
+ "musician_qid": "Q3395608",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3780",
-  "reason": "Claude's stage check: database check: The sentence says Brookfields, Freetown, and the fact gives only Freetown.",
+  "role": "active",
+  "place": "wd:Q577334",
+  "reason": "Claude's stage check: database check: The item is Danville, Illinois, but Parry's Danville with the Mahoning Presbyterian Church is in Pennsylvania.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3780",
- "facts": []
+ "matched_to": "Q577334",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Danville"
+   ],
+   "matched_label": "Danville",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
+     "n": 24,
+     "sentence": "Parry also served as the organist for the Mahoning Presbyterian Church in Danville; the organ he played is still in service.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
+     "n": 54,
+     "sentence": "After earning his bachelor's degree, Parry and his family returned to Danville, where he operated a school of music for the next three years.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
+     "n": 223,
+     "sentence": "Parry is warmly remembered, particularly at the Mahoning Presbyterian Church in Danville, where he served as organist and choirmaster.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

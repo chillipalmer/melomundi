@@ -1,14 +1,35 @@
 {
- "key": "Q3247658|fact|performed|wd:Q34675|",
- "musician": "Q3247658",
- "musician_qid": "Q3247658",
+ "key": "Q191957|link|teacher_of|wd:Q740641",
+ "musician": "Ignacy Jan Paderewski",
+ "musician_qid": "Q191957",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q34675",
-  "reason": "Claude's stage check: database check: The sentence means the Persian Gulf nations, but the item is the body of water.",
+  "type": "teacher_of",
+  "artist": "wd:Q740641",
+  "reason": "Claude's stage check: database check: The sentence only identifies Małcużyński as a competition prizewinner and states no teaching.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q34675",
- "facts": []
+ "matched_to": "Q740641",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Witold Małcużyński"
+   ],
+   "matched_label": "Witold Małcużyński",
+   "how": "link",
+   "dates": [
+    "November 1937"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375162017",
+     "n": 113,
+     "sentence": "The musician was Witold Małcużyński, who had won third place at the International Chopin Piano Competition.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

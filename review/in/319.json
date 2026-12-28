@@ -1,14 +1,33 @@
 {
- "key": "Q3387889|link|collaborated|wd:Q3358512",
- "musician": "Q3387889",
- "musician_qid": "Q3387889",
+ "key": "Q240942|fact|performed|wd:Q1748|",
+ "musician": "Valentina Monetta",
+ "musician_qid": "Q240942",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3358512",
-  "reason": "Claude's stage check: database check: The item is a Senegalese politician and finance minister, not the singer on the duet.",
+  "role": "performed",
+  "place": "wd:Q1748",
+  "reason": "Claude's stage check: database check: The sentence only says she was contacted about taking part in Copenhagen, not that she performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3358512",
- "facts": []
+ "matched_to": "Q1748",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Copenhagen"
+   ],
+   "matched_label": "Copenhagen",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391380643",
+     "n": 24,
+     "sentence": "Following her participation in the , Monetta was contacted by Carlo Romeo, Director General of San Marino RTV, to consider participating in the forthcoming held in Copenhagen, Denmark.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

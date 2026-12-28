@@ -1,30 +1,32 @@
 {
- "key": "Q580563|fact|born|wd:Q3586|",
- "musician": "Inul Daratista",
- "musician_qid": "Q580563",
+ "key": "Q464531|fact|performed|wd:Q116694791|",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3586",
-  "reason": "Claude's stage check: database check: The birth place given is Pasuruan, and the fact gives only East Java.",
+  "role": "performed",
+  "place": "wd:Q116694791",
+  "reason": "Claude's stage check: database check: The concert was in the Torwar hall, but the item is a housing estate of that name.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3586",
+ "matched_to": "Q116694791",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "East Java"
+    "Torwar"
    ],
-   "matched_label": "East Java",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Torwar",
+   "how": "searched",
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Pasuruan, East Java, Indonesia",
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 183,
+     "sentence": "Dzień przed premierą płyty zagrała koncert promocyjny na warszawskim Torwarze, którego reżyserem był Krzysztof Jasiński, choreografem – Agustin Egurrola, a sponsorem – Jan Kulczyk.",
      "status": "settled"
     }
    ]

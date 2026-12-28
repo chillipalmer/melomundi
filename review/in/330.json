@@ -1,14 +1,33 @@
 {
- "key": "Q531666|fact|born|wd:Q1953824|",
- "musician": "Q531666",
- "musician_qid": "Q531666",
+ "key": "Q168155|fact|active|wd:Q9344361|",
+ "musician": "Zbigniew Preisner",
+ "musician_qid": "Q168155",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1953824",
-  "reason": "Claude's stage check: database check: She was born at Pike's Lagoon near Renmark, not at the national park the item describes.",
+  "role": "active",
+  "place": "wd:Q9344361",
+  "reason": "Claude's stage check: database check: The sentence means the Stary Teatr in Kraków, but the item is a former theatre in Łódź.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1953824",
- "facts": []
+ "matched_to": "Q9344361",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Stary Teatr"
+   ],
+   "matched_label": "Stary Teatr Wielki",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=80293536",
+     "n": 16,
+     "sentence": "Po sukcesach w Piwnicy rozpoczął współpracę ze Starym Teatrem w Krakowie, a później przyszedł czas pierwszych kompozycji filmowych.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

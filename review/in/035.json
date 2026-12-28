@@ -1,14 +1,35 @@
 {
- "key": "Q106462586|link|collaborated|wd:Q15126651",
- "musician": "Q106462586",
- "musician_qid": "Q106462586",
+ "key": "Q2887680|fact|recorded|wd:Q766|",
+ "musician": "Baster",
+ "musician_qid": "Q2887680",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q15126651",
-  "reason": "Claude's stage check: database check: Dami here is Ayra Starr's brother, but the item is the Australian singer Dami Im.",
+  "role": "recorded",
+  "place": "wd:Q766",
+  "reason": "Claude's stage check: database check: The sentence names the Tuff Gong Studio in Jamaica, and the fact gives only the country.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15126651",
- "facts": []
+ "matched_to": "Q766",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Jamaïque"
+   ],
+   "matched_label": "Jamaica",
+   "how": "link",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241858481",
+     "n": 18,
+     "sentence": "En 2001, l'album Raskok voit le jour, suivi de près en 2002 par Kaf Gong Reggae, album enregistré en Jamaïque dans le studio mythique de Bob Marley, le Tuff Gong Studio.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

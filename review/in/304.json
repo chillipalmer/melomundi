@@ -1,14 +1,43 @@
 {
- "key": "Q6059191|link|played_with|wd:Q2351780",
- "musician": "Q6059191",
- "musician_qid": "Q6059191",
+ "key": "Q257505|fact|born|wd:Q406|",
+ "musician": "Tatyos Efendi",
+ "musician_qid": "Q257505",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2351780",
-  "reason": "Claude's stage check: database check: The sentence names her aunt Piruchi Apo Botupá, but the item is the duo Hijas del Sol.",
+  "role": "born",
+  "place": "wd:Q406",
+  "reason": "Claude's stage check: database check: The sentences give the Ortaköy district as his birthplace, and the fact gives only Istanbul.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2351780",
- "facts": []
+ "matched_to": "Q406",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Istanbul",
+    "İstanbul"
+   ],
+   "matched_label": "Istanbul",
+   "how": "link",
+   "dates": [
+    "1858"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356946254",
+     "n": 1,
+     "sentence": "An Armenian from Istanbul, Tatyos Efendi was born in 1858 in the Ortaköy district of Istanbul as the son of Manug Aga, an amateur musician at the Ortaköy Armenian Church.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38767697",
+     "n": 1,
+     "sentence": "1858, Ortaköy, İstanbul - ö.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,40 @@
 {
- "key": "Q462221|link|performed_work_by|wd:Q1545",
- "musician": "Q462221",
- "musician_qid": "Q462221",
+ "key": "Q3318847|link|performed_work_by|wd:Q1110560",
+ "musician": "Mohamed Tahar Fergani",
+ "musician_qid": "Q3318847",
  "mark": {
   "type": "performed_work_by",
-  "artist": "wd:Q1545",
-  "reason": "Claude's stage check: database check: True Colors was a Cyndi Lauper recording written by other songwriters, and the sentence does not say she wrote it.",
+  "artist": "wd:Q1110560",
+  "reason": "Claude's stage check: database check: Umm Kulthum was the singer of these songs, not the author of the works.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1545",
- "facts": []
+ "matched_to": "Q1110560",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "أم كلثوم"
+   ],
+   "matched_label": "Umm Kulthum",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=73931484",
+     "n": 4,
+     "sentence": "استهل الفنان مشواره بالعزف على الناي، قبل أن ينضم إلى جمعية «طلوع الفجر»، ليتعلم فيها مبادئ الطرب الشرقي، فكان يؤدي بفضل صوته الدافئ والقوي قصائد «أم كلثوم» و«محمد عبد الوهاب» ببراعة فائقة.",
+     "status": "settled"
+    },
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=73931484",
+     "n": 9,
+     "sentence": "بدأ الفرقاني مشواره الفني بالتدرب على آلة «الفلوت» وهو في سن السادسة، ثم بالعزف على الناي، وانجذب في البداية إلى الفن الشرقي الذي تعلم أصوله أثناء التحاقه بجمعية «طلوع الفجر»، حيث كان يؤدي قصائد فنانين كبار، مثل أم كلثوم ومحمد عبد الوهاب.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

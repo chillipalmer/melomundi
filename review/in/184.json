@@ -1,14 +1,33 @@
 {
- "key": "Q17087600|link|collaborated|wd:Q690138",
- "musician": "Q17087600",
- "musician_qid": "Q17087600",
+ "key": "Q3302607|fact|lived|wd:Q585724|",
+ "musician": "Maxime Laope",
+ "musician_qid": "Q3302607",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q690138",
-  "reason": "Claude's stage check: database check: The sentence names Don Everly alone, but the match is the duo The Everly Brothers.",
+  "role": "lived",
+  "place": "wd:Q585724",
+  "reason": "Claude's stage check: database check: The sentence means La Source, a quarter of Saint-Denis (Réunion), not Salles-la-Source in Aveyron.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q690138",
- "facts": []
+ "matched_to": "Q585724",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "la Source"
+   ],
+   "matched_label": "Salles-la-Source",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
+     "n": 68,
+     "sentence": "L’artiste succombe à une crise cardiaque dans la nuit du 14 au , dans sa modeste maison à la Source, quartier populaire de Saint-Denis, aux côtés de son épouse Marie-Thérèse Laope née Zitte.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

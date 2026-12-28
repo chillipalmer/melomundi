@@ -1,14 +1,33 @@
 {
- "key": "Q307786|fact|born|wd:Q31074|",
- "musician": "Q307786",
- "musician_qid": "Q307786",
+ "key": "Q4695812|fact|performed|wd:Q576952|",
+ "musician": "Ahmed Fakroun",
+ "musician_qid": "Q4695812",
  "mark": {
-  "role": "born",
-  "place": "wd:Q31074",
-  "reason": "Claude's stage check: database check: Both sentences name the village of El-Halawat, but the fact gives only the governorate.",
+  "role": "performed",
+  "place": "wd:Q576952",
+  "reason": "Claude's stage check: database check: The sentence means the festival of Antalya in Turkey, not the Antilia building in Mumbai.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q31074",
- "facts": []
+ "matched_to": "Q576952",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "انتاليا"
+   ],
+   "matched_label": "Antilia",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75801727",
+     "n": 63,
+     "sentence": "* - مهرجان انتاليا بتركيا ووجهت له الدعوة مرتين وثالثة وشارك في المرتين فقط ورغم ألحاح لجنة المهرجان على حضوره في الثلاث.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q952656|link|work_performed_by|wd:Q7739433",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q385488|fact|performed|wd:Q215516|",
+ "musician": "Tomasz Stańko",
+ "musician_qid": "Q385488",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q7739433",
-  "reason": "Claude's stage check: database check: Ozi Batla sang Kelly's songs himself; his group The Herd did not.",
+  "role": "performed",
+  "place": "wd:Q215516",
+  "reason": "Claude's stage check: database check: The sentence means the Helikon jazz club in Kraków, not the Greek mountain.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7739433",
- "facts": []
+ "matched_to": "Q215516",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Helikon"
+   ],
+   "matched_label": "Mount Helicon",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=80298072",
+     "n": 11,
+     "sentence": "Stańko stał się częstym gościem krakowskiego klubu jazzowego Helikon, biorąc udział w jazzowych jamach.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

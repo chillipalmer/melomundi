@@ -1,14 +1,33 @@
 {
- "key": "Q952656|fact|performed|wd:Q43421|",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q24053502|fact|born|wd:Q734|",
+ "musician": "Terry Gajraj",
+ "musician_qid": "Q24053502",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q43421",
-  "reason": "Claude's stage check: database check: Richmond's Kingston Hotel is in the Melbourne suburb, but the item is Richmond, Virginia.",
+  "role": "born",
+  "place": "wd:Q734",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Fyrish as birthplace, so Guyana alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q43421",
- "facts": []
+ "matched_to": "Q734",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Guyana"
+   ],
+   "matched_label": "Guyana",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353547628",
+     "n": 1,
+     "sentence": "Born in the village of Fyrish, near the Corentyne River, in Guyana, he is the eldest of three children and son of a school teacher.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

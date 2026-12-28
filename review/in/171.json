@@ -1,14 +1,33 @@
 {
- "key": "Q3141230|fact|born|wd:Q131818|",
- "musician": "Q3141230",
- "musician_qid": "Q3141230",
+ "key": "Q3281834|fact|active|wd:Q1420038|",
+ "musician": "Malek Jandali",
+ "musician_qid": "Q3281834",
  "mark": {
-  "role": "born",
-  "place": "wd:Q131818",
-  "reason": "Claude's stage check: database check: Sentences give the El Hamri quarter of Oran, so Oran alone is less specific.",
+  "role": "active",
+  "place": "wd:Q1420038",
+  "reason": "Claude's stage check: database check: The sentence says an American university (Queens in Charlotte), while the item is Queen's University in Kingston, Canada.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q131818",
- "facts": []
+ "matched_to": "Q1420038",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "جامعة كوينز"
+   ],
+   "matched_label": "Queen's University",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77000151",
+     "n": 6,
+     "sentence": "مالك جندلي ابن عم المؤسس الشريك والمدير التنفيذي السابق لشركة آبل العالمية، المخترع الراحل ستيف جوبز وهو المؤسس والرئيس التنفيذي للمنظمة الخيرية \"بيانو من أجل السلام\"، والموسيقار الفخري لمتاحف قطر، والمؤلف الموسيقي المقيم في جامعة كوينز الأميركية التي اختارته كباحث في التراث الموسيقي العربي ضمن كادرها الأكاديمي، بالإضافة إلى أنه باحث زائر سابق في مركز الإبادة الجماعية وحقوق الإنسان بجامعة روتجرز الأميركية.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

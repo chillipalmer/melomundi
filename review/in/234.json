@@ -1,14 +1,33 @@
 {
- "key": "Q446077|fact|active|wd:Q3527713|",
- "musician": "Q446077",
- "musician_qid": "Q446077",
+ "key": "Q1524478|link|collaborated|wd:Q20822106",
+ "musician": "O-Shen",
+ "musician_qid": "Q1524478",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3527713",
-  "reason": "Claude's stage check: database check: Carvalho's 1868 Renaissance company was at the Salle Ventadour, while the item is the later theatre built in 1873.",
+  "type": "collaborated",
+  "artist": "wd:Q20822106",
+  "reason": "Claude's stage check: database check: The sentence means a Jamaican act, evidently Black Uhuru, but the item is a South African group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3527713",
- "facts": []
+ "matched_to": "Q20822106",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Uhuru"
+   ],
+   "matched_label": "Uhuru",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1318278869",
+     "n": 4,
+     "sentence": "He has collaborated with Jamaican artists like Elephant Man, Third World, Black, and Uhuru.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

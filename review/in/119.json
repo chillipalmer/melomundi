@@ -1,14 +1,33 @@
 {
- "key": "Q16493034|fact|based|wd:Q1335|",
- "musician": "Q16493034",
- "musician_qid": "Q16493034",
+ "key": "Q110294|fact|lived|wd:Q1428969|",
+ "musician": "Jan Pieterszoon Sweelinck",
+ "musician_qid": "Q110294",
  "mark": {
-  "role": "based",
-  "place": "wd:Q1335",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific barrio Capurro, but the fact says only Montevideo.",
+  "role": "lived",
+  "place": "wd:Q1428969",
+  "reason": "Claude's stage check: database check: The item is a college in Middelburg, while the sentence means the street Koestraat where the couple lived.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1335",
- "facts": []
+ "matched_to": "Q1428969",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Koestraat"
+   ],
+   "matched_label": "University College Roosevelt",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=71790029",
+     "n": 43,
+     "sentence": "Het echtpaar woonde in de Koestraat, op het terrein van een voormalig klooster.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,51 @@
 {
- "key": "Q2739572|link|collaborated|wd:Q7278405",
- "musician": "Q2739572",
- "musician_qid": "Q2739572",
+ "key": "Q42455|link|collaborated|wd:Q5623165",
+ "musician": "Björk",
+ "musician_qid": "Q42455",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q7278405",
-  "reason": "Claude's stage check: database check: Daan is a vocalist listed among Belgian singers, not the Senegalese band Raam Daan.",
+  "artist": "wd:Q5623165",
+  "reason": "Claude's stage check: database check: The sentence only says they joined to perform in a concert, which is played_with, not a shared credit.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7278405",
- "facts": []
+ "matched_to": "Q5623165",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Guðlaugur Kristinn Óttarsson"
+   ],
+   "matched_label": "Guðlaugur Kristinn Óttarsson",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
+     "n": 32,
+     "sentence": "Björk joined with Einar Melax (from the group Fan Houtens Kókó), Einar Örn Benediktsson (from Purrkur Pillnikk), Guðlaugur Kristinn Óttarsson and Sigtryggur Baldursson (from Þeyr), and Birgir Mogensen (from Spilafífl) to perform in the concert.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Guðlaugur Kristinn Óttarsson"
+   ],
+   "matched_label": "Guðlaugur Kristinn Óttarsson",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
+     "n": 32,
+     "sentence": "Björk joined with Einar Melax (from the group Fan Houtens Kókó), Einar Örn Benediktsson (from Purrkur Pillnikk), Guðlaugur Kristinn Óttarsson and Sigtryggur Baldursson (from Þeyr), and Birgir Mogensen (from Spilafífl) to perform in the concert.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

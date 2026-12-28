@@ -1,14 +1,33 @@
 {
- "key": "Q462221|link|member_of|wd:Q3837452",
- "musician": "Q462221",
- "musician_qid": "Q462221",
+ "key": "Q3318847|link|student_of|wd:Q5680117",
+ "musician": "Mohamed Tahar Fergani",
+ "musician_qid": "Q3318847",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q3837452",
-  "reason": "Claude's stage check: database check: The sentence means her family's Australian pub covers band, but the item is an American band.",
+  "type": "student_of",
+  "artist": "wd:Q5680117",
+  "reason": "Claude's stage check: database check: The item is a Jordanian footballer, not the malouf master Cheikh Hassouna.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3837452",
- "facts": []
+ "matched_to": "Q5680117",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "الشيخ حسونة"
+   ],
+   "matched_label": "Hassouneh Al-Sheikh",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=73931484",
+     "n": 10,
+     "sentence": "ثم غير الفنان الجزائري طابعه واتجه نحو المالوف الذي يعد أحد مشتقات الموسيقى الأندلسية العريقة والمشهور في قسنطينة، وكان له أستاذة مثل الشيخ حسونة والشيخ بابا عبيد، وتتلمذ الاثنان على يد والده حمو فرقاني.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

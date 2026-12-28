@@ -1,14 +1,33 @@
 {
- "key": "Q48284|link|played_with|wd:Q1590496",
- "musician": "Q48284",
- "musician_qid": "Q48284",
+ "key": "Q2000237|link|collaborated|wd:Q1669590",
+ "musician": "Rupee",
+ "musician_qid": "Q2000237",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1590496",
-  "reason": "Claude's stage check: database check: They shared a tour and a various-artists album as separate bands; making music together is not stated.",
+  "type": "collaborated",
+  "artist": "wd:Q1669590",
+  "reason": "Claude's stage check: database check: The source is only a fragment listing three names and does not state any joint work with Rupee.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1590496",
- "facts": []
+ "matched_to": "Q1669590",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Nina Sky"
+   ],
+   "matched_label": "Nina Sky",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359518902",
+     "n": 69,
+     "sentence": "Pitbull, Nina Sky & Swizz Beatz",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

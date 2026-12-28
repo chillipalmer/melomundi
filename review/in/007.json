@@ -1,41 +1,32 @@
 {
- "key": "Q2827653|fact|born|wd:Q85|",
- "musician": "Ahmed Rami",
- "musician_qid": "Q2827653",
+ "key": "Q27975665|link|played_with|wd:Q1346818",
+ "musician": "Airileke",
+ "musician_qid": "Q27975665",
  "mark": {
-  "role": "born",
-  "place": "wd:Q85",
-  "reason": "Claude's stage check: database check: The sentences name the Nasiriyya district of Cairo, so Cairo alone is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q1346818",
+  "reason": "Claude's stage check: database check: The drummer Mark Smith of this band is not Mark E. Smith, the singer of The Fall.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q85",
+ "matched_to": "Q1346818",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "القاهرة",
-    "Cairo"
+    "Mark Smith"
    ],
-   "matched_label": "Cairo",
-   "how": "link",
+   "matched_label": "Mark E. Smith",
+   "how": "searched",
    "dates": [
-    "9 أغسطس 1892",
-    "9 August 1892"
+    "August 2006"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78358374",
-     "n": 6,
-     "sentence": "وُلد أحمد رامي في 9 أغسطس 1892 في حي الناصرية بالقاهرة لعائلة مصرية من الطبقة المتوسطة.",
-     "status": "settled"
-    },
-    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391141718",
-     "n": 6,
-     "sentence": "Ahmed Ramy was born in Cairo’s Nasiriyya district on 9 August 1892 into a middle-class Egyptian family.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385176294",
+     "n": 8,
+     "sentence": "As of August 2006 the line-up was Airi Ingram on keyboards, percussion, vocals and dance; Phillip Eaton on bass guitar, percussion, dance and vocals; Julia Gray on dance and vocals; Anna Ingram ( Faehse) on vocals, violin and percussion, Paia Ingram on vocals, dance and percussion; Tau Ingram on lead vocals, dance and percussion; Aiva Kadiba on dance, percussion and vocals and Mark Smith on drum kit and percussion.",
      "status": "settled"
     }
    ]

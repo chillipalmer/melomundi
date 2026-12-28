@@ -1,14 +1,35 @@
 {
- "key": "Q325263|fact|born|wd:Q731232|",
- "musician": "Q325263",
- "musician_qid": "Q325263",
+ "key": "Q110294|link|influenced|wd:Q311913",
+ "musician": "Jan Pieterszoon Sweelinck",
+ "musician_qid": "Q110294",
  "mark": {
-  "role": "born",
-  "place": "wd:Q731232",
-  "reason": "Claude's stage check: database check: He was born near the village of Sangbarala in the Kouroussa region, not in the town of Kouroussa.",
+  "type": "influenced",
+  "artist": "wd:Q311913",
+  "reason": "Claude's stage check: database check: The sentence only says Gibbons visited Sweelinck, not that he was influenced.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q731232",
- "facts": []
+ "matched_to": "Q311913",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Orlando Gibbons"
+   ],
+   "matched_label": "Orlando Gibbons",
+   "how": "link",
+   "dates": [
+    "1613"
+   ],
+   "sentences": [
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=71790029",
+     "n": 58,
+     "sentence": "In die periode werd Sweelinck bezocht door belangrijke Engelse musici als Orlando Gibbons in voorjaar 1613.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

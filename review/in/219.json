@@ -1,14 +1,33 @@
 {
- "key": "Q315547|link|played_with|wd:Q433528",
- "musician": "Q315547",
- "musician_qid": "Q315547",
+ "key": "Q109439865|link|teacher_of|wd:Q61127922",
+ "musician": "Năm Cơ",
+ "musician_qid": "Q109439865",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q433528",
-  "reason": "Claude's stage check: database check: The duet partner is a girl from Brisbane, not the Swedish singer-songwriter Jenny Wilson.",
+  "type": "teacher_of",
+  "artist": "wd:Q61127922",
+  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say that he taught them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q433528",
- "facts": []
+ "matched_to": "Q61127922",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Hữu Phước"
+   ],
+   "matched_label": "Hữu Phước",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
+     "n": 73,
+     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

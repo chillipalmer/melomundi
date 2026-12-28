@@ -1,14 +1,33 @@
 {
- "key": "Q574777|fact|performed|wd:Q2656389|",
- "musician": "Q574777",
- "musician_qid": "Q574777",
+ "key": "Q509702|fact|based|wd:Q186142|",
+ "musician": "Of Monsters and Men",
+ "musician_qid": "Q509702",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2656389",
-  "reason": "Claude's stage check: database check: The sentence names Pointe aux Canonniers, so the whole island is less specific than stated.",
+  "role": "based",
+  "place": "wd:Q186142",
+  "reason": "Claude's stage check: database check: The sentence says the members come from Garðabær, not that the band is based there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2656389",
- "facts": []
+ "matched_to": "Q186142",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Garðabær"
+   ],
+   "matched_label": "Garðabær",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "is",
+     "url": "https://is.wikipedia.org/w/index.php?oldid=1985389",
+     "n": 2,
+     "sentence": "Meðlimir hljómsveitarinnar, sem koma úr Keflavík og Garðabæ, eru Nanna Bryndís Hilmarsdóttir (söngur/gítar), Ragnar „Raggi“ Þórhallsson (söngur/gítar), Brynjar Leifsson (gítar), Arnar Rósenkranz Hilmarsson (trommur), Páll Kristjánsson (bassi).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

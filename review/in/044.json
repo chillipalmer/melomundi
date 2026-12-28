@@ -1,14 +1,35 @@
 {
- "key": "Q803691|link|played_with|wd:Q17007537",
- "musician": "Q803691",
- "musician_qid": "Q803691",
+ "key": "Q16090017|fact|born|wd:Q1017369|",
+ "musician": "Blasius To Una",
+ "musician_qid": "Q16090017",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q17007537",
-  "reason": "Claude's stage check: database check: Dembo Konte himself is meant, not the duo Dembo Konte and Kausu Kuyateh.",
+  "role": "born",
+  "place": "wd:Q1017369",
+  "reason": "Claude's stage check: database check: The sentence gives Paparatawa village as the birthplace, so Kokopo is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17007537",
- "facts": []
+ "matched_to": "Q1017369",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kokopo"
+   ],
+   "matched_label": "Kokopo",
+   "how": "link",
+   "dates": [
+    "2 February 1925"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310094466",
+     "n": 3,
+     "sentence": "Blasius was born on 2 February 1925, in the Paparatawa village in the Kokopo sub-province of East New Britain.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

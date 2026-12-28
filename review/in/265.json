@@ -1,14 +1,33 @@
 {
- "key": "Q831111|link|has_member|wd:Q20824772",
- "musician": "Q831111",
- "musician_qid": "Q831111",
+ "key": "Q36844|link|influenced_by|wd:Q34389",
+ "musician": "Rihanna",
+ "musician_qid": "Q36844",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q20824772",
-  "reason": "Claude's stage check: database check: James Ryan the guitarist is matched to the DJ duo Sunnery James & Ryan Marciano.",
+  "type": "influenced_by",
+  "artist": "wd:Q34389",
+  "reason": "Claude's stage check: database check: Singing her songs as a child is not a stated influence on Rihanna's music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q20824772",
- "facts": []
+ "matched_to": "Q34389",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Whitney Houston"
+   ],
+   "matched_label": "Whitney Houston",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393313575",
+     "n": 172,
+     "sentence": "As a child, Rihanna sang Whitney Houston songs and \"A Whole New World\" (1992) into her hairbrush so frequently that her neighbours started calling her \"Robyn Redbreast\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

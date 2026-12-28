@@ -1,14 +1,33 @@
 {
- "key": "Q462221|link|collaborated|wd:Q1124",
- "musician": "Q462221",
- "musician_qid": "Q462221",
+ "key": "Q433745|fact|lived|wd:Q41470|",
+ "musician": "Mohammad-Reza Lotfi",
+ "musician_qid": "Q433745",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1124",
-  "reason": "Claude's stage check: database check: Bill is her father Bill Chambers, not Bill Clinton.",
+  "role": "lived",
+  "place": "wd:Q41470",
+  "reason": "Claude's stage check: database check: For an Iranian musician the sentence means Iran's Kurdistan province, not the wider region placed in Turkey and Iraq.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1124",
- "facts": []
+ "matched_to": "Q41470",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "کردستان"
+   ],
+   "matched_label": "Kurdistan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45122493",
+     "n": 62,
+     "sentence": "لطفی نیز در طی دوران اقامتش در کردستان با این ساز آشنا شده‌بود.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

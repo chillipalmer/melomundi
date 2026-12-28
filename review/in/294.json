@@ -1,14 +1,35 @@
 {
- "key": "Q774155|link|collaborated|wd:Q2600118",
- "musician": "Q774155",
- "musician_qid": "Q774155",
+ "key": "Q28963|fact|formed|wd:Q5199988|",
+ "musician": "Stereophonics",
+ "musician_qid": "Q28963",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2600118",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names including Sabah and states no joint work or shared credit.",
+  "role": "formed",
+  "place": "wd:Q5199988",
+  "reason": "Claude's stage check: database check: The sentence names the village of Cwmaman, but the fact gives only the Cynon Valley.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2600118",
- "facts": []
+ "matched_to": "Q5199988",
+ "facts": [
+  {
+   "role": "formed",
+   "names_as_read": [
+    "Cynon Valley"
+   ],
+   "matched_label": "Cynon Valley",
+   "how": "link",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
+     "n": 0,
+     "sentence": "Stereophonics are a Welsh rock band formed in 1992 in the village of Cwmaman in the Cynon Valley.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

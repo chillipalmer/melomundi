@@ -1,14 +1,35 @@
 {
- "key": "Q774155|link|collaborated|wd:Q438201",
- "musician": "Q774155",
- "musician_qid": "Q774155",
+ "key": "Q7582031|link|has_member|wd:Q508202",
+ "musician": "Square One",
+ "musician_qid": "Q7582031",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q438201",
-  "reason": "Claude's stage check: database check: The sentence is only a fragment listing names and states no shared work.",
+  "type": "has_member",
+  "artist": "wd:Q508202",
+  "reason": "Claude's stage check: database check: The item is the American country singer, not the Square One keyboardist.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q438201",
- "facts": []
+ "matched_to": "Q508202",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "George Jones"
+   ],
+   "matched_label": "George Jones",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355874339",
+     "n": 2,
+     "sentence": "Square One was formed in 1987 by Anderson \"Youngblood\" Armstrong (vocals), Cecil \"O Shaka\" Riley (vocals), Paul Slater (bass guitar), George Jones (keyboards/vocals), Winston Beckles (drums) and Terry Mexican Arthur (steel pan) .",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

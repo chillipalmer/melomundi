@@ -1,14 +1,51 @@
 {
- "key": "Q3032766|fact|born|wd:Q59975|",
- "musician": "Q3032766",
- "musician_qid": "Q3032766",
+ "key": "Q5619575|link|teacher_of|wd:Q23416681",
+ "musician": "Guo Chuwang",
+ "musician_qid": "Q5619575",
  "mark": {
-  "role": "born",
-  "place": "wd:Q59975",
-  "reason": "Claude's stage check: database check: The sentence says Béjaïa Province (wilaya), but the item is the city.",
+  "type": "teacher_of",
+  "artist": "wd:Q23416681",
+  "reason": "Claude's stage check: database check: The item is a footballer born in 1972, not the Song dynasty guqin player Zhang Yan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q59975",
- "facts": []
+ "matched_to": "Q23416681",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "張岩"
+   ],
+   "matched_label": "Zhang Yan",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
+     "n": 3,
+     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "張岩"
+   ],
+   "matched_label": "Zhang Yan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
+     "n": 3,
+     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

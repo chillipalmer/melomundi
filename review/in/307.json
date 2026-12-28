@@ -1,14 +1,33 @@
 {
- "key": "Q952656|fact|recorded|wd:Q928|",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q24053502|fact|born|wd:Q5511297|",
+ "musician": "Terry Gajraj",
+ "musician_qid": "Q24053502",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q928",
-  "reason": "Claude's stage check: database check: The sentence says the album was recorded in the Philippines' capital, Manila, not just the country.",
+  "role": "born",
+  "place": "wd:Q5511297",
+  "reason": "Claude's stage check: database check: The item is Fyrish in Scotland, not the village in Guyana.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q928",
- "facts": []
+ "matched_to": "Q5511297",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Fyrish"
+   ],
+   "matched_label": "Fyrish",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353547628",
+     "n": 1,
+     "sentence": "Born in the village of Fyrish, near the Corentyne River, in Guyana, he is the eldest of three children and son of a school teacher.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q17087600|link|collaborated|wd:Q383016",
- "musician": "Q17087600",
- "musician_qid": "Q17087600",
+ "key": "Q464531|link|collaborated|wd:Q1709537",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q383016",
-  "reason": "Claude's stage check: database check: He is named only as a contributor to their recordings, which is session work, not a shared credit.",
+  "artist": "wd:Q1709537",
+  "reason": "Claude's stage check: database check: The sentence only says Młynarski and others helped her get on the radio, not that they made a work together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q383016",
- "facts": []
+ "matched_to": "Q1709537",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Wojciech Młynarski"
+   ],
+   "matched_label": "Wojciech Młynarski",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 66,
+     "sentence": "z Wojciechem Młynarskim, Janem Borkowskim i Piotrem Kaczkowskim, dzięki którym zaczęła gościć na antenie Programu III Polskiego Radia.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

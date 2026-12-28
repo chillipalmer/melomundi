@@ -1,14 +1,33 @@
 {
- "key": "Q5069763|link|related|wd:Q5583436",
- "musician": "Q5069763",
- "musician_qid": "Q5069763",
+ "key": "Q6844123|fact|born|wd:Q244|",
+ "musician": "Mighty Gabby",
+ "musician_qid": "Q6844123",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q5583436",
-  "reason": "Claude's stage check: database check: The brother is Weasel, but the matched item is the group Goodlyfe Crew.",
+  "role": "born",
+  "place": "wd:Q244",
+  "reason": "Claude's stage check: database check: The sentence gives Emmerton, Barbados, but the fact says only Barbados.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5583436",
- "facts": []
+ "matched_to": "Q244",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Barbados"
+   ],
+   "matched_label": "Barbados",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384739308",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Emmerton, Barbados",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

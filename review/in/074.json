@@ -1,14 +1,35 @@
 {
- "key": "Q983496|link|collaborated|wd:Q20412310",
- "musician": "Q983496",
- "musician_qid": "Q983496",
+ "key": "Q443436|fact|lived|wd:Q4555963|",
+ "musician": "Ewa Demarczyk",
+ "musician_qid": "Q443436",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q20412310",
-  "reason": "Claude's stage check: database check: The duet partner on these raï songs is a singer called Abdelhak, not the Egyptian actor and musician born in 1905.",
+  "role": "lived",
+  "place": "wd:Q4555963",
+  "reason": "Claude's stage check: database check: The sentence means the Krzyszkowice part of Wieliczka, but the item is a separate village further south.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20412310",
- "facts": []
+ "matched_to": "Q4555963",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Krzyszkowice"
+   ],
+   "matched_label": "Krzyszkowice, Lesser Poland Voivodeship",
+   "how": "searched",
+   "dates": [
+    "Od 1981"
+   ],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81518658",
+     "n": 66,
+     "sentence": "Od 1981 mieszkała w Wieliczce (na Krzyszkowicach) razem z Pawłem Rynkiewiczem, jej życiowym partnerem.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

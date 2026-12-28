@@ -1,14 +1,33 @@
 {
- "key": "Q550663|fact|studied|wd:Q1008|",
- "musician": "Q550663",
- "musician_qid": "Q550663",
+ "key": "Q292972|link|influenced_by|wd:Q3018260",
+ "musician": "Ólafur Arnalds",
+ "musician_qid": "Q292972",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1008",
-  "reason": "Claude's stage check: database check: The sentence names the National Institute of Art, so Ivory Coast alone is less specific than stated.",
+  "type": "influenced_by",
+  "artist": "wd:Q3018260",
+  "reason": "Claude's stage check: database check: Lang is only named as a favourite composer, with no stated influence on the music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1008",
- "facts": []
+ "matched_to": "Q3018260",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "David Lang"
+   ],
+   "matched_label": "David Lang",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
+     "n": 97,
+     "sentence": "Ólafur's favourite classical composers are Frédéric Chopin, David Lang, Shostakovich and Arvo Pärt.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

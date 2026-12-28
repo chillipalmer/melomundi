@@ -1,14 +1,41 @@
 {
- "key": "Q2921492|link|student_of|wd:Q106512446",
- "musician": "Q2921492",
- "musician_qid": "Q2921492",
+ "key": "Q2736103|link|played_with|wd:Q5962001",
+ "musician": "Darvish Khan",
+ "musician_qid": "Q2736103",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q106512446",
-  "reason": "Claude's stage check: database check: The item is a football player, not the music teacher Chouiter.",
+  "type": "played_with",
+  "artist": "wd:Q5962001",
+  "reason": "Claude's stage check: database check: The sentences only name him as a travel companion and do not say they played together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q106512446",
- "facts": []
+ "matched_to": "Q5962001",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "حبیب‌الله شهردار",
+    "مشیر همایون شهردار"
+   ],
+   "matched_label": "Q5962001",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45195224",
+     "n": 44,
+     "sentence": "همراهان او در سفر اول عبارت بودند از: حبیب‌الله شهردار (مشیرهمایون)، سید حسین طاهرزاده، رضا قلی‌خان، حسین هنگ‌آفرین، باقرخان رامشگر و اسدالله‌خان این سفر در دوران استبداد صغیر رخ داد.",
+     "status": "settled"
+    },
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45195224",
+     "n": 90,
+     "sentence": "دو سفر درویش به لندن و تفلیس، به همراه حسین طاهرزاده، عبدالله دوامی، ابوالحسن اقبال‌آذر و مشیر همایون شهردار باعث آشنایی بیشتر با آهنگ‌های غربی و افزایش میل او به نوآوری و آفرینش قطعات تازه و دلپذیری شد که ساختار ضرب‌آهنگ آن‌ها در موسیقی ایران سابقه نداشت.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

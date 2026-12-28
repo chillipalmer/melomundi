@@ -1,14 +1,33 @@
 {
- "key": "Q107301426|link|collaborated|wd:Q2339715",
- "musician": "Q107301426",
- "musician_qid": "Q107301426",
+ "key": "Q2854124|fact|lived|wd:Q172|",
+ "musician": "Charles Camilleri",
+ "musician_qid": "Q2854124",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2339715",
-  "reason": "Claude's stage check: database check: Kozi here is on a French rap track with Escobar Macson, but the item is the Japanese musician Közi.",
+  "role": "lived",
+  "place": "wd:Q172",
+  "reason": "Claude's stage check: database check: The sentence only says he met Stravinsky while in Toronto, not that he lived there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2339715",
- "facts": []
+ "matched_to": "Q172",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Toronto"
+   ],
+   "matched_label": "Toronto",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389054331",
+     "n": 6,
+     "sentence": "Whilst in Toronto, he had contact with Stravinsky around the time of April 1962.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

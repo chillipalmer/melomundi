@@ -1,14 +1,33 @@
 {
- "key": "Q6967648|fact|born|wd:Q1016|",
- "musician": "Q6967648",
- "musician_qid": "Q6967648",
+ "key": "Q28963|link|has_member|wd:Q11907",
+ "musician": "Stereophonics",
+ "musician_qid": "Q28963",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1016",
-  "reason": "Claude's stage check: database check: The birth place is Mizda, and the fact gives only Libya.",
+  "type": "has_member",
+  "artist": "wd:Q11907",
+  "reason": "Claude's stage check: database check: The band's early bassist is a namesake, not the American singer of Eels.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1016",
- "facts": []
+ "matched_to": "Q11907",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Mark Everett"
+   ],
+   "matched_label": "Mark Oliver Everett",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
+     "n": 26,
+     "sentence": "The duo invited Mark Everett to play for them on bass guitar and Jones then started writing his own songs.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

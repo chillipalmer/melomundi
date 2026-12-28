@@ -1,14 +1,33 @@
 {
- "key": "Q3049909|fact|performed|wd:Q27536662|",
- "musician": "Q3049909",
- "musician_qid": "Q3049909",
+ "key": "Q719447|link|member_of|wd:Q100384991",
+ "musician": "Herman Brood",
+ "musician_qid": "Q719447",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q27536662",
-  "reason": "Claude's stage check: database check: The item is the modern opera house in the Algiers suburbs, not the Opéra d'Alger of 1953.",
+  "type": "member_of",
+  "artist": "wd:Q100384991",
+  "reason": "Claude's stage check: database check: Brood played with the Dutch band The Studs, not this Australian revival band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q27536662",
- "facts": []
+ "matched_to": "Q100384991",
+ "facts": [
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "The Studs"
+   ],
+   "matched_label": "Silver Studs",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369471842",
+     "n": 7,
+     "sentence": "For a number of years Brood was in jail (for dealing LSD), or abroad, and had a number of short-term engagements (with The Studs, the Flash & Dance Band, Vitesse).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,51 @@
 {
- "key": "Q17631505|link|influenced_by|wd:Q254",
- "musician": "Q17631505",
- "musician_qid": "Q17631505",
+ "key": "Q109439865|link|teacher_of|wd:Q10839885",
+ "musician": "Năm Cơ",
+ "musician_qid": "Q109439865",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q254",
-  "reason": "Claude's stage check: database check: Being an admirer of Mozart is a personal taste here, not a stated influence on his music.",
+  "type": "teacher_of",
+  "artist": "wd:Q10839885",
+  "reason": "Claude's stage check: database check: The sentence only lists artists' names and does not say that he taught them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q254",
- "facts": []
+ "matched_to": "Q10839885",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Út Trà Ôn"
+   ],
+   "matched_label": "Út Trà Ôn",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
+     "n": 103,
+     "sentence": "Người mộ điệu không thể nào quên \"Tình anh bán chiếu\", một xuất phẩm của Bảy Bá do \"Đệ nhất danh ca\" Út Trà Ôn thể hiện với tiếng đờn không ai khác ngoài cặp danh cầm Cơ - Bá.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Út Trà Ôn"
+   ],
+   "matched_label": "Út Trà Ôn",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
+     "n": 73,
+     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

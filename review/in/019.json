@@ -1,14 +1,33 @@
 {
- "key": "Q231276|fact|performed|wd:Q4780361|",
- "musician": "Q231276",
- "musician_qid": "Q231276",
+ "key": "Q2843494|link|teacher_of|wd:Q120291707",
+ "musician": "Amir Khan",
+ "musician_qid": "Q2843494",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4780361",
-  "reason": "Claude's stage check: database check: The sentence means the Apollo in Harlem, New York, not the Apollo Theatre in London.",
+  "type": "teacher_of",
+  "artist": "wd:Q120291707",
+  "reason": "Claude's stage check: database check: The item is an Indian businessman, not the singer who was Amir Khan's disciple.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4780361",
- "facts": []
+ "matched_to": "Q120291707",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Munir Khan"
+   ],
+   "matched_label": "Munir Khan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387448592",
+     "n": 57,
+     "sentence": "Khansahib's disciples include Amarnath, Sangeetacharya Usha Ranjan Mukherjee, A. Kanan, Ajit Singh Paintal, Akhtar Sadmani, Amarjeet Kaur, Bhimsen Sharma, Gajendra Bakshi, Hridaynath Mangeshkar, Kamal Bose, Kankana Banerjee, Mukund Goswami, Munir Khan, Pradyumna Kumud Mukherjee and Poorabi Mukherjee, Kamal Bandhopadhyay, Shankar Mazumdar, Shankar Lal Mishra, Singh Brothers, Srikant Bakre and Thomas Ross.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

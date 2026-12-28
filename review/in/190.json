@@ -1,14 +1,33 @@
 {
- "key": "Q1702184|link|student_of|wd:Q6385230",
- "musician": "Q1702184",
- "musician_qid": "Q1702184",
+ "key": "Q652292|fact|performed|wd:Q1752943|",
+ "musician": "Mieczysław Fogg",
+ "musician_qid": "Q652292",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q6385230",
-  "reason": "Claude's stage check: database check: The sentence only names his father, not a teacher, and the item is an RAF marshal.",
+  "role": "performed",
+  "place": "wd:Q1752943",
+  "reason": "Claude's stage check: database check: The sentence means a wartime café called Lucyna, not the Czech village of Lučina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6385230",
- "facts": []
+ "matched_to": "Q1752943",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Lucyna"
+   ],
+   "matched_label": "Lučina",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81273103",
+     "n": 32,
+     "sentence": "Występował (za zgodą władz Podziemnej Polski) w kawiarniach dostępnych polskiej publiczności, m.in. w Café Bodo, „U Aktorek”, „Lucynie”, „Swanie”, „Melodii” i kawiarni hotelu Bristol.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

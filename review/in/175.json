@@ -1,14 +1,33 @@
 {
- "key": "Q2272870|fact|performed|wd:Q262|",
- "musician": "Q2272870",
- "musician_qid": "Q2272870",
+ "key": "Q260610|fact|performed|wd:Q1671187|",
+ "musician": "Maria Szymanowska",
+ "musician_qid": "Q260610",
  "mark": {
   "role": "performed",
-  "place": "wd:Q262",
-  "reason": "Claude's stage check: database check: The sentence says only that he returned to Algeria, not that he performed there.",
+  "place": "wd:Q1671187",
+  "reason": "Claude's stage check: database check: The sentence means Italy (Włochy in Polish), not the Warsaw district of Włochy.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q262",
- "facts": []
+ "matched_to": "Q1671187",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Włochy"
+   ],
+   "matched_label": "Włochy",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=80191343",
+     "n": 11,
+     "sentence": "Poza Polską, Szymanowska koncertowała w Niemczech, Francji, Anglii, Włoszech, Holandii, Szwajcarii, Czechach, na Ukrainie, Litwie, i w Rosji.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

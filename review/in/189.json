@@ -1,14 +1,35 @@
 {
- "key": "Q443892|link|collaborated|wd:Q239917",
- "musician": "Q443892",
- "musician_qid": "Q443892",
+ "key": "Q6798087|fact|performed|wd:Q127877|",
+ "musician": "Mayumi Miyata",
+ "musician_qid": "Q6798087",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q239917",
-  "reason": "Claude's stage check: database check: They sang \"Chains\" together live at an awards show, which is playing together and not a shared credit on a work.",
+  "role": "performed",
+  "place": "wd:Q127877",
+  "reason": "Claude's stage check: database check: The Nagano Olympics opening ceremony means the host city Nagano, not the whole prefecture.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q239917",
- "facts": []
+ "matched_to": "Q127877",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "長野"
+   ],
+   "matched_label": "Nagano Prefecture",
+   "how": "searched",
+   "dates": [
+    "1998年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=105422611",
+     "n": 8,
+     "sentence": "1998年の長野オリンピック開会式では「君が代」の演奏を行った。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

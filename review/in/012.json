@@ -1,14 +1,33 @@
 {
- "key": "Q452248|link|related|wd:Q7508836",
- "musician": "Q452248",
+ "key": "Q452248|fact|born|wd:Q3557236|",
+ "musician": "Amadu Bansang Jobarteh",
  "musician_qid": "Q452248",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q7508836",
-  "reason": "Claude's stage check: database check: The sentence means the elder Sidiki Diabaté (c. 1922–1996), father of Toumani, not the younger musician and producer.",
+  "role": "born",
+  "place": "wd:Q3557236",
+  "reason": "Claude's stage check: database check: The sentence gives Tambasansang, so British Gambia alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7508836",
- "facts": []
+ "matched_to": "Q3557236",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "British Gambia"
+   ],
+   "matched_label": "Gambia Colony and Protectorate",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383804468",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Tambasansang, British Gambia",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

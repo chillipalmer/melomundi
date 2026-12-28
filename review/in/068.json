@@ -1,14 +1,35 @@
 {
- "key": "Q4935806|fact|lived|wd:Q976848|",
- "musician": "Q4935806",
- "musician_qid": "Q4935806",
+ "key": "Q2736103|fact|performed|wd:Q135894755|",
+ "musician": "Darvish Khan",
+ "musician_qid": "Q2736103",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q976848",
-  "reason": "Claude's stage check: database check: The sentence names Magere Village, but the fact gives only the district.",
+  "role": "performed",
+  "place": "wd:Q135894755",
+  "reason": "Claude's stage check: database check: The item is the garden at the embassy's northern summer estate, not the Russian embassy the sentence names.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q976848",
- "facts": []
+ "matched_to": "Q135894755",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "سفارت روسیه"
+   ],
+   "matched_label": "Russian Embassy Garden",
+   "how": "searched",
+   "dates": [
+    "۱۳۰۱"
+   ],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45195224",
+     "n": 55,
+     "sentence": "به موجب نامه شماره ۴۵۴ مورخ دوم برج ثور (اردیبهشت ۱۳۰۱) وزارت جنگ وقت، که جزو نامه‌های به دست آمده از درویش‌خان است، کمیسیونی برای جمع‌آوری اعانه به منفعت قحطی‌زدگان روسیه تشکیل شد و از درویش خواهش کرده‌اند به این منظور کنسرتی در سفارت روسیه بدهد و درویش هم این کار را پذیرفته و بدین‌ترتیب درآمدی به نفع آسیب دیدگان جمع‌آوری شده.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

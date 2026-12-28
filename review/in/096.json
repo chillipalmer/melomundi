@@ -1,14 +1,35 @@
 {
- "key": "Q957007|link|collaborated|wd:Q7306915",
- "musician": "Q957007",
- "musician_qid": "Q957007",
+ "key": "Q728049|link|played_with|wd:Q1347764",
+ "musician": "Golden Earring",
+ "musician_qid": "Q728049",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7306915",
-  "reason": "Claude's stage check: database check: The sentence only lists the two names and does not state any joint work.",
+  "type": "played_with",
+  "artist": "wd:Q1347764",
+  "reason": "Claude's stage check: database check: They only shared a festival bill, which is not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7306915",
- "facts": []
+ "matched_to": "Q1347764",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Kane"
+   ],
+   "matched_label": "Kane",
+   "how": "link",
+   "dates": [
+    "3 september 2005"
+   ],
+   "sentences": [
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=71733618",
+     "n": 158,
+     "sentence": "Op 3 september 2005 was de Golden Earring te vinden op het Haagse Malieveld waar zij het podium delen met DI-RECT en Kane tijdens het Beatstad Festival.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

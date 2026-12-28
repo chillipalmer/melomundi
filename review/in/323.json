@@ -1,14 +1,35 @@
 {
- "key": "Q502990|link|played_with|wd:Q2940510",
- "musician": "Q502990",
- "musician_qid": "Q502990",
+ "key": "Q459219|fact|born|wd:Q1461972|",
+ "musician": "Violeta Urmana",
+ "musician_qid": "Q459219",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2940510",
-  "reason": "Claude's stage check: database check: The sentences name Mohammed Amini and Jérôme Savy, people, but the item is their band.",
+  "role": "born",
+  "place": "wd:Q1461972",
+  "reason": "Claude's stage check: database check: The sentence means the small town of Kazlų Rūda (Q945473), but the item is the municipality.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2940510",
- "facts": []
+ "matched_to": "Q1461972",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Kazlų Rūda"
+   ],
+   "matched_label": "Kazlų Rūda Municipality",
+   "how": "link",
+   "dates": [
+    "19 August 1961"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391538464",
+     "n": 1,
+     "sentence": "Urmana was born in Kazlų Rūda, a small town in Lithuania's Marijampolė County.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

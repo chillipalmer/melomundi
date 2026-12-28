@@ -1,14 +1,35 @@
 {
- "key": "Q1107765|link|collaborated|wd:Q7177560",
- "musician": "Q1107765",
- "musician_qid": "Q1107765",
+ "key": "Q3072901|fact|performed|wd:Q131575588|",
+ "musician": "Firmin Viry",
+ "musician_qid": "Q3072901",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7177560",
-  "reason": "Claude's stage check: database check: The sentence means the Australian producer from Bakery, but the item is an American guitarist.",
+  "role": "performed",
+  "place": "wd:Q131575588",
+  "reason": "Claude's stage check: database check: The Rio cinema was in Saint-Denis on Réunion, not Saint-Denis near Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7177560",
- "facts": []
+ "matched_to": "Q131575588",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Saint-Denis"
+   ],
+   "matched_label": "Saint-Denis",
+   "how": "searched",
+   "dates": [
+    "1959"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240515540",
+     "n": 3,
+     "sentence": "Proche du Parti communiste réunionnais à sa fondation, il proposa alors, selon Françoise Vergès, le premier maloya chanté et dansé en public en 1959, au cinéma Rio à Saint-Denis.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

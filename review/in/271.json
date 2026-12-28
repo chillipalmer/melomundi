@@ -1,14 +1,41 @@
 {
- "key": "Q48284|link|collaborated|wd:Q5149233",
- "musician": "Q48284",
- "musician_qid": "Q48284",
+ "key": "Q984486|fact|active|wd:Q44352066|",
+ "musician": "Sabah Fakhri",
+ "musician_qid": "Q984486",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5149233",
-  "reason": "Claude's stage check: database check: The sentence credits Bunna Lawrie himself, but the item is his band Coloured Stone.",
+  "role": "active",
+  "place": "wd:Q44352066",
+  "reason": "Claude's stage check: database check: The sentence means the Al-Rawda Mosque in Aleppo, Syria, and the item is a village in North Sinai, Egypt.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5149233",
- "facts": []
+ "matched_to": "Q44352066",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "جامع الروضة",
+    "Al-Rawda Mosque"
+   ],
+   "matched_label": "Al-Rawda",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78141236",
+     "n": 3,
+     "sentence": "كان في شبابه موظفاً بأوقاف حلب ومؤذِّناً في جامع الروضة هناك.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839038",
+     "n": 8,
+     "sentence": "After studying muwashshahat, rhythms, Samah dance, poems, adwar, solfège, and playing the oud—under the guidance of prominent figures in Arabic music and great Syrian musicians such as Sheikh Ali al-Darwish, Sheikh Omar al-Batsh, Majdi al-Aqili, Nadim and Ibrahim al-Darwish, Muhammad Rajab, and Aziz Ghannam—he worked in his youth as an employee for the Awqaf (religious endowments) of Aleppo and as a muezzin at the Al-Rawda Mosque there.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

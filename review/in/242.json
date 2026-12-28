@@ -1,14 +1,51 @@
 {
- "key": "Q13476175|fact|performed|wd:Q7926899|",
- "musician": "Q13476175",
- "musician_qid": "Q13476175",
+ "key": "Q7097898|link|played_with|wd:Q3061959",
+ "musician": "Ophelia Marie",
+ "musician_qid": "Q7097898",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7926899",
-  "reason": "Claude's stage check: database check: A New Zealand schoolgirl's Victoria Theatre is the one in Devonport, Auckland, not the Victoria Palace Theatre in London.",
+  "type": "played_with",
+  "artist": "wd:Q3061959",
+  "reason": "Claude's stage check: database check: The sentence names Gordon Henderson, but the item is his band Exile One.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7926899",
- "facts": []
+ "matched_to": "Q3061959",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Gordon Henderson"
+   ],
+   "matched_label": "Exile One",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383658549",
+     "n": 11,
+     "sentence": "The song became a popular anthem among Dominicans, and she began recording with Gordon Henderson, placing herself at the forefront of cadence-lypso.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Gordon Henderson"
+   ],
+   "matched_label": "Exile One",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383658549",
+     "n": 11,
+     "sentence": "The song became a popular anthem among Dominicans, and she began recording with Gordon Henderson, placing herself at the forefront of cadence-lypso.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

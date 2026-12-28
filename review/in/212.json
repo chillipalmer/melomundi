@@ -1,14 +1,35 @@
 {
- "key": "Q3194382|fact|born|wd:Q3929|",
- "musician": "Q3194382",
- "musician_qid": "Q3194382",
+ "key": "Q16141450|fact|born|wd:Q1935409|",
+ "musician": "Montri Tramote",
+ "musician_qid": "Q16141450",
  "mark": {
   "role": "born",
-  "place": "wd:Q3929",
-  "reason": "Claude's stage check: database check: The sentences name the Roche-Bois neighbourhood of Port Louis, so the city alone is less specific than stated.",
+  "place": "wd:Q1935409",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Ban Tha Phi Liang, but the fact gives only the district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3929",
- "facts": []
+ "matched_to": "Q1935409",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "อำเภอเมืองสุพรรณบุรี"
+   ],
+   "matched_label": "Mueang Suphan Buri",
+   "how": "link",
+   "dates": [
+    "17 มิถุนายน พ.ศ. 2443"
+   ],
+   "sentences": [
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13348651",
+     "n": 5,
+     "sentence": "2443 ที่บ้านท่าพี่เลี้ยง อำเภอเมืองสุพรรณบุรี จังหวัดสุพรรณบุรี เป็นบุตรนายยิ้ม นางทองอยู่ และเป็นหลานชายในพระครูสัทธานุสารีมุนีวินยานุโยคสังฆวาหะ หรือหลวงพ่อลี่ ปุริสพันธ์ อดีตเจ้าอาวาสวัดสุวรรณภูมิ และเจ้าคณะจังหวัดสุพรรณบุรี ซึ่งเป็นผู้ส่งเสริมสนับสนุนการดนตรีไทยของจังหวัดสุพรรณบุรีในสมัยนั้น",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

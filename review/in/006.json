@@ -1,14 +1,35 @@
 {
- "key": "Q289754|link|student_of|wd:Q730572",
- "musician": "Q289754",
- "musician_qid": "Q289754",
+ "key": "Q4695812|fact|performed|wd:Q1028|",
+ "musician": "Ahmed Fakroun",
+ "musician_qid": "Q4695812",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q730572",
-  "reason": "Claude's stage check: database check: The sentence credits El Anka with an impact on his musical education, not with teaching him.",
+  "role": "performed",
+  "place": "wd:Q1028",
+  "reason": "Claude's stage check: database check: The garbled sentence mentions only a festival prize in Morocco and does not say he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q730572",
- "facts": []
+ "matched_to": "Q1028",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Morocco"
+   ],
+   "matched_label": "Morocco",
+   "how": "link",
+   "dates": [
+    "1986"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389838769",
+     "n": 28,
+     "sentence": "During Ahmed's sojourn in Paris, promoted with a videoclip produced by Jean Baptiste Mondino and starring popular comedian Coluche (winner of a César in 1984) - which took off in France and many other European countries, winner of the festival youth in 1986 in Morocco.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

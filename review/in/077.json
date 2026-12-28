@@ -1,14 +1,36 @@
 {
- "key": "Q983496|link|played_with|wd:Q99600461",
- "musician": "Q983496",
- "musician_qid": "Q983496",
+ "key": "Q12231205|fact|born|wd:Q858|",
+ "musician": "Fahd Ballan",
+ "musician_qid": "Q12231205",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q99600461",
-  "reason": "Claude's stage check: database check: The duet partner is a singer called Zohra, not the Afghan women's orchestra.",
+  "role": "born",
+  "place": "wd:Q858",
+  "reason": "Claude's stage check: database check: The sentence says Suwayda in Syria, so Syria alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q99600461",
- "facts": []
+ "matched_to": "Q858",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "سوريا",
+    "Syria"
+   ],
+   "matched_label": "Syria",
+   "how": "link",
+   "dates": [
+    "1933"
+   ],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=74726081",
+     "n": 1,
+     "sentence": "ولد في السويداء في سوريا لعائلة درزية سورية، مقابل المجلس الغربي وكان والده حمود من مشاهير القوة الجسدية والكرم ولكن بعد تفتت أسرة فهد بلان غادر مع والدته من قرية ملح، وعمل فهد بلان في كثير من الأعمال الجسدية، ومن أحد الأعمال أن عمل مرافق سائق باص من وإلى دمشق، اشترك في مسابقة فنية وأدّى أغنية الفنان الكبير فريد الأطرش في أغنية (تطلع يا قمر بالليل) ونجح بشكل كبير.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

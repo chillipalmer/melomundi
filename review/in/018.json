@@ -1,14 +1,33 @@
 {
- "key": "Q16490119|fact|born|wd:Q48344|",
- "musician": "Q16490119",
- "musician_qid": "Q16490119",
+ "key": "Q2843494|link|teacher_of|wd:Q2602636",
+ "musician": "Amir Khan",
+ "musician_qid": "Q2843494",
  "mark": {
-  "role": "born",
-  "place": "wd:Q48344",
-  "reason": "Claude's stage check: database check: The second sentence names the Macaxeira neighbourhood of Recife as the birthplace, more specific than Recife.",
+  "type": "teacher_of",
+  "artist": "wd:Q2602636",
+  "reason": "Claude's stage check: database check: The item is an Indian cricketer, not the singer Amarnath who was Amir Khan's disciple.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q48344",
- "facts": []
+ "matched_to": "Q2602636",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "अमरनाथ"
+   ],
+   "matched_label": "Mohinder Amarnath",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6460261",
+     "n": 69,
+     "sentence": "खान साहब के शिष्यों में अमरनाथ, संगीताचार्य उषा रंजन मुखर्जी, ए.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

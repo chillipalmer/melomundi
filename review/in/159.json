@@ -1,14 +1,33 @@
 {
- "key": "Q258541|link|collaborated|wd:Q12208956",
- "musician": "Q258541",
- "musician_qid": "Q258541",
+ "key": "Q1791046|link|collaborated|wd:Q484255",
+ "musician": "Kudsi Erguner",
+ "musician_qid": "Q1791046",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q12208956",
-  "reason": "Claude's stage check: database check: The sentences mean the singer Hanan of the group Al Asdeqaa, but the item is the actress Hanan El Tawil.",
+  "artist": "wd:Q484255",
+  "reason": "Claude's stage check: database check: The sentence means the Italian singer Alice, not the band Alice in Chains.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12208956",
- "facts": []
+ "matched_to": "Q484255",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Alice"
+   ],
+   "matched_label": "Alice in Chains",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=36308952",
+     "n": 6,
+     "sentence": "Kendi albümlerine ek olarak dünyaca ünlü pek çok müzisyenle beraber ortak çalışmalar yaptı bu müzisyenlerden bazıları Peter Gabriel, Jean Michel Jarre, Maurice Béjart, Peter Brook, William Orbit, George Aperghis, Didier Lockwood, İtalyan şarkıcı ve besteci Alice ve Michel Portal dır.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,35 @@
 {
- "key": "Q1197287|fact|performed|wd:Q778|",
- "musician": "Q1197287",
- "musician_qid": "Q1197287",
+ "key": "Q234754|fact|performed|wd:Q4736672|",
+ "musician": "Shirley Bassey",
+ "musician_qid": "Q234754",
  "mark": {
   "role": "performed",
-  "place": "wd:Q778",
-  "reason": "Claude's stage check: database check: The sentence names the Atlantis Theatre, so The Bahamas alone is less specific than stated.",
+  "place": "wd:Q4736672",
+  "reason": "Claude's stage check: database check: The item is a closed railway station, not the Althorp estate where the concert was held.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q778",
- "facts": []
+ "matched_to": "Q4736672",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Althorp Park"
+   ],
+   "matched_label": "Althorp Park railway station",
+   "how": "searched",
+   "dates": [
+    "1997"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393613198",
+     "n": 120,
+     "sentence": "We are still in shock....\" Bassey celebrated her 60th birthday in 1997 with two open-air concerts, at Castle Howard and Althorp Park, and another TV special.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

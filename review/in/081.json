@@ -1,14 +1,37 @@
 {
- "key": "Q2972083|fact|born|wd:Q3050042|",
- "musician": "Q2972083",
- "musician_qid": "Q2972083",
+ "key": "Q28531431|fact|born|wd:Q858|",
+ "musician": "Faia Younan",
+ "musician_qid": "Q28531431",
  "mark": {
   "role": "born",
-  "place": "wd:Q3050042",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Aït Halla, and the fact gives only the commune of El Maïn.",
+  "place": "wd:Q858",
+  "reason": "Claude's stage check: database check: The sentence gives the town of Tell Tamer as birthplace, so Syria alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3050042",
- "facts": []
+ "matched_to": "Q858",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "سورية",
+    "Syria"
+   ],
+   "matched_label": "Syria",
+   "how": "link",
+   "dates": [
+    "20 حزيران عام 1992",
+    "June 20, 1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839082",
+     "n": 1,
+     "sentence": "Younan was born on June 20, 1992 to an Assyrian Christian family in the town of Tell Tamer, Syria, and grew up in the city of Aleppo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

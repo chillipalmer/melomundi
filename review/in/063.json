@@ -1,14 +1,33 @@
 {
- "key": "Q467035|link|collaborated|wd:Q153823",
- "musician": "Q467035",
- "musician_qid": "Q467035",
+ "key": "Q2962131|link|student_of|wd:Q462649",
+ "musician": "Cheikha Tetma",
+ "musician_qid": "Q2962131",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q153823",
-  "reason": "Claude's stage check: database check: Moa only contributed backing vocals to the album, which is played_with, not a shared credit.",
+  "type": "student_of",
+  "artist": "wd:Q462649",
+  "reason": "Claude's stage check: database check: The item is the Algerian novelist, not the Andalusian music master Mohamed Dib of Tlemcen.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q153823",
- "facts": []
+ "matched_to": "Q462649",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Mohamed Dib"
+   ],
+   "matched_label": "Mohammed Dib",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=220883551",
+     "n": 7,
+     "sentence": "Plus tard, elle est prise en charge par les frères Dib (Mohamed et Ghaouti), grands maîtres de la musique andalouse de l’époque à Tlemcen.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

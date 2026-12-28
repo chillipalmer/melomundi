@@ -1,14 +1,33 @@
 {
- "key": "Q1128045|link|collaborated|wd:Q142636",
- "musician": "Q1128045",
- "musician_qid": "Q1128045",
+ "key": "Q288918|link|has_member|wd:Q687257",
+ "musician": "Focus",
+ "musician_qid": "Q288918",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q142636",
-  "reason": "Claude's stage check: database check: The song was co-written with the Dixie Chicks by Finn personally, not by the band Crowded House.",
+  "type": "has_member",
+  "artist": "wd:Q687257",
+  "reason": "Claude's stage check: database check: The sentence names the guitarist Eef Albers, but the item is the German band Kraan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q142636",
- "facts": []
+ "matched_to": "Q687257",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Eef Albers"
+   ],
+   "matched_label": "Kraan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372979746",
+     "n": 154,
+     "sentence": "Dutch guitarist Eef Albers later joined Focus.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

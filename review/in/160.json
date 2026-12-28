@@ -1,14 +1,35 @@
 {
- "key": "Q258541|link|arranged_work_by|wd:Q3247658",
- "musician": "Q258541",
- "musician_qid": "Q258541",
+ "key": "Q1810258|fact|performed|wd:Q1218|",
+ "musician": "Le Trio Joubran",
+ "musician_qid": "Q1810258",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q3247658",
-  "reason": "Claude's stage check: database check: Fairuz is the singer honoured by the album, not stated as the writer of the works arranged.",
+  "role": "performed",
+  "place": "wd:Q1218",
+  "reason": "Claude's stage check: database check: Jerusalem appears only in the title of the Capital of Arab Culture event, not as the place of the performance.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3247658",
- "facts": []
+ "matched_to": "Q1218",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "القدس"
+   ],
+   "matched_label": "Jerusalem",
+   "how": "searched",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77702801",
+     "n": 12,
+     "sentence": "وفي حفل افتتاح القدس عاصمة الثقافة العربية عام 2009 وغيرها.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,35 @@
 {
- "key": "Q18543778|link|related|wd:Q20204375",
- "musician": "Q18543778",
- "musician_qid": "Q18543778",
+ "key": "Q11614712|fact|performed|wd:Q127877|",
+ "musician": "Sukeyasu Shiba",
+ "musician_qid": "Q11614712",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q20204375",
-  "reason": "Claude's stage check: database check: The sentence means the son Cornel Botgros, but the item is Lidia Bejenaru, a different singer.",
+  "role": "performed",
+  "place": "wd:Q127877",
+  "reason": "Claude's stage check: database check: The Nagano Winter Olympics means the host city Nagano, but the item is the whole prefecture.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20204375",
- "facts": []
+ "matched_to": "Q127877",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "長野"
+   ],
+   "matched_label": "Nagano Prefecture",
+   "how": "searched",
+   "dates": [
+    "1998年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=110682365",
+     "n": 46,
+     "sentence": "* 1998年（平成10年） - 冬季長野オリンピック開会式で「君が代」演奏。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q60835628|fact|born|wd:Q657|",
- "musician": "Q60835628",
- "musician_qid": "Q60835628",
+ "key": "Q108124205|fact|born|wd:Q801|",
+ "musician": "Elyanna",
+ "musician_qid": "Q108124205",
  "mark": {
   "role": "born",
-  "place": "wd:Q657",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Bedaya, in southern Chad.",
+  "place": "wd:Q801",
+  "reason": "Claude's stage check: database check: The sentence says Nazareth, Israel, so the country alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q657",
- "facts": []
+ "matched_to": "Q801",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Israel"
+   ],
+   "matched_label": "Israel",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393018581",
+     "n": 2,
+     "sentence": "Born in Nazareth, Israel, her musical talents were nurtured by her family, with early influences including iconic figures like Julio Iglesias and Sabah Fakhri, Elyanna's career took a significant turn when she was discovered at age 15 by Grammy-winner Nasri Atweh.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,50 @@
 {
- "key": "Q55640062|link|collaborated|wd:Q1884353",
- "musician": "Q55640062",
- "musician_qid": "Q55640062",
+ "key": "Q464531|fact|performed|wd:Q393|",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1884353",
-  "reason": "Claude's stage check: database check: The sentence means the producer Artwork himself, but the item is the group Magnetic Man.",
+  "role": "performed",
+  "place": "wd:Q393",
+  "reason": "Claude's stage check: database check: The sentences mention only qualifying rounds, a final she missed and a failed placing, not a performance in Szczecin.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1884353",
- "facts": []
+ "matched_to": "Q393",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Szczecin"
+   ],
+   "matched_label": "Szczecin",
+   "how": "link",
+   "dates": [
+    "1962",
+    "1963"
+   ],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 6,
+     "sentence": "W tym samym roku wzięła udział w eliminacjach do I Festiwalu Młodych Talentów w Szczecinie.",
+     "status": "settled"
+    },
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 54,
+     "sentence": "W 1962 r. wzięła udział w eliminacjach do I Festiwalu Młodych Talentów w Szczecinie i choć została zakwalifikowana do finału, to w nim nie wystąpiła, bo termin koncertu zbiegł się z Lekkoatletycznymi Mistrzostwami Polski Młodzików, w których uczestniczyła.",
+     "status": "settled"
+    },
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 56,
+     "sentence": "Festiwalu Młodych Talentów w Szczecinie, ale nie zakwalifikowała się do pierwszej „dziesiątki”.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

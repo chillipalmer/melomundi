@@ -1,14 +1,35 @@
 {
- "key": "Q524362|fact|born|wd:Q2876508|",
- "musician": "Q524362",
- "musician_qid": "Q524362",
+ "key": "Q7152672|fact|died|wd:Q883362|",
+ "musician": "Paul Nabor",
+ "musician_qid": "Q7152672",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2876508",
-  "reason": "Claude's stage check: database check: The sentence names the village of Taourirt Moussa, which has its own item (Q3515423), but the fact gives only the commune Aït Mahmoud.",
+  "role": "died",
+  "place": "wd:Q883362",
+  "reason": "Claude's stage check: database check: The sentence says he died at Punta Gorda Hospital, and the fact gives only the town.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2876508",
- "facts": []
+ "matched_to": "Q883362",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "Punta Gorda Hospital"
+   ],
+   "matched_label": "Punta Gorda",
+   "how": "searched",
+   "dates": [
+    "22 October 2014"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364404030",
+     "n": 12,
+     "sentence": "On 22 October 2014, Nabor died at Punta Gorda Hospital, following a stroke the week before.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

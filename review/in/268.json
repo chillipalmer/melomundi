@@ -1,14 +1,33 @@
 {
- "key": "Q48284|fact|performed|wd:Q54504|",
- "musician": "Q48284",
- "musician_qid": "Q48284",
+ "key": "Q2000237|link|collaborated|wd:Q187844",
+ "musician": "Rupee",
+ "musician_qid": "Q2000237",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q54504",
-  "reason": "Claude's stage check: database check: The concert was on Goat Island in Sydney Harbour, so the harbour alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q187844",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names and states no work with Rupee.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q54504",
- "facts": []
+ "matched_to": "Q187844",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Pitbull"
+   ],
+   "matched_label": "Pitbull",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359518902",
+     "n": 69,
+     "sentence": "Pitbull, Nina Sky & Swizz Beatz",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

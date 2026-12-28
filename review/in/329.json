@@ -1,14 +1,33 @@
 {
- "key": "Q531666|fact|lived|wd:Q5377280|",
- "musician": "Q531666",
- "musician_qid": "Q531666",
+ "key": "Q168155|fact|studied|wd:Q9296386|",
+ "musician": "Zbigniew Preisner",
+ "musician_qid": "Q168155",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q5377280",
-  "reason": "Claude's stage check: database check: The name read is Vaughan House, but the item is only the suburb of Enfield, less specific than stated.",
+  "role": "studied",
+  "place": "wd:Q9296386",
+  "reason": "Claude's stage check: database check: The sentence means the Sienkiewicz secondary school in Bobowa, but the item is a school in Częstochowa.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5377280",
- "facts": []
+ "matched_to": "Q9296386",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Liceum Ogólnokształcące im. Henryka Sienkiewicza"
+   ],
+   "matched_label": "IV Liceum Ogólnokształcące im. Henryka Sienkiewicza w Częstochowie",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=80293536",
+     "n": 12,
+     "sentence": "Następnie ukończył Liceum Ogólnokształcące im. Henryka Sienkiewicza w Bobowej, po czym przez osiem miesięcy pracował na etacie jako dyrektor Gminnego Ośrodka Kultury w nieodległych, położonych na południe Ciężkowicach.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q16638763|fact|studied|wd:Q3268540|",
- "musician": "Q16638763",
- "musician_qid": "Q16638763",
+ "key": "Q3395608|fact|active|wd:Q7232053|",
+ "musician": "Joseph Parry",
+ "musician_qid": "Q3395608",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3268540",
-  "reason": "Claude's stage check: database check: The sentence means the lycée Jules-Ferry in Versailles, but the item is the one in Paris.",
+  "role": "active",
+  "place": "wd:Q7232053",
+  "reason": "Claude's stage check: database check: The sentence means Portland Street in Aberystwyth, not the street in Hong Kong.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3268540",
- "facts": []
+ "matched_to": "Q7232053",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Portland Street"
+   ],
+   "matched_label": "Portland Street",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
+     "n": 132,
+     "sentence": "It was paired with Charles Wesley's words, \"Jesus, Lover of My Soul\", and first sung at the English Congregational Church in Portland Street in Aberystwyth, where Parry worked as an organist.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

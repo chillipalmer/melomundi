@@ -1,14 +1,35 @@
 {
- "key": "Q11995397|fact|studied|wd:Q12287949|",
- "musician": "Q11995397",
- "musician_qid": "Q11995397",
+ "key": "Q240942|fact|performed|wd:Q23055386|",
+ "musician": "Valentina Monetta",
+ "musician_qid": "Q240942",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q12287949",
-  "reason": "Claude's stage check: database check: The sentence means the music and dance school in Plovdiv, but the item is a dance school in Sofia.",
+  "role": "performed",
+  "place": "wd:Q23055386",
+  "reason": "Claude's stage check: database check: The sentence means the city of Kiev, but the match is the 2017 contest, an event and not a place.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q12287949",
- "facts": []
+ "matched_to": "Q23055386",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Kiev"
+   ],
+   "matched_label": "Eurovision Song Contest 2017",
+   "how": "link",
+   "dates": [
+    "2017"
+   ],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=147995726",
+     "n": 21,
+     "sentence": "Il 12 marzo 2017 il Titano ufficializza che Valentina tornerà per la quarta volta nella manifestazione europea, questa volta in coppia con l'internazionale Jimmie Wilson, con il brano Spirit of the Night per Kiev.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

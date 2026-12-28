@@ -1,14 +1,35 @@
 {
- "key": "Q3229309|fact|performed|wd:Q65118011|",
- "musician": "Q3229309",
- "musician_qid": "Q3229309",
+ "key": "Q16158279|fact|active|wd:Q558922|",
+ "musician": "Nguyễn Vĩnh Bảo",
+ "musician_qid": "Q16158279",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q65118011",
-  "reason": "Claude's stage check: database check: The sentence means the Hay Mohammadi district, which has its own item, not the Carrières Centrales housing project.",
+  "role": "active",
+  "place": "wd:Q558922",
+  "reason": "Claude's stage check: database check: The sentence says the University of Illinois, but the item is Illinois State University, a different institution.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q65118011",
- "facts": []
+ "matched_to": "Q558922",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Đại học Illinois"
+   ],
+   "matched_label": "Illinois State University",
+   "how": "link",
+   "dates": [
+    "1970-1972"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75748325",
+     "n": 11,
+     "sentence": "Từ năm 1970-1972 ông là giáo sư biệt thỉnh về đàn tranh tại Đại học Illinois (Mỹ).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

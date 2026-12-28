@@ -1,14 +1,33 @@
 {
- "key": "Q952656|link|played_with|wd:Q6451748",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q1676665|fact|performed|wd:Q5645104|",
+ "musician": "The Merrymen",
+ "musician_qid": "Q1676665",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6451748",
-  "reason": "Claude's stage check: database check: The sentence names Trev Warner, a different mandolinist.",
+  "role": "performed",
+  "place": "wd:Q5645104",
+  "reason": "Claude's stage check: database check: The item is a shopping mall in Chattanooga, while the sentence lists the concert hall in Hamilton, Ontario.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6451748",
- "facts": []
+ "matched_to": "Q5645104",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hamilton Place"
+   ],
+   "matched_label": "Hamilton Place",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360242992",
+     "n": 9,
+     "sentence": "They have been the highlight at such venues as The O'Keefe Center (now Meridian Hall), Skydome (Rogers Center), Hamilton Place, Royal Albert Hall, Royal Festival Hall, Massey Hall, and many others.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

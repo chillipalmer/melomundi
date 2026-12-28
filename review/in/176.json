@@ -1,14 +1,33 @@
 {
- "key": "Q30729265|fact|recorded|wd:Q90|",
- "musician": "Q30729265",
- "musician_qid": "Q30729265",
+ "key": "Q6763185|link|collaborated|wd:Q10293296",
+ "musician": "Mariene de Castro",
+ "musician_qid": "Q6763185",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says she recorded part of her album but does not name Paris.",
+  "type": "collaborated",
+  "artist": "wd:Q10293296",
+  "reason": "Claude's stage check: database check: The item is an older composer known as Goiá, not the Gerson Silva who co-produced this album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
- "facts": []
+ "matched_to": "Q10293296",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Gerson Silva"
+   ],
+   "matched_label": "Gérson Coutinho da Silva",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71772582",
+     "n": 24,
+     "sentence": "No disco, produzido por Mariene com Gerson Silva, e com direção musical de Jurandir Santana, contou com as participações especiais de Dona Nicinha de Santo Amaro, Rita da Barquinha, Ganhadeiras de Itapoã e do Grupo Pim, interpretou alguns de seus trabalhos mais conhecidos e ainda incluiu inéditas em sua voz.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

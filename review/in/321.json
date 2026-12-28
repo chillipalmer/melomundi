@@ -1,14 +1,35 @@
 {
- "key": "Q502990|fact|performed|wd:Q9005|",
- "musician": "Q502990",
- "musician_qid": "Q502990",
+ "key": "Q934435|link|collaborated|wd:Q24576570",
+ "musician": "Vanessa Quai",
+ "musician_qid": "Q934435",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
+  "type": "collaborated",
+  "artist": "wd:Q24576570",
+  "reason": "Claude's stage check: database check: The sentence is only names and a year and does not state any shared work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9005",
- "facts": []
+ "matched_to": "Q24576570",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Elena Baravilala"
+   ],
+   "matched_label": "Elena Baravilala",
+   "how": "link",
+   "dates": [
+    "2014"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1165318990",
+     "n": 33,
+     "sentence": "Elena Baravilala & Davu (2014)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

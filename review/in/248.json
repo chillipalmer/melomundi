@@ -1,14 +1,33 @@
 {
- "key": "Q524362|link|student_of|wd:Q2272870",
- "musician": "Q524362",
- "musician_qid": "Q524362",
+ "key": "Q111395528|fact|performed|wd:Q1858|",
+ "musician": "Phó Thị Kim Đức",
+ "musician_qid": "Q111395528",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2272870",
-  "reason": "Claude's stage check: database check: Singing under Idir's patronage is support for a career, not lessons or training.",
+  "role": "performed",
+  "place": "wd:Q1858",
+  "reason": "Claude's stage check: database check: The sentence gives the address 52 Tô Ngọc Vân, Tây Hồ, but the fact says only Hanoi.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2272870",
- "facts": []
+ "matched_to": "Q1858",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hà Nội"
+   ],
+   "matched_label": "Hanoi",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=74719081",
+     "n": 18,
+     "sentence": "Trước đây, giáo phường biểu diễn Kim Đức Ca Quán, 52 Tô Ngọc Vân, Tây Hồ, Hà Nội.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

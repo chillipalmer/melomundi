@@ -1,14 +1,33 @@
 {
- "key": "Q467153|link|collaborated|wd:Q175195",
- "musician": "Q467153",
- "musician_qid": "Q467153",
+ "key": "Q7304734|fact|lived|wd:Q1647436|",
+ "musician": "Red Plastic Bag",
+ "musician_qid": "Q7304734",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q175195",
-  "reason": "Claude's stage check: database check: The sentence only says tapes were sent to Gabriel, not that they worked together.",
+  "role": "lived",
+  "place": "wd:Q1647436",
+  "reason": "Claude's stage check: database check: The sentence gives Bayfield, Saint Philip, but the fact says only the parish of Saint Philip.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q175195",
- "facts": []
+ "matched_to": "Q1647436",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Saint Philip"
+   ],
+   "matched_label": "Saint Philip",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386502541",
+     "n": 3,
+     "sentence": "Hailing from the eastern, rural Barbadian parish of Bayfield, Saint Philip, RPB became one of few performers from that region on the island to become successful.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

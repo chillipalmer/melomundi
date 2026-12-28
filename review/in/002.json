@@ -1,14 +1,35 @@
 {
- "key": "Q2820932|link|collaborated|wd:Q3286672",
- "musician": "Q2820932",
- "musician_qid": "Q2820932",
+ "key": "Q4119501|fact|performed|wd:Q597617|",
+ "musician": "Abdu al-Hamuli",
+ "musician_qid": "Q4119501",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3286672",
-  "reason": "Claude's stage check: database check: The sentence only lists names and never says they worked with him.",
+  "role": "performed",
+  "place": "wd:Q597617",
+  "reason": "Claude's stage check: database check: The item is the present-day opera house at another site, while in 1895 the sentence can only mean the old Khedivial Opera House (Q1572776).",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3286672",
- "facts": []
+ "matched_to": "Q597617",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cairo Opera House"
+   ],
+   "matched_label": "Cairo Opera House",
+   "how": "link",
+   "dates": [
+    "January 1895"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382136920",
+     "n": 9,
+     "sentence": "In January 1895, Abdu al-Hamuli worked with Syrian theatre director Ahmad Abu Khalil al-Qabbani on theatrical productions presented by the Qabbani troupe at the Cairo Opera House.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

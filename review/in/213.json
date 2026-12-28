@@ -1,14 +1,33 @@
 {
- "key": "Q3194382|link|member_of|wd:Q28974",
- "musician": "Q3194382",
- "musician_qid": "Q3194382",
+ "key": "Q306130|link|has_member|wd:Q256070",
+ "musician": "Múm",
+ "musician_qid": "Q306130",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q28974",
-  "reason": "Claude's stage check: database check: His first band \"Wind and Fire\" was a local group, not the American band Earth, Wind & Fire.",
+  "type": "has_member",
+  "artist": "wd:Q256070",
+  "reason": "Claude's stage check: database check: The person meant is Samuli Kosminen, but the item is the Finnish band Edea.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q28974",
- "facts": []
+ "matched_to": "Q256070",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Samuli Kosminen"
+   ],
+   "matched_label": "Edea",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382887328",
+     "n": 5,
+     "sentence": "With only Tynes and Smárason remaining in the group, a large group of new musicians were brought on board: guitarist/vocalist/violinist Ólöf Arnalds, trumpet/keyboard player Eiríkur Orri Ólafsson, vocalist/cellist Hildur Guðnadóttir, percussionist Samuli Kosminen, and multi-instrumentalist/vocalist Mr. Silla.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

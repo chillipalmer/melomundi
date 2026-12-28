@@ -1,14 +1,43 @@
 {
- "key": "Q6382140|fact|performed|wd:Q98|",
- "musician": "Q6382140",
- "musician_qid": "Q6382140",
+ "key": "Q6950558|fact|studied|wd:Q28|",
+ "musician": "Münir Nurettin Selçuk",
+ "musician_qid": "Q6950558",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q98",
-  "reason": "Claude's stage check: database check: The sentence says the South Pacific (its islands); the item is the whole Pacific Ocean, a vaguer place pinned on the equator.",
+  "role": "studied",
+  "place": "wd:Q28",
+  "reason": "Claude's stage check: database check: He went to Hungary to study agriculture, not music, and no school is named.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q98",
- "facts": []
+ "matched_to": "Q28",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Hungary",
+    "Macaristan"
+   ],
+   "matched_label": "Hungary",
+   "how": "link",
+   "dates": [
+    "1917"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385169308",
+     "n": 3,
+     "sentence": "As a young man, Selçuk studied in Hungary before returning to Turkey and becoming a musician.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38801999",
+     "n": 11,
+     "sentence": "Ailesinin ısrarı ile ziraat öğrenimi için gittiği Macaristan’dan 1917 yılında geri döndü.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

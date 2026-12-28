@@ -1,14 +1,35 @@
 {
- "key": "Q551576|link|played_with|wd:Q445829",
- "musician": "Q551576",
- "musician_qid": "Q551576",
+ "key": "Q7456036|fact|born|wd:Q1240193|",
+ "musician": "Sesenne",
+ "musician_qid": "Q7456036",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q445829",
-  "reason": "Claude's stage check: database check: The sentence only says Dibango invited African artists to record; it does not say Kanté took part.",
+  "role": "born",
+  "place": "wd:Q1240193",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace La Pointe, Micoud, and the fact says only Micoud.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q445829",
- "facts": []
+ "matched_to": "Q1240193",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Micoud"
+   ],
+   "matched_label": "Micoud Quarter",
+   "how": "searched",
+   "dates": [
+    "28 March 1914"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1341129814",
+     "n": 6,
+     "sentence": "Marie Selipha Charlery was born on 28 March 1914 in La Pointe, Micoud, Saint Lucia to Tewannee and Sony Charlery.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

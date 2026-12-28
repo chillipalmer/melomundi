@@ -1,14 +1,33 @@
 {
- "key": "Q24049164|link|work_performed_by|wd:Q3028098",
- "musician": "Q24049164",
- "musician_qid": "Q24049164",
+ "key": "Q51337158|fact|born|wd:Q769|",
+ "musician": "Tallpree",
+ "musician_qid": "Q51337158",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3028098",
-  "reason": "Claude's stage check: database check: The sentence only says Dimi Mint Abba was her mother, not that she performed Noura's work.",
+  "role": "born",
+  "place": "wd:Q769",
+  "reason": "Claude's stage check: database check: The sentence gives Vendome, St. George's, so Grenada alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3028098",
- "facts": []
+ "matched_to": "Q769",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Grenada"
+   ],
+   "matched_label": "Grenada",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1309499383",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Vendome, St. George's, Grenada",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

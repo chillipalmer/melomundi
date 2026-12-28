@@ -1,14 +1,43 @@
 {
- "key": "Q1128045|fact|performed|wd:Q210891|",
- "musician": "Q1128045",
- "musician_qid": "Q1128045",
+ "key": "Q288918|link|has_member|wd:Q16196073",
+ "musician": "Focus",
+ "musician_qid": "Q288918",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q210891",
-  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, but the item is the town of Glastonbury.",
+  "type": "has_member",
+  "artist": "wd:Q16196073",
+  "reason": "Claude's stage check: database check: The sentences only say Jacobs led a rehearsal and a tribute band, Hocus Pocus, not that he was in Focus.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q210891",
- "facts": []
+ "matched_to": "Q16196073",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Bobby Jacobs"
+   ],
+   "matched_label": "Bobby Jacobs",
+   "how": "link",
+   "dates": [
+    "2001",
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372979746",
+     "n": 189,
+     "sentence": "In 2001, van Leer was invited to a session by his stepson and bassist Bobby Jacobs, who was rehearsing with guitarist Jan Dumée and drummer Ruben van Roon.",
+     "status": "settled"
+    },
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=72098786",
+     "n": 33,
+     "sentence": "In 2002 werd Thijs van Leer uitgenodigd om mee te spelen in Hocus Pocus, een band die als eerbetoon aan Focus was opgericht door zijn stiefzoon Bobby Jacobs.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

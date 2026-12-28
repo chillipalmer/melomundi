@@ -1,14 +1,35 @@
 {
- "key": "Q3247658|fact|performed|wd:Q571757|",
- "musician": "Q3247658",
- "musician_qid": "Q3247658",
+ "key": "Q191957|fact|active|wd:Q90|",
+ "musician": "Ignacy Jan Paderewski",
+ "musician_qid": "Q191957",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q571757",
-  "reason": "Claude's stage check: database check: The sentence only says the delegation spent an evening with Fairuz in Antelias, not that she performed there.",
+  "role": "active",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence places the committee in Paris but does not say Paderewski worked there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q571757",
- "facts": []
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "World War I"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375162017",
+     "n": 78,
+     "sentence": "In World War I, Paderewski became an active member of the Polish National Committee in Paris, which was soon accepted by the Triple Entente as the representative of the forces trying to create the state of Poland.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

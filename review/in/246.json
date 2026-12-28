@@ -1,14 +1,55 @@
 {
- "key": "Q524362|fact|died|wd:Q262|",
- "musician": "Q524362",
- "musician_qid": "Q524362",
+ "key": "Q7152672|link|collaborated|wd:Q278024",
+ "musician": "Paul Nabor",
+ "musician_qid": "Q7152672",
  "mark": {
-  "role": "died",
-  "place": "wd:Q262",
-  "reason": "Claude's stage check: database check: The sentence only says his car was stopped, and it names Kabylia, which is more specific than Algeria.",
+  "type": "collaborated",
+  "artist": "wd:Q278024",
+  "reason": "Claude's stage check: database check: Performing on Palacio's album is played_with, and no shared credit is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q262",
- "facts": []
+ "matched_to": "Q278024",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Andy Palacio"
+   ],
+   "matched_label": "Andy Palacio",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364404030",
+     "n": 7,
+     "sentence": "Nabor performed on Andy Palacio's final album, Wátina, released in 2007.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Andy Palacio"
+   ],
+   "matched_label": "Andy Palacio",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364404030",
+     "n": 7,
+     "sentence": "Nabor performed on Andy Palacio's final album, Wátina, released in 2007.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

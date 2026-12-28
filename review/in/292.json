@@ -1,14 +1,35 @@
 {
- "key": "Q1197287|link|student_of|wd:Q8564952",
- "musician": "Q1197287",
- "musician_qid": "Q1197287",
+ "key": "Q7582031|fact|performed|wd:Q5108787|",
+ "musician": "Square One",
+ "musician_qid": "Q7582031",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q8564952",
-  "reason": "Claude's stage check: database check: The item is a Palestinian theatre director, not the Lebanese composer and music teacher meant.",
+  "role": "performed",
+  "place": "wd:Q5108787",
+  "reason": "Claude's stage check: database check: The sentence means the Christ Church Foundation School in Barbados, not the cathedral school in Oxford.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q8564952",
- "facts": []
+ "matched_to": "Q5108787",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Christ Church Foundation School"
+   ],
+   "matched_label": "Christ Church Cathedral School",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355874339",
+     "n": 4,
+     "sentence": "Alison Hinds joined as co-vocalist in 1987 while Square One was performing at the graduation ceremony of the Christ Church Foundation School Alison's alma mater, and the band took the name Square One that year.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,39 +1,32 @@
 {
- "key": "Q6583188|fact|born|wd:Q27608985|",
- "musician": "Pumpuang Duangjan",
- "musician_qid": "Q6583188",
+ "key": "Q934435|fact|performed|wd:Q36074|",
+ "musician": "Vanessa Quai",
+ "musician_qid": "Q934435",
  "mark": {
-  "role": "born",
-  "place": "wd:Q27608985",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific village Ban Nong Nok Khao in Phrai Nok Yung.",
+  "role": "performed",
+  "place": "wd:Q36074",
+  "reason": "Claude's stage check: database check: The sentence names Gold Coast, Queensland, so Queensland alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q27608985",
+ "matched_to": "Q36074",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "จังหวัดชัยนาท"
+    "Queensland"
    ],
-   "matched_label": "Phrai Nok Yung",
-   "how": "correction",
+   "matched_label": "Queensland",
+   "how": "searched",
    "dates": [
-    "4 สิงหาคม พ.ศ. 2504"
+    "1999"
    ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13432275",
-     "n": 3,
-     "sentence": "เธอเกิดที่จังหวัดชัยนาท ต่อมาเติบโตที่ จังหวัดสุพรรณบุรี ครอบครัวเป็นชาวไร่ฐานะยากจน เมื่ออายุได้ 15 ปี บิดาฝากให้เป็นบุตรบุญธรรมของไวพจน์ เพชรสุพรรณ ซึ่งแต่งเพลงและอัดแผ่นเสียงชุดแรกชื่อ \"แก้วรอพี่\" ก่อนจะมีชื่อเสียงทั้งในวงการร้องเพลงและแสดงต่อมา",
-     "status": "settled"
-    },
-    {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13432275",
-     "n": 5,
-     "sentence": "2504 ณ บ้านหนองนกเขา ตำบลไพรนกยูง อำเภอหันคา จังหวัดชัยนาท ต่อมาเติบโตที่ บ้านดอนตำลึง ตำบลบ่อสุพรรณ อำเภอสองพี่น้อง จังหวัดสุพรรณบุรี เป็นบุตรีของสำราญ และจรัญ (เล็ก) จิตร์หาญ ครอบครัวมีอาชีพรับจ้างทำไร่อ้อย เกิดในครอบครัวที่ยากจน เป็นลูกคนที่ 5 ของบ้านในจำนวน 12 คน มีพี่น้องทั้งหมด คือ",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1165318990",
+     "n": 2,
+     "sentence": "In 1999, she was one of 3000 competitors at the South Pacific International Song contest held in Gold Coast, Queensland, and was the only child competitor.",
      "status": "settled"
     }
    ]

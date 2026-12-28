@@ -1,14 +1,33 @@
 {
- "key": "Q3375159|fact|lived|wd:Q686813|",
- "musician": "Q3375159",
- "musician_qid": "Q3375159",
+ "key": "Q3929644|link|related|wd:Q2445897",
+ "musician": "Lieve Hugo",
+ "musician_qid": "Q3929644",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q686813",
-  "reason": "Claude's stage check: database check: The sentence only says the band she joined was based in Kassala, not that she lived there.",
+  "type": "related",
+  "artist": "wd:Q2445897",
+  "reason": "Claude's stage check: database check: The cousin is Edgar Burgos, but the item is the band Trafassi.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q686813",
- "facts": []
+ "matched_to": "Q2445897",
+ "facts": [
+  {
+   "role": "family",
+   "names_as_read": [
+    "Edgar Burgos"
+   ],
+   "matched_label": "Trafassi",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381732054",
+     "n": 13,
+     "sentence": "The Happy Boys continued as a band with several lead vocalists, including Lieve Hugo's cousin Edgar Burgos.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

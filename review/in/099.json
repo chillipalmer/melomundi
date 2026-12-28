@@ -1,14 +1,33 @@
 {
- "key": "Q3028098|fact|died|wd:Q1028|",
- "musician": "Q3028098",
- "musician_qid": "Q3028098",
+ "key": "Q5619575|fact|lived|wd:Q1355002|",
+ "musician": "Guo Chuwang",
+ "musician_qid": "Q5619575",
  "mark": {
-  "role": "died",
-  "place": "wd:Q1028",
-  "reason": "Claude's stage check: database check: The sentence says she died in Casablanca, and the fact gives only Morocco.",
+  "role": "lived",
+  "place": "wd:Q1355002",
+  "reason": "Claude's stage check: database check: 衡州 is the historical prefecture at Hengyang in Hunan, not the city of Hengzhou in Guangxi.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1028",
- "facts": []
+ "matched_to": "Q1355002",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "衡州"
+   ],
+   "matched_label": "Hengzhou",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
+     "n": 6,
+     "sentence": "郭沔只得離開張岩家，遷居衡州，少問世事。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

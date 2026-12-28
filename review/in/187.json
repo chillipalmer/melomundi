@@ -1,14 +1,35 @@
 {
- "key": "Q443892|link|collaborated|wd:Q721992",
- "musician": "Q443892",
- "musician_qid": "Q443892",
+ "key": "Q3302607|fact|lived|wd:Q131575588|",
+ "musician": "Maxime Laope",
+ "musician_qid": "Q3302607",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q721992",
-  "reason": "Claude's stage check: database check: The sentence describes only a live performance of Arena's song together, which is played_with, not a shared credit.",
+  "role": "lived",
+  "place": "wd:Q131575588",
+  "reason": "Claude's stage check: database check: Laope is from Réunion, so this is Saint-Denis de La Réunion, not the Paris suburb.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q721992",
- "facts": []
+ "matched_to": "Q131575588",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Saint-Denis"
+   ],
+   "matched_label": "Saint-Denis",
+   "how": "searched",
+   "dates": [
+    "1927"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
+     "n": 14,
+     "sentence": "En 1927, Égyptienne Laope déménage à Saint-Denis, emmenant avec elle ses deux plus jeunes fils, Antoine (12 ans) et Maxime (5 ans).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

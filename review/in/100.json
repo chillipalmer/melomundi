@@ -1,14 +1,51 @@
 {
- "key": "Q3028098|fact|performed|wd:Q3049730|",
- "musician": "Q3028098",
- "musician_qid": "Q3028098",
+ "key": "Q5619575|link|collaborated|wd:Q23416681",
+ "musician": "Guo Chuwang",
+ "musician_qid": "Q5619575",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3049730",
-  "reason": "Claude's stage check: database check: Singing in Aioun for a Sahrawi public points to Laayoune in Western Sahara, not El Aioun Sidi Mellouk in north-eastern Morocco.",
+  "type": "collaborated",
+  "artist": "wd:Q23416681",
+  "reason": "Claude's stage check: database check: The matched item is a female footballer born in 1972, not the qin player Zhang Yan of the sentence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3049730",
- "facts": []
+ "matched_to": "Q23416681",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "張岩"
+   ],
+   "matched_label": "Zhang Yan",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
+     "n": 3,
+     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "張岩"
+   ],
+   "matched_label": "Zhang Yan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
+     "n": 3,
+     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

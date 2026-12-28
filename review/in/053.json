@@ -1,14 +1,35 @@
 {
- "key": "Q1753376|link|influenced|wd:Q28816483",
- "musician": "Q1753376",
- "musician_qid": "Q1753376",
+ "key": "Q322211|fact|performed|wd:Q2745177|",
+ "musician": "Bryn Terfel",
+ "musician_qid": "Q322211",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q28816483",
-  "reason": "Claude's stage check: database check: The sentence means the Algerian raï singer Cheb Khaled, but the item is the American singer Khalid, born in 1998.",
+  "role": "performed",
+  "place": "wd:Q2745177",
+  "reason": "Claude's stage check: database check: The Eisteddfod is a travelling festival, not a fixed place, and the item's Cardiff point is not where the sentence puts him.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q28816483",
- "facts": []
+ "matched_to": "Q2745177",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "National Eisteddfod"
+   ],
+   "matched_label": "National Eisteddfod of Wales",
+   "how": "searched",
+   "dates": [
+    "2001"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386454058",
+     "n": 38,
+     "sentence": "In 2001, he commissioned and performed 'Atgof o'r Sêr' ('Memory of the Stars') in the National Eisteddfod with the composer Robat Arwyn.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

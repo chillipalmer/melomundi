@@ -1,14 +1,33 @@
 {
- "key": "Q3247658|link|played_with|wd:Q12231752",
- "musician": "Q3247658",
- "musician_qid": "Q3247658",
+ "key": "Q287170|link|played_with|wd:Q386216",
+ "musician": "Ira Losco",
+ "musician_qid": "Q287170",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q12231752",
-  "reason": "Claude's stage check: database check: The sentence only lists them as co-stars in a film and does not say they sang or played together.",
+  "artist": "wd:Q386216",
+  "reason": "Claude's stage check: database check: Playing alongside a list of international acts means sharing a bill, not making music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12231752",
- "facts": []
+ "matched_to": "Q386216",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tokio Hotel"
+   ],
+   "matched_label": "Tokio Hotel",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390412298",
+     "n": 8,
+     "sentence": "She has appeared in front of audiences ranging from 1,000 to 80,000, and has played alongside renowned international acts such as Elton John, Katie Melua, Maroon 5, Akon, Melanie C, Ronan Keating, Bob Geldof, Tokio Hotel and Gigi D'Alessio.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

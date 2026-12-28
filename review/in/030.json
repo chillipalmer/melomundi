@@ -1,14 +1,33 @@
 {
- "key": "Q1766092|fact|performed|wd:Q597617|",
- "musician": "Q1766092",
- "musician_qid": "Q1766092",
+ "key": "Q11201210|fact|performed|wd:Q528066|",
+ "musician": "Asmik Grigorian",
+ "musician_qid": "Q11201210",
  "mark": {
   "role": "performed",
-  "place": "wd:Q597617",
-  "reason": "Claude's stage check: database check: The item is the present opera house opened in 1988, not the old Khedivial Opera House where she sang.",
+  "place": "wd:Q528066",
+  "reason": "Claude's stage check: database check: The Teatro del Maggio is the newer Florence opera house (Q18224215), not the old Teatro Comunale.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q597617",
- "facts": []
+ "matched_to": "Q528066",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro del Maggio"
+   ],
+   "matched_label": "Teatro Comunale di Firenze",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392814827",
+     "n": 20,
+     "sentence": "In concert, she performed as part of the Gala at the Berlin State Opera, and as Marie in Drei Bruchstücke aus Wozzeck at the Teatro del Maggio and the Elbphilharmonie.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

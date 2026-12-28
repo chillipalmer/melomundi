@@ -1,30 +1,30 @@
 {
- "key": "Q3519943|fact|born|wd:Q7840672|",
- "musician": "Lalgudi Jayaraman",
- "musician_qid": "Q3519943",
+ "key": "Q109439865|link|teacher_of|wd:Q10839884",
+ "musician": "Năm Cơ",
+ "musician_qid": "Q109439865",
  "mark": {
-  "role": "born",
-  "place": "wd:Q7840672",
-  "reason": "Claude's stage check: database check: The birth place is Edayathumangalam, and the fact gives only the district.",
+  "type": "teacher_of",
+  "artist": "wd:Q10839884",
+  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say he taught them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7840672",
+ "matched_to": "Q10839884",
  "facts": [
   {
-   "role": "born",
+   "role": "teacher_of",
    "names_as_read": [
-    "Trichinopoly District"
+    "Út Bạch Lan"
    ],
-   "matched_label": "Trichinopoly District",
+   "matched_label": "Út Bạch Lan",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389892347",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Edayathumangalam, Trichinopoly District,, Madras Presidency,, British India, (now Tiruchirappalli district, Tamil Nadu, India)",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
+     "n": 73,
+     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
      "status": "settled"
     }
    ]

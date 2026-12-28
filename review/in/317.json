@@ -1,30 +1,30 @@
 {
- "key": "Q117242724|fact|born|wd:Q7258534|",
- "musician": "Peso Pluma",
- "musician_qid": "Q117242724",
+ "key": "Q3545482|fact|born|wd:Q215646|",
+ "musician": "Umewaka Minoru",
+ "musician_qid": "Q3545482",
  "mark": {
   "role": "born",
-  "place": "wd:Q7258534",
-  "reason": "Claude's stage check: database check: The sentence says only Zapopan and does not name the Puerta de Hierro neighbourhood.",
+  "place": "wd:Q215646",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, Kanda Gincho in Edo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7258534",
+ "matched_to": "Q215646",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "Zapopan"
+    "Edo"
    ],
-   "matched_label": "Puerta de Hierro",
-   "how": "correction",
+   "matched_label": "Edo",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384012516",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Zapopan, Jalisco, Mexico",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1325490570",
+     "n": 3,
+     "sentence": "He was born in Kanda Gincho, Edo, as the second son of Kujirai Heizaemon, a purveyor to the Rinnoji Temple in Ueno.",
      "status": "settled"
     }
    ]

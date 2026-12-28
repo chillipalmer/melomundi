@@ -1,14 +1,33 @@
 {
- "key": "Q1320894|fact|lived|wd:Q6349111|",
- "musician": "Q1320894",
- "musician_qid": "Q1320894",
+ "key": "Q1400515|fact|born|wd:Q3235|",
+ "musician": "Gurrumul",
+ "musician_qid": "Q1400515",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q6349111",
-  "reason": "Claude's stage check: database check: The sentence means a place on the windward side of Oahu, set apart from the Honolulu neighbourhood of Kakaako that was matched.",
+  "role": "born",
+  "place": "wd:Q3235",
+  "reason": "Claude's stage check: database check: The source gives Elcho Island, so Northern Territory is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6349111",
- "facts": []
+ "matched_to": "Q3235",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Northern Territory"
+   ],
+   "matched_label": "Northern Territory",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387884201",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Elcho Island, Northern Territory, Australia",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,35 @@
 {
- "key": "Q952656|link|influenced_by|wd:Q392",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q1501348|fact|recorded|wd:Q55|",
+ "musician": "The Undertones",
+ "musician_qid": "Q1501348",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q392",
-  "reason": "Claude's stage check: database check: This is only a reviewer's remark about Dylanesque influences, not a stated influence on Kelly.",
+  "role": "recorded",
+  "place": "wd:Q55",
+  "reason": "Claude's stage check: database check: The sentence names the more specific place, Wisseloord Studios, and the fact gives only the country.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q392",
- "facts": []
+ "matched_to": "Q55",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Netherlands"
+   ],
+   "matched_label": "Netherlands",
+   "how": "searched",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385304632",
+     "n": 47,
+     "sentence": "Following the 'You Got My Number tour' of October 1979, the Undertones began recording the songs for their second album, Hypnotised, at Wisseloord Studios in the Netherlands.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

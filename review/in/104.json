@@ -1,14 +1,33 @@
 {
- "key": "Q1320894|link|teacher_of|wd:Q29185565",
- "musician": "Q1320894",
- "musician_qid": "Q1320894",
+ "key": "Q1261885|link|has_member|wd:Q94831",
+ "musician": "GusGus",
+ "musician_qid": "Q1261885",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q29185565",
-  "reason": "Claude's stage check: database check: The sentence only says \"Another was Taimane Gardner\" and does not state that he taught her.",
+  "type": "has_member",
+  "artist": "wd:Q94831",
+  "reason": "Claude's stage check: database check: The former GusGus member Blake is not the American country singer Blake Shelton.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q29185565",
- "facts": []
+ "matched_to": "Q94831",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Blake"
+   ],
+   "matched_label": "Blake Shelton",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383108214",
+     "n": 28,
+     "sentence": "Some former GusGus members, such as Hafdís Huld, Blake, and Daníel Ágúst have pursued solo musical careers.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

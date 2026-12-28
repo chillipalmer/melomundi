@@ -1,14 +1,35 @@
 {
- "key": "Q3011965|fact|lived|wd:Q3452728|",
- "musician": "Q3011965",
- "musician_qid": "Q3011965",
+ "key": "Q1441262|link|collaborated|wd:Q5771115",
+ "musician": "Francesco Tristano",
+ "musician_qid": "Q1441262",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3452728",
-  "reason": "Claude's stage check: database check: The sentence means rue Marey in Belcourt, Algiers, not a street in Paris.",
+  "type": "collaborated",
+  "artist": "wd:Q5771115",
+  "reason": "Claude's stage check: database check: The matched item is an American photographer, not the musician who took part in the album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3452728",
- "facts": []
+ "matched_to": "Q5771115",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Hirsohi Watanabe"
+   ],
+   "matched_label": "Hiroshi Watanabe",
+   "how": "link",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=237815418",
+     "n": 36,
+     "sentence": "* 2019 : Tokyo Stories avec la participation de Guti, Hirsohi Watanabe, Keiichiro Shibuya, Michel Portal, U-Zhaan (Sony)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,35 @@
 {
- "key": "Q258541|link|played_with|wd:Q10861383",
- "musician": "Q258541",
- "musician_qid": "Q258541",
+ "key": "Q1362745|link|played_with|wd:Q280415",
+ "musician": "Kevin Lyttle",
+ "musician_qid": "Q1362745",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q10861383",
-  "reason": "Claude's stage check: database check: The item is an Iranian singer, while the sentence means a singer on an Egyptian pop album.",
+  "artist": "wd:Q280415",
+  "reason": "Claude's stage check: database check: They only appeared on the same ceremony bill; playing music together is not stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10861383",
- "facts": []
+ "matched_to": "Q280415",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Arrow"
+   ],
+   "matched_label": "Arrow",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390023489",
+     "n": 13,
+     "sentence": "In 2007, along with Byron Lee and Arrow, he performed at the Cricket World Cup opening ceremony in Greenfield Stadium, Jamaica.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

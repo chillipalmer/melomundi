@@ -1,14 +1,42 @@
 {
- "key": "Q3930359|fact|born|wd:Q1758215|",
- "musician": "Q3930359",
- "musician_qid": "Q3930359",
+ "key": "Q1653071|fact|born|wd:Q132679|",
+ "musician": "Wim Statius Muller",
+ "musician_qid": "Q1653071",
  "mark": {
   "role": "born",
-  "place": "wd:Q1758215",
-  "reason": "Claude's stage check: database check: The infobox names Onakayale in Ombalantu, more specific than Outapi.",
+  "place": "wd:Q132679",
+  "reason": "Claude's stage check: database check: The sentences state a more specific birthplace, the Otrobanda district, than Willemstad.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1758215",
- "facts": []
+ "matched_to": "Q132679",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Willemstad"
+   ],
+   "matched_label": "Willemstad",
+   "how": "link",
+   "dates": [
+    "1930"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364070112",
+     "n": 2,
+     "sentence": "Statius Muller was born in 1930 on Curaçao, in Willemstad's Otrabanda district.",
+     "status": "settled"
+    },
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=71288893",
+     "n": 1,
+     "sentence": "Statius Muller werd in 1930 geboren op Curaçao, in de Willemstadse wijk Otrobanda.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

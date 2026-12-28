@@ -1,14 +1,33 @@
 {
- "key": "Q61749159|fact|performed|wd:Q145|",
- "musician": "Q61749159",
- "musician_qid": "Q61749159",
+ "key": "Q182605|link|teacher_of|wd:Q65610823",
+ "musician": "Buddhadev Dasgupta",
+ "musician_qid": "Q182605",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q145",
-  "reason": "Claude's stage check: database check: The sentence only reports an announcement that she would support the tour, not that she performed.",
+  "type": "teacher_of",
+  "artist": "wd:Q65610823",
+  "reason": "Claude's stage check: database check: The sentence means a sarod pupil named Abir Hossain, but the item is a Bangladeshi film actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q145",
- "facts": []
+ "matched_to": "Q65610823",
+ "facts": [
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Abir Hossain"
+   ],
+   "matched_label": "Abir Hossain Angkon",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382219680",
+     "n": 15,
+     "sentence": "Buddhadev Das Gupta was the Guru of many established and prominent musicians like Bhabanisankar Dasgupta, Anirban Dasgupta, Abanindra Maitra, Joydeep Ghosh, Atanu Raksit, Debashish Bhattacharya, Debasmita Bhattacharya, Prattyush Banerjee, Sugato Nag, Abir Hossain, Soumik Datta, Swarnendu Mandal, Arka Roy, Shounak Roy and many more.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

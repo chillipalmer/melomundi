@@ -1,14 +1,35 @@
 {
- "key": "Q1766092|link|student_of|wd:Q4120133",
- "musician": "Q1766092",
- "musician_qid": "Q1766092",
+ "key": "Q11201210|link|played_with|wd:Q124581620",
+ "musician": "Asmik Grigorian",
+ "musician_qid": "Q11201210",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4120133",
-  "reason": "Claude's stage check: database check: The sentence says only that she sang songs he composed, not that he taught her.",
+  "type": "played_with",
+  "artist": "wd:Q124581620",
+  "reason": "Claude's stage check: database check: The performance is from 2024, but the matched item is a tenor described as having died in 2023.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4120133",
- "facts": []
+ "matched_to": "Q124581620",
+ "facts": [
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Evan Leroy Johnson"
+   ],
+   "matched_label": "Evan LeRoy Johnson",
+   "how": "link",
+   "dates": [
+    "2024"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392814827",
+     "n": 83,
+     "sentence": "* 2024: Verdi – Macbeth (Vladislav Sulimsky, Tareq Nazmi, Caterina Piva, Jonathan Tetelman, Evan Leroy Johnson, Aleksei Kulagin, Grisha Martirosyan, Hovhannes Karapetyan, Philippe Jordan)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q61814973|link|collaborated|wd:Q177732",
- "musician": "Q61814973",
- "musician_qid": "Q61814973",
+ "key": "Q257505|fact|studied|wd:Q20471632|",
+ "musician": "Tatyos Efendi",
+ "musician_qid": "Q257505",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q177732",
-  "reason": "Claude's stage check: database check: The sentence means the French chanson group VOLO, not the Italian trio Il Volo.",
+  "role": "studied",
+  "place": "wd:Q20471632",
+  "reason": "Claude's stage check: database check: The sentence means the Armenian school in Ortaköy, while the item is the Esayan school in Beyoğlu.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q177732",
- "facts": []
+ "matched_to": "Q20471632",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Ermeni okulu"
+   ],
+   "matched_label": "Esayan Armenian School",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38767697",
+     "n": 8,
+     "sentence": "Ortaköy'deki Ermeni okulunu bitirdi.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

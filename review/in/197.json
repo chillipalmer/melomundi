@@ -1,14 +1,33 @@
 {
- "key": "Q1362223|fact|lived|wd:Q1530|",
- "musician": "Q1362223",
- "musician_qid": "Q1362223",
+ "key": "Q18345498|link|student_of|wd:Q113385",
+ "musician": "Mirga Gražinytė-Tyla",
+ "musician_qid": "Q18345498",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1530",
-  "reason": "Claude's stage check: database check: Both sentences name the Al-Hurriya neighbourhood, so Baghdad alone is less specific than stated.",
+  "type": "student_of",
+  "artist": "wd:Q113385",
+  "reason": "Claude's stage check: database check: The item is a German politician, not the teacher Johannes Prinz.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1530",
- "facts": []
+ "matched_to": "Q113385",
+ "facts": [
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Johannes Prinz"
+   ],
+   "matched_label": "Casimir Sayn-Wittgenstein",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392756795",
+     "n": 11,
+     "sentence": "She subsequently continued music studies at the University of Music and Performing Arts Graz, where her instructors included Johannes Prinz, and completed her degree in 2007.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

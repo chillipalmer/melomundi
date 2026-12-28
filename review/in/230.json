@@ -1,14 +1,33 @@
 {
- "key": "Q952835|link|collaborated|wd:Q28784563",
- "musician": "Q952835",
- "musician_qid": "Q952835",
+ "key": "Q16215450|fact|born|wd:Q734|",
+ "musician": "Natural Black",
+ "musician_qid": "Q16215450",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q28784563",
-  "reason": "Claude's stage check: database check: The item is an American comedian and radio personality, not the Australian country musician Josh Arnold.",
+  "role": "born",
+  "place": "wd:Q734",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Georgetown, and the fact says only Guyana.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q28784563",
- "facts": []
+ "matched_to": "Q734",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Guyana"
+   ],
+   "matched_label": "Guyana",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360833825",
+     "n": 1,
+     "sentence": "Mortimer Softley was born in Georgetown, Guyana.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

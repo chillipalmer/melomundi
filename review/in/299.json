@@ -1,30 +1,54 @@
 {
- "key": "Q2853080|fact|born|wd:Q794|",
- "musician": "Nasser Razazi",
- "musician_qid": "Q2853080",
+ "key": "Q28963|link|has_member|wd:Q2457436",
+ "musician": "Stereophonics",
+ "musician_qid": "Q28963",
  "mark": {
-  "role": "born",
-  "place": "wd:Q794",
-  "reason": "Claude's stage check: database check: The birth place is Sanandaj, and the fact gives only Iran.",
+  "type": "has_member",
+  "artist": "wd:Q2457436",
+  "reason": "Claude's stage check: database check: The item is a British botanist, not the band's keyboard player.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q794",
+ "matched_to": "Q2457436",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Iran"
+    "Tony Kirkham"
    ],
-   "matched_label": "Iran",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Tony Kirkham",
+   "how": "searched",
+   "dates": [
+    "1992–presennol",
+    "1999–present"
+   ],
    "sentences": [
     {
+     "lang": "cy",
+     "url": "https://cy.wikipedia.org/w/index.php?oldid=13583864",
+     "n": 1,
+     "sentence": "Ar hyn o bryd, mae aelodau'r band yn cynnwys y prif leisydd a'r gitarydd Kelly Jones, chwaraewr y gitâr bâs a'r lleisydd cefndirol Richard Jones, y drymiwr Jamie Morrsion, gitarydd a lleisydd cefndirol Adam Zindani a'r aelod teithiol Tony Kirkham (allweddellau).",
+     "status": "settled"
+    },
+    {
+     "lang": "cy",
+     "url": "https://cy.wikipedia.org/w/index.php?oldid=13583864",
+     "n": 16,
+     "sentence": "*Tony Kirkham – allweddellau (1992–presennol)",
+     "status": "settled"
+    },
+    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1347669111",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Sanandaj, Iran",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
+     "n": 1,
+     "sentence": "The band consists of Kelly Jones (lead vocals, guitar, keyboards), Richard Jones (no relation to Kelly; bass guitar, harmonica, backing vocals), Adam Zindani (guitar, backing vocals), Jamie Morrison (drums, percussion) and touring member Tony Kirkham (keyboards, guitar).",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
+     "n": 174,
+     "sentence": "*Tony Kirkham – keyboards, piano, harmonica, acoustic guitar, backing vocals (1999–present)",
      "status": "settled"
     }
    ]

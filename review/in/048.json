@@ -1,14 +1,35 @@
 {
- "key": "Q5413009|fact|active|wd:Q6156509|",
- "musician": "Q5413009",
- "musician_qid": "Q5413009",
+ "key": "Q156491|link|collaborated|wd:Q7994776",
+ "musician": "Bonnie Tyler",
+ "musician_qid": "Q156491",
  "mark": {
-  "role": "active",
-  "place": "wd:Q6156509",
-  "reason": "Claude's stage check: database check: The sentence means the IES Antonio Machado in Leganés, not the Universidad Laboral in Alcalá de Henares.",
+  "type": "collaborated",
+  "artist": "wd:Q7994776",
+  "reason": "Claude's stage check: database check: The producer was David Huff himself, and the fact links to his band White Heart.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6156509",
- "facts": []
+ "matched_to": "Q7994776",
+ "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "David Huff"
+   ],
+   "matched_label": "White Heart",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393095501",
+     "n": 158,
+     "sentence": "She travelled to Nashville in search of material, and recorded the album at Blackbird Studios with producer David Huff from White Heart.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

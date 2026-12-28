@@ -1,14 +1,35 @@
 {
- "key": "Q952656|link|collaborated|wd:Q4767039",
- "musician": "Q952656",
- "musician_qid": "Q952656",
+ "key": "Q3541430|fact|studied|wd:Q1858|",
+ "musician": "Trần Văn Khê",
+ "musician_qid": "Q3541430",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4767039",
-  "reason": "Claude's stage check: database check: The sentence credits the group Seraphim Trio, but the match is the individual pianist Anna Goldsworthy.",
+  "role": "studied",
+  "place": "wd:Q1858",
+  "reason": "Claude's stage check: database check: He went to Hanoi to study medicine, while a city counts as studied only for music.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4767039",
- "facts": []
+ "matched_to": "Q1858",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Hà Nội"
+   ],
+   "matched_label": "Hanoi",
+   "how": "link",
+   "dates": [
+    "1941"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75558034",
+     "n": 25,
+     "sentence": "Năm 1941, Trần Văn Khê ra Hà Nội học y khoa.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

@@ -1,14 +1,33 @@
 {
- "key": "Q3128141|link|played_with|wd:Q201538",
- "musician": "Q3128141",
- "musician_qid": "Q3128141",
+ "key": "Q3929644|fact|lived|wd:Q727|",
+ "musician": "Lieve Hugo",
+ "musician_qid": "Q3929644",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q201538",
-  "reason": "Claude's stage check: database check: Said is Hakmoun's brother, not the scholar Edward Said.",
+  "role": "lived",
+  "place": "wd:Q727",
+  "reason": "Claude's stage check: database check: The sentence names the Bijlmermeer area, so Amsterdam alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q201538",
- "facts": []
+ "matched_to": "Q727",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Amsterdam"
+   ],
+   "matched_label": "Amsterdam",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381732054",
+     "n": 5,
+     "sentence": "Health-reasons forced him to leave Washboard Orchestra; he moved to the Bijlmermeer-area of Amsterdam and retired his drumkit after being diagnosed with a poor heart condition.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

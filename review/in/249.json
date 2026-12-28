@@ -1,14 +1,33 @@
 {
- "key": "Q611791|fact|born|wd:Q2223529|",
- "musician": "Q611791",
- "musician_qid": "Q611791",
+ "key": "Q7266399|fact|performed|wd:Q6394295|",
+ "musician": "Qamar-ol-Moluk Vaziri",
+ "musician_qid": "Q7266399",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2223529",
-  "reason": "Claude's stage check: database check: The sentences name the village Ighil Bouammas; the commune Iboudraren is less specific.",
+  "role": "performed",
+  "place": "wd:Q6394295",
+  "reason": "Claude's stage check: database check: The concert was in the Palace cinema on Istanbul Street, but the item is a road intersection.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2223529",
- "facts": []
+ "matched_to": "Q6394295",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "خیابان اسلامبول"
+   ],
+   "matched_label": "Istanbul Crossroads",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45389537",
+     "n": 77,
+     "sentence": "(حقوق ماهانه یک کارمند عالی‌رتبه در آن زمان ۵۰ الی ۶۰ تومان بود) کمی بعد، او دومین کنسرت خود را در سالن سینما پالاس واقع در خیابان اسلامبول برگزار کرد.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

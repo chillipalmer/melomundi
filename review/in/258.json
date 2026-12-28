@@ -1,14 +1,33 @@
 {
- "key": "Q12244275|fact|performed|wd:Q2545738|",
- "musician": "Q12244275",
- "musician_qid": "Q12244275",
+ "key": "Q41074|link|influenced|wd:Q981797",
+ "musician": "Ram Narayan",
+ "musician_qid": "Q41074",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2545738",
-  "reason": "Claude's stage check: database check: The sentences mean the Carthage International Festival (music), not the Carthage Film Festival.",
+  "type": "influenced",
+  "artist": "wd:Q981797",
+  "reason": "Claude's stage check: database check: The sentence says Khan later matched his international success, not that his music was influenced.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2545738",
- "facts": []
+ "matched_to": "Q981797",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Sultan Khan"
+   ],
+   "matched_label": "Sultan Khan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392720095",
+     "n": 77,
+     "sentence": "Narayan increased the status of the sarangi to that of a modern concert solo instrument, made it known outside of India, and was the first sarangi player with international success, an example later followed by Sultan Khan.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }

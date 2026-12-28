@@ -1,14 +1,33 @@
 {
- "key": "Q16728749|fact|performed|wd:Q1037|",
- "musician": "Q16728749",
- "musician_qid": "Q16728749",
+ "key": "Q719447|fact|lived|wd:Q793|",
+ "musician": "Herman Brood",
+ "musician_qid": "Q719447",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1037",
-  "reason": "Claude's stage check: database check: The sentence says he performed in Rwanda's capital, Kigali, so Rwanda is less specific.",
+  "role": "lived",
+  "place": "wd:Q793",
+  "reason": "Claude's stage check: database check: The sentence only has him playing piano in his father's factory in Zwolle; it states no home there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1037",
- "facts": []
+ "matched_to": "Q793",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Zwolle"
+   ],
+   "matched_label": "Zwolle",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=71989759",
+     "n": 7,
+     "sentence": "Op school kon hij niet goed meekomen: het liefst zat hij wat op een piano te pingelen in het verlopen fabriekje van zijn vader in Zwolle.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
 }
