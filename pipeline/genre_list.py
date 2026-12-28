@@ -53,7 +53,8 @@ def sentences(text):
 
 
 def main():
-    es = entries()
+    es = [{"name": t, "title": t, "region": "extra", "parents": [], "also": []}
+          for t in json.load(open(os.path.join(G.ROOT, "pipeline", "genre_extra.json")))]
     print(len(es), "entries", flush=True)
     qs = G.titles_to_q([e["title"].split("#")[0] for e in es])
     ents = {}
@@ -85,7 +86,7 @@ def main():
     place = {q: x["labels"].get("en", {}).get("value", q) for q, x in li.items() if x.get("claims", {}).get("P625")}
     for e in es:
         e["places"] = {x: lq[x] for x in e.pop("links", []) if lq.get(x) in place}
-    out = os.path.join(G.ROOT, "reports", "genre_list.json")
+    out = os.path.join(G.ROOT, "reports", "genre_extra.json")
     json.dump(es, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("written", sum(bool(e.get("rev")) for e in es), "with an article", flush=True)
 
