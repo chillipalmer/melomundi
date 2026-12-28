@@ -24,11 +24,14 @@ const DEF = {
 };
 const SAVED = (v => v && typeof v === "object" ? v : {})(store.get("mm.view", {}));
 const S = { ...DEF, ...SAVED, on: { ...DEF.on, ...(SAVED.on || {}) }, sub: { ...DEF.sub, ...(SAVED.sub || {}) } };
-if (!Number.isFinite(S.y0) || !Number.isFinite(S.y1) || S.y0 > S.y1) { S.y0 = DEF.y0; S.y1 = DEF.y1; }
+if (!Number.isFinite(S.y1)) S.y1 = DEF.y1;
+S.y0 = SAVED.from ?? (SAVED.y0 > 1400 ? SAVED.y0 : null);      // null: from the earliest date (known once the data is in)
+let fromStart = !Number.isFinite(S.y0) || S.y0 > S.y1;
+if (fromStart) { S.y0 = DEF.y0; if (S.y0 > S.y1) S.y1 = DEF.y1; }
 S.dev = store.get("mm.dev", null);          // {email} when developer mode is on (logged in through Cloudflare Access)
 S.edits = store.get("mm.edits", []);
 S.saved = store.get("mm.saved", []);        // edits written to GitHub but not yet in a build of the map
-const saveView = () => store.set("mm.view", { on: S.on, sub: S.sub, genre: S.genre, y0: S.y0, y1: S.y1, undated: S.undated });
+const saveView = () => store.set("mm.view", { on: S.on, sub: S.sub, genre: S.genre, from: S.y0 > DEF.y0 ? S.y0 : null, y1: S.y1, undated: S.undated });
 
 // ---------------------------------------------------------------- data
 const D = {};
@@ -72,8 +75,25 @@ const fold = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase
 const nameOf = id => (D.A.get(id) || D.O.get(id) || D.G.get(id) || D.P.get(id) || {}).name || (D.W.get(id) || {}).title || id;
 
 // ---------------------------------------------------------------- filters
-// the slider starts at 1400: at its lowest it takes in everything earlier too
-const inTime = (lo, hi) => (lo == null && hi == null) ? S.undated : (S.y0 <= DEF.y0 || (hi ?? lo) >= S.y0) && (lo ?? hi) <= S.y1;
+const inTime = (lo, hi) => (lo == null && hi == null) ? S.undated : (hi ?? lo) >= S.y0 && (lo ?? hi) <= S.y1;
+// The time slider runs from the century of the earliest date in the data to DEF.y1. Nearly everything is recent,
+// so the track is stretched: 60% of it is 1800 to now, 25% is 1400 to 1800, and the rest is what came before.
+const TRACK = 1000, bends = () => [[0, DEF.y0], ...[[.15, 1400], [.4, 1800]].filter(b => b[1] > DEF.y0), [1, DEF.y1]];
+function along(x, from, to) {
+  const b = bends(); let i = 1; while (i < b.length - 1 && x > b[i][from]) i++;
+  const [p, q] = [b[i - 1], b[i]]; return p[to] + (x - p[from]) / (q[from] - p[from]) * (q[to] - p[to]);
+}
+const yearAt = v => { const y = along(v / TRACK, 0, 1); return y < 1400 ? Math.max(DEF.y0, Math.round(y / 10) * 10) : Math.round(y); };
+const spotOf = y => Math.round(along(Math.min(DEF.y1, Math.max(DEF.y0, y)), 1, 0) * TRACK);
+const era = y => y < 0 ? `${-y} BC` : `${y}`;
+function firstYear() {                       // after the data is in: where the slider starts
+  let min = 1400;
+  for (const xs of [D.F, D.C, D.AF, D.E]) for (const x of xs) { const y = x.lo ?? x.hi; if (y != null && y < min) min = y; }
+  DEF.y0 = Math.floor(min / 100) * 100;
+  if (fromStart || S.y0 < DEF.y0) S.y0 = DEF.y0;
+  showYears();
+}
+function showYears() { $("#y0").value = spotOf(S.y0); $("#y1").value = spotOf(S.y1); $("#yrs").textContent = `${era(S.y0)} – ${era(S.y1)}`; }
 const inGenre = id => !S.genre || (D.A.get(id)?.genres || []).includes(S.genre);
 const ROLE_COLOR = { born: "--born", died: "--died", lived: "--lived", performed: "--performed", formed: "--born", based: "--lived",
                      originated: "--genre", about: "--song", origin: "--lived", active: "--lived", dissolved: "--died",
@@ -302,8 +322,8 @@ $("#layers").addEventListener("change", e => { const k = e.target.dataset.layer;
 $("#layers").addEventListener("click", e => { const k = e.target.dataset.sub; if (k) { S.sub[k] = !S.sub[k]; renderLayers(); refresh(); } });
 
 function years() {
-  let a = +$("#y0").value, b = +$("#y1").value; if (a > b) [a, b] = [b, a];
-  S.y0 = a; S.y1 = b; $("#yrs").textContent = `${a <= DEF.y0 ? "before " : ""}${a} – ${b}`;
+  let a = yearAt(+$("#y0").value), b = yearAt(+$("#y1").value); if (a > b) [a, b] = [b, a];
+  S.y0 = a; S.y1 = b; $("#yrs").textContent = `${era(a)} – ${era(b)}`;
 }
 for (const id of ["#y0", "#y1"]) $(id).addEventListener("input", () => { years(); refreshSoon(); });
 let rt = null; const refreshSoon = () => { clearTimeout(rt); rt = setTimeout(refresh, 60); };
@@ -311,11 +331,11 @@ $("#undated").addEventListener("change", e => { S.undated = e.target.checked; re
 let playing = null;
 $("#play").addEventListener("click", () => {
   if (playing) { clearInterval(playing); playing = null; $("#play").textContent = "▶ Play"; return; }
-  const span = Math.max(10, Math.min(40, S.y1 - S.y0)); let y = Math.max(1400, S.y0);
+  const span = Math.max(10, Math.min(40, S.y1 - S.y0)); let y = S.y0;
   $("#undated").checked = S.undated = false; $("#play").textContent = "❚❚ Pause";
   playing = setInterval(() => {
-    if (y + span > 2030) { clearInterval(playing); playing = null; $("#play").textContent = "▶ Play"; return; }
-    $("#y0").value = y; $("#y1").value = y + span; years(); refresh(); y += 2;
+    if (y + span > DEF.y1) { clearInterval(playing); playing = null; $("#play").textContent = "▶ Play"; return; }
+    S.y0 = y; S.y1 = y + span; showYears(); refresh(); y += y < 1400 ? 20 : y < 1700 ? 5 : 2;
   }, 120);
 });
 
@@ -464,7 +484,7 @@ function viewPlace(pid) {
   highlightPlace(p);
   // the card shows what the map shows: the time span, the kinds of fact switched on, the genre
   const shown = mus.filter(f => inGenre(f.sid) && inTime(f.lo, f.hi) && S.sub[f.role] !== false);
-  const limits = [S.genre && esc(nameOf(S.genre)), (S.y0 > DEF.y0 || S.y1 < DEF.y1) && `${S.y0}–${S.y1}`].filter(Boolean);
+  const limits = [S.genre && esc(nameOf(S.genre)), (S.y0 > DEF.y0 || S.y1 < DEF.y1) && `${era(S.y0)}–${era(S.y1)}`].filter(Boolean);
   const filtered = shown.length !== mus.length;
   return `<h2 class="title">${esc(p.name)}</h2><div class="kicker">${esc(p.prec)}${wd(pid)} · <button class="link" data-fly="${esc(pid)}">fly here</button></div>
     ${gen.length ? `<div class="sect"><h3>Genres that originated here</h3>${gen.map(f => factRow(f, true)).join("")}</div>` : ""}
@@ -768,7 +788,7 @@ $("#traysave").addEventListener("click", async () => {
 // ---------------------------------------------------------------- start
 $("#key").open = store.get("mm.key", innerWidth > 760);
 $("#key").addEventListener("toggle", () => store.set("mm.key", $("#key").open));
-renderLayers(); $("#y0").value = S.y0; $("#y1").value = S.y1; $("#undated").checked = S.undated; years(); setDevUI();
+renderLayers(); $("#undated").checked = S.undated; showYears(); setDevUI();
 // progress and any failure show under Play as well, where they are seen on a phone with the panel open
 const status = (t, frac) => { $("#stats").innerHTML = frac == null ? esc(t) :
   `${esc(t)}<span class="bar"><span style="width:${Math.round(frac * 100)}%"></span></span>`; };
@@ -778,7 +798,7 @@ getJSON("data/core.json", (n, total) => {
   status(`Loading the atlas… ${(n / 1048576).toFixed(1)}${total && n <= total ? " of " + (total / 1048576).toFixed(1) : ""} MB`, total && n <= total ? n / total : null);
 }).then(core => {
   status("Drawing the map…");
-  index(core); $("#loading").remove();
+  index(core); firstYear(); $("#loading").remove();
   // saved edits the map now has: drop them (a build that started after the save includes it)
   if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }
   if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
