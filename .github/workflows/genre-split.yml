@@ -2,7 +2,7 @@ name: Genre split lookups
 on:
   push:
     branches: [tools/genre-split]
-    paths: [pipeline/genre_text.py, pipeline/genre_list.py, .github/workflows/genre-split.yml]
+    paths: [pipeline/artist_genres.py, pipeline/genre_text.py, pipeline/genre_list.py, .github/workflows/genre-split.yml]
 permissions:
   contents: write
 jobs:
@@ -16,7 +16,7 @@ jobs:
         env:
           WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
         run: |
-          python3 pipeline/genre_text.py
+          python3 pipeline/artist_genres.py
       - name: Keep the result
         run: |
           git config user.name chillipalmer
