@@ -21,7 +21,7 @@ for name, q, note, genres in names:
                 break
         d = G.q(G.WD, action="query", list="search", srsearch=re.sub(r"\(.*?\)", "", name), srlimit=6)
         ids += [x["title"] for x in d.get("query", {}).get("search", [])]
-    cand[name] = list(dict.fromkeys(ids))[:14]
+    cand[name] = [x for x in dict.fromkeys(ids) if re.fullmatch(r"Q\d+", x)][:14]
 allq = [q for v in cand.values() for q in v]
 ents = {}
 for i in range(0, len(allq), 50):
