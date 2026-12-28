@@ -183,11 +183,6 @@ name = "Rebetiko"
 region = "Europe"
 origin = "Greece"
 
-[laiko-entekhno]
-name = "Laïkó & éntekhno"
-region = "Europe"
-origin = "Greece"
-
 [laiko]
 name = "Laïkó"
 region = "Europe"
@@ -443,11 +438,6 @@ region = "Middle East & North Africa"
 origin = "Iran"
 split_from = "persian-classical-pop"
 
-[turkish-arabesk-folk-pop]
-name = "Turkish arabesk, folk & pop"
-region = "Middle East & North Africa"
-origin = "Turkey"
-
 [arabesk]
 name = "Arabesk"
 region = "Middle East & North Africa"
@@ -503,16 +493,6 @@ region = "Sub-Saharan Africa"
 origin = "DR Congo / Congo"
 split_from = "congolese-rumba-soukous"
 
-[senegalese-music-mbalax-and-more]
-name = "Senegalese music (mbalax and more)"
-region = "Sub-Saharan Africa"
-origin = "Senegal"
-
-[malian-music]
-name = "Malian music"
-region = "Sub-Saharan Africa"
-origin = "Mali"
-
 [mande-griot]
 name = "Mande griot music"
 region = "Sub-Saharan Africa"
@@ -525,27 +505,11 @@ region = "Sub-Saharan Africa"
 origin = "Mali / Sahara"
 split_from = "malian-music"
 
-[ethiopian-music]
-name = "Ethiopian music"
-region = "Sub-Saharan Africa"
-origin = "Ethiopia"
-split_from = "ethiopian-music-ethio-jazz"
-
 [ethio-jazz]
 name = "Ethio-jazz"
 region = "Sub-Saharan Africa"
 origin = "Ethiopia"
 split_from = "ethiopian-music-ethio-jazz"
-
-[south-african-music]
-name = "South African music"
-region = "Sub-Saharan Africa"
-origin = "South Africa"
-
-[east-african-popular-music]
-name = "East African popular music"
-region = "Sub-Saharan Africa"
-origin = "Kenya / Tanzania"
 
 [morna]
 name = "Morna"
@@ -775,11 +739,6 @@ name = "Pagode"
 region = "Brazil"
 origin = "Brazil (Rio de Janeiro)"
 
-[frevo-maracatu-manguebeat]
-name = "Frevo, maracatu & manguebeat"
-region = "Brazil"
-origin = "Brazil (Pernambuco)"
-
 [frevo]
 name = "Frevo"
 region = "Brazil"
@@ -835,11 +794,6 @@ name = "Joropo & música llanera"
 region = "Latin America"
 origin = "Venezuela / Colombia"
 
-[uruguayan-candombe-murga-song]
-name = "Uruguayan candombe, murga & song"
-region = "Latin America"
-origin = "Uruguay"
-
 [candombe]
 name = "Candombe"
 region = "Latin America"
@@ -858,11 +812,6 @@ region = "Latin America"
 origin = "Uruguay"
 split_from = "uruguayan-candombe-murga-song"
 
-[timba-cuban-rumba]
-name = "Timba & Cuban rumba"
-region = "Caribbean"
-origin = "Cuba"
-
 [timba]
 name = "Timba"
 region = "Caribbean"
@@ -879,11 +828,6 @@ split_from = "timba-cuban-rumba"
 name = "Steelpan"
 region = "Caribbean"
 origin = "Trinidad and Tobago"
-
-[ye-ye-french-pop]
-name = "Yé-yé & French pop"
-region = "Europe"
-origin = "France"
 
 [ye-ye]
 name = "Yé-yé"
@@ -944,11 +888,6 @@ name = "Soviet estrada"
 region = "Europe"
 origin = "USSR"
 
-[ukrainian-music]
-name = "Ukrainian music"
-region = "Europe"
-origin = "Ukraine"
-
 [romanian-folk]
 name = "Romanian folk music"
 region = "Europe"
@@ -978,11 +917,6 @@ region = "Europe"
 origin = "North Macedonia"
 split_from = "bulgarian-macedonian-folk"
 
-[turbo-folk-novokomponovana]
-name = "Turbo-folk & novokomponovana"
-region = "Europe"
-origin = "Serbia / Bosnia"
-
 [turbo-folk]
 name = "Turbo-folk"
 region = "Europe"
@@ -1005,20 +939,10 @@ name = "Georgian polyphony & song"
 region = "Europe"
 origin = "Georgia"
 
-[armenian-music]
-name = "Armenian music"
-region = "Europe"
-origin = "Armenia"
-
 [arab-pop]
 name = "Arab pop"
 region = "Middle East & North Africa"
 origin = "Egypt / Lebanon / Iraq"
-
-[egyptian-popular-music]
-name = "Egyptian popular music"
-region = "Middle East & North Africa"
-origin = "Egypt"
 
 [egyptian-shaabi]
 name = "Egyptian shaabi"
@@ -1037,8 +961,8 @@ name = "Khaleeji (Gulf music)"
 region = "Middle East & North Africa"
 origin = "Gulf states"
 
-[iraqi-maqam-iraqi-music]
-name = "Iraqi maqam & Iraqi music"
+[iraqi-maqam]
+name = "Iraqi maqam"
 region = "Middle East & North Africa"
 origin = "Iraq"
 
@@ -1072,27 +996,10 @@ name = "Gnawa"
 region = "Middle East & North Africa"
 origin = "Morocco"
 
-[afghan-music]
-name = "Afghan music"
-region = "Central & South Asia"
-origin = "Afghanistan"
-
-[uzbek-tajik-music-shashmaqam]
-name = "Uzbek & Tajik music (shashmaqam)"
+[shashmaqam]
+name = "Shashmaqam"
 region = "Central & South Asia"
 origin = "Uzbekistan / Tajikistan"
-
-[kazakh-music]
-name = "Kazakh music"
-region = "Central & South Asia"
-origin = "Kazakhstan"
-split_from = "kazakh-kyrgyz-music"
-
-[kyrgyz-music]
-name = "Kyrgyz music"
-region = "Central & South Asia"
-origin = "Kyrgyzstan"
-split_from = "kazakh-kyrgyz-music"
 
 [azerbaijani-mugham]
 name = "Azerbaijani mugham"
@@ -1109,11 +1016,6 @@ name = "Kwaito"
 region = "Sub-Saharan Africa"
 origin = "South Africa"
 
-[zimbabwean-music]
-name = "Zimbabwean music"
-region = "Sub-Saharan Africa"
-origin = "Zimbabwe"
-
 [chimurenga]
 name = "Chimurenga"
 region = "Sub-Saharan Africa"
@@ -1125,11 +1027,6 @@ name = "Sungura"
 region = "Sub-Saharan Africa"
 origin = "Zimbabwe"
 split_from = "zimbabwean-music"
-
-[ivorian-music]
-name = "Ivorian music"
-region = "Sub-Saharan Africa"
-origin = "Côte d'Ivoire"
 
 [zouglou]
 name = "Zouglou"
@@ -1143,11 +1040,6 @@ region = "Sub-Saharan Africa"
 origin = "Côte d'Ivoire / France"
 split_from = "ivorian-music"
 
-[cameroonian-music]
-name = "Cameroonian music"
-region = "Sub-Saharan Africa"
-origin = "Cameroon"
-
 [makossa]
 name = "Makossa"
 region = "Sub-Saharan Africa"
@@ -1160,16 +1052,6 @@ region = "Sub-Saharan Africa"
 origin = "Cameroon"
 split_from = "cameroonian-music"
 
-[hiplife-ghanaian-pop]
-name = "Hiplife & Ghanaian pop"
-region = "Sub-Saharan Africa"
-origin = "Ghana"
-
-[angolan-music]
-name = "Angolan music"
-region = "Sub-Saharan Africa"
-origin = "Angola"
-
 [semba]
 name = "Semba"
 region = "Sub-Saharan Africa"
@@ -1181,16 +1063,6 @@ name = "Kizomba"
 region = "Sub-Saharan Africa"
 origin = "Angola"
 split_from = "angolan-music"
-
-[marrabenta-mozambican-music]
-name = "Marrabenta & Mozambican music"
-region = "Sub-Saharan Africa"
-origin = "Mozambique"
-
-[malagasy-music]
-name = "Malagasy music"
-region = "Sub-Saharan Africa"
-origin = "Madagascar"
 
 [tuareg-desert-blues]
 name = "Tuareg desert blues"
@@ -1207,22 +1079,11 @@ name = "Taarab"
 region = "Sub-Saharan Africa"
 origin = "Zanzibar / East African coast"
 
-[sudanese-music]
-name = "Sudanese music"
-region = "Sub-Saharan Africa"
-origin = "Sudan"
-split_from = "sudanese-nubian-music"
-
 [nubian-music]
 name = "Nubian music"
 region = "Sub-Saharan Africa"
 origin = "Sudan / Egyptian Nubia"
 split_from = "sudanese-nubian-music"
-
-[bengali-music-baul-rabindra-nazrul-sangeet]
-name = "Bengali music (Baul, Rabindra & Nazrul Sangeet)"
-region = "Central & South Asia"
-origin = "Bengal (India / Bangladesh)"
 
 [baul]
 name = "Baul"
@@ -1276,11 +1137,6 @@ region = "Central & South Asia"
 origin = "Sri Lanka"
 split_from = "sri-lankan-music-sinhala-song-baila"
 
-[nepali-music]
-name = "Nepali music"
-region = "Central & South Asia"
-origin = "Nepal"
-
 [chinese-rock]
 name = "Chinese rock"
 region = "East & Southeast Asia"
@@ -1321,39 +1177,11 @@ name = "Trot"
 region = "East & Southeast Asia"
 origin = "South Korea"
 
-[vietnamese-music]
-name = "Vietnamese music"
-region = "East & Southeast Asia"
-origin = "Vietnam"
-
-[malaysian-music]
-name = "Malaysian music"
-region = "East & Southeast Asia"
-origin = "Malaysia"
-split_from = "malaysian-singaporean-music"
-
-[singaporean-music]
-name = "Singaporean music"
-region = "East & Southeast Asia"
-origin = "Singapore"
-split_from = "malaysian-singaporean-music"
-
-[indonesian-pop-rock]
-name = "Indonesian pop & rock"
-region = "East & Southeast Asia"
-origin = "Indonesia"
-split_from = "indonesian-pop-rock-keroncong"
-
 [keroncong]
 name = "Keroncong"
 region = "East & Southeast Asia"
 origin = "Indonesia"
 split_from = "indonesian-pop-rock-keroncong"
-
-[gamelan-java-bali]
-name = "Gamelan (Java & Bali)"
-region = "East & Southeast Asia"
-origin = "Indonesia"
 
 [javanese-gamelan]
 name = "Javanese gamelan"
@@ -1366,11 +1194,6 @@ name = "Balinese gamelan"
 region = "East & Southeast Asia"
 origin = "Indonesia (Bali)"
 split_from = "gamelan-java-bali"
-
-[cambodian-music]
-name = "Cambodian music"
-region = "East & Southeast Asia"
-origin = "Cambodia"
 
 [maori-music]
 name = "Māori music"
@@ -1442,13 +1265,6 @@ place = "wd:Q408"   # Australia
 date = "../1788"
 sources = [{ url = "https://www.wikidata.org/wiki/Q2340395" }, { url = "https://en.wikipedia.org/wiki/Music_of_Australia", quote = "has been so for over 60,000 years" }]
 note = "Confirmed in genre review. Only a latest date: tens of thousands of years older than the colony"
-
-[[bengali-music-baul-rabindra-nazrul-sangeet.fact]]
-role = "originated"
-place = "wd:Q80338"   # Bengal
-date = "14XX/19XX"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387759042", quote = "Early 20th century, Bengal" }, { url = "https://en.wikipedia.org/wiki/Baul", quote = "has appeared in Bengali texts as old as the 15th century" }]
-note = "Confirmed in genre review; date dropped in check of 23 Dec 2026 (weak source). Three traditions of different ages: Baul by the 15th century, Tagore's and Nazrul's songs from the late 19th and 20th"
 
 [[blues.fact]]
 role = "originated"
@@ -1659,13 +1475,6 @@ place = "wd:Q145"   # United Kingdom
 date = "197X"
 sources = [{ url = "https://fr.wikipedia.org/w/index.php?oldid=240557331", quote = "Il s'est développé dans la communauté indienne et pakistanaise vivant au Royaume-Uni." }, { url = "https://en.wikipedia.org/wiki/Bhangra_(music)", quote = "rose in Britain in the 1970s" }]
 note = "Confirmed in genre review; dated 25 Dec 2026, approved by Noah"
-
-[[armenian-music.fact]]
-role = "originated"
-place = "wd:Q211263"   # Armenian Highlands
-date = "../04XX"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1369012776", quote = "The music of Armenia ( haykakan yerazhshtut’yun) has its origins in the Armenian highlands, dating back to the 3rd millennium BCE, and is a long-standing musical tradition that encompasses diverse secular and religious, or sacred, music (such as the sharakan Armenian chant and taghs, along with the indigenous khaz musical notation)." }, { url = "https://en.wikipedia.org/wiki/Music_of_Armenia", quote = "first mentioned in early Armenian texts of the 5th century AD" }]
-note = "Confirmed in genre review. Only a latest date: the first mention of the gusan minstrels"
 
 [[australian-rock.fact]]
 role = "originated"
@@ -1898,13 +1707,6 @@ role = "originated"
 place = "wd:Q8646"   # Hong Kong
 date = "197X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Cantopop", quote = "1970s Hong Kong" }]
-note = "Genre split, approved by Noah"
-
-[[indonesian-pop-rock.fact]]
-role = "originated"
-place = "wd:Q252"   # Indonesia
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Indonesian_pop", quote = "1960s, Indonesia" }]
 note = "Genre split, approved by Noah"
 
 [[keroncong.fact]]
@@ -2164,20 +1966,6 @@ place = "wd:Q711"   # Mongolia
 sources = [{ url = "https://en.wikipedia.org/wiki/Khoomei", quote = "It is practiced by people in Tuva, Mongolia, Inner Mongolia and Altay" }]
 note = "Genre split, approved by Noah. No sourced date: an old tradition with no known beginning"
 
-[[ethiopian-music.fact]]
-role = "originated"
-place = "wd:Q115"   # Ethiopia
-date = "05XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ethiopia", quote = "Ethiopia" }, { url = "https://en.wikipedia.org/wiki/Music_of_Ethiopia", quote = "in the 6th century" }]
-note = "Genre split, approved by Noah. The date is the church chant of Yared; popular music grew from the 1950s"
-
-[[sudanese-music.fact]]
-role = "originated"
-place = "wd:Q180921"   # Omdurman
-date = "192X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Sudan", quote = "the music of Sudan" }, { url = "https://en.wikipedia.org/wiki/Music_of_Sudan", quote = "The 1920s: hageeba, the origin of modern popular music in Sudan" }]
-note = "Genre split, approved by Noah for the country; narrowed to the city 26 Dec 2026. The date is haqiba"
-
 [[mande-griot.fact]]
 role = "originated"
 place = "wd:Q912"   # Mali
@@ -2260,34 +2048,6 @@ place = "wd:Q3934"   # Asturias
 date = "12XX"
 sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Asturias", quote = "The musical traditions of the Northwest Iberian Peninsula include those of Galicia, Asturias, and Cantabria" }, { url = "https://en.wikipedia.org/wiki/Gaita_asturiana", quote = "dates back to the 13th century" }]
 note = "Genre split, approved by Noah. The first evidence of the pipes; the songs may be older"
-
-[[kazakh-music.fact]]
-role = "originated"
-place = "wd:Q232"   # Kazakhstan
-date = "17XX/18XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Kazakhstan", quote = "a wide range of musical styles and genres deriving from Kazakhstan" }, { url = "https://en.wikipedia.org/wiki/Dombura", quote = "took shape in the eighteenth and nineteenth centuries" }]
-note = "Genre split, approved by Noah. The dombra repertoire"
-
-[[kyrgyz-music.fact]]
-role = "originated"
-place = "wd:Q813"   # Kyrgyzstan
-date = "../1503"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Kyrgyzstan", quote = "Kyrgyz music is nomadic and rural" }, { url = "https://en.wikipedia.org/wiki/Epic_of_Manas" }]
-note = "Genre split, approved by Noah. Only a latest date: the first written mention of Manas, the sung epic"
-
-[[malaysian-music.fact]]
-role = "originated"
-place = "wd:Q833"   # Malaysia
-date = "16XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Malaysia", quote = "music that has been created in various genres in Malaysia" }, { url = "https://en.wikipedia.org/wiki/Music_of_Malaysia", quote = "developed during the post-Portuguese period (17th century)" }]
-note = "Genre split, approved by Noah"
-
-[[singaporean-music.fact]]
-role = "originated"
-place = "wd:Q334"   # Singapore
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Singapore", quote = "Singapore has a diverse music culture" }, { url = "https://en.wikipedia.org/wiki/Music_of_Singapore", quote = "pop called pop yeh-yeh emerged in the 1960s" }]
-note = "Genre split, approved by Noah"
 
 # The traditions of Michael Church (ed.), The Other Classical Musics (Globalise 1)
 
@@ -2462,7 +2222,7 @@ date = "14XX"
 sources = [{ ref = "church-other-classical-musics", locator = "chapter 6", quote = "the court singers of Man Singh Tomar" }, { url = "https://en.wikipedia.org/?title=Dhrupad" }]
 note = "Dhrupad, the oldest living style"
 
-[[uzbek-tajik-music-shashmaqam.fact]]
+[[shashmaqam.fact]]
 role = "originated"
 place = "wd:Q5764"   # Bukhara
 date = "17XX"
@@ -2743,12 +2503,6 @@ date = "1870/1899"
 sources = [{ url = "https://en.wikipedia.org/wiki/Rebetiko" }]
 note = "Late 19th century, Greece and Asia Minor"
 
-[[laiko-entekhno.fact]]
-role = "originated"
-place = "wd:Q41"   # Greece
-date = "195X"
-sources = [{ url = "https://en.wikipedia.org/wiki/%C3%89ntekhno", quote = "Éntekhno arose in the late 1950s" }]
-
 [[romani-music.fact]]
 role = "originated"
 place = "wd:Q1437"   # Rajasthan
@@ -2925,13 +2679,6 @@ place = "wd:Q131818"   # Oran
 date = "192X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Ra%C3%AF", quote = "origins in the port city of Oran go back to the 1920s" }]
 
-[[turkish-arabesk-folk-pop.fact]]
-role = "originated"
-place = "wd:Q43"   # Turkey
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Arabesque_(Turkish_music)", quote = "popular in Turkey from the 1960s through the 2000s" }]
-note = "The date is arabesk"
-
 [[highlife.fact]]
 role = "originated"
 place = "wd:Q117"   # Ghana
@@ -2949,34 +2696,6 @@ role = "originated"
 place = "wd:Q8673"   # Lagos
 date = "196X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Fuji_music", quote = "emerged in Nigeria in the 1960s" }]
-
-[[senegalese-music-mbalax-and-more.fact]]
-role = "originated"
-place = "wd:Q1041"   # Senegal
-date = "197X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Mbalax", quote = "developed in urban Senegal in the early 1970s" }]
-note = "The date is mbalax"
-
-[[malian-music.fact]]
-role = "originated"
-place = "wd:Q912"   # Mali
-date = "12XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/List_of_inventions_in_the_medieval_Islamic_world", quote = "originates from the Islamic Mali Empire" }]
-note = "The date is the griot tradition of the Mali Empire"
-
-[[south-african-music.fact]]
-role = "originated"
-place = "wd:Q34647"   # Johannesburg
-date = "1890/1929"
-sources = [{ url = "https://en.wikipedia.org/wiki/Marabi", quote = "emerged in South Africa between the 1890s and 1920s" }, { url = "https://en.wikipedia.org/wiki/Township_music", quote = "in the Johannesburg slumyards of South Africa" }]
-note = "The date is marabi, the first urban style"
-
-[[east-african-popular-music.fact]]
-role = "originated"
-place = "wd:Q3870"   # Nairobi
-date = "194X/196X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Benga_music", quote = "It evolved between the late 1940s and late 1960s" }]
-note = "The date is benga"
 
 [[morna.fact]]
 role = "originated"
@@ -3196,13 +2915,6 @@ place = "wd:Q8678"   # Rio de Janeiro
 date = "1975/1979"
 sources = [{ url = "https://en.wikipedia.org/wiki/Pagode", quote = "originated in Rio de Janeiro" }]
 
-[[frevo-maracatu-manguebeat.fact]]
-role = "originated"
-place = "wd:Q48344"   # Recife
-date = "16XX/199X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Frevo", quote = "originating from Recife, Pernambuco, Brazil" }]
-note = "Three genres of different ages: maracatu 17th century, frevo by 1907, manguebeat from 1991"
-
 [[funk-carioca.fact]]
 role = "originated"
 place = "wd:Q8678"   # Rio de Janeiro
@@ -3251,13 +2963,6 @@ place = "wd:Q141501"   # Llanos
 date = "17XX"
 sources = [{ url = "https://en.wikipedia.org/wiki/Joropo", quote = "It originated in the Llanos of Colombia and Venezuela 300 years ago" }]
 
-[[uruguayan-candombe-murga-song.fact]]
-role = "originated"
-place = "wd:Q1335"   # Montevideo
-date = "17XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Uruguayan_Carnival", quote = "to the rhythm of the drums of Candombe music" }]
-note = "The date is candombe, the oldest part"
-
 [[murga.fact]]
 role = "originated"
 place = "wd:Q1335"   # Montevideo
@@ -3265,31 +2970,11 @@ date = "1906"
 sources = [{ url = "https://es.wikipedia.org/wiki/Murga", quote = "la primera murga en tierras sudamericanas" }]
 note = "Derived from the chirigota of Cádiz"
 
-[[timba-cuban-rumba.fact]]
-role = "originated"
-place = "wd:Q1563"   # Havana
-date = "1870/1899"
-sources = [{ url = "https://en.wikipedia.org/wiki/Cuban_rumba", quote = "mainly in urban Havana and Matanzas, during the late 19th century" }]
-note = "The date is rumba; timba is of the late 1980s"
-
-[[timba-cuban-rumba.fact]]
-role = "originated"
-place = "wd:Q272471"   # Matanzas
-date = "1870/1899"
-sources = [{ url = "https://en.wikipedia.org/wiki/Cuban_rumba", quote = "mainly in urban Havana and Matanzas, during the late 19th century" }]
-note = "The date is rumba; timba is of the late 1980s"
-
 [[steelpan.fact]]
 role = "originated"
 place = "wd:Q128323"   # Trinidad
 date = "193X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Steelpan", quote = "developed in Trinidad and Tobago during the 1930s and 1940s" }]
-
-[[ye-ye-french-pop.fact]]
-role = "originated"
-place = "wd:Q142"   # France
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/wiki/French_pop_music", quote = "which originated in France during the 1960s" }]
 
 [[copla.fact]]
 role = "originated"
@@ -3329,25 +3014,12 @@ place = "wd:Q15180"   # Soviet Union
 date = "193X"
 sources = [{ url = "https://www.wikidata.org/wiki/Q107539904" }]
 
-[[ukrainian-music.fact]]
-role = "originated"
-place = "wd:Q1899"   # Kyiv
-date = "10XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ukraine", quote = "Starting from the mid-11th century" }]
-note = "The date is Kyivan chant, the first local school; folk song may be older"
-
 [[hungarian-folk-tanchaz.fact]]
 role = "originated"
 place = "wd:Q1781"   # Budapest
 date = "1972"
 sources = [{ url = "https://hu.wikipedia.org/wiki/T%C3%A1nch%C3%A1zmozgalom", quote = "megnyílt Budapesten az első táncház" }]
 note = "The dance-house revival; the village music is older"
-
-[[turbo-folk-novokomponovana.fact]]
-role = "originated"
-place = "wd:Q403"   # Serbia
-date = "198X/199X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Turbo-folk", quote = "initially developed in Serbia during the 1990s" }]
 
 [[novokomponovana.fact]]
 role = "originated"
@@ -3369,13 +3041,6 @@ date = "../03XX"
 sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Georgia_(country)", quote = "polyphony in Georgian music predates the introduction of Christianity in Georgia" }]
 note = "Only a latest date: before the 4th century"
 
-[[egyptian-popular-music.fact]]
-role = "originated"
-place = "wd:Q85"   # Cairo
-date = "192X/194X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Shaabi_(Egyptian_musical_style)", quote = "Shaabi originated in Cairo from the 1920s to the 1940s" }]
-note = "The date is shaabi"
-
 [[khaleeji-gulf-music.fact]]
 role = "originated"
 place = "wd:Q817"   # Kuwait
@@ -3383,7 +3048,7 @@ date = "1850/1903"
 sources = [{ url = "https://en.wikipedia.org/wiki/Sawt_(music)", quote = "established in Kuwait by the poet, composer, singer and oud player" }, { url = "https://en.wikipedia.org/wiki/Kuwaiti_music", quote = "Kuwait pioneered contemporary Khaliji music" }]
 note = "The date is sawt, credited to Abdallah al-Faraj (1836–1901/03)"
 
-[[iraqi-maqam-iraqi-music.fact]]
+[[iraqi-maqam.fact]]
 role = "originated"
 place = "wd:Q1530"   # Baghdad
 date = "07XX/12XX"
@@ -3421,65 +3086,11 @@ date = "15XX/16XX"
 sources = [{ url = "https://en.wikipedia.org/wiki/Gnawa_music", quote = "Emerging in the 16th and 17th centuries" }]
 note = "From enslaved West Africans"
 
-[[afghan-music.fact]]
-role = "originated"
-place = "wd:Q5838"   # Kabul
-date = "186X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Classical_music_of_Afghanistan", quote = "the royal court in Kabul in the 1860s" }]
-note = "The date is the court music; folk music is older"
-
 [[kwaito.fact]]
 role = "originated"
 place = "wd:Q217426"   # Soweto
 date = "198X/199X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Kwaito", quote = "emerged in Soweto, Johannesburg, South Africa, between the late 1980s and 1990s" }]
-
-[[zimbabwean-music.fact]]
-role = "originated"
-place = "wd:Q954"   # Zimbabwe
-date = "197X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Chimurenga_music", quote = "popular music genre coined and popularized by Thomas Mapfumo" }]
-note = "The date is chimurenga; mbira music is much older"
-
-[[ivorian-music.fact]]
-role = "originated"
-place = "wd:Q1515"   # Abidjan
-date = "199X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Ivory_Coast", quote = "comes from the early 1990s when university students" }]
-note = "The date is zouglou"
-
-[[cameroonian-music.fact]]
-role = "originated"
-place = "wd:Q132830"   # Douala
-date = "195X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Makossa", quote = "The style began to take shape in the 1950s" }]
-note = "The date is makossa"
-
-[[hiplife-ghanaian-pop.fact]]
-role = "originated"
-place = "wd:Q117"   # Ghana
-date = "199X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Hiplife" }]
-
-[[angolan-music.fact]]
-role = "originated"
-place = "wd:Q3897"   # Luanda
-date = "1947"
-sources = [{ url = "https://en.wikipedia.org/wiki/Ngola_Ritmos", quote = "was a musical group created in 1947" }]
-note = "The date is Ngola Ritmos, who began modern Angolan music"
-
-[[marrabenta-mozambican-music.fact]]
-role = "originated"
-place = "wd:Q3889"   # Maputo
-date = "193X/194X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Marrabenta", quote = "during the 1930s and 1940s" }]
-
-[[malagasy-music.fact]]
-role = "originated"
-place = "wd:Q1019"   # Madagascar
-date = "../05XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Madagascar", quote = "Over 1500 years ago, the earliest settlers from Indonesia" }]
-note = "Approximate: the date is the first settlers, who brought the valiha"
 
 [[tuareg-desert-blues.fact]]
 role = "originated"
@@ -3520,13 +3131,6 @@ place = "wd:Q843"   # Pakistan
 date = "1966"
 sources = [{ url = "https://en.wikipedia.org/wiki/Pakistani_popular_music", quote = "sang the first South Asian pop song \"Ko-Ko-Korina\"" }]
 
-[[nepali-music.fact]]
-role = "originated"
-place = "wd:Q3037"   # Kathmandu
-date = "195X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Adhunik_Geet", quote = "a genre of Nepali music, which emerged in the 1950s" }]
-note = "The date is adhunik geet, spread by Radio Nepal; folk music is older"
-
 [[chinese-traditional-instrumental.fact]]
 role = "originated"
 place = "wd:Q956"   # Beijing
@@ -3560,27 +3164,6 @@ role = "originated"
 place = "wd:Q18097"   # Korea
 date = "192X/193X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Trot_(music)", quote = "Originating during the Japanese occupation of Korea" }, { url = "https://fr.wikipedia.org/wiki/Trot_(genre_musical)" }]
-
-[[vietnamese-music.fact]]
-role = "originated"
-place = "wd:Q1858"   # Hanoi
-date = "1938"
-sources = [{ url = "https://vi.wikipedia.org/wiki/T%C3%A2n_nh%E1%BA%A1c", quote = "đánh dấu sự hình thành của Tân nhạc Việt Nam" }]
-note = "The date is modern song (tân nhạc)"
-
-[[gamelan-java-bali.fact]]
-role = "originated"
-place = "wd:Q3757"   # Java
-date = "17XX"
-sources = [{ ref = "church-other-classical-musics", locator = "chapter 2", quote = "The documented history of the modern gamelan begins" }]
-note = "The modern gamelan; ensembles are carved at Borobudur in the 8th century"
-
-[[cambodian-music.fact]]
-role = "originated"
-place = "wd:Q1850"   # Phnom Penh
-date = "195X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Music_of_Cambodia", quote = "Starting in the late 1950s, Head of State Norodom Sihanouk" }]
-note = "Modern song; court music has its own genre"
 
 [[maori-music.fact]]
 role = "originated"
@@ -6888,3 +6471,279 @@ role = "originated"
 place = "wd:Q17"
 date = "198X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_ska&oldid=1318181553", quote = "Having been formed in the 1980s" }]
+
+# Genres that took the place of country names ("Vietnamese music") and bundles (Noah, 28 Dec 2026)
+
+[cambodian-rock]
+name = "Cambodian rock"
+region = "East & Southeast Asia"
+origin = "Cambodia (Phnom Penh)"
+wikidata = "Q60745864"
+
+[[cambodian-rock.fact]]
+role = "originated"
+place = "wd:Q1850"
+date = "1959/1969"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cambodian_rock_(1960s%E2%80%931970s)&oldid=1387853824", quote = "based in Phnom Penh" }, { url = "https://en.wikipedia.org/w/index.php?title=Cambodian_rock_(1960s%E2%80%931970s)&oldid=1387853824", quote = "By 1959, American and British pop and early rock and roll records began to appear in Cambodia" }]
+
+[ukrainian-folk]
+name = "Ukrainian folk music"
+region = "Europe"
+origin = "Ukraine"
+wikidata = "Q66364245"
+
+[[ukrainian-folk.fact]]
+role = "originated"
+place = "wd:Q212"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ukrainian_folk_music&oldid=1388112641", quote = "a number of varieties of traditional, folkloric, folk-inspired popular music" }]
+note = "No sourced date"
+
+[armenian-folk]
+name = "Armenian folk music"
+region = "Middle East & North Africa"
+origin = "Armenia"
+wikidata = "Q4069711"
+
+[[armenian-folk.fact]]
+role = "originated"
+place = "wd:Q399"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Armenian_folk_music&oldid=1319420141", quote = "Armenian folk music is a genre of Armenian music" }]
+note = "No sourced date"
+
+[rabiz]
+name = "Rabiz"
+region = "Middle East & North Africa"
+origin = "Armenia (Yerevan)"
+wikidata = "Q3415943"
+
+[[rabiz.fact]]
+role = "originated"
+place = "wd:Q1953"
+date = "197X/198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rabiz&oldid=1377207005", quote = "Rabiz first emerged in Yerevan in the 1970-80s" }]
+
+[ashik]
+name = "Ashik (ashugh)"
+region = "Middle East & North Africa"
+origin = "Azerbaijan / Turkey"
+wikidata = "Q7097633"
+
+[[ashik.fact]]
+role = "originated"
+place = "wd:Q227"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ashik&oldid=1391543710", quote = "The ashik tradition among Turkic peoples of Anatolia, Azerbaijan, and Iran" }]
+note = "No sourced date. The same art is Armenian, as ashugh"
+
+[[ashik.fact]]
+role = "originated"
+place = "wd:Q43"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ashik&oldid=1391543710", quote = "The ashik tradition among Turkic peoples of Anatolia, Azerbaijan, and Iran" }]
+note = "No sourced date. The same art is Armenian, as ashugh"
+
+[nhac-vang]
+name = "Nhạc vàng (yellow music)"
+region = "East & Southeast Asia"
+origin = "Vietnam (Saigon)"
+wikidata = "Q1499262"
+
+[[nhac-vang.fact]]
+role = "originated"
+place = "wd:Q1854"
+date = "1954/1975"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Music_of_Vietnam&oldid=1391759134", quote = "in southern Vietnam in the period 1954s-1975s" }]
+
+[salegy]
+name = "Salegy"
+region = "Sub-Saharan Africa"
+origin = "Madagascar (Mahajanga, Antsiranana)"
+wikidata = "Q3032090"
+
+[[salegy.fact]]
+role = "originated"
+place = "wd:Q218753"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Salegy&oldid=1354192038", quote = "in northwestern Madagascar around Mahajanga and Antsiranana in the 1950s" }]
+note = "Its electric form; older as folk music"
+
+[[salegy.fact]]
+role = "originated"
+place = "wd:Q218928"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Salegy&oldid=1354192038", quote = "in northwestern Madagascar around Mahajanga and Antsiranana in the 1950s" }]
+note = "Its electric form; older as folk music"
+
+[hiragasy]
+name = "Hiragasy"
+region = "Sub-Saharan Africa"
+origin = "Madagascar (Antananarivo)"
+wikidata = "Q3553356"
+
+[[hiragasy.fact]]
+role = "originated"
+place = "wd:Q3915"
+date = "1775/1799"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hiragasy&oldid=1311451078", quote = "the Highland regions around the capital of Antananarivo" }, { url = "https://en.wikipedia.org/w/index.php?title=Hiragasy&oldid=1311451078", quote = "in its contemporary form began in the late 18th century" }]
+
+[tsapiky]
+name = "Tsapiky"
+region = "Sub-Saharan Africa"
+origin = "Madagascar (Toliara)"
+wikidata = "Q25093633"
+
+[[tsapiky.fact]]
+role = "originated"
+place = "wd:Q824043"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tsapiky&oldid=1326698358", quote = "particularly in the former Toliara Province" }, { url = "https://en.wikipedia.org/w/index.php?title=Tsapiky&oldid=1326698358", quote = "native Malagasy tradition in the 1970s" }]
+
+[muziki-wa-dansi]
+name = "Muziki wa dansi"
+region = "Sub-Saharan Africa"
+origin = "Tanzania (Dar es Salaam)"
+wikidata = "Q3868787"
+
+[[muziki-wa-dansi.fact]]
+role = "originated"
+place = "wd:Q1960"
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Muziki_wa_dansi&oldid=1299863154", quote = "began in the 1930s in the Dar es Salaam area" }]
+
+[zoblazo]
+name = "Zoblazo"
+region = "Sub-Saharan Africa"
+origin = "Ivory Coast (Abidjan)"
+wikidata = "Q3575673"
+
+[[zoblazo.fact]]
+role = "originated"
+place = "wd:Q1515"
+date = "1989/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Zoblazo&oldid=1372531036", quote = "a musical style from Abidjan" }]
+
+[ziglibithy]
+name = "Ziglibithy"
+region = "Sub-Saharan Africa"
+origin = "Ivory Coast"
+wikidata = "Q199415"
+
+[[ziglibithy.fact]]
+role = "originated"
+place = "wd:Q1008"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ziglibithy&oldid=1307491661", quote = "a style of Ivorian popular music that developed in the 1970s" }]
+
+[wassoulou]
+name = "Wassoulou"
+region = "Sub-Saharan Africa"
+origin = "Mali (Wassoulou)"
+wikidata = "Q7972788"
+
+[[wassoulou.fact]]
+role = "originated"
+place = "wd:Q912"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Wassoulou_music&oldid=1328965021", quote = "named for the Wassoulou cultural area" }]
+note = "No sourced date"
+
+[anatolian-rock]
+name = "Anatolian rock"
+region = "Middle East & North Africa"
+origin = "Turkey"
+wikidata = "Q483740"
+
+[[anatolian-rock.fact]]
+role = "originated"
+place = "wd:Q43"
+date = "1964/1966"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Anatolian_rock&oldid=1391199996", quote = "It emerged during the mid-1960s, soon after rock groups became popular in Turkey" }]
+
+[haqiba]
+name = "Haqiba"
+region = "Sub-Saharan Africa"
+origin = "Sudan (Omdurman)"
+
+[[haqiba.fact]]
+role = "originated"
+place = "wd:Q180921"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Music_of_Sudan&oldid=1393598712", quote = "A new urban style of singing and lyrics was evolving" }, { url = "https://en.wikipedia.org/w/index.php?title=Music_of_Sudan&oldid=1393598712", quote = "marketed from Omdurman" }]
+
+[adhunik-geet]
+name = "Adhunik geet"
+region = "Central & South Asia"
+origin = "Nepal"
+
+[[adhunik-geet.fact]]
+role = "originated"
+place = "wd:Q837"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Music_of_Nepal&oldid=1389270646", quote = "Adhunik Geet are popular songs in Nepal" }]
+note = "No sourced date"
+
+[kuy]
+name = "Küy"
+region = "Central & South Asia"
+origin = "Kazakhstan"
+
+[[kuy.fact]]
+role = "originated"
+place = "wd:Q232"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Music_of_Kazakhstan&oldid=1392396391", quote = "Instrumental music, with the pieces (\"Küy\") being performed by soloists" }]
+note = "No sourced date"
+
+[q-pop]
+name = "Q-pop"
+region = "Central & South Asia"
+origin = "Kazakhstan"
+wikidata = "Q28055053"
+
+[[q-pop.fact]]
+role = "originated"
+place = "wd:Q232"
+date = "2014/2015"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Q-pop&oldid=1391782721", quote = "a music genre originating in Kazakhstan" }, { url = "https://en.wikipedia.org/w/index.php?title=Q-pop&oldid=1391782721", quote = "the first Q-pop project in 2014" }]
+
+[rock-kapak]
+name = "Rock kapak"
+region = "East & Southeast Asia"
+origin = "Malaysia / Singapore"
+wikidata = "Q12702016"
+
+[[rock-kapak.fact]]
+role = "originated"
+place = "wd:Q833"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_kapak&oldid=1392592419", quote = "sung largely in Malaysia and Singapore" }, { url = "https://en.wikipedia.org/w/index.php?title=Rock_kapak&oldid=1392592419", quote = "Originating in the 1980s" }]
+
+[[rock-kapak.fact]]
+role = "originated"
+place = "wd:Q334"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_kapak&oldid=1392592419", quote = "sung largely in Malaysia and Singapore" }, { url = "https://en.wikipedia.org/w/index.php?title=Rock_kapak&oldid=1392592419", quote = "Originating in the 1980s" }]
+
+[chakacha]
+name = "Chakacha"
+region = "Sub-Saharan Africa"
+origin = "Kenya / Tanzania (Swahili Coast)"
+wikidata = "Q4888166"
+
+[[chakacha.fact]]
+role = "originated"
+place = "wd:Q2739014"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chakacha&oldid=1260281874", quote = "the Swahili people of coastal Kenya and Tanzania" }]
+note = "No sourced date"
+
+[ciranda]
+name = "Ciranda"
+region = "Brazil"
+origin = "Brazil (Pernambuco, Paraíba)"
+
+[[ciranda.fact]]
+role = "originated"
+place = "wd:Q40942"
+sources = [{ url = "https://pt.wikipedia.org/wiki/Ciranda", quote = "originária das regiões da Paraíba e Pernambuco" }]
+note = "No sourced date. Its roots are Portuguese; it became popular in Pernambuco in the 1960s and 1970s"
+
+[[ciranda.fact]]
+role = "originated"
+place = "wd:Q38088"
+sources = [{ url = "https://pt.wikipedia.org/wiki/Ciranda", quote = "originária das regiões da Paraíba e Pernambuco" }]
+note = "No sourced date. Its roots are Portuguese; it became popular in Pernambuco in the 1960s and 1970s"
