@@ -24,3 +24,4 @@ for i, t in enumerate(ts):
 with gzip.open(os.path.join(G.ROOT, "reports", "genre_text2.json.gz"), "wt", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False)
 print(len(out), sum(bool(x["text"]) for x in out.values()))
+# 1798423278
