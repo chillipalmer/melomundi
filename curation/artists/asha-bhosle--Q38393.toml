@@ -27,12 +27,6 @@ review = true
 
 [[reject]]
 role = "born"
-place = "wd:Q2221701"   # Sangli State
-reason = "Claude's stage check: database check: The sentence gives the birthplace as Goar, and the fact gives only Sangli State."
-review = true
-
-[[reject]]
-role = "born"
 place = "wd:Q1191"   # Maharashtra
 reason = "Claude's stage check: database check: The infobox gives the more specific birthplace Goar, Sangli State, and the fact says only Maharashtra."
 review = true

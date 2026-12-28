@@ -1,12 +1,6 @@
 # Inul Daratista
 artist = "wd:Q580563"
 
-[[reject]]
-role = "born"
-place = "wd:Q11449"   # Pasuruan
-reason = "Claude's stage check: database check: The sentence only says she is a singer from Pasuruan; it does not state she was born there."
-review = true
-
 [[reject_connection]]
 type = "influenced_by"
 artist = "wd:Q4975924"   # Paramitha Rusady

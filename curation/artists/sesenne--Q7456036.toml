@@ -2,12 +2,6 @@
 artist = "wd:Q7456036"
 
 [[reject]]
-role = "born"
-place = "wd:Q1240193"   # Micoud Quarter
-reason = "Claude's stage check: database check: The sentence gives the more specific birthplace La Pointe, Micoud, and the fact says only Micoud."
-review = true
-
-[[reject]]
 role = "lived"
 place = "wd:Q824940"   # Mon Repos
 reason = "Claude's stage check: database check: Her home was Mon Repos, La Pointe, not the villa on Corfu."
