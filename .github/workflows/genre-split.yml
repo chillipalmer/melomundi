@@ -2,7 +2,7 @@ name: Genre split lookups
 on:
   push:
     branches: [tools/genre-split]
-    paths: [curation/genre_splits.json, pipeline/genre_split.py, pipeline/genre_split_job.sh, reports/genre_split_unplaced.json, .github/workflows/genre-split.yml]
+    paths: [pipeline/genre_list.py, .github/workflows/genre-split.yml]
 permissions:
   contents: write
 jobs:
@@ -16,9 +16,7 @@ jobs:
         env:
           WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
         run: |
-          git fetch -q --depth 1 origin identified
-          git show FETCH_HEAD:core_identified.json.gz | gunzip > /tmp/ident.json
-          IDENT=/tmp/ident.json sh pipeline/genre_split_job.sh
+          python3 pipeline/genre_list.py
       - name: Keep the result
         run: |
           git config user.name chillipalmer
