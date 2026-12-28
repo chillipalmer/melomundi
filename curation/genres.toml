@@ -3601,3 +3601,3290 @@ role = "originated"
 place = "wd:Q23661"   # Wellington
 date = "1955"
 sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music_in_New_Zealand", quote = "Rock music began in New Zealand in 1955" }]
+
+# The genres under "Classical" and "Regional" in Wikipedia's "List of music genres and styles", and the world
+# genres of musicgenreslist.com (Noah, 28 Dec 2026), without the ones already above. Every quote was checked
+# against the article version it links to. No date means the article gives none.
+
+[renaissance-music]
+name = "Renaissance music"
+region = "Europe"
+origin = "Burgundian lands / England"
+wikidata = "Q201405"
+
+[[renaissance-music.fact]]
+role = "originated"
+place = "wd:Q1173"
+date = "14XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Renaissance_music&oldid=1391472689", quote = "the new era dated from the rise of triadic harmony and the spread of the contenance angloise style" }, { url = "https://en.wikipedia.org/w/index.php?title=Renaissance_music&oldid=1391472689", quote = "especially in the developing style of the Burgundian School" }]
+note = "The style came from England and took shape at the Burgundian court"
+
+[baroque-music]
+name = "Baroque music"
+region = "Europe"
+origin = "Italy (Florence)"
+wikidata = "Q8361"
+
+[[baroque-music.fact]]
+role = "originated"
+place = "wd:Q2044"
+date = "1600"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Baroque_music&oldid=1393005064", quote = "composed from about 1600 to 1750" }, { url = "https://en.wikipedia.org/w/index.php?title=Baroque_music&oldid=1393005064", quote = "The Florentine Camerata was a group of humanists" }]
+note = "About 1600"
+
+[galant-music]
+name = "Galant music"
+region = "Europe"
+origin = "Western Europe"
+wikidata = "Q1141686"
+
+[[galant-music.fact]]
+role = "originated"
+place = "wd:Q27496"
+date = "172X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Galant_music&oldid=1378448434", quote = "the upper-class societies of Western Europe from the 1720s to the 1770s" }]
+
+[classical-period]
+name = "Classical period"
+region = "Europe"
+origin = "Austria (Vienna) / Germany"
+wikidata = "Q17723"
+
+[[classical-period.fact]]
+role = "originated"
+place = "wd:Q1741"
+date = "175X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Classical_period_(music)&oldid=1393566776", quote = "the dominant styles of Vienna were recognizably connected to the emergence in the 1750s of the early Classical style" }]
+note = "Italy, Mannheim and Paris were centers of the new style too"
+
+[romantic-music]
+name = "Romantic music"
+region = "Europe"
+origin = "Germany"
+wikidata = "Q207591"
+
+[[romantic-music.fact]]
+role = "originated"
+place = "wd:Q183"
+date = "180X/181X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Romantic_music&oldid=1393180696", quote = "a lengthy review of Ludwig van Beethoven's Fifth Symphony published in 1810" }, { url = "https://en.wikipedia.org/w/index.php?title=Romantic_music&oldid=1393180696", quote = "German music was brought to the center of musical Romanticism" }]
+
+[impressionism-music]
+name = "Impressionism (music)"
+region = "Europe"
+origin = "France"
+wikidata = "Q837182"
+
+[[impressionism-music.fact]]
+role = "originated"
+place = "wd:Q142"
+date = "1890/1894"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Impressionism_in_music&oldid=1377259874", quote = "Claude Debussy and Maurice Ravel are two leading figures" }, { url = "https://en.wikipedia.org/w/index.php?title=Impressionism_in_music&oldid=1377259874", quote = "regarded as a seminal work of musical Impressionism" }]
+note = "Debussy's Prélude à l'après-midi d'un faune (1894)"
+
+[neoclassicism-music]
+name = "Neoclassicism (music)"
+region = "Europe"
+origin = "France / Germany"
+wikidata = "Q535611"
+
+[[neoclassicism-music.fact]]
+role = "originated"
+place = "wd:Q142"
+date = "1919/1920"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Neoclassicism_(music)&oldid=1392477706", quote = "two distinct national lines of development, French" }, { url = "https://en.wikipedia.org/w/index.php?title=Neoclassicism_(music)&oldid=1392477706", quote = "Stravinsky's first foray into the style began in 1919/20" }]
+
+[[neoclassicism-music.fact]]
+role = "originated"
+place = "wd:Q183"
+date = "1919/1920"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Neoclassicism_(music)&oldid=1392477706", quote = "two distinct national lines of development, French" }, { url = "https://en.wikipedia.org/w/index.php?title=Neoclassicism_(music)&oldid=1392477706", quote = "Stravinsky's first foray into the style began in 1919/20" }]
+
+[experimental-music]
+name = "Experimental music"
+region = "Europe"
+origin = "Europe / North America"
+wikidata = "Q1640319"
+
+[[experimental-music.fact]]
+role = "originated"
+place = "wd:Q142"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Experimental_music&oldid=1389838283", quote = "in the mid-20th century, particularly in Europe and North America" }, { url = "https://en.wikipedia.org/w/index.php?title=Experimental_music&oldid=1389838283", quote = "In France, as early as 1953" }, { url = "https://en.wikipedia.org/w/index.php?title=Experimental_music&oldid=1389838283", quote = "John Cage was one of the earliest composers to use the term" }]
+
+[[experimental-music.fact]]
+role = "originated"
+place = "wd:Q30"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Experimental_music&oldid=1389838283", quote = "in the mid-20th century, particularly in Europe and North America" }, { url = "https://en.wikipedia.org/w/index.php?title=Experimental_music&oldid=1389838283", quote = "In France, as early as 1953" }, { url = "https://en.wikipedia.org/w/index.php?title=Experimental_music&oldid=1389838283", quote = "John Cage was one of the earliest composers to use the term" }]
+
+[korean-court-music]
+name = "Korean court music"
+region = "East & Southeast Asia"
+origin = "Korea"
+wikidata = "Q708228"
+
+[[korean-court-music.fact]]
+role = "originated"
+place = "wd:Q18097"
+date = "06XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Korean_court_music&oldid=1318389799", quote = "Early 600s" }, { url = "https://en.wikipedia.org/w/index.php?title=Korean_court_music&oldid=1318389799", quote = "can be traced back to the Three Kingdoms Period" }]
+note = "The oldest roots; the three kinds spread in the Goryeo dynasty (918–1392)"
+
+[kurdish-classical-music]
+name = "Kurdish classical music"
+region = "Middle East & North Africa"
+origin = "Kurdistan"
+wikidata = "Q134966731"
+
+[[kurdish-classical-music.fact]]
+role = "originated"
+place = "wd:Q41470"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kurdish_classical_music&oldid=1384179504", quote = "formed itself within the general cultural and musical traditions of the Middle East" }]
+note = "No sourced date"
+
+[african-heavy-metal]
+name = "African heavy metal"
+region = "Sub-Saharan Africa"
+origin = "Africa"
+wikidata = "Q17510016"
+
+[[african-heavy-metal.fact]]
+role = "originated"
+place = "wd:Q15"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=African_heavy_metal&oldid=1392661689", quote = "1970s" }]
+
+[african-hip-hop]
+name = "African hip hop"
+region = "Sub-Saharan Africa"
+origin = "Africa"
+wikidata = "Q387236"
+
+[[african-hip-hop.fact]]
+role = "originated"
+place = "wd:Q15"
+date = "1980/1984"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=African_hip-hop&oldid=1392685407", quote = "popular in Africa since the early 1980s" }]
+
+[afropop]
+name = "Afropop"
+region = "Sub-Saharan Africa"
+origin = "Africa"
+wikidata = "Q972634"
+
+[[afropop.fact]]
+role = "originated"
+place = "wd:Q15"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=African_popular_music&oldid=1390130562", quote = "any African music, regardless of genre, that uses Western pop musical instruments" }]
+note = "No sourced date"
+
+[afro-house]
+name = "Afro house"
+region = "Sub-Saharan Africa"
+origin = "South Africa"
+wikidata = "Q388100"
+
+[[afro-house.fact]]
+role = "originated"
+place = "wd:Q258"
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Afro_house&oldid=1388205155", quote = "mainly developed in South Africa" }, { url = "https://en.wikipedia.org/w/index.php?title=Afro_house&oldid=1388205155", quote = "The genre emerged in the 1990s" }]
+
+[afro-tech]
+name = "Afro tech"
+region = "Sub-Saharan Africa"
+origin = "South Africa"
+wikidata = "Q123413364"
+
+[[afro-tech.fact]]
+role = "originated"
+place = "wd:Q258"
+date = "201X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Afro_tech&oldid=1393472994", quote = "The genre emerged in the 2010s" }, { url = "https://en.wikipedia.org/w/index.php?title=Afro_tech&oldid=1393472994", quote = "originates and is predominantly made in South Africa" }]
+
+[apala]
+name = "Apala"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Yoruba)"
+wikidata = "Q617338"
+
+[[apala.fact]]
+role = "originated"
+place = "wd:Q1033"
+date = "1935/1939"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Apala&oldid=1391668755", quote = "originally developed by the Yoruba people of Nigeria" }, { url = "https://en.wikipedia.org/w/index.php?title=Apala&oldid=1391668755", quote = "originated in the late 1930s" }]
+
+[benga]
+name = "Benga"
+region = "Sub-Saharan Africa"
+origin = "Kenya (Nairobi)"
+wikidata = "Q6301761"
+
+[[benga.fact]]
+role = "originated"
+place = "wd:Q3870"
+date = "1945/1969"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Benga_music&oldid=1382811038", quote = "evolved between the late 1940s and late 1960s, in Kenya's capital city of Nairobi" }]
+
+[boomba]
+name = "Boomba (kapuka)"
+region = "Sub-Saharan Africa"
+origin = "Kenya (Nairobi)"
+wikidata = "Q4943457"
+
+[[boomba.fact]]
+role = "originated"
+place = "wd:Q3870"
+date = "1995/1999"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Boomba_music&oldid=1262925398", quote = "believed to have originated in the late 1990s" }, { url = "https://en.wikipedia.org/w/index.php?title=Boomba_music&oldid=1262925398", quote = "Nairobi" }]
+
+[bubu]
+name = "Bubu"
+region = "Sub-Saharan Africa"
+origin = "Sierra Leone"
+wikidata = "Q4982327"
+
+[[bubu.fact]]
+role = "originated"
+place = "wd:Q1044"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bubu_music&oldid=1318145116", quote = "traditional music played by the Temne people in Sierra Leone" }]
+note = "No sourced date"
+
+[cape-jazz]
+name = "Cape jazz"
+region = "Sub-Saharan Africa"
+origin = "South Africa (Cape Town)"
+wikidata = "Q1034231"
+
+[[cape-jazz.fact]]
+role = "originated"
+place = "wd:Q5465"
+date = "1959"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cape_jazz&oldid=1357778835", quote = "Cape jazz began to emerge in 1959" }]
+
+[chalga]
+name = "Chalga"
+region = "Europe"
+origin = "Bulgaria"
+wikidata = "Q870340"
+
+[[chalga.fact]]
+role = "originated"
+place = "wd:Q219"
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chalga&oldid=1368049435", quote = "in parallel with ex-Yugoslav turbofolk in the 1960s and 70s" }, { url = "https://en.wikipedia.org/w/index.php?title=Chalga&oldid=1368049435", quote = "a genre of Bulgarian pop music" }]
+note = "Its present form dates from 1989"
+
+[chaoui]
+name = "Chaoui music"
+region = "Middle East & North Africa"
+origin = "Algeria (Aurès)"
+wikidata = "Q2956468"
+
+[[chaoui.fact]]
+role = "originated"
+place = "wd:Q4822303"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chaoui_music&oldid=1364616356", quote = "a musical style of Aurès" }]
+note = "No sourced date"
+
+[genge]
+name = "Genge"
+region = "Sub-Saharan Africa"
+origin = "Kenya (Nairobi)"
+wikidata = "Q5533135"
+
+[[genge.fact]]
+role = "originated"
+place = "wd:Q3870"
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Genge&oldid=1328865289", quote = "originating from Nairobi, Kenya in the 1990s" }]
+
+[gqom]
+name = "Gqom"
+region = "Sub-Saharan Africa"
+origin = "South Africa (Durban)"
+wikidata = "Q29973057"
+
+[[gqom.fact]]
+role = "originated"
+place = "wd:Q5468"
+date = "2010/2014"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Gqom&oldid=1391014951", quote = "emerged in the early 2010s from Durban" }]
+
+[gumbe]
+name = "Gumbé"
+region = "Sub-Saharan Africa"
+origin = "Sierra Leone"
+wikidata = "Q5618068"
+
+[[gumbe.fact]]
+role = "originated"
+place = "wd:Q1044"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Gumbe&oldid=1361546373", quote = "indigenous to the Sierra Leone Krio people and was derived from the Jamaican Maroon ancestors" }]
+note = "No sourced date. In Guinea-Bissau the name covers other music"
+
+[hiplife]
+name = "Hiplife"
+region = "Sub-Saharan Africa"
+origin = "Ghana"
+wikidata = "Q1619932"
+
+[[hiplife.fact]]
+role = "originated"
+place = "wd:Q117"
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hiplife&oldid=1392112307", quote = "1990s, Ghana" }, { url = "https://en.wikipedia.org/w/index.php?title=Hiplife&oldid=1392112307", quote = "one of the pioneers of hiplife (in the mid-1990s)" }]
+
+[igbo-highlife]
+name = "Igbo highlife"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Igboland)"
+wikidata = "Q18208255"
+
+[[igbo-highlife.fact]]
+role = "originated"
+place = "wd:Q14234624"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Igbo_highlife&oldid=1361602176", quote = "1950s" }]
+
+[igbo-rap]
+name = "Igbo rap"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Enugu)"
+wikidata = "Q18204859"
+
+[[igbo-rap.fact]]
+role = "originated"
+place = "wd:Q465022"
+date = "1995/1999"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Igbo_rap&oldid=1390519633", quote = "originated in the Igbo-dominated southeastern region of Nigeria" }, { url = "https://en.wikipedia.org/w/index.php?title=Igbo_rap&oldid=1390519633", quote = "Late 1990s" }]
+
+[ikorodo]
+name = "Ikorodo"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Enugu State)"
+wikidata = "Q124638948"
+
+[[ikorodo.fact]]
+role = "originated"
+place = "wd:Q3817714"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ikorodo&oldid=1361602836", quote = "originated from culture of the Nsukka people in Enugu State" }]
+note = "No sourced date"
+
+[ikwokirikwo]
+name = "Ikwokirikwo"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Igboland)"
+wikidata = "Q122609971"
+
+[[ikwokirikwo.fact]]
+role = "originated"
+place = "wd:Q14234624"
+date = "1970/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ikwokirikwo&oldid=1361602447", quote = "The style emerged in the early 1970s" }]
+
+[isicathamiya]
+name = "Isicathamiya"
+region = "Sub-Saharan Africa"
+origin = "South Africa"
+wikidata = "Q1673922"
+
+[[isicathamiya.fact]]
+role = "originated"
+place = "wd:Q5468"
+date = "192X/193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Isicathamiya&oldid=1356524668", quote = "specifically in the 1920s and 1930s" }, { url = "https://en.wikipedia.org/w/index.php?title=Isicathamiya&oldid=1356524668", quote = "The core of isicathamiya were the all-night choir competitions that took place during the weekends in Johannesburg and Durban" }]
+note = "Its roots go back to the end of the 19th century"
+
+[[isicathamiya.fact]]
+role = "originated"
+place = "wd:Q34647"
+date = "192X/193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Isicathamiya&oldid=1356524668", quote = "specifically in the 1920s and 1930s" }, { url = "https://en.wikipedia.org/w/index.php?title=Isicathamiya&oldid=1356524668", quote = "The core of isicathamiya were the all-night choir competitions that took place during the weekends in Johannesburg and Durban" }]
+note = "Its roots go back to the end of the 19th century"
+
+[jit]
+name = "Jit"
+region = "Sub-Saharan Africa"
+origin = "Zimbabwe"
+wikidata = "Q95366506"
+
+[[jit.fact]]
+role = "originated"
+place = "wd:Q954"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jit&oldid=1366487751", quote = "a style of popular Zimbabwean dance music" }, { url = "https://en.wikipedia.org/w/index.php?title=Jit&oldid=1366487751", quote = "popularized in the 1980s" }]
+
+[kadongo-kamu]
+name = "Kadongo kamu"
+region = "Sub-Saharan Africa"
+origin = "Uganda"
+wikidata = "Q17108262"
+
+[[kadongo-kamu.fact]]
+role = "originated"
+place = "wd:Q1036"
+date = "195X/196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kadongo_Kamu&oldid=1364811010", quote = "a music genre native to Uganda" }, { url = "https://en.wikipedia.org/w/index.php?title=Kadongo_Kamu&oldid=1364811010", quote = "particularly from the 1950s and 1960s" }]
+
+[kuduro]
+name = "Kuduro"
+region = "Sub-Saharan Africa"
+origin = "Angola (Luanda)"
+wikidata = "Q1191544"
+
+[[kuduro.fact]]
+role = "originated"
+place = "wd:Q3897"
+date = "1985/1989"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kuduro&oldid=1328679784", quote = "Kuduro was developed in Luanda, Angola, in the late 1980s" }]
+
+[kwela]
+name = "Kwela"
+region = "Sub-Saharan Africa"
+origin = "South Africa"
+wikidata = "Q1736883"
+
+[[kwela.fact]]
+role = "originated"
+place = "wd:Q258"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kwela&oldid=1391019608", quote = "originating from southern Africa" }, { url = "https://en.wikipedia.org/w/index.php?title=Kwela&oldid=1391019608", quote = "brought South African music to international prominence in the 1950s" }]
+
+[maloya]
+name = "Maloya"
+region = "Sub-Saharan Africa"
+origin = "Réunion"
+wikidata = "Q496929"
+
+[[maloya.fact]]
+role = "originated"
+place = "wd:Q17070"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Maloya&oldid=1366160149", quote = "origins in the music of African and Malagasy slaves and Indian indentured workers on the island" }]
+note = "No sourced date"
+
+[maluf]
+name = "Ma'luf"
+region = "Middle East & North Africa"
+origin = "Tunisia / Algeria / Libya"
+wikidata = "Q19820570"
+
+[[maluf.fact]]
+role = "originated"
+place = "wd:Q948"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ma%27luf&oldid=1379695629", quote = "exists both in Eastern Algeria, Tunisia and Libya" }, { url = "https://en.wikipedia.org/w/index.php?title=Ma%27luf&oldid=1379695629", quote = "later introduced to the Maghreb by Andalusi refugees" }]
+note = "No sourced date. Its origins are in al-Andalus"
+
+[[maluf.fact]]
+role = "originated"
+place = "wd:Q262"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ma%27luf&oldid=1379695629", quote = "exists both in Eastern Algeria, Tunisia and Libya" }, { url = "https://en.wikipedia.org/w/index.php?title=Ma%27luf&oldid=1379695629", quote = "later introduced to the Maghreb by Andalusi refugees" }]
+note = "No sourced date. Its origins are in al-Andalus"
+
+[marabi]
+name = "Marabi"
+region = "Sub-Saharan Africa"
+origin = "South Africa (Johannesburg)"
+wikidata = "Q2798694"
+
+[[marabi.fact]]
+role = "originated"
+place = "wd:Q34647"
+date = "1890/1929"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Marabi&oldid=1391087706", quote = "emerged in South Africa between the 1890s and 1920s" }, { url = "https://en.wikipedia.org/w/index.php?title=Marabi&oldid=1391087706", quote = "the gold mining area around Johannesburg" }]
+
+[marrabenta]
+name = "Marrabenta"
+region = "Sub-Saharan Africa"
+origin = "Mozambique (Maputo)"
+wikidata = "Q1786724"
+
+[[marrabenta.fact]]
+role = "originated"
+place = "wd:Q3889"
+date = "193X/194X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Marrabenta&oldid=1323706218", quote = "developed in Maputo, the capital city of Mozambique, during the 1930s and 1940s" }]
+
+[maskandi]
+name = "Maskandi"
+region = "Sub-Saharan Africa"
+origin = "South Africa (KwaZulu-Natal)"
+wikidata = "Q6783396"
+
+[[maskandi.fact]]
+role = "originated"
+place = "wd:Q81725"
+date = "192X/193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Maskandi&oldid=1389967588", quote = "a form of Zulu folk music" }, { url = "https://en.wikipedia.org/w/index.php?title=Maskandi&oldid=1389967588", quote = "non-guitar based forms of music in the 1920s" }, { url = "https://en.wikipedia.org/w/index.php?title=Maskandi&oldid=1389967588", quote = "KwaZulu-Natal" }]
+
+[mbalax]
+name = "Mbalax"
+region = "Sub-Saharan Africa"
+origin = "Senegal"
+wikidata = "Q556959"
+
+[[mbalax.fact]]
+role = "originated"
+place = "wd:Q1041"
+date = "1970/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mbalax&oldid=1336953265", quote = "developed in urban Senegal in the early 1970s" }]
+
+[mbaqanga]
+name = "Mbaqanga"
+region = "Sub-Saharan Africa"
+origin = "South Africa (Johannesburg)"
+wikidata = "Q1914924"
+
+[[mbaqanga.fact]]
+role = "originated"
+place = "wd:Q34647"
+date = "1960/1964"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mbaqanga&oldid=1391022516", quote = "emerged in the early 1960s in the urban townships, particularly around Johannesburg" }]
+
+[mbube]
+name = "Mbube"
+region = "Sub-Saharan Africa"
+origin = "South Africa (Natal)"
+wikidata = "Q6799787"
+
+[[mbube.fact]]
+role = "originated"
+place = "wd:Q81725"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mbube_(genre)&oldid=1373484747", quote = "can be traced back to the 1920s in the Natal region" }]
+
+[ndombolo]
+name = "Ndombolo"
+region = "Sub-Saharan Africa"
+origin = "DR Congo (Kinshasa)"
+wikidata = "Q3337494"
+
+[[ndombolo.fact]]
+role = "originated"
+place = "wd:Q3838"
+date = "1994/1996"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ndombolo&oldid=1387709598", quote = "emerged in Kinshasa in the mid-1990s" }]
+
+[owerri-bongo]
+name = "Owerri bongo"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Owerri)"
+wikidata = "Q122639240"
+
+[[owerri-bongo.fact]]
+role = "originated"
+place = "wd:Q583619"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Owerri_Bongo&oldid=1361602726", quote = "Owerri" }, { url = "https://en.wikipedia.org/w/index.php?title=Owerri_Bongo&oldid=1361602726", quote = "formed the Peacocks International Band" }]
+note = "The exact beginnings are not clear"
+
+[palm-wine]
+name = "Palm-wine music"
+region = "Sub-Saharan Africa"
+origin = "Liberia / Sierra Leone"
+wikidata = "Q5480212"
+
+[[palm-wine.fact]]
+role = "originated"
+place = "wd:Q1014"
+date = "1875/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Palm-wine_music&oldid=1342096976", quote = "in the late nineteenth century" }, { url = "https://en.wikipedia.org/w/index.php?title=Palm-wine_music&oldid=1342096976", quote = "It evolved among the Kru people of Liberia and Sierra Leone" }]
+
+[[palm-wine.fact]]
+role = "originated"
+place = "wd:Q1044"
+date = "1875/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Palm-wine_music&oldid=1342096976", quote = "in the late nineteenth century" }, { url = "https://en.wikipedia.org/w/index.php?title=Palm-wine_music&oldid=1342096976", quote = "It evolved among the Kru people of Liberia and Sierra Leone" }]
+
+[sakara]
+name = "Sakara"
+region = "Sub-Saharan Africa"
+origin = "Nigeria (Lagos)"
+wikidata = "Q7402829"
+
+[[sakara.fact]]
+role = "originated"
+place = "wd:Q8673"
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sakara_music&oldid=1378584364", quote = "Sakara music started to develop in the 1930s" }]
+
+[sega]
+name = "Sega"
+region = "Sub-Saharan Africa"
+origin = "Mauritius / Réunion"
+wikidata = "Q1781796"
+
+[[sega.fact]]
+role = "originated"
+place = "wd:Q1027"
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sega_(genre)&oldid=1391593368", quote = "originated in the 17th Century among the slave populations of Mauritius and Réunion" }]
+
+[[sega.fact]]
+role = "originated"
+place = "wd:Q17070"
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sega_(genre)&oldid=1391593368", quote = "originated in the 17th Century among the slave populations of Mauritius and Réunion" }]
+
+[seggae]
+name = "Seggae"
+region = "Sub-Saharan Africa"
+origin = "Mauritius"
+wikidata = "Q3477737"
+
+[[seggae.fact]]
+role = "originated"
+place = "wd:Q1027"
+date = "1984/1986"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Seggae&oldid=1380910210", quote = "popularised in Mauritius in the mid-1980s by the musician Kaya" }]
+note = "A first recording in the style dates from 1974"
+
+[shangaan-electro]
+name = "Shangaan electro"
+region = "Sub-Saharan Africa"
+origin = "South Africa (Limpopo)"
+wikidata = "Q17146868"
+
+[[shangaan-electro.fact]]
+role = "originated"
+place = "wd:Q258"
+date = "200X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Shangaan_electro&oldid=1375753880", quote = "born from a 21st-century reboot of local folk traditions in South African townships" }]
+
+[kwassa-kwassa]
+name = "Kwassa kwassa"
+region = "Sub-Saharan Africa"
+origin = "DR Congo (Kinshasa)"
+wikidata = "Q2362669"
+
+[[kwassa-kwassa.fact]]
+role = "originated"
+place = "wd:Q3838"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kwassa_kwassa&oldid=1280452511", quote = "a mechanic in Kinshasa" }, { url = "https://en.wikipedia.org/w/index.php?title=Kwassa_kwassa&oldid=1280452511", quote = "that started in the 1980s" }]
+
+[zamrock]
+name = "Zamrock"
+region = "Sub-Saharan Africa"
+origin = "Zambia"
+wikidata = "Q145980"
+
+[[zamrock.fact]]
+role = "originated"
+place = "wd:Q953"
+date = "1970/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Zamrock&oldid=1378387893", quote = "emerged in Zambia during the early 1970s" }]
+
+[pashto-music]
+name = "Pashto music"
+region = "Central & South Asia"
+origin = "Afghanistan / Pakistan"
+wikidata = "Q25540245"
+
+[[pashto-music.fact]]
+role = "originated"
+place = "wd:Q889"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pashto_music&oldid=1363841284", quote = "common among the Pashtuns" }]
+note = "No sourced date"
+
+[[pashto-music.fact]]
+role = "originated"
+place = "wd:Q843"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pashto_music&oldid=1363841284", quote = "common among the Pashtuns" }]
+note = "No sourced date"
+
+[c-pop]
+name = "C-pop"
+region = "East & Southeast Asia"
+origin = "China (Shanghai)"
+wikidata = "Q1192110"
+
+[[c-pop.fact]]
+role = "originated"
+place = "wd:Q8686"
+date = "1927"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=C-pop&oldid=1358841121", quote = "generally regarded as the first Chinese pop song" }, { url = "https://en.wikipedia.org/w/index.php?title=C-pop&oldid=1358841121", quote = "The Shanghai pop music industry" }]
+note = "Li Jinhui's \"Drizzle\""
+
+[hokkien-pop]
+name = "Hokkien pop"
+region = "East & Southeast Asia"
+origin = "Taiwan"
+wikidata = "Q278409"
+
+[[hokkien-pop.fact]]
+role = "originated"
+place = "wd:Q865"
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hokkien_pop&oldid=1387271783", quote = "1930s" }, { url = "https://en.wikipedia.org/w/index.php?title=Hokkien_pop&oldid=1387271783", quote = "In March 1932, a Hokkien-language promotional jingle" }]
+
+[chinese-hip-hop]
+name = "Chinese hip hop"
+region = "East & Southeast Asia"
+origin = "China (Beijing)"
+wikidata = "Q5100799"
+
+[[chinese-hip-hop.fact]]
+role = "originated"
+place = "wd:Q956"
+date = "1984/1992"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chinese_hip-hop&oldid=1391406017", quote = "in Beijing in 1984" }, { url = "https://en.wikipedia.org/w/index.php?title=Chinese_hip-hop&oldid=1391406017", quote = "In 1992, China hosted its first regular hip-hop nights" }]
+
+[hong-kong-english-pop]
+name = "Hong Kong English pop"
+region = "East & Southeast Asia"
+origin = "Hong Kong"
+wikidata = "Q5894518"
+
+[[hong-kong-english-pop.fact]]
+role = "originated"
+place = "wd:Q8646"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hong_Kong_English_pop&oldid=1390048832", quote = "the English pop era in Hong Kong was from the 1950s to mid-1970s" }]
+
+[taiwanese-hip-hop]
+name = "Taiwanese hip hop"
+region = "East & Southeast Asia"
+origin = "Taiwan"
+wikidata = "Q7676613"
+
+[[taiwanese-hip-hop.fact]]
+role = "originated"
+place = "wd:Q865"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Taiwanese_hip-hop&oldid=1382529849", quote = "Taiwanese hip-hop music started in the early 1990s" }]
+
+[taiwanese-rock]
+name = "Taiwanese rock"
+region = "East & Southeast Asia"
+origin = "Taiwan"
+wikidata = "Q7676623"
+
+[[taiwanese-rock.fact]]
+role = "originated"
+place = "wd:Q865"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Taiwanese_rock&oldid=1361153961", quote = "The pioneer of Taiwanese rock was Xue Yue" }, { url = "https://en.wikipedia.org/w/index.php?title=Taiwanese_rock&oldid=1361153961", quote = "released his first album The Stage of Rock and Roll in 1984" }]
+
+[anime-song]
+name = "Anime song"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q608862"
+
+[[anime-song.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Anime_song&oldid=1392714511", quote = "first defined as a musical category in the 1970s" }]
+
+[japanese-hip-hop]
+name = "Japanese hip hop"
+region = "East & Southeast Asia"
+origin = "Japan (Tokyo)"
+wikidata = "Q1683348"
+
+[[japanese-hip-hop.fact]]
+role = "originated"
+place = "wd:Q1490"
+date = "1980/1984"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_hip-hop&oldid=1390287276", quote = "Early 1980s, Tokyo" }]
+
+[japanese-jazz]
+name = "Japanese jazz"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q16821210"
+
+[[japanese-jazz.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "191X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_jazz&oldid=1392009968", quote = "Jazz was introduced to Japan in the 1910s" }]
+
+[japanese-rock]
+name = "Japanese rock"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q1055871"
+
+[[japanese-rock.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_rock&oldid=1389296200", quote = "American and British rock of the 1960s, the first rock bands in Japan" }]
+
+[kayokyoku]
+name = "Kayōkyoku"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q1418683"
+
+[[kayokyoku.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kay%C5%8Dkyoku&oldid=1377033719", quote = "1920s, Japan" }, { url = "https://en.wikipedia.org/w/index.php?title=Kay%C5%8Dkyoku&oldid=1377033719", quote = "as another name of ryūkōka around 1927" }]
+
+[korean-folk-music]
+name = "Korean folk music"
+region = "East & Southeast Asia"
+origin = "Korea"
+wikidata = "Q116256909"
+
+[[korean-folk-music.fact]]
+role = "originated"
+place = "wd:Q18097"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Traditional_music_of_Korea&oldid=1379080040", quote = "the Korean peninsula was ruled by three kingdoms" }]
+note = "No sourced date"
+
+[korean-hip-hop]
+name = "Korean hip hop"
+region = "East & Southeast Asia"
+origin = "South Korea"
+wikidata = "Q6431989"
+
+[[korean-hip-hop.fact]]
+role = "originated"
+place = "wd:Q884"
+date = "1985/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Korean_hip-hop&oldid=1388611534", quote = "first emerged in South Korea in the late 1980s and early 1990s" }]
+
+[korean-rock]
+name = "Korean rock"
+region = "East & Southeast Asia"
+origin = "South Korea"
+wikidata = "Q6432024"
+
+[[korean-rock.fact]]
+role = "originated"
+place = "wd:Q884"
+date = "1957/1962"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Korean_rock&oldid=1390553634", quote = "South Korea's first rock guitarist, Shin Jung-hyeon" }, { url = "https://en.wikipedia.org/w/index.php?title=Korean_rock&oldid=1390553634", quote = "formed the first Korean rock band, Add4" }]
+
+[asian-underground]
+name = "Asian Underground"
+region = "Europe"
+origin = "UK"
+wikidata = "Q1976128"
+
+[[asian-underground.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "199X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Asian_Underground&oldid=1383343851", quote = "originates from South Asians in the United Kingdom" }, { url = "https://en.wikipedia.org/w/index.php?title=Asian_Underground&oldid=1383343851", quote = "In the 1990s, Asian underground was considered hip" }]
+
+[bhawaiya]
+name = "Bhawaiya"
+region = "Central & South Asia"
+origin = "Bangladesh (Rangpur) / India (Cooch Behar)"
+wikidata = "Q3347022"
+
+[[bhawaiya.fact]]
+role = "originated"
+place = "wd:Q876023"
+date = "15XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bhawaiya&oldid=1393417525", quote = "the Rangpur Division in Bangladesh, Cooch Behar district of West Bengal" }, { url = "https://en.wikipedia.org/w/index.php?title=Bhawaiya&oldid=1393417525", quote = "believed to have originated in the 16th century" }]
+
+[[bhawaiya.fact]]
+role = "originated"
+place = "wd:Q2728658"
+date = "15XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bhawaiya&oldid=1393417525", quote = "the Rangpur Division in Bangladesh, Cooch Behar district of West Bengal" }, { url = "https://en.wikipedia.org/w/index.php?title=Bhawaiya&oldid=1393417525", quote = "believed to have originated in the 16th century" }]
+
+[dappankuthu]
+name = "Dappankuthu"
+region = "Central & South Asia"
+origin = "India (Tamil Nadu)"
+wikidata = "Q5221793"
+
+[[dappankuthu.fact]]
+role = "originated"
+place = "wd:Q1445"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Dappankuthu&oldid=1384757028", quote = "the South Indian state of Tamil Nadu" }]
+note = "No sourced date"
+
+[dohori]
+name = "Dohori"
+region = "Central & South Asia"
+origin = "Nepal"
+wikidata = "Q25620807"
+
+[[dohori.fact]]
+role = "originated"
+place = "wd:Q837"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Dohori&oldid=1370828943", quote = "originated in the rural areas of Nepal" }]
+note = "No sourced date"
+
+[indian-jazz]
+name = "Indian jazz"
+region = "Central & South Asia"
+origin = "India (Mumbai, Kolkata)"
+wikidata = "Q6168383"
+
+[[indian-jazz.fact]]
+role = "originated"
+place = "wd:Q1156"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jazz_in_India&oldid=1309534097", quote = "Jazz music in India originated in the 1920s in Mumbai" }]
+
+[[indian-jazz.fact]]
+role = "originated"
+place = "wd:Q1348"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jazz_in_India&oldid=1309534097", quote = "Jazz music in India originated in the 1920s in Mumbai" }]
+
+[indian-pop]
+name = "Indian pop"
+region = "Central & South Asia"
+origin = "India"
+wikidata = "Q3535998"
+
+[[indian-pop.fact]]
+role = "originated"
+place = "wd:Q668"
+date = "196X/198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Indian_pop&oldid=1391014415", quote = "1960s" }, { url = "https://en.wikipedia.org/w/index.php?title=Indian_pop&oldid=1391014415", quote = "The term Indipop was first used by the British-Indian fusion band Monsoon in their 1981 EP" }]
+
+[indian-rock]
+name = "Indian rock"
+region = "Central & South Asia"
+origin = "India"
+wikidata = "Q16056349"
+
+[[indian-rock.fact]]
+role = "originated"
+place = "wd:Q668"
+date = "1964/1969"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Indian_rock&oldid=1392668386", quote = "fusing rock with traditional Indian music from the mid-1960s onwards" }]
+
+[raga-rock]
+name = "Raga rock"
+region = "Global / North America & UK"
+origin = "UK / USA"
+wikidata = "Q1702909"
+
+[[raga-rock.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "1965/1966"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Raga_rock&oldid=1388237372", quote = "Mid-1960s" }, { url = "https://en.wikipedia.org/w/index.php?title=Raga_rock&oldid=1388237372", quote = "originated in March 1966 as a description of rock music that featured Indian sitar styling" }]
+
+[[raga-rock.fact]]
+role = "originated"
+place = "wd:Q30"
+date = "1965/1966"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Raga_rock&oldid=1388237372", quote = "Mid-1960s" }, { url = "https://en.wikipedia.org/w/index.php?title=Raga_rock&oldid=1388237372", quote = "originated in March 1966 as a description of rock music that featured Indian sitar styling" }]
+
+[lavani]
+name = "Lavani"
+region = "Central & South Asia"
+origin = "India (Maharashtra)"
+wikidata = "Q2722134"
+
+[[lavani.fact]]
+role = "originated"
+place = "wd:Q1191"
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Lavani&oldid=1391980177", quote = "originated in Maharashtra, India" }, { url = "https://en.wikipedia.org/w/index.php?title=Lavani&oldid=1391980177", quote = "a composition by the seventeenth-century poet Manmathshivalinga" }]
+
+[mor-lam]
+name = "Mor lam"
+region = "East & Southeast Asia"
+origin = "Laos"
+wikidata = "Q1753803"
+
+[[mor-lam.fact]]
+role = "originated"
+place = "wd:Q819"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mor_lam&oldid=1333565757", quote = "a traditional Lao form of song originating in Laos" }]
+note = "No sourced date"
+
+[sufi-rock]
+name = "Sufi rock"
+region = "Central & South Asia"
+origin = "Pakistan / Turkey"
+wikidata = "Q13060093"
+
+[[sufi-rock.fact]]
+role = "originated"
+place = "wd:Q843"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sufi_rock&oldid=1388134165", quote = "It emerged in the early 1990s and became widely popular in the late 1990s in Pakistan and Turkey" }]
+
+[[sufi-rock.fact]]
+role = "originated"
+place = "wd:Q43"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sufi_rock&oldid=1388134165", quote = "It emerged in the early 1990s and became widely popular in the late 1990s in Pakistan and Turkey" }]
+
+[sri-lankan-hip-hop]
+name = "Sri Lankan hip hop"
+region = "Central & South Asia"
+origin = "Sri Lanka"
+wikidata = "Q55633758"
+
+[[sri-lankan-hip-hop.fact]]
+role = "originated"
+place = "wd:Q854"
+date = "1994/1997"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sri_Lankan_hip-hop&oldid=1388256845", quote = "the first time a recording of Sri Lankan hip hop had been released" }, { url = "https://en.wikipedia.org/w/index.php?title=Sri_Lankan_hip-hop&oldid=1388256845", quote = "Mid 1990s" }]
+
+[malaysian-hip-hop]
+name = "Malaysian hip hop"
+region = "East & Southeast Asia"
+origin = "Malaysia (Kuala Lumpur)"
+wikidata = "Q6742056"
+
+[[malaysian-hip-hop.fact]]
+role = "originated"
+place = "wd:Q1865"
+date = "1985/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malaysian_hip-hop&oldid=1386382064", quote = "Kuala Lumpur" }, { url = "https://en.wikipedia.org/w/index.php?title=Malaysian_hip-hop&oldid=1386382064", quote = "first fully Malay-language fully rap album in 1993" }]
+
+[malaysian-pop]
+name = "Malaysian pop"
+region = "East & Southeast Asia"
+origin = "Malaysia"
+wikidata = "Q6742070"
+
+[[malaysian-pop.fact]]
+role = "originated"
+place = "wd:Q833"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malaysian_popular_music&oldid=1364736639", quote = "Starting in the 1920s, local social dance and entertainment music" }]
+
+[malaysian-rock]
+name = "Malaysian rock"
+region = "East & Southeast Asia"
+origin = "Malaysia"
+wikidata = "Q3437855"
+
+[[malaysian-rock.fact]]
+role = "originated"
+place = "wd:Q833"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malaysian_rock&oldid=1361153138", quote = "with its origins rooted in the 1980s" }]
+
+[indo-pop]
+name = "Indo pop"
+region = "East & Southeast Asia"
+origin = "Indonesia"
+wikidata = "Q1884689"
+
+[[indo-pop.fact]]
+role = "originated"
+place = "wd:Q252"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Indo_pop&oldid=1393499501", quote = "1960s, Indonesia" }, { url = "https://en.wikipedia.org/w/index.php?title=Indo_pop&oldid=1393499501", quote = "one of the pioneers of Indonesian pop and rock 'n roll music in the 1960s and 1970s" }]
+
+[pop-kreatif]
+name = "Pop kreatif"
+region = "East & Southeast Asia"
+origin = "Indonesia"
+wikidata = "Q118640019"
+
+[[pop-kreatif.fact]]
+role = "originated"
+place = "wd:Q252"
+date = "1975/1979"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pop_kreatif&oldid=1390959722", quote = "Late 1970s" }, { url = "https://en.wikipedia.org/w/index.php?title=Pop_kreatif&oldid=1390959722", quote = "an Indonesian offshoot and subgenre of Indo pop" }]
+
+[pop-sunda]
+name = "Pop Sunda"
+region = "East & Southeast Asia"
+origin = "Indonesia (West Java)"
+
+[[pop-sunda.fact]]
+role = "originated"
+place = "wd:Q3724"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sundanese_music&oldid=1220206261", quote = "a blend of traditional Sundanese music with contemporary western pop music" }]
+note = "No sourced date"
+
+[luk-krung]
+name = "Luk krung"
+region = "East & Southeast Asia"
+origin = "Thailand"
+wikidata = "Q6701559"
+
+[[luk-krung.fact]]
+role = "originated"
+place = "wd:Q869"
+date = "1931"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Luk_krung&oldid=1380338741", quote = "Luk Krung was first established around 1931" }]
+
+[thai-pop]
+name = "Thai pop (string)"
+region = "East & Southeast Asia"
+origin = "Thailand"
+wikidata = "Q3328764"
+
+[[thai-pop.fact]]
+role = "originated"
+place = "wd:Q869"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Thai_pop_music&oldid=1389953445", quote = "1960s, Thailand" }, { url = "https://en.wikipedia.org/w/index.php?title=Thai_pop_music&oldid=1389953445", quote = "It emerged in the 1960s–1980s" }]
+
+[manila-sound]
+name = "Manila sound"
+region = "East & Southeast Asia"
+origin = "Philippines (Manila)"
+wikidata = "Q6749708"
+
+[[manila-sound.fact]]
+role = "originated"
+place = "wd:Q13580"
+date = "1974/1976"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Manila_sound&oldid=1372996978", quote = "began in the mid-1970s in Metro Manila" }]
+
+[pinoy-pop]
+name = "Pinoy pop"
+region = "East & Southeast Asia"
+origin = "Philippines"
+wikidata = "Q18370965"
+
+[[pinoy-pop.fact]]
+role = "originated"
+place = "wd:Q928"
+date = "1975/1979"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pinoy_pop&oldid=1393529504", quote = "With its beginnings in the late 1970s" }]
+
+[pinoy-rock]
+name = "Pinoy rock"
+region = "East & Southeast Asia"
+origin = "Philippines (Manila)"
+wikidata = "Q3388814"
+
+[[pinoy-rock.fact]]
+role = "originated"
+place = "wd:Q13580"
+date = "195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pinoy_rock&oldid=1389318252", quote = "1950s" }]
+
+[lao-pop]
+name = "Lao pop"
+region = "East & Southeast Asia"
+origin = "Laos"
+wikidata = "Q6456152"
+
+[[lao-pop.fact]]
+role = "originated"
+place = "wd:Q819"
+date = "1985/1989"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Lao_pop&oldid=1303446300", quote = "Lao pop music started forming itself in the late 1980s" }]
+
+[v-pop]
+name = "V-pop"
+region = "East & Southeast Asia"
+origin = "Vietnam (Saigon)"
+wikidata = "Q5398894"
+
+[[v-pop.fact]]
+role = "originated"
+place = "wd:Q1854"
+date = "195X/197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=V-pop&oldid=1361679924", quote = "1950s" }, { url = "https://en.wikipedia.org/w/index.php?title=V-pop&oldid=1361679924", quote = "During the early 1970s, the youth music of Saigon" }]
+
+[fann-at-tanbura]
+name = "Fann at-tanbura"
+region = "Middle East & North Africa"
+origin = "Bahrain / Kuwait / Oman"
+wikidata = "Q5433911"
+
+[[fann-at-tanbura.fact]]
+role = "originated"
+place = "wd:Q398"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Fann_at-Tanbura&oldid=1372553191", quote = "especially Bahrain, Kuwait and Oman" }]
+note = "No sourced date"
+
+[[fann-at-tanbura.fact]]
+role = "originated"
+place = "wd:Q817"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Fann_at-Tanbura&oldid=1372553191", quote = "especially Bahrain, Kuwait and Oman" }]
+note = "No sourced date"
+
+[[fann-at-tanbura.fact]]
+role = "originated"
+place = "wd:Q842"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Fann_at-Tanbura&oldid=1372553191", quote = "especially Bahrain, Kuwait and Oman" }]
+note = "No sourced date"
+
+[fijiri]
+name = "Fijiri"
+region = "Middle East & North Africa"
+origin = "Bahrain / Kuwait"
+wikidata = "Q5448207"
+
+[[fijiri.fact]]
+role = "originated"
+place = "wd:Q398"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Fijiri&oldid=1353583736", quote = "sung by the pearl divers of Eastern Arabia's coastal Gulf states, especially Bahrain and Kuwait" }]
+note = "No sourced date"
+
+[[fijiri.fact]]
+role = "originated"
+place = "wd:Q817"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Fijiri&oldid=1353583736", quote = "sung by the pearl divers of Eastern Arabia's coastal Gulf states, especially Bahrain and Kuwait" }]
+note = "No sourced date"
+
+[liwa]
+name = "Liwa"
+region = "Middle East & North Africa"
+origin = "East Africa (Swahili Coast)"
+wikidata = "Q5684704"
+
+[[liwa.fact]]
+role = "originated"
+place = "wd:Q2739014"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Liwa_(music)&oldid=1253788066", quote = "descendants of people from the Swahili Coast" }]
+note = "No sourced date. Danced in the Gulf states, brought from East Africa"
+
+[kurdish-folk-music]
+name = "Kurdish folk music"
+region = "Middle East & North Africa"
+origin = "Kurdistan"
+wikidata = "Q108866070"
+
+[[kurdish-folk-music.fact]]
+role = "originated"
+place = "wd:Q41470"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kurdish_folk_music&oldid=1384164355", quote = "a musical tradition associated with the Kurdish people" }]
+note = "No sourced date"
+
+[hayran]
+name = "Hayran"
+region = "Middle East & North Africa"
+origin = "Iraq (Erbil)"
+wikidata = "Q31794032"
+
+[[hayran.fact]]
+role = "originated"
+place = "wd:Q132754"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hayran_(vocal_style)&oldid=1384179441", quote = "the plains of Hewlêr (Erbil)" }]
+note = "No sourced date"
+
+[dengbej]
+name = "Dengbêj"
+region = "Middle East & North Africa"
+origin = "Kurdistan"
+wikidata = "Q1187080"
+
+[[dengbej.fact]]
+role = "originated"
+place = "wd:Q41470"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Dengb%C3%AAj&oldid=1384172787", quote = "the tradition of Dengbêjs singing" }]
+note = "No sourced date"
+
+[kurdish-maqam]
+name = "Kurdish maqam"
+region = "Middle East & North Africa"
+origin = "Kurdistan"
+wikidata = "Q135105630"
+
+[[kurdish-maqam.fact]]
+role = "originated"
+place = "wd:Q41470"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kurdish_maqam&oldid=1346112743", quote = "Originating in the Kurdish regions of the Middle East" }]
+note = "No sourced date"
+
+[sawt]
+name = "Sawt"
+region = "Middle East & North Africa"
+origin = "Kuwait"
+wikidata = "Q2516031"
+
+[[sawt.fact]]
+role = "originated"
+place = "wd:Q817"
+date = "../1766"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sawt_(music)&oldid=1384800764", quote = "sawt was known in Kuwait before 1766" }]
+
+[gypsy-style]
+name = "Gypsy style (coffeehouse music)"
+region = "Europe"
+origin = "Eastern Europe"
+wikidata = "Q5625376"
+
+[[gypsy-style.fact]]
+role = "originated"
+place = "wd:Q27468"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Gypsy_style&oldid=1359431275", quote = "the way Eastern European music is played in coffeehouses and restaurants" }]
+note = "No sourced date"
+
+[australian-folk-music]
+name = "Australian folk music"
+region = "Oceania"
+origin = "Australia"
+wikidata = "Q17000631"
+
+[[australian-folk-music.fact]]
+role = "originated"
+place = "wd:Q408"
+date = "1788/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Australian_folk_music&oldid=1390005119", quote = "beginning in 1788" }, { url = "https://en.wikipedia.org/w/index.php?title=Australian_folk_music&oldid=1390005119", quote = "In the century following European settlement of Australia, a musical tradition developed in the bush" }]
+
+[australian-hip-hop]
+name = "Australian hip hop"
+region = "Oceania"
+origin = "Australia"
+wikidata = "Q783243"
+
+[[australian-hip-hop.fact]]
+role = "originated"
+place = "wd:Q408"
+date = "1980/1984"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Australian_hip-hop&oldid=1388142705", quote = "Australian hip-hop traces its origins to the early 1980s" }]
+
+[kapa-haka]
+name = "Kapa haka"
+region = "Oceania"
+origin = "New Zealand (Rotorua)"
+wikidata = "Q3192842"
+
+[[kapa-haka.fact]]
+role = "originated"
+place = "wd:Q208948"
+date = "186X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kapa_haka&oldid=1387521121", quote = "first appeared in the 1860s especially in Rotorua" }]
+note = "The concert groups of today; the performing arts in it are older"
+
+[balkan-folk-music]
+name = "Balkan folk music"
+region = "Europe"
+origin = "Balkans"
+wikidata = "Q6966089"
+
+[[balkan-folk-music.fact]]
+role = "originated"
+place = "wd:Q23522"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Balkan_folk_music&oldid=1385827398", quote = "the traditional folk music within the Balkans region" }]
+note = "No sourced date"
+
+[manele]
+name = "Manele"
+region = "Europe"
+origin = "Romania"
+wikidata = "Q642983"
+
+[[manele.fact]]
+role = "originated"
+place = "wd:Q218"
+date = "1775/1824"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Manele&oldid=1371359978", quote = "appear in Romanian texts from the late 18th and early 19th century" }]
+note = "Modern manele date from the 1980s and early 1990s"
+
+[lithuanian-folk-music]
+name = "Lithuanian folk music"
+region = "Europe"
+origin = "Lithuania"
+wikidata = "Q54891495"
+
+[[lithuanian-folk-music.fact]]
+role = "originated"
+place = "wd:Q37"
+date = "../1599"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Lithuanian_folk_music&oldid=1386720066", quote = "documents of the 13th through 16th centuries contain the first sources about songs" }]
+
+[polka]
+name = "Polka"
+region = "Europe"
+origin = "Czech Republic (Bohemia)"
+wikidata = "Q153071"
+
+[[polka.fact]]
+role = "originated"
+place = "wd:Q39193"
+date = "1830/1844"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Polka&oldid=1392988243", quote = "originating in nineteenth-century Bohemia" }, { url = "https://en.wikipedia.org/w/index.php?title=Polka&oldid=1392988243", quote = "introduced into the major European languages in the early 1840s" }]
+
+[disco-polo]
+name = "Disco polo"
+region = "Europe"
+origin = "Poland"
+wikidata = "Q1185390"
+
+[[disco-polo.fact]]
+role = "originated"
+place = "wd:Q36"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Disco_polo&oldid=1365981432", quote = "created in Poland in the 1980s" }]
+
+[viennese-waltz]
+name = "Viennese waltz"
+region = "Europe"
+origin = "Austria"
+wikidata = "Q878948"
+
+[[viennese-waltz.fact]]
+role = "originated"
+place = "wd:Q40"
+date = "1750/1799"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Viennese_waltz&oldid=1333212519", quote = "emerged in the second half of the 18th century from the German dance and the Ländler in Austria" }]
+
+[yodeling]
+name = "Yodeling"
+region = "Europe"
+origin = "Alps"
+wikidata = "Q41923"
+
+[[yodeling.fact]]
+role = "originated"
+place = "wd:Q1286"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Yodeling&oldid=1391284332", quote = "used in the Central Alps by herders calling their flocks" }]
+note = "No sourced date. On stage from the 1830s"
+
+[danish-traditional-music]
+name = "Danish traditional music"
+region = "Europe"
+origin = "Denmark"
+wikidata = "Q5219868"
+
+[[danish-traditional-music.fact]]
+role = "originated"
+place = "wd:Q35"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Danish_traditional_music&oldid=1330767602", quote = "has its roots in pre-modern Denmark" }]
+note = "No sourced date"
+
+[jenkka]
+name = "Jenkka"
+region = "Europe"
+origin = "Finland"
+wikidata = "Q7127157"
+
+[[jenkka.fact]]
+role = "originated"
+place = "wd:Q33"
+date = "1840/1860"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jenkka&oldid=1289474586", quote = "a fast Finnish partner dance" }, { url = "https://en.wikipedia.org/w/index.php?title=Jenkka&oldid=1289474586", quote = "The dance arose in the mid-19th century" }]
+
+[rautalanka]
+name = "Rautalanka"
+region = "Europe"
+origin = "Finland"
+wikidata = "Q4390945"
+
+[[rautalanka.fact]]
+role = "originated"
+place = "wd:Q33"
+date = "1960/1964"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rautalanka&oldid=1380849137", quote = "Rautalanka emerged in the early 1960s" }]
+
+[nordic-dance-music]
+name = "Traditional Nordic dance music"
+region = "Europe"
+origin = "Nordic countries"
+wikidata = "Q7832302"
+
+[[nordic-dance-music.fact]]
+role = "originated"
+place = "wd:Q52062"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Traditional_Nordic_dance_music&oldid=1343935623", quote = "dances among the European nobility" }]
+note = "No sourced date"
+
+[viking-metal]
+name = "Viking metal"
+region = "Europe"
+origin = "Sweden"
+wikidata = "Q213149"
+
+[[viking-metal.fact]]
+role = "originated"
+place = "wd:Q34"
+date = "1988/1990"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Viking_metal&oldid=1392417163", quote = "Bathory from Sweden is generally credited with pioneering the style with its albums Blood Fire Death (1988)" }]
+
+[russian-folk-music]
+name = "Russian folk music"
+region = "Europe"
+origin = "Russia"
+wikidata = "Q4400498"
+
+[[russian-folk-music.fact]]
+role = "originated"
+place = "wd:Q159"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Russian_folk_music&oldid=1383741532", quote = "the creation of all Russian professional music" }]
+note = "No sourced date"
+
+[belgian-hardcore-techno]
+name = "Belgian hardcore techno"
+region = "Europe"
+origin = "Belgium"
+wikidata = "Q112663444"
+
+[[belgian-hardcore-techno.fact]]
+role = "originated"
+place = "wd:Q31"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Belgian_hardcore_techno&oldid=1342017843", quote = "evolved into a native form of hardcore techno during the early 1990s" }]
+
+[belgian-hip-hop]
+name = "Belgian hip hop"
+region = "Europe"
+origin = "Belgium"
+wikidata = "Q815536"
+
+[[belgian-hip-hop.fact]]
+role = "originated"
+place = "wd:Q31"
+date = "1985/1989"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Belgian_hip-hop&oldid=1370210339", quote = "The Belgian hip-hop scene started in the late 1980s" }]
+
+[belgian-jazz]
+name = "Belgian jazz"
+region = "Europe"
+origin = "Belgium"
+wikidata = "Q2473848"
+
+[[belgian-jazz.fact]]
+role = "originated"
+place = "wd:Q31"
+date = "1927"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Belgian_jazz&oldid=1390024645", quote = "the first Belgian jazz album in 1927" }]
+note = "The first Belgian jazz album"
+
+[belgian-rock]
+name = "Belgian rock"
+region = "Europe"
+origin = "Belgium"
+wikidata = "Q3437819"
+
+[[belgian-rock.fact]]
+role = "originated"
+place = "wd:Q31"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_music_in_Belgium&oldid=1392992653", quote = "originally inspired by rock and roll music from America and the United Kingdom in the 1960s" }]
+
+[french-classical-music]
+name = "French classical music"
+region = "Europe"
+origin = "France"
+wikidata = "Q5502044"
+
+[[french-classical-music.fact]]
+role = "originated"
+place = "wd:Q142"
+date = "../0768"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_classical_music&oldid=1252541278", quote = "written records predating the reign of Charlemagne" }]
+note = "Church chant"
+
+[french-electronic-music]
+name = "French electronic music"
+region = "Europe"
+origin = "France (Paris)"
+wikidata = "Q5502126"
+
+[[french-electronic-music.fact]]
+role = "originated"
+place = "wd:Q90"
+date = "1948"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_electronic_music&oldid=1360449641", quote = "the developer of the musique concrète in 1948" }, { url = "https://en.wikipedia.org/w/index.php?title=French_electronic_music&oldid=1360449641", quote = "The first pieces of musique concrète in Paris" }]
+note = "The Ondes Martenot dates from 1928"
+
+[french-folk-music]
+name = "French folk music"
+region = "Europe"
+origin = "France"
+wikidata = "Q2956178"
+
+[[french-folk-music.fact]]
+role = "originated"
+place = "wd:Q142"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_folk_music&oldid=1355253822", quote = "France found its regional culture reviving traditional music" }]
+note = "No sourced date. The revival began in the 1950s and 1960s"
+
+[bal-musette]
+name = "Bal-musette"
+region = "Europe"
+origin = "France (Paris)"
+wikidata = "Q7770873"
+
+[[bal-musette.fact]]
+role = "originated"
+place = "wd:Q90"
+date = "188X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bal-musette&oldid=1301684348", quote = "first became popular in Paris in the 1880s" }]
+
+[chanson-realiste]
+name = "Chanson réaliste"
+region = "Europe"
+origin = "France (Paris)"
+wikidata = "Q2956171"
+
+[[chanson-realiste.fact]]
+role = "originated"
+place = "wd:Q90"
+date = "188X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chanson_r%C3%A9aliste&oldid=1293097803", quote = "the Montmartre district of Paris during the 1880s" }]
+
+[french-hip-hop]
+name = "French hip hop"
+region = "Europe"
+origin = "France (Paris)"
+wikidata = "Q138020"
+
+[[french-hip-hop.fact]]
+role = "originated"
+place = "wd:Q90"
+date = "1982/1983"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_hip-hop&oldid=1388631828", quote = "By 1982 and 1983, a number of hip-hop radio shows had appeared on Paris radio" }]
+
+[french-house]
+name = "French house"
+region = "Europe"
+origin = "France"
+wikidata = "Q1455292"
+
+[[french-house.fact]]
+role = "originated"
+place = "wd:Q142"
+date = "1990/1996"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_house&oldid=1389996297", quote = "devised by French musicians in the 1990s" }, { url = "https://en.wikipedia.org/w/index.php?title=French_house&oldid=1389996297", quote = "Early- to mid-1990s" }]
+
+[french-jazz]
+name = "French jazz"
+region = "Europe"
+origin = "France (Paris)"
+wikidata = "Q5502277"
+
+[[french-jazz.fact]]
+role = "originated"
+place = "wd:Q90"
+date = "192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_jazz&oldid=1389709534", quote = "popular in France since the 1920s" }, { url = "https://en.wikipedia.org/w/index.php?title=French_jazz&oldid=1389709534", quote = "a number of American expatriates settled in Paris" }]
+
+[celtic-music]
+name = "Celtic music"
+region = "Europe"
+origin = "Brittany / Ireland / Scotland"
+wikidata = "Q854451"
+
+[[celtic-music.fact]]
+role = "originated"
+place = "wd:Q12130"
+date = "1960/1964"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "the folk music traditions of the Celtic people of Northwestern Europe" }, { url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "starting in the early 1960s as part of the worldwide folk music revival" }]
+note = "The name, first used by Alan Stivell; the traditions in it are far older"
+
+[[celtic-music.fact]]
+role = "originated"
+place = "wd:Q27"
+date = "1960/1964"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "the folk music traditions of the Celtic people of Northwestern Europe" }, { url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "starting in the early 1960s as part of the worldwide folk music revival" }]
+note = "The name, first used by Alan Stivell; the traditions in it are far older"
+
+[[celtic-music.fact]]
+role = "originated"
+place = "wd:Q22"
+date = "1960/1964"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "the folk music traditions of the Celtic people of Northwestern Europe" }, { url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "starting in the early 1960s as part of the worldwide folk music revival" }]
+note = "The name, first used by Alan Stivell; the traditions in it are far older"
+
+[italian-classical-music]
+name = "Italian classical music"
+region = "Europe"
+origin = "Italy"
+wikidata = "Q16987529"
+
+[[italian-classical-music.fact]]
+role = "originated"
+place = "wd:Q38"
+date = "13XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_classical_music&oldid=1365849684", quote = "the Ars Nova began to be heard in the 14th century" }]
+note = "Church chant is older"
+
+[italian-folk-music]
+name = "Italian folk music"
+region = "Europe"
+origin = "Italy"
+wikidata = "Q1048249"
+
+[[italian-folk-music.fact]]
+role = "originated"
+place = "wd:Q38"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_folk_music&oldid=1368857430", quote = "Contemporary classification of Italian folk music" }]
+note = "No sourced date"
+
+[italian-hip-hop]
+name = "Italian hip hop"
+region = "Europe"
+origin = "Italy"
+wikidata = "Q470611"
+
+[[italian-hip-hop.fact]]
+role = "originated"
+place = "wd:Q38"
+date = "1980/1984"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_hip-hop&oldid=1373876132", quote = "In the early 1980s, hip-hop spread to Italy" }]
+
+[italian-jazz]
+name = "Italian jazz"
+region = "Europe"
+origin = "Italy"
+wikidata = "Q6093324"
+
+[[italian-jazz.fact]]
+role = "originated"
+place = "wd:Q38"
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_jazz&oldid=1335500601", quote = "were formed during the 1930s" }]
+
+[italian-popular-music]
+name = "Italian popular music"
+region = "Europe"
+origin = "Italy"
+wikidata = "Q10538160"
+
+[[italian-popular-music.fact]]
+role = "originated"
+place = "wd:Q38"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_popular_music&oldid=1375347131", quote = "has its roots in the popular traditions" }]
+note = "No sourced date"
+
+[chula]
+name = "Chula"
+region = "Europe"
+origin = "Portugal"
+wikidata = "Q5116077"
+
+[[chula.fact]]
+role = "originated"
+place = "wd:Q45"
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chula_(music)&oldid=1276061834", quote = "originated in Portugal, dating at least from the eighteenth century" }]
+
+[desgarrada]
+name = "Desgarrada"
+region = "Europe"
+origin = "Portugal (north)"
+wikidata = "Q10265571"
+
+[[desgarrada.fact]]
+role = "originated"
+place = "wd:Q45"
+date = "../1499"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Desgarrada&oldid=1369345274", quote = "a popular song from northern Portugal" }, { url = "https://en.wikipedia.org/w/index.php?title=Desgarrada&oldid=1369345274", quote = "Medieval" }]
+
+[coimbra-fado]
+name = "Coimbra fado"
+region = "Europe"
+origin = "Portugal (Coimbra)"
+wikidata = "Q5141514"
+
+[[coimbra-fado.fact]]
+role = "originated"
+place = "wd:Q45412"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Coimbra_fado&oldid=1297676977", quote = "a genre of fado originating in the city of Coimbra" }]
+note = "No sourced date"
+
+[pimba]
+name = "Pimba"
+region = "Europe"
+origin = "Portugal"
+wikidata = "Q3025242"
+
+[[pimba.fact]]
+role = "originated"
+place = "wd:Q45"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pimba&oldid=1392978074", quote = "have a greater popularity in the 1980s" }]
+
+[portuguese-rock]
+name = "Portuguese rock"
+region = "Europe"
+origin = "Portugal"
+wikidata = "Q3092733"
+
+[[portuguese-rock.fact]]
+role = "originated"
+place = "wd:Q45"
+date = "1955/1959"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_music_in_Portugal&oldid=1393289115", quote = "In the late 1950s, singer Joaquim Costa was one of the first rock artists" }]
+
+[chirigota]
+name = "Chirigota"
+region = "Europe"
+origin = "Spain (Cádiz)"
+wikidata = "Q5101899"
+
+[[chirigota.fact]]
+role = "originated"
+place = "wd:Q81978"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chirigota&oldid=1379576146", quote = "originating in the Province of Cádiz" }]
+note = "No sourced date"
+
+[cuple]
+name = "Cuplé"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q125850367"
+
+[[cuple.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1893/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cupl%C3%A9&oldid=1362698033", quote = "a popular risqué Spanish theatre song style in the late years of the 19th century" }, { url = "https://en.wikipedia.org/w/index.php?title=Cupl%C3%A9&oldid=1362698033", quote = "From 1893 to 1911" }]
+
+[ensalada]
+name = "Ensalada"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q448738"
+
+[[ensalada.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1500/1553"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ensalada_(music)&oldid=1278289895", quote = "vocal compositions by his uncle Mateo Flecha (1481–1553)" }]
+
+[fandango]
+name = "Fandango"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q1130969"
+
+[[fandango.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1705/1720"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Fandango&oldid=1391573567", quote = "a lively partner dance originating in Spain" }, { url = "https://en.wikipedia.org/w/index.php?title=Fandango&oldid=1391573567", quote = "The earliest fandango melody is found" }]
+note = "The oldest melody known is from 1705"
+
+[alegrias]
+name = "Alegrías"
+region = "Europe"
+origin = "Spain (Cádiz)"
+wikidata = "Q2164055"
+
+[[alegrias.fact]]
+role = "originated"
+place = "wd:Q15682"
+date = "1810/1812"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Alegr%C3%ADas&oldid=1383539264", quote = "took root in Cadiz during the French occupation" }]
+
+[bulerias]
+name = "Bulerías"
+region = "Europe"
+origin = "Spain (Jerez)"
+wikidata = "Q1003594"
+
+[[bulerias.fact]]
+role = "originated"
+place = "wd:Q12303"
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Buler%C3%ADas&oldid=1380798201", quote = "originated among the Calé Romani people of Jerez during the 19th century" }]
+
+[farruca]
+name = "Farruca"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q2557688"
+
+[[farruca.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1875/1924"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Farruca&oldid=1379611492", quote = "developed as a flamenco style in the late nineteenth and early twentieth centuries" }]
+note = "Linked with Galicia, but its exact origin isn't known"
+
+[garrotin]
+name = "Garrotín"
+region = "Europe"
+origin = "Spain (Asturias)"
+wikidata = "Q1617418"
+
+[[garrotin.fact]]
+role = "originated"
+place = "wd:Q3934"
+date = "1885/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Garrot%C3%ADn&oldid=1333608252", quote = "near the end of the nineteenth century in Asturias" }]
+
+[rumba-flamenca]
+name = "Rumba flamenca"
+region = "Europe"
+origin = "Spain (Andalusia)"
+wikidata = "Q3321920"
+
+[[rumba-flamenca.fact]]
+role = "originated"
+place = "wd:Q5783"
+date = "1875/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rumba_flamenca&oldid=1344400427", quote = "developed in Andalusia, Spain" }, { url = "https://en.wikipedia.org/w/index.php?title=Rumba_flamenca&oldid=1344400427", quote = "late 19th century" }]
+
+[solea]
+name = "Soleá"
+region = "Europe"
+origin = "Spain (Cádiz, Seville)"
+wikidata = "Q1617757"
+
+[[solea.fact]]
+role = "originated"
+place = "wd:Q15682"
+date = "../1862"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sole%C3%A1&oldid=1381625960", quote = "the Calé Romani people of Cádiz or Seville" }, { url = "https://en.wikipedia.org/w/index.php?title=Sole%C3%A1&oldid=1381625960", quote = "The earliest known mention of them" }]
+note = "Cádiz or Seville; first mentioned in 1862"
+
+[[solea.fact]]
+role = "originated"
+place = "wd:Q8717"
+date = "../1862"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sole%C3%A1&oldid=1381625960", quote = "the Calé Romani people of Cádiz or Seville" }, { url = "https://en.wikipedia.org/w/index.php?title=Sole%C3%A1&oldid=1381625960", quote = "The earliest known mention of them" }]
+note = "Cádiz or Seville; first mentioned in 1862"
+
+[tientos]
+name = "Tientos"
+region = "Europe"
+origin = "Spain (Andalusia)"
+wikidata = "Q3528222"
+
+[[tientos.fact]]
+role = "originated"
+place = "wd:Q5783"
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tientos_(flamenco)&oldid=1359520061", quote = "a flamenco Andalusian palo" }, { url = "https://en.wikipedia.org/w/index.php?title=Tientos_(flamenco)&oldid=1359520061", quote = "cantaor El Marrurro (1848–1906) has been considered one of the creators" }]
+
+[zambra]
+name = "Zambra"
+region = "Europe"
+origin = "Spain (Granada, Almería)"
+wikidata = "Q2572946"
+
+[[zambra.fact]]
+role = "originated"
+place = "wd:Q82142"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Zambra_(dance)&oldid=1370990764", quote = "the Romani people of the provinces of Granada and Almería" }]
+note = "No sourced date"
+
+[[zambra.fact]]
+role = "originated"
+place = "wd:Q81802"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Zambra_(dance)&oldid=1370990764", quote = "the Romani people of the provinces of Granada and Almería" }]
+note = "No sourced date"
+
+[jota]
+name = "Jota"
+region = "Europe"
+origin = "Spain (Aragon, Valencia)"
+wikidata = "Q252626"
+
+[[jota.fact]]
+role = "originated"
+place = "wd:Q4040"
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jota_(music)&oldid=1393018671", quote = "most likely originating in either Aragon or the Valencian Community" }, { url = "https://en.wikipedia.org/w/index.php?title=Jota_(music)&oldid=1393018671", quote = "as far back as the 18th century" }]
+note = "Aragon or Valencia"
+
+[[jota.fact]]
+role = "originated"
+place = "wd:Q5720"
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jota_(music)&oldid=1393018671", quote = "most likely originating in either Aragon or the Valencian Community" }, { url = "https://en.wikipedia.org/w/index.php?title=Jota_(music)&oldid=1393018671", quote = "as far back as the 18th century" }]
+note = "Aragon or Valencia"
+
+[muineira]
+name = "Muiñeira"
+region = "Europe"
+origin = "Spain (Galicia)"
+wikidata = "Q1550501"
+
+[[muineira.fact]]
+role = "originated"
+place = "wd:Q3908"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mui%C3%B1eira&oldid=1389439671", quote = "muiñeira is the Galician \"equivalent\" of a jig" }]
+note = "No sourced date"
+
+[pasacalle]
+name = "Pasacalle (passacaglia)"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q752329"
+
+[[pasacalle.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1600/1606"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Passacaglia&oldid=1390661592", quote = "originated in early seventeenth-century Spain" }]
+
+[pasodoble]
+name = "Pasodoble"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q208341"
+
+[[pasodoble.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "17XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pasodoble&oldid=1391152094", quote = "written as early as the 18th century" }, { url = "https://en.wikipedia.org/w/index.php?title=Pasodoble&oldid=1391152094", quote = "Pasodoble as we know it started in Spain" }]
+
+[sardana]
+name = "Sardana"
+region = "Europe"
+origin = "Spain (Empordà)"
+wikidata = "Q1413570"
+
+[[sardana.fact]]
+role = "originated"
+place = "wd:Q597320"
+date = "1552"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sardana&oldid=1372387135", quote = "originally from the Empordà region" }, { url = "https://en.wikipedia.org/w/index.php?title=Sardana&oldid=1372387135", quote = "The oldest found reference to the word Sardana is from 1552" }]
+note = "The oldest mention"
+
+[seguidilla]
+name = "Seguidilla"
+region = "Europe"
+origin = "Spain (La Mancha, Andalusia)"
+wikidata = "Q1973457"
+
+[[seguidilla.fact]]
+role = "originated"
+place = "wd:Q5748"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Seguidilla&oldid=1368443328", quote = "thought to originate in either La Mancha or Andalusia" }]
+note = "No sourced date. La Mancha or Andalusia"
+
+[[seguidilla.fact]]
+role = "originated"
+place = "wd:Q5783"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Seguidilla&oldid=1368443328", quote = "thought to originate in either La Mancha or Andalusia" }]
+note = "No sourced date. La Mancha or Andalusia"
+
+[sevillanas]
+name = "Sevillanas"
+region = "Europe"
+origin = "Spain (Seville)"
+wikidata = "Q976634"
+
+[[sevillanas.fact]]
+role = "originated"
+place = "wd:Q8717"
+date = "../1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sevillanas&oldid=1353022800", quote = "a type of folk music and dance of Sevilla and its region" }, { url = "https://en.wikipedia.org/w/index.php?title=Sevillanas&oldid=1353022800", quote = "In the nineteenth century they were influenced by Flamenco" }]
+
+[tonadilla]
+name = "Tonadilla"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q3622181"
+
+[[tonadilla.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1757"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tonadilla&oldid=1375775282", quote = "The first tonadilla is ascribed to Luis Misón in 1757" }]
+
+[zortziko]
+name = "Zortziko"
+region = "Europe"
+origin = "Basque Country"
+wikidata = "Q3325918"
+
+[[zortziko.fact]]
+role = "originated"
+place = "wd:Q47588"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Zortziko&oldid=1369109618", quote = "a dance rhythm that originates in the Basque Country" }]
+note = "No sourced date"
+
+[spanish-jazz]
+name = "Spanish jazz"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q7573410"
+
+[[spanish-jazz.fact]]
+role = "originated"
+place = "wd:Q29"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Spanish_jazz&oldid=1349774103", quote = "Jazz in Spain began with an interest in Dixieland" }]
+note = "No sourced date"
+
+[spanish-rock]
+name = "Spanish rock"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q3437832"
+
+[[spanish-rock.fact]]
+role = "originated"
+place = "wd:Q29"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_music_in_Spain&oldid=1391126074", quote = "influenced by the surrounding countries like France or Italy" }]
+note = "No sourced date"
+
+[english-folk-music]
+name = "English folk music"
+region = "Europe"
+origin = "England"
+wikidata = "Q1771297"
+
+[[english-folk-music.fact]]
+role = "originated"
+place = "wd:Q21"
+date = "04XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=English_folk_music&oldid=1392538546", quote = "since the arrival of the Anglo-Saxon people in Britain after 400 AD" }]
+note = "The songs on record are from the 14th century on"
+
+[brega]
+name = "Brega"
+region = "Brazil"
+origin = "Brazil"
+wikidata = "Q2464314"
+
+[[brega.fact]]
+role = "originated"
+place = "wd:Q155"
+date = "196X/197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Brega_(music)&oldid=1380964268", quote = "began to be seen as \"tacky\" and inelegant" }, { url = "https://en.wikipedia.org/w/index.php?title=Brega_(music)&oldid=1380964268", quote = "1970s, Brazil" }]
+
+[tecnobrega]
+name = "Tecnobrega"
+region = "Brazil"
+origin = "Brazil (Belém)"
+wikidata = "Q1634085"
+
+[[tecnobrega.fact]]
+role = "originated"
+place = "wd:Q12829733"
+date = "2000/2004"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tecno_brega&oldid=1387606996", quote = "Early 2000s" }]
+
+[lambada]
+name = "Lambada"
+region = "Brazil"
+origin = "Brazil (Pará)"
+wikidata = "Q533946"
+
+[[lambada.fact]]
+role = "originated"
+place = "wd:Q39517"
+date = "1976/1983"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Lambada_(dance)&oldid=1389940144", quote = "a dance from the state of Pará in Brazil" }, { url = "https://en.wikipedia.org/w/index.php?title=Lambada_(dance)&oldid=1389940144", quote = "Lambada of Quebradas, was recorded in 1976" }]
+
+[samba-rock]
+name = "Samba rock"
+region = "Brazil"
+origin = "Brazil (São Paulo)"
+wikidata = "Q834959"
+
+[[samba-rock.fact]]
+role = "originated"
+place = "wd:Q174"
+date = "1955/1959"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Samba_rock&oldid=1379090458", quote = "the dance parties of São Paulo's lower-class black communities" }, { url = "https://en.wikipedia.org/w/index.php?title=Samba_rock&oldid=1379090458", quote = "in the late 1950s" }]
+
+[batucada]
+name = "Batucada"
+region = "Brazil"
+origin = "Brazil (Rio de Janeiro, Bahia)"
+wikidata = "Q19816"
+
+[[batucada.fact]]
+role = "originated"
+place = "wd:Q8678"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Batucada&oldid=1357042118", quote = "Originally from Rio de Janeiro and Bahia" }]
+note = "No sourced date"
+
+[[batucada.fact]]
+role = "originated"
+place = "wd:Q40430"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Batucada&oldid=1357042118", quote = "Originally from Rio de Janeiro and Bahia" }]
+note = "No sourced date"
+
+[aguinaldo]
+name = "Aguinaldo"
+region = "Caribbean"
+origin = "Puerto Rico / Venezuela"
+wikidata = "Q4694554"
+
+[[aguinaldo.fact]]
+role = "originated"
+place = "wd:Q1183"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Aguinaldo_(music)&oldid=1373653328", quote = "a genre of Puerto Rican and Venezuelan traditional and cultural music" }]
+note = "No sourced date"
+
+[[aguinaldo.fact]]
+role = "originated"
+place = "wd:Q717"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Aguinaldo_(music)&oldid=1373653328", quote = "a genre of Puerto Rican and Venezuelan traditional and cultural music" }]
+note = "No sourced date"
+
+[baithak-gana]
+name = "Baithak gana"
+region = "Caribbean"
+origin = "Suriname"
+wikidata = "Q4848738"
+
+[[baithak-gana.fact]]
+role = "originated"
+place = "wd:Q730"
+date = "1940/1960"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Baithak_Gana&oldid=1323280855", quote = "originating in Suriname by the Indo-Surinamese community" }, { url = "https://en.wikipedia.org/w/index.php?title=Baithak_Gana&oldid=1323280855", quote = "Mid-20th century" }]
+
+[bomba]
+name = "Bomba"
+region = "Caribbean"
+origin = "Puerto Rico"
+wikidata = "Q2278063"
+
+[[bomba.fact]]
+role = "originated"
+place = "wd:Q1183"
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bomba_(Puerto_Rico)&oldid=1365934928", quote = "developed during the 17th century by enslaved Africans" }]
+
+[bouyon]
+name = "Bouyon"
+region = "Caribbean"
+origin = "Dominica"
+wikidata = "Q4950496"
+
+[[bouyon.fact]]
+role = "originated"
+place = "wd:Q784"
+date = "1985/1989"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bouyon_music&oldid=1382897834", quote = "originated in Dominica in the late 1980s" }]
+
+[cadence-lypso]
+name = "Cadence-lypso"
+region = "Caribbean"
+origin = "Dominica"
+wikidata = "Q2932658"
+
+[[cadence-lypso.fact]]
+role = "originated"
+place = "wd:Q784"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cadence-lypso&oldid=1382652933", quote = "Originated in the 1970s by the Dominican band Exile One" }]
+
+[cha-cha-cha]
+name = "Cha-cha-chá"
+region = "Caribbean"
+origin = "Cuba"
+wikidata = "Q16986699"
+
+[[cha-cha-cha.fact]]
+role = "originated"
+place = "wd:Q241"
+date = "1950/1954"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cha-cha-ch%C3%A1_(music)&oldid=1327051870", quote = "developed from the danzón-mambo in the early 1950s" }]
+
+[chutney]
+name = "Chutney"
+region = "Caribbean"
+origin = "Trinidad and Tobago"
+wikidata = "Q1090048"
+
+[[chutney.fact]]
+role = "originated"
+place = "wd:Q754"
+date = "194X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chutney_music&oldid=1386667987", quote = "developed in Trinidad and Tobago amongst Indo-Trinidadians" }, { url = "https://en.wikipedia.org/w/index.php?title=Chutney_music&oldid=1386667987", quote = "created around the 1940s" }]
+
+[chutney-soca]
+name = "Chutney soca"
+region = "Caribbean"
+origin = "Trinidad and Tobago"
+wikidata = "Q5118383"
+
+[[chutney-soca.fact]]
+role = "originated"
+place = "wd:Q754"
+date = "1987"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chutney_soca&oldid=1354930925", quote = "coined by Drupatee Ramgoonai of Trinidad and Tobago in 1987" }]
+
+[chutney-parang]
+name = "Chutney parang"
+region = "Caribbean"
+origin = "Trinidad and Tobago"
+wikidata = "Q5118358"
+
+[[chutney-parang.fact]]
+role = "originated"
+place = "wd:Q754"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chutney_parang&oldid=1296388147", quote = "Trinidad and Tobago's traditional Christmas music" }]
+note = "No sourced date"
+
+[mambo]
+name = "Mambo"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q1646666"
+
+[[mambo.fact]]
+role = "originated"
+place = "wd:Q1563"
+date = "1935/1939"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mambo_(music)&oldid=1352942311", quote = "pioneered by the charanga Arcaño y sus Maravillas in the late 1930s" }, { url = "https://en.wikipedia.org/w/index.php?title=Mambo_(music)&oldid=1352942311", quote = "Havana" }]
+
+[mento]
+name = "Mento"
+region = "Caribbean"
+origin = "Jamaica"
+wikidata = "Q1262697"
+
+[[mento.fact]]
+role = "originated"
+place = "wd:Q766"
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mento&oldid=1388263366", quote = "originated in Jamaica during the 19th century" }]
+
+[meringue-haiti]
+name = "Méringue (Haiti)"
+region = "Caribbean"
+origin = "Haiti"
+wikidata = "Q3333303"
+
+[[meringue-haiti.fact]]
+role = "originated"
+place = "wd:Q790"
+date = "1840/1860"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=M%C3%A9ringue&oldid=1367420632", quote = "Mid-19th century, Haiti" }]
+
+[mozambique-music]
+name = "Mozambique (Cuban rhythm)"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q2720293"
+
+[[mozambique-music.fact]]
+role = "originated"
+place = "wd:Q1563"
+date = "1963"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Mozambique_(music)&oldid=1214350029", quote = "by Pello el Afrokan (Pedro Izquierdo) in 1963" }, { url = "https://en.wikipedia.org/w/index.php?title=Mozambique_(music)&oldid=1214350029", quote = "made its début in 1963 in Havana" }]
+
+[pichakaree]
+name = "Pichakaree"
+region = "Caribbean"
+origin = "Trinidad and Tobago"
+wikidata = "Q7190617"
+
+[[pichakaree.fact]]
+role = "originated"
+place = "wd:Q754"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pichakaree&oldid=955215399", quote = "which originated in Trinidad and Tobago" }]
+note = "No sourced date"
+
+[plena]
+name = "Plena"
+region = "Caribbean"
+origin = "Puerto Rico (Ponce)"
+wikidata = "Q2715398"
+
+[[plena.fact]]
+role = "originated"
+place = "wd:Q864024"
+date = "1895/1905"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Plena&oldid=1354510397", quote = "originated in Barrio San Antón, Ponce, Puerto Rico, around 1900" }]
+
+[punta]
+name = "Punta"
+region = "Caribbean"
+origin = "Saint Vincent"
+wikidata = "Q283405"
+
+[[punta.fact]]
+role = "originated"
+place = "wd:Q757"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Punta&oldid=1381001225", quote = "originating from the Caribbean island of Saint Vincent" }]
+note = "No sourced date"
+
+[punta-rock]
+name = "Punta rock"
+region = "Latin America"
+origin = "Belize"
+wikidata = "Q3410876"
+
+[[punta-rock.fact]]
+role = "originated"
+place = "wd:Q242"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Punta_rock&oldid=1386512511", quote = "originating in Belize and created by Pen Cayetano" }, { url = "https://en.wikipedia.org/w/index.php?title=Punta_rock&oldid=1386512511", quote = "Beginning in the 1970s" }]
+
+[rasin]
+name = "Rasin"
+region = "Caribbean"
+origin = "Haiti"
+wikidata = "Q7295057"
+
+[[rasin.fact]]
+role = "originated"
+place = "wd:Q790"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rasin&oldid=1391086417", quote = "a Haitian musical style that began in the 1970s" }]
+
+[dub]
+name = "Dub"
+region = "Caribbean"
+origin = "Jamaica"
+wikidata = "Q212688"
+
+[[dub.fact]]
+role = "originated"
+place = "wd:Q766"
+date = "1968/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Dub_music&oldid=1391100709", quote = "grew out of reggae in the late 1960s and early 1970s" }, { url = "https://en.wikipedia.org/w/index.php?title=Dub_music&oldid=1391100709", quote = "Jamaica" }]
+
+[lovers-rock]
+name = "Lovers rock"
+region = "Europe"
+origin = "UK (London)"
+wikidata = "Q1872505"
+
+[[lovers-rock.fact]]
+role = "originated"
+place = "wd:Q84"
+date = "1974/1977"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Lovers_rock&oldid=1373217085", quote = "a name in London in the mid-1970s" }]
+
+[ragga]
+name = "Ragga"
+region = "Caribbean"
+origin = "Jamaica"
+wikidata = "Q740911"
+
+[[ragga.fact]]
+role = "originated"
+place = "wd:Q766"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ragga&oldid=1388991656", quote = "Ragga originated in Jamaica during the 1980s" }]
+
+[reggae-fusion]
+name = "Reggae fusion"
+region = "Caribbean"
+origin = "Jamaica"
+wikidata = "Q1606591"
+
+[[reggae-fusion.fact]]
+role = "originated"
+place = "wd:Q766"
+date = "1975/1984"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Reggae_fusion&oldid=1391560948", quote = "as far back as the late 1970s and early 1980s" }, { url = "https://en.wikipedia.org/w/index.php?title=Reggae_fusion&oldid=1391560948", quote = "Jamaica" }]
+
+[jungle]
+name = "Jungle (ragga jungle)"
+region = "Global / North America & UK"
+origin = "UK"
+wikidata = "Q1102161"
+
+[[jungle.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jungle_music&oldid=1387862145", quote = "developed in the 1990s out of the UK rave scene and Jamaican sound system culture" }]
+
+[reggae-rock]
+name = "Reggae rock"
+region = "Global / North America & UK"
+origin = "UK"
+wikidata = "Q7308175"
+
+[[reggae-rock.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "1972"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Reggae_rock&oldid=1379090428", quote = "Among the earliest examples of the genre are the 1972 songs" }]
+note = "Its rise in the 1990s was in Long Beach, California"
+
+[alternative-reggaeton]
+name = "Alternative reggaeton"
+region = "Caribbean"
+origin = "Puerto Rico"
+wikidata = "Q4736555"
+
+[[alternative-reggaeton.fact]]
+role = "originated"
+place = "wd:Q1183"
+date = "200X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Alternative_reggaeton&oldid=1389378626", quote = "2000s, Puerto Rico" }]
+
+[moombahton]
+name = "Moombahton"
+region = "Global / North America & UK"
+origin = "USA (Washington, D.C.)"
+wikidata = "Q21092"
+
+[[moombahton.fact]]
+role = "originated"
+place = "wd:Q61"
+date = "2009"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Moombahton&oldid=1307567636", quote = "in Washington, D.C., in 2009" }]
+
+[roots-reggae]
+name = "Roots reggae"
+region = "Caribbean"
+origin = "Jamaica"
+wikidata = "Q1299260"
+
+[[roots-reggae.fact]]
+role = "originated"
+place = "wd:Q766"
+date = "1966/1971"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Roots_reggae&oldid=1382703861", quote = "the visit of Haile Selassie to Jamaica in 1966 played a major part in the development of roots reggae" }]
+
+[ballroom-rumba]
+name = "Rhumba (ballroom)"
+region = "Global / North America & UK"
+origin = "USA (East Coast)"
+wikidata = "Q221438"
+
+[[ballroom-rumba.fact]]
+role = "originated"
+place = "wd:Q4268"
+date = "193X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ballroom_rumba&oldid=1334305435", quote = "appeared in the East Coast of the United States during the 1930s" }]
+
+[ska-punk]
+name = "Ska punk"
+region = "Global / North America & UK"
+origin = "UK"
+wikidata = "Q460674"
+
+[[ska-punk.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "1977/1979"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ska_punk&oldid=1389475594", quote = "Late 1970s, United Kingdom" }]
+
+[two-tone]
+name = "Two-tone"
+region = "Global / North America & UK"
+origin = "UK (Coventry)"
+wikidata = "Q209498"
+
+[[two-tone.fact]]
+role = "originated"
+place = "wd:Q6225"
+date = "1977/1979"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Two-tone_(music_genre)&oldid=1392273442", quote = "Originating in Coventry in the West Midlands of England in the late 1970s" }]
+
+[songo]
+name = "Songo"
+region = "Caribbean"
+origin = "Cuba"
+wikidata = "Q1756680"
+
+[[songo.fact]]
+role = "originated"
+place = "wd:Q241"
+date = "1970/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Songo_music&oldid=1328974782", quote = "created by the group Los Van Van in the early 1970s" }]
+
+[twoubadou]
+name = "Twoubadou"
+region = "Caribbean"
+origin = "Haiti"
+wikidata = "Q2406900"
+
+[[twoubadou.fact]]
+role = "originated"
+place = "wd:Q790"
+date = "1900/1924"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Twoubadou&oldid=1332660113", quote = "Twoubadou was developed in the early 20th century" }, { url = "https://en.wikipedia.org/w/index.php?title=Twoubadou&oldid=1332660113", quote = "brought back by Haitian migrant laborers" }]
+
+[boogaloo]
+name = "Boogaloo"
+region = "Global / North America & UK"
+origin = "USA (New York)"
+wikidata = "Q892958"
+
+[[boogaloo.fact]]
+role = "originated"
+place = "wd:Q60"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Boogaloo&oldid=1347124114", quote = "Boogaloo originated in New York City" }, { url = "https://en.wikipedia.org/w/index.php?title=Boogaloo&oldid=1347124114", quote = "popular in the United States in the 1960s" }]
+
+[bullerengue]
+name = "Bullerengue"
+region = "Latin America"
+origin = "Colombia (Caribbean coast)"
+wikidata = "Q4996773"
+
+[[bullerengue.fact]]
+role = "originated"
+place = "wd:Q130185"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bullerengue&oldid=1382052892", quote = "developed along Colombia’s Caribbean coast in Afro-descendant communities" }]
+note = "No sourced date"
+
+[cantes-de-ida-y-vuelta]
+name = "Cantes de ida y vuelta"
+region = "Europe"
+origin = "Spain / Cuba"
+wikidata = "Q5033728"
+
+[[cantes-de-ida-y-vuelta.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1850/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cantes_de_ida_y_vuelta&oldid=1359418717", quote = "\"travelled back\" from Latin America (mainly Cuba)" }, { url = "https://en.wikipedia.org/w/index.php?title=Cantes_de_ida_y_vuelta&oldid=1359418717", quote = "in the second half of the 19th century" }]
+
+[peteneras]
+name = "Peteneras"
+region = "Europe"
+origin = "Spain (Cádiz)"
+wikidata = "Q2340023"
+
+[[peteneras.fact]]
+role = "originated"
+place = "wd:Q1631804"
+date = "../1850"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Peteneras&oldid=1300116777", quote = "originated in the town of Paterna de Rivera in the Province of Cádiz" }, { url = "https://en.wikipedia.org/w/index.php?title=Peteneras&oldid=1300116777", quote = "already mentioned by writer Serafín Estébanez Calderón in the mid 19th century" }]
+note = "The popular theory; others point to Guatemala"
+
+[tonas]
+name = "Tonás"
+region = "Europe"
+origin = "Spain (Jerez)"
+wikidata = "Q3993333"
+
+[[tonas.fact]]
+role = "originated"
+place = "wd:Q12303"
+date = "1767/1799"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ton%C3%A1s&oldid=1380802133", quote = "who lived in Jerez de la Frontera in the last third of the 18th century" }]
+
+[martinetes]
+name = "Martinetes"
+region = "Europe"
+origin = "Spain (Andalusia)"
+wikidata = "Q1616758"
+
+[[martinetes.fact]]
+role = "originated"
+place = "wd:Q5783"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Martinetes&oldid=1339195685", quote = "a flamenco palo belonging to the group of the tonás" }]
+note = "No sourced date"
+
+[grupera]
+name = "Grupera"
+region = "Latin America"
+origin = "Mexico"
+wikidata = "Q5612172"
+
+[[grupera.fact]]
+role = "originated"
+place = "wd:Q96"
+date = "1970/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Grupera&oldid=1362503872", quote = "Early 1970s, Mexico" }]
+
+[latin-ballad]
+name = "Latin ballad"
+region = "Latin America"
+origin = "USA (Los Angeles) / Latin America"
+wikidata = "Q6496560"
+
+[[latin-ballad.fact]]
+role = "originated"
+place = "wd:Q65"
+date = "1960/1964"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Latin_ballad&oldid=1361115953", quote = "originated in the early 1960s in Los Angeles, California" }]
+
+[latin-rock]
+name = "Latin rock"
+region = "Latin America"
+origin = "USA (Southern California)"
+wikidata = "Q185162"
+
+[[latin-rock.fact]]
+role = "originated"
+place = "wd:Q844837"
+date = "1955/1959"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Latin_rock&oldid=1392222299", quote = "Latin rock was born in the United States during the late 1950s" }, { url = "https://en.wikipedia.org/w/index.php?title=Latin_rock&oldid=1392222299", quote = "Southern California" }]
+
+[latin-alternative]
+name = "Latin alternative"
+region = "Latin America"
+origin = "Mexico / USA"
+wikidata = "Q1089050"
+
+[[latin-alternative.fact]]
+role = "originated"
+place = "wd:Q96"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Latin_alternative&oldid=1361028817", quote = "In the early 1990s, it was used by Mexican bands" }, { url = "https://en.wikipedia.org/w/index.php?title=Latin_alternative&oldid=1361028817", quote = "incorporated by young Latino-players in the US" }]
+
+[[latin-alternative.fact]]
+role = "originated"
+place = "wd:Q30"
+date = "1990/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Latin_alternative&oldid=1361028817", quote = "In the early 1990s, it was used by Mexican bands" }, { url = "https://en.wikipedia.org/w/index.php?title=Latin_alternative&oldid=1361028817", quote = "incorporated by young Latino-players in the US" }]
+
+[afro-cuban-jazz]
+name = "Afro-Cuban jazz"
+region = "Caribbean"
+origin = "USA (New York) / Cuba"
+wikidata = "Q3163340"
+
+[[afro-cuban-jazz.fact]]
+role = "originated"
+place = "wd:Q60"
+date = "1940/1944"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Afro-Cuban_jazz&oldid=1380739700", quote = "The genre emerged in the early 1940s" }]
+
+[latin-trap]
+name = "Latin trap"
+region = "Caribbean"
+origin = "Puerto Rico"
+wikidata = "Q54329757"
+
+[[latin-trap.fact]]
+role = "originated"
+place = "wd:Q1183"
+date = "2007"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Latin_trap&oldid=1379090292", quote = "originated in Puerto Rico" }, { url = "https://en.wikipedia.org/w/index.php?title=Latin_trap&oldid=1379090292", quote = "originated in 2007 with the song" }]
+
+[tropical-music]
+name = "Tropical music"
+region = "Caribbean"
+origin = "Caribbean"
+wikidata = "Q3328778"
+
+[[tropical-music.fact]]
+role = "originated"
+place = "wd:Q664609"
+date = "194X/195X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tropical_music&oldid=1384848544", quote = "In the 1940s and 1950s, the term tropical music was created" }]
+note = "The name; it covers older genres"
+
+[criolla-dominican]
+name = "Criolla (Dominican)"
+region = "Caribbean"
+origin = "Dominican Republic"
+wikidata = "Q5185778"
+
+[[criolla-dominican.fact]]
+role = "originated"
+place = "wd:Q786"
+date = "186X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Criolla&oldid=1384728841", quote = "a distinct Dominican musical form during the 1860s" }]
+
+[chicha]
+name = "Chicha (Peruvian cumbia)"
+region = "Latin America"
+origin = "Peru (Amazon, Lima)"
+wikidata = "Q7171184"
+
+[[chicha.fact]]
+role = "originated"
+place = "wd:Q3846812"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Peruvian_cumbia&oldid=1378540114", quote = "Chicha started out in the 1960s in the oil-boom cities of the Peruvian Amazon" }, { url = "https://en.wikipedia.org/w/index.php?title=Peruvian_cumbia&oldid=1378540114", quote = "quickly spread to Lima" }]
+
+[[chicha.fact]]
+role = "originated"
+place = "wd:Q2868"
+date = "196X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Peruvian_cumbia&oldid=1378540114", quote = "Chicha started out in the 1960s in the oil-boom cities of the Peruvian Amazon" }, { url = "https://en.wikipedia.org/w/index.php?title=Peruvian_cumbia&oldid=1378540114", quote = "quickly spread to Lima" }]
+
+[porro]
+name = "Porro"
+region = "Latin America"
+origin = "Colombia (Sinú River)"
+wikidata = "Q3069904"
+
+[[porro.fact]]
+role = "originated"
+place = "wd:Q3132206"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Porro&oldid=1369410105", quote = "a folkloric expression from the Sinú River area" }]
+note = "No sourced date"
+
+[guajira]
+name = "Guajira"
+region = "Caribbean"
+origin = "Cuba"
+wikidata = "Q787663"
+
+[[guajira.fact]]
+role = "originated"
+place = "wd:Q241"
+date = "1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Guajira_(music)&oldid=1388162105", quote = "inaugurated a new genre with his song \"El arroyo que murmura\", the first Cuban guajira" }]
+
+[musica-popular-colombia]
+name = "Música popular (Colombia)"
+region = "Latin America"
+origin = "Colombia (Paisa region)"
+wikidata = "Q6036466"
+
+[[musica-popular-colombia.fact]]
+role = "originated"
+place = "wd:Q123304"
+date = "193X/194X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=M%C3%BAsica_popular_(Colombia)&oldid=1391590235", quote = "started to develop between the 1930s and 1940s in the Paisa Region (comprising the modern-day departments of Antioquia" }]
+note = "Antioquia, Caldas, Quindío and Risaralda"
+
+[salsa-romantica]
+name = "Salsa romántica"
+region = "Caribbean"
+origin = "USA (New York) / Puerto Rico / Dominican Republic"
+wikidata = "Q7405765"
+
+[[salsa-romantica.fact]]
+role = "originated"
+place = "wd:Q60"
+date = "1984/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Salsa_rom%C3%A1ntica&oldid=1318090545", quote = "emerged between the mid-1980s and early 1990s in New York City, Puerto Rico, and the Dominican Republic" }]
+
+[[salsa-romantica.fact]]
+role = "originated"
+place = "wd:Q1183"
+date = "1984/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Salsa_rom%C3%A1ntica&oldid=1318090545", quote = "emerged between the mid-1980s and early 1990s in New York City, Puerto Rico, and the Dominican Republic" }]
+
+[[salsa-romantica.fact]]
+role = "originated"
+place = "wd:Q786"
+date = "1984/1994"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Salsa_rom%C3%A1ntica&oldid=1318090545", quote = "emerged between the mid-1980s and early 1990s in New York City, Puerto Rico, and the Dominican Republic" }]
+
+[tropipop]
+name = "Tropipop"
+region = "Latin America"
+origin = "Colombia"
+wikidata = "Q535402"
+
+[[tropipop.fact]]
+role = "originated"
+place = "wd:Q739"
+date = "1995/2004"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tropipop&oldid=1347938837", quote = "developed in Colombia in the late 1990s and early 2000s" }]
+
+[urbano]
+name = "Urbano"
+region = "Latin America"
+origin = "Latin America / USA"
+wikidata = "Q9048261"
+
+[[urbano.fact]]
+role = "originated"
+place = "wd:Q12585"
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Urbano_music&oldid=1384040051", quote = "1980s" }]
+
+[[urbano.fact]]
+role = "originated"
+place = "wd:Q30"
+date = "198X/199X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Urbano_music&oldid=1384040051", quote = "1980s" }]
+
+[canadian-folk-music]
+name = "Canadian folk music"
+region = "Global / North America & UK"
+origin = "Canada"
+wikidata = "Q17513988"
+
+[[canadian-folk-music.fact]]
+role = "originated"
+place = "wd:Q16"
+date = "1500/1699"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Canadian_folk_music&oldid=1358447935", quote = "dating from the 16th and 17th centuries" }]
+
+[inuit-music]
+name = "Inuit music"
+region = "Global / North America & UK"
+origin = "Arctic Canada, Greenland, Alaska"
+wikidata = "Q7198347"
+
+[[inuit-music.fact]]
+role = "originated"
+place = "wd:Q2023"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Inuit_music&oldid=1378231176", quote = "has been based on drums used in dance music as far back as can be known" }]
+note = "No sourced date. The Inuit homeland runs from Alaska to Greenland"
+
+[indigenous-music-of-canada]
+name = "Indigenous music of Canada"
+region = "Global / North America & UK"
+origin = "Canada"
+wikidata = "Q4668375"
+
+[[indigenous-music-of-canada.fact]]
+role = "originated"
+place = "wd:Q16"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Indigenous_music_of_Canada&oldid=1382525095", quote = "musical genres created by Aboriginal Canadians" }]
+note = "No sourced date"
+
+[ragtime]
+name = "Ragtime"
+region = "Global / North America & UK"
+origin = "USA (South, Midwest)"
+wikidata = "Q185652"
+
+[[ragtime.fact]]
+role = "originated"
+place = "wd:Q49042"
+date = "189X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ragtime&oldid=1393290034", quote = "Early 1890s" }, { url = "https://en.wikipedia.org/w/index.php?title=Ragtime&oldid=1393290034", quote = "propelled to popularity in the 1890s to 1910s" }]
+
+[[ragtime.fact]]
+role = "originated"
+place = "wd:Q186545"
+date = "189X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Ragtime&oldid=1393290034", quote = "Early 1890s" }, { url = "https://en.wikipedia.org/w/index.php?title=Ragtime&oldid=1393290034", quote = "propelled to popularity in the 1890s to 1910s" }]
+
+[cakewalk]
+name = "Cakewalk"
+region = "Global / North America & UK"
+origin = "USA (South)"
+wikidata = "Q1026113"
+
+[[cakewalk.fact]]
+role = "originated"
+place = "wd:Q49042"
+date = "1840/1865"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cakewalk&oldid=1386919638", quote = "held in the mid-19th century" }]
+
+[classic-rag]
+name = "Classic rag"
+region = "Global / North America & UK"
+origin = "USA (Missouri)"
+wikidata = "Q2976236"
+
+[[classic-rag.fact]]
+role = "originated"
+place = "wd:Q1581"
+date = "1895/1905"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Classic_rag&oldid=1335730775", quote = "pioneered by Scott Joplin and the Missouri school of ragtime composers" }, { url = "https://en.wikipedia.org/w/index.php?title=Classic_rag&oldid=1335730775", quote = "As the 20th century dawned" }]
+
+[folk-ragtime]
+name = "Folk ragtime"
+region = "Global / North America & UK"
+origin = "USA"
+wikidata = "Q5464474"
+
+[[folk-ragtime.fact]]
+role = "originated"
+place = "wd:Q30"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Folk_ragtime&oldid=1378725709", quote = "a subgenre of ragtime, a distinctly American music" }]
+note = "No sourced date"
+
+[honky-tonk]
+name = "Honky-tonk"
+region = "Global / North America & UK"
+origin = "USA (Texas, Oklahoma)"
+wikidata = "Q1627155"
+
+[[honky-tonk.fact]]
+role = "originated"
+place = "wd:Q1439"
+date = "189X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Honky-tonk&oldid=1383672709", quote = "a style of piano playing related to ragtime" }, { url = "https://en.wikipedia.org/w/index.php?title=Honky-tonk&oldid=1383672709", quote = "Oklahoma, the Indian Territories, and mostly Texas" }, { url = "https://en.wikipedia.org/w/index.php?title=Honky-tonk&oldid=1383672709", quote = "There are subsequent citations from 1890" }]
+
+[[honky-tonk.fact]]
+role = "originated"
+place = "wd:Q1649"
+date = "189X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Honky-tonk&oldid=1383672709", quote = "a style of piano playing related to ragtime" }, { url = "https://en.wikipedia.org/w/index.php?title=Honky-tonk&oldid=1383672709", quote = "Oklahoma, the Indian Territories, and mostly Texas" }, { url = "https://en.wikipedia.org/w/index.php?title=Honky-tonk&oldid=1383672709", quote = "There are subsequent citations from 1890" }]
+
+[novelty-piano]
+name = "Novelty piano"
+region = "Global / North America & UK"
+origin = "USA (New York)"
+wikidata = "Q2909943"
+
+[[novelty-piano.fact]]
+role = "originated"
+place = "wd:Q60"
+date = "1915"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Novelty_piano&oldid=1368442325", quote = "a 1915 composition by New York pianist Felix Arndt, is generally considered the first novelty piano hit" }]
+
+[stride]
+name = "Stride piano"
+region = "Global / North America & UK"
+origin = "USA"
+wikidata = "Q181897"
+
+[[stride.fact]]
+role = "originated"
+place = "wd:Q30"
+date = "191X/192X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Stride_(music)&oldid=1388731478", quote = "created this style of jazz piano along with fellow pianists" }, { url = "https://en.wikipedia.org/w/index.php?title=Stride_(music)&oldid=1388731478", quote = "1920s" }]
+
+[huayno]
+name = "Huayno"
+region = "Latin America"
+origin = "Peru"
+wikidata = "Q2307786"
+
+[[huayno.fact]]
+role = "originated"
+place = "wd:Q419"
+date = "1532/1821"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Huayno&oldid=1360678818", quote = "dates back to colonial Peru" }]
+note = "Colonial times; some elements are pre-Columbian"
+
+[new-flamenco]
+name = "New flamenco"
+region = "Europe"
+origin = "Spain"
+wikidata = "Q3053954"
+
+[[new-flamenco.fact]]
+role = "originated"
+place = "wd:Q29"
+date = "1975/1989"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=New_flamenco&oldid=1327521780", quote = "was born in Spain, starting in the 1980s" }, { url = "https://en.wikipedia.org/w/index.php?title=New_flamenco&oldid=1327521780", quote = "Late 1970s" }]
+
+[merengue-tipico]
+name = "Merengue típico"
+region = "Caribbean"
+origin = "Dominican Republic (Navarrete)"
+wikidata = "Q6819034"
+
+[[merengue-tipico.fact]]
+role = "originated"
+place = "wd:Q2690547"
+date = "185X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Merengue_t%C3%ADpico&oldid=1388911046", quote = "its origins dating back to the 1850s" }, { url = "https://en.wikipedia.org/w/index.php?title=Merengue_t%C3%ADpico&oldid=1388911046", quote = "It originated in the rural city of Navarrete" }]
+
+[danzon]
+name = "Danzón"
+region = "Caribbean"
+origin = "Cuba (Matanzas)"
+wikidata = "Q1165358"
+
+[[danzon.fact]]
+role = "originated"
+place = "wd:Q272471"
+date = "1879"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Danz%C3%B3n&oldid=1390348803", quote = "By 1879, the year Miguel Failde's Las alturas de Simpson was first performed (in Matanzas)" }]
+
+[chamame]
+name = "Chamamé"
+region = "Latin America"
+origin = "Argentina (Corrientes)"
+wikidata = "Q1060475"
+
+[[chamame.fact]]
+role = "originated"
+place = "wd:Q44758"
+date = "1900/1931"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chamam%C3%A9&oldid=1389450488", quote = "recordings of chamamé dating back to the early 20th century" }, { url = "https://en.wikipedia.org/w/index.php?title=Chamam%C3%A9&oldid=1389450488", quote = "Corrientes" }]
+note = "Known before that as the Corrientes polka"
+
+[corrido]
+name = "Corrido"
+region = "Latin America"
+origin = "Mexico"
+wikidata = "Q869210"
+
+[[corrido.fact]]
+role = "originated"
+place = "wd:Q96"
+date = "1810/1821"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Corrido&oldid=1383345908", quote = "Beginning with the Mexican War of Independence (1810–1821)" }]
+
+[cumbia-villera]
+name = "Cumbia villera"
+region = "Latin America"
+origin = "Argentina (Buenos Aires)"
+wikidata = "Q1143752"
+
+[[cumbia-villera.fact]]
+role = "originated"
+place = "wd:Q2241864"
+date = "1999"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cumbia_villera&oldid=1376603120", quote = "in 1999, the first cumbia villera band was born" }, { url = "https://en.wikipedia.org/w/index.php?title=Cumbia_villera&oldid=1376603120", quote = "a slum in San Fernando, Buenos Aires" }]
+
+[festejo]
+name = "Festejo"
+region = "Latin America"
+origin = "Peru"
+wikidata = "Q5445668"
+
+[[festejo.fact]]
+role = "originated"
+place = "wd:Q419"
+date = "18XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Festejo&oldid=1378558354", quote = "originated from Afro-Peruvian traditions" }, { url = "https://en.wikipedia.org/w/index.php?title=Festejo&oldid=1378558354", quote = "some Festejos dating from the 19th century have been identified" }]
+note = "Its present form dates from 1949"
+
+[cueca]
+name = "Cueca"
+region = "Latin America"
+origin = "Chile / Bolivia"
+wikidata = "Q766240"
+
+[[cueca.fact]]
+role = "originated"
+place = "wd:Q298"
+date = "1775/1799"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cueca&oldid=1366107241", quote = "It dates back to the late 18th century, and its origin is disputed" }]
+note = "The origin is disputed"
+
+[[cueca.fact]]
+role = "originated"
+place = "wd:Q750"
+date = "1775/1799"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cueca&oldid=1366107241", quote = "It dates back to the late 18th century, and its origin is disputed" }]
+note = "The origin is disputed"
+
+[reggae-en-espanol]
+name = "Reggae en español"
+region = "Latin America"
+origin = "Panama"
+wikidata = "Q500879"
+
+[[reggae-en-espanol.fact]]
+role = "originated"
+place = "wd:Q804"
+date = "1977/1989"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Reggae_en_Espa%C3%B1ol&oldid=1372579710", quote = "It originated in the late 1980s in Panama" }, { url = "https://en.wikipedia.org/w/index.php?title=Reggae_en_Espa%C3%B1ol&oldid=1372579710", quote = "In 1977, a Guyanese immigrant" }]
+note = "First tries in 1977, a genre by the late 1980s"
+
+[gospel-reggae]
+name = "Gospel reggae"
+region = "Caribbean"
+origin = "Jamaica"
+wikidata = "Q3931695"
+
+[[gospel-reggae.fact]]
+role = "originated"
+place = "wd:Q766"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Gospel_reggae&oldid=1357342996", quote = "a genre of music that originated in Jamaica" }, { url = "https://en.wikipedia.org/w/index.php?title=Gospel_reggae&oldid=1357342996", quote = "described as a pioneer of gospel reggae" }]
+
+[conjunto]
+name = "Conjunto"
+region = "Latin America"
+origin = "USA (South Texas)"
+wikidata = "Q4797"
+
+[[conjunto.fact]]
+role = "originated"
+place = "wd:Q2393494"
+date = "1875/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Conjunto&oldid=1368357474", quote = "born in south Texas at the end of the 19th century" }]
+
+[new-mexico-music]
+name = "New Mexico music"
+region = "Latin America"
+origin = "USA (New Mexico)"
+wikidata = "Q18217098"
+
+[[new-mexico-music.fact]]
+role = "originated"
+place = "wd:Q1522"
+date = "1500/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=New_Mexico_music&oldid=1361613627", quote = "originated in the US state of New Mexico" }, { url = "https://en.wikipedia.org/w/index.php?title=New_Mexico_music&oldid=1361613627", quote = "with the folk music of Hispanos during the 16th to 19th centuries" }]
+
+[chicano-rock]
+name = "Chicano rock"
+region = "Latin America"
+origin = "USA (Los Angeles)"
+wikidata = "Q16241990"
+
+[[chicano-rock.fact]]
+role = "originated"
+place = "wd:Q65"
+date = "1948/1959"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chicano_rock&oldid=1393578116", quote = "performed by Mexican Americans from East Los Angeles and Southern California" }, { url = "https://en.wikipedia.org/w/index.php?title=Chicano_rock&oldid=1393578116", quote = "recorded in 1948, was the first Chicano million-selling record" }]
+
+[spirituals]
+name = "Spirituals"
+region = "Global / North America & UK"
+origin = "USA (South)"
+wikidata = "Q212024"
+
+[[spirituals.fact]]
+role = "originated"
+place = "wd:Q49042"
+date = "1700/1724"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Spirituals&oldid=1392146685", quote = "began in the early 1700s among enslaved Africans in the American South" }]
+
+[onkyokei]
+name = "Onkyokei"
+region = "East & Southeast Asia"
+origin = "Japan (Tokyo)"
+wikidata = "Q2484587"
+
+[[onkyokei.fact]]
+role = "originated"
+place = "wd:Q1490"
+date = "1995/1999"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Onkyokei&oldid=1312507430", quote = "emerging from Japan in the late 1990s" }, { url = "https://en.wikipedia.org/w/index.php?title=Onkyokei&oldid=1312507430", quote = "a venue in Tokyo, is home to the Onkyo music movement" }]
+
+[piphat]
+name = "Piphat"
+region = "East & Southeast Asia"
+origin = "Thailand"
+wikidata = "Q478176"
+
+[[piphat.fact]]
+role = "originated"
+place = "wd:Q869"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Piphat&oldid=1375843660", quote = "a kind of ensemble in the classical music of Thailand" }]
+note = "No sourced date"
+
+[bhojpuri-music]
+name = "Bhojpuri music"
+region = "Central & South Asia"
+origin = "India (Bihar, Uttar Pradesh)"
+wikidata = "Q96373505"
+
+[[bhojpuri-music.fact]]
+role = "originated"
+place = "wd:Q1165"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bhojpuri_music&oldid=1385628924", quote = "Indian states of Bihar, Uttar Pradesh, Jharkhand" }]
+note = "No sourced date. Its modern form came with the films of the 1950s"
+
+[[bhojpuri-music.fact]]
+role = "originated"
+place = "wd:Q1498"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bhojpuri_music&oldid=1385628924", quote = "Indian states of Bihar, Uttar Pradesh, Jharkhand" }]
+note = "No sourced date. Its modern form came with the films of the 1950s"
+
+[worldbeat]
+name = "Worldbeat"
+region = "Global / North America & UK"
+origin = "UK / USA"
+wikidata = "Q2064394"
+
+[[worldbeat.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "1983/1987"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Worldbeat&oldid=1372705288", quote = "Mid-1980s" }, { url = "https://en.wikipedia.org/w/index.php?title=Worldbeat&oldid=1372705288", quote = "In the mid-1980s, eclectic musician Dan Del Santo hosted a \"World Beat\" show" }]
+
+[[worldbeat.fact]]
+role = "originated"
+place = "wd:Q30"
+date = "1983/1987"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Worldbeat&oldid=1372705288", quote = "Mid-1980s" }, { url = "https://en.wikipedia.org/w/index.php?title=Worldbeat&oldid=1372705288", quote = "In the mid-1980s, eclectic musician Dan Del Santo hosted a \"World Beat\" show" }]
+
+[celtic-fusion]
+name = "Celtic fusion"
+region = "Europe"
+origin = "UK / Ireland"
+wikidata = "Q1092553"
+
+[[celtic-fusion.fact]]
+role = "originated"
+place = "wd:Q145"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Celtic_fusion&oldid=1363303643", quote = "1970s" }]
+
+[[celtic-fusion.fact]]
+role = "originated"
+place = "wd:Q27"
+date = "197X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Celtic_fusion&oldid=1363303643", quote = "1970s" }]
+
+[sung-poetry]
+name = "Sung poetry"
+region = "Europe"
+origin = "Poland"
+wikidata = "Q1519864"
+
+[[sung-poetry.fact]]
+role = "originated"
+place = "wd:Q36"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sung_poetry&oldid=1380396395", quote = "especially Poland and Lithuania" }]
+note = "No sourced date"
+
+[j-ska]
+name = "Japanese ska"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q1386554"
+
+[[j-ska.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "198X"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_ska&oldid=1318181553", quote = "Having been formed in the 1980s" }]
