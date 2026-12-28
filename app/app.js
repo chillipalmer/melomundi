@@ -128,9 +128,11 @@ function layerData() {
     else if (f.k === "g" && (!S.genre || f.sid === S.genre)) gen.push(f);
   }
   for (const e of D.E) if (e.landmark && inTime(e.lo, e.hi) && (!S.genre || e.performers.some(inGenre))) push(ev, e.pid, e);
-  const genre = { type: "FeatureCollection", features: gen.map(f => { const p = D.P.get(f.pid); return p && {
-    type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] },
-    properties: { pid: f.pid, gid: f.sid, name: nameOf(f.sid), km: KM[p.prec] || 30 } }; }).filter(Boolean) };
+  // one area for each place, however many genres began there; genreMarks() names or counts them
+  const gens = new Map(); for (const f of gen) if (D.P.has(f.pid)) push(gens, f.pid, f);
+  for (const fs of gens.values()) fs.sort(oldest);
+  const genre = pointFC(gens);
+  for (const { properties: p } of genre.features) Object.assign(p, { km: KM[D.P.get(p.pid).prec] || 30, ...genreProps([p.pid], gens.get(p.pid)) });
   const lines = [], ends = new Map(), seen = new Set();
   for (const c of D.C) {
     if (!S.sub[c.type] || !inTime(c.lo, c.hi) || !(inGenre(c.from) || inGenre(c.to))) continue;
@@ -150,7 +152,54 @@ function layerData() {
   for (const f of connpt.features) { const xs = ends.get(f.properties.pid);
     f.properties.aid = xs.length === 1 ? xs[0] : ""; f.properties.who = xs.slice(0, 3).map(nameOf).join(", ") + (xs.length > 3 ? ` +${xs.length - 3}` : ""); }
   return { mus: musFC, org: pointFC(org), song: pointFC(song), event: pointFC(ev), genre, conn: { type: "FeatureCollection", features: lines },
-           connpt, groups: { mus, org, song, event: ev } };
+           connpt, groups: { mus, org, song, event: ev, genre: gens } };
+}
+const oldest = (a, b) => (a.lo ?? a.hi ?? 9999) - (b.lo ?? b.hi ?? 9999) || nameOf(a.sid).localeCompare(nameOf(b.sid));
+// what a click on these places' genres opens: the genre, the place, or the group of places
+function genreProps(pids, fs) {
+  const gids = [...new Set(fs.map(f => f.sid))], one = gids.length === 1;
+  return { t: one ? "genre" : pids.length === 1 ? "place" : "near", id: one ? gids[0] : pids.join(","), n: gids.length,
+    tip: one ? `${esc(nameOf(gids[0]))} <span class="dim">originated in ${esc(pids.map(nameOf).join(", "))}</span>`
+      : `${esc(pids.slice(0, 3).map(nameOf).join(", "))}${pids.length > 3 ? ` +${pids.length - 3}` : ""} <span class="dim">· ${gids.length} genres</span>` };
+}
+// ---- the genres' names on the map. Places that would touch on the screen share one point. Close in, a point has its
+// genres' names, the oldest first, as far as there is room for them; a point without room, or seen from afar, has their number.
+const NAMES_FROM = 4;                          // the globe's size (see globeSize) from which several names are listed
+const globeSize = () => map.getZoom() - Math.log2(Math.cos(map.getCenter().lat * Math.PI / 180));   // the zoom that gives this globe at the equator
+const sizeStep = () => Math.floor(globeSize() * 2) / 2;
+let markStep = null;
+function genreMarks() {
+  markStep = sizeStep();
+  const rad = Math.PI / 180, R = 512 * 2 ** markStep / (2 * Math.PI), lists = markStep >= NAMES_FROM, singles = markStep >= 2;
+  const gap = lists ? 14 : singles ? 26 : 36, groups = [];
+  const apart = (a, b) => { let d = Math.abs(a.lon - b.lon); if (d > 180) d = 360 - d;
+    return [R * d * rad * Math.cos((a.lat + b.lat) / 2 * rad), R * (a.lat - b.lat) * rad]; };
+  const places = [...current.groups.genre].map(([pid, fs]) => ({ p: D.P.get(pid), pid, fs })).sort((a, b) => b.fs.length - a.fs.length || (a.pid < b.pid ? -1 : 1));
+  for (const x of places) {
+    const g = groups.find(g => Math.hypot(...apart(g.p, x.p)) < gap);
+    if (g) { g.pids.push(x.pid); g.fs.push(...x.fs); } else groups.push({ p: x.p, pids: [x.pid], fs: [...x.fs] });
+  }
+  for (const g of groups) { g.fs.sort(oldest); g.names = [...new Set(g.fs.map(f => f.sid))].map(nameOf); g.box = g.names.length > 1 ? 13 : 7; }
+  groups.sort((a, b) => b.names.length - a.names.length);
+  // boxes are [left, top, right, bottom] from the group's own point; taken: every point, then every list placed so far
+  const taken = groups.map(g => ({ p: g.p, g, b: [-g.box, -g.box, g.box, g.box] }));
+  const free = (g, b) => taken.every(t => { if (t.g === g) return true;
+    let dx = t.p.lon - g.p.lon; if (dx > 180) dx -= 360; if (dx < -180) dx += 360;
+    dx *= R * rad * Math.cos((t.p.lat + g.p.lat) / 2 * rad); const dy = (g.p.lat - t.p.lat) * R * rad;
+    return dx + t.b[0] > b[2] || dx + t.b[2] < b[0] || dy + t.b[1] > b[3] || dy + t.b[3] < b[1]; });
+  const short = n => n.length > 28 ? n.slice(0, 27).trimEnd() + "…" : n;
+  const features = groups.map(g => {
+    const n = g.names.length, props = { ...genreProps(g.pids, g.fs), show: n > 1 ? "count" : "dot", names: "", more: "", at: "top" };
+    for (const k of n === 1 ? (singles ? [1] : []) : lists ? (n <= 5 ? [n, 2] : [4, 2]) : []) {
+      if (k > n || props.names) continue;
+      const names = g.names.slice(0, k).map(short), more = n > k ? `+${n - k} more` : "";
+      const w = Math.max(...[...names, more].map(x => x.length)) * 6.9 + 4, h = (k + (more ? 1 : 0)) * 15.6 + 2, o = 9;
+      for (const [at, b] of [["top", [-w / 2, o, w / 2, o + h]], ["bottom", [-w / 2, -o - h, w / 2, -o]], ["left", [o, -h / 2, o + w, h / 2]], ["right", [-o - w, -h / 2, -o, h / 2]]])
+        if (free(g, b)) { Object.assign(props, { show: "list", at, names: names.join("\n") + (more ? "\n" : ""), more }); taken.push({ p: g.p, g, b }); break; }
+    }
+    return { type: "Feature", geometry: { type: "Point", coordinates: [g.p.lon, g.p.lat] }, properties: props };
+  });
+  return { type: "FeatureCollection", features };
 }
 function arc(a, b, n = 40) {        // great circle, longitudes kept continuous
   const r = Math.PI / 180, [la1, lo1, la2, lo2] = [a.lat * r, a.lon * r, b.lat * r, b.lon * r];
@@ -185,6 +234,8 @@ function addLayers() {
   map.setSky({ "sky-color": "#0a1630", "horizon-color": "#203a6b", "fog-color": "#0b1222", "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 6, 0] });
   const d = current = layerData();
   for (const k of ["genre", "conn", "connpt", "org", "song", "event", "mus"]) map.addSource(k, { type: "geojson", data: d[k] });
+  map.addSource("genremark", { type: "geojson", data: genreMarks() });
+  map.on("move", () => { if (sizeStep() !== markStep) map.getSource("genremark").setData(genreMarks()); });
   map.addSource("hl", { type: "geojson", data: empty() });
   map.addSource("hlpath", { type: "geojson", data: empty() });
   map.addSource("hlconn", { type: "geojson", data: empty() });
@@ -192,9 +243,12 @@ function addLayers() {
   const m = 78271.517;     // metres per pixel at zoom 0 (512-px tiles), at the equator
   map.addLayer({ id: "genre-area", type: "circle", source: "genre", paint: {
     "circle-color": css("--genre"), "circle-opacity": ["interpolate", ["linear"], ["zoom"], 2, .14, 6, .05],
-    "circle-stroke-color": css("--genre"), "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"], 2, .55, 6, .25], "circle-stroke-width": 1,
-    "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 0, ["max", 6, ["/", ["*", ["get", "km"], 1000], m]], 22, ["/", ["*", ["get", "km"], 1000 * 4194304], m]],
+    "circle-stroke-color": css("--genre"), "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"], 2, .55, 6, .25],
+    "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 5, ["case", [">", ["get", "km"], 100], 1, 0], 7, 1],
+    "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 0, ["/", ["*", ["get", "km"], 1000], m], 22, ["/", ["*", ["get", "km"], 1000 * 4194304], m]],
     "circle-pitch-alignment": "map" } });
+  map.addLayer({ id: "genre-dot", type: "circle", source: "genremark", filter: ["!=", ["get", "show"], "count"], paint: {
+    "circle-color": css("--genre"), "circle-opacity": .55, "circle-radius": 6, "circle-stroke-color": css("--genre-deep"), "circle-stroke-width": 1.5 } });
   map.addLayer({ id: "conn", type: "line", source: "conn", layout: { "line-cap": "round" }, paint: {
     "line-color": connColor,
     "line-width": ["interpolate", ["linear"], ["zoom"], 1, 1.1, 8, 2.4], "line-opacity": .7 } });
@@ -213,8 +267,15 @@ function addLayers() {
     "circle-radius": ["interpolate", ["linear"], ["zoom"], 1, 2.4, 8, 5], "circle-stroke-color": "#070a12", "circle-stroke-width": 1.2 } });
   ring("org", css("--org")); ring("song", css("--song")); ring("event", css("--event"));
   circle("mus", "mus", ["match", ["get", "role"], ...EVENT_ROLES.flatMap(r => [r, css(ROLE_COLOR[r])]), css("--other")], 2.2);
-  map.addLayer({ id: "genre-label", type: "symbol", source: "genre", minzoom: 2.2, layout: {
-    "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": 13, "text-offset": [0, 1.1], "text-optional": true },
+  map.addLayer({ id: "genre-count", type: "circle", source: "genremark", filter: ["==", ["get", "show"], "count"], paint: {
+    "circle-color": css("--genre-deep"), "circle-radius": ["step", ["get", "n"], 11, 10, 13, 100, 16], "circle-stroke-color": "#ffffff", "circle-stroke-width": 1.5 } });
+  // genreMarks() has made room for the names; one only gives way to the names of a selection
+  map.addLayer({ id: "genre-number", type: "symbol", source: "genremark", filter: ["==", ["get", "show"], "count"], layout: {
+    "text-field": ["to-string", ["get", "n"]], "text-font": ["Noto Sans Bold"], "text-size": 12.5, "text-allow-overlap": true }, paint: { "text-color": "#ffffff" } });
+  map.addLayer({ id: "genre-label", type: "symbol", source: "genremark", filter: ["==", ["get", "show"], "list"], layout: {
+    "text-field": ["format", ["get", "names"], {}, ["get", "more"], { "text-font": ["literal", ["Noto Sans Bold"]], "text-color": "#ffffff" }],
+    "text-font": ["Noto Sans Italic"], "text-size": 13, "text-max-width": 60, "text-anchor": ["get", "at"], "text-justify": "auto",
+    "text-offset": ["match", ["get", "at"], "top", ["literal", [0, .7]], "bottom", ["literal", [0, -.7]], "left", ["literal", [.7, 0]], ["literal", [-.7, 0]]], "text-padding": 0 },
     paint: { "text-color": "#ffd0e4", "text-halo-color": "#070a12", "text-halo-width": 1.4 } });
   // the selection: thin lines to people in the connection's colour, a solid white line from place to place;
   // dark edges keep both readable on the light base map
@@ -231,34 +292,35 @@ function addLayers() {
     "text-field": ["get", "label"], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-offset": [0, 1.4], "text-allow-overlap": false },
     paint: { "text-color": "#ffffff", "text-halo-color": "#070a12", "text-halo-width": 1.5 } });
   applyVisibility();
-  for (const id of ["mus", "connpt", "org", "song", "event", "genre-area", "genre-label", "conn"]) {
+  for (const id of ["mus", "connpt", "org", "song", "event", "genre-area", ...MARKS, "conn"]) {
     map.on("mouseenter", id, () => map.getCanvas().style.cursor = "pointer");
     map.on("mouseleave", id, () => map.getCanvas().style.cursor = "");
   }
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10 });
   map.on("mousemove", e => {
-    const f = map.queryRenderedFeatures(e.point, { layers: ["genre-label"] })[0] ||
+    const f = map.queryRenderedFeatures(e.point, { layers: MARKS })[0] ||
       pickArea(map.queryRenderedFeatures(e.point, { layers: ["hl", "mus", "connpt", "org", "song", "event", "genre-area"].filter(l => map.getLayer(l)) }));
     if (!f) return tip.remove();
     const p = f.properties, L = f.layer.id;
-    const t = L === "genre-area" || L === "genre-label" ? `${p.name} <span class="dim">originated in ${esc(nameOf(p.pid))}</span>`
+    const t = L === "genre-area" || MARKS.includes(L) ? p.tip
       : L === "hl" ? esc(p.label) : L === "connpt" ? `${esc(p.who)} <span class="dim">· ${esc(p.name)}</span>` : `${esc(p.name)} <span class="dim">· ${L === "mus" ? esc(p.what) : p.n + " " + ({ org: "organisations", song: "songs", event: "gigs" })[L]}</span>`;
     tip.setLngLat(e.lngLat).setHTML(t).addTo(map);
   });
   map.on("click", e => {
-    // a genre's name always opens that genre, whatever lies under it
-    const lab = map.queryRenderedFeatures([[e.point.x - 2, e.point.y - 2], [e.point.x + 2, e.point.y + 2]], { layers: ["genre-label"] })[0];
-    if (lab) return open({ t: "genre", id: lab.properties.gid });
+    // a genre's name, or the number of genres, always opens them, whatever lies under it
+    const lab = map.queryRenderedFeatures([[e.point.x - 2, e.point.y - 2], [e.point.x + 2, e.point.y + 2]], { layers: ["genre-label", "genre-number", "genre-count"] })[0];
+    if (lab) return open({ t: lab.properties.t, id: lab.properties.id });
     const fs = map.queryRenderedFeatures([[e.point.x - 4, e.point.y - 4], [e.point.x + 4, e.point.y + 4]],
-      { layers: ["mus", "connpt", "org", "song", "event", "genre-area", "conn"] });
+      { layers: ["mus", "connpt", "org", "song", "event", "genre-dot", "genre-area", "conn"] });
     if (!fs.length) return;
     const f = fs.find(f => f.layer.id !== "conn" && f.layer.id !== "genre-area") || pickArea(fs);
     if (f.layer.id === "conn") return open({ t: "conn", id: f.properties.cid });
-    if (f.layer.id === "genre-area") return open({ t: "genre", id: f.properties.gid });
+    if (f.layer.id === "genre-dot" || f.layer.id === "genre-area") return open({ t: f.properties.t, id: f.properties.id });
     if (f.layer.id === "connpt" && f.properties.aid) return open({ t: "artist", id: f.properties.aid });
     open({ t: "place", id: f.properties.pid });
   });
 }
+const MARKS = ["genre-label", "genre-number", "genre-count", "genre-dot"];
 const empty = () => ({ type: "FeatureCollection", features: [] });
 // of overlapping genre areas, the smallest: a city's genre inside a country's is otherwise unreachable
 function pickArea(fs) {
@@ -270,10 +332,11 @@ function refresh() {
   if (!current || !map.getSource("mus")) return;     // before the map's layers exist: they start from S
   current = layerData();
   for (const k of ["genre", "conn", "connpt", "org", "song", "event", "mus"]) map.getSource(k).setData(current[k]);
+  map.getSource("genremark").setData(genreMarks());
   applyVisibility(); stats(); saveView();
 }
 function applyVisibility() {
-  const vis = { mus: ["mus"], genre: ["genre-area", "genre-label"], conn: ["conn", "connpt"], org: ["org", "org-edge"], event: ["event", "event-edge"], song: ["song", "song-edge"] };
+  const vis = { mus: ["mus"], genre: ["genre-area", ...MARKS], conn: ["conn", "connpt"], org: ["org", "org-edge"], event: ["event", "event-edge"], song: ["song", "song-edge"] };
   for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] ? "visible" : "none");
   drawKey();
 }
@@ -287,7 +350,10 @@ function drawKey() {
   const byColour = (keys, colour, label) => { const m = new Map(); for (const k of keys) push(m, colour(k), label(k)); return [...m]; };
   const has = fc => fc.features.length > 0, all = [], one = [];
   if (S.on.mus) for (const r of EVENT_ROLES) if (current.mus.features.some(f => f.properties.role === r)) all.push(row("", ROLE_COLOR[r], r));
-  if (S.on.genre && has(current.genre)) all.push(row("area", "--genre", "genre origin"));
+  if (S.on.genre && has(current.genre)) {
+    all.push(row("area", "--genre", "genre origin"));
+    all.push(`<li><span class="dot count">2</span><span>number of genres</span></li>`);
+  }
   if (S.on.conn) {
     for (const t of ["taught", "member_of", "influenced"]) if (current.conn.features.some(f => f.properties.type === t)) all.push(row("line", connVar(t), CONN_KEY[t]));
     if (has(current.connpt)) all.push(row("", "--neutral", "musician in a connection"));
@@ -347,7 +413,7 @@ function hitsFor(q, types, n = 12) {
     if (starts.length > 200) break; }
   return [...starts.sort((a, b) => a[0].length - b[0].length), ...inside].slice(0, n);
 }
-const TYPE = { artist: "musician", genre: "genre", org: "organisation", place: "place" };
+const TYPE = { artist: "musician", genre: "genre", org: "organisation", place: "place", near: "places" };
 $("#q").addEventListener("input", e => {
   $("#hits").innerHTML = hitsFor(e.target.value).map(([n, t, id]) => `<li data-t="${t}" data-id="${esc(id)}">${esc(n)} <small>${TYPE[t]}</small></li>`).join("");
 });
@@ -400,7 +466,7 @@ function crumb() {
 function open(v, push = true) {
   if (push) { hist.push(v); minimise(false); }        // a new selection shows its card; a redraw leaves it minimised
   $("#info").hidden = false; $("#back").hidden = hist.length < 2;
-  const r = { artist: viewArtist, place: viewPlace, genre: viewGenre, org: viewOrg, conn: viewConn, work: viewWork }[v.t];
+  const r = { artist: viewArtist, place: viewPlace, near: viewNear, genre: viewGenre, org: viewOrg, conn: viewConn, work: viewWork }[v.t];
   $("#body").innerHTML = r ? r(v.id) : `<p class="empty">Nothing here.</p>`;
   crumb();
   $("#body").scrollTop = 0;
@@ -424,11 +490,15 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 function fmt(edtf) {
   if (!edtf) return "";
   let s = String(edtf), m;
+  if ((m = s.match(/^\.\.\/(.+)$/))) return `by ${fmt(m[1])}`;
+  if ((m = s.match(/^([^/.]+)\/([^/.]+)$/))) return `${fmt(m[1])}–${fmt(m[2])}`;      // 196X/197X: 1960s–1970s
+  if ((m = s.match(/^([^/]+)\/\.\.$/))) return `${fmt(m[1])}–`;
+  if (/^0\d{3}$/.test(s)) return String(+s);
   if ((m = s.match(/^(-?\d{4})-(\d\d)-(\d\d)$/))) return `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}`;
   if ((m = s.match(/^(-?\d{4})-(\d\d)$/))) return `${MONTHS[+m[2] - 1]} ${m[1]}`;
   if ((m = s.match(/^(\d{3})X$/))) return `${m[1]}0s`;
-  if ((m = s.match(/^(\d{2})XX$/))) return `${+m[1] + 1}th century`;
-  return s.replace("/..", "–").replace("/", "–").replace("~", " (circa)").replace("?", " (uncertain)");
+  if ((m = s.match(/^(\d{2})XX$/))) { const n = +m[1] + 1; return `${n}${{ 1: "st", 2: "nd", 3: "rd", 21: "st" }[n] || "th"} century`; }
+  return s.replace("/", "–").replace("~", " (circa)").replace("?", " (uncertain)");
 }
 function factRow(f, withSubject) {
   const c = ROLE_COLOR[f.role] || "--dim";
@@ -479,7 +549,7 @@ function viewPlace(pid) {
   const p = D.P.get(pid); if (!p) return `<p class="empty">Unknown place.</p>`;
   const here = D.F.filter(f => f.pid === pid);
   const mus = here.filter(f => f.k === "a").sort((a, b) => (a.lo ?? 9999) - (b.lo ?? 9999));
-  const gen = here.filter(f => f.k === "g"), org = here.filter(f => f.k === "o"), songs = here.filter(f => f.k === "w");
+  const gens = here.filter(f => f.k === "g").sort(oldest), gen = gens.filter(shownGenre), org = here.filter(f => f.k === "o"), songs = here.filter(f => f.k === "w");
   const ev = D.E.filter(e => e.pid === pid);
   highlightPlace(p);
   // the card shows what the map shows: the time span, the kinds of fact switched on, the genre
@@ -487,13 +557,22 @@ function viewPlace(pid) {
   const limits = [S.genre && esc(nameOf(S.genre)), (S.y0 > DEF.y0 || S.y1 < DEF.y1) && `${era(S.y0)}–${era(S.y1)}`].filter(Boolean);
   const filtered = shown.length !== mus.length;
   return `<h2 class="title">${esc(p.name)}</h2><div class="kicker">${esc(p.prec)}${wd(pid)} · <button class="link" data-fly="${esc(pid)}">fly here</button></div>
-    ${gen.length ? `<div class="sect"><h3>Genres that originated here</h3>${gen.map(f => factRow(f, true)).join("")}</div>` : ""}
+    ${gens.length ? `<div class="sect"><h3>Genres that originated here <span class="dim">${gen.length < gens.length ? `${gen.length} of ${gens.length}` : gens.length}</span></h3>${gen.map(f => factRow(f, true)).join("")}</div>` : ""}
     <div class="sect"><h3>Musicians <span class="dim">${filtered ? `${limits.length ? "in " + limits.join(", ") + ": " : "shown: "}${shown.length} of ${mus.length}` : mus.length}</span></h3>
       ${shown.length ? shown.slice(0, 400).map(f => factRow(f, true)).join("") : `<p class="empty">None.</p>`}</div>
     ${org.length ? `<div class="sect"><h3>Organisations</h3>${org.map(f => factRow(f, true)).join("")}</div>` : ""}
     ${songs.length ? `<div class="sect"><h3>Songs about ${esc(p.name)}</h3>${songs.map(f => factRow(f, true)).join("")}</div>` : ""}
     ${ev.length ? `<div class="sect"><h3>Gigs</h3>${ev.map(e => `<div class="item"><div class="l">${esc(e.title)}${e.landmark ? ` <span class="flag" style="color:var(--event)">landmark</span>` : ""}<span class="date">${esc(fmt(e.edtf))}</span></div>
       <div class="src">${e.performers.map(a => go("artist", a)).join(", ")}</div></div>`).join("")}</div>` : ""}`;
+}
+const shownGenre = f => (!S.genre || f.sid === S.genre) && inTime(f.lo, f.hi);
+// several places that share one point on the map, each with the genres that began there
+function viewNear(ids) {
+  const at = ids.split(",").filter(p => D.P.has(p)).map(p => [p, D.F.filter(f => f.pid === p && f.k === "g" && shownGenre(f)).sort(oldest)]).filter(([, fs]) => fs.length);
+  highlightFacts(at.map(([, fs]) => fs[0]));
+  const n = new Set(at.flatMap(([, fs]) => fs.map(f => f.sid))).size;
+  return `<h2 class="title">${n} genre${n === 1 ? "" : "s"}</h2><div class="kicker">from ${at.length} place${at.length === 1 ? "" : "s"} close together</div>
+    ${at.map(([p, fs]) => `<div class="sect"><h3>${placeLink(p)}<span class="dim">${fs.length}</span></h3>${fs.map(f => factRow(f, true)).join("")}</div>`).join("")}`;
 }
 function viewGenre(gid) {
   const g = D.G.get(gid); if (!g) return `<p class="empty">Unknown genre.</p>`;
@@ -805,6 +884,6 @@ getJSON("data/core.json", (n, total) => {
   const start = () => { try { addLayers(); stats(); if (S.genre) fitGenre(); route(); } catch (e) { status("The map could not be drawn: " + e.message); } };
   if (mapLoaded) start(); else map.once("load", start);
 }).catch(err => { const m = "The atlas could not load: " + err.message; status(m); const l = $("#loading"); if (l) l.textContent = m; });
-function route() { const m = location.hash.match(/^#(artist|genre|org|place|work|conn):(.+)$/); if (m) open({ t: m[1], id: decodeURIComponent(m[2]) }); }
+function route() { const m = location.hash.match(/^#(artist|genre|org|place|near|work|conn):(.+)$/); if (m) open({ t: m[1], id: decodeURIComponent(m[2]) }); }
 window.addEventListener("hashchange", () => { const v = hist[hist.length - 1]; if (!v || location.hash !== "#" + v.t + ":" + v.id) route(); });
 }
