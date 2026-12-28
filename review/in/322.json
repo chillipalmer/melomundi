@@ -1,35 +1,14 @@
 {
- "key": "Q11216625|link|collaborated|wd:Q12507726",
- "musician": "Ikke Nurjanah",
- "musician_qid": "Q11216625",
+ "key": "Q502990|fact|lived|wd:Q13598|",
+ "musician": "Q502990",
+ "musician_qid": "Q502990",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q12507726",
-  "reason": "Claude's stage check: database check: The sentence is only a fragment listing names and states no collaboration with S.",
+  "role": "lived",
+  "place": "wd:Q13598",
+  "reason": "Claude's stage check: database check: The sentence names the Les Minguettes neighbourhood in Vénissieux, more specific than Vénissieux.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12507726",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Raisa"
-   ],
-   "matched_label": "Raisa",
-   "how": "link",
-   "dates": [
-    "2017"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
-     "n": 42,
-     "sentence": "Ariel, Raisa, Judika, Cakra Khan, dkk.)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q13598",
+ "facts": []
 }

@@ -1,32 +1,32 @@
 {
- "key": "Q713461|link|played_with|wd:Q48936047",
- "musician": "A-Mei",
- "musician_qid": "Q713461",
+ "key": "Q4724702|fact|born|wd:Q270500|",
+ "musician": "Ali Bahar",
+ "musician_qid": "Q4724702",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q48936047",
-  "reason": "Claude's stage check: database check: The two were only shown as images on the Taipei 101 screen, not said to perform together.",
+  "role": "born",
+  "place": "wd:Q270500",
+  "reason": "Claude's stage check: database check: The sentence specifies the Al Binali quarter within Muharraq, more specific than the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q48936047",
+ "matched_to": "Q270500",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "安那"
+    "مملكة البحرين"
    ],
-   "matched_label": "Anna",
-   "how": "link",
+   "matched_label": "Al-Muharraq",
+   "how": "correction",
    "dates": [
-    "12月31日"
+    "1960"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
-     "n": 321,
-     "sentence": "12月31日，在擁有全世界最巨型LED燈網T-Pad的台北101大樓，张惠妹與安那以聲光視覺影像的方式呈現於101的屏幕上，這也是台北101自2004年底施放煙火以來，首度將當代藝人流行音樂曲風納入整場新年大秀表演中，並於全世界轉播。",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77083643",
+     "n": 1,
+     "sentence": "ولد الفنان علي بحر في منطقة المحرق بمملكة البحرين وتحديدا (فريج البنعلي) ، ونشأ مع والده خميس بحر ، ووالدته من عائلة الياسي المعروفة أيضا في المحرق ، وهو من عائلة فنية تتضمن خمسة أبناء: خليفة والفنان والمذيع إبراهيم بحر ، وعلي ، والفنان عيسى ، وراشد بالإضافة إلى أربع أخوات ، وقد بدأ حبه للغناء وفنون العزف على الآلات الموسيقية منذ فترة المراهقة ، فقد أحب أغاني المغنية اللبنانية فيروز وكان يؤدي الأغاني المسموعة لمغنيي البحرين السابقين الذين كان لهم تأثير على محاولاته الأولى في الغناء، ومنهم ابن خالته محمود شمس صاحب أول فرقة روك في البحرين وكان اسمها فرقة (Roots) ، كما شارك علي بحر في أغنية حيران دايم.",
      "status": "settled"
     }
    ]

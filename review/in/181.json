@@ -1,33 +1,14 @@
 {
- "key": "Q2295431|fact|performed|wd:Q756433|",
- "musician": "Dewa 19",
- "musician_qid": "Q2295431",
+ "key": "Q124997592|link|played_with|wd:Q921809",
+ "musician": "Q124997592",
+ "musician_qid": "Q124997592",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q756433",
-  "reason": "Claude's stage check: database check: The State Stadium meant is in Kuala Lumpur, but the item is in Glendale, Arizona.",
+  "type": "played_with",
+  "artist": "wd:Q921809",
+  "reason": "Claude's stage check: database check: He jammed with Roots Manuva's band, and the sentence does not say Roots Manuva himself played.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q756433",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "State Stadium"
-   ],
-   "matched_label": "State Farm Stadium",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390237222",
-     "n": 80,
-     "sentence": "Dewa then performed a concert at the State Stadium, Kuala Lumpur.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q921809",
+ "facts": []
 }

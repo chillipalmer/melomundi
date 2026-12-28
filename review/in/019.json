@@ -1,33 +1,14 @@
 {
- "key": "Q3548114|link|performed_work_by|wd:Q11007652",
- "musician": "Abdul Majeed Abdullah",
- "musician_qid": "Q3548114",
+ "key": "Q231276|fact|performed|wd:Q4780361|",
+ "musician": "Q231276",
+ "musician_qid": "Q231276",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q11007652",
-  "reason": "Claude's stage check: database check: Sherifa Fadel is a singer whose songs he sang; the sentence does not say she wrote them.",
+  "role": "performed",
+  "place": "wd:Q4780361",
+  "reason": "Claude's stage check: database check: The sentence means the Apollo in Harlem, New York, not the Apollo Theatre in London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11007652",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "شريفة فاضل"
-   ],
-   "matched_label": "Sherifa Fadel",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78189937",
-     "n": 1,
-     "sentence": "كانت البداية حين اكتشف أستاذه إبراهيم سلطان موهبتهُ في الموسيقى والنشاط المسرحي، فذهب معهُ إلى الإذاعة بجدة وغنى فيها لأول مرة في حياتهِ عدة أغانٍ منها لعبدالحليم حافظ وشريفة فاضل، وكان يغني لأصدقائه أغاني طلال مداح وعبد الحليم حافظ.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q4780361",
+ "facts": []
 }

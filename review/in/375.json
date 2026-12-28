@@ -1,33 +1,14 @@
 {
- "key": "Q1924248|fact|active|osm:node:12475215552|",
- "musician": "Khánh Ly",
- "musician_qid": "Q1924248",
+ "key": "Q3541017|fact|performed|wd:Q1083808|",
+ "musician": "Q3541017",
+ "musician_qid": "Q3541017",
  "mark": {
-  "role": "active",
-  "place": "osm:node:12475215552",
-  "reason": "Claude's stage check: database check: Tự Do Street is today's Đồng Khởi Street around 10.776, 106.703; the matched point lies about a kilometre away.",
+  "role": "performed",
+  "place": "wd:Q1083808",
+  "reason": "Claude's stage check: database check: The sentence says the North Coast of New South Wales, a wider region than the Mid North Coast.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "osm:node:12475215552",
- "facts": [
-  {
-   "role": "active",
-   "names_as_read": [
-    "Tự Do Street"
-   ],
-   "matched_label": "Tự Do Street",
-   "how": "address",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380815941",
-     "n": 31,
-     "sentence": "She opened Club Khánh Ly on Tự Do Street in Saigon along with a small shop named Hội Quán Cây Tre, a gathering place for musicians and students alike.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1083808",
+ "facts": []
 }

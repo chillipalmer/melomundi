@@ -1,33 +1,14 @@
 {
- "key": "Q735625|link|work_performed_by|wd:Q349194",
- "musician": "Hasan Zirak",
- "musician_qid": "Q735625",
+ "key": "Q1197287|fact|performed|wd:Q778|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q349194",
-  "reason": "Claude's stage check: database check: The entry pairs his song with a different Turkish song by title, and a shared tune is not a performance of his work.",
+  "role": "performed",
+  "place": "wd:Q778",
+  "reason": "Claude's stage check: database check: The sentence names the Atlantis Theatre, so The Bahamas alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q349194",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Ruhi Su"
-   ],
-   "matched_label": "Ruhi Su",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45286741",
-     "n": 162,
-     "sentence": "* ای نیشتمان – Ankara'nın Taşına Bak (Ruhi Su)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q778",
+ "facts": []
 }

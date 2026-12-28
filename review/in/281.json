@@ -1,32 +1,32 @@
 {
- "key": "Q705221|fact|lived|wd:Q4745722|",
- "musician": "Haruomi Hosono",
- "musician_qid": "Q705221",
+ "key": "Q1395064|fact|born|wd:Q388469|",
+ "musician": "Müslüm Gürses",
+ "musician_qid": "Q1395064",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4745722",
-  "reason": "Claude's stage check: database check: The sentence means the America Village in Sayama, Saitama, not the Amerikamura district of Osaka.",
+  "role": "born",
+  "place": "wd:Q388469",
+  "reason": "Claude's stage check: database check: The sentence names the village of Fıstıközü in Halfeti, so the province is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4745722",
+ "matched_to": "Q388469",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "アメリカ村"
+    "Şanlıurfa Province"
    ],
-   "matched_label": "Amerikamura",
-   "how": "searched",
+   "matched_label": "Şanlıurfa Province",
+   "how": "link",
    "dates": [
-    "1973年"
+    "7 May 1953"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112163044",
-     "n": 21,
-     "sentence": "自身のソロ・アルバムでは、1stアルバム『HOSONO HOUSE』（1973年）は、当時埼玉県狭山市のアメリカ村にあった自宅で録音を行う。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347868239",
+     "n": 1,
+     "sentence": "He was born on 7 May 1953 in an adobe hut in the Turkmen village of Fıstıközü in Halfeti district of Şanlıurfa Province, southeastern Turkey.",
      "status": "settled"
     }
    ]

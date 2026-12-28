@@ -1,33 +1,14 @@
 {
- "key": "Q48699173|link|influenced_by|wd:Q396",
- "musician": "Ben&Ben",
- "musician_qid": "Q48699173",
+ "key": "Q1435087|fact|lived|wd:Q600022|",
+ "musician": "Q1435087",
+ "musician_qid": "Q1435087",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q396",
-  "reason": "Claude's stage check: database check: The influence cited is producer Steve Lillywhite's work and mixing, not U2's own music.",
+  "role": "lived",
+  "place": "wd:Q600022",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Pasamasi in Wuli District, so the district alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q396",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "U2"
-   ],
-   "matched_label": "U2",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
-     "n": 83,
-     "sentence": "During production of Limasawa Street, the band cited influences from producer Steve Lillywhite's work with U2 and Dave Matthews Band, having collaborated with him on the album's title track and impressed by his \"signature way of [audio] mixing\" and creative treatment.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q600022",
+ "facts": []
 }

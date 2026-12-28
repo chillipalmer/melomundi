@@ -1,35 +1,14 @@
 {
- "key": "Q1569294|link|work_arranged_by|wd:Q6981041",
- "musician": "Haim Moshe",
- "musician_qid": "Q1569294",
+ "key": "Q1355089|fact|recorded|wd:Q9005|",
+ "musician": "Q1355089",
+ "musician_qid": "Q1355089",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q6981041",
-  "reason": "Claude's stage check: database check: The song Krivoshei arranged was written and composed by Uzi Hitman, not by Moshe.",
+  "role": "recorded",
+  "place": "wd:Q9005",
+  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6981041",
- "facts": [
-  {
-   "role": "work_arranged_by",
-   "names_as_read": [
-    "דוד קריבושי"
-   ],
-   "matched_label": "David Krivoshei",
-   "how": "link",
-   "dates": [
-    "1994"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
-     "n": 75,
-     "sentence": "בשנת 1994 ביצע משה את \"ירוק בעיניים\", שיר האליפות הרשמי של מועדון הכדורגל \"מכבי חיפה\" אשר נכתב והולחן על ידי עוזי חיטמן, ועובד על ידי דוד קריבושי.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q9005",
+ "facts": []
 }

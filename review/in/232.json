@@ -1,35 +1,14 @@
 {
- "key": "Q983329|fact|born|wd:Q13826|",
- "musician": "Freddie Aguilar",
- "musician_qid": "Q983329",
+ "key": "Q3229309|fact|performed|wd:Q1474433|",
+ "musician": "Q3229309",
+ "musician_qid": "Q3229309",
  "mark": {
-  "role": "born",
-  "place": "wd:Q13826",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Santo Tomas, and the fact says only Isabela.",
+  "role": "performed",
+  "place": "wd:Q1474433",
+  "reason": "Claude's stage check: database check: The Arabic sentence means the Moroccan radio house, not Broadcasting House Dornbusch in Frankfurt.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q13826",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Isabela"
-   ],
-   "matched_label": "Isabela",
-   "how": "searched",
-   "dates": [
-    "February 5, 1953"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383335285",
-     "n": 4,
-     "sentence": "Aguilar was born on February 5, 1953, in Santo Tomas, Isabela.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1474433",
+ "facts": []
 }

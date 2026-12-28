@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q2722933",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q571707|fact|born|wd:Q29937|",
+ "musician": "Q571707",
+ "musician_qid": "Q571707",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q2722933",
-  "reason": "Claude's stage check: database check: The sentence only lists names and never says Sunidhi Chauhan performed a work by Hari Om Sharan.",
+  "role": "born",
+  "place": "wd:Q29937",
+  "reason": "Claude's stage check: database check: Both sentences name the village of Manshiyat al-Nuba, so the governorate alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2722933",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Sunidhi Chauhan"
-   ],
-   "matched_label": "Sunidhi Chauhan",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q29937",
+ "facts": []
 }

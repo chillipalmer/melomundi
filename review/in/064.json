@@ -1,35 +1,14 @@
 {
- "key": "Q5211857|link|performed_work_by|wd:Q10828877",
- "musician": "Đàm Vĩnh Hưng",
- "musician_qid": "Q5211857",
+ "key": "Q860194|fact|performed|wd:Q142|",
+ "musician": "Q860194",
+ "musician_qid": "Q860194",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q10828877",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names and does not say he performed works by them.",
+  "role": "performed",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The sentence says only that his career extended to France, not that he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10828877",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Trường Sa"
-   ],
-   "matched_label": "Truong Sa (nhac si)",
-   "how": "link",
-   "dates": [
-    "2011"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
-     "n": 62,
-     "sentence": "Châu Kỳ, Tô Thanh Tùng, Lê Trọng Nguyễn, Hoàng Thanh Tâm, Trường Sa, Nguyễn Vũ...",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q142",
+ "facts": []
 }

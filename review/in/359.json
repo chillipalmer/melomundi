@@ -1,53 +1,14 @@
 {
- "key": "Q4280436|link|played_with|wd:Q353007",
- "musician": "Junoon",
- "musician_qid": "Q4280436",
+ "key": "Q241270|link|influenced_by|wd:Q730572",
+ "musician": "Q241270",
+ "musician_qid": "Q241270",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q353007",
-  "reason": "Claude's stage check: database check: The sentence means the band's producer John Alec, not Alec John Such of Bon Jovi.",
+  "type": "influenced_by",
+  "artist": "wd:Q730572",
+  "reason": "Claude's stage check: database check: The sentences only say he was interested in El Anka's music, not that it influenced his own.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q353007",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "John Alec"
-   ],
-   "matched_label": "Alec John Such",
-   "how": "searched",
-   "dates": [
-    "1999"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
-     "n": 72,
-     "sentence": "The album was produced by John Alec who came from New York to work on the band's fifth studio album.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "John Alec"
-   ],
-   "matched_label": "Alec John Such",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
-     "n": 118,
-     "sentence": "Since his departure, Pakistani musician Mekaal Hasan and the band's producer John Alec have been playing bass guitar for live shows in place.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q730572",
+ "facts": []
 }

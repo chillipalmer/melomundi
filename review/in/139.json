@@ -1,33 +1,14 @@
 {
- "key": "Q853266|link|collaborated|wd:Q1434887",
- "musician": "Beyond",
- "musician_qid": "Q853266",
+ "key": "Q52151647|fact|born|wd:Q3780|",
+ "musician": "Q52151647",
+ "musician_qid": "Q52151647",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1434887",
-  "reason": "Claude's stage check: database check: Small Island is a Hong Kong band, but the item is a group of developing countries.",
+  "role": "born",
+  "place": "wd:Q3780",
+  "reason": "Claude's stage check: database check: The sentence says Brookfields, Freetown, and the fact gives only Freetown.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1434887",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Small Island"
-   ],
-   "matched_label": "Small Island Developing States",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375128385",
-     "n": 25,
-     "sentence": "At the time Small Island, Tat Ming Pair and Beyond made a recording together.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3780",
+ "facts": []
 }

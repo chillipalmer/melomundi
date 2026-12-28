@@ -1,35 +1,14 @@
 {
- "key": "Q590844|fact|performed|wd:Q1461|",
- "musician": "Abbasuddin Ahmed",
- "musician_qid": "Q590844",
+ "key": "Q477461|link|work_arranged_by|wd:Q6888948",
+ "musician": "Q477461",
+ "musician_qid": "Q477461",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1461",
-  "reason": "Claude's stage check: database check: Leading a delegation to a music conference in Manila is not stated to be a performance.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q6888948",
+  "reason": "Claude's stage check: database check: Shenouda composed as well as arranged these songs, so they are not works written by Diab.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1461",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Manila"
-   ],
-   "matched_label": "Manila",
-   "how": "link",
-   "dates": [
-    "1955"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
-     "n": 175,
-     "sentence": "In 1955 Ahmed led Pakistan's delegation to the first South East Asia music conference in Manila.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q6888948",
+ "facts": []
 }

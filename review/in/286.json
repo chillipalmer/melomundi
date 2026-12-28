@@ -1,33 +1,14 @@
 {
- "key": "Q735625|link|work_performed_by|wd:Q298146",
- "musician": "Hasan Zirak",
- "musician_qid": "Q735625",
+ "key": "Q1197287|fact|performed|wd:Q34|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q298146",
-  "reason": "Claude's stage check: database check: Aman Doktor is a traditional song, and the sentence does not say Zirak wrote it.",
+  "role": "performed",
+  "place": "wd:Q34",
+  "reason": "Claude's stage check: database check: The sentence places the concert in Gothenburg, so Sweden alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q298146",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Candan Erçetin"
-   ],
-   "matched_label": "Candan Erçetin",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45286741",
-     "n": 164,
-     "sentence": "* امان دوکتور – Aman Doktor (Candan Erçetin)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q34",
+ "facts": []
 }

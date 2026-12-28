@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q2051231",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q831111|link|has_member|wd:Q20824772",
+ "musician": "Q831111",
+ "musician_qid": "Q831111",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q2051231",
-  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say Hariharan performed a work by Sharan.",
+  "type": "has_member",
+  "artist": "wd:Q20824772",
+  "reason": "Claude's stage check: database check: James Ryan the guitarist is matched to the DJ duo Sunnery James & Ryan Marciano.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2051231",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Hariharan"
-   ],
-   "matched_label": "Hariharan",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q20824772",
+ "facts": []
 }

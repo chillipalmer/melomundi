@@ -1,32 +1,30 @@
 {
- "key": "Q12199113|link|collaborated|wd:Q4116060",
- "musician": "Balqees",
- "musician_qid": "Q12199113",
+ "key": "Q12231682|fact|born|wd:Q388318|",
+ "musician": "Faisal Alawi",
+ "musician_qid": "Q12231682",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4116060",
-  "reason": "Claude's stage check: database check: The text is only a fragment with a name and a year and does not say what Khoury did.",
+  "role": "born",
+  "place": "wd:Q388318",
+  "reason": "Claude's stage check: database check: The sentence means the town of Lahij in the Sultanate of Lahej, but the item is the modern Lahij Governorate.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4116060",
+ "matched_to": "Q388318",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Marwan Khoury"
+    "Lahij"
    ],
-   "matched_label": "Marwan Khoury",
+   "matched_label": "Lahij Governorate",
    "how": "link",
-   "dates": [
-    "2024"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391005893",
-     "n": 80,
-     "sentence": "Marwan Khoury) (2024)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384393913",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Lahij, Sultanate of Lahej",
      "status": "settled"
     }
    ]

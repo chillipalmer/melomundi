@@ -1,35 +1,14 @@
 {
- "key": "Q150186|link|played_with|wd:Q686915",
- "musician": "B'z",
- "musician_qid": "Q150186",
+ "key": "Q3247658|fact|performed|wd:Q34675|",
+ "musician": "Q3247658",
+ "musician_qid": "Q3247658",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q686915",
-  "reason": "Claude's stage check: database check: The bands only shared the bill at the B'z-hosted event, which does not count as playing together.",
+  "role": "performed",
+  "place": "wd:Q34675",
+  "reason": "Claude's stage check: database check: The sentence means the Persian Gulf nations, but the item is the body of water.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q686915",
- "facts": [
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Mr.Children"
-   ],
-   "matched_label": "Mr. Children",
-   "how": "link",
-   "dates": [
-    "9月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112266137",
-     "n": 230,
-     "sentence": "9月にはB'zが初の主催となるRock Project『B'z presents UNITE #01』を開催し、Mr.Children、GLAYとライブ初共演した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q34675",
+ "facts": []
 }

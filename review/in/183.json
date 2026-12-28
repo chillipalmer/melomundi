@@ -1,33 +1,14 @@
 {
- "key": "Q710609|fact|studied|wd:Q60772386|",
- "musician": "Dick Lee",
- "musician_qid": "Q710609",
+ "key": "Q17087600|link|collaborated|wd:Q383016",
+ "musician": "Q17087600",
+ "musician_qid": "Q17087600",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q60772386",
-  "reason": "Claude's stage check: database check: The school meant is St. Michael's in Singapore (now SJI Junior), not the one in Llanelli, Wales.",
+  "type": "collaborated",
+  "artist": "wd:Q383016",
+  "reason": "Claude's stage check: database check: He is named only as a contributor to their recordings, which is session work, not a shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q60772386",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "St. Michael's School"
-   ],
-   "matched_label": "St Michael's School, Llanelli",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392220423",
-     "n": 4,
-     "sentence": "He received his early education at St. Michael's School (now SJI Junior) and his secondary education at St. Joseph's Institution.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q383016",
+ "facts": []
 }

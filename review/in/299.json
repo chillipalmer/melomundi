@@ -1,37 +1,30 @@
 {
- "key": "Q2246954|fact|lived|wd:Q135140990|",
- "musician": "Hồ Ngọc Hà",
- "musician_qid": "Q2246954",
+ "key": "Q2853080|fact|born|wd:Q794|",
+ "musician": "Nasser Razazi",
+ "musician_qid": "Q2853080",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q135140990",
-  "reason": "Claude's stage check: database check: The sentence means Quảng Bình province, but the item is a commune in Thanh Hóa.",
+  "role": "born",
+  "place": "wd:Q794",
+  "reason": "Claude's stage check: database check: The birth place is Sanandaj, and the fact gives only Iran.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q135140990",
+ "matched_to": "Q794",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Quảng Bình"
+    "Iran"
    ],
-   "matched_label": "Quảng Bình",
-   "how": "searched",
+   "matched_label": "Iran",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392014065",
-     "n": 6,
-     "sentence": "She later moved to Quảng Bình province with her parents, who worked in banking.",
-     "status": "settled"
-    },
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
-     "n": 8,
-     "sentence": "Hồ Ngọc Hà sinh ra tại phường An Cựu, tỉnh Bình Trị Thiên cũ (nay là thành phố Huế), nhưng lên 8 tuổi thì theo cha mẹ về quê Quảng Bình (nay là Quảng Trị) sinh sống.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347669111",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Sanandaj, Iran",
      "status": "settled"
     }
    ]

@@ -1,33 +1,14 @@
 {
- "key": "Q580563|link|influenced_by|wd:Q34424",
- "musician": "Inul Daratista",
- "musician_qid": "Q580563",
+ "key": "Q531666|fact|born|wd:Q1953824|",
+ "musician": "Q531666",
+ "musician_qid": "Q531666",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q34424",
-  "reason": "Claude's stage check: database check: The sentence only lists Shakira as an idol and states no influence on the music.",
+  "role": "born",
+  "place": "wd:Q1953824",
+  "reason": "Claude's stage check: database check: She was born at Pike's Lagoon near Renmark, not at the national park the item describes.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q34424",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Shakira"
-   ],
-   "matched_label": "Shakira",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
-     "n": 12,
-     "sentence": "Inul's idols include dangdut singer Rita Sugiarto and pop singers Paramitha Rusady, Shakira, and Jennifer Lopez.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1953824",
+ "facts": []
 }

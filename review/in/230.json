@@ -1,33 +1,14 @@
 {
- "key": "Q741679|fact|recorded|wd:Q33946|",
- "musician": "Farhad Darya",
- "musician_qid": "Q741679",
+ "key": "Q952835|link|collaborated|wd:Q28784563",
+ "musician": "Q952835",
+ "musician_qid": "Q952835",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q33946",
-  "reason": "Claude's stage check: database check: The sentence names Radio Prague as the recording place, so Czechoslovakia alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q28784563",
+  "reason": "Claude's stage check: database check: The item is an American comedian and radio personality, not the Australian country musician Josh Arnold.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q33946",
- "facts": [
-  {
-   "role": "recorded",
-   "names_as_read": [
-    "Czechoslovakia"
-   ],
-   "matched_label": "Czechoslovakia",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390474106",
-     "n": 18,
-     "sentence": "As with other artists, his songs were recorded at the Kabul RTA studios but number of his songs were recorded at Radio Prague in Czechoslovakia, including a popular song \"Do Kaftar\" (meaning Two Doves).",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q28784563",
+ "facts": []
 }

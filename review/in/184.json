@@ -1,35 +1,14 @@
 {
- "key": "Q710609|fact|performed|wd:Q1255631|",
- "musician": "Dick Lee",
- "musician_qid": "Q710609",
+ "key": "Q17087600|link|collaborated|wd:Q690138",
+ "musician": "Q17087600",
+ "musician_qid": "Q17087600",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1255631",
-  "reason": "Claude's stage check: database check: The item is a drama school in London, not the Drama Centre theatre in Singapore that the Singaporean singer's concert points to.",
+  "type": "collaborated",
+  "artist": "wd:Q690138",
+  "reason": "Claude's stage check: database check: The sentence names Don Everly alone, but the match is the duo The Everly Brothers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1255631",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Drama Centre"
-   ],
-   "matched_label": "Drama Centre London",
-   "how": "searched",
-   "dates": [
-    "2014"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392220423",
-     "n": 49,
-     "sentence": "In 2014, Lee held a concert, Dick Lee: Celebrating 40 Years In Music, at the Drama Centre.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q690138",
+ "facts": []
 }

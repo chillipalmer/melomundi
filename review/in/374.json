@@ -1,32 +1,30 @@
 {
- "key": "Q2427251|fact|lived|wd:Q9248|",
- "musician": "Khan Shushinski",
- "musician_qid": "Q2427251",
+ "key": "Q426378|fact|born|wd:Q1647779|",
+ "musician": "Toktogul Satylganov",
+ "musician_qid": "Q426378",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q9248",
-  "reason": "Claude's stage check: database check: The sentence says only that he came to Baku and widened his performing, not that he made a home there.",
+  "role": "born",
+  "place": "wd:Q1647779",
+  "reason": "Claude's stage check: database check: The birthplace is the village of Kushchusu, but the item is the town of Toktogul, which appears to be a different settlement.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9248",
+ "matched_to": "Q1647779",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Bakı"
+    "Kushchusu"
    ],
-   "matched_label": "Baku",
+   "matched_label": "Toktogul",
    "how": "link",
-   "dates": [
-    "1920-ci illərdə"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "az",
-     "url": "https://az.wikipedia.org/w/index.php?oldid=9110718",
-     "n": 7,
-     "sentence": "1920-ci illərdə Xan Şuşinski Bakıya gələrək öz ifaçılıq fəaliyyətini genişləndirmişdir.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1322728572",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Kushchusu, Khanate of Kokand",
      "status": "settled"
     }
    ]

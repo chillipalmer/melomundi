@@ -1,30 +1,30 @@
 {
- "key": "Q18596652|link|played_with|wd:Q7770017",
- "musician": "Bipul Chettri",
- "musician_qid": "Q18596652",
+ "key": "Q2063373|fact|born|wd:Q131337|",
+ "musician": "Habil Aliyev",
+ "musician_qid": "Q2063373",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7770017",
-  "reason": "Claude's stage check: database check: The sentence means his own Indian and Nepali live band, but the item is a UK group.",
+  "role": "born",
+  "place": "wd:Q131337",
+  "reason": "Claude's stage check: database check: The sentence names the town Ağdaş; the republic alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7770017",
+ "matched_to": "Q131337",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "The Travelling Band"
+    "Azerbaijani SSR"
    ],
-   "matched_label": "The Travelling Band",
-   "how": "searched",
+   "matched_label": "Azerbaijan Soviet Socialist Republic",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383381252",
-     "n": 15,
-     "sentence": "He performs all his live gigs with \"The Travelling Band\" which consists of Pranai Gurung on guitars, Rahul Rai on bass, Achint Khare on keyboards, Aman Singh Rathore on drums, Prince Nepali on Sarangi and Tungna and Binaya Man Amatya who is their sound engineer.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360761027",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Ağdaş, Azerbaijani SSR",
      "status": "settled"
     }
    ]

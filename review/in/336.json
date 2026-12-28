@@ -1,33 +1,14 @@
 {
- "key": "Q16781|fact|born|wd:Q1054923|",
- "musician": "Jacky Cheung",
- "musician_qid": "Q16781",
+ "key": "Q3029103|fact|performed|wd:Q1572776|",
+ "musician": "Q3029103",
+ "musician_qid": "Q3029103",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1054923",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Quarry Bay, but the fact says only British Hong Kong.",
+  "role": "performed",
+  "place": "wd:Q1572776",
+  "reason": "Claude's stage check: database check: The match is the former Royal Opera House, which burned down in 1971, not the present Cairo Opera House where he sang.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1054923",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "British Hong Kong"
-   ],
-   "matched_label": "British Hong Kong",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386343435",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Quarry Bay, British Hong Kong",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1572776",
+ "facts": []
 }

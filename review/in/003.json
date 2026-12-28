@@ -1,35 +1,14 @@
 {
- "key": "Q713461|fact|performed|wd:Q47528623|",
- "musician": "A-Mei",
- "musician_qid": "Q713461",
+ "key": "Q27144809|fact|born|wd:Q977|",
+ "musician": "Q27144809",
+ "musician_qid": "Q27144809",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q47528623",
-  "reason": "Claude's stage check: database check: The concert was at the COMMUNE A7 venue, but the item is The Sky Taipei, a different building (a skyscraper).",
+  "role": "born",
+  "place": "wd:Q977",
+  "reason": "Claude's stage check: database check: The sentence says Djibouti the city, but the item is the country.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q47528623",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "COMMUNE A7"
-   ],
-   "matched_label": "The Sky Taipei",
-   "how": "link",
-   "dates": [
-    "2月4日"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
-     "n": 324,
-     "sentence": "2018年，為回饋歌迷對新專輯的支持，张惠妹宣佈2月4日於台北信義區COMMUNE A7舉辦新歌演唱會，1月13日持正版《偷故事的人》專輯外框厚紙板，在指定時間於台灣北、中、南部兌票地點兌換入場券，每人限憑一張專輯兌換一張入場券，由現場工作人員在專輯外框厚紙板蓋上專屬「偷」字印章。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q977",
+ "facts": []
 }

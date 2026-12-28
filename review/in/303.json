@@ -1,33 +1,14 @@
 {
- "key": "Q8536372|fact|performed|wd:Q953508|",
- "musician": "Hussain Al Jasmi",
- "musician_qid": "Q8536372",
+ "key": "Q24049164|link|collaborated|wd:Q3028098",
+ "musician": "Q24049164",
+ "musician_qid": "Q24049164",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q953508",
-  "reason": "Claude's stage check: database check: The sentence means the eastern region of the UAE, but the item is a province of Saudi Arabia.",
+  "type": "collaborated",
+  "artist": "wd:Q3028098",
+  "reason": "Claude's stage check: database check: The sentence only says she is a relative by marriage and a singer, not that they worked together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q953508",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "المنطقة الشرقية"
-   ],
-   "matched_label": "Eastern Province",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78485132",
-     "n": 6,
-     "sentence": "وُلِدَ حسين الجسمي في خورفكان لعائلةٍ تهوى الأعمال الفنية، وأسس مع إخوته صالح وجمال وفهد فرقةٍ موسيقيةٍ اسمها (فرقة الخليج) وكانوا يحيون بها مناسباتٍ مختلفة في المنطقة الشرقية من دولة الإمارات مثل الأفراح والحفلات.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3028098",
+ "facts": []
 }

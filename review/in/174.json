@@ -1,33 +1,14 @@
 {
- "key": "Q134434747|fact|studied|wd:Q588239|",
- "musician": "Deepak Bajracharya",
- "musician_qid": "Q134434747",
+ "key": "Q2783955|link|performed_work_by|wd:Q5552914",
+ "musician": "Q2783955",
+ "musician_qid": "Q2783955",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q588239",
-  "reason": "Claude's stage check: database check: The sentence names Patan Multiple College in Lalitpur, not Tribhuvan University in Kathmandu.",
+  "type": "performed_work_by",
+  "artist": "wd:Q5552914",
+  "reason": "Claude's stage check: database check: The sentence only says Merito co-founded the quartet with Morrison, not that Morrison performed a work he wrote.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q588239",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "पाटन मल्टिपल कलेज"
-   ],
-   "matched_label": "Tribhuvan University",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ne",
-     "url": "https://ne.wikipedia.org/w/index.php?oldid=1394277",
-     "n": 11,
-     "sentence": "उहाँले आफ्नो माध्यमिक शिक्षा अरनिको बोर्डिङ स्कुल, ललितपुरबाट र उच्च शिक्षा पाटन मल्टिपल कलेज, ललितपुर, नेपालबाट पूरा गर्नुभएको छ।",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q5552914",
+ "facts": []
 }

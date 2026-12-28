@@ -1,35 +1,14 @@
 {
- "key": "Q625786|link|student_of|wd:Q12588313",
- "musician": "Hwang Byungki",
- "musician_qid": "Q625786",
+ "key": "Q952656|fact|performed|wd:Q43421|",
+ "musician": "Q952656",
+ "musician_qid": "Q952656",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q12588313",
-  "reason": "Claude's stage check: database check: The matched item is a South Korean politician, not the gayageum master Kim Yun-deok.",
+  "role": "performed",
+  "place": "wd:Q43421",
+  "reason": "Claude's stage check: database check: Richmond's Kingston Hotel is in the Melbourne suburb, but the item is Richmond, Virginia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12588313",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Kim Yun-deok"
-   ],
-   "matched_label": "Kim Yun-duck",
-   "how": "searched",
-   "dates": [
-    "1951"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386671934",
-     "n": 2,
-     "sentence": "In 1951, he began playing the gayageum at The National Center for Korean Traditional Performing Arts in Seoul, where he studied under the renowned gayageum masters Kim Yeong-yun (), Kim Yun-deok (), and Shim Sang-geon ().",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q43421",
+ "facts": []
 }

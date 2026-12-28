@@ -1,33 +1,14 @@
 {
- "key": "Q379707|link|teacher_of|wd:Q17306043",
- "musician": "Bismillah Khan",
- "musician_qid": "Q379707",
+ "key": "Q651785|fact|lived|wd:Q154748|",
+ "musician": "Q651785",
+ "musician_qid": "Q651785",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q17306043",
-  "reason": "Claude's stage check: database check: The item is a Pakistani cricketer, not Bismillah Khan's son and disciple.",
+  "role": "lived",
+  "place": "wd:Q154748",
+  "reason": "Claude's stage check: database check: The sentence means the Verdun quarter of Beirut, not Verdun in France.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17306043",
- "facts": [
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Nayyar Hussain"
-   ],
-   "matched_label": "Nayyar Hussain",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388903945",
-     "n": 25,
-     "sentence": "Some of his other notable disciples are Padmashri awardee Pandit S Ballesh Bhajantri, known as Dakshina Bharat Bismillah Khan and his son Krishna Ballesh Bhajantri, and Khan's own sons, Nazim Hussain, Zamin Hussain and Nayyar Hussain.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q154748",
+ "facts": []
 }

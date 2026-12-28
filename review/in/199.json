@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q237345",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q1362223|fact|performed|wd:Q185157|",
+ "musician": "Q1362223",
+ "musician_qid": "Q1362223",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q237345",
-  "reason": "Claude's stage check: database check: She took part in the special live and spoke about the group; singing their work is not stated.",
+  "role": "performed",
+  "place": "wd:Q185157",
+  "reason": "Claude's stage check: database check: The concert was at M'diq, a town near Tétouan, so Tétouan is less specific than the sentence.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q237345",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Crystal Kay"
-   ],
-   "matched_label": "Crystal Kay",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q185157",
+ "facts": []
 }

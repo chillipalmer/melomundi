@@ -1,51 +1,14 @@
 {
- "key": "Q10758365|link|collaborated|wd:Q161819",
- "musician": "Elvis Phương",
- "musician_qid": "Q10758365",
+ "key": "Q315547|link|played_with|wd:Q433528",
+ "musician": "Q315547",
+ "musician_qid": "Q315547",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q161819",
-  "reason": "Claude's stage check: database check: The Julie on this Vietnamese album is a Vietnamese singer, not Julie Andrews.",
+  "type": "played_with",
+  "artist": "wd:Q433528",
+  "reason": "Claude's stage check: database check: The duet partner is a girl from Brisbane, not the Swedish singer-songwriter Jenny Wilson.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q161819",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Julie"
-   ],
-   "matched_label": "Julie Andrews",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
-     "n": 42,
-     "sentence": "* Bích Thu Vân CD016: Tình Xa Vắng, với Julie",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Julie"
-   ],
-   "matched_label": "Julie Andrews",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
-     "n": 42,
-     "sentence": "* Bích Thu Vân CD016: Tình Xa Vắng, với Julie",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q433528",
+ "facts": []
 }

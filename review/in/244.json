@@ -1,42 +1,14 @@
 {
- "key": "Q20153|link|has_member|wd:Q168992",
- "musician": "Girls' Generation",
- "musician_qid": "Q20153",
+ "key": "Q13476175|link|performed_work_by|wd:Q205001",
+ "musician": "Q13476175",
+ "musician_qid": "Q13476175",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q168992",
-  "reason": "Claude's stage check: database check: The member is Jessica Jung of Girls' Generation, not Jessica Simpson.",
+  "type": "performed_work_by",
+  "artist": "wd:Q205001",
+  "reason": "Claude's stage check: database check: Take Me to the River was written by Al Green and Mabon Hodges; Talking Heads only covered it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q168992",
- "facts": [
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Jessica"
-   ],
-   "matched_label": "Jessica Simpson",
-   "how": "searched",
-   "dates": [
-    "September 30, 2014"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 116,
-     "sentence": "On September 30, 2014, member Jessica announced that she had been dismissed from the group.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 117,
-     "sentence": "SM Entertainment confirmed her departure, stating Jessica was no longer a member of Girls' Generation due to conflicts between her and the group's schedules.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q205001",
+ "facts": []
 }

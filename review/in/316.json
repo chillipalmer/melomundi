@@ -1,33 +1,14 @@
 {
- "key": "Q15490926|fact|born|wd:Q41146|",
- "musician": "Ignacio \"Indio\" Figueredo",
- "musician_qid": "Q15490926",
+ "key": "Q952656|link|played_with|wd:Q30602759",
+ "musician": "Q952656",
+ "musician_qid": "Q952656",
  "mark": {
-  "role": "born",
-  "place": "wd:Q41146",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Algarrobito, but the fact says only Apure.",
+  "type": "played_with",
+  "artist": "wd:Q30602759",
+  "reason": "Claude's stage check: database check: The sentence names the fiddler Mick Albeck, but the item is the band The Wheel.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q41146",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Apure"
-   ],
-   "matched_label": "Apure",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348535597",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Algarrobito, Apure, Venezuela",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q30602759",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q504599|fact|lived|wd:Q2256|",
- "musician": "Apache Indian",
- "musician_qid": "Q504599",
+ "key": "Q51886072|link|member_of|wd:Q686537",
+ "musician": "Q51886072",
+ "musician_qid": "Q51886072",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2256",
-  "reason": "Claude's stage check: database check: The sentence states the more specific Handsworth, Birmingham, and the fact gives only Birmingham.",
+  "type": "member_of",
+  "artist": "wd:Q686537",
+  "reason": "Claude's stage check: database check: The national orchestra meant is Burundi's, not the Orchestre National de France.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2256",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Birmingham"
-   ],
-   "matched_label": "Birmingham",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1346819521",
-     "n": 2,
-     "sentence": "Born into a family of Punjabi Indians, Kapur was raised in Handsworth, Birmingham, a racially mixed area with large Black and Asian communities, and home of reggae bands such as Steel Pulse.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q686537",
+ "facts": []
 }

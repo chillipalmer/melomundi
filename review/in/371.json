@@ -1,35 +1,14 @@
 {
- "key": "Q334818|fact|active|wd:Q2750027|",
- "musician": "Kazi Nazrul Islam",
- "musician_qid": "Q334818",
+ "key": "Q1545459|link|collaborated|wd:Q506950",
+ "musician": "Q1545459",
+ "musician_qid": "Q1545459",
  "mark": {
-  "role": "active",
-  "place": "wd:Q2750027",
-  "reason": "Claude's stage check: database check: The sentence only says he went to Fort William before going on to training, not that he held a post there.",
+  "type": "collaborated",
+  "artist": "wd:Q506950",
+  "reason": "Claude's stage check: database check: Marriott only sang backing vocals on the song, which is played_with, not a shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2750027",
- "facts": [
-  {
-   "role": "active",
-   "names_as_read": [
-    "ফোর্ট উইলিয়াম"
-   ],
-   "matched_label": "Fort William",
-   "how": "link",
-   "dates": [
-    "১৯১৭"
-   ],
-   "sentences": [
-    {
-     "lang": "bn",
-     "url": "https://bn.wikipedia.org/w/index.php?oldid=9322966",
-     "n": 84,
-     "sentence": "প্রথমে তিনি কলকাতার ফোর্ট উইলিয়ামে এবং পরবর্তীতে প্রশিক্ষণের জন্য সীমান্ত প্রদেশের নওশেরায় যান।",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q506950",
+ "facts": []
 }

@@ -1,35 +1,14 @@
 {
- "key": "Q4115537|fact|performed|wd:Q5123199|",
- "musician": "Ahmed Bukhatir",
- "musician_qid": "Q4115537",
+ "key": "Q20011599|link|influenced_by|wd:Q26806",
+ "musician": "Q20011599",
+ "musician_qid": "Q20011599",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5123199",
-  "reason": "Claude's stage check: database check: The item is a city hall in Missouri, while the sentence means the University City hall in Sharjah.",
+  "type": "influenced_by",
+  "artist": "wd:Q26806",
+  "reason": "Claude's stage check: database check: DaNNY is a musician who influenced him, not the actor Danny DeVito.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5123199",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "قاعة المدينة الجامعية"
-   ],
-   "matched_label": "City Hall of University City",
-   "how": "searched",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77598195",
-     "n": 16,
-     "sentence": "وشارك أيضاً بأنشودة في مسابقة القرآن الكريم في أم القيوين والتي أُقيمت في عام 2003 برعاية وحضور حاكم إمارة أم القيوين والشيخ عبد الرحمن السديس بالإضافة إلى مهرجان سلّة الخير الكبير والذي أُقيم في قاعة المدينة الجامعية بحضور ولي عهد الشارقة وعدد كبير من الحضور عام 2004 وبعد هذا النجاح قدّم المنشد عدة حفلات مختلفة في كل من: دبي - العين - رأس الخيمة - أبو ظبي وشارك في حفل جائزة القرآن الكريم وبحضور سمو الشيخ محمد بن راشد آل مكتوم حاكم دبي والشيخ عبد الرحمن السديس أيضاً.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q26806",
+ "facts": []
 }

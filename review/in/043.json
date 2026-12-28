@@ -1,49 +1,14 @@
 {
- "key": "Q843742|fact|performed|wd:Q885822|",
- "musician": "Aki Yashiro",
- "musician_qid": "Q843742",
+ "key": "Q803691|link|collaborated|wd:Q17007537",
+ "musician": "Q803691",
+ "musician_qid": "Q803691",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q885822",
-  "reason": "Claude's stage check: database check: The sentences say Blue Note Tokyo, but the item is the Blue Note in New York.",
+  "type": "collaborated",
+  "artist": "wd:Q17007537",
+  "reason": "Claude's stage check: database check: The sentences mean Dembo Konte alone, not the duo with Kausu Kuyateh.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q885822",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "ブルーノート東京"
-   ],
-   "matched_label": "Blue Note Jazz Club",
-   "how": "link",
-   "dates": [
-    "11月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
-     "n": 120,
-     "sentence": "11月にはジャズ歌手としてブルーノート東京のステージに立った。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
-     "n": 129,
-     "sentence": "同アルバム発売を記念し、11月には3年ぶりにブルーノート東京で『AKI YASHIRO \"aiuta\" Special Night』を開催した。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
-     "n": 133,
-     "sentence": "同作品の発売を記念して11月にブルーノート東京、12月にビルボードライブ大阪、2018年1月にブルーノート名古屋でジャズライブを開催した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q17007537",
+ "facts": []
 }

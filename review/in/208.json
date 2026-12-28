@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q3136260",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q462221|link|performed_work_by|wd:Q1545",
+ "musician": "Q462221",
+ "musician_qid": "Q462221",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3136260",
-  "reason": "Claude's stage check: database check: The sentence only says hiroko took part in a special and spoke about the band, not that she performed a work of theirs.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1545",
+  "reason": "Claude's stage check: database check: True Colors was a Cyndi Lauper recording written by other songwriters, and the sentence does not say she wrote it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3136260",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "hiroko"
-   ],
-   "matched_label": "Hiroko Akutsu",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1545",
+ "facts": []
 }

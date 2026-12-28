@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q470898",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q48284|link|played_with|wd:Q1107765",
+ "musician": "Q48284",
+ "musician_qid": "Q48284",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q470898",
-  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say Sonu Nigam performed a work by Sharan.",
+  "type": "played_with",
+  "artist": "wd:Q1107765",
+  "reason": "Claude's stage check: database check: The sentence names the saxophonist Andy Bickers, not the band Cold Chisel.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q470898",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Sonu Nigam"
-   ],
-   "matched_label": "Sonu Nigam",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1107765",
+ "facts": []
 }

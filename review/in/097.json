@@ -1,33 +1,14 @@
 {
- "key": "Q252734|fact|performed|wd:Q134291|",
- "musician": "Aşık Veysel",
- "musician_qid": "Q252734",
+ "key": "Q957007|link|collaborated|wd:Q2724408",
+ "musician": "Q957007",
+ "musician_qid": "Q957007",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q134291",
-  "reason": "Claude's stage check: database check: The sentence says he attended a minstrel meeting in Mersin, not that he performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q2724408",
+  "reason": "Claude's stage check: database check: The sentence names Matthew Sharp on the Luna soundtrack, not Matt Sharp the American rock musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q134291",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Mersin"
-   ],
-   "matched_label": "Mersin",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
-     "n": 240,
-     "sentence": "Having been denied a meeting with Atatürk in Ankara, Veysel played saz in other cities and villages to earn a living, also attending minstrel meetings in Çorum, Tokat, Yozgat, Kayseri, Konya, Mersin, Adana, and Istanbul.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q2724408",
+ "facts": []
 }

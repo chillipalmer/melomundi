@@ -1,63 +1,14 @@
 {
- "key": "Q464650|link|collaborated|wd:Q708923",
- "musician": "Faye Wong",
- "musician_qid": "Q464650",
+ "key": "Q3229309|fact|performed|wd:Q65118011|",
+ "musician": "Q3229309",
+ "musician_qid": "Q3229309",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q708923",
-  "reason": "Claude's stage check: database check: The sentence states only a live duet at a TV gala, which is played_with, not collaborated.",
+  "role": "performed",
+  "place": "wd:Q65118011",
+  "reason": "Claude's stage check: database check: The sentence means the Hay Mohammadi district, which has its own item, not the Carrières Centrales housing project.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q708923",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Na Ying"
-   ],
-   "matched_label": "Na Ying",
-   "how": "link",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393421108",
-     "n": 106,
-     "sentence": "In 1997, singer Na Ying signed with EMI and struck a lasting friendship with Wong. Na had been a regular at the annual CCTV New Year's Gala, the most-watched TV show in mainland China and the world, and she invited Wong to do a duet with her on the upcoming show in 1998.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Na Ying"
-   ],
-   "matched_label": "Na Ying",
-   "how": "link",
-   "dates": [
-    "1998",
-    "15 February 2018"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393421108",
-     "n": 106,
-     "sentence": "In 1997, singer Na Ying signed with EMI and struck a lasting friendship with Wong. Na had been a regular at the annual CCTV New Year's Gala, the most-watched TV show in mainland China and the world, and she invited Wong to do a duet with her on the upcoming show in 1998.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393421108",
-     "n": 202,
-     "sentence": "On 15 February 2018, Wong and Na Ying reunited after their \"Let's Meet in 1998\" to perform the song “Years” (歲月) at the 2018 CCTV Spring Festival Gala.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q65118011",
+ "facts": []
 }

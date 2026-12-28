@@ -1,33 +1,14 @@
 {
- "key": "Q625786|link|teacher_of|wd:Q16082531",
- "musician": "Hwang Byungki",
- "musician_qid": "Q625786",
+ "key": "Q952656|fact|recorded|wd:Q928|",
+ "musician": "Q952656",
+ "musician_qid": "Q952656",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q16082531",
-  "reason": "Claude's stage check: database check: The item is an actress, not the Seowon University professor he taught.",
+  "role": "recorded",
+  "place": "wd:Q928",
+  "reason": "Claude's stage check: database check: The sentence says the album was recorded in the Philippines' capital, Manila, not just the country.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16082531",
- "facts": [
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "박현숙"
-   ],
-   "matched_label": "Park Hyun-sook",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=42857699",
-     "n": 9,
-     "sentence": "이화여대 재직시 개인적으로 지도한 제자로는 인간문화재 양승희, 이화여대 교수 문재숙, 서원대학교 교수 박현숙, 추계예술대학 교수 이효분, 전남대학교 교수 성애순 등이 있다.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q928",
+ "facts": []
 }

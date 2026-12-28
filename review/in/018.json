@@ -1,33 +1,14 @@
 {
- "key": "Q3548114|link|performed_work_by|wd:Q327886",
- "musician": "Abdul Majeed Abdullah",
- "musician_qid": "Q3548114",
+ "key": "Q16490119|fact|born|wd:Q48344|",
+ "musician": "Q16490119",
+ "musician_qid": "Q16490119",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q327886",
-  "reason": "Claude's stage check: database check: The sentence means the Arab composer known as Sahm, not the American musician Doug Sahm.",
+  "role": "born",
+  "place": "wd:Q48344",
+  "reason": "Claude's stage check: database check: The second sentence names the Macaxeira neighbourhood of Recife as the birthplace, more specific than Recife.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q327886",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "سهم"
-   ],
-   "matched_label": "Doug Sahm",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78189937",
-     "n": 20,
-     "sentence": "المرحلة التي اعتمد فيها عبد المجيد عبد الله على التنويع والتجديد وإمكانيات كبيرة في التوزيع لإرضاء مليون خاطر (كناية عن أغلب الأذواق) وكانت البداية منذ ألبوم ليالينا وأغنية (قلة) وهي أول تعاون رسمي مع الشاعر تركي وتوأمه الملحن طارق محمد، وامتد ذلك عبر ألبوم الحب الجديد إلى الآن، واكتملت الصورة بتعاونه مع الملحن سهم بداية من أغنية بريحك وناوي تخليني وكان التعاون بينهما واضح في ألبوم مليون خاطر بتسعة أغاني، وأخيرًا وليكتمل المثلث الفني مع صوت عبد المجيد وألحان سهم، تعاون مع الشاعرة شموخ العقلا العالية (لازاد، يا ما حاولت، ودي أكون، احكي بهمسك) وتعاون أيضا مع فهد المساعد (آخر العشاق) ومع الشاعر الكويتي أحمد الصانع (أشياء تسوى، لا تمثّل لي).",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q48344",
+ "facts": []
 }

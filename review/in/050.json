@@ -1,33 +1,14 @@
 {
- "key": "Q3633203|link|played_with|wd:Q810695",
- "musician": "Ali Zafar",
- "musician_qid": "Q3633203",
+ "key": "Q425135|fact|studied|wd:Q3152152|",
+ "musician": "Q425135",
+ "musician_qid": "Q425135",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q810695",
-  "reason": "Claude's stage check: database check: The sentence means the Natasha Khan who sang on the Pakistani show, but the item is the British act Bat for Lashes.",
+  "role": "studied",
+  "place": "wd:Q3152152",
+  "reason": "Claude's stage check: database check: The sentence means an arts institute in Abidjan, but the item is a school in Belgium.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q810695",
- "facts": [
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Natasha Khan"
-   ],
-   "matched_label": "Bat for Lashes",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
-     "n": 96,
-     "sentence": "He performed his original \"Julie\" alongside his brother Danyal Zafar on guitars under Shani Arshad's production, and \"Yo Soch\" with Natasha Khan under Strings production.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3152152",
+ "facts": []
 }

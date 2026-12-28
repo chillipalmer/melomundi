@@ -1,55 +1,14 @@
 {
- "key": "Q2246954|link|collaborated|wd:Q96657898",
- "musician": "Hồ Ngọc Hà",
- "musician_qid": "Q2246954",
+ "key": "Q21064402|fact|performed|wd:Q210891|",
+ "musician": "Q21064402",
+ "musician_qid": "Q21064402",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q96657898",
-  "reason": "Claude's stage check: database check: The sentence means the rapper who wrote and performed the rap in a Vietnamese song, not the South Korean producer R.Tee.",
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at Pilton, but the item is the town of Glastonbury.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q96657898",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "R.Tee"
-   ],
-   "matched_label": "R.Tee",
-   "how": "searched",
-   "dates": [
-    "2019"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
-     "n": 178,
-     "sentence": "Phần rap được R.Tee viết lời và thể hiện.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "R.Tee"
-   ],
-   "matched_label": "R.Tee",
-   "how": "searched",
-   "dates": [
-    "2019"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75903144",
-     "n": 178,
-     "sentence": "Phần rap được R.Tee viết lời và thể hiện.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q210891",
+ "facts": []
 }

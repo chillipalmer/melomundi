@@ -1,30 +1,30 @@
 {
- "key": "Q12177902|fact|performed|wd:Q237901|",
- "musician": "Abu Bakr Salem",
- "musician_qid": "Q12177902",
+ "key": "Q710539|fact|born|wd:Q258|",
+ "musician": "Arthur Mafokate",
+ "musician_qid": "Q710539",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q237901",
-  "reason": "Claude's stage check: database check: The sentence means the town of Tarim in Yemen, not the Tarim River in China.",
+  "role": "born",
+  "place": "wd:Q258",
+  "reason": "Claude's stage check: database check: The infobox gives Soweto, Gauteng, more specific than South Africa.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q237901",
+ "matched_to": "Q258",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Tarim"
+    "South Africa"
    ],
-   "matched_label": "Tarim River",
+   "matched_label": "South Africa",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369825152",
-     "n": 11,
-     "sentence": "While he was a teenager he was asked to perform the Adhan (the call to prayer) in mosques in Tarim.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381165030",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Soweto, Gauteng, South Africa",
      "status": "settled"
     }
    ]

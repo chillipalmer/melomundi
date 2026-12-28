@@ -1,35 +1,14 @@
 {
- "key": "Q9283969|fact|performed|wd:Q1647779|",
- "musician": "Gulnur Satylganova",
- "musician_qid": "Q9283969",
+ "key": "Q524362|link|student_of|wd:Q2272870",
+ "musician": "Q524362",
+ "musician_qid": "Q524362",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1647779",
-  "reason": "Claude's stage check: database check: The sentence only says a concert was organised in Toktogul and does not say she performed in it.",
+  "type": "student_of",
+  "artist": "wd:Q2272870",
+  "reason": "Claude's stage check: database check: Singing under Idir's patronage is support for a career, not lessons or training.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1647779",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Токтогул"
-   ],
-   "matched_label": "Toktogul",
-   "how": "searched",
-   "dates": [
-    "1986"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=153376864",
-     "n": 26,
-     "sentence": "В 1986 году в Токтогуле был организован концерт «Ыр кесе».",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q2272870",
+ "facts": []
 }

@@ -1,35 +1,14 @@
 {
- "key": "Q11216625|link|collaborated|wd:Q983087",
- "musician": "Ikke Nurjanah",
- "musician_qid": "Q11216625",
+ "key": "Q502990|fact|performed|wd:Q9005|",
+ "musician": "Q502990",
+ "musician_qid": "Q502990",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q983087",
-  "reason": "Claude's stage check: database check: The sentence is only a fragment of a list of names and does not state any collaboration.",
+  "role": "performed",
+  "place": "wd:Q9005",
+  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q983087",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Ariel"
-   ],
-   "matched_label": "Ariel",
-   "how": "searched",
-   "dates": [
-    "2017"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
-     "n": 42,
-     "sentence": "Ariel, Raisa, Judika, Cakra Khan, dkk.)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q9005",
+ "facts": []
 }

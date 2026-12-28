@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q2050056",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q831111|link|has_member|wd:Q19873532",
+ "musician": "Q831111",
+ "musician_qid": "Q831111",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q2050056",
-  "reason": "Claude's stage check: database check: The sentence is a fragment listing singers on something created by Neil Prashad and never says they performed a work by Sharan.",
+  "type": "has_member",
+  "artist": "wd:Q19873532",
+  "reason": "Claude's stage check: database check: The item is a Toronto-based musician, not the Australian James Black of Mondo Rock and The Black Sorrows.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2050056",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Sadhana Sargam"
-   ],
-   "matched_label": "Sadhana Sargam",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q19873532",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q2117321|link|student_of|wd:Q66141584",
- "musician": "Kishori Amonkar",
- "musician_qid": "Q2117321",
+ "key": "Q268615|fact|performed|wd:Q1710376|",
+ "musician": "Q268615",
+ "musician_qid": "Q268615",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q66141584",
-  "reason": "Claude's stage check: database check: The matched person is a Bangladeshi politician, not the Agra gharana singer.",
+  "role": "performed",
+  "place": "wd:Q1710376",
+  "reason": "Claude's stage check: database check: She sang at the Tam-Tam cabaret on rue Saint-Séverin, but the item is the church of Saint-Séverin.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q66141584",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Anwar Hussain Khan"
-   ],
-   "matched_label": "Anwer Hossain Khan",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387706225",
-     "n": 8,
-     "sentence": "Her tutors included Anwar Hussain Khan of Agra gharana, Sharadchandra Arolkar of Gwalior gharana, and Balkrishnabuwa Parwatkar.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1710376",
+ "facts": []
 }

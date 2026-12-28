@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|collaborated|wd:Q11200576",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q357680|fact|performed|wd:Q46178|",
+ "musician": "Q357680",
+ "musician_qid": "Q357680",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q11200576",
-  "reason": "Claude's stage check: database check: The line only lists songs under Full Of Harmony's name and shows no shared credit with the group.",
+  "role": "performed",
+  "place": "wd:Q46178",
+  "reason": "Claude's stage check: database check: The sentence places the concerts in Tizi Ouzou, but the fact says only Kabylia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11200576",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Full Of Harmony"
-   ],
-   "matched_label": "Full of Harmony",
-   "how": "link",
-   "dates": [
-    "2006年2月22日"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 883,
-     "sentence": ":* 愛がROCKするテーマ・PROUD OF YOU - Full Of Harmony（2006年2月22日）",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q46178",
+ "facts": []
 }

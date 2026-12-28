@@ -1,33 +1,14 @@
 {
- "key": "Q107067|fact|studied|wd:Q85774200|",
- "musician": "Jagjit Singh",
- "musician_qid": "Q107067",
+ "key": "Q3461575|fact|performed|wd:Q28227|",
+ "musician": "Q3461575",
+ "musician_qid": "Q3461575",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q85774200",
-  "reason": "Claude's stage check: database check: The Khalsa school was in Ganganagar, India, but the item is a school in British Columbia, Canada.",
+  "role": "performed",
+  "place": "wd:Q28227",
+  "reason": "Claude's stage check: database check: The sentence says the Maghreb, not Morocco; the item's coordinates and description fit the Maghreb but its label names the wrong place.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q85774200",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "खालसा स्कूल"
-   ],
-   "matched_label": "Khalsa Secondary School",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6597935",
-     "n": 13,
-     "sentence": "शुरूआती शिक्षा गंगानगर के खालसा स्कूल में हुई और बाद में पढ़ने के लिए जालंधर आ गए।",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q28227",
+ "facts": []
 }

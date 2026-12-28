@@ -1,33 +1,14 @@
 {
- "key": "Q25056945|link|influenced|wd:Q123480242",
- "musician": "BLACKPINK",
- "musician_qid": "Q25056945",
+ "key": "Q651785|fact|performed|wd:Q398|",
+ "musician": "Q651785",
+ "musician_qid": "Q651785",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q123480242",
-  "reason": "Claude's stage check: database check: The sentence names Yoonchae, a member of Katseye, not the group.",
+  "role": "performed",
+  "place": "wd:Q398",
+  "reason": "Claude's stage check: database check: The sentence only says parliament debated whether a scheduled concert should proceed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q123480242",
- "facts": [
-  {
-   "role": "influenced",
-   "names_as_read": [
-    "Yoonchae"
-   ],
-   "matched_label": "Katseye",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392223588",
-     "n": 242,
-     "sentence": "Artists who have cited Blackpink as an influence include Ive, Babymonster, Izna, H1-Key, Tri.be, Kiss of Life, Classy, Primrose, Busters, VVUP, Kiiras, Blingone, Le Sserafim's Kazuha, Illit's Minju, Katseye's Yoonchae, Lapillus's Shana and Haeun, Fifty Fifty's Saena, Kep1er's Xiaoting and Mashiro, Mimiirose's Seo Yun-ju, and @onefive.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q398",
+ "facts": []
 }

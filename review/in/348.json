@@ -1,33 +1,14 @@
 {
- "key": "Q490192|fact|lived|wd:Q492606|",
- "musician": "Joo Hyun-mi",
- "musician_qid": "Q490192",
+ "key": "Q607807|fact|born|wd:Q3224|",
+ "musician": "Q607807",
+ "musician_qid": "Q607807",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q492606",
-  "reason": "Claude's stage check: database check: The sentence means a country house near Cheonggyesan mountain, not the metro station.",
+  "role": "born",
+  "place": "wd:Q3224",
+  "reason": "Claude's stage check: database check: The sentence names Nulla Nulla Creek west of Kempsey, so the state alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q492606",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "청계산"
-   ],
-   "matched_label": "Cheonggyesan Station",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=42829753",
-     "n": 27,
-     "sentence": "아이들을 키우느라 청계산 쪽 전원주택에서 생활했었는데, 그런 소문이 돈 것 같았다\"고 해명했다.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3224",
+ "facts": []
 }

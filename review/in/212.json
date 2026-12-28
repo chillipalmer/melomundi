@@ -1,33 +1,14 @@
 {
- "key": "Q1279891|link|collaborated|wd:Q2421754",
- "musician": "Ebi",
- "musician_qid": "Q1279891",
+ "key": "Q3194382|fact|born|wd:Q3929|",
+ "musician": "Q3194382",
+ "musician_qid": "Q3194382",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2421754",
-  "reason": "Claude's stage check: database check: The sentence never mentions Andy (Andranik Madadian), so it supports no collaboration with him.",
+  "role": "born",
+  "place": "wd:Q3929",
+  "reason": "Claude's stage check: database check: The sentences name the Roche-Bois neighbourhood of Port Louis, so the city alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2421754",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "اندی"
-   ],
-   "matched_label": "Andranik Madadian",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
-     "n": 116,
-     "sentence": "برخی ترانه‌هایی را که ابی خوانده است، خوانندگان دیگر قبل یا بعد از وی نیز خوانده‌اند؛ مانند آهنگ «پاییز» با آهنگسازی سیاوش قمیشی که ابتدا خود سیاوش آن را خوانده بود، آهنگ «عسل» با اجرای ستار، آهنگ «راه من» با اجرای داریوش، آهنگ «گل‌واژه» با اجرای هایده، آهنگ «هموطن» با اجرای شهرام شب‌پره و مجموعه ترانه‌های آلبوم «تاج ترانه» که از آن گوگوش است که ابی و به یاد آهنگساز آن‌ها واروژان بازخوانی کرده است.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3929",
+ "facts": []
 }

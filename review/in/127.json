@@ -1,33 +1,14 @@
 {
- "key": "Q3595116|link|student_of|wd:Q762696",
- "musician": "Begum Akhtar",
- "musician_qid": "Q3595116",
+ "key": "Q983028|fact|studied|wd:Q3561|",
+ "musician": "Q983028",
+ "musician_qid": "Q983028",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q762696",
-  "reason": "Claude's stage check: database check: The item is the sitar player who died in 1920, not the sarangi player from Patna in the sentence.",
+  "role": "studied",
+  "place": "wd:Q3561",
+  "reason": "Claude's stage check: database check: The sentence places the school in central Châteauneuf in Algiers, and the fact gives only Algiers.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q762696",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Ustad Imdad Khan"
-   ],
-   "matched_label": "Imdad Khan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360407977",
-     "n": 6,
-     "sentence": "However at her uncle's insistence she was sent to train under Ustad Imdad Khan, the great sarangi exponent from Patna, and later under Ata Mohammed Khan of Patiala.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3561",
+ "facts": []
 }

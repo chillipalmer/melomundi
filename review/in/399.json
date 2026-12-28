@@ -1,33 +1,14 @@
 {
- "key": "Q26464793|fact|born|wd:Q117|",
- "musician": "Kwabena Kwabena",
- "musician_qid": "Q26464793",
+ "key": "Q30131852|link|performed_work_by|wd:Q1189111",
+ "musician": "Q30131852",
+ "musician_qid": "Q30131852",
  "mark": {
-  "role": "born",
-  "place": "wd:Q117",
-  "reason": "Claude's stage check: database check: The infobox gives Bubuashie, Ghana, so Ghana alone is less specific than stated.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1189111",
+  "reason": "Claude's stage check: database check: Edwards is the original singer of Don't Look Any Further, which others wrote.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q117",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Ghana"
-   ],
-   "matched_label": "Ghana",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345950908",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Bubuashie, Ghana",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1189111",
+ "facts": []
 }

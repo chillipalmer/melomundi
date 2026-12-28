@@ -1,33 +1,14 @@
 {
- "key": "Q562440|link|student_of|wd:Q4665754",
- "musician": "Aziz Mian",
- "musician_qid": "Q562440",
+ "key": "Q16728749|fact|performed|wd:Q1037|",
+ "musician": "Q16728749",
+ "musician_qid": "Q16728749",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4665754",
-  "reason": "Claude's stage check: database check: The matched item is most likely the Kirana gharana singer who died in 1949, a namesake too early to be Aziz Mian's harmonium teacher.",
+  "role": "performed",
+  "place": "wd:Q1037",
+  "reason": "Claude's stage check: database check: The sentence says he performed in Rwanda's capital, Kigali, so Rwanda is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4665754",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Ustad Abdul Wahid Khan"
-   ],
-   "matched_label": "Abdul Wahid Khan",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393425018",
-     "n": 18,
-     "sentence": "He trained in harmonium and vocal techniques under Ustad Abdul Wahid Khan and attended the Data Ganj Baksh School for sixteen years.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1037",
+ "facts": []
 }

@@ -1,81 +1,14 @@
 {
- "key": "Q12222415|link|student_of|wd:Q4165378",
- "musician": "Abadi Al Johar",
- "musician_qid": "Q12222415",
+ "key": "Q452248|fact|born|wd:Q1005|",
+ "musician": "Q452248",
+ "musician_qid": "Q452248",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4165378",
-  "reason": "Claude's stage check: database check: He taught himself to play; meeting Talal Maddah only brought him into the arts, no teaching is stated.",
+  "role": "born",
+  "place": "wd:Q1005",
+  "reason": "Claude's stage check: database check: The sentence names the village of Tambasansang, but the fact gives only The Gambia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4165378",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "طلال مداح"
-   ],
-   "matched_label": "Talal Maddah",
-   "how": "link",
-   "dates": [
-    "1968",
-    "1969"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75947762",
-     "n": 10,
-     "sentence": "سجل مجموعة أعمال من ألحان جميل محمود وعمر كدرس في بيروت، أشهر أغانيه تلك الفترة كانت أغنية يا غزال من ألحان طلال مداح عام 1968، وقام بالغناء في حفل ساهر مع الفنانة هيام يونس في بيروت في مسرح التلفزيون في نفس السنة.",
-     "status": "settled"
-    },
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75947762",
-     "n": 11,
-     "sentence": "في بيروت قام أيضا بتسجيل أغنية يا حلاوة من كلمات لطفي زيني وألحان طلال مداح عام 1969، يقول عبادي «عندما أردت أن أسجل أغنية (يا حلاوة) ولم يكن قد وضع لها طلال المقدمة فحاولت أن أضعها بنفسي، وقبل التسجيل وصل وفرحت لأنه إذا لم تعجبه المقدمة سيضع غيرها، وعندما سمعها أُعجب وتركها كما هي».",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "طلال مداح"
-   ],
-   "matched_label": "Talal Maddah",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75947762",
-     "n": 7,
-     "sentence": "تعلم عبادي العزف بنفسه وهو في سن الثانية عشرة حيث كان يعزف 7 ساعات متواصلة يوميًا، ومع هذا كان الفنان الجوهر متوجها إلى مجال آخر بعيد عن الفن وهو المجال العسكري حيث أراد أن يصبح عسكرياً، ولكن لقائه بطلال مداح غير مسار حياته، وأدخله الوسط الفني.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "طلال مداح"
-   ],
-   "matched_label": "Talal Maddah",
-   "how": "link",
-   "dates": [
-    "1978"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75947762",
-     "n": 14,
-     "sentence": "في عام 1978 لحن إحدى أشهر أغاني طلال مداح وقدمها له بعنوان «طويلة يا دروب العاشقين» من كلمات الأمير بدر بن عبد المحسن.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1005",
+ "facts": []
 }

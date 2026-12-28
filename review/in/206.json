@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q691135",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q462221|fact|studied|wd:Q203995|",
+ "musician": "Q462221",
+ "musician_qid": "Q462221",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q691135",
-  "reason": "Claude's stage check: database check: The sentence says only that she took part and spoke of her feelings, not that she performed the group's songs.",
+  "role": "studied",
+  "place": "wd:Q203995",
+  "reason": "Claude's stage check: database check: Southend here is the town in South Australia, not Southend-on-Sea in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q691135",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "島袋寛子"
-   ],
-   "matched_label": "Hiroko Shimabukuro",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q203995",
+ "facts": []
 }

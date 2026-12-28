@@ -1,35 +1,14 @@
 {
- "key": "Q1362169|link|work_performed_by|wd:Q24450573",
- "musician": "Agnez Mo",
- "musician_qid": "Q1362169",
+ "key": "Q1766092|fact|performed|wd:Q597617|",
+ "musician": "Q1766092",
+ "musician_qid": "Q1766092",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q24450573",
-  "reason": "Claude's stage check: database check: Chloe X is Agnez Mo's niece, not the American duo Chloe x Halle.",
+  "role": "performed",
+  "place": "wd:Q597617",
+  "reason": "Claude's stage check: database check: The item is the present opera house opened in 1988, not the old Khedivial Opera House where she sang.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q24450573",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Chloe X"
-   ],
-   "matched_label": "Chloe x Halle",
-   "how": "searched",
-   "dates": [
-    "2015"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390822333",
-     "n": 115,
-     "sentence": "In 2015, Mo wrote and produced the single \"Vroom Vroom\" for her niece, Chloe X. She also produced The Freaks, a singing group which consisted of four Indonesian young stars, who released their self-titled album on 30 June 2015.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q597617",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q4216454|link|teacher_of|wd:Q4308609",
- "musician": "Jabbar Garyaghdioglu",
- "musician_qid": "Q4216454",
+ "key": "Q2600118|fact|born|wd:Q216945|",
+ "musician": "Q2600118",
+ "musician_qid": "Q2600118",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q4308609",
-  "reason": "Claude's stage check: database check: The sentence means the mugham singer Mütəllim Mütəllimov, but the item is a literary scholar, Tahsin Mutallimov.",
+  "role": "born",
+  "place": "wd:Q216945",
+  "reason": "Claude's stage check: database check: The birthplace given is Wadi Chahrour, so Mount Lebanon is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4308609",
- "facts": [
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Mütəllim Mütəllimov"
-   ],
-   "matched_label": "Tahsin Mutallimov",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "az",
-     "url": "https://az.wikipedia.org/w/index.php?oldid=8606175",
-     "n": 74,
-     "sentence": "Seyid Şuşinski, Bülbül, Davud Səfiyarov, Zülfü Adıgözəlov, Xan Şuşinski, Cahan Talışinskaya, Yavər Kələntərli, Mütəllim Mütəllimov kimi görkəmli muğam ustaları məhz Cabbar Qaryağdıoğlunun tələbələri olmuşlar.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q216945",
+ "facts": []
 }

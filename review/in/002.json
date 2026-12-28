@@ -1,35 +1,14 @@
 {
- "key": "Q713461|fact|performed|wd:Q7441843|",
- "musician": "A-Mei",
- "musician_qid": "Q713461",
+ "key": "Q2820932|link|collaborated|wd:Q3286672",
+ "musician": "Q2820932",
+ "musician_qid": "Q2820932",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7441843",
-  "reason": "Claude's stage check: database check: The sentence means Seaside Park in Taitung, Taiwan, not the park in Bridgeport, Connecticut.",
+  "type": "collaborated",
+  "artist": "wd:Q3286672",
+  "reason": "Claude's stage check: database check: The sentence only lists names and never says they worked with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7441843",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Seaside Park"
-   ],
-   "matched_label": "Seaside Park",
-   "how": "searched",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389444041",
-     "n": 154,
-     "sentence": "The commercial success of Brave convinced the record company to spend tens of millions holding three \"It's Me Who's Missing You\" summer concerts in Taitung's Seaside Park, Sizihwan and Fulong Beach.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3286672",
+ "facts": []
 }

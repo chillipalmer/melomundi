@@ -1,41 +1,14 @@
 {
- "key": "Q590844|fact|studied|wd:Q3633212|",
- "musician": "Abbasuddin Ahmed",
- "musician_qid": "Q590844",
+ "key": "Q452248|link|related|wd:Q773793",
+ "musician": "Q452248",
+ "musician_qid": "Q452248",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3633212",
-  "reason": "Claude's stage check: database check: The school is in the Balarampur near Cooch Behar and Tufanganj, but the item is a town in Purulia district.",
+  "type": "related",
+  "artist": "wd:Q773793",
+  "reason": "Claude's stage check: database check: The sentence names his son Sanjally Jobarteh, but the item is Sona Jobarteh.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3633212",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "বলরামপুর স্কুল",
-    "Balarampur"
-   ],
-   "matched_label": "Balarampur",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "bn",
-     "url": "https://bn.wikipedia.org/w/index.php?oldid=9241313",
-     "n": 6,
-     "sentence": "শৈশবে বলরামপুর স্কুলে আব্বাসউদ্দীনের শিক্ষা জীবন শুরু হয়।",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
-     "n": 26,
-     "sentence": "He attended school in Balarampur, then in Cooch Behar town and at Tufanganj, where he came first in his class.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q773793",
+ "facts": []
 }

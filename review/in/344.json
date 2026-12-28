@@ -1,33 +1,14 @@
 {
- "key": "Q51101|fact|studied|wd:Q11081472|",
- "musician": "Jolin Tsai",
- "musician_qid": "Q51101",
+ "key": "Q2920703|link|related|wd:Q593636",
+ "musician": "Q2920703",
+ "musician_qid": "Q2920703",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q11081472",
-  "reason": "Claude's stage check: database check: The name read is Xinzhuang Elementary School, but the match is the junior high school.",
+  "type": "related",
+  "artist": "wd:Q593636",
+  "reason": "Claude's stage check: database check: The sentence means his son named Adaweyah, while the item is his friend, the singer Ahmed Adaweyah.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11081472",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "臺北縣立新莊國民小學"
-   ],
-   "matched_label": "Xinzhuang Junior High School",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96169090",
-     "n": 20,
-     "sentence": "蔡依林小學就讀臺北縣立新莊國民小學，後就讀臺北縣新莊國民中學及臺北市立景美女子高級中學。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q593636",
+ "facts": []
 }

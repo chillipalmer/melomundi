@@ -1,35 +1,14 @@
 {
- "key": "Q540516|fact|born|wd:Q956|",
- "musician": "Cui Jian",
- "musician_qid": "Q540516",
+ "key": "Q3128141|link|played_with|wd:Q201538",
+ "musician": "Q3128141",
+ "musician_qid": "Q3128141",
  "mark": {
-  "role": "born",
-  "place": "wd:Q956",
-  "reason": "Claude's stage check: database check: The sentence names Xingfu Village in Chaoyang District, more specific than Beijing.",
+  "type": "played_with",
+  "artist": "wd:Q201538",
+  "reason": "Claude's stage check: database check: Said is Hakmoun's brother, not the scholar Edward Said.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q956",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "北京市"
-   ],
-   "matched_label": "Beijing",
-   "how": "link",
-   "dates": [
-    "1961年8月2日"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
-     "n": 9,
-     "sentence": "1961年8月2日，崔健生于北京市朝陽區幸福村。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q201538",
+ "facts": []
 }

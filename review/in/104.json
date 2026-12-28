@@ -1,35 +1,14 @@
 {
- "key": "Q188111|fact|performed|wd:Q170616|",
- "musician": "Ayumi Hamasaki",
- "musician_qid": "Q188111",
+ "key": "Q1320894|link|teacher_of|wd:Q29185565",
+ "musician": "Q1320894",
+ "musician_qid": "Q1320894",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q170616",
-  "reason": "Claude's stage check: database check: LaLa Arena Tokyo-Bay is in Funabashi in Chiba Prefecture, not in the city of Chiba.",
+  "type": "teacher_of",
+  "artist": "wd:Q29185565",
+  "reason": "Claude's stage check: database check: The sentence only says \"Another was Taimane Gardner\" and does not state that he taught her.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q170616",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "千葉"
-   ],
-   "matched_label": "Chiba",
-   "how": "searched",
-   "dates": [
-    "2025年4月8日"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112237828",
-     "n": 189,
-     "sentence": "また同日にアジアツアー『ayumi hamasaki ASIA TOUR 2025 A I am ayu -ep.II-』を千葉・LaLaアリーナ TOKYO-BAYより開始。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q29185565",
+ "facts": []
 }

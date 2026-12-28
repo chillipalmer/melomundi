@@ -1,33 +1,14 @@
 {
- "key": "Q252734|link|student_of|wd:Q16063322",
- "musician": "Aşık Veysel",
- "musician_qid": "Q252734",
+ "key": "Q3028098|fact|performed|wd:Q3049730|",
+ "musician": "Q3028098",
+ "musician_qid": "Q3028098",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q16063322",
-  "reason": "Claude's stage check: database check: The Ali who taught the young Veysel is a different man from Ali Izzet Ozkan, a younger contemporary.",
+  "role": "performed",
+  "place": "wd:Q3049730",
+  "reason": "Claude's stage check: database check: Singing in Aioun for a Sahrawi public points to Laayoune in Western Sahara, not El Aioun Sidi Mellouk in north-eastern Morocco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16063322",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Âşık Ali"
-   ],
-   "matched_label": "Ali İzzet Özkan",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
-     "n": 95,
-     "sentence": "Regardless of the true reason, Âşık Ali took pity on Veysel. Ali made a saz and gave it to Veysel, then spent the year by Veysel's side, teaching him the basics.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3049730",
+ "facts": []
 }

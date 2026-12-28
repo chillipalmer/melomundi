@@ -1,42 +1,14 @@
 {
- "key": "Q343394|fact|performed|wd:Q189134|",
- "musician": "İbrahim Tatlıses",
- "musician_qid": "Q343394",
+ "key": "Q952656|link|member_of|wd:Q1684482",
+ "musician": "Q952656",
+ "musician_qid": "Q952656",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q189134",
-  "reason": "Claude's stage check: database check: The sentences only say he was asked to sing a song at the Uşak festival and refused, not that he performed there.",
+  "type": "member_of",
+  "artist": "wd:Q1684482",
+  "reason": "Claude's stage check: database check: The sentence means Paul Kelly's own band the Messengers, not Art Blakey's Jazz Messengers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q189134",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Uşak"
-   ],
-   "matched_label": "Uşak",
-   "how": "link",
-   "dates": [
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381049979",
-     "n": 53,
-     "sentence": "In 1988, he was asked by businessman Mehmet Yılmaz at a cultural festival in Uşak to sing a Kurdish folk song, but refused, saying \"I am a Kurd, but the laws ban me from singing in Kurdish\".",
-     "status": "settled"
-    },
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38736754",
-     "n": 66,
-     "sentence": "1988 yılında, iş insanı Mehmet Yılmaz tarafından Uşak'ta düzenlenen bir kültür festivalinde bir Kürt halk şarkısı söylemesi istendi, ancak Ben bir Kürt'üm ama yasalar Kürtçe şarkı söylememi yasaklıyor diyerek reddetti.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1684482",
+ "facts": []
 }

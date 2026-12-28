@@ -1,33 +1,14 @@
 {
- "key": "Q234598|link|influenced_by|wd:Q658182",
- "musician": "Hikaru Utada",
- "musician_qid": "Q234598",
+ "key": "Q774155|link|collaborated|wd:Q438201",
+ "musician": "Q774155",
+ "musician_qid": "Q774155",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q658182",
-  "reason": "Claude's stage check: database check: The sentence only says Utada is a big fan of Sade, not that Sade influenced the music.",
+  "type": "collaborated",
+  "artist": "wd:Q438201",
+  "reason": "Claude's stage check: database check: The sentence is only a fragment listing names and states no shared work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q658182",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "シャーデー"
-   ],
-   "matched_label": "Sade",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112281575",
-     "n": 367,
-     "sentence": "もう、何かもうシャーデーみたい」と言われたこと以来、シャーデーの大ファンでもある。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q438201",
+ "facts": []
 }

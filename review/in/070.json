@@ -1,33 +1,14 @@
 {
- "key": "Q4769025|fact|studied|wd:Q7589140|",
- "musician": "Annesley Malewana",
- "musician_qid": "Q4769025",
+ "key": "Q2921492|link|student_of|wd:Q106512446",
+ "musician": "Q2921492",
+ "musician_qid": "Q2921492",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7589140",
-  "reason": "Claude's stage check: database check: The item is a college in Tiruchirappalli, India, while the sentence means St. Joseph's College, Colombo.",
+  "type": "student_of",
+  "artist": "wd:Q106512446",
+  "reason": "Claude's stage check: database check: The item is a football player, not the music teacher Chouiter.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7589140",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "St. Joseph's College"
-   ],
-   "matched_label": "St Joseph's College, Tiruchirappalli",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364263699",
-     "n": 2,
-     "sentence": "Malewana was born on 13 June 1947, in Ratnapura, Sri Lanka and attended St. Joseph's College, Colombo.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q106512446",
+ "facts": []
 }

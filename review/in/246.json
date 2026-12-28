@@ -1,35 +1,14 @@
 {
- "key": "Q3111407|fact|born|wd:Q7473516|",
- "musician": "Goro Yamaguchi",
- "musician_qid": "Q3111407",
+ "key": "Q524362|fact|died|wd:Q262|",
+ "musician": "Q524362",
+ "musician_qid": "Q524362",
  "mark": {
-  "role": "born",
-  "place": "wd:Q7473516",
-  "reason": "Claude's stage check: database check: The sentence says Hongo in Tokyo, so Tokyo alone is less specific.",
+  "role": "died",
+  "place": "wd:Q262",
+  "reason": "Claude's stage check: database check: The sentence only says his car was stopped, and it names Kabylia, which is more specific than Algeria.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7473516",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "東京"
-   ],
-   "matched_label": "Tokyo",
-   "how": "searched",
-   "dates": [
-    "1933年"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=108604048",
-     "n": 3,
-     "sentence": "昭和8年（1933年）東京・本郷にて、琴古流尺八家1世川瀬順輔門下の山口四郎と千枝（本名ヤエ。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q262",
+ "facts": []
 }

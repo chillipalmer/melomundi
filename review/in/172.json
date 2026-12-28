@@ -1,33 +1,14 @@
 {
- "key": "Q981944|fact|lived|wd:Q1482230|",
- "musician": "Dariush",
- "musician_qid": "Q981944",
+ "key": "Q2783955|fact|performed|wd:Q10550541|",
+ "musician": "Q2783955",
+ "musician_qid": "Q2783955",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1482230",
-  "reason": "Claude's stage check: database check: The sentence says Los Angeles, not the Tehrangeles neighbourhood.",
+  "role": "performed",
+  "place": "wd:Q10550541",
+  "reason": "Claude's stage check: database check: The sentence names Founders Theatre, but the matched item is the suburb of Hamilton North.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1482230",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Los Angeles"
-   ],
-   "matched_label": "Tehrangeles",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388739025",
-     "n": 25,
-     "sentence": "In Los Angeles, Dariush joined other Iranian artists Hayedeh, Vigen, and Moein, as well as others who had fled into exile.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q10550541",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q2827653|fact|born|wd:Q79|",
- "musician": "Ahmed Rami",
- "musician_qid": "Q2827653",
+ "key": "Q2739572|link|collaborated|wd:Q7278405",
+ "musician": "Q2739572",
+ "musician_qid": "Q2739572",
  "mark": {
-  "role": "born",
-  "place": "wd:Q79",
-  "reason": "Claude's stage check: database check: The infobox gives Cairo, Egypt, as the birthplace, and the fact gives only Egypt.",
+  "type": "collaborated",
+  "artist": "wd:Q7278405",
+  "reason": "Claude's stage check: database check: Daan is a vocalist listed among Belgian singers, not the Senegalese band Raam Daan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q79",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Egypt"
-   ],
-   "matched_label": "Egypt",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391141718",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Cairo, Egypt",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7278405",
+ "facts": []
 }

@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q6108595",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q831111|link|collaborated|wd:Q16826940",
+ "musician": "Q831111",
+ "musician_qid": "Q831111",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q6108595",
-  "reason": "Claude's stage check: database check: The sentence only lists names on a project by Neil Prashad and does not say they performed his work.",
+  "type": "collaborated",
+  "artist": "wd:Q16826940",
+  "reason": "Claude's stage check: database check: The sentences mean the producer Peter McIan, but the item is a studio band called The City.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6108595",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Richa Sharma"
-   ],
-   "matched_label": "Richa Sharma",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q16826940",
+ "facts": []
 }

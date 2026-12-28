@@ -1,35 +1,14 @@
 {
- "key": "Q569049|fact|performed|wd:Q1261892|",
- "musician": "Ahlam",
- "musician_qid": "Q569049",
+ "key": "Q791856|fact|studied|wd:Q145|",
+ "musician": "Q791856",
+ "musician_qid": "Q791856",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1261892",
-  "reason": "Claude's stage check: database check: Al Soudah only names the season; the concert was at the Talal Maddah Theatre (Al-Muftaha).",
+  "role": "studied",
+  "place": "wd:Q145",
+  "reason": "Claude's stage check: database check: The sentence names Marlborough College, and the fact gives only the United Kingdom.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1261892",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "السودة"
-   ],
-   "matched_label": "Jabal Sawda",
-   "how": "searched",
-   "dates": [
-    "16 اغسطس 2019"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
-     "n": 176,
-     "sentence": "* : حفل افتتاح موسم السودة 16 اغسطس 2019 في مسرح طلال مداح ((المفتاحة)).",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q145",
+ "facts": []
 }

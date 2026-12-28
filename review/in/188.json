@@ -1,35 +1,14 @@
 {
- "key": "Q25501424|fact|performed|wd:Q1370087|",
- "musician": "Dimash Kudaibergen",
- "musician_qid": "Q25501424",
+ "key": "Q443892|link|collaborated|wd:Q704742",
+ "musician": "Q443892",
+ "musician_qid": "Q443892",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1370087",
-  "reason": "Claude's stage check: database check: The concert at the \"Kremlin Palace\" means the State Kremlin Palace concert hall, not the Grand Kremlin Palace residence.",
+  "type": "collaborated",
+  "artist": "wd:Q704742",
+  "reason": "Claude's stage check: database check: The producer Fingaz is most likely the producer Fingazz, not the rapper Sticky Fingaz.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1370087",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Kremlin Palace"
-   ],
-   "matched_label": "Grand Kremlin Palace",
-   "how": "link",
-   "dates": [
-    "March"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391299772",
-     "n": 53,
-     "sentence": "In March, Dimash sang with his parents at the Women's Day concert in Astana, and took part in the \"All Stars for My Beloved\" concert dedicated to International Women's Day at the Kremlin Palace in Moscow.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q704742",
+ "facts": []
 }

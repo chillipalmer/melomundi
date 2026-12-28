@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q3346448",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q48284|link|has_member|wd:Q56248241",
+ "musician": "Q48284",
+ "musician_qid": "Q48284",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3346448",
-  "reason": "Claude's stage check: database check: The sentence only lists names and never says Shaan performed a work by Hari Om Sharan.",
+  "type": "has_member",
+  "artist": "wd:Q56248241",
+  "reason": "Claude's stage check: database check: The item is an English musician born in 1941, not the short-term keyboardist of the Australian band Farm.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3346448",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Shaan"
-   ],
-   "matched_label": "Shaan",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q56248241",
+ "facts": []
 }

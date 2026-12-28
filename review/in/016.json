@@ -1,42 +1,14 @@
 {
- "key": "Q590844|fact|studied|wd:Q5166807|",
- "musician": "Abbasuddin Ahmed",
- "musician_qid": "Q590844",
+ "key": "Q477461|link|collaborated|wd:Q4682811",
+ "musician": "Q477461",
+ "musician_qid": "Q477461",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5166807",
-  "reason": "Claude's stage check: database check: The item is a later college founded in 1970, not the one Ahmed attended in 1921, now A. B. N. Seal College.",
+  "type": "collaborated",
+  "artist": "wd:Q4682811",
+  "reason": "Claude's stage check: database check: The sentence means an Egyptian lyricist Adel Omar, but the item is the Pakistani rapper Adil Omar.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5166807",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "Cooch Behar College"
-   ],
-   "matched_label": "Cooch Behar College",
-   "how": "link",
-   "dates": [
-    "1921"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
-     "n": 28,
-     "sentence": "He passed the matriculation examination in 1919 and the Intermediate in Arts at Cooch Behar College in 1921.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393482467",
-     "n": 31,
-     "sentence": "He read for a BA at Rangpur and Rajshahi College and at Cooch Behar College.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q4682811",
+ "facts": []
 }

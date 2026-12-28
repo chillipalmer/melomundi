@@ -1,35 +1,14 @@
 {
- "key": "Q1569294|link|work_arranged_by|wd:Q6837137",
- "musician": "Haim Moshe",
- "musician_qid": "Q1569294",
+ "key": "Q12244275|fact|performed|wd:Q350|",
+ "musician": "Q12244275",
+ "musician_qid": "Q12244275",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q6837137",
-  "reason": "Claude's stage check: database check: Luzon arranged a song on Moshe's album, but nothing says that Moshe wrote it.",
+  "role": "performed",
+  "place": "wd:Q350",
+  "reason": "Claude's stage check: database check: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6837137",
- "facts": [
-  {
-   "role": "work_arranged_by",
-   "names_as_read": [
-    "אלי לוזון"
-   ],
-   "matched_label": "Q6837137",
-   "how": "link",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
-     "n": 82,
-     "sentence": "בין שירי האלבום בלטו: שיר הנושא ו\"סניוריטה\" (בשניהם - מילים: זאב נחמה, לחן: זאב נחמה ותמיר קליסקי), \"אהבנו\" (מילים: עוזי חיטמן, לחן: יווני), \"עיישה\" (גרסה עברית של אהוד מנור לשיר של הזמר האלגיראי שאב ח'אלד), \"סערת רגשות\" (מילים: דורון דוידסקו, לחן: אבשלום צוברה), \"אני עוזב\" (מילים: דוד חלפון, לחן: אביחי מליחי), ו\"את לי שיר\" (מילים ולחן: אביחי מליחי) אריה ברקוביץ' עיבד את שירי האלבום (שניים מהם במשותף עם אבשלום צוברה), מלבד השיר ״איזה סבבה״, שעובד על ידי אלי לוזון.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q350",
+ "facts": []
 }

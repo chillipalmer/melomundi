@@ -1,35 +1,14 @@
 {
- "key": "Q853266|link|has_member|wd:Q5232285",
- "musician": "Beyond",
- "musician_qid": "Q853266",
+ "key": "Q3082931|fact|active|wd:Q923329|",
+ "musician": "Q3082931",
+ "musician_qid": "Q3082931",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q5232285",
-  "reason": "Claude's stage check: database check: Beyond's guitarist David Chan (陳時安) is not the American musician matched.",
+  "role": "active",
+  "place": "wd:Q923329",
+  "reason": "Claude's stage check: database check: The item is an ocean liner wrecked off Normandy, not the city of Léopoldville (Kinshasa).",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5232285",
- "facts": [
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "David Chan"
-   ],
-   "matched_label": "David Chan",
-   "how": "searched",
-   "dates": [
-    "1984–1985"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375128385",
-     "n": 146,
-     "sentence": "* David Chan (陳時安)&nbsp;– guitars (1984–1985; died 2022)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q923329",
+ "facts": []
 }

@@ -1,43 +1,14 @@
 {
- "key": "Q4949471|fact|born|wd:Q6502566|",
- "musician": "Destra Garcia",
- "musician_qid": "Q4949471",
+ "key": "Q42180|link|played_with|wd:Q7407542",
+ "musician": "Q42180",
+ "musician_qid": "Q42180",
  "mark": {
-  "role": "born",
-  "place": "wd:Q6502566",
-  "reason": "Claude's stage check: database check: The sentence states the more specific Desperlie Crescent, Laventille, and the fact says only Laventille.",
+  "type": "played_with",
+  "artist": "wd:Q7407542",
+  "reason": "Claude's stage check: database check: The sentence means the Hawaiian founder of the Makaha Sons, but the item is a singer-songwriter who is a namesake.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6502566",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Laventille",
-    "Port of Spain"
-   ],
-   "matched_label": "Laventille",
-   "how": "link",
-   "dates": [
-    "10 November 1978"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377279669",
-     "n": 2,
-     "sentence": "Destra Garcia was born in the east Port of Spain community of Desperlie Crescent, Laventille, on the island of Trinidad to guitarist Lloyd Augustin Garcia and Debra Garcia as the eldest of four siblings.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377279669",
-     "n": 2,
-     "sentence": "Destra Garcia was born in the east Port of Spain community of Desperlie Crescent, Laventille, on the island of Trinidad to guitarist Lloyd Augustin Garcia and Debra Garcia as the eldest of four siblings.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7407542",
+ "facts": []
 }

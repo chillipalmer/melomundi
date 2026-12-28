@@ -1,33 +1,14 @@
 {
- "key": "Q3155106|fact|born|wd:Q464953|",
- "musician": "I. K. Dairo",
- "musician_qid": "Q3155106",
+ "key": "Q952656|link|work_performed_by|wd:Q7739433",
+ "musician": "Q952656",
+ "musician_qid": "Q952656",
  "mark": {
-  "role": "born",
-  "place": "wd:Q464953",
-  "reason": "Claude's stage check: database check: The sentence names the town of Ofa, more specific than Kwara State.",
+  "type": "work_performed_by",
+  "artist": "wd:Q7739433",
+  "reason": "Claude's stage check: database check: Ozi Batla sang Kelly's songs himself; his group The Herd did not.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q464953",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Kwara State"
-   ],
-   "matched_label": "Kwara State",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392654010",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Ofa, Kwara State",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7739433",
+ "facts": []
 }

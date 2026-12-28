@@ -1,37 +1,30 @@
 {
- "key": "Q5264822|fact|studied|wd:Q2487322|",
- "musician": "Desmond de Silva",
- "musician_qid": "Q5264822",
+ "key": "Q580563|fact|born|wd:Q3586|",
+ "musician": "Inul Daratista",
+ "musician_qid": "Q580563",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q2487322",
-  "reason": "Claude's stage check: database check: The sentence means St Peter's College in Colombo, not the Oxford college.",
+  "role": "born",
+  "place": "wd:Q3586",
+  "reason": "Claude's stage check: database check: The birth place given is Pasuruan, and the fact gives only East Java.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2487322",
+ "matched_to": "Q3586",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "ශාන්ත පීතර විද්‍යාලය"
+    "East Java"
    ],
-   "matched_label": "St Peter's College",
-   "how": "searched",
+   "matched_label": "East Java",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "si",
-     "url": "https://si.wikipedia.org/w/index.php?oldid=611385",
-     "n": 6,
-     "sentence": "බම්බලපිටියට ගිය පසු ඔහු මුලින්ම ගියේ කොළඹ ශාන්ත පීතර විද්‍යාලයටය .",
-     "status": "settled"
-    },
-    {
-     "lang": "si",
-     "url": "https://si.wikipedia.org/w/index.php?oldid=611385",
-     "n": 7,
-     "sentence": "ඊට පස්සේ මුරණ්ඩුකම නිසා ශාන්ත ඇලෝසියස් විද්‍යාලයට ගිය අතර පසුව ඔහුව නැවත ශාන්ත පීතර විද්‍යාලයට යවා අවසානයේ පාසල් ජීවිතය අවසන් වූයේ මාතර ශාන්ත තෝමස් විද්‍යාලයෙනි.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Pasuruan, East Java, Indonesia",
      "status": "settled"
     }
    ]

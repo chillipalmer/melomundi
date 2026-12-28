@@ -1,32 +1,39 @@
 {
- "key": "Q11216625|link|collaborated|wd:Q10859808",
- "musician": "Ikke Nurjanah",
- "musician_qid": "Q11216625",
+ "key": "Q6583188|fact|born|wd:Q27608985|",
+ "musician": "Pumpuang Duangjan",
+ "musician_qid": "Q6583188",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q10859808",
-  "reason": "Claude's stage check: database check: The sentence is only a fragment listing names and states no work with her.",
+  "role": "born",
+  "place": "wd:Q27608985",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific village Ban Nong Nok Khao in Phrai Nok Yung.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10859808",
+ "matched_to": "Q27608985",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Cakra Khan"
+    "จังหวัดชัยนาท"
    ],
-   "matched_label": "Cakra Khan",
-   "how": "link",
+   "matched_label": "Phrai Nok Yung",
+   "how": "correction",
    "dates": [
-    "2017"
+    "4 สิงหาคม พ.ศ. 2504"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
-     "n": 42,
-     "sentence": "Ariel, Raisa, Judika, Cakra Khan, dkk.)",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13432275",
+     "n": 3,
+     "sentence": "เธอเกิดที่จังหวัดชัยนาท ต่อมาเติบโตที่ จังหวัดสุพรรณบุรี ครอบครัวเป็นชาวไร่ฐานะยากจน เมื่ออายุได้ 15 ปี บิดาฝากให้เป็นบุตรบุญธรรมของไวพจน์ เพชรสุพรรณ ซึ่งแต่งเพลงและอัดแผ่นเสียงชุดแรกชื่อ \"แก้วรอพี่\" ก่อนจะมีชื่อเสียงทั้งในวงการร้องเพลงและแสดงต่อมา",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13432275",
+     "n": 5,
+     "sentence": "2504 ณ บ้านหนองนกเขา ตำบลไพรนกยูง อำเภอหันคา จังหวัดชัยนาท ต่อมาเติบโตที่ บ้านดอนตำลึง ตำบลบ่อสุพรรณ อำเภอสองพี่น้อง จังหวัดสุพรรณบุรี เป็นบุตรีของสำราญ และจรัญ (เล็ก) จิตร์หาญ ครอบครัวมีอาชีพรับจ้างทำไร่อ้อย เกิดในครอบครัวที่ยากจน เป็นลูกคนที่ 5 ของบ้านในจำนวน 12 คน มีพี่น้องทั้งหมด คือ",
      "status": "settled"
     }
    ]

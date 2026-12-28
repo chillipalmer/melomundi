@@ -1,44 +1,14 @@
 {
- "key": "Q20153|link|performed_work_by|wd:Q54351",
- "musician": "Girls' Generation",
- "musician_qid": "Q20153",
+ "key": "Q13476175|fact|performed|wd:Q7926899|",
+ "musician": "Q13476175",
+ "musician_qid": "Q13476175",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q54351",
-  "reason": "Claude's stage check: database check: The sentences say Lee sang the 1989 original, not that he wrote it.",
+  "role": "performed",
+  "place": "wd:Q7926899",
+  "reason": "Claude's stage check: database check: A New Zealand schoolgirl's Victoria Theatre is the one in Devonport, Auckland, not the Victoria Palace Theatre in London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q54351",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Lee Seung-cheol",
-    "이승철"
-   ],
-   "matched_label": "Lee Seung-chul",
-   "how": "link",
-   "dates": [
-    "November 2007",
-    "1989년"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 35,
-     "sentence": "Girls' Generation subsequently released their self-titled debut studio album in November 2007, which was preceded by the singles \"Girls' Generation\" ()—a remake of Lee Seung-cheol's 1989 song, and \"Kissing You\".",
-     "status": "settled"
-    },
-    {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=42927795",
-     "n": 20,
-     "sentence": "타이틀곡은 〈소녀시대〉로, 1989년 가수 이승철이 불러 큰 인기를 얻은 〈소녀시대〉를 리메이크한 것이다.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7926899",
+ "facts": []
 }

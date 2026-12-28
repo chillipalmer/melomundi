@@ -1,33 +1,14 @@
 {
- "key": "Q3595116|fact|lived|wd:Q720796|",
- "musician": "Begum Akhtar",
- "musician_qid": "Q3595116",
+ "key": "Q741850|link|student_of|wd:Q110128172",
+ "musician": "Q741850",
+ "musician_qid": "Q741850",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q720796",
-  "reason": "Claude's stage check: database check: The sentence means the Thakurganj area of Lucknow, not the town in Bihar.",
+  "type": "student_of",
+  "artist": "wd:Q110128172",
+  "reason": "Claude's stage check: database check: Amaria is Faudel's grandmother, not the Jamaican singer AMARIA BB.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q720796",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Thakurganj"
-   ],
-   "matched_label": "Thakurganj",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360407977",
-     "n": 44,
-     "sentence": "Her tomb was a mango orchard within her home, 'Pasand Bagh' in Thakurganj area, of Lucknow.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q110128172",
+ "facts": []
 }

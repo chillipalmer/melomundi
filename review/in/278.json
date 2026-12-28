@@ -1,35 +1,14 @@
 {
- "key": "Q516640|fact|performed|wd:Q29520|",
- "musician": "Haruo Minami",
- "musician_qid": "Q516640",
+ "key": "Q551576|link|collaborated|wd:Q1289535",
+ "musician": "Q551576",
+ "musician_qid": "Q551576",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q29520",
-  "reason": "Claude's stage check: database check: The sentence only mentions an early case of karaoke in China and does not say Minami performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q1289535",
+  "reason": "Claude's stage check: database check: The sentence only says he met the producer David Sancious, not that they worked together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q29520",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "中国"
-   ],
-   "matched_label": "China",
-   "how": "searched",
-   "dates": [
-    "1979年"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112304872",
-     "n": 308,
-     "sentence": "この形式は、後に音楽研究において中国におけるカラオケの初期的な事例として言及されることがある。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1289535",
+ "facts": []
 }

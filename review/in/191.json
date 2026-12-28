@@ -1,33 +1,14 @@
 {
- "key": "Q64814|fact|lived|wd:Q956|",
- "musician": "Dou Wei",
- "musician_qid": "Q64814",
+ "key": "Q1702184|link|played_with|wd:Q104842557",
+ "musician": "Q1702184",
+ "musician_qid": "Q1702184",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q956",
-  "reason": "Claude's stage check: database check: The sentence only calls him a Beijinger (北京人) and does not state that he lived there.",
+  "type": "played_with",
+  "artist": "wd:Q104842557",
+  "reason": "Claude's stage check: database check: The sentence means Williamson's daughter Ami, not the South Korean rapper REI AMI.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q956",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "北京"
-   ],
-   "matched_label": "Beijing",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96181887",
-     "n": 0,
-     "sentence": "窦唯（），又名暮良，北京人，中国大陸音樂人、歌手、音乐制作人，与魔岩唱片同儕张楚、何勇并称为“魔岩三杰”。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q104842557",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q464887|link|student_of|wd:Q7285677",
- "musician": "D. K. Pattammal",
- "musician_qid": "Q464887",
+ "key": "Q25691718|fact|born|wd:Q262|",
+ "musician": "Q25691718",
+ "musician_qid": "Q25691718",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q7285677",
-  "reason": "Claude's stage check: database check: The item is an Indian writer (1930-1965), not the musician daughter of Veena Dhanammal.",
+  "role": "born",
+  "place": "wd:Q262",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Ighil Mahni in Azeffoun, far more specific than Algeria.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7285677",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Rajalakshmi"
-   ],
-   "matched_label": "Rajalakshmi",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387996795",
-     "n": 13,
-     "sentence": "She later learnt music from her mother, some disciples of C Subramanya Pillai (popularly known as Naina Pillai), as well as Rajalakshmi, daughter of Veena Dhanammal.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q262",
+ "facts": []
 }

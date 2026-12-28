@@ -1,40 +1,14 @@
 {
- "key": "Q3545224|link|work_performed_by|wd:Q5501176",
- "musician": "APO Hiking Society",
- "musician_qid": "Q3545224",
+ "key": "Q611489|fact|lived|wd:Q3450887|",
+ "musician": "Q611489",
+ "musician_qid": "Q611489",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q5501176",
-  "reason": "Claude's stage check: database check: The cover is by the singer Top Suzara, but the item is the band Freestyle.",
+  "role": "lived",
+  "place": "wd:Q3450887",
+  "reason": "Claude's stage check: database check: The item is the street in Paris, but the sentence means rue Mogador in the Casbah of Algiers.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5501176",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Top Suzara"
-   ],
-   "matched_label": "Freestyle",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
-     "n": 58,
-     "sentence": "The Filipino musical artists who did their own unique renditions of APO songs include: Imago, Orange and Lemons, Parokya ni Edgar, Kamikazee, Sandwich, Sugarfree, Itchyworms, Sponge Cola, Boldstar, Sound, Drip, Rocksteddy, Top Suzara, Barbie Almalbis, Kitchie Nadal, Shamrock, and The Dawn.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
-     "n": 149,
-     "sentence": "* \"Anna\" (covered by Top Suzara)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3450887",
+ "facts": []
 }

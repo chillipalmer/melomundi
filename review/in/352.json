@@ -1,41 +1,14 @@
 {
- "key": "Q6313983|fact|lived|wd:Q323414|",
- "musician": "Junko Yagami",
- "musician_qid": "Q6313983",
+ "key": "Q1813605|fact|performed|wd:Q138535242|",
+ "musician": "Q1813605",
+ "musician_qid": "Q1813605",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q323414",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Wood Ranch in Simi Valley, but the fact says only Simi Valley.",
+  "role": "performed",
+  "place": "wd:Q138535242",
+  "reason": "Claude's stage check: database check: The sentence names the Logan Campbell Centre, which has its own item, not the wider Auckland Showgrounds.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q323414",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Simi Valley",
-    "シミバレー"
-   ],
-   "matched_label": "Simi Valley",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376973955",
-     "n": 70,
-     "sentence": "She moved to the United States in the fall and lives at Wood Ranch in Simi Valley, California.",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111894079",
-     "n": 101,
-     "sentence": "秋に渡米し、カリフォルニア州シミバレーのウッドランチに在住。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q138535242",
+ "facts": []
 }

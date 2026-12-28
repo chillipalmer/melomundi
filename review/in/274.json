@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q533341",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q571707|link|collaborated|wd:Q12180644",
+ "musician": "Q571707",
+ "musician_qid": "Q571707",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q533341",
-  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and does not say she sang a work written by Sharan.",
+  "type": "collaborated",
+  "artist": "wd:Q12180644",
+  "reason": "Claude's stage check: database check: He sang a song with words by Amir Teima, which is performed_work_by and not collaborated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q533341",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Mahalaxmi Iyer"
-   ],
-   "matched_label": "Mahalakshmi Iyer",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q12180644",
+ "facts": []
 }

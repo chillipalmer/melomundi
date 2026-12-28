@@ -1,41 +1,14 @@
 {
- "key": "Q705221|link|member_of|wd:Q1121111",
- "musician": "Haruomi Hosono",
- "musician_qid": "Q705221",
+ "key": "Q1197287|fact|performed|wd:Q168954|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q1121111",
-  "reason": "Claude's stage check: database check: The item is the Tin Pan Alley music publishing scene in Manhattan, not Hosono's Japanese band.",
+  "role": "performed",
+  "place": "wd:Q168954",
+  "reason": "Claude's stage check: database check: Three of the four sentences mean Tripoli in Libya, but the item is Tripoli in Lebanon.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1121111",
- "facts": [
-  {
-   "role": "member_of",
-   "names_as_read": [
-    "Tin Pan Alley",
-    "Tin Pan"
-   ],
-   "matched_label": "Tin Pan Alley",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
-     "n": 51,
-     "sentence": "The second New York show saw an appearance by current NYC resident Akiko Yano, who collaborated with Hosono in Tin Pan Alley, as a live support member of YMO, and as a solo artist; she sang Hosono's \"Ai Ai Gasa\", which she covered on her 1977 album Iroha Ni Konpeitou.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
-     "n": 70,
-     "sentence": "* Tin Pan (with Tatsuo Hayashi and Shigeru Suzuki)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q168954",
+ "facts": []
 }

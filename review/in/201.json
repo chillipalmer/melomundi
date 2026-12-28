@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q1377827",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q1362223|fact|performed|wd:Q61460498|",
+ "musician": "Q1362223",
+ "musician_qid": "Q1362223",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1377827",
-  "reason": "Claude's stage check: database check: The sentence says Hirahara joined the live event and spoke about the band, not that she performed their work.",
+  "role": "performed",
+  "place": "wd:Q61460498",
+  "reason": "Claude's stage check: database check: The caption says only 'the National Theatre', and nothing points to the Comédie-Française in Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1377827",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "平原綾香"
-   ],
-   "matched_label": "Ayaka Hirahara",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q61460498",
+ "facts": []
 }

@@ -1,35 +1,14 @@
 {
- "key": "Q16781|fact|performed|wd:Q5175282|",
- "musician": "Jacky Cheung",
- "musician_qid": "Q16781",
+ "key": "Q3029103|fact|studied|wd:Q12193500|",
+ "musician": "Q3029103",
+ "musician_qid": "Q3029103",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5175282",
-  "reason": "Claude's stage check: database check: The sentence means the Galaxy Arena in Macau, not the Venetian Arena.",
+  "role": "studied",
+  "place": "wd:Q12193500",
+  "reason": "Claude's stage check: database check: The sentence says the institute is in Tunis or Tunisia, but the item is in Damascus.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5175282",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "澳門銀河綜藝館"
-   ],
-   "matched_label": "Venetian Arena",
-   "how": "link",
-   "dates": [
-    "6月9日"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96065426",
-     "n": 158,
-     "sentence": "3月30日，張學友相隔四年，宣佈舉行第十次巡迴演唱會，取名為《張學友60+巡迴演唱會》，並於6月9日於澳門銀河綜藝館進行首場個唱。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q12193500",
+ "facts": []
 }

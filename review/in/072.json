@@ -1,71 +1,14 @@
 {
- "key": "Q2761128|link|collaborated|wd:Q7827686",
- "musician": "Anri",
- "musician_qid": "Q2761128",
+ "key": "Q60835628|fact|born|wd:Q657|",
+ "musician": "Q60835628",
+ "musician_qid": "Q60835628",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7827686",
-  "reason": "Claude's stage check: database check: Kadomatsu only provided songs for her album, which is performed_work_by rather than collaborated.",
+  "role": "born",
+  "place": "wd:Q657",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Bedaya, in southern Chad.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7827686",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "角松敏生"
-   ],
-   "matched_label": "Toshiki Kadomatsu",
-   "how": "link",
-   "dates": [
-    "1983年"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
-     "n": 33,
-     "sentence": "角松敏生や小林の他に、ブレッド&バターが作品提供して、杏里が作詞作曲したタイトル曲を含む4枚目のオリジナルアルバム『Heaven Beach』を発表して話題になり、当時の若者の心を掴んだ。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "角松敏生"
-   ],
-   "matched_label": "Toshiki Kadomatsu",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
-     "n": 33,
-     "sentence": "角松敏生や小林の他に、ブレッド&バターが作品提供して、杏里が作詞作曲したタイトル曲を含む4枚目のオリジナルアルバム『Heaven Beach』を発表して話題になり、当時の若者の心を掴んだ。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "角松敏生"
-   ],
-   "matched_label": "Toshiki Kadomatsu",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112279808",
-     "n": 46,
-     "sentence": "独立後に、当時としては珍しかった外国人ダンサーやコーラスを自身のツアーメンバーに迎え、今まで以上にダンサブルで魅せるステージ活動を行ないつつ、シンセサイザーを多用して制作された『WAVE』を発表、角松や小林などが参加したアルバムは、これが集大成となった。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q657",
+ "facts": []
 }

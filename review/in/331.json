@@ -1,35 +1,14 @@
 {
- "key": "Q108168110|link|collaborated|wd:Q6404713",
- "musician": "Issam Alnajjar",
- "musician_qid": "Q108168110",
+ "key": "Q7387465|fact|born|wd:Q927464|",
+ "musician": "Q7387465",
+ "musician_qid": "Q7387465",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6404713",
-  "reason": "Claude's stage check: database check: The sentence means the singer KIDDO on Headlights, but the item is an American funk band.",
+  "role": "born",
+  "place": "wd:Q927464",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Fonikoh, not just the district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6404713",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "KIDDO"
-   ],
-   "matched_label": "Kiddo",
-   "how": "searched",
-   "dates": [
-    "6 October"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384271237",
-     "n": 22,
-     "sentence": "On 6 October, Alnajjar featured on the Arabic remix of Alok and Alan Walker's \"Headlights\" which also featured KIDDO.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q927464",
+ "facts": []
 }

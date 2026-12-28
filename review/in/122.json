@@ -1,35 +1,14 @@
 {
- "key": "Q442656|fact|performed|wd:Q42735|",
- "musician": "Barış Manço",
- "musician_qid": "Q442656",
+ "key": "Q1391669|link|related|wd:Q12228220",
+ "musician": "Q1391669",
+ "musician_qid": "Q1391669",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The Olympia here is the concert hall in Paris, not the city in Washington state.",
+  "type": "related",
+  "artist": "wd:Q12228220",
+  "reason": "Claude's stage check: database check: The sentence only says she was a singer with a fine voice and states no family tie to Farid al-Atrash.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q42735",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Olympia"
-   ],
-   "matched_label": "Olympia",
-   "how": "searched",
-   "dates": [
-    "12 Ocak 1965"
-   ],
-   "sentences": [
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
-     "n": 46,
-     "sentence": "12 Ocak 1965'te Paris'teki konser salonu Olympia'da Salvatore Adamo ve France Gall'den önce sahne alarak kendi bestesi olan Babysitter'ı daha sonra Jenny Jenny, Quelle Peste, Un autre Amour que toi ve Je veux savior adlı Fransızca ve İngilizce şarkılarını söyledi.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q12228220",
+ "facts": []
 }

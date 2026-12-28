@@ -1,51 +1,14 @@
 {
- "key": "Q2720141|link|played_with|wd:Q3115598",
- "musician": "Ilaiyaraaja",
- "musician_qid": "Q2720141",
+ "key": "Q3930359|fact|born|wd:Q1758215|",
+ "musician": "Q3930359",
+ "musician_qid": "Q3930359",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3115598",
-  "reason": "Claude's stage check: database check: The sentence states an influence on his music, not playing together.",
+  "role": "born",
+  "place": "wd:Q1758215",
+  "reason": "Claude's stage check: database check: The infobox names Onakayale in Ombalantu, more specific than Outapi.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3115598",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "M. S. Viswanathan"
-   ],
-   "matched_label": "M. S. Viswanathan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391677622",
-     "n": 99,
-     "sentence": "On numerous occasions, Ilaiyaraaja has credited M. S. Viswanathan as an overwhelming influence on his music.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "M. S. Viswanathan"
-   ],
-   "matched_label": "M. S. Viswanathan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391677622",
-     "n": 99,
-     "sentence": "On numerous occasions, Ilaiyaraaja has credited M. S. Viswanathan as an overwhelming influence on his music.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1758215",
+ "facts": []
 }

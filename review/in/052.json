@@ -1,33 +1,14 @@
 {
- "key": "Q3633203|link|collaborated|wd:Q7488629",
- "musician": "Ali Zafar",
- "musician_qid": "Q3633203",
+ "key": "Q425135|link|work_performed_by|wd:Q122190506",
+ "musician": "Q425135",
+ "musician_qid": "Q425135",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7488629",
-  "reason": "Claude's stage check: database check: The sentence names Shani Arshad, but the item is Shani Haider.",
+  "type": "work_performed_by",
+  "artist": "wd:Q122190506",
+  "reason": "Claude's stage check: database check: The sentences only compare Vanessa Worou to Bella Bellow and do not say she performed her work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7488629",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Shani Arshad"
-   ],
-   "matched_label": "Shani Haider",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
-     "n": 96,
-     "sentence": "He performed his original \"Julie\" alongside his brother Danyal Zafar on guitars under Shani Arshad's production, and \"Yo Soch\" with Natasha Khan under Strings production.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q122190506",
+ "facts": []
 }

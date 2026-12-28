@@ -1,30 +1,32 @@
 {
- "key": "Q580736|fact|studied|wd:Q15899019|",
- "musician": "Aruna Lama",
- "musician_qid": "Q580736",
+ "key": "Q540516|fact|born|wd:Q394701|",
+ "musician": "Cui Jian",
+ "musician_qid": "Q540516",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q15899019",
-  "reason": "Claude's stage check: database check: The sentence means a school in Darjeeling, but the item is a church in Hong Kong.",
+  "role": "born",
+  "place": "wd:Q394701",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Xingfu village (幸福村) in Chaoyang District.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q15899019",
+ "matched_to": "Q394701",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "St. Teresa's School"
+    "北京市"
    ],
-   "matched_label": "St. Teresa's Church",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Chaoyang District",
+   "how": "correction",
+   "dates": [
+    "1961年8月2日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1356669875",
-     "n": 7,
-     "sentence": "Aruna Lama did her schooling at Mungpoo Primary School, Jalpahar, and St. Teresa's School, Darjeeling.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
+     "n": 9,
+     "sentence": "1961年8月2日，崔健生于北京市朝陽區幸福村。",
      "status": "settled"
     }
    ]

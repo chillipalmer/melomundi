@@ -1,33 +1,14 @@
 {
- "key": "Q3545224|link|work_performed_by|wd:Q448458",
- "musician": "APO Hiking Society",
- "musician_qid": "Q3545224",
+ "key": "Q611489|fact|lived|wd:Q185678|",
+ "musician": "Q611489",
+ "musician_qid": "Q611489",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q448458",
-  "reason": "Claude's stage check: database check: The cover is by a Filipino band called Wise Guys, not the German a cappella group.",
+  "role": "lived",
+  "place": "wd:Q185678",
+  "reason": "Claude's stage check: database check: The sentence means Saint-Pierre in Réunion, not the commune in Saint-Pierre-et-Miquelon.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q448458",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Wise Guys"
-   ],
-   "matched_label": "Wise Guys",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
-     "n": 158,
-     "sentence": "* \"Blue Jeans\" (covered by Wise Guys, then Eraserheads, and then by Rocksteddy)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q185678",
+ "facts": []
 }

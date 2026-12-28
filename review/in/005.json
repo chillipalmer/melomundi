@@ -1,33 +1,14 @@
 {
- "key": "Q713461|fact|performed|wd:Q5508375|",
- "musician": "A-Mei",
- "musician_qid": "Q713461",
+ "key": "Q307786|fact|born|wd:Q31074|",
+ "musician": "Q307786",
+ "musician_qid": "Q307786",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5508375",
-  "reason": "Claude's stage check: database check: The concert was at Fulong, but the item is the Fulong railway station.",
+  "role": "born",
+  "place": "wd:Q31074",
+  "reason": "Claude's stage check: database check: Both sentences name the village of El-Halawat, but the fact gives only the governorate.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5508375",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "台北福隆"
-   ],
-   "matched_label": "Fulong",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
-     "n": 135,
-     "sentence": "《勇敢》專輯銷售創下佳績，唱片公司斥資千萬，分別在台東海濱公園、高雄西子灣與台北福隆舉辦三場「就是我想你」夏日演唱會。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q31074",
+ "facts": []
 }

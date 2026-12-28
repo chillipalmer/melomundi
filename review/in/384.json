@@ -1,33 +1,14 @@
 {
- "key": "Q2117321|fact|lived|wd:Q1156|",
- "musician": "Kishori Amonkar",
- "musician_qid": "Q2117321",
+ "key": "Q4115951|link|collaborated|wd:Q115537959",
+ "musician": "Q4115951",
+ "musician_qid": "Q4115951",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1156",
-  "reason": "Claude's stage check: database check: The sentence names the neighbourhood of Prabhadevi, but the fact gives only Mumbai.",
+  "type": "collaborated",
+  "artist": "wd:Q115537959",
+  "reason": "Claude's stage check: database check: He sang songs by the poet Maroun Karam, which is performing his work, not a stated collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1156",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Mumbai"
-   ],
-   "matched_label": "Mumbai",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387706225",
-     "n": 41,
-     "sentence": "Amonkar lived in the neighbourhood of Prabhadevi, in Mumbai.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q115537959",
+ "facts": []
 }

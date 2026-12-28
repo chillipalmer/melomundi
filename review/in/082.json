@@ -1,50 +1,14 @@
 {
- "key": "Q626440|fact|performed|wd:Q14862239|",
- "musician": "Arashi",
- "musician_qid": "Q626440",
+ "key": "Q2965886|link|member_of|wd:Q7759343",
+ "musician": "Q2965886",
+ "musician_qid": "Q2965886",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q14862239",
-  "reason": "Claude's stage check: database check: The 2012 and 2013 concerts were in the old National Stadium (Q330033), but the item is its replacement.",
+  "type": "member_of",
+  "artist": "wd:Q7759343",
+  "reason": "Claude's stage check: database check: The match is an American band, not Neil Murray's Australian Rainmakers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q14862239",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "国立競技場"
-   ],
-   "matched_label": "Japan National Stadium",
-   "how": "searched",
-   "dates": [
-    "9月20日・21日",
-    "9月21日・22日"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299801",
-     "n": 247,
-     "sentence": "* 9月20日・21日に東京・国立競技場でのコンサート「ARASHI アラフェス NATIONAL STADIUM 2012」を開催。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299801",
-     "n": 262,
-     "sentence": "* 9月21日・22日に国立競技場でのコンサート「ARASHI アラフェス'13 NATIONAL STADIUM 2013」を開催。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299801",
-     "n": 263,
-     "sentence": "2014年より国立競技場が改修工事に入るため、改修前の国立競技場最後の嵐のコンサートとなった。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7759343",
+ "facts": []
 }

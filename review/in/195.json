@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|fact|performed|wd:Q10938355|",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q58298110|fact|born|wd:Q1013|",
+ "musician": "Q58298110",
+ "musician_qid": "Q58298110",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q10938355",
-  "reason": "Claude's stage check: database check: The stage was in the square in front of the hall, not in the hall itself.",
+  "role": "born",
+  "place": "wd:Q1013",
+  "reason": "Claude's stage check: database check: The sentence names Molumong in Lesotho as the birth place, so Lesotho alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10938355",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "大阪市中央公会堂"
-   ],
-   "matched_label": "Osaka City Central Public Hall",
-   "how": "link",
-   "dates": [
-    "12月14日"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 988,
-     "sentence": "* 12月14日：中之島にぎわいの森×DREAMS COME TRUE WINTER FANTASIA 2013 〜大阪LOVER〜(大阪市中央公会堂前広場 特設ステージ)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1013",
+ "facts": []
 }

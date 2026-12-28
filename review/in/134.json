@@ -1,51 +1,14 @@
 {
- "key": "Q48699173|link|collaborated|wd:Q5751528",
- "musician": "Ben&Ben",
- "musician_qid": "Q48699173",
+ "key": "Q1054391|fact|died|wd:Q220|",
+ "musician": "Q1054391",
+ "musician_qid": "Q1054391",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5751528",
-  "reason": "Claude's stage check: database check: The sentence only says KZ Tandingan appeared as a guest performer, which is playing together and not a shared credit.",
+  "role": "died",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: The sentence says he died in Acilia, a quarter of Rome, so Rome is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5751528",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "KZ Tandingan"
-   ],
-   "matched_label": "KZ Tandingan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
-     "n": 59,
-     "sentence": "Filipino musicians Chito Miranda, KZ Tandingan, Moira Dela Torre, Juan Karlos Labajo, and Zild appeared as guest performers.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "KZ Tandingan"
-   ],
-   "matched_label": "KZ Tandingan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
-     "n": 59,
-     "sentence": "Filipino musicians Chito Miranda, KZ Tandingan, Moira Dela Torre, Juan Karlos Labajo, and Zild appeared as guest performers.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q220",
+ "facts": []
 }

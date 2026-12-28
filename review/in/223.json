@@ -1,55 +1,14 @@
 {
- "key": "Q10758365|link|played_with|wd:Q4358512",
- "musician": "Elvis Phương",
- "musician_qid": "Q10758365",
+ "key": "Q17631505|fact|performed|wd:Q31|",
+ "musician": "Q17631505",
+ "musician_qid": "Q17631505",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4358512",
-  "reason": "Claude's stage check: database check: The Kim Anh on the 1988 album is an older singer, not Nhat Kim Anh, who was a small child then.",
+  "role": "performed",
+  "place": "wd:Q31",
+  "reason": "Claude's stage check: database check: The sentence says his career began in Belgium but states no performance there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4358512",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Kim Anh"
-   ],
-   "matched_label": "Nhật Kim Anh",
-   "how": "searched",
-   "dates": [
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
-     "n": 110,
-     "sentence": "* Thanh Lan 111: Tứ Quý 4, với Lệ Thu, Kim Anh, Duy Quang (1988)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Kim Anh"
-   ],
-   "matched_label": "Nhật Kim Anh",
-   "how": "searched",
-   "dates": [
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75870837",
-     "n": 110,
-     "sentence": "* Thanh Lan 111: Tứ Quý 4, với Lệ Thu, Kim Anh, Duy Quang (1988)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q31",
+ "facts": []
 }

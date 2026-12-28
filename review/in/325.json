@@ -1,33 +1,14 @@
 {
- "key": "Q2720141|link|influenced_by|wd:Q7368804",
- "musician": "Ilaiyaraaja",
- "musician_qid": "Q2720141",
+ "key": "Q17004208|fact|studied|wd:Q65090875|",
+ "musician": "Q17004208",
+ "musician_qid": "Q17004208",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q7368804",
-  "reason": "Claude's stage check: database check: He only called Roshan one of the great masters; no influence on his music is stated.",
+  "role": "studied",
+  "place": "wd:Q65090875",
+  "reason": "Claude's stage check: database check: The sentence names Maungatapu School, but the item is only the locality, which is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7368804",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Roshan"
-   ],
-   "matched_label": "Roshan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391677622",
-     "n": 103,
-     "sentence": "Along with M.S. Viswanthan, he called Naushad, Roshan, Madan Mohan, and G.K. Venkatesh among several others, as the \"great masters\".",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q65090875",
+ "facts": []
 }

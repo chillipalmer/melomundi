@@ -1,33 +1,14 @@
 {
- "key": "Q4516169|fact|performed|wd:Q6563|",
- "musician": "Chirgilchin",
- "musician_qid": "Q4516169",
+ "key": "Q258541|link|collaborated|wd:Q1395526",
+ "musician": "Q258541",
+ "musician_qid": "Q258541",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6563",
-  "reason": "Claude's stage check: database check: The sentence is a cut-off address fragment that states no performance and breaks off before the settlement.",
+  "type": "collaborated",
+  "artist": "wd:Q1395526",
+  "reason": "Claude's stage check: database check: Fares here is a singer known by that single name, not the Lebanese singer Myriam Fares.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6563",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Красноярский край"
-   ],
-   "matched_label": "Krasnoyarsk Krai",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=149423179",
-     "n": 26,
-     "sentence": "Красноярский край, п.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1395526",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q464887|link|student_of|wd:Q6365453",
- "musician": "D. K. Pattammal",
- "musician_qid": "Q464887",
+ "key": "Q3141230|fact|born|wd:Q131818|",
+ "musician": "Q3141230",
+ "musician_qid": "Q3141230",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q6365453",
-  "reason": "Claude's stage check: database check: The sentence names her mother without saying she taught her, and the item is a film actress.",
+  "role": "born",
+  "place": "wd:Q131818",
+  "reason": "Claude's stage check: database check: Sentences give the El Hamri quarter of Oran, so Oran alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6365453",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Kanthimathi"
-   ],
-   "matched_label": "Kanthimathi",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387996795",
-     "n": 7,
-     "sentence": "Her mother, Kanthimathi (Rajammal), although a talented singer herself, was not permitted to sing even for friends or relatives in line with strict orthodox tradition.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q131818",
+ "facts": []
 }

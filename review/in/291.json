@@ -1,33 +1,14 @@
 {
- "key": "Q234598|link|collaborated|wd:Q294583",
- "musician": "Hikaru Utada",
- "musician_qid": "Q234598",
+ "key": "Q1197287|fact|performed|wd:Q7186708|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q294583",
-  "reason": "Claude's stage check: database check: The sentence means the producer Sam Shepherd (Floating Points), but the item is the American playwright and actor Sam Shepard.",
+  "role": "performed",
+  "place": "wd:Q7186708",
+  "reason": "Claude's stage check: database check: The sentence describes a ceremony honouring her at the hotel, not a performance by her.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q294583",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "サム・シェパード"
-   ],
-   "matched_label": "Sam Shepard",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112281575",
-     "n": 228,
-     "sentence": "自身初となる「バイリンガル・アルバム」である本アルバムには、スクリレックスやプー・ベア、A・G・クック、サム・シェパードなど、様々なプロデューサーとのコラボレーション楽曲が収録されている。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7186708",
+ "facts": []
 }

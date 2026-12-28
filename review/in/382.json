@@ -1,33 +1,14 @@
 {
- "key": "Q471542|fact|lived|wd:Q257622|",
- "musician": "Kishore Kumar",
- "musician_qid": "Q471542",
+ "key": "Q19698300|fact|performed|wd:Q145|",
+ "musician": "Q19698300",
+ "musician_qid": "Q19698300",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q257622",
-  "reason": "Claude's stage check: database check: The sentence lists places the funeral procession passed and names his house as Gauri Kunj, not a home in Bandra.",
+  "role": "performed",
+  "place": "wd:Q145",
+  "reason": "Claude's stage check: database check: The sentence says Anglia (England), and the match is the less specific United Kingdom.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q257622",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Bandra"
-   ],
-   "matched_label": "Bandra",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392532482",
-     "n": 228,
-     "sentence": "Kumar's funeral procession was one of the largest for a non-political film personality, with an estimated total of around five-to-seven thousand people in various locations around Bombay, including his house in Gauri Kunj, Bandra, Santa Cruz, Linking Road, Khar, Dharavi and R.K. Studios in Chembur.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q145",
+ "facts": []
 }

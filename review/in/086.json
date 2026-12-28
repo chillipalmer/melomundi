@@ -1,33 +1,14 @@
 {
- "key": "Q710539|fact|born|wd:Q133083|",
- "musician": "Arthur Mafokate",
- "musician_qid": "Q710539",
+ "key": "Q1128045|fact|performed|wd:Q210891|",
+ "musician": "Q1128045",
+ "musician_qid": "Q1128045",
  "mark": {
-  "role": "born",
-  "place": "wd:Q133083",
-  "reason": "Claude's stage check: database check: The sentence gives Soweto as the birthplace, so Gauteng alone is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, but the item is the town of Glastonbury.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q133083",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Gauteng"
-   ],
-   "matched_label": "Gauteng",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381165030",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Soweto, Gauteng, South Africa",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q210891",
+ "facts": []
 }

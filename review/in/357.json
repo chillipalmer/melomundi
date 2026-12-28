@@ -1,33 +1,14 @@
 {
- "key": "Q4280436|link|played_with|wd:Q15982936",
- "musician": "Junoon",
- "musician_qid": "Q4280436",
+ "key": "Q241270|link|influenced_by|wd:Q611489",
+ "musician": "Q241270",
+ "musician_qid": "Q241270",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q15982936",
-  "reason": "Claude's stage check: database check: The sentence means the musician Mekaal Hasan himself, but the item is his band.",
+  "type": "influenced_by",
+  "artist": "wd:Q611489",
+  "reason": "Claude's stage check: database check: The sentences only say he was interested in this music, not that it influenced his own.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q15982936",
- "facts": [
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Mekaal Hasan"
-   ],
-   "matched_label": "Mekaal Hasan Band",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
-     "n": 118,
-     "sentence": "Since his departure, Pakistani musician Mekaal Hasan and the band's producer John Alec have been playing bass guitar for live shows in place.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q611489",
+ "facts": []
 }

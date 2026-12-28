@@ -1,35 +1,14 @@
 {
- "key": "Q1569294|fact|recorded|wd:Q11893364|",
- "musician": "Haim Moshe",
- "musician_qid": "Q1569294",
+ "key": "Q108549267|link|played_with|wd:Q44833",
+ "musician": "Q108549267",
+ "musician_qid": "Q108549267",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q11893364",
-  "reason": "Claude's stage check: database check: The sentence means an Israeli studio called Sigma with Israeli players, not Sigma Sound Studios in Philadelphia.",
+  "type": "played_with",
+  "artist": "wd:Q44833",
+  "reason": "Claude's stage check: database check: JJ is her brother and collaborator, not the American musician J.J. Cale.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11893364",
- "facts": [
-  {
-   "role": "recorded",
-   "names_as_read": [
-    "אולפני סיגמא"
-   ],
-   "matched_label": "Sigma Sound Studios",
-   "how": "searched",
-   "dates": [
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
-     "n": 56,
-     "sentence": "בהקלטות באולפני \"סיגמא\" השתתפו מיטב הנגנים באותה תקופה בפופ והרוק הישראלי: אלון הלל בתופים וכלי הקשה, מיכה מיכאלי ויוראי אורון בבס, אבי סינגולדה, יצחק קלפטר ושלמה יידוב בגיטרות, שם טוב לוי בקלידים ובחלילים, איתמר ארגוב בחצוצרות, אמיר גבירצמן בסקסופון, ונגנים נוספים.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q44833",
+ "facts": []
 }

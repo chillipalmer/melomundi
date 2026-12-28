@@ -1,32 +1,30 @@
 {
- "key": "Q108168110|link|collaborated|wd:Q28655149",
- "musician": "Issam Alnajjar",
- "musician_qid": "Q108168110",
+ "key": "Q2051296|fact|born|wd:Q18128770|",
+ "musician": "S. Janaki",
+ "musician_qid": "Q2051296",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q28655149",
-  "reason": "Claude's stage check: database check: The sentence means the singer on Alok and Alan Walker's Headlights (Kiddo), not the Croatian singer Damir Kedžo.",
+  "role": "born",
+  "place": "wd:Q18128770",
+  "reason": "Claude's stage check: database check: The birthplace is the village of Pallapatla, not the wider Nizampatnam mandal it was matched to.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q28655149",
+ "matched_to": "Q18128770",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "كيدو"
+    "Pallapatla"
    ],
-   "matched_label": "Damir Kedžo",
-   "how": "searched",
-   "dates": [
-    "6 أكتوبر 2022"
-   ],
+   "matched_label": "Nizampatnam mandal",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77153181",
-     "n": 22,
-     "sentence": "في 6 أكتوبر 2022، شارك النجار في النسخة العربية المُعاد توزيعها من أغنية \"(Headlights)\" لألوك وآلان وألان ووكر، والتي شارك فيها أيضًا كيدو.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392497615",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Pallapatla, Madras Province, British Raj (now in Andhra Pradesh, India)",
      "status": "settled"
     }
    ]

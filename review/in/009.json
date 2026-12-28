@@ -1,38 +1,30 @@
 {
- "key": "Q108560|link|member_of|wd:Q1052139",
- "musician": "A. R. Rahman",
- "musician_qid": "Q108560",
+ "key": "Q2837826|fact|born|wd:Q3351205|",
+ "musician": "Allauddin Khan",
+ "musician_qid": "Q2837826",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q1052139",
-  "reason": "Claude's stage check: database check: The item is the American hip hop band The Roots, while the sentence means a local band with Sivamani.",
+  "role": "born",
+  "place": "wd:Q3351205",
+  "reason": "Claude's stage check: database check: The sentence names Shibpur, but the match is the whole Nabinagar Upazila, which is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1052139",
+ "matched_to": "Q3351205",
  "facts": [
   {
-   "role": "member_of",
+   "role": "born",
    "names_as_read": [
-    "Roots",
-    "ரூட்ஸ்"
+    "Shibpur"
    ],
-   "matched_label": "The Roots",
-   "how": "searched",
+   "matched_label": "Nabinagar Upazila",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391675853",
-     "n": 26,
-     "sentence": "Rahman was a keyboard player and arranger for bands such as Roots (with childhood friend and percussionist Sivamani, Suresh Peters and John Anthony, JoJo and Raja) and founded the Chennai-based rock group Nemesis Avenue.",
-     "status": "settled"
-    },
-    {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4764495",
-     "n": 27,
-     "sentence": "ரஹ்மான் ரூட்ஸ் (Roots) (இளவயது நண்பரும் தாளக் கலைஞருமான சிவமணி, ஜான் அந்தோணி, சுரேஷ் பீட்டர்ஸ், ஜோஜோ மற்றும் ராஜா ஆகியோருடன்) போன்ற இசைக்குழுக்களுக்கு கீபோர்டு வாசிப்பவராகவும் இசை அமைப்பாளராகவும் (arranger) இருந்தார்.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388865824",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Shibpur, Bengal Presidency, British India (now Shibpur, Brahmanbaria, Bangladesh)",
      "status": "settled"
     }
    ]

@@ -1,42 +1,14 @@
 {
- "key": "Q4280436|fact|performed|wd:Q2256|",
- "musician": "Junoon",
- "musician_qid": "Q4280436",
+ "key": "Q3505879|fact|born|wd:Q1743809|",
+ "musician": "Q3505879",
+ "musician_qid": "Q3505879",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2256",
-  "reason": "Claude's stage check: database check: The sentence means Birmingham, Alabama, but the item is Birmingham in England.",
+  "role": "born",
+  "place": "wd:Q1743809",
+  "reason": "Claude's stage check: database check: The sentence names Kasaye village, Nyakach, so the county alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2256",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Birmingham"
-   ],
-   "matched_label": "Birmingham",
-   "how": "searched",
-   "dates": [
-    "1997"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
-     "n": 45,
-     "sentence": "Following the success of \"Inquilaab\", in 1997 Junoon went on their first full-scale tour of the United States, performing from Birmingham, Alabama, to Los Angeles where they appeared at the House of Blues and at the New York's Roosevelt Hotel, which was reviewed in the international edition of Newsweek.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391492736",
-     "n": 211,
-     "sentence": "As the band started to gain success after the release of their third studio album Inquilaab, Junoon went on their first full-scale tour of the United States, performing from Birmingham, Alabama, to Los Angeles where the appeared at the House of Blues and from there to New York's Roosevelt Hotel",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1743809",
+ "facts": []
 }

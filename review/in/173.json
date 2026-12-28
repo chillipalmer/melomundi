@@ -1,35 +1,14 @@
 {
- "key": "Q5383|fact|active|wd:Q146690|",
- "musician": "David Bowie",
- "musician_qid": "Q5383",
+ "key": "Q2783955|link|played_with|wd:Q49017",
+ "musician": "Q2783955",
+ "musician_qid": "Q2783955",
  "mark": {
-  "role": "active",
-  "place": "wd:Q146690",
-  "reason": "Claude's stage check: database check: He directed the Meltdown festival in London; nothing places it in Brixton.",
+  "type": "played_with",
+  "artist": "wd:Q49017",
+  "reason": "Claude's stage check: database check: Laurie is Howard Morrison's brother Laurie Morrison, not the actor Hugh Laurie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q146690",
- "facts": [
-  {
-   "role": "active",
-   "names_as_read": [
-    "London"
-   ],
-   "matched_label": "Brixton",
-   "how": "correction",
-   "dates": [
-    "2002"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392075735",
-     "n": 288,
-     "sentence": "Taking place in Europe and North America, the tour opened at London's annual Meltdown festival, for which Bowie was that year appointed artistic director.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q49017",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q1279891|link|influenced_by|wd:Q175195",
- "musician": "Ebi",
- "musician_qid": "Q1279891",
+ "key": "Q6382140|fact|performed|wd:Q98|",
+ "musician": "Q6382140",
+ "musician_qid": "Q6382140",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q175195",
-  "reason": "Claude's stage check: database check: Gabriel is only named a favourite singer, with no influence on Ebi's music stated.",
+  "role": "performed",
+  "place": "wd:Q98",
+  "reason": "Claude's stage check: database check: The sentence says the South Pacific (its islands); the item is the whole Pacific Ocean, a vaguer place pinned on the equator.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q175195",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "پیتر گابریل"
-   ],
-   "matched_label": "Peter Gabriel",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45302126",
-     "n": 13,
-     "sentence": "ابی به موسیقی یونانی علاقه‌مند است و از خوانندگان محبوبش می‌توان به پیتر گابریل، فردی مرکوری، استینگ، بونو و جیم موریسون از گروه راک دورز اشاره کرد.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q98",
+ "facts": []
 }

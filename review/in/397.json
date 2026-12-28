@@ -1,33 +1,14 @@
 {
- "key": "Q1046502|fact|born|wd:Q2736647|",
- "musician": "Kurmangazy Sagyrbayuly",
- "musician_qid": "Q1046502",
+ "key": "Q3572817|link|played_with|wd:Q21763587",
+ "musician": "Q3572817",
+ "musician_qid": "Q3572817",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2736647",
-  "reason": "Claude's stage check: database check: The sentence gives Zhideli village as the birthplace, so the district alone is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q21763587",
+  "reason": "Claude's stage check: database check: The sentence only says each contributed a separate track, not that they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2736647",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Bokey Orda District"
-   ],
-   "matched_label": "Bokey Orda District",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375752180",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Zhideli village, Bokey Orda District, West Kazakhstan Region",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q21763587",
+ "facts": []
 }

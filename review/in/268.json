@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q2049494",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q48284|fact|performed|wd:Q54504|",
+ "musician": "Q48284",
+ "musician_qid": "Q48284",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q2049494",
-  "reason": "Claude's stage check: database check: The sentence only lists singers on something created by Neil Prashad and does not say they performed a work by Sharan.",
+  "role": "performed",
+  "place": "wd:Q54504",
+  "reason": "Claude's stage check: database check: The concert was on Goat Island in Sydney Harbour, so the harbour alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2049494",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Shankar Mahadevan"
-   ],
-   "matched_label": "Shankar Mahadevan",
-   "how": "link",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 12,
-     "sentence": "Shivkumar Sharma, Sonu Nigam, Hariharan, Anup Jalota, Shankar Mahadevan, Richa Sharma, Sadhana Sargam, Shaan, Mahalaxmi Iyer, and Sunidhi Chauhan and was created by Neil Prashad.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q54504",
+ "facts": []
 }

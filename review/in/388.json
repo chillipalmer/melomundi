@@ -1,41 +1,14 @@
 {
- "key": "Q1518965|fact|based|wd:Q7080022|",
- "musician": "Kodo",
- "musician_qid": "Q1518965",
+ "key": "Q268615|link|work_arranged_by|wd:Q467895",
+ "musician": "Q268615",
+ "musician_qid": "Q268615",
  "mark": {
-  "role": "based",
-  "place": "wd:Q7080022",
-  "reason": "Claude's stage check: database check: The item is Ogi in Ōita prefecture, while the sentences mean Ogi on Sado Island, Niigata.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q467895",
+  "reason": "Claude's stage check: database check: Abdel Wahab adapted Shawqi's poem for her; no work written by Warda was arranged.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7080022",
- "facts": [
-  {
-   "role": "based",
-   "names_as_read": [
-    "Ogi",
-    "小木"
-   ],
-   "matched_label": "Ogi",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384647692",
-     "n": 33,
-     "sentence": "The Village is situated in Ogi on the southern part of Sado Island.",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=108209007",
-     "n": 0,
-     "sentence": "鼓童（こどう、Kodo）は、新潟県佐渡市小木を拠点に国際的な公演活動を展開するプロ和太鼓集団である。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q467895",
+ "facts": []
 }

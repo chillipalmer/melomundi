@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q710509",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q1362223|fact|lived|wd:Q1530|",
+ "musician": "Q1362223",
+ "musician_qid": "Q1362223",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q710509",
-  "reason": "Claude's stage check: database check: The sentence says only that she took part and spoke of her feelings about the group, not that she performed their work.",
+  "role": "lived",
+  "place": "wd:Q1530",
+  "reason": "Claude's stage check: database check: Both sentences name the Al-Hurriya neighbourhood, so Baghdad alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q710509",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "一青窈"
-   ],
-   "matched_label": "Yō Hitoto",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1530",
+ "facts": []
 }

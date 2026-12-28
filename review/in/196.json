@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|fact|performed|wd:Q131347|",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q445599|link|related|wd:Q31736432",
+ "musician": "Q445599",
+ "musician_qid": "Q445599",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q131347",
-  "reason": "Claude's stage check: database check: The sentence names the Aulani resort at Ko Olina, but the fact gives only the island.",
+  "type": "related",
+  "artist": "wd:Q31736432",
+  "reason": "Claude's stage check: database check: The sentences only list the names on album credits and do not state a family relation.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q131347",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "オアフ島"
-   ],
-   "matched_label": "Oahu",
-   "how": "link",
-   "dates": [
-    "5月6日"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 995,
-     "sentence": "* 5月6日：スカパー! Super Live DREAMS COME TRUE Special Live in Hawaii よしだみちゃん、生まれて飛び出てジャジャジャジャ〜ン♪え、50?!(アウラニ・ディズニー・リゾート＆スパ コオリナ・ハワイ（ハワイ・オアフ島）)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q31736432",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q710609|fact|studied|wd:Q1247544|",
- "musician": "Dick Lee",
- "musician_qid": "Q710609",
+ "key": "Q933904|link|member_of|wd:Q1582767",
+ "musician": "Q933904",
+ "musician_qid": "Q933904",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1247544",
-  "reason": "Claude's stage check: database check: The sentence means the Harrow School of Art, but the match is the later University of Westminster, placed in central London.",
+  "type": "member_of",
+  "artist": "wd:Q1582767",
+  "reason": "Claude's stage check: database check: Pure Heart is a Hawaiian trio, not the American indie band The Pains of Being Pure at Heart.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1247544",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "Harrow School of Art"
-   ],
-   "matched_label": "University of Westminster",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392220423",
-     "n": 54,
-     "sentence": "Having studied fashion design at Harrow School of Art in London, Lee's interest in fashion began at 16 when he designed for his mother's boutique Midteen.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1582767",
+ "facts": []
 }

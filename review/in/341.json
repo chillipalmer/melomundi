@@ -1,33 +1,14 @@
 {
- "key": "Q107067|fact|studied|wd:Q5204346|",
- "musician": "Jagjit Singh",
- "musician_qid": "Q107067",
+ "key": "Q578416|link|performed_work_by|wd:Q1110560",
+ "musician": "Q578416",
+ "musician_qid": "Q578416",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5204346",
-  "reason": "Claude's stage check: database check: The sentence names no city, and the college he attended was in Jalandhar, not Kanpur.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1110560",
+  "reason": "Claude's stage check: database check: Umm Kulthum was the singer of the songs, and the sentences do not say she wrote them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5204346",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "डीएवी कॉलेज"
-   ],
-   "matched_label": "DAV College, Kanpur",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6597935",
-     "n": 14,
-     "sentence": "डीएवी कॉलेज से स्नातक की डिग्री ली और इसके बाद कुरूक्षेत्र विश्वविद्यालय से इतिहास में पोस्ट ग्रेजुएशन भी किया।",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1110560",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q5211857|link|played_with|wd:Q10743268",
- "musician": "Đàm Vĩnh Hưng",
- "musician_qid": "Q5211857",
+ "key": "Q61749159|fact|lived|wd:Q37100|",
+ "musician": "Q61749159",
+ "musician_qid": "Q61749159",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10743268",
-  "reason": "Claude's stage check: database check: The sentence names the singer Bảo Yến, but the item is Kristine Bảo Trâm, a model.",
+  "role": "lived",
+  "place": "wd:Q37100",
+  "reason": "Claude's stage check: database check: The sentence gives the suburb of Grey Lynn, so Auckland alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10743268",
- "facts": [
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Bảo Yến"
-   ],
-   "matched_label": "Kristine Bảo Trâm",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
-     "n": 80,
-     "sentence": "Liveshow có sự góp mặt của danh ca Bảo Yến, Lệ Quyên, ca sĩ Hồng Ngọc, Hồ Ngọc Hà, Phạm Thu Hà, Dương Triệu Vũ, Giang Hồng Ngọc, Quách Ngọc Ngoan.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q37100",
+ "facts": []
 }

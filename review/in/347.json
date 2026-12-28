@@ -1,57 +1,32 @@
 {
- "key": "Q51101|link|collaborated|wd:Q696649",
- "musician": "Jolin Tsai",
- "musician_qid": "Q51101",
+ "key": "Q4924109|fact|performed|wd:Q14230710|",
+ "musician": "Siriporn Ampaipong",
+ "musician_qid": "Q4924109",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q696649",
-  "reason": "Claude's stage check: database check: The producer 黃怡 is a Taiwanese songwriter-producer (Q114353082), not the Chinese actress matched.",
+  "role": "performed",
+  "place": "wd:Q14230710",
+  "reason": "Claude's stage check: database check: The fragment gives only a year and two place names and does not say she performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q696649",
+ "matched_to": "Q14230710",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Huang Yi",
-    "黃怡"
+    "รังสิต"
    ],
-   "matched_label": "Huang Yi",
-   "how": "searched",
+   "matched_label": "Rangsit",
+   "how": "correction",
    "dates": [
-    "March 7, 2003",
-    "February 27, 2004",
-    "2003年",
-    "2004年"
+    "2563"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392204653",
-     "n": 43,
-     "sentence": "On March 7, 2003, she released her fifth studio album, Magic, produced by Bing Wang, Peter Lee, Jay Chou, Jamie Hsueh, and Huang Yi.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392204653",
-     "n": 52,
-     "sentence": "On February 27, 2004, Tsai released her sixth studio album, Castle, produced by Bing Wang, Peter Lee, Jay Chou, Jamie Hsueh, Huang Yi, and G-Power.",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96169090",
-     "n": 52,
-     "sentence": "專輯由王治平、李偲菘、薛忠銘、周杰倫和黃怡製作，融合流行、迪斯可、放克、謠曲、嘻哈及英倫搖滾等元素。",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96169090",
-     "n": 63,
-     "sentence": "專輯由王治平、李偲菘、周杰倫、薛忠銘、黃怡及鍾佐鴻製作，融合流行音樂、嘻哈、拉丁、香頌、重金屬及英倫搖滾等風格。",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13338508",
+     "n": 1018,
+     "sentence": "2563 / รังสิต & หนองคาย)",
      "status": "settled"
     }
    ]

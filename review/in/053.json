@@ -1,33 +1,14 @@
 {
- "key": "Q2837826|fact|born|wd:Q817165|",
- "musician": "Allauddin Khan",
- "musician_qid": "Q2837826",
+ "key": "Q1753376|link|influenced|wd:Q28816483",
+ "musician": "Q1753376",
+ "musician_qid": "Q1753376",
  "mark": {
-  "role": "born",
-  "place": "wd:Q817165",
-  "reason": "Claude's stage check: database check: The birthplace stated is Shibpur; Bengal Presidency alone is far less specific.",
+  "type": "influenced",
+  "artist": "wd:Q28816483",
+  "reason": "Claude's stage check: database check: The sentence means the Algerian raï singer Cheb Khaled, but the item is the American singer Khalid, born in 1998.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q817165",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Bengal Presidency"
-   ],
-   "matched_label": "Bengal Presidency",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388865824",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Shibpur, Bengal Presidency, British India (now Shibpur, Brahmanbaria, Bangladesh)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q28816483",
+ "facts": []
 }

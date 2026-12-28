@@ -1,35 +1,14 @@
 {
- "key": "Q232449|fact|performed|wd:Q18097|",
- "musician": "BoA",
- "musician_qid": "Q232449",
+ "key": "Q81120980|link|student_of|wd:Q60194910",
+ "musician": "Q81120980",
+ "musician_qid": "Q81120980",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q18097",
-  "reason": "Claude's stage check: database check: The sentence means South Korea in 2018; the match is the historical region of Korea as a whole.",
+  "type": "student_of",
+  "artist": "wd:Q60194910",
+  "reason": "Claude's stage check: database check: The item is an Algerian boxer, not the Gnawa master Alouane of Tangier.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18097",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "한국"
-   ],
-   "matched_label": "Korea",
-   "how": "searched",
-   "dates": [
-    "10월 20일~21일"
-   ],
-   "sentences": [
-    {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=42961236",
-     "n": 203,
-     "sentence": "그리고 앨범활동이 끝나고 2018년 5월부터 8월까지 이수근, 서장훈, 박성광, 태용, 유아, 니클라스 클라분데와 함께 《식량일기 닭볶음탕편》에 출연하였으며, 같은 해 10월 20일~21일에는 열리는 '그랜드 민트 페스티벌'에 참가하여, 데뷔 후 처음으로 한국에서 뮤직 페스티벌에 참가해 11곡을 소화하였다.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q60194910",
+ "facts": []
 }

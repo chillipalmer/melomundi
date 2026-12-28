@@ -1,35 +1,14 @@
 {
- "key": "Q25501424|fact|studied|wd:Q4208080|",
- "musician": "Dimash Kudaibergen",
- "musician_qid": "Q25501424",
+ "key": "Q443892|link|collaborated|wd:Q721992",
+ "musician": "Q443892",
+ "musician_qid": "Q443892",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q4208080",
-  "reason": "Claude's stage check: database check: The sentence means the university in Astana, but the item is the academy in Almaty.",
+  "type": "collaborated",
+  "artist": "wd:Q721992",
+  "reason": "Claude's stage check: database check: The sentence describes only a live performance of Arena's song together, which is played_with, not a shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4208080",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "Kazakh National University of Arts"
-   ],
-   "matched_label": "Kazakh National Academy of Arts",
-   "how": "searched",
-   "dates": [
-    "2014"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391299772",
-     "n": 35,
-     "sentence": "In 2014, he graduated from the Zhubanov Music College in Aktobe and began his studies in Astana at the Kazakh National University of Arts at the faculty of \"Pop Art\".",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q721992",
+ "facts": []
 }

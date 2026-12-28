@@ -1,32 +1,32 @@
 {
- "key": "Q716022|fact|performed|wd:Q10926022|",
- "musician": "JJ Lin",
- "musician_qid": "Q716022",
+ "key": "Q2333745|fact|born|wd:Q1461|",
+ "musician": "Sarah Geronimo",
+ "musician_qid": "Q2333745",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q10926022",
-  "reason": "Claude's stage check: database check: The sentence means the Olympic sports centre stadium in Chongqing, not the centre in Beijing.",
+  "role": "born",
+  "place": "wd:Q1461",
+  "reason": "Claude's stage check: database check: The sentence gives Santa Cruz, Manila, but the fact says only Manila.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10926022",
+ "matched_to": "Q1461",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "重庆市奥林匹克体育中心体育场"
+    "Manila"
    ],
-   "matched_label": "National Olympic Sports Center",
+   "matched_label": "Manila",
    "how": "searched",
    "dates": [
-    "11月1日至3日"
+    "July 25, 1988"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96227222",
-     "n": 113,
-     "sentence": "11月1日至3日，「JJ20世界巡回演唱会」在重庆市奥林匹克体育中心体育场圆满收官，历时两年，巡回40个城市，演出77场，累计动员260万观众。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393223516",
+     "n": 18,
+     "sentence": "Sarah Asher Tua Geronimo, the third of four siblings, was born on July 25, 1988, in Santa Cruz, Manila.",
      "status": "settled"
     }
    ]

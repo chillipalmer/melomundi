@@ -1,30 +1,41 @@
 {
- "key": "Q713461|fact|lived|wd:Q713381|",
- "musician": "A-Mei",
- "musician_qid": "Q713461",
+ "key": "Q2827653|fact|born|wd:Q85|",
+ "musician": "Ahmed Rami",
+ "musician_qid": "Q2827653",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q713381",
-  "reason": "Claude's stage check: database check: The hometown meant by 台東 is Taitung County, where her tribal village lies, not Taitung City.",
+  "role": "born",
+  "place": "wd:Q85",
+  "reason": "Claude's stage check: database check: The sentences name the Nasiriyya district of Cairo, so Cairo alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q713381",
+ "matched_to": "Q85",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "台東"
+    "القاهرة",
+    "Cairo"
    ],
-   "matched_label": "Taitung City",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Cairo",
+   "how": "link",
+   "dates": [
+    "9 أغسطس 1892",
+    "9 August 1892"
+   ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
-     "n": 31,
-     "sentence": "1992年，張惠妹首度離開故鄉台東，到台北姐姐的日本料理店打工和在路邊擺攤賣衣服，之後因父親的期望而參加台視綜藝節目《五燈獎》的「五燈之星歌唱擂台」國語組，讓她在部落裏受到矚目。",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78358374",
+     "n": 6,
+     "sentence": "وُلد أحمد رامي في 9 أغسطس 1892 في حي الناصرية بالقاهرة لعائلة مصرية من الطبقة المتوسطة.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391141718",
+     "n": 6,
+     "sentence": "Ahmed Ramy was born in Cairo’s Nasiriyya district on 9 August 1892 into a middle-class Egyptian family.",
      "status": "settled"
     }
    ]

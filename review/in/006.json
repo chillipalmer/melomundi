@@ -1,33 +1,14 @@
 {
- "key": "Q713461|fact|lived|wd:Q25349524|",
- "musician": "A-Mei",
- "musician_qid": "Q713461",
+ "key": "Q289754|link|student_of|wd:Q730572",
+ "musician": "Q289754",
+ "musician_qid": "Q289754",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q25349524",
-  "reason": "Claude's stage check: database check: The match is a Tai'an Village in Gansu, not the one in Beinan, Taitung, Taiwan.",
+  "type": "student_of",
+  "artist": "wd:Q730572",
+  "reason": "Claude's stage check: database check: The sentence credits El Anka with an impact on his musical education, not with teaching him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q25349524",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "泰安村"
-   ],
-   "matched_label": "Tai'an Village",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96229172",
-     "n": 502,
-     "sentence": "作為生長於台東縣卑南鄉泰安村的原住民，張惠妹在名利雙收後從未忘本，2005年就曾花500萬元在家鄉買6000多坪土地讓村民辦慶典，隔年再砸3000萬元買上萬坪土地，打造藝術村培育人才，張媽媽也在此地耕種，提供村民打工機會，她曾在台北的A Bar等3間夜店、咖啡廳，20多名聘任員工幾乎都是同族親友。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q730572",
+ "facts": []
 }

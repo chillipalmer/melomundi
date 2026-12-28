@@ -1,35 +1,14 @@
 {
- "key": "Q569049|fact|performed|wd:Q1674179|",
- "musician": "Ahlam",
- "musician_qid": "Q569049",
+ "key": "Q1766092|link|student_of|wd:Q4120133",
+ "musician": "Q1766092",
+ "musician_qid": "Q1766092",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1674179",
-  "reason": "Claude's stage check: database check: The Saudi National Day concert was at the King Fahd Cultural Centre in Saudi Arabia, not the Islamic centre in Argentina.",
+  "type": "student_of",
+  "artist": "wd:Q4120133",
+  "reason": "Claude's stage check: database check: The sentence says only that she sang songs he composed, not that he taught her.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1674179",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "مركز الملك فهد الثقافي"
-   ],
-   "matched_label": "King Fahd Islamic Cultural Center",
-   "how": "searched",
-   "dates": [
-    "24 سبتمبر 2019"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
-     "n": 178,
-     "sentence": "* : حفل اليوم الوطني السعودي 89 24 سبتمبر 2019 بمركز الملك فهد الثقافي.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q4120133",
+ "facts": []
 }

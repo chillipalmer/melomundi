@@ -1,35 +1,14 @@
 {
- "key": "Q755830|link|performed_work_by|wd:Q96070800",
- "musician": "Atif Aslam",
- "musician_qid": "Q755830",
+ "key": "Q3032766|fact|lived|wd:Q142|",
+ "musician": "Q3032766",
+ "musician_qid": "Q3032766",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q96070800",
-  "reason": "Claude's stage check: database check: The film composer Arko is Arko Pravo Mukherjee (Q21872621), not the singer Arko Mukhaerjee.",
+  "role": "lived",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: He moved to work at a theatre in Marseille, so France alone is less specific than the sentence states.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q96070800",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Arko"
-   ],
-   "matched_label": "Arko Mukhaerjee",
-   "how": "searched",
-   "dates": [
-    "2018"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390687639",
-     "n": 77,
-     "sentence": "\"O Saathi\" from Baaghi 2 written by Arko, \"Paniyon Sa\" from Satyameva Jayate.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q142",
+ "facts": []
 }

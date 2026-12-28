@@ -1,44 +1,14 @@
 {
- "key": "Q2732205|fact|died|wd:Q1348|",
- "musician": "Hemanta Mukherjee",
- "musician_qid": "Q2732205",
+ "key": "Q1197287|fact|performed|wd:Q262|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "role": "died",
-  "place": "wd:Q1348",
-  "reason": "Claude's stage check: database check: The sentences say South Calcutta, and the fact gives only Kolkata.",
+  "role": "performed",
+  "place": "wd:Q262",
+  "reason": "Claude's stage check: database check: The sentences name the Sidi Fredj (Kazif) amphitheatre, so Algeria alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1348",
- "facts": [
-  {
-   "role": "died",
-   "names_as_read": [
-    "দক্ষিণ কলকাতা",
-    "South Calcutta"
-   ],
-   "matched_label": "Kolkata",
-   "how": "searched",
-   "dates": [
-    "২৬ সেপ্টেম্বর",
-    "26 September 1989"
-   ],
-   "sentences": [
-    {
-     "lang": "bn",
-     "url": "https://bn.wikipedia.org/w/index.php?oldid=9121184",
-     "n": 219,
-     "sentence": "পরের দিন ২৬ সেপ্টেম্বর তিনি আর একটা হৃদাঘাত পেয়েছিলেন এবং দক্ষিণ কলকাতার এক নার্সিংহোমে রাত ১১:১৫টায় শেষ নিশ্বাস ত্যাগ করেন ।",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393138021",
-     "n": 101,
-     "sentence": "Immediately after returning from this trip he suffered another heart attack on 26 September 1989 and died at 11:15 pm in a nursing home in South Calcutta.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q262",
+ "facts": []
 }

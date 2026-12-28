@@ -1,33 +1,14 @@
 {
- "key": "Q3633203|link|played_with|wd:Q3773650",
- "musician": "Ali Zafar",
- "musician_qid": "Q3633203",
+ "key": "Q425135|fact|performed|wd:Q213510|",
+ "musician": "Q425135",
+ "musician_qid": "Q425135",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3773650",
-  "reason": "Claude's stage check: database check: The sentence means Ali Hamza himself, not his band Noori.",
+  "role": "performed",
+  "place": "wd:Q213510",
+  "reason": "Claude's stage check: database check: The sentence means the independent Congo among francophone African countries, not the colonial Belgian Congo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3773650",
- "facts": [
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Ali Hamza"
-   ],
-   "matched_label": "Noori",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391980351",
-     "n": 97,
-     "sentence": "He also gave tribute to Master Inayat Hussain by performing \"Jaan-e-Bahaaraan\" solo under Shuja Haider's production, and to Junaid Jamshed by \"Us Rah Par\" with Ali Hamza ft.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q213510",
+ "facts": []
 }

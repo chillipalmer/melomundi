@@ -1,35 +1,14 @@
 {
- "key": "Q12199113|link|collaborated|wd:Q6746818",
- "musician": "Balqees",
- "musician_qid": "Q12199113",
+ "key": "Q16493034|fact|based|wd:Q1335|",
+ "musician": "Q16493034",
+ "musician_qid": "Q16493034",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6746818",
-  "reason": "Claude's stage check: database check: The item is the Argentine rock group Manal, not the Moroccan singer Manal meant here.",
+  "role": "based",
+  "place": "wd:Q1335",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific barrio Capurro, but the fact says only Montevideo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6746818",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Manal"
-   ],
-   "matched_label": "Manal",
-   "how": "link",
-   "dates": [
-    "2022"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391005893",
-     "n": 71,
-     "sentence": "Nora Fatehi, Rahma Riad, Manal, RedOne) (2022)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1335",
+ "facts": []
 }

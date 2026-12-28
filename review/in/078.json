@@ -1,42 +1,14 @@
 {
- "key": "Q3545224|link|work_performed_by|wd:Q7718698",
- "musician": "APO Hiking Society",
- "musician_qid": "Q3545224",
+ "key": "Q441266|fact|born|wd:Q233640|",
+ "musician": "Q441266",
+ "musician_qid": "Q441266",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q7718698",
-  "reason": "Claude's stage check: database check: The song was covered by the Filipino band The Bloomfields (Q60787236), but the item is an English rock band.",
+  "role": "born",
+  "place": "wd:Q233640",
+  "reason": "Claude's stage check: database check: The sentence says he was born in the city of Saïda, but the item is the province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7718698",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "The Bloomfields"
-   ],
-   "matched_label": "The Bloomfields",
-   "how": "searched",
-   "dates": [
-    "2007"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
-     "n": 59,
-     "sentence": "Their second volume, Kami nAPO muna Ulit, has also included their new members in the compilation album: True Faith, Silent Sanctuary, Concrete Sam, Up Dharma Down, Chilitees, The Bloomfields, Scrambled Eggs, The Spaceflower Show and Hilera.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136388",
-     "n": 174,
-     "sentence": "* \"Love Is for Singing\" (covered by The Bloomfields)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q233640",
+ "facts": []
 }

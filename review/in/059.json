@@ -1,55 +1,14 @@
 {
- "key": "Q5211857|link|collaborated|wd:Q5005760",
- "musician": "Đàm Vĩnh Hưng",
- "musician_qid": "Q5211857",
+ "key": "Q107301426|fact|lived|wd:Q214164|",
+ "musician": "Q107301426",
+ "musician_qid": "Q107301426",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5005760",
-  "reason": "Claude's stage check: database check: The sentence is only an album title and does not mention Bức Tường.",
+  "role": "lived",
+  "place": "wd:Q214164",
+  "reason": "Claude's stage check: database check: The sentence means a neighbourhood called Bellevue in his home city, not Bellevue in Washington State.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5005760",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Bức Tường"
-   ],
-   "matched_label": "Bức Tường",
-   "how": "searched",
-   "dates": [
-    "2012"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368352930",
-     "n": 221,
-     "sentence": "* Qua Cơn Mê – Dạ Khúc Cho Tình Nhân 2 (2008)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Bức Tường"
-   ],
-   "matched_label": "Bức Tường",
-   "how": "searched",
-   "dates": [
-    "2012"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368352930",
-     "n": 221,
-     "sentence": "* Qua Cơn Mê – Dạ Khúc Cho Tình Nhân 2 (2008)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q214164",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q562440|fact|performed|wd:Q580533|",
- "musician": "Aziz Mian",
- "musician_qid": "Q562440",
+ "key": "Q5336179|link|collaborated|wd:Q1488078",
+ "musician": "Q5336179",
+ "musician_qid": "Q5336179",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q580533",
-  "reason": "Claude's stage check: database check: The sentence only says he travelled from Gwadar to Gilgit, not that he performed in Gwadar.",
+  "type": "collaborated",
+  "artist": "wd:Q1488078",
+  "reason": "Claude's stage check: database check: The sentence only says they were introduced and Pahinui showed him a technique, no shared work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q580533",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Gwadar"
-   ],
-   "matched_label": "Gwadar",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393425018",
-     "n": 69,
-     "sentence": "From Gwadar to Gilgit, he travelled to distant posts and high-altitude stations, and this close connection with the Army played a major role in expanding his national and later international recognition.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1488078",
+ "facts": []
 }

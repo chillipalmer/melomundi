@@ -1,35 +1,14 @@
 {
- "key": "Q13580495|fact|performed|wd:Q18097|",
- "musician": "BTS",
- "musician_qid": "Q13580495",
+ "key": "Q258541|link|arranged_work_by|wd:Q4165830",
+ "musician": "Q258541",
+ "musician_qid": "Q258541",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q18097",
-  "reason": "Claude's stage check: database check: The concerts were in South Korea, but the item is the whole Korean region, not the country meant.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q4165830",
+  "reason": "Claude's stage check: database check: Shadia is a singer whose songs were re-presented; no work written by her is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18097",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "한국"
-   ],
-   "matched_label": "Korea",
-   "how": "searched",
-   "dates": [
-    "10월 26일"
-   ],
-   "sentences": [
-    {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=43011424",
-     "n": 238,
-     "sentence": "10월 26일~10월 29일 동안 한국에서 총 3번의 《SPEAK YOURSELF : THE FINAL》콘서트를 진행했다.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q4165830",
+ "facts": []
 }

@@ -1,33 +1,14 @@
 {
- "key": "Q54738460|fact|born|wd:Q115|",
- "musician": "Hailu Mergia",
- "musician_qid": "Q54738460",
+ "key": "Q108549267|link|collaborated|wd:Q44833",
+ "musician": "Q108549267",
+ "musician_qid": "Q108549267",
  "mark": {
-  "role": "born",
-  "place": "wd:Q115",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Debre Birhan, so Ethiopia alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q44833",
+  "reason": "Claude's stage check: database check: JJ is her brother and collaborator, not the American musician J.J. Cale.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q115",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Ethiopia"
-   ],
-   "matched_label": "Ethiopia",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375363441",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Debre Birhan, Ethiopia",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q44833",
+ "facts": []
 }

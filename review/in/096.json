@@ -1,33 +1,14 @@
 {
- "key": "Q252734|fact|performed|wd:Q210292|",
- "musician": "Aşık Veysel",
- "musician_qid": "Q252734",
+ "key": "Q957007|link|collaborated|wd:Q7306915",
+ "musician": "Q957007",
+ "musician_qid": "Q957007",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q210292",
-  "reason": "Claude's stage check: database check: The sentence says only that he attended minstrel meetings in Yozgat, not that he performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q7306915",
+  "reason": "Claude's stage check: database check: The sentence only lists the two names and does not state any joint work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q210292",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Yozgat"
-   ],
-   "matched_label": "Yozgat",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
-     "n": 240,
-     "sentence": "Having been denied a meeting with Atatürk in Ankara, Veysel played saz in other cities and villages to earn a living, also attending minstrel meetings in Çorum, Tokat, Yozgat, Kayseri, Konya, Mersin, Adana, and Istanbul.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7306915",
+ "facts": []
 }

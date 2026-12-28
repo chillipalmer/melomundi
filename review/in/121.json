@@ -1,35 +1,14 @@
 {
- "key": "Q442656|fact|performed|wd:Q55|",
- "musician": "Barış Manço",
- "musician_qid": "Q442656",
+ "key": "Q325263|link|member_of|wd:Q6507375",
+ "musician": "Q325263",
+ "musician_qid": "Q325263",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q55",
-  "reason": "Claude's stage check: database check: The sentence is a cut-off list of countries and does not state that he performed there.",
+  "type": "member_of",
+  "artist": "wd:Q6507375",
+  "reason": "Claude's stage check: database check: The item is a Montreal contemporary music orchestra, not the ensemble formed in Germany in 1988.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q55",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Hollanda"
-   ],
-   "matched_label": "Netherlands",
-   "how": "link",
-   "dates": [
-    "1979"
-   ],
-   "sentences": [
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38844978",
-     "n": 165,
-     "sentence": "Aynı yıl Hollanda, Belçika, Birleşik Krallık, Almanya'da ve Kıbrıs'ta Kıbrıs Türk Federe Devleti'nin 5.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q6507375",
+ "facts": []
 }

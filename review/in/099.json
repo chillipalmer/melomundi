@@ -1,33 +1,14 @@
 {
- "key": "Q252734|link|student_of|wd:Q2366085",
- "musician": "Aşık Veysel",
- "musician_qid": "Q252734",
+ "key": "Q3028098|fact|died|wd:Q1028|",
+ "musician": "Q3028098",
+ "musician_qid": "Q3028098",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2366085",
-  "reason": "Claude's stage check: database check: The item is an Azerbaijani general, not the saz teacher Ali Ağa.",
+  "role": "died",
+  "place": "wd:Q1028",
+  "reason": "Claude's stage check: database check: The sentence says she died in Casablanca, and the fact gives only Morocco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2366085",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Ali Ağa"
-   ],
-   "matched_label": "Ali-Agha Shikhlinski",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370846439",
-     "n": 97,
-     "sentence": "Though he initially struggled with the saz, and though he felt that both Molla Hüseyin and Ali Ağa had to put considerable effort into teaching him, Veysel eventually came to enjoy it once he had learned how to tune his instrument on his own.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1028",
+ "facts": []
 }

@@ -1,43 +1,14 @@
 {
- "key": "Q20153|link|has_member|wd:Q2366591",
- "musician": "Girls' Generation",
- "musician_qid": "Q20153",
+ "key": "Q13476175|fact|performed|wd:Q705705|",
+ "musician": "Q13476175",
+ "musician_qid": "Q13476175",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q2366591",
-  "reason": "Claude's stage check: database check: The sentence means the singer Sunny of Girls' Generation, not the US group Sunny & the Sunglows.",
+  "role": "performed",
+  "place": "wd:Q705705",
+  "reason": "Claude's stage check: database check: The sentence means Devonport in Auckland, New Zealand, but the item is the city in Tasmania.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2366591",
- "facts": [
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Sunny"
-   ],
-   "matched_label": "Sunny & the Sunglows",
-   "how": "searched",
-   "dates": [
-    "2007",
-    "August 2018"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 32,
-     "sentence": "In 2007, on the recommendation of Korean-Japanese singer IconiQ, Sunny moved back to S.M. Entertainment and became a member of Girls' Generation.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 159,
-     "sentence": "In August 2018, SM Entertainment formed the second subgroup of Girls' Generation named Girls' Generation-Oh!GG, composed of five members: Sunny, Taeyeon, Yoona, Yuri and Hyoyeon.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q705705",
+ "facts": []
 }

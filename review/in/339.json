@@ -1,44 +1,14 @@
 {
- "key": "Q16781|link|performed_work_by|wd:Q8980537",
- "musician": "Jacky Cheung",
- "musician_qid": "Q16781",
+ "key": "Q3461575|fact|performed|wd:Q68205|",
+ "musician": "Q3461575",
+ "musician_qid": "Q3461575",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q8980537",
-  "reason": "Claude's stage check: database check: Kwan is the singer of the songs Cheung covered, not their writer.",
+  "role": "performed",
+  "place": "wd:Q68205",
+  "reason": "Claude's stage check: database check: The sentence means the Paradiso hall in Amsterdam, but the item is the municipality of Paradiso in Switzerland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q8980537",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Michael Kwan",
-    "關正傑"
-   ],
-   "matched_label": "Michael Kwan",
-   "how": "link",
-   "dates": [
-    "1984",
-    "1983"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386343435",
-     "n": 21,
-     "sentence": "His music career started when he won the Amateur 18-Hong Kong district singing contest in 1984 with the song \"Fatherland\" () by Michael Kwan.",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96065426",
-     "n": 18,
-     "sentence": "1983年，張學友在無綫電視（TVB）長壽節目《歡樂今宵》的〈盡顯才華Sing聲星〉比賽演唱關正傑《遲早是一對》，但沒有獲獎。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q68205",
+ "facts": []
 }

@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|collaborated|wd:Q210734",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q462221|fact|lived|wd:Q203995|",
+ "musician": "Q462221",
+ "musician_qid": "Q462221",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q210734",
-  "reason": "Claude's stage check: database check: The line only lists a song as sung by N'Dour, which shows no work made together.",
+  "role": "lived",
+  "place": "wd:Q203995",
+  "reason": "Claude's stage check: database check: The sentence means Southend in South Australia, but the item is Southend-on-Sea in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q210734",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "ユッスー・ンドゥール"
-   ],
-   "matched_label": "Youssou N’Dour",
-   "how": "link",
-   "dates": [
-    "1997年11月15日"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 882,
-     "sentence": ":* よろこびのうた（SONG OF JOY） - ユッスー・ンドゥール（1997年11月15日）",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q203995",
+ "facts": []
 }

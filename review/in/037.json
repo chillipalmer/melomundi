@@ -1,33 +1,14 @@
 {
- "key": "Q195522|fact|studied|wd:Q853968|",
- "musician": "Ahmad Zahir",
- "musician_qid": "Q195522",
+ "key": "Q20011599|link|played_with|wd:Q1582829",
+ "musician": "Q20011599",
+ "musician_qid": "Q20011599",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q853968",
-  "reason": "Claude's stage check: database check: The sentence means the country India, but the item is the historical region Hindustan.",
+  "type": "played_with",
+  "artist": "wd:Q1582829",
+  "reason": "Claude's stage check: database check: Sharing the stage with a list of visiting stars is sharing a bill, not making music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q853968",
- "facts": [
-  {
-   "role": "studied",
-   "names_as_read": [
-    "هندوستان"
-   ],
-   "matched_label": "Hindustan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45056553",
-     "n": 11,
-     "sentence": "احمد ظاهر پس از گذراندن دوره دارالمعلمین راهی هندوستان شد تا در رشتهٔ آموزش و پرورش مدرک کارشناسی ارشد بگیرد.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1582829",
+ "facts": []
 }

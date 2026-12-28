@@ -1,35 +1,14 @@
 {
- "key": "Q704705|fact|born|wd:Q20580382|",
- "musician": "Arsenio Rodríguez",
- "musician_qid": "Q704705",
+ "key": "Q1107765|link|played_with|wd:Q7177560",
+ "musician": "Q1107765",
+ "musician_qid": "Q1107765",
  "mark": {
-  "role": "born",
-  "place": "wd:Q20580382",
-  "reason": "Claude's stage check: database check: The sentence names Güira de Macurijes in Bolondrón, so Bolondrón alone is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q7177560",
+  "reason": "Claude's stage check: database check: The item is an American guitarist, and nothing ties him to this Australian band's guitar credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q20580382",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Matanzas Province"
-   ],
-   "matched_label": "Bolondrón",
-   "how": "correction",
-   "dates": [
-    "August 31, 1911"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382065219",
-     "n": 10,
-     "sentence": "Ignacio Arsenio Travieso Scull was born on August 31, 1911, in Güira de Macurijes in Bolondrón (Pedro Betancourt), Matanzas Province.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7177560",
+ "facts": []
 }

@@ -1,64 +1,14 @@
 {
- "key": "Q705221|link|collaborated|wd:Q841531",
- "musician": "Haruomi Hosono",
- "musician_qid": "Q705221",
+ "key": "Q1197287|fact|performed|wd:Q816|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q841531",
-  "reason": "Claude's stage check: database check: The credit shows separate pieces on one album, with Hosono's own tracks 3 and 4, not a work made together.",
+  "role": "performed",
+  "place": "wd:Q816",
+  "reason": "Claude's stage check: database check: The sentence names Glendale, Arizona, and the fact gives only the state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q841531",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Masataka Matsutoya"
-   ],
-   "matched_label": "Masataka Matsutoya",
-   "how": "link",
-   "dates": [
-    "1979"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
-     "n": 85,
-     "sentence": "**The Aegean Sea (with Masataka Matsutoya and Takahiko Ishikawa) (tracks 3 and 4 composed and performed by Hosono) (1979)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Masataka Matsutoya",
-    "松任谷正隆"
-   ],
-   "matched_label": "Masataka Matsutoya",
-   "how": "link",
-   "dates": [
-    "1973",
-    "1973年"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376290189",
-     "n": 11,
-     "sentence": "After Happy End disbanded in 1972, Hosono and Suzuki formed with Tatsuo Hayashi and Masataka Matsutoya the following year.",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112163044",
-     "n": 18,
-     "sentence": "1973年のはっぴいえんど解散後、ソロ活動と並行して鈴木茂、林立夫、松任谷正隆とキャラメル・ママ（のちにティン・パン・アレーと改名）を結成。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q816",
+ "facts": []
 }

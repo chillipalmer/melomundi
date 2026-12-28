@@ -1,48 +1,30 @@
 {
- "key": "Q12177902|link|collaborated|wd:Q12240768",
- "musician": "Abu Bakr Salem",
- "musician_qid": "Q12177902",
+ "key": "Q38393|fact|born|wd:Q2221701|",
+ "musician": "Asha Bhosle",
+ "musician_qid": "Q38393",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q12240768",
-  "reason": "Claude's stage check: database check: He sang songs with words by Ghanem, which is performing his work, not a stated collaboration.",
+  "role": "born",
+  "place": "wd:Q2221701",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Goar, and the fact gives only Sangli State.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12240768",
+ "matched_to": "Q2221701",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "محمد عبده غانم"
+    "Sangli State"
    ],
-   "matched_label": "Muhammad Abduh Ghanem",
+   "matched_label": "Sangli State",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77578963",
-     "n": 22,
-     "sentence": "قدم أبو بكر العديد من الألوان مثل اللون الحضرمي والدان الحضرمي مع شاعر حضرموت الكبير حسين أبو بكر المحضار وشعراء وملحنين آخرين، كما قدم بعض الأغاني ذات الطابع العدني والصنعاني من كلمات لطفي أمان ومحمد عبده غانم وآخرين.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "محمد عبده غانم"
-   ],
-   "matched_label": "Muhammad Abduh Ghanem",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77578963",
-     "n": 14,
-     "sentence": "ثم بدأ بتأليف بعض الأغاني كلمات وألحان، منها أغنية (لما ألاقي الحبيب) التي غناها لإذاعة عدن عام 1376 هـ/ 1956 م، بمصاحبة عازف العود الفنان أنور أحمد قاسم، فلاقت شهرة واسعة، ثم قدمه الفنان محمد مرشد ناجي في حفلة عرس في مدينة عدن، فغنى فيها، وزادت شهرته، مما دفعه إلى تأليف عدد من الأغاني، مثل: (خاف ربك)، و (يا حبيبي يا خفيف الروح)، و (سهران ليلي طويل)، كما لحّن وغنى عددًا من القصائد الفصحى مثل: (اسكني يا جراح) للشاعر التونسي أبي القاسم الشابي، و (ليلة شعّت لنا بالنور)، و (أقبلت تمشي رويدًا)، ولم يلبث أن تعلم العزف بعد ذلك على آلة العود، وقد التقى في هذه المرحلة بكل من الشاعرين لطفي جعفر أمان وحسين أبو بكر المحضار، فغنّى للأول (وصفوا لي الحب)، و (كانت لنا أيام)، و (أعيش لك)، وغنّى للثاني (ليلة في الطويل)، و (خذ من الهاشمي)، و (تمنيت للحب)، كما غنى في هذه الفترة عددًا من أغاني الدكتور محمد عبده غانم منها: (قولوا له)، و (قال لي باتوب)، و (من علمك يا كحيل العين).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390648512",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Goar, Sangli State, British India (present-day Maharashtra, India)",
      "status": "settled"
     }
    ]

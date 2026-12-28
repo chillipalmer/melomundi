@@ -1,44 +1,14 @@
 {
- "key": "Q232621|fact|born|wd:Q1207691|",
- "musician": "Anita Mui",
- "musician_qid": "Q232621",
+ "key": "Q860194|fact|performed|wd:Q183|",
+ "musician": "Q860194",
+ "musician_qid": "Q860194",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1207691",
-  "reason": "Claude's stage check: database check: The sentences name Fa Yuen Street in Mong Kok, but the fact gives only the neighbourhood.",
+  "role": "performed",
+  "place": "wd:Q183",
+  "reason": "Claude's stage check: database check: The sentence only says his career extended to Germany, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1207691",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Mong Kok",
-    "旺角"
-   ],
-   "matched_label": "Mong Kok",
-   "how": "link",
-   "dates": [
-    "October 1963",
-    "1963年10月10日"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392768506",
-     "n": 14,
-     "sentence": "Mui was born at Fa Yuen Street in Mong Kok, Kowloon, in October 1963.",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96157337",
-     "n": 20,
-     "sentence": "1963年10月10日，梅艷芳出生於旺角花園街，其兄長和姊姊都是出生於大陸，梅艷芳是唯一出生於香港的孩子。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q183",
+ "facts": []
 }

@@ -1,53 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q239348",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q1362223|fact|performed|wd:Q2100836|",
+ "musician": "Q1362223",
+ "musician_qid": "Q1362223",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q239348",
-  "reason": "Claude's stage check: database check: The sentence only says Ayaka took part in the event and spoke of her feelings for the group, not that she performed a work of theirs.",
+  "role": "performed",
+  "place": "wd:Q2100836",
+  "reason": "Claude's stage check: database check: Winter at Tantora is a festival in AlUla, Saudi Arabia, not the village of Tantura near Haifa.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q239348",
- "facts": [
-  {
-   "role": "influenced",
-   "names_as_read": [
-    "絢香"
-   ],
-   "matched_label": "Ayaka",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 69,
-     "sentence": "ドリカムの影響を受けた女性ボーカリストとして、倖田來未は「ドリカムの影響で歌手を志した」、絢香は「小学生の時に初めて耳にして以来、ずっと大好きで尊敬するバンド。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "絢香"
-   ],
-   "matched_label": "Ayaka",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q2100836",
+ "facts": []
 }

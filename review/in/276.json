@@ -1,35 +1,14 @@
 {
- "key": "Q2748506|link|played_with|wd:Q7505912",
- "musician": "Harris Jayaraj",
- "musician_qid": "Q2748506",
+ "key": "Q551576|fact|performed|wd:Q23666|",
+ "musician": "Q551576",
+ "musician_qid": "Q551576",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7505912",
-  "reason": "Claude's stage check: database check: The sentence says only that he worked under Shyam, not that they performed music together.",
+  "role": "performed",
+  "place": "wd:Q23666",
+  "reason": "Claude's stage check: database check: The sentence says Reading in Great Britain, so Great Britain alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7505912",
- "facts": [
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Shyam"
-   ],
-   "matched_label": "Shyam",
-   "how": "link",
-   "dates": [
-    "Until 2000"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390580275",
-     "n": 19,
-     "sentence": "Until 2000, he worked under noted composers including Raj–Koti, A. R. Rahman, Mani Sharma, Karthik Raja, Yuvan Shankar Raja, Sirpy, Suresh Peters, Chandrabose, Shyam, Ouseppachan, Adithyan, Vidyasagar and Bala Bharathi.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q23666",
+ "facts": []
 }

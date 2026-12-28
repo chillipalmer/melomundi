@@ -1,33 +1,14 @@
 {
- "key": "Q1045300|fact|lived|wd:Q5963337|",
- "musician": "Cheng Yanqiu",
- "musician_qid": "Q1045300",
+ "key": "Q258541|link|arranged_work_by|wd:Q3247658",
+ "musician": "Q258541",
+ "musician_qid": "Q258541",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q5963337",
-  "reason": "Claude's stage check: database check: He retired to Qinglongqiao, a suburban locality, not to the Qinglongqiao railway station near Badaling.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q3247658",
+  "reason": "Claude's stage check: database check: Fairuz is the singer honoured by the album, not stated as the writer of the works arranged.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5963337",
- "facts": [
-  {
-   "role": "lived",
-   "names_as_read": [
-    "Qinglongqiao"
-   ],
-   "matched_label": "Qinglongqiao railway station",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387321661",
-     "n": 25,
-     "sentence": "Despite facing surveillance, harassment, and physical violence from colonial police at Qianmen railway station, Cheng retired to Qinglongqiao in suburban Beijing, living as a recluse farmer until the end of the war in 1945.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3247658",
+ "facts": []
 }

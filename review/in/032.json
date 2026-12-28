@@ -1,35 +1,14 @@
 {
- "key": "Q569049|fact|performed|wd:Q6508602|",
- "musician": "Ahlam",
- "musician_qid": "Q569049",
+ "key": "Q2871915|link|played_with|wd:Q16944973",
+ "musician": "Q2871915",
+ "musician_qid": "Q2871915",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6508602",
-  "reason": "Claude's stage check: database check: The Arabic Music Institute in Cairo is matched to the separate Higher Institute of Arabic Music in Giza.",
+  "type": "played_with",
+  "artist": "wd:Q16944973",
+  "reason": "Claude's stage check: database check: The bandmate is the Congolese singer Jean Baron (Q116751517), not the French musician matched.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6508602",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "معهد الموسيقى العربية"
-   ],
-   "matched_label": "Higher Institute of Arabic Music",
-   "how": "searched",
-   "dates": [
-    "2016"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78456651",
-     "n": 165,
-     "sentence": "* : حفل إطلاق ألبوم«يلازمني خيالك» بمعهد الموسيقى العربية بالقاهرة عام 2016.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q16944973",
+ "facts": []
 }

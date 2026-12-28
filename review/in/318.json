@@ -1,35 +1,14 @@
 {
- "key": "Q11216625|link|collaborated|wd:Q5747407",
- "musician": "Ikke Nurjanah",
- "musician_qid": "Q11216625",
+ "key": "Q11995397|fact|studied|wd:Q12287949|",
+ "musician": "Q11995397",
+ "musician_qid": "Q11995397",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5747407",
-  "reason": "Claude's stage check: database check: The sentence is a fragment listing names and states no work together.",
+  "role": "studied",
+  "place": "wd:Q12287949",
+  "reason": "Claude's stage check: database check: The sentence means the music and dance school in Plovdiv, but the item is a dance school in Sofia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5747407",
- "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Candra Darusman"
-   ],
-   "matched_label": "Candra Darusman",
-   "how": "link",
-   "dates": [
-    "2025"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30354637",
-     "n": 57,
-     "sentence": "Candra Darusman, Umaria)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q12287949",
+ "facts": []
 }

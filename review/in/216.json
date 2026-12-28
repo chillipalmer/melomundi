@@ -1,33 +1,14 @@
 {
- "key": "Q10758365|fact|born|wd:Q36866|",
- "musician": "Elvis Phương",
- "musician_qid": "Q10758365",
+ "key": "Q315547|fact|performed|wd:Q7681921|",
+ "musician": "Q315547",
+ "musician_qid": "Q315547",
  "mark": {
-  "role": "born",
-  "place": "wd:Q36866",
-  "reason": "Claude's stage check: database check: The sentence gives the birth place as Thủ Dầu Một, but the fact says only the province.",
+  "role": "performed",
+  "place": "wd:Q7681921",
+  "reason": "Claude's stage check: database check: The sentence only says they won an award at the festival, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q36866",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Bình Dương"
-   ],
-   "matched_label": "Bình Dương",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1358551943",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Thủ Dầu Một, Bình Dương, French Indochina",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7681921",
+ "facts": []
 }

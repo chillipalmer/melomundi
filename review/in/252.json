@@ -1,33 +1,14 @@
 {
- "key": "Q3696243|link|performed_work_by|wd:Q774155",
- "musician": "Hadiqa Kiani",
- "musician_qid": "Q3696243",
+ "key": "Q467157|fact|lived|wd:Q1111521|",
+ "musician": "Q467157",
+ "musician_qid": "Q467157",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q774155",
-  "reason": "Claude's stage check: database check: She is the singer of the song that was covered, and the sentence does not say she wrote it.",
+  "role": "lived",
+  "place": "wd:Q1111521",
+  "reason": "Claude's stage check: database check: The sentence means the Taleex neighbourhood of Mogadishu, not the town of Taleh.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q774155",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Nancy Ajram"
-   ],
-   "matched_label": "Nancy Ajram",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391370444",
-     "n": 137,
-     "sentence": "Among Kiani's setlist for the night was the Arabic song titled \"Ah W Nos\" by Nancy Ajram which Kiani covered and then sang again the following year in Pakistan.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1111521",
+ "facts": []
 }

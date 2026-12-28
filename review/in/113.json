@@ -1,44 +1,14 @@
 {
- "key": "Q150186|link|performed_work_by|wd:Q2790246",
- "musician": "B'z",
- "musician_qid": "Q150186",
+ "key": "Q3247658|fact|performed|wd:Q7190566|",
+ "musician": "Q3247658",
+ "musician_qid": "Q3247658",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q2790246",
-  "reason": "Claude's stage check: database check: He is the singer of the song they covered, and the sentence credits its words to Takashi Matsumoto.",
+  "role": "performed",
+  "place": "wd:Q7190566",
+  "reason": "Claude's stage check: database check: The item is the London theatre; beside Baalbek and Damascus the sentence means the Piccadilly in Beirut.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2790246",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Masahiro Kuwana",
-    "桑名正博"
-   ],
-   "matched_label": "Masahiro Kuwana",
-   "how": "link",
-   "dates": [
-    "2021",
-    "2021年"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1356146738",
-     "n": 188,
-     "sentence": "B'z covered \"Sexual Violet No. 1\" by Masahiro Kuwana for 2021's Take Me to Kazemachi!, a tribute album to the song's lyricist, Takashi Matsumoto.",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112266137",
-     "n": 229,
-     "sentence": "また、松本隆の作詞活動50周年を記念したトリビュート・アルバム『風街に連れてって!』に参加し、桑名正博の「セクシャルバイオレットNo.1」をカバーした。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q7190566",
+ "facts": []
 }

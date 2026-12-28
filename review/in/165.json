@@ -1,35 +1,14 @@
 {
- "key": "Q540516|fact|performed|wd:Q3044487|",
- "musician": "Cui Jian",
- "musician_qid": "Q540516",
+ "key": "Q3375159|fact|lived|wd:Q686813|",
+ "musician": "Q3375159",
+ "musician_qid": "Q3375159",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3044487",
-  "reason": "Claude's stage check: database check: The sentence means the stadium at Seattle Center, but the fact gives only the whole complex.",
+  "role": "lived",
+  "place": "wd:Q686813",
+  "reason": "Claude's stage check: database check: The sentence only says the band she joined was based in Kassala, not that she lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3044487",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "西雅圖中心體育場"
-   ],
-   "matched_label": "Seattle Center",
-   "how": "searched",
-   "dates": [
-    "1994年9月"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95382162",
-     "n": 123,
-     "sentence": "1994年9月，參加美國西雅圖藝術節，在西雅圖中心體育場舉行的開幕式一場、個人演唱會一場。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q686813",
+ "facts": []
 }

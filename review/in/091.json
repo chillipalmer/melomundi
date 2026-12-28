@@ -1,62 +1,14 @@
 {
- "key": "Q38393|link|performed_work_by|wd:Q103774",
- "musician": "Asha Bhosle",
- "musician_qid": "Q38393",
+ "key": "Q2222883|fact|born|wd:Q37100|",
+ "musician": "Q2222883",
+ "musician_qid": "Q2222883",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q103774",
-  "reason": "Claude's stage check: database check: The composer meant is the film composer Ravi, not the sitarist Ravi Shankar.",
+  "role": "born",
+  "place": "wd:Q37100",
+  "reason": "Claude's stage check: database check: The sentence gives the suburb of Glen Innes, and the fact gives only Auckland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q103774",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Ravi",
-    "रवि"
-   ],
-   "matched_label": "Ravi Shankar",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390648512",
-     "n": 95,
-     "sentence": "Ravi got her to sing bhajans for the movies Gharana, Grahasti, Kaajal and Phool Aur Patthar, Ravi and Bhosle recorded a variety of songs, including the popular comic duet with Kishore Kumar :– \"C A T...Cat, Cat Maane Billi\" (Dilli Ka Thug).",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
-     "n": 177,
-     "sentence": "रवि:— संगीत निर्देशक रवि, आशा भोसले जी को अपनी पसंदीदा गायिका में एक मानते थे।",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
-     "n": 181,
-     "sentence": "जब अधिकांश संगीतकार आशा जी को बी-ग्रेड गीत गाने के लिए जानते थे उन दिनो रवि ने आशा जी से भजन गाने को कहा जिनमें ‘घराना’, ‘गृहस्थी’ ‘काजल’ और ‘फुल और पत्थर’ फिल्में प्रमुख है।",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
-     "n": 182,
-     "sentence": "रवि और आशा जी ने कई प्रसिद्ध गीतो का रिकार्ड किया जिनमे किशोर कुमार के साथ गाए उनके मजेदार गीत ‘सी ए टी..कैट माने बिल्ली...(दिल्ली का ठग) आदि है।",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6571610",
-     "n": 183,
-     "sentence": "रवि द्वारा संगीतबद्ध आशा जी के प्रसिद्ध भजन ‘तोरा मन दर्पण कहलाए...’(काजल) आदि है।",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q37100",
+ "facts": []
 }

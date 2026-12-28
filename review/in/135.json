@@ -1,33 +1,14 @@
 {
- "key": "Q48699173|link|student_of|wd:Q3545248",
- "musician": "Ben&Ben",
- "musician_qid": "Q48699173",
+ "key": "Q1054391|fact|performed|wd:Q22691868|",
+ "musician": "Q1054391",
+ "musician_qid": "Q1054391",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q3545248",
-  "reason": "Claude's stage check: database check: Only one member answered an advertisement for a workshop with Gloc-9 among its mentors; the group is not said to have studied with him.",
+  "role": "performed",
+  "place": "wd:Q22691868",
+  "reason": "Claude's stage check: database check: He only attended a birthday event at the palazzo; no performance is stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3545248",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Gloc-9"
-   ],
-   "matched_label": "Gloc-9",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379977861",
-     "n": 25,
-     "sentence": "Around that time, Paolo answered an advertisement on Facebook for Elements Music Camp, a songwriting workshop mentored by Filipino musicians, including Gloc-9, Noel Cabangon, Joey Ayala, and Rey Valera.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q22691868",
+ "facts": []
 }

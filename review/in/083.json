@@ -1,33 +1,14 @@
 {
- "key": "Q626440|fact|performed|wd:Q18097|",
- "musician": "Arashi",
- "musician_qid": "Q626440",
+ "key": "Q2965886|link|performed_work_by|wd:Q3337834",
+ "musician": "Q2965886",
+ "musician_qid": "Q2965886",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q18097",
-  "reason": "Claude's stage check: database check: The concerts were in South Korea, but the item is the historical region of Korea, placed near the border.",
+  "type": "performed_work_by",
+  "artist": "wd:Q3337834",
+  "reason": "Claude's stage check: database check: The sentence says only that Neil Murray won an award for writing My Island Home, not that Anu performed it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18097",
- "facts": [
-  {
-   "role": "performed",
-   "names_as_read": [
-    "Korea"
-   ],
-   "matched_label": "Korea",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393342948",
-     "n": 54,
-     "sentence": "According to The Korea Times, the concerts in Korea were decided because about 1,500 Korean fans gathered at the Incheon International Airport during the group's Jet Storm Tour.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q3337834",
+ "facts": []
 }

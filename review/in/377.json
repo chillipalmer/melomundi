@@ -1,35 +1,14 @@
 {
- "key": "Q1924248|link|performed_work_by|wd:Q26252600",
- "musician": "Khánh Ly",
- "musician_qid": "Q1924248",
+ "key": "Q3541017|fact|lived|wd:Q283019|",
+ "musician": "Q3541017",
+ "musician_qid": "Q3541017",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q26252600",
-  "reason": "Claude's stage check: database check: The item is a Vietnamese fencer, not the songwriter Vũ Thành An (Q10833895).",
+  "role": "lived",
+  "place": "wd:Q283019",
+  "reason": "Claude's stage check: database check: The sentence names Halfway Creek, but the item is the whole Clarence Valley council area.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q26252600",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Vũ Thành An"
-   ],
-   "matched_label": "Vũ Thành An",
-   "how": "link",
-   "dates": [
-    "1981"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380815941",
-     "n": 84,
-     "sentence": "*1981 – Đừng yêu tôi (performed Vũ Thành An songs)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q283019",
+ "facts": []
 }

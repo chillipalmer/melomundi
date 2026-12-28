@@ -1,33 +1,14 @@
 {
- "key": "Q25706797|fact|born|wd:Q258|",
- "musician": "DJ Maphorisa",
- "musician_qid": "Q25706797",
+ "key": "Q1702184|link|student_of|wd:Q6385230",
+ "musician": "Q1702184",
+ "musician_qid": "Q1702184",
  "mark": {
-  "role": "born",
-  "place": "wd:Q258",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Soshanguwe, and the fact says only South Africa.",
+  "type": "student_of",
+  "artist": "wd:Q6385230",
+  "reason": "Claude's stage check: database check: The sentence only names his father, not a teacher, and the item is an RAF marshal.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q258",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "South Africa"
-   ],
-   "matched_label": "South Africa",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383699611",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Soshanguwe, South Africa",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q6385230",
+ "facts": []
 }

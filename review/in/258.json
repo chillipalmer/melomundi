@@ -1,35 +1,14 @@
 {
- "key": "Q1569294|link|work_arranged_by|wd:Q25490404",
- "musician": "Haim Moshe",
- "musician_qid": "Q1569294",
+ "key": "Q12244275|fact|performed|wd:Q2545738|",
+ "musician": "Q12244275",
+ "musician_qid": "Q12244275",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q25490404",
-  "reason": "Claude's stage check: database check: The song he arranged was composed by Moshe Ben-Moshe with words by Uzi Hitman, not by S.",
+  "role": "performed",
+  "place": "wd:Q2545738",
+  "reason": "Claude's stage check: database check: The sentences mean the Carthage International Festival (music), not the Carthage Film Festival.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q25490404",
- "facts": [
-  {
-   "role": "work_arranged_by",
-   "names_as_read": [
-    "אלברט פיאמנטה"
-   ],
-   "matched_label": "Albert Piamenta",
-   "how": "link",
-   "dates": [
-    "1985"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
-     "n": 27,
-     "sentence": "את שיר הנושא כתב עוזי חיטמן, הלחין הגיטריסט משה בן-משה (\"בן-מוש\") ועיבד נגן כלי הנשיפה אלברט פיאמנטה.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q2545738",
+ "facts": []
 }

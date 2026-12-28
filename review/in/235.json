@@ -1,30 +1,30 @@
 {
- "key": "Q176412|fact|lived|wd:Q4803|",
- "musician": "Gesang",
- "musician_qid": "Q176412",
+ "key": "Q6526054|fact|born|wd:Q786|",
+ "musician": "Leonardo Paniagua",
+ "musician_qid": "Q6526054",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4803",
-  "reason": "Claude's stage check: database check: The sentence gives his home as Jalan Bedoyo 5, Kemlayan, Serengan, and the fact says only the city.",
+  "role": "born",
+  "place": "wd:Q786",
+  "reason": "Claude's stage check: database check: The sentence is more specific: Las Yayas, La Vega, not only the Dominican Republic.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4803",
+ "matched_to": "Q786",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Solo"
+    "Dominican Republic"
    ],
-   "matched_label": "Surakarta",
-   "how": "searched",
+   "matched_label": "Dominican Republic",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30119634",
-     "n": 13,
-     "sentence": "Gesang tinggal di Jalan Bedoyo Nomor 5 Kelurahan Kemlayan, Serengan, Solo bersama keponakan dan keluarganya, setelah sebelumnya tinggal di rumahnya Perumnas Palur pemberian Gubernur Jawa Tengah tahun 1980 selama 20 tahun.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375427630",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Las Yayas, La Vega, Dominican Republic",
      "status": "settled"
     }
    ]

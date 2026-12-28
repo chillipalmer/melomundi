@@ -1,35 +1,14 @@
 {
- "key": "Q2732205|link|performed_work_by|wd:Q4740027",
- "musician": "Hemanta Mukherjee",
- "musician_qid": "Q2732205",
+ "key": "Q1197287|fact|performed|wd:Q851|",
+ "musician": "Q1197287",
+ "musician_qid": "Q1197287",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q4740027",
-  "reason": "Claude's stage check: database check: The item is the Indian classical vocalist Amar Nath, a namesake, not the film composer who scored Irada in 1944.",
+  "role": "performed",
+  "place": "wd:Q851",
+  "reason": "Claude's stage check: database check: The sentence names the Talal Maddah Theatre, and the fact gives only Saudi Arabia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4740027",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Amar Nath"
-   ],
-   "matched_label": "Amar Nath",
-   "how": "link",
-   "dates": [
-    "1944"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393138021",
-     "n": 13,
-     "sentence": "His entry into Hindi cinema occurred in 1942 with the film Meenakshi, followed by Irada (1944), under composer Amar Nath's direction.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q851",
+ "facts": []
 }

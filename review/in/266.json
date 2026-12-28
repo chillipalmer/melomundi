@@ -1,35 +1,14 @@
 {
- "key": "Q5657172|link|work_performed_by|wd:Q3595145",
- "musician": "Hari Om Sharan",
- "musician_qid": "Q5657172",
+ "key": "Q831111|link|played_with|wd:Q20824772",
+ "musician": "Q831111",
+ "musician_qid": "Q831111",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3595145",
-  "reason": "Claude's stage check: database check: The sentence only says Sivamani provided a percussion backdrop, not that he performed a work written by S.",
+  "type": "played_with",
+  "artist": "wd:Q20824772",
+  "reason": "Claude's stage check: database check: James Ryan the guitarist is matched to the DJ duo Sunnery James & Ryan Marciano.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3595145",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Sivamani"
-   ],
-   "matched_label": "Sivamani",
-   "how": "searched",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392752129",
-     "n": 13,
-     "sentence": "Percussionist Sivamani provided the backdrop.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q20824772",
+ "facts": []
 }

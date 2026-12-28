@@ -1,35 +1,14 @@
 {
- "key": "Q580563|fact|born|wd:Q11449|",
- "musician": "Inul Daratista",
- "musician_qid": "Q580563",
+ "key": "Q436759|fact|lived|wd:Q589616|",
+ "musician": "Q436759",
+ "musician_qid": "Q436759",
  "mark": {
-  "role": "born",
-  "place": "wd:Q11449",
-  "reason": "Claude's stage check: database check: The sentence only says she is a singer from Pasuruan; it does not state she was born there.",
+  "role": "lived",
+  "place": "wd:Q589616",
+  "reason": "Claude's stage check: database check: The family moved to a farm near Thika, not to Thika itself.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q11449",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Pasuruan"
-   ],
-   "matched_label": "Pasuruan",
-   "how": "link",
-   "dates": [
-    "21 January 1979"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
-     "n": 0,
-     "sentence": "Inul Daratista (born Ainur Rokhimah on 21 January 1979) is a dangdut singer and performance artist from Pasuruan, East Java, Indonesia.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q589616",
+ "facts": []
 }

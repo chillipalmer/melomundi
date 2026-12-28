@@ -1,42 +1,14 @@
 {
- "key": "Q20153|link|has_member|wd:Q233886",
- "musician": "Girls' Generation",
- "musician_qid": "Q20153",
+ "key": "Q13476175|fact|studied|wd:Q6966300|",
+ "musician": "Q13476175",
+ "musician_qid": "Q13476175",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q233886",
-  "reason": "Claude's stage check: database check: The matched person is the American singer Tiffany, not the Girls' Generation member.",
+  "role": "studied",
+  "place": "wd:Q6966300",
+  "reason": "Claude's stage check: database check: The sentence names Vauxhall School, but the item is the suburb of Narrow Neck.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q233886",
- "facts": [
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Tiffany"
-   ],
-   "matched_label": "Tiffany",
-   "how": "searched",
-   "dates": [
-    "April 2012"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 157,
-     "sentence": "In April 2012, SM Entertainment formed a subgroup of Girls' Generation named TTS (or TaeTiSeo), composed of three members: Taeyeon, Tiffany, and Seohyun.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393398568",
-     "n": 215,
-     "sentence": "Discussing the public's scrutiny on the group's physical image, member Tiffany remarked:",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q6966300",
+ "facts": []
 }

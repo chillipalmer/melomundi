@@ -1,33 +1,14 @@
 {
- "key": "Q580563|link|influenced_by|wd:Q4975924",
- "musician": "Inul Daratista",
- "musician_qid": "Q580563",
+ "key": "Q531666|fact|lived|wd:Q5377280|",
+ "musician": "Q531666",
+ "musician_qid": "Q531666",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q4975924",
-  "reason": "Claude's stage check: database check: The sentence only calls her an idol of Inul's, not an influence on the music.",
+  "role": "lived",
+  "place": "wd:Q5377280",
+  "reason": "Claude's stage check: database check: The name read is Vaughan House, but the item is only the suburb of Enfield, less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4975924",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Paramitha Rusady"
-   ],
-   "matched_label": "Paramitha Rusady",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375690429",
-     "n": 12,
-     "sentence": "Inul's idols include dangdut singer Rita Sugiarto and pop singers Paramitha Rusady, Shakira, and Jennifer Lopez.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q5377280",
+ "facts": []
 }

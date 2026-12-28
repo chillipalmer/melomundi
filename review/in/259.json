@@ -1,43 +1,14 @@
 {
- "key": "Q1569294|link|work_arranged_by|wd:Q21993848",
- "musician": "Haim Moshe",
- "musician_qid": "Q1569294",
+ "key": "Q12244275|fact|born|wd:Q859581|",
+ "musician": "Q12244275",
+ "musician_qid": "Q12244275",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q21993848",
-  "reason": "Claude's stage check: database check: Weiss arranged songs that Moshe only sang; they were composed by Zvika Pick and Nurit Hirsh.",
+  "role": "born",
+  "place": "wd:Q859581",
+  "reason": "Claude's stage check: database check: The sentence names the village of Charatt near Mederdra, so the Trarza region alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q21993848",
- "facts": [
-  {
-   "role": "work_arranged_by",
-   "names_as_read": [
-    "רוני וייס"
-   ],
-   "matched_label": "Rony Weiss",
-   "how": "link",
-   "dates": [
-    "1985",
-    "1986"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
-     "n": 34,
-     "sentence": "בדצמבר 1985 השתתף משה בפעם השנייה בפסטיבל שירי הילדים מס' 16 עם השיר \"אל תוותרו על החלומות\" (מילים: מירית שם-אור, לחן: צביקה פיק, עיבוד: רוני וייס).",
-     "status": "settled"
-    },
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=43709298",
-     "n": 40,
-     "sentence": "בדצמבר 1986 השתתף משה בפעם השלישית בפסטיבל שירי הילדים מס' 17 עם השיר \"ילדי שלי\" (מילים: לאה לופנפלד, לחן: נורית הירש, עיבוד: רוני וייס)",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q859581",
+ "facts": []
 }

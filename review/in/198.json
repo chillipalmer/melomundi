@@ -1,35 +1,14 @@
 {
- "key": "Q1195268|link|work_performed_by|wd:Q232449",
- "musician": "Dreams Come True",
- "musician_qid": "Q1195268",
+ "key": "Q1362223|fact|performed|wd:Q5566904|",
+ "musician": "Q1362223",
+ "musician_qid": "Q1362223",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q232449",
-  "reason": "Claude's stage check: database check: The sentence only says BoA took part in the special live and spoke of her feelings for the group, not that she performed a work of theirs.",
+  "role": "performed",
+  "place": "wd:Q5566904",
+  "reason": "Claude's stage check: database check: The sentence means a royal hall in Amsterdam, not the one in Glasgow.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q232449",
- "facts": [
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "BoA"
-   ],
-   "matched_label": "BoA",
-   "how": "link",
-   "dates": [
-    "2009年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112303076",
-     "n": 79,
-     "sentence": "SPECIAL LIVE』には島袋寛子・BoA・平原綾香・一青窈・Crystal Kay・hiroko（mihimaru GT）・絢香が参加し、それぞれドリカムへの想いを話した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q5566904",
+ "facts": []
 }

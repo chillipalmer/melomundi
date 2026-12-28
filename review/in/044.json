@@ -1,53 +1,14 @@
 {
- "key": "Q843742|link|influenced_by|wd:Q436867",
- "musician": "Aki Yashiro",
- "musician_qid": "Q843742",
+ "key": "Q803691|link|played_with|wd:Q17007537",
+ "musician": "Q803691",
+ "musician_qid": "Q803691",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q436867",
-  "reason": "Claude's stage check: database check: The sentence says Yashiro looked up to Merrill and invited her as a guest, not that her music influenced Yashiro's.",
+  "type": "played_with",
+  "artist": "wd:Q17007537",
+  "reason": "Claude's stage check: database check: Dembo Konte himself is meant, not the duo Dembo Konte and Kausu Kuyateh.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q436867",
- "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "ヘレン・メリル"
-   ],
-   "matched_label": "Helen Merrill",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
-     "n": 123,
-     "sentence": "八代が憧れるヘレン・メリルをゲストに招いて初共演した。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "ヘレン・メリル"
-   ],
-   "matched_label": "Helen Merrill",
-   "how": "link",
-   "dates": [
-    "2013年3月"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113998",
-     "n": 123,
-     "sentence": "八代が憧れるヘレン・メリルをゲストに招いて初共演した。",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q17007537",
+ "facts": []
 }

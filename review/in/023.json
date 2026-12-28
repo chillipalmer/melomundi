@@ -1,33 +1,14 @@
 {
- "key": "Q2537790|link|performed_work_by|wd:Q422799",
- "musician": "Abida Parveen",
- "musician_qid": "Q2537790",
+ "key": "Q548428|fact|performed|wd:Q1381640|",
+ "musician": "Q548428",
+ "musician_qid": "Q548428",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q422799",
-  "reason": "Claude's stage check: database check: Tara Devi is named as the song's original singer, not as its writer.",
+  "role": "performed",
+  "place": "wd:Q1381640",
+  "reason": "Claude's stage check: database check: The Tunisian concert at the palais d'Erlanger means the palace in Sidi Bou Said, but the item is a palace in Vienna.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q422799",
- "facts": [
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Tara Devi"
-   ],
-   "matched_label": "Tara Devi",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368221575",
-     "n": 13,
-     "sentence": "Parveen notably sang a famous song in Nepali language called \"Ukali Orali Haruma\", originally by Nepali singer Tara Devi, in a concert in Kathmandu, Nepal, and in 2017, she was designated a 'Peace Ambassador' by SAARC.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1381640",
+ "facts": []
 }

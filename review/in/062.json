@@ -1,35 +1,14 @@
 {
- "key": "Q5211857|link|teacher_of|wd:Q7848004",
- "musician": "Đàm Vĩnh Hưng",
- "musician_qid": "Q5211857",
+ "key": "Q467035|fact|lived|wd:Q79990|",
+ "musician": "Q467035",
+ "musician_qid": "Q467035",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q7848004",
-  "reason": "Claude's stage check: database check: The matched person is a beauty pageant contestant, not the singing show contestant Trương Diễm.",
+  "role": "lived",
+  "place": "wd:Q79990",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific suburb of Hornby, Christchurch.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7848004",
- "facts": [
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Trương Diễm"
-   ],
-   "matched_label": "Truong Tri Truc Diem",
-   "how": "searched",
-   "dates": [
-    "2017"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75852247",
-     "n": 94,
-     "sentence": "Qua 15 tập của chương trình, Đàm Vĩnh Hưng chiêu mộ được 8 thí sinh xuất sắc vào đội của mình: Hellen Thủy, Hoàng Oanh, Chu Hoàng Tuấn, Trương Diễm, Hùng Cường, Võ Duy Thắng, Sỹ Hiếu, Văn Quốc.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q79990",
+ "facts": []
 }

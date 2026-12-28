@@ -1,43 +1,14 @@
 {
- "key": "Q4216454|fact|born|wd:Q158903|",
- "musician": "Jabbar Garyaghdioglu",
- "musician_qid": "Q4216454",
+ "key": "Q2600118|fact|performed|wd:Q1969289|",
+ "musician": "Q2600118",
+ "musician_qid": "Q2600118",
  "mark": {
-  "role": "born",
-  "place": "wd:Q158903",
-  "reason": "Claude's stage check: database check: The sentences give the more specific Seyidli neighbourhood, but the fact says only Shusha.",
+  "role": "performed",
+  "place": "wd:Q1969289",
+  "reason": "Claude's stage check: database check: The sentence means the Paris Expo Porte de Versailles venue, but the item is a metro station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q158903",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Şuşa",
-    "Shusha"
-   ],
-   "matched_label": "Shusha",
-   "how": "link",
-   "dates": [
-    "1861"
-   ],
-   "sentences": [
-    {
-     "lang": "az",
-     "url": "https://az.wikipedia.org/w/index.php?oldid=8606175",
-     "n": 5,
-     "sentence": "Cabbar Qaryağdıoğlu 1861-ci ildə Şuşada \"Seyidli\" məhəlləsində anadan olmuşdur.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389322139",
-     "n": 9,
-     "sentence": "He was born in the Seyidlar neighborhood of Shusha to a family of a dyer.",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1969289",
+ "facts": []
 }

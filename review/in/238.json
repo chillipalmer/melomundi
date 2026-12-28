@@ -1,33 +1,14 @@
 {
- "key": "Q3595190|link|student_of|wd:Q3695020",
- "musician": "Ghulam Ali",
- "musician_qid": "Q3595190",
+ "key": "Q550663|fact|studied|wd:Q1008|",
+ "musician": "Q550663",
+ "musician_qid": "Q550663",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q3695020",
-  "reason": "Claude's stage check: database check: The teacher is Bade Ghulam Ali Khan's brother, not the Patiala singer Amanat Ali Khan matched.",
+  "role": "studied",
+  "place": "wd:Q1008",
+  "reason": "Claude's stage check: database check: The sentence names the National Institute of Art, so Ivory Coast alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3695020",
- "facts": [
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "امانت علی خان"
-   ],
-   "matched_label": "Amanat Ali Khan",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ur",
-     "url": "https://ur.wikipedia.org/w/index.php?oldid=12104821",
-     "n": 2,
-     "sentence": "غلام علی کا استاد بڑے غلام علی خان صاحب سے پہلا سامنا کم عمری میں ہوا۔ بڑے خان صاحب کابل کے دورے پر تھے، جہاں غلام علی کے والد انھیں ساتھ لیے استاد بڑے خان صاحب کی خدمت میں حاضر ہوئے اور درخواست کی کہ وہ ان کے بیٹے کو اپنی شاگردی میں لے لیں۔ تاہم، خان صاحب نے کہا کہ چونکہ وہ بہت کم وقت ہی شہر میں ہوتے ہیں، اس لیے باقاعدہ تربیت ممکن نہیں ہو سکے گی۔ پیہم اصرار کے بعد، آخر استاد بڑے خان صاحب نے نوجوان غلام علی سے کچھ گاکر سنانے کو کہا۔ غلام علی نے ٹھمری ’’سیاں بولو تنک موسے رہیو نہ جائے۔۔۔ ‘‘ گاکر کر سنائی۔ جب انھوں نے گانا ختم کیا تو بڑے خان صاحب نے انھیں گلے لگایا اور اپنی شاگردی میں لے لیا۔ بعد ازاں، بڑے خان صاحب کی مصروفیات کے باعث، ان کے تین بھائیوں، استاد برکت علی خان، استاد مبارک علی خان اور امانت علی خان نے لاہور میں غلام علی کی تربیت کی۔",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q1008",
+ "facts": []
 }

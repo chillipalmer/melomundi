@@ -1,33 +1,14 @@
 {
- "key": "Q468356|fact|born|wd:Q817165|",
- "musician": "Ali Akbar Khan",
- "musician_qid": "Q468356",
+ "key": "Q803691|link|related|wd:Q17007537",
+ "musician": "Q803691",
+ "musician_qid": "Q803691",
  "mark": {
-  "role": "born",
-  "place": "wd:Q817165",
-  "reason": "Claude's stage check: database check: The birthplace given is the more specific Shibpur, not only Bengal Presidency.",
+  "type": "related",
+  "artist": "wd:Q17007537",
+  "reason": "Claude's stage check: database check: The sentence means the son Dembo Konte alone, but the item is the duo Dembo Konte and Kausu Kuyateh.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q817165",
- "facts": [
-  {
-   "role": "born",
-   "names_as_read": [
-    "Bengal Presidency"
-   ],
-   "matched_label": "Bengal Presidency",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388386476",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Shibpur, Bengal Presidency, British India",
-     "status": "settled"
-    }
-   ]
-  }
- ]
+ "matched_to": "Q17007537",
+ "facts": []
 }
