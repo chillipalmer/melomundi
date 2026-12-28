@@ -2,12 +2,6 @@
 artist = "wd:Q2222883"
 
 [[reject_connection]]
-type = "played_with"
-artist = "wd:Q7177435"   # Peter Urlich
-reason = "Claude's stage check: database check: The sentence only says they met at school, not that they made music together."
-review = true
-
-[[reject_connection]]
 type = "collaborated"
 artist = "wd:Q1955143"   # Tim Finn
 reason = "Claude's stage check: database check: The sentence states only a joint tour, which is played_with, not a shared credited work."

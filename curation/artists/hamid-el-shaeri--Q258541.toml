@@ -26,12 +26,6 @@ reason = "Claude's stage check: database check: The Susan who sang on an Egyptia
 review = true
 
 [[reject_connection]]
-type = "collaborated"
-artist = "wd:Q12220178"   # Salah El Sjarnoby
-reason = "Claude's stage check: database check: El Shaeri only arranged the operetta Sharnoubi co-composed, and arranging is not collaboration."
-review = true
-
-[[reject_connection]]
 type = "arranged_work_by"
 artist = "wd:Q4165830"   # Shadia
 reason = "Claude's stage check: database check: Shadia is a singer whose songs were re-presented; no work written by her is stated."

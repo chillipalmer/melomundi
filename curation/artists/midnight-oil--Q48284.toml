@@ -7,12 +7,6 @@ artist = "wd:Q56248241"   # Peter Watson
 reason = "Claude's stage check: database check: The item is an English musician born in 1941, not the short-term keyboardist of the Australian band Farm."
 review = true
 
-[[reject_connection]]
-type = "played_with"
-artist = "wd:Q1590496"   # Yothu Yindi
-reason = "Claude's stage check: database check: They shared a tour and a various-artists album as separate bands; making music together is not stated."
-review = true
-
 [[reject]]
 role = "performed"
 place = "wd:Q54504"   # Port Jackson

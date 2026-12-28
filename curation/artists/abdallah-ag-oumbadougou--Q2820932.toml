@@ -12,9 +12,3 @@ role = "born"
 place = "wd:Q1032"   # Niger
 reason = "Claude's stage check: database check: The sentence gives Tchimoumouneme near Ingall, so Niger alone is less specific than stated."
 review = true
-
-[[reject_connection]]
-type = "collaborated"
-artist = "wd:Q3286672"   # Manu Eveno
-reason = "Claude's stage check: database check: The sentence only lists names and never says they worked with him."
-review = true

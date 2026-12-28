@@ -12,9 +12,3 @@ role = "performed"
 place = "wd:Q1107182"   # Rose Hill
 reason = "Claude's stage check: database check: The concert was at Rose Hill, Mauritius, but the item is a Manhattan neighbourhood."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q3929"   # Port Louis
-reason = "Claude's stage check: database check: The sentences name the Roche-Bois neighbourhood of Port Louis, so the city alone is less specific than stated."
-review = true
