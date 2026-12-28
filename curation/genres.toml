@@ -709,11 +709,6 @@ name = "Native American music"
 region = "Global / North America & UK"
 origin = "USA / Canada"
 
-[quebecois-music]
-name = "Québécois music"
-region = "Global / North America & UK"
-origin = "Canada (Quebec)"
-
 [contemporary-classical-20th-century]
 name = "Contemporary classical (20th century)"
 region = "Europe"
@@ -986,11 +981,6 @@ name = "Kabyle music"
 region = "Middle East & North Africa"
 origin = "Algeria (Kabylia)"
 
-[moroccan-popular-music]
-name = "Moroccan popular music"
-region = "Middle East & North Africa"
-origin = "Morocco"
-
 [gnawa]
 name = "Gnawa"
 region = "Middle East & North Africa"
@@ -1108,11 +1098,6 @@ name = "Tamil film music"
 region = "Central & South Asia"
 origin = "India (Tamil Nadu)"
 
-[pakistani-pop-rock]
-name = "Pakistani pop & rock"
-region = "Central & South Asia"
-origin = "Pakistan"
-
 [bhajan]
 name = "Bhajan"
 region = "Central & South Asia"
@@ -1142,20 +1127,10 @@ name = "Chinese rock"
 region = "East & Southeast Asia"
 origin = "China / Hong Kong"
 
-[chinese-traditional-instrumental]
-name = "Chinese traditional instrumental"
-region = "East & Southeast Asia"
-origin = "China"
-
 [peking-opera]
 name = "Peking opera"
 region = "East & Southeast Asia"
 origin = "China"
-
-[japanese-traditional-taiko-shamisen-koto-shakuhachi]
-name = "Japanese traditional (taiko, shamisen, koto, shakuhachi)"
-region = "East & Southeast Asia"
-origin = "Japan"
 
 [city-pop]
 name = "City pop"
@@ -1166,11 +1141,6 @@ origin = "Japan"
 name = "Okinawan music"
 region = "East & Southeast Asia"
 origin = "Japan (Okinawa)"
-
-[korean-traditional-pansori-gugak]
-name = "Korean traditional (pansori, gugak)"
-region = "East & Southeast Asia"
-origin = "Korea"
 
 [trot]
 name = "Trot"
@@ -1197,21 +1167,6 @@ split_from = "gamelan-java-bali"
 
 [maori-music]
 name = "Māori music"
-region = "Oceania"
-origin = "New Zealand"
-
-[australian-rock]
-name = "Australian rock"
-region = "Oceania"
-origin = "Australia"
-
-[australian-country-bush-ballad]
-name = "Australian country & bush ballad"
-region = "Oceania"
-origin = "Australia"
-
-[new-zealand-pop-rock]
-name = "New Zealand pop & rock"
 region = "Oceania"
 origin = "New Zealand"
 
@@ -1475,13 +1430,6 @@ place = "wd:Q145"   # United Kingdom
 date = "197X"
 sources = [{ url = "https://fr.wikipedia.org/w/index.php?oldid=240557331", quote = "Il s'est développé dans la communauté indienne et pakistanaise vivant au Royaume-Uni." }, { url = "https://en.wikipedia.org/wiki/Bhangra_(music)", quote = "rose in Britain in the 1970s" }]
 note = "Confirmed in genre review; dated 25 Dec 2026, approved by Noah"
-
-[[australian-rock.fact]]
-role = "originated"
-place = "wd:Q408"   # Australia
-date = "196X"
-sources = [{ url = "https://fr.wikipedia.org/w/index.php?oldid=239324035", quote = "Années 1960 ; Australie" }]
-note = "Confirmed in genre review"
 
 [[arab-pop.fact]]
 role = "originated"
@@ -2875,13 +2823,6 @@ date = "../1492"
 sources = [{ url = "https://en.wikipedia.org/wiki/Indigenous_music_of_North_America", quote = "the earliest documentation of Native American music came with the arrival of European explorers" }]
 note = "Only a latest date: far older than European contact"
 
-[[quebecois-music.fact]]
-role = "originated"
-place = "wd:Q176"   # Quebec
-date = "1608"
-sources = [{ url = "https://fr.wikipedia.org/wiki/Musique_du_Qu%C3%A9bec", quote = "l'arrivée des premiers colons français en 1608" }]
-note = "The date is the arrival of the first French settlers, who brought the songs"
-
 [[contemporary-classical-20th-century.fact]]
 role = "originated"
 place = "wd:Q1741"   # Vienna
@@ -3072,13 +3013,6 @@ place = "wd:Q46178"   # Kabylia
 sources = [{ url = "https://fr.wikipedia.org/wiki/Musique_kabyle", quote = "La musique traditionnelle de Kabylie est l'achewiq" }]
 note = "No sourced date for the tradition; modern groups date from the 1970s"
 
-[[moroccan-popular-music.fact]]
-role = "originated"
-place = "wd:Q7903"   # Casablanca
-date = "1969"
-sources = [{ url = "https://en.wikipedia.org/wiki/Nass_El_Ghiwane", quote = "a musical group established in 1969 in Casablanca, Morocco" }]
-note = "The date is Nass El Ghiwane, who began the modern style; older chaabi is undated"
-
 [[gnawa.fact]]
 role = "originated"
 place = "wd:Q1028"   # Morocco
@@ -3125,39 +3059,12 @@ date = "193X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Kalidas_(film)", quote = "with some Tamil songs featured in the beginning, middle, and end" }]
 note = "The first Tamil songs in a film, 1931, shot in Bombay; the industry settled in Madras"
 
-[[pakistani-pop-rock.fact]]
-role = "originated"
-place = "wd:Q843"   # Pakistan
-date = "1966"
-sources = [{ url = "https://en.wikipedia.org/wiki/Pakistani_popular_music", quote = "sang the first South Asian pop song \"Ko-Ko-Korina\"" }]
-
-[[chinese-traditional-instrumental.fact]]
-role = "originated"
-place = "wd:Q956"   # Beijing
-date = "192X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Guoyue", quote = "Institute for the Improvement of National Music" }, { url = "https://en.wikipedia.org/wiki/Erhu", quote = "in the 1920s, Liu Tianhua introduced the erhu to Beijing" }]
-note = "The modern solo tradition; the instruments are much older"
-
-[[japanese-traditional-taiko-shamisen-koto-shakuhachi.fact]]
-role = "originated"
-place = "wd:Q34600"   # Kyoto
-date = "16XX"
-sources = [{ url = "https://en.wikipedia.org/wiki/Koto_(instrument)", quote = "Yatsuhashi was a gifted blind musician from Kyoto" }]
-note = "The date is solo koto music; group taiko dates from 1951"
-
 [[okinawan-music.fact]]
 role = "originated"
 place = "wd:Q608415"   # Shuri
 date = "13XX"
 sources = [{ url = "https://en.wikipedia.org/wiki/Ryukyuan_music", quote = "omoro was derived from the kwēna form in the 14th century" }]
 note = "The court of the Ryukyu Kingdom"
-
-[[korean-traditional-pansori-gugak.fact]]
-role = "originated"
-place = "wd:Q18097"   # Korea
-date = "1650/1699"
-sources = [{ url = "https://en.wikipedia.org/wiki/Pansori", quote = "originated in the late 17th century during the Joseon Dynasty" }]
-note = "The date is pansori, which grew up in the Honam region; court music is older"
 
 [[trot.fact]]
 role = "originated"
@@ -3171,19 +3078,6 @@ place = "wd:Q664"   # New Zealand
 date = "../17XX"
 sources = [{ url = "https://en.wikipedia.org/wiki/M%C4%81ori_music", quote = "since the 19th-century European colonisation of New Zealand" }]
 note = "Only a latest date: older than European contact"
-
-[[australian-country-bush-ballad.fact]]
-role = "originated"
-place = "wd:Q408"   # Australia
-date = "1788"
-sources = [{ url = "https://en.wikipedia.org/wiki/Australian_country_music", quote = "the songs sung by the convicts" }]
-note = "Bush song; the modern country style began with Tex Morton in the 1930s"
-
-[[new-zealand-pop-rock.fact]]
-role = "originated"
-place = "wd:Q23661"   # Wellington
-date = "1955"
-sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music_in_New_Zealand", quote = "Rock music began in New Zealand in 1955" }]
 
 # The genres under "Classical" and "Regional" in Wikipedia's "List of music genres and styles", and the world
 # genres of musicgenreslist.com (Noah, 28 Dec 2026), without the ones already above. Every quote was checked
@@ -6747,3 +6641,199 @@ role = "originated"
 place = "wd:Q38088"
 sources = [{ url = "https://pt.wikipedia.org/wiki/Ciranda", quote = "originária das regiões da Paraíba e Pernambuco" }]
 note = "No sourced date. Its roots are Portuguese; it became popular in Pernambuco in the 1960s and 1970s"
+
+# Genres that took the place of half country names ("New Zealand pop & rock") (Noah, 28 Dec 2026)
+
+[dunedin-sound]
+name = "Dunedin sound"
+region = "Oceania"
+origin = "New Zealand (Dunedin)"
+wikidata = "Q267287"
+
+[[dunedin-sound.fact]]
+role = "originated"
+place = "wd:Q133073"
+date = "1980/1984"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Dunedin_sound&oldid=1390969431", quote = "a musical and cultural movement in Dunedin, Otago, New Zealand, in the early 1980s" }]
+
+[moroccan-chaabi]
+name = "Moroccan chaabi"
+region = "Middle East & North Africa"
+origin = "Morocco"
+wikidata = "Q2961759"
+
+[[moroccan-chaabi.fact]]
+role = "originated"
+place = "wd:Q1028"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chaabi_(Morocco)&oldid=1364846909", quote = "several types of popular music of Morocco" }]
+note = "No sourced date"
+
+[malhun]
+name = "Malhun"
+region = "Middle East & North Africa"
+origin = "Morocco"
+wikidata = "Q3305039"
+
+[[malhun.fact]]
+role = "originated"
+place = "wd:Q1028"
+date = "14XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malhun&oldid=1391449017", quote = "in the Tafilalet oases of southern Morocco in the fifteenth century" }]
+note = "From the Tafilalet oases"
+
+[turlutte]
+name = "Turlutte"
+region = "Global / North America & UK"
+origin = "Canada (Quebec)"
+wikidata = "Q3542334"
+
+[[turlutte.fact]]
+role = "originated"
+place = "wd:Q176"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Turlutte_(music)&oldid=1372423307", quote = "In Quebec, the turlutte is a form of traditional popular song" }]
+note = "No sourced date"
+
+[pub-rock-australia]
+name = "Pub rock (Australia)"
+region = "Oceania"
+origin = "Australia"
+wikidata = "Q16250593"
+
+[[pub-rock-australia.fact]]
+role = "originated"
+place = "wd:Q408"
+date = "1970/1974"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pub_rock_(Australia)&oldid=1391075514", quote = "Australian pub rock emerged in the early 1970s" }]
+
+[bush-ballad]
+name = "Bush ballad"
+region = "Oceania"
+origin = "Australia"
+wikidata = "Q5001430"
+
+[[bush-ballad.fact]]
+role = "originated"
+place = "wd:Q408"
+date = "1788/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Bush_ballad&oldid=1387875880", quote = "Many early bush poems originated in Australia's convict system" }, { url = "https://en.wikipedia.org/w/index.php?title=Bush_ballad&oldid=1387875880", quote = "the late 19th and early 20th centuries" }]
+
+[taiko]
+name = "Taiko ensemble (kumi-daiko)"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q221769"
+
+[[taiko.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "1951"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Taiko&oldid=1391022479", quote = "was developed in 1951 through the work of Daihachi Oguchi" }]
+note = "The drums themselves are far older"
+
+[tsugaru-jamisen]
+name = "Tsugaru-jamisen"
+region = "East & Southeast Asia"
+origin = "Japan (Tsugaru)"
+wikidata = "Q3541635"
+
+[[tsugaru-jamisen.fact]]
+role = "originated"
+place = "wd:Q71699"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Tsugaru-jamisen&oldid=1353439645", quote = "originating from the Tsugaru Peninsula in present-day Aomori Prefecture" }]
+note = "No sourced date"
+
+[koto]
+name = "Koto"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q289037"
+
+[[koto.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "06XX/07XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Koto_(instrument)&oldid=1392873092", quote = "It was first introduced to Japan from China in the 7th and 8th centuries" }]
+
+[shakuhachi]
+name = "Shakuhachi"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q524526"
+
+[[shakuhachi.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "15XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Shakuhachi&oldid=1390948298", quote = "was developed in Japan in the 16th century" }]
+
+[biwa]
+name = "Biwa"
+region = "East & Southeast Asia"
+origin = "Japan"
+wikidata = "Q829729"
+
+[[biwa.fact]]
+role = "originated"
+place = "wd:Q17"
+date = "06XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Biwa&oldid=1371676702", quote = "The biwa arrived in Japan in the 7th century" }]
+
+[pansori]
+name = "Pansori"
+region = "East & Southeast Asia"
+origin = "Korea"
+wikidata = "Q482981"
+
+[[pansori.fact]]
+role = "originated"
+place = "wd:Q18097"
+date = "16XX"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pansori&oldid=1390266569", quote = "has persisted in Korea from the 17th century to the present day" }]
+
+[sanjo]
+name = "Sanjo"
+region = "East & Southeast Asia"
+origin = "Korea"
+wikidata = "Q710917"
+
+[[sanjo.fact]]
+role = "originated"
+place = "wd:Q18097"
+date = "1890"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sanjo_(music)&oldid=1314955173", quote = "developed around 1890 by Kim Chang-jo" }]
+
+[samul-nori]
+name = "Samul nori"
+region = "East & Southeast Asia"
+origin = "South Korea (Seoul)"
+wikidata = "Q706468"
+
+[[samul-nori.fact]]
+role = "originated"
+place = "wd:Q8684"
+date = "1978"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Samul_nori&oldid=1343996752", quote = "The first ever samul nori performance was on February 22, 1978, in a small theater in Seoul" }]
+
+[erhu]
+name = "Erhu"
+region = "East & Southeast Asia"
+origin = "China"
+
+[[erhu.fact]]
+role = "originated"
+place = "wd:Q148"
+date = "06XX/08XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Erhu", quote = "first appeared in China during the Tang dynasty" }]
+note = "Its forerunners; the solo repertoire is Liu Tianhua's, of the 1920s and 1930s"
+
+[pipa]
+name = "Pipa"
+region = "East & Southeast Asia"
+origin = "China"
+
+[[pipa.fact]]
+role = "originated"
+place = "wd:Q148"
+date = "01XX"
+sources = [{ url = "https://en.wikipedia.org/wiki/Pipa", quote = "late in the Han dynasty around the 2nd century AD" }]
+note = "The earliest mention"
