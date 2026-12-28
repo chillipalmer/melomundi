@@ -100,10 +100,38 @@ def misread(case, f):
             [n for n in names if set(C.fold(n).split()) != own] or names)
 
 
+def unmark(case):
+    """Take Claude's own Wrong mark out of curation/artists again."""
+    m, kind = case["mark"], "reject_connection" if case["mark"]["kind"] == "link" else "reject"
+    head = (f'[[{kind}]]\ntype = "{m["type"]}"\nartist = "wd:{case["matched_to"]}"' if kind == "reject_connection" else
+            f'[[{kind}]]\nrole = "{m["role"]}"\nplace = "wd:{case["matched_to"]}"')
+    for path in glob.glob(os.path.join(C.ROOT, "curation", "artists", f"*--{case['musician_qid']}.toml")):
+        s = open(path, encoding="utf-8").read()
+        i = s.find(head)
+        if i < 0 or "database check: " not in s[i:].split("\n[[", 1)[0]:     # never a mark of Noah's
+            continue
+        j = s.find("\n[[", i + 5)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(s[:i].rstrip("\n") + "\n" + ("\n" + s[j + 1:] if j > 0 else ""))
+        return True
+    return False
+
+
+def stands(case, v):
+    """A marked fact that stays on the map after the review: one it finds right (but no link to someone who is
+    not a musician), and a birth, death or origin place that is only wider than the article's, when the exact
+    one has no Wikidata item (Calypso Rose: Tobago, not Bethel Village; Noah, 27 Dec 2026)."""
+    why = case["mark"].get("reason", "")
+    if v["verdict"] == "right":
+        return not re.search(r"\b(not|as) (mainly |plainly not |plainly )?a (singer or )?musician|\bactress\b|\bactor\b", why)
+    return bool(v["verdict"] == "wrong_match" and not v.get("qid") and case["mark"].get("role") in ("born", "died", "formed")
+                and re.search(r"(less|more) specific", why))
+
+
 def apply():
     done = json.load(open(REVIEWS, encoding="utf-8")) if os.path.exists(REVIEWS) else {}
     corr = json.load(open(CORR, encoding="utf-8"))
-    fixed = 0
+    fixed = back = 0
     for p in sorted(glob.glob(os.path.join(OUT, "*.json"))):
         try:
             v = json.load(open(p, encoding="utf-8"))
@@ -123,10 +151,13 @@ def apply():
                 for name in misread(case, f):
                     corr["items"][f"{case['musician_qid']}|{name}{role}"] = f"wd:{v['qid']}{town}"
             fixed += 1
+        if stands(case, v) and unmark(case):
+            back += 1
+            print(f"  {case['musician']}: back on the map", flush=True)
         print(f"  {case['musician']}: {v['verdict']} — {v.get('why', '')[:120]}", flush=True)
     json.dump(done, open(REVIEWS, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     json.dump(corr, open(CORR, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{fixed} wrong matches put right", flush=True)
+    print(f"{fixed} wrong matches put right, {back} marked facts back on the map", flush=True)
 
 
 if __name__ == "__main__":
