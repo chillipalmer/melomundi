@@ -94,10 +94,24 @@ def geocode(cache, address, near):
     return geo[k]
 
 
+def title_batches(titles, most=50, room=6000):
+    """Titles in batches of at most 50 that also fit in a web address: a Thai or Tamil letter takes nine
+    characters there, and Wikipedia refuses addresses over about 8,000 (HTTP 414)."""
+    batch, size = [], 0
+    for t in titles:
+        n = len(urllib.parse.quote_plus(t)) + 3
+        if batch and (len(batch) == most or size + n > room):
+            yield batch
+            batch, size = [], 0
+        batch.append(t)
+        size += n
+    if batch:
+        yield batch
+
+
 def titles_to_items(cache, lang, titles):
     todo = [t for t in titles if f"{lang}:{t}" not in cache["titles"]]
-    for i in range(0, len(todo), 50):
-        batch = todo[i:i + 50]
+    for batch in title_batches(todo):
         r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
             {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item", "redirects": 1,
              "titles": "|".join(batch), "format": "json", "formatversion": 2}))["query"]
@@ -126,8 +140,7 @@ def exact(cache, lang, names):
     """Names that are an article title (or a redirect to one) in that language: 50 per request, far cheaper
     than a search, which Wikipedia throttles. A hit is stored as that name's search result."""
     todo = [n for n in names if f"{lang}:{n}" not in cache["search"] and f"{lang}:{n}" not in cache.setdefault("exact", {})]
-    for i in range(0, len(todo), 50):
-        batch = todo[i:i + 50]
+    for batch in title_batches(todo):
         r = C.get_json(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
             {"action": "query", "titles": "|".join(batch), "redirects": 1, "prop": "pageprops",
              "ppprop": "wikibase_item|disambiguation", "format": "json", "formatversion": 2}))
