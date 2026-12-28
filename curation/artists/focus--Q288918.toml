@@ -1,0 +1,14 @@
+# Focus
+artist = "wd:Q288918"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16196073"   # Bobby Jacobs
+reason = "Claude's stage check: database check: The sentences only say Jacobs led a rehearsal and a tribute band, Hocus Pocus, not that he was in Focus."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q687257"   # Kraan
+reason = "Claude's stage check: database check: The sentence names the guitarist Eef Albers, but the item is the German band Kraan."
+review = true

@@ -24,3 +24,9 @@ role = "born"
 place = "wd:Q3586"   # East Java
 reason = "Claude's stage check: database check: The birth place given is Pasuruan, and the fact gives only East Java."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q252"   # Indonesia
+reason = "Claude's stage check: database check: The source gives Pasuruan, East Java, so Indonesia alone is less specific."
+review = true

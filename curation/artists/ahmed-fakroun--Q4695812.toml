@@ -1,0 +1,14 @@
+# Ahmed Fakroun
+artist = "wd:Q4695812"
+
+[[reject]]
+role = "performed"
+place = "wd:Q576952"   # Antilia
+reason = "Claude's stage check: database check: The sentence means the festival of Antalya in Turkey, not the Antilia building in Mumbai."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1028"   # Morocco
+reason = "Claude's stage check: database check: The garbled sentence mentions only a festival prize in Morocco and does not say he performed there."
+review = true

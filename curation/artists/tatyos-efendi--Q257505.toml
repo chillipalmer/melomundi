@@ -1,0 +1,20 @@
+# Tatyos Efendi
+artist = "wd:Q257505"
+
+[[reject]]
+role = "born"
+place = "wd:Q406"   # Istanbul
+reason = "Claude's stage check: database check: The sentences give the Ortaköy district as his birthplace, and the fact gives only Istanbul."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6058131"   # Lavtacı Andon
+reason = "Claude's stage check: database check: The name read is Civan, but the item is his brother Andon."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q20471632"   # Esayan Armenian School
+reason = "Claude's stage check: database check: The sentence means the Armenian school in Ortaköy, while the item is the Esayan school in Beyoğlu."
+review = true

@@ -1,0 +1,26 @@
+# Guo Chuwang
+artist = "wd:Q5619575"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q23416681"   # Zhang Yan
+reason = "Claude's stage check: database check: The matched item is a female footballer born in 1972, not the qin player Zhang Yan of the sentence."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1022464"   # Lin'an District
+reason = "Claude's stage check: database check: Song-dynasty Lin'an Prefecture was the capital, today's Hangzhou city, not the outlying Lin'an District."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1355002"   # Hengzhou
+reason = "Claude's stage check: database check: 衡州 is the historical prefecture at Hengyang in Hunan, not the city of Hengzhou in Guangxi."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q23416681"   # Zhang Yan
+reason = "Claude's stage check: database check: The item is a footballer born in 1972, not the Song dynasty guqin player Zhang Yan."
+review = true

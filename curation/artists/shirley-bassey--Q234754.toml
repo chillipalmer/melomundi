@@ -1,0 +1,32 @@
+# Shirley Bassey
+artist = "wd:Q234754"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1384"   # New York
+reason = "Claude's stage check: database check: Cabaret in New York means New York City, but the item is New York State."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3398900"   # Tiger Bay
+reason = "Claude's stage check: database check: The sentences give a more specific birthplace, 182 Bute Street, than Tiger Bay."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q315225"   # Mitch Mitchell
+reason = "Claude's stage check: database check: The item is the English drummer Mitch Mitchell, while the sentence means an American producer at Columbia (Mitch Miller)."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q322211"   # Bryn Terfel
+reason = "Claude's stage check: database check: The sentence states only a live duet at the ceremony, which is played_with, not collaborated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4736672"   # Althorp Park railway station
+reason = "Claude's stage check: database check: The item is a closed railway station, not the Althorp estate where the concert was held."
+review = true

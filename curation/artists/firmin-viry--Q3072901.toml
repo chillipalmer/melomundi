@@ -1,0 +1,14 @@
+# Firmin Viry
+artist = "wd:Q3072901"
+
+[[reject]]
+role = "born"
+place = "wd:Q249884"   # Saint-Pierre
+reason = "Claude's stage check: database check: The sentence names the more specific Ligne Paradis neighbourhood as his birthplace."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q131575588"   # Saint-Denis
+reason = "Claude's stage check: database check: The Rio cinema was in Saint-Denis on Réunion, not Saint-Denis near Paris."
+review = true

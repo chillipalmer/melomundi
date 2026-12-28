@@ -1,0 +1,14 @@
+# Raimundo Sodré
+artist = "wd:Q7284426"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2056611"   # São Caetano
+reason = "Claude's stage check: database check: The sentence means the São Caetano neighbourhood of Salvador, Brazil, not the parish in the Azores."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q36947"   # Salvador
+reason = "Claude's stage check: database check: The sentence says he settled in the São Caetano neighbourhood, so Salvador alone is less specific."
+review = true

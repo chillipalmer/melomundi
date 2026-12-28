@@ -1,0 +1,8 @@
+# Persefone
+artist = "wd:Q1813696"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q43439889"   # Miguel Espinosa Porres
+reason = "Claude's stage check: database check: The item is a Guatemalan composer, not the keyboard player of the Andorran metal band."
+review = true

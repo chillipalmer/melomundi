@@ -1,0 +1,14 @@
+# Vanessa Quai
+artist = "wd:Q934435"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q24576570"   # Elena Baravilala
+reason = "Claude's stage check: database check: The sentence is only names and a year and does not state any shared work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q36074"   # Queensland
+reason = "Claude's stage check: database check: The sentence names Gold Coast, Queensland, so Queensland alone is less specific than stated."
+review = true

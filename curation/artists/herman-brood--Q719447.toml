@@ -1,0 +1,20 @@
+# Herman Brood
+artist = "wd:Q719447"
+
+[[reject]]
+role = "lived"
+place = "wd:Q727"   # Amsterdam
+reason = "Claude's stage check: database check: The sentence gives the address Jan van Eijckstraat 45, which is more specific than Amsterdam."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q793"   # Zwolle
+reason = "Claude's stage check: database check: The sentence only has him playing piano in his father's factory in Zwolle; it states no home there."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q100384991"   # Silver Studs
+reason = "Claude's stage check: database check: Brood played with the Dutch band The Studs, not this Australian revival band."
+review = true

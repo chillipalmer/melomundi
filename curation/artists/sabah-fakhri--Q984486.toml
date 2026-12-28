@@ -1,0 +1,26 @@
+# Sabah Fakhri
+artist = "wd:Q984486"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q880401"   # Muhammad az-Zaruq Rajab
+reason = "Claude's stage check: database check: The item is a prime minister of Libya, not the Syrian musician the sentence means."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12240482"   # Mohamed Ragab
+reason = "Claude's stage check: database check: The item is an Egyptian actor, not the Syrian music teacher Muhammad Rajab."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q44352066"   # Al-Rawda
+reason = "Claude's stage check: database check: The sentence means the Al-Rawda Mosque in Aleppo, Syria, and the item is a village in North Sinai, Egypt."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q565078"   # Grand Opera House
+reason = "Claude's stage check: database check: The sentence means an opera house in Egypt, but the item is the one in Belfast."
+review = true

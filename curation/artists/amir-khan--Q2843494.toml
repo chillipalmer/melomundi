@@ -1,0 +1,38 @@
+# Amir Khan
+artist = "wd:Q2843494"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q33190063"   # Munir Khan Orakzai
+reason = "Claude's stage check: database check: The sentence means a singer and disciple named Munir Khan, but the item is a Pakistani politician."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16013371"   # Kamal Bose
+reason = "Claude's stage check: database check: The item is an Indian cinematographer, not the singer who was Amir Khan's disciple."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q99529319"   # Amarjeet Kaur
+reason = "Claude's stage check: database check: The sentence means a singer and disciple of Amir Khan, but the item is an Indian politician."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q2602636"   # Mohinder Amarnath
+reason = "Claude's stage check: database check: The item is an Indian cricketer, not the singer Amarnath who was Amir Khan's disciple."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q668"   # India
+reason = "Claude's stage check: database check: The sentence says Kalanaur, India, and the fact gives only India."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q120291707"   # Munir Khan
+reason = "Claude's stage check: database check: The item is an Indian businessman, not the singer who was Amir Khan's disciple."
+review = true

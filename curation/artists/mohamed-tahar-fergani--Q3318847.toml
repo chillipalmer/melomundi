@@ -1,0 +1,14 @@
+# Mohamed Tahar Fergani
+artist = "wd:Q3318847"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5680117"   # Hassouneh Al-Sheikh
+reason = "Claude's stage check: database check: The item is a Jordanian footballer, not the malouf master Cheikh Hassouna."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1110560"   # Umm Kulthum
+reason = "Claude's stage check: database check: Umm Kulthum was the singer of these songs, not the author of the works."
+review = true

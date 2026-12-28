@@ -1,0 +1,14 @@
+# Zbigniew Preisner
+artist = "wd:Q168155"
+
+[[reject]]
+role = "studied"
+place = "wd:Q9296386"   # IV Liceum Ogólnokształcące im. Henryka Sienkiewicza w Częstochowie
+reason = "Claude's stage check: database check: The sentence means the Sienkiewicz secondary school in Bobowa, but the item is a school in Częstochowa."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q9344361"   # Stary Teatr Wielki
+reason = "Claude's stage check: database check: The sentence means the Stary Teatr in Kraków, but the item is a former theatre in Łódź."
+review = true

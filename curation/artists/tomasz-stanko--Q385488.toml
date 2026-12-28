@@ -1,0 +1,14 @@
+# Tomasz Stańko
+artist = "wd:Q385488"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q42552"   # Wisława Szymborska
+reason = "Claude's stage check: database check: The sentences only say he accompanied her poetry reading on trumpet, which is playing together, not a shared-credit work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q215516"   # Mount Helicon
+reason = "Claude's stage check: database check: The sentence means the Helikon jazz club in Kraków, not the Greek mountain."
+review = true

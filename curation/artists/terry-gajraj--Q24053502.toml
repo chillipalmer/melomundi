@@ -1,0 +1,20 @@
+# Terry Gajraj
+artist = "wd:Q24053502"
+
+[[reject]]
+role = "born"
+place = "wd:Q5511297"   # Fyrish
+reason = "Claude's stage check: database check: The item is Fyrish in Scotland, not the village in Guyana."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q734"   # Guyana
+reason = "Claude's stage check: database check: The sentence gives the village of Fyrish as birthplace, so Guyana alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2734923"   # Ziggy Marley and the Melody Makers
+reason = "Claude's stage check: database check: The sentence means a local band he worked with before teaching in Georgetown, not Ziggy Marley's group."
+review = true

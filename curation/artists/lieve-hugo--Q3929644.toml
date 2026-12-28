@@ -1,0 +1,20 @@
+# Lieve Hugo
+artist = "wd:Q3929644"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2871936"   # Edgar Burgos
+reason = "Claude's stage check: database check: The sentence names only the band The Happy Boys, but the match is the singer Edgar Burgos."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2445897"   # Trafassi
+reason = "Claude's stage check: database check: The cousin is Edgar Burgos, but the item is the band Trafassi."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q727"   # Amsterdam
+reason = "Claude's stage check: database check: The sentence names the Bijlmermeer area, so Amsterdam alone is less specific."
+review = true

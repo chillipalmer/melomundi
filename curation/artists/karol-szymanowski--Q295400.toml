@@ -1,0 +1,32 @@
+# Karol Szymanowski
+artist = "wd:Q295400"
+
+[[reject]]
+role = "lived"
+place = "wd:Q9171221"   # Bielawy
+reason = "Claude's stage check: database check: The sentence gives the address Kozietulskiego 5, more specific than the Bielawy district."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q40332544"   # Stanisława Korwin-Szymanowska
+reason = "Claude's stage check: database check: The name read is Stanisław, the father, but the item is the sister Stanisława."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6279788"   # Josef František Munclingr
+reason = "Claude's stage check: database check: Munclingr only directed the staging of King Roger; the sentence does not say he performed the work."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q40332544"   # Stanisława Korwin-Szymanowska
+reason = "Claude's stage check: database check: The sentence only names her as his sister and says nothing of her teaching him."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q117211990"   # Gustaw Paweł Neuhaus-Nowodworski
+reason = "Claude's stage check: database check: The teacher is the pianist and pedagogue Gustav Neuhaus (Q4316383), not this differently named person."
+review = true

@@ -1,0 +1,20 @@
+# Rupee
+artist = "wd:Q2000237"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q187844"   # Pitbull
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no work with Rupee."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q240523"   # Swizz Beatz
+reason = "Claude's stage check: database check: The sentence is a bare list of names and states no work with Rupee."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1669590"   # Nina Sky
+reason = "Claude's stage check: database check: The source is only a fragment listing three names and does not state any joint work with Rupee."
+review = true

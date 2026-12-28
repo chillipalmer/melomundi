@@ -1,0 +1,32 @@
+# Qamar-ol-Moluk Vaziri
+artist = "wd:Q7266399"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q5948170"   # Ezzat Rouhbakhsh
+reason = "Claude's stage check: database check: The sentence only says she liked Rouhbakhsh's singing, not that it influenced her music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1110560"   # Umm Kulthum
+reason = "Claude's stage check: database check: The sentence states fondness for the singer and a wish to meet her, not a musical influence."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6394295"   # Istanbul Crossroads
+reason = "Claude's stage check: database check: The concert was in the Palace cinema on Istanbul Street, but the item is a road intersection."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q139374591"   # Musa Khan Kashi
+reason = "Claude's stage check: database check: The violinist Musa Khan who accompanied Qamar is most likely Musa Neydavoud, not the older kamancheh player Musa Khan Kashi."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q464427"   # Marzieh
+reason = "Claude's stage check: database check: The sentence states Qamar's fondness for Marzieh and her voice, not an influence on Qamar's music."
+review = true

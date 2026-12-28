@@ -1,0 +1,20 @@
+# Khemaïs Tarnane
+artist = "wd:Q3196143"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2827675"   # Ahmed Touili
+reason = "Claude's stage check: database check: The item is a Tunisian academic born in 1942, not the sheikh who led an ensemble from 1919."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q35484"   # Medina
+reason = "Claude's stage check: database check: The medina is the old town of Tunis, not Medina in Saudi Arabia."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2827675"   # Ahmed Touili
+reason = "Claude's stage check: database check: The item is a Tunisian academic born in 1942, not the malouf master active around 1919."
+review = true

@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q724182"   # St Ives
 reason = "Claude's stage check: database check: His home was in St Ives, New South Wales, not the town in Cornwall, England."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q408"   # Australia
+reason = "Claude's stage check: database check: The birth place is Nulla Nulla Creek, New South Wales, so Australia alone is less specific."
+review = true

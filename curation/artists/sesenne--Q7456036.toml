@@ -1,0 +1,26 @@
+# Sesenne
+artist = "wd:Q7456036"
+
+[[reject]]
+role = "born"
+place = "wd:Q1240193"   # Micoud Quarter
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace La Pointe, Micoud, and the fact says only Micoud."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q824940"   # Mon Repos
+reason = "Claude's stage check: database check: Her home was Mon Repos, La Pointe, not the villa on Corfu."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2218140"   # La Pointe
+reason = "Claude's stage check: database check: The item is La Pointe in Wisconsin, not the La Pointe at Mon Repos in Saint Lucia."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q760"   # Saint Lucia
+reason = "Claude's stage check: database check: The sentence gives Mon Repos, Saint Lucia, which is more specific than the country."
+review = true

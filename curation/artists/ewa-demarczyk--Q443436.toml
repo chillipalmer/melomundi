@@ -1,0 +1,20 @@
+# Ewa Demarczyk
+artist = "wd:Q443436"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4555963"   # Krzyszkowice, Lesser Poland Voivodeship
+reason = "Claude's stage check: database check: The sentence means the Krzyszkowice part of Wieliczka, but the item is a separate village further south."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, not the city of Olympia in Washington."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q472621"   # Wieliczka
+reason = "Claude's stage check: database check: The sentence names the Krzyszkowice district, so Wieliczka alone is less specific than stated."
+review = true

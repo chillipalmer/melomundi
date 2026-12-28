@@ -1,0 +1,20 @@
+# Buddhadev Dasgupta
+artist = "wd:Q182605"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q65610823"   # Abir Hossain Angkon
+reason = "Claude's stage check: database check: The sentence means a sarod pupil named Abir Hossain, but the item is a Bangladeshi film actor."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1348"   # Kolkata
+reason = "Claude's stage check: database check: The English sentence says South Kolkata, which has its own item, so Kolkata is less specific."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q5247841"   # Debashish Bhattacharya
+reason = "Claude's stage check: database check: The pupil of this sarod guru is a namesake, not the slide guitarist matched here."
+review = true

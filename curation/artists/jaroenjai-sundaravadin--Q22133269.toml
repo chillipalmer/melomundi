@@ -1,0 +1,14 @@
+# Jaroenjai Sundaravadin
+artist = "wd:Q22133269"
+
+[[reject]]
+role = "born"
+place = "wd:Q6580711"   # Thonburi Province
+reason = "Claude's stage check: database check: The sentence names the more specific Khlong Bang Sai Kai area, but the fact gives only Thonburi."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1403340"   # Khlong Toei
+reason = "Claude's stage check: database check: The sentence gives a more specific home, Soi Saen Sabai on Rama IV Road, than the district alone."
+review = true

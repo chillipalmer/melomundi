@@ -1,0 +1,8 @@
+# GusGus
+artist = "wd:Q1261885"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q94831"   # Blake Shelton
+reason = "Claude's stage check: database check: The former GusGus member Blake is not the American country singer Blake Shelton."
+review = true

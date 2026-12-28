@@ -1,0 +1,14 @@
+# Valentina Monetta
+artist = "wd:Q240942"
+
+[[reject]]
+role = "performed"
+place = "wd:Q23055386"   # Eurovision Song Contest 2017
+reason = "Claude's stage check: database check: The sentence means the city of Kiev, but the match is the 2017 contest, an event and not a place."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1748"   # Copenhagen
+reason = "Claude's stage check: database check: The sentence only says she was contacted about taking part in Copenhagen, not that she performed there."
+review = true

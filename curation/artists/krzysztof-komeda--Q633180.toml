@@ -1,0 +1,14 @@
+# Krzysztof Komeda
+artist = "wd:Q633180"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q156535"   # Gerry Mulligan
+reason = "Claude's stage check: database check: The sentence names the Gerry Mulligan Quartet as a group, not Mulligan himself."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q270"   # Warsaw
+reason = "Claude's stage check: database check: The sentence gives the exact home, al. Wojska Polskiego 12 in Warsaw, and the fact says only Warsaw."
+review = true

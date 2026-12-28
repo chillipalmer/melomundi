@@ -1,0 +1,14 @@
+# Sanguma
+artist = "wd:Q7418173"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5228898"   # Dave Hall
+reason = "Claude's stage check: database check: The sentence means a music teacher of the group in Papua New Guinea, not the American record producer."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3130"   # Sydney
+reason = "Claude's stage check: database check: The sentence names Kings Cross in Sydney, and the fact gives only Sydney."
+review = true

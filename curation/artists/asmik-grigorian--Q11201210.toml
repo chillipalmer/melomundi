@@ -1,0 +1,20 @@
+# Asmik Grigorian
+artist = "wd:Q11201210"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q124581620"   # Evan LeRoy Johnson
+reason = "Claude's stage check: database check: The performance is from 2024, but the matched item is a tenor described as having died in 2023."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q18356300"   # Fred Weinberg
+reason = "Claude's stage check: database check: The Requiem is by Mieczysław Weinberg, not the audio engineer Fred Weinberg."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q528066"   # Teatro Comunale di Firenze
+reason = "Claude's stage check: database check: The Teatro del Maggio is the newer Florence opera house (Q18224215), not the old Teatro Comunale."
+review = true

@@ -1,0 +1,14 @@
+# Damaru
+artist = "wd:Q1158226"
+
+[[reject]]
+role = "lived"
+place = "wd:Q15241829"   # Latour
+reason = "Claude's stage check: database check: The sentence means the Latour neighbourhood of Paramaribo, not a restaurant in the Netherlands."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6107"   # Tupac Shakur
+reason = "Claude's stage check: database check: Tupac is an idol who inspired the stage name, and no influence on the music is stated."
+review = true

@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q3392"   # Nile
 reason = "Claude's stage check: database check: The sentence says the Nile Valley in South Sudan, but the item is the river itself, placed at Khartoum in Sudan."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q958"   # South Sudan
+reason = "Claude's stage check: database check: The sentence gives the Nile Valley, South Sudan, and the fact keeps only the country."
+review = true

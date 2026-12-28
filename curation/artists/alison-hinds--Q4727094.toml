@@ -1,0 +1,14 @@
+# Alison Hinds
+artist = "wd:Q4727094"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6243136"   # John King
+reason = "Claude's stage check: database check: The duet partner is a Barbadian singer, but the item is an American musician of the same name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6243136"   # John King
+reason = "Claude's stage check: database check: The duet partner is a singer at the Barbados Song Contest, not the American musician John King."
+review = true

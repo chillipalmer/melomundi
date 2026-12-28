@@ -1,0 +1,20 @@
+# Darvish Khan
+artist = "wd:Q2736103"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5639874"   # Haji Bashir Ismail Yusuf
+reason = "Claude's stage check: database check: The item is a Somali politician, not Darvish Khan's father Haji Bashir of Taleqan."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q135894755"   # Russian Embassy Garden
+reason = "Claude's stage check: database check: The item is the garden at the embassy's northern summer estate, not the Russian embassy the sentence names."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5962001"   # Q5962001
+reason = "Claude's stage check: database check: The sentences only name him as a travel companion and do not say they played together."
+review = true

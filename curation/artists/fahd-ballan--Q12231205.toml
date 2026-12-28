@@ -1,0 +1,26 @@
+# Fahd Ballan
+artist = "wd:Q12231205"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q52063793"   # Hailie Sahar
+reason = "Claude's stage check: database check: The duet was with a singer named Sahar in Syria, not the American actress Hailie Sahar."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q52063793"   # Hailie Sahar
+reason = "Claude's stage check: database check: The item is the American actress Hailie Sahar, not the Arab singer Sahar of the duet."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1391669"   # Farid al-Atrash
+reason = "Claude's stage check: database check: The sentence only says he worked with Farid al-Atrash, not that they performed music together."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q858"   # Syria
+reason = "Claude's stage check: database check: The sentence says Suwayda in Syria, so Syria alone is less specific than stated."
+review = true

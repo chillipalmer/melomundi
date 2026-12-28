@@ -1,0 +1,32 @@
+# Ólafur Arnalds
+artist = "wd:Q292972"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3018260"   # David Lang
+reason = "Claude's stage check: database check: Lang is only named as a favourite composer, with no stated influence on the music."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q189"   # Iceland
+reason = "Claude's stage check: database check: The sentence speaks of travelling and collaborating in Iceland but does not state any recording there."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3481802"   # Agent Fresco
+reason = "Claude's stage check: database check: The single was made with the singer Arnór Dan, not with the band Agent Fresco."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3481802"   # Agent Fresco
+reason = "Claude's stage check: database check: The single is with the singer Arnór Dan, and the fact links to his band Agent Fresco."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q456004"   # Atli Örvarsson
+reason = "Claude's stage check: database check: The sentence is a bare fragment of names and does not state that they played together."
+review = true

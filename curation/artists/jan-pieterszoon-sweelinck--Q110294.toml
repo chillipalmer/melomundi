@@ -1,0 +1,20 @@
+# Jan Pieterszoon Sweelinck
+artist = "wd:Q110294"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q311913"   # Orlando Gibbons
+reason = "Claude's stage check: database check: The sentence only says Gibbons visited Sweelinck, not that he was influenced."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1428969"   # University College Roosevelt
+reason = "Claude's stage check: database check: The item is a college in Middelburg, while the sentence means the street Koestraat where the couple lived."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q34624"   # Giovanni Gabrieli
+reason = "Claude's stage check: database check: The sentence only describes a stylistic resemblance to Gabrieli, not a stated influence."
+review = true

@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q1325494"   # Elcho Island
 reason = "Claude's stage check: database check: The sentence names the town of Galiwin'ku, but the item is the whole of Elcho Island."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3235"   # Northern Territory
+reason = "Claude's stage check: database check: The source gives Elcho Island, so Northern Territory is less specific than stated."
+review = true

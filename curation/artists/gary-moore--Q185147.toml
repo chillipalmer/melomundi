@@ -1,0 +1,14 @@
+# Gary Moore
+artist = "wd:Q185147"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q167977"   # Skunk Anansie
+reason = "Claude's stage check: database check: The sentence means Cass Lewis, a former Skunk Anansie bassist, not the band Skunk Anansie."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q167977"   # Skunk Anansie
+reason = "Claude's stage check: database check: The sentence means the bassist Cass Lewis, not his former band Skunk Anansie."
+review = true

@@ -1,0 +1,14 @@
+# Maria Szymanowska
+artist = "wd:Q260610"
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: Listed beside Germany, France and Belgium, Holland means the country, but the item is only the western region."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1671187"   # Włochy
+reason = "Claude's stage check: database check: The sentence means Italy (Włochy in Polish), not the Warsaw district of Włochy."
+review = true

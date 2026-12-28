@@ -1,0 +1,14 @@
+# Ophelia Marie
+artist = "wd:Q7097898"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3061959"   # Exile One
+reason = "Claude's stage check: database check: The sentence names Gordon Henderson, but the item is his band Exile One."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3061959"   # Exile One
+reason = "Claude's stage check: database check: She recorded with Gordon Henderson, but the item is the band Exile One."
+review = true

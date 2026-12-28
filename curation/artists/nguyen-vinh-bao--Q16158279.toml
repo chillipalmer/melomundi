@@ -1,0 +1,14 @@
+# Nguyễn Vĩnh Bảo
+artist = "wd:Q16158279"
+
+[[reject]]
+role = "active"
+place = "wd:Q558922"   # Illinois State University
+reason = "Claude's stage check: database check: The sentence says the University of Illinois, but the item is Illinois State University, a different institution."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q35656"   # Cao Lãnh
+reason = "Claude's stage check: database check: The sentence names the village of Mỹ Trà, and the fact gives only the wider Cao Lãnh."
+review = true

@@ -1,0 +1,26 @@
+# Mieczysław Fogg
+artist = "wd:Q652292"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1752943"   # Lučina
+reason = "Claude's stage check: database check: The sentence means a wartime café called Lucyna, not the Czech village of Lučina."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q11719648"   # Jan Łysakowski
+reason = "Claude's stage check: database check: The sentence means a singing professor in Warsaw, but the item is a Polish journalist."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q9342288"   # Stanisław Kopf
+reason = "Claude's stage check: database check: The sentence means a singing teacher, but the item is a Polish draughtsman and Warsaw Uprising insurgent."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1786375"   # Krakowskie Przedmieście Street
+reason = "Claude's stage check: database check: He sang in St. Anne's church, and the street only locates it, so the fact is less specific than the place stated."
+review = true

@@ -1,0 +1,32 @@
+# Ram Narayan
+artist = "wd:Q41074"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q981797"   # Sultan Khan
+reason = "Claude's stage check: database check: The sentence says Khan later matched his international success, not that his music was influenced."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6727269"   # Madhav Prasad Ghimire
+reason = "Claude's stage check: database check: The sentence means a travelling singer from Lucknow, but the item is a Nepalese poet."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q21063739"   # Uday Lal Maurya
+reason = "Claude's stage check: database check: The item is an Indian legislator, not the sarangi player Uday Lal of Udaipur."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q200340"   # Udaipur
+reason = "Claude's stage check: database check: The sentence says he was born near Udaipur, not in Udaipur."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q11739"   # Lahore
+reason = "Claude's stage check: database check: The sentence says only that he travelled to Lahore and auditioned, not that he lived there."
+review = true

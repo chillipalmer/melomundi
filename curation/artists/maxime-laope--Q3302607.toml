@@ -1,0 +1,32 @@
+# Maxime Laope
+artist = "wd:Q3302607"
+
+[[reject]]
+role = "lived"
+place = "wd:Q585724"   # Salles-la-Source
+reason = "Claude's stage check: database check: The sentence means La Source, a quarter of Saint-Denis (Réunion), not Salles-la-Source in Aveyron."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3102725"   # Georges Fourcade
+reason = "Claude's stage check: database check: The sentence only says their meeting was decisive, not that they worked together."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q47045"   # Saint-Denis
+reason = "Claude's stage check: database check: The sentence gives a more specific place, his house at La Source, a neighbourhood of Saint-Denis."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q579087"   # Maison de la Radio
+reason = "Claude's stage check: database check: The sentence means the radio house in Saint-Denis, Réunion, not the Maison de la Radio in Paris."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q131575588"   # Saint-Denis
+reason = "Claude's stage check: database check: Laope is from Réunion, so this is Saint-Denis de La Réunion, not the Paris suburb."
+review = true

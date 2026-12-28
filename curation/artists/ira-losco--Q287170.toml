@@ -1,0 +1,14 @@
+# Ira Losco
+artist = "wd:Q287170"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q182223"   # Maroon 5
+reason = "Claude's stage check: database check: Playing alongside a list of international acts before big audiences reads as sharing a bill, not making music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q386216"   # Tokio Hotel
+reason = "Claude's stage check: database check: Playing alongside a list of international acts means sharing a bill, not making music together."
+review = true

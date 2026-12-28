@@ -1,0 +1,14 @@
+# Josef Rheinberger
+artist = "wd:Q365555"
+
+[[reject]]
+role = "active"
+place = "wd:Q1169370"   # Royal Court Theatre
+reason = "Claude's stage check: database check: The sentence means the Court Theatre in Munich, but the item is the Royal Court Theatre in London."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q83634621"   # St. Ludwig
+reason = "Claude's stage check: database check: The item is a church in Oberau, but the sentence means the parish church of St. Ludwig in Munich."
+review = true

@@ -1,0 +1,32 @@
+# Malek Jandali
+artist = "wd:Q3281834"
+
+[[reject]]
+role = "lived"
+place = "wd:Q16565"   # Charlotte
+reason = "Claude's stage check: database check: The sentence says only the Charlotte area, with a post in Concord, not a home in Charlotte itself."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2638044"   # Erik Larsen
+reason = "Claude's stage check: database check: The item is an American comics artist, not the music professor who taught Jandali."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q1420038"   # Queen's University
+reason = "Claude's stage check: database check: The sentence says an American university (Queens in Charlotte), while the item is Queen's University in Kingston, Canada."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1420038"   # Queen's University
+reason = "Claude's stage check: database check: The sentence says an American university (Queens in Charlotte), while the item is Queen's University in Kingston, Canada."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q523240"   # Concord
+reason = "Claude's stage check: database check: The sentence means Concord, North Carolina, but the item is Concord, Massachusetts."
+review = true

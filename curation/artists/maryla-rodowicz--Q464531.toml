@@ -1,0 +1,44 @@
+# Maryla Rodowicz
+artist = "wd:Q464531"
+
+[[reject]]
+role = "performed"
+place = "wd:Q116694791"   # Torwar
+reason = "Claude's stage check: database check: The concert was in the Torwar hall, but the item is a housing estate of that name."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q131422"   # The Animals
+reason = "Claude's stage check: database check: The sentence says her band played hits from the group's repertoire, not that The Animals wrote them."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1709537"   # Wojciech Młynarski
+reason = "Claude's stage check: database check: The sentence only says Młynarski and others helped her get on the radio, not that they made a work together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7667305"   # Słomczyn
+reason = "Claude's stage check: database check: The St Zygmunt parish is in the Słomczyn of Konstancin-Jeziorna (Q7667307), not the Grójec-area namesake matched here."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q393"   # Szczecin
+reason = "Claude's stage check: database check: The sentences mention only qualifying rounds, a final she missed and a failed placing, not a performance in Szczecin."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2333388"   # Stary Rynek w Bydgoszczy
+reason = "Claude's stage check: database check: The sentence means the Stary Rynek in Poznań, not the one in Bydgoszcz."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11695631"   # Old Town
+reason = "Claude's stage check: database check: The concert was in Wrocław's Old Town, but the item is Kraków's."
+review = true

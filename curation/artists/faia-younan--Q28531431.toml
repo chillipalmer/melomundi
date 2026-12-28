@@ -1,0 +1,14 @@
+# Faia Younan
+artist = "wd:Q28531431"
+
+[[reject]]
+role = "born"
+place = "wd:Q858"   # Syria
+reason = "Claude's stage check: database check: The sentence gives the town of Tell Tamer as birthplace, so Syria alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3247658"   # Fairuz
+reason = "Claude's stage check: database check: Fairuz is the singer of those songs, and the sentence does not say she wrote them."
+review = true

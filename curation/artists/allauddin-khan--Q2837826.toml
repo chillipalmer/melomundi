@@ -54,3 +54,9 @@ role = "born"
 place = "wd:Q3351205"   # Nabinagar Upazila
 reason = "Claude's stage check: database check: The sentence names Shibpur, but the match is the whole Nabinagar Upazila, which is less specific."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q4523610"   # Shibpur Upazila
+reason = "Claude's stage check: database check: The sentence means Shibpur village in Brahmanbaria district, not Shibpur Upazila in Dhaka Division."
+review = true

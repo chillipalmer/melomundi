@@ -1,0 +1,14 @@
+# Jean Gabilou
+artist = "wd:Q1395550"
+
+[[reject]]
+role = "performed"
+place = "wd:Q532113"   # parc des Buttes-Chaumont
+reason = "Claude's stage check: database check: The sentence means the Buttes-Chaumont television studios, not the public park."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q42000"   # Tahiti
+reason = "Claude's stage check: database check: The sentence says he grew up in Papeete, so Tahiti alone is less specific than stated."
+review = true

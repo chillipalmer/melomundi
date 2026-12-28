@@ -1,0 +1,8 @@
+# Stiff Little Fingers
+artist = "wd:Q1538935"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6124591"   # Jake Burns and the Big Wheel
+reason = "Claude's stage check: database check: The member is Jake Burns himself, but the item is his other band."
+review = true

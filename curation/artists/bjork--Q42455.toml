@@ -1,0 +1,38 @@
+# Björk
+artist = "wd:Q42455"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q286202"   # KUKL
+reason = "Claude's stage check: database check: The name read is the person Birgir Mogensen, but the item is the band KUKL."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q205721"   # Joni Mitchell
+reason = "Claude's stage check: database check: Björk only commends her; the sentence gives Kate Bush as the definitive influence."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5623165"   # Guðlaugur Kristinn Óttarsson
+reason = "Claude's stage check: database check: The sentence only says they joined to perform in a concert, which is played_with, not a shared credit."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q2537790"   # Abida Parveen
+reason = "Claude's stage check: database check: Björk only commends Abida Parveen; the stated influence is Kate Bush."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q3229172"   # Leila Arab
+reason = "Claude's stage check: database check: Leila Arab was recruited to play in Björk's tour band; no teaching is stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6125262"   # Jakob Frímann Magnússon
+reason = "Claude's stage check: database check: The sentence means the bassist of Tappi Tíkarrass, not the pianist Jakob Frímann Magnússon."
+review = true

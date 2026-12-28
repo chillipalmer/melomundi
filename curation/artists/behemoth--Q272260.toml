@@ -1,0 +1,14 @@
+# Behemoth
+artist = "wd:Q272260"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q606125"   # Havoc
+reason = "Claude's stage check: database check: The item is an American rapper and producer, not Behemoth's Polish guitarist Havoc."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1671187"   # Włochy
+reason = "Claude's stage check: database check: The sentence means the country Italy, but the item is the Włochy district of Warsaw."
+review = true

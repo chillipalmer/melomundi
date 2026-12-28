@@ -1,0 +1,26 @@
+# Mirza Abdollah
+artist = "wd:Q5935478"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4281618"   # Haji-Mirza Hassan Roshdieh
+reason = "Claude's stage check: database check: The sentence means his elder brother Mirza Hassan, but the item is an unrelated cleric and educator."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q716839"   # Mirza Nasir Ahmad
+reason = "Claude's stage check: database check: The item is an Ahmadiyya religious leader, not the Persian music pupil Mirza Nasir."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q5939601"   # Imamzadeh Yahya (Varamin)
+reason = "Claude's stage check: database check: The sentence means the Imamzadeh Yahya quarter of Tehran, not the shrine in Varamin."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q3616"   # Tehran
+reason = "Claude's stage check: database check: The sentence places his class in the Emamzadeh Yahya quarter, so Tehran alone is less specific than stated."
+review = true

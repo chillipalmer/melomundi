@@ -1,0 +1,14 @@
+# Mohammed Assaf
+artist = "wd:Q12240786"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1395229"   # Gaza
+reason = "Claude's stage check: database check: The sentence names the Khan Yunis Refugee Camp, but the item is only a disambiguation page for Gaza placed in Gaza City."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1395229"   # Gaza
+reason = "Claude's stage check: database check: The matched item is a Wikimedia disambiguation page, not Gaza City or the Gaza Strip."
+review = true

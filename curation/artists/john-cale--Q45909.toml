@@ -1,0 +1,32 @@
+# John Cale
+artist = "wd:Q45909"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1925786"   # Metropole Orkest
+reason = "Claude's stage check: database check: The sentence says he curated a festival with the orchestra, not that he performed with it."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5383"   # David Bowie
+reason = "Claude's stage check: database check: The sentence says Bowie covered Velvet Underground songs, not a work written by Cale."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1535378"   # Paradiso
+reason = "Claude's stage check: database check: The sentence says he curated a festival at the Paradiso, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q192725"   # The Yardbirds
+reason = "Claude's stage check: database check: The sentence says they covered Velvet Underground songs, not works written by Cale."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q602638"   # Dimitri Tikovoi
+reason = "Claude's stage check: database check: The sentence names the group Trash Palace, not its member Dimitri Tikovoi."
+review = true

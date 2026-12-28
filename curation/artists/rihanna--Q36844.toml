@@ -1,0 +1,20 @@
+# Rihanna
+artist = "wd:Q36844"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q33240"   # Drake
+reason = "Claude's stage check: database check: An on-again, off-again romance is not a spouse or settled partner, so not family."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q34389"   # Whitney Houston
+reason = "Claude's stage check: database check: Singing her songs as a child is not a stated influence on Rihanna's music."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q244"   # Barbados
+reason = "Claude's stage check: database check: The sentence says she was born in Saint Michael, Barbados, so Barbados alone is less specific."
+review = true

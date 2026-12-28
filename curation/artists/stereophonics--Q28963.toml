@@ -1,0 +1,38 @@
+# Stereophonics
+artist = "wd:Q28963"
+
+[[reject]]
+role = "formed"
+place = "wd:Q5199988"   # Cynon Valley
+reason = "Claude's stage check: database check: The sentence names the village of Cwmaman, but the fact gives only the Cynon Valley."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4682339"   # Adequate Seven
+reason = "Claude's stage check: database check: The sentence names the person Gavin Fitzjohn, but the item is a band, Adequate Seven."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15207459"   # Motorpoint Arena Nottingham
+reason = "Claude's stage check: database check: The gigs were at Cardiff's Motorpoint Arena, not the one in Nottingham."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11907"   # Mark Oliver Everett
+reason = "Claude's stage check: database check: The band's early bassist is a namesake, not the American singer of Eels."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2500974"   # Richmond
+reason = "Claude's stage check: database check: The sentence only says they spent time in a pub in Richmond while recording, not that they recorded there."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2457436"   # Tony Kirkham
+reason = "Claude's stage check: database check: The item is a British botanist, not the band's keyboard player."
+review = true

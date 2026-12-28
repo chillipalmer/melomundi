@@ -1,0 +1,14 @@
+# Cheb Jilani
+artist = "wd:Q25451482"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15442354"   # Amira Willighagen
+reason = "Claude's stage check: database check: The sentence means a Libyan singer called Amira in 2003, not the Dutch singer Amira Willighagen."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15442354"   # Amira Willighagen
+reason = "Claude's stage check: database check: The sentence means the Libyan singer Amira, not the Dutch singer Amira Willighagen."
+review = true

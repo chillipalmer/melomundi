@@ -1,0 +1,14 @@
+# Zhang Jiqing
+artist = "wd:Q8070236"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2044"   # Florence
+reason = "Claude's stage check: database check: The sentence only says the troupe went to Florence, not that she performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The sentence only says the troupe returned to Rome, not that she performed there."
+review = true

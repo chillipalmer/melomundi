@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q31074"   # Sharqia Governorate
 reason = "Claude's stage check: database check: Both sentences name the village of El-Halawat, but the fact gives only the governorate."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q124943"   # Kingdom of Egypt
+reason = "Claude's stage check: database check: The sentence gives El-Halawat, El Sharqia, so the country alone is less specific than stated."
+review = true

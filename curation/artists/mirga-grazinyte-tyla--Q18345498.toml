@@ -1,0 +1,26 @@
+# Mirga Gražinytė-Tyla
+artist = "wd:Q18345498"
+
+[[reject]]
+role = "studied"
+place = "wd:Q40"   # Austria
+reason = "Claude's stage check: database check: The sentence names the university in Graz, so Austria is less specific than what it states."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q297137"   # Mikalojus Konstantinas Čiurlionis
+reason = "Claude's stage check: database check: The sentence is a fragment with two names and does not state that she performed his work."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q113385"   # Casimir Sayn-Wittgenstein
+reason = "Claude's stage check: database check: The item is a German politician, not the teacher Johannes Prinz."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16471478"   # Romualdas Gražinis
+reason = "Claude's stage check: database check: The sentence is only a fragment listing two names and does not state that she performed his work."
+review = true

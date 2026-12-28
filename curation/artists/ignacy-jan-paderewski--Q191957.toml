@@ -1,0 +1,20 @@
+# Ignacy Jan Paderewski
+artist = "wd:Q191957"
+
+[[reject]]
+role = "active"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence places the committee in Paris but does not say Paderewski worked there."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q740641"   # Witold Małcużyński
+reason = "Claude's stage check: database check: The sentence only identifies Małcużyński as a competition prizewinner and states no teaching."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3199342"   # Kurylivka
+reason = "Claude's stage check: database check: The item is a settlement in Dnipropetrovsk Oblast, not the Kurylivka in Podolia."
+review = true

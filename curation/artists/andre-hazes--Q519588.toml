@@ -1,0 +1,20 @@
+# André Hazes
+artist = "wd:Q519588"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1535378"   # Paradiso
+reason = "Claude's stage check: database check: The sentence only says he celebrated his fiftieth birthday at Paradiso, not that he performed there."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q727"   # Amsterdam
+reason = "Claude's stage check: database check: The sentences give a more specific birthplace, Gerard Doustraat in De Pijp, than Amsterdam."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2314217"   # Catapult
+reason = "Claude's stage check: database check: The name read is Aart Mol, a person, but the match is his band Catapult."
+review = true

@@ -1,0 +1,14 @@
+# Jerome Grey
+artist = "wd:Q6182707"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1586663"   # Harry Miller
+reason = "Claude's stage check: database check: The item is a South African jazz bassist, not the Harry Miller of the Ava Band on Bluewater Records."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1586663"   # Harry Miller
+reason = "Claude's stage check: database check: The item is a South African jazz bassist, not the Harry Miller of the Ava Band in Hawaii."
+review = true

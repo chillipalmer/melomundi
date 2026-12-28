@@ -1,0 +1,14 @@
+# Francesco Tristano
+artist = "wd:Q1441262"
+
+[[reject]]
+role = "studied"
+place = "wd:Q32"   # Luxembourg
+reason = "Claude's stage check: database check: The list is of cities with conservatories, so Luxembourg City is meant, not the country."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5771115"   # Hiroshi Watanabe
+reason = "Claude's stage check: database check: The matched item is an American photographer, not the musician who took part in the album."
+review = true

@@ -1,0 +1,8 @@
+# Krzysztof Penderecki
+artist = "wd:Q153469"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q286410"   # Jonny Greenwood
+reason = "Claude's stage check: database check: The sentence says Greenwood was influenced by Penderecki, not that Penderecki performed his work."
+review = true

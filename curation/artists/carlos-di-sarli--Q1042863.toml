@@ -24,3 +24,9 @@ role = "performed"
 place = "wd:Q44215"   # Santa Rosa
 reason = "Claude's stage check: database check: The sentences name the province of La Pampa, not the city of Santa Rosa."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q44210"   # Córdoba
+reason = "Claude's stage check: database check: The sentence means Córdoba province, but the item is the city."
+review = true

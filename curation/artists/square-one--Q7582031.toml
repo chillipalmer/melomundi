@@ -1,0 +1,14 @@
+# Square One
+artist = "wd:Q7582031"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5108787"   # Christ Church Cathedral School
+reason = "Claude's stage check: database check: The sentence means the Christ Church Foundation School in Barbados, not the cathedral school in Oxford."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q508202"   # George Jones
+reason = "Claude's stage check: database check: The item is the American country singer, not the Square One keyboardist."
+review = true

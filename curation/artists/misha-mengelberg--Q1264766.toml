@@ -1,0 +1,20 @@
+# Misha Mengelberg
+artist = "wd:Q1264766"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4293479"   # Vladimir Miller
+reason = "Claude's stage check: database check: The item is an opera singer, not the improvising musician of this name on Five Facings."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56733980"   # Steve Lacy
+reason = "Claude's stage check: database check: The item is the American singer-songwriter born in 1998, not the jazz saxophonist Steve Lacy."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q56733980"   # Steve Lacy
+reason = "Claude's stage check: database check: The item is the American singer-songwriter born in 1998, not the jazz saxophonist Steve Lacy."
+review = true

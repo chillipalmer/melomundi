@@ -1,0 +1,38 @@
+# Joseph Parry
+artist = "wd:Q3395608"
+
+[[reject]]
+role = "composed"
+place = "wd:Q577334"   # Danville
+reason = "Claude's stage check: database check: Parry's Danville is the one in Pennsylvania, not Danville, Illinois."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4666582"   # Abel J. Jones
+reason = "Claude's stage check: database check: The item is a writer born in 1878, not John Abel Jones who taught Parry in his youth."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q577334"   # Danville
+reason = "Claude's stage check: database check: The item is Danville, Illinois, but Parry's Danville with the Mahoning Presbyterian Church is in Pennsylvania."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q7232053"   # Portland Street
+reason = "Claude's stage check: database check: The sentence means Portland Street in Aberystwyth, not the street in Hong Kong."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q577334"   # Danville
+reason = "Claude's stage check: database check: The item is Danville, Illinois, but Parry lived in Danville, Pennsylvania."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q270920"   # Royal Academy of Arts
+reason = "Claude's stage check: database check: Parry studied at the Royal Academy of Music, not the Royal Academy of Arts."
+review = true

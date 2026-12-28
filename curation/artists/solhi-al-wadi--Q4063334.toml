@@ -1,0 +1,14 @@
+# Solhi al-Wadi
+artist = "wd:Q4063334"
+
+[[reject]]
+role = "active"
+place = "wd:Q6508602"   # Higher Institute of Arabic Music
+reason = "Claude's stage check: database check: The institute he founded is in Damascus, but the item is in Egypt."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q20424088"   # Institute of Music Studies
+reason = "Claude's stage check: database check: The item is a conservatory in Baghdad, while the sentence means the Arab Institute of Music in Damascus."
+review = true

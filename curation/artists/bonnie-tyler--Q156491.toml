@@ -1,0 +1,26 @@
+# Bonnie Tyler
+artist = "wd:Q156491"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5595139"   # Grand Theatre
+reason = "Claude's stage check: database check: The sentence means Swansea's Grand Theatre, but the item is the one in Blackpool."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1321160"   # Ronnie Scott
+reason = "Claude's stage check: database check: The item is the jazz saxophonist, not the songwriter and manager who worked with Steve Wolfe."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1321160"   # Ronnie Scott
+reason = "Claude's stage check: database check: The item is the jazz saxophonist, not the songwriter Ronnie Scott, and the sentence states no performed work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7994776"   # White Heart
+reason = "Claude's stage check: database check: The producer was David Huff himself, and the fact links to his band White Heart."
+review = true

@@ -1,0 +1,14 @@
+# The Undertones
+artist = "wd:Q1501348"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q55"   # Netherlands
+reason = "Claude's stage check: database check: The sentence names the more specific place, Wisseloord Studios, and the fact gives only the country."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival (Q309066), but the item is the town of Glastonbury."
+review = true

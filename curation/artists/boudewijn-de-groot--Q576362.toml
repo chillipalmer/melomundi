@@ -1,0 +1,20 @@
+# Boudewijn de Groot
+artist = "wd:Q576362"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2740503"   # Carré
+reason = "Claude's stage check: database check: The sentence means the theatre Carré in the Netherlands, but the item is a place in Belgium."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q154145"   # Gabriel Marcel
+reason = "Claude's stage check: database check: Marcel is De Groot's son, not the French philosopher Gabriel Marcel."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q44301"   # Jim Morrison
+reason = "Claude's stage check: database check: The sentence means De Groot's son Jim, not Jim Morrison."
+review = true

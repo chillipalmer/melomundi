@@ -1,0 +1,14 @@
+# I Wayan Suweca
+artist = "wd:Q5979721"
+
+[[reject]]
+role = "born"
+place = "wd:Q11506"   # Denpasar
+reason = "Claude's stage check: database check: The sentences name the birthplace more specifically: Kayumas (Dangin Puri), within Denpasar."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q30"   # United States
+reason = "Claude's stage check: database check: America stands beside Asia and Europe as a continent here, not as the United States."
+review = true

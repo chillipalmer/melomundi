@@ -1,0 +1,8 @@
+# Anouk
+artist = "wd:Q46087"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2727551"   # Barry Hay
+reason = "Claude's stage check: database check: The sentence only says Hay offered to write songs for her, not that she performed any."
+review = true

@@ -1,0 +1,14 @@
+# Elyanna
+artist = "wd:Q108124205"
+
+[[reject]]
+role = "born"
+place = "wd:Q801"   # Israel
+reason = "Claude's stage check: database check: The sentence says Nazareth, Israel, so the country alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6967320"   # Nasri
+reason = "Claude's stage check: database check: The sentence only says she caught Nasri Atweh's attention, not that he taught or mentored her."
+review = true

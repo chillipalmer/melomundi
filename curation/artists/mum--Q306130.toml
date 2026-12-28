@@ -1,0 +1,8 @@
+# Múm
+artist = "wd:Q306130"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q256070"   # Edea
+reason = "Claude's stage check: database check: The person meant is Samuli Kosminen, but the item is the Finnish band Edea."
+review = true

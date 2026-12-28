@@ -1,0 +1,14 @@
+# Violeta Urmana
+artist = "wd:Q459219"
+
+[[reject]]
+role = "performed"
+place = "wd:Q392748"   # Šveicarija
+reason = "Claude's stage check: database check: The sentence means Switzerland, but the item is a village in Lithuania."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1461972"   # Kazlų Rūda Municipality
+reason = "Claude's stage check: database check: The sentence means the small town of Kazlų Rūda (Q945473), but the item is the municipality."
+review = true

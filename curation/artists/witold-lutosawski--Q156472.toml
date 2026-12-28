@@ -1,0 +1,14 @@
+# Witold Lutosławski
+artist = "wd:Q156472"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7995739"   # lira
+reason = "Claude's stage check: database check: The item is the currency lira with coordinates in Uganda, while the sentence means the café Lira where he played."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q39121"   # Leeds
+reason = "Claude's stage check: database check: The sentence only says an event took place in Leeds, not that Lutosławski performed there."
+review = true

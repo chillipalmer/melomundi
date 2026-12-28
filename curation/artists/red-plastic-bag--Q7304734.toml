@@ -1,0 +1,14 @@
+# Red Plastic Bag
+artist = "wd:Q7304734"
+
+[[reject]]
+role = "lived"
+place = "wd:Q812543"   # Bayfield
+reason = "Claude's stage check: database check: The item is Bayfield, Wisconsin, while the sentence means Bayfield in Saint Philip, Barbados."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1647436"   # Saint Philip
+reason = "Claude's stage check: database check: The sentence gives Bayfield, Saint Philip, but the fact says only the parish of Saint Philip."
+review = true

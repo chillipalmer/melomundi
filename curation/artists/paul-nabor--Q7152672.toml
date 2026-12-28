@@ -1,0 +1,14 @@
+# Paul Nabor
+artist = "wd:Q7152672"
+
+[[reject]]
+role = "died"
+place = "wd:Q883362"   # Punta Gorda
+reason = "Claude's stage check: database check: The sentence says he died at Punta Gorda Hospital, and the fact gives only the town."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q278024"   # Andy Palacio
+reason = "Claude's stage check: database check: Performing on Palacio's album is played_with, and no shared credit is stated."
+review = true
