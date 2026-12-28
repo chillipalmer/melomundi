@@ -16,7 +16,7 @@ jobs:
         env:
           WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
         run: |
-          python3 pipeline/name_match.py
+          python3 pipeline/artist_genres.py
       - name: Keep the result
         run: |
           git config user.name chillipalmer
