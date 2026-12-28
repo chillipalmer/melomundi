@@ -724,11 +724,6 @@ name = "Tropicália"
 region = "Brazil"
 origin = "Brazil"
 
-[brazilian-rock]
-name = "Brazilian rock"
-region = "Brazil"
-origin = "Brazil"
-
 [pagode]
 name = "Pagode"
 region = "Brazil"
@@ -872,11 +867,6 @@ origin = "Germany"
 name = "Black metal"
 region = "Europe"
 origin = "Norway / Sweden"
-
-[russian-rock]
-name = "Russian rock"
-region = "Europe"
-origin = "Russia / USSR"
 
 [soviet-estrada]
 name = "Soviet estrada"
@@ -1122,11 +1112,6 @@ region = "Central & South Asia"
 origin = "Sri Lanka"
 split_from = "sri-lankan-music-sinhala-song-baila"
 
-[chinese-rock]
-name = "Chinese rock"
-region = "East & Southeast Asia"
-origin = "China / Hong Kong"
-
 [peking-opera]
 name = "Peking opera"
 region = "East & Southeast Asia"
@@ -1248,13 +1233,6 @@ place = "wd:Q128323"   # Trinidad
 date = "18XX"
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=68287058", quote = "O Calipso é originário de Trinidad, a partir da trama de tambores daquela região, durante as manifestações populares, principalmente durante o carnaval caribenho." }, { url = "https://en.wikipedia.org/wiki/Calypso_music", quote = "early- to mid-19th century" }]
 note = "Confirmed in genre review; dated 25 Dec 2026, approved by Noah"
-
-[[chinese-rock.fact]]
-role = "originated"
-place = "wd:Q19188"   # mainland China
-date = "198X"
-sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=73611951", quote = "China continental, década de 1980." }, { url = "https://pt.wikipedia.org/w/index.php?oldid=73611951", quote = "Rock chinês é o rock desenvolvido na China continental, com circuitos de heavy metal, punk rock, rock experimental e música independente." }]
-note = "Confirmed in genre review"
 
 [[argentine-folklore.fact]]
 role = "originated"
@@ -2844,12 +2822,6 @@ date = "1967/1968"
 sources = [{ url = "https://en.wikipedia.org/wiki/Tropic%C3%A1lia", quote = "the group moved from Salvador (the capital of Bahia) to São Paulo" }]
 note = "Begun by musicians from Bahia; the manifesto album is of 1968"
 
-[[brazilian-rock.fact]]
-role = "originated"
-place = "wd:Q155"   # Brazil
-date = "1957"
-sources = [{ url = "https://en.wikipedia.org/wiki/Brazilian_rock", quote = "the first original Brazilian rock and roll song" }]
-
 [[pagode.fact]]
 role = "originated"
 place = "wd:Q8678"   # Rio de Janeiro
@@ -2942,12 +2914,6 @@ role = "originated"
 place = "wd:Q713750"   # West Germany
 date = "196X/197X"
 sources = [{ url = "https://en.wikipedia.org/wiki/Krautrock" }]
-
-[[russian-rock.fact]]
-role = "originated"
-place = "wd:Q15180"   # Soviet Union
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/wiki/Rock_music_in_Russia", quote = "originated in the Soviet Union in the 1960s" }]
 
 [[soviet-estrada.fact]]
 role = "originated"
@@ -3219,30 +3185,6 @@ role = "originated"
 place = "wd:Q41470"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kurdish_classical_music&oldid=1384179504", quote = "formed itself within the general cultural and musical traditions of the Middle East" }]
 note = "No sourced date"
-
-[african-heavy-metal]
-name = "African heavy metal"
-region = "Sub-Saharan Africa"
-origin = "Africa"
-wikidata = "Q17510016"
-
-[[african-heavy-metal.fact]]
-role = "originated"
-place = "wd:Q15"
-date = "197X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=African_heavy_metal&oldid=1392661689", quote = "1970s" }]
-
-[african-hip-hop]
-name = "African hip hop"
-region = "Sub-Saharan Africa"
-origin = "Africa"
-wikidata = "Q387236"
-
-[[african-hip-hop.fact]]
-role = "originated"
-place = "wd:Q15"
-date = "1980/1984"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=African_hip-hop&oldid=1392685407", quote = "popular in Africa since the early 1980s" }]
 
 [afropop]
 name = "Afropop"
@@ -3796,18 +3738,6 @@ place = "wd:Q865"
 date = "193X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hokkien_pop&oldid=1387271783", quote = "1930s" }, { url = "https://en.wikipedia.org/w/index.php?title=Hokkien_pop&oldid=1387271783", quote = "In March 1932, a Hokkien-language promotional jingle" }]
 
-[chinese-hip-hop]
-name = "Chinese hip hop"
-region = "East & Southeast Asia"
-origin = "China (Beijing)"
-wikidata = "Q5100799"
-
-[[chinese-hip-hop.fact]]
-role = "originated"
-place = "wd:Q956"
-date = "1984/1992"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chinese_hip-hop&oldid=1391406017", quote = "in Beijing in 1984" }, { url = "https://en.wikipedia.org/w/index.php?title=Chinese_hip-hop&oldid=1391406017", quote = "In 1992, China hosted its first regular hip-hop nights" }]
-
 [hong-kong-english-pop]
 name = "Hong Kong English pop"
 region = "East & Southeast Asia"
@@ -3820,30 +3750,6 @@ place = "wd:Q8646"
 date = "195X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Hong_Kong_English_pop&oldid=1390048832", quote = "the English pop era in Hong Kong was from the 1950s to mid-1970s" }]
 
-[taiwanese-hip-hop]
-name = "Taiwanese hip hop"
-region = "East & Southeast Asia"
-origin = "Taiwan"
-wikidata = "Q7676613"
-
-[[taiwanese-hip-hop.fact]]
-role = "originated"
-place = "wd:Q865"
-date = "1990/1994"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Taiwanese_hip-hop&oldid=1382529849", quote = "Taiwanese hip-hop music started in the early 1990s" }]
-
-[taiwanese-rock]
-name = "Taiwanese rock"
-region = "East & Southeast Asia"
-origin = "Taiwan"
-wikidata = "Q7676623"
-
-[[taiwanese-rock.fact]]
-role = "originated"
-place = "wd:Q865"
-date = "198X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Taiwanese_rock&oldid=1361153961", quote = "The pioneer of Taiwanese rock was Xue Yue" }, { url = "https://en.wikipedia.org/w/index.php?title=Taiwanese_rock&oldid=1361153961", quote = "released his first album The Stage of Rock and Roll in 1984" }]
-
 [anime-song]
 name = "Anime song"
 region = "East & Southeast Asia"
@@ -3855,42 +3761,6 @@ role = "originated"
 place = "wd:Q17"
 date = "197X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Anime_song&oldid=1392714511", quote = "first defined as a musical category in the 1970s" }]
-
-[japanese-hip-hop]
-name = "Japanese hip hop"
-region = "East & Southeast Asia"
-origin = "Japan (Tokyo)"
-wikidata = "Q1683348"
-
-[[japanese-hip-hop.fact]]
-role = "originated"
-place = "wd:Q1490"
-date = "1980/1984"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_hip-hop&oldid=1390287276", quote = "Early 1980s, Tokyo" }]
-
-[japanese-jazz]
-name = "Japanese jazz"
-region = "East & Southeast Asia"
-origin = "Japan"
-wikidata = "Q16821210"
-
-[[japanese-jazz.fact]]
-role = "originated"
-place = "wd:Q17"
-date = "191X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_jazz&oldid=1392009968", quote = "Jazz was introduced to Japan in the 1910s" }]
-
-[japanese-rock]
-name = "Japanese rock"
-region = "East & Southeast Asia"
-origin = "Japan"
-wikidata = "Q1055871"
-
-[[japanese-rock.fact]]
-role = "originated"
-place = "wd:Q17"
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Japanese_rock&oldid=1389296200", quote = "American and British rock of the 1960s, the first rock bands in Japan" }]
 
 [kayokyoku]
 name = "Kayōkyoku"
@@ -3915,30 +3785,6 @@ role = "originated"
 place = "wd:Q18097"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Traditional_music_of_Korea&oldid=1379080040", quote = "the Korean peninsula was ruled by three kingdoms" }]
 note = "No sourced date"
-
-[korean-hip-hop]
-name = "Korean hip hop"
-region = "East & Southeast Asia"
-origin = "South Korea"
-wikidata = "Q6431989"
-
-[[korean-hip-hop.fact]]
-role = "originated"
-place = "wd:Q884"
-date = "1985/1994"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Korean_hip-hop&oldid=1388611534", quote = "first emerged in South Korea in the late 1980s and early 1990s" }]
-
-[korean-rock]
-name = "Korean rock"
-region = "East & Southeast Asia"
-origin = "South Korea"
-wikidata = "Q6432024"
-
-[[korean-rock.fact]]
-role = "originated"
-place = "wd:Q884"
-date = "1957/1962"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Korean_rock&oldid=1390553634", quote = "South Korea's first rock guitarist, Shin Jung-hyeon" }, { url = "https://en.wikipedia.org/w/index.php?title=Korean_rock&oldid=1390553634", quote = "formed the first Korean rock band, Add4" }]
 
 [asian-underground]
 name = "Asian Underground"
@@ -3994,24 +3840,6 @@ place = "wd:Q837"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Dohori&oldid=1370828943", quote = "originated in the rural areas of Nepal" }]
 note = "No sourced date"
 
-[indian-jazz]
-name = "Indian jazz"
-region = "Central & South Asia"
-origin = "India (Mumbai, Kolkata)"
-wikidata = "Q6168383"
-
-[[indian-jazz.fact]]
-role = "originated"
-place = "wd:Q1156"
-date = "192X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jazz_in_India&oldid=1309534097", quote = "Jazz music in India originated in the 1920s in Mumbai" }]
-
-[[indian-jazz.fact]]
-role = "originated"
-place = "wd:Q1348"
-date = "192X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Jazz_in_India&oldid=1309534097", quote = "Jazz music in India originated in the 1920s in Mumbai" }]
-
 [indian-pop]
 name = "Indian pop"
 region = "Central & South Asia"
@@ -4023,18 +3851,6 @@ role = "originated"
 place = "wd:Q668"
 date = "196X/198X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Indian_pop&oldid=1391014415", quote = "1960s" }, { url = "https://en.wikipedia.org/w/index.php?title=Indian_pop&oldid=1391014415", quote = "The term Indipop was first used by the British-Indian fusion band Monsoon in their 1981 EP" }]
-
-[indian-rock]
-name = "Indian rock"
-region = "Central & South Asia"
-origin = "India"
-wikidata = "Q16056349"
-
-[[indian-rock.fact]]
-role = "originated"
-place = "wd:Q668"
-date = "1964/1969"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Indian_rock&oldid=1392668386", quote = "fusing rock with traditional Indian music from the mid-1960s onwards" }]
 
 [raga-rock]
 name = "Raga rock"
@@ -4096,30 +3912,6 @@ place = "wd:Q43"
 date = "1990/1994"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sufi_rock&oldid=1388134165", quote = "It emerged in the early 1990s and became widely popular in the late 1990s in Pakistan and Turkey" }]
 
-[sri-lankan-hip-hop]
-name = "Sri Lankan hip hop"
-region = "Central & South Asia"
-origin = "Sri Lanka"
-wikidata = "Q55633758"
-
-[[sri-lankan-hip-hop.fact]]
-role = "originated"
-place = "wd:Q854"
-date = "1994/1997"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Sri_Lankan_hip-hop&oldid=1388256845", quote = "the first time a recording of Sri Lankan hip hop had been released" }, { url = "https://en.wikipedia.org/w/index.php?title=Sri_Lankan_hip-hop&oldid=1388256845", quote = "Mid 1990s" }]
-
-[malaysian-hip-hop]
-name = "Malaysian hip hop"
-region = "East & Southeast Asia"
-origin = "Malaysia (Kuala Lumpur)"
-wikidata = "Q6742056"
-
-[[malaysian-hip-hop.fact]]
-role = "originated"
-place = "wd:Q1865"
-date = "1985/1994"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malaysian_hip-hop&oldid=1386382064", quote = "Kuala Lumpur" }, { url = "https://en.wikipedia.org/w/index.php?title=Malaysian_hip-hop&oldid=1386382064", quote = "first fully Malay-language fully rap album in 1993" }]
-
 [malaysian-pop]
 name = "Malaysian pop"
 region = "East & Southeast Asia"
@@ -4131,18 +3923,6 @@ role = "originated"
 place = "wd:Q833"
 date = "192X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malaysian_popular_music&oldid=1364736639", quote = "Starting in the 1920s, local social dance and entertainment music" }]
-
-[malaysian-rock]
-name = "Malaysian rock"
-region = "East & Southeast Asia"
-origin = "Malaysia"
-wikidata = "Q3437855"
-
-[[malaysian-rock.fact]]
-role = "originated"
-place = "wd:Q833"
-date = "198X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Malaysian_rock&oldid=1361153138", quote = "with its origins rooted in the 1980s" }]
 
 [indo-pop]
 name = "Indo pop"
@@ -4226,18 +4006,6 @@ role = "originated"
 place = "wd:Q928"
 date = "1975/1979"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pinoy_pop&oldid=1393529504", quote = "With its beginnings in the late 1970s" }]
-
-[pinoy-rock]
-name = "Pinoy rock"
-region = "East & Southeast Asia"
-origin = "Philippines (Manila)"
-wikidata = "Q3388814"
-
-[[pinoy-rock.fact]]
-role = "originated"
-place = "wd:Q13580"
-date = "195X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pinoy_rock&oldid=1389318252", quote = "1950s" }]
 
 [lao-pop]
 name = "Lao pop"
@@ -4400,18 +4168,6 @@ role = "originated"
 place = "wd:Q408"
 date = "1788/1899"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Australian_folk_music&oldid=1390005119", quote = "beginning in 1788" }, { url = "https://en.wikipedia.org/w/index.php?title=Australian_folk_music&oldid=1390005119", quote = "In the century following European settlement of Australia, a musical tradition developed in the bush" }]
-
-[australian-hip-hop]
-name = "Australian hip hop"
-region = "Oceania"
-origin = "Australia"
-wikidata = "Q783243"
-
-[[australian-hip-hop.fact]]
-role = "originated"
-place = "wd:Q408"
-date = "1980/1984"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Australian_hip-hop&oldid=1388142705", quote = "Australian hip-hop traces its origins to the early 1980s" }]
 
 [kapa-haka]
 name = "Kapa haka"
@@ -4595,56 +4351,6 @@ place = "wd:Q31"
 date = "1990/1994"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Belgian_hardcore_techno&oldid=1342017843", quote = "evolved into a native form of hardcore techno during the early 1990s" }]
 
-[belgian-hip-hop]
-name = "Belgian hip hop"
-region = "Europe"
-origin = "Belgium"
-wikidata = "Q815536"
-
-[[belgian-hip-hop.fact]]
-role = "originated"
-place = "wd:Q31"
-date = "1985/1989"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Belgian_hip-hop&oldid=1370210339", quote = "The Belgian hip-hop scene started in the late 1980s" }]
-
-[belgian-jazz]
-name = "Belgian jazz"
-region = "Europe"
-origin = "Belgium"
-wikidata = "Q2473848"
-
-[[belgian-jazz.fact]]
-role = "originated"
-place = "wd:Q31"
-date = "1927"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Belgian_jazz&oldid=1390024645", quote = "the first Belgian jazz album in 1927" }]
-note = "The first Belgian jazz album"
-
-[belgian-rock]
-name = "Belgian rock"
-region = "Europe"
-origin = "Belgium"
-wikidata = "Q3437819"
-
-[[belgian-rock.fact]]
-role = "originated"
-place = "wd:Q31"
-date = "196X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_music_in_Belgium&oldid=1392992653", quote = "originally inspired by rock and roll music from America and the United Kingdom in the 1960s" }]
-
-[french-classical-music]
-name = "French classical music"
-region = "Europe"
-origin = "France"
-wikidata = "Q5502044"
-
-[[french-classical-music.fact]]
-role = "originated"
-place = "wd:Q142"
-date = "../0768"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_classical_music&oldid=1252541278", quote = "written records predating the reign of Charlemagne" }]
-note = "Church chant"
-
 [french-electronic-music]
 name = "French electronic music"
 region = "Europe"
@@ -4694,18 +4400,6 @@ place = "wd:Q90"
 date = "188X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Chanson_r%C3%A9aliste&oldid=1293097803", quote = "the Montmartre district of Paris during the 1880s" }]
 
-[french-hip-hop]
-name = "French hip hop"
-region = "Europe"
-origin = "France (Paris)"
-wikidata = "Q138020"
-
-[[french-hip-hop.fact]]
-role = "originated"
-place = "wd:Q90"
-date = "1982/1983"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_hip-hop&oldid=1388631828", quote = "By 1982 and 1983, a number of hip-hop radio shows had appeared on Paris radio" }]
-
 [french-house]
 name = "French house"
 region = "Europe"
@@ -4717,18 +4411,6 @@ role = "originated"
 place = "wd:Q142"
 date = "1990/1996"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_house&oldid=1389996297", quote = "devised by French musicians in the 1990s" }, { url = "https://en.wikipedia.org/w/index.php?title=French_house&oldid=1389996297", quote = "Early- to mid-1990s" }]
-
-[french-jazz]
-name = "French jazz"
-region = "Europe"
-origin = "France (Paris)"
-wikidata = "Q5502277"
-
-[[french-jazz.fact]]
-role = "originated"
-place = "wd:Q90"
-date = "192X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=French_jazz&oldid=1389709534", quote = "popular in France since the 1920s" }, { url = "https://en.wikipedia.org/w/index.php?title=French_jazz&oldid=1389709534", quote = "a number of American expatriates settled in Paris" }]
 
 [celtic-music]
 name = "Celtic music"
@@ -4757,19 +4439,6 @@ date = "1960/1964"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "the folk music traditions of the Celtic people of Northwestern Europe" }, { url = "https://en.wikipedia.org/w/index.php?title=Celtic_music&oldid=1385345692", quote = "starting in the early 1960s as part of the worldwide folk music revival" }]
 note = "The name, first used by Alan Stivell; the traditions in it are far older"
 
-[italian-classical-music]
-name = "Italian classical music"
-region = "Europe"
-origin = "Italy"
-wikidata = "Q16987529"
-
-[[italian-classical-music.fact]]
-role = "originated"
-place = "wd:Q38"
-date = "13XX"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_classical_music&oldid=1365849684", quote = "the Ars Nova began to be heard in the 14th century" }]
-note = "Church chant is older"
-
 [italian-folk-music]
 name = "Italian folk music"
 region = "Europe"
@@ -4781,30 +4450,6 @@ role = "originated"
 place = "wd:Q38"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_folk_music&oldid=1368857430", quote = "Contemporary classification of Italian folk music" }]
 note = "No sourced date"
-
-[italian-hip-hop]
-name = "Italian hip hop"
-region = "Europe"
-origin = "Italy"
-wikidata = "Q470611"
-
-[[italian-hip-hop.fact]]
-role = "originated"
-place = "wd:Q38"
-date = "1980/1984"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_hip-hop&oldid=1373876132", quote = "In the early 1980s, hip-hop spread to Italy" }]
-
-[italian-jazz]
-name = "Italian jazz"
-region = "Europe"
-origin = "Italy"
-wikidata = "Q6093324"
-
-[[italian-jazz.fact]]
-role = "originated"
-place = "wd:Q38"
-date = "193X"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Italian_jazz&oldid=1335500601", quote = "were formed during the 1930s" }]
 
 [italian-popular-music]
 name = "Italian popular music"
@@ -4865,18 +4510,6 @@ role = "originated"
 place = "wd:Q45"
 date = "198X"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Pimba&oldid=1392978074", quote = "have a greater popularity in the 1980s" }]
-
-[portuguese-rock]
-name = "Portuguese rock"
-region = "Europe"
-origin = "Portugal"
-wikidata = "Q3092733"
-
-[[portuguese-rock.fact]]
-role = "originated"
-place = "wd:Q45"
-date = "1955/1959"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_music_in_Portugal&oldid=1393289115", quote = "In the late 1950s, singer Joaquim Costa was one of the first rock artists" }]
 
 [chirigota]
 name = "Chirigota"
@@ -5159,30 +4792,6 @@ wikidata = "Q3325918"
 role = "originated"
 place = "wd:Q47588"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Zortziko&oldid=1369109618", quote = "a dance rhythm that originates in the Basque Country" }]
-note = "No sourced date"
-
-[spanish-jazz]
-name = "Spanish jazz"
-region = "Europe"
-origin = "Spain"
-wikidata = "Q7573410"
-
-[[spanish-jazz.fact]]
-role = "originated"
-place = "wd:Q29"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Spanish_jazz&oldid=1349774103", quote = "Jazz in Spain began with an interest in Dixieland" }]
-note = "No sourced date"
-
-[spanish-rock]
-name = "Spanish rock"
-region = "Europe"
-origin = "Spain"
-wikidata = "Q3437832"
-
-[[spanish-rock.fact]]
-role = "originated"
-place = "wd:Q29"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Rock_music_in_Spain&oldid=1391126074", quote = "influenced by the surrounding countries like France or Italy" }]
 note = "No sourced date"
 
 [english-folk-music]
