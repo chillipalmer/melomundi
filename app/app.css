@@ -9,7 +9,7 @@
   /* the colour code: one meaning per hue, shared by dots, rings and lines
      (blue = learning, rose = playing, lime = pieces of music, green = groups and organisations) */
   --born: #f5a623; --died: #9a78f2; --lived: #17b8a6; --performed: #f0567f; --studied: #3f8cff; --made: #a4d43a;
-  --genre: #d0693a; --org: #35a853; --event: #ffe23d; --song: #e055e0;
+  --genre: #d0693a; --genre-deep: #8f3d14; --org: #35a853; --event: #ffe23d; --song: #e055e0;
   --taught: var(--studied); --member: var(--org); --influenced: #ff7a1a; --played: var(--performed); --works: var(--made);
   --other: #8f97ab; --neutral: #ffffff;
   color-scheme: dark;
@@ -80,6 +80,7 @@ body:has(#side[hidden]) #key { left: 12px; }
 #key li.head { display: block; color: var(--dim); margin-top: 6px; }
 #key .dot { box-shadow: none; justify-self: center; }
 #key .dot.line { width: 16px; }
+#key .dot.count { width: 16px; height: 16px; background: var(--genre-deep); border: 1px solid #fff; color: #fff; font-size: 10px; line-height: 14px; font-weight: 700; text-align: center; }
 
 /* two-handle year range */
 .range { position: relative; height: 28px; }
