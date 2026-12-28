@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q147402"   # Zapopan
 reason = "Claude's stage check: database check: The sentence places the home in the Andares district of Puerta de Hierro, but the fact gives only Zapopan."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q7258534"   # Puerta de Hierro
+reason = "Claude's stage check: database check: The sentence says only Zapopan and does not name the Puerta de Hierro neighbourhood."
+review = true

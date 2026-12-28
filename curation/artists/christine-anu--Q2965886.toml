@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q3130"   # Sydney
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1388144105", quote = "Dancing being her first love, she moved to inner-city Sydney to study at the National Aboriginal and Islander Skills Development Association (later known as NAISDA Dance College), which had been established by Carole Johnson." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7759343"   # The Rainmakers
+reason = "Claude's stage check: database check: The match is an American band, not Neil Murray's Australian Rainmakers."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3337834"   # Neil Murray
+reason = "Claude's stage check: database check: The sentence says only that Neil Murray won an award for writing My Island Home, not that Anu performed it."
+review = true

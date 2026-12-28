@@ -1,0 +1,26 @@
+# Cheb Hasni
+artist = "wd:Q983496"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20412310"   # Abdel Azim Abdel Haq
+reason = "Claude's stage check: database check: The duet partner on these raï songs is a singer called Abdelhak, not the Egyptian actor and musician born in 1905."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20412310"   # Abdel Azim Abdel Haq
+reason = "Claude's stage check: database check: The duet partner Abdelhak is not the Egyptian actor and musician Abdel Azim Abdel Haq, born in 1905."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q99600461"   # Zohra Orchestra
+reason = "Claude's stage check: database check: The duet partner is the Algerian singer Chaba Zohra, not the Afghan all-female Zohra Orchestra."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q99600461"   # Zohra Orchestra
+reason = "Claude's stage check: database check: The duet partner is a singer called Zohra, not the Afghan women's orchestra."
+review = true

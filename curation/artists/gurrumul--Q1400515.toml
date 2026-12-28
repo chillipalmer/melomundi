@@ -1,0 +1,14 @@
+# Gurrumul
+artist = "wd:Q1400515"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1325494"   # Elcho Island
+reason = "Claude's stage check: database check: The sentence names Shepherdson College, and the fact gives only the island."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1325494"   # Elcho Island
+reason = "Claude's stage check: database check: The sentence names the town of Galiwin'ku, but the item is the whole of Elcho Island."
+review = true

@@ -1,0 +1,38 @@
+# Keith Urban
+artist = "wd:Q315547"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1384181"   # Michael McKean
+reason = "Claude's stage check: database check: The sentence means the songwriter of \"Lights on the Hill\", Joy McKean, not the American actor Michael McKean."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q597906"   # Earl's Court
+reason = "Claude's stage check: database check: The sentence means the Earls Court concert venue, but the match is the London district."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6663066"   # LoCash
+reason = "Claude's stage check: database check: The sentence names the co-writer Preston Brust, a person, but the match is his duo LoCash."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q433528"   # Jenny Wilson
+reason = "Claude's stage check: database check: The duet partner is a girl from Brisbane, not the Swedish singer-songwriter Jenny Wilson."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7681921"   # Tamworth Country Music Festival
+reason = "Claude's stage check: database check: The sentence only says they won an award at the festival, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4051252"   # The Ranch
+reason = "Claude's stage check: database check: The name read is the bassist Jerry Flowers, but the match is the band The Ranch."
+review = true

@@ -1,0 +1,14 @@
+# Saida Fikri
+artist = "wd:Q3461575"
+
+[[reject]]
+role = "performed"
+place = "wd:Q68205"   # Paradiso
+reason = "Claude's stage check: database check: The sentence means the Paradiso hall in Amsterdam, but the item is the municipality of Paradiso in Switzerland."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q28227"   # Morocco
+reason = "Claude's stage check: database check: The sentence says the Maghreb, not Morocco; the item's coordinates and description fit the Maghreb but its label names the wrong place."
+review = true

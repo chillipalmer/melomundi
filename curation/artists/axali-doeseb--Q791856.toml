@@ -1,0 +1,14 @@
+# Axali Doëseb
+artist = "wd:Q791856"
+
+[[reject]]
+role = "studied"
+place = "wd:Q145"   # United Kingdom
+reason = "Claude's stage check: database check: The sentence names Marlborough College, and the fact gives only the United Kingdom."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3935"   # Windhoek
+reason = "Claude's stage check: database check: The sentence gives Katutura, Windhoek, so Windhoek alone is less specific than stated."
+review = true

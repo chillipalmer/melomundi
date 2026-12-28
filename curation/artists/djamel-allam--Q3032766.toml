@@ -1,0 +1,14 @@
+# Djamel Allam
+artist = "wd:Q3032766"
+
+[[reject]]
+role = "born"
+place = "wd:Q59975"   # Béjaïa
+reason = "Claude's stage check: database check: The sentence says Béjaïa Province (wilaya), but the item is the city."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q142"   # France
+reason = "Claude's stage check: database check: He moved to work at a theatre in Marseille, so France alone is less specific than the sentence states."
+review = true

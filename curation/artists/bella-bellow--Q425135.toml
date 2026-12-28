@@ -1,0 +1,26 @@
+# Bella Bellow
+artist = "wd:Q425135"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q122190506"   # Vanessa Worou
+reason = "Claude's stage check: database check: The sentences only compare Vanessa Worou to Bella Bellow and do not say she performed her work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q38888"   # Olympia
+reason = "Claude's stage check: database check: The Olympia is a concert hall, but the item is ancient Olympia in Greece."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3152152"   # Institut des arts de diffusion
+reason = "Claude's stage check: database check: The sentence means an arts institute in Abidjan, but the item is a school in Belgium."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q213510"   # Belgian Congo
+reason = "Claude's stage check: database check: The sentence means the independent Congo among francophone African countries, not the colonial Belgian Congo."
+review = true

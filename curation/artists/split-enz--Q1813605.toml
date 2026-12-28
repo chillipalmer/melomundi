@@ -1,0 +1,8 @@
+# Split Enz
+artist = "wd:Q1813605"
+
+[[reject]]
+role = "performed"
+place = "wd:Q138535242"   # Auckland Showgrounds
+reason = "Claude's stage check: database check: The sentence names the Logan Campbell Centre, which has its own item, not the wider Auckland Showgrounds."
+review = true

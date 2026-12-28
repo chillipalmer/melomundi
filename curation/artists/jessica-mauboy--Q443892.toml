@@ -1,0 +1,20 @@
+# Jessica Mauboy
+artist = "wd:Q443892"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q721992"   # The Veronicas
+reason = "Claude's stage check: database check: The sentence describes only a live performance of Arena's song together, which is played_with, not a shared credit."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q704742"   # Sticky Fingaz
+reason = "Claude's stage check: database check: The producer Fingaz is most likely the producer Fingazz, not the rapper Sticky Fingaz."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q239917"   # Tina Arena
+reason = "Claude's stage check: database check: They sang \"Chains\" together live at an awards show, which is playing together and not a shared credit on a work."
+review = true

@@ -30,3 +30,9 @@ type = "collaborated"
 artist = "wd:Q4358512"   # Nhật Kim Anh
 reason = "Claude's stage check: database check: The Kim Anh on these 1984-1991 albums is an older singer, not Nhật Kim Anh."
 review = true
+
+[[reject]]
+role = "performed"
+place = "osm:node:3162508870"   # Tran Hung Dao Street
+reason = "Claude's stage check: database check: The geocoded point is in the north of the city, not on the central Tran Hung Dao Street where the Ritz was."
+review = true

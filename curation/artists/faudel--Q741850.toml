@@ -1,0 +1,14 @@
+# Faudel
+artist = "wd:Q741850"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q110128172"   # AMARIA BB
+reason = "Claude's stage check: database check: Amaria is Faudel's grandmother, not the Jamaican singer AMARIA BB."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: The concert was at the Palais de Bercy arena, but the item is the Bercy administrative quarter."
+review = true

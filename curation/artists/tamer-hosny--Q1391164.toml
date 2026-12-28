@@ -1,0 +1,14 @@
+# Tamer Hosny
+artist = "wd:Q1391164"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q477461"   # Amr Diab
+reason = "Claude's stage check: database check: The Diab on the song 100 Wesh is a different performer, not Amr Diab."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q137604558"   # SS Arawa
+reason = "Claude's stage check: database check: The sentence means a concert in Porto Said, and the item is an ocean liner."
+review = true

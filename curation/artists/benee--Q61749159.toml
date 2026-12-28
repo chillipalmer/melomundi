@@ -1,0 +1,32 @@
+# Benee
+artist = "wd:Q61749159"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q113189277"   # NewJeans
+reason = "Claude's stage check: database check: She is only credited as co-writer of NewJeans' single, so they performed her work rather than collaborated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q46"   # Europe
+reason = "Claude's stage check: database check: The sentence only reports an announcement that she would support a tour, not that she performed."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q235182"   # Kimbra
+reason = "Claude's stage check: database check: Somebody That I Used to Know was written by Gotye, and Kimbra only sings on it."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q145"   # United Kingdom
+reason = "Claude's stage check: database check: The sentence only reports an announcement that she would support the tour, not that she performed."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q37100"   # Auckland
+reason = "Claude's stage check: database check: The sentence gives the suburb of Grey Lynn, so Auckland alone is less specific than stated."
+review = true

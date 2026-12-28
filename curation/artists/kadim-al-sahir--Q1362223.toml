@@ -1,0 +1,38 @@
+# Kadim Al Sahir
+artist = "wd:Q1362223"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q106784902"   # Fathul Allah Ahmad
+reason = "Claude's stage check: database check: The sentence fragments only name him and never say he arranged a work by Al Sahir."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1530"   # Baghdad
+reason = "Claude's stage check: database check: Both sentences name the Al-Hurriya neighbourhood, so Baghdad alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5566904"   # Glasgow Royal Concert Hall
+reason = "Claude's stage check: database check: The sentence means a royal hall in Amsterdam, not the one in Glasgow."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q185157"   # Tétouan
+reason = "Claude's stage check: database check: The concert was at M'diq, a town near Tétouan, so Tétouan is less specific than the sentence."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2100836"   # Tantura
+reason = "Claude's stage check: database check: Winter at Tantora is a festival in AlUla, Saudi Arabia, not the village of Tantura near Haifa."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q61460498"   # Comédie-Française
+reason = "Claude's stage check: database check: The caption says only 'the National Theatre', and nothing points to the Comédie-Française in Paris."
+review = true

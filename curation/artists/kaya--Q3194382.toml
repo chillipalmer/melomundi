@@ -1,0 +1,20 @@
+# Kaya
+artist = "wd:Q3194382"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q28974"   # Earth, Wind & Fire
+reason = "Claude's stage check: database check: His first band \"Wind and Fire\" was a local group, not the American band Earth, Wind & Fire."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1107182"   # Rose Hill
+reason = "Claude's stage check: database check: The concert was at Rose Hill, Mauritius, but the item is a Manhattan neighbourhood."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3929"   # Port Louis
+reason = "Claude's stage check: database check: The sentences name the Roche-Bois neighbourhood of Port Louis, so the city alone is less specific than stated."
+review = true

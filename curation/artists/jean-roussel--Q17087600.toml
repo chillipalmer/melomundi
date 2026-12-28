@@ -1,0 +1,20 @@
+# Jean Roussel
+artist = "wd:Q17087600"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q383016"   # The Wailers
+reason = "Claude's stage check: database check: He is named only as a contributor to their recordings, which is session work, not a shared credit."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q690138"   # The Everly Brothers
+reason = "Claude's stage check: database check: The sentence names Don Everly alone, but the match is the duo The Everly Brothers."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2577277"   # Pappo
+reason = "Claude's stage check: database check: The sentence names the band Pappo's Blues, but the item is the musician Pappo himself."
+review = true

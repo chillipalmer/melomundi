@@ -18,3 +18,9 @@ role = "born"
 place = "wd:Q696241"   # Khanate of Kokand
 reason = "Claude's stage check: database check: The birth place is given as Kushchusu, so the Khanate of Kokand alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1647779"   # Toktogul
+reason = "Claude's stage check: database check: The birthplace is the village of Kushchusu, but the item is the town of Toktogul, which appears to be a different settlement."
+review = true

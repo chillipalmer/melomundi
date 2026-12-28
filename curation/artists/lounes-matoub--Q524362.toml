@@ -1,0 +1,26 @@
+# Lounès Matoub
+artist = "wd:Q524362"
+
+[[reject]]
+role = "born"
+place = "wd:Q2876508"   # Aït Mahmoud
+reason = "Claude's stage check: database check: The sentence names the village of Taourirt Moussa, which has its own item (Q3515423), but the fact gives only the commune Aït Mahmoud."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2272870"   # Idir
+reason = "Claude's stage check: database check: Singing under Idir's patronage is support for a career, not lessons or training."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q262"   # Algeria
+reason = "Claude's stage check: database check: The sentence only says his car was stopped, and it names Kabylia, which is more specific than Algeria."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q233645"   # Tizi Ouzou Province
+reason = "Claude's stage check: database check: The sentence says the stadium in the city of Tizi-Ouzou, but the item is the whole province."
+review = true

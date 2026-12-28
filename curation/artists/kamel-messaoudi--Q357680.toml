@@ -1,0 +1,14 @@
+# Kamel Messaoudi
+artist = "wd:Q357680"
+
+[[reject]]
+role = "performed"
+place = "wd:Q46178"   # Kabylia
+reason = "Claude's stage check: database check: The sentence places the concerts in Tizi Ouzou, but the fact says only Kabylia."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2673474"   # El Biar
+reason = "Claude's stage check: database check: The sentence gives the more specific neighbourhood of Gai Soleil in El Biar."
+review = true

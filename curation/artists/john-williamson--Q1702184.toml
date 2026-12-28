@@ -1,0 +1,26 @@
+# John Williamson
+artist = "wd:Q1702184"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6385230"   # Keith Williamson
+reason = "Claude's stage check: database check: The sentence only names his father, not a teacher, and the item is an RAF marshal."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q104842557"   # REI AMI
+reason = "Claude's stage check: database check: The sentence means Williamson's daughter Ami, not the South Korean rapper REI AMI."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q18686637"   # Simon Heath
+reason = "Claude's stage check: database check: The item is a Swedish composer, not the author of the book for this Australian musical."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q104842557"   # REI AMI
+reason = "Claude's stage check: database check: The sentence means Williamson's daughter Ami, not the singer REI AMI."
+review = true

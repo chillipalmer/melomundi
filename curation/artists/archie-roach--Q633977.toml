@@ -1,0 +1,14 @@
+# Archie Roach
+artist = "wd:Q633977"
+
+[[reject]]
+role = "died"
+place = "wd:Q705867"   # Warrnambool
+reason = "Claude's stage check: database check: The sentence names Warrnambool Base Hospital, but the match is only the city of Warrnambool."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q14935084"   # Cummeragunja Reserve
+reason = "Claude's stage check: database check: The sentence says the family was rehoused at Rumbalara, but the item is Cummeragunja, the place they left."
+review = true

@@ -1,0 +1,8 @@
+# The Easybeats
+artist = "wd:Q1545459"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q506950"   # Steve Marriott
+reason = "Claude's stage check: database check: Marriott only sang backing vocals on the song, which is played_with, not a shared credit."
+review = true

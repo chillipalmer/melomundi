@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q459759"   # Chai Nat
 reason = "Claude's stage check: database check: A source sentence names the village, Ban Nong Nok Khao in Hankha district, so the province alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q27608985"   # Phrai Nok Yung
+reason = "Claude's stage check: database check: The sentence gives the more specific village Ban Nong Nok Khao in Phrai Nok Yung."
+review = true

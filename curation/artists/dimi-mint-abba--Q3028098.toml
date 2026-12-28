@@ -1,0 +1,14 @@
+# Dimi Mint Abba
+artist = "wd:Q3028098"
+
+[[reject]]
+role = "died"
+place = "wd:Q1028"   # Morocco
+reason = "Claude's stage check: database check: The sentence says she died in Casablanca, and the fact gives only Morocco."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3049730"   # El Aioun Sidi Mellouk
+reason = "Claude's stage check: database check: Singing in Aioun for a Sahrawi public points to Laayoune in Western Sahara, not El Aioun Sidi Mellouk in north-eastern Morocco."
+review = true

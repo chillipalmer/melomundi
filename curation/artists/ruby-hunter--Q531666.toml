@@ -1,0 +1,14 @@
+# Ruby Hunter
+artist = "wd:Q531666"
+
+[[reject]]
+role = "lived"
+place = "wd:Q5377280"   # Enfield
+reason = "Claude's stage check: database check: The name read is Vaughan House, but the item is only the suburb of Enfield, less specific than stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1953824"   # Murray River National Park
+reason = "Claude's stage check: database check: She was born at Pike's Lagoon near Renmark, not at the national park the item describes."
+review = true

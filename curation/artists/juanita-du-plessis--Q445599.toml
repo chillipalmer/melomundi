@@ -1,0 +1,8 @@
+# Juanita du Plessis
+artist = "wd:Q445599"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q31736432"   # Franja du Plessis
+reason = "Claude's stage check: database check: The sentences only list the names on album credits and do not state a family relation."
+review = true

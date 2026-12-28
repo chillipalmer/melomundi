@@ -12,3 +12,9 @@ role = "died"
 place = "wd:Q5594804"   # Grand Metropole Hotel
 reason = "Claude's stage check: database check: The hotel is in Khormaksar, Aden, but the item is a hotel in England."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q388318"   # Lahij Governorate
+reason = "Claude's stage check: database check: The sentence means the town of Lahij in the Sultanate of Lahej, but the item is the modern Lahij Governorate."
+review = true

@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q272093"   # Sanandaj
 reason = "Claude's stage check: database check: The sentence gives the Jurabad neighbourhood of Sanandaj, but the fact says only Sanandaj."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q794"   # Iran
+reason = "Claude's stage check: database check: The birth place is Sanandaj, and the fact gives only Iran."
+review = true

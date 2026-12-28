@@ -1,0 +1,20 @@
+# Amr Diab
+artist = "wd:Q477461"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q6888948"   # Hani Shenouda
+reason = "Claude's stage check: database check: Shenouda composed as well as arranged these songs, so they are not works written by Diab."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4682811"   # Adil Omar
+reason = "Claude's stage check: database check: The sentence means an Egyptian lyricist Adel Omar, but the item is the Pakistani rapper Adil Omar."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12181420"   # Ayman Bahgat Amar
+reason = "Claude's stage check: database check: The sentence only lists him among poets, with no joint work stated."
+review = true

@@ -1,0 +1,20 @@
+# Asmahan
+artist = "wd:Q1766092"
+
+[[reject]]
+role = "died"
+place = "wd:Q79"   # Egypt
+reason = "Claude's stage check: database check: The sentence states the car crash near Mansoura but does not say that she died there."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4120133"   # Dawood Hosni
+reason = "Claude's stage check: database check: The sentence says only that she sang songs he composed, not that he taught her."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q597617"   # Cairo Opera House
+reason = "Claude's stage check: database check: The item is the present opera house opened in 1988, not the old Khedivial Opera House where she sang."
+review = true

@@ -1,0 +1,26 @@
+# Takfarinas
+artist = "wd:Q241270"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q611489"   # Cheikh El Hasnaoui
+reason = "Claude's stage check: database check: The sentences only say he was interested in this music, not that it influenced his own."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q141026"   # Algiers Province
+reason = "Claude's stage check: database check: The sentence names the Tixeraine quarter in Birkhadem; the province is less specific."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1071259"   # Slimane Azem
+reason = "Claude's stage check: database check: He is only said to have been interested in this music as a youngster; no influence on his own is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q730572"   # El Hadj M'Hamed El Anka
+reason = "Claude's stage check: database check: The sentences only say he was interested in El Anka's music, not that it influenced his own."
+review = true

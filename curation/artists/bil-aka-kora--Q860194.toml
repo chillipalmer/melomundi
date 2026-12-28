@@ -1,0 +1,26 @@
+# Bil Aka Kora
+artist = "wd:Q860194"
+
+[[reject]]
+role = "performed"
+place = "wd:Q142"   # France
+reason = "Claude's stage check: database check: The sentence says only that his career extended to France, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1008"   # Ivory Coast
+reason = "Claude's stage check: database check: The sentence only says his international career began there, not that he performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q945"   # Togo
+reason = "Claude's stage check: database check: The sentence says only that his international career began in Togo, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q183"   # Germany
+reason = "Claude's stage check: database check: The sentence only says his career extended to Germany, not that he performed there."
+review = true

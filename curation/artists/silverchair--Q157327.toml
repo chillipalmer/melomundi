@@ -1,0 +1,14 @@
+# Silverchair
+artist = "wd:Q157327"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1691985"   # Samuel Holloway
+reason = "Claude's stage check: database check: The keyboardist Sam Holloway, ex-Cordrazine, is matched to a New Zealand composer born in 1981."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1413926"   # XTC
+reason = "Claude's stage check: database check: This is only reviewers noting influences they heard, not a stated influence on the band."
+review = true

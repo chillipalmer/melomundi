@@ -1,0 +1,20 @@
+# Slim Dusty
+artist = "wd:Q607807"
+
+[[reject]]
+role = "born"
+place = "wd:Q3224"   # New South Wales
+reason = "Claude's stage check: database check: The sentence names Nulla Nulla Creek west of Kempsey, so the state alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q17552"   # Kempsey Airport
+reason = "Claude's stage check: database check: The sentence means the town of Kempsey, NSW, but the item is Kempsey Airport."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q724182"   # St Ives
+reason = "Claude's stage check: database check: His home was in St Ives, New South Wales, not the town in Cornwall, England."
+review = true

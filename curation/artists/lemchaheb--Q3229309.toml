@@ -1,0 +1,20 @@
+# Lemchaheb
+artist = "wd:Q3229309"
+
+[[reject]]
+role = "performed"
+place = "wd:Q65118011"   # Carrières Centrales
+reason = "Claude's stage check: database check: The sentence means the Hay Mohammadi district, which has its own item, not the Carrières Centrales housing project."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1474433"   # Broadcasting House Dornbusch
+reason = "Claude's stage check: database check: The Arabic sentence means the Moroccan radio house, not Broadcasting House Dornbusch in Frankfurt."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q65118011"   # Carrières Centrales
+reason = "Claude's stage check: database check: The sentence means the Hay Mohammadi district, but the item is a building in it."
+review = true

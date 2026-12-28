@@ -1,0 +1,14 @@
+# Noura Mint Seymali
+artist = "wd:Q24049164"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3028098"   # Dimi Mint Abba
+reason = "Claude's stage check: database check: The sentence only says Dimi Mint Abba was her mother, not that she performed Noura's work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3028098"   # Dimi Mint Abba
+reason = "Claude's stage check: database check: The sentence only says she is a relative by marriage and a singer, not that they worked together."
+review = true

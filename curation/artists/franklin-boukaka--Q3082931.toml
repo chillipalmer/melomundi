@@ -1,0 +1,14 @@
+# Franklin Boukaka
+artist = "wd:Q3082931"
+
+[[reject]]
+role = "performed"
+place = "wd:Q923329"   # Léopoldville
+reason = "Claude's stage check: database check: The item is an ocean liner, not the city of Leopoldville."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q923329"   # Léopoldville
+reason = "Claude's stage check: database check: The item is an ocean liner wrecked off Normandy, not the city of Léopoldville (Kinshasa)."
+review = true

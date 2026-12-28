@@ -18,3 +18,9 @@ type = "influenced_by"
 artist = "wd:Q34424"   # Shakira
 reason = "Claude's stage check: database check: The sentence only lists Shakira as an idol and states no influence on the music."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3586"   # East Java
+reason = "Claude's stage check: database check: The birth place given is Pasuruan, and the fact gives only East Java."
+review = true

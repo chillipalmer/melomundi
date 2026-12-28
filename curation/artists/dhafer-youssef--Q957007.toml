@@ -1,0 +1,32 @@
+# Dhafer Youssef
+artist = "wd:Q957007"
+
+[[reject]]
+role = "lived"
+place = "wd:Q46"   # Europe
+reason = "Claude's stage check: database check: The sentences name Paris and Vienna as his homes, but the fact gives only Europe."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7306915"   # Reem Kelani
+reason = "Claude's stage check: database check: The sentence only lists the two names and does not state any joint work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2724408"   # Matt Sharp
+reason = "Claude's stage check: database check: The sentence names Matthew Sharp on the Luna soundtrack, not Matt Sharp the American rock musician."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q164421"   # Connacht
+reason = "Claude's stage check: database check: The sentence places the concert at the Hawk's Well Theatre for the Sligo Jazz project, but the fact gives only the province."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2724408"   # Matt Sharp
+reason = "Claude's stage check: database check: The item is the American rock musician Matt Sharp, not the Matthew Sharp on this soundtrack."
+review = true

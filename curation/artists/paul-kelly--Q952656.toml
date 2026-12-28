@@ -1,0 +1,62 @@
+# Paul Kelly
+artist = "wd:Q952656"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6793125"   # Maurice Frawley
+reason = "Claude's stage check: database check: The sentence says Kelly helped create a tribute album, not that he performed Frawley's songs."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6451748"   # Kym Warner
+reason = "Claude's stage check: database check: The sentence names Trev Warner, a different mandolinist."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q928"   # Philippines
+reason = "Claude's stage check: database check: The sentence says the album was recorded in the Philippines' capital, Manila, not just the country."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q392"   # Bob Dylan
+reason = "Claude's stage check: database check: This is only a reviewer's remark about Dylanesque influences, not a stated influence on Kelly."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q43421"   # Richmond
+reason = "Claude's stage check: database check: Richmond's Kingston Hotel is in the Melbourne suburb, but the item is Richmond, Virginia."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5125404"   # Clairy Browne & The Bangin’ Rackettes
+reason = "Claude's stage check: database check: Clairy Browne herself contributed, not her band the Bangin' Rackettes."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7739433"   # The Herd
+reason = "Claude's stage check: database check: Ozi Batla sang Kelly's songs himself; his group The Herd did not."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1684482"   # The Jazz Messengers
+reason = "Claude's stage check: database check: The sentence means Paul Kelly's own band the Messengers, not Art Blakey's Jazz Messengers."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4767039"   # Anna Goldsworthy
+reason = "Claude's stage check: database check: The sentence credits the group Seraphim Trio, but the match is the individual pianist Anna Goldsworthy."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q30602759"   # The Wheel
+reason = "Claude's stage check: database check: The sentence names the fiddler Mick Albeck, but the item is the band The Wheel."
+review = true

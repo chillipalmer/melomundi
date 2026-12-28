@@ -26,3 +26,9 @@ role = "born"
 place = "wd:Q1772596"   # Madras Presidency
 reason = "Claude's stage check: database check: The source names Pallapatla, and the fact gives only Madras Province."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q18128770"   # Nizampatnam mandal
+reason = "Claude's stage check: database check: The birthplace is the village of Pallapatla, not the wider Nizampatnam mandal it was matched to."
+review = true

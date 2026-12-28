@@ -1,0 +1,14 @@
+# Boudjemaa El Ankis
+artist = "wd:Q2921492"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2088381"   # Basilica of Notre-Dame-d'Afrique
+reason = "Claude's stage check: database check: The family moved to the Notre-Dame d'Afrique neighbourhood, but the item is the basilica building."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q106512446"   # Abderaouf Chouiter
+reason = "Claude's stage check: database check: The item is a football player, not the music teacher Chouiter."
+review = true

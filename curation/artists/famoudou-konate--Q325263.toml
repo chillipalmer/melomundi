@@ -1,0 +1,14 @@
+# Famoudou Konaté
+artist = "wd:Q325263"
+
+[[reject]]
+role = "born"
+place = "wd:Q731232"   # Kouroussa
+reason = "Claude's stage check: database check: He was born near the village of Sangbarala in the Kouroussa region, not in the town of Kouroussa."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q6507375"   # Nouvel Ensemble Moderne
+reason = "Claude's stage check: database check: The item is a Montreal contemporary music orchestra, not the ensemble formed in Germany in 1988."
+review = true

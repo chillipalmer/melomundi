@@ -1,0 +1,38 @@
+# Mory Kanté
+artist = "wd:Q551576"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1289535"   # David Sancious
+reason = "Claude's stage check: database check: The sentence only says he met the producer David Sancious, not that they worked together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q445829"   # Manu Dibango
+reason = "Claude's stage check: database check: The sentence only says Dibango invited African artists to record; it does not say Kanté took part."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: The sentence means the Bercy arena he sang in, but the item is the administrative quarter."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q5950"   # James Brown
+reason = "Claude's stage check: database check: The sentence only calls James Brown his idol and states no influence on his music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q23666"   # Great Britain
+reason = "Claude's stage check: database check: The sentence says Reading in Great Britain, so Great Britain alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15878"   # Normandy
+reason = "Claude's stage check: database check: The sentence says he sang at Deauville, so the region Normandy is less specific than the place stated."
+review = true

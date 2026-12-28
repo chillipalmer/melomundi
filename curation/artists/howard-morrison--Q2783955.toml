@@ -1,0 +1,20 @@
+# Howard Morrison
+artist = "wd:Q2783955"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q49017"   # Hugh Laurie
+reason = "Claude's stage check: database check: Laurie is Howard Morrison's brother Laurie Morrison, not the actor Hugh Laurie."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5552914"   # Gerry Merito
+reason = "Claude's stage check: database check: The sentence only says Merito co-founded the quartet with Morrison, not that Morrison performed a work he wrote."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10550541"   # Hamilton North
+reason = "Claude's stage check: database check: The sentence names Founders Theatre, but the matched item is the suburb of Hamilton North."
+review = true

@@ -24,3 +24,9 @@ type = "related"
 artist = "wd:Q2216799"   # Varsha Bhosle
 reason = "Claude's stage check: database check: The sentences are about her son Hemant Bhosle, but the item is her daughter Varsha."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2221701"   # Sangli State
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Goar, and the fact gives only Sangli State."
+review = true

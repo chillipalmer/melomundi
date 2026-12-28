@@ -24,3 +24,9 @@ type = "related"
 artist = "wd:Q6100924"   # Muhterem Nur
 reason = "Claude's stage check: database check: The sentence only says she shared the stage with him and states no family tie."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q388469"   # Şanlıurfa Province
+reason = "Claude's stage check: database check: The sentence names the village of Fıstıközü in Halfeti, so the province is less specific than stated."
+review = true

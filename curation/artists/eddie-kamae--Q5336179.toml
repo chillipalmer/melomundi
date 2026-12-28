@@ -1,0 +1,14 @@
+# Eddie Kamae
+artist = "wd:Q5336179"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1488078"   # Gabby Pahinui
+reason = "Claude's stage check: database check: The sentence says only that they were introduced and that Pahinui showed Kamae a technique, not that they performed together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1488078"   # Gabby Pahinui
+reason = "Claude's stage check: database check: The sentence only says they were introduced and Pahinui showed him a technique, no shared work."
+review = true

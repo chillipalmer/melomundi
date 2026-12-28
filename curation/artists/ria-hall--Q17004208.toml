@@ -1,0 +1,20 @@
+# Ria Hall
+artist = "wd:Q17004208"
+
+[[reject]]
+role = "studied"
+place = "wd:Q65090875"   # Maungatapu
+reason = "Claude's stage check: database check: The sentence names Maungatapu School, but the item is only the locality, which is less specific."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6431286"   # Kora
+reason = "Claude's stage check: database check: The sentence means the person Laughton Kora, but the item is the band Kora."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q6792564"   # Maungatapu
+reason = "Claude's stage check: database check: The sentence means Maungatapu in Tauranga (Q65090875), not the mountain of that name in the South Island."
+review = true

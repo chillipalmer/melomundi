@@ -1,0 +1,8 @@
+# Falta y Resto
+artist = "wd:Q16493034"
+
+[[reject]]
+role = "based"
+place = "wd:Q1335"   # Montevideo
+reason = "Claude's stage check: database check: The sentence gives the more specific barrio Capurro, but the fact says only Montevideo."
+review = true

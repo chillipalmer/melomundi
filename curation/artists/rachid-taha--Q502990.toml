@@ -1,0 +1,20 @@
+# Rachid Taha
+artist = "wd:Q502990"
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2940510"   # Carte de Séjour
+reason = "Claude's stage check: database check: The sentences name Mohammed Amini and Jérôme Savy, people, but the item is their band."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q13598"   # Vénissieux
+reason = "Claude's stage check: database check: The sentence names the Les Minguettes neighbourhood in Vénissieux, more specific than Vénissieux."
+review = true

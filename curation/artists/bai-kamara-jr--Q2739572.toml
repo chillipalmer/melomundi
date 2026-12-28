@@ -1,0 +1,26 @@
+# Bai Kamara Jr.
+artist = "wd:Q2739572"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7278405"   # Raam Daan
+reason = "Claude's stage check: database check: Daan is a vocalist listed among Belgian singers, not the Senegalese band Raam Daan."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2900392"   # Beverly Jo Scott
+reason = "Claude's stage check: database check: The sentence only lists vocalists' names and does not state any work with him."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1044"   # Sierra Leone
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Bo Town, not just Sierra Leone."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7278405"   # Raam Daan
+reason = "Claude's stage check: database check: Daan here is a solo vocalist, not the Senegalese band Raam Daan."
+review = true

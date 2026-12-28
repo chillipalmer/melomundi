@@ -1,0 +1,26 @@
+# Troy Cassar-Daley
+artist = "wd:Q3541017"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1083808"   # Mid North Coast
+reason = "Claude's stage check: database check: The sentence says the North Coast of New South Wales, a wider region than the Mid North Coast."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q283019"   # Clarence Valley Council
+reason = "Claude's stage check: database check: The sentence says Halfway Creek, but the item is the whole Clarence Valley Council area."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4965710"   # Brian Young
+reason = "Claude's stage check: database check: The sentence means the Australian country singer, but the item is an American drummer."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q283019"   # Clarence Valley Council
+reason = "Claude's stage check: database check: The sentence names Halfway Creek, but the item is the whole Clarence Valley council area."
+review = true

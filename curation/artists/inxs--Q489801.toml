@@ -1,0 +1,8 @@
+# INXS
+artist = "wd:Q489801"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7749010"   # The Loved Ones
+reason = "Claude's stage check: database check: The item is an American punk band, not the 1960s Australian group the Loved Ones."
+review = true

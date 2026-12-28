@@ -1,0 +1,14 @@
+# Wadih El Safi
+artist = "wd:Q4115951"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q170419"   # Carlos Slim
+reason = "Claude's stage check: database check: The teacher Salim al-Helou is matched to the businessman Carlos Slim."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q115537959"   # Maroun karam
+reason = "Claude's stage check: database check: He sang songs by the poet Maroun Karam, which is performing his work, not a stated collaboration."
+review = true

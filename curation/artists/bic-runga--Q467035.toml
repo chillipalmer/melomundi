@@ -6,3 +6,15 @@ role = "lived"
 place = "wd:Q5904115"   # Hornby
 sources = [{ url = "https://en.wikipedia.org/w/index.php?oldid=1387632644", quote = "Runga grew up in Hornby, Christchurch, surrounded by a musically inclined family, and started recording songs with her sisters, Boh (oldest) and Pearl, when she was four years old." }]
 note = "Confirmed in link review"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q153823"   # Anika Moa
+reason = "Claude's stage check: database check: Moa only contributed backing vocals to the album, which is played_with, not a shared credit."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q79990"   # Christchurch
+reason = "Claude's stage check: database check: The sentence gives the more specific suburb of Hornby, Christchurch."
+review = true

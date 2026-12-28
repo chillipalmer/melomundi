@@ -1,0 +1,20 @@
+# Saber Rebai
+artist = "wd:Q3029103"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4165378"   # Talal Maddah
+reason = "Claude's stage check: database check: The composer is a \"Dr. Talal\" credited on songs from 2016 to 2021, not Talal Maddah, who died in 2000."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1572776"   # Egyptian Royal Opera House
+reason = "Claude's stage check: database check: The match is the former Royal Opera House, which burned down in 1971, not the present Cairo Opera House where he sang."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q12193500"   # Higher Institute of Dramatic Arts (Damascus)
+reason = "Claude's stage check: database check: The sentence says the institute is in Tunis or Tunisia, but the item is in Damascus."
+review = true

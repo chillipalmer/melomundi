@@ -1,0 +1,38 @@
+# Fairuz
+artist = "wd:Q3247658"
+
+[[reject]]
+role = "performed"
+place = "wd:Q571757"   # Antelias
+reason = "Claude's stage check: database check: The sentence only says the delegation spent an evening with Fairuz in Antelias, not that she performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7190566"   # Piccadilly Theatre
+reason = "Claude's stage check: database check: The item is the London theatre; beside Baalbek and Damascus the sentence means the Piccadilly in Beirut."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12240908"   # Muhammad Fulayfil
+reason = "Claude's stage check: database check: The sentence only says she came to his attention, not that he taught her."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12231752"   # Philemon Wehbe
+reason = "Claude's stage check: database check: The sentence only lists them as co-stars in a film and does not say they sang or played together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34675"   # Persian Gulf
+reason = "Claude's stage check: database check: The sentence means the Persian Gulf nations, but the item is the body of water."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: The sentences mean the Bercy concert venue in Paris, but the item is the administrative quarter."
+review = true

@@ -1,0 +1,38 @@
+# Kasey Chambers
+artist = "wd:Q462221"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3837452"   # Lost Dogs
+reason = "Claude's stage check: database check: The sentence means her family's Australian pub covers band, but the item is an American band."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1545"   # Cyndi Lauper
+reason = "Claude's stage check: database check: True Colors was a Cyndi Lauper recording written by other songwriters, and the sentence does not say she wrote it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q203995"   # Southend-on-Sea
+reason = "Claude's stage check: database check: The sentence means Southend in South Australia, but the item is Southend-on-Sea in England."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1124"   # Bill Clinton
+reason = "Claude's stage check: database check: Bill is her father Bill Chambers, not Bill Clinton."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1124"   # Bill Clinton
+reason = "Claude's stage check: database check: Bill is her father Bill Chambers, not Bill Clinton."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q203995"   # Southend-on-Sea
+reason = "Claude's stage check: database check: Southend here is the town in South Australia, not Southend-on-Sea in England."
+review = true

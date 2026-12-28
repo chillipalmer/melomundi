@@ -1,0 +1,14 @@
+# The Chills
+artist = "wd:Q1634063"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q133576361"   # James M. Stephenson
+reason = "Claude's stage check: database check: The Chills' drummer is not the American composer and trumpeter James M. Stephenson."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q334652"   # Stereolab
+reason = "Claude's stage check: database check: The sentences name Martin Kean, a person, but the item is the band Stereolab."
+review = true

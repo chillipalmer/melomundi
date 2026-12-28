@@ -1,0 +1,14 @@
+# The Saints
+artist = "wd:Q1635619"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q452357"   # Brian McGee
+reason = "Claude's stage check: database check: The co-producer credit is supported, but nothing ties this producer to the Scottish drummer found by name search, so it looks like a namesake."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4643492"   # 76 Club
+reason = "Claude's stage check: database check: The 76 Club here was the band's house in Petrie Terrace, Brisbane, not the nightclub in Burton upon Trent, England."
+review = true

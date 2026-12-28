@@ -1,0 +1,20 @@
+# Haifa Wehbe
+artist = "wd:Q651785"
+
+[[reject]]
+role = "lived"
+place = "wd:Q154748"   # Verdun
+reason = "Claude's stage check: database check: The sentence means the Verdun quarter of Beirut, not Verdun in France."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q87121478"   # Tony Abi Karam
+reason = "Claude's stage check: database check: He only wrote the words of a song she sang, which is performed_work_by, not collaborated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q398"   # Bahrain
+reason = "Claude's stage check: database check: The sentence only says parliament debated whether a scheduled concert should proceed."
+review = true

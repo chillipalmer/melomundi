@@ -1,0 +1,8 @@
+# Sunny Boy
+artist = "wd:Q7640647"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6470440"   # Lady May
+reason = "Claude's stage check: database check: The guest on this Namibian album is the Namibian artist Lady May, not the American rapper."
+review = true

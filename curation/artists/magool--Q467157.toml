@@ -1,0 +1,14 @@
+# Magool
+artist = "wd:Q467157"
+
+[[reject]]
+role = "born"
+place = "wd:Q1045"   # Somalia
+reason = "Claude's stage check: database check: The sentence is more specific: near Mogadishu in the Banaadir region, not only Somalia."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1111521"   # Taleh
+reason = "Claude's stage check: database check: The sentence means the Taleex neighbourhood of Mogadishu, not the town of Taleh."
+review = true

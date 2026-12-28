@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q1928543"   # Michael Martin Murphey
 reason = "Claude's stage check: database check: The sentence only says Murphey originally performed the song, not that he wrote it."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1461"   # Manila
+reason = "Claude's stage check: database check: The sentence gives Santa Cruz, Manila, but the fact says only Manila."
+review = true

@@ -1,0 +1,14 @@
+# Cold Chisel
+artist = "wd:Q1107765"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7177560"   # Peter Walker
+reason = "Claude's stage check: database check: The sentence means the Australian producer from Bakery, but the item is an American guitarist."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7177560"   # Peter Walker
+reason = "Claude's stage check: database check: The item is an American guitarist, and nothing ties him to this Australian band's guitar credit."
+review = true

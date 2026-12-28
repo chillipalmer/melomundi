@@ -1,0 +1,14 @@
+# Hnifa
+artist = "wd:Q25691718"
+
+[[reject]]
+role = "lived"
+place = "wd:Q262"   # Algeria
+reason = "Claude's stage check: database check: The sentence means the city of Algiers, not the country Algeria."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q262"   # Algeria
+reason = "Claude's stage check: database check: The sentence gives the village of Ighil Mahni in Azeffoun, far more specific than Algeria."
+review = true

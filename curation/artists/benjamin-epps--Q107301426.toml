@@ -1,0 +1,20 @@
+# Benjamin Epps
+artist = "wd:Q107301426"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2339715"   # Közi
+reason = "Claude's stage check: database check: Kozi here is on a French rap track with Escobar Macson, but the item is the Japanese musician Közi."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q142293487"   # DJ Duke
+reason = "Claude's stage check: database check: The item is a Danish DJ, not the French hip-hop DJ Duke who records with Rocca."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q214164"   # Bellevue
+reason = "Claude's stage check: database check: The sentence means a neighbourhood called Bellevue in his home city, not Bellevue in Washington State."
+review = true

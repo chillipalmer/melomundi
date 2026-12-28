@@ -1,0 +1,26 @@
+# Warda Al-Jazairia
+artist = "wd:Q268615"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1110560"   # Umm Kulthum
+reason = "Claude's stage check: database check: Umm Kulthum was the singer of these songs, not their writer."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1710376"   # Saint-Séverin
+reason = "Claude's stage check: database check: She sang at the Tam-Tam cabaret on rue Saint-Séverin, but the item is the church of Saint-Séverin."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1766092"   # Asmahan
+reason = "Claude's stage check: database check: Asmahan was the singer known for these songs, and the sentence does not say she wrote them."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q467895"   # Mohammed Abdel Wahab
+reason = "Claude's stage check: database check: Abdel Wahab adapted Shawqi's poem for her; no work written by Warda was arranged."
+review = true

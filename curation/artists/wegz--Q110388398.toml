@@ -1,0 +1,14 @@
+# Wegz
+artist = "wd:Q110388398"
+
+[[reject]]
+role = "lived"
+place = "wd:Q87"   # Alexandria
+reason = "Claude's stage check: database check: Both sentences name the more specific Al Wardian neighbourhood of Alexandria."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q79"   # Egypt
+reason = "Claude's stage check: database check: The sentence gives Alexandria, Egypt, so Egypt alone is less specific than stated."
+review = true

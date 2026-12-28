@@ -1,0 +1,14 @@
+# Maisey Rika
+artist = "wd:Q108549267"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q44833"   # J.J. Cale
+reason = "Claude's stage check: database check: JJ is her brother and collaborator, not the American musician J.J. Cale."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q44833"   # J.J. Cale
+reason = "Claude's stage check: database check: JJ is her brother and collaborator, not the American musician J.J. Cale."
+review = true

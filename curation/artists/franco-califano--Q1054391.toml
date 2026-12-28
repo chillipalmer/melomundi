@@ -1,0 +1,20 @@
+# Franco Califano
+artist = "wd:Q1054391"
+
+[[reject]]
+role = "died"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The sentence says he died in Acilia, a quarter of Rome, so Rome is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q22691868"   # Palazzo Ferrajoli
+reason = "Claude's stage check: database check: He only attended a birthday event at the palazzo; no performance is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q84090"   # Archbasilica of Saint John Lateran
+reason = "Claude's stage check: database check: The concert was in the square, piazza San Giovanni in Laterano, not in the basilica."
+review = true

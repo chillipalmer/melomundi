@@ -1,0 +1,20 @@
+# Nass El Ghiwane
+artist = "wd:Q3090329"
+
+[[reject]]
+role = "formed"
+place = "wd:Q7903"   # Casablanca
+reason = "Claude's stage check: database check: A sentence gives the Hay Mohammadi quarter, so Casablanca alone is less specific."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q65118011"   # Carrières Centrales
+reason = "Claude's stage check: database check: The item is a housing complex within Hay Mohammadi, not the neighbourhood the sentence names."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q12208928"   # حميد منصور
+reason = "Claude's stage check: database check: The sentence means Hamid of the Batma family, not the Iraqi singer Hamid Mansour."
+review = true

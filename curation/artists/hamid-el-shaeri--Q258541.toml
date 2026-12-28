@@ -1,0 +1,62 @@
+# Hamid El Shaeri
+artist = "wd:Q258541"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10861383"   # Susan
+reason = "Claude's stage check: database check: The item is an Iranian singer, while the sentence means a singer on an Egyptian pop album."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4682811"   # Adil Omar
+reason = "Claude's stage check: database check: The lyricist Adel Omar is matched to the Pakistani rapper Adil Omar."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12248504"   # Nasrat Al badar
+reason = "Claude's stage check: database check: The arranger called Nusrat is matched to the Iraqi singer Nasrat Al Badar only by a shared first name, and arranging is not collaboration."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10861383"   # Susan
+reason = "Claude's stage check: database check: The Susan who sang on an Egyptian album in 1986 is matched to an Iranian singer by first name only."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12220178"   # Salah El Sjarnoby
+reason = "Claude's stage check: database check: El Shaeri only arranged the operetta Sharnoubi co-composed, and arranging is not collaboration."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q4165830"   # Shadia
+reason = "Claude's stage check: database check: Shadia is a singer whose songs were re-presented; no work written by her is stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12208956"   # Hanan El Tawil
+reason = "Claude's stage check: database check: The singer Hanan on the 1986 album is not the actress Hanan El Tawil."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12208956"   # Hanan El Tawil
+reason = "Claude's stage check: database check: The sentences mean the singer Hanan of the group Al Asdeqaa, but the item is the actress Hanan El Tawil."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q3247658"   # Fairuz
+reason = "Claude's stage check: database check: Fairuz is the singer honoured by the album, not stated as the writer of the works arranged."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1395526"   # Myriam Fares
+reason = "Claude's stage check: database check: Fares here is a singer known by that single name, not the Lebanese singer Myriam Fares."
+review = true

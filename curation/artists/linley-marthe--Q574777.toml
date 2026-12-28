@@ -1,0 +1,14 @@
+# Linley Marthe
+artist = "wd:Q574777"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2656389"   # Mauritius Island
+reason = "Claude's stage check: database check: The sentence names Pointe aux Canonniers, so the whole island is less specific than stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2656389"   # Mauritius Island
+reason = "Claude's stage check: database check: The sentence gives Tranquebar, so the whole island is less specific than stated."
+review = true

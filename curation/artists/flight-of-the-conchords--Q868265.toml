@@ -1,0 +1,26 @@
+# Flight of the Conchords
+artist = "wd:Q868265"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2295027"   # Smashproof
+reason = "Claude's stage check: database check: The sentence names the rapper Deach himself, but the item is his group Smashproof."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18125"   # Manchester
+reason = "Claude's stage check: database check: The sentence means Manchester, Tennessee, not Manchester in England."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7756971"   # The Phoenix Foundation
+reason = "Claude's stage check: database check: The sentence names the person Luke Buda, but the match is his band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7756971"   # The Phoenix Foundation
+reason = "Claude's stage check: database check: The sentence names Luke Buda himself, not his band The Phoenix Foundation."
+review = true

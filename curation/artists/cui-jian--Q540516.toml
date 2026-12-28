@@ -42,3 +42,9 @@ type = "played_with"
 artist = "wd:Q104012678"   # Ado
 reason = "Claude's stage check: database check: The sentence means the Beijing rock band ADO, but the item is the Japanese singer Ado."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q394701"   # Chaoyang District
+reason = "Claude's stage check: database check: The sentence gives the more specific Xingfu village (幸福村) in Chaoyang District."
+review = true

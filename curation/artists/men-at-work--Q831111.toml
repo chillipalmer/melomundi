@@ -1,0 +1,26 @@
+# Men at Work
+artist = "wd:Q831111"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q19873532"   # James Black
+reason = "Claude's stage check: database check: The item is a Toronto-based musician, not the Australian James Black of Mondo Rock and The Black Sorrows."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20824772"   # Sunnery James & Ryan Marciano
+reason = "Claude's stage check: database check: James Ryan the guitarist is matched to the DJ duo Sunnery James & Ryan Marciano."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20824772"   # Sunnery James & Ryan Marciano
+reason = "Claude's stage check: database check: James Ryan the guitarist is matched to the DJ duo Sunnery James & Ryan Marciano."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16826940"   # The City
+reason = "Claude's stage check: database check: The sentences mean the producer Peter McIan, but the item is a studio band called The City."
+review = true

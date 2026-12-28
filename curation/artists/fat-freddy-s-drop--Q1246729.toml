@@ -1,0 +1,8 @@
+# Fat Freddy's Drop
+artist = "wd:Q1246729"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6770366"   # Mark Williams
+reason = "Claude's stage check: database check: The item is the New Zealand-born singer Mark Williams, not the rapper MC Slave."
+review = true

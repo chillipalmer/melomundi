@@ -1,0 +1,20 @@
+# Lionel Loueke
+artist = "wd:Q550663"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1008"   # Ivory Coast
+reason = "Claude's stage check: database check: The sentence names the National Institute of Art, so Ivory Coast alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q239303"   # Art Institute of Chicago
+reason = "Claude's stage check: database check: The institute he attended was in Ivory Coast, not the Art Institute of Chicago."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q184478"   # University of California
+reason = "Claude's stage check: database check: The Monk Institute was then at the University of Southern California in Los Angeles, not in the UC system based in Oakland."
+review = true

@@ -1,0 +1,20 @@
+# Abdallah ag Oumbadougou
+artist = "wd:Q2820932"
+
+[[reject]]
+role = "born"
+place = "wd:Q389944"   # Agadez Region
+reason = "Claude's stage check: database check: The sentence names the village of Tchimoumounème near In-Gall, more specific than Agadez Region."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1032"   # Niger
+reason = "Claude's stage check: database check: The sentence gives Tchimoumouneme near Ingall, so Niger alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3286672"   # Manu Eveno
+reason = "Claude's stage check: database check: The sentence only lists names and never says they worked with him."
+review = true

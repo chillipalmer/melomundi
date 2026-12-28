@@ -1,0 +1,26 @@
+# Kizito Mihigo
+artist = "wd:Q17631505"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q254"   # Wolfgang Amadeus Mozart
+reason = "Claude's stage check: database check: Being an admirer of Mozart is a personal taste here, not a stated influence on his music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1339"   # Johann Sebastian Bach
+reason = "Claude's stage check: database check: He is only called an admirer of Bach, in a list of his tastes, with no influence on his music stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7302"   # George Frideric Handel
+reason = "Claude's stage check: database check: The sentences only call him an admirer of Handel, with no stated influence on his music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q31"   # Belgium
+reason = "Claude's stage check: database check: The sentence says his career began in Belgium but states no performance there."
+review = true

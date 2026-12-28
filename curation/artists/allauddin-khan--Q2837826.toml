@@ -48,3 +48,9 @@ role = "born"
 place = "wd:Q817165"   # Bengal Presidency
 reason = "Claude's stage check: database check: The birthplace stated is Shibpur; Bengal Presidency alone is far less specific."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3351205"   # Nabinagar Upazila
+reason = "Claude's stage check: database check: The sentence names Shibpur, but the match is the whole Nabinagar Upazila, which is less specific."
+review = true

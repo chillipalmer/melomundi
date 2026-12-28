@@ -1,0 +1,14 @@
+# Amar Ezzahi
+artist = "wd:Q2841148"
+
+[[reject]]
+role = "born"
+place = "wd:Q262"   # Algeria
+reason = "Claude's stage check: database check: The sentence gives the village of Ain El Hammam in Kabylie, more specific than Algeria."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3561"   # Algiers
+reason = "Claude's stage check: database check: The sentence says he grew up in the Casbah of Algiers, so Algiers alone is less specific."
+review = true

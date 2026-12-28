@@ -1,0 +1,20 @@
+# Amadu Bansang Jobarteh
+artist = "wd:Q452248"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q773793"   # Sona Jobarteh
+reason = "Claude's stage check: database check: The sentence names his son Sanjally Jobarteh, but the item is Sona Jobarteh."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1005"   # The Gambia
+reason = "Claude's stage check: database check: The sentence names the village of Tambasansang, but the fact gives only The Gambia."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q7508836"   # Sidiki Diabaté
+reason = "Claude's stage check: database check: The sentence means the elder Sidiki Diabaté (c. 1922–1996), father of Toumani, not the younger musician and producer."
+review = true

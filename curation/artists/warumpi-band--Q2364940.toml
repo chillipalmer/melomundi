@@ -1,0 +1,8 @@
+# Warumpi Band
+artist = "wd:Q2364940"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6939173"   # Murray Cook
+reason = "Claude's stage check: database check: The band's keyboardist Murray Cook is not the matched Murray Cook, guitarist of The Wiggles."
+review = true

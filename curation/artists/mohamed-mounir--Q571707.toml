@@ -1,0 +1,14 @@
+# Mohamed Mounir
+artist = "wd:Q571707"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12180644"   # Amir Teima
+reason = "Claude's stage check: database check: He sang a song with words by Amir Teima, which is performed_work_by and not collaborated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q29937"   # Aswan Governorate
+reason = "Claude's stage check: database check: Both sentences name the village of Manshiyat al-Nuba, so the governorate alone is less specific than stated."
+review = true

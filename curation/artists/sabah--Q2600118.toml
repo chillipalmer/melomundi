@@ -1,0 +1,20 @@
+# Sabah
+artist = "wd:Q2600118"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1969289"   # Porte de Versailles
+reason = "Claude's stage check: database check: The sentence means the Paris Expo Porte de Versailles venue, but the item is a metro station."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q822"   # Lebanon
+reason = "Claude's stage check: database check: The sentence says her first song was released in Lebanon, not that it was recorded there."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q216945"   # Mount Lebanon Governorate
+reason = "Claude's stage check: database check: The birthplace given is Wadi Chahrour, so Mount Lebanon is less specific than stated."
+review = true

@@ -1,0 +1,14 @@
+# Anouar Brahem
+artist = "wd:Q548428"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1381640"   # Palais Erlanger
+reason = "Claude's stage check: database check: The Tunisian concert at the palais d'Erlanger means the palace in Sidi Bou Said, but the item is a palace in Vienna."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q4314842"   # National Conservatory of Music of America
+reason = "Claude's stage check: database check: The sentence means Tunisia's National Conservatory of Music, but the item is a conservatory in New York."
+review = true

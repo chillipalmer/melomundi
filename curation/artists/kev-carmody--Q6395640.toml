@@ -1,0 +1,14 @@
+# Kev Carmody
+artist = "wd:Q6395640"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q125728900"   # Steve Connolly
+reason = "Claude's stage check: database check: The sentence only says Connolly played on the Messengers' recording, not that he worked with Carmody."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7739433"   # The Herd
+reason = "Claude's stage check: database check: The sentence names the singers Jane Tyrrell and Ozi Batla, not their group The Herd."
+review = true

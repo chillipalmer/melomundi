@@ -1,0 +1,8 @@
+# Upper Hutt Posse
+artist = "wd:Q7898700"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5372919"   # Emma Paki
+reason = "Claude's stage check: database check: The list mixes members with additional musicians and does not say Emma Paki was a member."
+review = true

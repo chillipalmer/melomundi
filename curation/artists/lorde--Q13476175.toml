@@ -1,0 +1,26 @@
+# Lorde
+artist = "wd:Q13476175"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q205001"   # Talking Heads
+reason = "Claude's stage check: database check: Take Me to the River was written by Al Green and Mabon Hodges; Talking Heads only covered it."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q6966300"   # Narrow Neck
+reason = "Claude's stage check: database check: The sentence names Vauxhall School, but the item is the suburb of Narrow Neck."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7926899"   # Victoria Palace Theatre
+reason = "Claude's stage check: database check: A New Zealand schoolgirl's Victoria Theatre is the one in Devonport, Auckland, not the Victoria Palace Theatre in London."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q705705"   # Devonport
+reason = "Claude's stage check: database check: The sentence means Devonport in Auckland, New Zealand, but the item is the city in Tasmania."
+review = true

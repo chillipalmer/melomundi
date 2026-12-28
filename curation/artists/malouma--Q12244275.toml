@@ -1,0 +1,20 @@
+# Malouma
+artist = "wd:Q12244275"
+
+[[reject]]
+role = "performed"
+place = "wd:Q350"   # Cambridge
+reason = "Claude's stage check: database check: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2545738"   # Carthage Film Festival
+reason = "Claude's stage check: database check: The sentences mean the Carthage International Festival (music), not the Carthage Film Festival."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q859581"   # Trarza
+reason = "Claude's stage check: database check: The sentence names the village of Charatt near Mederdra, so the Trarza region alone is less specific than stated."
+review = true

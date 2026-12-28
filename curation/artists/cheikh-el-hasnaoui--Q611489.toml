@@ -1,0 +1,14 @@
+# Cheikh El Hasnaoui
+artist = "wd:Q611489"
+
+[[reject]]
+role = "lived"
+place = "wd:Q3450887"   # rue de Mogador
+reason = "Claude's stage check: database check: The item is the street in Paris, but the sentence means rue Mogador in the Casbah of Algiers."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q185678"   # Saint-Pierre
+reason = "Claude's stage check: database check: The sentence means Saint-Pierre in Réunion, not the commune in Saint-Pierre-et-Miquelon."
+review = true

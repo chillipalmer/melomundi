@@ -1,0 +1,14 @@
+# Herbs
+artist = "wd:Q13635889"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7297346"   # Ray Columbus & the Invaders
+reason = "Claude's stage check: database check: The sentence means the bassist and producer Billy Kristian, but the item is the band Ray Columbus & the Invaders."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q310339"   # Carl Perkins
+reason = "Claude's stage check: database check: The Herbs member is a New Zealand singer and percussionist, not the American rockabilly star Carl Perkins."
+review = true

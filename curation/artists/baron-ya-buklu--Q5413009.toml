@@ -1,0 +1,14 @@
+# Baron ya Búklu
+artist = "wd:Q5413009"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1035336"   # Caracol
+reason = "Claude's stage check: database check: Caracol is a music venue named beside Clamores in Spain, but the item is a Maya city in Belize."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q6156509"   # Universidad Laboral de Alcalá de Henares
+reason = "Claude's stage check: database check: The sentence means the IES Antonio Machado in Leganés, not the Universidad Laboral in Alcalá de Henares."
+review = true

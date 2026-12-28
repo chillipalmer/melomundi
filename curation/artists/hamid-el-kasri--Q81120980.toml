@@ -1,0 +1,14 @@
+# Hamid El Kasri
+artist = "wd:Q81120980"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q60194910"   # Boualem Bel Alouane
+reason = "Claude's stage check: database check: The item is an Algerian boxer, not the Gnawa master Alouane of Tangier."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3334413"   # Shahin and Sepehr
+reason = "Claude's stage check: database check: The sentence names Shahin Shahida alone, but the item is the duo Shahin and Sepehr."
+review = true

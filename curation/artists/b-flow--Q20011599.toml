@@ -1,0 +1,20 @@
+# B'Flow
+artist = "wd:Q20011599"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1582829"   # P-Square
+reason = "Claude's stage check: database check: Sharing the stage with a list of visiting stars is sharing a bill, not making music together."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q1528410"   # National Institute of Development Administration
+reason = "Claude's stage check: database check: A Zambian musician's National Institute of Public Administration is not the Thai institute in Bangkok."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q26806"   # Danny DeVito
+reason = "Claude's stage check: database check: DaNNY is a musician who influenced him, not the actor Danny DeVito."
+review = true

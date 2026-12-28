@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q1983932"   # Agdash
 reason = "Claude's stage check: database check: He was born in the village of Üçqovaq, but the item is the city of Agdash."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q131337"   # Azerbaijan Soviet Socialist Republic
+reason = "Claude's stage check: database check: The sentence names the town Ağdaş; the republic alone is less specific."
+review = true

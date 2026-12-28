@@ -1,0 +1,20 @@
+# Bai Konte
+artist = "wd:Q803691"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q17007537"   # Dembo Konte and Kausu Kuyateh
+reason = "Claude's stage check: database check: The sentences mean Dembo Konte alone, not the duo with Kausu Kuyateh."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q17007537"   # Dembo Konte and Kausu Kuyateh
+reason = "Claude's stage check: database check: Dembo Konte himself is meant, not the duo Dembo Konte and Kausu Kuyateh."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q17007537"   # Dembo Konte and Kausu Kuyateh
+reason = "Claude's stage check: database check: The sentence means the son Dembo Konte alone, but the item is the duo Dembo Konte and Kausu Kuyateh."
+review = true

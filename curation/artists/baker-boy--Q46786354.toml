@@ -1,0 +1,8 @@
+# Baker Boy
+artist = "wd:Q46786354"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q50720645"   # Sampa the Great
+reason = "Claude's stage check: database check: The sentence is a fragment of an awards table and does not mention Sampa the Great."
+review = true

@@ -1,0 +1,62 @@
+# Najwa Karam
+artist = "wd:Q1197287"
+
+[[reject]]
+role = "performed"
+place = "wd:Q816"   # Arizona
+reason = "Claude's stage check: database check: The sentence names Glendale, Arizona, and the fact gives only the state."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q168954"   # Tripoli
+reason = "Claude's stage check: database check: Three of the four sentences mean Tripoli in Libya, but the item is Tripoli in Lebanon."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q778"   # The Bahamas
+reason = "Claude's stage check: database check: The sentence names the Atlantis Theatre, so The Bahamas alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q8564952"   # Fouad Awad
+reason = "Claude's stage check: database check: The item is a Palestinian theatre director, not the Lebanese composer and music teacher meant."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34"   # Sweden
+reason = "Claude's stage check: database check: The sentence places the concert in Gothenburg, so Sweden alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2741777"   # Zouk Mikael
+reason = "Claude's stage check: database check: The sentence names the Zouk Mikael Amphitheatre, but the item is only the town."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q740893"   # Dubai Media City
+reason = "Claude's stage check: database check: The sentence names the Dubai Media City Amphitheatre, but the item is the whole business zone, which is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q262"   # Algeria
+reason = "Claude's stage check: database check: The sentences name the Sidi Fredj (Kazif) amphitheatre, so Algeria alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q851"   # Saudi Arabia
+reason = "Claude's stage check: database check: The sentence names the Talal Maddah Theatre, and the fact gives only Saudi Arabia."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7186708"   # Phoenicia InterContinental Hotel
+reason = "Claude's stage check: database check: The sentence describes a ceremony honouring her at the hotel, not a performance by her."
+review = true

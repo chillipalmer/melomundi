@@ -1,0 +1,32 @@
+# Yothu Yindi
+artist = "wd:Q1590496"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7752026"   # The Monitors
+reason = "Claude's stage check: database check: The sentence names the producer Mark Moffatt, but the item is the pop band The Monitors."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q109536387"   # King Stingray
+reason = "Claude's stage check: database check: The sentence names the singer Yirrnga Yunupingu, not his band King Stingray."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q952656"   # Paul Kelly
+reason = "Claude's stage check: database check: Paul Kelly only introduced the group at the Hall of Fame induction; no joint performance is stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q528907"   # Peter Garrett
+reason = "Claude's stage check: database check: Peter Garrett only introduced the group at an award ceremony."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q109536387"   # King Stingray
+reason = "Claude's stage check: database check: The sentence names Yirrnga Yunupingu, a person, and the item is his band King Stingray."
+review = true

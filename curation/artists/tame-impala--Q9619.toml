@@ -1,0 +1,26 @@
+# Tame Impala
+artist = "wd:Q9619"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q113480465"   # Wave House
+reason = "Claude's stage check: database check: The sentence means the Wave House in Western Australia, but the item is a house in Malibu."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q523184"   # The Flaming Lips
+reason = "Claude's stage check: database check: The sentence says Parker enjoys music in their vein and worked with them, not that they influenced the band's music."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q8264902"   # Zhu Zhu
+reason = "Claude's stage check: database check: ZHU is the American electronic producer, but the item is the Chinese actress Zhu Zhu."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q15052751"   # Guards
+reason = "Claude's stage check: database check: The sentence names the drummer Loren Humphrey, but the item is the rock band Guards."
+review = true

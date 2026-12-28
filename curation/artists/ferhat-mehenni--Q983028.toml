@@ -1,0 +1,14 @@
+# Ferhat Mehenni
+artist = "wd:Q983028"
+
+[[reject]]
+role = "studied"
+place = "wd:Q3561"   # Algiers
+reason = "Claude's stage check: database check: The sentence places the school in central Châteauneuf in Algiers, and the fact gives only Algiers."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16718"   # Châteauneuf
+reason = "Claude's stage check: database check: The sentence means a Châteauneuf in Algiers, but the item is a commune in France."
+review = true
