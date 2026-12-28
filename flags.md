@@ -1,57 +1,311 @@
 # Flag checks after the build
 
-1040 facts no check has seen; 41 of them flagged, 33 new since the last build.
+6911 facts no check has seen; 295 of them flagged, 255 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
-- **far**: 32
-- **namesake**: 6
-- **musician**: 2
+- **far**: 225
+- **namesake**: 29
+- **musician**: 43
 - **date**: 1
 
 ## New since the last build
 
-- **Abdel Halim Hafez** — performed — Algiers (Q3561): namesake: this name is matched to Q262 in 2 other facts
+- **Abdallah Lee** — born — Djibouti (Q977): namesake: this name is matched to Q3604 in 6 other facts
+- **Abdallah Lee** — died — Poitiers (Q6616): far: 5559 km from the musician's other places
+- **Abdelhadi Belkhayat** — performed — Paris (Q90): far: 1755 km from the musician's other places
+- **Abdelhadi Belkhayat** — studied — Cairo (Q85): far: 3210 km from the musician's other places
+- **Abdelkader Chaou** — performed — Shiraz (Q6397066): far: 4620 km from the musician's other places
+- **Abdelwahab Doukkali** — lived — Cairo (Q85): far: 3426 km from the musician's other places
+- **Agarrate Catalina** — has_member — Carlos Tanco (Q5751896): musician: the other person is not a musician in Wikidata
+- **Agarrate Catalina** — performed — Rosario (Q1023540): namesake: this name is matched to Q52535 in 17 other facts
+- **Agarrate Catalina** — performed — San Carlos (Q374670): namesake: this name is matched to Q6118518 in 2 other facts
+- **Ahmed Adaweya** — collaborated — Abou Hassan Osman (Q28355968): musician: the other person is not a musician in Wikidata
+- **Ahmed Adaweya** — collaborated — مأمون الشناوي (Q11036503): musician: the other person is not a musician in Wikidata
+- **Ali Feiruz** — born — Djibouti (Q977): namesake: this name is matched to Q3604 in 6 other facts
+- **Ali Feiruz** — died — Djibouti (Q977): namesake: this name is matched to Q3604 in 6 other facts
+- **Amadu Bansang Jobarteh** — active — University of Michigan (Q230492): far: 3059 km from the musician's other places
+- **Amadu Bansang Jobarteh** — active — University of Washington (Q219563): far: 3059 km from the musician's other places
+- **Amr Diab** — collaborated — Magdi An Naggar (Q12238849): musician: the other person is not a musician in Wikidata
+- **Amr Diab** — collaborated — Medhat El Adl (Q12241602): musician: the other person is not a musician in Wikidata
+- **Amr Diab** — collaborated — Nader Abd Allah (Q54808105): musician: the other person is not a musician in Wikidata
+- **Amr Diab** — performed — Dubai (Q612): far: 2053 km from the musician's other places
+- **Amr Diab** — performed — John F. Kennedy Center for the Performing Arts (Q1631981): far: 6629 km from the musician's other places
+- **Angelique Kidjo** — born — Ouidah (Q850031): far: 2322 km from the musician's other places
+- **Angelique Kidjo** — performed — Addis Ababa (Q3624): far: 2256 km from the musician's other places
+- **Angelique Kidjo** — performed — Cape Town (Q5465): far: 4799 km from the musician's other places
+- **Angelique Kidjo** — performed — Dakar (Q3718): far: 2322 km from the musician's other places
+- **Angelique Kidjo** — performed — Sydney Opera House (Q45178): far: 7825 km from the musician's other places
+- **Angelique Kidjo** — performed — Tokyo (Q1490): far: 7554 km from the musician's other places
+- **Archie Roach** — performed — Europe (Q46): far: 15646 km from the musician's other places
+- **Assala Nasri** — performed — Detroit (Q12439): far: 9535 km from the musician's other places
+- **Assala Nasri** — performed — Palestine (Q219060): namesake: this name is matched to Q23792 in 3 other facts
+- **Aurlus Mabélé** — performed — Africa (Q15): far: 2954 km from the musician's other places
+- **Aurlus Mabélé** — performed — SOB's (Q7391996): far: 2570 km from the musician's other places
+- **Ayra Starr** — performed — Africa (Q15): far: 1678 km from the musician's other places
+- **Ayra Starr** — performed — Victoria (Q3940): far: 5908 km from the musician's other places
+- **B'Flow** — studied — National Institute of Development Administration (Q1528410): far: 8316 km from the musician's other places
+- **Bai Kamara Jr.** — lived — Bo (Q844878): far: 4904 km from the musician's other places
+- **Bai Konte** — performed — North America (Q49): far: 1994 km from the musician's other places
+- **Baker Boy** — performed — Birmingham (Q2256): far: 13906 km from the musician's other places
+- **Baker Boy** — performed — Perth Stadium (Q7170896): far: 2128 km from the musician's other places
+- **Baron ya Búklu** — performed — Caracol (Q1035336): far: 8264 km from the musician's other places
+- **Bella Bellow** — performed — Dakar (Q3718): far: 1796 km from the musician's other places
+- **Bella Bellow** — performed — French Guiana (Q3769): far: 1648 km from the musician's other places
+- **Bella Bellow** — performed — Guadeloupe (Q17012): far: 1648 km from the musician's other places
+- **Bella Bellow** — performed — Olympia (Q38888): far: 1591 km from the musician's other places; namesake: this name is matched to Q915451 in 85 other facts
+- **Benee** — lived — Los Angeles (Q65): far: 9442 km from the musician's other places
+- **Benee** — performed — Europe (Q46): far: 9442 km from the musician's other places
+- **Benjamin Epps** — born — Libreville (Q3825): far: 4992 km from the musician's other places
+- **Benjamin Epps** — collaborated — Di-Meh (Q85709225): musician: the other person is not a musician in Wikidata
+- **Benjamin Epps** — lived — Bellevue (Q214164): far: 8034 km from the musician's other places
+- **Bereket Mengisteab** — performed — Djibouti (Q977): namesake: this name is matched to Q3604 in 6 other facts
+- **Bereket Mengisteab** — performed — Mexico City (Q1489): far: 13593 km from the musician's other places
+- **Bic Runga** — performed — Ireland (Q22890): far: 18168 km from the musician's other places
+- **Bokani Dyer** — performed — Nairobi (Q3870): far: 2781 km from the musician's other places
+- **Bokani Dyer** — studied — New York City (Q60): far: 5570 km from the musician's other places
+- **Butera Knowless** — performed — London (Q84): far: 6591 km from the musician's other places
+- **Butera Knowless** — studied — Oklahoma Christian University (Q7082127): far: 7447 km from the musician's other places
+- **Cheikh El Hasnaoui** — lived — Saint-Pierre (Q185678): far: 4263 km from the musician's other places; namesake: this name is matched to Q249884 in 2 other facts
+- **Cold Chisel** — performed — Darwin (Q11568): far: 2619 km from the musician's other places
+- **Cold Chisel** — performed — Dayton (Q34739): far: 6294 km from the musician's other places
+- **Csík Zenekar** — collaborated — Beáta Salamon (Q56629669): musician: the other person is not a musician in Wikidata
+- **Csík Zenekar** — performed — Brussels (Q239): namesake: this name is matched to Q240 in 22 other facts
+- **Csík Zenekar** — performed — Sydney (Q3130): far: 15656 km from the musician's other places
+- **Cécile Kayirebwa** — born — Kigali (Q3859): far: 5780 km from the musician's other places
+- **Dahmane El Harrachi** — performed — Café des Artistes (Q5017283): far: 5806 km from the musician's other places
+- **Eddy Kenzo** — performed — Dubai (Q612): far: 3692 km from the musician's other places
+- **Eddy Kenzo** — performed — Europe (Q46): far: 4755 km from the musician's other places
+- **Eddy Kenzo** — performed — Toronto (Q172): far: 6441 km from the musician's other places
+- **Elissa** — collaborated — إلياس ناصر (Q20395811): musician: the other person is not a musician in Wikidata
+- **Elissa** — performed — Dubai (Q612): far: 2086 km from the musician's other places
+- **Emel Mathlouthi** — performed — Vancouver (Q24639): far: 3684 km from the musician's other places
+- **Famoudou Konaté** — performed — North America (Q49): far: 7503 km from the musician's other places
+- **Fat Freddy's Drop** — performed — Europe (Q46): far: 18621 km from the musician's other places
+- **Fatu Gayflor** — born — Kakata (Q426891): far: 7405 km from the musician's other places
+- **Flight of the Conchords** — performed — Austin (Q16559): far: 1727 km from the musician's other places
+- **Flight of the Conchords** — performed — Melbourne (Q3141): far: 2572 km from the musician's other places
+- **Flight of the Conchords** — performed — New York City (Q60): far: 2428 km from the musician's other places
+- **Foday Musa Suso** — lived — Wuli District (Q600022): far: 7655 km from the musician's other places
+- **Freddy Will** — lived — Berlin (Q64): far: 5455 km from the musician's other places
+- **Freddy Will** — recorded — Toronto (Q172): far: 6473 km from the musician's other places
+- **Geoffrey Oryema** — performed — Woodstock '94 (Q933410): far: 5137 km from the musician's other places
+- **Hada d'Efak** — born — Asobla (Q51468875): far: 4346 km from the musician's other places
+- **Haifa Wehbe** — collaborated — Akram Hosny (Q12180114): musician: the other person is not a musician in Wikidata
+- **Haifa Wehbe** — lived — Verdun (Q154748): far: 2997 km from the musician's other places
+- **Haifa Wehbe** — played_with — Akram Hosny (Q12180114): musician: the other person is not a musician in Wikidata
+- **Hassan Hakmoun** — performed — Middle East (Q7204): far: 3826 km from the musician's other places
+- **Hawa Boussim** — performed — Europe (Q46): far: 4119 km from the musician's other places
+- **Herbert Pagani** — died — Palm Springs (Q488004): far: 8917 km from the musician's other places
+- **Hibo Nuura** — lived — Minneapolis (Q36091): far: 12511 km from the musician's other places
+- **Hirini Melbourne** — collaborated — Aroha Yates-Smith (Q103976478): musician: the other person is not a musician in Wikidata
+- **Hirini Melbourne** — played_with — Aroha Yates-Smith (Q103976478): musician: the other person is not a musician in Wikidata
+- **INXS** — performed — Broome (Q606294): far: 1682 km from the musician's other places
+- **INXS** — performed — San Diego (Q16552): far: 1892 km from the musician's other places
+- **INXS** — performed — South America (Q18): far: 7037 km from the musician's other places
+- **Idir** — collaborated — Ben Mohamed (Q12240115): musician: the other person is not a musician in Wikidata
+- **J.P. Bimeni** — born — Bujumbura (Q3854): far: 6367 km from the musician's other places
+- **Jeanine Rema** — performed — Bujumbura (Q3854): far: 1562 km from the musician's other places
+- **Jeanine Rema** — studied — Kinshasa (Q3838): far: 1562 km from the musician's other places
+- **Jerry Léonide** — born — Port Louis (Q3929): far: 8978 km from the musician's other places
+- **Jessica Mauboy** — collaborated — Jody Williams (Q6208173): namesake: this name is matched to Q3179955 in 4 other facts
+- **Jessica Mauboy** — performed — Perth (Q3183): far: 1990 km from the musician's other places
+- **Jessica Mauboy** — played_with — Jody Williams (Q6208173): namesake: this name is matched to Q3179955 in 4 other facts
+- **Jil Jilala** — performed — Olympia (Q915451): far: 1816 km from the musician's other places
+- **Jil Jilala** — performed — Tokyo (Q1490): far: 9711 km from the musician's other places
+- **John Williamson** — performed — Ottawa (Q1930): far: 15270 km from the musician's other places
+- **Jose Chameleone** — performed — Africa (Q15): far: 3073 km from the musician's other places
+- **Jose Chameleone** — performed — Asia (Q48): far: 5775 km from the musician's other places
+- **Jose Chameleone** — performed — Europe (Q46): far: 3073 km from the musician's other places
+- **Jose Chameleone** — performed — Hobart (Q40191): far: 10141 km from the musician's other places
+- **Jose Chameleone** — performed — North America (Q49): far: 7625 km from the musician's other places
+- **Jr. Walker & the All Stars** — performed — West End (Q460735): far: 6171 km from the musician's other places
+- **Jude Bondèze** — born — Bangui (Q3832): far: 4952 km from the musician's other places
+- **Julie Akofa Akoussah** — died — Bondy (Q237394): far: 4217 km from the musician's other places
+- **Julie Akofa Akoussah** — performed — Dakar (Q3718): far: 2232 km from the musician's other places
+- **K'naan** — performed — Hollywood Bowl (Q976218): far: 1729 km from the musician's other places
+- **K'naan** — recorded — Vancouver (Q24639): far: 1729 km from the musician's other places
+- **Kadim Al Sahir** — collaborated — Abdul Razzak Abdul Wahed (Q6813168): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — Abdulrahman bin Musa'id (Q4666204): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — As'ad al-Gharīri (Q126417290): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — Badr bin Abdul Muhsin bin Abdulaziz (Q12197694): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — Farouk Gouida (Q12230096): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — Karim Al Iraqi (Q6839045): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — Mana Al Otaiba (Q6746517): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — Mohammed bin Rashid Al Maktoum (Q57655): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — طلال الرشيد (Q12221813): musician: the other person is not a musician in Wikidata
+- **Kadim Al Sahir** — collaborated — عزيز الرسام (Q12227123): musician: the other person is not a musician in Wikidata
+- **Kamel Messaoudi** — collaborated — Yacine Ouabed (Q3571262): musician: the other person is not a musician in Wikidata
+- **Karyna Gomes** — performed — Bonn (Q586): far: 1840 km from the musician's other places
+- **Kasey Chambers** — lived — Copacabana (Q5168256): namesake: this name is matched to Q202730 in 18 other facts
+- **Kasey Chambers** — recorded — Norfolk Island (Q31057): far: 1643 km from the musician's other places
+- **Kaya** — performed — Rose Hill (Q1107182): far: 14912 km from the musician's other places
+- **Keith Urban** — born — Whangārei (Q744239): far: 2219 km from the musician's other places
+- **Keith Urban** — lived — Beverly Hills (Q127856): far: 1919 km from the musician's other places
+- **Keith Urban** — performed — Calgary (Q36312): far: 1919 km from the musician's other places
+- **Kev Carmody** — collaborated — John Romeril (Q6255535): musician: the other person is not a musician in Wikidata
+- **King Mensah** — lived — Lomé (Q3792): far: 4752 km from the musician's other places
+- **King Mensah** — performed — French Guiana (Q3769): far: 6007 km from the musician's other places
+- **Laba Sosseh** — performed — Abidjan (Q1515): far: 1645 km from the musician's other places
+- **Laba Sosseh** — recorded — New York City (Q60): far: 5837 km from the musician's other places
+- **Laba Sosseh** — recorded — Paris (Q90): far: 4208 km from the musician's other places
+- **Latifa** — collaborated — Badr bin Abdul Muhsin bin Abdulaziz (Q12197694): musician: the other person is not a musician in Wikidata
+- **Latifa** — collaborated — Karim Al Iraqi (Q6839045): musician: the other person is not a musician in Wikidata
+- **Lee Kernaghan** — performed — Nashville (Q23197): far: 15176 km from the musician's other places
+- **Lemchaheb** — performed — Broadcasting House Dornbusch (Q1474433): far: 1552 km from the musician's other places
+- **Lionel Loueke** — played_with — Avishai Cohen (Q2898115): namesake: this name is matched to Q388320 in 2 other facts
+- **Lorde** — performed — California (Q99): far: 1659 km from the musician's other places
+- **Lorde** — performed — Madison Square Garden (Q186125): far: 2561 km from the musician's other places
+- **Lorde** — performed — North America (Q49): far: 1659 km from the musician's other places
+- **Lorde** — performed — Oceania (Q55643): far: 2072 km from the musician's other places
+- **Lorde** — performed — South America (Q18): far: 7039 km from the musician's other places
+- **Lounès Matoub** — performed — California (Q99): far: 3935 km from the musician's other places
+- **Lydie Pace** — performed — Bangui (Q3832): far: 4507 km from the musician's other places
+- **Léon Carvalho** — born — Port Louis (Q3929): far: 8759 km from the musician's other places
+- **Magool** — died — Amsterdam (Q727): far: 5920 km from the musician's other places
+- **Maisey Rika** — performed — Guam (Q16635): far: 6259 km from the musician's other places
+- **Maisey Rika** — performed — Pacific Ocean (Q98): far: 4834 km from the musician's other places
+- **Majid Bekkas** — performed — Los Angeles (Q65): far: 2685 km from the musician's other places
+- **Majid Bekkas** — performed — New Orleans (Q34404): far: 2685 km from the musician's other places
+- **Malouma** — performed — Abalessa (Q283326): far: 1629 km from the musician's other places
+- **Malouma** — performed — Cambridge (Q49111): namesake: this name is matched to Q350 in 11 other facts
+- **Malouma** — performed — Jeju Island (Q29151): far: 8200 km from the musician's other places
+- **Mamady Keïta** — active — North America (Q49): far: 2405 km from the musician's other places
+- **Mamady Keïta** — lived — Monterrey (Q81033): far: 2405 km from the musician's other places
+- **Martiniano Abaga Ele Ndoho** — performed — Havana (Q1563): far: 7438 km from the musician's other places
+- **Matibeye Géneviève** — performed — Abidjan (Q1515): far: 1730 km from the musician's other places
+- **Maître Gazonga** — recorded — Abidjan (Q1515): far: 2226 km from the musician's other places
+- **Megan Washington** — lived — Brooklyn (Q18419): far: 5570 km from the musician's other places
+- **Megan Washington** — performed — Darwin (Q11568): far: 1810 km from the musician's other places
+- **Megan Washington** — recorded — London (Q84): far: 5570 km from the musician's other places
+- **Men at Work** — performed — Europe (Q46): far: 9751 km from the musician's other places
+- **Miatta Fahnbulleh** — performed — Europe (Q46): far: 4119 km from the musician's other places
+- **Midnight Oil** — performed — Capitol Theatre (Q5035941): namesake: this name is matched to Q5035944 in 3 other facts
+- **Moana Maniapoto** — performed — Sydney Opera House (Q45178): far: 2009 km from the musician's other places
+- **Moana Maniapoto** — performed — Vancouver (Q24639): far: 8636 km from the musician's other places
+- **Moana Maniapoto** — performed — Venice (Q641): far: 8636 km from the musician's other places
+- **Mohamed Mounir** — collaborated — Ahmed Fouad Negm (Q2827555): musician: the other person is not a musician in Wikidata
+- **Mohamed Mounir** — collaborated — Magdi Nagib (Q6852629): musician: the other person is not a musician in Wikidata
+- **Mon Rovîa** — born — Monrovia (Q3748): far: 7799 km from the musician's other places
+- **Mon Rovîa** — lived — Montana (Q1212): far: 2266 km from the musician's other places
+- **Mory Kanté** — performed — Mauritius Island (Q2656389): far: 8108 km from the musician's other places
+- **Mory Kanté** — recorded — Los Angeles (Q65): far: 3938 km from the musician's other places
+- **Najwa Karam** — performed — Abidjan (Q1515): far: 2849 km from the musician's other places
+- **Najwa Karam** — performed — Tripoli (Q168954): namesake: this name is matched to Q3579 in 4 other facts
+- **Nancy Ajram** — performed — Gothenburg (Q25287): far: 3179 km from the musician's other places
+- **Nancy Ajram** — performed — Istora Gelora Bung Karno (Q15108473): far: 8686 km from the musician's other places
+- **Ngaiire** — lived — Palmerston North (Q212289): far: 2271 km from the musician's other places
+- **Nick Cave and the Bad Seeds** — performed — North America (Q49): far: 6936 km from the musician's other places
+- **Oliver N'Goma** — recorded — Paris (Q90): far: 5429 km from the musician's other places
+- **Paul Grabowsky** — born — Lae (Q612250): far: 2111 km from the musician's other places
+- **Paul Grabowsky** — collaborated — Dorothy Porter (Q5298596): musician: the other person is not a musician in Wikidata
+- **Paul Grabowsky** — collaborated — Joanna Murray-Smith (Q519827): musician: the other person is not a musician in Wikidata
+- **Paul Grabowsky** — performed — Northern Territory (Q3235): far: 1748 km from the musician's other places
+- **Paul Grabowsky** — studied — Juilliard School (Q503246): far: 6294 km from the musician's other places
+- **Paul Kelly** — collaborated — John Romeril (Q6255535): musician: the other person is not a musician in Wikidata
+- **Paul Kelly** — performed — Austin (Q16559): far: 1573 km from the musician's other places
+- **Paul Kelly** — performed — Perth (Q3183): far: 2128 km from the musician's other places
+- **Pierrette Adams** — born — Pointe-Noire (Q223920): far: 2092 km from the musician's other places
+- **Pierrette Adams** — collaborated — Ousmane Seck (Q3358512): musician: the other person is not a musician in Wikidata
+- **Pierrette Adams** — lived — Dakar (Q3718): far: 1796 km from the musician's other places
+- **Prince Tui Teka** — lived — Sydney (Q3130): far: 2084 km from the musician's other places
+- **Prince Tui Teka** — performed — Pacific Ocean (Q98): far: 4786 km from the musician's other places
+- **Roger Whittaker** — studied — University of Cape Town (Q951305): far: 4103 km from the musician's other places
+- **Ruby Hunter** — active — Cape York Peninsula (Q233770): far: 2169 km from the musician's other places
+- **Saber Rebai** — performed — Aden (Q131694): far: 2347 km from the musician's other places
+- **Saber Rebai** — performed — Americas (Q828): far: 9015 km from the musician's other places
+- **Saber Rebai** — performed — Palestine (Q219060): namesake: this name is matched to Q23792 in 3 other facts
+- **Sagbohan Danialou** — performed — New Orleans (Q34404): far: 9893 km from the musician's other places
+- **Saida Fikri** — collaborated — Bigg (Q3035728): musician: the other person is not a musician in Wikidata
+- **Saida Fikri** — performed — Morocco (Q28227): namesake: this name is matched to Q1028 in 37 other facts
+- **Saida Fikri** — performed — Paradiso (Q68205): namesake: this name is matched to Q1535378 in 7 other facts
+- **Samira Saïd** — performed — Abu Dhabi (Q1519): far: 2361 km from the musician's other places
+- **Samira Saïd** — performed — The Hague (Q36600): far: 2197 km from the musician's other places
+- **Sampa the Great** — performed — Europe (Q46): far: 7131 km from the musician's other places
+- **Sampa the Great** — performed — North America (Q49): far: 1751 km from the musician's other places
+- **Sekouba Bambino** — collaborated — Kerfala Kanté (Q114005525): musician: the other person is not a musician in Wikidata
+- **Sekouba Bambino** — performed — Africa (Q15): far: 2047 km from the musician's other places
+- **Sekouba Bambino** — performed — Siguiri (Q1100303): far: 2047 km from the musician's other places
+- **Sekouba Bambino** — played_with — Kerfala Kanté (Q114005525): musician: the other person is not a musician in Wikidata
+- **Silverchair** — performed — Northern Territory (Q3235): far: 2281 km from the musician's other places
+- **Silverchair** — performed — Radio City Music Hall (Q753437): far: 3937 km from the musician's other places
+- **Slim Dusty** — lived — St Ives (Q724182): far: 16977 km from the musician's other places
+- **Smokey Robinson & the Miracles** — has_member — Sid Justin (Q108054087): musician: the other person is not a musician in Wikidata
+- **Smokey Robinson & the Miracles** — performed — Santa Monica Civic Auditorium (Q954549): far: 3205 km from the musician's other places
+- **Smoky Dawson** — lived — Stewarton (Q1011948): far: 5254 km from the musician's other places
+- **Stan Walker** — performed — Perth (Q3183): far: 2721 km from the musician's other places
+- **Suzanna Owíyo** — born — Kisumu County (Q1743809): far: 6626 km from the musician's other places
+- **Tahra Mint Hembara** — born — Néma (Q752257): far: 3308 km from the musician's other places
+- **Tame Impala** — performed — Toronto (Q172): far: 3494 km from the musician's other places
+- **Tamer Hosny** — collaborated — Diab (Q60575798): musician: the other person is not a musician in Wikidata
+- **Taos Amrouche** — collaborated — Jean Amrouche (Q2633593): musician: the other person is not a musician in Wikidata
+- **Taos Amrouche** — performed — Dakar (Q3718): far: 3157 km from the musician's other places
+- **Tex Morton** — lived — North America (Q49): far: 1928 km from the musician's other places
+- **Tex Morton** — recorded — Nashville (Q23197): far: 1928 km from the musician's other places
+- **Tex Morton** — recorded — Wellington (Q23661): far: 2225 km from the musician's other places
+- **The Chills** — performed — Boston (Q100): far: 2710 km from the musician's other places
+- **The Chills** — performed — North America (Q49): far: 2710 km from the musician's other places
+- **Troy Cassar-Daley** — lived — Grafton (Q1025587): namesake: this name is matched to Q959651 in 2 other facts
+- **Troy Cassar-Daley** — performed — Nashville (Q23197): far: 14481 km from the musician's other places
+- **Tsehaytu Beraki** — lived — Rotterdam (Q34370): far: 5078 km from the musician's other places
+- **Tsepo Tshola** — member_of — Black Uhuru (Q804260): namesake: this name is matched to Q20822106 in 6 other facts
+- **Upper Hutt Posse** — formed — Upper Hutt (Q166002): far: 2243 km from the musician's other places
+- **Upper Hutt Posse** — performed — Detroit (Q12439): far: 10554 km from the musician's other places
+- **Upper Hutt Posse** — performed — Rarotonga (Q471793): far: 3237 km from the musician's other places
+- **Upper Hutt Posse** — performed — Sydney (Q3130): far: 2243 km from the musician's other places
+- **Victor Démé** — performed — French Cameroons (Q1028848): far: 1718 km from the musician's other places; namesake: this name is matched to Q1009 in 2 other facts
+- **Victor Démé** — performed — Korea (Q18097): far: 8582 km from the musician's other places
+- **Warumpi Band** — performed — Europe (Q46): far: 13297 km from the musician's other places
+- **Wegz** — lived — Alexandria (Q4518971): namesake: this name is matched to Q87 in 15 other facts
+- **Wegz** — performed — Beanfield Theatre (Q282314): far: 2406 km from the musician's other places
+- **Wegz** — performed — Europe (Q46): far: 2612 km from the musician's other places
+- **Wegz** — performed — Lusail Stadium (Q1186333): far: 2205 km from the musician's other places
+- **Wegz** — performed — North America (Q49): far: 2406 km from the musician's other places
+- **Yothu Yindi** — has_member — Banula Marika (Q108008702): musician: the other person is not a musician in Wikidata
+- **Yothu Yindi** — performed — Auckland (Q37100): far: 2155 km from the musician's other places
+- **Yothu Yindi** — performed — Hong Kong (Q8646): far: 2096 km from the musician's other places
+- **Yothu Yindi** — performed — Seoul (Q8684): far: 2096 km from the musician's other places
+- **Youlou Mabiala** — lived — Paris (Q90): far: 5802 km from the musician's other places
+
+## Flagged earlier
+
+- **Abdel Halim Hafez** — performed — Algiers (Q3561): namesake: this name is matched to Q262 in 6 other facts
+- **Ahmed Fathi** — performed — John F. Kennedy Center for the Performing Arts (Q1631981): far: 9349 km from the musician's other places
 - **Anastácia** — lived — São Paulo (Q174): far: 1934 km from the musician's other places
+- **Arijit Singh** — performed — Peacock Theater (Q7048038): far: 1993 km from the musician's other places
 - **Asmahan** — born — Mediterranean Sea (Q4918): far: 1578 km from the musician's other places
+- **Aziz Maraka** — born — Tunis (Q3572): far: 2085 km from the musician's other places
+- **Bobby Tench** — born — Trinidad (Q128323): far: 3591 km from the musician's other places
 - **Chaba Fadela** — recorded — New York City (Q60): far: 6245 km from the musician's other places
 - **Cheb Hasni** — performed — Tokyo (Q1490): far: 9712 km from the musician's other places
 - **Cheb Mami** — performed — Scandinavia (Q21195): far: 1909 km from the musician's other places
 - **Cheb Mami** — recorded — New York City (Q60): far: 5835 km from the musician's other places
 - **Cheikha Rimitti** — performed — Cairo (Q85): far: 2572 km from the musician's other places
 - **Cheikha Rimitti** — performed — New York City (Q60): far: 5570 km from the musician's other places
+- **Dina Nurpeisova** — lived — Kozlovo, Astrakhan Oblast (Q27535261): far: 2250 km from the musician's other places
 - **Fairuz** — collaborated — Joseph Harb (Q6283776): musician: the other person is not a musician in Wikidata
 - **Faudel** — performed — Middle East (Q7204): far: 3826 km from the musician's other places
-- **Faudel** — performed — Morocco (Q28227): namesake: this name is matched to Q1028 in 27 other facts
+- **Faudel** — performed — Morocco (Q28227): namesake: this name is matched to Q1028 in 37 other facts
 - **Gabby Pahinui** — lived — Kakaako (Q6349111): date: 1920–1920 against a life of 1921–1980
 - **Jake Shimabukuro** — performed — Chicago (Q1297): far: 6836 km from the musician's other places
 - **Jake Shimabukuro** — performed — Sendai (Q46747): far: 6068 km from the musician's other places
+- **Kayhan Kalhor** — lived — Cherry Valley (Q3296026): far: 3705 km from the musician's other places
 - **Keali'i Reichel** — performed — Asia (Q48): far: 5775 km from the musician's other places
 - **Keali'i Reichel** — performed — Carnegie Hall (Q200959): far: 3446 km from the musician's other places
 - **Keali'i Reichel** — performed — Europe (Q46): far: 5775 km from the musician's other places
 - **Keali'i Reichel** — performed — Pacific Ocean (Q98): far: 2344 km from the musician's other places
 - **Khaled** — performed — Central Park (Q160409): far: 3938 km from the musician's other places
 - **Khaled** — performed — Los Angeles (Q65): far: 3938 km from the musician's other places
-- **Rachid Taha** — performed — Brussels metropolitan area (Q9005): namesake: this name is matched to Q239 in 4 other facts
 - **Rachid Taha** — performed — Dubai (Q612): far: 4915 km from the musician's other places
 - **Rachid Taha** — performed — Lagos (Q8673): far: 3038 km from the musician's other places
 - **Rachid Taha** — performed — Toronto (Q172): far: 1792 km from the musician's other places
 - **Rachid Taha** — recorded — New Orleans (Q34404): far: 1792 km from the musician's other places
 - **Sabah** — performed — Sydney Opera House (Q45178): far: 14127 km from the musician's other places
 - **Sayed Darwish** — collaborated — Muhammad Taymur (Q4120495): musician: the other person is not a musician in Wikidata
-- **Sayed Darwish** — lived — Syria (Q13415123): namesake: this name is matched to Q858 in 13 other facts
-- **Sayed Darwish** — performed — Syria (Q13415123): namesake: this name is matched to Q858 in 13 other facts
-- **Sayed Darwish** — studied — Syria (Q13415123): namesake: this name is matched to Q858 in 13 other facts
+- **Sayed Darwish** — lived — Syria (Q13415123): namesake: this name is matched to Q858 in 16 other facts
+- **Sayed Darwish** — performed — Syria (Q13415123): namesake: this name is matched to Q858 in 16 other facts
+- **Sayed Darwish** — studied — Syria (Q13415123): namesake: this name is matched to Q858 in 16 other facts
+- **Search** — performed — New York City (Q60): far: 5007 km from the musician's other places
 - **Sol Hoʻopiʻi** — born — Honolulu (Q18094): far: 3853 km from the musician's other places
 - **Wadih El Safi** — lived — Paris (Q90): far: 3184 km from the musician's other places
-
-## Flagged earlier
-
-- **Ahmed Fathi** — performed — John F. Kennedy Center for the Performing Arts (Q1631981): far: 9349 km from the musician's other places
-- **Arijit Singh** — performed — Peacock Theater (Q7048038): far: 1993 km from the musician's other places
-- **Aziz Maraka** — born — Tunis (Q3572): far: 2085 km from the musician's other places
-- **Bobby Tench** — born — Trinidad (Q128323): far: 3591 km from the musician's other places
-- **Dina Nurpeisova** — lived — Kozlovo, Astrakhan Oblast (Q27535261): far: 2250 km from the musician's other places
-- **Kayhan Kalhor** — lived — Cherry Valley (Q3296026): far: 3705 km from the musician's other places
-- **Search** — performed — New York City (Q60): far: 5007 km from the musician's other places
 - **Wasiu Ayinde Marshal** — born — Agarawu Street (Q126897489): far: 4728 km from the musician's other places
