@@ -27,7 +27,7 @@ print("ids", len(ids), {v: sum(v in x for x in ids.values()) for v in PR.values(
 out = {}
 for q, name in I["test"]:
     r = yt("search", part="snippet", type="video", videoCategoryId=10, videoEmbeddable="true", maxResults=10, q=name)
-    v = [x["id"]["videoId"] for x in r.get("items", [])]
+    v = [x["id"]["videoId"] for x in r.get("items", []) if x.get("id", {}).get("videoId")]
     d = yt("videos", part="snippet,contentDetails,statistics,status", id=",".join(v))["items"] if v else []
     out[q] = {"name": name, "ids": ids.get(q), "videos": [{"id": x["id"], "title": x["snippet"]["title"], "channel": x["snippet"]["channelTitle"], "cid": x["snippet"]["channelId"], "desc": x["snippet"]["description"][:250],
               "len": x["contentDetails"]["duration"], "blocked": x["contentDetails"].get("regionRestriction"), "views": x["statistics"].get("viewCount")} for x in d]}
