@@ -1,0 +1,64 @@
+name: Genre origin check
+# Claude checks every genre's place and date of origin against the articles (genre/GENRES.md), in four
+# parallel jobs that stop when the 7-day window reaches genre/usage_cap. Asked for by Noah, 29 Dec 2026.
+on:
+  push:
+    branches: [checks/genre-origins]
+    paths: [genre/usage_cap]
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: checks/genre-origins }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Claude checks this job's share
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+          K: ${{ matrix.k }}
+          N: 4
+        run: |
+          git config user.name chillipalmer
+          git config user.email chillipalmer@users.noreply.github.com
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          mkdir -p genre/out
+          while true; do
+            git pull -q --rebase origin checks/genre-origins || { git rebase --abort 2>/dev/null; git reset -q --hard origin/checks/genre-origins; }
+            cap=$(cat genre/usage_cap)
+            if [ -f genre/stop ]; then echo "stopped: $(cat genre/stop)"; break; fi
+            files=$(ls genre/in/*.json | awk -v k=$K -v n=$N 'NR % n == k' | while read f; do b=$(basename $f); [ -f genre/out/$b ] || echo $f; done | head -3)
+            [ -z "$files" ] && break
+            rm -rf genre/work/in genre/work/out; mkdir -p genre/work/in genre/work/out
+            cp $files genre/work/in/
+            timeout 2400 claude -p "Read genre/GENRES.md and follow it exactly for every file in genre/work/in/. Write one genre/work/out/<same name>.json for each. When all are done, check each output parses as JSON with python3 and stop." \
+              --model opus --max-turns 500 --output-format stream-json --verbose \
+              --allowedTools "Read,Write,Glob,Bash(python3:*),Bash(python:*),Bash(ls:*)" > run.jsonl || true
+            use=$(python3 .github/usage.py run.jsonl)
+            got=$(ls genre/work/out/*.json 2>/dev/null | wc -l)
+            echo "$(date -u +%H:%M) job $K: $got of $(echo $files | wc -w) files; 7-day, 5-hour, status: $use"
+            if [ "$got" -gt 0 ]; then
+              cp genre/work/out/*.json genre/out/
+              echo "$(date -u +%FT%TZ) job $K $use" >> genre/usage-$K.log
+              git add genre/out genre/usage-$K.log
+              git commit -qm "Genre origin check: job $K, $got files (usage $use)" || true
+              for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/genre-origins && git push -q origin HEAD:checks/genre-origins && break; sleep $((RANDOM % 20 + 5)); done
+            else
+              sleep 60
+            fi
+            set -- $use
+            if python3 -c "import sys; sys.exit(0 if float('$1') >= float('$cap') or '$3' == 'rejected' else 1)"; then
+              echo "$(date -u +%FT%TZ) job $K: 7-day usage $1 reached the cap $cap (status $3)" > genre/stop
+              git add genre/stop && git commit -qm "Genre origin check: usage cap reached ($1 of the 7-day window)" || true
+              for i in 1 2 3 4 5 6; do git pull -q --rebase origin checks/genre-origins && git push -q origin HEAD:checks/genre-origins && break; sleep $((RANDOM % 20 + 5)); done
+              break
+            fi
+          done
