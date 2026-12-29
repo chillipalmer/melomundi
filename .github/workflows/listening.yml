@@ -11,11 +11,11 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: { k: [0, 1, 2, 3, 4] }
+      matrix: { k: [0, 1] }
     env:
       WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
       PART: ${{ matrix.k }}
-      PARTS: 5
+      PARTS: 2
     steps:
       - uses: actions/checkout@v4
       - run: timeout 6000 python3 pipeline/listening3.py
