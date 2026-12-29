@@ -1,0 +1,135 @@
+[
+ {
+  "key": "honky-tonk",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "unsupported",
+    "why": "The place rests on the sentence that honky tonk first appeared in the oil boom towns and cattle regions of Texas, Oklahoma and Louisiana. The date does not hold: the 1890s citations are of the word, used for bars, and the text gives no date for the music."
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "unsupported",
+    "why": "The place rests on the sentence that honky tonk first appeared in the oil boom towns and cattle regions of Texas, Oklahoma and Louisiana. The date does not hold: the 1890s citations are of the word, used for bars, and the text gives no date for the music."
+   }
+  ],
+  "better": [
+   {
+    "place": "Louisiana, United States",
+    "article": "en:Honky-tonk",
+    "quote": "Honky tonk made its first appearance in the oil boom towns and cattle-driving regions of Texas, Oklahoma, and Louisiana."
+   }
+  ],
+  "doubt": "The place sentence may be about the bars rather than the music. The article covers two genres, a ragtime-like piano style (no place given) and the later country style; decide which one is meant."
+ },
+ {
+  "key": "novelty-piano",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_narrow",
+    "date": "right",
+    "why": "New York is only the home of the pianist who wrote the first hit. The article places many early composers in the Chicago area, and the infobox gives only the United States."
+   }
+  ],
+  "better": [
+   {
+    "place": "United States",
+    "article": "en:Novelty piano",
+    "quote": "cultural_origins  = United States"
+   }
+  ],
+  "doubt": "1915 is the date of 'Nola', 'generally considered the first novelty piano hit', not a stated start of the genre. Chicago may be a better pin, but the text does not call it the birthplace."
+ },
+ {
+  "key": "stride",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "imprecise",
+    "why": "The novelty piano article says stride was developed in New York. The only date given for the genre is the infobox's 1920s."
+   }
+  ],
+  "better": [
+   {
+    "place": "New York, United States",
+    "article": "en:Novelty piano",
+    "quote": "It is distinct from stride piano, which was developed in New York at about the same time."
+   },
+   {
+    "date": "192X",
+    "article": "en:Stride (music)",
+    "quote": "cultural_origins  = 1920s"
+   }
+  ],
+  "doubt": "The stride article itself names no place. Its 1920s date is marked 'citation needed', and it lists Johnson's 'Carolina Shout' as 1918/1921, so a start in the late 1910s is possible."
+ },
+ {
+  "key": "huayno",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "The infobox contradicts the lead: '20th Century, Andean Countries' against 'dates back to colonial Peru'. The years 1532/1821 are a reading of 'colonial'; the text gives none."
+ },
+ {
+  "key": "new-flamenco",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "merengue-tipico",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "danzon",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "The text gives Matanzas as the place of the first performance of Faílde's 1879 danzón, whose form he is credited with creating; it does not outright call the city the birthplace, and the infobox says only Cuba."
+ },
+ {
+  "key": "chamame",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "unsupported",
+    "why": "The article names Yapeyú, in Corrientes, as the place many see as the birthplace. The dates given are of early recordings and of the first use of the name, not of the genre's beginning."
+   }
+  ],
+  "better": [
+   {
+    "place": "Yapeyú, Corrientes, Argentina",
+    "article": "en:Chamamé",
+    "quote": "Yapeyú, Corrientes was a centre of musical culture that many point to as the birthplace of the original chamamé."
+   }
+  ],
+  "doubt": "The text is unclear on when it began: it speaks of the Jesuit era (before the late 18th century) for the 'original chamamé', but also of influence from immigrants of the early 20th century."
+ }
+]
