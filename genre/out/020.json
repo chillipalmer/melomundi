@@ -1,0 +1,47 @@
+[
+{"key": "cuban-rumba",
+ "claims": [
+  {"n": 0, "place": "too_wide", "date": "imprecise", "why": "The text names the poor neighbourhoods of Havana and Matanzas, and the second half of the 19th century. The claim's quote is about when the word came into use, not when the music began."}],
+ "better": [
+  {"place": "Havana", "date": "1850/1899", "article": "en:Rumba", "quote": "the second half of the 19th century, several secular dance-oriented music styles were developed by Afro-Cuban workers in the poor neighbourhoods of Havana and Matanzas"},
+  {"place": "Matanzas", "date": "1850/1899", "article": "en:Rumba", "quote": "the second half of the 19th century, several secular dance-oriented music styles were developed by Afro-Cuban workers in the poor neighbourhoods of Havana and Matanzas"}]},
+{"key": "steelpan",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The lead says the 1930s and 1940s; the claim keeps only the first of the two decades."}],
+ "better": [
+  {"place": "Trinidad", "date": "193X/194X", "article": "en:Steelpan", "quote": "The steelpan developed in Trinidad and Tobago during the 1930s and 1940s"}],
+ "doubt": "The sentence on origin names the country, Trinidad and Tobago; the island of Trinidad is supported by the history section (Carnival in Trinidad, Laventille in 1937). The infobox gives another span for the instrument, 1880–1937."},
+{"key": "ye-ye",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The text says the early 1960s, which is narrower than the whole decade. The claim's quote names Western and Southern Europe, but the article says elsewhere that the music originated in France."}],
+ "better": [
+  {"place": "France", "date": "1960/1963", "article": "en:Yé-yé", "quote": "Yé-yé music originated in France"},
+  {"place": "France", "date": "1960/1963", "article": "en:Yé-yé", "quote": "a style of pop music that emerged in Western and Southern Europe in the early 1960s"}]},
+{"key": "french-pop",
+ "claims": [
+  {"n": 0, "place": "right", "date": "wrong", "why": "The infobox says the 1950s, but the history section says the first distinct French pop styles originated in France during the 1960s; the 1950s there are the date of the American rock & roll that influenced them."}],
+ "better": [
+  {"place": "France", "date": "196X", "article": "en:French pop music", "quote": "The first distinct French pop music styles that emerged were the French rock and the yé-yé, which originated in France during the 1960s."}],
+ "doubt": "The article contradicts itself: 1950s in the infobox, 1960s in the history section. A person should decide which to show."},
+{"key": "copla",
+ "claims": [
+  {"n": 0, "place": "too_narrow", "date": "wrong", "why": "The text calls it a form of Spanish popular song, also named Andalusian copla, that evolved in Andalusian and Spanish song; it does not place the origin in Andalusia alone. The 1930s are when it flourished, and the text says it has a longer heritage."}],
+ "better": [
+  {"place": "Spain", "date": null, "article": "en:Copla (music)", "quote": "is a form of Spanish popular song, deriving from the poetic form of the same name"}],
+ "doubt": "The name \"copla andaluza\" points to Andalusia, but no sentence says the genre began there. The text gives no start date, only that the 1930s and 1940s were its heyday."},
+{"key": "galician-folk",
+ "claims": [
+  {"n": 0, "place": "right", "date": "unsupported", "why": "The 13th century is the date of the bagpipe and of some elements of today's music, not of the genre. No sentence dates Galician folk music itself."}],
+ "better": [],
+ "doubt": "The text gives no start for this tradition, only the age of an instrument and an uncertain Celtic root. A person should decide whether to show it without a date."},
+{"key": "asturian-folk",
+ "claims": [
+  {"n": 0, "place": "right", "date": "unsupported", "why": "The 13th century is the date of the first evidence for the gaita asturiana, an instrument, not of the genre. No sentence dates Asturian folk music itself."}],
+ "better": [],
+ "doubt": "The text gives no start for this tradition, only the age of an instrument and an uncertain Celtic root. A person should decide whether to show it without a date."},
+{"key": "scottish-traditional",
+ "claims": [
+  {"n": 0, "place": "right", "date": "unsupported", "why": "The 15th century is the date given for the bagpipes in Scotland, an instrument, not for the genre. No sentence clearly dates Scottish traditional music itself."}],
+ "better": [],
+ "doubt": "The text offers only loose markers: a lyre find said to be over 2,300 years old, ballads some of which may date back to the late Medieval era, and published music from 1662. A person should decide whether to show a date. The claim's quote is not worded so in the article given here."}
+]
