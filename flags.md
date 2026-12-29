@@ -1,51 +1,341 @@
 # Flag checks after the build
 
-704 facts no check has seen; 35 of them flagged, 29 new since the last build.
+7752 facts no check has seen; 325 of them flagged, 291 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
-- **far**: 25
-- **namesake**: 2
-- **musician**: 6
+- **far**: 198
+- **namesake**: 44
+- **musician**: 83
 - **date**: 2
 
 ## New since the last build
+
+- **Al Hurricane** — performed — Miami (Q8652): far: 1536 km from the musician's other places
+- **Al Hurricane** — performed — Málaga (Q8851): far: 6548 km from the musician's other places
+- **Alberto Cortez** — lived — San Rafael (Q23044): namesake: this name is matched to Q631915 in 4 other facts
+- **Alberto Cortez** — performed — Holland (Q102911): namesake: this name is matched to Q55 in 11 other facts
+- **Alberto Cortez** — performed — Quito (Q2900): far: 2896 km from the musician's other places
+- **Alberto Cortez** — studied — San Rafael (Q631915): far: 2663 km from the musician's other places
+- **Alberto Nepomuceno** — collaborated — Coelho Neto (Q1216039): musician: the other person is not a musician in Wikidata
+- **Alberto Nepomuceno** — collaborated — Machado de Assis (Q311145): musician: the other person is not a musician in Wikidata
+- **Alberto Nepomuceno** — died — Rio de Janeiro (Q41428): namesake: this name is matched to Q8678 in 270 other facts
+- **Alberto Nepomuceno** — studied — The Royal Conservatory of Music (Q2979657): far: 5638 km from the musician's other places
+- **Aleksandra Pakhmutova** — collaborated — Mikhail Davydovich Lʹvov (Q4270960): musician: the other person is not a musician in Wikidata
+- **Aleksandra Pakhmutova** — collaborated — Q15699678 (Q15699678): musician: the other person is not a musician in Wikidata
+- **Aleksandra Pakhmutova** — collaborated — Sergey Grebennikov (Q15065565): musician: the other person is not a musician in Wikidata
+- **Aleksandra Pakhmutova** — collaborated — Viktor Bokov (Q4090580): musician: the other person is not a musician in Wikidata
+- **Alexander Alexandrov** — collaborated — Gabriel El-Registan (Q453447): musician: the other person is not a musician in Wikidata
+- **Alexander Alyabyev** — collaborated — Aleksander Pisarev (Q4363527): musician: the other person is not a musician in Wikidata
+- **Alexander Alyabyev** — collaborated — Mykhailo Maksymovych (Q2639333): musician: the other person is not a musician in Wikidata
+- **Alexander Alyabyev** — collaborated — Pimen Arapov (Q4068550): musician: the other person is not a musician in Wikidata
+- **Alexey Verstovsky** — collaborated — Aleksander Pisarev (Q4363527): musician: the other person is not a musician in Wikidata
+- **Alexey Verstovsky** — collaborated — Mikhail Zagoskin (Q629784): musician: the other person is not a musician in Wikidata
+- **Alexey Verstovsky** — collaborated — Nikolai Khmelnitsky (Q5608019): musician: the other person is not a musician in Wikidata
+- **Alfonso Esparza Oteo** — lived — Altadena (Q433701): far: 2052 km from the musician's other places
+- **Alobo Naga** — studied — University of Delhi (Q665105): far: 1660 km from the musician's other places
+- **Amy Beach** — collaborated — Ruth Comfort Mitchell (Q7382928): musician: the other person is not a musician in Wikidata
+- **Amy Beach** — lived — Chelsea (Q54156): namesake: this name is matched to Q743535 in 5 other facts
+- **Ana Bárbara** — performed — La Paz (Q1491): far: 4657 km from the musician's other places
+- **Andrei Eshpai** — collaborated — Vladimir Karpeko (Q4215670): musician: the other person is not a musician in Wikidata
+- **Andrei Eshpai** — collaborated — Vladimir Kotov (Q12113783): musician: the other person is not a musician in Wikidata
+- **Angèle Arsenault** — performed — Spa (Q39865): far: 4927 km from the musician's other places
+- **Arkady Ostrovsky** — collaborated — Vladlen Bakhnov (Q4079879): musician: the other person is not a musician in Wikidata
+- **Arkady Ostrovsky** — collaborated — Yury Tseytlin (Q65963204): musician: the other person is not a musician in Wikidata
+- **Arkady Ostrovsky** — lived — Novosibirsk (Q883): far: 2232 km from the musician's other places
+- **Arkady Ostrovsky** — studied — Central Technical School (Q5061898): far: 6851 km from the musician's other places
+- **Arkady Severny** — studied — Beijing No. 25 Middle School (Q10902271): far: 5554 km from the musician's other places
+- **Armada** — collaborated — Aura Kasih (Q12472843): musician: the other person is not a musician in Wikidata
+- **Armada** — collaborated — Marcell Siahaan (Q5995672): musician: the other person is not a musician in Wikidata
+- **Armada** — played_with — Aura Kasih (Q12472843): musician: the other person is not a musician in Wikidata
+- **Armada** — played_with — Marcell Siahaan (Q5995672): musician: the other person is not a musician in Wikidata
+- **Banda de Tlayacapan** — performed — Alamannia (Q2208978): namesake: this name is matched to Q183 in 15 other facts
+- **Bhupen Hazarika** — studied — Columbia University (Q49088): far: 12291 km from the musician's other places
+- **Bolot Bairyshev** — performed — Ankara (Q3640): far: 1724 km from the musician's other places
+- **Bolot Bairyshev** — performed — Molln (Q684847): far: 1724 km from the musician's other places
+- **Bolot Bairyshev** — performed — Samarkand (Q5753): far: 1866 km from the musician's other places
+- **Boris Shtokolov** — born — Kuzedeyevo (Q4244761): far: 1723 km from the musician's other places
+- **Bright Eyes** — performed — Europe (Q46): far: 1670 km from the musician's other places
+- **Bright Eyes** — performed — Hollywood Bowl (Q976218): far: 1817 km from the musician's other places
+- **Bright Eyes** — performed — Honolulu (Q18094): far: 4112 km from the musician's other places
+- **Bright Eyes** — recorded — Athens (Q1524): far: 1670 km from the musician's other places
+- **Buenaventura Luna** — active — San Juan (Q44241): namesake: this name is matched to Q41211 in 15 other facts
+- **Buenaventura Luna** — lived — San Juan (Q44241): namesake: this name is matched to Q41211 in 15 other facts
+- **Cardencheros de Sapioriz** — performed — Paris (Q90): far: 9109 km from the musician's other places
+- **Chancey Williams** — performed — Grand Ole Opry (Q7098695): far: 1661 km from the musician's other places
+- **Charlie Panigoniak** — recorded — Toronto (Q172): far: 2280 km from the musician's other places
+- **Clifford Brown** — lived — Los Angeles (Q65): far: 2804 km from the musician's other places
+- **Clifford Brown** — played_with — Carl Perkins (Q1040029): namesake: this name is matched to Q310339 in 16 other facts
+- **Cláudio Santoro** — born — Manaus (Q40236): far: 1935 km from the musician's other places
+- **Colter Wall** — recorded — Studio One (Q7628209): namesake: this name is matched to Q568367 in 9 other facts
+- **Conjunto Primavera** — has_member — Juan Antonio Meléndez Ortega (Q111518862): musician: the other person is not a musician in Wikidata
+- **Denis Matsuev** — performed — Johannesburg (Q34647): far: 7851 km from the musician's other places
+- **Diana Krall** — born — Nanaimo (Q16461): far: 1737 km from the musician's other places
+- **Dick Curless** — performed — Branson (Q898857): far: 1905 km from the musician's other places
+- **Dick Curless** — performed — Los Angeles (Q65): far: 2278 km from the musician's other places
+- **Dmitri Hvorostovsky** — performed — Baku (Q9248): far: 1659 km from the musician's other places
+- **Dmitri Hvorostovsky** — performed — Colón Theater (Q827401): far: 8141 km from the musician's other places
+- **Dmitri Hvorostovsky** — performed — Houston (Q16555): far: 1516 km from the musician's other places
+- **Dmitri Hvorostovsky** — performed — San Francisco (Q62): far: 2641 km from the musician's other places
+- **Dona Onete** — performed — New York City (Q60): far: 5285 km from the musician's other places
+- **Dona Onete** — performed — Rio de Janeiro (Q8678): far: 2338 km from the musician's other places
+- **Edino Krieger** — studied — London (Q84): far: 5412 km from the musician's other places
+- **Edino Krieger** — studied — Tanglewood (Q1528686): far: 5412 km from the musician's other places
+- **Edison Denisov** — died — Paris (Q90): far: 2485 km from the musician's other places
+- **Ednardo** — recorded — Rio de Janeiro (Q8678): far: 2189 km from the musician's other places
+- **Eileen Joyce** — performed — Delhi (Q1353): far: 3760 km from the musician's other places
+- **Eileen Joyce** — performed — Hong Kong (Q8646): far: 3760 km from the musician's other places
+- **Eileen Joyce** — studied — Claremont (Q506398): far: 3796 km from the musician's other places
+- **Eliakin Rufino** — collaborated — Zeca Preto (Q10394960): musician: the other person is not a musician in Wikidata
+- **Eliakin Rufino** — played_with — Zeca Preto (Q10394960): musician: the other person is not a musician in Wikidata
+- **Eliakin Rufino** — studied — Universidade Federal de Goiás (Q7894375): far: 2187 km from the musician's other places
+- **Elly Kasim** — collaborated — Nurseha (Q19729830): musician: the other person is not a musician in Wikidata
+- **Elly Kasim** — played_with — Nurseha (Q19729830): musician: the other person is not a musician in Wikidata
+- **Fagner** — performed — Buenos Aires (Q1486): far: 1964 km from the musician's other places
+- **Fagner** — performed — Moscow (Q649): far: 9492 km from the musician's other places
+- **Gaby Amarantos** — performed — Cannes (Q39984): far: 6410 km from the musician's other places
+- **Gaby Amarantos** — performed — Igreja de Santa Teresinha do Menino Jesus (Q10300664): far: 2912 km from the musician's other places
+- **Gaby Amarantos** — performed — New York City (Q60): far: 5352 km from the musician's other places
+- **Gaspar Fernandes** — active — Cathedral of Évora (Q650037): far: 8365 km from the musician's other places
+- **Gaspar Fernandes** — active — Puebla (Q79923): namesake: this name is matched to Q125293 in 7 other facts
+- **Gaspar Fernandes** — composed — Puebla (Q79923): namesake: this name is matched to Q125293 in 7 other facts
+- **George Thorogood** — performed — Alaska (Q797): far: 3440 km from the musician's other places
+- **George Thorogood** — performed — Europe (Q46): far: 5993 km from the musician's other places
+- **George Thorogood** — performed — Hawaii (Q782): far: 3853 km from the musician's other places
+- **George Thorogood** — performed — San Francisco (Q62): far: 3440 km from the musician's other places
+- **Georgy Sviridov** — collaborated — Aleksandr Tvardovsky (Q362828): musician: the other person is not a musician in Wikidata
+- **Gong Linna** — lived — Europe (Q46): far: 7845 km from the musician's other places
+- **Gordon Tobing** — performed — 1964 New York World's Fair (Q1189910): far: 7625 km from the musician's other places
+- **Gordon Tobing** — played_with — Kirk Douglas (Q104027): namesake: this name is matched to Q5813886 in 2 other facts
+- **Great Big Sea** — has_member — Bob Hallett (Q4932661): musician: the other person is not a musician in Wikidata
+- **Great Big Sea** — performed — Chan Centre for the Performing Arts (Q4231899): far: 1741 km from the musician's other places
+- **Great Big Sea** — performed — Fort York (Q204083): far: 1763 km from the musician's other places
+- **Great Big Sea** — performed — Los Angeles (Q65): far: 1741 km from the musician's other places
+- **Guo Lanying** — performed — Budapest (Q1781): far: 7245 km from the musician's other places
+- **Hanggai** — based — Beijing (Q956): far: 7340 km from the musician's other places
+- **Hanggai** — performed — Edmonton (Q2096): far: 2926 km from the musician's other places
+- **Hanggai** — performed — Manchester (Q1012255): far: 2926 km from the musician's other places
+- **Hanggai** — performed — Sydney (Q3130): far: 8948 km from the musician's other places
+- **Hank Snow** — born — Brooklyn (Q4974720): namesake: this name is matched to Q18419 in 36 other facts
+- **Hank Snow** — lived — Liverpool (Q24826): far: 4323 km from the musician's other places
+- **Higher Brothers** — based — Chengdu (Q30002): far: 2064 km from the musician's other places
+- **Higher Brothers** — performed — Asia (Q48): far: 2064 km from the musician's other places
+- **Higher Brothers** — performed — North America (Q49): far: 9859 km from the musician's other places
+- **Hong Xiannu** — performed — Moscow (Q649): far: 5793 km from the musician's other places
+- **Howard Hanson** — performed — Central Park Mall (Q5061610): namesake: this name is matched to Q124784443 in 3 other facts
+- **Howard Hanson** — performed — Moscow (Q649): far: 1669 km from the musician's other places
+- **Hugo Giménez Agüero** — active — Santa Cruz Province (Q44821): namesake: this name is matched to Q159232 in 4 other facts
+- **Igor Nikolayev** — born — Kholmsk (Q197609): far: 6599 km from the musician's other places
+- **Igor Nikolayev** — collaborated — Yevgeny Yevtushenko (Q297736): musician: the other person is not a musician in Wikidata
+- **Igor Nikolayev** — performed — United States (Q30): namesake: this name is matched to Q828 in 2 other facts
+- **Imagine Dragons** — performed — Baku (Q9248): far: 1631 km from the musician's other places
+- **Imagine Dragons** — performed — Brooklyn (Q18419): far: 1612 km from the musician's other places
+- **Imagine Dragons** — performed — Tel Aviv (Q33935): far: 1631 km from the musician's other places
+- **Joan Sebastian** — lived — Chicago (Q1297): far: 1636 km from the musician's other places
+- **Joan Sebastian** — lived — San Sebastián (Q3068588): far: 3451 km from the musician's other places
+- **Joan Sebastian** — studied — Guanajuato (Q46475): namesake: this name is matched to Q61306 in 4 other facts
+- **Joan Sebastian** — studied — Puebla (Q79923): namesake: this name is matched to Q125293 in 7 other facts
+- **Jon Vickers** — born — Prince Albert (Q671431): far: 1843 km from the musician's other places
+- **Jon Vickers** — performed — San Francisco (Q62): far: 2140 km from the musician's other places
+- **José Agustín Ramírez** — collaborated — Isaac Palacios Martínez (Q29419518): musician: the other person is not a musician in Wikidata
+- **José Agustín Ramírez** — performed — Central America (Q27611): far: 1589 km from the musician's other places
+- **José Agustín Ramírez** — performed — Loreto Department (Q200938): far: 2198 km from the musician's other places
+- **José Agustín Ramírez** — performed — South America (Q18): far: 2512 km from the musician's other places
+- **José María Napoleón** — born — Aguascalientes (Q200805): namesake: this name is matched to Q79952 in 2 other facts
+- **João Donato** — collaborated — Haroldo de Campos (Q2028390): musician: the other person is not a musician in Wikidata
+- **João Donato** — collaborated — Pedro Bloch (Q7159482): musician: the other person is not a musician in Wikidata
+- **Judika** — performed — Bucharest (Q19660): far: 8368 km from the musician's other places
+- **Julián Carrillo** — lived — San Luis Potosí (Q204271): namesake: this name is matched to Q78980 in 5 other facts
+- **Julián Carrillo** — studied — San Luis Potosí (Q204271): namesake: this name is matched to Q78980 in 5 other facts
+- **Jyoti Prasad Agarwala** — studied — UFA (Q41468): namesake: this name is matched to Q911 in 10 other facts
+- **Kangen Band** — performed — Hong Kong (Q8646): far: 3229 km from the musician's other places
+- **Karnail Rana** — studied — Dharamshala (Q186182): far: 2380 km from the musician's other places
+- **Kasta** — performed — Vladivostok (Q959): far: 5064 km from the musician's other places
+- **Kasta** — performed — Yubileyny (Q198759): namesake: this name is matched to Q953885 in 4 other facts
+- **Kasta** — performed — Yubileyny Sports Palace (Q953885): namesake: this name is matched to Q32966 in 2 other facts
+- **Lang Lang** — performed — Byblos (Q173532): far: 2133 km from the musician's other places
+- **Lang Lang** — performed — Dubai (Q612): far: 2133 km from the musician's other places
+- **Lang Lang** — performed — Hollywood Bowl (Q976218): far: 2555 km from the musician's other places
+- **Lennie Gallant** — born — North Rustico (Q3344161): far: 4353 km from the musician's other places
+- **Lennie Gallant** — performed — BC Place (Q612227): far: 4353 km from the musician's other places
+- **Leonid Sobinov** — performed — Vladivostok (Q959): far: 5829 km from the musician's other places
+- **Li Jian** — performed — David Geffen Hall (Q790654): far: 10178 km from the musician's other places
+- **Li Yuchun** — collaborated — Guo Jingming (Q686867): musician: the other person is not a musician in Wikidata
+- **Li Yugang** — collaborated — Yang Liping (Q8048431): musician: the other person is not a musician in Wikidata
+- **Li Yugang** — performed — Bangkok (Q1861): far: 1861 km from the musician's other places
+- **Li Yugang** — performed — Europe (Q46): far: 6294 km from the musician's other places
+- **Li Yugang** — performed — Queen Elizabeth Theatre (Q7270389): far: 3903 km from the musician's other places
+- **Lidia Ruslanova** — performed — Russian Far East (Q609176): far: 2040 km from the musician's other places
+- **Lila Downs** — performed — Cartagena (Q162615): namesake: this name is matched to Q657461 in 5 other facts
+- **Lila Downs** — performed — Emirate of Dubai (Q613): far: 4566 km from the musician's other places; namesake: this name is matched to Q612 in 58 other facts
+- **Lila Downs** — performed — Miami (Q8652): far: 1571 km from the musician's other places
+- **Lila Downs** — performed — Shanghai (Q8686): far: 6419 km from the musician's other places
+- **Los Porongas** — formed — Rio Branco (Q171612): far: 2253 km from the musician's other places
+- **Luiz Henrique Rosa** — lived — New York City (Q60): far: 3940 km from the musician's other places
+- **Luiz Henrique Rosa** — recorded — Hollywood (Q34006): far: 3940 km from the musician's other places
+- **Lyodra** — performed — Dubai (Q612): far: 4736 km from the musician's other places
+- **Lyodra** — performed — Nagoya Civic General Gymnasium (Q1963630): far: 5267 km from the musician's other places
+- **Ma Sicong** — collaborated — Q78122844 (Q78122844): musician: the other person is not a musician in Wikidata
+- **Macedonio Alcalá** — active — Valencina de la Concepción (Q1603015): far: 8915 km from the musician's other places
+- **Maria Maksakova Sr.** — performed — Krasny Yar (Q15260595): far: 6312 km from the musician's other places
+- **Matthew Lien** — lived — Dezadeash Lake (Q3214841): far: 1521 km from the musician's other places
+- **Matthew Lien** — recorded — The Warehouse Studio (Q7773545): far: 1521 km from the musician's other places
+- **Mestrinho** — collaborated — Bráulio Bessa (Q48868317): musician: the other person is not a musician in Wikidata
+- **Mestrinho** — collaborated — Mayana Neiva (Q10327834): musician: the other person is not a musician in Wikidata
+- **Mestrinho** — played_with — Mayana Neiva (Q10327834): musician: the other person is not a musician in Wikidata
+- **Mukund Nayak** — performed — Hong Kong (Q8646): far: 2869 km from the musician's other places
+- **Mumiy Troll** — performed — North America (Q49): far: 1818 km from the musician's other places
+- **Myron Floren** — performed — Europe (Q46): far: 7009 km from the musician's other places
+- **Na Ying** — performed — Kuala Lumpur (Q1865): far: 2473 km from the musician's other places
+- **Na Ying** — performed — Tokyo (Q7473516): far: 1531 km from the musician's other places; namesake: this name is matched to Q1490 in 116 other facts
+- **Na Ying** — performed — Vienna (Q1741): far: 7362 km from the musician's other places
+- **Natalie MacMaster** — lived — Troy (Q22647): far: 6736 km from the musician's other places
+- **Nelly Furtado** — born — Victoria (Q2132): namesake: this name is matched to Q36687 in 3 other facts
+- **Nelly Furtado** — performed — Lisbon (Q597): far: 1585 km from the musician's other places
+- **Nelly Furtado** — performed — Wembley Stadium (Q128468): namesake: this name is matched to Q43279 in 21 other facts
+- **Nikolai Rimsky-Korsakov** — performed — Paris (Q90): far: 2064 km from the musician's other places
+- **Okna Tsahan Zam** — performed — Europe (Q46): far: 2074 km from the musician's other places
+- **Oleg Gazmanov** — studied — District No. 44 School (Q26258573): far: 1825 km from the musician's other places
+- **Oleg Gazmanov** — studied — District No. 8 School (Q28123750): far: 1825 km from the musician's other places
+- **OneRepublic** — has_member — Eddie Fisher (Q5336031): namesake: this name is matched to Q363708 in 5 other facts
+- **OneRepublic** — performed — Accor Stadium (Q295886): far: 6258 km from the musician's other places
+- **OneRepublic** — performed — Asia (Q48): far: 4540 km from the musician's other places
+- **OneRepublic** — performed — Manila (Q1461): far: 4540 km from the musician's other places
+- **Peng Liyuan** — performed — Lincoln Center (Q581044): far: 10973 km from the musician's other places
+- **Perhat Khaliq** — performed — Guangzhou (Q16572): far: 3279 km from the musician's other places
+- **Peter Sculthorpe** — active — Yale University (Q49112): far: 5375 km from the musician's other places
+- **Peter Sculthorpe** — collaborated — Robert Helpmann (Q931528): musician: the other person is not a musician in Wikidata
+- **Portugal. The Man** — formed — Wasilla (Q79957): far: 2333 km from the musician's other places
+- **Portugal. The Man** — performed — Melbourne (Q3141): far: 12517 km from the musician's other places
+- **Radja** — performed — Papua (Q5095): far: 2000 km from the musician's other places
+- **Raghunath Panigrahi** — performed — Asia (Q48): far: 2352 km from the musician's other places
+- **Raghunath Panigrahi** — performed — Europe (Q46): far: 5775 km from the musician's other places
+- **Red Nichols** — performed — Europe (Q46): far: 7027 km from the musician's other places
+- **Remo Fernandes** — performed — Dubai (Q612): far: 1933 km from the musician's other places
+- **Remo Fernandes** — performed — North Africa (Q27381): far: 2029 km from the musician's other places
+- **Remo Fernandes** — performed — Tokyo (Q1490): far: 2883 km from the musician's other places
+- **Roberta Sá** — collaborated — Pedro Luís Neves (Q7159731): namesake: this name is matched to Q60999590 in 3 other facts
+- **Roberta Sá** — played_with — Pedro Luís Neves (Q7159731): namesake: this name is matched to Q60999590 in 3 other facts
+- **Roberta Sá** — studied — Missouri (Q1581): far: 7675 km from the musician's other places
+- **Roch Voisine** — collaborated — Bruce Johnson (Q16269599): musician: the other person is not a musician in Wikidata
+- **Roch Voisine** — lived — Saint-Basile Parish (Q3365891): namesake: this name is matched to Q3461858 in 2 other facts
+- **Roch Voisine** — performed — Holland (Q102911): namesake: this name is matched to Q55 in 6 other facts
+- **Roch Voisine** — played_with — Bruce Johnson (Q16269599): musician: the other person is not a musician in Wikidata
+- **Rubén Patagonia** — lived — Comodoro (Q1221976): far: 2024 km from the musician's other places
+- **Sa Dingding** — performed — Tokyo (Q7473516): far: 2099 km from the musician's other places
+- **Sanubar Tursun** — performed — Los Angeles (Q65): far: 8754 km from the musician's other places
+- **Sanubar Tursun** — performed — University of London (Q170027): far: 5830 km from the musician's other places
+- **Serafim Tulikov** — collaborated — Aleksandr Zharov (Q2603299): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Boris Dubrovin (Q4169655): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Levin, Grigori (Q61744407): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Mark Lisyansky (Q551097): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Nikolay Bukin (Q4098582): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Osip Kolychev (Q16664912): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Piatruś Broŭka (Q2991193): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Q15064720 (Q15064720): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Q28359338 (Q28359338): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Q4201048 (Q4201048): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Q60827490 (Q60827490): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Samuel Bolotin (Q18236755): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Sergey Alymov (Q1488998): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Tatiana Sikorskaya (Q15079279): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Vadim Semernin (Q12152005): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Vladimir Kostrov (Q4235528): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Vladimir Lazarev (Q4252789): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — Yury Tseytlin (Q65963204): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — collaborated — ピョートル・ミハイロヴィッチ・グラドフ (Q4147414): musician: the other person is not a musician in Wikidata
+- **Serafim Tulikov** — lived — Almaty (Q35493): far: 2950 km from the musician's other places
+- **Sergei Lemeshev** — collaborated — Nikolay Chesnokov (Q24351327): musician: the other person is not a musician in Wikidata
+- **Silvestre Revueltas** — member_of — National Symphony Orchestra (Q5410782): namesake: this name is matched to Q2744749 in 9 other facts
+- **Soulmate** — performed — Southeast Asia (Q11708): far: 2049 km from the musician's other places
+- **Sourabhee Debbarma** — performed — Durban (Q5468): far: 8772 km from the musician's other places
+- **Sourabhee Debbarma** — performed — Hong Kong (Q8646): far: 2345 km from the musician's other places
+- **Sourabhee Debbarma** — performed — New York City (Q60): far: 5563 km from the musician's other places
+- **Stompin' Tom Connors** — recorded — Acton (Q344432): namesake: this name is matched to Q83609 in 3 other facts
+- **Taba Chake** — performed — New Delhi (Q987): far: 1597 km from the musician's other places
+- **Tan Jing** — lived — Houma (Q388503): far: 7514 km from the musician's other places
+- **Tan Jing** — performed — Doha (Q3861): far: 3980 km from the musician's other places
+- **Tan Jing** — performed — Marina Bay Sands (Q548679): far: 2632 km from the musician's other places
+- **Tan Jing** — performed — Sydney Opera House (Q45178): far: 6297 km from the musician's other places
+- **Teresa Parodi** — performed — Quito (Q2900): far: 2409 km from the musician's other places
+- **The Baggios** — formed — São Cristóvão (Q839003): namesake: this name is matched to Q2408175 in 2 other facts
+- **The Baggios** — performed — Europe (Q46): far: 7628 km from the musician's other places
+- **The Guess Who** — performed — White House (Q35525): far: 2000 km from the musician's other places
+- **The Killers** — performed — Santiago (Q2887): far: 1797 km from the musician's other places
+- **The Killers** — performed — South America (Q18): far: 1797 km from the musician's other places
+- **The Killers** — performed — Wembley Stadium (Q128468): namesake: this name is matched to Q43279 in 21 other facts
+- **The Lumineers** — recorded — Wrigley Field (Q1052807): namesake: this name is matched to Q3297716 in 8 other facts
+- **The Osmonds** — performed — Europe (Q46): far: 7429 km from the musician's other places
+- **The Osmonds** — performed — Honolulu (Q18094): far: 4034 km from the musician's other places
+- **Throwing Muses** — collaborated — Gary Smith (Q5525963): namesake: this name is matched to Q5525957 in 2 other facts
+- **Throwing Muses** — recorded — Cambridge (Q350): far: 5256 km from the musician's other places
+- **Tikhon Khrennikov** — collaborated — Agniya Barto (Q683485): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Aleksandr Raskin (Q4390139): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Aleksey Fayko (Q4480586): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Andrey Petrov (Q4360685): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Boris Pokrovsky (Q2221431): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Natalya Sats (Q274899): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Nikolai Shestakov (Q4523302): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — collaborated — Nikolai Virta (Q862412): musician: the other person is not a musician in Wikidata
+- **Tikhon Khrennikov** — performed — East Germany (Q16957): far: 1686 km from the musician's other places
+- **Tugan Sokhiev** — born — Vladikavkaz (Q5239): far: 1501 km from the musician's other places
+- **Umar Tkhabisimov** — collaborated — Ali Shogentsukov (Q840774): musician: the other person is not a musician in Wikidata
+- **Umar Tkhabisimov** — collaborated — Alim Kḣeshokov (Q4219912): musician: the other person is not a musician in Wikidata
+- **Umar Tkhabisimov** — collaborated — Iskhak Mashbash (Q4286084): musician: the other person is not a musician in Wikidata
+- **Umar Tkhabisimov** — collaborated — Khusin Gashokov (Q4134347): musician: the other person is not a musician in Wikidata
+- **Umar Tkhabisimov** — collaborated — Kirimize Zhane (Q4178158): musician: the other person is not a musician in Wikidata
+- **Vadim Kozin** — performed — Siberia (Q5428): far: 2511 km from the musician's other places
+- **Valery Gavrilin** — collaborated — Alexander Belinsky (Q4081950): musician: the other person is not a musician in Wikidata
+- **Valery Gavrilin** — collaborated — Vladimir Vasiliev (Q2533597): musician: the other person is not a musician in Wikidata
+- **Vanguart** — performed — São Paulo (Q175): namesake: this name is matched to Q174 in 149 other facts
+- **Waldemar Henrique** — lived — Porto (Q36433): far: 6213 km from the musician's other places
+- **Wylie Gustafson** — performed — Kumamoto (Q199889): far: 8347 km from the musician's other places
+- **Xian Xinghai** — died — Moscow (Q649): far: 2481 km from the musician's other places
+- **Xian Xinghai** — lived — Almaty (Q35493): far: 2755 km from the musician's other places
+- **Xian Xinghai** — studied — Saint Andrew's School, Singapore (Q7400916): far: 2544 km from the musician's other places
+- **Yang Yuying** — studied — Sydney (Q3130): far: 7403 km from the musician's other places
+- **Yin Chengzong** — performed — San Francisco (Q62): far: 2985 km from the musician's other places
+- **Yulia Savicheva** — born — Kurgan (Q13379): far: 1730 km from the musician's other places
+- **Yulia Savicheva** — performed — Commonwealth of Independent States (Q7779): far: 2245 km from the musician's other places
+- **Yundi Li** — performed — Adelaide (Q5112): far: 6702 km from the musician's other places
+- **Yundi Li** — performed — Tokyo (Q7473516): namesake: this name is matched to Q1490 in 116 other facts
+- **Yundi Li** — performed — Ōsaka (Q11439906): namesake: this name is matched to Q35765 in 44 other facts
+- **Zubeen Garg** — lived — Mumbai (Q1156): far: 1920 km from the musician's other places
+- **Zubeen Garg** — studied — Carmel High School (Q5043286): far: 12594 km from the musician's other places
+
+## Flagged earlier
 
 - **Alsou** — lived — Siberia (Q5428): far: 3111 km from the musician's other places
 - **Alsou** — lived — Syosset (Q3056724): far: 3977 km from the musician's other places
 - **Alsou** — performed — Georgia (Q230): namesake: this name is matched to Q1428 in 5 other facts
 - **Alsou** — recorded — Los Angeles (Q65): far: 3977 km from the musician's other places
+- **Baster** — recorded — Tuff Gong Studios (Q16681396): far: 7726 km from the musician's other places
 - **Cholbon** — performed — Hong Kong (Q8646): far: 4300 km from the musician's other places
 - **Feodor Chaliapin** — lived — Ametyevo (Q23815619): date: 1872–1878 against a life of 1873–1938
 - **Feodor Chaliapin** — lived — Sukonnaya Sloboda (Q2202244): date: 1872–1875 against a life of 1873–1938
 - **Feodor Chaliapin** — performed — Arcadia (Q534536): far: 3916 km from the musician's other places
 - **Feodor Chaliapin** — performed — Manchuria (Q81126): far: 1614 km from the musician's other places
 - **Feodor Chaliapin** — recorded — Tokyo (Q1490): far: 1614 km from the musician's other places
+- **George Telek** — born — Q49342776 (Q49342776): far: 3798 km from the musician's other places
+- **I Wayan Suweca** — performed — Americas (Q828): far: 3191 km from the musician's other places
 - **Imam Alimsultanov** — born — Kirghiz Soviet Socialist Republic (Q130276): far: 2265 km from the musician's other places
+- **Jurabek Murodov** — born — Ayni District (Q2592677): far: 1627 km from the musician's other places
 - **Liza Umarova** — lived — Almaty (Q35493): far: 2512 km from the musician's other places
 - **Mark Zhirkov** — studied — Moscow Conservatory (Q215539): far: 4434 km from the musician's other places
 - **Muslim Magomayev (composer)** — collaborated — Mammad Said Ordubadi (Q2063073): musician: the other person is not a musician in Wikidata
-- **Muslim Magomayev (composer)** — family — Muslim Magomayev (Q558799): namesake: this name is matched to Q2499809 in 5 other facts
 - **Namgar** — performed — Buryatia (Q6809): far: 4394 km from the musician's other places
 - **Namgar** — performed — New York City (Q60): far: 6166 km from the musician's other places
 - **Namgar** — recorded — Hanover (Q1715): far: 1517 km from the musician's other places
 - **Ngawang Choephel** — lived — South India (Q542146): far: 2137 km from the musician's other places
 - **Ngawang Choephel** — studied — Middlebury College (Q1357891): far: 10991 km from the musician's other places
+- **Nguyễn Vĩnh Bảo** — active — University of Illinois Urbana-Champaign (Q457281): far: 6817 km from the musician's other places
 - **Sergey Agababov** — collaborated — Nina Sakonskaya (Q4405453): musician: the other person is not a musician in Wikidata
 - **Sergey Agababov** — collaborated — Yakov Kozlovsky (Q4226913): musician: the other person is not a musician in Wikidata
 - **Shirvani Chalaev** — studied — Moscow Conservatory (Q215539): far: 1587 km from the musician's other places
 - **Stepanida Borisova** — performed — Cologne (Q365): far: 2085 km from the musician's other places
+- **Vanessa Quai** — performed — Gold Coast (Q140075): far: 1905 km from the musician's other places
 - **Yungchen Lhamo** — collaborated — Bill T. Jones (Q2903368): musician: the other person is not a musician in Wikidata
 - **Yungchen Lhamo** — lived — Tibet (Q17252): far: 6635 km from the musician's other places
 - **Zhigzhit Batuev** — collaborated — Damba Zhalsarayev (Q24883886): musician: the other person is not a musician in Wikidata
 - **Zhigzhit Batuev** — collaborated — Tseden Galsanov (Q4132762): musician: the other person is not a musician in Wikidata
 - **Zhigzhit Batuev** — studied — Urals Mussorgsky State Conservatoire (Q4476712): far: 3033 km from the musician's other places
-
-## Flagged earlier
-
-- **Baster** — recorded — Tuff Gong Studios (Q16681396): far: 7726 km from the musician's other places
-- **George Telek** — born — Q49342776 (Q49342776): far: 3798 km from the musician's other places
-- **I Wayan Suweca** — performed — Americas (Q828): far: 3191 km from the musician's other places
-- **Jurabek Murodov** — born — Ayni District (Q2592677): far: 1627 km from the musician's other places
-- **Nguyễn Vĩnh Bảo** — active — University of Illinois Urbana-Champaign (Q457281): far: 6817 km from the musician's other places
-- **Vanessa Quai** — performed — Gold Coast (Q140075): far: 1905 km from the musician's other places
