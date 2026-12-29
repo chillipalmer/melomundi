@@ -1,0 +1,145 @@
+[
+ {
+  "key": "mozambique-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "pichakaree",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "none"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "plena",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "right",
+    "why": "The text names a neighbourhood within Ponce, Barrio San Antón, as the place of origin."
+   }
+  ],
+  "better": [
+   {
+    "place": "Barrio San Antón, Ponce, Puerto Rico",
+    "date": "1895/1905",
+    "article": "en:Plena",
+    "quote": "The plena genre originated in Barrio San Antón, Ponce, Puerto Rico, around 1900."
+   }
+  ]
+ },
+ {
+  "key": "punta",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "missing",
+    "why": "The claim has no date, but the Japanese infobox gives late 18th-century Garifuna music and the Swedish one the 1700s, both placing it in Central America."
+   }
+  ],
+  "better": [
+   {
+    "place": "Honduras",
+    "date": "1770/1799",
+    "article": "ja:プンタ",
+    "quote": "ホンジュラス、グアテマラ、ベリーズ地域における18世紀末のガリフナ音楽"
+   },
+   {
+    "place": "Honduras",
+    "date": "1770/1799",
+    "article": "es:Punta (música)",
+    "quote": "originado por la etnia garífuna de Honduras en sus celebraciones y festividades"
+   }
+  ],
+  "doubt": "The articles disagree on the origin: the English and French ones say Saint Vincent, before the exile to Roatán; the Spanish one says the Garifuna of Honduras, and the Japanese and Swedish infoboxes say Honduras, Guatemala and Belize. A person should decide whether to keep Saint Vincent, add Honduras, or both."
+ },
+ {
+  "key": "punta-rock",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "imprecise",
+    "why": "The text calls the town of Dangriga the birthplace of the genre, and the article on punta says it was introduced there in 1978."
+   }
+  ],
+  "better": [
+   {
+    "place": "Dangriga, Belize",
+    "date": "1978",
+    "article": "en:Punta rock",
+    "quote": "Dangriga, the Belizean birthplace of the music genre"
+   },
+   {
+    "place": "Dangriga, Belize",
+    "date": "1978",
+    "article": "en:Punta",
+    "quote": "Musician and visual artist Pen Cayetano and the Turtle Shell Band introduced punta rock in 1978, at 5 Moho Street, Dangriga, Belize."
+   }
+  ],
+  "doubt": "The year 1978 comes from en:Punta, listed in this file under the genre punta; the article en:Punta rock itself says only \"Beginning in the 1970s\"."
+ },
+ {
+  "key": "rasin",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The infobox gives the narrower date 1977."
+   }
+  ],
+  "better": [
+   {
+    "place": "Haiti",
+    "date": "1977",
+    "article": "en:Rasin",
+    "quote": "1977, Haiti"
+   }
+  ],
+  "doubt": "Only the infobox gives 1977; the article's text says just \"in the 1970s\"."
+ },
+ {
+  "key": "dub",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "right",
+    "why": "The text places the first instrumental dub plate, from which dub evolved, with a Kingston sound system operator in 1968."
+   }
+  ],
+  "better": [
+   {
+    "place": "Kingston, Jamaica",
+    "date": "1968/1974",
+    "article": "en:Dub music",
+    "quote": "In 1968, Kingston, Jamaica, sound system operator Rudolph \"Ruddy\" Redwood went to Duke Reid's Treasure Isle studio to cut a one-off dub plate"
+   }
+  ]
+ },
+ {
+  "key": "lovers-rock",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ }
+]
