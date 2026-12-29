@@ -1,0 +1,52 @@
+[
+{"key": "flamenco",
+ "claims": [
+  {"n": 0, "place": "too_wide", "date": "right", "why": "The sentence quoted goes on to name Baja Andalusia (Lower Andalusia), a narrower place than Andalusia."}],
+ "better": [
+  {"place": "Baja Andalusia, Spain", "date": "1775/1799", "article": "en:Flamenco", "quote": "the flamenco genre emerged at the end of the 18th century in cities and agrarian towns of Baja Andalusia"}],
+ "doubt": "The text singles out Jerez de la Frontera as the first written vestige, but adds that there is practically no data from those dates. It also puts the oldest record of flamenco in 1774."},
+{"key": "irish-traditional",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"}],
+ "better": []},
+{"key": "schlager",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"},
+  {"n": 1, "place": "right", "date": "right"}],
+ "better": [
+  {"place": "East Germany", "date": "195X", "article": "en:Schlager music", "quote": "1950s, West Germany, East Germany and Austria"}],
+ "doubt": "Only the infobox gives the 1950s. The text says the foundations were laid in the 1920s and 1930s and speaks of well-known schlager singers of the 1940s, so the genre may be older than the claim."},
+{"key": "rebetiko",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"},
+  {"n": 1, "place": "too_wide", "date": "right", "why": "The text names the coastal cities of Western Anatolia, not Anatolia as a whole."}],
+ "better": [
+  {"place": "Western Anatolia", "date": "1870/1899", "article": "en:Rebetiko", "quote": "Rebetiko probably originated in the music of the large (mainly) coastal cities with large Greek communities of Western Anatolia during the Ottoman era."},
+  {"place": "Western Anatolia", "date": "1870/1899", "article": "en:Rebetiko", "quote": "Late 19th century Greece and Asia Minor"}],
+ "doubt": "The lead also says that separate kinds of urban Greek music developed into a more distinctive genre only in the 1930s. The late 19th century is followed here, as in the infobox and the lead's description."},
+{"key": "laiko",
+ "claims": [
+  {"n": 0, "place": "right", "date": "wrong", "why": "The quote says when classic laïko was mainstream (mainly the 1960s and 1970s), not when the genre began. The text puts the first form of laïko in the years following the first rebetiko recordings of the 1930s."}],
+ "better": [
+  {"place": "Greece", "date": "193X", "article": "en:Laïkó", "quote": "In the 1930s the first rebetiko recordings had a massive impact on Greek music."},
+  {"place": "Greece", "date": "193X", "article": "en:Laïkó", "quote": "the first form of what is now called laïko tragoudi, became the mainstream Greek music"}],
+ "doubt": "The text gives no exact start: it says \"in the years to follow\" the 1930s recordings. If the app means classic laïko only, a person should choose a later date; the text ties that to the 1960s and 1970s."},
+{"key": "entekhno",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The text says the late 1950s, narrower than the whole decade."}],
+ "better": [
+  {"place": "Greece", "date": "1957/1959", "article": "en:Éntekhno", "quote": "Late 1950s, Greece"}]},
+{"key": "balkan-brass",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"},
+  {"n": 1, "place": "right", "date": "right"},
+  {"n": 2, "place": "right", "date": "imprecise", "why": "The 1831 quote is about the first official military band, not the start of the genre. The text dates the genre only to the 19th century."}],
+ "better": [
+  {"place": "Serbia", "date": "18XX", "article": "pt:Balkan Brass", "quote": "é um estilo musical, originário do século XIX na Sérvia"}],
+ "doubt": "The text points to different moments within the 19th century: a tradition stemming from the 1804 uprising, and trumpets accepted in the villages only after the Serbo-Turkish wars late in the century. The three claims also overlap, as all name Serbia."},
+{"key": "romani-music",
+ "claims": [
+  {"n": 0, "place": "unsupported", "date": "unsupported", "why": "Both quotes are about the origin and migration of the Romani people, not of their music. No text here says where or when the music began."}],
+ "better": [],
+ "doubt": "A person should decide whether to place this genre at all. The French article uses the term for the music of the Roma of Eastern Europe (Hungary, Romania, Bulgaria, Russia), but does not state an origin for the music."}
+]

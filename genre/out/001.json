@@ -1,0 +1,56 @@
+[
+{"key": "rock",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The infobox names the Southern and Midwestern United States. The lead narrows the date to the late 1940s and early 1950s, not the whole of both decades."},
+  {"n": 1, "place": "right", "date": "imprecise", "why": "The infobox names the Southern and Midwestern United States. The lead narrows the date to the late 1940s and early 1950s, not the whole of both decades."}],
+ "better": [
+  {"place": "Southern United States", "date": "1947/1953", "article": "en:Rock music", "quote": "1940s–1950s, Southern and Midwestern United States"},
+  {"place": "Midwestern United States", "date": "1947/1953", "article": "en:Rock music", "quote": "1940s–1950s, Southern and Midwestern United States"},
+  {"place": "United States", "date": "1947/1953", "article": "en:Rock music", "quote": "originated in the United States as \"rock and roll\" in the late 1940s and early 1950s"}],
+ "doubt": "The text dates rock by its beginning as rock and roll, and says the umbrella term \"rock\" came only after styles developed from the late 1950s to mid-1960s. A person should decide whether rock and rock and roll share one date in the app."},
+{"key": "pop",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The lead says the mid-1950s, which is narrower than the whole decade."},
+  {"n": 1, "place": "right", "date": "imprecise", "why": "The lead says the mid-1950s, which is narrower than the whole decade."}],
+ "better": [
+  {"place": "United States", "date": "1954/1956", "article": "en:Pop music", "quote": "originated in its modern form during the mid-1950s in the United States and the United Kingdom"},
+  {"place": "United Kingdom", "date": "1954/1956", "article": "en:Pop music", "quote": "originated in its modern form during the mid-1950s in the United States and the United Kingdom"}],
+ "doubt": "The infobox of the same article disagrees with its lead: \"Mid-1940s, United States and England\". The lead is followed here."},
+{"key": "rock-and-roll",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The infobox names the Southern and Midwestern United States. The text narrows rock and roll's origin to the late 1940s and early 1950s, not the whole of both decades."},
+  {"n": 1, "place": "right", "date": "imprecise", "why": "The infobox names the Southern and Midwestern United States. The text narrows rock and roll's origin to the late 1940s and early 1950s, not the whole of both decades."}],
+ "better": [
+  {"place": "Southern United States", "date": "1947/1953", "article": "en:Rock music", "quote": "1940s–1950s, Southern and Midwestern United States"},
+  {"place": "Midwestern United States", "date": "1947/1953", "article": "en:Rock music", "quote": "1940s–1950s, Southern and Midwestern United States"},
+  {"place": "United States", "date": "1947/1953", "article": "en:Rock music", "quote": "rock and roll, which originated in the United States during the late 1940s and early 1950s"}],
+ "doubt": "Only the article on rock music was given, not one on rock and roll itself. The Southern and Midwestern origin comes from the infobox for rock."},
+{"key": "jazz",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The text says only the late 19th and early 20th centuries, a wider span than 1890/1910, and gives no end point of 1910."}],
+ "better": [
+  {"place": "New Orleans", "date": "1870/1929", "article": "en:Jazz", "quote": "originated in the African-American communities of New Orleans, Louisiana, in the late 19th and early 20th centuries"}],
+ "doubt": "The claimed span lies inside the text's and may serve the timeline better. The text also puts what came before New Orleans jazz \"before 1890\", and says New Orleans jazz began in the early 1910s."},
+{"key": "swing-big-band",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The text says the late 1920s and early 1930s; the mid-1930s is when swing became widely popular."}],
+ "better": [
+  {"place": "United States", "date": "1927/1933", "article": "en:Swing music", "quote": "developed in the United States during the late 1920s and early 1930s"}]},
+{"key": "blues",
+ "claims": [
+  {"n": 0, "place": "too_narrow", "date": "right", "why": "The article given supports only the Deep South as the place of origin and does not single out Mississippi."},
+  {"n": 1, "place": "too_wide", "date": "right", "why": "The text names the Deep South, a narrower part of the Southern United States."}],
+ "better": [
+  {"place": "Deep South, United States", "date": "186X", "article": "en:Blues", "quote": "originated among African Americans in the Deep South of the United States around the 1860s"}],
+ "doubt": "The Spanish quote given for Mississippi (\"especialmente en el estado de Misisipi\") does support it, but its article is not in the input, so it could not be checked."},
+{"key": "delta-blues",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"}],
+ "better": [],
+ "doubt": "The infobox says early twentieth century, which fits the claim, but the text also says Delta blues \"certainly existed in some form or another at the turn of the twentieth century\", so the start may be about 1900 or before."},
+{"key": "soul",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The text says the late 1950s and early 1960s, slightly narrower than 1955/1964."}],
+ "better": [
+  {"place": "United States", "date": "1957/1963", "article": "en:Soul music", "quote": "originated in African-American communities throughout the United States in the late 1950s and early 1960s"}]}
+]

@@ -1,0 +1,52 @@
+[
+{"key": "vallenato",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"}],
+ "better": []},
+{"key": "ranchera",
+ "claims": [
+  {"n": 0, "place": "too_wide", "date": "wrong", "why": "The Spanish infobox names the centre and west of Mexico. The Spanish text dates the genre to the 19th century and the English one to before the Revolution; the quote is about its later development in nationalist theatre."}],
+ "better": [
+  {"place": "Central and western Mexico", "date": "18XX", "article": "es:Ranchera", "quote": "Centro y Occidente de México"},
+  {"place": "Central and western Mexico", "date": "18XX", "article": "es:Ranchera", "quote": "Data del siglo XIX, pero fue desarrollado en el teatro nacionalista del período pos-revolucionario de 1910"}]},
+{"key": "mariachi",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"}],
+ "better": [],
+ "doubt": "The infobox gives the 18th century and Cocula together, but the text says most sources agree that the modern mariachi originated in Cocula during the 19th century. A person should decide which of the two the app means."},
+{"key": "norteno",
+ "claims": [
+  {"n": 0, "place": "too_wide", "date": "imprecise", "why": "The infobox names Northeastern Mexico and the late 19th century, both narrower than the claim."}],
+ "better": [
+  {"place": "Northeastern Mexico", "date": "1870/1899", "article": "en:Norteño (music)", "quote": "Late 19th Century, Northeastern Mexico"}]},
+{"key": "tejano",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"}],
+ "better": [
+  {"place": "Northern Mexico", "date": "19XX", "article": "en:Tejano music", "quote": "Its evolution began in northern Mexico"},
+  {"place": "Northern Mexico", "date": "19XX", "article": "en:Tejano music", "quote": "20th century, Texas and Mexico"}],
+ "doubt": "The text says both \"Tejano music was born in Texas\" and that its evolution began in northern Mexico, the latter as a variation of norteño. A person should decide whether northern Mexico is a second origin or only the root."},
+{"key": "latin-jazz",
+ "claims": [
+  {"n": 0, "place": "right", "date": "right"}],
+ "better": [
+  {"place": "Cuba", "date": "", "article": "en:Latin jazz", "quote": "Cuba; New York City, United States; and Brazil"},
+  {"place": "Brazil", "date": "", "article": "en:Latin jazz", "quote": "Cuba; New York City, United States; and Brazil"}],
+ "doubt": "The infobox names Cuba and Brazil as further origins, but the text gives no date for Latin jazz in either, so their dates are left empty. The 1950s date in the text is for bossa nova, not Latin jazz as a whole."},
+{"key": "samba",
+ "claims": [
+  {"n": 0, "place": "too_narrow", "date": "imprecise", "why": "The house and 1916 are where and when the song Pelo Telefone was composed. For the genre the text supports only Rio de Janeiro and a process that began in the 1910s."},
+  {"n": 1, "place": "right", "date": "imprecise", "why": "The text says the late 1920s, slightly narrower than 1925/1929."}],
+ "better": [
+  {"place": "Rio de Janeiro, Brazil", "date": "191X", "article": "en:Samba", "quote": "early 20th century, Rio de Janeiro and Salvador, Brazil"},
+  {"place": "Rio de Janeiro, Brazil", "date": "191X", "article": "en:Samba", "quote": "This process of establishing itself as a musical genre began in the 1910s"},
+  {"place": "Estácio, Rio de Janeiro, Brazil", "date": "1927/1929", "article": "en:Samba", "quote": "modernly structured as a musical genre only in the late 1920s from the neighborhood of Estácio"},
+  {"place": "Bahia, Brazil", "date": "1870/1899", "article": "en:Samba", "quote": "Late 19th century in Bahia"}],
+ "doubt": "The text calls Pelo Telefone the founding landmark of modern Carioca samba, so a person may want to keep Tia Ciata's house as a symbolic birthplace. It also notes earlier recordings (1913, 1914) and says the song was closer to maxixe."},
+{"key": "samba-de-roda",
+ "claims": [
+  {"n": 0, "place": "right", "date": "imprecise", "why": "The 1860s are the date of the first records of samba de roda, not of its beginning; the text supports only that it existed by then."}],
+ "better": [
+  {"place": "Recôncavo, Bahia, Brazil", "date": "../1869", "article": "pt:Samba de roda", "quote": "é uma forma ancestral de dança do samba originária no Recôncavo Baiano"},
+  {"place": "Recôncavo, Bahia, Brazil", "date": "../1869", "article": "pt:Samba de roda", "quote": "seus primeiros registros datam da década de 1860"}]}
+]
