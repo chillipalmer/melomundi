@@ -1,0 +1,50 @@
+[
+  {"key": "funk",
+   "claims": [{"n": 0, "place": "right", "date": "imprecise", "why": "The text narrows the start to the mid-1960s, not the whole decade."}],
+   "better": [{"place": "United States", "date": "1964/1966", "article": "en:Funk", "quote": "Mid-1960s, United States"}],
+   "doubt": ""},
+  {"key": "disco",
+   "claims": [
+     {"n": 0, "place": "right", "date": "imprecise", "why": "The text says late 1960s to early 1970s, narrower than the two whole decades."},
+     {"n": 1, "place": "right", "date": "imprecise", "why": "The text says late 1960s to early 1970s, narrower than the two whole decades."}],
+   "better": [
+     {"place": "New York City", "date": "1965/1974", "article": "en:Disco", "quote": "Late 1960s{{Snd}} early 1970s, Philadelphia, Baltimore, and New York City"},
+     {"place": "Philadelphia", "date": "1965/1974", "article": "en:Disco", "quote": "Late 1960s{{Snd}} early 1970s, Philadelphia, Baltimore, and New York City"},
+     {"place": "Baltimore", "date": "1965/1974", "article": "en:Disco", "quote": "Late 1960s{{Snd}} early 1970s, Philadelphia, Baltimore, and New York City"}],
+   "doubt": ""},
+  {"key": "gospel",
+   "claims": [{"n": 0, "place": "wrong", "date": "wrong", "why": "The text gives the Southern United States as the origin and has gospel songs published by 1874. The quote is about Dorsey turning to a music that already existed."}],
+   "better": [
+     {"place": "Southern United States", "date": "../1874", "article": "en:Gospel music", "quote": "Southern United States"},
+     {"place": "Southern United States", "date": "../1874", "article": "en:Gospel music", "quote": "probably appeared in 1874 when Philip Bliss released a songbook entitled Gospel Songs: A Choice Collection of Hymns and Tunes"}],
+   "doubt": "Decide which gospel is meant. If it is traditional Black gospel, the article says 'It has been said that 1930 was the year traditional black gospel music began', which fits the claimed date, though the text here still does not name Chicago as its origin. The article also says gospel 'can be traced to the early 17th century', taken here as an older root."},
+  {"key": "hip-hop",
+   "claims": [{"n": 0, "place": "right", "date": "imprecise", "why": "The text narrows the start to the early 1970s."}],
+   "better": [{"place": "The Bronx, New York City", "date": "1970/1974", "article": "en:Hip-hop", "quote": "Early 1970s, the Bronx, New York City, U.S."}],
+   "doubt": ""},
+  {"key": "country",
+   "claims": [{"n": 0, "place": "right", "date": "right"}],
+   "better": [],
+   "doubt": ""},
+  {"key": "bluegrass",
+   "claims": [
+     {"n": 0, "place": "right", "date": "right"},
+     {"n": 1, "place": "too_wide", "date": "right", "why": "The text names narrower places inside the South: Kentucky, Tennessee and Appalachia."},
+     {"n": 2, "place": "right", "date": "right"}],
+   "better": [
+     {"place": "Kentucky, United States", "date": "194X", "article": "es:Bluegrass", "quote": "originario del estado de Kentucky (American roots music), originada en la década de 1940 en la zona de los Apalaches de Norteamérica"},
+     {"place": "Tennessee, United States", "date": "194X", "article": "en:Bluegrass music", "quote": "1940s, Kentucky, Tennessee, Appalachia, Southern United States"}],
+   "doubt": "Claims 0 (Appalachia) and 2 (Appalachian Mountains) are the same origin twice; one could be dropped."},
+  {"key": "folk-anglo-american",
+   "claims": [{"n": 0, "place": "too_narrow", "date": "right", "why": "The text says the American revival began in the 1940s and describes its New York City branch, but does not say the revival as a whole began in that city."}],
+   "better": [{"place": "United States", "date": "194X", "article": "en:American folk music revival", "quote": "The American folk music revival began during the 1940s and peaked in popularity in the mid-1960s."}],
+   "doubt": "The only article is about the revival movement. If the genre means Anglo-American folk music itself, it is older than the revival, and neither the place nor the date given here is its origin."},
+  {"key": "heavy-metal",
+   "claims": [
+     {"n": 0, "place": "right", "date": "imprecise", "why": "The text says late 1960s and early 1970s, narrower than the two whole decades."},
+     {"n": 1, "place": "right", "date": "imprecise", "why": "The text says late 1960s and early 1970s, narrower than the two whole decades."}],
+   "better": [
+     {"place": "United Kingdom", "date": "1965/1974", "article": "en:Heavy metal music", "quote": "developed in the late 1960s and early 1970s, largely in the United Kingdom and United States"},
+     {"place": "United States", "date": "1965/1974", "article": "en:Heavy metal music", "quote": "developed in the late 1960s and early 1970s, largely in the United Kingdom and United States"}],
+   "doubt": ""}
+]
