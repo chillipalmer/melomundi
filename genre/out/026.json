@@ -1,0 +1,144 @@
+[
+ {
+  "key": "rabindra-sangeet",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The infobox dates the composition of the songs 1875–1941; nothing in the text gives 1880 as the start."
+   }
+  ],
+  "better": [
+   {
+    "place": "Bengal",
+    "date": "1875/1941",
+    "article": "en:Rabindra Sangeet",
+    "quote": "composed            = 1875–1941"
+   }
+  ]
+ },
+ {
+  "key": "nazrul-sangeet",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The text only says early 20th century (with Bengali ghazals by 1927–28); the years 1920 and 1942 are not given."
+   }
+  ],
+  "better": [
+   {
+    "place": "Bengal",
+    "date": "1900/1929",
+    "article": "en:Nazrul Sangeet",
+    "quote": "Early 20th century, Bengal"
+   }
+  ],
+  "doubt": "1920/1942 matches Nazrul's known productive years, though the text given does not state them; a person may prefer to keep it."
+ },
+ {
+  "key": "tamil-film-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "wrong",
+    "date": "imprecise",
+    "why": "The only article is about Kalidas, the first Tamil sound film, which was shot in Bombay; Madras is only where it was first shown. The film with its Tamil songs dates from 1931 exactly."
+   }
+  ],
+  "better": [
+   {
+    "place": "Mumbai, India",
+    "date": "1931",
+    "article": "en:Kalidas (film)",
+    "quote": "Kalidas was shot in Bombay on the sets of India's first sound film Alam Ara (1931) and was completed in eight days."
+   },
+   {
+    "place": "Mumbai, India",
+    "date": "1931",
+    "article": "en:Kalidas (film)",
+    "quote": "Kalidas was released with high expectations on 31 October 1931, coinciding with Diwali day."
+   }
+  ],
+  "doubt": "The article covers one film, not the genre. The Tamil film industry and its music grew up in Madras (Chennai), so a person should choose between the first film's place and the industry's home."
+ },
+ {
+  "key": "bhajan",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "unsupported",
+    "why": "The sixth century is when the Bhakti movements began in southern India, not bhajan itself; the text only says that bhajan developed and rose to prominence during those movements."
+   }
+  ],
+  "better": [],
+  "doubt": "The sixth century is at best an earliest limit. A person should decide whether to keep it as the start of the Bhakti movement or to drop the date."
+ },
+ {
+  "key": "kirtan",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "missing",
+    "why": "The text speaks of kirtan as a genre of religious music starting with the Alvars between the 7th and 10th centuries."
+   }
+  ],
+  "better": [
+   {
+    "place": "India",
+    "date": "0600/0999",
+    "article": "en:Kirtan",
+    "quote": "a major part of the Vaishnavism tradition, particularly starting with the Alvars of Sri Vaishnavism sub-tradition between the 7th to 10th century CE"
+   }
+  ],
+  "doubt": "The articles differ: the German one says only that kirtan arose with the medieval Bhakti movement, and others date particular traditions (Sikh kirtan 1521, Bengali sankirtan 16th century)."
+ },
+ {
+  "key": "sinhala-song",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "wrong",
+    "why": "1903 is the date of a recorded album (Nurthi), not of the genre's beginning. The text dates the development of a uniquely Sinhalese music tradition by Ananda Samarakoon to 1939."
+   }
+  ],
+  "better": [
+   {
+    "place": "Sri Lanka",
+    "date": "1939",
+    "article": "en:Music of Sri Lanka",
+    "quote": "to develop a uniquely Sinhalese music tradition in 1939"
+   }
+  ],
+  "doubt": "The article is about all Sri Lankan music and never defines 'Sinhala song'. If the genre is meant to include nurthi theatre songs, it began in the late 19th century."
+ },
+ {
+  "key": "baila",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "unsupported",
+    "why": "The text says only 'centuries ago'. It dates the arrival of the Portuguese (1505) and of the Kaffirs (as early as 1630), but not the music."
+   }
+  ],
+  "better": [],
+  "doubt": "The 17th century is a reasonable inference from the Kaffirs' arrival by 1630, but no sentence states it for the genre."
+ },
+ {
+  "key": "peking-opera",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ }
+]
