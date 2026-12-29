@@ -10,7 +10,7 @@ KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 TODAY = dt.date.today()
 BAD = re.compile(r"\b(interview|documentary|documental|documentaire|biograph\w*|biografia|tutorial|lesson|karaoke|reaction|cover(ed)? by|tribute|"
                  r"lecture|trailer|teaser|podcast|explained|full album|mix(tape)?|dj set|playlist|jukebox|non ?stop|compilation|shorts?|news|"
-                 r"how to|review|unboxing|ringtone|slowed|sped up|nightcore|type beat|ai cover|masterclass|quiz|homenagem|homenaje|obituary)\b", re.I)
+                 r"how to|reviews?|unboxing|ringtone|slowed|sped up|nightcore|type beat|ai cover|masterclass|quiz|homenagem|homenaje|obituary)\b", re.I)
 
 
 def key(s):
@@ -60,7 +60,8 @@ def score(v, names):
         if chan == a + " topic": p = max(p, 9 if auto else 7)
         elif chan == a or chan in (a + " official", a + "vevo", a + " vevo", "official " + a): p = max(p, 7)
         if within(a, credit): p = max(p, 8)
-        if within(a, title): p = max(p, 5 if " " in a or not re.search(r"[a-z]", a) else 2)
+        # a single word counts in a title only as "Perotin: Viderunt omnes"
+        if within(a, title): p = max(p, 5 if " " in a or not re.search(r"[a-z]", a) or key(re.split(r"[:–—|-]", s["title"])[0]) == a else 2)
     if p < 5:
         return 0
     return p + min(math.log10(int(v.get("statistics", {}).get("viewCount", 0)) + 1), 7) / 3.5 - (1 if n > 720 else 0)
@@ -69,12 +70,13 @@ def score(v, names):
 def main():
     most = int(sys.argv[1]) if len(sys.argv) > 1 else 90
     need = json.load(open("listen/need.json"))["need"]; have = json.load(open("app/listen.json"))
+    hand = json.load(open("listen/by_hand.json"))
     os.makedirs("state", exist_ok=True)
     load = lambda f: json.load(open(f"state/{f}")) if os.path.exists(f"state/{f}") else {}
     S, R = load("listen_yt.json"), load("review.json")
     old = lambda d, days: (TODAY - dt.date.fromisoformat(d)).days >= days
     want = {q for q, *_ in need if not (have.get("wd:" + q) or [None])[0]}
-    S = {q: x for q, x in S.items() if q in want}
+    S = {q: x for q, x in S.items() if q in want and x.get("hand") == hand.get(q)}
     # every video again after 20 days
     due = [q for q, x in S.items() if x.get("v") and old(x["at"], 20)]
     for i in range(0, len(due), 50):
@@ -90,13 +92,16 @@ def main():
     for q, name, *al in need:
         if n >= most: break
         if q not in want or (q in S and (S[q].get("v") or not old(S[q]["at"], 90))): continue
-        r = yt("search", part="snippet", type="video", videoCategoryId=10, videoEmbeddable="true", maxResults=15, q=name)
+        h = hand.get(q)
+        if h and "none" in h: S[q] = {"at": str(TODAY), "hand": h}; R.pop(q, None); continue
+        if h: al = h["names"]
+        r = yt("search", part="snippet", type="video", videoCategoryId=10, videoEmbeddable="true", maxResults=15, q=h["search"] if h else name)
         if r is None: print("the day's searches are used up"); break
         n += 1; ids = [x["id"]["videoId"] for x in r.get("items", []) if x.get("id", {}).get("videoId")]
         vs = yt("videos", part="snippet,contentDetails,statistics,status", id=",".join(ids))["items"] if ids else []
         names = [k for k in dict.fromkeys(key(x) for x in [name, *al]) if len(k) > 1]
         best = max(vs, key=lambda v: score(v, names), default=None); p = score(best, names) if best else 0
-        S[q] = {"at": str(TODAY), **({"v": best["id"]} if p else {})}
+        S[q] = {"at": str(TODAY), **({"v": best["id"]} if p else {}), **({"hand": h} if h else {})}
         R[q] = {"at": str(TODAY), "name": name, "score": round(p, 1), "title": best["snippet"]["title"] if p else None, "channel": best["snippet"]["channelTitle"] if p else None,
                 "others": [[v["snippet"]["title"][:80], v["snippet"]["channelTitle"], v["contentDetails"]["duration"]] for v in vs[:4]] if not p else []}
     R = {q: x for q, x in R.items() if not old(x["at"], 25)}
