@@ -1,30 +1,30 @@
 {
- "key": "Q385488|fact|performed|wd:Q215516|",
- "musician": "Tomasz Stańko",
- "musician_qid": "Q385488",
+ "key": "Q1594567|link|work_performed_by|wd:Q4767039",
+ "musician": "Nikolai Roslavets",
+ "musician_qid": "Q1594567",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q215516",
-  "reason": "Claude's stage check: database check: The sentence means the Helikon jazz club in Kraków, not the Greek mountain.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4767039",
+  "reason": "Claude's stage check: database check: The sentence names the Seraphim Trio, not the pianist Anna Goldsworthy.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q215516",
+ "matched_to": "Q4767039",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Helikon"
+    "Серафим Трио"
    ],
-   "matched_label": "Mount Helicon",
+   "matched_label": "Anna Goldsworthy",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80298072",
-     "n": 11,
-     "sentence": "Stańko stał się częstym gościem krakowskiego klubu jazzowego Helikon, biorąc udział w jazzowych jamach.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154185132",
+     "n": 105,
+     "sentence": "Среди исполнителей Рославца — скрипачи Даниил Австрих, Татьяна Гринденко, Алина Ибрагимова, Марк Лубоцкий; пианисты Алессандра Мариа Амара, Марк Андре Амлен, Юлия Бочковская, Ирина Емельянцева, Анна Засимова, Мария Леттберг; дирижёры Илан Волков, Фёдор Глущенко, Константин Кримец, Юрий Темирканов, Хайнц Холлигер; коллективы «Трио Фонтенэ», «Серафим Трио», «Хаба-квартет», Московский ансамбль современной музыки (МАСМ), Студия Новой музыки и др.",
      "status": "settled"
     }
    ]

@@ -1,58 +1,52 @@
 {
- "key": "Q108124205|link|student_of|wd:Q6967320",
- "musician": "Elyanna",
- "musician_qid": "Q108124205",
+ "key": "Q4412230|link|collaborated|wd:Q4520041",
+ "musician": "Arkady Severny",
+ "musician_qid": "Q4412230",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q6967320",
-  "reason": "Claude's stage check: database check: The sentence only says she caught Nasri Atweh's attention, not that he taught or mentored her.",
+  "type": "collaborated",
+  "artist": "wd:Q4520041",
+  "reason": "Claude's stage check: database check: The sentence describes joint concerts, which is playing together and not a shared credited work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6967320",
+ "matched_to": "Q4520041",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "نصري عطوي",
-    "Nasri Atweh"
+    "Владимир Шандриков"
    ],
-   "matched_label": "Nasri",
-   "how": "link",
+   "matched_label": "Vladimir Shandrikov",
+   "how": "searched",
    "dates": [
-    "12 أبريل 2024"
+    "1977"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77877327",
-     "n": 30,
-     "sentence": "في 12 أبريل 2024، أصدرت ألبومها الطويل الأول بعنوان \"ولدتُ\"، من إنتاج شركة يونيفرسال أرابيك ميوزيك وتوزيع كل من فراس مرجيّة ومساري ونصري عطوي، ويضم الألبوم تسعة أغاني منها أغنيات سبق وطرحتها إليانا بطريقة منفردة مثل أغنية \"ماما ايه\" و\"الشام\"، وفي نفس اليوم أصدرت فيديو كليب أغنية \"جنني\" الموجودة في الألبوم.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393018581",
-     "n": 18,
-     "sentence": "After arriving in the United States, she began posting covers on her Instagram, where she garnered a following of around 300,000 users, and grabbing the attention of musician and producer Nasri Atweh. Nasri would later introduce Elyanna to Sal, and she would spend weekdays in San Diego while driving up to Los Angeles on weekends to work on music with Nasri and Massari.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
+     "n": 59,
+     "sentence": "Сначала в трёх концертах совместно с омским автором-исполнителем Владимиром Шандриковым, а позже, весной и летом 1977 года, — в двух сольных концертах.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "Nasri Atweh"
+    "Владимир Шандриков"
    ],
-   "matched_label": "Nasri",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Vladimir Shandrikov",
+   "how": "searched",
+   "dates": [
+    "1977"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393018581",
-     "n": 18,
-     "sentence": "After arriving in the United States, she began posting covers on her Instagram, where she garnered a following of around 300,000 users, and grabbing the attention of musician and producer Nasri Atweh.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
+     "n": 59,
+     "sentence": "Сначала в трёх концертах совместно с омским автором-исполнителем Владимиром Шандриковым, а позже, весной и летом 1977 года, — в двух сольных концертах.",
      "status": "settled"
     }
    ]

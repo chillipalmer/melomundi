@@ -1,30 +1,37 @@
 {
- "key": "Q41074|link|student_of|wd:Q21063739",
- "musician": "Ram Narayan",
- "musician_qid": "Q41074",
+ "key": "Q368072|link|student_of|wd:Q21106686",
+ "musician": "Lidia Ruslanova",
+ "musician_qid": "Q368072",
  "mark": {
   "type": "student_of",
-  "artist": "wd:Q21063739",
-  "reason": "Claude's stage check: database check: The item is an Indian legislator, not the sarangi player Uday Lal of Udaipur.",
+  "artist": "wd:Q21106686",
+  "reason": "Claude's stage check: database check: The item is a Russian revolutionary, not the singing professor of the Saratov Conservatory.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q21063739",
+ "matched_to": "Q21106686",
  "facts": [
   {
    "role": "student_of",
    "names_as_read": [
-    "Uday Lal"
+    "Михаил Медведев"
    ],
-   "matched_label": "Uday Lal Maurya",
+   "matched_label": "Mikhail Medvedev-Kudrin",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392720095",
-     "n": 16,
-     "sentence": "At about ten years of age, Narayan learned the basics of dhrupad, the oldest genre of Hindustani classical music, by studying and imitating the practice of sarangi player Uday Lal of Udaipur, a student of dhrupad singers Allabande and Zakiruddin Dagar.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
+     "n": 388,
+     "sentence": "Завершающим эпизодом в её «образовании» были занятия с профессором Саратовской консерватории Михаилом Медведевым.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
+     "n": 389,
+     "sentence": "Педагог-вокалист воспитывал в Лидии Руслановой навыки академического вокала; работал с ней над классическим репертуаром: романсами, ариями из опер.",
      "status": "settled"
     }
    ]

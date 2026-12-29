@@ -1,30 +1,48 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q10831556",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q708622|fact|performed|wd:Q55019|",
+ "musician": "Jon Vickers",
+ "musician_qid": "Q708622",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q10831556",
-  "reason": "Claude's stage check: database check: The sentence only lists famous artists and does not say that Năm Cơ taught Tấn Tài.",
+  "role": "performed",
+  "place": "wd:Q55019",
+  "reason": "Claude's stage check: database check: The sentences mean the Royal Opera House, but the item is the Covent Garden district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10831556",
+ "matched_to": "Q55019",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "performed",
    "names_as_read": [
-    "Tấn Tài"
+    "Covent Garden"
    ],
-   "matched_label": "Tấn Tài",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Covent Garden",
+   "how": "searched",
+   "dates": [
+    "1957",
+    "into the 1980s",
+    "June 1959"
+   ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393588546",
+     "n": 16,
+     "sentence": "His international career began with his 1957 Covent Garden Riccardo in Verdi's Un ballo in maschera.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393588546",
+     "n": 17,
+     "sentence": "He continued to appear at Covent Garden into the 1980s, putting his personal stamp on the roles of Énée in Berlioz's Les Troyens, Radamès in Verdi's Aida and the title role in his Don Carlo, Handel's Samson, Florestan in Beethoven's Fidelio, Tristan in Tristan und Isolde, Canio in Leoncavallo's Pagliacci, and the title role in Britten's Peter Grimes.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393588546",
+     "n": 20,
+     "sentence": "Vickers gained major international recognition in both the U.S. and the UK in the role of Giasone in Luigi Cherubini's Medea, with Maria Callas in the title role, at both Dallas Civic Opera in November 1958 and the following season at Covent Garden in June 1959.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q307786|fact|born|wd:Q124943|",
- "musician": "Abdel Halim Hafez",
- "musician_qid": "Q307786",
+ "key": "Q4119501|fact|performed|wd:Q1572776|",
+ "musician": "Abdu al-Hamuli",
+ "musician_qid": "Q4119501",
  "mark": {
-  "role": "born",
-  "place": "wd:Q124943",
-  "reason": "Claude's stage check: database check: The sentence gives El-Halawat, El Sharqia, so the country alone is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q1572776",
+  "reason": "Claude's stage check: database check: He worked on productions the Qabbani troupe presented there; his own performance is not stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q124943",
+ "matched_to": "Q1572776",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Kingdom of Egypt"
+    "Cairo Opera House"
    ],
-   "matched_label": "Kingdom of Egypt",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Egyptian Royal Opera House",
+   "how": "correction",
+   "dates": [
+    "January 1895"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392795205",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: El-Halawat, El Sharqia, Kingdom of Egypt",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382136920",
+     "n": 9,
+     "sentence": "In January 1895, Abdu al-Hamuli worked with Syrian theatre director Ahmad Abu Khalil al-Qabbani on theatrical productions presented by the Qabbani troupe at the Cairo Opera House.",
      "status": "settled"
     }
    ]

@@ -1,34 +1,52 @@
 {
- "key": "Q28531431|fact|born|wd:Q858|",
- "musician": "Faia Younan",
- "musician_qid": "Q28531431",
+ "key": "Q12472497|link|played_with|wd:Q60116570",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
-  "role": "born",
-  "place": "wd:Q858",
-  "reason": "Claude's stage check: database check: The sentence gives the town of Tell Tamer as birthplace, so Syria alone is less specific.",
+  "type": "played_with",
+  "artist": "wd:Q60116570",
+  "reason": "Claude's stage check: database check: The sentence is only a name and a year and does not state that Armada played with Ifan Seventeen.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q858",
+ "matched_to": "Q60116570",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "سورية",
-    "Syria"
+    "Ifan Seventeen"
    ],
-   "matched_label": "Syria",
+   "matched_label": "Riefian Fajarsyah",
    "how": "link",
    "dates": [
-    "20 حزيران عام 1992",
-    "June 20, 1992"
+    "2019"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839082",
-     "n": 1,
-     "sentence": "Younan was born on June 20, 1992 to an Assyrian Christian family in the town of Tell Tamer, Syria, and grew up in the city of Aleppo.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 55,
+     "sentence": "Ifan Seventeen (2019)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ifan Seventeen"
+   ],
+   "matched_label": "Riefian Fajarsyah",
+   "how": "link",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 55,
+     "sentence": "Ifan Seventeen (2019)",
      "status": "settled"
     }
    ]

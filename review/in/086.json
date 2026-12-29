@@ -1,40 +1,32 @@
 {
- "key": "Q288918|link|has_member|wd:Q16196073",
- "musician": "Focus",
- "musician_qid": "Q288918",
+ "key": "Q5962116|fact|performed|wd:Q79754|",
+ "musician": "Banda de Tlayacapan",
+ "musician_qid": "Q5962116",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q16196073",
-  "reason": "Claude's stage check: database check: The sentences only say Jacobs led a rehearsal and a tribute band, Hocus Pocus, not that he was in Focus.",
+  "role": "performed",
+  "place": "wd:Q79754",
+  "reason": "Claude's stage check: database check: \"Querétaro, Qro.\" means the city of Querétaro (Q173121), but the item is the state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16196073",
+ "matched_to": "Q79754",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Bobby Jacobs"
+    "Querétaro"
    ],
-   "matched_label": "Bobby Jacobs",
-   "how": "link",
+   "matched_label": "Querétaro",
+   "how": "searched",
    "dates": [
-    "2001",
-    "2002"
+    "2010"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372979746",
-     "n": 189,
-     "sentence": "In 2001, van Leer was invited to a session by his stepson and bassist Bobby Jacobs, who was rehearsing with guitarist Jan Dumée and drummer Ruben van Roon.",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72098786",
-     "n": 33,
-     "sentence": "In 2002 werd Thijs van Leer uitgenodigd om mee te spelen in Hocus Pocus, een band die als eerbetoon aan Focus was opgericht door zijn stiefzoon Bobby Jacobs.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
+     "n": 56,
+     "sentence": "* En 2010 En el marco del Coloquio “Las músicas que nos dieron patria” en Querétaro, Qro.",
      "status": "settled"
     }
    ]

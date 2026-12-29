@@ -1,34 +1,40 @@
 {
- "key": "Q3344868|fact|lived|wd:Q3616|",
- "musician": "Nur-Ali Borumand",
- "musician_qid": "Q3344868",
+ "key": "Q12488127|link|performed_work_by|wd:Q380579",
+ "musician": "Judika",
+ "musician_qid": "Q12488127",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3616",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific place, the Amiriyyeh district of Tehran.",
+  "type": "performed_work_by",
+  "artist": "wd:Q380579",
+  "reason": "Claude's stage check: database check: The single is an adaptation of a song associated with Tse, not a performance of a work stated to be written by Tse.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3616",
+ "matched_to": "Q380579",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Tehran",
-    "تهران"
+    "Nicholas Tse"
    ],
-   "matched_label": "Tehran",
+   "matched_label": "Nicholas Tse",
    "how": "link",
    "dates": [
-    "1935",
-    "۱۳۱۴"
+    "28 June 2019",
+    "28 Juni 2019"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378012515",
-     "n": 14,
-     "sentence": "He subsequently returned to Iran in 1935 and spent the remainder of his life in Tehran, in the Amiriyyeh district.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371018550",
+     "n": 35,
+     "sentence": "Judika released a single on 28 June 2019, \"Cinta Karena Cinta\" which is, adapted from Nicholas Tse's \"Yin Wei Ai Suo Yi Ai\".",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
+     "n": 138,
+     "sentence": "Judika merilis singel \"Cinta Karena Cinta\" pada 28 Juni 2019 yang diadaptasi dari lagu Mandarin \"Yin Wei Ai Suo Yi Ai\" milik Nicholas Tse.",
      "status": "settled"
     }
    ]

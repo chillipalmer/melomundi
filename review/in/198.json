@@ -1,71 +1,30 @@
 {
- "key": "Q18345498|link|performed_work_by|wd:Q16471478",
- "musician": "Mirga Gražinytė-Tyla",
- "musician_qid": "Q18345498",
+ "key": "Q1974797|link|work_performed_by|wd:Q4328146",
+ "musician": "Igor Nikolayev",
+ "musician_qid": "Q1974797",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q16471478",
-  "reason": "Claude's stage check: database check: The sentence is only a fragment listing two names and does not state that she performed his work.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4328146",
+  "reason": "Claude's stage check: database check: The sentence is only a bare name and does not state that she performed a work by Nikolayev.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16471478",
+ "matched_to": "Q4328146",
  "facts": [
   {
-   "role": "family",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Romualdas Gražinis",
-    "Sigutė Gražinienė",
-    "Onutė Gražinytė"
+    "Наталья Нурмухамедова"
    ],
-   "matched_label": "Romualdas Gražinis",
+   "matched_label": "Q4328146",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392756795",
-     "n": 2,
-     "sentence": "Her father, Romualdas Gražinis, is a choir conductor affiliated with the Aidija Chamber Choir in Vilnius.",
-     "status": "settled"
-    },
-    {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7914214",
-     "n": 6,
-     "sentence": "Jos tėvas, Romualdas Gražinis – choro dirigentas, mama – Sigutė Gražinienė – pianistė bei dainininkė.",
-     "status": "settled"
-    },
-    {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7914214",
-     "n": 6,
-     "sentence": "Jos tėvas, Romualdas Gražinis – choro dirigentas, mama – Sigutė Gražinienė – pianistė bei dainininkė.",
-     "status": "settled"
-    },
-    {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7914214",
-     "n": 8,
-     "sentence": "Turi jaunesniąją seserį, pianistę Onutę Gražinytę bei jaunesnį brolį Adomą Gražinį.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Romualdas Gražinis"
-   ],
-   "matched_label": "Romualdas Gražinis",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392756795",
-     "n": 35,
-     "sentence": "Mikalojus Konstantinas Čiurlionis and Romualdas Gražinis.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
+     "n": 212,
+     "sentence": "Наталья Нурмухамедова",
      "status": "settled"
     }
    ]

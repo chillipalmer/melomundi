@@ -1,67 +1,30 @@
 {
- "key": "Q471687|link|played_with|wd:Q5464179",
- "musician": "Andrius Mamontovas",
- "musician_qid": "Q471687",
+ "key": "Q260885|link|work_performed_by|wd:Q4366588",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5464179",
-  "reason": "Claude's stage check: database check: The sentence names Darius Tarasevičius, a person, but the match is the band Foje.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4366588",
+  "reason": "Claude's stage check: database check: The item is an actor, plainly not a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5464179",
+ "matched_to": "Q4366588",
  "facts": [
   {
-   "role": "member_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Foje"
+    "Н. Н. Погодин"
    ],
-   "matched_label": "Foje",
+   "matched_label": "Nikolay Pogodin",
    "how": "link",
-   "dates": [
-    "1983",
-    "1983–1997 m."
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363255030",
-     "n": 2,
-     "sentence": "He was one of the co-founders of the Lithuanian rock band Foje and the initiator of the LT United project.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363255030",
-     "n": 7,
-     "sentence": "In 1983, Andrius Mamontovas began his musical quest by forming Foje, one of the most popular bands in Lithuania.",
-     "status": "settled"
-    },
-    {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7968224",
-     "n": 4,
-     "sentence": "Grupės „Foje“ įkūrėjas ir vienintelis pastovus narys (1983–1997 m.), šiuo metu – solo muzikantas, aktorius, fotografas ir prodiuseris (dalyvavo įrašant visus grupės „Foje“ albumus), prodiusavo grupės „Mano Juodoji Sesuo“ albumą „Bellamy“ (1996 m.), pirmus du „Sel“ albumus, „Naktinių personų“ „Muzika ir Daugiau“, Jurgos Šeduikytės „Aukso pievą“ bei daugybę kitų albumų.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Darius Tarasevičius"
-   ],
-   "matched_label": "Foje",
-   "how": "searched",
-   "dates": [
-    "1983 m."
-   ],
-   "sentences": [
-    {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7968224",
-     "n": 13,
-     "sentence": "1983 m. rudenį Andrius Mamontovas (vokalas, mušamieji), Arnoldas Lukošius (klavišiniai) ir Darius Tarasevičius (boso gitara) Vilniaus 18-oje vidurinėje mokykloje įkūrė grupę „Sunki muzika“.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156429350",
+     "n": 626,
+     "sentence": "Л. И. Овчинникова и Н. Н. Погодин, А. А. Абдалова и Л.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,40 @@
 {
- "key": "Q3660974|fact|born|wd:Q804|",
- "musician": "Flex",
- "musician_qid": "Q3660974",
+ "key": "Q5962116|fact|performed|wd:Q2208978|",
+ "musician": "Banda de Tlayacapan",
+ "musician_qid": "Q5962116",
  "mark": {
-  "role": "born",
-  "place": "wd:Q804",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Chitré, Panamá, but the fact says only Panama.",
+  "role": "performed",
+  "place": "wd:Q2208978",
+  "reason": "Claude's stage check: database check: The sentence means modern Germany, but the item is the early medieval territory of Alamannia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q804",
+ "matched_to": "Q2208978",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Panamá"
+    "Alemania"
    ],
-   "matched_label": "Panama",
-   "how": "link",
+   "matched_label": "Alamannia",
+   "how": "searched",
    "dates": [
-    "26 de agosto de 1980"
+    "2000",
+    "2003"
    ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176403597",
-     "n": 0,
-     "sentence": "Félix Danilo Gómez Bosques (Chitré, Panamá, 26 de agosto de 1980), conocido artísticamente como Nigga o Flex, es un cantautor panameño de reggae en español.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
+     "n": 44,
+     "sentence": "* En la Expo Hannover 2000, Feria que convocó a 194 países del mundo en Alemania, inauguraron el Día Internacional dedicado a México y musicalizaron la película ¡Qué Viva México!",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
+     "n": 51,
+     "sentence": "Stuttgart en Alemania; en la OMI-Organización Mundial de Iglesias y en la OIT-Organización Internacional del Trabajo con Sede en Ginebra, Suiza; finalmente en Lieja y Bruselas, capital del Parlamento Europeo en Bélgica.",
      "status": "settled"
     }
    ]

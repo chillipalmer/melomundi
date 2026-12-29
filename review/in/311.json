@@ -1,32 +1,32 @@
 {
- "key": "Q1501348|fact|recorded|wd:Q55|",
- "musician": "The Undertones",
- "musician_qid": "Q1501348",
+ "key": "Q527143|link|work_performed_by|wd:Q1376173",
+ "musician": "Nie Er",
+ "musician_qid": "Q527143",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q55",
-  "reason": "Claude's stage check: database check: The sentence names the more specific place, Wisseloord Studios, and the fact gives only the country.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1376173",
+  "reason": "Claude's stage check: database check: Yuan Muzhi is a film director and actor who joined a chorus recording, not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q55",
+ "matched_to": "Q1376173",
  "facts": [
   {
-   "role": "recorded",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Netherlands"
+    "Yuan Muzhi"
    ],
-   "matched_label": "Netherlands",
-   "how": "searched",
+   "matched_label": "Yuan Muzhi",
+   "how": "link",
    "dates": [
-    "1979"
+    "3 May 1935"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385304632",
-     "n": 47,
-     "sentence": "Following the 'You Got My Number tour' of October 1979, the Undertones began recording the songs for their second album, Hypnotised, at Wisseloord Studios in the Netherlands.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390378171",
+     "n": 48,
+     "sentence": "Ren Guang persuaded Pathé's foreign management to allow a recording, and on 3 May 1935 seven members of the Diantong chorus, including Yuan Muzhi and Sheng Jialun, recorded the song under his supervision.",
      "status": "settled"
     }
    ]

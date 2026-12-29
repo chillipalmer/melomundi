@@ -1,39 +1,32 @@
 {
- "key": "Q347239|fact|lived|wd:Q8818|",
- "musician": "K. P. H. Notoprojo",
- "musician_qid": "Q347239",
+ "key": "Q3815411|fact|performed|wd:Q19796625|",
+ "musician": "Esperanza Iris",
+ "musician_qid": "Q3815411",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q8818",
-  "reason": "Claude's stage check: database check: He moved to Valencia, California, not Valencia in Spain.",
+  "role": "performed",
+  "place": "wd:Q19796625",
+  "reason": "Claude's stage check: database check: The Teatro Principal meant is most likely the Mexico City theatre where Curti's work played, not the one in Guanajuato.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8818",
+ "matched_to": "Q19796625",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Valencia"
+    "Teatro Principal"
    ],
-   "matched_label": "Valencia",
-   "how": "searched",
+   "matched_label": "Teatro Principal (Guanajuato)",
+   "how": "link",
    "dates": [
-    "1971"
+    "1902"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1293234828",
-     "n": 30,
-     "sentence": "He moved to Valencia, California in 1971 and taught at the California Institute of the Arts until 1992, in addition to work at University of California, Berkeley, San Jose State University, and many other universities in the US and Canada.",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29922812",
-     "n": 28,
-     "sentence": "Kemudian ia pindah ke Valencia, California pada tahun 1971 dan mengajar di Californian Institute of The Arts hingga tahun 1992, di samping bekerja di Universitas California, Berkeley, San Jose State University, dan banyak universitas lainnya di Amerika Serikat dan Kanada.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383151538",
+     "n": 3,
+     "sentence": "Then in 1902 in the Teatro Principal she participated in Curti's , for which she won the respect of the public.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q41074|link|student_of|wd:Q6727269",
- "musician": "Ram Narayan",
- "musician_qid": "Q41074",
+ "key": "Q368072|fact|born|wd:Q4417223|",
+ "musician": "Lidia Ruslanova",
+ "musician_qid": "Q368072",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q6727269",
-  "reason": "Claude's stage check: database check: The sentence means a travelling singer from Lucknow, but the item is a Nepalese poet.",
+  "role": "born",
+  "place": "wd:Q4417223",
+  "reason": "Claude's stage check: database check: The sentence names the village of Chernavka; the fact gives only the uyezd.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6727269",
+ "matched_to": "Q4417223",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "Madhav Prasad"
+    "Serdobsky Uyezd"
    ],
-   "matched_label": "Madhav Prasad Ghimire",
-   "how": "searched",
+   "matched_label": "Serdobsk Uyezd",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392720095",
-     "n": 17,
-     "sentence": "After Uday Lal died of old age, Narayan met travelling singer Madhav Prasad, originally of Lucknow, who had performed at the court of Maihar.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366934631",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Chernavka, Serdobsky Uyezd, Saratov Governorate, Russian Empire",
      "status": "settled"
     }
    ]

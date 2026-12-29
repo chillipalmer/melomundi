@@ -1,30 +1,30 @@
 {
- "key": "Q3072901|fact|born|wd:Q249884|",
- "musician": "Firmin Viry",
- "musician_qid": "Q3072901",
+ "key": "Q111481934|fact|lived|wd:Q890194|",
+ "musician": "Bạch Vân",
+ "musician_qid": "Q111481934",
  "mark": {
-  "role": "born",
-  "place": "wd:Q249884",
-  "reason": "Claude's stage check: database check: The sentence names the more specific Ligne Paradis neighbourhood as his birthplace.",
+  "role": "lived",
+  "place": "wd:Q890194",
+  "reason": "Claude's stage check: database check: The sentence names Ngọc Khánh street, but the fact gives only the district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q249884",
+ "matched_to": "Q890194",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Saint-Pierre"
+    "quận Ba Đình"
    ],
-   "matched_label": "Saint-Pierre",
-   "how": "link",
+   "matched_label": "Ba Đình",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1328112105",
-     "n": 1,
-     "sentence": "He was born in the Ligne Paradis neighborhood of Saint-Pierre.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75803216",
+     "n": 18,
+     "sentence": "Bà sống tại phố Ngọc Khánh ở quận Ba Đình.",
      "status": "settled"
     }
    ]

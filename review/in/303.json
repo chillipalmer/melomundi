@@ -1,30 +1,68 @@
 {
- "key": "Q3514773|link|student_of|wd:Q19610835",
- "musician": "Tanburi Cemil Bey",
- "musician_qid": "Q3514773",
+ "key": "Q6968206|link|collaborated|wd:Q6509272",
+ "musician": "Natalie MacMaster",
+ "musician_qid": "Q6968206",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q19610835",
-  "reason": "Claude's stage check: database check: The item is an Ottoman politician, not the musician's elder brother Ahmet Bey.",
+  "type": "collaborated",
+  "artist": "wd:Q6509272",
+  "reason": "Claude's stage check: database check: The sentence means Donnell Leahy the fiddler, but the item is the family band Leahy.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q19610835",
+ "matched_to": "Q6509272",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Ahmet Bey"
+    "Donnell Leahy"
    ],
-   "matched_label": "Boşnakzade Ahmet Resai Bey",
-   "how": "searched",
+   "matched_label": "Leahy",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38775478",
-     "n": 4,
-     "sentence": "İlk müzik bilgilerini orta okul sıralarında ağabeyi Ahmet Bey'den almıştır.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Donnell Leahy"
+   ],
+   "matched_label": "Leahy",
+   "how": "link",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Donnell Leahy"
+   ],
+   "matched_label": "Leahy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,60 @@
 {
- "key": "Q984486|link|student_of|wd:Q12240482",
- "musician": "Sabah Fakhri",
- "musician_qid": "Q984486",
+ "key": "Q97222180|link|collaborated|wd:Q5252640",
+ "musician": "Lyodra",
+ "musician_qid": "Q97222180",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q12240482",
-  "reason": "Claude's stage check: database check: The item is an Egyptian actor, not the Syrian music teacher Muhammad Rajab.",
+  "type": "collaborated",
+  "artist": "wd:Q5252640",
+  "reason": "Claude's stage check: database check: The sentence means Yovie Widianto himself, but the item is his band Yovie & Nuno.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12240482",
+ "matched_to": "Q5252640",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "محمد رجب"
+    "Yovie Widianto"
    ],
-   "matched_label": "Mohamed Ragab",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Yovie & Nuno",
+   "how": "link",
+   "dates": [
+    "2021",
+    "March 3, 2023"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78141236",
-     "n": 2,
-     "sentence": "ظهرت موهبته في العقد الأول من عمره، ودرس الغناء و الموسيقى مع دراسته العامة في تلك السن المبكرة في معهد حلب للموسيقى وبعد ذلك في معهد دمشق، تخرّج من المعهد الموسيقي الشرقي عام 1948 بدمشق، بعد أن درس الموشّحات وال إيقاعات و رقص السماح و القصائد والأدوار وال صولفيج والعزف على العود ومن أساتذته أعلام الموسيقى العربية وكبار الموسيقيين السوريين الشيخ علي الدرويش والشيخ عمر البطش ومجدي العقيلي ونديم وإبراهيم الدرويش ومحمد رجب وعزيز غنّام.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 43,
+     "sentence": "In this album, she collaborated with musicians Dipha Barus, Ade Nurulianto, Anji, Yovie Widianto, Mario Gerardus Klau, Tohpati, and Laleilmanino; whom helped composed and produced the album.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 62,
+     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Yovie Widianto"
+   ],
+   "matched_label": "Yovie & Nuno",
+   "how": "link",
+   "dates": [
+    "March 3, 2023"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 62,
+     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
      "status": "settled"
     }
    ]

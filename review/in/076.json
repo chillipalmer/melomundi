@@ -1,32 +1,52 @@
 {
- "key": "Q443436|fact|lived|wd:Q472621|",
- "musician": "Ewa Demarczyk",
- "musician_qid": "Q443436",
+ "key": "Q12472497|link|played_with|wd:Q14917466",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q472621",
-  "reason": "Claude's stage check: database check: The sentence names the Krzyszkowice district, so Wieliczka alone is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q14917466",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names with a year and does not state that the band performed with Shanty.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q472621",
+ "matched_to": "Q14917466",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Wieliczka"
+    "Shanty"
    ],
-   "matched_label": "Wieliczka",
+   "matched_label": "Shanty",
    "how": "link",
    "dates": [
-    "Od 1981"
+    "2020"
    ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81518658",
-     "n": 66,
-     "sentence": "Od 1981 mieszkała w Wieliczce (na Krzyszkowicach) razem z Pawłem Rynkiewiczem, jej życiowym partnerem.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Shanty"
+   ],
+   "matched_label": "Shanty",
+   "how": "link",
+   "dates": [
+    "2020"
+   ],
+   "sentences": [
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]

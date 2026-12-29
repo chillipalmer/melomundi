@@ -1,32 +1,32 @@
 {
- "key": "Q295400|link|student_of|wd:Q117211990",
- "musician": "Karol Szymanowski",
- "musician_qid": "Q295400",
+ "key": "Q189164|fact|lived|wd:Q4320839|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q117211990",
-  "reason": "Claude's stage check: database check: The teacher is the pianist and pedagogue Gustav Neuhaus (Q4316383), not this differently named person.",
+  "role": "lived",
+  "place": "wd:Q4320839",
+  "reason": "Claude's stage check: database check: The sentence gives the address as number 4, but the fact is matched only to the whole square.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q117211990",
+ "matched_to": "Q4320839",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Gustaw Neuhaus"
+    "Никольская площадь, 4"
    ],
-   "matched_label": "Gustaw Paweł Neuhaus-Nowodworski",
+   "matched_label": "Nikolskaya Square",
    "how": "searched",
    "dates": [
-    "od 1892"
+    "лето 1912 — осень 1914"
    ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81427110",
-     "n": 16,
-     "sentence": "Najpierw uczył się pod kierownictwem ojca, a potem, od 1892, w szkole muzycznej swego wuja Gustawa Neuhausa, lokalnego nauczyciela muzyki, który odkrył u młodego Szymanowskiego zdolności kompozytorskie.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 205,
+     "sentence": "* лето 1912 — осень 1914 — Никольская площадь, 4, кв.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q2962131|link|student_of|wd:Q462649",
- "musician": "Cheikha Tetma",
- "musician_qid": "Q2962131",
+ "key": "Q78516|fact|performed|wd:Q2258852|",
+ "musician": "Anna Netrebko",
+ "musician_qid": "Q78516",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q462649",
-  "reason": "Claude's stage check: database check: The item is the Algerian novelist, not the Andalusian music master Mohamed Dib of Tlemcen.",
+  "role": "performed",
+  "place": "wd:Q2258852",
+  "reason": "Claude's stage check: database check: The concert is at Schönbrunn in Vienna, but the match is a suburb of Wunsiedel in Bavaria.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q462649",
+ "matched_to": "Q2258852",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "Mohamed Dib"
+    "Schönbrunn"
    ],
-   "matched_label": "Mohammed Dib",
+   "matched_label": "Schönbrunn",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "31 May 2018"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=220883551",
-     "n": 7,
-     "sentence": "Plus tard, elle est prise en charge par les frères Dib (Mohamed et Ghaouti), grands maîtres de la musique andalouse de l’époque à Tlemcen.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
+     "n": 59,
+     "sentence": "In 2018, she debuted as Tosca at the Metropolitan Opera in April and performed at the Summer Night Concert Schönbrunn on 31 May.",
      "status": "settled"
     }
    ]

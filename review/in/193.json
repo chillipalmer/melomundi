@@ -1,30 +1,32 @@
 {
- "key": "Q652292|link|student_of|wd:Q9342288",
- "musician": "Mieczysław Fogg",
- "musician_qid": "Q652292",
+ "key": "Q5661337|link|performed_work_by|wd:Q9057651",
+ "musician": "Hu Xia",
+ "musician_qid": "Q5661337",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q9342288",
-  "reason": "Claude's stage check: database check: The sentence means a singing teacher, but the item is a Polish draughtsman and Warsaw Uprising insurgent.",
+  "type": "performed_work_by",
+  "artist": "wd:Q9057651",
+  "reason": "Claude's stage check: database check: Hu covered a song Lao Lang sang; the sentence does not say Lao Lang wrote it, and he is known as its singer, not its author.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q9342288",
+ "matched_to": "Q9057651",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Stanisław Kopf"
+    "Lao Lang"
    ],
-   "matched_label": "Stanisław Kopf",
+   "matched_label": "Lao Lang",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "April 2014"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81273103",
-     "n": 15,
-     "sentence": "Kształcenie muzyczne kontynuował pod kierunkiem Eugeniusza Mossakowskiego, Wacława Brzezińskiego, Ignacego Dygasa, Stefana Beliny-Skupiewskiego, Adama Didura i Stanisława Kopfa.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389306089",
+     "n": 21,
+     "sentence": "In April 2014, Hu covered Lao Lang's \"My Old Classmate\" (同桌的你), which was the theme song for the film of the same name.",
      "status": "settled"
     }
    ]

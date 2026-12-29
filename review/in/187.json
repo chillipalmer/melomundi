@@ -1,32 +1,30 @@
 {
- "key": "Q3302607|fact|lived|wd:Q131575588|",
- "musician": "Maxime Laope",
- "musician_qid": "Q3302607",
+ "key": "Q18275695|link|played_with|wd:Q2495947",
+ "musician": "Henrique & Juliano",
+ "musician_qid": "Q18275695",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q131575588",
-  "reason": "Claude's stage check: database check: Laope is from Réunion, so this is Saint-Denis de La Réunion, not the Paris suburb.",
+  "type": "played_with",
+  "artist": "wd:Q2495947",
+  "reason": "Claude's stage check: database check: The sentence means a backing vocalist called only Kelly, not the pop singer Kelly Key.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q131575588",
+ "matched_to": "Q2495947",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Saint-Denis"
+    "Kelly"
    ],
-   "matched_label": "Saint-Denis",
+   "matched_label": "Kelly Key",
    "how": "searched",
-   "dates": [
-    "1927"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
-     "n": 14,
-     "sentence": "En 1927, Égyptienne Laope déménage à Saint-Denis, emmenant avec elle ses deux plus jeunes fils, Antoine (12 ans) et Maxime (5 ans).",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72100783",
+     "n": 59,
+     "sentence": "*Kelly: Backing Vocal (2023 - atualmente)",
      "status": "settled"
     }
    ]

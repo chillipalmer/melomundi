@@ -1,32 +1,30 @@
 {
- "key": "Q19853639|fact|born|wd:Q42664|",
- "musician": "Tsar Teh-yun",
- "musician_qid": "Q19853639",
+ "key": "Q2994183|fact|studied|wd:Q28123750|",
+ "musician": "Oleg Gazmanov",
+ "musician_qid": "Q2994183",
  "mark": {
-  "role": "born",
-  "place": "wd:Q42664",
-  "reason": "Claude's stage check: database check: The sentence states Shuanglin Town, Nanxun District, but the fact says only Huzhou.",
+  "role": "studied",
+  "place": "wd:Q28123750",
+  "reason": "Claude's stage check: database check: The sentence means School No. 8 in Kaliningrad, but the item is a building in Vermont.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42664",
+ "matched_to": "Q28123750",
  "facts": [
   {
-   "role": "born",
+   "role": "studied",
    "names_as_read": [
-    "Huzhou"
+    "Средняя общеобразовательная школа № 8"
    ],
-   "matched_label": "Huzhou",
-   "how": "link",
-   "dates": [
-    "26 November 1905"
-   ],
+   "matched_label": "District No. 8 School",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1366627368",
-     "n": 1,
-     "sentence": "Tsar Teh-Yun was born on 26 November 1905 in Shuanglin Town (双林镇), Nanxun District, Huzhou, northern Zhejiang province, and moved with her parents to Shanghai at the age of 2.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
+     "n": 16,
+     "sentence": "Учился три года в средней общеобразовательной школе № 8 Калининграда.",
      "status": "settled"
     }
    ]

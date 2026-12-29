@@ -1,57 +1,32 @@
 {
- "key": "Q3196143|link|played_with|wd:Q2827675",
- "musician": "Khemaïs Tarnane",
- "musician_qid": "Q3196143",
+ "key": "Q189164|fact|lived|wd:Q4164749|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2827675",
-  "reason": "Claude's stage check: database check: The item is a Tunisian academic born in 1942, not the sheikh who led an ensemble from 1919.",
+  "role": "lived",
+  "place": "wd:Q4164749",
+  "reason": "Claude's stage check: database check: The sentence gives house no. 36 on the street, but the fact has only the street.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2827675",
+ "matched_to": "Q4164749",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "الشيخ أحمد الطويلي"
+    "Долгоруковская улица"
    ],
-   "matched_label": "Ahmed Touili",
-   "how": "same name",
-   "dates": [
-    "1919"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73931389",
-     "n": 6,
-     "sentence": "في الأثناء اتصل بكبار شيوخ الفن فتعلم العزف على آلة العود العربي وبرع فيه حتى تفوق على معاصريه واتصل كذلذ بكبار شيوخ المالوف وتتلمذ عليهم، أمثال الشيخ البشير خلاص والشيخ أحمد الطويلي الذي ضمه إلى جوقته التي تكونت بمقهى المرابط بالمدينة العتيقة من سنة 1919،و استمرت إلى ما بعد الثلاثينات وقد حازت على شهرة كبيرة وأصبحت مقصد أقطاب الفن، توفي الشيخ خميس ترنان يوم 31 أكتوبر 1964 تاركا ذخرا كبير من التراث الموسيقي التونسي.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "الشيخ أحمد الطويلي"
-   ],
-   "matched_label": "Ahmed Touili",
+   "matched_label": "Dolgorukovskaya Street",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "До 1899 года"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73931389",
-     "n": 6,
-     "sentence": "في الأثناء اتصل بكبار شيوخ الفن فتعلم العزف على آلة العود العربي وبرع فيه حتى تفوق على معاصريه واتصل كذلذ بكبار شيوخ المالوف وتتلمذ عليهم، أمثال الشيخ البشير خلاص والشيخ أحمد الطويلي الذي ضمه إلى جوقته التي تكونت بمقهى المرابط بالمدينة العتيقة من سنة 1919،و استمرت إلى ما بعد الثلاثينات وقد حازت على شهرة كبيرة وأصبحت مقصد أقطاب الفن، توفي الشيخ خميس ترنان يوم 31 أكتوبر 1964 تاركا ذخرا كبير من التراث الموسيقي التونسي.",
-     "status": "settled"
-    },
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73931389",
-     "n": 7,
-     "sentence": "ومكث الشيخ الترنان بعد ذلك في العاصمة لينمي حفظه للمالوف عن الشيخ أحمد الطويلي ويتدرب على العزف على العود التونسي ويصبح مزاحما للعوادين المشهورين آنذاك مثل محمد المغيربي ولللو بالششى ومحمد بن عبد السلام وصارت له فرقة خاصة تقيم الحفلات الخاصة والعامة واشتهرت بحفلاتها الأسبوعية بمقهى المرابط بأسواق مدينة تونس التي يؤمها الأدباء والفنانون آنذاك.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 219,
+     "sentence": "До 1899 года Шаляпин жил во флигеле дома № 36 на Долгоруковской улице (не сохранился), затем — в доме № 9 по Большому Чернышевскому переулку.",
      "status": "settled"
     }
    ]

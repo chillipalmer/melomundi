@@ -1,32 +1,52 @@
 {
- "key": "Q443436|fact|lived|wd:Q4555963|",
- "musician": "Ewa Demarczyk",
- "musician_qid": "Q443436",
+ "key": "Q12472497|link|played_with|wd:Q12472843",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4555963",
-  "reason": "Claude's stage check: database check: The sentence means the Krzyszkowice part of Wieliczka, but the item is a separate village further south.",
+  "type": "played_with",
+  "artist": "wd:Q12472843",
+  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not state that Armada played with Aura Kasih.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4555963",
+ "matched_to": "Q12472843",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Krzyszkowice"
+    "Aura Kasih"
    ],
-   "matched_label": "Krzyszkowice, Lesser Poland Voivodeship",
-   "how": "searched",
+   "matched_label": "Aura Kasih",
+   "how": "link",
    "dates": [
-    "Od 1981"
+    "2020"
    ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81518658",
-     "n": 66,
-     "sentence": "Od 1981 mieszkała w Wieliczce (na Krzyszkowicach) razem z Pawłem Rynkiewiczem, jej życiowym partnerem.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Aura Kasih"
+   ],
+   "matched_label": "Aura Kasih",
+   "how": "same name",
+   "dates": [
+    "2020"
+   ],
+   "sentences": [
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]

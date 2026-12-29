@@ -1,30 +1,47 @@
 {
- "key": "Q1042863|fact|performed|wd:Q44210|",
- "musician": "Carlos di Sarli",
- "musician_qid": "Q1042863",
+ "key": "Q519588|fact|born|wd:Q19129359|",
+ "musician": "André Hazes",
+ "musician_qid": "Q519588",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q44210",
-  "reason": "Claude's stage check: database check: The sentence means Córdoba province, but the item is the city.",
+  "role": "born",
+  "place": "wd:Q19129359",
+  "reason": "Claude's stage check: database check: The sentence gives Gerard Doustraat 67-III, but the fact gives only the street.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q44210",
+ "matched_to": "Q19129359",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Córdoba"
+    "Amsterdam"
    ],
-   "matched_label": "Córdoba",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Gerard Doustraat",
+   "how": "correction",
+   "dates": [
+    "1951",
+    "30 juni 1951"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369605117",
-     "n": 11,
-     "sentence": "The orchestra also did tours in the provinces La Pampa, Córdoba, Mendoza, San Juan and Salta.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392216516",
+     "n": 4,
+     "sentence": "Hazes was born in 1951 in Amsterdam's De Pijp area as the son of Joop Hazes and Miep Hazes (né Botschuiver).",
+     "status": "settled"
+    },
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
+     "n": 0,
+     "sentence": "André Gerardus Hazes (Amsterdam, 30 juni 1951 – Woerden, 23 september 2004), postuum ook wel bekend als André Hazes sr. ter onderscheid van zijn gelijknamige zoon, was een Nederlandse volkszanger en kroegbaas.",
+     "status": "settled"
+    },
+    {
+     "lang": "nl",
+     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
+     "n": 6,
+     "sentence": "[[Bestand:Andre Hazes, zingt \"Droomschip\", met Johnny Kraaijkamp sr. (1959).jpg|thumb|left|AVRO Weekend Show, 8-jarige André Hazes zingt Droomschip met Johnny Kraaijkamp (3 oktober 1959)]] André Hazes werd geboren in de Gerard Doustraat 67-III te Amsterdam en bracht zijn jeugd door in de volkswijk De Pijp.",
      "status": "settled"
     }
    ]

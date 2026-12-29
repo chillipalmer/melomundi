@@ -1,32 +1,32 @@
 {
- "key": "Q4119501|fact|born|wd:Q30786|",
- "musician": "Abdu al-Hamuli",
- "musician_qid": "Q4119501",
+ "key": "Q16840946|fact|performed|wd:Q934906|",
+ "musician": "Al Hurricane",
+ "musician_qid": "Q16840946",
  "mark": {
-  "role": "born",
-  "place": "wd:Q30786",
-  "reason": "Claude's stage check: database check: The sentence names the village of al-Hamul, and the fact gives only the governorate.",
+  "role": "performed",
+  "place": "wd:Q934906",
+  "reason": "Claude's stage check: database check: The sentence only says a stage was named after him, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q30786",
+ "matched_to": "Q934906",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "محافظة المنوفية"
+    "Albuquerque Plaza"
    ],
-   "matched_label": "Monufia Governorate",
+   "matched_label": "Albuquerque Plaza",
    "how": "link",
    "dates": [
-    "1836"
+    "2017"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77140749",
-     "n": 1,
-     "sentence": "ولد عبده بقرية الحامول التابعة لمركز منوف بمحافظة المنوفية سنة 1262 هـ / 1836، ذاع صيته فانتقل للقاهرة حيث التقى مصادفة بالشيخ محمد عبد الرحيم المسلوب، فتلقى على يديه أصول الغناء، وحقق شهرة واسعة في عالم الغناء، وكوّن تختا موسيقيا خاصا به، وتولّى محمد عثمان والشيخ محمد عبد الرحيم المسلوب مهمة تلحين أغانيه.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
+     "n": 91,
+     "sentence": "In 2017, the city of Albuquerque named the center stage of the Albuquerque Plaza after him, the city council chose to name the stage the \"Al Hurricane Pavilion\".",
      "status": "settled"
     }
    ]

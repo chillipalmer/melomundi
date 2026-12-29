@@ -1,50 +1,30 @@
 {
- "key": "Q3302607|link|collaborated|wd:Q3102725",
- "musician": "Maxime Laope",
- "musician_qid": "Q3302607",
+ "key": "Q18275695|link|played_with|wd:Q4655540",
+ "musician": "Henrique & Juliano",
+ "musician_qid": "Q18275695",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3102725",
-  "reason": "Claude's stage check: database check: The sentence only says their meeting was decisive, not that they worked together.",
+  "type": "played_with",
+  "artist": "wd:Q4655540",
+  "reason": "Claude's stage check: database check: Bolha is the nickname of the duo's drummer, not the Rio rock band A Bolha.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3102725",
+ "matched_to": "Q4655540",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Georges Fourcade"
+    "Bolha"
    ],
-   "matched_label": "Georges Fourcade",
-   "how": "link",
-   "dates": [
-    "1962"
-   ],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
-     "n": 27,
-     "sentence": "La rencontre de Maxime Laope avec l’auteur-compositeur-interprète à succès Georges Fourcade est déterminante.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Georges Fourcade"
-   ],
-   "matched_label": "Georges Fourcade",
-   "how": "link",
+   "matched_label": "A Bolha",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
-     "n": 27,
-     "sentence": "La rencontre de Maxime Laope avec l’auteur-compositeur-interprète à succès Georges Fourcade est déterminante. Véritable mentor, Fourcade encourage le jeune Laope à chanter et à écrire en créole.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72100783",
+     "n": 70,
+     "sentence": "*Bolha: Bateria (2021 - 2023)",
      "status": "settled"
     }
    ]

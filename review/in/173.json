@@ -1,30 +1,52 @@
 {
- "key": "Q3281834|link|student_of|wd:Q2638044",
- "musician": "Malek Jandali",
- "musician_qid": "Q3281834",
+ "key": "Q1537119|link|played_with|wd:Q15904813",
+ "musician": "Gong Linna",
+ "musician_qid": "Q1537119",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2638044",
-  "reason": "Claude's stage check: database check: The item is an American comics artist, not the music professor who taught Jandali.",
+  "type": "played_with",
+  "artist": "wd:Q15904813",
+  "reason": "Claude's stage check: database check: The item is an actor, Wang Hsi-Hua, not the musician 王華 named as her partner on the album.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2638044",
+ "matched_to": "Q15904813",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "إريك لارسن"
+    "王華"
    ],
-   "matched_label": "Erik Larsen",
+   "matched_label": "Wang Hsi-Hua",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2009"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77000151",
-     "n": 16,
-     "sentence": "* حملته الموسيقى، التي تعلمها في ألمانيا وسوريا، إلى أن نال الجائزة الأولى في المسابقة الدولية للموسيقيين الشباب في عام 1988، وهو لم يكمل بعد سنه القانونية، فأخذته بعيداً جداً، ونقلته بمنحة دراسية لإتمام دراسته الموسيقية عام 1995، إلى معهد الفنون لولاية كارولينا الشمالية في الولايات المتحدة الأمريكية حيث حصل على العديد من الجوائز خلال دراسته مع البروفسور إريك لارسن.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
+     "n": 49,
+     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "王華"
+   ],
+   "matched_label": "Wang Hsi-Hua",
+   "how": "searched",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
+     "n": 49,
+     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
      "status": "settled"
     }
    ]

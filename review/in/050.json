@@ -1,30 +1,52 @@
 {
- "key": "Q576362|link|played_with|wd:Q154145",
- "musician": "Boudewijn de Groot",
- "musician_qid": "Q576362",
+ "key": "Q270951|link|played_with|wd:Q3986754",
+ "musician": "Alsou",
+ "musician_qid": "Q270951",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q154145",
-  "reason": "Claude's stage check: database check: Marcel is De Groot's son, not the French philosopher Gabriel Marcel.",
+  "artist": "wd:Q3986754",
+  "reason": "Claude's stage check: database check: The sentence is only a song title and does not mention Basta.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q154145",
+ "matched_to": "Q3986754",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Баста"
+   ],
+   "matched_label": "Basta",
+   "how": "searched",
+   "dates": [
+    "2018"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 134,
+     "sentence": "* 2010 — Я тебя не придумала",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Marcel"
+    "Баста"
    ],
-   "matched_label": "Gabriel Marcel",
+   "matched_label": "Basta",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2018"
+   ],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72205908",
-     "n": 113,
-     "sentence": "Op het laatste nummer liet De Groot zich bijstaan door zonen Marcel en Jim en op de achterkant van de hoes van de plaat is dochter Caya te zien.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 134,
+     "sentence": "* 2010 — Я тебя не придумала",
      "status": "settled"
     }
    ]

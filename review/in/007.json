@@ -1,32 +1,30 @@
 {
- "key": "Q27975665|link|played_with|wd:Q1346818",
- "musician": "Airileke",
- "musician_qid": "Q27975665",
+ "key": "Q2831760|fact|lived|wd:Q25118677|",
+ "musician": "Alberto Cortez",
+ "musician_qid": "Q2831760",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1346818",
-  "reason": "Claude's stage check: database check: The drummer Mark Smith of this band is not Mark E. Smith, the singer of The Fall.",
+  "role": "lived",
+  "place": "wd:Q25118677",
+  "reason": "Claude's stage check: database check: The item is a street in Madrid, but he took the name during his early orchestra days in Argentina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1346818",
+ "matched_to": "Q25118677",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Mark Smith"
+    "calle Hernán Cortés"
    ],
-   "matched_label": "Mark E. Smith",
+   "matched_label": "calle de Hernán Cortés",
    "how": "searched",
-   "dates": [
-    "August 2006"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385176294",
-     "n": 8,
-     "sentence": "As of August 2006 the line-up was Airi Ingram on keyboards, percussion, vocals and dance; Phillip Eaton on bass guitar, percussion, dance and vocals; Julia Gray on dance and vocals; Anna Ingram ( Faehse) on vocals, violin and percussion, Paia Ingram on vocals, dance and percussion; Tau Ingram on lead vocals, dance and percussion; Aiva Kadiba on dance, percussion and vocals and Mark Smith on drum kit and percussion.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
+     "n": 19,
+     "sentence": "Fue en esta época cuando adoptó el nombre de Alberto Cortez, pues a los miembros de la orquesta no les resultaba muy comercial el apellido García y como vivía en la calle Hernán Cortés alguien sugirió el nombre de Alberto Cortés, que finalmente se remozó terminándolo en zeta y sin tilde.",
      "status": "settled"
     }
    ]

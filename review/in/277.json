@@ -1,32 +1,60 @@
 {
- "key": "Q7418173|fact|performed|wd:Q3130|",
- "musician": "Sanguma",
- "musician_qid": "Q7418173",
+ "key": "Q97222180|link|played_with|wd:Q5252640",
+ "musician": "Lyodra",
+ "musician_qid": "Q97222180",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3130",
-  "reason": "Claude's stage check: database check: The sentence names Kings Cross in Sydney, and the fact gives only Sydney.",
+  "type": "played_with",
+  "artist": "wd:Q5252640",
+  "reason": "Claude's stage check: database check: The sentence means Yovie Widianto himself, not the band Yovie & Nuno.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3130",
+ "matched_to": "Q5252640",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Sydney"
+    "Yovie Widianto"
    ],
-   "matched_label": "Sydney",
-   "how": "searched",
+   "matched_label": "Yovie & Nuno",
+   "how": "link",
    "dates": [
-    "1980"
+    "2021",
+    "March 3, 2023"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387397588",
-     "n": 14,
-     "sentence": "In 1980 they performed at the opening of the P.N.G High Commission in Canberra, Australia as well as performing in Kings Cross in Sydney and the Bondi Hotel.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 43,
+     "sentence": "In this album, she collaborated with musicians Dipha Barus, Ade Nurulianto, Anji, Yovie Widianto, Mario Gerardus Klau, Tohpati, and Laleilmanino; whom helped composed and produced the album.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 62,
+     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Yovie Widianto"
+   ],
+   "matched_label": "Yovie & Nuno",
+   "how": "link",
+   "dates": [
+    "March 3, 2023"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 62,
+     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
      "status": "settled"
     }
    ]

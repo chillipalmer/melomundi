@@ -1,30 +1,37 @@
 {
- "key": "Q2843494|link|teacher_of|wd:Q120291707",
- "musician": "Amir Khan",
- "musician_qid": "Q2843494",
+ "key": "Q1391980|link|influenced_by|wd:Q80621",
+ "musician": "Alberto Nepomuceno",
+ "musician_qid": "Q1391980",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q120291707",
-  "reason": "Claude's stage check: database check: The item is an Indian businessman, not the singer who was Amir Khan's disciple.",
+  "type": "influenced_by",
+  "artist": "wd:Q80621",
+  "reason": "Claude's stage check: database check: The sentences say only that Bang was Grieg's student, not that Grieg influenced Nepomuceno.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q120291707",
+ "matched_to": "Q80621",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "influenced_by",
    "names_as_read": [
-    "Munir Khan"
+    "Edvard Grieg"
    ],
-   "matched_label": "Munir Khan",
-   "how": "searched",
+   "matched_label": "Edvard Grieg",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387448592",
-     "n": 57,
-     "sentence": "Khansahib's disciples include Amarnath, Sangeetacharya Usha Ranjan Mukherjee, A. Kanan, Ajit Singh Paintal, Akhtar Sadmani, Amarjeet Kaur, Bhimsen Sharma, Gajendra Bakshi, Hridaynath Mangeshkar, Kamal Bose, Kankana Banerjee, Mukund Goswami, Munir Khan, Pradyumna Kumud Mukherjee and Poorabi Mukherjee, Kamal Bandhopadhyay, Shankar Mazumdar, Shankar Lal Mishra, Singh Brothers, Srikant Bakre and Thomas Ross.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387200486",
+     "n": 15,
+     "sentence": "Bang had been a student and friend of Edvard Grieg's.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
+     "n": 35,
+     "sentence": "Ela era aluna de Edvard Grieg, o mais importante compositor norueguês da época, representante máximo do nacionalismo romântico.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q272260|fact|performed|wd:Q1671187|",
- "musician": "Behemoth",
- "musician_qid": "Q272260",
+ "key": "Q612142|fact|lived|wd:Q4092522|",
+ "musician": "Alexey Verstovsky",
+ "musician_qid": "Q612142",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1671187",
-  "reason": "Claude's stage check: database check: The sentence means the country Italy, but the item is the Włochy district of Warsaw.",
+  "role": "lived",
+  "place": "wd:Q4092522",
+  "reason": "Claude's stage check: database check: The sentence gives the house number 16/24, so the lane alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1671187",
+ "matched_to": "Q4092522",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Włochy"
+    "Большой Афанасьевский переулок"
    ],
-   "matched_label": "Włochy",
+   "matched_label": "Bolshoy Afanasyevsky Lane",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1836"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81071216",
-     "n": 105,
-     "sentence": "we Włoszech oraz krajach skandynawskich wraz z australijską grupą Destroyer 666, amerykańską Diablolic, Darkane oraz polskimi zespołami Frontside i Crionics.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
+     "n": 22,
+     "sentence": "После долгих лет жизни в наёмных домах с супругой, известной актрисой и певицей Н. В. Репиной, в 1836 году Верстовские купили собственный домик на Арбате (в Большом Афанасьевском переулке № 16/24), где жили до переезда в Хлебный переулок в 1860 году (дом был снесён в 1971).",
      "status": "settled"
     }
    ]

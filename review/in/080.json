@@ -1,30 +1,32 @@
 {
- "key": "Q12231205|link|played_with|wd:Q1391669",
- "musician": "Fahd Ballan",
- "musician_qid": "Q12231205",
+ "key": "Q12472497|link|played_with|wd:Q47455336",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q1391669",
-  "reason": "Claude's stage check: database check: The sentence only says he worked with Farid al-Atrash, not that they performed music together.",
+  "artist": "wd:Q47455336",
+  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not say she made music with Armada.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1391669",
+ "matched_to": "Q47455336",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "فريد الأطرش"
+    "Tasya Rosmala"
    ],
-   "matched_label": "Farid al-Atrash",
+   "matched_label": "Tasya Rosmala",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=74726081",
-     "n": 1,
-     "sentence": "ولد في السويداء في سوريا لعائلة درزية سورية، مقابل المجلس الغربي وكان والده حمود من مشاهير القوة الجسدية والكرم ولكن بعد تفتت أسرة فهد بلان غادر مع والدته من قرية ملح، وعمل فهد بلان في كثير من الأعمال الجسدية، ومن أحد الأعمال أن عمل مرافق سائق باص من وإلى دمشق، اشترك في مسابقة فنية وأدّى أغنية الفنان الكبير فريد الأطرش في أغنية (تطلع يا قمر بالليل) ونجح بشكل كبير.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]
@@ -32,17 +34,19 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Farid al-Atrash"
+    "Tasya Rosmala"
    ],
-   "matched_label": "Farid al-Atrash",
+   "matched_label": "Tasya Rosmala",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369173825",
-     "n": 1,
-     "sentence": "Fahd Ballan traveled to Egypt and worked with Farid al-Atrash.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]

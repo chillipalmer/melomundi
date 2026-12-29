@@ -1,30 +1,37 @@
 {
- "key": "Q3281834|fact|lived|wd:Q16565|",
- "musician": "Malek Jandali",
- "musician_qid": "Q3281834",
+ "key": "Q51870|fact|composed|wd:Q79923|",
+ "musician": "Gaspar Fernandes",
+ "musician_qid": "Q51870",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q16565",
-  "reason": "Claude's stage check: database check: The sentence says only the Charlotte area, with a post in Concord, not a home in Charlotte itself.",
+  "role": "composed",
+  "place": "wd:Q79923",
+  "reason": "Claude's stage check: database check: His Puebla tenure was in the city, but the item is the state of Puebla.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16565",
+ "matched_to": "Q79923",
  "facts": [
   {
-   "role": "lived",
+   "role": "composed",
    "names_as_read": [
-    "Charlotte"
+    "Puebla"
    ],
-   "matched_label": "Charlotte",
-   "how": "link",
+   "matched_label": "Puebla",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388359797",
-     "n": 14,
-     "sentence": "While in the Charlotte area, he was an organist and choir director for St. James Catholic Church in Concord, North Carolina.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393232776",
+     "n": 9,
+     "sentence": "During his Puebla tenure, rather than focusing on the composition of Latin liturgical music, he contributed a sizable amount of vernacular villancicos for matins.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176512925",
+     "n": 18,
+     "sentence": "Durante su etapa en Puebla, la música autógrafa de Fernández difiere radicalmente de la que aparece en Guatemala, ya que se conservan mayoritariamente composiciones de villancicos para maitines, en idiomas vernáculos.",
      "status": "settled"
     }
    ]

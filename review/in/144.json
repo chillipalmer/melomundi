@@ -1,30 +1,30 @@
 {
- "key": "Q4314616|fact|studied|wd:Q183|",
- "musician": "Juozas Naujalis",
- "musician_qid": "Q4314616",
+ "key": "Q4532365|fact|performed|wd:Q579019|",
+ "musician": "Ergyron",
+ "musician_qid": "Q4532365",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q183",
-  "reason": "Claude's stage check: database check: The sentence names the church music school in Regensburg, so Germany alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q579019",
+  "reason": "Claude's stage check: database check: The match is a tiny Hautes-Pyrénées commune, not the festival town of Montignac in Dordogne.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q183",
+ "matched_to": "Q579019",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Vokietija"
+    "Монтиньяк"
    ],
-   "matched_label": "Germany",
-   "how": "link",
+   "matched_label": "Montignac",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7902883",
-     "n": 15,
-     "sentence": "muzikos žinias gilino Vokietijoje, Regensburgo aukštojoje bažnytinėje muzikos mokykloje pas F. Haberlį ir kitus pedagogus.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=149370150",
+     "n": 12,
+     "sentence": "* дипломы Всероссийского конкурса ансамблей песни и танца; Всемирных фестивалей молодежи и студентов, Международного конкурса «Голос Азии», Международных фестивалей фольклорной музыки в Монтере и Монтиньяке (Франция), многочисленных международных фестивалей фольклорной музыки народов Севера.",
      "status": "settled"
     }
    ]

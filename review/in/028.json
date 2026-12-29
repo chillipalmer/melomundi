@@ -1,30 +1,32 @@
 {
- "key": "Q4801800|link|played_with|wd:Q2073270",
- "musician": "Arturo Tappin",
- "musician_qid": "Q4801800",
+ "key": "Q319708|fact|active|wd:Q644102|",
+ "musician": "Alexander Alexandrov",
+ "musician_qid": "Q319708",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2073270",
-  "reason": "Claude's stage check: database check: The item is a British musician who lived 1958-1987, not the jazz Pete King this list of jazz players points to.",
+  "role": "active",
+  "place": "wd:Q644102",
+  "reason": "Claude's stage check: database check: The item is the cathedral in Saint Petersburg, but he worked at the one in Tver.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2073270",
+ "matched_to": "Q644102",
  "facts": [
   {
-   "role": "played_with",
+   "role": "active",
    "names_as_read": [
-    "Pete King"
+    "Спасо-Преображенский собор"
    ],
-   "matched_label": "Pete King",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Transfiguration Cathedral",
+   "how": "searched",
+   "dates": [
+    "1906"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386694374",
-     "n": 9,
-     "sentence": "Tappin has played and recorded with many artists including Luther Vandross, Eddy Grant, Red Rodney, Milt Hilton, Monty Alexander, Ernest Ranglin, Jacky Terrasson, Courtney Pine, Al Harewood, Roy Haynes, Ellis Marsalis, Oliver Jones, Doc Cheatham, Pete King, Mutabaruka, The Wailers Band, Earl Brooks Jr., Frederick \"Toots\" Hibbert, Third World, Mikey Bennet, Dennis Bovell, Sandra Cross, Luther François, Maxi Priest, Bongo Herman and Dean Fraser.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=153961089",
+     "n": 10,
+     "sentence": "С 1906 года — в Твери, работал регентом архиерейского хора Спасо-Преображенского собора, вёл хоры в ряде учебных заведений, в частности — в Тверской духовной семинарии, ректором которой в то время был архимандрит Вениамин Федченков.",
      "status": "settled"
     }
    ]

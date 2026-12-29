@@ -1,30 +1,30 @@
 {
- "key": "Q3302607|fact|died|wd:Q47045|",
- "musician": "Maxime Laope",
- "musician_qid": "Q3302607",
+ "key": "Q5687875|link|played_with|wd:Q5563192",
+ "musician": "Hazel Dickens",
+ "musician_qid": "Q5687875",
  "mark": {
-  "role": "died",
-  "place": "wd:Q47045",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific place, his house at La Source, a neighbourhood of Saint-Denis.",
+  "type": "played_with",
+  "artist": "wd:Q5563192",
+  "reason": "Claude's stage check: database check: The item is the duo Ginny Hawker and Tracy Schwarz, not Tracy Schwarz himself.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q47045",
+ "matched_to": "Q5563192",
  "facts": [
   {
-   "role": "died",
+   "role": "played_with",
    "names_as_read": [
-    "Saint-Denis"
+    "Tracy Schwarz"
    ],
-   "matched_label": "Saint-Denis",
-   "how": "link",
+   "matched_label": "Ginny Hawker and Tracy Schwarz",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
-     "n": 68,
-     "sentence": "L’artiste succombe à une crise cardiaque dans la nuit du 14 au , dans sa modeste maison à la Source, quartier populaire de Saint-Denis, aux côtés de son épouse Marie-Thérèse Laope née Zitte.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384100272",
+     "n": 17,
+     "sentence": "Mike Seeger, Tracy Schwarz, and Lamar Grier were also in the band.",
      "status": "settled"
     }
    ]

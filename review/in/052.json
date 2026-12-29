@@ -1,40 +1,30 @@
 {
- "key": "Q322211|fact|performed|wd:Q55019|",
- "musician": "Bryn Terfel",
- "musician_qid": "Q322211",
+ "key": "Q2843494|fact|born|wd:Q2385925|",
+ "musician": "Amir Khan",
+ "musician_qid": "Q2843494",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q55019",
-  "reason": "Claude's stage check: database check: The sentences mean the opera house (Royal Opera House), but the item is the London district.",
+  "role": "born",
+  "place": "wd:Q2385925",
+  "reason": "Claude's stage check: database check: The sentence gives Kalanaur as the birthplace, so British India alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q55019",
+ "matched_to": "Q2385925",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Covent Garden"
+    "British India"
    ],
-   "matched_label": "Covent Garden",
-   "how": "searched",
-   "dates": [
-    "1994",
-    "September to November 2012"
-   ],
+   "matched_label": "presidencies and provinces in British India",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386454058",
-     "n": 23,
-     "sentence": "In 1994, Terfel sang Figaro at Covent Garden and made his Metropolitan Opera and Teatro Nacional de São Carlos debuts in the same role.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386454058",
-     "n": 42,
-     "sentence": "But he sang the role of Wotan in Covent Garden's revival of Der Ring from September to November 2012.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387448592",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Kalanaur, British India",
      "status": "settled"
     }
    ]

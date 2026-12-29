@@ -1,32 +1,32 @@
 {
- "key": "Q7152672|fact|died|wd:Q883362|",
- "musician": "Paul Nabor",
- "musician_qid": "Q7152672",
+ "key": "Q25324673|fact|born|wd:Q6353962|",
+ "musician": "Karnail Rana",
+ "musician_qid": "Q25324673",
  "mark": {
-  "role": "died",
-  "place": "wd:Q883362",
-  "reason": "Claude's stage check: database check: The sentence says he died at Punta Gorda Hospital, and the fact gives only the town.",
+  "role": "born",
+  "place": "wd:Q6353962",
+  "reason": "Claude's stage check: database check: The birthplace is a village in Kangra, Himachal Pradesh, but the match is in Kerala.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q883362",
+ "matched_to": "Q6353962",
  "facts": [
   {
-   "role": "died",
+   "role": "born",
    "names_as_read": [
-    "Punta Gorda Hospital"
+    "கள்ளூர்"
    ],
-   "matched_label": "Punta Gorda",
+   "matched_label": "Kallur",
    "how": "searched",
    "dates": [
-    "22 October 2014"
+    "1963 ஆம் ஆண்டு ஏப்ரல் 30"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364404030",
-     "n": 12,
-     "sentence": "On 22 October 2014, Nabor died at Punta Gorda Hospital, following a stroke the week before.",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4461668",
+     "n": 2,
+     "sentence": "கர்னைல் ராணா 1963 ஆம் ஆண்டு ஏப்ரல் 30 ஆம் தேதி இமாச்சலப் பிரதேசத்தின் காங்க்ராவில் உள்ள கள்ளூர் என்ற கிராமத்தில் பிறந்தார்.",
      "status": "settled"
     }
    ]

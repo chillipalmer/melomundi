@@ -1,30 +1,32 @@
 {
- "key": "Q38393|fact|born|wd:Q1191|",
- "musician": "Asha Bhosle",
- "musician_qid": "Q38393",
+ "key": "Q319708|link|member_of|wd:Q58402",
+ "musician": "Alexander Alexandrov",
+ "musician_qid": "Q319708",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1191",
-  "reason": "Claude's stage check: database check: The infobox gives the more specific birthplace Goar, Sangli State, and the fact says only Maharashtra.",
+  "type": "member_of",
+  "artist": "wd:Q58402",
+  "reason": "Claude's stage check: database check: The sentence means the Moscow capella now named after Yurlov, not the Azerbaijani choir.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1191",
+ "matched_to": "Q58402",
  "facts": [
   {
-   "role": "born",
+   "role": "member_of",
    "names_as_read": [
-    "Maharashtra"
+    "Государственная хоровая капелла"
    ],
-   "matched_label": "Maharashtra",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Azerbaijan State Choir Capella",
+   "how": "searched",
+   "dates": [
+    "1921—1923"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390648512",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Goar, Sangli State, British India (present-day Maharashtra, India)",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=153961089",
+     "n": 18,
+     "sentence": "В 1919—1930 годах — преподаватель композиции и хорового пения Музыкального техникума имени А. Н. Скрябина (ныне Академическое музыкальное училище при Московской консерватории), одновременно, с 1919 — помощник руководителя 2-й группы Первого государственного хора, в 1921—1923 (в 1926—1930 — дирижёр) — Государственной хоровой капеллы (ныне Государственная академическая хоровая капелла России имени А. А. Юрлова), хормейстер Камерного театра (1922—1928), консультант Государственного оперного театра имени народного артиста Республики К. С. Станиславского и Музыкального театра имени народного артиста Республики В. И. Немировича-Данченко (ныне Московский академический музыкальный театр имени К. С. Станиславского и Вл. И. Немировича-Данченко) (1928—1930) (все в Москве).",
      "status": "settled"
     }
    ]

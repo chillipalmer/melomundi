@@ -1,32 +1,30 @@
 {
- "key": "Q36844|fact|born|wd:Q244|",
- "musician": "Rihanna",
- "musician_qid": "Q36844",
+ "key": "Q23880|fact|studied|wd:Q414052|",
+ "musician": "Lila Downs",
+ "musician_qid": "Q23880",
  "mark": {
-  "role": "born",
-  "place": "wd:Q244",
-  "reason": "Claude's stage check: database check: The sentence says she was born in Saint Michael, Barbados, so Barbados alone is less specific.",
+  "role": "studied",
+  "place": "wd:Q414052",
+  "reason": "Claude's stage check: database check: The sentence means the academy in Oaxaca, but the item is the one in Munich.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q244",
+ "matched_to": "Q414052",
  "facts": [
   {
-   "role": "born",
+   "role": "studied",
    "names_as_read": [
-    "Barbados"
+    "Academia de Bellas Artes"
    ],
-   "matched_label": "Barbados",
+   "matched_label": "Academy of Fine Arts, Munich",
    "how": "searched",
-   "dates": [
-    "February 20, 1988"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393313575",
-     "n": 17,
-     "sentence": "Robyn Rihanna Fenty was born on February 20, 1988, in Saint Michael, Barbados.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176391074",
+     "n": 32,
+     "sentence": "Decidió, entonces, regresar a Oaxaca para complementar su formación en la Academia de Bellas Artes para más tarde culminar sus estudios musicales en la Ciudad de Nueva York.",
      "status": "settled"
     }
    ]

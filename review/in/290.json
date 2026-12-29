@@ -1,32 +1,32 @@
 {
- "key": "Q4063334|fact|active|wd:Q6508602|",
- "musician": "Solhi al-Wadi",
- "musician_qid": "Q4063334",
+ "key": "Q181885|fact|lived|wd:Q4212559|",
+ "musician": "Mikhail Glinka",
+ "musician_qid": "Q181885",
  "mark": {
-  "role": "active",
-  "place": "wd:Q6508602",
-  "reason": "Claude's stage check: database check: The institute he founded is in Damascus, but the item is in Egypt.",
+  "role": "lived",
+  "place": "wd:Q4212559",
+  "reason": "Claude's stage check: database check: The sentence gives house number 2, but the fact is matched only to the whole street.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6508602",
+ "matched_to": "Q4212559",
  "facts": [
   {
-   "role": "active",
+   "role": "lived",
    "names_as_read": [
-    "المعهد العالي للموسيقى"
+    "Канонерская улица, 2"
    ],
-   "matched_label": "Higher Institute of Arabic Music",
+   "matched_label": "Kanonerskaya Street",
    "how": "searched",
    "dates": [
-    "1990"
+    "лето 1824 — конец лета 1825 года"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77100008",
-     "n": 10,
-     "sentence": "في عام 1990، أسس المعهد العالي للموسيقى بدمشق، وعُيّن عميدا له.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864454",
+     "n": 210,
+     "sentence": "* лето 1824 — конец лета 1825 года — дом Фалеева — Канонерская улица, 2",
      "status": "settled"
     }
    ]

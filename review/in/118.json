@@ -1,32 +1,49 @@
 {
- "key": "Q3157402|fact|died|wd:Q36168|",
- "musician": "Jackie Opel",
- "musician_qid": "Q3157402",
+ "key": "Q5161187|link|has_member|wd:Q7822959",
+ "musician": "Conjunto Primavera",
+ "musician_qid": "Q5161187",
  "mark": {
-  "role": "died",
-  "place": "wd:Q36168",
-  "reason": "Claude's stage check: database check: The sentence names Lower Bay Street, Bridgetown, so the city alone is less specific than stated.",
+  "type": "has_member",
+  "artist": "wd:Q7822959",
+  "reason": "Claude's stage check: database check: The item is a Nicaraguan American musician, a namesake of Conjunto Primavera's singer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36168",
+ "matched_to": "Q7822959",
  "facts": [
   {
-   "role": "died",
+   "role": "has_member",
    "names_as_read": [
-    "Bridgetown"
+    "Tony Melendez",
+    "Tony Meléndez"
    ],
-   "matched_label": "Bridgetown",
-   "how": "link",
+   "matched_label": "Tony Meléndez",
+   "how": "searched",
    "dates": [
-    "9 March, 1970"
+    "1989",
+    "25 de marzo",
+    "1990"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1350551996",
-     "n": 10,
-     "sentence": "On 9 March, 1970, he died in a car crash on Lower Bay Street, Bridgetown, Barbados.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386606806",
+     "n": 44,
+     "sentence": "*Me Voy, Me Voy (1989) (First Tony Melendez album)",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176519427",
+     "n": 6,
+     "sentence": "Otro cambio importante tuvo lugar en 1988 cuando el cantante principal Nacho Galindo anunció que dejaría el grupo para convertirse en artista cristiano, lo cual ocurre en febrero de 1989, para cubrir fechas pendientes de la agrupación lo sustituyó Eduviges Vico Madrid, hasta que el 25 de marzo Tony Meléndez, de 18 años, ingresa a la agrupación como vocalista principal.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176519427",
+     "n": 56,
+     "sentence": "* Me voy, me voy (1990) (primer álbum con Tony Meléndez)",
      "status": "settled"
     }
    ]

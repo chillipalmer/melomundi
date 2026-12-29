@@ -1,32 +1,32 @@
 {
- "key": "Q16158279|fact|born|wd:Q35656|",
- "musician": "Nguyễn Vĩnh Bảo",
- "musician_qid": "Q16158279",
+ "key": "Q12488127|link|played_with|wd:Q10859808",
+ "musician": "Judika",
+ "musician_qid": "Q12488127",
  "mark": {
-  "role": "born",
-  "place": "wd:Q35656",
-  "reason": "Claude's stage check: database check: The sentence names the village of Mỹ Trà, and the fact gives only the wider Cao Lãnh.",
+  "type": "played_with",
+  "artist": "wd:Q10859808",
+  "reason": "Claude's stage check: database check: The sentence only lists senior singers and does not say Judika performed with Cakra Khan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q35656",
+ "matched_to": "Q10859808",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "quận Cao Lãnh"
+    "Cakra Khan"
    ],
-   "matched_label": "Cao Lãnh",
-   "how": "searched",
+   "matched_label": "Cakra Khan",
+   "how": "link",
    "dates": [
-    "19 tháng 8 năm 1918"
+    "Juni, 2015"
    ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75748325",
-     "n": 1,
-     "sentence": "Ông sinh ra tại làng Mỹ Trà, quận Cao Lãnh, tỉnh Sa Đéc trong một gia đình nho học rất yêu thích đờn ca tài tử.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
+     "n": 111,
+     "sentence": "Sementara itu penyanyi senior diwakili Candil, Melly Goeslaw, Cakra Khan dan Inka Christie.",
      "status": "settled"
     }
    ]

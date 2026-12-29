@@ -1,32 +1,40 @@
 {
- "key": "Q33127622|fact|performed|wd:Q142|",
- "musician": "Leela Vernon",
- "musician_qid": "Q33127622",
+ "key": "Q189164|fact|lived|wd:Q2202244|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q142",
-  "reason": "Claude's stage check: database check: She worked as choreographer for the performances; her own performing there is not stated.",
+  "role": "lived",
+  "place": "wd:Q2202244",
+  "reason": "Claude's stage check: database check: The sentence means the Kazan neighbourhood, but the item is a metro station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q142",
+ "matched_to": "Q2202244",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "France"
+    "Суконная слобода"
    ],
-   "matched_label": "France",
+   "matched_label": "Sukonnaya Sloboda",
    "how": "searched",
    "dates": [
-    "1997"
+    "с 1872 года",
+    "1875"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386715158",
-     "n": 23,
-     "sentence": "In 1997, the group joined with the Belize National Dance Company on a trip to France and Spain, where Vernon worked as a cultural choreographer for more than fifty performances.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 9,
+     "sentence": "В поисках заработка Шаляпины часто переезжали и с 1872 года жили в Казани, в селе Ометьево, в Суконной слободе и в Татарской слободе.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 173,
+     "sentence": "* 1875 — Суконная слобода",
      "status": "settled"
     }
    ]

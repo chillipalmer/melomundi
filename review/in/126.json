@@ -1,52 +1,30 @@
 {
- "key": "Q6182707|link|collaborated|wd:Q1586663",
- "musician": "Jerome Grey",
- "musician_qid": "Q6182707",
+ "key": "Q16337363|fact|performed|wd:Q191133|",
+ "musician": "Dona Onete",
+ "musician_qid": "Q16337363",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1586663",
-  "reason": "Claude's stage check: database check: The item is a South African jazz bassist, not the Harry Miller of the Ava Band on Bluewater Records.",
+  "role": "performed",
+  "place": "wd:Q191133",
+  "reason": "Claude's stage check: database check: The sentence means the Fátima neighbourhood of Belém, Brazil, not Fátima in Portugal.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1586663",
+ "matched_to": "Q191133",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Harry Miller"
+    "Fátima"
    ],
-   "matched_label": "Harry Miller",
+   "matched_label": "Fátima",
    "how": "searched",
-   "dates": [
-    "1979"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1342900265",
-     "n": 9,
-     "sentence": "With Aleki Fuimaono and Harry Miller as the Ava Band, the Ava LP was released in 1979 on Bluewater Records, produced by Frank Day and executive producer Tom Moffatt.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Harry Miller"
-   ],
-   "matched_label": "Harry Miller",
-   "how": "searched",
-   "dates": [
-    "1979"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1342900265",
-     "n": 9,
-     "sentence": "With Aleki Fuimaono and Harry Miller as the Ava Band, the Ava LP was released in 1979 on Bluewater Records, produced by Frank Day and executive producer Tom Moffatt.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73731713",
+     "n": 7,
+     "sentence": "Além disso, também se apresentava em shows de rua e no Bar Suburbana, no bairro de Fátima, em Belém",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q365555|fact|active|wd:Q1169370|",
- "musician": "Josef Rheinberger",
- "musician_qid": "Q365555",
+ "key": "Q1303974|fact|lived|wd:Q203327|",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1169370",
-  "reason": "Claude's stage check: database check: The sentence means the Court Theatre in Munich, but the item is the Royal Court Theatre in London.",
+  "role": "lived",
+  "place": "wd:Q203327",
+  "reason": "Claude's stage check: database check: The sentence names the town of Boulder and a street in it, but the item is the whole Kalgoorlie-Boulder local government area.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1169370",
+ "matched_to": "Q203327",
  "facts": [
   {
-   "role": "active",
+   "role": "lived",
    "names_as_read": [
-    "Court Theatre"
+    "Boulder"
    ],
-   "matched_label": "Royal Court Theatre",
-   "how": "searched",
+   "matched_label": "City of Kalgoorlie–Boulder",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385235030",
-     "n": 8,
-     "sentence": "When this first version of the Munich Conservatorium was dissolved, he was appointed répétiteur at the Court Theatre, from which he resigned in 1867.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 162,
+     "sentence": "The house where she grew up at 113 Wittenoom Terrace, Boulder, has a commemorative plaque.",
      "status": "settled"
     }
    ]

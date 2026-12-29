@@ -1,30 +1,32 @@
 {
- "key": "Q1395550|fact|lived|wd:Q42000|",
- "musician": "Jean Gabilou",
- "musician_qid": "Q1395550",
+ "key": "Q333201|fact|performed|wd:Q1370087|",
+ "musician": "Dmitri Hvorostovsky",
+ "musician_qid": "Q333201",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q42000",
-  "reason": "Claude's stage check: database check: The sentence says he grew up in Papeete, so Tahiti alone is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q1370087",
+  "reason": "Claude's stage check: database check: An audience of 6,000 means the State Kremlin Palace (Q2033910), not the Grand Kremlin Palace.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42000",
+ "matched_to": "Q1370087",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Tahiti"
+    "Kremlin Palace"
    ],
-   "matched_label": "Tahiti",
+   "matched_label": "Grand Kremlin Palace",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "spring of 2003"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390413790",
-     "n": 1,
-     "sentence": "Born into a family of ten children, he grew up in Papeete, Tahiti until the age of 13, before moving to Faa'a with his family.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387055622",
+     "n": 15,
+     "sentence": "A recital programme of new arrangements of songs from the World War II era, Where Are You My Brothers?, was given in the spring of 2003 in front of an audience of 6,000 at the Kremlin Palace in Moscow, and seen on Russian Television by over 90 million viewers.",
      "status": "settled"
     }
    ]

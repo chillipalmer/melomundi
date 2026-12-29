@@ -1,32 +1,52 @@
 {
- "key": "Q156491|link|collaborated|wd:Q7994776",
- "musician": "Bonnie Tyler",
- "musician_qid": "Q156491",
+ "key": "Q270951|link|collaborated|wd:Q102297805",
+ "musician": "Alsou",
+ "musician_qid": "Q270951",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q7994776",
-  "reason": "Claude's stage check: database check: The producer was David Huff himself, and the fact links to his band White Heart.",
+  "artist": "wd:Q102297805",
+  "reason": "Claude's stage check: database check: The sentence only gives a 2013 song title and does not mention Natan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7994776",
+ "matched_to": "Q102297805",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "David Huff"
+    "Натан"
    ],
-   "matched_label": "White Heart",
-   "how": "link",
+   "matched_label": "Natan",
+   "how": "searched",
    "dates": [
-    "2012"
+    "2023"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393095501",
-     "n": 158,
-     "sentence": "She travelled to Nashville in search of material, and recorded the album at Blackbird Studios with producer David Huff from White Heart.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 139,
+     "sentence": "* 2013 — Нет тебя дороже",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Натан"
+   ],
+   "matched_label": "Natan",
+   "how": "searched",
+   "dates": [
+    "2023"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 139,
+     "sentence": "* 2013 — Нет тебя дороже",
      "status": "settled"
     }
    ]

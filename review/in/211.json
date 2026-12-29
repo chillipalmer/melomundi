@@ -1,30 +1,38 @@
 {
- "key": "Q12240786|fact|performed|wd:Q1395229|",
- "musician": "Mohammed Assaf",
- "musician_qid": "Q12240786",
+ "key": "Q14755011|link|teacher_of|wd:Q608577",
+ "musician": "Jin Tielin",
+ "musician_qid": "Q14755011",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1395229",
-  "reason": "Claude's stage check: database check: The matched item is a Wikimedia disambiguation page, not Gaza City or the Gaza Strip.",
+  "type": "teacher_of",
+  "artist": "wd:Q608577",
+  "reason": "Claude's stage check: database check: The item is a 2nd-century bandit leader, not the singer Zhang Yan who was his student.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1395229",
+ "matched_to": "Q608577",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Gaza"
+    "Zhang Yan",
+    "张燕"
    ],
-   "matched_label": "Gaza",
-   "how": "searched",
+   "matched_label": "Zhang Yan",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389838898",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372409537",
+     "n": 1,
+     "sentence": "His disciples include Peng Liyuan, Li Guyi, Dong Wenhua, Tang Can, Song Zuying, Zhang Ye, Li Danyang, Yan Weiwen, Liu Bin, Lü Jihong, Dai Yuqiang, Zhang Yan, Zu Hai, Wang Lida, Chen Lili, Chang Sisi, Zhu Zhiwen, Leon Lai, and Michelle Reis.",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
      "n": 17,
-     "sentence": "Sometime after his first performance, he sang in a local event in Gaza attended by then Palestinian president Yasser Arafat.",
+     "sentence": "主要学生有李谷一、彭丽媛、宋祖英、张也、董文华、阎维文、戴玉强、李丹阳、吴碧霞、铁金、刘玉婉、孙丽英、程桂兰、吕继宏、刘斌、牟玄甫、胡薇、祖海、汤灿、张燕、李晖、王丽达、陈笠笠、张迈、吕薇、黄华丽、阿拉泰、唐佩珠、郭瓦·加毛吉、刘辉、雷岩、金小凤、吴琼、韩延文、董华、高咏梅、周金星、于连华、王绍玫、王世魁、黎光、湘女、于丽红、方琼、王世惠、李海鸥、谢琳、王永春、柏林林、高韵、夏阳、常思思、周燕君、马晓梦等。",
      "status": "settled"
     }
    ]

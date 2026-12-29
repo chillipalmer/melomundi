@@ -1,44 +1,32 @@
 {
- "key": "Q3395608|fact|active|wd:Q577334|",
- "musician": "Joseph Parry",
- "musician_qid": "Q3395608",
+ "key": "Q1303974|fact|performed|wd:Q33|",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "role": "active",
-  "place": "wd:Q577334",
-  "reason": "Claude's stage check: database check: The item is Danville, Illinois, but Parry's Danville with the Mahoning Presbyterian Church is in Pennsylvania.",
+  "role": "performed",
+  "place": "wd:Q33",
+  "reason": "Claude's stage check: database check: The sentence only says she visited Finland, not that she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q577334",
+ "matched_to": "Q33",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Danville"
+    "Finland"
    ],
-   "matched_label": "Danville",
+   "matched_label": "Finland",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1952"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 24,
-     "sentence": "Parry also served as the organist for the Mahoning Presbyterian Church in Danville; the organ he played is still in service.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 54,
-     "sentence": "After earning his bachelor's degree, Parry and his family returned to Danville, where he operated a school of music for the next three years.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 223,
-     "sentence": "Parry is warmly remembered, particularly at the Mahoning Presbyterian Church in Danville, where he served as organist and choirmaster.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 85,
+     "sentence": "She did, however, visit Sweden in 1951 and 1954, Yugoslavia in 1951, visiting Belgrade, Zagreb, and Ljubljana, Brazil and Argentina in 1952, Finland in 1952, Spain and Portugal in 1954, the Soviet Union in 1956 and 1958, Denmark and other Scandinavian countries in 1958, and India and Hong Kong in 1960.",
      "status": "settled"
     }
    ]

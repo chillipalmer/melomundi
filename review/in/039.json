@@ -1,50 +1,30 @@
 {
- "key": "Q42455|link|influenced_by|wd:Q205721",
- "musician": "Björk",
- "musician_qid": "Q42455",
+ "key": "Q4722026|fact|lived|wd:Q433701|",
+ "musician": "Alfonso Esparza Oteo",
+ "musician_qid": "Q4722026",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q205721",
-  "reason": "Claude's stage check: database check: Björk only commends her; the sentence gives Kate Bush as the definitive influence.",
+  "role": "lived",
+  "place": "wd:Q433701",
+  "reason": "Claude's stage check: database check: The sentence means a house at Altadena #31, a street address, but the item is Altadena in California.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q205721",
+ "matched_to": "Q433701",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Joni Mitchell"
+    "Altadena #31"
    ],
-   "matched_label": "Joni Mitchell",
-   "how": "link",
+   "matched_label": "Altadena",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 298,
-     "sentence": "Some \"confessional singer-songwriters\" Björk commends include Abida Parveen, Chaka Khan, Joni Mitchell and Kate Bush, with the last of whom being a definitive influence in her career.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Joni Mitchell"
-   ],
-   "matched_label": "Joni Mitchell",
-   "how": "link",
-   "dates": [
-    "2007"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 175,
-     "sentence": "Björk contributed a cover of Joni Mitchell's song \"The Boho Dance\" to the album A Tribute to Joni Mitchell (2007).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175786232",
+     "n": 42,
+     "sentence": "La dicha que minutos antes había en su casa de Altadena #31 se tornó en locura y desesperación.",
      "status": "settled"
     }
    ]

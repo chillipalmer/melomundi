@@ -1,52 +1,40 @@
 {
- "key": "Q292972|link|collaborated|wd:Q3481802",
- "musician": "Ólafur Arnalds",
- "musician_qid": "Q292972",
+ "key": "Q681634|fact|born|wd:Q25000693|",
+ "musician": "Julián Carrillo",
+ "musician_qid": "Q681634",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3481802",
-  "reason": "Claude's stage check: database check: The single was made with the singer Arnór Dan, not with the band Agent Fresco.",
+  "role": "born",
+  "place": "wd:Q25000693",
+  "reason": "Claude's stage check: database check: The sentence means the village of Ahualulco, which has its own item, not the whole municipality.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3481802",
+ "matched_to": "Q25000693",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Arnór Dan"
+    "Ahualulco"
    ],
-   "matched_label": "Agent Fresco",
+   "matched_label": "Ahualulco Municipality",
    "how": "link",
    "dates": [
-    "2016"
+    "January 28, 1875",
+    "1875"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 146,
-     "sentence": "* Say My Name - Single (2016) with Arnór Dan",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375675708",
+     "n": 1,
+     "sentence": "Carrillo was born on January 28, 1875, in Ahualulco, a village in the state of San Luis Potosí.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Arnór Dan"
-   ],
-   "matched_label": "Agent Fresco",
-   "how": "link",
-   "dates": [
-    "2016"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 146,
-     "sentence": "* Say My Name - Single (2016) with Arnór Dan",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173922149",
+     "n": 77,
+     "sentence": "1875 Nace en Ahualulco.",
      "status": "settled"
     }
    ]

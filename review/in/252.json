@@ -1,30 +1,32 @@
 {
- "key": "Q7266399|link|played_with|wd:Q139374591",
- "musician": "Qamar-ol-Moluk Vaziri",
- "musician_qid": "Q7266399",
+ "key": "Q1397007|fact|lived|wd:Q97480120|",
+ "musician": "Leonid Sobinov",
+ "musician_qid": "Q1397007",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q139374591",
-  "reason": "Claude's stage check: database check: The violinist Musa Khan who accompanied Qamar is most likely Musa Neydavoud, not the older kamancheh player Musa Khan Kashi.",
+  "role": "lived",
+  "place": "wd:Q97480120",
+  "reason": "Claude's stage check: database check: The item is a street in Nizhny Novgorod, while Sobinov's Sergievskaya Street 8 is in Saint Petersburg.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q139374591",
+ "matched_to": "Q97480120",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "موسی‌خان"
+    "Сергиевская улица, 8"
    ],
-   "matched_label": "Musa Khan Kashi",
+   "matched_label": "Sergievskaya Street",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "октябрь 1915—1929"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45389537",
-     "n": 104,
-     "sentence": "از صفحه‌های خوب آواز قمر هم یکی صفحهٔ افشاری است که با همراهی ویولن موسی‌خان اجرا شده و دیگری صفحهٔ شور که در برنامهٔ روح‌الله خالقی ضبط گردید.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=151732597",
+     "n": 105,
+     "sentence": "* октябрь 1915—1929 — доходный дом Куракиной, Сергиевская улица, 8 (ныне ул.",
      "status": "settled"
     }
    ]

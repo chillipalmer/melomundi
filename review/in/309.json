@@ -1,30 +1,32 @@
 {
- "key": "Q24053502|link|member_of|wd:Q2734923",
- "musician": "Terry Gajraj",
- "musician_qid": "Q24053502",
+ "key": "Q6041836|link|played_with|wd:Q6068853",
+ "musician": "Nicandro Castillo",
+ "musician_qid": "Q6041836",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q2734923",
-  "reason": "Claude's stage check: database check: The sentence means a local band he worked with before teaching in Georgetown, not Ziggy Marley's group.",
+  "type": "played_with",
+  "artist": "wd:Q6068853",
+  "reason": "Claude's stage check: database check: He only intended to join the group Galindo led; playing together is not stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2734923",
+ "matched_to": "Q6068853",
  "facts": [
   {
-   "role": "member_of",
+   "role": "played_with",
    "names_as_read": [
-    "Melody Makers"
+    "Pedro Galindo"
    ],
-   "matched_label": "Ziggy Marley and the Melody Makers",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Pedro Galindo Galarza",
+   "how": "link",
+   "dates": [
+    "1935"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353547628",
-     "n": 4,
-     "sentence": "He learned to play the harmonium and drums, and went on to work with the Star Rhythm Combo, the Original Pioneers, and the Melody Makers, before working as a teacher in his 20s at a high school in Georgetown.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=168237000",
+     "n": 6,
+     "sentence": "Su hermano Roque formaba parte del grupo Los Chinacos, y Nicandro tenía intenciones de incorporarse a esa agrupación musical dirigida por Pedro Galindo.",
      "status": "settled"
     }
    ]

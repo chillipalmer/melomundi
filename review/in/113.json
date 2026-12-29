@@ -1,30 +1,52 @@
 {
- "key": "Q191957|fact|born|wd:Q3199342|",
- "musician": "Ignacy Jan Paderewski",
- "musician_qid": "Q191957",
+ "key": "Q321806|link|played_with|wd:Q216288",
+ "musician": "Chris LeDoux",
+ "musician_qid": "Q321806",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3199342",
-  "reason": "Claude's stage check: database check: The item is a settlement in Dnipropetrovsk Oblast, not the Kurylivka in Podolia.",
+  "type": "played_with",
+  "artist": "wd:Q216288",
+  "reason": "Claude's stage check: database check: The sentence only says he was mentioned in Brooks's song, not that they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3199342",
+ "matched_to": "Q216288",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Kurylivka"
+    "Garth Brooks"
    ],
-   "matched_label": "Kurylivka",
+   "matched_label": "Garth Brooks",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1992"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375162017",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Kurylivka, Podolia Governorate, Russian Empire",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365986744",
+     "n": 30,
+     "sentence": "In 1989, however, he shot to national prominence when he was mentioned in Garth Brooks' top-10 country hit \"Much Too Young (To Feel This Damn Old)\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Garth Brooks"
+   ],
+   "matched_label": "Garth Brooks",
+   "how": "link",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365986744",
+     "n": 30,
+     "sentence": "In 1989, however, he shot to national prominence when he was mentioned in Garth Brooks' top-10 country hit \"Much Too Young (To Feel This Damn Old)\".",
      "status": "settled"
     }
    ]

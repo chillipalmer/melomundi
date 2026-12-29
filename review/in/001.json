@@ -1,30 +1,30 @@
 {
- "key": "Q2821120|link|student_of|wd:Q31076397",
- "musician": "Abdelkrim Rais",
- "musician_qid": "Q2821120",
+ "key": "Q56550343|fact|born|wd:Q1028101|",
+ "musician": "Ablajan Awut Ayup",
+ "musician_qid": "Q56550343",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q31076397",
-  "reason": "Claude's stage check: database check: The matched item is an association football player, not the Andalusian music master.",
+  "role": "born",
+  "place": "wd:Q1028101",
+  "reason": "Claude's stage check: database check: The birthplace given is Sanju, but the item is the whole of Guma County, less specific than the sentence.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q31076397",
+ "matched_to": "Q1028101",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "محمد البحيري"
+    "Sanju"
    ],
-   "matched_label": "محمد البحيري",
-   "how": "searched",
+   "matched_label": "Guma County",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73888544",
-     "n": 4,
-     "sentence": "شجعته أخته على تعلم الموسيقى الأندلسية، فالتحق منذ سنوات شبابه الأولى بجوق الأستاذ محمد البحيري، واكتسب عنده عدة خبرات وتجارب في مجال موسيقى الآلة.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385119154",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Sanju, Xinjiang, China",
      "status": "settled"
     }
    ]

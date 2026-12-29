@@ -1,32 +1,30 @@
 {
- "key": "Q7456036|fact|born|wd:Q1240193|",
- "musician": "Sesenne",
- "musician_qid": "Q7456036",
+ "key": "Q330201|fact|performed|wd:Q20059788|",
+ "musician": "Ma Sicong",
+ "musician_qid": "Q330201",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1240193",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace La Pointe, Micoud, and the fact says only Micoud.",
+  "role": "performed",
+  "place": "wd:Q20059788",
+  "reason": "Claude's stage check: database check: The item is North Korea's broadcaster, but the sentence means the Chinese central radio station in Nanjing.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1240193",
+ "matched_to": "Q20059788",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Micoud"
+    "中央播音台"
    ],
-   "matched_label": "Micoud Quarter",
+   "matched_label": "Korean Central Broadcasting Committee",
    "how": "searched",
-   "dates": [
-    "28 March 1914"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1341129814",
-     "n": 6,
-     "sentence": "Marie Selipha Charlery was born on 28 March 1914 in La Pointe, Micoud, Saint Lucia to Tewannee and Sony Charlery.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95963474",
+     "n": 60,
+     "sentence": "在宁沪两地驻留时，马思聪先后在南京市政府、励志社之国庆游艺大会、中央播音台和上海市政厅等处演奏小提琴。",
      "status": "settled"
     }
    ]

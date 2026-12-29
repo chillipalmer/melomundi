@@ -1,30 +1,55 @@
 {
- "key": "Q18345498|link|student_of|wd:Q113385",
- "musician": "Mirga Gražinytė-Tyla",
- "musician_qid": "Q18345498",
+ "key": "Q1974797|link|work_performed_by|wd:Q4284783",
+ "musician": "Igor Nikolayev",
+ "musician_qid": "Q1974797",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q113385",
-  "reason": "Claude's stage check: database check: The item is a German politician, not the teacher Johannes Prinz.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4284783",
+  "reason": "Claude's stage check: database check: The sentence only names Matetsky and Nikolayev together and does not say Matetsky performed Nikolayev's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q113385",
+ "matched_to": "Q4284783",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Johannes Prinz"
+    "Владимир Матецкий"
    ],
-   "matched_label": "Casimir Sayn-Wittgenstein",
+   "matched_label": "Vladimir Matetsky",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
+     "n": 331,
+     "sentence": "Владимира Матецкого и Игоря Николаева) — исп.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
+     "n": 456,
+     "sentence": "Пугачёва, Л. Дербенёв, М. Танич, Л. Козлова, И. Крутой, В. Матецкий, И. Резник, В. Сауткин, В. Пресняков (ст), В. Пресняков (мл), А. Макаревич, И. Кохановский, Е. Евтушенко, А. Вознесенский и другие.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Владимир Матецкий"
+   ],
+   "matched_label": "Vladimir Matetsky",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392756795",
-     "n": 11,
-     "sentence": "She subsequently continued music studies at the University of Music and Performing Arts Graz, where her instructors included Johannes Prinz, and completed her degree in 2007.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
+     "n": 332,
+     "sentence": "Владимир Матецкий и Игорь Николаев",
      "status": "settled"
     }
    ]

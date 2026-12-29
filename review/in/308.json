@@ -1,30 +1,30 @@
 {
- "key": "Q24053502|fact|born|wd:Q734|",
- "musician": "Terry Gajraj",
- "musician_qid": "Q24053502",
+ "key": "Q80424|link|collaborated|wd:Q19286002",
+ "musician": "Nelly Furtado",
+ "musician_qid": "Q80424",
  "mark": {
-  "role": "born",
-  "place": "wd:Q734",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Fyrish as birthplace, so Guyana alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q19286002",
+  "reason": "Claude's stage check: database check: Prevail is a single person who stopped contacting her, not the band I Prevail, and no joint work is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q734",
+ "matched_to": "Q19286002",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Guyana"
+    "Prevail"
    ],
-   "matched_label": "Guyana",
+   "matched_label": "I Prevail",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353547628",
-     "n": 1,
-     "sentence": "Born in the village of Fyrish, near the Corentyne River, in Guyana, he is the eldest of three children and son of a school teacher.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393279917",
+     "n": 178,
+     "sentence": "After Prevail stopped contacting her, she wrote many songs, describing it to Vice as her \"first puppy love heartbreak\".",
      "status": "settled"
     }
    ]

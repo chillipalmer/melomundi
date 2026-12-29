@@ -1,0 +1,35 @@
+{
+ "key": "Q8045127|fact|performed|wd:Q42956|",
+ "musician": "Xu Wei",
+ "musician_qid": "Q8045127",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q42956",
+  "reason": "Claude's stage check: database check: The sentence only lists Harbin among initially confirmed tour cities, not as a concert that took place.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q42956",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "哈尔滨"
+   ],
+   "matched_label": "Harbin",
+   "how": "link",
+   "dates": [
+    "2013年"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=93946389",
+     "n": 52,
+     "sentence": "最初确认的九个城市分别是哈尔滨、南京、广州、长沙、上海、杭州、武汉、深圳、昆明 。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

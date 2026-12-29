@@ -1,32 +1,41 @@
 {
- "key": "Q459219|fact|born|wd:Q1461972|",
- "musician": "Violeta Urmana",
- "musician_qid": "Q459219",
+ "key": "Q430911|fact|performed|wd:Q181352|",
+ "musician": "Peng Liyuan",
+ "musician_qid": "Q430911",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1461972",
-  "reason": "Claude's stage check: database check: The sentence means the small town of Kazlų Rūda (Q945473), but the item is the municipality.",
+  "role": "performed",
+  "place": "wd:Q181352",
+  "reason": "Claude's stage check: database check: The sentence means the Laoshan battlefront on the Vietnam border, but the item is a district of Qingdao.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1461972",
+ "matched_to": "Q181352",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Kazlų Rūda"
+    "Laoshan",
+    "老山"
    ],
-   "matched_label": "Kazlų Rūda Municipality",
-   "how": "link",
+   "matched_label": "Laoshan",
+   "how": "searched",
    "dates": [
-    "19 August 1961"
+    "1980s",
+    "1985年"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391538464",
-     "n": 1,
-     "sentence": "Urmana was born in Kazlų Rūda, a small town in Lithuania's Marijampolė County.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390700566",
+     "n": 22,
+     "sentence": "In 1984, she was transferred to the Song and Dance Troupe of the General Political Bureau, visiting and performing to units at the front line of Laoshan in the 1980s.",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95715064",
+     "n": 17,
+     "sentence": "1984年，彭丽媛由济南军区政治部前卫歌舞团调入总政歌舞团，次年赶赴老山战役前线慰问将士。",
      "status": "settled"
     }
    ]

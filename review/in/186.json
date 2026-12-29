@@ -1,32 +1,30 @@
 {
- "key": "Q3302607|fact|performed|wd:Q579087|",
- "musician": "Maxime Laope",
- "musician_qid": "Q3302607",
+ "key": "Q18275695|link|played_with|wd:Q18708124",
+ "musician": "Henrique & Juliano",
+ "musician_qid": "Q18275695",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q579087",
-  "reason": "Claude's stage check: database check: The sentence means the radio house in Saint-Denis, Réunion, not the Maison de la Radio in Paris.",
+  "type": "played_with",
+  "artist": "wd:Q18708124",
+  "reason": "Claude's stage check: database check: The item is another Brazilian musician, Sílvio da Silva Júnior, not the duo's drummer Silvio Júnior.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q579087",
+ "matched_to": "Q18708124",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Maison de la Radio"
+    "Silvio Júnior"
    ],
-   "matched_label": "Maison de la Radio",
+   "matched_label": "Sílvio da Silva Júnior",
    "how": "searched",
-   "dates": [
-    "1947"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240533766",
-     "n": 21,
-     "sentence": "En 1947, inscrit par un ami au radio-crochet de la Maison de la Radio à Saint-Denis, Maxime Laope décroche la seconde place.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72100783",
+     "n": 55,
+     "sentence": "*Silvio Júnior: Bateria (2014 a 2021 | 2023 - atualmente)",
      "status": "settled"
     }
    ]

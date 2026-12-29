@@ -1,40 +1,68 @@
 {
- "key": "Q257505|fact|born|wd:Q406|",
- "musician": "Tatyos Efendi",
- "musician_qid": "Q257505",
+ "key": "Q6968206|link|related|wd:Q6509272",
+ "musician": "Natalie MacMaster",
+ "musician_qid": "Q6968206",
  "mark": {
-  "role": "born",
-  "place": "wd:Q406",
-  "reason": "Claude's stage check: database check: The sentences give the Ortaköy district as his birthplace, and the fact gives only Istanbul.",
+  "type": "related",
+  "artist": "wd:Q6509272",
+  "reason": "Claude's stage check: database check: The sentence means her husband Donnell Leahy, but the item is the band Leahy.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q406",
+ "matched_to": "Q6509272",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Istanbul",
-    "İstanbul"
+    "Donnell Leahy"
    ],
-   "matched_label": "Istanbul",
+   "matched_label": "Leahy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Donnell Leahy"
+   ],
+   "matched_label": "Leahy",
    "how": "link",
    "dates": [
-    "1858"
+    "2002"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1356946254",
-     "n": 1,
-     "sentence": "An Armenian from Istanbul, Tatyos Efendi was born in 1858 in the Ortaköy district of Istanbul as the son of Manug Aga, an amateur musician at the Ortaköy Armenian Church.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Donnell Leahy"
+   ],
+   "matched_label": "Leahy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38767697",
-     "n": 1,
-     "sentence": "1858, Ortaköy, İstanbul - ö.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
      "status": "settled"
     }
    ]

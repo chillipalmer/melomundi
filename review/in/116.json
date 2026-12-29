@@ -1,30 +1,32 @@
 {
- "key": "Q287170|link|played_with|wd:Q182223",
- "musician": "Ira Losco",
- "musician_qid": "Q287170",
+ "key": "Q30073425|fact|recorded|wd:Q7628209|",
+ "musician": "Colter Wall",
+ "musician_qid": "Q30073425",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q182223",
-  "reason": "Claude's stage check: database check: Playing alongside a list of international acts before big audiences reads as sharing a bill, not making music together.",
+  "role": "recorded",
+  "place": "wd:Q7628209",
+  "reason": "Claude's stage check: database check: The Studio One meant is in Regina, Saskatchewan, not the American facility near Atlanta.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q182223",
+ "matched_to": "Q7628209",
  "facts": [
   {
-   "role": "played_with",
+   "role": "recorded",
    "names_as_read": [
-    "Maroon 5"
+    "Studio One"
    ],
-   "matched_label": "Maroon 5",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Studio One",
+   "how": "searched",
+   "dates": [
+    "2015"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390412298",
-     "n": 8,
-     "sentence": "She has appeared in front of audiences ranging from 1,000 to 80,000, and has played alongside renowned international acts such as Elton John, Katie Melua, Maroon 5, Akon, Melanie C, Ronan Keating, Bob Geldof, Tokio Hotel and Gigi D'Alessio.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387298861",
+     "n": 14,
+     "sentence": "Wall recorded a seven-song EP, Imaginary Appalachia, with Jason Plumb as producer in 2015 at Studio One in Regina, Saskatchewan.",
      "status": "settled"
     }
    ]

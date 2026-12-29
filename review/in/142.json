@@ -1,30 +1,32 @@
 {
- "key": "Q3395608|fact|studied|wd:Q270920|",
- "musician": "Joseph Parry",
- "musician_qid": "Q3395608",
+ "key": "Q1303974|link|played_with|wd:Q863397",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q270920",
-  "reason": "Claude's stage check: database check: Parry studied at the Royal Academy of Music, not the Royal Academy of Arts.",
+  "type": "played_with",
+  "artist": "wd:Q863397",
+  "reason": "Claude's stage check: database check: The sentence only says the orchestra presented a concert and does not mention Joyce playing with it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q270920",
+ "matched_to": "Q863397",
  "facts": [
   {
-   "role": "studied",
+   "role": "played_with",
    "names_as_read": [
-    "Royal Academy"
+    "London Philharmonic Orchestra"
    ],
-   "matched_label": "Royal Academy of Arts",
+   "matched_label": "London Philharmonic Orchestra",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "18 July 1940"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 50,
-     "sentence": "During his last year of study at the Royal Academy, Parry appeared before Queen Victoria three times, each time by her special request.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 54,
+     "sentence": "On 18 July 1940, the London Philharmonic Orchestra (LPO) presented a \"Musical Manifesto\" concert to raise funds, after its founder, Sir Thomas Beecham, said he could no longer afford to fund it.",
      "status": "settled"
     }
    ]

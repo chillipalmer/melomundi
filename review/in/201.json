@@ -1,30 +1,32 @@
 {
- "key": "Q5935478|link|student_of|wd:Q4281618",
- "musician": "Mirza Abdollah",
- "musician_qid": "Q5935478",
+ "key": "Q109429939|fact|recorded|wd:Q14634|",
+ "musician": "Iwan Tompo",
+ "musician_qid": "Q109429939",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4281618",
-  "reason": "Claude's stage check: database check: The sentence means his elder brother Mirza Hassan, but the item is an unrelated cleric and educator.",
+  "role": "recorded",
+  "place": "wd:Q14634",
+  "reason": "Claude's stage check: database check: The sentence says he moved to a label with an address in Ujungpandang, not that he recorded there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4281618",
+ "matched_to": "Q14634",
  "facts": [
   {
-   "role": "student_of",
+   "role": "recorded",
    "names_as_read": [
-    "میرزا حسن"
+    "Ujungpandang"
    ],
-   "matched_label": "Haji-Mirza Hassan Roshdieh",
+   "matched_label": "Makassar",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44501410",
-     "n": 5,
-     "sentence": "وی نخستین آموزش‌های خود را نزد برادر بزرگترش میرزا حسن گذراند و پس از آن نزد پسر عمو و ناپدری‌اش آقا غلامحسین فراهانی آموزش‌های خود را تکمیل کرد و به برادر کوچک‌تر خود آقا حسینقلی فراهانی هم آموخت.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30123232",
+     "n": 16,
+     "sentence": "Seiring vakumnya Irama Baru Record, Iwan Tompo mengambil keputusan hijrah ke Libel Record yang beralamat di jalan Kalimantan no.46A Kecamatan Ujung Tanah, Ujungpandang pada tahun 1980.",
      "status": "settled"
     }
    ]

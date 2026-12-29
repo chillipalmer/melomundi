@@ -1,32 +1,52 @@
 {
- "key": "Q42455|link|played_with|wd:Q6125262",
- "musician": "Björk",
- "musician_qid": "Q42455",
+ "key": "Q270951|link|played_with|wd:Q123750572",
+ "musician": "Alsou",
+ "musician_qid": "Q270951",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q6125262",
-  "reason": "Claude's stage check: database check: The sentence means the bassist of Tappi Tíkarrass, not the pianist Jakob Frímann Magnússon.",
+  "artist": "wd:Q123750572",
+  "reason": "Claude's stage check: database check: The sentence only gives a song title and does not mention Eva Vlasova.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6125262",
+ "matched_to": "Q123750572",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Jakob Magnússon"
+    "Ева Власова"
    ],
-   "matched_label": "Jakob Frímann Magnússon",
+   "matched_label": "Eva Vlasova",
    "how": "searched",
    "dates": [
-    "1981"
+    "2025"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 26,
-     "sentence": "In 1981, she and bassist Jakob Magnússon formed another group, Tappi Tíkarrass (\"Cork the Bitch's Ass\" in Icelandic), and released the EP Bitið fast í vitið (\"Bite Hard Into the Mind\" in Icelandic), in August 1982.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 141,
+     "sentence": "* 2013 — Маленькое облачко",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ева Власова"
+   ],
+   "matched_label": "Eva Vlasova",
+   "how": "searched",
+   "dates": [
+    "2025"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 141,
+     "sentence": "* 2013 — Маленькое облачко",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q719447|fact|lived|wd:Q793|",
- "musician": "Herman Brood",
- "musician_qid": "Q719447",
+ "key": "Q1072220|link|member_of|wd:Q3244395",
+ "musician": "Chico Che",
+ "musician_qid": "Q1072220",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q793",
-  "reason": "Claude's stage check: database check: The sentence only has him playing piano in his father's factory in Zwolle; it states no home there.",
+  "type": "member_of",
+  "artist": "wd:Q3244395",
+  "reason": "Claude's stage check: database check: Chico Che founded his own group of this name, while the item is the separate Mexican band of the Ángel brothers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q793",
+ "matched_to": "Q3244395",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "Zwolle"
+    "Los Temerarios"
    ],
-   "matched_label": "Zwolle",
-   "how": "link",
+   "matched_label": "Los Temerarios",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=71989759",
-     "n": 7,
-     "sentence": "Op school kon hij niet goed meekomen: het liefst zat hij wat op een piano te pingelen in het verlopen fabriekje van zijn vader in Zwolle.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1281162480",
+     "n": 3,
+     "sentence": "Throughout his career, he founded several notable groups including Los 7 Modernistas, Los Temerarios, and La Crisis.",
      "status": "settled"
     }
    ]

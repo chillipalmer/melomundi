@@ -1,30 +1,30 @@
 {
- "key": "Q464531|link|performed_work_by|wd:Q131422",
- "musician": "Maryla Rodowicz",
- "musician_qid": "Q464531",
+ "key": "Q648366|fact|lived|wd:Q24826|",
+ "musician": "Hank Snow",
+ "musician_qid": "Q648366",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q131422",
-  "reason": "Claude's stage check: database check: The sentence says her band played hits from the group's repertoire, not that The Animals wrote them.",
+  "role": "lived",
+  "place": "wd:Q24826",
+  "reason": "Claude's stage check: database check: The sentence means nearby Liverpool, Nova Scotia, but the item is Liverpool in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q131422",
+ "matched_to": "Q24826",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "lived",
    "names_as_read": [
-    "The Animals"
+    "Liverpool"
    ],
-   "matched_label": "The Animals",
-   "how": "link",
+   "matched_label": "Liverpool",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 328,
-     "sentence": "Karierę muzyczną zaczynała w bigbitowym zespole Szejtany, który grał przeboje z repertuaru brytyjskich grup The Animals, The Beatles i The Hollies, a następnie także i Boba Dylana.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388316787",
+     "n": 21,
+     "sentence": "Unwilling to work, Snow began visiting his mother in nearby Liverpool, and eventually, after his grandmother's attempt to send him to reform school failed, he was allowed to rejoin his mother.",
      "status": "settled"
     }
    ]

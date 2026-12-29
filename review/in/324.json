@@ -1,39 +1,32 @@
 {
- "key": "Q1653071|fact|born|wd:Q132679|",
- "musician": "Wim Statius Muller",
- "musician_qid": "Q1653071",
+ "key": "Q18653085|fact|performed|wd:Q334|",
+ "musician": "Perhat Khaliq",
+ "musician_qid": "Q18653085",
  "mark": {
-  "role": "born",
-  "place": "wd:Q132679",
-  "reason": "Claude's stage check: database check: The sentences state a more specific birthplace, the Otrobanda district, than Willemstad.",
+  "role": "performed",
+  "place": "wd:Q334",
+  "reason": "Claude's stage check: database check: The sentence says only that he was invited to perform in Singapore, not that he did.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q132679",
+ "matched_to": "Q334",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Willemstad"
+    "Singapore"
    ],
-   "matched_label": "Willemstad",
-   "how": "link",
+   "matched_label": "Singapore",
+   "how": "searched",
    "dates": [
-    "1930"
+    "2016"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364070112",
-     "n": 2,
-     "sentence": "Statius Muller was born in 1930 on Curaçao, in Willemstad's Otrabanda district.",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=71288893",
-     "n": 1,
-     "sentence": "Statius Muller werd in 1930 geboren op Curaçao, in de Willemstadse wijk Otrobanda.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391039876",
+     "n": 9,
+     "sentence": "At the 2015 Prince Claus Awards, Ong Keng Sen (one of the judges and who is director of Singapore International Festival of Arts (SIFA)), was very impressed with his performances and invited Perhat to perform in Singapore.",
      "status": "settled"
     }
    ]

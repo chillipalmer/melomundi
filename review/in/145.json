@@ -1,32 +1,30 @@
 {
- "key": "Q4308156|fact|born|wd:Q863|",
- "musician": "Jurabek Murodov",
- "musician_qid": "Q4308156",
+ "key": "Q4532365|fact|performed|wd:Q1470564|",
+ "musician": "Ergyron",
+ "musician_qid": "Q4532365",
  "mark": {
-  "role": "born",
-  "place": "wd:Q863",
-  "reason": "Claude's stage check: database check: The sentence gives Ayni district as birthplace, so Tajikistan alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q1470564",
+  "reason": "Claude's stage check: database check: The match is a small Loiret village, not a town known for the folklore festival meant.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q863",
+ "matched_to": "Q1470564",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Tojikiston"
+    "Монтере"
    ],
-   "matched_label": "Tajikistan",
+   "matched_label": "Montereau",
    "how": "searched",
-   "dates": [
-    "1942.24.12"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "uz",
-     "url": "https://uz.wikipedia.org/w/index.php?oldid=6117243",
-     "n": 2,
-     "sentence": "Murodov Joʻrabek (1942.24.12, Tojikiston, Ayniy tumani) — tojik xonandasi (lirik tenor) va bastakor.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=149370150",
+     "n": 12,
+     "sentence": "* дипломы Всероссийского конкурса ансамблей песни и танца; Всемирных фестивалей молодежи и студентов, Международного конкурса «Голос Азии», Международных фестивалей фольклорной музыки в Монтере и Монтиньяке (Франция), многочисленных международных фестивалей фольклорной музыки народов Севера.",
      "status": "settled"
     }
    ]

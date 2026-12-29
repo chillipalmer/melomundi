@@ -1,30 +1,32 @@
 {
- "key": "Q576362|link|played_with|wd:Q44301",
- "musician": "Boudewijn de Groot",
- "musician_qid": "Q576362",
+ "key": "Q2844559|fact|born|wd:Q2420097|",
+ "musician": "Ami Koita",
+ "musician_qid": "Q2844559",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q44301",
-  "reason": "Claude's stage check: database check: The sentence means De Groot's son Jim, not Jim Morrison.",
+  "role": "born",
+  "place": "wd:Q2420097",
+  "reason": "Claude's stage check: database check: The sentence never names Mandé, and the matched point lies north-east of Bamako, not south-west.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q44301",
+ "matched_to": "Q2420097",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Jim"
+    "French Sudan"
    ],
-   "matched_label": "Jim Morrison",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mandé",
+   "how": "correction",
+   "dates": [
+    "1952"
+   ],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72205908",
-     "n": 113,
-     "sentence": "Op het laatste nummer liet De Groot zich bijstaan door zonen Marcel en Jim en op de achterkant van de hoes van de plaat is dochter Caya te zien.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894847",
+     "n": 2,
+     "sentence": "Koita was born in , a village in the center-west of the French Sudan (present-day Mali), southwest of Bamako, in the heart of sent deep in the banks of the Niger River and a few hours walk from Guinea.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q41074|link|influenced|wd:Q981797",
- "musician": "Ram Narayan",
- "musician_qid": "Q41074",
+ "key": "Q368072|fact|performed|wd:Q726541|",
+ "musician": "Lidia Ruslanova",
+ "musician_qid": "Q368072",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q981797",
-  "reason": "Claude's stage check: database check: The sentence says Khan later matched his international success, not that his music was influenced.",
+  "role": "performed",
+  "place": "wd:Q726541",
+  "reason": "Claude's stage check: database check: The item is the Nizhny Novgorod cathedral, but Ruslanova sang as a child in the one in Saratov.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q981797",
+ "matched_to": "Q726541",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Sultan Khan"
+    "Александро-Невский собор"
    ],
-   "matched_label": "Sultan Khan",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Alexander Nevsky Cathedral, Nizhny Novgorod",
+   "how": "searched",
+   "dates": [
+    "1908"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392720095",
-     "n": 77,
-     "sentence": "Narayan increased the status of the sarangi to that of a modern concert solo instrument, made it known outside of India, and was the first sarangi player with international success, an example later followed by Sultan Khan.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
+     "n": 58,
+     "sentence": "Иосиф Прут, слышавший её пение в 1908 году во время страстной недели в Александро-Невском соборе, так впоследствии описывал свои впечатления:",
      "status": "settled"
     }
    ]

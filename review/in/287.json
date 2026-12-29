@@ -1,48 +1,30 @@
 {
- "key": "Q234754|link|collaborated|wd:Q322211",
- "musician": "Shirley Bassey",
- "musician_qid": "Q234754",
+ "key": "Q4276041|link|influenced_by|wd:Q1397007",
+ "musician": "Maria Maksakova Sr.",
+ "musician_qid": "Q4276041",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q322211",
-  "reason": "Claude's stage check: database check: The sentence states only a live duet at the ceremony, which is played_with, not collaborated.",
+  "type": "influenced_by",
+  "artist": "wd:Q1397007",
+  "reason": "Claude's stage check: database check: The sentence only says she watched the art of Sobinov and states no influence on her own music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q322211",
+ "matched_to": "Q1397007",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Bryn Terfel"
+    "Sobinov"
    ],
-   "matched_label": "Bryn Terfel",
+   "matched_label": "Leonid Sobinov",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393613198",
-     "n": 127,
-     "sentence": "The following year, she performed the official song for the rugby World Cup, \"World in Union\", with Bryn Terfel at the opening ceremony at The Millennium Stadium, Cardiff, wearing a gown based on the Welsh flag.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Bryn Terfel"
-   ],
-   "matched_label": "Bryn Terfel",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393613198",
-     "n": 127,
-     "sentence": "The following year, she performed the official song for the rugby World Cup, \"World in Union\", with Bryn Terfel at the opening ceremony at The Millennium Stadium, Cardiff, wearing a gown based on the Welsh flag.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392509357",
+     "n": 32,
+     "sentence": "\"Watching the art of Nezhdanova and Sobinov ...",
      "status": "settled"
     }
    ]

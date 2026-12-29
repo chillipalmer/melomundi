@@ -1,48 +1,30 @@
 {
- "key": "Q5619575|link|collaborated|wd:Q23416681",
- "musician": "Guo Chuwang",
- "musician_qid": "Q5619575",
+ "key": "Q4200660|link|related|wd:Q16180537",
+ "musician": "Broery Marantika",
+ "musician_qid": "Q4200660",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q23416681",
-  "reason": "Claude's stage check: database check: The matched item is a female footballer born in 1972, not the qin player Zhang Yan of the sentence.",
+  "type": "related",
+  "artist": "wd:Q16180537",
+  "reason": "Claude's stage check: database check: The sentence only says Pesulima is also a singer and states no family relation.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q23416681",
+ "matched_to": "Q16180537",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "family",
    "names_as_read": [
-    "張岩"
+    "Hemi Pesulima"
    ],
-   "matched_label": "Zhang Yan",
-   "how": "same name",
+   "matched_label": "Helmi Pesulima",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
-     "n": 3,
-     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "張岩"
-   ],
-   "matched_label": "Zhang Yan",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
-     "n": 3,
-     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
+     "n": 6,
+     "sentence": "Hemi Pesulima juga dikenal sebagai seorang penyanyi.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q519588|fact|performed|wd:Q1535378|",
- "musician": "André Hazes",
- "musician_qid": "Q519588",
+ "key": "Q260885|link|work_performed_by|wd:Q4401622",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1535378",
-  "reason": "Claude's stage check: database check: The sentence only says he celebrated his fiftieth birthday at Paradiso, not that he performed there.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4401622",
+  "reason": "Claude's stage check: database check: Rybnikov was a film actor, not mainly a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1535378",
+ "matched_to": "Q4401622",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Paradiso"
+    "Н. Н. Рыбников"
    ],
-   "matched_label": "Paradiso",
+   "matched_label": "Nikolay Rybnikov",
    "how": "link",
-   "dates": [
-    "juni 2001"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
-     "n": 99,
-     "sentence": "In juni 2001 vierde Hazes zijn vijftigste verjaardag in het Amsterdamse Paradiso.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156429350",
+     "n": 317,
+     "sentence": "Кобзон, Н. Н. Рыбников и В. М. Земляникин.",
      "status": "settled"
     }
    ]

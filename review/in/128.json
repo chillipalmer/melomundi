@@ -1,32 +1,30 @@
 {
- "key": "Q263194|fact|lived|wd:Q2256|",
- "musician": "Joan Armatrading",
- "musician_qid": "Q263194",
+ "key": "Q1284787|fact|performed|wd:Q568168|",
+ "musician": "Edino Krieger",
+ "musician_qid": "Q1284787",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2256",
-  "reason": "Claude's stage check: database check: The sentence gives Brookfields, a district of Birmingham, which is more specific than the city.",
+  "role": "performed",
+  "place": "wd:Q568168",
+  "reason": "Claude's stage check: database check: The item is a town in Maranhão, Brazil, but the sentence means New York City.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2256",
+ "matched_to": "Q568168",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Birmingham"
+    "Nova Iorque"
    ],
-   "matched_label": "Birmingham",
+   "matched_label": "Nova Iorque",
    "how": "searched",
-   "dates": [
-    "early 1958"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390476618",
-     "n": 7,
-     "sentence": "In early 1958, age seven, she joined her parents in Brookfields, then a district of Birmingham.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73619717",
+     "n": 11,
+     "sentence": "Estudou também violino e tocou na Mozart Orchestra de Nova Iorque.",
      "status": "settled"
     }
    ]

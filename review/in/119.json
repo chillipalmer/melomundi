@@ -1,30 +1,30 @@
 {
- "key": "Q110294|fact|lived|wd:Q1428969|",
- "musician": "Jan Pieterszoon Sweelinck",
- "musician_qid": "Q110294",
+ "key": "Q16172851|link|student_of|wd:Q28723972",
+ "musician": "Cornel Simanjuntak",
+ "musician_qid": "Q16172851",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1428969",
-  "reason": "Claude's stage check: database check: The item is a college in Middelburg, while the sentence means the street Koestraat where the couple lived.",
+  "type": "student_of",
+  "artist": "wd:Q28723972",
+  "reason": "Claude's stage check: database check: The match is an army officer born in 1943, not Simanjuntak's music teacher.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1428969",
+ "matched_to": "Q28723972",
  "facts": [
   {
-   "role": "lived",
+   "role": "student_of",
    "names_as_read": [
-    "Koestraat"
+    "Sudjasmin"
    ],
-   "matched_label": "University College Roosevelt",
+   "matched_label": "F. X. Sudjasmin",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=71790029",
-     "n": 43,
-     "sentence": "Het echtpaar woonde in de Koestraat, op het terrein van een voormalig klooster.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29562498",
+     "n": 8,
+     "sentence": "Guru musiknya adalah Pater J. Schouten dan Ray serta juga mendiang Sudjasmin.",
      "status": "settled"
     }
    ]

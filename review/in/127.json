@@ -1,52 +1,30 @@
 {
- "key": "Q6182707|link|played_with|wd:Q1586663",
- "musician": "Jerome Grey",
- "musician_qid": "Q6182707",
+ "key": "Q16337363|fact|performed|wd:Q18483747|",
+ "musician": "Dona Onete",
+ "musician_qid": "Q16337363",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1586663",
-  "reason": "Claude's stage check: database check: The item is a South African jazz bassist, not the Harry Miller of the Ava Band in Hawaii.",
+  "role": "performed",
+  "place": "wd:Q18483747",
+  "reason": "Claude's stage check: database check: The sentence names the Teatro Margarida Schivasappa, which has its own item; the match is the wider cultural centre.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1586663",
+ "matched_to": "Q18483747",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Harry Miller"
+    "Teatro Margarida Schivasappa"
    ],
-   "matched_label": "Harry Miller",
+   "matched_label": "Centro Cultural e Turístico Tancredo Neves",
    "how": "searched",
-   "dates": [
-    "1979"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1342900265",
-     "n": 9,
-     "sentence": "With Aleki Fuimaono and Harry Miller as the Ava Band, the Ava LP was released in 1979 on Bluewater Records, produced by Frank Day and executive producer Tom Moffatt.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Harry Miller"
-   ],
-   "matched_label": "Harry Miller",
-   "how": "searched",
-   "dates": [
-    "1979"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1342900265",
-     "n": 9,
-     "sentence": "With Aleki Fuimaono and Harry Miller as the Ava Band, the Ava LP was released in 1979 on Bluewater Records, produced by Frank Day and executive producer Tom Moffatt.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73731713",
+     "n": 28,
+     "sentence": "Em 2018 é lançado o documentário Dona Onete - Flor da Lua, do diretor Vladimir Cunha, um filme que mostra o primeiro registro da carreira musical da cantora, entrevistas produzidas especialmente para o DVD e trechos de show no Teatro Margarida Schivasappa.",
      "status": "settled"
     }
    ]

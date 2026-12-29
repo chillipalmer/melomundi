@@ -1,48 +1,52 @@
 {
- "key": "Q156491|link|performed_work_by|wd:Q1321160",
- "musician": "Bonnie Tyler",
- "musician_qid": "Q156491",
+ "key": "Q270951|link|played_with|wd:Q102297805",
+ "musician": "Alsou",
+ "musician_qid": "Q270951",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1321160",
-  "reason": "Claude's stage check: database check: The item is the jazz saxophonist, not the songwriter Ronnie Scott, and the sentence states no performed work.",
+  "type": "played_with",
+  "artist": "wd:Q102297805",
+  "reason": "Claude's stage check: database check: The sentence gives only a 2013 song title and does not mention Natan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1321160",
+ "matched_to": "Q102297805",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Ronnie Scott"
+    "Натан"
    ],
-   "matched_label": "Ronnie Scott",
+   "matched_label": "Natan",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2023"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393095501",
-     "n": 48,
-     "sentence": "David Mackay parted ways with Ronnie Scott and Steve Wolfe in 1978, and Gordon Mills briefly took over as her manager.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 139,
+     "sentence": "* 2013 — Нет тебя дороже",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Ronnie Scott"
+    "Натан"
    ],
-   "matched_label": "Ronnie Scott",
+   "matched_label": "Natan",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2023"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393095501",
-     "n": 48,
-     "sentence": "David Mackay parted ways with Ronnie Scott and Steve Wolfe in 1978, and Gordon Mills briefly took over as her manager.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 139,
+     "sentence": "* 2013 — Нет тебя дороже",
      "status": "settled"
     }
    ]

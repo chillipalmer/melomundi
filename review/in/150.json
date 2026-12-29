@@ -1,48 +1,30 @@
 {
- "key": "Q295400|link|student_of|wd:Q40332544",
- "musician": "Karol Szymanowski",
- "musician_qid": "Q295400",
+ "key": "Q55687683|link|work_performed_by|wd:Q42904523",
+ "musician": "Felipe Valdés Leal",
+ "musician_qid": "Q55687683",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q40332544",
-  "reason": "Claude's stage check: database check: The sentence only names her as his sister and says nothing of her teaching him.",
+  "type": "work_performed_by",
+  "artist": "wd:Q42904523",
+  "reason": "Claude's stage check: database check: The item is an Argentine journalist and writer, not the Mexican singer Matilde Sánchez.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q40332544",
+ "matched_to": "Q42904523",
  "facts": [
   {
-   "role": "family",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Stanisław"
+    "Matilde Sánchez"
    ],
-   "matched_label": "Stanisława Korwin-Szymanowska",
+   "matched_label": "Matilde Sánchez",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81427110",
-     "n": 11,
-     "sentence": "Rodzina miała szerokie zainteresowania muzyczne: ojciec Stanisław grał na fortepianie i wiolonczeli, brat Feliks był pianistą, siostra Stanisława Korwin-Szymanowska (zm.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Stanisław"
-   ],
-   "matched_label": "Stanisława Korwin-Szymanowska",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81427110",
-     "n": 11,
-     "sentence": "Rodzina miała szerokie zainteresowania muzyczne: ojciec Stanisław grał na fortepianie i wiolonczeli, brat Feliks był pianistą, siostra Stanisława Korwin-Szymanowska (zm.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358512736",
+     "n": 21,
+     "sentence": "Songs written by Valdés Leal have been covered by various artists including, Lucha Reyes, Matilde Sánchez, Amalia Mendoza, María de Lourdes, Lola Beltrán, Lucha Villa, Dora María, Flor Silvestre, Enriqueta Jiménez, Irma Serrano, Verónica Loyo, Pedro Infante, Jorge Negrete, Javier Solís, Miguel Aceves Mejía, Vicente Fernández, Pedro Vargas, Avitia, Antonio Aguilar, Luis Pérez Meza, Luis Aguilar, Las Hermanas Padilla, Las Hermanas Huerta, Las Hermanas Águila, Los Hermanos Záizar, and Los Alegres de Terán.",
      "status": "settled"
     }
    ]

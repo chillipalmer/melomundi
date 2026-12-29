@@ -1,40 +1,30 @@
 {
- "key": "Q6950558|fact|studied|wd:Q28|",
- "musician": "Münir Nurettin Selçuk",
- "musician_qid": "Q6950558",
+ "key": "Q14755011|link|teacher_of|wd:Q16028556",
+ "musician": "Jin Tielin",
+ "musician_qid": "Q14755011",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q28",
-  "reason": "Claude's stage check: database check: He went to Hungary to study agriculture, not music, and no school is named.",
+  "type": "teacher_of",
+  "artist": "wd:Q16028556",
+  "reason": "Claude's stage check: database check: The item is a Chinese filmmaker, not the singer who studied with Jin Tielin.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q28",
+ "matched_to": "Q16028556",
  "facts": [
   {
-   "role": "studied",
+   "role": "teacher_of",
    "names_as_read": [
-    "Hungary",
-    "Macaristan"
+    "胡薇"
    ],
-   "matched_label": "Hungary",
-   "how": "link",
-   "dates": [
-    "1917"
-   ],
+   "matched_label": "Hu Wei",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385169308",
-     "n": 3,
-     "sentence": "As a young man, Selçuk studied in Hungary before returning to Turkey and becoming a musician.",
-     "status": "settled"
-    },
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38801999",
-     "n": 11,
-     "sentence": "Ailesinin ısrarı ile ziraat öğrenimi için gittiği Macaristan’dan 1917 yılında geri döndü.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
+     "n": 17,
+     "sentence": "主要学生有李谷一、彭丽媛、宋祖英、张也、董文华、阎维文、戴玉强、李丹阳、吴碧霞、铁金、刘玉婉、孙丽英、程桂兰、吕继宏、刘斌、牟玄甫、胡薇、祖海、汤灿、张燕、李晖、王丽达、陈笠笠、张迈、吕薇、黄华丽、阿拉泰、唐佩珠、郭瓦·加毛吉、刘辉、雷岩、金小凤、吴琼、韩延文、董华、高咏梅、周金星、于连华、王绍玫、王世魁、黎光、湘女、于丽红、方琼、王世惠、李海鸥、谢琳、王永春、柏林林、高韵、夏阳、常思思、周燕君、马晓梦等。",
      "status": "settled"
     }
    ]

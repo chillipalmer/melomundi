@@ -1,32 +1,30 @@
 {
- "key": "Q464531|fact|performed|wd:Q11695631|",
- "musician": "Maryla Rodowicz",
- "musician_qid": "Q464531",
+ "key": "Q1575515|link|has_member|wd:Q25089",
+ "musician": "Hanggai",
+ "musician_qid": "Q1575515",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q11695631",
-  "reason": "Claude's stage check: database check: The concert was in Wrocław's Old Town, but the item is Kraków's.",
+  "type": "has_member",
+  "artist": "wd:Q25089",
+  "reason": "Claude's stage check: database check: The member is the band's horsehead fiddle and guitar player 艾倫, not the film director Woody Allen.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11695631",
+ "matched_to": "Q25089",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Stare Miasto"
+    "艾倫"
    ],
-   "matched_label": "Old Town",
+   "matched_label": "Woody Allen",
    "how": "searched",
-   "dates": [
-    "2004"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 202,
-     "sentence": "Przeglądu Piosenki Aktorskiej we Wrocławiu oraz w koncercie „Dwa kolory” na Starym Mieście we Wrocławiu z okazji Święta Barw Narodowych.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=94379851",
+     "n": 2,
+     "sentence": "乐队成员有：巴图巴根（马头琴、低音呼麦）、艾倫（马头琴、吉他）、蒙大（鼓、打击乐）、胡日查（主唱）、義拉拉塔（主唱、吉他）、钮鑫（贝斯）、伊立奇。",
      "status": "settled"
     }
    ]

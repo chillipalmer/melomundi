@@ -1,30 +1,32 @@
 {
- "key": "Q4695812|fact|performed|wd:Q576952|",
- "musician": "Ahmed Fakroun",
- "musician_qid": "Q4695812",
+ "key": "Q16840946|fact|recorded|wd:Q5905997|",
+ "musician": "Al Hurricane",
+ "musician_qid": "Q16840946",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q576952",
-  "reason": "Claude's stage check: database check: The sentence means the festival of Antalya in Turkey, not the Antilia building in Mumbai.",
+  "role": "recorded",
+  "place": "wd:Q5905997",
+  "reason": "Claude's stage check: database check: The sentence means the Hard Rock Casino in Albuquerque, not the one in Cincinnati.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q576952",
+ "matched_to": "Q5905997",
  "facts": [
   {
-   "role": "performed",
+   "role": "recorded",
    "names_as_read": [
-    "انتاليا"
+    "Albuquerque Hard Rock Casino"
    ],
-   "matched_label": "Antilia",
+   "matched_label": "Hard Rock Casino Cincinnati",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "July 8, 2011"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75801727",
-     "n": 63,
-     "sentence": "* - مهرجان انتاليا بتركيا ووجهت له الدعوة مرتين وثالثة وشارك في المرتين فقط ورغم ألحاح لجنة المهرجان على حضوره في الثلاث.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
+     "n": 84,
+     "sentence": "Al Hurricane the 75th Birthday Concert recorded on July 8, 2011, at the Albuquerque Hard Rock Casino.",
      "status": "settled"
     }
    ]

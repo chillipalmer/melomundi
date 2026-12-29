@@ -1,30 +1,46 @@
 {
- "key": "Q3929644|link|related|wd:Q2445897",
- "musician": "Lieve Hugo",
- "musician_qid": "Q3929644",
+ "key": "Q4123831|fact|born|wd:Q12829733|",
+ "musician": "Gaby Amarantos",
+ "musician_qid": "Q4123831",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q2445897",
-  "reason": "Claude's stage check: database check: The cousin is Edgar Burgos, but the item is the band Trafassi.",
+  "role": "born",
+  "place": "wd:Q12829733",
+  "reason": "Claude's stage check: database check: The sentences give the more specific Jurunas neighbourhood of Belém.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2445897",
+ "matched_to": "Q12829733",
  "facts": [
   {
-   "role": "family",
+   "role": "born",
    "names_as_read": [
-    "Edgar Burgos"
+    "Belém"
    ],
-   "matched_label": "Trafassi",
+   "matched_label": "Belém",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1 de agosto de 1978"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381732054",
-     "n": 13,
-     "sentence": "The Happy Boys continued as a band with several lead vocalists, including Lieve Hugo's cousin Edgar Burgos.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375127626",
+     "n": 1,
+     "sentence": "Amarantos was born in the low-income neighborhood of Jurunas in Belém, in the state of Pará, Brazil.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73766353",
+     "n": 0,
+     "sentence": "Gabriela Amaral dos Santos (Belém, 1 de agosto de 1978), mais conhecida como Gaby Amarantos, é uma cantora, compositora, apresentadora e atriz brasileira.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73766353",
+     "n": 1,
+     "sentence": "Gabriela Amaral dos Santos nasceu no bairro de Jurunas, na periferia de Belém, Gaby iniciou sua carreira como cantora na Paróquia de Santa Teresinha do Menino Jesus, onde participava do coral.",
      "status": "settled"
     }
    ]

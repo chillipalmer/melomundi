@@ -1,37 +1,52 @@
 {
- "key": "Q443436|fact|performed|wd:Q42735|",
- "musician": "Ewa Demarczyk",
- "musician_qid": "Q443436",
+ "key": "Q12472497|link|collaborated|wd:Q12472843",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The sentence means the Olympia hall in Paris, not the city of Olympia in Washington.",
+  "type": "collaborated",
+  "artist": "wd:Q12472843",
+  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not state any work with Armada.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q12472843",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Olympia"
+    "Aura Kasih"
    ],
-   "matched_label": "Olympia",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Aura Kasih",
+   "how": "link",
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81518658",
-     "n": 9,
-     "sentence": "w Olympii), Szwecji, Wielkiej Brytanii, USA (m.in.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Aura Kasih"
+   ],
+   "matched_label": "Aura Kasih",
+   "how": "same name",
+   "dates": [
+    "2020"
+   ],
+   "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81518658",
-     "n": 38,
-     "sentence": "w paryskiej Olympii, dokąd zaprosił ją sam właściciel obiektu, Bruno Coquatrix, oraz w Genewie, z okazji 20-lecia istnienia ONZ.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]

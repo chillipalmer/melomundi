@@ -1,33 +1,52 @@
 {
- "key": "Q12231205|fact|born|wd:Q858|",
- "musician": "Fahd Ballan",
- "musician_qid": "Q12231205",
+ "key": "Q12472497|link|played_with|wd:Q5995672",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
-  "role": "born",
-  "place": "wd:Q858",
-  "reason": "Claude's stage check: database check: The sentence says Suwayda in Syria, so Syria alone is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q5995672",
+  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not say Armada performed with Marcell Siahaan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q858",
+ "matched_to": "Q5995672",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "سوريا",
-    "Syria"
+    "Marcell Siahaan"
    ],
-   "matched_label": "Syria",
+   "matched_label": "Marcell Siahaan",
    "how": "link",
    "dates": [
-    "1933"
+    "2020"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=74726081",
-     "n": 1,
-     "sentence": "ولد في السويداء في سوريا لعائلة درزية سورية، مقابل المجلس الغربي وكان والده حمود من مشاهير القوة الجسدية والكرم ولكن بعد تفتت أسرة فهد بلان غادر مع والدته من قرية ملح، وعمل فهد بلان في كثير من الأعمال الجسدية، ومن أحد الأعمال أن عمل مرافق سائق باص من وإلى دمشق، اشترك في مسابقة فنية وأدّى أغنية الفنان الكبير فريد الأطرش في أغنية (تطلع يا قمر بالليل) ونجح بشكل كبير.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Marcell Siahaan"
+   ],
+   "matched_label": "Marcell Siahaan",
+   "how": "same name",
+   "dates": [
+    "2020"
+   ],
+   "sentences": [
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]

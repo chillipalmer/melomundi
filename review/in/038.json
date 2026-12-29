@@ -1,66 +1,30 @@
 {
- "key": "Q42455|link|played_with|wd:Q286202",
- "musician": "Björk",
- "musician_qid": "Q42455",
+ "key": "Q612142|link|collaborated|wd:Q93227",
+ "musician": "Alexey Verstovsky",
+ "musician_qid": "Q612142",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q286202",
-  "reason": "Claude's stage check: database check: The name read is the person Birgir Mogensen, but the item is the band KUKL.",
+  "type": "collaborated",
+  "artist": "wd:Q93227",
+  "reason": "Claude's stage check: database check: Rimsky-Korsakov was a child in Verstovsky's time; the sentence means another Korsakov.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q286202",
+ "matched_to": "Q93227",
  "facts": [
   {
-   "role": "member_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Kukl",
-    "KUKL"
+    "Корсаков"
    ],
-   "matched_label": "KUKL",
-   "how": "link",
-   "dates": [
-    "1986",
-    "1983"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 43,
-     "sentence": "Kukl's second album, Holidays in Europe (The Naughty Nought), came out in 1986.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 318,
-     "sentence": "During her career beginnings, Björk performed in bands from various musical genres: punk rock in Spit and Snot, jazz fusion in Exodus, post-punk in Tappi Tíkarrass and gothic rock in Kukl.",
-     "status": "settled"
-    },
-    {
-     "lang": "is",
-     "url": "https://is.wikipedia.org/w/index.php?oldid=1963558",
-     "n": 6,
-     "sentence": "Árið 1983 stofnaði hún ásamt fimm öðrum hljómsveitina KUKL, sem síðan þróaðist út í hljómsveitina Sykurmolarnir.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Birgir Mogensen"
-   ],
-   "matched_label": "KUKL",
+   "matched_label": "Nikolai Rimsky-Korsakov",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 32,
-     "sentence": "Björk joined with Einar Melax (from the group Fan Houtens Kókó), Einar Örn Benediktsson (from Purrkur Pillnikk), Guðlaugur Kristinn Óttarsson and Sigtryggur Baldursson (from Þeyr), and Birgir Mogensen (from Spilafífl) to perform in the concert.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
+     "n": 56,
+     "sentence": "* Сюрпризы (совместно с Кавосом, Корсаковым, Леброком, по Э.",
      "status": "settled"
     }
    ]

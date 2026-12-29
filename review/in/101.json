@@ -1,48 +1,48 @@
 {
- "key": "Q5619575|link|teacher_of|wd:Q23416681",
- "musician": "Guo Chuwang",
- "musician_qid": "Q5619575",
+ "key": "Q4200660|link|collaborated|wd:Q4131328",
+ "musician": "Broery Marantika",
+ "musician_qid": "Q4200660",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q23416681",
-  "reason": "Claude's stage check: database check: The item is a footballer born in 1972, not the Song dynasty guqin player Zhang Yan.",
+  "type": "collaborated",
+  "artist": "wd:Q4131328",
+  "reason": "Claude's stage check: database check: The sentence is only a song title and does not mention Rossa or any shared work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q23416681",
+ "matched_to": "Q4131328",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "張岩"
+    "Rossa"
    ],
-   "matched_label": "Zhang Yan",
-   "how": "same name",
+   "matched_label": "Rossa",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
-     "n": 3,
-     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
+     "n": 58,
+     "sentence": "* Antara Cinta dan Dusta",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "teacher_of",
+   "role": "played_with",
    "names_as_read": [
-    "張岩"
+    "Rossa"
    ],
-   "matched_label": "Zhang Yan",
+   "matched_label": "Rossa",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95026631",
-     "n": 3,
-     "sentence": "曾傳授張岩古琴曲《烏夜啼》，并與之合編韓侂胄家傳古琴譜，加上民間的搜集，成《琴譜操》十五卷。",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
+     "n": 58,
+     "sentence": "* Antara Cinta dan Dusta",
      "status": "settled"
     }
    ]

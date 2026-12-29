@@ -1,32 +1,32 @@
 {
- "key": "Q7582031|fact|performed|wd:Q5108787|",
- "musician": "Square One",
- "musician_qid": "Q7582031",
+ "key": "Q2917376|fact|performed|wd:Q3269725|",
+ "musician": "Mohit Chauhan",
+ "musician_qid": "Q2917376",
  "mark": {
   "role": "performed",
-  "place": "wd:Q5108787",
-  "reason": "Claude's stage check: database check: The sentence means the Christ Church Foundation School in Barbados, not the cathedral school in Oxford.",
+  "place": "wd:Q3269725",
+  "reason": "Claude's stage check: database check: The sentence only says an event was held there, not that he performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5108787",
+ "matched_to": "Q3269725",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Christ Church Foundation School"
+    "Indira Gandhi Indoor Stadium"
    ],
-   "matched_label": "Christ Church Cathedral School",
-   "how": "searched",
+   "matched_label": "Indira Gandhi Indoor Stadium",
+   "how": "link",
    "dates": [
-    "1987"
+    "2019"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355874339",
-     "n": 4,
-     "sentence": "Alison Hinds joined as co-vocalist in 1987 while Square One was performing at the graduation ceremony of the Christ Church Foundation School Alison's alma mater, and the band took the name Square One that year.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378827612",
+     "n": 49,
+     "sentence": "The event was held at Indira Gandhi Indoor Stadium in New Delhi.",
      "status": "settled"
     }
    ]

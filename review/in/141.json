@@ -1,53 +1,32 @@
 {
- "key": "Q3395608|fact|lived|wd:Q577334|",
- "musician": "Joseph Parry",
- "musician_qid": "Q3395608",
+ "key": "Q1303974|fact|performed|wd:Q35|",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q577334",
-  "reason": "Claude's stage check: database check: The item is Danville, Illinois, but Parry lived in Danville, Pennsylvania.",
+  "role": "performed",
+  "place": "wd:Q35",
+  "reason": "Claude's stage check: database check: The sentence only says she visited Denmark, not that she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q577334",
+ "matched_to": "Q35",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Danville"
+    "Denmark"
    ],
-   "matched_label": "Danville",
+   "matched_label": "Denmark",
    "how": "searched",
    "dates": [
-    "1863"
+    "1958"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 25,
-     "sentence": "Although he had sung in church choirs in Wales and the United States, Parry received no formal music lessons until he was 17 and living in Danville.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 54,
-     "sentence": "After earning his bachelor's degree, Parry and his family returned to Danville, where he operated a school of music for the next three years.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 157,
-     "sentence": "Parry wrote the manuscript in 1863, while living in Danville.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 228,
-     "sentence": "A plaque has been placed at one of his homes in Danville; the community marked the centenary of his death at the local Danville Festival by a memorial concert of Parry's works.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 85,
+     "sentence": "She did, however, visit Sweden in 1951 and 1954, Yugoslavia in 1951, visiting Belgrade, Zagreb, and Ljubljana, Brazil and Argentina in 1952, Finland in 1952, Spain and Portugal in 1954, the Soviet Union in 1956 and 1958, Denmark and other Scandinavian countries in 1958, and India and Hong Kong in 1960.",
      "status": "settled"
     }
    ]

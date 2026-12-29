@@ -1,30 +1,39 @@
 {
- "key": "Q111481934|fact|lived|wd:Q10800620|",
- "musician": "Bạch Vân",
- "musician_qid": "Q111481934",
+ "key": "Q1929280|fact|performed|wd:Q129846|",
+ "musician": "Alexander Arkhangelsky",
+ "musician_qid": "Q1929280",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q10800620",
-  "reason": "Claude's stage check: database check: The sentence names Ngọc Khánh street, but the item is the ward of that name.",
+  "role": "performed",
+  "place": "wd:Q129846",
+  "reason": "Claude's stage check: database check: He sang in the Pokrovsky Cathedral in Narovchat, but the item is St. Basil's Cathedral in Moscow.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10800620",
+ "matched_to": "Q129846",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "phố Ngọc Khánh"
+    "Покровский собор"
    ],
-   "matched_label": "Ngọc Khánh",
+   "matched_label": "St. Basil's Cathedral",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1850-х годах"
+   ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75803216",
-     "n": 18,
-     "sentence": "Bà sống tại phố Ngọc Khánh ở quận Ba Đình.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154387628",
+     "n": 2,
+     "sentence": "[[Файл:Покровский собор Наровчат.JPG|thumb|Покровский собор в Наровчате. Здесь А. А. Архангельский пел отроком в 1850-х годах|left]] Родился в селе Старое Тезиково Наровчатского уезда Пензенской губернии.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154387628",
+     "n": 3,
+     "sentence": "В 1850-х годах пел отроком в Покровском соборе в Наровчате.",
      "status": "settled"
     }
    ]

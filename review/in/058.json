@@ -1,30 +1,30 @@
 {
- "key": "Q5034332|fact|lived|wd:Q10761337|",
- "musician": "Cao Văn Lầu",
- "musician_qid": "Q5034332",
+ "key": "Q31174410|link|performed_work_by|wd:Q407814",
+ "musician": "Andmesh Kamaleng",
+ "musician_qid": "Q31174410",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q10761337",
-  "reason": "Claude's stage check: database check: The sentence means Gia Hội in Bạc Liêu, but the item is a commune in Lào Cai province.",
+  "type": "performed_work_by",
+  "artist": "wd:Q407814",
+  "reason": "Claude's stage check: database check: Air Supply only performed the hit; it was written by Jim Steinman.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q10761337",
+ "matched_to": "Q407814",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Gia Hội"
+    "Air Supply"
    ],
-   "matched_label": "Gia Hội",
-   "how": "searched",
+   "matched_label": "Air Supply",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75775678",
-     "n": 3,
-     "sentence": "Buổi đầu, ông Chín Giỏi đến tá túc trên đất của một người bà con ở Gia Hội (Bạc Liêu).",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30203802",
+     "n": 17,
+     "sentence": "Dalam penampilan puncaknya, Andmesh Kamaleng membawakan salah satu hits dari Air Supply berjudul \"Making Love Out Of Nothing At All\".",
      "status": "settled"
     }
    ]

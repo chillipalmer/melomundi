@@ -1,0 +1,33 @@
+{
+ "key": "Q1600132|fact|performed|wd:Q102911|",
+ "musician": "Roch Voisine",
+ "musician_qid": "Q1600132",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: Beside France and Belgium, \"Hollande\" means the country, the Netherlands, not the Holland region.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q102911",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Hollande"
+   ],
+   "matched_label": "Holland",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240676982",
+     "n": 16,
+     "sentence": "Le , c'est le coup d'envoi de son Europe Tour, tournée qu'il inaugure au palais omnisports de Paris-Bercy devant plus de , et qui se poursuivra dans les grandes villes de France, de Belgique et de Hollande, avec plus de soixante spectacles à guichets fermés.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

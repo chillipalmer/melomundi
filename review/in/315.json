@@ -1,32 +1,30 @@
 {
- "key": "Q3541430|fact|studied|wd:Q1858|",
- "musician": "Trần Văn Khê",
- "musician_qid": "Q3541430",
+ "key": "Q2994183|fact|studied|wd:Q25393676|",
+ "musician": "Oleg Gazmanov",
+ "musician_qid": "Q2994183",
  "mark": {
   "role": "studied",
-  "place": "wd:Q1858",
-  "reason": "Claude's stage check: database check: He went to Hanoi to study medicine, while a city counts as studied only for music.",
+  "place": "wd:Q25393676",
+  "reason": "Claude's stage check: database check: The matched school No. 16 is in Bashkortostan, which nothing in the sentence supports; the number alone led to a namesake.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1858",
+ "matched_to": "Q25393676",
  "facts": [
   {
    "role": "studied",
    "names_as_read": [
-    "Hà Nội"
+    "Школа № 16"
    ],
-   "matched_label": "Hanoi",
-   "how": "link",
-   "dates": [
-    "1941"
-   ],
+   "matched_label": "Q25393676",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75558034",
-     "n": 25,
-     "sentence": "Năm 1941, Trần Văn Khê ra Hà Nội học y khoa.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
+     "n": 18,
+     "sentence": "Затем продолжил учёбу в школе № 44; 9—10-й классы обучался в школе № 16.",
      "status": "settled"
     }
    ]

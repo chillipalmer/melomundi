@@ -1,32 +1,30 @@
 {
- "key": "Q365555|fact|active|wd:Q83634621|",
- "musician": "Josef Rheinberger",
- "musician_qid": "Q365555",
+ "key": "Q1303974|fact|studied|wd:Q506398|",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "role": "active",
-  "place": "wd:Q83634621",
-  "reason": "Claude's stage check: database check: The item is a church in Oberau, but the sentence means the parish church of St. Ludwig in Munich.",
+  "role": "studied",
+  "place": "wd:Q506398",
+  "reason": "Claude's stage check: database check: The sentence means Claremont in Perth, Australia, but the item is Claremont, California.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q83634621",
+ "matched_to": "Q506398",
  "facts": [
   {
-   "role": "active",
+   "role": "studied",
    "names_as_read": [
-    "Pfarrkirche St. Ludwig"
+    "Claremont"
    ],
-   "matched_label": "St. Ludwig",
+   "matched_label": "Claremont",
    "how": "searched",
-   "dates": [
-    "1854"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=269972299",
-     "n": 11,
-     "sentence": "1854 wurde Rheinberger Vizeorganist an der Pfarrkirche St. Ludwig und 1857 Hoforganist an der Theatinerkirche (St. Kajetan).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 28,
+     "sentence": "He approached the Roman Catholic Archbishop of Perth and arranged for Eileen to be sent to Loreto Convent in Claremont, Perth, to continue her schooling.",
      "status": "settled"
     }
    ]

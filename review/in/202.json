@@ -1,30 +1,32 @@
 {
- "key": "Q5935478|link|teacher_of|wd:Q716839",
- "musician": "Mirza Abdollah",
- "musician_qid": "Q5935478",
+ "key": "Q22133269|fact|born|wd:Q1861|",
+ "musician": "Jaroenjai Sundaravadin",
+ "musician_qid": "Q22133269",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q716839",
-  "reason": "Claude's stage check: database check: The item is an Ahmadiyya religious leader, not the Persian music pupil Mirza Nasir.",
+  "role": "born",
+  "place": "wd:Q1861",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as the Khlong Bang Sai Kai neighbourhood in Thonburi, so Bangkok alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q716839",
+ "matched_to": "Q1861",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "born",
    "names_as_read": [
-    "میرزا نصیر"
+    "กรุงเทพมหานคร"
    ],
-   "matched_label": "Mirza Nasir Ahmad",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Bangkok",
+   "how": "link",
+   "dates": [
+    "16 กันยายน พ.ศ. 2458"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44501410",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13276387",
      "n": 7,
-     "sentence": "وی با تجدید نظر در دستگاه‌های دوازده‌گانه موسیقی ملی ایران و ادغام بعضی از آن‌ها با هم، هفت دستگاه کامل و مجزا پدید آورد که این هفت دستگاه را سه تن از شاگردانش به نام‌های میرزا نصیر، فرصت شیرازی و مهدی‌قلی هدایت طی هفت سال نت‌نویسی کردند.",
+     "sentence": "134 เป็นบุตรีคนสุดท้องของพระยาเสนาะดุริยางค์ (แช่ม สุนทรวาทิน) กับคุณหญิงเสนาะดุริยางค์ (เรือน อ๊อกกังวาล) เกิด ณ บ้านย่านคลองบางไส้ไก่ ฝั่งธนบุรี กรุงเทพมหานคร บิดาเป็นนักดนตรีไทยที่มีชื่อเสียงโด่งดังและเป็นเจ้ากรมพิณพาทย์หลวงในรัชสมัยพระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว รัชกาลที่ 5 มีพี่น้องร่วมมารดาทั้งหมด 4 คน คือ เลียบ เลื่อน เชื้อ และเจริญ (นามเดิม) และมีพี่น้องต่างมารดา (ทรัพย์) จำนวน 2 คน คือ ช้าและเชื่อง ในจำนวนพี่น้องทั้ง 6 คนนั้น มีพี่สาวคือ นางเลื่อน สุนทรวาทิน (ผลาสินธุ์) เป็นนักร้องเพลงไทยที่มีชื่อเสียง เมื่อแรกเกิดได้ไม่นาน บิดาได้นำทองคำบริสุทธิ์ฝนให้กินวันละหยดเป็นเวลา 3 วัน และได้ตั้งชื่อว่า “เจริญ” ซึ่งต่อมาได้เปลี่ยนมาเป็น “เจริญใจ” ในภายหลัง และมีชื่อเรียกในหมู่พี่น้องว่า “เล็ก” เนื่องจากเป็นลูกคนสุดท้อง",
      "status": "settled"
     }
    ]

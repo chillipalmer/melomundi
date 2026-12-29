@@ -1,30 +1,32 @@
 {
- "key": "Q24053502|fact|born|wd:Q5511297|",
- "musician": "Terry Gajraj",
- "musician_qid": "Q24053502",
+ "key": "Q80424|fact|performed|wd:Q36687|",
+ "musician": "Nelly Furtado",
+ "musician_qid": "Q80424",
  "mark": {
-  "role": "born",
-  "place": "wd:Q5511297",
-  "reason": "Claude's stage check: database check: The item is Fyrish in Scotland, not the village in Guyana.",
+  "role": "performed",
+  "place": "wd:Q36687",
+  "reason": "Claude's stage check: database check: Her hometown is Victoria in British Columbia, not the Australian state.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5511297",
+ "matched_to": "Q36687",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Fyrish"
+    "Victoria"
    ],
-   "matched_label": "Fyrish",
+   "matched_label": "Victoria",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "March 2007"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353547628",
-     "n": 1,
-     "sentence": "Born in the village of Fyrish, near the Corentyne River, in Guyana, he is the eldest of three children and son of a school teacher.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393279917",
+     "n": 72,
+     "sentence": "She returned in March 2007 to her hometown of Victoria to perform a concert at the Save-On Foods Memorial Centre.",
      "status": "settled"
     }
    ]

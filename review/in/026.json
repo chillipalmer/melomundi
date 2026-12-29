@@ -1,30 +1,30 @@
 {
- "key": "Q298022|fact|performed|wd:Q31487|",
- "musician": "Anna German",
- "musician_qid": "Q298022",
+ "key": "Q260885|link|work_performed_by|wd:Q4191151",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q31487",
-  "reason": "Claude's stage check: database check: The sentence is a fragment naming a student festival in Kraków and does not say she performed there.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4191151",
+  "reason": "Claude's stage check: database check: Zemlyanikin is a film actor, not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q31487",
+ "matched_to": "Q4191151",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Kraków"
+    "В. М. Земляникин"
    ],
-   "matched_label": "Kraków",
-   "how": "searched",
+   "matched_label": "Vladimir Zemlyanikin",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80919762",
-     "n": 49,
-     "sentence": "Ogólnopolskim Festiwalu Kultury Studenckiej w Krakowie.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156429350",
+     "n": 317,
+     "sentence": "Кобзон, Н. Н. Рыбников и В. М. Земляникин.",
      "status": "settled"
     }
    ]

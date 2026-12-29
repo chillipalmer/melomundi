@@ -1,30 +1,52 @@
 {
- "key": "Q2000237|link|collaborated|wd:Q187844",
- "musician": "Rupee",
- "musician_qid": "Q2000237",
+ "key": "Q20049123|link|collaborated|wd:Q10389101",
+ "musician": "Los Porongas",
+ "musician_qid": "Q20049123",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q187844",
-  "reason": "Claude's stage check: database check: The sentence is a bare list of names and states no work with Rupee.",
+  "artist": "wd:Q10389101",
+  "reason": "Claude's stage check: database check: The sentence names Hélio Flanders himself, but the match is his band Vanguart.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q187844",
+ "matched_to": "Q10389101",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Pitbull"
+    "Hélio Flanders"
    ],
-   "matched_label": "Pitbull",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Vanguart",
+   "how": "searched",
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1359518902",
-     "n": 69,
-     "sentence": "Pitbull, Nina Sky & Swizz Beatz",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=61418454",
+     "n": 7,
+     "sentence": "O disco tem a participação de Hélio Flanders (Vanguart), Maurício Pereira (Os Mulheres Negras) e teve uma faixa produzida em parceria com o eterno guitarrista da Legião Urbana, Dado Villa-Lobos.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Hélio Flanders"
+   ],
+   "matched_label": "Vanguart",
+   "how": "searched",
+   "dates": [
+    "2011"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=61418454",
+     "n": 7,
+     "sentence": "O disco tem a participação de Hélio Flanders (Vanguart), Maurício Pereira (Os Mulheres Negras) e teve uma faixa produzida em parceria com o eterno guitarrista da Legião Urbana, Dado Villa-Lobos.",
      "status": "settled"
     }
    ]

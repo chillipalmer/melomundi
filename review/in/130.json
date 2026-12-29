@@ -1,32 +1,30 @@
 {
- "key": "Q45909|fact|performed|wd:Q1535378|",
- "musician": "John Cale",
- "musician_qid": "Q45909",
+ "key": "Q1284787|fact|studied|wd:Q568168|",
+ "musician": "Edino Krieger",
+ "musician_qid": "Q1284787",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1535378",
-  "reason": "Claude's stage check: database check: The sentence says he curated a festival at the Paradiso, not that he performed there.",
+  "role": "studied",
+  "place": "wd:Q568168",
+  "reason": "Claude's stage check: database check: The Juilliard School is in New York City, not the town of Nova Iorque in Maranhão, Brazil.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1535378",
+ "matched_to": "Q568168",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Paradiso"
+    "Nova Iorque"
    ],
-   "matched_label": "Paradiso",
-   "how": "link",
-   "dates": [
-    "February 1998"
-   ],
+   "matched_label": "Nova Iorque",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393410394",
-     "n": 155,
-     "sentence": "In February, he was the curator of a one day festival called \"With a Little Help from My Friends\" at the Paradiso in Amsterdam with the Metropole Orkest.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73619717",
+     "n": 10,
+     "sentence": "Em seguida recebeu bolsa para estudar por um ano na Juilliard School of Music de Nova Iorque, na classe de composição de Peter Mennin.",
      "status": "settled"
     }
    ]

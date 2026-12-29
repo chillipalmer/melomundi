@@ -1,37 +1,30 @@
 {
- "key": "Q234754|fact|born|wd:Q3398900|",
- "musician": "Shirley Bassey",
- "musician_qid": "Q234754",
+ "key": "Q3972370|fact|studied|wd:Q7397107|",
+ "musician": "Maria Cordero",
+ "musician_qid": "Q3972370",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3398900",
-  "reason": "Claude's stage check: database check: The sentences give a more specific birthplace, 182 Bute Street, than Tiger Bay.",
+  "role": "studied",
+  "place": "wd:Q7397107",
+  "reason": "Claude's stage check: database check: The item is a school in Hong Kong, while the sentence means a school near her home in Macau.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3398900",
+ "matched_to": "Q7397107",
  "facts": [
   {
-   "role": "born",
+   "role": "studied",
    "names_as_read": [
-    "Tiger Bay"
+    "嘉諾撒聖心中學小學部"
    ],
-   "matched_label": "Tiger Bay",
-   "how": "link",
+   "matched_label": "Sacred Heart Canossian College",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "cy",
-     "url": "https://cy.wikipedia.org/w/index.php?oldid=15723630",
-     "n": 4,
-     "sentence": "Ganwyd Bassey yn 182 Stryd Bute, Tiger Bay, Caerdydd i forwr o dad a oedd yn Efik Nigeriaidd a mam o Swydd Efrog.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393613198",
-     "n": 17,
-     "sentence": "Shirley Veronica Bassey was born the sixth and youngest child of Henry Bassey and Eliza Jane Start on Bute Street in Tiger Bay, Cardiff.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96119235",
+     "n": 5,
+     "sentence": "瑪俐亞在葡屬澳門出生，早年在普濟禪院所在地觀音堂街的舊樓生活，曾就讀住所附近美副將大馬路的嘉諾撒聖心中學小學部。",
      "status": "settled"
     }
    ]

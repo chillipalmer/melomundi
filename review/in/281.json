@@ -1,30 +1,32 @@
 {
- "key": "Q7456036|fact|lived|wd:Q2218140|",
- "musician": "Sesenne",
- "musician_qid": "Q7456036",
+ "key": "Q330201|link|member_of|wd:Q844090",
+ "musician": "Ma Sicong",
+ "musician_qid": "Q330201",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2218140",
-  "reason": "Claude's stage check: database check: The item is La Pointe in Wisconsin, not the La Pointe at Mon Repos in Saint Lucia.",
+  "type": "member_of",
+  "artist": "wd:Q844090",
+  "reason": "Claude's stage check: database check: The 1940 orchestra he conducted was a different, wartime body from today's China National Symphony Orchestra.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2218140",
+ "matched_to": "Q844090",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "La Pointe"
+    "中华交响乐团"
    ],
-   "matched_label": "La Pointe",
+   "matched_label": "China National Symphony Orchestra",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1940年6月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1341129814",
-     "n": 34,
-     "sentence": "They made their home in Mon Repos, La Pointe.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95963474",
+     "n": 108,
+     "sentence": "1940年6月，马思聪出任中华交响乐团的指挥。",
      "status": "settled"
     }
    ]

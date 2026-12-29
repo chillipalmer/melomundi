@@ -1,55 +1,32 @@
 {
- "key": "Q3015811|link|collaborated|wd:Q3542032",
- "musician": "Danyèl Waro",
- "musician_qid": "Q3015811",
+ "key": "Q78516|fact|performed|wd:Q90|",
+ "musician": "Anna Netrebko",
+ "musician_qid": "Q78516",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3542032",
-  "reason": "Claude's stage check: database check: The name read is Tumi, the rapper who sings with Waro, but the match is his group Tumi and the Volume.",
+  "role": "performed",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence specifies Versailles, but the fact gives only Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3542032",
+ "matched_to": "Q90",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Tumi"
+    "Париж"
    ],
-   "matched_label": "Tumi and the Volume",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "2015"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236777219",
-     "n": 59,
-     "sentence": "* Tumi and the Volume sur l'album Pick a Dream, la onzième piste (Play Nice) comporte un titre caché où Danyel Waro chante avec Tumi.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236777219",
-     "n": 60,
-     "sentence": "La collaboration semble continuer car sur le dernier album du chanteur réunionnais Aou Amwin, on retrouve Tumi sur le titre Mandela.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Tumi"
-   ],
-   "matched_label": "Tumi and the Volume",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236777219",
-     "n": 59,
-     "sentence": "* Tumi and the Volume sur l'album Pick a Dream, la onzième piste (Play Nice) comporte un titre caché où Danyel Waro chante avec Tumi.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
+     "n": 29,
+     "sentence": "В Париже (Версаль), Вене, Москве, Праге и Барселоне артисты исполнили арии из итальянских опер в сопровождении оркестров под управлением дирижёра Марко Армильято.",
      "status": "settled"
     }
    ]

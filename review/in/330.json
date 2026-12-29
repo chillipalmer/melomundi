@@ -1,30 +1,32 @@
 {
- "key": "Q168155|fact|active|wd:Q9344361|",
- "musician": "Zbigniew Preisner",
- "musician_qid": "Q168155",
+ "key": "Q921267|fact|performed|wd:Q79728|",
+ "musician": "Phish",
+ "musician_qid": "Q921267",
  "mark": {
-  "role": "active",
-  "place": "wd:Q9344361",
-  "reason": "Claude's stage check: database check: The sentence means the Stary Teatr in Kraków, but the item is a former theatre in Łódź.",
+  "role": "performed",
+  "place": "wd:Q79728",
+  "reason": "Claude's stage check: database check: The concert was in Auburn, Maine, but the item is Auburn, Alabama.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9344361",
+ "matched_to": "Q79728",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Stary Teatr"
+    "Auburn"
    ],
-   "matched_label": "Stary Teatr Wielki",
+   "matched_label": "Auburn",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "August 1991"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80293536",
-     "n": 16,
-     "sentence": "Po sukcesach w Piwnicy rozpoczął współpracę ze Starym Teatrem w Krakowie, a później przyszedł czas pierwszych kompozycji filmowych.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
+     "n": 77,
+     "sentence": "In August of that year, Phish played an outdoor concert at their friend Amy Skelton's horse farm in Auburn, Maine that acted as a prototype for their later all-day festival events.",
      "status": "settled"
     }
    ]

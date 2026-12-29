@@ -1,39 +1,39 @@
 {
- "key": "Q652292|link|student_of|wd:Q11719648",
- "musician": "Mieczysław Fogg",
- "musician_qid": "Q652292",
+ "key": "Q382748|fact|performed|wd:Q5061610|",
+ "musician": "Howard Hanson",
+ "musician_qid": "Q382748",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q11719648",
-  "reason": "Claude's stage check: database check: The sentence means a singing professor in Warsaw, but the item is a Polish journalist.",
+  "role": "performed",
+  "place": "wd:Q5061610",
+  "reason": "Claude's stage check: database check: The item is the Central Park Mall, while the Naumburg Bandshell has its own item (Q124784443).",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11719648",
+ "matched_to": "Q5061610",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "Jan Łysakowski"
+    "Naumburg Bandshell"
    ],
-   "matched_label": "Jan Łysakowski",
-   "how": "same name",
+   "matched_label": "Central Park Mall",
+   "how": "searched",
    "dates": [
-    "1922"
+    "1955"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392453428",
-     "n": 8,
-     "sentence": "There his friend, Ludwik Sempoliński, made him join the classes of music organized by Jan Łysakowski, Eugeniusz Mossakowski, Wacław Brzeziński, Ignacy Dygas and many other notable Polish musicians of the epoch.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392708047",
+     "n": 65,
+     "sentence": "In 1955, he conducted the Naumburg Orchestral Concerts, in the Naumburg Bandshell, Central Park, in the summer series.",
      "status": "settled"
     },
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81273103",
-     "n": 14,
-     "sentence": "Podczas próby kolęd usłyszał go Ludwik Sempoliński i skierował (grudzień 1922) na naukę śpiewu do profesora Jana Łysakowskiego na Wydziale Wokalistyki Szkoły Muzycznej im. Fryderyka Chopina.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392708047",
+     "n": 77,
+     "sentence": "In 1955, he conducted a concert in the Naumburg Orchestral Concerts, in the Naumburg Bandshell, Central Park, in the summer series.",
      "status": "settled"
     }
    ]

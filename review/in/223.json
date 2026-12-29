@@ -1,30 +1,33 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q97167246",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|fact|died|wd:Q60158|",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q97167246",
-  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say Năm Cơ taught Thanh Hương.",
+  "role": "died",
+  "place": "wd:Q60158",
+  "reason": "Claude's stage check: database check: The sentence gives his ranch at Teacalco, but the fact gives only the state of Guerrero.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q97167246",
+ "matched_to": "Q60158",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "died",
    "names_as_read": [
-    "Thanh Hương"
+    "Guerrero"
    ],
-   "matched_label": "Thanh Hương",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Guerrero",
+   "how": "link",
+   "dates": [
+    "July 13, 2015",
+    "13 de julio de 2015"
+   ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
+     "n": 47,
+     "sentence": "On July 13, 2015, Joan Sebastian died at 7:15pm (UTC-06:00) at his ranch Cruz de la Sierra, Teacalco Guerrero, Mexico, due to bone cancer.",
      "status": "settled"
     }
    ]

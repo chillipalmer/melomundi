@@ -1,32 +1,32 @@
 {
- "key": "Q459219|fact|performed|wd:Q392748|",
- "musician": "Violeta Urmana",
- "musician_qid": "Q459219",
+ "key": "Q41508862|fact|born|wd:Q1660454|",
+ "musician": "Pat Boy",
+ "musician_qid": "Q41508862",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q392748",
-  "reason": "Claude's stage check: database check: The sentence means Switzerland, but the item is a village in Lithuania.",
+  "role": "born",
+  "place": "wd:Q1660454",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Pino Suarez, but the fact gives only the municipality.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q392748",
+ "matched_to": "Q1660454",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Šveicarija"
+    "Felipe Carrillo Puerto"
    ],
-   "matched_label": "Šveicarija",
-   "how": "searched",
+   "matched_label": "Felipe Carrillo Puerto Municipality",
+   "how": "link",
    "dates": [
-    "1993 m."
+    "24 December 1991"
    ],
    "sentences": [
     {
-     "lang": "lt",
-     "url": "https://lt.wikipedia.org/w/index.php?oldid=7929226",
-     "n": 14,
-     "sentence": "Nuo 1993 m. pradėjo laisvai samdomos dainininkės karjerą Vokietijoje, Šveicarijoje, Prancūzijoje.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390123858",
+     "n": 3,
+     "sentence": "Pat Boy was born in a small village of Pino Suarez in the municipality of Felipe Carrillo Puerto.",
      "status": "settled"
     }
    ]

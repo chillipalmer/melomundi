@@ -1,30 +1,32 @@
 {
- "key": "Q44385343|fact|lived|wd:Q11506|",
- "musician": "I Wayan Beratha",
- "musician_qid": "Q44385343",
+ "key": "Q4517117|fact|performed|wd:Q4146866|",
+ "musician": "Cholbon",
+ "musician_qid": "Q4517117",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q11506",
-  "reason": "Claude's stage check: database check: The sentence places his house at Banjar Abian Kapas Kaja, Denpasar, so Denpasar alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q4146866",
+  "reason": "Claude's stage check: database check: The sentence says only Молодёжный театр, and nothing in it points to the theatre in Barnaul.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q11506",
+ "matched_to": "Q4146866",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Denpasar"
+    "Молодёжный театр"
    ],
-   "matched_label": "Denpasar",
+   "matched_label": "Altai Youth Theatre",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "январе 1991 года"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=38812004",
-     "n": 5,
-     "sentence": "També va obtenir nombrosos premis i reconeixements per la seva labor docent, els quals es conserven a la seva casa a Banjar Abian Kapas Kaja, Denpasar.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
+     "n": 43,
+     "sentence": "Съёмки проводились, в частности, во время концерта в Молодёжном театре.",
      "status": "settled"
     }
    ]

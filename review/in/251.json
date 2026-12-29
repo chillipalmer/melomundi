@@ -1,30 +1,56 @@
 {
- "key": "Q7266399|link|influenced_by|wd:Q1110560",
- "musician": "Qamar-ol-Moluk Vaziri",
- "musician_qid": "Q7266399",
+ "key": "Q590725|link|collaborated|wd:Q16721243",
+ "musician": "Laskovyi Mai",
+ "musician_qid": "Q590725",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1110560",
-  "reason": "Claude's stage check: database check: The sentence states fondness for the singer and a wish to meet her, not a musical influence.",
+  "type": "collaborated",
+  "artist": "wd:Q16721243",
+  "reason": "Claude's stage check: database check: Shurochkin is only credited with the music of songs the group sang, which is performed_work_by, not collaborated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1110560",
+ "matched_to": "Q16721243",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "ام کلثوم"
+    "Владимир Шурочкин"
    ],
-   "matched_label": "Umm Kulthum",
+   "matched_label": "Vladimir Shurochkin",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156523812",
+     "n": 150,
+     "sentence": "Гольцева, музыка: Владимир Шурочкин: Калейдоскоп, Ласковый май, Уходит лето, Гуд бай, бэби!",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Vladimir Shurochkin",
+    "Владимир Шурочкин"
+   ],
+   "matched_label": "Vladimir Shurochkin",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45389537",
-     "n": 263,
-     "sentence": "قمر به ام کلثوم، خوانندهٔ مصری علاقهٔ زیادی داشت و یکی از آرزوهایش آن بود که به مصر برود و با ام کلثوم ملاقات کند.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1321801124",
+     "n": 45,
+     "sentence": "*Vladimir Shurochkin (Владимир Шурочкин)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156523812",
+     "n": 58,
+     "sentence": "# Владимир Шурочкин — вокалист, композитор",
      "status": "settled"
     }
    ]

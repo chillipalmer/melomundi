@@ -1,30 +1,52 @@
 {
- "key": "Q28531431|link|performed_work_by|wd:Q3247658",
- "musician": "Faia Younan",
- "musician_qid": "Q28531431",
+ "key": "Q12472497|link|played_with|wd:Q56394496",
+ "musician": "Armada",
+ "musician_qid": "Q12472497",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q3247658",
-  "reason": "Claude's stage check: database check: Fairuz is the singer of those songs, and the sentence does not say she wrote them.",
+  "type": "played_with",
+  "artist": "wd:Q56394496",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names and does not say the band performed with Nissa Sabyan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3247658",
+ "matched_to": "Q56394496",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Fairuz"
+    "Nissa Sabyan"
    ],
-   "matched_label": "Fairuz",
+   "matched_label": "Nissa Sabyan",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839082",
-     "n": 6,
-     "sentence": "The video, which addresses the political reality of the Middle East and features Younan's rendition of several songs by Lebanese diva Fairuz, went viral on YouTube and received exceptional attention, encouraging Younan to continue pursuing a career in music.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Nissa Sabyan"
+   ],
+   "matched_label": "Nissa Sabyan",
+   "how": "link",
+   "dates": [
+    "2020"
+   ],
+   "sentences": [
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
+     "n": 63,
+     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
      "status": "settled"
     }
    ]

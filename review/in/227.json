@@ -1,30 +1,32 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q10839884",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q1336103|link|related|wd:Q3034280",
+ "musician": "João Donato",
+ "musician_qid": "Q1336103",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q10839884",
-  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say he taught them.",
+  "type": "related",
+  "artist": "wd:Q3034280",
+  "reason": "Claude's stage check: database check: The sentence only says they dated in 1951, which is not a spouse or family link.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10839884",
+ "matched_to": "Q3034280",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "family",
    "names_as_read": [
-    "Út Bạch Lan"
+    "Dolores Duran"
    ],
-   "matched_label": "Út Bạch Lan",
+   "matched_label": "Dolores Duran",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1951"
+   ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71876164",
+     "n": 26,
+     "sentence": "Em 1951, aos 17 anos, namorou uma das maiores cantoras da MPB Dolores Duran, que tinha 21.",
      "status": "settled"
     }
    ]

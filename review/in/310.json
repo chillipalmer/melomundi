@@ -1,30 +1,32 @@
 {
- "key": "Q1676665|fact|performed|wd:Q5645104|",
- "musician": "The Merrymen",
- "musician_qid": "Q1676665",
+ "key": "Q527143|fact|lived|wd:Q956|",
+ "musician": "Nie Er",
+ "musician_qid": "Q527143",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5645104",
-  "reason": "Claude's stage check: database check: The item is a shopping mall in Chattanooga, while the sentence lists the concert hall in Hamilton, Ontario.",
+  "role": "lived",
+  "place": "wd:Q956",
+  "reason": "Claude's stage check: database check: The sentence only says he arrived and lodged at a guild hall, not that he made a home or stayed for months.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5645104",
+ "matched_to": "Q956",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Hamilton Place"
+    "Beiping"
    ],
-   "matched_label": "Hamilton Place",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Beijing",
+   "how": "link",
+   "dates": [
+    "10 August 1932"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360242992",
-     "n": 9,
-     "sentence": "They have been the highlight at such venues as The O'Keefe Center (now Meridian Hall), Skydome (Rogers Center), Hamilton Place, Royal Albert Hall, Royal Festival Hall, Massey Hall, and many others.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390378171",
+     "n": 28,
+     "sentence": "Nie arrived in Beiping on 10 August 1932 and lodged at the Yunnan Guild Hall.",
      "status": "settled"
     }
    ]

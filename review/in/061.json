@@ -1,66 +1,30 @@
 {
- "key": "Q25451482|link|played_with|wd:Q15442354",
- "musician": "Cheb Jilani",
- "musician_qid": "Q25451482",
+ "key": "Q502147|link|work_performed_by|wd:Q15070925",
+ "musician": "Andrei Eshpai",
+ "musician_qid": "Q502147",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q15442354",
-  "reason": "Claude's stage check: database check: The sentence means a Libyan singer called Amira in 2003, not the Dutch singer Amira Willighagen.",
+  "type": "work_performed_by",
+  "artist": "wd:Q15070925",
+  "reason": "Claude's stage check: database check: The sentence is only a name and does not say Lazarenko performed Eshpai's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q15442354",
+ "matched_to": "Q15070925",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "أميرة"
+    "Капиталина Лазаренко"
    ],
-   "matched_label": "Amira Willighagen",
-   "how": "searched",
-   "dates": [
-    "2003"
-   ],
+   "matched_label": "Kapitalina Lazarenko",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77021937",
-     "n": 6,
-     "sentence": "*(2003):واحشني بمشاركة أميرة",
-     "status": "settled"
-    },
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77021937",
-     "n": 12,
-     "sentence": "*: 2003: جائزة أفضل أغنية مشتركة في مهرجان الأغنية العربية الأول بأدائه أغنية «وحشني حبييي» صحبة المطربة الليبية «أميرة» واللذين شاركا معا في أوبريت «كلنا بنكمل بعض» الذي كتبه الشاعر المصري سيد حجاب ووضع ألحانه الموسيقار حلمي بكر",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "أميرة"
-   ],
-   "matched_label": "Amira Willighagen",
-   "how": "searched",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77021937",
-     "n": 6,
-     "sentence": "*(2003):واحشني بمشاركة أميرة",
-     "status": "settled"
-    },
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77021937",
-     "n": 12,
-     "sentence": "*: 2003: جائزة أفضل أغنية مشتركة في مهرجان الأغنية العربية الأول بأدائه أغنية «وحشني حبييي» صحبة المطربة الليبية «أميرة» واللذين شاركا معا في أوبريت «كلنا بنكمل بعض» الذي كتبه الشاعر المصري سيد حجاب ووضع ألحانه الموسيقار حلمي بكر",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156747492",
+     "n": 192,
+     "sentence": "Капиталина Лазаренко",
      "status": "settled"
     }
    ]

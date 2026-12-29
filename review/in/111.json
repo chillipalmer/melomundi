@@ -1,41 +1,32 @@
 {
- "key": "Q5979721|fact|performed|wd:Q30|",
- "musician": "I Wayan Suweca",
- "musician_qid": "Q5979721",
+ "key": "Q4517117|link|collaborated|wd:Q4262658",
+ "musician": "Cholbon",
+ "musician_qid": "Q4517117",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q30",
-  "reason": "Claude's stage check: database check: America stands beside Asia and Europe as a continent here, not as the United States.",
+  "type": "collaborated",
+  "artist": "wd:Q4262658",
+  "reason": "Claude's stage check: database check: The sentence fragment states no shared credited work with Lipnitsky.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q30",
+ "matched_to": "Q4262658",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "United States",
-    "Amerika"
+    "А. Д. Липницкий"
    ],
-   "matched_label": "United States",
+   "matched_label": "Aleksandr Lipnitsky",
    "how": "searched",
    "dates": [
-    "since the 1970s",
-    "sejak tahun 1970-an"
+    "1990"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390033076",
-     "n": 1,
-     "sentence": "Since the 1970s, he has taught and performed extensively throughout Asia, Europe, and America.",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29435106",
-     "n": 1,
-     "sentence": "Sejak tahun 1970-an, ia mengajar dan tampil secara luas di seluruh Asia, Eropa dan Amerika.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
+     "n": 35,
+     "sentence": "Липницким при поддержке А.",
      "status": "settled"
     }
    ]

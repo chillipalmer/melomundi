@@ -1,30 +1,32 @@
 {
- "key": "Q2854124|fact|lived|wd:Q172|",
- "musician": "Charles Camilleri",
- "musician_qid": "Q2854124",
+ "key": "Q502147|fact|studied|wd:Q372040|",
+ "musician": "Andrei Eshpai",
+ "musician_qid": "Q502147",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q172",
-  "reason": "Claude's stage check: database check: The sentence only says he met Stravinsky while in Toronto, not that he lived there.",
+  "role": "studied",
+  "place": "wd:Q372040",
+  "reason": "Claude's stage check: database check: The sentence means the Gnessin children's seven-year music school, not the Gnessin Academy.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q172",
+ "matched_to": "Q372040",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Toronto"
+    "Музыкальная школа имени Гнесиных"
    ],
-   "matched_label": "Toronto",
+   "matched_label": "Gnessin Russian Academy of Music",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1941"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389054331",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156747492",
      "n": 6,
-     "sentence": "Whilst in Toronto, he had contact with Stravinsky around the time of April 1962.",
+     "sentence": "В 1941 году окончил Детскую музыкальную школу-семилетку имени Гнесиных (класс В.",
      "status": "settled"
     }
    ]

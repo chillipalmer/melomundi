@@ -1,32 +1,32 @@
 {
- "key": "Q292972|fact|recorded|wd:Q189|",
- "musician": "Ólafur Arnalds",
- "musician_qid": "Q292972",
+ "key": "Q12488127|link|played_with|wd:Q3244604",
+ "musician": "Judika",
+ "musician_qid": "Q12488127",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q189",
-  "reason": "Claude's stage check: database check: The sentence speaks of travelling and collaborating in Iceland but does not state any recording there.",
+  "type": "played_with",
+  "artist": "wd:Q3244604",
+  "reason": "Claude's stage check: database check: The sentence only lists young performers at an event and does not say Judika performed with Rafael Tan.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q189",
+ "matched_to": "Q3244604",
  "facts": [
   {
-   "role": "recorded",
+   "role": "played_with",
    "names_as_read": [
-    "Iceland"
+    "Rafael Tan"
    ],
-   "matched_label": "Iceland",
-   "how": "searched",
+   "matched_label": "Rafael Landry Tanubrata",
+   "how": "link",
    "dates": [
-    "2016"
+    "Juni, 2015"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 59,
-     "sentence": "In June 2016 Ólafur announced his Island Songs project, which would involve him working with director Baldvin Z and travelling to seven different locations in Iceland over seven weeks, collaborating with seven different artists.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
+     "n": 110,
+     "sentence": "Generasi muda diwakili trio kakak beradik The Overtunes dan G.A.C serta penyanyi Rafael Tan, Melly Mono, Isyana Sarasvati dan peniup harmonika Rega Dauna.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q6844123|fact|born|wd:Q244|",
- "musician": "Mighty Gabby",
- "musician_qid": "Q6844123",
+ "key": "Q5904494|fact|lived|wd:Q1335|",
+ "musician": "Hugo Giménez Agüero",
+ "musician_qid": "Q5904494",
  "mark": {
-  "role": "born",
-  "place": "wd:Q244",
-  "reason": "Claude's stage check: database check: The sentence gives Emmerton, Barbados, but the fact says only Barbados.",
+  "role": "lived",
+  "place": "wd:Q1335",
+  "reason": "Claude's stage check: database check: The sentence says Giménez Agüero stopped in Montevideo before Buenos Aires, not that it was a home.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q244",
+ "matched_to": "Q1335",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Barbados"
+    "Montevideo"
    ],
-   "matched_label": "Barbados",
-   "how": "link",
+   "matched_label": "Montevideo",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384739308",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Emmerton, Barbados",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176663698",
+     "n": 7,
+     "sentence": "Recaló en Montevideo y luego en Buenos Aires.",
      "status": "settled"
     }
    ]

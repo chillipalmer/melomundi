@@ -1,0 +1,33 @@
+{
+ "key": "Q4226573|fact|born|wd:Q4277233|",
+ "musician": "Vadim Kozin",
+ "musician_qid": "Q4226573",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q4277233",
+  "reason": "Claude's stage check: database check: The sentence only mentions a memorial plaque on the street, not a birth there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4277233",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Малая Посадская улица"
+   ],
+   "matched_label": "Malaya Posadskaya Street",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156778244",
+     "n": 101,
+     "sentence": "280px|мини|Мемориальная доска в Санкт-Петербурге На Малой Посадской улице, д.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

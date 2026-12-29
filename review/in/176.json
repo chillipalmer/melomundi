@@ -1,30 +1,32 @@
 {
- "key": "Q6763185|link|collaborated|wd:Q10293296",
- "musician": "Mariene de Castro",
- "musician_qid": "Q6763185",
+ "key": "Q13519518|fact|lived|wd:Q8131|",
+ "musician": "Gordon Tobing",
+ "musician_qid": "Q13519518",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q10293296",
-  "reason": "Claude's stage check: database check: The item is an older composer known as Goiá, not the Gerson Silva who co-produced this album.",
+  "role": "lived",
+  "place": "wd:Q8131",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Plaju, not just Palembang.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10293296",
+ "matched_to": "Q8131",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Gerson Silva"
+    "Palembang"
    ],
-   "matched_label": "Gérson Coutinho da Silva",
+   "matched_label": "Palembang",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1942"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71772582",
-     "n": 24,
-     "sentence": "No disco, produzido por Mariene com Gerson Silva, e com direção musical de Jurandir Santana, contou com as participações especiais de Dona Nicinha de Santo Amaro, Rita da Barquinha, Ganhadeiras de Itapoã e do Grupo Pim, interpretou alguns de seus trabalhos mais conhecidos e ainda incluiu inéditas em sua voz.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343086547",
+     "n": 12,
+     "sentence": "In 1942, following the Japanese occupation of the Dutch East Indies, his father came for him and brought Gordon to Plaju, Palembang, to work at the oil company.",
      "status": "settled"
     }
    ]

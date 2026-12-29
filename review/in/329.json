@@ -1,30 +1,33 @@
 {
- "key": "Q168155|fact|studied|wd:Q9296386|",
- "musician": "Zbigniew Preisner",
- "musician_qid": "Q168155",
+ "key": "Q921267|fact|performed|wd:Q60|",
+ "musician": "Phish",
+ "musician_qid": "Q921267",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q9296386",
-  "reason": "Claude's stage check: database check: The sentence means the Sienkiewicz secondary school in Bobowa, but the item is a school in Częstochowa.",
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence only says Anastasio inducted Genesis in New York, not that Phish performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9296386",
+ "matched_to": "Q60",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Liceum Ogólnokształcące im. Henryka Sienkiewicza"
+    "New York City"
    ],
-   "matched_label": "IV Liceum Ogólnokształcące im. Henryka Sienkiewicza w Częstochowie",
+   "matched_label": "New York City",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "March 2010",
+    "July 21 to August 6, 2017"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80293536",
-     "n": 12,
-     "sentence": "Następnie ukończył Liceum Ogólnokształcące im. Henryka Sienkiewicza w Bobowej, po czym przez osiem miesięcy pracował na etacie jako dyrektor Gminnego Ośrodka Kultury w nieodległych, położonych na południe Ciężkowicach.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
+     "n": 216,
+     "sentence": "In March 2010, Anastasio inducted Genesis, one of his favorite bands, into the Rock and Roll Hall of Fame at the museum's annual ceremony in New York City.",
      "status": "settled"
     }
    ]

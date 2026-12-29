@@ -1,30 +1,32 @@
 {
- "key": "Q607807|fact|born|wd:Q408|",
- "musician": "Slim Dusty",
- "musician_qid": "Q607807",
+ "key": "Q464531|fact|performed|wd:Q7667307|",
+ "musician": "Maryla Rodowicz",
+ "musician_qid": "Q464531",
  "mark": {
-  "role": "born",
-  "place": "wd:Q408",
-  "reason": "Claude's stage check: database check: The birth place is Nulla Nulla Creek, New South Wales, so Australia alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q7667307",
+  "reason": "Claude's stage check: database check: The sentence is a fragment naming a place in Słomczyn and does not say she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q408",
+ "matched_to": "Q7667307",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Australia"
+    "Słomczyn"
    ],
-   "matched_label": "Australia",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Słomczyn",
+   "how": "correction",
+   "dates": [
+    "2006"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389303376",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Nulla Nulla Creek, New South Wales, Australia",
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
+     "n": 224,
+     "sentence": "Zygmunta w Słomczynie.",
      "status": "settled"
     }
    ]

@@ -1,52 +1,30 @@
 {
- "key": "Q292972|link|played_with|wd:Q456004",
- "musician": "Ólafur Arnalds",
- "musician_qid": "Q292972",
+ "key": "Q337588|fact|born|wd:Q42479|",
+ "musician": "Jyoti Prasad Agarwala",
+ "musician_qid": "Q337588",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q456004",
-  "reason": "Claude's stage check: database check: The sentence is a bare fragment of names and does not state that they played together.",
+  "role": "born",
+  "place": "wd:Q42479",
+  "reason": "Claude's stage check: database check: The sentence names Tamulbari Tea Estate, but the fact gives only Dibrugarh district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q456004",
+ "matched_to": "Q42479",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Atli Örvarsson"
+    "Dibrugarh district"
    ],
-   "matched_label": "Atli Örvarsson",
+   "matched_label": "Dibrugarh district",
    "how": "link",
-   "dates": [
-    "2016"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 69,
-     "sentence": "Atli Örvarsson & SinfoniaNord)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Atli Örvarsson"
-   ],
-   "matched_label": "Atli Örvarsson",
-   "how": "link",
-   "dates": [
-    "2016"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 69,
-     "sentence": "Atli Örvarsson & SinfoniaNord)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700147",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Tamulbari Tea Estate, Dibrugarh district, Assam, India",
      "status": "settled"
     }
    ]

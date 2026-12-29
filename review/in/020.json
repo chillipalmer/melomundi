@@ -1,30 +1,34 @@
 {
- "key": "Q2748525|fact|performed|wd:Q48821|",
- "musician": "Amjad Ali Khan",
- "musician_qid": "Q2748525",
+ "key": "Q260885|fact|born|wd:Q914|",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q48821",
-  "reason": "Claude's stage check: database check: The sentence means the Kennedy Center, a concert venue, not the Kennedy Space Center in Florida.",
+  "role": "born",
+  "place": "wd:Q914",
+  "reason": "Claude's stage check: database check: The sentence gives the neighbourhood Beketovka, but the fact has only Volgograd.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q48821",
+ "matched_to": "Q914",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "केनेडी सेंटर"
+    "Volgograd",
+    "Волгоград"
    ],
-   "matched_label": "Kennedy Space Center",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Volgograd",
+   "how": "link",
+   "dates": [
+    "November 9, 1929",
+    "9 ноября 1929 года"
+   ],
    "sentences": [
     {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6431532",
-     "n": 27,
-     "sentence": "इनमें कुछ प्रमुख हैं- रॉयल अल्बर्ट हॉल, रॉयल फेस्टिवल हॉल, केनेडी सेंटर, हाउस ऑफ कॉमन्स, फ़्रंकफ़र्ट का मोज़ार्ट हॉल, शिकागो सिंफनी सेंटर, ऑस्ट्रेलिया के सेंट जेम्स पैलेस और ओपेरा हाउस आदि।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372551366",
+     "n": 3,
+     "sentence": "She was born on November 9, 1929, in Beketovka (now a neighborhood in Volgograd), Russian SFSR, Soviet Union, and began playing the piano and composing music at an early age.",
      "status": "settled"
     }
    ]

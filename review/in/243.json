@@ -1,48 +1,32 @@
 {
- "key": "Q7097898|link|collaborated|wd:Q3061959",
- "musician": "Ophelia Marie",
- "musician_qid": "Q7097898",
+ "key": "Q11236913|link|has_member|wd:Q46026",
+ "musician": "Kangen Band",
+ "musician_qid": "Q11236913",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3061959",
-  "reason": "Claude's stage check: database check: She recorded with Gordon Henderson, but the item is the band Exile One.",
+  "type": "has_member",
+  "artist": "wd:Q46026",
+  "reason": "Claude's stage check: database check: Iim is a band member, but the item is the Indian Institutes of Management.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3061959",
+ "matched_to": "Q46026",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Gordon Henderson"
+    "Iim"
    ],
-   "matched_label": "Exile One",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Indian Institutes of Management",
+   "how": "searched",
+   "dates": [
+    "11 Maret 2011"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383658549",
-     "n": 11,
-     "sentence": "The song became a popular anthem among Dominicans, and she began recording with Gordon Henderson, placing herself at the forefront of cadence-lypso.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Gordon Henderson"
-   ],
-   "matched_label": "Exile One",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383658549",
-     "n": 11,
-     "sentence": "The song became a popular anthem among Dominicans, and she began recording with Gordon Henderson, placing herself at the forefront of cadence-lypso.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
+     "n": 66,
+     "sentence": "Pada tanggal 11 Maret 2011 seluruh anggota Kangen Band kecuali Eren (Dodhy, Andika, Tama, Iim, Izzy, dan Bebe) ditangkap atas tuduhan pemakaian narkoba. empat dari enam anggota bebas dari narkoba berdasarkan hasil tes urine.",
      "status": "settled"
     }
    ]

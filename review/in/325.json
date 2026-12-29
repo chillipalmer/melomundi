@@ -1,30 +1,30 @@
 {
- "key": "Q156472|fact|performed|wd:Q7995739|",
- "musician": "Witold Lutosławski",
- "musician_qid": "Q156472",
+ "key": "Q924162|fact|studied|wd:Q34433|",
+ "musician": "Peter Sculthorpe",
+ "musician_qid": "Q924162",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7995739",
-  "reason": "Claude's stage check: database check: The item is the currency lira with coordinates in Uganda, while the sentence means the café Lira where he played.",
+  "role": "studied",
+  "place": "wd:Q34433",
+  "reason": "Claude's stage check: database check: The sentence names Wadham College, Oxford, and the fact gives only the university.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7995739",
+ "matched_to": "Q34433",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Lira"
+    "Oxford"
    ],
-   "matched_label": "lira",
-   "how": "searched",
+   "matched_label": "University of Oxford",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80348855",
-     "n": 22,
-     "sentence": "Grali w kawiarni „SiM” („Sztuka i Moda”), „Lira”, „Aria” i „U Aktorek”.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393494116",
+     "n": 16,
+     "sentence": "He won a scholarship to study at Wadham College, Oxford, studying under Egon Wellesz.",
      "status": "settled"
     }
    ]

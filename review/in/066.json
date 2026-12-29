@@ -1,37 +1,56 @@
 {
- "key": "Q1158226|link|influenced_by|wd:Q6107",
- "musician": "Damaru",
- "musician_qid": "Q1158226",
+ "key": "Q78516|fact|performed|wd:Q55019|",
+ "musician": "Anna Netrebko",
+ "musician_qid": "Q78516",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q6107",
-  "reason": "Claude's stage check: database check: Tupac is an idol who inspired the stage name, and no influence on the music is stated.",
+  "role": "performed",
+  "place": "wd:Q55019",
+  "reason": "Claude's stage check: database check: The sentences mean the opera house at Covent Garden, but the item is the London district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6107",
+ "matched_to": "Q55019",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Tupac Shakur"
+    "Covent Garden",
+    "Ковент-Гарден"
    ],
-   "matched_label": "Tupac Shakur",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Covent Garden",
+   "how": "searched",
+   "dates": [
+    "January 2008",
+    "2003",
+    "11 сентября 2025"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379097480",
-     "n": 6,
-     "sentence": "Damaru derived his stage name from his idol Tupac Shakur: the second name of this American rapper was \"Amaru\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
+     "n": 32,
+     "sentence": "She then performed Donna Anna at Covent Garden, but withdrew from some performances due to illness.",
      "status": "settled"
     },
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=71495478",
-     "n": 5,
-     "sentence": "Zijn artiestennaam Damaru ontleende hij aan de tweede voornaam van de Amerikaanse rapper en zijn idool Tupac Shakur, \"Amaru\", die hij combineerde met de letter D van zijn voornaam Dino.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
+     "n": 36,
+     "sentence": "Also in 2007, Time magazine placed her on its Time 100.In January 2008 she performed Violetta at the Royal Opera House, Covent Garden to triumphant acclaim on the opening night, opposite Jonas Kaufmann and Dmitri Hvorostovsky in performances conducted by Maurizio Benini.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
+     "n": 17,
+     "sentence": "В 2003 году в репертуар Нетребко были включены роли Виолетты в опере Джузеппе Верди «Травиата», которая прошла в Мюнхене, главная роль в «Лючии ди Ламмермур» на представлении в Los Angeles Opera, роль Донны Анны на представлении в Ковент-Гардене.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
+     "n": 133,
+     "sentence": "11 сентября 2025 года Нетребко выступила в театре Ковент-Гарден в постановке оперы «То́ска», исполнив заглавную роль.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,55 @@
 {
- "key": "Q7097898|link|played_with|wd:Q3061959",
- "musician": "Ophelia Marie",
- "musician_qid": "Q7097898",
+ "key": "Q11236913|link|has_member|wd:Q16185856",
+ "musician": "Kangen Band",
+ "musician_qid": "Q11236913",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3061959",
-  "reason": "Claude's stage check: database check: The sentence names Gordon Henderson, but the item is his band Exile One.",
+  "type": "has_member",
+  "artist": "wd:Q16185856",
+  "reason": "Claude's stage check: database check: Bebe is the band's Indonesian bassist, not the American singer Bebe Rexha.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3061959",
+ "matched_to": "Q16185856",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Gordon Henderson"
+    "Bebe"
    ],
-   "matched_label": "Exile One",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Bebe Rexha",
+   "how": "searched",
+   "dates": [
+    "2005",
+    "Oktober 2020",
+    "11 Maret 2011"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383658549",
-     "n": 11,
-     "sentence": "The song became a popular anthem among Dominicans, and she began recording with Gordon Henderson, placing herself at the forefront of cadence-lypso.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
+     "n": 3,
+     "sentence": "Formasi Cleopatra berbeda dengan personil Kangen Band yang kita ketahui sekarang, yang sama hanyalah basisnya Bebe dan Dodhy sendiri, nama Kangen adalah nama samaran Dodhy ketika berkenalan dengan seseorang.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Gordon Henderson"
-   ],
-   "matched_label": "Exile One",
-   "how": "link",
-   "dates": [],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383658549",
-     "n": 11,
-     "sentence": "The song became a popular anthem among Dominicans, and she began recording with Gordon Henderson, placing herself at the forefront of cadence-lypso.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
+     "n": 5,
+     "sentence": "Kangen Band dibentuk di Bandar Lampung pada tahun 2005 yang didirikan oleh Dodhy Hardiyanto (gitar sekaligus pencipta lagu), ia mengajak satu persatu teman temanya untuk membuat sebuah grup band, ia mengajak Tama (gitar), Bebe (bass), Izzy (keyboard), dan Baim (drum), sebelum Andika Mahesa bergabung sebagai vokalis, Kangen band vokalnya diisi oleh Dodhy sendiri, ia merangkap sebagai vokalis dan gitaris.",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
+     "n": 53,
+     "sentence": "Namun, perjalanan karier formasi ini kemudian berubah, karena pada bulan Oktober 2020, Kangen Band melakukan reuni dengan formasi awal mereka, yang terdiri dari Andika (vokal), Dodhy (gitar), Izzy (keyboard), Tama (gitar), dan Bebe (bass), dalam acara Synchronize Fest.",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
+     "n": 66,
+     "sentence": "Pada tanggal 11 Maret 2011 seluruh anggota Kangen Band kecuali Eren (Dodhy, Andika, Tama, Iim, Izzy, dan Bebe) ditangkap atas tuduhan pemakaian narkoba. empat dari enam anggota bebas dari narkoba berdasarkan hasil tes urine.",
      "status": "settled"
     }
    ]

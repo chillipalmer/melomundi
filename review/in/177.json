@@ -1,32 +1,30 @@
 {
- "key": "Q464531|fact|performed|wd:Q116694791|",
- "musician": "Maryla Rodowicz",
- "musician_qid": "Q464531",
+ "key": "Q13519518|link|played_with|wd:Q104027",
+ "musician": "Gordon Tobing",
+ "musician_qid": "Q13519518",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q116694791",
-  "reason": "Claude's stage check: database check: The concert was in the Torwar hall, but the item is a housing estate of that name.",
+  "type": "played_with",
+  "artist": "wd:Q104027",
+  "reason": "Claude's stage check: database check: The sentence names only a vocalist called Douglas; nothing points to the actor Kirk Douglas.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q116694791",
+ "matched_to": "Q104027",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Torwar"
+    "Douglas"
    ],
-   "matched_label": "Torwar",
+   "matched_label": "Kirk Douglas",
    "how": "searched",
-   "dates": [
-    "1999"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 183,
-     "sentence": "Dzień przed premierą płyty zagrała koncert promocyjny na warszawskim Torwarze, którego reżyserem był Krzysztof Jasiński, choreografem – Agustin Egurrola, a sponsorem – Jan Kulczyk.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343086547",
+     "n": 17,
+     "sentence": "Gordon played the bass and ukulele, while Douglas performed the vocals.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q652292|fact|performed|wd:Q1786375|",
- "musician": "Mieczysław Fogg",
- "musician_qid": "Q652292",
+ "key": "Q382748|fact|studied|wd:Q6842463|",
+ "musician": "Howard Hanson",
+ "musician_qid": "Q382748",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1786375",
-  "reason": "Claude's stage check: database check: He sang in St. Anne's church, and the street only locates it, so the fact is less specific than the place stated.",
+  "role": "studied",
+  "place": "wd:Q6842463",
+  "reason": "Claude's stage check: database check: The sentence means Luther College in Wahoo, while the item is Midland University in Fremont, another town.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1786375",
+ "matched_to": "Q6842463",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Krakowskie Przedmieście"
+    "Luther College"
    ],
-   "matched_label": "Krakowskie Przedmieście Street",
-   "how": "searched",
+   "matched_label": "Midland University",
+   "how": "link",
    "dates": [
-    "1922"
+    "1911"
    ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81273103",
-     "n": 13,
-     "sentence": "W 1922 śpiewał w chórze w kościele św. Anny przy Krakowskim Przedmieściu.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392708047",
+     "n": 5,
+     "sentence": "Later, he studied at Luther College in Wahoo, receiving a diploma in 1911, then at the Institute of Musical Art, the forerunner of the Juilliard School, in New York City, where he studied with the composer and music theorist Percy Goetschius in 1914.",
      "status": "settled"
     }
    ]

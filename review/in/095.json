@@ -1,32 +1,30 @@
 {
- "key": "Q1009512|fact|performed|wd:Q2545738|",
- "musician": "George Wassouf",
- "musician_qid": "Q1009512",
+ "key": "Q915714|link|played_with|wd:Q2030965",
+ "musician": "Bright Eyes",
+ "musician_qid": "Q915714",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2545738",
-  "reason": "Claude's stage check: database check: He sang at the Carthage music festival, not the Carthage Film Festival.",
+  "type": "played_with",
+  "artist": "wd:Q2030965",
+  "reason": "Claude's stage check: database check: The sentence means the singer Neely Jenkins, not the band Tilly and the Wall.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2545738",
+ "matched_to": "Q2030965",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "مهرجان قرطاج"
+    "Neely Jenkins"
    ],
-   "matched_label": "Carthage Film Festival",
-   "how": "searched",
-   "dates": [
-    "1985"
-   ],
+   "matched_label": "Tilly and the Wall",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78550164",
-     "n": 26,
-     "sentence": "وفي عام 1985 غنَّى في مهرجان قرطاج في تونس أمام 15 ألفًا من عشَّاقه، وتبرَّع برَيع الحفلة للأعمال الخيرية.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378953342",
+     "n": 12,
+     "sentence": "Park Ave. bandmate Neely Jenkins also contributed vocals.",
      "status": "settled"
     }
    ]

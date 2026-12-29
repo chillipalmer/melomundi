@@ -1,30 +1,32 @@
 {
- "key": "Q2972083|fact|born|wd:Q262|",
- "musician": "Cherifa",
- "musician_qid": "Q2972083",
+ "key": "Q78516|fact|performed|wd:Q4160870|",
+ "musician": "Anna Netrebko",
+ "musician_qid": "Q78516",
  "mark": {
-  "role": "born",
-  "place": "wd:Q262",
-  "reason": "Claude's stage check: database check: The sentence gives Aït Halla, El-Maïn as the birthplace, and the fact says only Algeria.",
+  "role": "performed",
+  "place": "wd:Q4160870",
+  "reason": "Claude's stage check: database check: She sang in the Dzintari concert hall (Q555767), but the item is the Dzintari neighbourhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q262",
+ "matched_to": "Q4160870",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Algeria"
+    "Дзинтари"
    ],
-   "matched_label": "Algeria",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Dzintari",
+   "how": "searched",
+   "dates": [
+    "август 2010"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1366530525",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Aït Halla, El-Maïn, Algeria",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
+     "n": 27,
+     "sentence": "В августе 2010 года на конкурсе «Новая волна» в Юрмале в концертном зале «Дзинтари» исполнила вместе с Филиппом Киркоровым песню «Голос» (кавер на песню «La Voix» Малены Эрнман), таким образом открыв новую страницу в своём творчестве — стиль кроссовер.",
      "status": "settled"
     }
    ]

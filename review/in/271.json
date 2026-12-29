@@ -1,38 +1,32 @@
 {
- "key": "Q984486|fact|active|wd:Q44352066|",
- "musician": "Sabah Fakhri",
- "musician_qid": "Q984486",
+ "key": "Q97222180|fact|studied|wd:Q25457929|",
+ "musician": "Lyodra",
+ "musician_qid": "Q97222180",
  "mark": {
-  "role": "active",
-  "place": "wd:Q44352066",
-  "reason": "Claude's stage check: database check: The sentence means the Al-Rawda Mosque in Aleppo, Syria, and the item is a village in North Sinai, Egypt.",
+  "role": "studied",
+  "place": "wd:Q25457929",
+  "reason": "Claude's stage check: database check: The item is a school in Yogyakarta, not SMA Santo Thomas 2 in Medan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q44352066",
+ "matched_to": "Q25457929",
  "facts": [
   {
-   "role": "active",
+   "role": "studied",
    "names_as_read": [
-    "جامع الروضة",
-    "Al-Rawda Mosque"
+    "SMA Santo Thomas 2"
    ],
-   "matched_label": "Al-Rawda",
+   "matched_label": "SMA Santo Thomas",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2018 hingga tahun 2021"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78141236",
-     "n": 3,
-     "sentence": "كان في شبابه موظفاً بأوقاف حلب ومؤذِّناً في جامع الروضة هناك.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839038",
-     "n": 8,
-     "sentence": "After studying muwashshahat, rhythms, Samah dance, poems, adwar, solfège, and playing the oud—under the guidance of prominent figures in Arabic music and great Syrian musicians such as Sheikh Ali al-Darwish, Sheikh Omar al-Batsh, Majdi al-Aqili, Nadim and Ibrahim al-Darwish, Muhammad Rajab, and Aziz Ghannam—he worked in his youth as an employee for the Awqaf (religious endowments) of Aleppo and as a muezzin at the Al-Rawda Mosque there.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30283498",
+     "n": 14,
+     "sentence": "Setelah lulus SD, Lyodra melanjutkan pendidikan di SMP Santo Ignasius dari tahun 2015 hingga 2018 dan SMA Santo Thomas 2 dari tahun 2018 hingga tahun 2021.",
      "status": "settled"
     }
    ]

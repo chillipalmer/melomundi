@@ -1,57 +1,30 @@
 {
- "key": "Q46087|link|performed_work_by|wd:Q2727551",
- "musician": "Anouk",
- "musician_qid": "Q46087",
+ "key": "Q260885|link|work_performed_by|wd:Q4146749",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q2727551",
-  "reason": "Claude's stage check: database check: The sentence only says Hay offered to write songs for her, not that she performed any.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4146749",
+  "reason": "Claude's stage check: database check: The sentence only lists names and does not say the choir performed Pakhmutova's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2727551",
+ "matched_to": "Q4146749",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Barry Hay"
+    "Государственный академический русский народный хор им. М. Е. Пятницкого"
    ],
-   "matched_label": "Barry Hay",
-   "how": "searched",
-   "dates": [
-    "1996"
-   ],
-   "sentences": [
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72145046",
-     "n": 17,
-     "sentence": "Dit leidde in 1996 tot de single 'Mood Indigo', geschreven en geproduceerd door Hay en Golden Earring-gitarist George Kooymans.",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72145046",
-     "n": 25,
-     "sentence": "In oktober kwam Anouks debuutalbum Together Alone uit, geproduceerd door Hay en Kooymans.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Barry Hay"
-   ],
-   "matched_label": "Barry Hay",
-   "how": "searched",
+   "matched_label": "Pyatnitsky Choir",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390396530",
-     "n": 16,
-     "sentence": "Hay believed her to have talent and offered to write some songs for her.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156429350",
+     "n": 278,
+     "sentence": "Кристалинская, Государственный академический русский народный хор им. М. Е. Пятницкого.",
      "status": "settled"
     }
    ]

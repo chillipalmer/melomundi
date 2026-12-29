@@ -1,0 +1,35 @@
+{
+ "key": "Q220730|fact|performed|wd:Q179224|",
+ "musician": "The Killers",
+ "musician_qid": "Q220730",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q179224",
+  "reason": "Claude's stage check: database check: The festival was in Dover, Delaware, but the item is Dover in England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q179224",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Dover"
+   ],
+   "matched_label": "Dover",
+   "how": "searched",
+   "dates": [
+    "July 2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391793013",
+     "n": 139,
+     "sentence": "That same month, they headlined Saturday night at the inaugural Firefly Music Festival in Dover, Delaware.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

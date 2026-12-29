@@ -1,0 +1,33 @@
+{
+ "key": "Q51337158|fact|born|wd:Q41547|",
+ "musician": "Tallpree",
+ "musician_qid": "Q51337158",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q41547",
+  "reason": "Claude's stage check: database check: The sentence names Vendome, St. George's, but the fact gives only St. George's.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q41547",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Grenada"
+   ],
+   "matched_label": "St. George's",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1309499383",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Vendome, St. George's, Grenada",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

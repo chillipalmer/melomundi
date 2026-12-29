@@ -1,32 +1,32 @@
 {
- "key": "Q399890|fact|lived|wd:Q84|",
- "musician": "Eddy Grant",
- "musician_qid": "Q399890",
+ "key": "Q4412230|fact|studied|wd:Q10902271|",
+ "musician": "Arkady Severny",
+ "musician_qid": "Q4412230",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q84",
-  "reason": "Claude's stage check: database check: The sentence gives Kentish Town, which is more specific than London.",
+  "role": "studied",
+  "place": "wd:Q10902271",
+  "reason": "Claude's stage check: database check: School No. 25 is in Ivanovo, Russia, not Beijing.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q84",
+ "matched_to": "Q10902271",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "London"
+    "средняя школа № 25"
    ],
-   "matched_label": "London",
+   "matched_label": "Beijing No. 25 Middle School",
    "how": "searched",
    "dates": [
-    "1960"
+    "1956"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388914010",
-     "n": 10,
-     "sentence": "In 1960, he and his brother joined their parents in the Kentish Town area of London.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
+     "n": 6,
+     "sentence": "В 1956 году окончил среднюю школу № 25 города Иваново.",
      "status": "settled"
     }
    ]

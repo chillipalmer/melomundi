@@ -1,30 +1,32 @@
 {
- "key": "Q984486|fact|performed|wd:Q565078|",
- "musician": "Sabah Fakhri",
- "musician_qid": "Q984486",
+ "key": "Q97222180|fact|performed|wd:Q1963630|",
+ "musician": "Lyodra",
+ "musician_qid": "Q97222180",
  "mark": {
   "role": "performed",
-  "place": "wd:Q565078",
-  "reason": "Claude's stage check: database check: The sentence means an opera house in Egypt, but the item is the one in Belfast.",
+  "place": "wd:Q1963630",
+  "reason": "Claude's stage check: database check: The sentence says only that she received an award at the hall, not that she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q565078",
+ "matched_to": "Q1963630",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Grand Opera House"
+    "Nippon Gaishi Hall"
    ],
-   "matched_label": "Grand Opera House",
+   "matched_label": "Nagoya Civic General Gymnasium",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "13 Desember"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839038",
-     "n": 42,
-     "sentence": "He was also honored by the Arabic Music Festival and Conference in Egypt, receiving letters of thanks for his participation and contributions over several years at the Grand Opera House, the Republic Theater in Cairo, and the Conference Palace theater in Alexandria.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30283498",
+     "n": 81,
+     "sentence": "Lyodra menerima penghargaan internasional keduanya dari Asia Artist Awards ke-7 yang digelar pada 13 Desember di Nippon Gaishi Hall, Nagoya, Jepang.",
      "status": "settled"
     }
    ]

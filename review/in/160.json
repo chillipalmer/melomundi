@@ -1,32 +1,32 @@
 {
- "key": "Q1810258|fact|performed|wd:Q1218|",
- "musician": "Le Trio Joubran",
- "musician_qid": "Q1810258",
+ "key": "Q189164|fact|lived|wd:Q3447185|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1218",
-  "reason": "Claude's stage check: database check: Jerusalem appears only in the title of the Capital of Arab Culture event, not as the place of the performance.",
+  "role": "lived",
+  "place": "wd:Q3447185",
+  "reason": "Claude's stage check: database check: The sentence gives the address as number 16, but the fact gives only the street.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1218",
+ "matched_to": "Q3447185",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "القدس"
+    "Большая Морская улица, 16"
    ],
-   "matched_label": "Jerusalem",
+   "matched_label": "Bolshaya Morskaya street",
    "how": "searched",
    "dates": [
-    "2009"
+    "1901 — конец 1911"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77702801",
-     "n": 12,
-     "sentence": "وفي حفل افتتاح القدس عاصمة الثقافة العربية عام 2009 وغيرها.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 202,
+     "sentence": "Мухиной, Большая Морская улица, 16",
      "status": "settled"
     }
    ]

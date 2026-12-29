@@ -1,32 +1,30 @@
 {
- "key": "Q240942|fact|performed|wd:Q23055386|",
- "musician": "Valentina Monetta",
- "musician_qid": "Q240942",
+ "key": "Q2994183|link|member_of|wd:Q269813",
+ "musician": "Oleg Gazmanov",
+ "musician_qid": "Q2994183",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q23055386",
-  "reason": "Claude's stage check: database check: The sentence means the city of Kiev, but the match is the 2017 contest, an event and not a place.",
+  "type": "member_of",
+  "artist": "wd:Q269813",
+  "reason": "Claude's stage check: database check: The sentence means a Kaliningrad band called Divo; the item is the vocal group Il Divo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q23055386",
+ "matched_to": "Q269813",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "Kiev"
+    "Диво"
    ],
-   "matched_label": "Eurovision Song Contest 2017",
-   "how": "link",
-   "dates": [
-    "2017"
-   ],
+   "matched_label": "Il Divo",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=147995726",
-     "n": 21,
-     "sentence": "Il 12 marzo 2017 il Titano ufficializza che Valentina tornerà per la quarta volta nella manifestazione europea, questa volta in coppia con l'internazionale Jimmie Wilson, con il brano Spirit of the Night per Kiev.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
+     "n": 25,
+     "sentence": "В 1970-е и первой половине 1980-х годов работал в ресторане гостиницы «Калининград», выступал в составе калининградских ВИА «Визит», «Диво» и «Галактика».",
      "status": "settled"
     }
    ]

@@ -1,32 +1,37 @@
 {
- "key": "Q22133269|fact|born|wd:Q6580711|",
- "musician": "Jaroenjai Sundaravadin",
- "musician_qid": "Q22133269",
+ "key": "Q739505|link|performed_work_by|wd:Q7349",
+ "musician": "Denis Matsuev",
+ "musician_qid": "Q739505",
  "mark": {
-  "role": "born",
-  "place": "wd:Q6580711",
-  "reason": "Claude's stage check: database check: The sentence names the more specific Khlong Bang Sai Kai area, but the fact gives only Thonburi.",
+  "type": "performed_work_by",
+  "artist": "wd:Q7349",
+  "reason": "Claude's stage check: database check: The sentences only list composers' names and do not say he performed them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6580711",
+ "matched_to": "Q7349",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "ฝั่งธนบุรี"
+    "Haydn"
    ],
-   "matched_label": "Thonburi Province",
+   "matched_label": "Joseph Haydn",
    "how": "searched",
-   "dates": [
-    "16 กันยายน พ.ศ. 2458"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13276387",
-     "n": 7,
-     "sentence": "134 เป็นบุตรีคนสุดท้องของพระยาเสนาะดุริยางค์ (แช่ม สุนทรวาทิน) กับคุณหญิงเสนาะดุริยางค์ (เรือน อ๊อกกังวาล) เกิด ณ บ้านย่านคลองบางไส้ไก่ ฝั่งธนบุรี กรุงเทพมหานคร บิดาเป็นนักดนตรีไทยที่มีชื่อเสียงโด่งดังและเป็นเจ้ากรมพิณพาทย์หลวงในรัชสมัยพระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว รัชกาลที่ 5 มีพี่น้องร่วมมารดาทั้งหมด 4 คน คือ เลียบ เลื่อน เชื้อ และเจริญ (นามเดิม) และมีพี่น้องต่างมารดา (ทรัพย์) จำนวน 2 คน คือ ช้าและเชื่อง ในจำนวนพี่น้องทั้ง 6 คนนั้น มีพี่สาวคือ นางเลื่อน สุนทรวาทิน (ผลาสินธุ์) เป็นนักร้องเพลงไทยที่มีชื่อเสียง เมื่อแรกเกิดได้ไม่นาน บิดาได้นำทองคำบริสุทธิ์ฝนให้กินวันละหยดเป็นเวลา 3 วัน และได้ตั้งชื่อว่า “เจริญ” ซึ่งต่อมาได้เปลี่ยนมาเป็น “เจริญใจ” ในภายหลัง และมีชื่อเรียกในหมู่พี่น้องว่า “เล็ก” เนื่องจากเป็นลูกคนสุดท้อง",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388249672",
+     "n": 25,
+     "sentence": "* Haydn, Liszt, Tchaikovsky, Prokofiev.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388249672",
+     "n": 27,
+     "sentence": "* Haydn, Chopin, Liszt, Rachmaninov, Prokofiev.",
      "status": "settled"
     }
    ]

@@ -1,41 +1,30 @@
 {
- "key": "Q2935144|fact|born|wd:Q210636|",
- "musician": "Camilo Domingos",
- "musician_qid": "Q2935144",
+ "key": "Q4750330|link|collaborated|wd:Q3855790",
+ "musician": "Ana Bárbara",
+ "musician_qid": "Q4750330",
  "mark": {
-  "role": "born",
-  "place": "wd:Q210636",
-  "reason": "Claude's stage check: database check: The sentences name Conceição as the birthplace, so the island alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q3855790",
+  "reason": "Claude's stage check: database check: The sentence names Camilo Lara, a person with his own item, not his project Instituto Mexicano del Sonido.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q210636",
+ "matched_to": "Q3855790",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Príncipe",
-    "Ilha do Príncipe"
+    "Camilo Lara"
    ],
-   "matched_label": "Príncipe",
+   "matched_label": "Instituto Mexicano del Sonido",
    "how": "link",
-   "dates": [
-    "February 14, 1965",
-    "14 de fevereiro de 1965"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1302366272",
-     "n": 1,
-     "sentence": "Domingos was born in the settlement of Conceição on the island of Príncipe to a family of three children.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73092668",
-     "n": 0,
-     "sentence": "Camilo Domingos (Conceição, Ilha do Príncipe, 14 de fevereiro de 1965 - São Tomé e Príncipe) foi um cantor santomense de origem caboverdiana.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393185291",
+     "n": 134,
+     "sentence": "She was also one of the collaborators on Compass, Toy Selectah & Camilo Lara's album.",
      "status": "settled"
     }
    ]

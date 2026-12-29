@@ -1,0 +1,33 @@
+{
+ "key": "Q1414578|link|work_performed_by|wd:Q4105808",
+ "musician": "Yevgeny Krylatov",
+ "musician_qid": "Q1414578",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q4105808",
+  "reason": "Claude's stage check: database check: The sentence only gives a film title and does not mention Vedishcheva.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q4105808",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Аида Ведищева"
+   ],
+   "matched_label": "Aida Vedishcheva",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
+     "n": 219,
+     "sentence": "* 1969 — Дед Мороз и лето",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,32 +1,32 @@
 {
- "key": "Q260610|fact|performed|wd:Q102911|",
- "musician": "Maria Szymanowska",
- "musician_qid": "Q260610",
+ "key": "Q1537119|link|played_with|wd:Q706933",
+ "musician": "Gong Linna",
+ "musician_qid": "Q1537119",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: Listed beside Germany, France and Belgium, Holland means the country, but the item is only the western region.",
+  "type": "played_with",
+  "artist": "wd:Q706933",
+  "reason": "Claude's stage check: database check: The sentence means 林晨, a partner on a music album; the item is Bolin Chen, a Taiwanese actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q706933",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Holland"
+    "林晨"
    ],
-   "matched_label": "Holland",
+   "matched_label": "Bolin Chen",
    "how": "searched",
    "dates": [
-    "1823–1826"
+    "2009"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392829730",
-     "n": 23,
-     "sentence": "Her professional piano career began in 1815, with performances in England in 1818, a tour of Western Europe 1823–1826, including both public and private performances in Germany, France, England (on multiple occasions), Italy, Belgium and Holland.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
+     "n": 49,
+     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
      "status": "settled"
     }
    ]

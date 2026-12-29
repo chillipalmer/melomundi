@@ -1,32 +1,30 @@
 {
- "key": "Q45909|link|played_with|wd:Q1925786",
- "musician": "John Cale",
- "musician_qid": "Q45909",
+ "key": "Q275659|link|teacher_of|wd:Q4341367",
+ "musician": "Edison Denisov",
+ "musician_qid": "Q275659",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1925786",
-  "reason": "Claude's stage check: database check: The sentence says he curated a festival with the orchestra, not that he performed with it.",
+  "type": "teacher_of",
+  "artist": "wd:Q4341367",
+  "reason": "Claude's stage check: database check: The pupil is a composer named Sergey Pavlenko; the item is a portrait painter.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1925786",
+ "matched_to": "Q4341367",
  "facts": [
   {
-   "role": "played_with",
+   "role": "teacher_of",
    "names_as_read": [
-    "Metropole Orkest"
+    "Sergey Pavlenko"
    ],
-   "matched_label": "Metropole Orkest",
-   "how": "link",
-   "dates": [
-    "February 1998"
-   ],
+   "matched_label": "Sergei Pavlenko",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393410394",
-     "n": 155,
-     "sentence": "In February, he was the curator of a one day festival called \"With a Little Help from My Friends\" at the Paradiso in Amsterdam with the Metropole Orkest.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390468840",
+     "n": 9,
+     "sentence": "His pupils included the composers Dmitri Smirnov, Elena Firsova, Dilorom Saidaminova, Vladimir Tarnopolsky, Sergey Pavlenko, Ivan Sokolov, Yuri Kasparov.",
      "status": "settled"
     }
    ]

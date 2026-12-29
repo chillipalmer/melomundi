@@ -1,30 +1,32 @@
 {
- "key": "Q182605|link|teacher_of|wd:Q65610823",
- "musician": "Buddhadev Dasgupta",
- "musician_qid": "Q182605",
+ "key": "Q235699|fact|composed|wd:Q172438|",
+ "musician": "Amy Beach",
+ "musician_qid": "Q235699",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q65610823",
-  "reason": "Claude's stage check: database check: The sentence means a sarod pupil named Abir Hossain, but the item is a Bangladeshi film actor.",
+  "role": "composed",
+  "place": "wd:Q172438",
+  "reason": "Claude's stage check: database check: The MacDowell Colony is in Peterborough, New Hampshire, but the item is Peterborough in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q65610823",
+ "matched_to": "Q172438",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "composed",
    "names_as_read": [
-    "Abir Hossain"
+    "Peterborough"
    ],
-   "matched_label": "Abir Hossain Angkon",
+   "matched_label": "Peterborough",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "From 1921"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382219680",
-     "n": 15,
-     "sentence": "Buddhadev Das Gupta was the Guru of many established and prominent musicians like Bhabanisankar Dasgupta, Anirban Dasgupta, Abanindra Maitra, Joydeep Ghosh, Atanu Raksit, Debashish Bhattacharya, Debasmita Bhattacharya, Prattyush Banerjee, Sugato Nag, Abir Hossain, Soumik Datta, Swarnendu Mandal, Arka Roy, Shounak Roy and many more.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663688",
+     "n": 74,
+     "sentence": "From 1921 on, she spent part of each summer as a Fellow at the MacDowell Colony in Peterborough, New Hampshire, where she composed several works and encountered other women composers and/or musicians, including Emilie Frances Bauer, Marion Bauer, Mabel Wheeler Daniels, Fannie Charles Dillon, and Ethel Glenn Hier, who \"were or became long-time friends\" of Beach.",
      "status": "settled"
     }
    ]

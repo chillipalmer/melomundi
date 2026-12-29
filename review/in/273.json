@@ -1,30 +1,32 @@
 {
- "key": "Q984486|link|student_of|wd:Q880401",
- "musician": "Sabah Fakhri",
- "musician_qid": "Q984486",
+ "key": "Q97222180|link|collaborated|wd:Q97211191",
+ "musician": "Lyodra",
+ "musician_qid": "Q97222180",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q880401",
-  "reason": "Claude's stage check: database check: The item is a prime minister of Libya, not the Syrian musician the sentence means.",
+  "type": "collaborated",
+  "artist": "wd:Q97211191",
+  "reason": "Claude's stage check: database check: The sentence only says Weird Genius was entrusted with the song Glorious and does not say Lyodra took part.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q880401",
+ "matched_to": "Q97211191",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Muhammad Rajab"
+    "Weird Genius"
    ],
-   "matched_label": "Muhammad az-Zaruq Rajab",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Weird Genius",
+   "how": "link",
+   "dates": [
+    "2023"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389839038",
-     "n": 8,
-     "sentence": "After studying muwashshahat, rhythms, Samah dance, poems, adwar, solfège, and playing the oud—under the guidance of prominent figures in Arabic music and great Syrian musicians such as Sheikh Ali al-Darwish, Sheikh Omar al-Batsh, Majdi al-Aqili, Nadim and Ibrahim al-Darwish, Muhammad Rajab, and Aziz Ghannam—he worked in his youth as an employee for the Awqaf (religious endowments) of Aleppo and as a muezzin at the Al-Rawda Mosque there.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30283498",
+     "n": 94,
+     "sentence": "Dalam rangka Piala Dunia U-20 FIFA 2023 di Indonesia, grup musik Weird Genius dipercaya untuk menggarap lagu tema resmi berjudul \"Glorious\".",
      "status": "settled"
     }
    ]

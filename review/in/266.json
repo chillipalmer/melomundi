@@ -1,32 +1,48 @@
 {
- "key": "Q7368953|fact|performed|wd:Q171288|",
- "musician": "Rosiloa",
- "musician_qid": "Q7368953",
+ "key": "Q23880|link|played_with|wd:Q2893072",
+ "musician": "Lila Downs",
+ "musician_qid": "Q23880",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q171288",
-  "reason": "Claude's stage check: database check: The concert was at Albert Park in Suva, Fiji, not the Albert Park Circuit in Melbourne.",
+  "type": "played_with",
+  "artist": "wd:Q2893072",
+  "reason": "Claude's stage check: database check: The sentence means the singer Leonel García, but the item is the duo Sin Bandera.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q171288",
+ "matched_to": "Q2893072",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Albert Park"
+    "Leonel García"
    ],
-   "matched_label": "Albert Park Circuit",
-   "how": "searched",
-   "dates": [
-    "July 5, 2025"
-   ],
+   "matched_label": "Sin Bandera",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360451785",
-     "n": 29,
-     "sentence": "On July 5, 2025, at the end of a three-day celebration, Rosiloa, among other prolific Fijian musical artists, played a free \"Gratitude Concert\" at Albert Park, Suva to celebrate the 40th anniversary of Communications Fiji Limited (otherwise known as CFL).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
+     "n": 186,
+     "sentence": "She collaborated with the Mexican singer Leonel García on the album \"Todas mías\" on the song \"Sirena\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Leonel García"
+   ],
+   "matched_label": "Sin Bandera",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
+     "n": 186,
+     "sentence": "She collaborated with the Mexican singer Leonel García on the album \"Todas mías\" on the song \"Sirena\".",
      "status": "settled"
     }
    ]

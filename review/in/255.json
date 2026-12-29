@@ -1,30 +1,95 @@
 {
- "key": "Q7284426|fact|lived|wd:Q36947|",
- "musician": "Raimundo Sodré",
- "musician_qid": "Q7284426",
+ "key": "Q7227181|link|collaborated|wd:Q11129978",
+ "musician": "Li Jian",
+ "musician_qid": "Q7227181",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q36947",
-  "reason": "Claude's stage check: database check: The sentence says he settled in the São Caetano neighbourhood, so Salvador alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q11129978",
+  "reason": "Claude's stage check: database check: The name read is the person Lu Gengxu, but the item is the group Shuimu Nianhua.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36947",
+ "matched_to": "Q11129978",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Salvador"
+    "卢庚戌"
    ],
-   "matched_label": "Salvador",
+   "matched_label": "Shuimu Nianhua",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2001年"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1326773702",
-     "n": 4,
-     "sentence": "At the age of seven Sodré moved together with his mother to the capital of Salvador, settling in the neighborhood of São Caetano.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
+     "n": 1,
+     "sentence": "2001年与清華校友卢庚戌組成水木年华組合，以校園民謠曲風出道，2002年组合发行第二张专辑《青春正传》后，李健单飞，曲風轉為抒情和流行。",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
+     "n": 16,
+     "sentence": "2001年与清華校友卢庚戌组成水木年华组合出道并发行首张专辑《一生有你》。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "水木年华"
+   ],
+   "matched_label": "Shuimu Nianhua",
+   "how": "link",
+   "dates": [
+    "2001年"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
+     "n": 1,
+     "sentence": "2001年与清華校友卢庚戌組成水木年华組合，以校園民謠曲風出道，2002年组合发行第二张专辑《青春正传》后，李健单飞，曲風轉為抒情和流行。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "卢庚戌",
+    "缪杰"
+   ],
+   "matched_label": "Shuimu Nianhua",
+   "how": "link",
+   "dates": [
+    "2001年",
+    "1994年"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
+     "n": 1,
+     "sentence": "2001年与清華校友卢庚戌組成水木年华組合，以校園民謠曲風出道，2002年组合发行第二张专辑《青春正传》后，李健单飞，曲風轉為抒情和流行。",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
+     "n": 10,
+     "sentence": "1994年与同班同学缪杰组合参加清华大学“第一届校园歌曲大赛”获得第一名。",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
+     "n": 16,
+     "sentence": "2001年与清華校友卢庚戌组成水木年华组合出道并发行首张专辑《一生有你》。",
      "status": "settled"
     }
    ]

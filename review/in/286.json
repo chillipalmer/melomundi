@@ -1,30 +1,32 @@
 {
- "key": "Q234754|link|collaborated|wd:Q315225",
- "musician": "Shirley Bassey",
- "musician_qid": "Q234754",
+ "key": "Q4276041|fact|performed|wd:Q15260595|",
+ "musician": "Maria Maksakova Sr.",
+ "musician_qid": "Q4276041",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q315225",
-  "reason": "Claude's stage check: database check: The item is the English drummer Mitch Mitchell, while the sentence means an American producer at Columbia (Mitch Miller).",
+  "role": "performed",
+  "place": "wd:Q15260595",
+  "reason": "Claude's stage check: database check: The item is a small settlement in Primorsky Krai in the Far East, an unsupported namesake; her debut was at the Krasny Yar near Astrakhan.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q315225",
+ "matched_to": "Q15260595",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Mitch Mitchell"
+    "Красный Яр"
    ],
-   "matched_label": "Mitch Mitchell",
+   "matched_label": "Krasny Yar",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1919"
+   ],
    "sentences": [
     {
-     "lang": "cy",
-     "url": "https://cy.wikipedia.org/w/index.php?oldid=15723630",
-     "n": 20,
-     "sentence": "Yn yr un flwyddyn recordiodd y sengl If I Had a Needle and Thread o dan arweiniad y cynhyrchydd Americanaidd Mitch Mitchell o dan y label Columbia.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=151359864",
+     "n": 5,
+     "sentence": "В 1919 году в Красном Яру состоялся дебют семнадцатилетней певицы, где она исполнила партию Ольги в опере «Евгений Онегин» П. И. Чайковского.",
      "status": "settled"
     }
    ]

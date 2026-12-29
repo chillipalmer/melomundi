@@ -1,52 +1,48 @@
 {
- "key": "Q7152672|link|collaborated|wd:Q278024",
- "musician": "Paul Nabor",
- "musician_qid": "Q7152672",
+ "key": "Q2637627|fact|performed|wd:Q953885|",
+ "musician": "Kasta",
+ "musician_qid": "Q2637627",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q278024",
-  "reason": "Claude's stage check: database check: Performing on Palacio's album is played_with, and no shared credit is stated.",
+  "role": "performed",
+  "place": "wd:Q953885",
+  "reason": "Claude's stage check: database check: The sentences mean the Sports Palace in Rostov, but the item is the Yubileyny in Saint Petersburg.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q278024",
+ "matched_to": "Q953885",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Andy Palacio"
+    "Дворец спорта"
    ],
-   "matched_label": "Andy Palacio",
-   "how": "link",
+   "matched_label": "Yubileyny Sports Palace",
+   "how": "searched",
    "dates": [
-    "2007"
+    "12 октября 1999",
+    "2000",
+    "2 мая"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364404030",
-     "n": 7,
-     "sentence": "Nabor performed on Andy Palacio's final album, Wátina, released in 2007.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
+     "n": 73,
+     "sentence": "12 октября участники «Касты» выступили в ростовском Дворце спорта на семилетии «Радио 103».",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Andy Palacio"
-   ],
-   "matched_label": "Andy Palacio",
-   "how": "link",
-   "dates": [
-    "2007"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364404030",
-     "n": 7,
-     "sentence": "Nabor performed on Andy Palacio's final album, Wátina, released in 2007.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
+     "n": 90,
+     "sentence": "В феврале и марте «Каста» выступила в ростовском Дворце спорта, а в марте — в краснодарском Дворце культуры железнодорожников на мероприятии Gonzo Gang Promotion под названием «Hip-Hop Party №2».",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
+     "n": 184,
+     "sentence": "2 мая во Дворце спорта состоялся первый большой 3-х часовой концерт «Касты» в Ростове с участием групп «Объединённой Касты» («Грани», «Песочные люди», «Бледнолицые нигга’дяи», Карабасс), а также рэп-группы «Стая» (Эйсик и Сэт) из Краснодара.",
      "status": "settled"
     }
    ]

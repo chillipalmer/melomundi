@@ -1,30 +1,32 @@
 {
- "key": "Q464531|link|collaborated|wd:Q1709537",
- "musician": "Maryla Rodowicz",
- "musician_qid": "Q464531",
+ "key": "Q5687875|fact|performed|wd:Q47716|",
+ "musician": "Hazel Dickens",
+ "musician_qid": "Q5687875",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1709537",
-  "reason": "Claude's stage check: database check: The sentence only says Młynarski and others helped her get on the radio, not that they made a work together.",
+  "role": "performed",
+  "place": "wd:Q47716",
+  "reason": "Claude's stage check: database check: The sentence means Charleston, West Virginia; the item is Charleston, South Carolina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1709537",
+ "matched_to": "Q47716",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Wojciech Młynarski"
+    "Charleston"
    ],
-   "matched_label": "Wojciech Młynarski",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Charleston",
+   "how": "searched",
+   "dates": [
+    "1978"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 66,
-     "sentence": "z Wojciechem Młynarskim, Janem Borkowskim i Piotrem Kaczkowskim, dzięki którym zaczęła gościć na antenie Programu III Polskiego Radia.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384100272",
+     "n": 21,
+     "sentence": "In 1978, Dickens performed at the Vandalia Gathering in Charleston, West Virginia, both solo and then with the former coal-miner turned musician, Carl Rutherford.",
      "status": "settled"
     }
    ]

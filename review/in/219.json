@@ -1,30 +1,30 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q61127922",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|fact|studied|wd:Q42533538|",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q61127922",
-  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say that he taught them.",
+  "role": "studied",
+  "place": "wd:Q42533538",
+  "reason": "Claude's stage check: database check: The item is a seminary in Toledo, Spain, but the sentence means San José in Cuernavaca, Mexico.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q61127922",
+ "matched_to": "Q42533538",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "studied",
    "names_as_read": [
-    "Hữu Phước"
+    "Seminario Conciliar de San José"
    ],
-   "matched_label": "Hữu Phước",
-   "how": "link",
+   "matched_label": "Conciliar Seminary of San Ildefonso (Toledo)",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 8,
+     "sentence": "A pesar de la negativa de su padre, insistió en emprender una vida sacerdotal y a los catorce años se inscribió como seminarista en el Seminario Conciliar de San José, en Cuernavaca, Morelos.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q10794015",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|fact|active|wd:Q10313|",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q10794015",
-  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say he taught them.",
+  "role": "active",
+  "place": "wd:Q10313",
+  "reason": "Claude's stage check: database check: The match is the city in Spain, which the sentence about the Mexican singer's former workplace does not support.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10794015",
+ "matched_to": "Q10313",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "active",
    "names_as_read": [
-    "Minh Vương"
+    "San Sebastian"
    ],
-   "matched_label": "Minh Vương",
-   "how": "link",
+   "matched_label": "San Sebastián",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
+     "n": 21,
+     "sentence": "In 1977, Sebastian decided to stop using his legal name, Jose Manuel Figueroa and took on his artistic name, Joan Sebastian, partly in tribute to San Sebastian, where he previously worked.",
      "status": "settled"
     }
    ]

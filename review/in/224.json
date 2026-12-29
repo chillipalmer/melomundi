@@ -1,48 +1,30 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q10839885",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|fact|lived|wd:Q3068588|",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q10839885",
-  "reason": "Claude's stage check: database check: The sentence only lists artists' names and does not say that he taught them.",
+  "role": "lived",
+  "place": "wd:Q3068588",
+  "reason": "Claude's stage check: database check: The sentence means Los Llanos de San Sebastián in Juliantla, Mexico, but the item is a city in Venezuela.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10839885",
+ "matched_to": "Q3068588",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Út Trà Ôn"
+    "Los Llanos de San Sebastián"
    ],
-   "matched_label": "Út Trà Ôn",
-   "how": "same name",
+   "matched_label": "San Sebastián",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 103,
-     "sentence": "Người mộ điệu không thể nào quên \"Tình anh bán chiếu\", một xuất phẩm của Bảy Bá do \"Đệ nhất danh ca\" Út Trà Ôn thể hiện với tiếng đờn không ai khác ngoài cặp danh cầm Cơ - Bá.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Út Trà Ôn"
-   ],
-   "matched_label": "Út Trà Ôn",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 31,
+     "sentence": "En su infancia se dedicó al cultivo de la tierra en Los Llanos de San Sebastián, en Juliantla.",
      "status": "settled"
     }
    ]

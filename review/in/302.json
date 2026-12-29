@@ -1,30 +1,68 @@
 {
- "key": "Q51337158|fact|born|wd:Q769|",
- "musician": "Tallpree",
- "musician_qid": "Q51337158",
+ "key": "Q6968206|link|played_with|wd:Q6509272",
+ "musician": "Natalie MacMaster",
+ "musician_qid": "Q6968206",
  "mark": {
-  "role": "born",
-  "place": "wd:Q769",
-  "reason": "Claude's stage check: database check: The sentence gives Vendome, St. George's, so Grenada alone is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q6509272",
+  "reason": "Claude's stage check: database check: The sentence means Donnell Leahy, but the matched item is the family band Leahy.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q769",
+ "matched_to": "Q6509272",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Grenada"
+    "Donnell Leahy"
    ],
-   "matched_label": "Grenada",
+   "matched_label": "Leahy",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1309499383",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Vendome, St. George's, Grenada",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Donnell Leahy"
+   ],
+   "matched_label": "Leahy",
+   "how": "link",
+   "dates": [
+    "2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Donnell Leahy"
+   ],
+   "matched_label": "Leahy",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 6,
+     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
      "status": "settled"
     }
    ]

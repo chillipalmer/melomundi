@@ -1,32 +1,32 @@
 {
- "key": "Q156491|fact|performed|wd:Q5595139|",
- "musician": "Bonnie Tyler",
- "musician_qid": "Q156491",
+ "key": "Q270951|link|performed_work_by|wd:Q2732810",
+ "musician": "Alsou",
+ "musician_qid": "Q270951",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5595139",
-  "reason": "Claude's stage check: database check: The sentence means Swansea's Grand Theatre, but the item is the one in Blackpool.",
+  "type": "performed_work_by",
+  "artist": "wd:Q2732810",
+  "reason": "Claude's stage check: database check: The item is the American rock drummer, not the songwriter who co-wrote Solo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5595139",
+ "matched_to": "Q2732810",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Grand Theatre"
+    "Brandon Barnes"
    ],
-   "matched_label": "Grand Theatre",
+   "matched_label": "Brandon Barnes",
    "how": "searched",
    "dates": [
-    "2009"
+    "2000"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393095501",
-     "n": 144,
-     "sentence": "Also in 2009, she recorded the title song for Mal Pope's musical Cappuccino Girls, and performed it on opening night at Swansea's Grand Theatre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393142075",
+     "n": 32,
+     "sentence": "In 2000, Alsou recorded her first English language single \"Solo\" and was entered into the Eurovision Song Contest 2000, written by Andrew Lane and Brandon Barnes eventually finishing second overall.",
      "status": "settled"
     }
    ]

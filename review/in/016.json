@@ -1,38 +1,30 @@
 {
- "key": "Q2843494|link|teacher_of|wd:Q16013371",
- "musician": "Amir Khan",
- "musician_qid": "Q2843494",
+ "key": "Q1391980|fact|studied|wd:Q181410|",
+ "musician": "Alberto Nepomuceno",
+ "musician_qid": "Q1391980",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q16013371",
-  "reason": "Claude's stage check: database check: The item is an Indian cinematographer, not the singer who was Amir Khan's disciple.",
+  "role": "studied",
+  "place": "wd:Q181410",
+  "reason": "Claude's stage check: database check: The Liceo Musicale is the forerunner of the Santa Cecilia conservatory, a different institution from the Accademia matched here.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16013371",
+ "matched_to": "Q181410",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "studied",
    "names_as_read": [
-    "Kamal Bose",
-    "कमल बोस"
+    "Liceo Musicale Santa Cecilia"
    ],
-   "matched_label": "Kamal Bose",
-   "how": "searched",
+   "matched_label": "Accademia Nazionale di Santa Cecilia",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387448592",
-     "n": 57,
-     "sentence": "Khansahib's disciples include Amarnath, Sangeetacharya Usha Ranjan Mukherjee, A. Kanan, Ajit Singh Paintal, Akhtar Sadmani, Amarjeet Kaur, Bhimsen Sharma, Gajendra Bakshi, Hridaynath Mangeshkar, Kamal Bose, Kankana Banerjee, Mukund Goswami, Munir Khan, Pradyumna Kumud Mukherjee and Poorabi Mukherjee, Kamal Bandhopadhyay, Shankar Mazumdar, Shankar Lal Mishra, Singh Brothers, Srikant Bakre and Thomas Ross.",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6460261",
-     "n": 70,
-     "sentence": "कानन, अजीत सिंह पेंटल, अख्तर सदमानी, अमरजीत कौर, भीमसेन शर्मा, गजेंद्र बख्शी, हृदयनाथ मंगेशकर, कमल बोस, कंकना बनर्जी, मुकुंद गोस्वामी, मुनीर खान, प्रद्युम्न कुमुद मुखर्जी और पूरबी मुखर्जी, कमल बंधोपाध्याय, शंकर मजूमदार, शंकर लाल मिश्रा, सिंह ब्रदर्स, श्रीकांत बकरे और थॉमस रॉस शामिल हैं।",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
+     "n": 30,
+     "sentence": "Em Roma, matriculou-se no Liceo Musicale Santa Cecilia, na classe de Harmonia, de Eugenio Terziani, e na de piano, de Giovanni Sgambati; depois, com a morte de Terziani, prosseguiu os estudos com Cesare De Sanctis.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q28963|link|has_member|wd:Q11907",
- "musician": "Stereophonics",
- "musician_qid": "Q28963",
+ "key": "Q2499809|fact|performed|wd:Q9248|",
+ "musician": "Muslim Magomayev (composer)",
+ "musician_qid": "Q2499809",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q11907",
-  "reason": "Claude's stage check: database check: The band's early bassist is a namesake, not the American singer of Eels.",
+  "role": "performed",
+  "place": "wd:Q9248",
+  "reason": "Claude's stage check: database check: The sentence states only the premiere of his opera in Baku, not that he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11907",
+ "matched_to": "Q9248",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Mark Everett"
+    "Baku"
    ],
-   "matched_label": "Mark Oliver Everett",
+   "matched_label": "Baku",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "March 7, 1919"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
-     "n": 26,
-     "sentence": "The duo invited Mark Everett to play for them on bass guitar and Jones then started writing his own songs.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387808372",
+     "n": 23,
+     "sentence": "The opera premiered on March 7, 1919, in Baku as a benefit performance for Huseyngulu Sarabski.",
      "status": "settled"
     }
    ]

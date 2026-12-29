@@ -1,32 +1,32 @@
 {
- "key": "Q2887680|fact|recorded|wd:Q766|",
- "musician": "Baster",
- "musician_qid": "Q2887680",
+ "key": "Q612142|fact|lived|wd:Q269373|",
+ "musician": "Alexey Verstovsky",
+ "musician_qid": "Q612142",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q766",
-  "reason": "Claude's stage check: database check: The sentence names the Tuff Gong Studio in Jamaica, and the fact gives only the country.",
+  "role": "lived",
+  "place": "wd:Q269373",
+  "reason": "Claude's stage check: database check: The sentence gives the house as Bolshoy Afanasyevsky Lane 16/24, more specific than Arbat Street.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q766",
+ "matched_to": "Q269373",
  "facts": [
   {
-   "role": "recorded",
+   "role": "lived",
    "names_as_read": [
-    "Jamaïque"
+    "Арбат"
    ],
-   "matched_label": "Jamaica",
+   "matched_label": "Arbat Street",
    "how": "link",
    "dates": [
-    "2002"
+    "1836"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241858481",
-     "n": 18,
-     "sentence": "En 2001, l'album Raskok voit le jour, suivi de près en 2002 par Kaf Gong Reggae, album enregistré en Jamaïque dans le studio mythique de Bob Marley, le Tuff Gong Studio.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
+     "n": 22,
+     "sentence": "После долгих лет жизни в наёмных домах с супругой, известной актрисой и певицей Н. В. Репиной, в 1836 году Верстовские купили собственный домик на Арбате (в Большом Афанасьевском переулке № 16/24), где жили до переезда в Хлебный переулок в 1860 году (дом был снесён в 1971).",
      "status": "settled"
     }
    ]

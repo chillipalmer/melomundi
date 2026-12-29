@@ -1,32 +1,30 @@
 {
- "key": "Q28963|fact|formed|wd:Q5199988|",
- "musician": "Stereophonics",
- "musician_qid": "Q28963",
+ "key": "Q22279357|fact|born|wd:Q1921210|",
+ "musician": "Morup Namgyal",
+ "musician_qid": "Q22279357",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q5199988",
-  "reason": "Claude's stage check: database check: The sentence names the village of Cwmaman, but the fact gives only the Cynon Valley.",
+  "role": "born",
+  "place": "wd:Q1921210",
+  "reason": "Claude's stage check: database check: The sentence names the village of Wanla; the fact gives only the district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5199988",
+ "matched_to": "Q1921210",
  "facts": [
   {
-   "role": "formed",
+   "role": "born",
    "names_as_read": [
-    "Cynon Valley"
+    "Leh district"
    ],
-   "matched_label": "Cynon Valley",
+   "matched_label": "Leh district",
    "how": "link",
-   "dates": [
-    "1992"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
-     "n": 0,
-     "sentence": "Stereophonics are a Welsh rock band formed in 1992 in the village of Cwmaman in the Cynon Valley.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1354994309",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Wanla Lamyot pa, Leh district, Ladakh, Jammu and Kashmir, India",
      "status": "settled"
     }
    ]

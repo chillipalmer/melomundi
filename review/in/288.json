@@ -1,30 +1,30 @@
 {
- "key": "Q483828|fact|recorded|wd:Q1764|",
- "musician": "Sigur Rós",
- "musician_qid": "Q483828",
+ "key": "Q4276041|link|influenced_by|wd:Q2450734",
+ "musician": "Maria Maksakova Sr.",
+ "musician_qid": "Q4276041",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1764",
-  "reason": "Claude's stage check: database check: The recording was at Sundlaugin Studio on the rural outskirts of Reykjavík, so the city is not the place stated and is less specific than the studio.",
+  "type": "influenced_by",
+  "artist": "wd:Q2450734",
+  "reason": "Claude's stage check: database check: The sentence only says she watched the art of Nezhdanova and states no influence on her own music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1764",
+ "matched_to": "Q2450734",
  "facts": [
   {
-   "role": "recorded",
+   "role": "influenced_by",
    "names_as_read": [
-    "Reykjavík"
+    "Nezhdanova"
    ],
-   "matched_label": "Reykjavík",
-   "how": "searched",
+   "matched_label": "Antonina Nezhdanova",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393113222",
-     "n": 149,
-     "sentence": "The self-produced album was recorded at Sundlaugin Studio, on the rural outskirts of Reykjavík.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392509357",
+     "n": 32,
+     "sentence": "\"Watching the art of Nezhdanova and Sobinov ...",
      "status": "settled"
     }
    ]

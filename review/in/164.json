@@ -1,48 +1,30 @@
 {
- "key": "Q3929644|link|played_with|wd:Q2871936",
- "musician": "Lieve Hugo",
- "musician_qid": "Q3929644",
+ "key": "Q4123831|fact|performed|wd:Q10300664|",
+ "musician": "Gaby Amarantos",
+ "musician_qid": "Q4123831",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2871936",
-  "reason": "Claude's stage check: database check: The sentence names only the band The Happy Boys, but the match is the singer Edgar Burgos.",
+  "role": "performed",
+  "place": "wd:Q10300664",
+  "reason": "Claude's stage check: database check: The parish is in Belém, where she grew up, but the item is a church in Porto Alegre.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2871936",
+ "matched_to": "Q10300664",
  "facts": [
   {
-   "role": "family",
+   "role": "performed",
    "names_as_read": [
-    "Edgar Burgos"
+    "Paróquia de Santa Teresinha do Menino Jesus"
    ],
-   "matched_label": "Edgar Burgos",
-   "how": "link",
+   "matched_label": "Igreja de Santa Teresinha do Menino Jesus",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72177162",
-     "n": 21,
-     "sentence": "Na zijn dood gingen zijn Happy Boys door met onder meer zijn neef Edgar Burgos (de latere leadzanger van Trafassi).",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "The Happy Boys"
-   ],
-   "matched_label": "Edgar Burgos",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72177162",
-     "n": 17,
-     "sentence": "Hij toerde met zijn band The Happy Boys door Nederland, België en Zuid-Amerika en werd gevraagd om op te treden bij de Surinaamse onafhankelijkheid die het thema was van zijn tweede album Wan Pipel.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73766353",
+     "n": 1,
+     "sentence": "Gabriela Amaral dos Santos nasceu no bairro de Jurunas, na periferia de Belém, Gaby iniciou sua carreira como cantora na Paróquia de Santa Teresinha do Menino Jesus, onde participava do coral.",
      "status": "settled"
     }
    ]

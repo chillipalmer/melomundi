@@ -1,32 +1,30 @@
 {
- "key": "Q7582031|link|has_member|wd:Q508202",
- "musician": "Square One",
- "musician_qid": "Q7582031",
+ "key": "Q2917376|fact|studied|wd:Q7592186|",
+ "musician": "Mohit Chauhan",
+ "musician_qid": "Q2917376",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q508202",
-  "reason": "Claude's stage check: database check: The item is the American country singer, not the Square One keyboardist.",
+  "role": "studied",
+  "place": "wd:Q7592186",
+  "reason": "Claude's stage check: database check: The school is St. Xavier's in Delhi, but the item is the one in Patna.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q508202",
+ "matched_to": "Q7592186",
  "facts": [
   {
-   "role": "has_member",
+   "role": "studied",
    "names_as_read": [
-    "George Jones"
+    "संत जेवियर्स स्कूल"
    ],
-   "matched_label": "George Jones",
+   "matched_label": "St. Xavier's High School, Patna",
    "how": "searched",
-   "dates": [
-    "1987"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355874339",
-     "n": 2,
-     "sentence": "Square One was formed in 1987 by Anderson \"Youngblood\" Armstrong (vocals), Cecil \"O Shaka\" Riley (vocals), Paul Slater (bass guitar), George Jones (keyboards/vocals), Winston Beckles (drums) and Terry Mexican Arthur (steel pan) .",
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6502438",
+     "n": 4,
+     "sentence": "उनकी शुरुआती पढ़ाई संत जेवियर्स स्कूल, दिल्ली में हुई और आगे कि पढ़ाई हिमाचल प्रदेश से की जहाँ पर धर्मशाला कॉलेज से मास्टर ऑफ़ साइंस इन जियोलॉजी की डिग्री प्राप्त की।",
      "status": "settled"
     }
    ]

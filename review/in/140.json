@@ -1,30 +1,32 @@
 {
- "key": "Q3395608|fact|active|wd:Q7232053|",
- "musician": "Joseph Parry",
- "musician_qid": "Q3395608",
+ "key": "Q1303974|fact|performed|wd:Q414|",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "role": "active",
-  "place": "wd:Q7232053",
-  "reason": "Claude's stage check: database check: The sentence means Portland Street in Aberystwyth, not the street in Hong Kong.",
+  "role": "performed",
+  "place": "wd:Q414",
+  "reason": "Claude's stage check: database check: The sentence only says she visited Argentina in 1952, not that she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7232053",
+ "matched_to": "Q414",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Portland Street"
+    "Argentina"
    ],
-   "matched_label": "Portland Street",
+   "matched_label": "Argentina",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1952"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379625862",
-     "n": 132,
-     "sentence": "It was paired with Charles Wesley's words, \"Jesus, Lover of My Soul\", and first sung at the English Congregational Church in Portland Street in Aberystwyth, where Parry worked as an organist.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 85,
+     "sentence": "She did, however, visit Sweden in 1951 and 1954, Yugoslavia in 1951, visiting Belgrade, Zagreb, and Ljubljana, Brazil and Argentina in 1952, Finland in 1952, Spain and Portugal in 1954, the Soviet Union in 1956 and 1958, Denmark and other Scandinavian countries in 1958, and India and Hong Kong in 1960.",
      "status": "settled"
     }
    ]

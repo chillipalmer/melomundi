@@ -1,48 +1,30 @@
 {
- "key": "Q42455|link|collaborated|wd:Q5623165",
- "musician": "Björk",
- "musician_qid": "Q42455",
+ "key": "Q4722026|link|work_arranged_by|wd:Q5582203",
+ "musician": "Alfonso Esparza Oteo",
+ "musician_qid": "Q4722026",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5623165",
-  "reason": "Claude's stage check: database check: The sentence only says they joined to perform in a concert, which is played_with, not a shared credit.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q5582203",
+  "reason": "Claude's stage check: database check: The arranger is Gonzalo Grau himself, not his group La Clave Secreta.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5623165",
+ "matched_to": "Q5582203",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Guðlaugur Kristinn Óttarsson"
+    "Gonzalo Grau"
    ],
-   "matched_label": "Guðlaugur Kristinn Óttarsson",
-   "how": "link",
+   "matched_label": "Gonzalo Grau y la Clave Secreta",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 32,
-     "sentence": "Björk joined with Einar Melax (from the group Fan Houtens Kókó), Einar Örn Benediktsson (from Purrkur Pillnikk), Guðlaugur Kristinn Óttarsson and Sigtryggur Baldursson (from Þeyr), and Birgir Mogensen (from Spilafífl) to perform in the concert.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Guðlaugur Kristinn Óttarsson"
-   ],
-   "matched_label": "Guðlaugur Kristinn Óttarsson",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393488910",
-     "n": 32,
-     "sentence": "Björk joined with Einar Melax (from the group Fan Houtens Kókó), Einar Örn Benediktsson (from Purrkur Pillnikk), Guðlaugur Kristinn Óttarsson and Sigtryggur Baldursson (from Þeyr), and Birgir Mogensen (from Spilafífl) to perform in the concert.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1194006182",
+     "n": 4,
+     "sentence": "* Un viejo amor (arranged by Gonzalo Grau on Rolando Villazón: ¡Mexico! DG: 4779234)",
      "status": "settled"
     }
    ]

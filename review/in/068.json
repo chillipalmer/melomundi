@@ -1,32 +1,32 @@
 {
- "key": "Q2736103|fact|performed|wd:Q135894755|",
- "musician": "Darvish Khan",
- "musician_qid": "Q2736103",
+ "key": "Q2445365|fact|studied|wd:Q5061898|",
+ "musician": "Arkady Ostrovsky",
+ "musician_qid": "Q2445365",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q135894755",
-  "reason": "Claude's stage check: database check: The item is the garden at the embassy's northern summer estate, not the Russian embassy the sentence names.",
+  "role": "studied",
+  "place": "wd:Q5061898",
+  "reason": "Claude's stage check: database check: The sentence means a Soviet music college, but the item is a high school in Toronto.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q135894755",
+ "matched_to": "Q5061898",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "سفارت روسیه"
+    "Центральный музыкальный техникум"
    ],
-   "matched_label": "Russian Embassy Garden",
+   "matched_label": "Central Technical School",
    "how": "searched",
    "dates": [
-    "۱۳۰۱"
+    "1930"
    ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45195224",
-     "n": 55,
-     "sentence": "به موجب نامه شماره ۴۵۴ مورخ دوم برج ثور (اردیبهشت ۱۳۰۱) وزارت جنگ وقت، که جزو نامه‌های به دست آمده از درویش‌خان است، کمیسیونی برای جمع‌آوری اعانه به منفعت قحطی‌زدگان روسیه تشکیل شد و از درویش خواهش کرده‌اند به این منظور کنسرتی در سفارت روسیه بدهد و درویش هم این کار را پذیرفته و بدین‌ترتیب درآمدی به نفع آسیب دیدگان جمع‌آوری شده.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154924093",
+     "n": 11,
+     "sentence": "В 1930 году поступил в Центральный музыкальный техникум.",
      "status": "settled"
     }
    ]

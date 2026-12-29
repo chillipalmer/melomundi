@@ -1,32 +1,48 @@
 {
- "key": "Q2583955|fact|studied|wd:Q6508602|",
- "musician": "Lena Chamamyan",
- "musician_qid": "Q2583955",
+ "key": "Q189164|link|influenced|wd:Q131861",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q6508602",
-  "reason": "Claude's stage check: database check: The institute is the one in Damascus, but the item is in Egypt.",
+  "type": "influenced",
+  "artist": "wd:Q131861",
+  "reason": "Claude's stage check: database check: The sentence says only that they met and stayed friends, not that he influenced Rachmaninoff's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6508602",
+ "matched_to": "Q131861",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "المعهد العالي للموسيقى"
+    "Sergei Rachmaninoff"
    ],
-   "matched_label": "Higher Institute of Arabic Music",
-   "how": "searched",
-   "dates": [
-    "2007"
-   ],
+   "matched_label": "Sergei Rachmaninoff",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78319805",
-     "n": 3,
-     "sentence": "تخرجت من كليّة التجارة بـجامعة دمشق عام 2002، وفي نفس العام انتسبت إلى المعهد العالي للموسيقى بدمشق وتخرجت منه كمغنّية كلاسيكية عام 2007.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380981097",
+     "n": 10,
+     "sentence": "At the Mamontov, Chaliapin met Sergei Rachmaninoff, who was serving as an assistant conductor there and with whom he remained friends for life.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Sergei Rachmaninoff"
+   ],
+   "matched_label": "Sergei Rachmaninoff",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380981097",
+     "n": 10,
+     "sentence": "At the Mamontov, Chaliapin met Sergei Rachmaninoff, who was serving as an assistant conductor there and with whom he remained friends for life. Rachmaninoff taught him much about musicianship, including how to analyze a music score, and insisted that Chaliapin learn not only his own roles but also all the other roles in the operas in which he was scheduled to appear.",
      "status": "settled"
     }
    ]

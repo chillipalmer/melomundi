@@ -1,0 +1,35 @@
+{
+ "key": "Q496101|link|work_performed_by|wd:Q213869",
+ "musician": "The Lumineers",
+ "musician_qid": "Q496101",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q213869",
+  "reason": "Claude's stage check: database check: The sentence says Howard produced and performed the song but nowhere states that the band wrote it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q213869",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "James Newton Howard"
+   ],
+   "matched_label": "James Newton Howard",
+   "how": "link",
+   "dates": [
+    "2014"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392481871",
+     "n": 75,
+     "sentence": "\"The Hanging Tree\" is a song produced and performed by James Newton Howard featuring vocals from American actress Jennifer Lawrence for the 2014 film The Hunger Games: Mockingjay – Part 1, the third installment of The Hunger Games film series.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

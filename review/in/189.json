@@ -1,32 +1,30 @@
 {
- "key": "Q6798087|fact|performed|wd:Q127877|",
- "musician": "Mayumi Miyata",
- "musician_qid": "Q6798087",
+ "key": "Q8976714|link|teacher_of|wd:Q24254499",
+ "musician": "Hong Xiannu",
+ "musician_qid": "Q8976714",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q127877",
-  "reason": "Claude's stage check: database check: The Nagano Olympics opening ceremony means the host city Nagano, not the whole prefecture.",
+  "type": "teacher_of",
+  "artist": "wd:Q24254499",
+  "reason": "Claude's stage check: database check: The sentence means her daughter Hong Hong, not the Vietnamese politician Lê Minh Hưng.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q127877",
+ "matched_to": "Q24254499",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "長野"
+    "红虹"
    ],
-   "matched_label": "Nagano Prefecture",
+   "matched_label": "Lê Minh Hưng",
    "how": "searched",
-   "dates": [
-    "1998年"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=105422611",
-     "n": 8,
-     "sentence": "1998年の長野オリンピック開会式では「君が代」の演奏を行った。",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=94042357",
+     "n": 130,
+     "sentence": "幼子马鼎盛是军事评论家，次女红虹曾是粤剧花旦，红线女一度将其作为接班人栽培。",
      "status": "settled"
     }
    ]

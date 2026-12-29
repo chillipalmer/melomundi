@@ -1,30 +1,32 @@
 {
- "key": "Q36844|link|influenced_by|wd:Q34389",
- "musician": "Rihanna",
- "musician_qid": "Q36844",
+ "key": "Q23880|fact|performed|wd:Q613|",
+ "musician": "Lila Downs",
+ "musician_qid": "Q23880",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q34389",
-  "reason": "Claude's stage check: database check: Singing her songs as a child is not a stated influence on Rihanna's music.",
+  "role": "performed",
+  "place": "wd:Q613",
+  "reason": "Claude's stage check: database check: \"Expo 2020 Dubái\" means the city of Dubai, but the item is the Emirate of Dubai.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q34389",
+ "matched_to": "Q613",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Whitney Houston"
+    "Dubái"
    ],
-   "matched_label": "Whitney Houston",
+   "matched_label": "Emirate of Dubai",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "7 de noviembre de 2021"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393313575",
-     "n": 172,
-     "sentence": "As a child, Rihanna sang Whitney Houston songs and \"A Whole New World\" (1992) into her hairbrush so frequently that her neighbours started calling her \"Robyn Redbreast\".",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176391074",
+     "n": 112,
+     "sentence": "El 7 de noviembre de 2021 se presentó en el Millenium Amphitheatre de la Expo 2020 Dubái como parte del programa cultural del pabellón de México.",
      "status": "settled"
     }
    ]

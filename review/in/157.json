@@ -1,30 +1,32 @@
 {
- "key": "Q633180|link|influenced_by|wd:Q156535",
- "musician": "Krzysztof Komeda",
- "musician_qid": "Q633180",
+ "key": "Q189164|fact|lived|wd:Q4384779|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q156535",
-  "reason": "Claude's stage check: database check: The sentence names the Gerry Mulligan Quartet as a group, not Mulligan himself.",
+  "role": "lived",
+  "place": "wd:Q4384779",
+  "reason": "Claude's stage check: database check: The address is that of the Palais Royal hotel in Saint Petersburg, but the item is a street in Rostov-on-Don.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q156535",
+ "matched_to": "Q4384779",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Gerry Mulligan Quartet"
+    "Пушкинская улица, 20"
    ],
-   "matched_label": "Gerry Mulligan",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Pushkinskaya Street",
+   "how": "searched",
+   "dates": [
+    "1894—1895"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390442523",
-     "n": 31,
-     "sentence": "He played jazz that related to European traditions and which was the combination of two of the most popular American groups at that time: the Modern Jazz Quartet and the Gerry Mulligan Quartet.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 198,
+     "sentence": "* 1894—1895 — гостиница «Пале Ройяль» — Пушкинская улица, 20",
      "status": "settled"
     }
    ]

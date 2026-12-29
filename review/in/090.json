@@ -1,30 +1,32 @@
 {
- "key": "Q11623562|fact|studied|wd:Q1721819|",
- "musician": "Fujiwara no Sadatoshi",
- "musician_qid": "Q11623562",
+ "key": "Q4920445|link|work_performed_by|wd:Q17277250",
+ "musician": "Black Brothers",
+ "musician_qid": "Q4920445",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1721819",
-  "reason": "Claude's stage check: database check: The sentence means the Kaiyuan Temple in Yangzhou, not the one in Quanzhou, Fujian.",
+  "type": "work_performed_by",
+  "artist": "wd:Q17277250",
+  "reason": "Claude's stage check: database check: The sentence only says Nowela appeared at the event, not that she performed a work by Black Brothers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1721819",
+ "matched_to": "Q17277250",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "開元寺"
+    "Nowela"
    ],
-   "matched_label": "Kaiyuan Temple (Quanzhou)",
+   "matched_label": "Nowela Elizabeth Auparay",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2024"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=109998367",
-     "n": 13,
-     "sentence": "一方、『琵琶譜』（伏見宮本）に記された貞敏の跋文では、貞敏は揚州の州衙から派遣された廉承武という人物から揚州の開元寺にて琵琶の教えを受けたとされる。",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30106966",
+     "n": 24,
+     "sentence": "Selain Iwan Fals, berbagai penyanyi dari Papua juga tampil di panggung megah tersebut, diantaranya Michel Jakarimilena, Depo D'Phenomeno, Dorkas Waroy, Chea Rumagesan, Frans Sisir Rumbino, Dave Solution Baransano, Joan Idol, Nowela, Sundari Soekotjo, Edo Kondologit, dan Papua Original & Orchestra.",
      "status": "settled"
     }
    ]

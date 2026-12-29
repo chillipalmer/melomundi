@@ -1,32 +1,30 @@
 {
- "key": "Q11614712|fact|performed|wd:Q127877|",
- "musician": "Sukeyasu Shiba",
- "musician_qid": "Q11614712",
+ "key": "Q6968206|fact|lived|wd:Q22647|",
+ "musician": "Natalie MacMaster",
+ "musician_qid": "Q6968206",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q127877",
-  "reason": "Claude's stage check: database check: The Nagano Winter Olympics means the host city Nagano, but the item is the whole prefecture.",
+  "role": "lived",
+  "place": "wd:Q22647",
+  "reason": "Claude's stage check: database check: The sentence means Troy, Nova Scotia, but the item is ancient Troy in Turkey.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q127877",
+ "matched_to": "Q22647",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "長野"
+    "Troy"
    ],
-   "matched_label": "Nagano Prefecture",
+   "matched_label": "Troy",
    "how": "searched",
-   "dates": [
-    "1998年"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=110682365",
-     "n": 46,
-     "sentence": "* 1998年（平成10年） - 冬季長野オリンピック開会式で「君が代」演奏。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
+     "n": 0,
+     "sentence": "Natalie MacMaster (born June 13, 1972) is a Canadian fiddler from Troy, Inverness County, Nova Scotia, who plays Cape Breton fiddle music.",
      "status": "settled"
     }
    ]

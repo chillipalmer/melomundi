@@ -1,30 +1,30 @@
 {
- "key": "Q1441262|fact|studied|wd:Q32|",
- "musician": "Francesco Tristano",
- "musician_qid": "Q1441262",
+ "key": "Q4901702|link|performed_work_by|wd:Q62090859",
+ "musician": "Bhikari Bal",
+ "musician_qid": "Q4901702",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q32",
-  "reason": "Claude's stage check: database check: The list is of cities with conservatories, so Luxembourg City is meant, not the country.",
+  "type": "performed_work_by",
+  "artist": "wd:Q62090859",
+  "reason": "Claude's stage check: database check: The item is an Odisha politician, not the old devotional poet Banamali (Q21405810).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q32",
+ "matched_to": "Q62090859",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Luxembourg"
+    "ବନମାଳି"
    ],
-   "matched_label": "Luxembourg",
-   "how": "searched",
+   "matched_label": "Banamali Das",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381997482",
-     "n": 2,
-     "sentence": "Born on 16 September 1981 in Luxembourg City, Tristano studied at conservatories in Luxembourg, Brussels, Riga and Paris before graduating in music at New York's Juilliard School where his teachers were Jerome Lowenthal, Bruce Brubaker and Jacob Lateiner.",
+     "lang": "or",
+     "url": "https://or.wikipedia.org/w/index.php?oldid=610197",
+     "n": 24,
+     "sentence": "ଗୋପାଳକୃଷ୍ଣ, ଦୀନକୃଷ୍ଣ, ବଳଦେବ, ବନମାଳି ଓ ସାଲବେଗ ଆଦି ପୁରାତନ କବିଙ୍କ ବହୁ ଭଜନରେ ସେ କଣ୍ଠଦାନ କରିଛନ୍ତି ।",
      "status": "settled"
     }
    ]

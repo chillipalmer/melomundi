@@ -1,30 +1,30 @@
 {
- "key": "Q108124205|fact|born|wd:Q801|",
- "musician": "Elyanna",
- "musician_qid": "Q108124205",
+ "key": "Q4412230|fact|lived|wd:Q21026960|",
+ "musician": "Arkady Severny",
+ "musician_qid": "Q4412230",
  "mark": {
-  "role": "born",
-  "place": "wd:Q801",
-  "reason": "Claude's stage check: database check: The sentence says Nazareth, Israel, so the country alone is less specific than stated.",
+  "role": "lived",
+  "place": "wd:Q21026960",
+  "reason": "Claude's stage check: database check: The sentence names no town, and nothing in it supports the street in Pushkin among several streets of that name.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q801",
+ "matched_to": "Q21026960",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Israel"
+    "Песочная улица"
    ],
-   "matched_label": "Israel",
-   "how": "link",
+   "matched_label": "Pesochnaya Street (Pushkin)",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393018581",
-     "n": 2,
-     "sentence": "Born in Nazareth, Israel, her musical talents were nurtured by her family, with early influences including iconic figures like Julio Iglesias and Sabah Fakhri, Elyanna's career took a significant turn when she was discovered at age 15 by Grammy-winner Nasri Atweh.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
+     "n": 8,
+     "sentence": "Жил в студенческом общежитии на Песочной улице.",
      "status": "settled"
     }
    ]

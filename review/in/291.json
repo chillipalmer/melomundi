@@ -1,30 +1,40 @@
 {
- "key": "Q4063334|fact|active|wd:Q20424088|",
- "musician": "Solhi al-Wadi",
- "musician_qid": "Q4063334",
+ "key": "Q181885|fact|lived|wd:Q382500|",
+ "musician": "Mikhail Glinka",
+ "musician_qid": "Q181885",
  "mark": {
-  "role": "active",
-  "place": "wd:Q20424088",
-  "reason": "Claude's stage check: database check: The item is a conservatory in Baghdad, while the sentence means the Arab Institute of Music in Damascus.",
+  "role": "lived",
+  "place": "wd:Q382500",
+  "reason": "Claude's stage check: database check: The sentences give the address Nevsky Prospect 49, so the whole avenue is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q20424088",
+ "matched_to": "Q382500",
  "facts": [
   {
-   "role": "active",
+   "role": "lived",
    "names_as_read": [
-    "المعهد العربي للموسيقى"
+    "Невский проспект, 49"
    ],
-   "matched_label": "Institute of Music Studies",
+   "matched_label": "Nevsky Prospect",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "12 мая 1828 — сентябрь 1829 года",
+    "1 декабря 1851 — 23 мая 1852"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77100008",
-     "n": 8,
-     "sentence": "وعُيّن مديرا للمعهد العربي للموسيقى بدمشق الذي كان قد تأسس حديثاً - سمي لاحقا باسمه - وقد وضع أنظمته وبرامجه وفق ما كان يدرس في القاهرة.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864454",
+     "n": 211,
+     "sentence": "* 12 мая 1828 — сентябрь 1829 года — дом Барбазана — Невский проспект, 49",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864454",
+     "n": 221,
+     "sentence": "* 1 декабря 1851 — 23 мая 1852 — дом Жукова — Невский проспект, 49",
      "status": "settled"
     }
    ]

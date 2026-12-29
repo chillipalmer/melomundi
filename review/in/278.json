@@ -1,30 +1,32 @@
 {
- "key": "Q7418173|link|student_of|wd:Q5228898",
- "musician": "Sanguma",
- "musician_qid": "Q7418173",
+ "key": "Q330201|fact|studied|wd:Q750950|",
+ "musician": "Ma Sicong",
+ "musician_qid": "Q330201",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q5228898",
-  "reason": "Claude's stage check: database check: The sentence means a music teacher of the group in Papua New Guinea, not the American record producer.",
+  "role": "studied",
+  "place": "wd:Q750950",
+  "reason": "Claude's stage check: database check: The sentence means the conservatory of Nancy, France, not Oberlin in Ohio.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5228898",
+ "matched_to": "Q750950",
  "facts": [
   {
-   "role": "student_of",
+   "role": "studied",
    "names_as_read": [
-    "Dave Hall"
+    "Music Conservatory of Nancy"
    ],
-   "matched_label": "Dave Hall",
+   "matched_label": "Oberlin Conservatory of Music",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1925"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387397588",
-     "n": 7,
-     "sentence": "Jeanette Richmond new in 1977, and continuing music teachers included Keith Stebbins (immediate past coordinator) and Dave Hall – all adding to a wealth of diverse music styles and knowledge for Sanguma to draw from.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381711697",
+     "n": 28,
+     "sentence": "Ma proved to be a fast learner, and in 1925, he was admitted to the Music Conservatory of Nancy, an affiliate of the Conservatoire de Paris.",
      "status": "settled"
     }
    ]

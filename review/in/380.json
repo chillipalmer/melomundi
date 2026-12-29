@@ -1,0 +1,33 @@
+{
+ "key": "Q3499695|fact|lived|wd:Q3448672|",
+ "musician": "Stompin' Tom Connors",
+ "musician_qid": "Q3499695",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3448672",
+  "reason": "Claude's stage check: database check: The item is Rue King in Sherbrooke, a searched namesake with nothing in the sentence placing his home there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3448672",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "rue King"
+   ],
+   "matched_label": "Rue King",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242061597",
+     "n": 27,
+     "sentence": "Leur logement suivant fut un appartement en sous-sol rue King.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

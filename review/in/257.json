@@ -1,32 +1,30 @@
 {
- "key": "Q41074|fact|lived|wd:Q11739|",
- "musician": "Ram Narayan",
- "musician_qid": "Q41074",
+ "key": "Q368072|fact|studied|wd:Q726541|",
+ "musician": "Lidia Ruslanova",
+ "musician_qid": "Q368072",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q11739",
-  "reason": "Claude's stage check: database check: The sentence says only that he travelled to Lahore and auditioned, not that he lived there.",
+  "role": "studied",
+  "place": "wd:Q726541",
+  "reason": "Claude's stage check: database check: The sentence names no city, and Ruslanova's childhood cathedral was in Saratov, not Nizhny Novgorod.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q11739",
+ "matched_to": "Q726541",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Lahore"
+    "Александро-Невский собор"
    ],
-   "matched_label": "Lahore",
+   "matched_label": "Alexander Nevsky Cathedral, Nizhny Novgorod",
    "how": "searched",
-   "dates": [
-    "1943"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392720095",
-     "n": 23,
-     "sentence": "Narayan travelled to Lahore in 1943 and auditioned for the local All India Radio (AIR) station as a singer, but the station's music producer, Jivan Lal Mattoo, noticed grooves in Narayan's fingernails: sarangis are played by pressing the fingernails sideways against three playing strings, which strains the nails.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
+     "n": 383,
+     "sentence": "С 6 лет брала уроки пения и музыкальной грамоты у регента, церковный хор в кафедральном соборе Александра Невского приобщили будущую знаменитую певицу к новому музыкальному языку.",
      "status": "settled"
     }
    ]

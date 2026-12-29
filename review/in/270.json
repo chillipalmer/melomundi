@@ -1,30 +1,30 @@
 {
- "key": "Q2000237|link|collaborated|wd:Q1669590",
- "musician": "Rupee",
- "musician_qid": "Q2000237",
+ "key": "Q1876803|fact|lived|wd:Q60|",
+ "musician": "Luiz Henrique Rosa",
+ "musician_qid": "Q1876803",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1669590",
-  "reason": "Claude's stage check: database check: The source is only a fragment listing three names and does not state any joint work with Rupee.",
+  "role": "lived",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence says only that he mixed with musicians in New York, not that he made a home or stayed months there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1669590",
+ "matched_to": "Q60",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Nina Sky"
+    "Nova York"
    ],
-   "matched_label": "Nina Sky",
+   "matched_label": "New York City",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1359518902",
-     "n": 69,
-     "sentence": "Pitbull, Nina Sky & Swizz Beatz",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73679084",
+     "n": 13,
+     "sentence": "Em Nova York, conviveu com grandes músicos norte-americanos, como Stan Getz, Oscar Brown Jr., Billy Butterfield, Bobby Hacket e Liza Minnelli, entre outros.",
      "status": "settled"
     }
    ]

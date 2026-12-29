@@ -1,32 +1,49 @@
 {
- "key": "Q3196143|fact|performed|wd:Q35484|",
- "musician": "Khemaïs Tarnane",
- "musician_qid": "Q3196143",
+ "key": "Q189164|fact|lived|wd:Q23815619|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q35484",
-  "reason": "Claude's stage check: database check: The medina is the old town of Tunis, not Medina in Saudi Arabia.",
+  "role": "lived",
+  "place": "wd:Q23815619",
+  "reason": "Claude's stage check: database check: The sentences mean the village of Ametyevo, but the item is a Kazan metro station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q35484",
+ "matched_to": "Q23815619",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "medina"
+    "Ametyevo",
+    "Ометьево",
+    "Аметьево"
    ],
-   "matched_label": "Medina",
+   "matched_label": "Ametyevo",
    "how": "searched",
    "dates": [
-    "1915"
+    "1878",
+    "с 1872 года"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376229349",
-     "n": 15,
-     "sentence": "He quickly acquired a solid reputation so that in 1915 he decided to go to Tunis to try his luck in the musical field: he gave a concert every night in a café in the medina.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380981097",
+     "n": 6,
+     "sentence": "The dwelling was expensive for his father, Ivan Yakovlevich, who served as a clerk in the Zemskaya Uprava (Zemstvo District Council), and in 1878, the Chaliapin family moved to the village of Ametyevo (also Ometyevo, or the Ometyev settlements, now a settlement within Kazan) behind the area of Sukonnaya Sloboda, and settled in a small house.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 9,
+     "sentence": "В поисках заработка Шаляпины часто переезжали и с 1872 года жили в Казани, в селе Ометьево, в Суконной слободе и в Татарской слободе.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 177,
+     "sentence": "Григорьева, Аметьево",
      "status": "settled"
     }
    ]

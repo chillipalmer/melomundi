@@ -1,47 +1,32 @@
 {
- "key": "Q464531|fact|performed|wd:Q393|",
- "musician": "Maryla Rodowicz",
- "musician_qid": "Q464531",
+ "key": "Q463835|fact|performed|wd:Q1026100|",
+ "musician": "Han Hong",
+ "musician_qid": "Q463835",
  "mark": {
   "role": "performed",
-  "place": "wd:Q393",
-  "reason": "Claude's stage check: database check: The sentences mention only qualifying rounds, a final she missed and a failed placing, not a performance in Szczecin.",
+  "place": "wd:Q1026100",
+  "reason": "Claude's stage check: database check: The sentence means the city of Lhasa, but the item is only a district within it.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q393",
+ "matched_to": "Q1026100",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Szczecin"
+    "Lhasa"
    ],
-   "matched_label": "Szczecin",
-   "how": "link",
+   "matched_label": "Lhasa District",
+   "how": "searched",
    "dates": [
-    "1962",
-    "1963"
+    "2004"
    ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 6,
-     "sentence": "W tym samym roku wzięła udział w eliminacjach do I Festiwalu Młodych Talentów w Szczecinie.",
-     "status": "settled"
-    },
-    {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 54,
-     "sentence": "W 1962 r. wzięła udział w eliminacjach do I Festiwalu Młodych Talentów w Szczecinie i choć została zakwalifikowana do finału, to w nim nie wystąpiła, bo termin koncertu zbiegł się z Lekkoatletycznymi Mistrzostwami Polski Młodzików, w których uczestniczyła.",
-     "status": "settled"
-    },
-    {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 56,
-     "sentence": "Festiwalu Młodych Talentów w Szczecinie, ale nie zakwalifikowała się do pierwszej „dziesiątki”.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389448722",
+     "n": 39,
+     "sentence": "*2004: Han Hong arrived in Lhasa and participated in the charity concert entitled \"love in the hope of the world\" by the youth league committee of Tibet autonomous region and Tibet TV station.",
      "status": "settled"
     }
    ]

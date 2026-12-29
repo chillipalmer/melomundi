@@ -1,32 +1,32 @@
 {
- "key": "Q191957|fact|active|wd:Q90|",
- "musician": "Ignacy Jan Paderewski",
- "musician_qid": "Q191957",
+ "key": "Q4517117|link|has_member|wd:Q17198200",
+ "musician": "Cholbon",
+ "musician_qid": "Q4517117",
  "mark": {
-  "role": "active",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence places the committee in Paris but does not say Paderewski worked there.",
+  "type": "has_member",
+  "artist": "wd:Q17198200",
+  "reason": "Claude's stage check: database check: The item is a Belarusian-Russian singer, not the group's drummer of the same name.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q17198200",
  "facts": [
   {
-   "role": "active",
+   "role": "has_member",
    "names_as_read": [
-    "Paris"
+    "Александр Иванов"
    ],
-   "matched_label": "Paris",
+   "matched_label": "Alexander Ivanov",
    "how": "searched",
    "dates": [
-    "World War I"
+    "до 2013 года"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375162017",
-     "n": 78,
-     "sentence": "In World War I, Paderewski became an active member of the Polish National Committee in Paris, which was soon accepted by the Triple Entente as the representative of the forces trying to create the state of Poland.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
+     "n": 116,
+     "sentence": "* Александр Иванов — ударные (до 2013 года) Участники раннего состава группы:",
      "status": "settled"
     }
    ]

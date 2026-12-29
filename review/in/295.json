@@ -1,32 +1,30 @@
 {
- "key": "Q28963|fact|performed|wd:Q15207459|",
- "musician": "Stereophonics",
- "musician_qid": "Q28963",
+ "key": "Q56486715|fact|born|wd:Q2597889|",
+ "musician": "Mukund Nayak",
+ "musician_qid": "Q56486715",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q15207459",
-  "reason": "Claude's stage check: database check: The gigs were at Cardiff's Motorpoint Arena, not the one in Nottingham.",
+  "role": "born",
+  "place": "wd:Q2597889",
+  "reason": "Claude's stage check: database check: The sentence gives Bokba, but the fact gives only Simdega district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q15207459",
+ "matched_to": "Q2597889",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Motorpoint Arena"
+    "Simdega"
    ],
-   "matched_label": "Motorpoint Arena Nottingham",
-   "how": "searched",
-   "dates": [
-    "14 and 15 March"
-   ],
+   "matched_label": "Simdega district",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388287996",
-     "n": 140,
-     "sentence": "In March 2020 the band came under criticism from both the public and medical professionals for playing two gigs on the 14th and 15 March at the Cardiff's Motorpoint Arena while COVID-19 cases were steadily increasing in the UK.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377922182",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Bokba, Simdega, Bihar (now Jharkhand), India",
      "status": "settled"
     }
    ]

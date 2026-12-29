@@ -1,30 +1,32 @@
 {
- "key": "Q257505|fact|studied|wd:Q20471632|",
- "musician": "Tatyos Efendi",
- "musician_qid": "Q257505",
+ "key": "Q2721088|fact|performed|wd:Q179691|",
+ "musician": "Nawang Khechog",
+ "musician_qid": "Q2721088",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q20471632",
-  "reason": "Claude's stage check: database check: The sentence means the Armenian school in Ortaköy, while the item is the Esayan school in Beyoğlu.",
+  "role": "performed",
+  "place": "wd:Q179691",
+  "reason": "Claude's stage check: database check: The Fuji Rock Festival is held at Yuzawa in Niigata Prefecture, but the item is the city of Niigata.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q20471632",
+ "matched_to": "Q179691",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Ermeni okulu"
+    "Niigata"
    ],
-   "matched_label": "Esayan Armenian School",
+   "matched_label": "Niigata",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "July 31, 1999"
+   ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38767697",
-     "n": 8,
-     "sentence": "Ortaköy'deki Ermeni okulunu bitirdi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1354358192",
+     "n": 7,
+     "sentence": "On July 31, 1999, Nawang performed with the band Phish during their encore at the Fuji Rock Festival in Niigata, Japan.",
      "status": "settled"
     }
    ]

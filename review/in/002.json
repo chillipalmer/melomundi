@@ -1,32 +1,70 @@
 {
- "key": "Q4119501|fact|performed|wd:Q597617|",
- "musician": "Abdu al-Hamuli",
- "musician_qid": "Q4119501",
+ "key": "Q355728|link|played_with|wd:Q241801",
+ "musician": "Ademilde Fonseca",
+ "musician_qid": "Q355728",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q597617",
-  "reason": "Claude's stage check: database check: The item is the present-day opera house at another site, while in 1895 the sentence can only mean the old Khedivial Opera House (Q1572776).",
+  "type": "played_with",
+  "artist": "wd:Q241801",
+  "reason": "Claude's stage check: database check: The sentence only lists both among the artists on one album and does not say they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q597617",
+ "matched_to": "Q241801",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Cairo Opera House"
+    "Paulinho da Viola"
    ],
-   "matched_label": "Cairo Opera House",
+   "matched_label": "Paulinho da Viola",
    "how": "link",
    "dates": [
-    "January 1895"
+    "2001"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382136920",
-     "n": 9,
-     "sentence": "In January 1895, Abdu al-Hamuli worked with Syrian theatre director Ahmad Abu Khalil al-Qabbani on theatrical productions presented by the Qabbani troupe at the Cairo Opera House.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73411507",
+     "n": 76,
+     "sentence": "*2001 — Café Brasil Conjunto Época de Ouro, Paulinho da Viola, Ademilde Fonseca e outros — Teldec",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Paulinho da Viola"
+   ],
+   "matched_label": "Paulinho da Viola",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73411507",
+     "n": 16,
+     "sentence": "Nessa fase ela recebeu composições de uma nova geração de músicos, como Paulinho da Viola, Martinho da Vila e a dupla João Bosco e Aldir Blanc.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Paulinho da Viola"
+   ],
+   "matched_label": "Paulinho da Viola",
+   "how": "link",
+   "dates": [
+    "2001"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73411507",
+     "n": 76,
+     "sentence": "*2001 — Café Brasil Conjunto Época de Ouro, Paulinho da Viola, Ademilde Fonseca e outros — Teldec",
      "status": "settled"
     }
    ]

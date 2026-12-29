@@ -1,32 +1,32 @@
 {
- "key": "Q234754|fact|performed|wd:Q1384|",
- "musician": "Shirley Bassey",
- "musician_qid": "Q234754",
+ "key": "Q6723218|fact|born|wd:Q34110|",
+ "musician": "Macedonio Alcalá",
+ "musician_qid": "Q6723218",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1384",
-  "reason": "Claude's stage check: database check: Cabaret in New York means New York City, but the item is New York State.",
+  "role": "born",
+  "place": "wd:Q34110",
+  "reason": "Claude's stage check: database check: The sentence means the city of Oaxaca, but the match is the state.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1384",
+ "matched_to": "Q34110",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "New York"
+    "Oaxaca"
    ],
-   "matched_label": "New York",
+   "matched_label": "Oaxaca",
    "how": "searched",
    "dates": [
-    "1961"
+    "September 12, 1831"
    ],
    "sentences": [
     {
-     "lang": "cy",
-     "url": "https://cy.wikipedia.org/w/index.php?oldid=15723630",
-     "n": 35,
-     "sentence": "Ar ôl 1964, cafodd y sengl \"Goldfinger\" ddylanwad hir-dymor ar ei gyrfa; pan yn ysgrifennu nodiadau ar gyfer clawr yr albwm Bassey's 25th Anniversary Album ym 1978, dywed Clayton fod: \"Acceptance in America was considerably helped by the enormous popularity of (Goldfinger)...But she had actually established herself there as early as 1961, in cabaret in New York.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352765898",
+     "n": 0,
+     "sentence": "Macedonio Alcalá Prieto (September 12, 1831 in Oaxaca, Oaxaca &ndash; August 24, 1869 in Oaxaca, Oaxaca) was a Mexican violinist, pianist and songwriter remembered today especially for his waltz, \"\" (God Never Dies).",
      "status": "settled"
     }
    ]

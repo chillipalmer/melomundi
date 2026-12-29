@@ -1,30 +1,30 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q131355450",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|fact|studied|wd:Q66117|",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q131355450",
-  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say he taught Minh Phụng.",
+  "role": "studied",
+  "place": "wd:Q66117",
+  "reason": "Claude's stage check: database check: The sentence says he was sent to a monastery under a priest's care, not that he studied there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q131355450",
+ "matched_to": "Q66117",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "studied",
    "names_as_read": [
-    "Minh Phụng"
+    "Morelos"
    ],
-   "matched_label": "Minh Phụng",
+   "matched_label": "Morelos",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
+     "n": 12,
+     "sentence": "At age fourteen, his father sent him away to a monastery in Morelos where he was under the care of Father David Salgado.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q240942|fact|performed|wd:Q1748|",
- "musician": "Valentina Monetta",
- "musician_qid": "Q240942",
+ "key": "Q2994183|link|member_of|wd:Q25212188",
+ "musician": "Oleg Gazmanov",
+ "musician_qid": "Q2994183",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1748",
-  "reason": "Claude's stage check: database check: The sentence only says she was contacted about taking part in Copenhagen, not that she performed there.",
+  "type": "member_of",
+  "artist": "wd:Q25212188",
+  "reason": "Claude's stage check: database check: The item is a soca band from Trinidad and Tobago, not Gazmanov's 1969 Soviet group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1748",
+ "matched_to": "Q25212188",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "Copenhagen"
+    "Атлантик"
    ],
-   "matched_label": "Copenhagen",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Atlantik",
+   "how": "searched",
+   "dates": [
+    "1969"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391380643",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
      "n": 24,
-     "sentence": "Following her participation in the , Monetta was contacted by Carlo Romeo, Director General of San Marino RTV, to consider participating in the forthcoming held in Copenhagen, Denmark.",
+     "sentence": "Начал свою творческую деятельность в группе «Атлантик» в 1969 году, исполнив свою песню «Белый снег» (лауреат Песни-90, исполнитель Валерий Леонтьев).",
      "status": "settled"
     }
    ]

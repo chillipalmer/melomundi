@@ -1,52 +1,37 @@
 {
- "key": "Q292972|link|played_with|wd:Q3481802",
- "musician": "Ólafur Arnalds",
- "musician_qid": "Q292972",
+ "key": "Q681634|link|performed_work_by|wd:Q360206",
+ "musician": "Julián Carrillo",
+ "musician_qid": "Q681634",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3481802",
-  "reason": "Claude's stage check: database check: The single is with the singer Arnór Dan, and the fact links to his band Agent Fresco.",
+  "type": "performed_work_by",
+  "artist": "wd:Q360206",
+  "reason": "Claude's stage check: database check: The sentences only say he introduced and promoted Ponce's music, not that he performed it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3481802",
+ "matched_to": "Q360206",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Arnór Dan"
+    "Manuel M. Ponce"
    ],
-   "matched_label": "Agent Fresco",
+   "matched_label": "Manuel Ponce",
    "how": "link",
-   "dates": [
-    "2016"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 146,
-     "sentence": "* Say My Name - Single (2016) with Arnór Dan",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375675708",
+     "n": 65,
+     "sentence": "He also introduced Mexican composers Manuel M. Ponce, Antonio Gómezanda, Juan León Mariscal, and himself, among others.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Arnór Dan"
-   ],
-   "matched_label": "Agent Fresco",
-   "how": "link",
-   "dates": [
-    "2016"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 146,
-     "sentence": "* Say My Name - Single (2016) with Arnór Dan",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173922149",
+     "n": 44,
+     "sentence": "Carrillo dio importancia a la promoción de música de compositores mexicanos como Manuel M. Ponce, Antonio Gomezanda y Juan León Mariscal.",
      "status": "settled"
     }
    ]

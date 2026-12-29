@@ -1,30 +1,32 @@
 {
- "key": "Q294568|fact|active|wd:Q7281636|",
- "musician": "Henryk Górecki",
- "musician_qid": "Q294568",
+ "key": "Q1072220|link|member_of|wd:Q5979414",
+ "musician": "Chico Che",
+ "musician_qid": "Q1072220",
  "mark": {
-  "role": "active",
-  "place": "wd:Q7281636",
-  "reason": "Claude's stage check: database check: The school was in the Radoszowy by Rydułtowy, but the item is a village in Opole province.",
+  "type": "member_of",
+  "artist": "wd:Q5979414",
+  "reason": "Claude's stage check: database check: The item is described only as an organization and nothing shows it is the Mexican cumbia group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7281636",
+ "matched_to": "Q5979414",
  "facts": [
   {
-   "role": "active",
+   "role": "member_of",
    "names_as_read": [
-    "Radoszowy"
+    "Los Bárbaros"
    ],
-   "matched_label": "Radoszowy",
+   "matched_label": "Los Bárbaros",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1967"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81543551",
-     "n": 10,
-     "sentence": "Henryk Górecki po ukończeniu rydułtowskiego liceum ogólnokształcącego zaczął zarabiać jako nauczyciel przedmiotów ogólnych w szkole w Radoszowach.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176430198",
+     "n": 9,
+     "sentence": "En 1967 decidió probar suerte con la música tropical y con la cumbia, por lo que se unió a la agrupación Los Bárbaros.",
      "status": "settled"
     }
    ]

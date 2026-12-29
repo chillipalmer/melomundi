@@ -1,32 +1,32 @@
 {
- "key": "Q156472|fact|performed|wd:Q39121|",
- "musician": "Witold Lutosławski",
- "musician_qid": "Q156472",
+ "key": "Q924162|fact|studied|wd:Q7895733|",
+ "musician": "Peter Sculthorpe",
+ "musician_qid": "Q924162",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q39121",
-  "reason": "Claude's stage check: database check: The sentence only says an event took place in Leeds, not that Lutosławski performed there.",
+  "role": "studied",
+  "place": "wd:Q7895733",
+  "reason": "Claude's stage check: database check: The sentence means the Melbourne Conservatorium of Music, which has its own item (Q56273987), not the whole faculty.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q39121",
+ "matched_to": "Q7895733",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Leeds"
+    "Melbourne Conservatorium of Music"
    ],
-   "matched_label": "Leeds",
-   "how": "searched",
+   "matched_label": "Faculty of Fine Arts and Music, University of Melbourne",
+   "how": "link",
    "dates": [
-    "25 stycznia 1986"
+    "1946 to 1950"
    ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80348855",
-     "n": 110,
-     "sentence": "Charles Bodman Rae (biograf kompozytora) zarejestrował wydarzenie, które miało miejsce w Leeds, 25 stycznia 1986:",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393494116",
+     "n": 14,
+     "sentence": "He studied at the Melbourne Conservatorium of Music from 1946 to 1950, then returned to Tasmania.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q272260|link|has_member|wd:Q606125",
- "musician": "Behemoth",
- "musician_qid": "Q272260",
+ "key": "Q612142|link|student_of|wd:Q927100",
+ "musician": "Alexey Verstovsky",
+ "musician_qid": "Q612142",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q606125",
-  "reason": "Claude's stage check: database check: The item is an American rapper and producer, not Behemoth's Polish guitarist Havoc.",
+  "type": "student_of",
+  "artist": "wd:Q927100",
+  "reason": "Claude's stage check: database check: The sentence means a singing teacher, but the item is Camillo Tarquini, a cardinal and archaeologist born in 1810.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q606125",
+ "matched_to": "Q927100",
  "facts": [
   {
-   "role": "has_member",
+   "role": "student_of",
    "names_as_read": [
-    "Havoc"
+    "Тарквини"
    ],
-   "matched_label": "Havoc",
+   "matched_label": "Camillo Tarquini",
    "how": "searched",
-   "dates": [
-    "2004"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81071216",
-     "n": 115,
-     "sentence": "W 2004 roku, tuż przed realizacją albumu Demigod, Behemoth opuścił gitarzysta „Havoc”, który poświęcił się działalności w grupie Blindead.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
+     "n": 8,
+     "sentence": "Тем временем продолжал своё музыкальное образование, брал уроки у Дж. Фильда и Д. Штейбельта (фортепиано), Тарквини (пение), Ф.",
      "status": "settled"
     }
    ]

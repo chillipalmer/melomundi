@@ -1,30 +1,32 @@
 {
- "key": "Q509702|fact|based|wd:Q186142|",
- "musician": "Of Monsters and Men",
- "musician_qid": "Q509702",
+ "key": "Q12488127|link|played_with|wd:Q19744142",
+ "musician": "Judika",
+ "musician_qid": "Q12488127",
  "mark": {
-  "role": "based",
-  "place": "wd:Q186142",
-  "reason": "Claude's stage check: database check: The sentence says the members come from Garðabær, not that the band is based there.",
+  "type": "played_with",
+  "artist": "wd:Q19744142",
+  "reason": "Claude's stage check: database check: The sentence only lists The Overtunes among the younger acts of an event and does not say they performed with Judika.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q186142",
+ "matched_to": "Q19744142",
  "facts": [
   {
-   "role": "based",
+   "role": "played_with",
    "names_as_read": [
-    "Garðabær"
+    "The Overtunes"
    ],
-   "matched_label": "Garðabær",
+   "matched_label": "The Overtunes",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "Juni, 2015"
+   ],
    "sentences": [
     {
-     "lang": "is",
-     "url": "https://is.wikipedia.org/w/index.php?oldid=1985389",
-     "n": 2,
-     "sentence": "Meðlimir hljómsveitarinnar, sem koma úr Keflavík og Garðabæ, eru Nanna Bryndís Hilmarsdóttir (söngur/gítar), Ragnar „Raggi“ Þórhallsson (söngur/gítar), Brynjar Leifsson (gítar), Arnar Rósenkranz Hilmarsson (trommur), Páll Kristjánsson (bassi).",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
+     "n": 110,
+     "sentence": "Generasi muda diwakili trio kakak beradik The Overtunes dan G.A.C serta penyanyi Rafael Tan, Melly Mono, Isyana Sarasvati dan peniup harmonika Rega Dauna.",
      "status": "settled"
     }
    ]

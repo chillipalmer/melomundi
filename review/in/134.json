@@ -1,32 +1,32 @@
 {
- "key": "Q45909|link|played_with|wd:Q602638",
- "musician": "John Cale",
- "musician_qid": "Q45909",
+ "key": "Q1303974|fact|performed|wd:Q437|",
+ "musician": "Eileen Joyce",
+ "musician_qid": "Q1303974",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q602638",
-  "reason": "Claude's stage check: database check: The sentence names the group Trash Palace, not its member Dimitri Tikovoi.",
+  "role": "performed",
+  "place": "wd:Q437",
+  "reason": "Claude's stage check: database check: The sentence only says she visited Ljubljana, not that she performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q602638",
+ "matched_to": "Q437",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Trash Palace"
+    "Ljubljana"
    ],
-   "matched_label": "Dimitri Tikovoi",
+   "matched_label": "Ljubljana",
    "how": "searched",
    "dates": [
-    "2002"
+    "1951"
    ],
    "sentences": [
     {
-     "lang": "cy",
-     "url": "https://cy.wikipedia.org/w/index.php?oldid=15622585",
-     "n": 142,
-     "sentence": "*2002 : Trash Palace, Positions, lais",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
+     "n": 85,
+     "sentence": "She did, however, visit Sweden in 1951 and 1954, Yugoslavia in 1951, visiting Belgrade, Zagreb, and Ljubljana, Brazil and Argentina in 1952, Finland in 1952, Spain and Portugal in 1954, the Soviet Union in 1956 and 1958, Denmark and other Scandinavian countries in 1958, and India and Hong Kong in 1960.",
      "status": "settled"
     }
    ]

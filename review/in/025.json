@@ -1,30 +1,32 @@
 {
- "key": "Q278024|fact|born|wd:Q506049|",
- "musician": "Andy Palacio",
- "musician_qid": "Q278024",
+ "key": "Q260885|link|work_performed_by|wd:Q487778",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "role": "born",
-  "place": "wd:Q506049",
-  "reason": "Claude's stage check: database check: The sentence gives Barranco, so Toledo District alone is less specific than stated.",
+  "type": "work_performed_by",
+  "artist": "wd:Q487778",
+  "reason": "Claude's stage check: database check: The sentence means a Soviet military band conductor, but the item is the mathematician Anatoly Maltsev.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q506049",
+ "matched_to": "Q487778",
  "facts": [
   {
-   "role": "born",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Toledo District"
+    "Anatoly Maltsev"
    ],
-   "matched_label": "Toledo District",
+   "matched_label": "Anatoly Maltsev",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1985"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391086097",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Barranco, Toledo District, British Honduras",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372551366",
+     "n": 68,
+     "sentence": "# 1985: Marshal Zhukov March (from film \"Battle of Moscow,\" Central Military band of Ministry of Defence of USSR, under Colonel Anatoly Maltsev)",
      "status": "settled"
     }
    ]

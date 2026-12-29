@@ -1,30 +1,32 @@
 {
- "key": "Q2736103|link|student_of|wd:Q5639874",
- "musician": "Darvish Khan",
- "musician_qid": "Q2736103",
+ "key": "Q2445365|fact|lived|wd:Q4493514|",
+ "musician": "Arkady Ostrovsky",
+ "musician_qid": "Q2445365",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q5639874",
-  "reason": "Claude's stage check: database check: The item is a Somali politician, not Darvish Khan's father Haji Bashir of Taleqan.",
+  "role": "lived",
+  "place": "wd:Q4493514",
+  "reason": "Claude's stage check: database check: The sentence gives house 18, but the fact is matched only to the whole lane.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5639874",
+ "matched_to": "Q4493514",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "حاجی بشیر"
+    "Фурманный переулок, дом 18"
    ],
-   "matched_label": "Haji Bashir Ismail Yusuf",
+   "matched_label": "Furmanny Lane",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "до 1956 года"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45195224",
-     "n": 7,
-     "sentence": "پدرش حاجی بشیر از اهالی زیدشت طالقان و مادرش از ترکمانان بود. پدر او کمی با موسیقی آشنا بود و سه‌تار هم می‌نواخت و غلامحسین فراگیری ابتدایی موسیقی را نزد او آغاز کرد.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154924093",
+     "n": 59,
+     "sentence": "* до 1956 года — Фурманный переулок, дом 18",
      "status": "settled"
     }
    ]

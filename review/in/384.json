@@ -1,0 +1,33 @@
+{
+ "key": "Q6614446|fact|studied|wd:Q3108475|",
+ "musician": "Susana Zabaleta",
+ "musician_qid": "Q6614446",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q3108475",
+  "reason": "Claude's stage check: database check: The sentence means the Escuela Superior de Música in Mexico City, not the Reina Sofía school in Madrid.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3108475",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Escuela Superior de Música"
+   ],
+   "matched_label": "Reina Sofía School of Music",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176875075",
+     "n": 4,
+     "sentence": "Estudió ópera en Florencia, Italia, y finalizó posteriormente la carrera de concertista en la Escuela Superior de Música en la Ciudad de México.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

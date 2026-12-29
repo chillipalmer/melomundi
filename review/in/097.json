@@ -1,30 +1,32 @@
 {
- "key": "Q100166303|fact|born|wd:Q958|",
- "musician": "Gordon Koang",
- "musician_qid": "Q100166303",
+ "key": "Q915714|link|played_with|wd:Q7752823",
+ "musician": "Bright Eyes",
+ "musician_qid": "Q915714",
  "mark": {
-  "role": "born",
-  "place": "wd:Q958",
-  "reason": "Claude's stage check: database check: The sentence gives the Nile Valley, South Sudan, and the fact keeps only the country.",
+  "type": "played_with",
+  "artist": "wd:Q7752823",
+  "reason": "Claude's stage check: database check: The sentence names Laura Burhenn herself, but the match is her band The Mynabirds.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q958",
+ "matched_to": "Q7752823",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "South Sudan"
+    "Laura Burhenn"
    ],
-   "matched_label": "South Sudan",
-   "how": "link",
-   "dates": [],
+   "matched_label": "The Mynabirds",
+   "how": "searched",
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380530711",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Nile Valley, South Sudan",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378953342",
+     "n": 147,
+     "sentence": "* Laura Burhenn - sampler, keyboards, piano, backing vocals (2011)",
      "status": "settled"
     }
    ]

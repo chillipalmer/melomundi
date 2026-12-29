@@ -1,32 +1,39 @@
 {
- "key": "Q4670252|fact|performed|wd:Q597617|",
- "musician": "Abu Khalil Qabbani",
- "musician_qid": "Q4670252",
+ "key": "Q16840946|fact|performed|wd:Q3849540|",
+ "musician": "Al Hurricane",
+ "musician_qid": "Q16840946",
  "mark": {
   "role": "performed",
-  "place": "wd:Q597617",
-  "reason": "Claude's stage check: database check: The item is the present-day opera house at another site, while in 1895 the sentence can only mean the old Khedivial Opera House (Q1572776).",
+  "place": "wd:Q3849540",
+  "reason": "Claude's stage check: database check: The item is a ghost town in Missouri, not the club The Far West.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q597617",
+ "matched_to": "Q3849540",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Cairo Opera House"
+    "The Far West"
    ],
-   "matched_label": "Cairo Opera House",
-   "how": "link",
+   "matched_label": "Far West",
+   "how": "searched",
    "dates": [
-    "January 1895"
+    "early 1980s"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382832494",
-     "n": 15,
-     "sentence": "In January 1895, al-Qabbani worked with Abdu al-Hamuli on theatrical productions presented by the Qabbani troupe at the Cairo Opera House.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
+     "n": 48,
+     "sentence": "During the late 1960s, Al Hurricane, Tiny Morrie, and Bennie Sanchez purchased The Sky Line Club and renamed it \"The Far West\" in the early 1970s. From here Al performed with a band billed as Al Hurricane Band.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
+     "n": 52,
+     "sentence": "During Selena's concert in the early 1980s at The Far West, which Bennie Sanchez promoted, Selena met Al Hurricane and heard him perform his song \"Sentimiento\".",
      "status": "settled"
     }
    ]

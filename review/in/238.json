@@ -1,30 +1,32 @@
 {
- "key": "Q292972|link|influenced_by|wd:Q3018260",
- "musician": "Ólafur Arnalds",
- "musician_qid": "Q292972",
+ "key": "Q12488127|link|played_with|wd:Q19655501",
+ "musician": "Judika",
+ "musician_qid": "Q12488127",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q3018260",
-  "reason": "Claude's stage check: database check: Lang is only named as a favourite composer, with no stated influence on the music.",
+  "type": "played_with",
+  "artist": "wd:Q19655501",
+  "reason": "Claude's stage check: database check: The sentence only lists young performers and does not say Judika performed with her.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3018260",
+ "matched_to": "Q19655501",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "played_with",
    "names_as_read": [
-    "David Lang"
+    "Isyana Sarasvati"
    ],
-   "matched_label": "David Lang",
+   "matched_label": "Isyana Sarasvati",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "Juni, 2015"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387869894",
-     "n": 97,
-     "sentence": "Ólafur's favourite classical composers are Frédéric Chopin, David Lang, Shostakovich and Arvo Pärt.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
+     "n": 110,
+     "sentence": "Generasi muda diwakili trio kakak beradik The Overtunes dan G.A.C serta penyanyi Rafael Tan, Melly Mono, Isyana Sarasvati dan peniup harmonika Rega Dauna.",
      "status": "settled"
     }
    ]

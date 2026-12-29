@@ -1,30 +1,50 @@
 {
- "key": "Q576362|fact|performed|wd:Q2740503|",
- "musician": "Boudewijn de Groot",
- "musician_qid": "Q576362",
+ "key": "Q270951|link|played_with|wd:Q4075577",
+ "musician": "Alsou",
+ "musician_qid": "Q270951",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2740503",
-  "reason": "Claude's stage check: database check: The sentence means the theatre Carré in the Netherlands, but the item is a place in Belgium.",
+  "type": "played_with",
+  "artist": "wd:Q4075577",
+  "reason": "Claude's stage check: database check: The sentence says he was artistic director of her ensemble, not that they performed together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2740503",
+ "matched_to": "Q4075577",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Carré"
+    "Вадим Байков"
    ],
-   "matched_label": "Carré",
-   "how": "searched",
+   "matched_label": "Vadim Baykov",
+   "how": "link",
+   "dates": [
+    "2004—2005"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 13,
+     "sentence": "Художественным руководителем её коллектива стал певец Вадим Байков (им он пробыл до декабря 2005 года). Он же был в 2004—2005 годах её продюсером.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Вадим Байков"
+   ],
+   "matched_label": "Vadim Baykov",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72205908",
-     "n": 188,
-     "sentence": "Eind van het jaar trad hij wederom op met het Metropole Orkest (in theater Carré).",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
+     "n": 13,
+     "sentence": "Художественным руководителем её коллектива стал певец Вадим Байков (им он пробыл до декабря 2005 года).",
      "status": "settled"
     }
    ]

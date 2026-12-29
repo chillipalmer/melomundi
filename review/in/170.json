@@ -1,39 +1,30 @@
 {
- "key": "Q3281834|fact|studied|wd:Q1420038|",
- "musician": "Malek Jandali",
- "musician_qid": "Q3281834",
+ "key": "Q288560|fact|performed|wd:Q25395|",
+ "musician": "George Thorogood",
+ "musician_qid": "Q288560",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1420038",
-  "reason": "Claude's stage check: database check: The sentence says an American university (Queens in Charlotte), while the item is Queen's University in Kingston, Canada.",
+  "role": "performed",
+  "place": "wd:Q25395",
+  "reason": "Claude's stage check: database check: The item is Newark, New Jersey, but the sentence says Newark, Delaware.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1420038",
+ "matched_to": "Q25395",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "جامعة كوينز"
+    "Newark"
    ],
-   "matched_label": "Queen's University",
+   "matched_label": "Newark",
    "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77000151",
-     "n": 3,
-     "sentence": "تتلمذ على يد فيكتور بونين من كونسرفتوار تشايكوفسكي، وانتقل بعدها لدراسة نظريات التأليف الموسيقي في جامعة كوينز الأميركية بعد حصوله على منحة دراسية كاملة وتخرج منها بدرجة امتياز عام1997 تحت إشراف البروفسور بول نيتش.",
-     "status": "settled"
-    },
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77000151",
-     "n": 17,
-     "sentence": "* حصل على جائزة أفضل عازف بيانو من جامعة كوينز الأمريكية تحت إشراف بول نيتش وتخرج منها بدرجة امتياز عام 1997.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392387101",
+     "n": 18,
+     "sentence": "The band's first shows were in the Rathskeller bar at the University of Delaware and at Deer Park Tavern, both in Newark, Delaware.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q49054738",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|fact|studied|wd:Q46475|",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q49054738",
-  "reason": "Claude's stage check: database check: The sentence only lists famous artists and does not say that he taught them.",
+  "role": "studied",
+  "place": "wd:Q46475",
+  "reason": "Claude's stage check: database check: The sentence says the school was in Peru, but the item is the Mexican state of Guanajuato.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q49054738",
+ "matched_to": "Q46475",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "studied",
    "names_as_read": [
-    "Thanh Tuấn"
+    "Peru"
    ],
-   "matched_label": "Q49054738",
-   "how": "searched",
+   "matched_label": "Guanajuato",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 4,
+     "sentence": "Cuando tenía ocho años de edad ingresó como estudiante interno a un establecimiento educativo en Peru, donde dio sus primeros pasos en el mundo de la música; de hecho, modificaba las letras de las canciones y componía versos musicales.",
      "status": "settled"
     }
    ]

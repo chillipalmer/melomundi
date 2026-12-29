@@ -1,30 +1,84 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q10824876",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q9012072|link|performed_work_by|wd:Q119069",
+ "musician": "Joan Sebastian",
+ "musician_qid": "Q9012072",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q10824876",
-  "reason": "Claude's stage check: database check: The sentence only lists well-known artists and does not say Năm Cơ taught Thanh Sang.",
+  "type": "performed_work_by",
+  "artist": "wd:Q119069",
+  "reason": "Claude's stage check: database check: The sentences present Vicente Fernández as the singer of the song and single, not as its writer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10824876",
+ "matched_to": "Q119069",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Thanh Sang"
+    "Vicente Fernández"
    ],
-   "matched_label": "Thanh Sang",
+   "matched_label": "Vicente Fernández",
    "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 66,
+     "sentence": "En 2007 produjo un disco de música ranchera para Vicente Fernández con canciones inéditas de su autoría, el título fue Para siempre.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Vicente Fernández"
+   ],
+   "matched_label": "Vicente Fernández",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 10,
+     "sentence": "La primera canción que Joan Sebastian interpretó en público fue «Tu camino y el mío» de Vicente Fernández.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 12,
+     "sentence": "Escogió aquel tema porque antes del concurso cantó a los organizadores una de sus canciones y le dijeron que cantara algo más popular, es así que optó por interpretar un sencillo de Vicente Fernández que era ídolo de su madre.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Vicente Fernández"
+   ],
+   "matched_label": "Vicente Fernández",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
+     "n": 1,
+     "sentence": "Born in Juliantla, Guerrero, he composed more than 1,000 songs, including compositions for artists such as Bronco, Vicente Fernández, Lucero, Pepe Aguilar, and Rocío Dúrcal.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
+     "n": 66,
+     "sentence": "En 2007 produjo un disco de música ranchera para Vicente Fernández con canciones inéditas de su autoría, el título fue Para siempre.",
      "status": "settled"
     }
    ]

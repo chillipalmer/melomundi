@@ -1,30 +1,32 @@
 {
- "key": "Q22133269|fact|lived|wd:Q1403340|",
- "musician": "Jaroenjai Sundaravadin",
- "musician_qid": "Q22133269",
+ "key": "Q2675743|fact|active|wd:Q7946697|",
+ "musician": "Dick Curless",
+ "musician_qid": "Q2675743",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1403340",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific home, Soi Saen Sabai on Rama IV Road, than the district alone.",
+  "role": "active",
+  "place": "wd:Q7946697",
+  "reason": "Claude's stage check: database check: The sentence means the town of Ware, Massachusetts, but the item is a radio station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1403340",
+ "matched_to": "Q7946697",
  "facts": [
   {
-   "role": "lived",
+   "role": "active",
    "names_as_read": [
-    "เขตคลองเตย"
+    "Ware"
    ],
-   "matched_label": "Khlong Toei",
-   "how": "link",
-   "dates": [],
+   "matched_label": "WARE",
+   "how": "searched",
+   "dates": [
+    "1948"
+   ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13276387",
-     "n": 28,
-     "sentence": "เจริญใจ สุนทรวาทิน เป็นผู้มีสุขภาพแข็งแรงมาโดยตลอด ในช่วงเวลาบั้นปลาย ได้ใช้ชีวิตภายในเรือนที่ปลูกสร้างขึ้นเพื่อเป็นที่อยู่อาศัยภายในซอยแสนสบาย ถนนพระรามที่ 4 เขตคลองเตย กรุงเทพมหานคร โดยได้รับพระมหากรุณาธิคุณจากสมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี พระราชทานนามว่า “เรือนมโหรี”",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390595782",
+     "n": 3,
+     "sentence": "He began his music career in 1948 in Ware, Massachusetts, where he hosted a radio show and toured with a local band called the Trail Blazers.",
      "status": "settled"
     }
    ]

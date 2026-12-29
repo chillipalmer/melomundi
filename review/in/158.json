@@ -1,50 +1,32 @@
 {
- "key": "Q153469|link|performed_work_by|wd:Q286410",
- "musician": "Krzysztof Penderecki",
- "musician_qid": "Q153469",
+ "key": "Q189164|fact|lived|wd:Q4228265|",
+ "musician": "Feodor Chaliapin",
+ "musician_qid": "Q189164",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q286410",
-  "reason": "Claude's stage check: database check: The sentence says Greenwood was influenced by Penderecki, not that Penderecki performed his work.",
+  "role": "lived",
+  "place": "wd:Q4228265",
+  "reason": "Claude's stage check: database check: The sentence gives Kolokolnaya Street 5; the match is only the street, without the house number.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q286410",
+ "matched_to": "Q4228265",
  "facts": [
   {
-   "role": "influenced",
+   "role": "lived",
    "names_as_read": [
-    "Jonny Greenwood"
+    "Колокольная улица, 5"
    ],
-   "matched_label": "Jonny Greenwood",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390207369",
-     "n": 104,
-     "sentence": "The composer and Radiohead guitarist Jonny Greenwood cited Penderecki as a major influence.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Jonny Greenwood"
-   ],
-   "matched_label": "Jonny Greenwood",
-   "how": "link",
+   "matched_label": "Kolokolnaya street",
+   "how": "searched",
    "dates": [
-    "2012"
+    "1899"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390207369",
-     "n": 104,
-     "sentence": "The composer and Radiohead guitarist Jonny Greenwood cited Penderecki as a major influence.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
+     "n": 199,
+     "sentence": "* 1899 — Колокольная улица, 5",
      "status": "settled"
     }
    ]

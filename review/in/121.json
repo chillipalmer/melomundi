@@ -1,30 +1,30 @@
 {
- "key": "Q110294|link|influenced_by|wd:Q34624",
- "musician": "Jan Pieterszoon Sweelinck",
- "musician_qid": "Q110294",
+ "key": "Q739505|link|performed_work_by|wd:Q522997",
+ "musician": "Denis Matsuev",
+ "musician_qid": "Q739505",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q34624",
-  "reason": "Claude's stage check: database check: The sentence only describes a stylistic resemblance to Gabrieli, not a stated influence.",
+  "type": "performed_work_by",
+  "artist": "wd:Q522997",
+  "reason": "Claude's stage check: database check: The sentence means Pyotr Ilyich Tchaikovsky, not the pianist and composer André Tchaikowsky.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q34624",
+ "matched_to": "Q522997",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Giovanni Gabrieli"
+    "Tchaikowsky"
    ],
-   "matched_label": "Giovanni Gabrieli",
-   "how": "link",
+   "matched_label": "André Tchaikowsky",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393602910",
-     "n": 32,
-     "sentence": "Stylistically Sweelinck's music also brings together the richness, complexity and spatial sense of Andrea and Giovanni Gabrieli, and the ornamentation and intimate forms of the English virginalists.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388249672",
+     "n": 29,
+     "sentence": "* Beethoven, Tchaikowsky, Liszt, Prokofiev.",
      "status": "settled"
     }
    ]

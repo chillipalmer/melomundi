@@ -1,30 +1,37 @@
 {
- "key": "Q719447|link|member_of|wd:Q100384991",
- "musician": "Herman Brood",
- "musician_qid": "Q719447",
+ "key": "Q4517117|fact|based|wd:Q2390466|",
+ "musician": "Cholbon",
+ "musician_qid": "Q4517117",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q100384991",
-  "reason": "Claude's stage check: database check: Brood played with the Dutch band The Studs, not this Australian revival band.",
+  "role": "based",
+  "place": "wd:Q2390466",
+  "reason": "Claude's stage check: database check: The item is Namtsy in Namsky District, but the sentence says Namtsy in Verkhnevilyuysky District.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q100384991",
+ "matched_to": "Q2390466",
  "facts": [
   {
-   "role": "member_of",
+   "role": "based",
    "names_as_read": [
-    "The Studs"
+    "Намцы"
    ],
-   "matched_label": "Silver Studs",
+   "matched_label": "Namtsy",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369471842",
-     "n": 7,
-     "sentence": "For a number of years Brood was in jail (for dealing LSD), or abroad, and had a number of short-term engagements (with The Studs, the Flash & Dance Band, Vitesse).",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
+     "n": 87,
+     "sentence": "В аннотации к сборнику «Табык: Современная музыка народа саха» он пишет, что «Чолбон из села Намцы — тягучий заполярный Pink Floyd, выгодно отличающийся от оного тем, что подрывает собственную медитативностъ нарастающими неистовыми ритмами».",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
+     "n": 100,
+     "sentence": "«Чолбон» — рок-группа из поселка Намцы Верхне-Вилюйского района Якутии.",
      "status": "settled"
     }
    ]

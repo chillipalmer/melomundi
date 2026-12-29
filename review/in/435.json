@@ -1,0 +1,35 @@
+{
+ "key": "Q557244|fact|performed|wd:Q123258|",
+ "musician": "Yundi Li",
+ "musician_qid": "Q557244",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q123258",
+  "reason": "Claude's stage check: database check: The sentence lists Fukuoka with the cities Osaka and Nagoya, so it means the city, not the prefecture.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q123258",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "福冈"
+   ],
+   "matched_label": "Fukuoka Prefecture",
+   "how": "searched",
+   "dates": [
+    "11月"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95949190",
+     "n": 116,
+     "sentence": "11月，他在日本福冈、大阪、名古屋等地举办了八场独奏及协奏音乐会。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

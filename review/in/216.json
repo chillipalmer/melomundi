@@ -1,30 +1,38 @@
 {
- "key": "Q109439865|link|teacher_of|wd:Q10800597",
- "musician": "Năm Cơ",
- "musician_qid": "Q109439865",
+ "key": "Q14755011|link|teacher_of|wd:Q717070",
+ "musician": "Jin Tielin",
+ "musician_qid": "Q14755011",
  "mark": {
   "type": "teacher_of",
-  "artist": "wd:Q10800597",
-  "reason": "Claude's stage check: database check: The sentence only lists famous artists and does not say he taught Ngọc Giàu.",
+  "artist": "wd:Q717070",
+  "reason": "Claude's stage check: database check: Michelle Reis is an actress and beauty queen, plainly not known as a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10800597",
+ "matched_to": "Q717070",
  "facts": [
   {
    "role": "teacher_of",
    "names_as_read": [
-    "Ngọc Giàu"
+    "Michelle Reis",
+    "李嘉欣"
    ],
-   "matched_label": "Ngọc Giàu",
+   "matched_label": "Michelle Reis",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75655616",
-     "n": 73,
-     "sentence": "Có thể điển hình những nghệ sĩ tên tuổi như: Cô Ba Trà Vinh, Cô Năm Cần Thơ, Cô Năm Sa Đéc, Út Trà Ôn, Hữu Phước, Tấn Tài, Út Bạch Lan, Ngọc Giàu, Thanh Hương, Mỹ Châu, Lệ Thủy, Thanh Kim Huệ, Thanh Sang, Thành Được, Minh Cảnh, Minh Phụng, Minh Vương, Thanh Tuấn...",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372409537",
+     "n": 1,
+     "sentence": "His disciples include Peng Liyuan, Li Guyi, Dong Wenhua, Tang Can, Song Zuying, Zhang Ye, Li Danyang, Yan Weiwen, Liu Bin, Lü Jihong, Dai Yuqiang, Zhang Yan, Zu Hai, Wang Lida, Chen Lili, Chang Sisi, Zhu Zhiwen, Leon Lai, and Michelle Reis.",
+     "status": "settled"
+    },
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
+     "n": 18,
+     "sentence": "朱之文（大衣哥）、香港歌星黎明、李嘉欣等也曾拜他为师。",
      "status": "settled"
     }
    ]

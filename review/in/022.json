@@ -1,47 +1,30 @@
 {
- "key": "Q519588|fact|born|wd:Q727|",
- "musician": "André Hazes",
- "musician_qid": "Q519588",
+ "key": "Q260885|link|work_performed_by|wd:Q4330943",
+ "musician": "Aleksandra Pakhmutova",
+ "musician_qid": "Q260885",
  "mark": {
-  "role": "born",
-  "place": "wd:Q727",
-  "reason": "Claude's stage check: database check: The sentences give a more specific birthplace, Gerard Doustraat in De Pijp, than Amsterdam.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4330943",
+  "reason": "Claude's stage check: database check: The matched person is an actress, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q727",
+ "matched_to": "Q4330943",
  "facts": [
   {
-   "role": "born",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Amsterdam"
+    "Л. И. Овчинникова"
    ],
-   "matched_label": "Amsterdam",
+   "matched_label": "Lyusyena Ovchinnikova",
    "how": "link",
-   "dates": [
-    "1951",
-    "30 juni 1951"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392216516",
-     "n": 4,
-     "sentence": "Hazes was born in 1951 in Amsterdam's De Pijp area as the son of Joop Hazes and Miep Hazes (né Botschuiver).",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
-     "n": 0,
-     "sentence": "André Gerardus Hazes (Amsterdam, 30 juni 1951 – Woerden, 23 september 2004), postuum ook wel bekend als André Hazes sr. ter onderscheid van zijn gelijknamige zoon, was een Nederlandse volkszanger en kroegbaas.",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
-     "n": 6,
-     "sentence": "[[Bestand:Andre Hazes, zingt \"Droomschip\", met Johnny Kraaijkamp sr. (1959).jpg|thumb|left|AVRO Weekend Show, 8-jarige André Hazes zingt Droomschip met Johnny Kraaijkamp (3 oktober 1959)]] André Hazes werd geboren in de Gerard Doustraat 67-III te Amsterdam en bracht zijn jeugd door in de volkswijk De Pijp.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156429350",
+     "n": 626,
+     "sentence": "Л. И. Овчинникова и Н. Н. Погодин, А. А. Абдалова и Л.",
      "status": "settled"
     }
    ]

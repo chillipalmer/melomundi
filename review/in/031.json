@@ -1,32 +1,30 @@
 {
- "key": "Q11201210|link|played_with|wd:Q124581620",
- "musician": "Asmik Grigorian",
- "musician_qid": "Q11201210",
+ "key": "Q712094|link|student_of|wd:Q1694390",
+ "musician": "Alexander Alyabyev",
+ "musician_qid": "Q712094",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q124581620",
-  "reason": "Claude's stage check: database check: The performance is from 2024, but the matched item is a tenor described as having died in 2023.",
+  "type": "student_of",
+  "artist": "wd:Q1694390",
+  "reason": "Claude's stage check: database check: The sentence means a music teacher in Petersburg, but the item is a German actor.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q124581620",
+ "matched_to": "Q1694390",
  "facts": [
   {
-   "role": "played_with",
+   "role": "student_of",
    "names_as_read": [
-    "Evan Leroy Johnson"
+    "Иоганн Генрих Миллер"
    ],
-   "matched_label": "Evan LeRoy Johnson",
-   "how": "link",
-   "dates": [
-    "2024"
-   ],
+   "matched_label": "Johann Heinrich Friedrich Müller",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392814827",
-     "n": 83,
-     "sentence": "* 2024: Verdi – Macbeth (Vladislav Sulimsky, Tareq Nazmi, Caterina Piva, Jonathan Tetelman, Evan Leroy Johnson, Aleksei Kulagin, Grisha Martirosyan, Hovhannes Karapetyan, Philippe Jordan)",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156522514",
+     "n": 4,
+     "sentence": "В 1796 году семья переехала в Петербург, где отец получил должность в Берг-коллегии — Горном ведомстве, а Александр Алябьев брал уроки музыки у Иоганна Генриха Миллера.",
      "status": "settled"
     }
    ]

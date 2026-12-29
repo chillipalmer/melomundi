@@ -1,0 +1,35 @@
+{
+ "key": "Q185151|fact|studied|wd:Q1380739|",
+ "musician": "Ronnie James Dio",
+ "musician_qid": "Q185151",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q1380739",
+  "reason": "Claude's stage check: database check: The sentence names Cortland High School, but the item is only the city of Cortland.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1380739",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Cortland High School"
+   ],
+   "matched_label": "Cortland",
+   "how": "searched",
+   "dates": [
+    "1960"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392034881",
+     "n": 25,
+     "sentence": "Padavona graduated from Cortland High School in 1960.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

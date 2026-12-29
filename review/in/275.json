@@ -1,32 +1,30 @@
 {
- "key": "Q7403008|fact|born|wd:Q1365322|",
- "musician": "Sakiusa Bulicokocoko",
- "musician_qid": "Q7403008",
+ "key": "Q97222180|link|influenced_by|wd:Q34389",
+ "musician": "Lyodra",
+ "musician_qid": "Q97222180",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1365322",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Namara, Tailevu, and the fact says only the province.",
+  "type": "influenced_by",
+  "artist": "wd:Q34389",
+  "reason": "Claude's stage check: database check: Being a fan since school is not a stated influence on her music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1365322",
+ "matched_to": "Q34389",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced_by",
    "names_as_read": [
-    "Tailevu"
+    "Whitney Houston"
    ],
-   "matched_label": "Tailevu",
+   "matched_label": "Whitney Houston",
    "how": "link",
-   "dates": [
-    "1950 or 1951"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351512387",
-     "n": 0,
-     "sentence": "Sakiusa Bulicokocoko (born 1950 or 1951 in Namara, Tailevu, Fiji; died August 2007 in Hawaii) was a Fijian musician.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
+     "n": 68,
+     "sentence": "She has said to have been a fan of Mariah Carey, Céline Dion, Whitney Houston and Christina Aguilera since she was in junior high school.",
      "status": "settled"
     }
    ]
