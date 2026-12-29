@@ -18,9 +18,3 @@ role = "lived"
 place = "wd:Q269373"   # Arbat Street
 reason = "Claude's stage check: database check: The sentence gives the house as Bolshoy Afanasyevsky Lane 16/24, more specific than Arbat Street."
 review = true
-
-[[reject]]
-role = "lived"
-place = "wd:Q4092522"   # Bolshoy Afanasyevsky Lane
-reason = "Claude's stage check: database check: The sentence gives the house number 16/24, so the lane alone is less specific than stated."
-review = true

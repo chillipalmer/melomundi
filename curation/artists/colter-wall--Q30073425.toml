@@ -1,12 +1,6 @@
 # Colter Wall
 artist = "wd:Q30073425"
 
-[[reject_connection]]
-type = "performed_work_by"
-artist = "wd:Q1374215"   # Rex Allen
-reason = "Claude's stage check: database check: Rex Allen recorded \"Cowpoke\", but the song was written by Stan Jones."
-review = true
-
 [[reject]]
 role = "recorded"
 place = "wd:Q7628209"   # Studio One

@@ -1,12 +1,6 @@
 # Kasta
 artist = "wd:Q2637627"
 
-[[reject]]
-role = "performed"
-place = "wd:Q953885"   # Yubileyny Sports Palace
-reason = "Claude's stage check: database check: The sentences mean the Sports Palace in Rostov, but the item is the Yubileyny in Saint Petersburg."
-review = true
-
 [[reject_connection]]
 type = "has_member"
 artist = "wd:Q242432"   # Shy'm

@@ -36,9 +36,3 @@ type = "teacher_of"
 artist = "wd:Q120291707"   # Munir Khan
 reason = "Claude's stage check: database check: The item is an Indian businessman, not the singer who was Amir Khan's disciple."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q2385925"   # presidencies and provinces in British India
-reason = "Claude's stage check: database check: The sentence gives Kalanaur as the birthplace, so British India alone is less specific."
-review = true
