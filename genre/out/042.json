@@ -1,0 +1,158 @@
+[
+ {
+  "key": "chanson-realiste",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "right",
+    "why": "The text names the Montmartre district within Paris as the place it grew out of."
+   }
+  ],
+  "better": [
+   {
+    "place": "Montmartre, Paris, France",
+    "date": "188X",
+    "article": "en:Chanson réaliste",
+    "quote": "Chanson réaliste grew out of the cafés-concerts and cabarets of the Montmartre district of Paris during the 1880s."
+   }
+  ]
+ },
+ {
+  "key": "french-house",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "celtic-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_narrow",
+    "date": "wrong",
+    "why": "The text derives the grouping from the folk traditions of the Celtic nations of Northwestern Europe together and does not single out Brittany as its origin. The early 1960s is when Alan Stivell began using the word Celtic in marketing, not when the music began."
+   },
+   {
+    "n": 1,
+    "place": "too_narrow",
+    "date": "wrong",
+    "why": "The text derives the grouping from the folk traditions of the Celtic nations of Northwestern Europe together and does not single out Ireland as its origin. The early 1960s is when Alan Stivell began using the word Celtic in marketing, not when the music began."
+   },
+   {
+    "n": 2,
+    "place": "too_narrow",
+    "date": "wrong",
+    "why": "The text derives the grouping from the folk traditions of the Celtic nations of Northwestern Europe together and does not single out Scotland as its origin. The early 1960s is when Alan Stivell began using the word Celtic in marketing, not when the music began."
+   }
+  ],
+  "better": [
+   {
+    "place": "Celtic nations, Northwestern Europe",
+    "date": null,
+    "article": "en:Celtic music",
+    "quote": "evolved out of the folk music traditions of the Celtic people of Northwestern Europe (the modern Celtic nations)"
+   }
+  ],
+  "doubt": "Celtic music is an umbrella for several national traditions. A person should decide whether to map it to several Celtic nations (the text also names Wales, Cornwall, the Isle of Man and Galicia) or to the modern pan-Celtic movement, whose first deliberate attempts outside America it credits to the Breton Taldir Jaffrennou between the world wars."
+ },
+ {
+  "key": "italian-folk-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "none"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "italian-popular-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "missing",
+    "why": "The claim has no date, but the German and Italian articles start Italian popular song in the mid-19th century."
+   }
+  ],
+  "better": [
+   {
+    "place": "Italy",
+    "date": "1840/1860",
+    "article": "de:Italienische populäre Musik",
+    "quote": "Die italienische populäre Musik umfasst populärmusikalische Strömungen in Italien seit der Mitte des 19. Jahrhunderts."
+   },
+   {
+    "place": null,
+    "date": "1840/1860",
+    "article": "it:Canzone italiana",
+    "quote": "La storia della canzone italiana viene comunemente fatta iniziare dagli storici alla metà del XIX secolo"
+   }
+  ],
+  "doubt": "The English article gives no start date and begins its account with the Fascist period; the mid-19th-century date rests on the other languages' articles."
+ },
+ {
+  "key": "chula",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "imprecise",
+    "why": "The text calls the Portuguese chula native to the Upper Douro. \"At least from the eighteenth century\" means it existed by then and may be older."
+   }
+  ],
+  "better": [
+   {
+    "place": "Upper Douro, Portugal",
+    "date": null,
+    "article": "en:Chula (music)",
+    "quote": "is native to the Upper Douro"
+   },
+   {
+    "place": null,
+    "date": "../1799",
+    "article": "en:Chula (music)",
+    "quote": "originated in Portugal, dating at least from the eighteenth century"
+   }
+  ]
+ },
+ {
+  "key": "desgarrada",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "right",
+    "why": "The infobox and lead name northern Portugal, not the whole country."
+   }
+  ],
+  "better": [
+   {
+    "place": "Northern Portugal",
+    "date": "../1499",
+    "article": "en:Desgarrada",
+    "quote": "Medieval northern Portugal"
+   }
+  ],
+  "doubt": "The medieval date rests on the infobox alone; the body only says desgarradas \"have troubadourian origins\", which may be an older root rather than the genre's start."
+ },
+ {
+  "key": "coimbra-fado",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "none"
+   }
+  ],
+  "better": [],
+  "doubt": "The French article's section on the birth of Coimbra fado is cut off here and may hold a date. What is visible only shows a local fado already existing when Augusto Hilário arrived in 1886; the 16th-century serenades are a forerunner."
+ }
+]

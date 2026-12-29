@@ -1,0 +1,146 @@
+[
+ {
+  "key": "manila-sound",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "pinoy-pop",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "The article contradicts itself: the lead and infobox say late 1970s, but the Etymology section says \"In the early 1970s, Pinoy music or Pinoy pop emerged\"."
+ },
+ {
+  "key": "lao-pop",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "The infobox says 1990s, while the History section says the music started forming in the late 1980s; the more explicit sentence was followed."
+ },
+ {
+  "key": "v-pop",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_narrow",
+    "date": "imprecise",
+    "why": "The infobox gives South Vietnam, not Saigon, as the origin; the Saigon quote only says its youth music was popular in the early 1970s. 1950s-1970s is how long that scene lasted, so the beginning is the 1950s."
+   }
+  ],
+  "better": [
+   {
+    "place": "South Vietnam",
+    "date": "195X",
+    "article": "en:V-pop",
+    "quote": "South Vietnam (1950s-1970s)"
+   }
+  ],
+  "doubt": "The infobox also names pop music in Vietnam from the 1980s on, and the text puts the domestic market's strong beginning in 1998. A person should decide whether V-pop starts with the 1950s southern scene or after the 1986 reforms."
+ },
+ {
+  "key": "fann-at-tanbura",
+  "claims": [
+   {
+    "n": 0,
+    "place": "wrong",
+    "date": "none",
+    "why": "The quote only says the genre is found in Bahrain, among other Gulf states. The Arabic article traces the art's origins to the African coasts."
+   },
+   {
+    "n": 1,
+    "place": "wrong",
+    "date": "none",
+    "why": "The quote only says the genre is found in Kuwait, among other Gulf states. The Arabic article traces the art's origins to the African coasts."
+   },
+   {
+    "n": 2,
+    "place": "wrong",
+    "date": "none",
+    "why": "The quote only says the genre is found in Oman, among other Gulf states. The Arabic article traces the art's origins to the African coasts."
+   }
+  ],
+  "better": [
+   {
+    "place": "African coast",
+    "date": null,
+    "article": "ar:طنبورة (فن)",
+    "quote": "تعود أصول هذا الفن إلى السواحل الإفريقية"
+   }
+  ],
+  "doubt": "The Arabic sentence may mean the older root rather than the Gulf genre itself, and it does not say which African coast. If the Gulf form counts as its own genre, the three Gulf states could stay."
+ },
+ {
+  "key": "fijiri",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "missing",
+    "why": "The Russian article says fijiri arose on Muharraq island, within Bahrain; the Polish one dates its beginning to the late 19th century."
+   },
+   {
+    "n": 1,
+    "place": "wrong",
+    "date": "missing",
+    "why": "The quote only says pearl divers sing it in Kuwait. The one stated place of origin is Muharraq in Bahrain, and the genre is dated to the late 19th century."
+   }
+  ],
+  "better": [
+   {
+    "place": "Muharraq Island, Bahrain",
+    "date": "18XX",
+    "article": "ru:Фиджри",
+    "quote": "Фиджри возник на острове Мухаррак в XIX веке"
+   },
+   {
+    "place": null,
+    "date": "1870/1899",
+    "article": "pl:Fidżiri",
+    "quote": "Tradycja widowiska fidżiri zapoczątkowana została w okresie rozkwitu przemysłu perłowego pod koniec XIX wieku"
+   }
+  ],
+  "doubt": "The English infobox lists \"Kuwaiti and Bahraini music\" as stylistic origins, and the Polish article says similar traditions were practised along the eastern Arabian coast. A person may prefer to keep Kuwait as a shared origin."
+ },
+ {
+  "key": "liwa",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "none"
+   }
+  ],
+  "better": [],
+  "doubt": "The claim's quote is about the descendants who perform it, not the origin; the support is in the Arabic article, which names the East African coast (Kenya, Tanzania and Somalia) as its original home."
+ },
+ {
+  "key": "kurdish-folk-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "unsupported",
+    "date": "none",
+    "why": "The text ties the tradition to the Kurdish people and their regions but never states a place where it began; the quote names a people, not a place."
+   }
+  ],
+  "better": [],
+  "doubt": "Kurdistan is a sensible reading of a tradition of the Kurdish people; a person may accept it without an explicit statement."
+ }
+]
