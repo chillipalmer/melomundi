@@ -38,10 +38,11 @@ export default {
   },
 };
 
-// the page may run only its own scripts; it may reach only the map tiles and Wikidata's search
+// the page may run only its own scripts; it may reach only the map tiles, Wikidata's search
+// and, in a frame, the Deezer and YouTube players
 const CSP = "default-src 'self'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
   "font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org; " +
-  "connect-src 'self' https://tiles.openfreemap.org https://www.wikidata.org; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'";
+  "connect-src 'self' https://tiles.openfreemap.org https://www.wikidata.org; frame-src https://widget.deezer.com https://www.youtube-nocookie.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'";
 function secure(res) {
   const r = new Response(res.body, res);
   r.headers.set("Content-Security-Policy", CSP);

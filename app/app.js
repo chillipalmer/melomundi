@@ -475,10 +475,11 @@ function open(v, push = true) {
 $("#back").addEventListener("click", () => { hist.pop(); const v = hist[hist.length - 1]; if (v) open(v, false); });
 $("#min").addEventListener("click", e => { e.stopPropagation(); minimise(!minimised()); });
 $(".infobar").addEventListener("click", e => { if (minimised() && !e.target.closest("button")) minimise(false); });
-$("#close").addEventListener("click", () => { minimise(false); $("#info").hidden = true; hist.length = 0; highlight(null); history.replaceState(null, "", location.pathname); });
+$("#close").addEventListener("click", () => { minimise(false); hush(); $("#info").hidden = true; hist.length = 0; highlight(null); history.replaceState(null, "", location.pathname); });
 $("#body").addEventListener("click", e => {
   const b = e.target.closest("[data-go]");
   if (b) { const [t, ...id] = b.dataset.go.split(":"); return open({ t, id: id.join(":") }); }
+  const h = e.target.closest("[data-hear]"); if (h) return listen(h.dataset.hear);
   const g = e.target.closest("[data-genre]"); if (g) return setGenre(g.dataset.genre, g.classList.contains("chip"));
   const s = e.target.closest("[data-src]"); if (s) return showSources(s);
   const fly = e.target.closest("[data-fly]"); if (fly) return flyTo(fly.dataset.fly);
@@ -521,6 +522,33 @@ const wd = id => id.startsWith("wd:") ? ` · <a href="https://www.wikidata.org/w
 const order = { born: 0, formed: 0, origin: 1, lived: 2, based: 2, active: 3, studied: 3, performed: 4, recorded: 5, composed: 5, died: 9, dissolved: 9 };
 const byDate = (a, b) => (order[a.role] ?? 6) - (order[b.role] ?? 6) || (a.lo ?? 9999) - (b.lo ?? 9999);
 
+// ---------------------------------------------------------------- listening
+// listen.json: id -> [player, player id, Spotify, Apple Music, YouTube channel]; player "a": a Deezer artist, "b": a
+// Deezer album, "l": all videos of a YouTube channel, "y": one YouTube video. Nothing is loaded from either service before
+// Listen is pressed. Spotify is only linked: its terms don't allow its player beside another service's.
+D.L = {};
+const LINKS = [["Spotify", "https://open.spotify.com/artist/"], ["Apple Music", "https://music.apple.com/artist/"], ["YouTube", "https://www.youtube.com/channel/"]];
+function hear(id) {
+  const l = D.L[id]; if (!l) return "";
+  const links = LINKS.map(([n, u], i) => l[i + 2] ? `<a href="${u}${esc(l[i + 2])}" target="_blank" rel="noopener">${n}</a>` : "").join("");
+  return l[0] || links ? `<div class="hear">${l[0] ? `<button class="chip strong" data-hear="${esc(id)}">▶ Listen</button>` : ""}${links}</div>` : "";
+}
+function listen(id) {
+  const [k, x] = D.L[id], yt = k === "l" || k === "y", e = encodeURIComponent(x);
+  const src = k === "y" ? `https://www.youtube-nocookie.com/embed/${e}?autoplay=1&playsinline=1` : k === "l" ? `https://www.youtube-nocookie.com/embed/videoseries?list=${e}&autoplay=1&playsinline=1`
+    : `https://widget.deezer.com/widget/dark/${k === "b" ? "album" : "artist"}/${e}${k === "b" ? "" : "/top_tracks"}?autoplay=true&radius=true&tracklist=true`;
+  $("#listen").innerHTML = `<div class="now"><button class="link" data-back="${esc(id)}" title="Show ${esc(nameOf(id))}">♪ ${esc(nameOf(id))}</button><button id="hush" class="icon" aria-label="Stop" title="Stop">×</button></div>
+    <iframe src="${src}" title="${yt ? "YouTube" : "Deezer"} player: ${esc(nameOf(id))}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write" allowfullscreen></iframe>
+    <p>${yt ? `YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> apply.` : "Deezer plays 30 seconds of each piece, or all of it if you are logged in there."}</p>`;
+  $("#listen").hidden = false;
+}
+function hush() { $("#listen").hidden = true; $("#listen").innerHTML = ""; }
+$("#listen").addEventListener("click", e => {
+  if (e.target.closest("#hush")) return hush();
+  const b = e.target.closest("[data-back]"), v = hist[hist.length - 1];
+  if (b) v && v.t === "artist" && v.id === b.dataset.back ? minimise(false) : open({ t: "artist", id: b.dataset.back });
+});
+
 function viewArtist(id) {
   const a = D.A.get(id); if (!a) return `<p class="empty">Unknown artist ${esc(id)}</p>`;
   const fs = (D.bySubj.get(id) || []).slice().sort(byDate);
@@ -532,6 +560,7 @@ function viewArtist(id) {
   return `${img(a.img)}<h2 class="title">${esc(a.name)}</h2>
     <div class="kicker">${a.kind === "group" ? "Group" : "Musician"}${lifespan(id) ? " · " + esc(lifespan(id)) : ""}${wd(id)}</div>
     <div class="tags">${a.genres.map(g => `<button class="tag" data-genre="${esc(g)}" title="Show this genre">${esc(nameOf(g))}</button>`).join("")}</div>
+    ${hear(id)}
     <div class="sect"><h3>Places <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(id)}">Add fact</button>
       <button class="mini" data-dev="conn" data-id="${esc(id)}">Add connection</button><button class="mini" data-dev="note" data-id="${esc(id)}">Note</button></span></h3>
       ${pendingAdds(id).map(e => `<div class="item pending"><div class="l"><span class="role" style="--c:var(${ROLE_COLOR[e.add.role] || "--dim"})">${esc(e.add.role)}</span>
@@ -878,6 +907,7 @@ getJSON("data/core.json", (n, total) => {
 }).then(core => {
   status("Drawing the map…");
   index(core); firstYear(); $("#loading").remove();
+  getJSON("listen.json").then(l => { D.L = l; redraw(); }).catch(() => {});      // the map works without it
   // saved edits the map now has: drop them (a build that started after the save includes it)
   if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }
   if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
