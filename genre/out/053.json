@@ -1,0 +1,128 @@
+[
+ {
+  "key": "urbano",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "Urbano is an umbrella category, not one genre; place and date rest on the infobox alone."
+ },
+ {
+  "key": "canadian-folk-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "inuit-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_narrow",
+    "date": "none",
+    "why": "The articles describe the music of Inuit, Yupik and Iñupiat across the Arctic of Canada, Alaska, Greenland and Siberia; none singles out Nunavut as the origin."
+   }
+  ],
+  "better": [
+   {
+    "place": "Arctic regions of Canada, Alaska, Greenland and Siberia",
+    "date": null,
+    "article": "fr:Musique inuite",
+    "quote": "des populations répandues dans les régions circumpolaires du Canada (Nunavut, Nunavik, Nunatsiavut, Territoires du Nord-Ouest), des États-Unis (Alaska), du Groenland et de la Russie (Sibérie)"
+   }
+  ],
+  "doubt": "The text says where the Inuit live, not expressly where the music began."
+ },
+ {
+  "key": "indigenous-music-of-canada",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "none"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "ragtime",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "imprecise",
+    "why": "The article places the origin of composed ragtime more narrowly, in the African American communities of the Mississippi Valley. The infobox narrows the date to the early 1890s."
+   },
+   {
+    "n": 1,
+    "place": "too_wide",
+    "date": "imprecise",
+    "why": "The article places the origin of composed ragtime more narrowly, in the African American communities of the Mississippi Valley. The infobox narrows the date to the early 1890s."
+   }
+  ],
+  "better": [
+   {
+    "place": "Mississippi Valley, United States",
+    "date": null,
+    "article": "en:Ragtime",
+    "quote": "The composed ragtime of the 1890s had its origins in African American communities of the Mississippi Valley"
+   },
+   {
+    "place": null,
+    "date": "1890/1893",
+    "article": "en:Ragtime",
+    "quote": "Early 1890s, Midwestern and Southern United States"
+   }
+  ],
+  "doubt": "The infobox supports both claimed regions, and the Mississippi Valley crosses them, so a person may prefer to keep them. The sentence naming the valley is cut off after 'in general and St.', apparently a city (St. Louis?). The lead says only 'late 19th century'."
+ },
+ {
+  "key": "cakewalk",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "The mid-19th century date is that of the 'prize walks' from which the dance developed. The article also reports a suggestion that the cakewalk originated in Florida, but calls the explanations of its origin inconsistent."
+ },
+ {
+  "key": "classic-rag",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "No start date is stated outright: 'As the 20th century dawned' is when composers and publishers settled on common conventions, with Joplin's eventually predominating."
+ },
+ {
+  "key": "folk-ragtime",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "none"
+   }
+  ],
+  "better": []
+ }
+]
