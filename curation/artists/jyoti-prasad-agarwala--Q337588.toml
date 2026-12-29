@@ -3,12 +3,6 @@ artist = "wd:Q337588"
 
 [[reject]]
 role = "born"
-place = "wd:Q42479"   # Dibrugarh district
-reason = "Claude's stage check: database check: The sentence names Tamulbari Tea Estate, but the fact gives only Dibrugarh district."
-review = true
-
-[[reject]]
-role = "born"
 place = "wd:Q1164"   # Assam
 reason = "Claude's stage check: database check: The sentence gives the Tamulbari Tea Estate, Dibrugarh district; Assam alone is less specific."
 review = true

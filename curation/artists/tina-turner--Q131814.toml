@@ -1,12 +1,6 @@
 # Tina Turner
 artist = "wd:Q131814"
 
-[[reject_connection]]
-type = "performed_work_by"
-artist = "wd:Q44809"   # Albert King
-reason = "Claude's stage check: database check: Albert King recorded \"The Hunter\" but did not write it; Booker T. & the M.G.'s and Carl Wells did."
-review = true
-
 [[reject]]
 role = "studied"
 place = "wd:Q991279"   # Brownsville

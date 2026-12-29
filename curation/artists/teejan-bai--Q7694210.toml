@@ -8,12 +8,6 @@ reason = "Claude's stage check: database check: The sentence says she travelled 
 review = true
 
 [[reject]]
-role = "born"
-place = "wd:Q100182"   # Durg district
-reason = "Claude's stage check: database check: The sentence names Ganiyari village; the fact gives only the district."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q39"   # Switzerland
 reason = "Claude's stage check: database check: The sentence says she travelled there as a cultural ambassador and does not state a performance."

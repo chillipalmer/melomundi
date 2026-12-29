@@ -24,9 +24,3 @@ type = "member_of"
 artist = "wd:Q844090"   # China National Symphony Orchestra
 reason = "Claude's stage check: database check: The 1940 orchestra he conducted was a different, wartime body from today's China National Symphony Orchestra."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q17033594"   # Q17033594
-reason = "Claude's stage check: database check: The sentence gives the exact birthplace, 25 Youshi Street, but the fact gives only the town of Haicheng."
-review = true

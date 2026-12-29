@@ -7,12 +7,6 @@ place = "wd:Q11125"   # Lugo
 reason = "Claude's stage check: database check: The match is Lugo in Galicia, Spain, but Rossini wrote the sonatas in Lugo in Romagna, Italy."
 review = true
 
-[[reject]]
-role = "active"
-place = "wd:Q1581237"   # Comédie-Italienne
-reason = "Claude's stage check: database check: The item is the Comédie-Italienne, placed at a theatre in Montparnasse, not the Théâtre-Italien Rossini directed."
-review = true
-
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q3603932"   # Accademia Filarmonica Romana
