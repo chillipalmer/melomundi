@@ -1,0 +1,26 @@
+# Jenny Lind
+artist = "wd:Q231345"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q5779792"   # Julius Günther
+reason = "Claude's stage check: database check: The sentence only says they became romantically linked, not that he was her spouse or settled partner."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7715202"   # The Bach Choir
+reason = "Claude's stage check: database check: The work is by J. S. Bach, but the match is the Bach Choir."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1754"   # Stockholm
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Klara in central Stockholm, while the fact says only Stockholm."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q23129"   # Herefordshire
+reason = "Claude's stage check: database check: The sentence names Wynds Point, Herefordshire, but the fact gives only the county."
+review = true

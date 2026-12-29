@@ -1,0 +1,32 @@
+# Daniel Auber
+artist = "wd:Q157672"
+
+[[reject]]
+role = "active"
+place = "wd:Q1062697"   # Chapelle Impériale
+reason = "Claude's stage check: database check: Auber directed the emperor's chapel in Paris, but the item is a chapel in Corsica."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q11293223"   # Czech Chamber Orchestra
+reason = "Claude's stage check: database check: Salvi's Naxos Auber recordings are with the Czech Chamber Philharmonic of Pardubice, not this string orchestra."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1937499"   # Saint-Georges
+reason = "Claude's stage check: database check: He died in the Rue Saint-Georges, but the item is the Saint-Georges metro station."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1937499"   # Saint-Georges
+reason = "Claude's stage check: database check: The house was in the Rue Saint-Georges, but the item is the Saint-Georges metro station."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q15944903"   # Jenny Colon
+reason = "Claude's stage check: database check: The item is the 19th-century French singer, who cannot be on a 1950 recording."
+review = true

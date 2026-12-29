@@ -1,0 +1,20 @@
+# Adam de la Halle
+artist = "wd:Q4214"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q7398700"   # Saffire
+reason = "Claude's stage check: database check: The item is the group Saffire, but the sentence names the guitarist Gareth Koch himself."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7398700"   # Saffire
+reason = "Claude's stage check: database check: The sentence names Gareth Koch, but the item is the group Saffire."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q11827232"   # Pro Musica Antiqua
+reason = "Claude's stage check: database check: The item is a Polish chamber group, but the sentence means the Brussels ensemble led by Safford Cape."
+review = true

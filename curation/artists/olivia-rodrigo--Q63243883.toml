@@ -1,0 +1,32 @@
+# Olivia Rodrigo
+artist = "wd:Q63243883"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q242608"   # Kathleen Hanna
+reason = "Claude's stage check: database check: Calling Hanna a \"hero\" expresses admiration for a person, not a stated musical influence."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q268160"   # The White Stripes
+reason = "Claude's stage check: database check: She only listens to their album and calls Jack White a hero; no influence on her music is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q222071"   # Courtney Love
+reason = "Claude's stage check: database check: Calling Courtney Love a hero is admiration of a person, not a stated influence on Rodrigo's music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q49219"   # Irvine
+reason = "Claude's stage check: database check: The sentence says she organized the festival in Irvine, not that she performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6682355"   # Los Angeles Theatre
+reason = "Claude's stage check: database check: The sentence means the theatre at the Ace Hotel, a different building from the Los Angeles Theatre."
+review = true

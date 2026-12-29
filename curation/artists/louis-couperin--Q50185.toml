@@ -1,0 +1,8 @@
+# Louis Couperin
+artist = "wd:Q50185"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q725685"   # Jacques Champion de Chambonnières
+reason = "Claude's stage check: database check: The sentence describes only a visit to Chambonnières, not lessons with him."
+review = true

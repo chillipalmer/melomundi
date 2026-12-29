@@ -1,0 +1,50 @@
+# Phil Collins
+artist = "wd:Q144622"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q458284"   # The Real Thing
+reason = "Claude's stage check: database check: The item is the British soul group, not Collins's school band of the same name."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1443884"   # Frank King
+reason = "Claude's stage check: database check: The item is an American cartoonist, not the drum teacher Frank King."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1372583"   # Municipal Borough of Brentford and Chiswick
+reason = "Claude's stage check: database check: The sentence gives the address 453 Hanworth Road, and the fact names only the borough."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1545"   # Cyndi Lauper
+reason = "Claude's stage check: database check: Lauper is named as the singer of \"True Colors\", which was written by Billy Steinberg and Tom Kelly."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q363074"   # Leo Sayer
+reason = "Claude's stage check: database check: The sentence only calls it a Leo Sayer cover; Sayer sang the song, but Billy Nicholls wrote it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q218837"   # The Supremes
+reason = "Claude's stage check: database check: Collins covered a song known from the Supremes, who are its performers and not its writers."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2261428"   # The Mindbenders
+reason = "Claude's stage check: database check: The Mindbenders are named as the song's original performers, not its writers."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6145931"   # Roger Powell
+reason = "Claude's stage check: database check: The item is an American musician of the same name, not the drummer of the London band the Action."
+review = true

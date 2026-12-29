@@ -1,0 +1,14 @@
+# Antonio Soler
+artist = "wd:Q314799"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q94960188"   # Mateu Soler i Ramos
+reason = "Claude's stage check: database check: The sentence only names Mateu Soler as his father and says nothing of teaching."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q110261137"   # Esteve Benet
+reason = "Claude's stage check: database check: The teacher is Benet Esteve, choirmaster at Montserrat (Q90415102), not the item Esteve Benet."
+review = true

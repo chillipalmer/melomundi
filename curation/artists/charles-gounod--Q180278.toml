@@ -1,0 +1,26 @@
+# Charles Gounod
+artist = "wd:Q180278"
+
+[[reject]]
+role = "composed"
+place = "wd:Q221507"   # Saint-Rémy-de-Provence
+reason = "Claude's stage check: database check: The sentence says he settled there and absorbed the atmosphere, not that he wrote a work there."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The sentences only say whom he met in Rome, not that he studied there."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q295844"   # Church of Saint-Sulpice
+reason = "Claude's stage check: database check: He took the theology course of the Saint-Sulpice seminary, but the item is the parish church."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q122998"   # Pauline Viardot
+reason = "Claude's stage check: database check: The sentences only say that meeting Viardot again helped his career, not that she performed his work."
+review = true

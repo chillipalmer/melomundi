@@ -1,0 +1,20 @@
+# Giaches de Wert
+artist = "wd:Q591939"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q274484"   # Tarquinia Molza
+reason = "Claude's stage check: database check: The sentences describe only being in love and an affair, not a spouse or partner, so it is not a family link."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q312615"   # Adrian Willaert
+reason = "Claude's stage check: database check: The sentence only compares his tonal exploration to the manner of Willaert's madrigals and states no influence."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q159288"   # Santa Barbara
+reason = "Claude's stage check: database check: The sentence means the chapel of Santa Barbara in Mantua, not the city in California."
+review = true

@@ -1,0 +1,20 @@
+# Martin Codax
+artist = "wd:Q964746"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q17417916"   # Carlos Villanueva Abelairas
+reason = "Claude's stage check: database check: The sentences are only a bare name and state no performance of Codax's work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q12383142"   # Antón Iglesias Vilarelle
+reason = "Claude's stage check: database check: The sentence is only a name and does not say he performed Codax's work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6213319"   # Joel Cohen
+reason = "Claude's stage check: database check: The sentence names the ensemble Camerata Mediterranea, but the match is the person Joel Cohen."
+review = true

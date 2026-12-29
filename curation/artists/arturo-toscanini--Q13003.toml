@@ -1,0 +1,26 @@
+# Arturo Toscanini
+artist = "wd:Q13003"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q135486106"   # Orchestra del Teatro Regio Torino
+reason = "Claude's stage check: database check: The student Toscanini played in the orchestra of the Teatro Regio in Parma, not the one in Turin."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q901259"   # Trinity Church
+reason = "Claude's stage check: database check: The item is a church in Boston, but the studio was in Camden, New Jersey."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1891"   # Bologna
+reason = "Claude's stage check: database check: The sentence says only that he refused to begin with Giovinezza at the Bologna concert, not that he performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q174"   # São Paulo
+reason = "Claude's stage check: database check: The sentence is about the conductor Miguez and the orchestra in São Paulo and does not say Toscanini performed there."
+review = true

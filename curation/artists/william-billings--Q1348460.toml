@@ -1,0 +1,20 @@
+# William Billings
+artist = "wd:Q1348460"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7620555"   # Stoughton Musical Society
+reason = "Claude's stage check: database check: The sentence says the society printed Billings tunes in a collection, not that it performed them."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q503225"   # William Schuman
+reason = "Claude's stage check: database check: Schuman used Billings' hymns in his own composition, which is not an arrangement of a Billings work."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q180727"   # John Cage
+reason = "Claude's stage check: database check: Cage used fragments of Billings in his own new works, which is borrowing, not arranging."
+review = true

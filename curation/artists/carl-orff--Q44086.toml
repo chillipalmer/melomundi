@@ -1,0 +1,14 @@
+# Carl Orff
+artist = "wd:Q44086"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q23671259"   # Newell Sill Jenkins
+reason = "Claude's stage check: database check: The item is an American dentist, not the musician who was Orff's pupil."
+review = true
+
+[[reject]]
+role = "born"
+place = "osm:way:62140745"   # Maillingerstraße 16
+reason = "Claude's stage check: database check: The sentence says the house has a different number today, so the geocoded present-day no. 16 is not the birthplace."
+review = true

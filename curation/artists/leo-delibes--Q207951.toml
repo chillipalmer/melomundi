@@ -1,0 +1,20 @@
+# Léo Delibes
+artist = "wd:Q207951"
+
+[[reject]]
+role = "born"
+place = "wd:Q343"   # La Flèche
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Saint-Germain-du-Val, which has its own item; La Flèche is only the town it now belongs to."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q247293"   # Lalo Schifrin
+reason = "Claude's stage check: database check: Lalo here is the French composer Édouard Lalo, not the twentieth-century Lalo Schifrin."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q141747"   # 220 rue de Rivoli
+reason = "Claude's stage check: database check: The item is the whole rue de Rivoli, pinned near the Hôtel de Ville, far from no. 220 by the Tuileries."
+review = true

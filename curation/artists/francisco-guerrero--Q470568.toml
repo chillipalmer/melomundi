@@ -1,0 +1,8 @@
+# Francisco Guerrero
+artist = "wd:Q470568"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1930460"   # Peter Philips
+reason = "Claude's stage check: database check: The Tallis Scholars' director is Peter Phillips (Q4484219), not the composer Peter Philips (1561-1628)."
+review = true

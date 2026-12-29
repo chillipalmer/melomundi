@@ -1,0 +1,32 @@
+# Erik Satie
+artist = "wd:Q187192"
+
+[[reject]]
+role = "died"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says only that he was taken to the Hôpital Saint-Joseph and diagnosed, not that he died there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q554188"   # Ricard Viñes
+reason = "Claude's stage check: database check: The sentence says only that Viñes gave first performances of Satie's pieces, not that they played together."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2961487"   # Chat Noir
+reason = "Claude's stage check: database check: The item is the Chat Noir in Oslo; Satie worked at the cabaret in Paris."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1349225"   # Roger Désormière
+reason = "Claude's stage check: database check: Satie was the focal point of a set of young composers, and no teaching of Désormière is stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q186264"   # Darius Milhaud
+reason = "Claude's stage check: database check: The sentence only places Milhaud in a group of young composers and states no teaching by Satie."
+review = true

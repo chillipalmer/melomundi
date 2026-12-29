@@ -1,0 +1,26 @@
+# Tomás Luis de Victoria
+artist = "wd:Q215128"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q74931"   # Michael Schneider
+reason = "Claude's stage check: database check: The sentence names the ensemble La Stagione, but the item is the person Michael Schneider."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16247922"   # St Giles
+reason = "Claude's stage check: database check: The school was in Ávila, but the item is St Giles in London."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q42763"   # Santiago de los Caballeros
+reason = "Claude's stage check: database check: The sentence means a street, Calle de los Caballeros, in Victoria's home city, not Santiago in the Dominican Republic."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q119092065"   # calle de los Caballeros
+reason = "Claude's stage check: database check: The item is a street in Sagunto, not the one in Ávila where the Victoria family lived."
+review = true

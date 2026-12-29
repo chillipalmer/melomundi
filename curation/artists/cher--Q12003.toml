@@ -1,0 +1,8 @@
+# Cher
+artist = "wd:Q12003"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q295153"   # Richie Sambora
+reason = "Claude's stage check: database check: The sentence only says she dated Sambora, which is not a spouse, partner or relative link."
+review = true

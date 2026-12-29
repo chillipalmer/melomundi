@@ -1,0 +1,26 @@
+# Justin Timberlake
+artist = "wd:Q43432"
+
+[[reject]]
+role = "lived"
+place = "wd:Q766014"   # Tribeca
+reason = "Claude's stage check: database check: The sentence gives the address 443 Greenwich Street, so Tribeca alone is less specific, and it states only a purchase."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7103961"   # Orpheum
+reason = "Claude's stage check: database check: The concert was at the Orpheum in Memphis, but the item is the one in Vancouver."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q461572"   # SoHo
+reason = "Claude's stage check: database check: The sentence only says he bought a unit, and it gives the address 311 West Broadway, which is more specific than SoHo."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q2831"   # Michael Jackson
+reason = "Claude's stage check: database check: Timberlake sang on and co-produced the song; the sentence does not say he arranged a work by Jackson."
+review = true

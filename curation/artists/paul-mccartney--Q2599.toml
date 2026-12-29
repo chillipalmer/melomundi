@@ -1,0 +1,26 @@
+# Paul McCartney
+artist = "wd:Q2599"
+
+[[reject]]
+role = "born"
+place = "wd:Q7966725"   # Walton Centre
+reason = "Claude's stage check: database check: The item is the Walton Centre in Fazakerley, a different hospital from Walton Hospital in the Walton area."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q193639"   # Royal Albert Hall
+reason = "Claude's stage check: database check: The sentence only says an event was held there, not that McCartney performed."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q239177"   # Lennon-McCartney
+reason = "Claude's stage check: database check: The sentence means John Lennon the person, but the item is the songwriting partnership."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3268242"   # Ed Sullivan Theater
+reason = "Claude's stage check: database check: The sentences mention a taped special and a guest spot but do not say he performed there."
+review = true

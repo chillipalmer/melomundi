@@ -1,0 +1,32 @@
+# Jean-Philippe Rameau
+artist = "wd:Q1145"
+
+[[reject]]
+role = "active"
+place = "wd:Q19966932"   # Notre-Dame des Jacobins (Agen)
+reason = "Claude's stage check: database check: The sentence means the Jacobins church in Lyon, but the item is the one in Agen."
+review = true
+
+[[reject]]
+role = "lived"
+place = "osm:way:23330506"   # Rue des Bons-Enfants
+reason = "Claude's stage check: database check: The street is in Paris near the Palais-Royal, but the coordinates are in Dijon."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q21619426"   # église paroissiale Notre-Dame Auxiliatrice
+reason = "Claude's stage check: database check: The sentence means Notre-Dame in Dijon, but the item is a church in Hungary."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2970188"   # Château de Passy
+reason = "Claude's stage check: database check: The match is a château in Yonne, but the sentence means La Pouplinière's château at Passy, by Paris."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q106216642"   # Claude-François Rameau
+reason = "Claude's stage check: database check: The item is Claude-François Rameau, but the sentences are about his wife Marie-Louise Mangot."
+review = true

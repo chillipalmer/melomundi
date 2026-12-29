@@ -1,0 +1,14 @@
+# Franchinus Gaffurius
+artist = "wd:Q950256"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q143100"   # Josquin des Prez
+reason = "Claude's stage check: database check: The sentence only says he knew Josquin in Milan, not that he was influenced by his music."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q186282"   # Santa Maria Maggiore
+reason = "Claude's stage check: database check: The sentence means Santa Maria Maggiore in Bergamo, but the item is the basilica in Rome."
+review = true

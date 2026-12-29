@@ -1,0 +1,8 @@
+# Gaspar Sanz
+artist = "wd:Q440048"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q131285"   # John Williams
+reason = "Claude's stage check: database check: The performer of Canarios is the guitarist John Williams, but the item is the American film composer."
+review = true

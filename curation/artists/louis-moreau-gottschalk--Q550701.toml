@@ -1,0 +1,20 @@
+# Louis Moreau Gottschalk
+artist = "wd:Q550701"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q38593392"   # Martin Philip
+reason = "Claude's stage check: database check: The item is Martin Philip, a baker and banjoist, not the pianist Philip Martin."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q241494"   # Teresa Carreño
+reason = "Claude's stage check: database check: The sentence only says she became Gottschalk's student, not that she performed his work."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q602939"   # French Quarter
+reason = "Claude's stage check: database check: The sentence gives the corner of Royal and Esplanade, so the French Quarter alone is less specific than stated."
+review = true

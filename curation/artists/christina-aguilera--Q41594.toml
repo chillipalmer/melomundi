@@ -1,0 +1,32 @@
+# Christina Aguilera
+artist = "wd:Q41594"
+
+[[reject]]
+role = "lived"
+place = "wd:Q812"   # Florida
+reason = "Claude's stage check: database check: The sentence says Orlando, Florida, so Florida alone is less specific than what is stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1439888"   # Beverly McClellan
+reason = "Claude's stage check: database check: The sentence states a duet with a show finalist, not teaching or mentoring."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q43432"   # Justin Timberlake
+reason = "Claude's stage check: database check: Co-headlining a tour is sharing a bill, and neither sentence says they performed together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q296729"   # Tony Bennett
+reason = "Claude's stage check: database check: The sentence describes only a live duet on a television special, which is played_with, not collaborated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1229470"   # Santa Monica Mountains
+reason = "Claude's stage check: database check: The sentence names the more specific Mulholland Estates enclave, not just the mountain range."
+review = true

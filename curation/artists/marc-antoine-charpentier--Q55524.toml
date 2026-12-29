@@ -1,0 +1,26 @@
+# Marc-Antoine Charpentier
+artist = "wd:Q55524"
+
+[[reject]]
+role = "active"
+place = "wd:Q652981"   # Port-Royal-des-Champs
+reason = "Claude's stage check: database check: Listed among Paris convents, this Port-Royal means the Paris abbey (Q2820659), not Port-Royal-des-Champs in Yvelines."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1710376"   # Saint-Séverin
+reason = "Claude's stage check: database check: The match is the church of Saint-Séverin, but the sentence means the quarter of that name."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q273779"   # Saint-Louis
+reason = "Claude's stage check: database check: The item is the city in Senegal, not the church of Saint-Louis in Paris that is meant."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q3449837"   # Saint Antoine Street
+reason = "Claude's stage check: database check: The sentence means the rue Saint-Antoine in Paris, not Saint Antoine Street in Montreal."
+review = true

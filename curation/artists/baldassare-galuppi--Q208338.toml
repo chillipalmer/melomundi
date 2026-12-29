@@ -1,0 +1,20 @@
+# Baldassare Galuppi
+artist = "wd:Q208338"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q312784"   # Benedetto Marcello
+reason = "Claude's stage check: database check: Marcello only got Galuppi into Lotti's school; no shared work is stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q656"   # Saint Petersburg
+reason = "Claude's stage check: database check: The sentence says only that he arrived in Saint Petersburg, not that he lived there."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q455199"   # Giuseppe Sarti
+reason = "Claude's stage check: database check: The sentence says only that Sarti continued a shared style, not that Galuppi influenced him."
+review = true

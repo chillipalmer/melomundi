@@ -1,0 +1,32 @@
+# Alessandro Stradella
+artist = "wd:Q314765"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q493738"   # Andrea De Carlo
+reason = "Claude's stage check: database check: The item is the Italian novelist born in 1952, not the conductor of Ensemble Mare Nostrum."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q108062"   # Francesco Cavalli
+reason = "Claude's stage check: database check: Stradella composed new prologues, intermedi and substitute arias for Cavalli's operas; he is not said to have arranged or orchestrated Cavalli's music."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q350695"   # Antonio Cesti
+reason = "Claude's stage check: database check: Stradella composed prologues and new arias for stagings of Cesti's operas, which is his own work and not an arrangement."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q2897491"   # Jacopo Melani
+reason = "Claude's stage check: database check: Stradella composed a new prologue for Melani's opera; he did not arrange it."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q2622497"   # Alessandro Melani
+reason = "Claude's stage check: database check: Stradella composed a prologue for Melani's opera, which is his own work and not an arrangement."
+review = true

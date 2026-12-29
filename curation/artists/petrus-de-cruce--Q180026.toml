@@ -1,0 +1,14 @@
+# Petrus de Cruce
+artist = "wd:Q180026"
+
+[[reject]]
+role = "born"
+place = "wd:Q142"   # France
+reason = "Claude's stage check: database check: The sentence places the birth in or near Amiens, so France alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1383390"   # Franco of Cologne
+reason = "Claude's stage check: database check: The sentences say only that Petrus may have been Franco's student, not that there was a musical influence."
+review = true

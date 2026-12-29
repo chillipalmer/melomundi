@@ -1,0 +1,14 @@
+# Arthur Sullivan
+artist = "wd:Q212692"
+
+[[reject]]
+role = "born"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence gives Lambeth, London, so London alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q140026797"   # John Andrews & The Yawns
+reason = "Claude's stage check: database check: The sentence means the conductor John Andrews, but the item is an American indie rock band."
+review = true

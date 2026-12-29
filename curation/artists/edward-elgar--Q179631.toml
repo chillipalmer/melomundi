@@ -1,0 +1,38 @@
+# Edward Elgar
+artist = "wd:Q179631"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q78517"   # Fritz Kreisler
+reason = "Claude's stage check: database check: The sentence says only that Kreisler commissioned the concerto, not that he performed it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q16103610"   # Plas Gwyn
+reason = "Claude's stage check: database check: The house was near Hereford, but the item is a village in Anglesey."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2241283"   # Fittleworth
+reason = "Claude's stage check: database check: The home was the house Brinkwells near Fittleworth, not in Fittleworth itself."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q25610"   # Hampstead
+reason = "Claude's stage check: database check: The sentence gives the more specific street, Netherhall Gardens, and the fact says only Hampstead."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q40912"   # Frank Sinatra
+reason = "Claude's stage check: database check: The sentence means Elgar's brother Frank, not Frank Sinatra."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q78517"   # Fritz Kreisler
+reason = "Claude's stage check: database check: The sentence only says Kreisler commissioned the Violin Concerto, not that they played together."
+review = true

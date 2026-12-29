@@ -1,0 +1,38 @@
+# Aaron Copland
+artist = "wd:Q192185"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q17575"   # Luigi Dallapiccola
+reason = "Claude's stage check: database check: The sentence says Dallapiccola's pieces strengthened an opinion, not that they influenced Copland's music."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q6783"   # Königstein
+reason = "Claude's stage check: database check: Copland's 1927 stay was most likely in Königstein im Taunus near Frankfurt, but the match is the town in Saxony."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q187192"   # Erik Satie
+reason = "Claude's stage check: database check: He was only excited to be close to this French music; no influence of Satie on his own is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q273171"   # Emerson, Lake & Palmer
+reason = "Claude's stage check: database check: The line only lists their version of his Fanfare and states no influence."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q16246495"   # Annie Moses Band
+reason = "Claude's stage check: database check: The sentence is only a listing of the band's version of \"Hoedown\" and states no influence."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q123910"   # Frank Martin
+reason = "Claude's stage check: database check: Hearing Martin's pieces only strengthened an opinion; no influence on Copland's music is stated."
+review = true

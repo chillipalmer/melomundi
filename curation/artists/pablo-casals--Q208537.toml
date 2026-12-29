@@ -1,0 +1,68 @@
+# Pablo Casals
+artist = "wd:Q208537"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q191957"   # Ignacy Jan Paderewski
+reason = "Claude's stage check: database check: The sentence only lists musicians who ended up in the United States and does not say Casals played with him."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16868774"   # Palau Reial Menor
+reason = "Claude's stage check: database check: The sentences mean the royal palace of the Spanish court in Madrid, not the Palau Reial Menor in Barcelona."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q81398"   # Acapulco
+reason = "Claude's stage check: database check: The sentence says only that a work was premiered in Acapulco, not that Casals performed there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1065279"   # Charles Lamoureux
+reason = "Claude's stage check: database check: Casals only auditioned for Lamoureux here; the sentence does not say they made music together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q656"   # Saint Petersburg
+reason = "Claude's stage check: database check: The sentence only says Casals managed to reach Saint Petersburg, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q724969"   # Donald Tovey
+reason = "Claude's stage check: database check: The sentences only report a meeting and a friendship with Tovey, not a performance of his work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7799924"   # Théâtre des Folies-Marigny
+reason = "Claude's stage check: database check: The item is the theatre that existed from 1864 to 1881, not the later one where Casals played in 1895."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2914560"   # Broadcasting House
+reason = "Claude's stage check: database check: He was only taken there after the concert for the broadcast of a recording; he did not perform there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q724969"   # Donald Tovey
+reason = "Claude's stage check: database check: The sentence only reports a meeting with Tovey, not making music together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10583424"   # The Metropolitan Opera
+reason = "Claude's stage check: database check: The sentence means the old opera house, but the item is the opera company, placed at Lincoln Center."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q306121"   # Saint-Michel-de-Cuxa
+reason = "Claude's stage check: database check: The sentence says his work was performed there in 1966 but names him as conductor only for the 1963 UN performance."
+review = true

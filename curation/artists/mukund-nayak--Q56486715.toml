@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q2597889"   # Simdega district
 reason = "Claude's stage check: database check: The sentence gives Bokba, but the fact gives only Simdega district."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1165"   # Bihar
+reason = "Claude's stage check: database check: The sentence gives Bokba, Simdega as the birthplace, and the fact says only Bihar."
+review = true

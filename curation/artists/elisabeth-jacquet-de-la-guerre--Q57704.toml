@@ -1,0 +1,14 @@
+# Élisabeth Jacquet de La Guerre
+artist = "wd:Q57704"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3236137"   # Les Voix Humaines
+reason = "Claude's stage check: database check: The recording with Christine Payeux is by a French ensemble, but the item is the Canadian viol ensemble of the same name."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q211034"   # île Saint-Louis
+reason = "Claude's stage check: database check: The sentence names their street, rue Guillaume, but the fact gives only the island."
+review = true

@@ -1,0 +1,20 @@
+# Étienne Méhul
+artist = "wd:Q364020"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q27764"   # Louis Antoine de Saint-Just
+reason = "Claude's stage check: database check: The item is the revolutionary politician Louis Antoine de Saint-Just, not the librettist Saint-Just who wrote for Méhul."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1871411"   # Louis-François Jauffret
+reason = "Claude's stage check: database check: The sentence only says the song sets his poem, which is setting a text, not collaborating."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q72942"   # couvent des Récollets
+reason = "Claude's stage check: database check: The match is the Récollets convent in Paris, but the sentence means the one in Givet."
+review = true

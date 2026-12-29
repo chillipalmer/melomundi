@@ -1,0 +1,8 @@
+# Domenico Scarlatti
+artist = "wd:Q167837"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6423882"   # Knut Erik Jensen
+reason = "Claude's stage check: database check: The item is a Norwegian film director, not the pianist of the Piano Society recordings."
+review = true

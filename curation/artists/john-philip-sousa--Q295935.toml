@@ -1,0 +1,14 @@
+# John Philip Sousa
+artist = "wd:Q295935"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7890807"   # United States Navy Band
+reason = "Claude's stage check: database check: He led the band at Great Lakes Naval Station, not the United States Navy Band, which dates from 1925."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q85787845"   # National Band of the Naval Reserve
+reason = "Claude's stage check: database check: The sentence means the US Naval Reserve Band in Illinois, but the item is a Canadian navy band."
+review = true

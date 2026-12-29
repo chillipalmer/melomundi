@@ -1,0 +1,26 @@
+# Adrian Willaert
+artist = "wd:Q312615"
+
+[[reject]]
+role = "active"
+place = "wd:Q754194"   # St Mark's Campanile
+reason = "Claude's stage check: database check: He was maestro di cappella of St Mark's Basilica, but the item is its bell tower."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q154792"   # Orlande de Lassus
+reason = "Claude's stage check: database check: The sentence only sets Lassus apart from the Venetian school and states no influence by Willaert on him."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q52427"   # San Marco
+reason = "Claude's stage check: database check: The item is the San Marco district of Venice, but the sentence means his post at St Mark's Basilica."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q464277"   # Jim Croce
+reason = "Claude's stage check: database check: The Croce meant is Willaert's Venetian successor Giovanni Croce, not the American singer Jim Croce."
+review = true

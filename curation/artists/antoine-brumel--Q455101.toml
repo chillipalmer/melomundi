@@ -1,0 +1,8 @@
+# Antoine Brumel
+artist = "wd:Q455101"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q326937"   # James Burton
+reason = "Claude's stage check: database check: The item is James Burton the American guitarist, not the choral conductor who directed the Brumel recording."
+review = true

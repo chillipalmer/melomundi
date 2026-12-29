@@ -1,0 +1,26 @@
+# Georg Philipp Telemann
+artist = "wd:Q75854"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1047830"   # Caspar Calvör
+reason = "Claude's stage check: database check: The sentence only says Calvör encouraged Telemann, not that he taught him."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q313860"   # André Campra
+reason = "Claude's stage check: database check: The sentence only says a count brought Campra's works from France; no influence on Telemann is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1192"   # Jean-Baptiste Lully
+reason = "Claude's stage check: database check: The sentence says only that a count brought back works by Lully, not that they influenced Telemann."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q198106"   # St. Paul's Church, Frankfurt am Main
+reason = "Claude's stage check: database check: The sentence means the medieval Barfüßerkirche, demolished in 1787 and with its own item (Q131935979), not the later St. Paul's Church built on its site."
+review = true

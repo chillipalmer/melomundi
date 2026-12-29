@@ -1,0 +1,20 @@
+# Kylie Minogue
+artist = "wd:Q11998"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7611794"   # Steve Anderson
+reason = "Claude's stage check: database check: The sentence makes Anderson her producer and musical director and does not say they performed together."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1235266"   # Noël Akchoté
+reason = "Claude's stage check: database check: The songs are described as recorded by Minogue, not written by her."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q434841"   # 20th Century Studios
+reason = "Claude's stage check: database check: The sentence means Fox Studios in Sydney, not the 20th Century studio in Los Angeles."
+review = true

@@ -1,0 +1,8 @@
+# Alexander Agricola
+artist = "wd:Q360813"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q5681053"   # La Grande Chapelle
+reason = "Claude's stage check: database check: The sentence means the Habsburg court chapel, but the item is a modern Spanish ensemble."
+review = true

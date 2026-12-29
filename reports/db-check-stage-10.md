@@ -1,0 +1,493 @@
+# Database-wide check (25 Dec 2026)
+
+9652 of 9652 facts checked; 477 wrong; 477 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
+
+**Random sample (the database's error rate):** 1000 facts, 58 wrong — 5.8% (±1.4%).
+- searched matches: 282 facts, 36 wrong — 12.8% (±3.9%)
+- linked matches: 718 facts, 22 wrong — 3.1% (±1.3%)
+
+- flagged **far**: 92 checked, 15 wrong (16%)
+- flagged **namesake**: 29 checked, 6 wrong (21%)
+- flagged **musician**: 190 checked, 5 wrong (3%)
+- flagged **date**: 21 checked, 0 wrong (0%)
+- the rest, checked as time allowed: 8321, 394 wrong (4.7%)
+
+## Wrong
+
+- **Aaron Copland** — composed — Königstein: Copland's 1927 stay was most likely in Königstein im Taunus near Frankfurt, but the match is the town in Saxony.
+- **Aaron Copland** — influenced — Emerson, Lake & Palmer: The line only lists their version of his Fanfare and states no influence.
+- **Aaron Copland** — influenced — Annie Moses Band: The sentence is only a listing of the band's version of "Hoedown" and states no influence.
+- **Aaron Copland** — influenced_by — Luigi Dallapiccola: The sentence says Dallapiccola's pieces strengthened an opinion, not that they influenced Copland's music.
+- **Aaron Copland** — influenced_by — Erik Satie: He was only excited to be close to this French music; no influence of Satie on his own is stated.
+- **Aaron Copland** — influenced_by — Frank Martin: Hearing Martin's pieces only strengthened an opinion; no influence on Copland's music is stated.
+- **Adam de la Halle** — work_arranged_by — Saffire: The item is the group Saffire, but the sentence names the guitarist Gareth Koch himself.
+- **Adam de la Halle** — work_performed_by — Saffire: The sentence names Gareth Koch, but the item is the group Saffire.
+- **Adam de la Halle** — work_performed_by — Pro Musica Antiqua: The item is a Polish chamber group, but the sentence means the Brussels ensemble led by Safford Cape.
+- **Adele** — born — London: The sentence says she was born in Tottenham; London alone is less specific.
+- **Adele** — influenced_by — Grimes: The sentence states only admiration for Grimes, not an influence on Adele's music.
+- **Adele** — influenced_by — Alabama Shakes: The sentence states only admiration for the band, not an influence on her music.
+- **Adele** — influenced_by — Britney Spears: The sentence states only admiration for Britney Spears, not an influence on Adele's music.
+- **Adele** — influenced_by — Kanye West: The sentence states only admiration for him, not an influence on her music.
+- **Adele** — influenced_by — Stevie Nicks: The sentence states only admiration for Stevie Nicks, not an influence on Adele's music.
+- **Adele** — influenced_by — Lana Del Rey: The sentence states only admiration for Lana Del Rey, not an influence on Adele's music.
+- **Adele** — influenced_by — FKA twigs: The sentence states only admiration for FKA Twigs, not an influence on Adele's music.
+- **Adele** — influenced_by — Frank Ocean: The sentence states only admiration for Ocean, not an influence on her music.
+- **Adele** — lived — Malibu: The sentence only says she bought and sold a vacation mansion in Malibu, not that she lived there.
+- **Adele** — lived — Kensington: The sentence only says she bought two houses there intending to combine them, not that she lived there.
+- **Adele** — performed — The Colosseum at Caesars Palace: The sentence only reports the announcement of a planned residency, not that she performed there.
+- **Adele** — performed — L.A. Live: The venue is the Nokia Theatre, but the item is the larger L.A. Live complex.
+- **Adele** — performed — Glastonbury: The match is the town of Glastonbury, but the sentence means the Glastonbury Festival, held elsewhere at Pilton.
+- **Adolphe Adam** — active — Théâtre National: The match is an older theatre on the rue de Richelieu, not Adam's 1847 theatre in the Cirque-Olympique hall.
+- **Adolphe Adam** — collaborated — Marie Taglioni (flag: musician: the other person is not a musician in Wikidata): The Taglioni who wrote the scenario of La Fille du Danube is the choreographer Filippo Taglioni, not the dancer Marie Taglioni.
+- **Adolphe Adam** — collaborated — Honoré Langlé: The librettist is the playwright Ferdinand (Joseph) Langlé, not the music theorist Honoré Langlé.
+- **Adolphe Adam** — influenced — Pietro Antonio Coppola: Coppola's version of the same opera subject is called a copy, which is not a stated influence on his music.
+- **Adrian Willaert** — active — St Mark's Campanile: He was maestro di cappella of St Mark's Basilica, but the item is its bell tower.
+- **Adrian Willaert** — active — San Marco: The item is the San Marco district of Venice, but the sentence means his post at St Mark's Basilica.
+- **Adrian Willaert** — influenced — Orlande de Lassus: The sentence only sets Lassus apart from the Venetian school and states no influence by Willaert on him.
+- **Adrian Willaert** — influenced — Jim Croce: The Croce meant is Willaert's Venetian successor Giovanni Croce, not the American singer Jim Croce.
+- **Alban Berg** — family — Helene Berg: The sentence names his cousin Erich Alban Berg, but the item is his wife Helene Berg.
+- **Alban Berg** — lived — Auen: The sentence means Auen near Schiefling in Carinthia, Austria, but the item is Auen in Germany.
+- **Alessandro Stradella** — arranged_work_by — Francesco Cavalli: Stradella composed new prologues, intermedi and substitute arias for Cavalli's operas; he is not said to have arranged or orchestrated Cavalli's music.
+- **Alessandro Stradella** — arranged_work_by — Antonio Cesti: Stradella composed prologues and new arias for stagings of Cesti's operas, which is his own work and not an arrangement.
+- **Alessandro Stradella** — arranged_work_by — Jacopo Melani: Stradella composed a new prologue for Melani's opera; he did not arrange it.
+- **Alessandro Stradella** — arranged_work_by — Alessandro Melani: Stradella composed a prologue for Melani's opera, which is his own work and not an arrangement.
+- **Alessandro Stradella** — work_performed_by — Andrea De Carlo: The item is the Italian novelist born in 1952, not the conductor of Ensemble Mare Nostrum.
+- **Alexander Agricola** — member_of — La Grande Chapelle: The sentence means the Habsburg court chapel, but the item is a modern Spanish ensemble.
+- **Alexander Scriabin** — active — Catherine Institute: The match is the institute in St Petersburg, but Scriabin taught at the Catherine Institute in Moscow.
+- **Alexander Scriabin** — family — Tatiana Schlözer: The item is Tatiana Schlözer, but the sentence names his first wife, Vera Isakovich.
+- **Alexander Scriabin** — lived — Bolshoy Nikolopeskovsky lane: The sentence gives the address as number 11, but the fact gives only the whole lane.
+- **Alexander Scriabin** — lived — Arbat Street: The sentence puts his apartment near the Arbat, not on Arbat Street.
+- **Alexander Scriabin** — work_performed_by — Vasily Safonov: The sentence only says Scriabin studied under Safonov, not that Safonov performed his work.
+- **Ali Ufki** — lived — Istanbul: The sentence names the district of Pera (Beyoğlu) as his home, and the fact says only Istanbul.
+- **Amannisa Khan** — born — Yarkant County: The sentence names a specific village in the county as the birthplace, so the county alone is too broad.
+- **Amir Khusrow** — active — Multan: The sentence only says he accompanied someone to Multan and states no post or work there.
+- **Amy Winehouse** — born — London: The sentence says Enfield, London, so London alone is less specific than stated.
+- **Amy Winehouse** — performed — Rock in Rio: She sang at Rock in Rio Lisboa in Portugal, but the item and coordinates are the festival in Rio de Janeiro.
+- **Amy Winehouse** — performed — Roundhouse: The sentence says only that she came on stage to support Bromfield, who was singing, not that she performed.
+- **Amy Winehouse** — performed_work_by — Marvin Gaye: Gaye recorded I Heard It Through the Grapevine but did not write it; Whitfield and Strong did.
+- **Amy Winehouse** — performed_work_by — Lesley Gore: Gore is named as the singer of "It's My Party", which was written by other songwriters.
+- **Amy Winehouse** — played_with — Dionne Bromfield: The sentence only says Bromfield was signed to Winehouse's label, not that they performed together.
+- **Andrea Gabrieli** — active — San Marco: He was organist at St Mark's Basilica, but the item is the San Marco district of Venice.
+- **André Grétry** — composed — Rome: The work was composed for a theatre in Rome; the sentence does not say it was written there.
+- **André Grétry** — studied — Church of St Denis, Otterham: The sentence means the church of St. Denis in Liège, not one in Otterham, Cornwall.
+- **André Grétry** — studied — Collège en Isle: The Collège de Liège was in Rome, but the item is a Jesuit school in Liège.
+- **André Grétry** — studied — Liège: The sentence only says he was a choirboy at a church there; no study is stated.
+- **Andrés Segovia** — influenced — Narciso Yepes: The sentence only says Yepes later used the same technique, not that Segovia influenced him.
+- **Andrés Segovia** — performed_work_by — Manuel de Falla: The sentence only links Segovia to a contest Falla promoted, not to performing a work by Falla.
+- **Annamacharya** — lived — Tirumala Venkateswara Temple: The sentences say he lived in the town of Tirumala, but the item is the Venkateswara temple.
+- **Annamacharya** — studied — Tirumala Venkateswara Temple: The sentence means Tirumala, the hill town where he spent his life, but the item is the temple.
+- **Annamacharya** — work_performed_by — Rofaiad: The item is Rofaiad, a Bangladeshi volunteer group, not the singer Shobha Raju.
+- **Antoine Brumel** — work_performed_by — James Burton: The item is James Burton the American guitarist, not the choral conductor who directed the Brumel recording.
+- **Anton Bruckner** — active — Neues Wiener Konservatorium: Bruckner taught at the old Vienna Conservatory, but the item is a different school established in 1909.
+- **Anton Bruckner** — composed — Währinger Straße 41: The item is Währinger Straße as a whole, with a point well along the street, not the house at number 41.
+- **Anton Bruckner** — influenced_by — Franz Liszt: The sentence only says he idolised Liszt as a person he met, not that Liszt influenced his music.
+- **Anton Bruckner** — student_of — Johann Baptist Weiss: The item is a German historian born in 1820, not Bruckner's schoolmaster and organist.
+- **Anton Bruckner** — studied — Sankt Florian: The sentence says he was sent to the monastery as a choirboy, not that he studied in the town.
+- **Anton Bruckner** — work_performed_by — Christian Thielemann: The sentence is a bare list of names and does not say they performed Bruckner.
+- **Anton Webern** — died — Austria: The sentence only says he was smoking outside in Austria that night and does not state his death.
+- **Anton Webern** — influenced — John Cage: The sentence says only that Cage was ecstatic after hearing Op. 21, not that Webern influenced Cage's music.
+- **Anton Webern** — influenced — Morton Feldman: The sentence says only that Feldman was ecstatic after a performance of Op. 21, not that it influenced his music.
+- **Anton Webern** — influenced — Nikolai Karetnikov: The sentence only compares Karetnikov's practice with Webern's and does not state an influence.
+- **Anton Webern** — played_with — Heinrich Jalowetz: The sentence only says Jalowetz was a friend and fellow student, not that they made music together.
+- **Anton Webern** — played_with — Guido Adler: The quartet player is most likely the violinist Oskar Adler, not the musicologist Guido Adler, whom the sentence does not name.
+- **Anton Webern** — teacher_of — First Piano Quartet: The sentence means the student George Robert, a person, not the group First Piano Quartet.
+- **Antonio Soler** — student_of — Mateu Soler i Ramos: The sentence only names Mateu Soler as his father and says nothing of teaching.
+- **Antonio Soler** — student_of — Esteve Benet: The teacher is Benet Esteve, choirmaster at Montserrat (Q90415102), not the item Esteve Benet.
+- **Antonio Zacara da Teramo** — active — Santo Spirito in Sassia: The sentence means the hospital, where he taught, but the item is the neighbouring church; the hospital has its own item (Q3621743).
+- **Antônio Carlos Gomes** — lived — Quintino Bocaiuva: The match is a neighbourhood of Rio de Janeiro, but the sentence means a street, Rua Quintino Bocaiúva, in Belém.
+- **Antônio Carlos Gomes** — performed — São Paulo: "Cidades de São Paulo" means towns of São Paulo state, but the item is the city of São Paulo.
+- **Antônio Carlos Gomes** — performed — Royal Festival Hall: Gomes died in 1896, so this cannot be London's Royal Festival Hall, opened in 1951.
+- **Antônio Carlos Gomes** — performed — São Pedro Theatre: The Theatro São Pedro de Alcântara was in Rio de Janeiro, but the item is the theatre in Porto Alegre.
+- **Antônio Carlos Gomes** — student_of — Manuel José Gomes: His father was a bandmaster and chapel master in Campinas, but the item is a Portuguese businessperson of the same name.
+- **Arcangelo Corelli** — active — Accademia delle Arti del Disegno: The sentence means an academy in Corelli's Rome, but the item is the Florentine academy.
+- **Arcangelo Corelli** — active — Royal Academy of Arts: The sentence means a drawing academy whose orchestra Corelli led in Rome, not the Royal Academy of Arts in London.
+- **Arcangelo Corelli** — influenced — Giovanni Bononcini: The sentence only lists Bononcini among composers of sonatas and states no influence from Corelli.
+- **Arcangelo Corelli** — influenced — Francesco Antonio Bonporti: The sentence only lists Bonporti among composers of baroque sonatas and states no influence from Corelli.
+- **Arcangelo Corelli** — influenced — Antonio Caldara: The sentence lists Caldara among sonata composers and states no influence from Corelli.
+- **Ariana Grande** — family — Big Sean: The sentence says only that they dated for eight months, which is not a family link.
+- **Arnold de Lantins** — arranged_work_by — Johannes Ciconia: Arnold wrote his own mass movements to complement Ciconia's; he did not arrange Ciconia's work.
+- **Arthur Sullivan** — born — London: The sentence gives Lambeth, London, so London alone is less specific than stated.
+- **Arthur Sullivan** — work_performed_by — John Andrews & The Yawns: The sentence means the conductor John Andrews, but the item is an American indie rock band.
+- **Arturo Toscanini** — member_of — Orchestra del Teatro Regio Torino: The student Toscanini played in the orchestra of the Teatro Regio in Parma, not the one in Turin.
+- **Arturo Toscanini** — performed — Bologna: The sentence says only that he refused to begin with Giovinezza at the Bologna concert, not that he performed.
+- **Arturo Toscanini** — performed — São Paulo: The sentence is about the conductor Miguez and the orchestra in São Paulo and does not say Toscanini performed there.
+- **Arturo Toscanini** — recorded — Trinity Church: The item is a church in Boston, but the studio was in Camden, New Jersey.
+- **Baldassare Galuppi** — collaborated — Benedetto Marcello: Marcello only got Galuppi into Lotti's school; no shared work is stated.
+- **Baldassare Galuppi** — influenced — Giuseppe Sarti: The sentence says only that Sarti continued a shared style, not that Galuppi influenced him.
+- **Baldassare Galuppi** — lived — Saint Petersburg: The sentence says only that he arrived in Saint Petersburg, not that he lived there.
+- **Billie Eilish** — performed — Blue Room: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records.
+- **Billie Eilish** — recorded — Blue Room: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records.
+- **Bruno Mars** — performed — Hotel Chelsea: The Chelsea is a venue in Las Vegas, but the item is the Hotel Chelsea in New York.
+- **Bruno Mars** — played_with — Jeff Bhasker: The sentence only calls Bhasker a fellow songwriter; it says nothing of performing together.
+- **Bruno Mars** — played_with — Daniel Rodríguez: The item is Daniel Rodríguez, an American singer, not the conga player and percussionist in Mars's band.
+- **Bruno Mars** — student_of — Steve Lindsey: The sentence only reports a publishing deal with Lindsey, not teaching or mentoring.
+- **Carl Orff** — born — Maillingerstraße 16: The sentence says the house has a different number today, so the geocoded present-day no. 16 is not the birthplace.
+- **Carl Orff** — teacher_of — Newell Sill Jenkins: The item is an American dentist, not the musician who was Orff's pupil.
+- **Carlo Gesualdo** — work_performed_by — Angelo Ephrikian: The sentence names the Quintetto Vocale Italiano, but the item is the conductor Angelo Ephrikian.
+- **Charles Gounod** — composed — Saint-Rémy-de-Provence: The sentence says he settled there and absorbed the atmosphere, not that he wrote a work there.
+- **Charles Gounod** — studied — Rome: The sentences only say whom he met in Rome, not that he studied there.
+- **Charles Gounod** — studied — Church of Saint-Sulpice: He took the theology course of the Saint-Sulpice seminary, but the item is the parish church.
+- **Charles Gounod** — work_performed_by — Pauline Viardot: The sentences only say that meeting Viardot again helped his career, not that she performed his work.
+- **Cher** — family — Richie Sambora: The sentence only says she dated Sambora, which is not a spouse, partner or relative link.
+- **Chevalier de Saint-Georges** — active — Palace of Versailles (flag: namesake: this name is matched to Q621 in 8 other facts): The sentence says only Versailles, the town, but the item is the palace.
+- **Chevalier de Saint-Georges** — composed — Lille: The opera was written for Lille's theatre company; the sentence does not say he composed it in Lille.
+- **Chevalier de Saint-Georges** — died — Le Marais: The sentence gives Rue de Boucherat 13, so Le Marais alone is less specific than stated.
+- **Chevalier de Saint-Georges** — lived — 550, Rue Notre-Dame: The address is in Lille, but the geocoded point is by Ronchin, about 3 km south of the old city.
+- **Chevalier de Saint-Georges** — lived — Rive Gauche: The sentence places the apartment in the 6th Arrondissement, and the fact gives only the wider Rive Gauche.
+- **Chevalier de Saint-Georges** — performed — Aile Lescot: The sentence means a hall of the Tuileries, not the Lescot wing of the Louvre.
+- **Chevalier de Saint-Georges** — performed_work_by — Alexandre-Auguste Robineau: The sentence only says Robineau painted a fencing match of Saint-Georges, not that he performed Robineau's music.
+- **Chevalier de Saint-Georges** — work_performed_by — Joseph Joachim: The item is the violinist Joseph Joachim, who died in 1907, not the Joachim Quartet that recorded in 1996.
+- **Chevalier de Saint-Georges** — work_performed_by — Antonio Soler: The player at a Paris concert is not the Spanish friar-composer Antonio Soler of this item, who lived at El Escorial.
+- **Christina Aguilera** — collaborated — Tony Bennett: The sentence describes only a live duet on a television special, which is played_with, not collaborated.
+- **Christina Aguilera** — lived — Florida: The sentence says Orlando, Florida, so Florida alone is less specific than what is stated.
+- **Christina Aguilera** — lived — Santa Monica Mountains: The sentence names the more specific Mulholland Estates enclave, not just the mountain range.
+- **Christina Aguilera** — played_with — Justin Timberlake: Co-headlining a tour is sharing a bill, and neither sentence says they performed together.
+- **Christina Aguilera** — teacher_of — Beverly McClellan: The sentence states a duet with a show finalist, not teaching or mentoring.
+- **Christoph Willibald Gluck** — performed — Theatre Royal Haymarket: The 1746 concert, beside Artamene, was at the King's Theatre in the Haymarket (now His Majesty's), not the Theatre Royal Haymarket.
+- **Christoph Willibald Gluck** — performed_work_by — George Frideric Handel: The Handel concerto was played by Handel himself, not by Gluck.
+- **Claude Le Jeune** — influenced — Olivier Messiaen: Messiaen is said to have often referred to Le Jeune's rhythm, not to have been influenced by him in his own music.
+- **Claude Le Jeune** — work_performed_by — Denis Raisin Dadre: The sentence is a citation of conference proceedings and does not mention Raisin Dadre or a performance.
+- **Conrad Paumann** — performed — Augsburg: The sentences only say he came to Augsburg, not that he performed there.
+- **Conrad Paumann** — performed — Vienna: The sentence says only that he came to Vienna, not that he performed there.
+- **Conrad Paumann** — performed — Salem: The sentence only says he came to Salem, not that he performed there.
+- **Conrad Paumann** — performed — Überlingen: The sentence only says he came to Überlingen in 1458, not that he performed there.
+- **Cristóbal de Morales** — work_performed_by — Peter Phillips (flag: namesake: this name is matched to Q4484219 in 3 other facts): The item is Princess Anne's son, not the choral conductor of the Tallis Scholars (Q4484219).
+- **Daniel Auber** — active — Chapelle Impériale: Auber directed the emperor's chapel in Paris, but the item is a chapel in Corsica.
+- **Daniel Auber** — died — Saint-Georges: He died in the Rue Saint-Georges, but the item is the Saint-Georges metro station.
+- **Daniel Auber** — lived — Saint-Georges: The house was in the Rue Saint-Georges, but the item is the Saint-Georges metro station.
+- **Daniel Auber** — work_performed_by — Czech Chamber Orchestra: Salvi's Naxos Auber recordings are with the Czech Chamber Philharmonic of Pardubice, not this string orchestra.
+- **Daniel Auber** — work_performed_by — Jenny Colon: The item is the 19th-century French singer, who cannot be on a 1950 recording.
+- **Denis Le Grant** — active — Villers-Saint-Frambourg: The sentence means the church of Saint-Frambourg in Senlis, not the village of Villers-Saint-Frambourg.
+- **Diego Ortiz** — lived — Naples: The sentences say he lived in the viceroyalty of Naples, but the item is the city.
+- **Dieterich Buxtehude** — active — Sankt Marien: The sentence means the church of St. Marien in Lübeck, but the item is the municipality of Sankt Marien in Upper Austria.
+- **Dieterich Buxtehude** — arranged_work_by — Martin Luther: Chorale fantasias based on Luther's hymns are Buxtehude's own works, not arrangements of Luther's.
+- **Dieterich Buxtehude** — work_performed_by — Peter de Groot: The sentence means the counter-tenor, but the item is a Dutch politician.
+- **Dimitrie Cantemir** — died — Russia: The sentence says he died in his village Dmitrovsk, so Russia alone is less specific than stated.
+- **Dmitry Bortniansky** — active — Priory Palace: The sentence means the imperial court at Gatchina, not the separate Priory Palace in that town.
+- **Domenico Cimarosa** — active — Santi Giovanni e Paolo: He taught at the Ospedaletto, a separate institution, but the match is the basilica of Santi Giovanni e Paolo.
+- **Domenico Cimarosa** — composed — Santa Maria di Loreto: The sentence means the school (conservatory) of that name where Cimarosa studied in Naples, but the item is a church in Rome.
+- **Domenico Cimarosa** — studied — Santa Maria di Loreto: The item is a church in Rome, but the sentence means the conservatory of that name in Naples.
+- **Domenico Scarlatti** — work_performed_by — Knut Erik Jensen: The item is a Norwegian film director, not the pianist of the Piano Society recordings.
+- **Ed Sheeran** — performed_work_by — The Offspring: The sentence names the Offspring as an influence, not as writers of a work he performed.
+- **Ed Sheeran** — played_with — The Offspring: The sentence only names the Offspring as an influence, not as a band he played with.
+- **Ed Sheeran** — recorded — Sarm East Studios: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios in east London.
+- **Ed Sheeran** — work_performed_by — PrettyMuch: The sentence gives only the song's release and does not say Sheeran wrote it.
+- **Edward Elgar** — lived — Plas Gwyn: The house was near Hereford, but the item is a village in Anglesey.
+- **Edward Elgar** — lived — Fittleworth: The home was the house Brinkwells near Fittleworth, not in Fittleworth itself.
+- **Edward Elgar** — lived — Hampstead: The sentence gives the more specific street, Netherhall Gardens, and the fact says only Hampstead.
+- **Edward Elgar** — played_with — Frank Sinatra: The sentence means Elgar's brother Frank, not Frank Sinatra.
+- **Edward Elgar** — played_with — Fritz Kreisler: The sentence only says Kreisler commissioned the Violin Concerto, not that they played together.
+- **Edward Elgar** — work_performed_by — Fritz Kreisler: The sentence says only that Kreisler commissioned the concerto, not that he performed it.
+- **Erik Satie** — active — Chat Noir: The item is the Chat Noir in Oslo; Satie worked at the cabaret in Paris.
+- **Erik Satie** — died — Paris: The sentence says only that he was taken to the Hôpital Saint-Joseph and diagnosed, not that he died there.
+- **Erik Satie** — played_with — Ricard Viñes: The sentence says only that Viñes gave first performances of Satie's pieces, not that they played together.
+- **Erik Satie** — teacher_of — Roger Désormière: Satie was the focal point of a set of young composers, and no teaching of Désormière is stated.
+- **Erik Satie** — teacher_of — Darius Milhaud: The sentence only places Milhaud in a group of young composers and states no teaching by Satie.
+- **F. Andrieu** — influenced_by — Guillaume de Machaut: A lament for Machaut's death is a tribute, not a stated musical influence.
+- **Fanny Mendelssohn** — lived — Leipziger Straße 3: The item and its point are the whole Leipziger Straße, not the house at number 3.
+- **Farinelli** — performed — Lincoln's Inn Fields: The sentences mean the theatre at Lincoln's Inn Fields, but the item is the public square.
+- **Farinelli** — played_with — Antonio Bernacchi: The sentence only says he met Bernacchi in Bologna, not that they sang together.
+- **Francesca Caccini** — collaborated — Andrea Salvadori (flag: musician: the other person is not a musician in Wikidata): The sentence only says her music sets his poetry and states no joint work.
+- **Francesco Cavalli** — active — San Marco: The match is the San Marco district, but he was a tenor at St Mark's Basilica.
+- **Franchinus Gaffurius** — active — Santa Maria Maggiore: The sentence means Santa Maria Maggiore in Bergamo, but the item is the basilica in Rome.
+- **Franchinus Gaffurius** — influenced_by — Josquin des Prez: The sentence only says he knew Josquin in Milan, not that he was influenced by his music.
+- **Francis Poulenc** — collaborated — Darius Milhaud: The sentence only lists Milhaud as a fellow member of Les Six, with no joint work.
+- **Francis Poulenc** — collaborated — Germaine Tailleferre: The sentence only says both belonged to Les Six, not that they worked on a shared work.
+- **Francis Poulenc** — composed — Rocamadour: He began the Litanies on the evening of his visit to Rocamadour, but the sentence does not say he wrote them there.
+- **Francis Poulenc** — lived — Grand Coteau (flag: far: 7532 km from the musician's other places): The item is a town in Louisiana, not Poulenc's house at Noizay in Touraine.
+- **Francis Poulenc** — performed — École Normale Supérieure: A recital at the École Normale in Paris points to the École Normale de Musique, not the École Normale Supérieure.
+- **Francis Poulenc** — work_performed_by — Ricard Viñes: The sentence says only that Poulenc became Viñes's pupil, not that Viñes performed his work.
+- **Francisco Guerrero** — work_performed_by — Peter Philips: The Tallis Scholars' director is Peter Phillips (Q4484219), not the composer Peter Philips (1561-1628).
+- **Freddie Mercury** — collaborated — Spike Edney: The sentence places the work with Edney in concert, which is playing together, not a shared credit.
+- **Freddie Mercury** — lived — Liverpool: The sentence states a flat on Penny Lane in Mossley Hill, but the fact says only Liverpool.
+- **Freddie Mercury** — lived — West London: The sentence places his home in Kensington, so West London is less specific than stated.
+- **Freddie Mercury** — lived — Ireland: The sentence says only that a bungalow was built in Ireland and that Hutton later moved there, not that Mercury lived there.
+- **Freddie Mercury** — lived — Duck House (flag: far: 6244 km from the musician's other places): The sentence means a lake cabin on Lake Geneva, not the Duck House in Georgia, United States.
+- **Freddie Mercury** — performed_work_by — The Platters: The Platters had the 1950s hit with the song; the sentence does not say they wrote it, and it was written by Buck Ram.
+- **Gaspar Sanz** — work_performed_by — John Williams: The performer of Canarios is the guitarist John Williams, but the item is the American film composer.
+- **Georg Philipp Telemann** — active — St. Paul's Church, Frankfurt am Main: The sentence means the medieval Barfüßerkirche, demolished in 1787 and with its own item (Q131935979), not the later St. Paul's Church built on its site.
+- **Georg Philipp Telemann** — influenced_by — André Campra: The sentence only says a count brought Campra's works from France; no influence on Telemann is stated.
+- **Georg Philipp Telemann** — influenced_by — Jean-Baptiste Lully: The sentence says only that a count brought back works by Lully, not that they influenced Telemann.
+- **Georg Philipp Telemann** — student_of — Caspar Calvör: The sentence only says Calvör encouraged Telemann, not that he taught him.
+- **Georges Bizet** — work_performed_by — Kostas Smoriginas: The item is a Lithuanian theatre and film actor, not the opera singer of the same name who sang Escamillo.
+- **Giaches de Wert** — active — Santa Barbara (flag: far: 9041 km from the musician's other places): The sentence means the chapel of Santa Barbara in Mantua, not the city in California.
+- **Giaches de Wert** — family — Tarquinia Molza: The sentences describe only being in love and an affair, not a spouse or partner, so it is not a family link.
+- **Giaches de Wert** — influenced_by — Adrian Willaert: The sentence only compares his tonal exploration to the manner of Willaert's madrigals and states no influence.
+- **Giacomo Puccini** — composed — Villa Mansi, Segromigno in Monte: The sentence means the Villa Mansi at Monsagrati in the Val Freddana, not the one at Segromigno in Monte.
+- **Giacomo Puccini** — studied — Milan: The one sent on to study in Lucca and Milan reads as another pupil of Cortopassi, named apart from Giacomo Puccini.
+- **Giacomo Puccini** — work_performed_by — Dino Rulli: The match is a composer who died in 1929, not the singer in the 1957 broadcast.
+- **Gioachino Rossini** — active — Comédie-Italienne: The item is the Comédie-Italienne, placed at a theatre in Montparnasse, not the Théâtre-Italien Rossini directed.
+- **Gioachino Rossini** — composed — Lugo: The match is Lugo in Galicia, Spain, but Rossini wrote the sonatas in Lugo in Romagna, Italy.
+- **Gioachino Rossini** — member_of — Accademia Filarmonica Romana: The sentence means the Accademia Filarmonica in Bologna, not the one in Rome.
+- **Gioachino Rossini** — performed — Teatro Comunale: The match is the Teatro Comunale in Bologna, but the sentence says the one in Imola.
+- **Gioseffo Zarlino** — active — St Mark's Campanile: He was maestro di cappella of St Mark's Basilica, but the item is its bell tower.
+- **Gioseffo Zarlino** — active — San Marco: He was maestro di cappella at St Mark's Basilica, but the item is the San Marco sestiere of Venice.
+- **Giovanni Battista Pergolesi** — active — Villa Reale la Cappella: The item is a church in Monza, not the Royal Chapel where Pergolesi was organist.
+- **Giovanni Gabrieli** — active — San Marco: The sentence means St Mark's Basilica, but the item is the San Marco district of Venice.
+- **Giovanni Gabrieli** — active — Convent San Marco: The item is the convent of San Marco in Florence, not St Mark's in Venice.
+- **Giovanni Gabrieli** — lived — Monaco: Italian "Monaco" here means Munich (Monaco di Baviera), where he served the court, not the Principality of Monaco.
+- **Giovanni Gabrieli** — work_performed_by — Edward Tarr: The sentence names the Edward Tarr Ensemble, but the item is Tarr the person and not the group.
+- **Giovanni Gabrieli** — work_performed_by — Philip Jones Brass Ensemble: The sentence names London Brass (Q1239628), not the Philip Jones Brass Ensemble.
+- **Giulio Caccini** — influenced — Antonio Brunelli: Brunelli's dedication praises Caccini as a pioneer but does not state an influence on his own music.
+- **Guillaume Costeley** — influenced_by — Nicola Vicentino: The sentence only says he probably became interested in Vicentino's theories, not that they influenced his music.
+- **Guillaume Costeley** — lived — Normandy: The sentence places his house in Évreux, so Normandy alone is less specific than stated.
+- **Guillaume Du Fay** — studied — Cambrai Cathedral: The match is the present cathedral, but Du Fay trained at the demolished Old Cambrai Cathedral (Q435667).
+- **Gustav Holst** — performed — Covent Garden: Playing for the conductor Hans Richter at Covent Garden means the opera house, not the London district the item describes.
+- **Gustav Holst** — performed — The Old Vic: The sentence says a work was performed at The Old Vic, not that Holst performed there.
+- **Gustav Holst** — student_of — William Frederick Nelson Sharpe: Holst's piano professor was Frederick Sharpe, but the item is a Canadian aviator.
+- **Gustav Holst** — student_of — George Sims: The item is George Sims, a novelist and antiquarian bookseller, not the organist of Merton College.
+- **Gustav Holst** — teacher_of — Helen Mary Gaskell: The pupil was an oboist and cor anglais player, but the item is a society hostess and philanthropist.
+- **Hammamizade İsmail Dede Efendi** — born — Istanbul: The English sentence names the more specific birthplace Şehzadebaşı-Fatih, but the fact gives only Istanbul.
+- **Hammamizade İsmail Dede Efendi** — lived — Cankurtaran railway station: The item is a railway station, but the sentence means the Istanbul neighbourhood of Cankurtaran.
+- **Heinrich Isaac** — lived — Piazza San Marco: The sentence means the San Marco quarter of Florence, not Piazza San Marco in Venice.
+- **Heinrich von Mügeln** — born — Mügeln: The birthplace is only inferred, and the sentence says the name could mean three different places.
+- **Heinrich von Mügeln** — lived — Meissen: The sentence means the land (margraviate) of Meissen, not the town.
+- **Henry Purcell** — born — Old Pye Street: The sentence names the more specific St Ann's Lane, and the fact gives only Old Pye Street.
+- **Henry Purcell** — family — Edward Henry Purcell: The name read, Edward, is Purcell's son, but the item is the grandson Edward Henry Purcell.
+- **Herbert von Karajan** — student_of — Józef Kazimierz Hofmann: The item is the famous pianist (1876-1957), but the teacher was a namesake who lived 1865-1927.
+- **Ice Spice** — influenced_by — Rihanna: She calls Rihanna an inspiration for a vibe of beauty, not for her music.
+- **Ice Spice** — influenced_by — Taylor Swift: She is called an inspiration for a vibe of timeless beauty, not as an influence on the music.
+- **Ice Spice** — influenced_by — Lauryn Hill: She names Hill as an inspiration for a "graceful angelic vibe of timeless beauty", not for her music.
+- **Ice Spice** — influenced_by — Erykah Badu: She calls Badu an inspiration for an angelic vibe of timeless beauty, not for her music.
+- **Isaac Albéniz** — active — Teatro Lírico: The match is a theatre in Madrid, but the sentence, beside the Prince of Wales Theatre, means London's Lyric Theatre.
+- **Isaac Albéniz** — performed — geography of Spain: The sentence says northern Spain, but the match is the overview item "geography of Spain".
+- **Isaac Albéniz** — work_arranged_by — Enrique Granados: The sentence only says Granados visited Albéniz before his death; it mentions no arrangement.
+- **Jacobus Clemens non Papa** — active — Sint-Salvatorskathedraal: In 1544 the church meant was St Donatian's, since demolished; St Salvator's became the cathedral only in the 19th century.
+- **Jacopone da Todi** — lived — San Lorenzo: The convent was San Lorenzo at Collazzone in Umbria, but the item is a building in Bibbiena, Tuscany.
+- **Jacques Offenbach** — collaborated — Alfred Mortier (flag: musician: the other person is not a musician in Wikidata): The matched Alfred Mortier was born in 1865 and cannot have written librettos in 1875 and 1877; the librettist meant is Arnold Mortier.
+- **Jacques Offenbach** — lived — Normandy: The sentence places his home in Étretat, so Normandy is less specific than stated.
+- **Jacques Offenbach** — performed — Windsor: He played at Windsor in England, but the item is Windsor, Ontario.
+- **Jacques Offenbach** — work_arranged_by — Fritz Hofmann: The item is a German sprinter and gymnast, not the arranger of Offenbach's works.
+- **Jacques Offenbach** — work_arranged_by — Carl Binder: The match is a Canadian television producer, not the 19th-century Viennese arranger Carl Binder.
+- **Jacques Offenbach** — work_arranged_by — Bernhard Wolff: The item is the German media mogul Bernhard Wolff (1811-1879), not the arranger of Offenbach's music.
+- **Jacques Offenbach** — work_performed_by — Étienne Arnaud: The item is a film director who died in 1955, not the singer on the 1962 recording.
+- **Jan Ladislav Dussek** — family — František Josef Dusík: The sentence names the grandfather Jan Josef Dusík, but the match is a different relative, František Josef Dusík.
+- **Jean Mouton** — active — Abbaye Saint-Jean-du-Mont de Thérouanne: The match is the abbey of Saint-Jean-du-Mont, but the sentence means Thérouanne cathedral.
+- **Jean Mouton** — work_performed_by — Clément Janequin: The performer is the Ensemble Clément Janequin, not the Renaissance composer Clément Janequin.
+- **Jean-Philippe Rameau** — active — Notre-Dame des Jacobins (Agen): The sentence means the Jacobins church in Lyon, but the item is the one in Agen.
+- **Jean-Philippe Rameau** — active — église paroissiale Notre-Dame Auxiliatrice: The sentence means Notre-Dame in Dijon, but the item is a church in Hungary.
+- **Jean-Philippe Rameau** — family — Claude-François Rameau: The item is Claude-François Rameau, but the sentences are about his wife Marie-Louise Mangot.
+- **Jean-Philippe Rameau** — lived — Rue des Bons-Enfants: The street is in Paris near the Palais-Royal, but the coordinates are in Dijon.
+- **Jean-Philippe Rameau** — performed — Château de Passy: The match is a château in Yonne, but the sentence means La Pouplinière's château at Passy, by Paris.
+- **Jehan le Cuvelier d'Arras** — collaborated — Lambert Ferri: A song addressed to Lambert Ferri is not a work made together with him.
+- **Jenny Lind** — born — Stockholm: The sentence gives the more specific birthplace Klara in central Stockholm, while the fact says only Stockholm.
+- **Jenny Lind** — family — Julius Günther: The sentence only says they became romantically linked, not that he was her spouse or settled partner.
+- **Jenny Lind** — lived — Herefordshire: The sentence names Wynds Point, Herefordshire, but the fact gives only the county.
+- **Jenny Lind** — performed_work_by — The Bach Choir: The work is by J. S. Bach, but the match is the Bach Choir.
+- **Johann Joachim Quantz** — lived — Merseburg: The sentence only says he set out from Merseburg, not that he lived there.
+- **Johann Pachelbel** — active — St. Lawrence: He was organist of St. Lorenz in Altdorf, but the item is the church in Nuremberg.
+- **Johann Pachelbel** — influenced — Johann Christoph Bach I: Pachelbel's pupil was the Ohrdruf organist (Johann Christoph Bach III), not the item's composer of 1642-1703.
+- **Johann Pachelbel** — teacher_of — Johann Christoph Bach I: Pachelbel's pupil was Johann Christoph Bach of Ohrdruf (Q1862395), not the composer born in 1642.
+- **Johann Strauss I** — performed — Alsergrund: The sentence means the suburb Roßau, which has its own item (Q631475), not the whole district of Alsergrund.
+- **Johann Strauss II** — born — Lerchenfelder Straße 15: The item is the whole Lerchenfelder Straße, not the house at number 15.
+- **Johann Strauss II** — died — Wieden: The sentence gives the more specific Igelgasse in Wien-Wieden, and the fact says only Wieden.
+- **Johann Strauss II** — lived — Hetzendorfer Straße 18: The street in Hietzing has been Maxingstraße since 1894, but the coordinates are on the present Hetzendorfer Straße elsewhere.
+- **Johann Strauss II** — lived — Wieden: The sentence gives the address Igelgasse 4 for his home, and the fact says only Wieden.
+- **Johann Strauss II** — performed — Pavlovsk (flag: far: 1564 km from the musician's other places): The sentence only says he travelled to Pavlovsk each summer by invitation, not that he performed there.
+- **Johannes Ockeghem** — influenced_by — Gilles Binchois: The sentence says only that Ockeghem probably studied with and was associated with Binchois, not that there was a musical influence.
+- **Johannes Pullois** — born — Zandhoven: The sentence says Pulle, which has its own item (Q2021776), but the fact is matched to the wider municipality of Zandhoven.
+- **John Lennon** — lived — Greenwich Village: The sentence names the more specific Bank Street, and the fact gives only Greenwich Village.
+- **John Lennon** — lived — Liverpool: The sentence gives the address 9 Newcastle Road, Liverpool, and the fact gives only Liverpool.
+- **John Philip Sousa** — member_of — United States Navy Band: He led the band at Great Lakes Naval Station, not the United States Navy Band, which dates from 1925.
+- **John Philip Sousa** — member_of — National Band of the Naval Reserve: The sentence means the US Naval Reserve Band in Illinois, but the item is a Canadian navy band.
+- **John Plummer** — active — Windsor: The item's coordinates are in Windsor, Ontario, not Windsor in England.
+- **Joseph Haydn** — composed — England: The sentence says the visits generated works, not that Haydn wrote them in England.
+- **Joseph Haydn** — family — Mathias Haydn: The sentence describes the father only as a wheelwright and market supervisor, not as a musician.
+- **Joseph Haydn** — influenced_by — Wolfgang Amadeus Mozart: A lively exchange of ideas with Mozart is not a stated influence on Haydn's music.
+- **Joseph Haydn** — lived — Great Pulteney Street: The item is the street in Bath, but the sentence means the one in London near Piccadilly Circus.
+- **Joseph Haydn** — lived — Hainburg: The match is Hainburg in Hesse, not Hainburg an der Donau in Austria.
+- **Joseph Haydn** — studied — Hainburg: The item is Hainburg in Hesse, Germany, but Haydn went to Hainburg an der Donau in Austria.
+- **José Maurício Nunes Garcia** — active — Ribeira Palace: The Capela Real meant is the royal chapel in Rio de Janeiro in 1808, not the Ribeira Palace in Lisbon.
+- **José Maurício Nunes Garcia** — influenced — Francisco Manuel da Silva: The sentence says he was a pupil of Nunes Garcia, not that his music was influenced by him.
+- **José Maurício Nunes Garcia** — performed — Ribeira Palace: The Capela Real where José Maurício played was the royal chapel in Rio de Janeiro, not the palace in Lisbon.
+- **Juan del Encina** — performed — Jerusalem (flag: far: 2305 km from the musician's other places): Singing his first mass in Jerusalem is a priest's first celebration of mass, not a musical performance.
+- **Juan del Encina** — work_performed_by — Arianna Savall: The sentence credits the album to other composers and names no work by Encina.
+- **Juan del Encina** — work_performed_by — Rolf Lislevand: The composers listed for this album do not include Encina, so the sentence does not show Lislevand performing his work.
+- **Juan del Encina** — work_performed_by — Bruno Cocset: The listed album names other composers and anonymous pieces, not Encina, so it does not show Cocset performing his work.
+- **Jules Massenet** — influenced_by — Pietro Mascagni: This is a newspaper reviewer's comparison to the verismo style, not a stated influence of Mascagni.
+- **Jules Massenet** — set_text_by — L. Wolfe Gilbert: The text is by the French poet Nicolas Gilbert, not the American songwriter L. Wolfe Gilbert.
+- **Jules Massenet** — student_of — François Laurent: The item is a Luxembourgian historian, not the piano teacher at the Conservatoire.
+- **Jules Massenet** — work_performed_by — Gisèle Ory: The item is a Swiss politician, not the singer on the Sapho recording.
+- **Justin Bieber** — born — Ontario: The sentence says London, Ontario, so Ontario alone is less specific than stated.
+- **Justin Bieber** — influenced_by — Stevie Wonder: The sentence only says Bieber covered Stevie Wonder songs, not that he was influenced by him.
+- **Justin Bieber** — performed — Stratford Festival of Canada: The sentence means the Avon Theatre in Stratford, but the item is the Stratford Festival company.
+- **Justin Bieber** — performed — Lisbon (flag: far: 1586 km from the musician's other places): The sentence only reports a cancelled Lisbon concert, not one he performed.
+- **Justin Bieber** — performed_work_by — Michael Jackson: He only grew up listening to Michael Jackson; no performance of his work is stated.
+- **Justin Timberlake** — arranged_work_by — Michael Jackson: Timberlake sang on and co-produced the song; the sentence does not say he arranged a work by Jackson.
+- **Justin Timberlake** — lived — Tribeca: The sentence gives the address 443 Greenwich Street, so Tribeca alone is less specific, and it states only a purchase.
+- **Justin Timberlake** — lived — SoHo (flag: namesake: this name is matched to Q124010 in 6 other facts): The sentence only says he bought a unit, and it gives the address 311 West Broadway, which is more specific than SoHo.
+- **Justin Timberlake** — performed — Orpheum: The concert was at the Orpheum in Memphis, but the item is the one in Vancouver.
+- **Jyoti Prasad Agarwala** — born — Assam: The sentence gives the Tamulbari Tea Estate, Dibrugarh district; Assam alone is less specific.
+- **Kan'ami** — active — Nabari: The sentence names Obata in Nabari, but the fact gives only the city of Nabari.
+- **Katy Perry** — collaborated — Tiësto: Tiësto only remixed Perry's song; a remix is not work done together.
+- **Katy Perry** — played_with — Phil Joel: She joined Earthsuit and V*Enna on Joel's tour; playing with Joel himself is not stated.
+- **Katy Perry** — studied — Arizona: The sentence names Paradise Valley Christian School, so Arizona alone is less specific than stated.
+- **Konrad von Würzburg** — influenced_by — Gottfried von Strassburg: The sentence says only that he admired Gottfried, in a remark on social rank; no influence on his work is stated.
+- **Kurt Cobain** — active — Disney's Polynesian Village Resort (flag: far: 1532 km from the musician's other places): The sentence means a resort at Ocean Shores, Washington, not the Disney resort in Florida.
+- **Kurt Cobain** — influenced_by — Jimi Hendrix: The sentence only says he admired Hendrix and states no influence on his music.
+- **Kurt Cobain** — influenced_by — Kiss: The sentence only says Cobain was a fan of Kiss, not that they influenced his music.
+- **Kurt Cobain** — lived — Aberdeen (flag: namesake: this name is matched to Q233808 in 3 other facts): The item is Aberdeen in Scotland, but the sentences mean Aberdeen, Washington.
+- **Kurt Cobain** — performed_work_by — Lead Belly: The sentences call the song a folk song he adapted, or songs he also performed, not works he wrote.
+- **Kurt Cobain** — played_with — Fecal Matter: The sentence means the drummer Greg Hokanson, but the item is the band Fecal Matter.
+- **Kylie Minogue** — performed — 20th Century Studios: The sentence means Fox Studios in Sydney, not the 20th Century studio in Los Angeles.
+- **Kylie Minogue** — played_with — Steve Anderson: The sentence makes Anderson her producer and musical director and does not say they performed together.
+- **Kylie Minogue** — work_performed_by — Noël Akchoté: The songs are described as recorded by Minogue, not written by her.
+- **Leonel Power** — active — Canterbury Cathedral: The sentence only says he joined the fraternity, not that he held a post there.
+- **Leonid Sobinov** — lived — Tchaikovsky Street: The sentence gives the house at Sergievskaya 8, but the fact gives only the whole street.
+- **Lidia Ruslanova** — born — Saratov Governorate: The sentence names the village of Chernavka, so the governorate alone is less specific than stated.
+- **Lidia Ruslanova** — student_of — Mikhail Medvedev: Her teacher was a conservatory professor, Mikhail Efimovich Medvedev, but the item is a Soviet actor.
+- **Lila Downs** — performed — Expo 2020 site (flag: far: 4566 km from the musician's other places): The sentence names the Millenium Amphitheatre, and the point given is central Dubai, not the Expo site.
+- **Louis Couperin** — student_of — Jacques Champion de Chambonnières: The sentence describes only a visit to Chambonnières, not lessons with him.
+- **Louis Moreau Gottschalk** — lived — French Quarter: The sentence gives the corner of Royal and Esplanade, so the French Quarter alone is less specific than stated.
+- **Louis Moreau Gottschalk** — work_performed_by — Martin Philip: The item is Martin Philip, a baker and banjoist, not the pianist Philip Martin.
+- **Louis Moreau Gottschalk** — work_performed_by — Teresa Carreño: The sentence only says she became Gottschalk's student, not that she performed his work.
+- **Louis Spohr** — family — Ferdinand Spohr: The sentence names his mother Ernestine Henke, but the item is Ferdinand Spohr.
+- **Louis Spohr** — performed — Saint Petersburg: The sentence says only that he accompanied his teacher Eck on a concert tour, not that Spohr himself performed there.
+- **Louis Spohr** — performed — Prague Conservatory: The sentence gives the Conservatorium's anniversary as the occasion, not as the place of the performance.
+- **Louis Spohr** — teacher_of — Norbert Burgmüller: The sentence is only a name and does not say Spohr taught him.
+- **Louis Spohr** — teacher_of — Heinrich Mühlenbruch: The sentence is only a bare name and does not state that Spohr taught Mühlenbruch.
+- **Louis Spohr** — teacher_of — Johan Peter Emilius Hartmann: The sentence is only a bare name in a list and does not state that Spohr taught Hartmann.
+- **Loyset Compère** — active — Église Saint-Géry: The sentence means the vanished collegiate church of Saint-Géry, but the item is today's parish church, formerly the abbey of Saint-Aubert.
+- **Luca Marenzio** — died — Pincian Hill: The sentence gives the garden of the Villa Medici, which is more specific than the Pincian Hill.
+- **Luigi Boccherini** — active — Royal Palace: The sentence means the palatine chapel in Lucca, but the match is the Royal Palace in Naples.
+- **Luigi Boccherini** — studied — San Martino: The match is a church in Venice, but the sentence means San Martino, the cathedral of Boccherini's home town Lucca.
+- **Léo Delibes** — born — La Flèche: The sentence gives the birthplace as Saint-Germain-du-Val, which has its own item; La Flèche is only the town it now belongs to.
+- **Léo Delibes** — died — 220 rue de Rivoli: The item is the whole rue de Rivoli, pinned near the Hôtel de Ville, far from no. 220 by the Tuileries.
+- **Léo Delibes** — influenced_by — Lalo Schifrin: Lalo here is the French composer Édouard Lalo, not the twentieth-century Lalo Schifrin.
+- **Ma Sicong** — born — Q17033594: The sentence gives the exact birthplace, 25 Youshi Street, but the fact gives only the town of Haicheng.
+- **Manuel de Falla** — lived — Villa Santa Cruz del Lago: The sentence says Villa del Lago, and the match is a differently named town, Villa Santa Cruz del Lago.
+- **Manuel de Falla** — performed — Teatro de las Cortes: The Teatro Cómico meant here appears to be the one in Cádiz, but the item is a theatre in San Fernando.
+- **Manuel de Falla** — performed — Iglesia de San Francisco: The match is a church in Avilés, Asturias, while the sentence means the church of San Francisco in Falla's native Cádiz.
+- **Manuel de Falla** — performed — Alamannia (flag: namesake: this name is matched to Q183 in 15 other facts): "Alemania" means modern Germany, not the ancient territory of Alamannia.
+- **Manuel de Falla** — studied — Royal Higher School of Dramatic Art: Falla attended the music conservatory, now the Madrid Royal Conservatory (Q2062675), not the drama school matched here.
+- **Marc-Antoine Charpentier** — active — Port-Royal-des-Champs: Listed among Paris convents, this Port-Royal means the Paris abbey (Q2820659), not Port-Royal-des-Champs in Yvelines.
+- **Marc-Antoine Charpentier** — active — Saint-Louis (flag: far: 3989 km from the musician's other places): The item is the city in Senegal, not the church of Saint-Louis in Paris that is meant.
+- **Marc-Antoine Charpentier** — active — Saint Antoine Street (flag: far: 5487 km from the musician's other places): The sentence means the rue Saint-Antoine in Paris, not Saint Antoine Street in Montreal.
+- **Marc-Antoine Charpentier** — lived — Saint-Séverin: The match is the church of Saint-Séverin, but the sentence means the quarter of that name.
+- **Maria Anna Mozart** — lived — Kirchgasse: The item is a street in Wiesbaden, but the sentence means the Salzburg street now called Sigmund-Haffner-Gasse.
+- **Martin Codax** — work_performed_by — Carlos Villanueva Abelairas: The sentences are only a bare name and state no performance of Codax's work.
+- **Martin Codax** — work_performed_by — Antón Iglesias Vilarelle: The sentence is only a name and does not say he performed Codax's work.
+- **Martin Codax** — work_performed_by — Joel Cohen: The sentence names the ensemble Camerata Mediterranea, but the match is the person Joel Cohen.
+- **Max Bruch** — performed — St James's: The sentence means St. James's Hall, a concert hall used by the Liverpool society, but the item is a district of London.
+- **Max Bruch** — performed — Americas (flag: far: 8517 km from the musician's other places; namesake: this name is matched to Q30 in 5 other facts): "Amerika" here means the United States, not the Americas (Q828).
+- **Max Bruch** — work_arranged_by — Ottilie Sutro: The sentences only say the Sutro sisters commissioned the concerto, not that Ottilie arranged it.
+- **Max Bruch** — work_performed_by — Ottilie Sutro: The sentences say the Sutro sisters commissioned the concerto and that the score was later found, not that Ottilie performed it.
+- **Michael Haydn** — studied — St. Stephan: The sentence means St. Stephan in Vienna, but the item is a municipality in the canton of Bern, Switzerland.
+- **Michael Praetorius** — active — Frankfurt: The Marienkirche where he was organist is in Frankfurt an der Oder, not Frankfurt am Main.
+- **Michael Praetorius** — born — Thuringia: The sentence names Creuzburg as the site of his birth house, so Thuringia alone is less specific.
+- **Michael Praetorius** — lived — Kornmarkt: The match is the Kornmarkt in Frankfurt, but the house was on the Kornmarkt in Wolfenbüttel.
+- **Michael Praetorius** — performed — Brunswick Cathedral: The sentence names only the city of Braunschweig, but the match is Brunswick Cathedral.
+- **Michael Praetorius** — performed — Darmstadt: The line only lists a princely wedding in Darmstadt and does not say he performed there.
+- **Michael Praetorius** — performed — Halberstadt: The sentence only lists the installation of a bishop in Halberstadt and does not say Praetorius performed.
+- **Mukund Nayak** — born — Bihar: The sentence gives Bokba, Simdega as the birthplace, and the fact says only Bihar.
+- **Muthuswami Dikshitar** — composed — Thyagaraja Temple, Tiruvarur: He composed in Tiruvarur about the temple's deities; composing at the temple is not stated.
+- **Muthuswami Dikshitar** — studied — Varanasi: The sentence says only that he went to Benares with the yogi, not that he studied there.
+- **Muthuswami Dikshitar** — teacher_of — T. K. M. Chinnayya: The match is a Tamil Nadu politician, not Chinnayya of the Tanjore Quartet.
+- **Muthuswami Dikshitar** — teacher_of — R. Sivanandam: The item is an Indian politician, not Dikshitar's disciple Sivanandam of the Tanjore quartet.
+- **Muzio Clementi** — active — London: The sentence gives the firm's address as 26 Cheapside, and the fact says only London.
+- **Muzio Clementi** — lived — Lichfield: He lived at Lincroft House on the outskirts of Lichfield, outside the city, not in Lichfield itself.
+- **Nicolas Gombert** — influenced — Orlande de Lassus: Lasso used Gombert's music as source material; no influence on his own music is stated.
+- **Nicolas Grenon** — active — St Sepulchre Gate: He was a canon at St Sépulchre in Paris, but the item is a street in Doncaster, England.
+- **Nicolas Grenon** — active — Holy Sepulchre (flag: far: 2305 km from the musician's other places): The sentence means the chapter of Saint-Sépulcre in Paris, not the tomb of Jesus in Jerusalem.
+- **Olivia Rodrigo** — influenced_by — Kathleen Hanna: Calling Hanna a "hero" expresses admiration for a person, not a stated musical influence.
+- **Olivia Rodrigo** — influenced_by — The White Stripes: She only listens to their album and calls Jack White a hero; no influence on her music is stated.
+- **Olivia Rodrigo** — influenced_by — Courtney Love: Calling Courtney Love a hero is admiration of a person, not a stated influence on Rodrigo's music.
+- **Olivia Rodrigo** — performed — Irvine: The sentence says she organized the festival in Irvine, not that she performed there.
+- **Olivia Rodrigo** — performed — Los Angeles Theatre: The sentence means the theatre at the Ace Hotel, a different building from the Los Angeles Theatre.
+- **Orlande de Lassus** — teacher_of — Andrea Gabrieli: The sentence says only that Gabrieli went there and possibly stayed in the chapel, not that Lassus taught him.
+- **Orlando Gibbons** — influenced_by — Robert Byrd: The match is the American politician Robert Byrd, not the composer William Byrd.
+- **Orlando Gibbons** — lived — Westminster: The sentence names the street, Woolstaple (now Bridge Street), and the fact says only Westminster.
+- **Oswald von Wolkenstein** — lived — Ruine Hauenstein: The match is a castle ruin in Styria, not Wolkenstein's Hauenstein castle in South Tyrol.
+- **Oswald von Wolkenstein** — lived — Gorizia: The sentence means Neuhaus castle in the County of Görz, not the town of Gorizia.
+- **Oswald von Wolkenstein** — lived — Neustift Abbey: He only acquired a right of residence there, which the source says he probably seldom used.
+- **Oswald von Wolkenstein** — performed — Paris: The sentence only says he stayed in Paris, not that he performed there.
+- **Oswald von Wolkenstein** — work_arranged_by — Cesar Bresgen: Bresgen wrote his own oratorio about Wolkenstein; no arrangement of a work by him is stated.
+- **Oswald von Wolkenstein** — work_performed_by — Paul Hofhaimer: The performer is the Paul Hofhaimer Consort, an ensemble, not the Renaissance organist.
+- **Oswald von Wolkenstein** — work_performed_by — Hans Peter Treichler: The sentence is only an author and title and does not state that he performed Oswald's works.
+- **Ottorino Respighi** — active — Accademia Nazionale di Santa Cecilia: The Liceo Musicale is the school that is now the Conservatorio Santa Cecilia, not the Accademia, and the location differs.
+- **Ottorino Respighi** — born — Via Guido Reni: The street matched is in Rome, but the sentence places his birthplace in Bologna.
+- **Ottorino Respighi** — family — Giuseppe Martucci: The Giuseppe meant as family is his father; Martucci was his composition teacher.
+- **Ottorino Respighi** — influenced — Ennio Porrino: The sentence only notes similarities in his pupils' music and does not state an influence on Porrino.
+- **Ottorino Respighi** — influenced — Carlo Alberto Pizzini: The sentence only notes similarities of style in his pupils' works, not a stated influence on Pizzini.
+- **Ottorino Respighi** — influenced — Benjamin Britten: The sentence only introduces a remark by Britten and does not state that Respighi influenced him.
+- **Ottorino Respighi** — studied — Russia: The sentence names Saint Petersburg as where he was when he studied, so Russia is less specific.
+- **Ottorino Respighi** — work_performed_by — Emerson, Lake & Palmer: The group used the last 40 seconds as closing music at concerts; performing or recording it is not stated.
+- **Pablo Casals** — performed — Palau Reial Menor: The sentences mean the royal palace of the Spanish court in Madrid, not the Palau Reial Menor in Barcelona.
+- **Pablo Casals** — performed — Acapulco (flag: far: 3198 km from the musician's other places): The sentence says only that a work was premiered in Acapulco, not that Casals performed there.
+- **Pablo Casals** — performed — Saint Petersburg: The sentence only says Casals managed to reach Saint Petersburg, not that he performed there.
+- **Pablo Casals** — performed — Théâtre des Folies-Marigny: The item is the theatre that existed from 1864 to 1881, not the later one where Casals played in 1895.
+- **Pablo Casals** — performed — Broadcasting House: He was only taken there after the concert for the broadcast of a recording; he did not perform there.
+- **Pablo Casals** — performed — The Metropolitan Opera: The sentence means the old opera house, but the item is the opera company, placed at Lincoln Center.
+- **Pablo Casals** — performed — Saint-Michel-de-Cuxa: The sentence says his work was performed there in 1966 but names him as conductor only for the 1963 UN performance.
+- **Pablo Casals** — performed_work_by — Donald Tovey: The sentences only report a meeting and a friendship with Tovey, not a performance of his work.
+- **Pablo Casals** — played_with — Ignacy Jan Paderewski: The sentence only lists musicians who ended up in the United States and does not say Casals played with him.
+- **Pablo Casals** — played_with — Charles Lamoureux: Casals only auditioned for Lamoureux here; the sentence does not say they made music together.
+- **Pablo Casals** — played_with — Donald Tovey: The sentence only reports a meeting with Tovey, not making music together.
+- **Pablo de Sarasate** — played_with — Otto Goldschmidt: The item is the pianist born in 1829, a namesake of the Otto Goldschmidt whom Sarasate met in 1877 and who became his secretary.
+- **Paul McCartney** — born — Walton Centre: The item is the Walton Centre in Fazakerley, a different hospital from Walton Hospital in the Walton area.
+- **Paul McCartney** — collaborated — Lennon-McCartney: The sentence means John Lennon the person, but the item is the songwriting partnership.
+- **Paul McCartney** — performed — Royal Albert Hall: The sentence only says an event was held there, not that McCartney performed.
+- **Paul McCartney** — performed — Ed Sullivan Theater: The sentences mention a taped special and a guest spot but do not say he performed there.
+- **Petrus de Cruce** — born — France: The sentence places the birth in or near Amiens, so France alone is less specific than stated.
+- **Petrus de Cruce** — influenced_by — Franco of Cologne: The sentences say only that Petrus may have been Franco's student, not that there was a musical influence.
+- **Phil Collins** — influenced_by — Roger Powell: The item is an American musician of the same name, not the drummer of the London band the Action.
+- **Phil Collins** — lived — Municipal Borough of Brentford and Chiswick: The sentence gives the address 453 Hanworth Road, and the fact names only the borough.
+- **Phil Collins** — member_of — The Real Thing: The item is the British soul group, not Collins's school band of the same name.
+- **Phil Collins** — performed_work_by — Cyndi Lauper: Lauper is named as the singer of "True Colors", which was written by Billy Steinberg and Tom Kelly.
+- **Phil Collins** — performed_work_by — Leo Sayer: The sentence only calls it a Leo Sayer cover; Sayer sang the song, but Billy Nicholls wrote it.
+- **Phil Collins** — performed_work_by — The Supremes: Collins covered a song known from the Supremes, who are its performers and not its writers.
+- **Phil Collins** — performed_work_by — The Mindbenders: The Mindbenders are named as the song's original performers, not its writers.
+- **Phil Collins** — student_of — Frank King: The item is an American cartoonist, not the drum teacher Frank King.
+- **Pierre de la Rue** — active — Onze-Lieve-Vrouw-Waver: The sentence means a church in Nieuwpoort, not the village Onze-Lieve-Vrouw-Waver.
+- **Pierre de la Rue** — member_of — La Grande Chapelle: The item is a modern Spanish ensemble, not Emperor Maximilian's court chapel.
+- **Purandara Dasa** — born — Thirthahalli: The sentences give the birthplace more specifically as Araga, a village in Thirthahalli taluk.
+- **Ralph Vaughan Williams** — active — Lambeth: The sentence says South Lambeth, a distinct neighbourhood with its own item, not Lambeth in general.
+- **Ralph Vaughan Williams** — family — Ursula Vaughan Williams: The sentence says only that she wrote the scenario and does not state any family tie.
+- **Ralph Vaughan Williams** — influenced — Gustav Holst: The sentence only says Holst became a lifelong friend, not that he was influenced.
+- **Ralph Vaughan Williams** — influenced_by — Gustav Holst: The sentence only says Holst was a fellow student and lifelong friend; it states no musical influence.
+- **Ralph Vaughan Williams** — lived — Regent's Park: The sentence gives the home as 10 Hanover Terrace, Regent's Park, so the park alone is less specific than stated.
+- **Ralph Vaughan Williams** — lived — Leith Hill: The sentence means the house Leith Hill Place (Q17547625), but the item is the hill, Leith Hill.
+- **Rana Kumbha** — born — Mewar: The source gives Madaria, Mewar as the birthplace, so Mewar alone is less specific than stated.
+- **Robert Fayrfax** — born — Lincolnshire: The sentence gives the more specific birthplace Deeping Gate, not just Lincolnshire.
+- **Rokunga** — born — Mizoram: The infobox gives Venghnuai, Aizawl, so Mizoram alone is less specific than stated.
+- **Scott Joplin** — lived — Texarkana metropolitan area: The sentences mean the cities of Texarkana, Texas and Arkansas, but the item is the wider metropolitan statistical area.
+- **Scott Joplin** — performed — Bayonne (flag: far: 5786 km from the musician's other places): The item is Bayonne in France, but the sentence says Bayonne, New Jersey.
+- **Scott Joplin** — performed — Mid-South Coliseum: The sentence means the mid-South region of the United States, not the Mid-South Coliseum arena in Memphis.
+- **Scott Joplin** — performed — Harlem: The sentence says he invited an audience to hear the work, not that he performed it himself.
+- **Serafim Tulikov** — lived — Gazetnyi lane: The sentence gives house No. 13 in Gazetny lane, and the fact says only the lane.
+- **Solage** — work_performed_by — Fred Thomas: The sentence means a vielle and citole player, but the item is an American indie rock musician.
+- **Surdas** — born — Sihi: The item lies in the Gurgaon area, about 30 km west of the Sihi in Faridabad district that the sentence means.
+- **Swathi Thirunal** — student_of — Rahul Haridas: The match is a modern Indian film actor, not the Haridas from Bengal who taught Swathi Thirunal.
+- **Sylvius Leopold Weiss** — played_with — Pierre-Gabriel Buffardin: The sentence only says they possibly performed together, so it is not stated as fact.
+- **Tate McRae** — influenced_by — Billie Eillish: The sentence states only admiration for Billie Eilish, not an influence on McRae's music.
+- **Tate McRae** — influenced_by — Rosalía: Only admiration for Rosalía is stated, not an influence on her music.
+- **Teejan Bai** — born — Madhya Pradesh: The sentence gives Ganiyari village in Durg district, and the fact says only Madhya Pradesh.
+- **The Kid Laroi** — collaborated — Corbin Bleu: The match is the actor Corbin Bleu, but the featured artist on Not Fair is the singer Corbin.
+- **The Kid Laroi** — studied — Sacred Heart Parish Complex: The item is a church campus in San Francisco, not the school in Broken Hill, Australia.
+- **Thomas Arne** — lived — 31 King Street: The item is King Street in Manchester; the house was in Covent Garden, London.
+- **Thomas Morley** — influenced_by — William Byrd: The sentence says he studied with Byrd, his mentor, but states no influence on his music.
+- **Tina Turner** — family — Raymond Hill: The sentence only says Turner dated Hill, which is not a spouse, partner or relative link.
+- **Tina Turner** — lived — View Park−Windsor Hills: The sentence says only that Ike purchased a house there, not that Tina Turner lived in it.
+- **Tina Turner** — lived — Cologne: The sentence only says she owned property in Cologne, not that she lived there.
+- **Tina Turner** — member_of — Kings of Rhythm: The sentence only says she attended the band's performances, not that she was a member.
+- **Tina Turner** — performed_work_by — Albert King: Albert King recorded "The Hunter" but did not write it; Booker T. & the M.G.'s and Carl Wells did.
+- **Tina Turner** — performed_work_by — The Temptations: The Temptations recorded Ball of Confusion but the sentence does not say they wrote it, and others did.
+- **Tina Turner** — studied — Brownsville: Carver High School is in Brownsville, Tennessee, but the match is Brownsville in Brooklyn, New York.
+- **Tomás Luis de Victoria** — lived — Santiago de los Caballeros (flag: far: 6613 km from the musician's other places): The sentence means a street, Calle de los Caballeros, in Victoria's home city, not Santiago in the Dominican Republic.
+- **Tomás Luis de Victoria** — lived — calle de los Caballeros: The item is a street in Sagunto, not the one in Ávila where the Victoria family lived.
+- **Tomás Luis de Victoria** — studied — St Giles: The school was in Ávila, but the item is St Giles in London.
+- **Tomás Luis de Victoria** — work_performed_by — Michael Schneider: The sentence names the ensemble La Stagione, but the item is the person Michael Schneider.
+- **Turlough O'Carolan** — work_performed_by — John Williams: The item is the American film composer, not the guitarist John Williams who recorded "Mrs. Maxwell".
+- **Wilhelm Friedemann Bach** — family — Anna Magdalena Bach: The sentence only says Bach engaged her as a court singer and states no family tie to Wilhelm Friedemann.
+- **Wilhelm Friedemann Bach** — family — Johann Christian Bach: This is the pupil known as the Halle Clavier-Bach, a different Johann Christian Bach from Friedemann's half-brother.
+- **Wilhelm Friedemann Bach** — lived — Markt 16: The item is a building in Quedlinburg; the family's home was near Schloss Wilhelmsburg in Weimar.
+- **Wilhelm Friedemann Bach** — performed — St. Catherine's Church, Hamburg: The audition was at St. Katharinen in Braunschweig, but the item is the church in Hamburg.
+- **William Billings** — work_arranged_by — William Schuman: Schuman used Billings' hymns in his own composition, which is not an arrangement of a Billings work.
+- **William Billings** — work_arranged_by — John Cage: Cage used fragments of Billings in his own new works, which is borrowing, not arranging.
+- **William Billings** — work_performed_by — Stoughton Musical Society: The sentence says the society printed Billings tunes in a collection, not that it performed them.
+- **William Lawes** — work_performed_by — David Miller: The David Miller recording with the Rose Consort of Viols is an early-music player, not the American singer matched.
+- **Élisabeth Jacquet de La Guerre** — lived — île Saint-Louis: The sentence names their street, rue Guillaume, but the fact gives only the island.
+- **Élisabeth Jacquet de La Guerre** — work_performed_by — Les Voix Humaines: The recording with Christine Payeux is by a French ensemble, but the item is the Canadian viol ensemble of the same name.
+- **Étienne Méhul** — active — couvent des Récollets: The match is the Récollets convent in Paris, but the sentence means the one in Givet.
+- **Étienne Méhul** — collaborated — Louis Antoine de Saint-Just (flag: musician: the other person is not a musician in Wikidata): The item is the revolutionary politician Louis Antoine de Saint-Just, not the librettist Saint-Just who wrote for Méhul.
+- **Étienne Méhul** — collaborated — Louis-François Jauffret (flag: musician: the other person is not a musician in Wikidata): The sentence only says the song sets his poem, which is setting a text, not collaborating.

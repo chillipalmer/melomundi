@@ -1,0 +1,14 @@
+# Guillaume Costeley
+artist = "wd:Q326158"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q944773"   # Nicola Vicentino
+reason = "Claude's stage check: database check: The sentence only says he probably became interested in Vicentino's theories, not that they influenced his music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q15878"   # Normandy
+reason = "Claude's stage check: database check: The sentence places his house in Évreux, so Normandy alone is less specific than stated."
+review = true

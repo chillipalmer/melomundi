@@ -1,0 +1,32 @@
+# Gustav Holst
+artist = "wd:Q200867"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q116681216"   # William Frederick Nelson Sharpe
+reason = "Claude's stage check: database check: Holst's piano professor was Frederick Sharpe, but the item is a Canadian aviator."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q55019"   # Covent Garden
+reason = "Claude's stage check: database check: Playing for the conductor Hans Richter at Covent Garden means the opera house, not the London district the item describes."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q868806"   # The Old Vic
+reason = "Claude's stage check: database check: The sentence says a work was performed at The Old Vic, not that Holst performed there."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q77233506"   # Helen Mary Gaskell
+reason = "Claude's stage check: database check: The pupil was an oboist and cor anglais player, but the item is a society hostess and philanthropist."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q56184085"   # George Sims
+reason = "Claude's stage check: database check: The item is George Sims, a novelist and antiquarian bookseller, not the organist of Merton College."
+review = true

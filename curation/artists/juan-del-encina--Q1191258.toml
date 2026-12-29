@@ -1,0 +1,26 @@
+# Juan del Encina
+artist = "wd:Q1191258"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q124294"   # Arianna Savall
+reason = "Claude's stage check: database check: The sentence credits the album to other composers and names no work by Encina."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q571868"   # Rolf Lislevand
+reason = "Claude's stage check: database check: The composers listed for this album do not include Encina, so the sentence does not show Lislevand performing his work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q16841950"   # Bruno Cocset
+reason = "Claude's stage check: database check: The listed album names other composers and anonymous pieces, not Encina, so it does not show Cocset performing his work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1218"   # Jerusalem
+reason = "Claude's stage check: database check: Singing his first mass in Jerusalem is a priest's first celebration of mass, not a musical performance."
+review = true

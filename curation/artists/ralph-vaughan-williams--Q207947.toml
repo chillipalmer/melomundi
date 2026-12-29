@@ -1,0 +1,38 @@
+# Ralph Vaughan Williams
+artist = "wd:Q207947"
+
+[[reject]]
+role = "active"
+place = "wd:Q148349"   # Lambeth
+reason = "Claude's stage check: database check: The sentence says South Lambeth, a distinct neighbourhood with its own item, not Lambeth in general."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2105464"   # Ursula Vaughan Williams
+reason = "Claude's stage check: database check: The sentence says only that she wrote the scenario and does not state any family tie."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q200867"   # Gustav Holst
+reason = "Claude's stage check: database check: The sentence only says Holst was a fellow student and lifelong friend; it states no musical influence."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q739341"   # Regent's Park
+reason = "Claude's stage check: database check: The sentence gives the home as 10 Hanover Terrace, Regent's Park, so the park alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1162517"   # Leith Hill
+reason = "Claude's stage check: database check: The sentence means the house Leith Hill Place (Q17547625), but the item is the hill, Leith Hill."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q200867"   # Gustav Holst
+reason = "Claude's stage check: database check: The sentence only says Holst became a lifelong friend, not that he was influenced."
+review = true

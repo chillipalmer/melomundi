@@ -1,0 +1,14 @@
+# Heinrich von Mügeln
+artist = "wd:Q1270304"
+
+[[reject]]
+role = "lived"
+place = "wd:Q8738"   # Meissen
+reason = "Claude's stage check: database check: The sentence means the land (margraviate) of Meissen, not the town."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q12047"   # Mügeln
+reason = "Claude's stage check: database check: The birthplace is only inferred, and the sentence says the name could mean three different places."
+review = true

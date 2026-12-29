@@ -1,0 +1,8 @@
+# Orlande de Lassus
+artist = "wd:Q154792"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q217317"   # Andrea Gabrieli
+reason = "Claude's stage check: database check: The sentence says only that Gabrieli went there and possibly stayed in the chapel, not that Lassus taught him."
+review = true

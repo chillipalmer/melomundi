@@ -1,0 +1,86 @@
+# Adele
+artist = "wd:Q23215"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q117970"   # Grimes
+reason = "Claude's stage check: database check: The sentence states only admiration for Grimes, not an influence on Adele's music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1933051"   # Alabama Shakes
+reason = "Claude's stage check: database check: The sentence states only admiration for the band, not an influence on her music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q387047"   # Malibu
+reason = "Claude's stage check: database check: The sentence only says she bought and sold a vacation mansion in Malibu, not that she lived there."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q11975"   # Britney Spears
+reason = "Claude's stage check: database check: The sentence states only admiration for Britney Spears, not an influence on Adele's music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q15935"   # Kanye West
+reason = "Claude's stage check: database check: The sentence states only admiration for him, not an influence on her music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q288781"   # Kensington
+reason = "Claude's stage check: database check: The sentence only says she bought two houses there intending to combine them, not that she lived there."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says she was born in Tottenham; London alone is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q868370"   # The Colosseum at Caesars Palace
+reason = "Claude's stage check: database check: The sentence only reports the announcement of a planned residency, not that she performed there."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q234691"   # Stevie Nicks
+reason = "Claude's stage check: database check: The sentence states only admiration for Stevie Nicks, not an influence on Adele's music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q37150"   # Lana Del Rey
+reason = "Claude's stage check: database check: The sentence states only admiration for Lana Del Rey, not an influence on Adele's music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3267860"   # L.A. Live
+reason = "Claude's stage check: database check: The venue is the Nokia Theatre, but the item is the larger L.A. Live complex."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The match is the town of Glastonbury, but the sentence means the Glastonbury Festival, held elsewhere at Pilton."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q15291033"   # FKA twigs
+reason = "Claude's stage check: database check: The sentence states only admiration for FKA Twigs, not an influence on Adele's music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q357645"   # Frank Ocean
+reason = "Claude's stage check: database check: The sentence states only admiration for Ocean, not an influence on her music."
+review = true

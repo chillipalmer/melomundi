@@ -1,0 +1,14 @@
+# Pierre de la Rue
+artist = "wd:Q370540"
+
+[[reject]]
+role = "active"
+place = "wd:Q2296036"   # Onze-Lieve-Vrouw-Waver
+reason = "Claude's stage check: database check: The sentence means a church in Nieuwpoort, not the village Onze-Lieve-Vrouw-Waver."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q5681053"   # La Grande Chapelle
+reason = "Claude's stage check: database check: The item is a modern Spanish ensemble, not Emperor Maximilian's court chapel."
+review = true

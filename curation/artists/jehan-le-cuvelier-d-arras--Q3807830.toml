@@ -1,0 +1,8 @@
+# Jehan le Cuvelier d'Arras
+artist = "wd:Q3807830"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3826298"   # Lambert Ferri
+reason = "Claude's stage check: database check: A song addressed to Lambert Ferri is not a work made together with him."
+review = true

@@ -1,0 +1,14 @@
+# Andrés Segovia
+artist = "wd:Q192529"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q193283"   # Manuel de Falla
+reason = "Claude's stage check: database check: The sentence only links Segovia to a contest Falla promoted, not to performing a work by Falla."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q436169"   # Narciso Yepes
+reason = "Claude's stage check: database check: The sentence only says Yepes later used the same technique, not that Segovia influenced him."
+review = true

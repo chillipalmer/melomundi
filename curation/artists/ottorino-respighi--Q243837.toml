@@ -1,0 +1,50 @@
+# Ottorino Respighi
+artist = "wd:Q243837"
+
+[[reject]]
+role = "active"
+place = "wd:Q181410"   # Accademia Nazionale di Santa Cecilia
+reason = "Claude's stage check: database check: The Liceo Musicale is the school that is now the Conservatorio Santa Cecilia, not the Accademia, and the location differs."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q159"   # Russia
+reason = "Claude's stage check: database check: The sentence names Saint Petersburg as where he was when he studied, so Russia is less specific."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q3725498"   # Ennio Porrino
+reason = "Claude's stage check: database check: The sentence only notes similarities in his pupils' music and does not state an influence on Porrino."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q769966"   # Giuseppe Martucci
+reason = "Claude's stage check: database check: The Giuseppe meant as family is his father; Martucci was his composition teacher."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q273171"   # Emerson, Lake & Palmer
+reason = "Claude's stage check: database check: The group used the last 40 seconds as closing music at concerts; performing or recording it is not stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "osm:way:122227145"   # Via Guido Reni
+reason = "Claude's stage check: database check: The street matched is in Rome, but the sentence places his birthplace in Bologna."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2940029"   # Carlo Alberto Pizzini
+reason = "Claude's stage check: database check: The sentence only notes similarities of style in his pupils' works, not a stated influence on Pizzini."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q150767"   # Benjamin Britten
+reason = "Claude's stage check: database check: The sentence only introduces a remark by Britten and does not state that Respighi influenced him."
+review = true

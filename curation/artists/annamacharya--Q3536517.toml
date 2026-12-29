@@ -1,0 +1,20 @@
+# Annamacharya
+artist = "wd:Q3536517"
+
+[[reject]]
+role = "lived"
+place = "wd:Q9375937"   # Tirumala Venkateswara Temple
+reason = "Claude's stage check: database check: The sentences say he lived in the town of Tirumala, but the item is the Venkateswara temple."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q9375937"   # Tirumala Venkateswara Temple
+reason = "Claude's stage check: database check: The sentence means Tirumala, the hill town where he spent his life, but the item is the temple."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q7499790"   # Rofaiad
+reason = "Claude's stage check: database check: The item is Rofaiad, a Bangladeshi volunteer group, not the singer Shobha Raju."
+review = true

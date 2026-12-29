@@ -30,3 +30,15 @@ type = "influenced_by"
 artist = "wd:Q1976763"   # Nadezhda Plevitskaya
 reason = "Claude's stage check: database check: A concert that impressed her is not a stated influence on her music."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1540303"   # Saratov Governorate
+reason = "Claude's stage check: database check: The sentence names the village of Chernavka, so the governorate alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q116265793"   # Mikhail Medvedev
+reason = "Claude's stage check: database check: Her teacher was a conservatory professor, Mikhail Efimovich Medvedev, but the item is a Soviet actor."
+review = true

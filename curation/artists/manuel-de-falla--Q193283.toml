@@ -1,0 +1,32 @@
+# Manuel de Falla
+artist = "wd:Q193283"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3276621"   # Teatro de las Cortes
+reason = "Claude's stage check: database check: The Teatro Cómico meant here appears to be the one in Cádiz, but the item is a theatre in San Fernando."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5197077"   # Iglesia de San Francisco
+reason = "Claude's stage check: database check: The match is a church in Avilés, Asturias, while the sentence means the church of San Francisco in Falla's native Cádiz."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q9093898"   # Villa Santa Cruz del Lago
+reason = "Claude's stage check: database check: The sentence says Villa del Lago, and the match is a differently named town, Villa Santa Cruz del Lago."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2893783"   # Royal Higher School of Dramatic Art
+reason = "Claude's stage check: database check: Falla attended the music conservatory, now the Madrid Royal Conservatory (Q2062675), not the drama school matched here."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: \"Alemania\" means modern Germany, not the ancient territory of Alamannia."
+review = true

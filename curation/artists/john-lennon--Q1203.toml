@@ -1,0 +1,14 @@
+# John Lennon
+artist = "wd:Q1203"
+
+[[reject]]
+role = "lived"
+place = "wd:Q205380"   # Greenwich Village
+reason = "Claude's stage check: database check: The sentence names the more specific Bank Street, and the fact gives only Greenwich Village."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q24826"   # Liverpool
+reason = "Claude's stage check: database check: The sentence gives the address 9 Newcastle Road, Liverpool, and the fact gives only Liverpool."
+review = true

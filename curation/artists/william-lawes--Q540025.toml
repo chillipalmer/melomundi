@@ -1,0 +1,8 @@
+# William Lawes
+artist = "wd:Q540025"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3018511"   # David Miller
+reason = "Claude's stage check: database check: The David Miller recording with the Rose Consort of Viols is an early-music player, not the American singer matched."
+review = true

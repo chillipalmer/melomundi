@@ -1,0 +1,20 @@
+# Johann Pachelbel
+artist = "wd:Q76485"
+
+[[reject]]
+role = "active"
+place = "wd:Q707357"   # St. Lawrence
+reason = "Claude's stage check: database check: He was organist of St. Lorenz in Altdorf, but the item is the church in Nuremberg."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q57829"   # Johann Christoph Bach I
+reason = "Claude's stage check: database check: Pachelbel's pupil was Johann Christoph Bach of Ohrdruf (Q1862395), not the composer born in 1642."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q57829"   # Johann Christoph Bach I
+reason = "Claude's stage check: database check: Pachelbel's pupil was the Ohrdruf organist (Johann Christoph Bach III), not the item's composer of 1642-1703."
+review = true

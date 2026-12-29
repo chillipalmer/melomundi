@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q192379"   # Aizawl
 reason = "Claude's stage check: database check: The infobox names Venghnuai, Aizawl, but the fact gives only the city Aizawl."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1502"   # Mizoram
+reason = "Claude's stage check: database check: The infobox gives Venghnuai, Aizawl, so Mizoram alone is less specific than stated."
+review = true

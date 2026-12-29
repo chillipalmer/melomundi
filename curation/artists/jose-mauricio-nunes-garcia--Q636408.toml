@@ -1,0 +1,20 @@
+# José Maurício Nunes Garcia
+artist = "wd:Q636408"
+
+[[reject]]
+role = "active"
+place = "wd:Q1939953"   # Ribeira Palace
+reason = "Claude's stage check: database check: The Capela Real meant is the royal chapel in Rio de Janeiro in 1808, not the Ribeira Palace in Lisbon."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1939953"   # Ribeira Palace
+reason = "Claude's stage check: database check: The Capela Real where José Maurício played was the royal chapel in Rio de Janeiro, not the palace in Lisbon."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q504512"   # Francisco Manuel da Silva
+reason = "Claude's stage check: database check: The sentence says he was a pupil of Nunes Garcia, not that his music was influenced by him."
+review = true

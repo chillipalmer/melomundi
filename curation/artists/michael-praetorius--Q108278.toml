@@ -1,0 +1,38 @@
+# Michael Praetorius
+artist = "wd:Q108278"
+
+[[reject]]
+role = "active"
+place = "wd:Q1794"   # Frankfurt
+reason = "Claude's stage check: database check: The Marienkirche where he was organist is in Frankfurt an der Oder, not Frankfurt am Main."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q279402"   # Brunswick Cathedral
+reason = "Claude's stage check: database check: The sentence names only the city of Braunschweig, but the match is Brunswick Cathedral."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1205"   # Thuringia
+reason = "Claude's stage check: database check: The sentence names Creuzburg as the site of his birth house, so Thuringia alone is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2973"   # Darmstadt
+reason = "Claude's stage check: database check: The line only lists a princely wedding in Darmstadt and does not say he performed there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1784577"   # Kornmarkt
+reason = "Claude's stage check: database check: The match is the Kornmarkt in Frankfurt, but the house was on the Kornmarkt in Wolfenbüttel."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7072"   # Halberstadt
+reason = "Claude's stage check: database check: The sentence only lists the installation of a bishop in Halberstadt and does not say Praetorius performed."
+review = true

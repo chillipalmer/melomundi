@@ -1,0 +1,26 @@
+# Wilhelm Friedemann Bach
+artist = "wd:Q107277"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q57212"   # Anna Magdalena Bach
+reason = "Claude's stage check: database check: The sentence only says Bach engaged her as a court singer and states no family tie to Wilhelm Friedemann."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q106641"   # Johann Christian Bach
+reason = "Claude's stage check: database check: This is the pupil known as the Halle Clavier-Bach, a different Johann Christian Bach from Friedemann's half-brother."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q616790"   # St. Catherine's Church, Hamburg
+reason = "Claude's stage check: database check: The audition was at St. Katharinen in Braunschweig, but the item is the church in Hamburg."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1900957"   # Markt 16
+reason = "Claude's stage check: database check: The item is a building in Quedlinburg; the family's home was near Schloss Wilhelmsburg in Weimar."
+review = true

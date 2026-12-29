@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q97480120"   # Sergievskaya Street
 reason = "Claude's stage check: database check: The item is a street in Nizhny Novgorod, while Sobinov's Sergievskaya Street 8 is in Saint Petersburg."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3450126"   # Tchaikovsky Street
+reason = "Claude's stage check: database check: The sentence gives the house at Sergievskaya 8, but the fact gives only the whole street."
+review = true

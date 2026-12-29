@@ -1,0 +1,32 @@
+# Alexander Scriabin
+artist = "wd:Q185647"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4092765"   # Bolshoy Nikolopeskovsky lane
+reason = "Claude's stage check: database check: The sentence gives the address as number 11, but the fact gives only the whole lane."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q121440419"   # Catherine Institute
+reason = "Claude's stage check: database check: The match is the institute in St Petersburg, but Scriabin taught at the Catherine Institute in Moscow."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q947291"   # Vasily Safonov
+reason = "Claude's stage check: database check: The sentence only says Scriabin studied under Safonov, not that Safonov performed his work."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q269373"   # Arbat Street
+reason = "Claude's stage check: database check: The sentence puts his apartment near the Arbat, not on Arbat Street."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q4525559"   # Tatiana Schlözer
+reason = "Claude's stage check: database check: The item is Tatiana Schlözer, but the sentence names his first wife, Vera Isakovich."
+review = true

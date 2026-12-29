@@ -1,0 +1,14 @@
+# Luigi Boccherini
+artist = "wd:Q189766"
+
+[[reject]]
+role = "active"
+place = "wd:Q3657369"   # Royal Palace
+reason = "Claude's stage check: database check: The sentence means the palatine chapel in Lucca, but the match is the Royal Palace in Naples."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3585364"   # San Martino
+reason = "Claude's stage check: database check: The match is a church in Venice, but the sentence means San Martino, the cathedral of Boccherini's home town Lucca."
+review = true

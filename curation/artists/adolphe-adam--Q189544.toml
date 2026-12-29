@@ -1,0 +1,26 @@
+# Adolphe Adam
+artist = "wd:Q189544"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1136826"   # Pietro Antonio Coppola
+reason = "Claude's stage check: database check: Coppola's version of the same opera subject is called a copy, which is not a stated influence on his music."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q203990"   # Marie Taglioni
+reason = "Claude's stage check: database check: The Taglioni who wrote the scenario of La Fille du Danube is the choreographer Filippo Taglioni, not the dancer Marie Taglioni."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q322867"   # Honoré Langlé
+reason = "Claude's stage check: database check: The librettist is the playwright Ferdinand (Joseph) Langlé, not the music theorist Honoré Langlé."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2053705"   # Théâtre National
+reason = "Claude's stage check: database check: The match is an older theatre on the rue de Richelieu, not Adam's 1847 theatre in the Cirque-Olympique hall."
+review = true

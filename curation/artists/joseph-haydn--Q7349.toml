@@ -1,0 +1,38 @@
+# Joseph Haydn
+artist = "wd:Q7349"
+
+[[reject]]
+role = "lived"
+place = "wd:Q5599814"   # Great Pulteney Street
+reason = "Claude's stage check: database check: The item is the street in Bath, but the sentence means the one in London near Piccadilly Circus."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q636259"   # Hainburg
+reason = "Claude's stage check: database check: The match is Hainburg in Hesse, not Hainburg an der Donau in Austria."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q5476105"   # Mathias Haydn
+reason = "Claude's stage check: database check: The sentence describes the father only as a wheelwright and market supervisor, not as a musician."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q254"   # Wolfgang Amadeus Mozart
+reason = "Claude's stage check: database check: A lively exchange of ideas with Mozart is not a stated influence on Haydn's music."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q21"   # England
+reason = "Claude's stage check: database check: The sentence says the visits generated works, not that Haydn wrote them in England."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q636259"   # Hainburg
+reason = "Claude's stage check: database check: The item is Hainburg in Hesse, Germany, but Haydn went to Hainburg an der Donau in Austria."
+review = true

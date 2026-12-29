@@ -1,0 +1,8 @@
+# Solage
+artist = "wd:Q631120"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q106614966"   # Fred Thomas
+reason = "Claude's stage check: database check: The sentence means a vielle and citole player, but the item is an American indie rock musician."
+review = true

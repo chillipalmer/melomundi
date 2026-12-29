@@ -1,0 +1,26 @@
+# Jules Massenet
+artist = "wd:Q194436"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1384312"   # François Laurent
+reason = "Claude's stage check: database check: The item is a Luxembourgian historian, not the piano teacher at the Conservatoire."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q329358"   # L. Wolfe Gilbert
+reason = "Claude's stage check: database check: The text is by the French poet Nicolas Gilbert, not the American songwriter L. Wolfe Gilbert."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q181894"   # Pietro Mascagni
+reason = "Claude's stage check: database check: This is a newspaper reviewer's comparison to the verismo style, not a stated influence of Mascagni."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q117502"   # Gisèle Ory
+reason = "Claude's stage check: database check: The item is a Swiss politician, not the singer on the Sapho recording."
+review = true

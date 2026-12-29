@@ -1,0 +1,44 @@
+# Oswald von Wolkenstein
+artist = "wd:Q45105"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q872568"   # Cesar Bresgen
+reason = "Claude's stage check: database check: Bresgen wrote his own oratorio about Wolkenstein; no arrangement of a work by him is stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q7378773"   # Ruine Hauenstein
+reason = "Claude's stage check: database check: The match is a castle ruin in Styria, not Wolkenstein's Hauenstein castle in South Tyrol."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q560573"   # Paul Hofhaimer
+reason = "Claude's stage check: database check: The performer is the Paul Hofhaimer Consort, an ensemble, not the Renaissance organist."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q6596"   # Gorizia
+reason = "Claude's stage check: database check: The sentence means Neuhaus castle in the County of Görz, not the town of Gorizia."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q385925"   # Neustift Abbey
+reason = "Claude's stage check: database check: He only acquired a right of residence there, which the source says he probably seldom used."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence only says he stayed in Paris, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1437784"   # Hans Peter Treichler
+reason = "Claude's stage check: database check: The sentence is only an author and title and does not state that he performed Oswald's works."
+review = true

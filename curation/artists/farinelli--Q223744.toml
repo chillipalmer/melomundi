@@ -1,0 +1,14 @@
+# Farinelli
+artist = "wd:Q223744"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2736153"   # Lincoln's Inn Fields
+reason = "Claude's stage check: database check: The sentences mean the theatre at Lincoln's Inn Fields, but the item is the public square."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q599911"   # Antonio Bernacchi
+reason = "Claude's stage check: database check: The sentence only says he met Bernacchi in Bologna, not that they sang together."
+review = true

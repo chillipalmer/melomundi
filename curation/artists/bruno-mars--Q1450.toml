@@ -1,0 +1,26 @@
+# Bruno Mars
+artist = "wd:Q1450"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11989370"   # Jeff Bhasker
+reason = "Claude's stage check: database check: The sentence only calls Bhasker a fellow songwriter; it says nothing of performing together."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7613161"   # Steve Lindsey
+reason = "Claude's stage check: database check: The sentence only reports a publishing deal with Lindsey, not teaching or mentoring."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q240711"   # Hotel Chelsea
+reason = "Claude's stage check: database check: The Chelsea is a venue in Las Vegas, but the item is the Hotel Chelsea in New York."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5218605"   # Daniel Rodríguez
+reason = "Claude's stage check: database check: The item is Daniel Rodríguez, an American singer, not the conga player and percussionist in Mars's band."
+review = true

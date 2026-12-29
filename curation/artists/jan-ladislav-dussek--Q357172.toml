@@ -1,0 +1,8 @@
+# Jan Ladislav Dussek
+artist = "wd:Q357172"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1445592"   # František Josef Dusík
+reason = "Claude's stage check: database check: The sentence names the grandfather Jan Josef Dusík, but the match is a different relative, František Josef Dusík."
+review = true

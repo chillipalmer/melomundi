@@ -1,0 +1,26 @@
+# Scott Joplin
+artist = "wd:Q191499"
+
+[[reject]]
+role = "performed"
+place = "wd:Q134674"   # Bayonne
+reason = "Claude's stage check: database check: The item is Bayonne in France, but the sentence says Bayonne, New Jersey."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6840793"   # Mid-South Coliseum
+reason = "Claude's stage check: database check: The sentence means the mid-South region of the United States, not the Mid-South Coliseum arena in Memphis."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q7707354"   # Texarkana metropolitan area
+reason = "Claude's stage check: database check: The sentences mean the cities of Texarkana, Texas and Arkansas, but the item is the wider metropolitan statistical area."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q189074"   # Harlem
+reason = "Claude's stage check: database check: The sentence says he invited an audience to hear the work, not that he performed it himself."
+review = true

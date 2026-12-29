@@ -1,0 +1,14 @@
+# Tate McRae
+artist = "wd:Q95129121"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q29564107"   # Billie Eillish
+reason = "Claude's stage check: database check: The sentence states only admiration for Billie Eilish, not an influence on McRae's music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q28843759"   # Rosalía
+reason = "Claude's stage check: database check: Only admiration for Rosalía is stated, not an influence on her music."
+review = true

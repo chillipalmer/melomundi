@@ -1,0 +1,14 @@
+# Jean Mouton
+artist = "wd:Q1660965"
+
+[[reject]]
+role = "active"
+place = "wd:Q2820385"   # Abbaye Saint-Jean-du-Mont de Thérouanne
+reason = "Claude's stage check: database check: The match is the abbey of Saint-Jean-du-Mont, but the sentence means Thérouanne cathedral."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q71526"   # Clément Janequin
+reason = "Claude's stage check: database check: The performer is the Ensemble Clément Janequin, not the Renaissance composer Clément Janequin."
+review = true

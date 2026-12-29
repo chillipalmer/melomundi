@@ -1,0 +1,32 @@
+# Johann Strauss II
+artist = "wd:Q83309"
+
+[[reject]]
+role = "performed"
+place = "wd:Q177888"   # Pavlovsk
+reason = "Claude's stage check: database check: The sentence only says he travelled to Pavlovsk each summer by invitation, not that he performed there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "osm:way:272383513"   # Hetzendorfer Straße 18
+reason = "Claude's stage check: database check: The street in Hietzing has been Maxingstraße since 1894, but the coordinates are on the present Hetzendorfer Straße elsewhere."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q86723654"   # Lerchenfelder Straße 15
+reason = "Claude's stage check: database check: The item is the whole Lerchenfelder Straße, not the house at number 15."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q268001"   # Wieden
+reason = "Claude's stage check: database check: The sentence gives the more specific Igelgasse in Wien-Wieden, and the fact says only Wieden."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q268001"   # Wieden
+reason = "Claude's stage check: database check: The sentence gives the address Igelgasse 4 for his home, and the fact says only Wieden."
+review = true

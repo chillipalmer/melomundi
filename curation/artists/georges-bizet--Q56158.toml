@@ -1,0 +1,8 @@
+# Georges Bizet
+artist = "wd:Q56158"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4425181"   # Kostas Smoriginas
+reason = "Claude's stage check: database check: The item is a Lithuanian theatre and film actor, not the opera singer of the same name who sang Escamillo."
+review = true

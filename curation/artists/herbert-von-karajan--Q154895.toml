@@ -1,0 +1,8 @@
+# Herbert von Karajan
+artist = "wd:Q154895"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q505921"   # Józef Kazimierz Hofmann
+reason = "Claude's stage check: database check: The item is the famous pianist (1876-1957), but the teacher was a namesake who lived 1865-1927."
+review = true

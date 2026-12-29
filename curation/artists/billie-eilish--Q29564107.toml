@@ -1,0 +1,14 @@
+# Billie Eilish
+artist = "wd:Q29564107"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2907228"   # Blue Room
+reason = "Claude's stage check: database check: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2907228"   # Blue Room
+reason = "Claude's stage check: database check: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records."
+review = true

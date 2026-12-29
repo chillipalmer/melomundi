@@ -1,0 +1,44 @@
+# Anton Webern
+artist = "wd:Q190933"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q180727"   # John Cage
+reason = "Claude's stage check: database check: The sentence says only that Cage was ecstatic after hearing Op. 21, not that Webern influenced Cage's music."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q40"   # Austria
+reason = "Claude's stage check: database check: The sentence only says he was smoking outside in Austria that night and does not state his death."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4537431"   # Heinrich Jalowetz
+reason = "Claude's stage check: database check: The sentence only says Jalowetz was a friend and fellow student, not that they made music together."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q316427"   # Morton Feldman
+reason = "Claude's stage check: database check: The sentence says only that Feldman was ecstatic after a performance of Op. 21, not that it influenced his music."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2062832"   # Nikolai Karetnikov
+reason = "Claude's stage check: database check: The sentence only compares Karetnikov's practice with Webern's and does not state an influence."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q5453517"   # First Piano Quartet
+reason = "Claude's stage check: database check: The sentence means the student George Robert, a person, not the group First Piano Quartet."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q78716"   # Guido Adler
+reason = "Claude's stage check: database check: The quartet player is most likely the violinist Oskar Adler, not the musicologist Guido Adler, whom the sentence does not name."
+review = true

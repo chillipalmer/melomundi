@@ -1,0 +1,20 @@
+# Katy Perry
+artist = "wd:Q42493"
+
+[[reject]]
+role = "studied"
+place = "wd:Q816"   # Arizona
+reason = "Claude's stage check: database check: The sentence names Paradise Valley Christian School, so Arizona alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3784965"   # Phil Joel
+reason = "Claude's stage check: database check: She joined Earthsuit and V*Enna on Joel's tour; playing with Joel himself is not stated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q183508"   # Tiësto
+reason = "Claude's stage check: database check: Tiësto only remixed Perry's song; a remix is not work done together."
+review = true

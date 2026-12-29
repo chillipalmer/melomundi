@@ -1,0 +1,14 @@
+# The Kid Laroi
+artist = "wd:Q82890761"
+
+[[reject]]
+role = "studied"
+place = "wd:Q137476407"   # Sacred Heart Parish Complex
+reason = "Claude's stage check: database check: The item is a church campus in San Francisco, not the school in Broken Hill, Australia."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4617"   # Corbin Bleu
+reason = "Claude's stage check: database check: The match is the actor Corbin Bleu, but the featured artist on Not Fair is the singer Corbin."
+review = true

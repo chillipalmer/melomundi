@@ -1,0 +1,20 @@
+# Isaac Albéniz
+artist = "wd:Q185812"
+
+[[reject]]
+role = "performed"
+place = "wd:Q207461"   # geography of Spain
+reason = "Claude's stage check: database check: The sentence says northern Spain, but the match is the overview item \"geography of Spain\"."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q294225"   # Enrique Granados
+reason = "Claude's stage check: database check: The sentence only says Granados visited Albéniz before his death; it mentions no arrangement."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q16572457"   # Teatro Lírico
+reason = "Claude's stage check: database check: The match is a theatre in Madrid, but the sentence, beside the Prince of Wales Theatre, means London's Lyric Theatre."
+review = true

@@ -1,0 +1,38 @@
+# Amy Winehouse
+artist = "wd:Q15897"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1133749"   # Rock in Rio
+reason = "Claude's stage check: database check: She sang at Rock in Rio Lisboa in Portugal, but the item and coordinates are the festival in Rio de Janeiro."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q264114"   # Dionne Bromfield
+reason = "Claude's stage check: database check: The sentence only says Bromfield was signed to Winehouse's label, not that they performed together."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q189758"   # Marvin Gaye
+reason = "Claude's stage check: database check: Gaye recorded I Heard It Through the Grapevine but did not write it; Whitfield and Strong did."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q272942"   # Lesley Gore
+reason = "Claude's stage check: database check: Gore is named as the singer of \"It's My Party\", which was written by other songwriters."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says Enfield, London, so London alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1780197"   # Roundhouse
+reason = "Claude's stage check: database check: The sentence says only that she came on stage to support Bromfield, who was singing, not that she performed."
+review = true

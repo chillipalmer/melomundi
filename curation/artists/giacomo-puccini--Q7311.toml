@@ -1,0 +1,20 @@
+# Giacomo Puccini
+artist = "wd:Q7311"
+
+[[reject]]
+role = "studied"
+place = "wd:Q490"   # Milan
+reason = "Claude's stage check: database check: The one sent on to study in Lucca and Milan reads as another pupil of Cortopassi, named apart from Giacomo Puccini."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q597527"   # Villa Mansi, Segromigno in Monte
+reason = "Claude's stage check: database check: The sentence means the Villa Mansi at Monsagrati in the Val Freddana, not the one at Segromigno in Monte."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3707957"   # Dino Rulli
+reason = "Claude's stage check: database check: The match is a composer who died in 1929, not the singer in the 1957 broadcast."
+review = true

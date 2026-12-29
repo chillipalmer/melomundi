@@ -1,0 +1,20 @@
+# Domenico Cimarosa
+artist = "wd:Q191775"
+
+[[reject]]
+role = "studied"
+place = "wd:Q461997"   # Santa Maria di Loreto
+reason = "Claude's stage check: database check: The item is a church in Rome, but the sentence means the conservatory of that name in Naples."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q461997"   # Santa Maria di Loreto
+reason = "Claude's stage check: database check: The sentence means the school (conservatory) of that name where Cimarosa studied in Naples, but the item is a church in Rome."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q155225"   # Santi Giovanni e Paolo
+reason = "Claude's stage check: database check: He taught at the Ospedaletto, a separate institution, but the match is the basilica of Santi Giovanni e Paolo."
+review = true

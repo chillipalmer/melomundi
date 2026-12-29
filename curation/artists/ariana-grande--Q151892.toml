@@ -1,0 +1,8 @@
+# Ariana Grande
+artist = "wd:Q151892"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q367634"   # Big Sean
+reason = "Claude's stage check: database check: The sentence says only that they dated for eight months, which is not a family link."
+review = true

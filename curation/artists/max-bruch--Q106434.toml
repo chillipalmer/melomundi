@@ -1,0 +1,26 @@
+# Max Bruch
+artist = "wd:Q106434"
+
+[[reject]]
+role = "performed"
+place = "wd:Q124234"   # St James's
+reason = "Claude's stage check: database check: The sentence means St. James's Hall, a concert hall used by the Liverpool society, but the item is a district of London."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: \"Amerika\" here means the United States, not the Americas (Q828)."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q40331394"   # Ottilie Sutro
+reason = "Claude's stage check: database check: The sentences only say the Sutro sisters commissioned the concerto, not that Ottilie arranged it."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q40331394"   # Ottilie Sutro
+reason = "Claude's stage check: database check: The sentences say the Sutro sisters commissioned the concerto and that the score was later found, not that Ottilie performed it."
+review = true

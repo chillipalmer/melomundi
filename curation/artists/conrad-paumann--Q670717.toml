@@ -1,0 +1,26 @@
+# Conrad Paumann
+artist = "wd:Q670717"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2749"   # Augsburg
+reason = "Claude's stage check: database check: The sentences only say he came to Augsburg, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1741"   # Vienna
+reason = "Claude's stage check: database check: The sentence says only that he came to Vienna, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q557718"   # Salem
+reason = "Claude's stage check: database check: The sentence only says he came to Salem, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q332952"   # Überlingen
+reason = "Claude's stage check: database check: The sentence only says he came to Überlingen in 1458, not that he performed there."
+review = true

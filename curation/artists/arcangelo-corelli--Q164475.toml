@@ -1,0 +1,32 @@
+# Arcangelo Corelli
+artist = "wd:Q164475"
+
+[[reject]]
+role = "active"
+place = "wd:Q1760178"   # Accademia delle Arti del Disegno
+reason = "Claude's stage check: database check: The sentence means an academy in Corelli's Rome, but the item is the Florentine academy."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q270920"   # Royal Academy of Arts
+reason = "Claude's stage check: database check: The sentence means a drawing academy whose orchestra Corelli led in Rome, not the Royal Academy of Arts in London."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q315241"   # Giovanni Bononcini
+reason = "Claude's stage check: database check: The sentence only lists Bononcini among composers of sonatas and states no influence from Corelli."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q918530"   # Francesco Antonio Bonporti
+reason = "Claude's stage check: database check: The sentence only lists Bonporti among composers of baroque sonatas and states no influence from Corelli."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q311571"   # Antonio Caldara
+reason = "Claude's stage check: database check: The sentence lists Caldara among sonata composers and states no influence from Corelli."
+review = true

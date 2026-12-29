@@ -1,0 +1,14 @@
+# Alban Berg
+artist = "wd:Q78475"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1424876"   # Helene Berg
+reason = "Claude's stage check: database check: The sentence names his cousin Erich Alban Berg, but the item is his wife Helene Berg."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q565885"   # Auen
+reason = "Claude's stage check: database check: The sentence means Auen near Schiefling in Carinthia, Austria, but the item is Auen in Germany."
+review = true

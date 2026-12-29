@@ -1,0 +1,44 @@
+# Tina Turner
+artist = "wd:Q131814"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q44809"   # Albert King
+reason = "Claude's stage check: database check: Albert King recorded \"The Hunter\" but did not write it; Booker T. & the M.G.'s and Carl Wells did."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q991279"   # Brownsville
+reason = "Claude's stage check: database check: Carver High School is in Brownsville, Tennessee, but the match is Brownsville in Brooklyn, New York."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q16013644"   # Raymond Hill
+reason = "Claude's stage check: database check: The sentence only says Turner dated Hill, which is not a spouse, partner or relative link."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3197100"   # Kings of Rhythm
+reason = "Claude's stage check: database check: The sentence only says she attended the band's performances, not that she was a member."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q846373"   # The Temptations
+reason = "Claude's stage check: database check: The Temptations recorded Ball of Confusion but the sentence does not say they wrote it, and others did."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q261383"   # View Park−Windsor Hills
+reason = "Claude's stage check: database check: The sentence says only that Ike purchased a house there, not that Tina Turner lived in it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q365"   # Cologne
+reason = "Claude's stage check: database check: The sentence only says she owned property in Cologne, not that she lived there."
+review = true

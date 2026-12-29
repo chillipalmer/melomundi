@@ -1,0 +1,38 @@
+# Francis Poulenc
+artist = "wd:Q191408"
+
+[[reject]]
+role = "performed"
+place = "wd:Q83259"   # École Normale Supérieure
+reason = "Claude's stage check: database check: A recital at the École Normale in Paris points to the École Normale de Musique, not the École Normale Supérieure."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q186264"   # Darius Milhaud
+reason = "Claude's stage check: database check: The sentence only lists Milhaud as a fellow member of Les Six, with no joint work."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q598410"   # Grand Coteau
+reason = "Claude's stage check: database check: The item is a town in Louisiana, not Poulenc's house at Noizay in Touraine."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q554188"   # Ricard Viñes
+reason = "Claude's stage check: database check: The sentence says only that Poulenc became Viñes's pupil, not that Viñes performed his work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q376383"   # Germaine Tailleferre
+reason = "Claude's stage check: database check: The sentence only says both belonged to Les Six, not that they worked on a shared work."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q382628"   # Rocamadour
+reason = "Claude's stage check: database check: He began the Litanies on the evening of his visit to Rocamadour, but the sentence does not say he wrote them there."
+review = true

@@ -1,0 +1,38 @@
+# Louis Spohr
+artist = "wd:Q57226"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q683410"   # Norbert Burgmüller
+reason = "Claude's stage check: database check: The sentence is only a name and does not say Spohr taught him."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q23062448"   # Heinrich Mühlenbruch
+reason = "Claude's stage check: database check: The sentence is only a bare name and does not state that Spohr taught Mühlenbruch."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1405810"   # Ferdinand Spohr
+reason = "Claude's stage check: database check: The sentence names his mother Ernestine Henke, but the item is Ferdinand Spohr."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q507807"   # Johan Peter Emilius Hartmann
+reason = "Claude's stage check: database check: The sentence is only a bare name in a list and does not state that Spohr taught Hartmann."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q656"   # Saint Petersburg
+reason = "Claude's stage check: database check: The sentence says only that he accompanied his teacher Eck on a concert tour, not that Spohr himself performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q927373"   # Prague Conservatory
+reason = "Claude's stage check: database check: The sentence gives the Conservatorium's anniversary as the occasion, not as the place of the performance."
+review = true

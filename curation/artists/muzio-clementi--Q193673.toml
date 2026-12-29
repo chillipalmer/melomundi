@@ -1,0 +1,14 @@
+# Muzio Clementi
+artist = "wd:Q193673"
+
+[[reject]]
+role = "lived"
+place = "wd:Q207371"   # Lichfield
+reason = "Claude's stage check: database check: He lived at Lincroft House on the outskirts of Lichfield, outside the city, not in Lichfield itself."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence gives the firm's address as 26 Cheapside, and the fact says only London."
+review = true

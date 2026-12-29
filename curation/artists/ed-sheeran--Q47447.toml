@@ -1,0 +1,26 @@
+# Ed Sheeran
+artist = "wd:Q47447"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1256786"   # Sarm East Studios
+reason = "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios in east London."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q157041"   # The Offspring
+reason = "Claude's stage check: database check: The sentence only names the Offspring as an influence, not as a band he played with."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q157041"   # The Offspring
+reason = "Claude's stage check: database check: The sentence names the Offspring as an influence, not as writers of a work he performed."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q41359948"   # PrettyMuch
+reason = "Claude's stage check: database check: The sentence gives only the song's release and does not say Sheeran wrote it."
+review = true

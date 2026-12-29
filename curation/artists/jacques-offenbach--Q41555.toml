@@ -1,0 +1,44 @@
+# Jacques Offenbach
+artist = "wd:Q41555"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q170300"   # Fritz Hofmann
+reason = "Claude's stage check: database check: The item is a German sprinter and gymnast, not the arranger of Offenbach's works."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q182625"   # Windsor
+reason = "Claude's stage check: database check: He played at Windsor in England, but the item is Windsor, Ontario."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q2938875"   # Carl Binder
+reason = "Claude's stage check: database check: The match is a Canadian television producer, not the 19th-century Viennese arranger Carl Binder."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2835351"   # Alfred Mortier
+reason = "Claude's stage check: database check: The matched Alfred Mortier was born in 1865 and cannot have written librettos in 1875 and 1877; the librettist meant is Arnold Mortier."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q15878"   # Normandy
+reason = "Claude's stage check: database check: The sentence places his home in Étretat, so Normandy is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q66931"   # Bernhard Wolff
+reason = "Claude's stage check: database check: The item is the German media mogul Bernhard Wolff (1811-1879), not the arranger of Offenbach's music."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4025421"   # Étienne Arnaud
+reason = "Claude's stage check: database check: The item is a film director who died in 1955, not the singer on the 1962 recording."
+review = true

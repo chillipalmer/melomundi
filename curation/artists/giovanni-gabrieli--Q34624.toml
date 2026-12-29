@@ -1,0 +1,32 @@
+# Giovanni Gabrieli
+artist = "wd:Q34624"
+
+[[reject]]
+role = "active"
+place = "wd:Q52427"   # San Marco
+reason = "Claude's stage check: database check: The sentence means St Mark's Basilica, but the item is the San Marco district of Venice."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q876984"   # Edward Tarr
+reason = "Claude's stage check: database check: The sentence names the Edward Tarr Ensemble, but the item is Tarr the person and not the group."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q13453381"   # Convent San Marco
+reason = "Claude's stage check: database check: The item is the convent of San Marco in Florence, not St Mark's in Venice."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1552768"   # Philip Jones Brass Ensemble
+reason = "Claude's stage check: database check: The sentence names London Brass (Q1239628), not the Philip Jones Brass Ensemble."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q235"   # Monaco
+reason = "Claude's stage check: database check: Italian \"Monaco\" here means Munich (Monaco di Baviera), where he served the court, not the Principality of Monaco."
+review = true

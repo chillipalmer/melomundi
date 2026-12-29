@@ -1,0 +1,14 @@
+# Orlando Gibbons
+artist = "wd:Q311913"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q276524"   # Robert Byrd
+reason = "Claude's stage check: database check: The match is the American politician Robert Byrd, not the composer William Byrd."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q189960"   # Westminster
+reason = "Claude's stage check: database check: The sentence names the street, Woolstaple (now Bridge Street), and the fact says only Westminster."
+review = true

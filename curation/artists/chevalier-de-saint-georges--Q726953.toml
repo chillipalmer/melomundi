@@ -1,0 +1,56 @@
+# Chevalier de Saint-Georges
+artist = "wd:Q726953"
+
+[[reject]]
+role = "lived"
+place = "osm:way:32879219"   # 550, Rue Notre-Dame
+reason = "Claude's stage check: database check: The address is in Lille, but the geocoded point is by Ronchin, about 3 km south of the old city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q23297"   # Aile Lescot
+reason = "Claude's stage check: database check: The sentence means a hall of the Tuileries, not the Lescot wing of the Louvre."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2946"   # Palace of Versailles
+reason = "Claude's stage check: database check: The sentence says only Versailles, the town, but the item is the palace."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q159976"   # Joseph Joachim
+reason = "Claude's stage check: database check: The item is the violinist Joseph Joachim, who died in 1907, not the Joachim Quartet that recorded in 1996."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q18736313"   # Alexandre-Auguste Robineau
+reason = "Claude's stage check: database check: The sentence only says Robineau painted a fencing match of Saint-Georges, not that he performed Robineau's music."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q648"   # Lille
+reason = "Claude's stage check: database check: The opera was written for Lille's theatre company; the sentence does not say he composed it in Lille."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q749573"   # Le Marais
+reason = "Claude's stage check: database check: The sentence gives Rue de Boucherat 13, so Le Marais alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q314799"   # Antonio Soler
+reason = "Claude's stage check: database check: The player at a Paris concert is not the Spanish friar-composer Antonio Soler of this item, who lived at El Escorial."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q937773"   # Rive Gauche
+reason = "Claude's stage check: database check: The sentence places the apartment in the 6th Arrondissement, and the fact gives only the wider Rive Gauche."
+review = true

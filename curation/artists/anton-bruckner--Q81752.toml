@@ -1,0 +1,38 @@
+# Anton Bruckner
+artist = "wd:Q81752"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1090017"   # Johann Baptist Weiss
+reason = "Claude's stage check: database check: The item is a German historian born in 1820, not Bruckner's schoolmaster and organist."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q877841"   # Neues Wiener Konservatorium
+reason = "Claude's stage check: database check: Bruckner taught at the old Vienna Conservatory, but the item is a different school established in 1909."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q640587"   # Sankt Florian
+reason = "Claude's stage check: database check: The sentence says he was sent to the monastery as a choirboy, not that he studied in the town."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q2595967"   # Währinger Straße 41
+reason = "Claude's stage check: database check: The item is Währinger Straße as a whole, with a point well along the street, not the house at number 41."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q41309"   # Franz Liszt
+reason = "Claude's stage check: database check: The sentence only says he idolised Liszt as a person he met, not that Liszt influenced his music."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q60813"   # Christian Thielemann
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not say they performed Bruckner."
+review = true

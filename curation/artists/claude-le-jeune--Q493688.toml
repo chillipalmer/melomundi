@@ -1,0 +1,14 @@
+# Claude Le Jeune
+artist = "wd:Q493688"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q151593"   # Olivier Messiaen
+reason = "Claude's stage check: database check: Messiaen is said to have often referred to Le Jeune's rhythm, not to have been influenced by him in his own music."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3022888"   # Denis Raisin Dadre
+reason = "Claude's stage check: database check: The sentence is a citation of conference proceedings and does not mention Raisin Dadre or a performance."
+review = true

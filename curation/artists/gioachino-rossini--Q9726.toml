@@ -1,0 +1,26 @@
+# Gioachino Rossini
+artist = "wd:Q9726"
+
+[[reject]]
+role = "composed"
+place = "wd:Q11125"   # Lugo
+reason = "Claude's stage check: database check: The match is Lugo in Galicia, Spain, but Rossini wrote the sonatas in Lugo in Romagna, Italy."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1581237"   # Comédie-Italienne
+reason = "Claude's stage check: database check: The item is the Comédie-Italienne, placed at a theatre in Montparnasse, not the Théâtre-Italien Rossini directed."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3603932"   # Accademia Filarmonica Romana
+reason = "Claude's stage check: database check: The sentence means the Accademia Filarmonica in Bologna, not the one in Rome."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2306368"   # Teatro Comunale
+reason = "Claude's stage check: database check: The match is the Teatro Comunale in Bologna, but the sentence says the one in Imola."
+review = true

@@ -1,0 +1,32 @@
+# Antônio Carlos Gomes
+artist = "wd:Q263855"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q10324274"   # Manuel José Gomes
+reason = "Claude's stage check: database check: His father was a bandmaster and chapel master in Campinas, but the item is a Portuguese businessperson of the same name."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q174"   # São Paulo
+reason = "Claude's stage check: database check: \"Cidades de São Paulo\" means towns of São Paulo state, but the item is the city of São Paulo."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q647390"   # Royal Festival Hall
+reason = "Claude's stage check: database check: Gomes died in 1896, so this cannot be London's Royal Festival Hall, opened in 1951."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3776871"   # São Pedro Theatre
+reason = "Claude's stage check: database check: The Theatro São Pedro de Alcântara was in Rio de Janeiro, but the item is the theatre in Porto Alegre."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2416235"   # Quintino Bocaiuva
+reason = "Claude's stage check: database check: The match is a neighbourhood of Rio de Janeiro, but the sentence means a street, Rua Quintino Bocaiúva, in Belém."
+review = true

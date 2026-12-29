@@ -1,0 +1,38 @@
+# Kurt Cobain
+artist = "wd:Q8446"
+
+[[reject]]
+role = "lived"
+place = "wd:Q36405"   # Aberdeen
+reason = "Claude's stage check: database check: The item is Aberdeen in Scotland, but the sentences mean Aberdeen, Washington."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2919757"   # Disney's Polynesian Village Resort
+reason = "Claude's stage check: database check: The sentence means a resort at Ocean Shores, Washington, not the Disney resort in Florida."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q314310"   # Lead Belly
+reason = "Claude's stage check: database check: The sentences call the song a folk song he adapted, or songs he also performed, not works he wrote."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q5928"   # Jimi Hendrix
+reason = "Claude's stage check: database check: The sentence only says he admired Hendrix and states no influence on his music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q124179"   # Kiss
+reason = "Claude's stage check: database check: The sentence only says Cobain was a fan of Kiss, not that they influenced his music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q931863"   # Fecal Matter
+reason = "Claude's stage check: database check: The sentence means the drummer Greg Hokanson, but the item is the band Fecal Matter."
+review = true

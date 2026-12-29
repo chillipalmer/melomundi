@@ -36,3 +36,9 @@ type = "collaborated"
 artist = "wd:Q2893072"   # Sin Bandera
 reason = "Claude's stage check: database check: The sentence names the singer Leonel García, but the item is his duo Sin Bandera."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q108748929"   # Expo 2020 site
+reason = "Claude's stage check: database check: The sentence names the Millenium Amphitheatre, and the point given is central Dubai, not the Expo site."
+review = true

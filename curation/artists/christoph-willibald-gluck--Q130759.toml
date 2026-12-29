@@ -1,0 +1,14 @@
+# Christoph Willibald Gluck
+artist = "wd:Q130759"
+
+[[reject]]
+role = "performed"
+place = "wd:Q540426"   # Theatre Royal Haymarket
+reason = "Claude's stage check: database check: The 1746 concert, beside Artamene, was at the King's Theatre in the Haymarket (now His Majesty's), not the Theatre Royal Haymarket."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7302"   # George Frideric Handel
+reason = "Claude's stage check: database check: The Handel concerto was played by Handel himself, not by Gluck."
+review = true

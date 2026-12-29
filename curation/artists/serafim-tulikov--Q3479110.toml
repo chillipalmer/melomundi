@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q4131669"   # Gazetny Lane (Ryazan)
 reason = "Claude's stage check: database check: The item is a lane in Ryazan, but Tulikov lived on Gazetny Lane in Moscow."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4131667"   # Gazetnyi lane
+reason = "Claude's stage check: database check: The sentence gives house No. 13 in Gazetny lane, and the fact says only the lane."
+review = true

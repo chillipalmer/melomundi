@@ -1,0 +1,26 @@
+# André Grétry
+artist = "wd:Q210962"
+
+[[reject]]
+role = "studied"
+place = "wd:Q17531032"   # Church of St Denis, Otterham
+reason = "Claude's stage check: database check: The sentence means the church of St. Denis in Liège, not one in Otterham, Cornwall."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The work was composed for a theatre in Rome; the sentence does not say it was written there."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2983853"   # Collège en Isle
+reason = "Claude's stage check: database check: The Collège de Liège was in Rome, but the item is a Jesuit school in Liège."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3992"   # Liège
+reason = "Claude's stage check: database check: The sentence only says he was a choirboy at a church there; no study is stated."
+review = true

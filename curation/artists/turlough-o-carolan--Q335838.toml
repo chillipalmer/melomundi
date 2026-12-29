@@ -1,0 +1,8 @@
+# Turlough O'Carolan
+artist = "wd:Q335838"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q131285"   # John Williams
+reason = "Claude's stage check: database check: The item is the American film composer, not the guitarist John Williams who recorded \"Mrs. Maxwell\"."
+review = true

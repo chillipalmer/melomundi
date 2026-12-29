@@ -1,0 +1,38 @@
+# Freddie Mercury
+artist = "wd:Q15869"
+
+[[reject]]
+role = "lived"
+place = "wd:Q24826"   # Liverpool
+reason = "Claude's stage check: database check: The sentence states a flat on Penny Lane in Mossley Hill, but the fact says only Liverpool."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q441600"   # Spike Edney
+reason = "Claude's stage check: database check: The sentence places the work with Edney in concert, which is playing together, not a shared credit."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2734390"   # West London
+reason = "Claude's stage check: database check: The sentence places his home in Kensington, so West London is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence says only that a bungalow was built in Ireland and that Hutton later moved there, not that Mercury lived there."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q753905"   # The Platters
+reason = "Claude's stage check: database check: The Platters had the 1950s hit with the song; the sentence does not say they wrote it, and it was written by Buck Ram."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q16974235"   # Duck House
+reason = "Claude's stage check: database check: The sentence means a lake cabin on Lake Geneva, not the Duck House in Georgia, United States."
+review = true

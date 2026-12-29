@@ -1,0 +1,14 @@
+# Hammamizade İsmail Dede Efendi
+artist = "wd:Q2073149"
+
+[[reject]]
+role = "born"
+place = "wd:Q406"   # Istanbul
+reason = "Claude's stage check: database check: The English sentence names the more specific birthplace Şehzadebaşı-Fatih, but the fact gives only Istanbul."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5032507"   # Cankurtaran railway station
+reason = "Claude's stage check: database check: The item is a railway station, but the sentence means the Istanbul neighbourhood of Cankurtaran."
+review = true
