@@ -16,7 +16,6 @@ jobs:
         env:
           WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
         run: |
-          python3 pipeline/wiki_search.py
           python3 pipeline/artist_genres.py
       - name: Keep the result
         run: |
