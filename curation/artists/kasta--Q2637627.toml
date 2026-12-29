@@ -1,0 +1,26 @@
+# Kasta
+artist = "wd:Q2637627"
+
+[[reject]]
+role = "performed"
+place = "wd:Q953885"   # Yubileyny Sports Palace
+reason = "Claude's stage check: database check: The sentences mean the Sports Palace in Rostov, but the item is the Yubileyny in Saint Petersburg."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q242432"   # Shy'm
+reason = "Claude's stage check: database check: Shym is a Russian rapper of Kasta, not the French singer Shy'm."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q198759"   # Yubileyny
+reason = "Claude's stage check: database check: The sentence means the Yubileyny Sports Palace in Saint Petersburg, but the item is a microdistrict of Korolyov."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q240896"   # Marina Vlady
+reason = "Claude's stage check: database check: The sentence means the rapper Vladi of Kasta, but the item is the actress Marina Vlady."
+review = true

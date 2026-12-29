@@ -1,0 +1,14 @@
+# Roch Voisine
+artist = "wd:Q1600132"
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: Beside France and Belgium, \"Hollande\" means the country, the Netherlands, not the Holland region."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3365891"   # Saint-Basile Parish
+reason = "Claude's stage check: database check: The sentence means the community of Saint-Basile, but the item is the separate civil parish of that name."
+review = true

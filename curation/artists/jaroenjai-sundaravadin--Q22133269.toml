@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q1403340"   # Khlong Toei
 reason = "Claude's stage check: database check: The sentence gives a more specific home, Soi Saen Sabai on Rama IV Road, than the district alone."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1861"   # Bangkok
+reason = "Claude's stage check: database check: The sentence gives the birthplace as the Khlong Bang Sai Kai neighbourhood in Thonburi, so Bangkok alone is less specific than stated."
+review = true

@@ -1,0 +1,14 @@
+# The Lumineers
+artist = "wd:Q496101"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7088249"   # Ollabelle
+reason = "Claude's stage check: database check: The sentences name Byron Isaacs, but the item is the band Ollabelle."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q213869"   # James Newton Howard
+reason = "Claude's stage check: database check: The sentence says Howard produced and performed the song but nowhere states that the band wrote it."
+review = true

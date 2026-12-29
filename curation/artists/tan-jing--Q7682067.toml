@@ -1,0 +1,20 @@
+# Tan Jing
+artist = "wd:Q7682067"
+
+[[reject]]
+role = "lived"
+place = "wd:Q388503"   # Houma
+reason = "Claude's stage check: database check: The sentence means Houma in Shanxi, China, but the item is Houma, Louisiana."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2393247"   # Śląsk Song and Dance Ensemble
+reason = "Claude's stage check: database check: She sang in a Chinese ensemble, but the match is the Polish Śląsk ensemble."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4034"   # Wudang Mountains
+reason = "Claude's stage check: database check: The Golden Hall meant is the concert hall in Vienna, not the Wudang Mountains in China."
+review = true

@@ -1,0 +1,14 @@
+# Chris LeDoux
+artist = "wd:Q321806"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q216288"   # Garth Brooks
+reason = "Claude's stage check: database check: The sentence only says he was mentioned in Brooks's song, not that they played together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q216288"   # Garth Brooks
+reason = "Claude's stage check: database check: The sentence only says Brooks mentioned him in a song, not that they worked together."
+review = true

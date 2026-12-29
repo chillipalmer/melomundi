@@ -1,0 +1,32 @@
+# Lidia Ruslanova
+artist = "wd:Q368072"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q21106686"   # Mikhail Medvedev-Kudrin
+reason = "Claude's stage check: database check: The item is a Russian revolutionary, not the singing professor of the Saratov Conservatory."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q726541"   # Alexander Nevsky Cathedral, Nizhny Novgorod
+reason = "Claude's stage check: database check: The sentence names no city, and Ruslanova's childhood cathedral was in Saratov, not Nizhny Novgorod."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q726541"   # Alexander Nevsky Cathedral, Nizhny Novgorod
+reason = "Claude's stage check: database check: The item is the Nizhny Novgorod cathedral, but Ruslanova sang as a child in the one in Saratov."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q4417223"   # Serdobsk Uyezd
+reason = "Claude's stage check: database check: The sentence names the village of Chernavka; the fact gives only the uyezd."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1976763"   # Nadezhda Plevitskaya
+reason = "Claude's stage check: database check: A concert that impressed her is not a stated influence on her music."
+review = true

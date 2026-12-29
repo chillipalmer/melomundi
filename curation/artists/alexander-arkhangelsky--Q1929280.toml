@@ -1,0 +1,14 @@
+# Alexander Arkhangelsky
+artist = "wd:Q1929280"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4443869"   # Stremyannaya Street
+reason = "Claude's stage check: database check: The sentence gives the address Stremyannaya Street 7, so the street alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q129846"   # St. Basil's Cathedral
+reason = "Claude's stage check: database check: He sang in the Pokrovsky Cathedral in Narovchat, but the item is St. Basil's Cathedral in Moscow."
+review = true

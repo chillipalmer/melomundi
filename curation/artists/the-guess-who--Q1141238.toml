@@ -1,0 +1,14 @@
+# The Guess Who
+artist = "wd:Q1141238"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6114826"   # Jack Richardson
+reason = "Claude's stage check: database check: The sentence only says he contacted the band about a project, not that they worked together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5290049"   # Domenic Troiano
+reason = "Claude's stage check: database check: The sentence says he joined the band as its guitarist, which is membership and not collaboration."
+review = true

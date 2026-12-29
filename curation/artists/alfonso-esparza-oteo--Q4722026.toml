@@ -1,0 +1,14 @@
+# Alfonso Esparza Oteo
+artist = "wd:Q4722026"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q5582203"   # Gonzalo Grau y la Clave Secreta
+reason = "Claude's stage check: database check: The arranger is Gonzalo Grau himself, not his group La Clave Secreta."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q433701"   # Altadena
+reason = "Claude's stage check: database check: The sentence means a house at Altadena #31, a street address, but the item is Altadena in California."
+review = true

@@ -1,0 +1,26 @@
+# Broery Marantika
+artist = "wd:Q4200660"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4131328"   # Rossa
+reason = "Claude's stage check: database check: The sentence gives only a song title and does not name Rossa."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3630"   # Jakarta
+reason = "Claude's stage check: database check: The sentence names Cinere, Jakarta, but the fact gives only Jakarta."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q16180537"   # Helmi Pesulima
+reason = "Claude's stage check: database check: The sentence only says Pesulima is also a singer and states no family relation."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4131328"   # Rossa
+reason = "Claude's stage check: database check: The sentence is only a song title and does not mention Rossa or any shared work."
+review = true

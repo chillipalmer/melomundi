@@ -1,0 +1,8 @@
+# Bhikari Bal
+artist = "wd:Q4901702"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q62090859"   # Banamali Das
+reason = "Claude's stage check: database check: The item is an Odisha politician, not the old devotional poet Banamali (Q21405810)."
+review = true

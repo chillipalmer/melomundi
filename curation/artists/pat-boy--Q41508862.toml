@@ -1,0 +1,8 @@
+# Pat Boy
+artist = "wd:Q41508862"
+
+[[reject]]
+role = "born"
+place = "wd:Q1660454"   # Felipe Carrillo Puerto Municipality
+reason = "Claude's stage check: database check: The sentence gives the village of Pino Suarez, but the fact gives only the municipality."
+review = true

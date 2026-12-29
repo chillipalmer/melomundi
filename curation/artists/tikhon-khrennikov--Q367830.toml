@@ -1,0 +1,26 @@
+# Tikhon Khrennikov
+artist = "wd:Q367830"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4365383"   # Plotnikov Lane
+reason = "Claude's stage check: database check: The sentence gives house 10 in Plotnikov Lane, but the fact gives only the street."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q372040"   # Gnessin Russian Academy of Music
+reason = "Claude's stage check: database check: The sentence means the Gnessin State Musical College, which has its own item, not the Academy matched here."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5462"   # Sverdlovsk Oblast
+reason = "Claude's stage check: database check: The sentence means the city of Sverdlovsk (Yekaterinburg), but the item is the whole oblast."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6849726"   # Mikhail Svetlov
+reason = "Claude's stage check: database check: The item is an American opera singer, not the poet Mikhail Svetlov who wrote the words."
+review = true

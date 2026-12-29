@@ -1,0 +1,14 @@
+# Alexander Alexandrov
+artist = "wd:Q319708"
+
+[[reject]]
+role = "active"
+place = "wd:Q644102"   # Transfiguration Cathedral
+reason = "Claude's stage check: database check: The item is the cathedral in Saint Petersburg, but he worked at the one in Tver."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q58402"   # Azerbaijan State Choir Capella
+reason = "Claude's stage check: database check: The sentence means the Moscow capella now named after Yurlov, not the Azerbaijani choir."
+review = true

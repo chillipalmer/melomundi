@@ -1,0 +1,80 @@
+# Feodor Chaliapin
+artist = "wd:Q189164"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4320839"   # Nikolskaya Square
+reason = "Claude's stage check: database check: The sentence gives the address as number 4, but the fact is matched only to the whole square."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4439808"   # İske Bistä
+reason = "Claude's stage check: database check: The sentence gives a street address, Moskovskaya 64, but the fact has only the district."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q23815619"   # Ametyevo
+reason = "Claude's stage check: database check: The sentences mean the village of Ametyevo, but the item is a Kazan metro station."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4164749"   # Dolgorukovskaya Street
+reason = "Claude's stage check: database check: The sentence gives house no. 36 on the street, but the fact has only the street."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q131861"   # Sergei Rachmaninoff
+reason = "Claude's stage check: database check: The sentence says only that they met and stayed friends, not that he influenced Rachmaninoff's music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4114870"   # Voznesensky Lane
+reason = "Claude's stage check: database check: The sentence gives house No. 9 on the lane, but the fact gives only the lane."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4303312"   # Morske
+reason = "Claude's stage check: database check: The sentence is a fragment that only links Chaliapin's name to Kapsikhor and does not state that he lived there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4384779"   # Pushkinskaya Street
+reason = "Claude's stage check: database check: The address is that of the Palais Royal hotel in Saint Petersburg, but the item is a street in Rostov-on-Don."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4228265"   # Kolokolnaya street
+reason = "Claude's stage check: database check: The sentence gives Kolokolnaya Street 5; the match is only the street, without the house number."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q534536"   # Arcadia
+reason = "Claude's stage check: database check: The sentence means the Arcadia venue in Saint Petersburg, but the item is a city in California."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q164004"   # Alexander Borodin
+reason = "Claude's stage check: database check: The sentence only says his advocacy made Prince Igor known, not that he performed it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3447185"   # Bolshaya Morskaya street
+reason = "Claude's stage check: database check: The sentence gives the address as number 16, but the fact gives only the street."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2202244"   # Sukonnaya Sloboda
+reason = "Claude's stage check: database check: The sentence means the Kazan neighbourhood, but the item is a metro station."
+review = true

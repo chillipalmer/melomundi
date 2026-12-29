@@ -1,0 +1,14 @@
+# Throwing Muses
+artist = "wd:Q1595152"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q350"   # Cambridge
+reason = "Claude's stage check: database check: The studio was in Cambridge, Massachusetts, but the item is Cambridge, England."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5525957"   # Gary Smith
+reason = "Claude's stage check: database check: The item is a British avant-garde guitarist, not the producer of the Throwing Muses album."
+review = true

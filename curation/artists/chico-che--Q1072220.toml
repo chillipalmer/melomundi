@@ -1,0 +1,20 @@
+# Chico Che
+artist = "wd:Q1072220"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q5979414"   # Los Bárbaros
+reason = "Claude's stage check: database check: The item is described only as an organization and nothing shows it is the Mexican cumbia group."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5980433"   # Los Temerarios de Chico Ché
+reason = "Claude's stage check: database check: The sentence means his son, the singer Chico Che Chico, not the band Los Temerarios de Chico Ché."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3244395"   # Los Temerarios
+reason = "Claude's stage check: database check: Chico Che founded his own group of this name, while the item is the separate Mexican band of the Ángel brothers."
+review = true

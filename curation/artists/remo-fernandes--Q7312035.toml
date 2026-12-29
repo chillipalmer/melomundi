@@ -1,0 +1,14 @@
+# Remo Fernandes
+artist = "wd:Q7312035"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2331"   # Led Zeppelin
+reason = "Claude's stage check: database check: He performed with members of Led Zeppelin, not with the band itself."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15862"   # Queen
+reason = "Claude's stage check: database check: The sentence says he performed with members of Queen, not with the band Queen."
+review = true

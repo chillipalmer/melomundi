@@ -1,0 +1,8 @@
+# Yundi Li
+artist = "wd:Q557244"
+
+[[reject]]
+role = "performed"
+place = "wd:Q123258"   # Fukuoka Prefecture
+reason = "Claude's stage check: database check: The sentence lists Fukuoka with the cities Osaka and Nagoya, so it means the city, not the prefecture."
+review = true

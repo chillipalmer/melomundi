@@ -1,0 +1,38 @@
+# Lila Downs
+artist = "wd:Q23880"
+
+[[reject]]
+role = "performed"
+place = "wd:Q327"   # Brittany
+reason = "Claude's stage check: database check: The sentence names the more specific port of Paimpol, not just Brittany."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2893072"   # Sin Bandera
+reason = "Claude's stage check: database check: The sentence means the singer Leonel García, but the item is the duo Sin Bandera."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q414052"   # Academy of Fine Arts, Munich
+reason = "Claude's stage check: database check: The sentence means the academy in Oaxaca, but the item is the one in Munich."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34110"   # Oaxaca
+reason = "Claude's stage check: database check: The concert was in the city of Oaxaca, named beside Mexico City, but the match is the state."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q613"   # Emirate of Dubai
+reason = "Claude's stage check: database check: \"Expo 2020 Dubái\" means the city of Dubai, but the item is the Emirate of Dubai."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2893072"   # Sin Bandera
+reason = "Claude's stage check: database check: The sentence names the singer Leonel García, but the item is his duo Sin Bandera."
+review = true

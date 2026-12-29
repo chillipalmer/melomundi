@@ -1,0 +1,44 @@
+# Judika
+artist = "wd:Q12488127"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10859808"   # Cakra Khan
+reason = "Claude's stage check: database check: The sentence only lists senior singers and does not say Judika performed with Cakra Khan."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q380579"   # Nicholas Tse
+reason = "Claude's stage check: database check: The single is an adaptation of a song associated with Tse, not a performance of a work stated to be written by Tse."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6863762"   # Inka Christie
+reason = "Claude's stage check: database check: The sentence only lists senior singers represented and does not say Judika performed with Inka Christie."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4794037"   # Melly Goeslaw
+reason = "Claude's stage check: database check: The sentence only lists senior singers representing their generation, not Judika making music with her."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q19744142"   # The Overtunes
+reason = "Claude's stage check: database check: The sentence only lists The Overtunes among the younger acts of an event and does not say they performed with Judika."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3244604"   # Rafael Landry Tanubrata
+reason = "Claude's stage check: database check: The sentence only lists young performers at an event and does not say Judika performed with Rafael Tan."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q19655501"   # Isyana Sarasvati
+reason = "Claude's stage check: database check: The sentence only lists young performers and does not say Judika performed with her."
+review = true

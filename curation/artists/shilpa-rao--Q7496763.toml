@@ -1,0 +1,26 @@
+# Shilpa Rao
+artist = "wd:Q7496763"
+
+[[reject]]
+role = "studied"
+place = "wd:Q6650050"   # Little Flower High School Thane
+reason = "Claude's stage check: database check: The sentence means the Little Flower School in Jamshedpur, not the one in Thane, Maharashtra."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q2742292"   # Vishal Bhardwaj
+reason = "Claude's stage check: database check: She admires Bhardwaj as a person and hopes to work with him; no influence on her music is stated."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q13057245"   # Willes Little Flower School
+reason = "Claude's stage check: database check: The item is a school in Dhaka, Bangladesh, not the one in Jamshedpur, India."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q174461"   # Ranchi
+reason = "Claude's stage check: database check: The sentences place her St. Xavier's College in Mumbai, not Ranchi."
+review = true

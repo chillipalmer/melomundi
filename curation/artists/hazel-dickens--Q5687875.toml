@@ -1,0 +1,20 @@
+# Hazel Dickens
+artist = "wd:Q5687875"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5563192"   # Ginny Hawker and Tracy Schwarz
+reason = "Claude's stage check: database check: The item is the duo Ginny Hawker and Tracy Schwarz, not Tracy Schwarz himself."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q47716"   # Charleston
+reason = "Claude's stage check: database check: The sentence means Charleston, West Virginia; the item is Charleston, South Carolina."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q496886"   # Mercer County
+reason = "Claude's stage check: database check: The item is Mercer County, New Jersey, but Dickens grew up in Mercer County, West Virginia."
+review = true

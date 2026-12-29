@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q10800620"   # Ngọc Khánh
 reason = "Claude's stage check: database check: The sentence names Ngọc Khánh street, but the item is the ward of that name."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q890194"   # Ba Đình
+reason = "Claude's stage check: database check: The sentence names Ngọc Khánh street, but the fact gives only the district."
+review = true

@@ -1,0 +1,14 @@
+# Hanggai
+artist = "wd:Q1575515"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q25089"   # Woody Allen
+reason = "Claude's stage check: database check: The member is the band's horsehead fiddle and guitar player 艾倫, not the film director Woody Allen."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15103231"   # Woodford
+reason = "Claude's stage check: database check: The Woodford Folk Festival is in Queensland, Australia, but the item is Woodford in London."
+review = true

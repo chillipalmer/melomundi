@@ -1,0 +1,20 @@
+# Muslim Magomayev (composer)
+artist = "wd:Q2499809"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4131498"   # Hajibababeyov Huseinaga
+reason = "Claude's stage check: database check: Hajibababeyov was in the cast of the opera, and nothing says Magomayev performed with him."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4473340"   # Nizami Street
+reason = "Claude's stage check: database check: The sentence gives house number 41, but the fact is matched only to the whole street."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q9248"   # Baku
+reason = "Claude's stage check: database check: The sentence states only the premiere of his opera in Baku, not that he performed there."
+review = true

@@ -1,0 +1,14 @@
+# Ana Bárbara
+artist = "wd:Q4750330"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3855790"   # Instituto Mexicano del Sonido
+reason = "Claude's stage check: database check: The sentence names Camilo Lara, a person with his own item, not his project Instituto Mexicano del Sonido."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q78980"   # San Luis Potosí
+reason = "Claude's stage check: database check: The sentence means the city of San Luis Potosí, but the item is the state."
+review = true

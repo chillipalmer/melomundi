@@ -1,0 +1,14 @@
+# Fafá de Belém
+artist = "wd:Q5429355"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1100643"   # Paulo André Cren Benini
+reason = "Claude's stage check: database check: The item is a Brazilian footballer, not the songwriter Paulo André from Pará."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16488871"   # Almôndegas
+reason = "Claude's stage check: database check: The song is by Quico Castro Neves, but the item is the band Almôndegas."
+review = true

@@ -1,0 +1,38 @@
+# Igor Nikolayev
+artist = "wd:Q1974797"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4104030"   # Anzhelika Varum
+reason = "Claude's stage check: database check: The sentence only lists names and does not say Varum performed a work of his."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4377453"   # Vladimir Presnyakov Jr
+reason = "Claude's stage check: database check: The sentence only lists names and does not say Presnyakov performed Nikolayev's work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4284783"   # Vladimir Matetsky
+reason = "Claude's stage check: database check: The sentence only names Matetsky and Nikolayev together and does not say Matetsky performed Nikolayev's work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4328146"   # Q4328146
+reason = "Claude's stage check: database check: The sentence is only a bare name and does not state that she performed a work by Nikolayev."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q337404"   # Leonid Agutin
+reason = "Claude's stage check: database check: The sentence only lists names and does not say Agutin performed a work by Nikolayev."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q442978"   # Alexander Serov
+reason = "Claude's stage check: database check: The match is the 19th-century composer, not the modern pop singer Alexander Serov."
+review = true

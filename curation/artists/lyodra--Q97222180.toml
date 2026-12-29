@@ -1,0 +1,44 @@
+# Lyodra
+artist = "wd:Q97222180"
+
+[[reject]]
+role = "studied"
+place = "wd:Q25457929"   # SMA Santo Thomas
+reason = "Claude's stage check: database check: The item is a school in Yogyakarta, not SMA Santo Thomas 2 in Medan."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1963630"   # Nagoya Civic General Gymnasium
+reason = "Claude's stage check: database check: The sentence says only that she received an award at the hall, not that she performed there."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q97211191"   # Weird Genius
+reason = "Claude's stage check: database check: The sentence only says Weird Genius was entrusted with the song Glorious and does not say Lyodra took part."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5252640"   # Yovie & Nuno
+reason = "Claude's stage check: database check: The sentence means Yovie Widianto himself, but the item is his band Yovie & Nuno."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q34389"   # Whitney Houston
+reason = "Claude's stage check: database check: Being a fan since school is not a stated influence on her music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q5105"   # Céline Dion
+reason = "Claude's stage check: database check: Being a fan of a singer since school is not a stated influence on her music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5252640"   # Yovie & Nuno
+reason = "Claude's stage check: database check: The sentence means Yovie Widianto himself, not the band Yovie & Nuno."
+review = true

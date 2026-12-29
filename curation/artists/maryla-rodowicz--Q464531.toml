@@ -42,3 +42,9 @@ role = "performed"
 place = "wd:Q11695631"   # Old Town
 reason = "Claude's stage check: database check: The concert was in Wrocław's Old Town, but the item is Kraków's."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7667307"   # Słomczyn
+reason = "Claude's stage check: database check: The sentence is a fragment naming a place in Słomczyn and does not say she performed there."
+review = true

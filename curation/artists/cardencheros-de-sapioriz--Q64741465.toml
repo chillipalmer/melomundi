@@ -1,0 +1,14 @@
+# Cardencheros de Sapioriz
+artist = "wd:Q64741465"
+
+[[reject]]
+role = "based"
+place = "wd:Q79918"   # Durango
+reason = "Claude's stage check: database check: The sentence says Sapioriz, Durango, and the fact gives only the state of Durango."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q79918"   # Durango
+reason = "Claude's stage check: database check: The sentence says Sapioriz, Durango, but the fact gives only Durango."
+review = true

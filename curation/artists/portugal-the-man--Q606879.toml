@@ -1,0 +1,26 @@
+# Portugal. The Man
+artist = "wd:Q606879"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q505971"   # Fear Before
+reason = "Claude's stage check: database check: The person is David Marion, but the item is his band Fear Before."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18125"   # Manchester
+reason = "Claude's stage check: database check: The item is Manchester in England, but the sentence means Manchester, Tennessee."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q868810"   # Haim
+reason = "Claude's stage check: database check: The sentence means Danielle Haim as a guest, but the item is the band Haim."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5267634"   # Devo 2.0
+reason = "Claude's stage check: database check: The member is Kane Ritchotte, but the item is his former band Devo 2.0."
+review = true

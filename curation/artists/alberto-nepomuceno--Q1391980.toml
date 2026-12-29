@@ -1,0 +1,38 @@
+# Alberto Nepomuceno
+artist = "wd:Q1391980"
+
+[[reject]]
+role = "died"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The item is the state of Rio de Janeiro, while the sentence means the city."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2979657"   # The Royal Conservatory of Music
+reason = "Claude's stage check: database check: The sentence means the Royal conservatory in Berlin (now the Universität der Künste), not the one in Toronto."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q203514"   # Heitor Villa-Lobos
+reason = "Claude's stage check: database check: The sentence says Nepomuceno helped get Villa-Lobos's works published, not that Nepomuceno performed them."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2947006"   # Cesare De Sanctis
+reason = "Claude's stage check: database check: The teacher is the composer Cesare De Sanctis (Q1056802); the item is Verdi's friend of the same name."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q80621"   # Edvard Grieg
+reason = "Claude's stage check: database check: The sentences say only that Bang was Grieg's student, not that Grieg influenced Nepomuceno."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q181410"   # Accademia Nazionale di Santa Cecilia
+reason = "Claude's stage check: database check: The Liceo Musicale is the forerunner of the Santa Cecilia conservatory, a different institution from the Accademia matched here."
+review = true

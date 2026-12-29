@@ -1,0 +1,86 @@
+# Jin Tielin
+artist = "wd:Q14755011"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q27681795"   # Li Danyang
+reason = "Claude's stage check: database check: The item is a Chinese footballer, not the singer who studied with Jin Tielin."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16907770"   # Ala Tai
+reason = "Claude's stage check: database check: The matched item is a Chinese politician, not the singer who studied with Jin Tielin."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q8331043"   # Li Guang
+reason = "Claude's stage check: database check: The item is a Chinese military officer born in 1914, not a singing student."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q8048496"   # Yang Xia
+reason = "Claude's stage check: database check: The matched item is a weightlifter, not the singing student Xia Yang."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q43176205"   # Bin Liu
+reason = "Claude's stage check: database check: The item is a chemistry researcher, not the singer Liu Bin."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q15740387"   # Wang Yongchun
+reason = "Claude's stage check: database check: The item is a Chinese politician, not a singing student."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q707282"   # Lo Lieh
+reason = "Claude's stage check: database check: The sentence means the singer Wang Lida, but the item is the Hong Kong actor Lo Lieh."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q8995279"   # Li Hui
+reason = "Claude's stage check: database check: The student is a singer named 李晖; the item is a Chinese politician."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q608577"   # Zhang Yan
+reason = "Claude's stage check: database check: The item is a 2nd-century bandit leader, not the singer Zhang Yan who was his student."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q10918440"   # Lü Wei
+reason = "Claude's stage check: database check: The item is a Chinese politician, not the singer Lü Wei."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q130570233"   # Zhou Jinxing
+reason = "Claude's stage check: database check: The pupil is a singer, but the matched item is a Chinese politician of the same name."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16028556"   # Hu Wei
+reason = "Claude's stage check: database check: The item is a Chinese filmmaker, not the singer who studied with Jin Tielin."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16906833"   # Q16906833
+reason = "Claude's stage check: database check: The sentence means a singer who studied with Jin Tielin, but the item is a Chinese politician of the same name."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q717070"   # Michelle Reis
+reason = "Claude's stage check: database check: Michelle Reis is an actress and beauty queen, plainly not known as a musician."
+review = true

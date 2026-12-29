@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q508014"   # French Sudan
 reason = "Claude's stage check: database check: The sentence gives Mandé, Kati Cercle, so French Sudan alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2420097"   # Mandé
+reason = "Claude's stage check: database check: The sentence never names Mandé, and the matched point lies north-east of Bamako, not south-west."
+review = true

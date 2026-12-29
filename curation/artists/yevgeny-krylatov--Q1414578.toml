@@ -1,0 +1,38 @@
+# Yevgeny Krylatov
+artist = "wd:Q1414578"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4163830"   # Dobry Molodt︠s︡y
+reason = "Claude's stage check: database check: The sentence gives only a song title and names no performer."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4396168"   # Olga Rozhdestvenskaya
+reason = "Claude's stage check: database check: The sentence is only a song title with a year and does not mention her."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q302484"   # Valeriya
+reason = "Claude's stage check: database check: The sentence gives only a song title and year and does not name Valeriya."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1989101"   # Dmitry Malikov
+reason = "Claude's stage check: database check: The sentence gives only a year and a title and does not mention Dmitry Malikov."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2424712"   # Big Children's Choir
+reason = "Claude's stage check: database check: The sentences are title listings and do not mention the choir."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4105808"   # Aida Vedishcheva
+reason = "Claude's stage check: database check: The sentence only gives a film title and does not mention Vedishcheva."
+review = true

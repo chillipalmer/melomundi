@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q769"   # Grenada
 reason = "Claude's stage check: database check: The sentence gives Vendome, St. George's, so Grenada alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q41547"   # St. George's
+reason = "Claude's stage check: database check: The sentence names Vendome, St. George's, but the fact gives only St. George's."
+review = true

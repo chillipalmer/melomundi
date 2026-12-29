@@ -1,0 +1,68 @@
+# Eileen Joyce
+artist = "wd:Q1303974"
+
+[[reject]]
+role = "studied"
+place = "wd:Q3183"   # Perth
+reason = "Claude's stage check: database check: The sentence places the school in Claremont, Perth, so Perth alone is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q437"   # Ljubljana
+reason = "Claude's stage check: database check: The sentence only says she visited Ljubljana, not that she performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q668"   # India
+reason = "Claude's stage check: database check: The sentence only says she visited India, not that she performed there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q203327"   # City of Kalgoorlie–Boulder
+reason = "Claude's stage check: database check: The sentence names the town of Boulder and a street in it, but the item is the whole Kalgoorlie-Boulder local government area."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q506398"   # Claremont
+reason = "Claude's stage check: database check: The sentence means Claremont in Perth, Australia, but the item is Claremont, California."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q23298"   # Kent
+reason = "Claude's stage check: database check: The sentence names the more specific Chartwell Farm and Bardogs Farm, and states a purchase rather than residence."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q33"   # Finland
+reason = "Claude's stage check: database check: The sentence only says she visited Finland, not that she performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q414"   # Argentina
+reason = "Claude's stage check: database check: The sentence only says she visited Argentina in 1952, not that she performed there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q863397"   # London Philharmonic Orchestra
+reason = "Claude's stage check: database check: The sentence only says the orchestra presented a concert and does not mention Joyce playing with it."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q35"   # Denmark
+reason = "Claude's stage check: database check: The sentence only says she visited Denmark, not that she performed there."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q100389012"   # Thomas Goff
+reason = "Claude's stage check: database check: The Thomas Goff who gave harpsichord lessons is not the item, an Anglo-Irish landowner and politician."
+review = true

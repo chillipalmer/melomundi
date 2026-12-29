@@ -1,0 +1,26 @@
+# Maria Maksakova Sr.
+artist = "wd:Q4276041"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4097455"   # Bryusov Lane
+reason = "Claude's stage check: database check: The sentence gives the more specific address, house No. 7 on Bryusov Lane, not just the street."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15260595"   # Krasny Yar
+reason = "Claude's stage check: database check: The item is a small settlement in Primorsky Krai in the Far East, an unsupported namesake; her debut was at the Krasny Yar near Astrakhan."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1397007"   # Leonid Sobinov
+reason = "Claude's stage check: database check: The sentence only says she watched the art of Sobinov and states no influence on her own music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q2450734"   # Antonina Nezhdanova
+reason = "Claude's stage check: database check: The sentence only says she watched the art of Nezhdanova and states no influence on her own music."
+review = true

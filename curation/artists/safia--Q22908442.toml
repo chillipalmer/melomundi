@@ -1,0 +1,8 @@
+# Safia
+artist = "wd:Q22908442"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6832604"   # Michael Mayerfeld Bell
+reason = "Claude's stage check: database check: The item is an American sociologist, not the band's drummer Michael Bell."
+review = true

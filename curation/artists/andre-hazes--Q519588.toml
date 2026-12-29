@@ -18,3 +18,9 @@ type = "performed_work_by"
 artist = "wd:Q2314217"   # Catapult
 reason = "Claude's stage check: database check: The name read is Aart Mol, a person, but the match is his band Catapult."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q19129359"   # Gerard Doustraat
+reason = "Claude's stage check: database check: The sentence gives Gerard Doustraat 67-III, but the fact gives only the street."
+review = true

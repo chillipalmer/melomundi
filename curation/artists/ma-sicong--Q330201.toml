@@ -1,0 +1,26 @@
+# Ma Sicong
+artist = "wd:Q330201"
+
+[[reject]]
+role = "studied"
+place = "wd:Q750950"   # Oberlin Conservatory of Music
+reason = "Claude's stage check: database check: The sentence means the conservatory of Nancy, France, not Oberlin in Ohio."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q20059788"   # Korean Central Broadcasting Committee
+reason = "Claude's stage check: database check: The item is North Korea's broadcaster, but the sentence means the Chinese central radio station in Nanjing."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q11150454"   # Haicheng
+reason = "Claude's stage check: database check: The sentence gives a street and house number, but the fact gives only the town."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q844090"   # China National Symphony Orchestra
+reason = "Claude's stage check: database check: The 1940 orchestra he conducted was a different, wartime body from today's China National Symphony Orchestra."
+review = true

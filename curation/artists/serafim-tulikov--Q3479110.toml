@@ -1,0 +1,14 @@
+# Serafim Tulikov
+artist = "wd:Q3479110"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q381884"   # Sergey Lazarev
+reason = "Claude's stage check: database check: The sentence means the lyricist V. Lazarev, not the pop singer Sergey Lazarev."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4131669"   # Gazetny Lane (Ryazan)
+reason = "Claude's stage check: database check: The item is a lane in Ryazan, but Tulikov lived on Gazetny Lane in Moscow."
+review = true

@@ -1,0 +1,56 @@
+# Joan Sebastian
+artist = "wd:Q9012072"
+
+[[reject]]
+role = "studied"
+place = "wd:Q66117"   # Morelos
+reason = "Claude's stage check: database check: The sentence says he was sent to a monastery under a priest's care, not that he studied there."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q10313"   # San Sebastián
+reason = "Claude's stage check: database check: The match is the city in Spain, which the sentence about the Mexican singer's former workplace does not support."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q42533538"   # Conciliar Seminary of San Ildefonso (Toledo)
+reason = "Claude's stage check: database check: The item is a seminary in Toledo, Spain, but the sentence means San José in Cuernavaca, Mexico."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q46475"   # Guanajuato
+reason = "Claude's stage check: database check: The sentence says the school was in Peru, but the item is the Mexican state of Guanajuato."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q79923"   # Puebla
+reason = "Claude's stage check: database check: The item is the state of Puebla, while a school \"in Puebla\" most naturally means the city."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q66117"   # Morelos
+reason = "Claude's stage check: database check: The sentence places the job at the Centro Vacacional Oaxtepec, and the fact gives only the state of Morelos."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q119069"   # Vicente Fernández
+reason = "Claude's stage check: database check: The sentences present Vicente Fernández as the singer of the song and single, not as its writer."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q60158"   # Guerrero
+reason = "Claude's stage check: database check: The sentence gives his ranch at Teacalco, but the fact gives only the state of Guerrero."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3068588"   # San Sebastián
+reason = "Claude's stage check: database check: The sentence means Los Llanos de San Sebastián in Juliantla, Mexico, but the item is a city in Venezuela."
+review = true

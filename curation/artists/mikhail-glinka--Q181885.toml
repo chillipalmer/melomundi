@@ -1,0 +1,14 @@
+# Mikhail Glinka
+artist = "wd:Q181885"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4212559"   # Kanonerskaya Street
+reason = "Claude's stage check: database check: The sentence gives house number 2, but the fact is matched only to the whole street."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q382500"   # Nevsky Prospect
+reason = "Claude's stage check: database check: The sentences give the address Nevsky Prospect 49, so the whole avenue is less specific than stated."
+review = true

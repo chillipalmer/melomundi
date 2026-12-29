@@ -1,0 +1,26 @@
+# Silvestre Revueltas
+artist = "wd:Q332421"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q684289"   # José Yves Limantour
+reason = "Claude's stage check: database check: The item is the public servant who died in 1935, not the musician who arranged the score after Revueltas's death."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q56318610"   # Rafael Tello
+reason = "Claude's stage check: database check: The composition teacher Rafael Tello is not the item, an Argentine lawyer born in 1917."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q609646"   # St John's College
+reason = "Claude's stage check: database check: The item is an Oxford college, not St. Edward's College in Austin, Texas."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q637074"   # Texas Theatre
+reason = "Claude's stage check: database check: Revueltas worked there in 1926, but the item is the Dallas cinema that opened in 1931."
+review = true

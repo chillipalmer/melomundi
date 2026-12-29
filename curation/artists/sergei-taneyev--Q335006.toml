@@ -1,0 +1,14 @@
+# Sergei Taneyev
+artist = "wd:Q335006"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q635237"   # State Academic Symphony Orchestra of the Russian Federation
+reason = "Claude's stage check: database check: Polyansky's Russian State Symphony Orchestra is the State Symphony Capella, a different orchestra."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q143100"   # Josquin des Prez
+reason = "Claude's stage check: database check: He engrossed himself in Josquin's music, but no influence on his own music is stated."
+review = true

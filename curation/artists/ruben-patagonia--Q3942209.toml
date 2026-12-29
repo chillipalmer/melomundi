@@ -1,0 +1,14 @@
+# Rubén Patagonia
+artist = "wd:Q3942209"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1221976"   # Comodoro
+reason = "Claude's stage check: database check: Comodoro here is Comodoro Rivadavia in Argentina, not the municipality in Mato Grosso, Brazil."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q221921"   # Comodoro Rivadavia
+reason = "Claude's stage check: database check: The sentence names the General Mosconi neighbourhood, so the city alone is less specific."
+review = true

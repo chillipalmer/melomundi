@@ -1,0 +1,20 @@
+# Valery Gavrilin
+artist = "wd:Q429147"
+
+[[reject]]
+role = "lived"
+place = "wd:Q656"   # Saint Petersburg
+reason = "Claude's stage check: database check: The sentence only reports a memorial plaque on a house and does not say he lived there; it also gives a street address."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1957"   # Vologda
+reason = "Claude's stage check: database check: The sentence places the children's home in the Oktyabrsky district of Vologda, and the fact gives only the city."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q362828"   # Aleksandr Tvardovsky
+reason = "Claude's stage check: database check: The work is a ballet with a libretto based on the poem, not a musical setting of Tvardovsky's text."
+review = true

@@ -1,0 +1,14 @@
+# Alexander Alyabyev
+artist = "wd:Q712094"
+
+[[reject]]
+role = "active"
+place = "wd:Q36996"   # Holy Trinity Cathedral of Tbilisi
+reason = "Claude's stage check: database check: He served in the Caucasus in 1832-1833, while the matched Tbilisi cathedral was only built around 2000, so it is a namesake."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1694390"   # Johann Heinrich Friedrich Müller
+reason = "Claude's stage check: database check: The sentence means a music teacher in Petersburg, but the item is a German actor."
+review = true

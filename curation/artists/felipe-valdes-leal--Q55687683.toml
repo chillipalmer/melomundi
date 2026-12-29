@@ -1,0 +1,14 @@
+# Felipe Valdés Leal
+artist = "wd:Q55687683"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5241426"   # David Záizar
+reason = "Claude's stage check: database check: The sentence names the group Los Hermanos Záizar; the item is only David Záizar."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q42904523"   # Matilde Sánchez
+reason = "Claude's stage check: database check: The item is an Argentine journalist and writer, not the Mexican singer Matilde Sánchez."
+review = true

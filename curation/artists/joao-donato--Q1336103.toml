@@ -1,0 +1,14 @@
+# João Donato
+artist = "wd:Q1336103"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q3034280"   # Dolores Duran
+reason = "Claude's stage check: database check: The sentence only says they dated in 1951, which is not a spouse or family link."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q174"   # São Paulo
+reason = "Claude's stage check: database check: The speaker describes attending a show in São Paulo, and the sentence does not say Donato performed it."
+review = true

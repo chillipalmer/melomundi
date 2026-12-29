@@ -1,0 +1,20 @@
+# Peter Sculthorpe
+artist = "wd:Q924162"
+
+[[reject]]
+role = "studied"
+place = "wd:Q34433"   # University of Oxford
+reason = "Claude's stage check: database check: The sentence names Wadham College, Oxford, and the fact gives only the university."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q931528"   # Robert Helpmann
+reason = "Claude's stage check: database check: The sentence says Sculthorpe's existing Sun Music series was used for Helpmann's ballet, not that they worked on it together."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7895733"   # Faculty of Fine Arts and Music, University of Melbourne
+reason = "Claude's stage check: database check: The sentence means the Melbourne Conservatorium of Music, which has its own item (Q56273987), not the whole faculty."
+review = true

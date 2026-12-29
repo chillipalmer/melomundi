@@ -1,0 +1,20 @@
+# Arkady Severny
+artist = "wd:Q4412230"
+
+[[reject]]
+role = "studied"
+place = "wd:Q10902271"   # Beijing No. 25 Middle School
+reason = "Claude's stage check: database check: School No. 25 is in Ivanovo, Russia, not Beijing."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q21026960"   # Pesochnaya Street (Pushkin)
+reason = "Claude's stage check: database check: The sentence names no town, and nothing in it supports the street in Pushkin among several streets of that name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4520041"   # Vladimir Shandrikov
+reason = "Claude's stage check: database check: The sentence describes joint concerts, which is playing together and not a shared credited work."
+review = true

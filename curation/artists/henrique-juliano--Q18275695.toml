@@ -1,0 +1,20 @@
+# Henrique & Juliano
+artist = "wd:Q18275695"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18708124"   # Sílvio da Silva Júnior
+reason = "Claude's stage check: database check: The item is another Brazilian musician, Sílvio da Silva Júnior, not the duo's drummer Silvio Júnior."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2495947"   # Kelly Key
+reason = "Claude's stage check: database check: The sentence means a backing vocalist called only Kelly, not the pop singer Kelly Key."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4655540"   # A Bolha
+reason = "Claude's stage check: database check: Bolha is the nickname of the duo's drummer, not the Rio rock band A Bolha."
+review = true

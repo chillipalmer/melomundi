@@ -1,0 +1,32 @@
+# Natalie MacMaster
+artist = "wd:Q6968206"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1004211"   # Lakefield
+reason = "Claude's stage check: database check: She moved to Lakefield, Ontario, but the item is Lakefield, Minnesota."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6509272"   # Leahy
+reason = "Claude's stage check: database check: The sentence means Donnell Leahy, but the matched item is the family band Leahy."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6509272"   # Leahy
+reason = "Claude's stage check: database check: The sentence means Donnell Leahy the fiddler, but the item is the family band Leahy."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q22647"   # Troy
+reason = "Claude's stage check: database check: The sentence means Troy, Nova Scotia, but the item is ancient Troy in Turkey."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q6509272"   # Leahy
+reason = "Claude's stage check: database check: The sentence means her husband Donnell Leahy, but the item is the band Leahy."
+review = true

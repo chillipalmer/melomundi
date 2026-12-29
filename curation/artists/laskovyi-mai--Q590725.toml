@@ -1,0 +1,14 @@
+# Laskovyi Mai
+artist = "wd:Q590725"
+
+[[reject]]
+role = "based"
+place = "wd:Q995152"   # Kakhovka
+reason = "Claude's stage check: database check: Kakhovka here is a street area in Moscow, not the town in Ukraine."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16721243"   # Vladimir Shurochkin
+reason = "Claude's stage check: database check: Shurochkin is only credited with the music of songs the group sang, which is performed_work_by, not collaborated."
+review = true

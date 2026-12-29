@@ -1,0 +1,14 @@
+# The Osmonds
+artist = "wd:Q1543041"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1562542"   # H. B. Barnum II
+reason = "Claude's stage check: database check: Barnum only arranged the album, and arranging is not collaboration."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q679366"   # Muscle Shoals Sound Studio
+reason = "Claude's stage check: database check: Recording at Muscle Shoals with Rick Hall means his FAME Studios, not the separate Muscle Shoals Sound Studio in Sheffield."
+review = true

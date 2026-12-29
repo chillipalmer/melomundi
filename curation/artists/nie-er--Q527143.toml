@@ -1,0 +1,14 @@
+# Nie Er
+artist = "wd:Q527143"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1376173"   # Yuan Muzhi
+reason = "Claude's stage check: database check: Yuan Muzhi is a film director and actor who joined a chorus recording, not a musician."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q956"   # Beijing
+reason = "Claude's stage check: database check: The sentence only says he arrived and lodged at a guild hall, not that he made a home or stayed for months."
+review = true

@@ -1,0 +1,8 @@
+# Yanka Dyagileva
+artist = "wd:Q998702"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4057389"   # Adaptatsiya
+reason = "Claude's stage check: database check: The sentence names the singer Yermen Anti in person, but the match is the band Adaptatsiya."
+review = true

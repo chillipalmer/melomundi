@@ -1,0 +1,14 @@
+# George Thorogood
+artist = "wd:Q288560"
+
+[[reject]]
+role = "performed"
+place = "wd:Q25395"   # Newark
+reason = "Claude's stage check: database check: The item is Newark, New Jersey, but the sentence says Newark, Delaware."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6828073"   # Michael A. Levine
+reason = "Claude's stage check: database check: The item is a Japan-born composer and producer, not the Destroyers' bassist of 1973 to 1976."
+review = true

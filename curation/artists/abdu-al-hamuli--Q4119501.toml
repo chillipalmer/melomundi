@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q30786"   # Monufia Governorate
 reason = "Claude's stage check: database check: The sentence names the village of al-Hamul, and the fact gives only the governorate."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1572776"   # Egyptian Royal Opera House
+reason = "Claude's stage check: database check: He worked on productions the Qabbani troupe presented there; his own performance is not stated."
+review = true

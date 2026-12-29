@@ -1,0 +1,20 @@
+# Gaspar Fernandes
+artist = "wd:Q51870"
+
+[[reject]]
+role = "active"
+place = "wd:Q2942341"   # Cathedral of Guatemala City
+reason = "Claude's stage check: database check: In 1596 the cathedral stood in Santiago de Guatemala (now Antigua), not in present-day Guatemala City."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q79923"   # Puebla
+reason = "Claude's stage check: database check: His chapel master post was in the city of Puebla, but the item is the state of Puebla."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q79923"   # Puebla
+reason = "Claude's stage check: database check: His Puebla tenure was in the city, but the item is the state of Puebla."
+review = true

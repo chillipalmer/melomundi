@@ -1,0 +1,14 @@
+# Julián Carrillo
+artist = "wd:Q681634"
+
+[[reject]]
+role = "born"
+place = "wd:Q25000693"   # Ahualulco Municipality
+reason = "Claude's stage check: database check: The sentence means the village of Ahualulco, which has its own item, not the whole municipality."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q360206"   # Manuel Ponce
+reason = "Claude's stage check: database check: The sentences only say he introduced and promoted Ponce's music, not that he performed it."
+review = true

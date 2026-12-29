@@ -1,0 +1,14 @@
+# Los Porongas
+artist = "wd:Q20049123"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10389101"   # Vanguart
+reason = "Claude's stage check: database check: The sentence names Hélio Flanders himself, but the match is his band Vanguart."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10389101"   # Vanguart
+reason = "Claude's stage check: database check: The guest on the record was Hélio Flanders, not his band Vanguart."
+review = true

@@ -1,0 +1,14 @@
+# Macedonio Alcalá
+artist = "wd:Q6723218"
+
+[[reject]]
+role = "active"
+place = "wd:Q1603015"   # Valencina de la Concepción
+reason = "Claude's stage check: database check: The Hacienda de la Concepción is in Mexico, not the town of Valencina de la Concepción in Spain."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q34110"   # Oaxaca
+reason = "Claude's stage check: database check: The sentence means the city of Oaxaca, but the match is the state."
+review = true

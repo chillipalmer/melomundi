@@ -1,0 +1,26 @@
+# Sergei Lemeshev
+artist = "wd:Q972380"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q49484"   # Constantine Stanislavsky
+reason = "Claude's stage check: database check: He sang in a studio directed by Stanislavsky, a theatre director and not a musician or music teacher."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28359226"   # Valentin Popov
+reason = "Claude's stage check: database check: A cast list only shows singing in the same opera, not a shared credit on a work."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1369676"   # Maly Theatre
+reason = "Claude's stage check: database check: The sentence means the Maly Theatre in Leningrad, but the item is the one in Moscow."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q24351327"   # Nikolay Chesnokov
+reason = "Claude's stage check: database check: The sentence means the opera singer cast as Triquet, but the item is an actor."
+review = true

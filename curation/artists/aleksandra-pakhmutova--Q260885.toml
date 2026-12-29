@@ -1,0 +1,50 @@
+# Aleksandra Pakhmutova
+artist = "wd:Q260885"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4401622"   # Nikolay Rybnikov
+reason = "Claude's stage check: database check: Rybnikov was a film actor, not mainly a musician."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q914"   # Volgograd
+reason = "Claude's stage check: database check: The sentence gives the neighbourhood Beketovka, but the fact has only Volgograd."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4330943"   # Lyusyena Ovchinnikova
+reason = "Claude's stage check: database check: The matched person is an actress, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4503205"   # Felix Tsarikati
+reason = "Claude's stage check: database check: The sentence only lists names and does not say he performed her work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4366588"   # Nikolay Pogodin
+reason = "Claude's stage check: database check: The item is an actor, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q487778"   # Anatoly Maltsev
+reason = "Claude's stage check: database check: The sentence means a Soviet military band conductor, but the item is the mathematician Anatoly Maltsev."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4191151"   # Vladimir Zemlyanikin
+reason = "Claude's stage check: database check: Zemlyanikin is a film actor, not a musician."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4146749"   # Pyatnitsky Choir
+reason = "Claude's stage check: database check: The sentence only lists names and does not say the choir performed Pakhmutova's work."
+review = true

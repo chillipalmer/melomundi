@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q1858"   # Hanoi
 reason = "Claude's stage check: database check: The sentence gives the address 52 Tô Ngọc Vân, Tây Hồ, but the fact says only Hanoi."
 review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1048642"   # Tây Hồ
+reason = "Claude's stage check: database check: The sentence gives the exact venue and address, 52 Tô Ngọc Vân, so the district alone is less specific."
+review = true

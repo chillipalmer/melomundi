@@ -1,0 +1,20 @@
+# Nelly Furtado
+artist = "wd:Q80424"
+
+[[reject]]
+role = "lived"
+place = "wd:Q36687"   # Victoria
+reason = "Claude's stage check: database check: The item is the Australian state, but her hometown is Victoria, British Columbia."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q36687"   # Victoria
+reason = "Claude's stage check: database check: Her hometown is Victoria in British Columbia, not the Australian state."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q19286002"   # I Prevail
+reason = "Claude's stage check: database check: Prevail is a single person who stopped contacting her, not the band I Prevail, and no joint work is stated."
+review = true

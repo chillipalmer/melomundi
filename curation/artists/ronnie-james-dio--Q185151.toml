@@ -1,0 +1,14 @@
+# Ronnie James Dio
+artist = "wd:Q185151"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1380739"   # Cortland
+reason = "Claude's stage check: database check: The sentence names Cortland High School, but the item is only the city of Cortland."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q202733"   # Tony Iommi
+reason = "Claude's stage check: database check: The sentence only says Dio met Iommi by chance, not that they worked together."
+review = true

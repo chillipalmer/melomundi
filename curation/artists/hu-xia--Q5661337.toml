@@ -1,0 +1,8 @@
+# Hu Xia
+artist = "wd:Q5661337"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9057651"   # Lao Lang
+reason = "Claude's stage check: database check: Hu covered a song Lao Lang sang; the sentence does not say Lao Lang wrote it, and he is known as its singer, not its author."
+review = true

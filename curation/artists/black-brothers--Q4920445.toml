@@ -1,0 +1,20 @@
+# Black Brothers
+artist = "wd:Q4920445"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q17277250"   # Nowela Elizabeth Auparay
+reason = "Claude's stage check: database check: The sentence only says Nowela appeared at the event, not that she performed a work by Black Brothers."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5818841"   # Edo Kondologit
+reason = "Claude's stage check: database check: The sentence only says Edo Kondologit appeared on the stage, not that he performed a Black Brothers song."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4023145"   # Sundari Soekotjo
+reason = "Claude's stage check: database check: The sentence only lists her among singers on a concert stage and does not say she performed a work by Black Brothers."
+review = true

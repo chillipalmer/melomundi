@@ -1,0 +1,14 @@
+# Denis Matsuev
+artist = "wd:Q739505"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q522997"   # André Tchaikowsky
+reason = "Claude's stage check: database check: The sentence means Pyotr Ilyich Tchaikovsky, not the pianist and composer André Tchaikowsky."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7349"   # Joseph Haydn
+reason = "Claude's stage check: database check: The sentences only list composers' names and do not say he performed them."
+review = true

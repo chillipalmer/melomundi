@@ -1,0 +1,20 @@
+# Amy Beach
+artist = "wd:Q235699"
+
+[[reject]]
+role = "lived"
+place = "wd:Q642557"   # Hillsborough Stadium
+reason = "Claude's stage check: database check: The item is a football stadium in Sheffield, not Hillsborough, New Hampshire."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q2375175"   # Centerville
+reason = "Claude's stage check: database check: The item is Centerville, Ohio, but the sentence says Centerville, Massachusetts."
+review = true
+
+[[reject]]
+role = "composed"
+place = "wd:Q172438"   # Peterborough
+reason = "Claude's stage check: database check: The MacDowell Colony is in Peterborough, New Hampshire, but the item is Peterborough in England."
+review = true

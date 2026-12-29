@@ -1,0 +1,14 @@
+# Andrei Eshpai
+artist = "wd:Q502147"
+
+[[reject]]
+role = "studied"
+place = "wd:Q372040"   # Gnessin Russian Academy of Music
+reason = "Claude's stage check: database check: The sentence means the Gnessin children's seven-year music school, not the Gnessin Academy."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q15070925"   # Kapitalina Lazarenko
+reason = "Claude's stage check: database check: The sentence is only a name and does not say Lazarenko performed Eshpai's work."
+review = true

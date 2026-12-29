@@ -1,0 +1,14 @@
+# Edison Denisov
+artist = "wd:Q275659"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q4341367"   # Sergei Pavlenko
+reason = "Claude's stage check: database check: The pupil is a composer named Sergey Pavlenko; the item is a portrait painter."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q468942"   # Pedro Juan Gutiérrez
+reason = "Claude's stage check: database check: The pupil is a composer named Juan Gutiérrez; the item is Pedro Juan Gutiérrez, a Cuban writer."
+review = true

@@ -1,0 +1,32 @@
+# Cholbon
+artist = "wd:Q4517117"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q951225"   # Zvuki Mu
+reason = "Claude's stage check: database check: The sentence names Lipnitsky's later project Отзвуки Му, not the band Zvuki Mu."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4262658"   # Aleksandr Lipnitsky
+reason = "Claude's stage check: database check: The sentence fragment states no shared credited work with Lipnitsky."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q17198200"   # Alexander Ivanov
+reason = "Claude's stage check: database check: The item is a Belarusian-Russian singer, not the group's drummer of the same name."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q2390466"   # Namtsy
+reason = "Claude's stage check: database check: The item is Namtsy in Namsky District, but the sentence says Namtsy in Verkhnevilyuysky District."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4146866"   # Altai Youth Theatre
+reason = "Claude's stage check: database check: The sentence says only Молодёжный театр, and nothing in it points to the theatre in Barnaul."
+review = true

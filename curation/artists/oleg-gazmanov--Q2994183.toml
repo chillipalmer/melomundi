@@ -1,0 +1,38 @@
+# Oleg Gazmanov
+artist = "wd:Q2994183"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q269813"   # Il Divo
+reason = "Claude's stage check: database check: The sentence means a Kaliningrad band called Divo; the item is the vocal group Il Divo."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q25393676"   # Q25393676
+reason = "Claude's stage check: database check: The matched school No. 16 is in Bashkortostan, which nothing in the sentence supports; the number alone led to a namesake."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q28123750"   # District No. 8 School
+reason = "Claude's stage check: database check: The sentence means School No. 8 in Kaliningrad, but the item is a building in Vermont."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q26258573"   # District No. 44 School
+reason = "Claude's stage check: database check: The item is a one-room school in Minnesota, not the Russian School No. 44 the sentence means."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q25212188"   # Atlantik
+reason = "Claude's stage check: database check: The item is a soca band from Trinidad and Tobago, not Gazmanov's 1969 Soviet group."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q16693134"   # Rustam Shtar
+reason = "Claude's stage check: database check: The sentence credits the group Штар, but the item is the person Rustam Shtar."
+review = true

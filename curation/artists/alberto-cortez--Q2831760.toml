@@ -1,0 +1,44 @@
+# Alberto Cortez
+artist = "wd:Q2831760"
+
+[[reject]]
+role = "lived"
+place = "wd:Q25118677"   # calle de Hernán Cortés
+reason = "Claude's stage check: database check: The item is a street in Madrid, but he took the name during his early orchestra days in Argentina."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q631915"   # San Rafael
+reason = "Claude's stage check: database check: The school is in San Rafael, Mendoza, Argentina, not San Rafael, California."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: Holanda beside Germany and Belgium means the Netherlands, but the item is the region of Holland."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: París here is the name of a tea room, not the city in France."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q1565005"   # Jaime Dávalos
+reason = "Claude's stage check: database check: The sentences only say he performed songs by Dávalos, not that he set his texts to music."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q188848"   # María Elena Walsh
+reason = "Claude's stage check: database check: Los ejecutivos is Walsh's own song, words and music, and the sentence does not say Cortez set a text of hers."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5854851"   # Facultad de Derecho y Ciencias Sociales (Universidad Nacional de Córdoba)
+reason = "Claude's stage check: database check: The item is the law faculty in Córdoba, but he studied in Buenos Aires."
+review = true

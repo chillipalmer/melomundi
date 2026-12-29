@@ -1,0 +1,20 @@
+# Zubeen Garg
+artist = "wd:Q3595893"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7352238"   # Robin Banerjee
+reason = "Claude's stage check: database check: The teacher is a tabla player from Karimganj, but the match is a film director."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5043286"   # Carmel High School
+reason = "Claude's stage check: database check: The Carmel school is in Cinnamara, Jorhat, Assam, not Carmel High School in Indiana."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q24947358"   # Lazarus Island
+reason = "Claude's stage check: database check: He drowned in the sea near the island, and near a place does not count as that place."
+review = true

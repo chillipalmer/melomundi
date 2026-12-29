@@ -1,0 +1,14 @@
+# Cornel Simanjuntak
+artist = "wd:Q16172851"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q28723972"   # F. X. Sudjasmin
+reason = "Claude's stage check: database check: The match is an army officer born in 1943, not Simanjuntak's music teacher."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q432443"   # Jan Arnoldus Schouten
+reason = "Claude's stage check: database check: The item is a Dutch mathematician, not the priest who taught Simanjuntak music."
+review = true

@@ -1,0 +1,56 @@
+# Armada
+artist = "wd:Q12472497"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12472843"   # Aura Kasih
+reason = "Claude's stage check: database check: The sentence is only a list of names with a year and does not state that Armada played with Aura Kasih."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12472843"   # Aura Kasih
+reason = "Claude's stage check: database check: The sentence is only a list of names with a year and does not state any work with Armada."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q14917466"   # Shanty
+reason = "Claude's stage check: database check: The sentence is a bare list of names with a year and does not state that the band performed with Shanty."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5995672"   # Marcell Siahaan
+reason = "Claude's stage check: database check: The sentence is only a list of names with a year and does not say Armada performed with Marcell Siahaan."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q14917466"   # Shanty
+reason = "Claude's stage check: database check: The sentence is only a list of names and a year and states no collaboration with Armada."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5995672"   # Marcell Siahaan
+reason = "Claude's stage check: database check: The sentence is only a list of names with a year and does not state any work with Armada."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q47455336"   # Tasya Rosmala
+reason = "Claude's stage check: database check: The sentence is only a list of names with a year and does not say she made music with Armada."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q60116570"   # Riefian Fajarsyah
+reason = "Claude's stage check: database check: The sentence is only a name and a year and does not state that Armada played with Ifan Seventeen."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56394496"   # Nissa Sabyan
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not say the band performed with Nissa Sabyan."
+review = true

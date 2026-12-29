@@ -1,0 +1,14 @@
+# Karnail Rana
+artist = "wd:Q25324673"
+
+[[reject]]
+role = "studied"
+place = "wd:Q6353962"   # Kallur
+reason = "Claude's stage check: database check: The item is a village in Kerala, while the college at Dharamshala points to a school in Himachal Pradesh."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q6353962"   # Kallur
+reason = "Claude's stage check: database check: The birthplace is a village in Kangra, Himachal Pradesh, but the match is in Kerala."
+review = true

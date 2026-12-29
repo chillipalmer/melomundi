@@ -1,0 +1,14 @@
+# Umar Tkhabisimov
+artist = "wd:Q4466832"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4178158"   # Kirimize Zhane
+reason = "Claude's stage check: database check: The sentence is only a fragment of a list of names and does not state any work with Zhane."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q840774"   # Ali Shogentsukov
+reason = "Claude's stage check: database check: The item is Ali Shogentsukov, who died in 1941, and the bare name in a list does not show he worked with the composer."
+review = true

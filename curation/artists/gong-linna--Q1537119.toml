@@ -1,0 +1,20 @@
+# Gong Linna
+artist = "wd:Q1537119"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15904813"   # Wang Hsi-Hua
+reason = "Claude's stage check: database check: The item is an actor, Wang Hsi-Hua, not the musician 王華 named as her partner on the album."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q706933"   # Bolin Chen
+reason = "Claude's stage check: database check: The sentence means 林晨, a partner on a music album; the item is Bolin Chen, a Taiwanese actor."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15904813"   # Wang Hsi-Hua
+reason = "Claude's stage check: database check: The item is an actor named Wang Hsi-Hua, not the musician Wang Hua named in the sentence."
+review = true

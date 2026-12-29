@@ -1,0 +1,26 @@
+# Roberta Sá
+artist = "wd:Q2091793"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q60999590"   # Pedro Luís
+reason = "Claude's stage check: database check: The sentence only credits Pedro Luís with a song and states no family relation."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7159731"   # Pedro Luís Neves
+reason = "Claude's stage check: database check: The item is the Portuguese composer Pedro Luís Neves, not the Brazilian singer Pedro Luís who did the show with her."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q29033824"   # Felipe Augusto
+reason = "Claude's stage check: database check: The sentence means the vocal coach Felipe Abreu, but the item is the footballer Felipe Augusto."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7159731"   # Pedro Luís Neves
+reason = "Claude's stage check: database check: The sentence means the Brazilian singer Pedro Luís (Q60999590), but the item is a Portuguese composer."
+review = true

@@ -1,0 +1,8 @@
+# Nikolai Roslavets
+artist = "wd:Q1594567"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4767039"   # Anna Goldsworthy
+reason = "Claude's stage check: database check: The sentence names the Seraphim Trio, not the pianist Anna Goldsworthy."
+review = true

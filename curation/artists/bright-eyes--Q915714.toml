@@ -1,0 +1,26 @@
+# Bright Eyes
+artist = "wd:Q915714"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2030965"   # Tilly and the Wall
+reason = "Claude's stage check: database check: The sentence means the singer Neely Jenkins, not the band Tilly and the Wall."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1524"   # Athens
+reason = "Claude's stage check: database check: The sentence means Athens, Georgia, but the item is Athens in Greece."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15052968"   # The So So Glos
+reason = "Claude's stage check: database check: The sentence names Alex Levine, a person, but the match is his band The So So Glos."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7752823"   # The Mynabirds
+reason = "Claude's stage check: database check: The sentence names Laura Burhenn herself, but the match is her band The Mynabirds."
+review = true

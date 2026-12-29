@@ -1,0 +1,14 @@
+# Rudy Vallée
+artist = "wd:Q973228"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1322074"   # WABC
+reason = "Claude's stage check: database check: The WABC of 1928 is the station now called WCBS, not the 770 kHz station (then WJZ) in this item."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3045943"   # Lovell
+reason = "Claude's stage check: database check: The sentence says Kezar Lake, but the item is the town of Lovell, not the lake named."
+review = true

@@ -1,0 +1,14 @@
+# Gordon Tobing
+artist = "wd:Q13519518"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q104027"   # Kirk Douglas
+reason = "Claude's stage check: database check: The sentence names only a vocalist called Douglas; nothing points to the actor Kirk Douglas."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q8131"   # Palembang
+reason = "Claude's stage check: database check: The sentence names the more specific Plaju, not just Palembang."
+review = true

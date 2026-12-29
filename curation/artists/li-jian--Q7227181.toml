@@ -1,0 +1,20 @@
+# Li Jian
+artist = "wd:Q7227181"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11129978"   # Shuimu Nianhua
+reason = "Claude's stage check: database check: The names read are the persons Lu Gengxu and Miao Jie, but the item is the group Shuimu Nianhua."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11129978"   # Shuimu Nianhua
+reason = "Claude's stage check: database check: The name read is the person Lu Gengxu, but the item is the group Shuimu Nianhua."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2547121"   # Susan Sun
+reason = "Claude's stage check: database check: Sun Li is an actress who sang one gala duet, plainly not a musician."
+review = true

@@ -1,0 +1,14 @@
+# Mohit Chauhan
+artist = "wd:Q2917376"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3269725"   # Indira Gandhi Indoor Stadium
+reason = "Claude's stage check: database check: The sentence only says an event was held there, not that he performed."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7592186"   # St. Xavier's High School, Patna
+reason = "Claude's stage check: database check: The school is St. Xavier's in Delhi, but the item is the one in Patna."
+review = true

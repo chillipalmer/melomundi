@@ -1,0 +1,20 @@
+# Xian Xinghai
+artist = "wd:Q677426"
+
+[[reject]]
+role = "studied"
+place = "wd:Q2994505"   # Central Conservatory of Music
+reason = "Claude's stage check: database check: The National Conservatory he joined in 1928 was in Shanghai, but the item is the Central Conservatory in Beijing."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q13426199"   # Republic of China
+reason = "Claude's stage check: database check: The sentence says he returned to occupied Manchuria, so the whole Republic of China is less specific than stated."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q4538401"   # Yan'an University
+reason = "Claude's stage check: database check: The sentence means Yan'an Women's University, a different institution from Yan'an University."
+review = true

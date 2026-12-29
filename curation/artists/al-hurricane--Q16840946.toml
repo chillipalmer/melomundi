@@ -1,0 +1,26 @@
+# Al Hurricane
+artist = "wd:Q16840946"
+
+[[reject]]
+role = "performed"
+place = "wd:Q934906"   # Albuquerque Plaza
+reason = "Claude's stage check: database check: The sentence only says a stage was named after him, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3849540"   # Far West
+reason = "Claude's stage check: database check: The item is a ghost town in Missouri, not the club The Far West."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q5905997"   # Hard Rock Casino Cincinnati
+reason = "Claude's stage check: database check: The sentence means the Hard Rock Casino in Albuquerque, not the one in Cincinnati."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5905997"   # Hard Rock Casino Cincinnati
+reason = "Claude's stage check: database check: The item is a casino in Cincinnati, not the one in Albuquerque."
+review = true

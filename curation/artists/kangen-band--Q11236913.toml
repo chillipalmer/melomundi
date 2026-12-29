@@ -1,0 +1,14 @@
+# Kangen Band
+artist = "wd:Q11236913"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16185856"   # Bebe Rexha
+reason = "Claude's stage check: database check: Bebe is the band's Indonesian bassist, not the American singer Bebe Rexha."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q46026"   # Indian Institutes of Management
+reason = "Claude's stage check: database check: Iim is a band member, but the item is the Indian Institutes of Management."
+review = true

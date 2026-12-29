@@ -1,0 +1,20 @@
+# Edino Krieger
+artist = "wd:Q1284787"
+
+[[reject]]
+role = "performed"
+place = "wd:Q568168"   # Nova Iorque
+reason = "Claude's stage check: database check: The item is a town in Maranhão, Brazil, but the sentence means New York City."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1761642"   # Engenho de Dentro
+reason = "Claude's stage check: database check: He worked at the Hospital do Engenho de Dentro, but the match is only the neighbourhood."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q568168"   # Nova Iorque
+reason = "Claude's stage check: database check: The Juilliard School is in New York City, not the town of Nova Iorque in Maranhão, Brazil."
+review = true

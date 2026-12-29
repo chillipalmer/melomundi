@@ -1,0 +1,14 @@
+# José Agustín Ramírez
+artist = "wd:Q6291281"
+
+[[reject]]
+role = "performed"
+place = "wd:Q200938"   # Loreto Department
+reason = "Claude's stage check: database check: Loreto here is a church in Mexico City, not the Loreto Department in Peru."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34820"   # Santo Domingo
+reason = "Claude's stage check: database check: The sentence means the church of Santo Domingo in Mexico City, not the Dominican capital."
+review = true

@@ -1,0 +1,14 @@
+# Walter Piston
+artist = "wd:Q711052"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q4731864"   # Allen Sapp
+reason = "Claude's stage check: database check: The item is Allen Sapp the Canadian painter, not the American composer (Q4731863)."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q181407"   # Robert Middleton
+reason = "Claude's stage check: database check: The matched item is an American actor, not the composer who studied with Piston."
+review = true

@@ -1,0 +1,62 @@
+# Alsou
+artist = "wd:Q270951"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7807713"   # Timz
+reason = "Claude's stage check: database check: The item is an Assyrian American rapper, not the Russian-language singer who recorded the 2024 duet."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q123750572"   # Eva Vlasova
+reason = "Claude's stage check: database check: The sentence only gives a song title and does not mention Eva Vlasova."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q123750572"   # Eva Vlasova
+reason = "Claude's stage check: database check: The sentence only gives a song title and does not mention Eva Vlasova."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3986754"   # Basta
+reason = "Claude's stage check: database check: The sentence gives only a song title and year and does not name Basta."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2732810"   # Brandon Barnes
+reason = "Claude's stage check: database check: The item is the American rock drummer, not the songwriter who co-wrote Solo."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7807713"   # Timz
+reason = "Claude's stage check: database check: The match is an Assyrian American rapper, not the TIMZ of this Russian duet."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q102297805"   # Natan
+reason = "Claude's stage check: database check: The sentence gives only a 2013 song title and does not mention Natan."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q102297805"   # Natan
+reason = "Claude's stage check: database check: The sentence only gives a 2013 song title and does not mention Natan."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4075577"   # Vadim Baykov
+reason = "Claude's stage check: database check: The sentence says he was artistic director of her ensemble, not that they performed together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3986754"   # Basta
+reason = "Claude's stage check: database check: The sentence is only a song title and does not mention Basta."
+review = true

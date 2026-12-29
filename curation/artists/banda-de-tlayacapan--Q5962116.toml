@@ -1,0 +1,26 @@
+# Banda de Tlayacapan
+artist = "wd:Q5962116"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q10858245"   # Banda Brigido Santamaría
+reason = "Claude's stage check: database check: The sentence means the person Brígido Santamaría, but the item is a band named after him."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q168383"   # Universal Pictures
+reason = "Claude's stage check: database check: The sentence means the Universal Studios site in Los Angeles, but the item is the film company Universal Pictures."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2208978"   # Alamannia
+reason = "Claude's stage check: database check: The sentence means modern Germany, but the item is the early medieval territory of Alamannia."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q79754"   # Querétaro
+reason = "Claude's stage check: database check: \"Querétaro, Qro.\" means the city of Querétaro (Q173121), but the item is the state."
+review = true

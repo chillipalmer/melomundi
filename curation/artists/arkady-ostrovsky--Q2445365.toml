@@ -1,0 +1,20 @@
+# Arkady Ostrovsky
+artist = "wd:Q2445365"
+
+[[reject]]
+role = "studied"
+place = "wd:Q5061898"   # Central Technical School
+reason = "Claude's stage check: database check: The sentence means a Soviet music college, but the item is a high school in Toronto."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4493514"   # Furmanny Lane
+reason = "Claude's stage check: database check: The sentence gives house 18, but the fact is matched only to the whole lane."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q649"   # Moscow
+reason = "Claude's stage check: database check: The sentence gives a full street address (Ogaryova Street 13), so Moscow alone is less specific than stated."
+review = true

@@ -1,0 +1,8 @@
+# Andmesh Kamaleng
+artist = "wd:Q31174410"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q407814"   # Air Supply
+reason = "Claude's stage check: database check: Air Supply only performed the hit; it was written by Jim Steinman."
+review = true

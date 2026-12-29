@@ -1,0 +1,38 @@
+# Stompin' Tom Connors
+artist = "wd:Q3499695"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4546141"   # 100 King Street
+reason = "Claude's stage check: database check: The item is a building in Manchester, England, not the King Street of Connors's home."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5645104"   # Hamilton Place
+reason = "Claude's stage check: database check: The item is a shopping complex in Chattanooga, Tennessee, not the Hamilton Place concert venue."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3448672"   # Rue King
+reason = "Claude's stage check: database check: The item is Rue King in Sherbrooke, a searched namesake with nothing in the sentence placing his home there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3449945"   # Saint Patrick Street
+reason = "Claude's stage check: database check: The street is in Saint John, New Brunswick, but the item is a street in Montreal."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q83609"   # Acton
+reason = "Claude's stage check: database check: The studio is in Acton, Ontario, but the item is Acton in London."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1863414"   # Ballinafad
+reason = "Claude's stage check: database check: The item is a village in Sligo, Ireland, but the farm was at Ballinafad near Erin, Ontario."
+review = true

@@ -1,0 +1,8 @@
+# Han Hong
+artist = "wd:Q463835"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1026100"   # Lhasa District
+reason = "Claude's stage check: database check: The sentence means the city of Lhasa, but the item is only a district within it."
+review = true

@@ -1,0 +1,26 @@
+# The Killers
+artist = "wd:Q220730"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q5336924"   # Eden Studios
+reason = "Claude's stage check: database check: The sentence says tracks were mixed at Eden Studios, not recorded there."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q615471"   # M83
+reason = "Claude's stage check: database check: The sentence names Anthony Gonzalez, a person, as producer, but the match is his band M83."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1326315"   # Townhouse Studios
+reason = "Claude's stage check: database check: The band was mixing tracks at Townhouse Studios, not recording there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q179224"   # Dover
+reason = "Claude's stage check: database check: The festival was in Dover, Delaware, but the item is Dover in England."
+review = true

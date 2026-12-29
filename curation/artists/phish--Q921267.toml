@@ -1,0 +1,32 @@
+# Phish
+artist = "wd:Q921267"
+
+[[reject]]
+role = "performed"
+place = "wd:Q6225"   # Coventry
+reason = "Claude's stage check: database check: The festival was in Coventry, Vermont, not Coventry in England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: The sentence only says Anastasio inducted Genesis in New York, not that Phish performed."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q819016"   # Carlos Santana
+reason = "Claude's stage check: database check: The sentence only calls Santana as significant as the Grateful Dead and never states an influence on Phish."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q79728"   # Auburn
+reason = "Claude's stage check: database check: The concert was in Auburn, Maine, but the item is Auburn, Alabama."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q179224"   # Dover
+reason = "Claude's stage check: database check: The item is Dover in England, not Dover, Delaware."
+review = true

@@ -1,0 +1,32 @@
+# Anna Netrebko
+artist = "wd:Q78516"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2258852"   # Schönbrunn
+reason = "Claude's stage check: database check: The concert is at Schönbrunn in Vienna, but the match is a suburb of Wunsiedel in Bavaria."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4160870"   # Dzintari
+reason = "Claude's stage check: database check: She sang in the Dzintari concert hall (Q555767), but the item is the Dzintari neighbourhood."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q19908995"   # Zaryadye Park
+reason = "Claude's stage check: database check: The item is Zaryadye Park, while the concert hall has its own item (Q56581148)."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q55019"   # Covent Garden
+reason = "Claude's stage check: database check: The sentences mean the opera house at Covent Garden, but the item is the London district."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence specifies Versailles, but the fact gives only Paris."
+review = true

@@ -1,0 +1,14 @@
+# Dona Onete
+artist = "wd:Q16337363"
+
+[[reject]]
+role = "performed"
+place = "wd:Q191133"   # Fátima
+reason = "Claude's stage check: database check: The sentence means the Fátima neighbourhood of Belém, Brazil, not Fátima in Portugal."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18483747"   # Centro Cultural e Turístico Tancredo Neves
+reason = "Claude's stage check: database check: The sentence names the Teatro Margarida Schivasappa, which has its own item; the match is the wider cultural centre."
+review = true

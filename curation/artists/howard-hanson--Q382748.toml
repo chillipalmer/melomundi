@@ -1,0 +1,20 @@
+# Howard Hanson
+artist = "wd:Q382748"
+
+[[reject]]
+role = "performed"
+place = "wd:Q160409"   # Central Park
+reason = "Claude's stage check: database check: The sentence names the more specific Naumburg Bandshell, not just Central Park."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q6842463"   # Midland University
+reason = "Claude's stage check: database check: The sentence means Luther College in Wahoo, while the item is Midland University in Fremont, another town."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5061610"   # Central Park Mall
+reason = "Claude's stage check: database check: The item is the Central Park Mall, while the Naumburg Bandshell has its own item (Q124784443)."
+review = true
