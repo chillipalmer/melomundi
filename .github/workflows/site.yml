@@ -6,7 +6,7 @@ name: Melomundi site
 # CLOUDFLARE_ACCOUNT_ID.
 on:
   workflow_run:
-    workflows: ["Claude reads articles"]     # the database is built from the readings (pilot/llm-readings)
+    workflows: ["Claude reads articles", "Listen: YouTube"]     # the database is built from the readings (pilot/llm-readings)
     types: [completed]
   push:
     branches: ["main"]
@@ -33,6 +33,8 @@ jobs:
           git fetch -q --depth 1 origin site-data || git fetch -q --depth 1 origin pilot-results
           mkdir -p app/data
           git archive FETCH_HEAD app-data | tar -x -C app/data --strip-components=1
+          # the videos found for musicians Deezer doesn't have (never kept in the history: YouTube's terms)
+          git fetch -q --depth 1 origin listen-data && git show FETCH_HEAD:listen_yt.json > app/data/listen_yt.json || rm -f app/data/listen_yt.json
           ls -la app/data
       - uses: cloudflare/wrangler-action@v3
         with:

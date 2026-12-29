@@ -907,7 +907,12 @@ getJSON("data/core.json", (n, total) => {
 }).then(core => {
   status("Drawing the map…");
   index(core); firstYear(); $("#loading").remove();
-  getJSON("listen.json").then(l => { D.L = l; redraw(); }).catch(() => {});      // the map works without it
+  // the map works without these; data/listen_yt.json: a video for musicians without a player (listen/youtube.py)
+  const quiet = u => getJSON(u).catch(() => ({}));
+  Promise.all([quiet("listen.json"), quiet("data/listen_yt.json")]).then(([l, y]) => {
+    for (const [q, x] of Object.entries(y)) { const id = "wd:" + q; if (x.v && !(l[id] || [])[0]) l[id] = ["y", x.v, ...(l[id] || []).slice(2)]; }
+    D.L = l; redraw();
+  });
   // saved edits the map now has: drop them (a build that started after the save includes it)
   if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }
   if (S.genre && !D.G.has(S.genre)) S.genre = null; setGenre(S.genre);
