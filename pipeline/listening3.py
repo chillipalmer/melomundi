@@ -1,7 +1,7 @@
 """Deezer for every read musician: ids for new ones (Wikidata, MusicBrainz, Deezer's search by exact name), whether the
 player has anything to play, and evidence for telling namesakes apart (MusicBrainz' titles). Writes reports/listen_dz.json."""
 import json, os, re, time, unicodedata, urllib.error, urllib.parse, urllib.request
-ALL = json.load(open("pipeline/listen_all.json"))["all"]; I = json.load(open("reports/listen_ids.json")); M = json.load(open("reports/listen_more.json"))
+P, NP = int(os.environ.get("PART", 0)), int(os.environ.get("PARTS", 1)); ALL = json.load(open("pipeline/listen_all.json"))["all"][P::NP]; I = json.load(open("reports/listen_ids.json")); M = json.load(open("reports/listen_more.json"))
 UA = {"User-Agent": "Melomundi/1.0 (https://github.com/chillipalmer/melomundi)", "Accept": "application/json"}; TOK = os.environ.get("WIKIMEDIA_TOKEN", "")
 bad = {"mb": 0, "dz": 0, "wd": 0}
 def get(u, kind):
@@ -28,7 +28,7 @@ for i in range(0, len(new), 50):
     for q, e in d.get("entities", {}).items():
         I[q] = {v: [c["mainsnak"]["datavalue"]["value"] for c in e.get("claims", {}).get(p, []) if c["mainsnak"].get("datavalue") and c.get("rank") != "deprecated"] for p, v in PR.items() if e.get("claims", {}).get(p)}
     time.sleep(1)
-json.dump(I, open("reports/listen_ids.json", "w")); print("new", len(new), flush=True)
+json.dump({q: I[q] for q, _ in ALL if q in I}, open(f"reports/listen_ids_{P}.json", "w")); print("new", len(new), flush=True)
 def more(q, name):
     o = {"name": name, "aliases": []}; mb = (I.get(q, {}).get("musicbrainz") or [None])[0]
     if mb:
@@ -72,7 +72,7 @@ for i, (q, name) in enumerate(ALL):
                 d = get(f"https://musicbrainz.org/ws/2/release-group?artist={mb}&limit=100&fmt=json", "mb"); time.sleep(1.05)
                 o["mb_titles"] = [x["title"] for x in d.get("release-groups", [])]
     out[q] = o
-    if i % 100 == 0: print(i, int(time.time() - t0), bad, flush=True); json.dump(out, open("reports/listen_dz.json", "w"), ensure_ascii=False)
-json.dump(out, open("reports/listen_dz.json", "w"), ensure_ascii=False, indent=0); json.dump(M, open("reports/listen_more.json", "w"), ensure_ascii=False, indent=0)
+    if i % 100 == 0: print(i, int(time.time() - t0), bad, flush=True); json.dump(out, open(f"reports/listen_dz_{P}.json", "w"), ensure_ascii=False)
+json.dump(out, open(f"reports/listen_dz_{P}.json", "w"), ensure_ascii=False, indent=0); json.dump({q: M[q] for q, _ in ALL if q in M}, open(f"reports/listen_more_{P}.json", "w"), ensure_ascii=False, indent=0)
 def ok(r): return any(x[3] for x in r["top"]) or "album" in r
 print("done", bad, "sure", sum("sure" in o for o in out.values()), "that play", sum(any(map(ok, o.get("sure", []))) for o in out.values()), "maybe", sum("maybe" in o for o in out.values()), "that play", sum(any(map(ok, o.get("maybe", []))) for o in out.values()))
