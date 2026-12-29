@@ -1,0 +1,154 @@
+[
+ {
+  "key": "kompa",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "tango",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "argentine-folklore",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "wrong",
+    "why": "The 1950s 'folklore boom' is when the music established itself as a main popular genre, not when it began; the same sentence has it gaining popularity already in the 1930s and 1940s."
+   }
+  ],
+  "better": [],
+  "doubt": "The text gives no starting date for the genre as a whole, only for single dances and styles (malambo in the early 17th century, several dances after 1810). A person should decide whether the app means the traditional music or the modern 'folkloric projection' music."
+ },
+ {
+  "key": "nueva-cancion",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [
+   {
+    "place": "Argentina",
+    "date": "196X",
+    "article": "en:Nueva canción",
+    "quote": "Nueva canción then surfaced almost simultaneously during the 1960s in Argentina, Chile, Uruguay and Spain."
+   },
+   {
+    "place": "Uruguay",
+    "date": "196X",
+    "article": "en:Nueva canción",
+    "quote": "Nueva canción then surfaced almost simultaneously during the 1960s in Argentina, Chile, Uruguay and Spain."
+   },
+   {
+    "place": "Spain",
+    "date": "196X",
+    "article": "en:Nueva canción",
+    "quote": "Nueva canción then surfaced almost simultaneously during the 1960s in Argentina, Chile, Uruguay and Spain."
+   }
+  ]
+ },
+ {
+  "key": "musica-criolla",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_narrow",
+    "date": "unsupported",
+    "why": "The text gives the central coast of Peru as the origin, not Lima alone. The 19th-century quote is about the Peruvian polka, one subgenre; no date is given for música criolla itself."
+   }
+  ],
+  "better": [
+   {
+    "place": "Central coast of Peru",
+    "date": null,
+    "article": "en:Música criolla",
+    "quote": "Central coast of  Peru"
+   }
+  ]
+ },
+ {
+  "key": "afro-peruvian",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "wrong",
+    "why": "The 1950s are the date of a revival, as the quote itself says. The music was first developed by enslaved black people in Peru, and the text describes its rhythms being played in colonial times."
+   }
+  ],
+  "better": [],
+  "doubt": "The text points to the colonial period but gives no years, so no replacement date is offered. A person could decide on a span for colonial Peru."
+ },
+ {
+  "key": "andean-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [
+   {
+    "place": "Ecuador",
+    "date": null,
+    "article": "en:Andean music",
+    "quote": "Original chants and melodies come from the general area inhabited by Quechuas (originally from Peru, Bolivia, Ecuador, Chile)"
+   },
+   {
+    "place": "Chile",
+    "date": null,
+    "article": "en:Andean music",
+    "quote": "Original chants and melodies come from the general area inhabited by Quechuas (originally from Peru, Bolivia, Ecuador, Chile)"
+   }
+  ],
+  "doubt": "The year 1532 is not in the text, which says only 'prior to European contact', and that phrase strictly describes the peoples the original melodies come from. The text adds that this early music was later fused with other elements, so a person may prefer a later start for the present genre."
+ },
+ {
+  "key": "cumbia",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "missing",
+    "why": "The claim has no date, but the text reports cumbiambas (another name for cumbia) being celebrated at Arjona on 18 June 1821, so the genre existed by then."
+   }
+  ],
+  "better": [
+   {
+    "place": "Caribbean region of Colombia",
+    "date": "../1821",
+    "article": "en:Cumbia (Colombia)",
+    "quote": "June 18, 1821; but the picturesque town of Arjona showed the purest serenity in the starry sky, and the cheerful bustle of gaitas and cumbiambas"
+   }
+  ],
+  "doubt": "The sources disagree. The Spanish article places the mixing that produced cumbia in the Conquest and viceregal period, while the Portuguese one says it arose in the 20th century. The narrower origin is also disputed: the Momposina depression (stated as fact in Portuguese) or Cartagena."
+ }
+]

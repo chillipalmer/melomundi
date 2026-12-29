@@ -1,0 +1,139 @@
+[
+ {
+  "key": "ambient",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The text gives the 1960s and 1970s together as the time of origin, and says the music was developing in the 1970s; the 1960s alone is too narrow."
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The text gives the 1960s and 1970s together as the time of origin, and says the music was developing in the 1970s; the 1960s alone is too narrow."
+   }
+  ],
+  "better": [
+   {
+    "place": "Japan",
+    "date": "1960/1979",
+    "article": "en:Ambient music",
+    "quote": "1960s–70s, Japan and United Kingdom"
+   },
+   {
+    "place": "United Kingdom",
+    "date": "1960/1979",
+    "article": "en:Ambient music",
+    "quote": "1960s–70s, Japan and United Kingdom"
+   }
+  ],
+  "doubt": "Only the infobox names Japan and the United Kingdom as origins; the article body names no place of origin and also cites American, German and Jamaican pioneers."
+ },
+ {
+  "key": "classical-western-art-music",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_narrow",
+    "date": "wrong",
+    "why": "The quote is about the Notre Dame school, creators of the ars antiqua style, not the start of classical music. The text roots the tradition in the churches and courts of Europe and has it written down since at least the ninth century, long before 1160."
+   }
+  ],
+  "better": [
+   {
+    "place": "Europe",
+    "date": null,
+    "article": "en:Classical music",
+    "quote": "Rooted in the patronage of churches and royal courts in Europe, surviving early medieval music is chiefly religious, monophonic and vocal."
+   },
+   {
+    "place": "Europe",
+    "date": "../899",
+    "article": "en:Classical music",
+    "quote": "Since at least the ninth century, it has been primarily a written tradition"
+   }
+  ],
+  "doubt": "The claim comes from a book not seen here, which may deliberately start the genre with Notre Dame polyphony (the text says that school first fully explored organized rhythms and polyphony). The articles contradict 1160 as the start of the whole tradition, which they trace even to the early Christian Church. A person should decide which start the app means."
+ },
+ {
+  "key": "opera-singers",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "chanson",
+  "claims": [
+   {
+    "n": 0,
+    "place": "wrong",
+    "date": "wrong",
+    "why": "The Montmartre quote is about chanson réaliste, one later sub-style, and carries no date. The text gives late medieval France as the origin of chanson, with Machaut composing chansons in the 14th century."
+   }
+  ],
+  "better": [
+   {
+    "place": "France",
+    "date": "1300/1499",
+    "article": "en:Chanson",
+    "quote": "Late medieval era, France"
+   }
+  ],
+  "doubt": "The article covers several things called chanson: medieval and Renaissance song, chanson réaliste, and a French pop style that emerged in the 1950s and 1960s. A person should decide which one the app means. The years 1300/1499 are my reading of 'late medieval era'; the text gives no years for it."
+ },
+ {
+  "key": "gypsy-jazz",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "canzone-napoletana",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "wrong",
+    "why": "The 1830s are when the song 'became a formal institution' through the Piedigrotta competition, not when it began; the text also mentions a compendium of Neapolitan song dating back to the twelfth century."
+   }
+  ],
+  "better": [],
+  "doubt": "The text gives no clear starting date. A person should decide whether the app wants the classic, composed Neapolitan song (from the 1830s) or the older tradition. Naples as the origin is implied by the language and the festival rather than stated outright."
+ },
+ {
+  "key": "italian-canzone-d-autore",
+  "claims": [
+   {
+    "n": 0,
+    "place": "unsupported",
+    "date": "unsupported",
+    "why": "The quote says where and when the Genoese School developed. The text only calls that school 'mainly linked' to the canzone d'autore and never says where or when the genre itself began."
+   }
+  ],
+  "better": [],
+  "doubt": "Genoa in the 1960s is plausible, since the text puts many first-generation cantautori there, but an article on the canzone d'autore itself is needed to confirm it."
+ },
+ {
+  "key": "fado",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ }
+]

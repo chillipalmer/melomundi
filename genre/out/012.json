@@ -1,0 +1,160 @@
+[
+ {
+  "key": "afrobeats",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "right"
+   },
+   {
+    "n": 2,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "juju",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "imprecise",
+    "why": "One sentence says it emerged in 1932, but the text repeatedly has it beginning in the 1920s with Tunde King and becoming a recognizable genre only in the mid-1930s."
+   }
+  ],
+  "better": [
+   {
+    "place": "Lagos, Nigeria",
+    "date": "192X",
+    "article": "en:Jùjú music",
+    "quote": "It first began developing in the 1920s with Tunde King"
+   }
+  ],
+  "doubt": "The article contradicts itself: begun in the 1920s, emerged in 1932, recognizable from the mid-1930s. A person should decide which counts as the start."
+ },
+ {
+  "key": "fuji",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": []
+ },
+ {
+  "key": "congolese-rumba",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The infobox narrows the origin to the late 1930s."
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "imprecise",
+    "why": "The infobox narrows the origin to the late 1930s."
+   }
+  ],
+  "better": [
+   {
+    "place": "Kinshasa",
+    "date": "1937/1939",
+    "article": "en:Congolese rumba",
+    "quote": "Late 1930s in the Congos (esp. Kinshasa and Brazzaville)"
+   },
+   {
+    "place": "Brazzaville",
+    "date": "1937/1939",
+    "article": "en:Congolese rumba",
+    "quote": "Late 1930s in the Congos (esp. Kinshasa and Brazzaville)"
+   }
+  ],
+  "doubt": "The dates conflict: the infobox says late 1930s, but the lead says the genre emerged in the mid-20th century and that Cuban son turned maringa into Congolese rumba in the mid-1940s and 1950s."
+ },
+ {
+  "key": "soukous",
+  "claims": [
+   {
+    "n": 0,
+    "place": "too_wide",
+    "date": "right",
+    "why": "The text names Brazzaville, within the Republic of the Congo, as the place where many musicologists put the origins."
+   },
+   {
+    "n": 1,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [
+   {
+    "place": "Brazzaville",
+    "date": null,
+    "article": "en:Soukous",
+    "quote": "Many musicologists place the origins of soukous in Brazzaville instead of Kinshasa."
+   },
+   {
+    "place": "Brazzaville",
+    "date": "1966",
+    "article": "en:Soukous",
+    "quote": "introducing the soukous style to Brazzaville nightlife around 1966"
+   }
+  ],
+  "doubt": "The article calls the origins a matter of dispute: Franco and TPOK Jazz in Kinshasa, or Orchestre Sinza Kotoko in Brazzaville. A person should decide whether to keep both countries."
+ },
+ {
+  "key": "mande-griot",
+  "claims": [
+   {
+    "n": 0,
+    "place": "unsupported",
+    "date": "unsupported",
+    "why": "The quote names a first professional griot but gives no place or date, and does not appear in the text supplied. The articles only call griots West African and never say where or when their music began."
+   }
+  ],
+  "better": [],
+  "doubt": "From my own knowledge, Balla Fasséké is by tradition the griot of Sundiata Keita, founder of the Mali Empire in the 13th century, so the claim is plausible, but the text here does not show it."
+ },
+ {
+  "key": "desert-blues",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [],
+  "doubt": "The infobox says 1980s to 1990s, but the body calls Tinariwen the originators and has them forming in 1979 in camps sponsored by Gaddafi. A person may prefer 1979 as the start."
+ },
+ {
+  "key": "ethio-jazz",
+  "claims": [
+   {
+    "n": 0,
+    "place": "right",
+    "date": "right"
+   }
+  ],
+  "better": [
+   {
+    "place": "Northern Ethiopia",
+    "date": "195X",
+    "article": "en:Ethio-jazz",
+    "quote": "1950s, Addis Ababa and northern Ethiopia"
+   }
+  ]
+ }
+]
