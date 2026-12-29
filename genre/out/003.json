@@ -1,0 +1,77 @@
+[
+ {"key": "punk-rock",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The lead names New York City among the first underground scenes. The text narrows the date to the mid-1970s, not the whole decade."},
+   {"n": 1, "place": "too_narrow", "date": "imprecise", "why": "The text gives England or the United Kingdom as an origin and never says the genre began in London. The date is narrowed to the mid-1970s."}
+  ],
+  "better": [
+   {"place": "New York City", "date": "1974/1976", "article": "en:Punk rock", "quote": "Punk rock (or simply punk) is a genre of rock music that emerged in the mid-1970s."},
+   {"place": "United Kingdom", "date": "1974/1976", "article": "en:Punk rock", "quote": "Mid-1970s, United States, United Kingdom, and Australia"},
+   {"place": "Australia", "date": "1974/1976", "article": "en:Punk rock", "quote": "Mid-1970s, United States, United Kingdom, and Australia"}
+  ],
+  "doubt": "New York City is listed as one of several scenes (also Ohio, Australia, France, England) the term was associated with by the mid-1970s; the infobox says only United States. A person may prefer the country."},
+ {"key": "indie-alternative-rock",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The infobox gives late 1970s to early 1980s, clearly narrower than two whole decades."},
+   {"n": 1, "place": "right", "date": "imprecise", "why": "The infobox gives late 1970s to early 1980s, clearly narrower than two whole decades."}
+  ],
+  "better": [
+   {"place": "United States", "date": "1975/1984", "article": "en:Alternative rock", "quote": "Late 1970s to early 1980s, United States and United Kingdom"},
+   {"place": "United Kingdom", "date": "1975/1984", "article": "en:Alternative rock", "quote": "Late 1970s to early 1980s, United States and United Kingdom"}
+  ]},
+ {"key": "electronic",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The quote dates electroacoustic tape music, one branch. For electronic music as a whole the infobox gives early to mid-20th century, and the lead puts the first compositions with electronic instruments in the 1920s and 1930s."},
+   {"n": 1, "place": "right", "date": "imprecise", "why": "The quote dates electroacoustic tape music, one branch. For electronic music as a whole the infobox gives early to mid-20th century, a clearly wider span."}
+  ],
+  "better": [
+   {"place": "Europe", "date": "1900/1960", "article": "en:Electronic music", "quote": "Early-to-mid-20th century, in the United States, Europe, Egypt, Jamaica, Japan, and USSR"},
+   {"place": "Egypt", "date": "1900/1960", "article": "en:Electronic music", "quote": "Early-to-mid-20th century, in the United States, Europe, Egypt, Jamaica, Japan, and USSR"},
+   {"place": "United States", "date": "1900/1960", "article": "en:Electronic music", "quote": "Early-to-mid-20th century, in the United States, Europe, Egypt, Jamaica, Japan, and USSR"},
+   {"place": "Japan", "date": "1900/1960", "article": "en:Electronic music", "quote": "Early-to-mid-20th century, in the United States, Europe, Egypt, Jamaica, Japan, and USSR"},
+   {"place": "Jamaica", "date": "1900/1960", "article": "en:Electronic music", "quote": "Early-to-mid-20th century, in the United States, Europe, Egypt, Jamaica, Japan, and USSR"},
+   {"place": "USSR", "date": "1900/1960", "article": "en:Electronic music", "quote": "Early-to-mid-20th century, in the United States, Europe, Egypt, Jamaica, Japan, and USSR"},
+   {"place": "Germany", "date": "1953", "article": "en:Electronic music", "quote": "Music produced solely from electronic generators was first produced in Germany in 1953 by Karlheinz Stockhausen."}
+  ],
+  "doubt": "A person should decide whether the genre means all electronic music (many origins, early to mid-20th century) or its tape-music beginnings. If the latter, the 1940s hold for France and Egypt, and the text names Paris (musique concrète, 1948) and Cairo (El-Dabh, 1944). The 1953 Germany date is for purely electronic music only."},
+ {"key": "house",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The lead narrows the date to the early to mid-1980s."}
+  ],
+  "better": [
+   {"place": "Chicago", "date": "1980/1986", "article": "en:House music", "quote": "evolved slowly in the early/mid 1980s as DJs began altering disco songs"}
+  ]},
+ {"key": "techno",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The text narrows the date to the first half of the 1980s (the infobox says mid-1980s)."}
+  ],
+  "better": [
+   {"place": "Detroit", "date": "1980/1984", "article": "en:Techno", "quote": "Techno emerged in and around Detroit in the first half of the 1980s."}
+  ],
+  "doubt": "The article disagrees with itself on the date: first half of the 1980s in the history section, mid-1980s in the infobox, and 1985 for what is generally considered the first techno production. It also reports German literature that has the style emerging in 1990."},
+ {"key": "musical-theatre",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"},
+   {"n": 1, "place": "right", "date": "right"},
+   {"n": 2, "place": "right", "date": "right"}
+  ],
+  "better": [],
+  "doubt": "The date is for modern Western musical theatre. The same article calls 18th-century British ballad operas such as The Beggar's Opera (1728) forms of musical theatre."},
+ {"key": "film-score",
+  "claims": [
+   {"n": 0, "place": "right", "date": "wrong", "why": "The article calls the music Gaston Paulin wrote for Émile Reynaud's Théâtre optique in 1892 the first film music; 1908 is the first original score for a film by a renowned composer."}
+  ],
+  "better": [
+   {"place": "France", "date": "1892", "article": "fr:Musique de film", "quote": "Un an plus tard, en 1892, Émile Reynaud avait inventé le dessin animé avec son Théâtre optique."},
+   {"place": "France", "date": "1892", "article": "fr:Musique de film", "quote": "C'était les premières musiques de film"}
+  ],
+  "doubt": "The article contradicts itself: it calls the 1892 music the first film music, then calls Saint-Saëns's 1908 score the first original music for a film. A person should choose between animated projections and cinema film. France is inferred from the French inventor and production company; no sentence states the place outright."},
+ {"key": "minimalism",
+  "claims": [
+   {"n": 0, "place": "too_wide", "date": "imprecise", "why": "The lead places the origin on the West Coast, particularly around the Bay Area, and dates it to the late 1950s and early 1960s."}
+  ],
+  "better": [
+   {"place": "San Francisco Bay Area, United States", "date": "1955/1964", "article": "en:Minimal music", "quote": "The approach originated on the West Coast of the United States in the late 1950s and early 1960s, particularly around the Bay Area"}
+  ],
+  "doubt": "The infobox says only early 1960s, while the lead includes the late 1950s and the text names works from 1958 and 1959."}
+]

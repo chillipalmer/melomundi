@@ -1,0 +1,59 @@
+[
+ {"key": "soca",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The text narrows the beginning to the early 1970s."}
+  ],
+  "better": [
+   {"place": "Trinidad and Tobago", "date": "1970/1974", "article": "en:Soca music", "quote": "Soca began its development in the early 1970s and grew in popularity throughout that decade."}
+  ]},
+ {"key": "son-cubano",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": [],
+  "doubt": "The infobox says mid-19th century, but the lead says late 19th century and the history puts only the precursors in the mid-to-late 19th century. The article also reports Peter Manuel's alternative hypothesis that much of the son's structure came from the contradanza in Havana."},
+ {"key": "salsa",
+  "claims": [
+   {"n": 0, "place": "right", "date": "unsupported", "why": "The article dates the use of the word salsa in New York and the genre's popularity and spread to the late 1960s and 1970s, but gives no date for when the genre itself began."}
+  ],
+  "better": [],
+  "doubt": "The claim's second quote (\"New York City in the late 1960s and early 1970s\") is not in the article text given here; it may come from another article. A person should check that source before dropping the date."},
+ {"key": "bolero",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": []},
+ {"key": "merengue",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": []},
+ {"key": "bachata",
+  "claims": [
+   {"n": 0, "place": "too_wide", "date": "imprecise", "why": "The Spanish article names Santo Domingo, in its bars and brothels, during the 1960s and early 1970s. The claim's own quotes say only 20th century."}
+  ],
+  "better": [
+   {"place": "Santo Domingo, Dominican Republic", "date": "1960/1974", "article": "es:Bachata", "quote": "La bachata surgió en la marginalidad urbana de los bares y burdeles de Santo Domingo, durante los años 60 y principios de los 70"}
+  ],
+  "doubt": "The two articles disagree. The English one says bachata originated in the countryside and already existed informally before the first official recording in 1962, under a heading that puts its origins in the 1950s. If a person prefers it, the country should stay and the date should be earlier."},
+ {"key": "reggaeton",
+  "claims": [
+   {"n": 0, "place": "too_wide", "date": "right", "why": "The history section traces origins of the genre to Panama City."},
+   {"n": 1, "place": "right", "date": "right"}
+  ],
+  "better": [
+   {"place": "Panama City, Panama", "date": "1985/1989", "article": "en:Reggaeton", "quote": "There are origins of reggaeton traced to Panama City and Afro-Caribbean canal workers."},
+   {"place": "Panama City, Panama", "date": "1985/1989", "article": "en:Reggaeton", "quote": "arose from the Spanish reggae of Panama during the late 1980s"},
+   {"place": "Miami, United States", "date": "1990/1994", "article": "en:Reggaeton", "quote": "Early 1990s in Puerto Rico and Miami"}
+  ],
+  "doubt": "The Panama City sentence is in a section on earlier influences, so it may describe the roots rather than the genre itself; a person may prefer to keep Panama. Miami is named only in the infobox."},
+ {"key": "zouk",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The text narrows the date to the early 1980s."},
+   {"n": 1, "place": "right", "date": "imprecise", "why": "The text narrows the date to the early 1980s."}
+  ],
+  "better": [
+   {"place": "Guadeloupe", "date": "1980/1984", "article": "en:Zouk", "quote": "Early 1980s, French Antilles ( esp.  Guadeloupe and Martinique)"},
+   {"place": "Martinique", "date": "1980/1984", "article": "en:Zouk", "quote": "Early 1980s, French Antilles ( esp.  Guadeloupe and Martinique)"}
+  ]}
+]
