@@ -3,13 +3,7 @@
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import genre_split as G
-T = {"Zé Miguel": [("pt", "Zé Miguel cantor compositor Amapá"), ("pt", "Zé Miguel músico Macapá")], "Spiridon Shishigin": [("ru", "Шишигин Спиридон хомус"), ("sah", "Шишигин Спиридон"), ("en", "Shishigin khomus")],
- "Neuber Uchôa": [("pt", "Neuber Uchôa Roraima cantor")], "Mestrinho": [("pt", "Mestrinho sanfoneiro Sergipe"), ("en", "Mestrinho accordionist")], "Genésio Tocantins": [("pt", "Genésio Tocantins cantor")],
- "David Angu": [("en", "David Angu Arunachal singer")], "Mukund Nayak": [("en", "Mukund Nayak folk singer Jharkhand"), ("hi", "मुकुंद नायक")], "Tapta": [("en", "Tapta Manipuri singer Loukrakpam Jayenta"), ("mni", "Tapta")],
- "Xu Feiping": [("en", "Xu Feiping pianist"), ("zh", "许斐平 钢琴家")], "Ren Tongxiang": [("en", "Ren Tongxiang suona"), ("zh", "任同祥 唢呐")], "Su Yang": [("zh", "苏阳 民谣 银川 歌手"), ("en", "Su Yang singer Yinchuan")],
- "Buyi": [("zh", "布衣乐队 银川"), ("en", "Buyi rock band Ningxia")], "Shanren": [("en", "Shanren band Yunnan"), ("zh", "山人乐队 云南")], "Jack Gladstone": [("en", "Jack Gladstone Blackfeet singer")],
- "Semyon Nyaruy": [("ru", "Няруй Семён Николаевич композитор ненецкий"), ("ru", "Семён Няруй Сейко")], "Hasan Bahasyuan": [("id", "Hasan Bahasyuan"), ("id", "Hasan Bahasyuan pencipta lagu Kaili")],
- "Iwan Tompo": [("id", "Iwan Tompo penyanyi Makassar")], "Rafly": [("id", "Rafly Kande penyanyi Aceh")], "Sabjilar": [("ru", "Сабжилар хакасский ансамбль"), ("en", "Sabjilar Khakas")], "Ramón Navarro": [("es", "Ramón Navarro chayero La Rioja cantautor")]}
+T = {'Gopal Nayak': [['en', 'Gopal Nayak'], ['en', 'Gopal Nayak musician Deccan Amir Khusrau'], ['hi', 'गोपाल नायक संगीतकार']], 'Rana Kumbha': [['en', 'Kumbha of Mewar']], 'Hermann Damen': [['de', 'Hermann Damen Sangspruchdichter'], ['en', 'Hermann Damen Minnesänger']], 'Der Kanzler': [['de', 'Der Kanzler Sangspruchdichter'], ['de', 'Kanzler Minnesänger Codex Manesse']], 'Nikephoros Ethikos': [['el', 'Νικηφόρος Ηθικός μελουργός'], ['en', 'Nikephoros Ethikos composer']], 'Ioannis Glykys': [['el', 'Ιωάννης Γλυκύς πρωτοψάλτης'], ['en', 'Ioannis Glykys composer protopsaltes']], 'Regenbogen': [['en', 'Barthel Regenbogen'], ['de', 'Barthel Regenbogen']]}
 out = {}
 for name, qs in T.items():
     out[name] = []
