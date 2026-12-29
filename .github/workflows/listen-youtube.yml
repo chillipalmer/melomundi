@@ -1,0 +1,32 @@
+name: "Listen: YouTube"
+# Looks for a YouTube video for musicians Deezer doesn't have (listen/youtube.py), a day's free searches at a time, and
+# checks again the ones it has. The result is on the branch listen-data, one commit that is replaced each time.
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+    inputs:
+      searches: { description: "Searches at most", default: "90" }
+permissions:
+  contents: write
+concurrency: { group: listen-youtube }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Look
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SEARCHES: ${{ inputs.searches || '90' }}
+        run: |
+          mkdir -p state
+          git fetch -q --depth 1 origin listen-data && git archive FETCH_HEAD | tar -x -C state || echo "first run"
+          python3 listen/youtube.py "$SEARCHES"
+      - name: Keep the result, without its history
+        run: |
+          cd state && git init -q -b listen-data && git config user.name chillipalmer && git config user.email chillipalmer@users.noreply.github.com
+          git add listen_yt.json review.json && git commit -qm "YouTube videos, $(date -u +%F)"
+          git -c http.https://github.com/.extraheader="$(git -C .. config --get http.https://github.com/.extraheader)" push -q -f "https://github.com/$GITHUB_REPOSITORY" listen-data
