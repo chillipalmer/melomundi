@@ -1,0 +1,68 @@
+[
+ {"key": "banda-sinaloense",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The infobox and the lead narrow the date to the middle of the 19th century."}
+  ],
+  "better": [
+   {"place": "Sinaloa", "date": "1840/1860", "article": "en:Banda music", "quote": "Mid-19th century in Sinaloa"}
+  ],
+  "doubt": "The article is about banda music in general and disagrees with itself: the infobox says Sinaloa, but the lead says the first bandas were formed in southern and central Mexico. The mid-19th-century date is for banda as a whole; nothing dates the Sinaloan style separately."},
+ {"key": "corridos-tumbados",
+  "claims": [
+   {"n": 0, "place": "too_wide", "date": "imprecise", "why": "The text names northwestern Mexico, particularly Sinaloa, Sonora and Jalisco. It narrows the date to the late 2010s."},
+   {"n": 1, "place": "too_wide", "date": "imprecise", "why": "The text names the southwestern United States. It narrows the date to the late 2010s."}
+  ],
+  "better": [
+   {"place": "Sinaloa, Mexico", "date": null, "article": "en:Corridos tumbados", "quote": "emerged in northwestern Mexico and the southwestern United States, particularly in Sinaloa, Sonora, and Jalisco"},
+   {"place": "Sonora, Mexico", "date": null, "article": "en:Corridos tumbados", "quote": "emerged in northwestern Mexico and the southwestern United States, particularly in Sinaloa, Sonora, and Jalisco"},
+   {"place": "Jalisco, Mexico", "date": null, "article": "en:Corridos tumbados", "quote": "emerged in northwestern Mexico and the southwestern United States, particularly in Sinaloa, Sonora, and Jalisco"},
+   {"place": "Southwestern United States", "date": null, "article": "en:Corridos tumbados", "quote": "emerged in northwestern Mexico and the southwestern United States, particularly in Sinaloa, Sonora, and Jalisco"},
+   {"place": null, "date": "2015/2019", "article": "en:Corridos tumbados", "quote": "Its style originated in the late 2010s"}
+  ],
+  "doubt": "The text also speaks of Mexican-American communities in the United States without naming a region, so a person may prefer to keep the whole country for the second claim."},
+ {"key": "regional-mexican",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The quote dates modern mariachi in Cocula, one subgenre. For the regional genres together the text gives a wider span, the 16th to 19th centuries."},
+   {"n": 1, "place": "right", "date": "unsupported", "why": "The quote has no date. The text says only that other genres developed later in the 20th century, without tying that to the Southwestern United States."}
+  ],
+  "better": [
+   {"place": "Mexico", "date": "15XX/18XX", "article": "en:Regional Mexican", "quote": "Many different subgenres of regional Mexican have their origins in the 16th to 19th centuries."}
+  ],
+  "doubt": "This is an umbrella term for many genres with their own dates. The lead speaks of the 16th to 19th centuries as roots, the history section as the origins of many subgenres; a person should decide which date an umbrella entry should show."},
+ {"key": "joropo-musica-llanera",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": [],
+  "doubt": "The infobox says 18th century, but a later sentence says the joropo emerged between the 17th and 18th centuries."},
+ {"key": "candombe",
+  "claims": [
+   {"n": 0, "place": "too_narrow", "date": "right", "why": "The text says candombe originated in Uruguay. Montevideo appears only as the place where it was and is played, in its neighbourhoods and at carnival."}
+  ],
+  "better": [
+   {"place": "Uruguay", "date": null, "article": "en:Candombe", "quote": "is a style of music and dance that originated in Uruguay, among the descendants of liberated African slaves"}
+  ],
+  "doubt": "The date rests on a sentence saying enslaved Afro-Uruguayans already celebrated to candombe drums in the mid-18th century, while the main article speaks of descendants of liberated slaves, which would be later. The setting of that sentence is the carnival of Montevideo, so the city is plausible though not stated as the origin."},
+ {"key": "murga",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": [
+   {"place": "Cádiz, Spain", "date": null, "article": "es:Murga", "quote": "se identifica como uno de sus orígenes a Cádiz"}
+  ],
+  "doubt": "The article disagrees with itself on the date: it calls a Spanish company that came to Montevideo in 1906 the first murga in South America, but also says the Uruguayan murga arose in the Montevideo carnival at the end of the 19th century (1870/1899). A person should choose. The 1906 date is for Uruguay only, not for the older murga of Cádiz."},
+ {"key": "uruguayan-popular-song",
+  "claims": [
+   {"n": 0, "place": "right", "date": "missing", "why": "The Spanish article says the movement originated in Uruguay in the 1960s."}
+  ],
+  "better": [
+   {"place": "Uruguay", "date": "196X", "article": "es:Canto popular uruguayo", "quote": "fue un movimiento musical originado en Uruguay en los años 1960"}
+  ],
+  "doubt": "The English article Music of Uruguay says canto popular arose around 1975. The Spanish article is the one about the genre itself and describes the 1970s singers as a second generation, so its date is preferred."},
+ {"key": "timba",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": [],
+  "doubt": "Only the infobox gives 1988 as the origin. In the text, 1988 is about when the word came into use as a genre name, and the year given for NG La Banda, which it lists among the precursors."}
+]

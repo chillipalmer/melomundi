@@ -1,0 +1,57 @@
+[
+ {"key": "khaleeji-gulf-music",
+  "claims": [
+   {"n": 0, "place": "right", "date": "unsupported", "why": "The date is taken from the life of Abdallah al-Faraj, who is said to have established sawt, a different and older genre. No text dates the beginning of Khaliji music."}
+  ],
+  "better": [],
+  "doubt": "Kuwait rests on one sentence, that it pioneered contemporary Khaliji music. If sawt is meant to stand for the genre, the date is still disputed: the sawt article also reports that it was known in Kuwait before 1766."},
+ {"key": "iraqi-maqam",
+  "claims": [
+   {"n": 0, "place": "too_narrow", "date": "imprecise", "why": "The text says the genre was created in Iraq; Baghdad is named only as the seat of the Abbasid empire and in the name of the ensemble. The quote dates the roots, while the infobox gives the 7th to 9th century for the origin."}
+  ],
+  "better": [
+   {"place": "Iraq", "date": null, "article": "en:Iraqi maqam", "quote": "is a genre of Arabic maqam music historically created in Iraq"},
+   {"place": null, "date": "06XX/08XX", "article": "en:Iraqi maqam", "quote": "ca. 7th–9th century"}
+  ],
+  "doubt": "The only date for the genre itself is in the infobox, and it does not agree with the text, which traces only the roots to the Abbasid Caliphate (8th to 13th centuries). A person should decide whether to show a date at all."},
+ {"key": "mizrahi-music",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": [],
+  "doubt": "The infobox gives late 1950s to early 1960s, slightly later than the text, which says the movement started in the 1950s."},
+ {"key": "kurdish-music",
+  "claims": [
+   {"n": 0, "place": "unsupported", "date": "none", "why": "All the articles are about dengbêj, one kind of Kurdish sung storytelling. They say where it is practised and what it sings about, but not where it or Kurdish music began."}
+  ],
+  "better": [],
+  "doubt": "Kurdistan is the obvious place for the music of the Kurds and nothing contradicts it. The input lacks an article on Kurdish music itself; a person may keep the claim or supply that article."},
+ {"key": "algerian-chaabi",
+  "claims": [
+   {"n": 0, "place": "too_wide", "date": "right", "why": "The English and Spanish articles name a narrower place inside Algiers, the Casbah, which is already the second claim."},
+   {"n": 1, "place": "right", "date": "right"}
+  ],
+  "better": [
+   {"place": "Casbah of Algiers", "date": "193X", "article": "en:Chaabi (Algeria)", "quote": "Originally from the Casbah, the music known as chaabi belongs to a recent tradition. It emerged during the 1930s"}
+  ],
+  "doubt": "The articles disagree on the date: the 1930s (English), the beginning of the 20th century (French, and the Spanish infobox), the end of the 19th century (Spanish lead). The quote given from the Spanish article for the Casbah therefore contradicts the claimed 1930s. A person should choose."},
+ {"key": "kabyle-music",
+  "claims": [
+   {"n": 0, "place": "right", "date": "none"}
+  ],
+  "better": []},
+ {"key": "gnawa",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"}
+  ],
+  "better": [],
+  "doubt": "The history section speaks more loosely of traditions of West Africans enslaved between the 11th and 17th centuries, but that dates the slave trade, not the music."},
+ {"key": "shashmaqam",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The quote has no date. The German article says the genre had come into full bloom in the Emirate of Bukhara in the 18th century, so it began by then, not necessarily in it."}
+  ],
+  "better": [
+   {"place": "Bukhara", "date": "../17XX", "article": "de:Schaschmaqam", "quote": "Im 18. Jahrhundert war im Emirat Buchara die daraus abgeleitete Musikgattung Schaschmaqam (von persisch شش مقام, DMG šaš maqām, ‚sechs Maqame‘) zur Blüte gelangt"}
+  ],
+  "doubt": "The English article says only that the genre may have developed in Bukhara, and the German one names the Emirate of Bukhara, not the city."}
+]
