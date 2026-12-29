@@ -1,0 +1,52 @@
+[
+ {"key": "free-jazz",
+  "claims": [{"n": 0, "place": "right", "date": "imprecise", "why": "The text narrows the start to the late 1950s, with development running on into the early 1960s."}],
+  "better": [{"place": "United States", "date": "1957/1959", "article": "en:Free jazz", "quote": "Late 1950s, United States"}]},
+ {"key": "traditional-pop-crooners",
+  "claims": [{"n": 0, "place": "right", "date": "imprecise", "why": "The infobox gives the 1920s–1930s, a wider span than the 1920s alone."}],
+  "better": [{"place": "United States", "date": "192X/193X", "article": "en:Traditional pop", "quote": "1920s–1930s, United States"}],
+  "doubt": "The article disagrees with itself: its Origins section counts songs from approximately World War I, while the AllMusic definition it quotes is post–big band."},
+ {"key": "doo-wop",
+  "claims": [{"n": 0, "place": "too_wide", "date": "imprecise", "why": "The text names the cities where it originated, several of them (Chicago, Detroit, Los Angeles) not on the East Coast at all. It dates the origin to the late 1940s."}],
+  "better": [
+   {"place": "New York City, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "originated in African-American communities during the late 1940s, mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark"},
+   {"place": "Philadelphia, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "originated in African-American communities during the late 1940s, mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark"},
+   {"place": "Pittsburgh, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "originated in African-American communities during the late 1940s, mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark"},
+   {"place": "Chicago, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "originated in African-American communities during the late 1940s, mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark"},
+   {"place": "Baltimore, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "originated in African-American communities during the late 1940s, mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark"},
+   {"place": "Newark, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "originated in African-American communities during the late 1940s, mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark"},
+   {"place": "Detroit, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark, Detroit, Washington, D.C., and Los Angeles."},
+   {"place": "Washington, D.C., United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark, Detroit, Washington, D.C., and Los Angeles."},
+   {"place": "Los Angeles, United States", "date": "1947/1949", "article": "en:Doo-wop", "quote": "mainly in these large cities of the United States: New York City, Philadelphia, Pittsburgh, Chicago, Baltimore, Newark, Detroit, Washington, D.C., and Los Angeles."}],
+  "doubt": "The text names nine cities of origin without ranking them; a person should decide whether to show all of them or only some."},
+ {"key": "cajun",
+  "claims": [{"n": 0, "place": "too_wide", "date": "imprecise", "why": "The text says Cajun music and zydeco are both from southwest Louisiana, and dates the origin to the late 18th century, not the whole century."}],
+  "better": [
+   {"place": "Southwest Louisiana, United States", "date": "1770/1799", "article": "en:Cajun music", "quote": "Both are from southwest Louisiana and share French and African origins."},
+   {"place": "Southwest Louisiana, United States", "date": "1770/1799", "article": "en:Cajun music", "quote": "Late 18th century, Cajuns in Louisiana, New Spain"}]},
+ {"key": "zydeco",
+  "claims": [{"n": 0, "place": "too_wide", "date": "imprecise", "why": "The text says it was created in rural Southwest Louisiana, and gives the early 20th century rather than the whole century."}],
+  "better": [
+   {"place": "Southwest Louisiana, United States", "date": "1900/1929", "article": "en:Zydeco", "quote": "is a music genre that was created in rural Southwest Louisiana by French-speaking African Americans of Creole heritage."},
+   {"place": "Southwest Louisiana, United States", "date": "1900/1929", "article": "en:Zydeco", "quote": "Early 20th century, Louisiana, U.S."}],
+  "doubt": "The early date is only in the infobox. The article also says zydeco incorporates rhythm and blues and calls Clifton Chenier, active from the 1940s and 1950s, its pioneer, which would point to a later start."},
+ {"key": "native-american-music",
+  "claims": [
+   {"n": 0, "place": "right", "date": "imprecise", "why": "The quote is about the first written documentation, not the beginning. The text dates instruments and depictions of music as far back as the 7th century, so the music existed well before 1492."},
+   {"n": 1, "place": "right", "date": "imprecise", "why": "As for the United States: the quote is about written documentation, while the text dates instruments and depictions of music in North America as far back as the 7th century."}],
+  "better": [
+   {"place": "United States", "date": "../699", "article": "en:Indigenous music of North America", "quote": "Musical instruments and pictographs depicting music and dance have been dated as far back as the 7th century."},
+   {"place": "Canada", "date": "../699", "article": "en:Indigenous music of North America", "quote": "Musical instruments and pictographs depicting music and dance have been dated as far back as the 7th century."},
+   {"place": "Mexico", "date": null, "article": "en:Indigenous music of North America", "quote": "Indigenous peoples of Mexico, and other North American countries—especially traditional tribal music, such as Pueblo music and Inuit music."}],
+  "doubt": "A cut-off sentence in the article mentions instruments such as turtle shell rattles from 8000–1000 BC, so the true date may be far earlier; check the full article. The 7th-century evidence is tied to the Southwestern United States, not specifically to Canada."},
+ {"key": "contemporary-classical-20th-century",
+  "claims": [{"n": 0, "place": "too_narrow", "date": "right", "why": "Vienna is given only as the place where Schoenberg developed atonality, one current among many. The text says the break with tonality was made in diverse ways by different composers and names no single birthplace."}],
+  "better": [],
+  "doubt": "The genre is a whole century of Western art music. A person should decide whether Vienna may stand for it through atonality, or whether a wider place such as Europe is fairer; the text states no origin for the whole."},
+ {"key": "early-music-medieval-renaissance",
+  "claims": [{"n": 0, "place": "too_narrow", "date": "wrong", "why": "The quote describes the Notre Dame school and the ars antiqua style, one part of medieval music. Early music as a whole is said to originate in Europe and to begin with medieval music from 500."}],
+  "better": [
+   {"place": "Europe", "date": "500", "article": "en:Early music", "quote": "Originating in Europe, early music is a broad musical era for the beginning of Western classical music."},
+   {"place": "Europe", "date": "500", "article": "en:Early music", "quote": "Early music generally comprises Medieval music (500–1400) and Renaissance music (1400–1600)"}],
+  "doubt": "The claim comes from a book not seen here, which may mean the Notre Dame school as the start of composed polyphony; Paris 1160/1250 is right for that. The article also cites a narrower definition of early music, 1250 to 1750."}
+]

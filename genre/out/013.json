@@ -1,0 +1,44 @@
+[
+ {"key": "morna",
+  "claims": [{"n": 0, "place": "right", "date": "right"}],
+  "better": [],
+  "doubt": "The article rests both place and date on oral tradition and says there are no musicological records to prove them; the oldest documented morna is from around 1870."},
+ {"key": "hindustani-classical",
+  "claims": [{"n": 0, "place": "too_narrow", "date": "wrong", "why": "The articles tie Gwalior and Man Singh Tomar's court to dhrupad, one form within the tradition. Hindustani music as a whole is placed in the north of the subcontinent and said to have diverged from Carnatic music around the 12th century."}],
+  "better": [
+   {"place": "North India", "date": "11XX", "article": "en:Hindustani classical music", "quote": "is the classical music of the Indian subcontinent's northern regions"},
+   {"place": "North India", "date": "11XX", "article": "en:Hindustani classical music", "quote": "Around the 12th-century, Hindustani classical music diverged from what eventually came to be identified as Carnatic classical music."}],
+  "doubt": "The claim comes from a book not seen here. Gwalior in the 15th century fits the origin of dhrupad, the oldest major vocal style still sung; a person should decide whether the entry means that or the whole tradition, which the article dates to the 12th century."},
+ {"key": "carnatic",
+  "claims": [{"n": 0, "place": "right", "date": "imprecise", "why": "The quote only calls Purandara Dasa the father of the music. The text has the style beginning to diverge from the 12th century onwards, with the split complete by the 16th."}],
+  "better": [
+   {"place": "Karnataka", "date": "11XX/15XX", "article": "en:Carnatic music", "quote": "from the 12th century onwards, Indian classical music began to diverge into two distinct styles — Hindustani music and Carnatic music."},
+   {"place": "Karnataka", "date": "11XX/15XX", "article": "en:Carnatic music", "quote": "By the 16th century, Indian classical music split into two styles: Hindustani in the North and Karnataka (later called Carnatic) in the South."}]},
+ {"key": "filmi-indian-film-music",
+  "claims": [{"n": 0, "place": "too_narrow", "date": "right", "why": "The text never names Mumbai; it speaks only of Indian and Hindi cinema, so it supports India."}],
+  "better": [{"place": "India", "date": "1931", "article": "en:Music of Bollywood", "quote": "Right from the advent of Indian cinema in 1931, musicals with song numbers have been a regular feature in Indian cinema."}],
+  "doubt": "From outside knowledge, Alam Ara was made in Mumbai (then Bombay), so the claimed place is probably true; it needs a source that says so."},
+ {"key": "qawwali",
+  "claims": [{"n": 0, "place": "too_narrow", "date": "right", "why": "The text says qawwali originated in South Asia and developed during the Delhi Sultanate, which is a state and period, not the city of Delhi."}],
+  "better": [
+   {"place": "South Asia", "date": "12XX", "article": "en:Qawwali", "quote": "Qawwali is a form of Sufi Islamic devotional singing that originated in South Asia."},
+   {"place": "South Asia", "date": "12XX", "article": "en:Qawwali", "quote": "The development of qawwali during the Delhi Sultanate is widely attributed to the 13th-century Sufi poet and musician Amir Khusrau"}],
+  "doubt": "From outside knowledge, Amir Khusrau and his master Nizamuddin Auliya lived in Delhi, so the city is plausible; the text here does not say it."},
+ {"key": "ghazal",
+  "claims": [{"n": 0, "place": "wrong", "date": "wrong", "why": "The quote is about the ghazal being introduced to the Indian subcontinent, that is, its spread. The text says it originated in Arabia in the 7th century and was sung from its inception in the Hejaz."}],
+  "better": [{"place": "Hejaz, Arabia", "date": "6XX", "article": "en:Ghazal", "quote": "The ghazal has been intrinsically linked to musical performance since its inception in the 7th-century Hejaz."}],
+  "doubt": "The app lists this under Central & South Asia. If it means only the South Asian sung ghazal (Ghazal Gayaki), a person should decide on a separate place and date; the text gives neither clearly for that style."},
+ {"key": "bhangra",
+  "claims": [
+   {"n": 0, "place": "right", "date": "right"},
+   {"n": 1, "place": "too_wide", "date": "right", "why": "The text places the modern British form particularly in Birmingham, Bradford and Leicester, and names a Birmingham group founded in 1971 as an early one."}],
+  "better": [
+   {"place": "Birmingham, United Kingdom", "date": "197X", "article": "en:Bhangra (music)", "quote": "A modern and commercial form of bhangra music rose in Britain in the 1970s by Punjabi immigrants"},
+   {"place": "Birmingham, United Kingdom", "date": "197X", "article": "en:Bhangra (music)", "quote": "using instruments from their host country, particularly in cities such as Birmingham, Bradford, and Leicester."},
+   {"place": "Bradford, United Kingdom", "date": "197X", "article": "en:Bhangra (music)", "quote": "using instruments from their host country, particularly in cities such as Birmingham, Bradford, and Leicester."},
+   {"place": "Leicester, United Kingdom", "date": "197X", "article": "en:Bhangra (music)", "quote": "using instruments from their host country, particularly in cities such as Birmingham, Bradford, and Leicester."}],
+  "doubt": "The Portuguese article instead says bhangra music was created in the early 1980s by bands in the United Kingdom, against the 1970s in the English one."},
+ {"key": "k-pop",
+  "claims": [{"n": 0, "place": "right", "date": "right"}],
+  "better": []}
+]
