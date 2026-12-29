@@ -94,6 +94,13 @@ def geocode(cache, address, near):
     return geo[k]
 
 
+def save(cache):
+    """The lookups to disk, whole or not at all: a copy taken meanwhile never sees half a file."""
+    with open(CACHE + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(cache, fh, ensure_ascii=False)
+    os.replace(CACHE + ".tmp", CACHE)
+
+
 def title_batches(titles, most=50, room=6000):
     """Titles in batches of at most 50 that also fit in a web address: a Thai or Tamil letter takes nine
     characters there, and Wikipedia refuses addresses over about 8,000 (HTTP 414)."""
@@ -679,6 +686,7 @@ def main(path=None, prefix="core"):
         if k[0] != "en":
             other.setdefault(k[1], []).append(k[0])
     print(f"Searching Wikidata for {len(keys)} names…", flush=True)
+    saved, saved_at = len(cache["search"]), time.time()
     for n, (lang, name) in enumerate(keys, 1):
         if lang == "en" and name not in latin and any(cache["search"].get(f"{o}:{name}") for o in other.get(name, [])):
             continue                              # found in the sentence's language: no second search
@@ -690,8 +698,11 @@ def main(path=None, prefix="core"):
             cache["search"][f"{lang}:{name}"] = []
         check_flags(cache)
         if n % 50 == 0:
-            json.dump(cache, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
             print(f"  {n}/{len(keys)}", flush=True)
+            # the file is large: saved only when something is new, at most every two minutes
+            if len(cache["search"]) != saved and time.time() - saved_at > 120:
+                save(cache)
+                saved, saved_at = len(cache["search"]), time.time()
     cand_ids = {q for k in keys for q in cache["search"].get(f"{k[0]}:{k[1]}", [])}
     for q in cand_ids:                            # cached before occupations were recorded
         if q in cache["items"] and "p106" not in cache["items"][q]:
