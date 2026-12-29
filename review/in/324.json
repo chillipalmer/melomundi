@@ -1,32 +1,30 @@
 {
- "key": "Q18653085|fact|performed|wd:Q334|",
- "musician": "Perhat Khaliq",
- "musician_qid": "Q18653085",
+ "key": "Q207951|fact|died|wd:Q141747|",
+ "musician": "Léo Delibes",
+ "musician_qid": "Q207951",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q334",
-  "reason": "Claude's stage check: database check: The sentence says only that he was invited to perform in Singapore, not that he did.",
+  "role": "died",
+  "place": "wd:Q141747",
+  "reason": "Claude's stage check: database check: The item is the whole rue de Rivoli, pinned near the Hôtel de Ville, far from no. 220 by the Tuileries.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q334",
+ "matched_to": "Q141747",
  "facts": [
   {
-   "role": "performed",
+   "role": "died",
    "names_as_read": [
-    "Singapore"
+    "220 rue de Rivoli"
    ],
-   "matched_label": "Singapore",
+   "matched_label": "220 rue de Rivoli",
    "how": "searched",
-   "dates": [
-    "2016"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391039876",
-     "n": 9,
-     "sentence": "At the 2015 Prince Claus Awards, Ong Keng Sen (one of the judges and who is director of Singapore International Festival of Arts (SIFA)), was very impressed with his performances and invited Perhat to perform in Singapore.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239111827",
+     "n": 28,
+     "sentence": "Le , il meurt à son domicile 220 rue de Rivoli (Paris), en laissant un opéra inachevé, Kassya, orchestré par Jules Massenet.",
      "status": "settled"
     }
    ]

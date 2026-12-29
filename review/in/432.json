@@ -1,30 +1,32 @@
 {
- "key": "Q1414578|link|work_performed_by|wd:Q1989101",
- "musician": "Yevgeny Krylatov",
- "musician_qid": "Q1414578",
+ "key": "Q207947|fact|active|wd:Q148349|",
+ "musician": "Ralph Vaughan Williams",
+ "musician_qid": "Q207947",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1989101",
-  "reason": "Claude's stage check: database check: The sentence gives only a year and a title and does not mention Dmitry Malikov.",
+  "role": "active",
+  "place": "wd:Q148349",
+  "reason": "Claude's stage check: database check: The sentence says South Lambeth, a distinct neighbourhood with its own item, not Lambeth in general.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1989101",
+ "matched_to": "Q148349",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "active",
    "names_as_read": [
-    "Дмитрий Маликов"
+    "South Lambeth"
    ],
-   "matched_label": "Dmitry Malikov",
+   "matched_label": "Lambeth",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1895 to 1899"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 215,
-     "sentence": "* 1968 — Случилось это зимой",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 63,
+     "sentence": "He held the position at St Barnabas, in the inner London district of South Lambeth, from 1895 to 1899 for a salary of £50 a year.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q97222180|fact|performed|wd:Q1963630|",
- "musician": "Lyodra",
- "musician_qid": "Q97222180",
+ "key": "Q83309|fact|born|wd:Q86723654|",
+ "musician": "Johann Strauss II",
+ "musician_qid": "Q83309",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1963630",
-  "reason": "Claude's stage check: database check: The sentence says only that she received an award at the hall, not that she performed there.",
+  "role": "born",
+  "place": "wd:Q86723654",
+  "reason": "Claude's stage check: database check: The item is the whole Lerchenfelder Straße, not the house at number 15.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1963630",
+ "matched_to": "Q86723654",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Nippon Gaishi Hall"
+    "Lerchenfelder Straße 15"
    ],
-   "matched_label": "Nagoya Civic General Gymnasium",
+   "matched_label": "Lerchenfelder Straße 15",
    "how": "searched",
-   "dates": [
-    "13 Desember"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30283498",
-     "n": 81,
-     "sentence": "Lyodra menerima penghargaan internasional keduanya dari Asia Artist Awards ke-7 yang digelar pada 13 Desember di Nippon Gaishi Hall, Nagoya, Jepang.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
+     "n": 2,
+     "sentence": "mini|Das Geburtshaus, Lerchenfelder Straße 15 (1890 abgerissen), Tuschezeichnung von Ludwig Wegmann",
      "status": "settled"
     }
    ]

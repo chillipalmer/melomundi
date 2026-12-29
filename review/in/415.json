@@ -1,30 +1,32 @@
 {
- "key": "Q429147|fact|lived|wd:Q1957|",
- "musician": "Valery Gavrilin",
- "musician_qid": "Q429147",
+ "key": "Q2599|fact|born|wd:Q7966725|",
+ "musician": "Paul McCartney",
+ "musician_qid": "Q2599",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1957",
-  "reason": "Claude's stage check: database check: The sentence places the children's home in the Oktyabrsky district of Vologda, and the fact gives only the city.",
+  "role": "born",
+  "place": "wd:Q7966725",
+  "reason": "Claude's stage check: database check: The item is the Walton Centre in Fazakerley, a different hospital from Walton Hospital in the Walton area.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1957",
+ "matched_to": "Q7966725",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Вологда"
+    "Walton Hospital"
    ],
-   "matched_label": "Vologda",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Walton Centre",
+   "how": "link",
+   "dates": [
+    "18 June 1942"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154693340",
-     "n": 7,
-     "sentence": "Мать была осуждена, и ребёнок попал в детский дом в Октябрьском районе Вологды, учился в средней мужской школе № 9, занимался в хоре, играл в оркестре народных инструментов, учился на фортепиано под руководством Татьяны Дмитриевны Томашевской и пробовал сочинять.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
+     "n": 21,
+     "sentence": "James Paul McCartney was born on 18 June 1942 at Walton Hospital in the Walton area of Liverpool, where his mother, Mary Patricia (née Mohin), had qualified to practise as a nurse.",
      "status": "settled"
     }
    ]

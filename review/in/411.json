@@ -1,30 +1,30 @@
 {
- "key": "Q4466832|link|collaborated|wd:Q4178158",
- "musician": "Umar Tkhabisimov",
- "musician_qid": "Q4466832",
+ "key": "Q208537|link|played_with|wd:Q1065279",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4178158",
-  "reason": "Claude's stage check: database check: The sentence is only a fragment of a list of names and does not state any work with Zhane.",
+  "type": "played_with",
+  "artist": "wd:Q1065279",
+  "reason": "Claude's stage check: database check: Casals only auditioned for Lamoureux here; the sentence does not say they made music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4178158",
+ "matched_to": "Q1065279",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "К. Жанэ"
+    "Charles Lamoureux"
    ],
-   "matched_label": "Kirimize Zhane",
+   "matched_label": "Charles Lamoureux",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156112159",
-     "n": 40,
-     "sentence": "Губжева, И. Вараввы, К. Жанэ, А. Кешокова, И. Машбаша, З.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 158,
+     "sentence": "De retorn a París va fer una audició amb el cèlebre director Charles Lamoureux i en acabar, el va abraçar entre llàgrimes i li digué: «Mon petit, estàs predestinat!».",
      "status": "settled"
     }
    ]

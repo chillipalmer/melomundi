@@ -1,59 +1,32 @@
 {
- "key": "Q1141238|link|collaborated|wd:Q5290049",
- "musician": "The Guess Who",
- "musician_qid": "Q1141238",
+ "key": "Q243837|fact|active|wd:Q181410|",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5290049",
-  "reason": "Claude's stage check: database check: The sentence says he joined the band as its guitarist, which is membership and not collaboration.",
+  "role": "active",
+  "place": "wd:Q181410",
+  "reason": "Claude's stage check: database check: The Liceo Musicale is the school that is now the Conservatorio Santa Cecilia, not the Accademia, and the location differs.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5290049",
+ "matched_to": "Q181410",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Domenic Troiano"
+    "Liceo Musicale di Santa Cecilia"
    ],
-   "matched_label": "Domenic Troiano",
+   "matched_label": "Accademia Nazionale di Santa Cecilia",
    "how": "link",
    "dates": [
-    "1970"
+    "January 1913"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392876657",
-     "n": 78,
-     "sentence": "They were replaced by a single guitarist, Domenic Troiano, who had founded the successful Canadian band Bush and had also served briefly with James Gang.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Domenic Troiano"
-   ],
-   "matched_label": "Domenic Troiano",
-   "how": "link",
-   "dates": [
-    "1974–1975"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392876657",
-     "n": 78,
-     "sentence": "They were replaced by a single guitarist, Domenic Troiano, who had founded the successful Canadian band Bush and had also served briefly with James Gang.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392876657",
-     "n": 145,
-     "sentence": "*Domenic Troiano – lead and rhythm guitars, backing vocals (1974–1975)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 62,
+     "sentence": "In January 1913, Respighi left Bologna to become professor of composition at the Liceo Musicale di Santa Cecilia in Rome.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q9012072|fact|studied|wd:Q46475|",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q326158|fact|lived|wd:Q15878|",
+ "musician": "Guillaume Costeley",
+ "musician_qid": "Q326158",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q46475",
-  "reason": "Claude's stage check: database check: The sentence says the school was in Peru, but the item is the Mexican state of Guanajuato.",
+  "role": "lived",
+  "place": "wd:Q15878",
+  "reason": "Claude's stage check: database check: The sentence places his house in Évreux, so Normandy alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q46475",
+ "matched_to": "Q15878",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Peru"
+    "Normandy"
    ],
-   "matched_label": "Guanajuato",
+   "matched_label": "Normandy",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 4,
-     "sentence": "Cuando tenía ocho años de edad ingresó como estudiante interno a un establecimiento educativo en Peru, donde dio sus primeros pasos en el mundo de la música; de hecho, modificaba las letras de las canciones y componía versos musicales.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388544814",
+     "n": 16,
+     "sentence": "He had purchased a house in Évreux in Normandy, and married; the King only required him to be at court for the first three months of the year.",
      "status": "settled"
     }
    ]

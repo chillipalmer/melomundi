@@ -1,30 +1,32 @@
 {
- "key": "Q9012072|fact|studied|wd:Q66117|",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q34624|link|work_performed_by|wd:Q876984",
+ "musician": "Giovanni Gabrieli",
+ "musician_qid": "Q34624",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q66117",
-  "reason": "Claude's stage check: database check: The sentence says he was sent to a monastery under a priest's care, not that he studied there.",
+  "type": "work_performed_by",
+  "artist": "wd:Q876984",
+  "reason": "Claude's stage check: database check: The sentence names the Edward Tarr Ensemble, but the item is Tarr the person and not the group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q66117",
+ "matched_to": "Q876984",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Morelos"
+    "Edward Tarr Ensemble"
    ],
-   "matched_label": "Morelos",
+   "matched_label": "Edward Tarr",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1969"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
-     "n": 12,
-     "sentence": "At age fourteen, his father sent him away to a monastery in Morelos where he was under the care of Father David Salgado.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392125906",
+     "n": 185,
+     "sentence": "**Vittorio Negri (conductor), George Bragg, Gregg Smith, (choir directors), E. Power Biggs, the Edward Tarr Ensemble, the Gregg Smith Singers & the Texas Boys Choir for The Glory of Gabrieli",
      "status": "settled"
     }
    ]

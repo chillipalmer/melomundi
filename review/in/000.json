@@ -1,32 +1,32 @@
 {
- "key": "Q4119501|fact|performed|wd:Q1572776|",
- "musician": "Abdu al-Hamuli",
- "musician_qid": "Q4119501",
+ "key": "Q192185|fact|composed|wd:Q6783|",
+ "musician": "Aaron Copland",
+ "musician_qid": "Q192185",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1572776",
-  "reason": "Claude's stage check: database check: He worked on productions the Qabbani troupe presented there; his own performance is not stated.",
+  "role": "composed",
+  "place": "wd:Q6783",
+  "reason": "Claude's stage check: database check: Copland's 1927 stay was most likely in Königstein im Taunus near Frankfurt, but the match is the town in Saxony.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1572776",
+ "matched_to": "Q6783",
  "facts": [
   {
-   "role": "performed",
+   "role": "composed",
    "names_as_read": [
-    "Cairo Opera House"
+    "Königstein"
    ],
-   "matched_label": "Egyptian Royal Opera House",
-   "how": "correction",
+   "matched_label": "Königstein",
+   "how": "searched",
    "dates": [
-    "January 1895"
+    "August 1927"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382136920",
-     "n": 9,
-     "sentence": "In January 1895, Abdu al-Hamuli worked with Syrian theatre director Ahmad Abu Khalil al-Qabbani on theatrical productions presented by the Qabbani troupe at the Cairo Opera House.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
+     "n": 244,
+     "sentence": "In August 1927, while staying in Königstein, Copland wrote Poet's Song, a setting of a text by E. E. Cummings and his first composition using Schoenberg's twelve-tone technique.",
      "status": "settled"
     }
    ]

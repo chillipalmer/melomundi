@@ -1,32 +1,30 @@
 {
- "key": "Q2445365|fact|lived|wd:Q4493514|",
- "musician": "Arkady Ostrovsky",
- "musician_qid": "Q2445365",
+ "key": "Q81752|link|work_performed_by|wd:Q60813",
+ "musician": "Anton Bruckner",
+ "musician_qid": "Q81752",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4493514",
-  "reason": "Claude's stage check: database check: The sentence gives house 18, but the fact is matched only to the whole lane.",
+  "type": "work_performed_by",
+  "artist": "wd:Q60813",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names and does not say they performed Bruckner.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4493514",
+ "matched_to": "Q60813",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Фурманный переулок, дом 18"
+    "Christian Thielemann"
    ],
-   "matched_label": "Furmanny Lane",
-   "how": "searched",
-   "dates": [
-    "до 1956 года"
-   ],
+   "matched_label": "Christian Thielemann",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154924093",
-     "n": 59,
-     "sentence": "* до 1956 года — Фурманный переулок, дом 18",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272107594",
+     "n": 252,
+     "sentence": "Bruno Walter, Volkmar Andreae, Carl Schuricht, Otto Klemperer, Wilhelm Furtwängler, Eugen Jochum, Herbert von Karajan, Kurt Eichhorn, Günter Wand, Sergiu Celibidache, Carlo Maria Giulini, Gennadi Rozhdestvensky, Georg Tintner, Stanisław Skrowaczewski, Bernard Haitink, Nikolaus Harnoncourt, Eliahu Inbal, Hortense von Gelmini, Toshiyuki Kamioka, Takashi Asahina, Simone Young, Gerd Schaller, Mariss Jansons, Daniel Barenboim, Christian Thielemann, Markus Poschner, François-Xavier Roth, Rémy Ballot und Herbert Blomstedt.",
      "status": "settled"
     }
    ]

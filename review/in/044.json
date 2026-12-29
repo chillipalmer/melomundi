@@ -1,52 +1,30 @@
 {
- "key": "Q270951|link|collaborated|wd:Q3986754",
- "musician": "Alsou",
- "musician_qid": "Q270951",
+ "key": "Q1360874|fact|lived|wd:Q406|",
+ "musician": "Ali Ufki",
+ "musician_qid": "Q1360874",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3986754",
-  "reason": "Claude's stage check: database check: The sentence gives only a song title and year and does not name Basta.",
+  "role": "lived",
+  "place": "wd:Q406",
+  "reason": "Claude's stage check: database check: The sentence names the district of Pera (Beyoğlu) as his home, and the fact says only Istanbul.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3986754",
+ "matched_to": "Q406",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Баста"
+    "Stambuł"
    ],
-   "matched_label": "Basta",
+   "matched_label": "Istanbul",
    "how": "searched",
-   "dates": [
-    "2018"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 134,
-     "sentence": "* 2010 — Я тебя не придумала",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Баста"
-   ],
-   "matched_label": "Basta",
-   "how": "searched",
-   "dates": [
-    "2018"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 134,
-     "sentence": "* 2010 — Я тебя не придумала",
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=80150393",
+     "n": 12,
+     "sentence": "Po około 20 latach pobytu w pałacu uzyskał wolność i zamieszkał w Stambule, w dzielnicy Pera (dziś: Beyoğlu).",
      "status": "settled"
     }
    ]

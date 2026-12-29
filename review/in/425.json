@@ -1,32 +1,30 @@
 {
- "key": "Q677426|fact|active|wd:Q4538401|",
- "musician": "Xian Xinghai",
- "musician_qid": "Q677426",
+ "key": "Q144622|link|performed_work_by|wd:Q363074",
+ "musician": "Phil Collins",
+ "musician_qid": "Q144622",
  "mark": {
-  "role": "active",
-  "place": "wd:Q4538401",
-  "reason": "Claude's stage check: database check: The sentence means Yan'an Women's University, a different institution from Yan'an University.",
+  "type": "performed_work_by",
+  "artist": "wd:Q363074",
+  "reason": "Claude's stage check: database check: The sentence only calls it a Leo Sayer cover; Sayer sang the song, but Billy Nicholls wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4538401",
+ "matched_to": "Q363074",
  "facts": [
   {
-   "role": "active",
+   "role": "performed_work_by",
    "names_as_read": [
-    "延安女子大学"
+    "Leo Sayer"
    ],
-   "matched_label": "Yan'an University",
-   "how": "searched",
-   "dates": [
-    "1938年"
-   ],
+   "matched_label": "Leo Sayer",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95179452",
-     "n": 30,
-     "sentence": "在接到延安鲁迅艺术学院全体师生的邀请电报后，1938年10月1日，冼星海与新婚不久的妻子钱韵玲（共产党学者钱亦石女儿），一同前往延安，担任鲁迅艺术学院音乐系主任，兼任延安女子大学的音乐教授。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
+     "n": 235,
+     "sentence": "The album's single \"Can't Stop Loving You\" (a Leo Sayer cover) was a number-one Adult Contemporary hit.",
      "status": "settled"
     }
    ]

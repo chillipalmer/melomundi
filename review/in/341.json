@@ -1,30 +1,30 @@
 {
- "key": "Q7312035|link|played_with|wd:Q2331",
- "musician": "Remo Fernandes",
- "musician_qid": "Q7312035",
+ "key": "Q975576|fact|active|wd:Q3581745|",
+ "musician": "Loyset Compère",
+ "musician_qid": "Q975576",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2331",
-  "reason": "Claude's stage check: database check: He performed with members of Led Zeppelin, not with the band itself.",
+  "role": "active",
+  "place": "wd:Q3581745",
+  "reason": "Claude's stage check: database check: The sentence means the vanished collegiate church of Saint-Géry, but the item is today's parish church, formerly the abbey of Saint-Aubert.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2331",
+ "matched_to": "Q3581745",
  "facts": [
   {
-   "role": "played_with",
+   "role": "active",
    "names_as_read": [
-    "Led Zeppelin"
+    "collégiale de Saint-Géry"
    ],
-   "matched_label": "Led Zeppelin",
+   "matched_label": "Église Saint-Géry",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387746886",
-     "n": 8,
-     "sentence": "He has performed with members of international groups such as Jethro Tull, Led Zeppelin and Queen.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=237800314",
+     "n": 35,
+     "sentence": "Entre le et le , Compère fut le doyen de la collégiale de Saint-Géry de Cambrai, en position de préséance devant les 48 autres chanoines.",
      "status": "settled"
     }
    ]

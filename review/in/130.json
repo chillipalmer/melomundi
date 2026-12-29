@@ -1,30 +1,70 @@
 {
- "key": "Q1284787|fact|studied|wd:Q568168|",
- "musician": "Edino Krieger",
- "musician_qid": "Q1284787",
+ "key": "Q130759|link|performed_work_by|wd:Q7302",
+ "musician": "Christoph Willibald Gluck",
+ "musician_qid": "Q130759",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q568168",
-  "reason": "Claude's stage check: database check: The Juilliard School is in New York City, not the town of Nova Iorque in Maranhão, Brazil.",
+  "type": "performed_work_by",
+  "artist": "wd:Q7302",
+  "reason": "Claude's stage check: database check: The Handel concerto was played by Handel himself, not by Gluck.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q568168",
+ "matched_to": "Q7302",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Nova Iorque"
+    "Handel"
    ],
-   "matched_label": "Nova Iorque",
-   "how": "searched",
+   "matched_label": "George Frideric Handel",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73619717",
-     "n": 10,
-     "sentence": "Em seguida recebeu bolsa para estudar por um ano na Juilliard School of Music de Nova Iorque, na classe de composição de Peter Mennin.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
+     "n": 78,
+     "sentence": "A more long-term benefit was exposure to the music of Handel – whom he later credited as a great influence on his style – and the naturalistic acting style of David Garrick, an English theatrical reformer.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Handel"
+   ],
+   "matched_label": "George Frideric Handel",
+   "how": "searched",
+   "dates": [
+    "25 March"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
+     "n": 79,
+     "sentence": "On 25 March, shortly after the production of Artamene, Handel and Gluck gave a concert in the Haymarket Theatre consisting of works by Gluck and an organ concerto by Handel, played by the composer.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Handel"
+   ],
+   "matched_label": "George Frideric Handel",
+   "how": "searched",
+   "dates": [
+    "25 March"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
+     "n": 79,
+     "sentence": "On 25 March, shortly after the production of Artamene, Handel and Gluck gave a concert in the Haymarket Theatre consisting of works by Gluck and an organ concerto by Handel, played by the composer.",
      "status": "settled"
     }
    ]

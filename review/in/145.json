@@ -1,30 +1,32 @@
 {
- "key": "Q4532365|fact|performed|wd:Q1470564|",
- "musician": "Ergyron",
- "musician_qid": "Q4532365",
+ "key": "Q153637|fact|active|wd:Q678926|",
+ "musician": "Dieterich Buxtehude",
+ "musician_qid": "Q153637",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1470564",
-  "reason": "Claude's stage check: database check: The match is a small Loiret village, not a town known for the folklore festival meant.",
+  "role": "active",
+  "place": "wd:Q678926",
+  "reason": "Claude's stage check: database check: The sentence means the church of St. Marien in Lübeck, but the item is the municipality of Sankt Marien in Upper Austria.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1470564",
+ "matched_to": "Q678926",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Монтере"
+    "St. Marien"
    ],
-   "matched_label": "Montereau",
+   "matched_label": "Sankt Marien",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "ab 1668"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=149370150",
-     "n": 12,
-     "sentence": "* дипломы Всероссийского конкурса ансамблей песни и танца; Всемирных фестивалей молодежи и студентов, Международного конкурса «Голос Азии», Международных фестивалей фольклорной музыки в Монтере и Монтиньяке (Франция), многочисленных международных фестивалей фольклорной музыки народов Севера.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270965959",
+     "n": 3,
+     "sentence": "Als Sohn eines Organisten wirkte er in derselben Funktion in Helsingborg und Helsingør, sowie schließlich ab 1668 an St.&nbsp;Marien in Lübeck.",
      "status": "settled"
     }
    ]

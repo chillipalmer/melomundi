@@ -1,32 +1,32 @@
 {
- "key": "Q4276041|fact|lived|wd:Q4097455|",
- "musician": "Maria Maksakova Sr.",
- "musician_qid": "Q4276041",
+ "key": "Q7349|fact|lived|wd:Q5599814|",
+ "musician": "Joseph Haydn",
+ "musician_qid": "Q7349",
  "mark": {
   "role": "lived",
-  "place": "wd:Q4097455",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific address, house No. 7 on Bryusov Lane, not just the street.",
+  "place": "wd:Q5599814",
+  "reason": "Claude's stage check: database check: The item is the street in Bath, but the sentence means the one in London near Piccadilly Circus.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4097455",
+ "matched_to": "Q5599814",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Брюсов переулок"
+    "Great Pulteney Street"
    ],
-   "matched_label": "Bryusov Lane",
-   "how": "link",
+   "matched_label": "Great Pulteney Street",
+   "how": "searched",
    "dates": [
-    "1935—1974"
+    "1791"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=151359864",
-     "n": 113,
-     "sentence": "* В 1980 на доме № 7 по Брюсову переулку, где в 1935—1974 годах жила певица, открыта мемориальная доска (скульптор А. Пекарев, архитектор Б. Тхор).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
+     "n": 110,
+     "sentence": "Arriving in London, Haydn stayed with Salomon in Great Pulteney Street (near Piccadilly Circus) working in a borrowed studio at the Broadwood piano firm nearby.",
      "status": "settled"
     }
    ]

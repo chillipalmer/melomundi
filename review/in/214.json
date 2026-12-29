@@ -1,30 +1,30 @@
 {
- "key": "Q14755011|link|teacher_of|wd:Q16028556",
- "musician": "Jin Tielin",
- "musician_qid": "Q14755011",
+ "key": "Q34624|fact|active|wd:Q52427|",
+ "musician": "Giovanni Gabrieli",
+ "musician_qid": "Q34624",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q16028556",
-  "reason": "Claude's stage check: database check: The item is a Chinese filmmaker, not the singer who studied with Jin Tielin.",
+  "role": "active",
+  "place": "wd:Q52427",
+  "reason": "Claude's stage check: database check: The sentence means St Mark's Basilica, but the item is the San Marco district of Venice.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16028556",
+ "matched_to": "Q52427",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "active",
    "names_as_read": [
-    "胡薇"
+    "San Marco"
    ],
-   "matched_label": "Hu Wei",
+   "matched_label": "San Marco",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
-     "n": 17,
-     "sentence": "主要学生有李谷一、彭丽媛、宋祖英、张也、董文华、阎维文、戴玉强、李丹阳、吴碧霞、铁金、刘玉婉、孙丽英、程桂兰、吕继宏、刘斌、牟玄甫、胡薇、祖海、汤灿、张燕、李晖、王丽达、陈笠笠、张迈、吕薇、黄华丽、阿拉泰、唐佩珠、郭瓦·加毛吉、刘辉、雷岩、金小凤、吴琼、韩延文、董华、高咏梅、周金星、于连华、王绍玫、王世魁、黎光、湘女、于丽红、方琼、王世惠、李海鸥、谢琳、王永春、柏林林、高韵、夏阳、常思思、周燕君、马晓梦等。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392125906",
+     "n": 14,
+     "sentence": "San Marco had a long tradition of musical excellence and Gabrieli's work there made him one of the most noted composers in Europe.",
      "status": "settled"
     }
    ]

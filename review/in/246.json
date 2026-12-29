@@ -1,48 +1,32 @@
 {
- "key": "Q2637627|fact|performed|wd:Q953885|",
- "musician": "Kasta",
- "musician_qid": "Q2637627",
+ "key": "Q41555|fact|lived|wd:Q15878|",
+ "musician": "Jacques Offenbach",
+ "musician_qid": "Q41555",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q953885",
-  "reason": "Claude's stage check: database check: The sentences mean the Sports Palace in Rostov, but the item is the Yubileyny in Saint Petersburg.",
+  "role": "lived",
+  "place": "wd:Q15878",
+  "reason": "Claude's stage check: database check: The sentence places his home in Étretat, so Normandy is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q953885",
+ "matched_to": "Q15878",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Дворец спорта"
+    "Normandy"
    ],
-   "matched_label": "Yubileyny Sports Palace",
+   "matched_label": "Normandy",
    "how": "searched",
    "dates": [
-    "12 октября 1999",
-    "2000",
-    "2 мая"
+    "1870"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
-     "n": 73,
-     "sentence": "12 октября участники «Касты» выступили в ростовском Дворце спорта на семилетии «Радио 103».",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
-     "n": 90,
-     "sentence": "В феврале и марте «Каста» выступила в ростовском Дворце спорта, а в марте — в краснодарском Дворце культуры железнодорожников на мероприятии Gonzo Gang Promotion под названием «Hip-Hop Party №2».",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
-     "n": 184,
-     "sentence": "2 мая во Дворце спорта состоялся первый большой 3-х часовой концерт «Касты» в Ростове с участием групп «Объединённой Касты» («Грани», «Песочные люди», «Бледнолицые нигга’дяи», Карабасс), а также рэп-группы «Стая» (Эйсик и Сэт) из Краснодара.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386578923",
+     "n": 204,
+     "sentence": "He then went to his home in Étretat in Normandy and arranged for his family to move to the safety of San Sebastián in northern Spain, joining them shortly afterwards.",
      "status": "settled"
     }
    ]

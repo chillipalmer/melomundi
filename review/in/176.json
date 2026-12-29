@@ -1,32 +1,39 @@
 {
- "key": "Q13519518|fact|lived|wd:Q8131|",
- "musician": "Gordon Tobing",
- "musician_qid": "Q13519518",
+ "key": "Q223744|fact|performed|wd:Q2736153|",
+ "musician": "Farinelli",
+ "musician_qid": "Q223744",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q8131",
-  "reason": "Claude's stage check: database check: The sentence names the more specific Plaju, not just Palembang.",
+  "role": "performed",
+  "place": "wd:Q2736153",
+  "reason": "Claude's stage check: database check: The sentences mean the theatre at Lincoln's Inn Fields, but the item is the public square.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8131",
+ "matched_to": "Q2736153",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Palembang"
+    "Lincoln's Inn Fields"
    ],
-   "matched_label": "Palembang",
-   "how": "searched",
+   "matched_label": "Lincoln's Inn Fields",
+   "how": "link",
    "dates": [
-    "1942"
+    "1734"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1343086547",
-     "n": 12,
-     "sentence": "In 1942, following the Japanese occupation of the Dutch East Indies, his father came for him and brought Gordon to Plaju, Palembang, to work at the oil company.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153348418",
+     "n": 32,
+     "sentence": "Nel 1734, Carlo Broschi si trasferì a Londra e cantò presso l'Opera della Nobiltà al Lincoln's Inn Fields, che era diretta da Porpora e vedeva Francesco Bernardi, detto il Senesino, come cantante principale.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153348418",
+     "n": 35,
+     "sentence": "La prima apparizione al teatro Lincoln's Inn Fields fu in Artaserse, di cui la maggior parte delle musiche erano state scritte dal fratello, Riccardo Broschi.",
      "status": "settled"
     }
    ]

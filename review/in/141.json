@@ -1,32 +1,30 @@
 {
- "key": "Q1303974|fact|performed|wd:Q35|",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q157672|link|work_performed_by|wd:Q11293223",
+ "musician": "Daniel Auber",
+ "musician_qid": "Q157672",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q35",
-  "reason": "Claude's stage check: database check: The sentence only says she visited Denmark, not that she performed there.",
+  "type": "work_performed_by",
+  "artist": "wd:Q11293223",
+  "reason": "Claude's stage check: database check: Salvi's Naxos Auber recordings are with the Czech Chamber Philharmonic of Pardubice, not this string orchestra.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q35",
+ "matched_to": "Q11293223",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Denmark"
+    "orchestre de chambre tchèque"
    ],
-   "matched_label": "Denmark",
+   "matched_label": "Czech Chamber Orchestra",
    "how": "searched",
-   "dates": [
-    "1958"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 85,
-     "sentence": "She did, however, visit Sweden in 1951 and 1954, Yugoslavia in 1951, visiting Belgrade, Zagreb, and Ljubljana, Brazil and Argentina in 1952, Finland in 1952, Spain and Portugal in 1954, the Soviet Union in 1956 and 1958, Denmark and other Scandinavian countries in 1958, and India and Hong Kong in 1960.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920801",
+     "n": 219,
+     "sentence": "* Concerto pour violon en ré majeur, orchestre de chambre tchèque, Dario Salvi - Naxos",
      "status": "settled"
     }
    ]

@@ -1,60 +1,32 @@
 {
- "key": "Q97222180|link|collaborated|wd:Q5252640",
- "musician": "Lyodra",
- "musician_qid": "Q97222180",
+ "key": "Q83309|fact|lived|wd:Q268001|",
+ "musician": "Johann Strauss II",
+ "musician_qid": "Q83309",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5252640",
-  "reason": "Claude's stage check: database check: The sentence means Yovie Widianto himself, but the item is his band Yovie & Nuno.",
+  "role": "lived",
+  "place": "wd:Q268001",
+  "reason": "Claude's stage check: database check: The sentence gives the address Igelgasse 4 for his home, and the fact says only Wieden.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5252640",
+ "matched_to": "Q268001",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Yovie Widianto"
+    "Wieden"
    ],
-   "matched_label": "Yovie & Nuno",
+   "matched_label": "Wieden",
    "how": "link",
    "dates": [
-    "2021",
-    "March 3, 2023"
+    "1876"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 43,
-     "sentence": "In this album, she collaborated with musicians Dipha Barus, Ade Nurulianto, Anji, Yovie Widianto, Mario Gerardus Klau, Tohpati, and Laleilmanino; whom helped composed and produced the album.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 62,
-     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Yovie Widianto"
-   ],
-   "matched_label": "Yovie & Nuno",
-   "how": "link",
-   "dates": [
-    "March 3, 2023"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 62,
-     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
+     "n": 38,
+     "sentence": "1876 erhielt Strauss die Baugenehmigung für ein Wohnhaus im Bezirk Wieden, Igelgasse 4/6, das Strauss im Haus 4 für sich und seine Familie selbst nutzte.",
      "status": "settled"
     }
    ]

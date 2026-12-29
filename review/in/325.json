@@ -1,30 +1,30 @@
 {
- "key": "Q924162|fact|studied|wd:Q34433|",
- "musician": "Peter Sculthorpe",
- "musician_qid": "Q924162",
+ "key": "Q207951|link|influenced_by|wd:Q247293",
+ "musician": "Léo Delibes",
+ "musician_qid": "Q207951",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q34433",
-  "reason": "Claude's stage check: database check: The sentence names Wadham College, Oxford, and the fact gives only the university.",
+  "type": "influenced_by",
+  "artist": "wd:Q247293",
+  "reason": "Claude's stage check: database check: Lalo here is the French composer Édouard Lalo, not the twentieth-century Lalo Schifrin.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q34433",
+ "matched_to": "Q247293",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Oxford"
+    "Lalo"
    ],
-   "matched_label": "University of Oxford",
-   "how": "link",
+   "matched_label": "Lalo Schifrin",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393494116",
-     "n": 16,
-     "sentence": "He won a scholarship to study at Wadham College, Oxford, studying under Egon Wellesz.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389828981",
+     "n": 64,
+     "sentence": "The more serious Jean de Nivelle, one of the works showing the influence of Meyerbeer and Lalo, is generally weightier in tone, with some lapses into the composer's lighter style in such pieces as the Act III couplets, \"Moi!",
      "status": "settled"
     }
    ]

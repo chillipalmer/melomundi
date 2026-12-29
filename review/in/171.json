@@ -1,32 +1,30 @@
 {
- "key": "Q288560|link|played_with|wd:Q6828073",
- "musician": "George Thorogood",
- "musician_qid": "Q288560",
+ "key": "Q364020|fact|active|wd:Q72942|",
+ "musician": "Étienne Méhul",
+ "musician_qid": "Q364020",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6828073",
-  "reason": "Claude's stage check: database check: The item is a Japan-born composer and producer, not the Destroyers' bassist of 1973 to 1976.",
+  "role": "active",
+  "place": "wd:Q72942",
+  "reason": "Claude's stage check: database check: The match is the Récollets convent in Paris, but the sentence means the one in Givet.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6828073",
+ "matched_to": "Q72942",
  "facts": [
   {
-   "role": "played_with",
+   "role": "active",
    "names_as_read": [
-    "Michael Levine"
+    "couvent des Récollets"
    ],
-   "matched_label": "Michael A. Levine",
+   "matched_label": "couvent des Récollets",
    "how": "searched",
-   "dates": [
-    "1973–1976"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392387101",
-     "n": 107,
-     "sentence": "*Michael Levine – bass (1973–1976)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241960630",
+     "n": 8,
+     "sentence": "Ses aptitudes étaient telles que, à dix ans, on le nomma organiste des Franciscains au couvent des Récollets, toujours à Givet.",
      "status": "settled"
     }
    ]

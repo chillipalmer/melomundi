@@ -1,52 +1,56 @@
 {
- "key": "Q270951|link|collaborated|wd:Q123750572",
- "musician": "Alsou",
- "musician_qid": "Q270951",
+ "key": "Q185647|link|work_performed_by|wd:Q947291",
+ "musician": "Alexander Scriabin",
+ "musician_qid": "Q185647",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q123750572",
-  "reason": "Claude's stage check: database check: The sentence only gives a song title and does not mention Eva Vlasova.",
+  "type": "work_performed_by",
+  "artist": "wd:Q947291",
+  "reason": "Claude's stage check: database check: The sentence only says Scriabin studied under Safonov, not that Safonov performed his work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q123750572",
+ "matched_to": "Q947291",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Ева Власова"
+    "Vasily Safonov",
+    "Василий Ильич Сафонов"
    ],
-   "matched_label": "Eva Vlasova",
-   "how": "searched",
-   "dates": [
-    "2025"
-   ],
+   "matched_label": "Vasily Safonov",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391075446",
+     "n": 30,
+     "sentence": "Scriabin later studied at the Moscow Conservatory under Anton Arensky, Sergei Taneyev, and Vasily Safonov.",
+     "status": "settled"
+    },
+    {
      "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 141,
-     "sentence": "* 2013 — Маленькое облачко",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
+     "n": 85,
+     "sentence": "Обучаясь на последнем курсе кадетского корпуса, Скрябин поступил в Московскую консерваторию в классы фортепиано Василия Ильича Сафонова и композиции Антона Степановича Аренского.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Ева Власова"
+    "Vasily Safonov"
    ],
-   "matched_label": "Eva Vlasova",
-   "how": "searched",
-   "dates": [
-    "2025"
-   ],
+   "matched_label": "Vasily Safonov",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 141,
-     "sentence": "* 2013 — Маленькое облачко",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391075446",
+     "n": 30,
+     "sentence": "Scriabin later studied at the Moscow Conservatory under Anton Arensky, Sergei Taneyev, and Vasily Safonov.",
      "status": "settled"
     }
    ]

@@ -1,49 +1,30 @@
 {
- "key": "Q5161187|link|has_member|wd:Q7822959",
- "musician": "Conjunto Primavera",
- "musician_qid": "Q5161187",
+ "key": "Q726953|fact|composed|wd:Q648|",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7822959",
-  "reason": "Claude's stage check: database check: The item is a Nicaraguan American musician, a namesake of Conjunto Primavera's singer.",
+  "role": "composed",
+  "place": "wd:Q648",
+  "reason": "Claude's stage check: database check: The opera was written for Lille's theatre company; the sentence does not say he composed it in Lille.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7822959",
+ "matched_to": "Q648",
  "facts": [
   {
-   "role": "has_member",
+   "role": "composed",
    "names_as_read": [
-    "Tony Melendez",
-    "Tony Meléndez"
+    "Lille"
    ],
-   "matched_label": "Tony Meléndez",
+   "matched_label": "Lille",
    "how": "searched",
-   "dates": [
-    "1989",
-    "25 de marzo",
-    "1990"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386606806",
-     "n": 44,
-     "sentence": "*Me Voy, Me Voy (1989) (First Tony Melendez album)",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176519427",
-     "n": 6,
-     "sentence": "Otro cambio importante tuvo lugar en 1988 cuando el cantante principal Nacho Galindo anunció que dejaría el grupo para convertirse en artista cristiano, lo cual ocurre en febrero de 1989, para cubrir fechas pendientes de la agrupación lo sustituyó Eduviges Vico Madrid, hasta que el 25 de marzo Tony Meléndez, de 18 años, ingresa a la agrupación como vocalista principal.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176519427",
-     "n": 56,
-     "sentence": "* Me voy, me voy (1990) (primer álbum con Tony Meléndez)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
+     "n": 190,
+     "sentence": "While still bedridden Saint-Georges began to compose an opera for Lille's theater company.",
      "status": "settled"
     }
    ]

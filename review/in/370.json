@@ -1,30 +1,30 @@
 {
- "key": "Q7496763|link|influenced_by|wd:Q2742292",
- "musician": "Shilpa Rao",
- "musician_qid": "Q7496763",
+ "key": "Q56486715|fact|born|wd:Q1165|",
+ "musician": "Mukund Nayak",
+ "musician_qid": "Q56486715",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q2742292",
-  "reason": "Claude's stage check: database check: She admires Bhardwaj as a person and hopes to work with him; no influence on her music is stated.",
+  "role": "born",
+  "place": "wd:Q1165",
+  "reason": "Claude's stage check: database check: The sentence gives Bokba, Simdega as the birthplace, and the fact says only Bihar.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2742292",
+ "matched_to": "Q1165",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Vishal Bhardwaj"
+    "Bihar"
    ],
-   "matched_label": "Vishal Bhardwaj",
+   "matched_label": "Bihar",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390739006",
-     "n": 125,
-     "sentence": "Rao mentioned that she wants to lend her voice for Tabu the most and looks forward to working with Vishal Bhardwaj and Sachin–Jigar; \"Bhardwaj is someone I really admire.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377922182",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Bokba, Simdega, Bihar (now Jharkhand), India",
      "status": "settled"
     }
    ]

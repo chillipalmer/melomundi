@@ -1,32 +1,30 @@
 {
- "key": "Q1303974|fact|lived|wd:Q23298|",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q157672|fact|active|wd:Q1062697|",
+ "musician": "Daniel Auber",
+ "musician_qid": "Q157672",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q23298",
-  "reason": "Claude's stage check: database check: The sentence names the more specific Chartwell Farm and Bardogs Farm, and states a purchase rather than residence.",
+  "role": "active",
+  "place": "wd:Q1062697",
+  "reason": "Claude's stage check: database check: Auber directed the emperor's chapel in Paris, but the item is a chapel in Corsica.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q23298",
+ "matched_to": "Q1062697",
  "facts": [
   {
-   "role": "lived",
+   "role": "active",
    "names_as_read": [
-    "Kent"
+    "Chapelle impériale"
    ],
-   "matched_label": "Kent",
+   "matched_label": "Chapelle Impériale",
    "how": "searched",
-   "dates": [
-    "1957"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 180,
-     "sentence": "In 1957, Joyce and Christopher Mann bought Chartwell Farm (not the Chartwell historic home) and Bardogs Farm, Kent, from Sir Winston Churchill.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920801",
+     "n": 78,
+     "sentence": "Il devient enfin directeur de la Chapelle impériale en .",
      "status": "settled"
     }
    ]

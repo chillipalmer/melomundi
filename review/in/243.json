@@ -1,32 +1,32 @@
 {
- "key": "Q11236913|link|has_member|wd:Q46026",
- "musician": "Kangen Band",
- "musician_qid": "Q11236913",
+ "key": "Q438090|fact|active|wd:Q1378149|",
+ "musician": "Jacobus Clemens non Papa",
+ "musician_qid": "Q438090",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q46026",
-  "reason": "Claude's stage check: database check: Iim is a band member, but the item is the Indian Institutes of Management.",
+  "role": "active",
+  "place": "wd:Q1378149",
+  "reason": "Claude's stage check: database check: In 1544 the church meant was St Donatian's, since demolished; St Salvator's became the cathedral only in the 19th century.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q46026",
+ "matched_to": "Q1378149",
  "facts": [
   {
-   "role": "has_member",
+   "role": "active",
    "names_as_read": [
-    "Iim"
+    "cathedral of Bruges"
    ],
-   "matched_label": "Indian Institutes of Management",
-   "how": "searched",
+   "matched_label": "Sint-Salvatorskathedraal",
+   "how": "link",
    "dates": [
-    "11 Maret 2011"
+    "between March 1544 and June 1545"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
-     "n": 66,
-     "sentence": "Pada tanggal 11 Maret 2011 seluruh anggota Kangen Band kecuali Eren (Dodhy, Andika, Tama, Iim, Izzy, dan Bebe) ditangkap atas tuduhan pemakaian narkoba. empat dari enam anggota bebas dari narkoba berdasarkan hasil tes urine.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1263772911",
+     "n": 5,
+     "sentence": "Between March 1544 and June 1545 he worked as succentor at the cathedral of Bruges, and shortly thereafter he began a business relationship with Tielman Susato, the publisher in Antwerp, which was to last for the rest of his life.",
      "status": "settled"
     }
    ]

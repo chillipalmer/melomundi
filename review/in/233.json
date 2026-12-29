@@ -1,40 +1,32 @@
 {
- "key": "Q12488127|link|performed_work_by|wd:Q380579",
- "musician": "Judika",
- "musician_qid": "Q12488127",
+ "key": "Q9695|fact|born|osm:way:4259405|",
+ "musician": "Henry Purcell",
+ "musician_qid": "Q9695",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q380579",
-  "reason": "Claude's stage check: database check: The single is an adaptation of a song associated with Tse, not a performance of a work stated to be written by Tse.",
+  "role": "born",
+  "place": "osm:way:4259405",
+  "reason": "Claude's stage check: database check: The sentence names the more specific St Ann's Lane, and the fact gives only Old Pye Street.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q380579",
+ "matched_to": "osm:way:4259405",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "born",
    "names_as_read": [
-    "Nicholas Tse"
+    "Old Pye Street"
    ],
-   "matched_label": "Nicholas Tse",
-   "how": "link",
+   "matched_label": "Old Pye Street",
+   "how": "address",
    "dates": [
-    "28 June 2019",
-    "28 Juni 2019"
+    "1659"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371018550",
-     "n": 35,
-     "sentence": "Judika released a single on 28 June 2019, \"Cinta Karena Cinta\" which is, adapted from Nicholas Tse's \"Yin Wei Ai Suo Yi Ai\".",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
-     "n": 138,
-     "sentence": "Judika merilis singel \"Cinta Karena Cinta\" pada 28 Juni 2019 yang diadaptasi dari lagu Mandarin \"Yin Wei Ai Suo Yi Ai\" milik Nicholas Tse.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391729916",
+     "n": 4,
+     "sentence": "Purcell was born in St Ann's Lane, Old Pye Street, Westminster, in 1659.",
      "status": "settled"
     }
    ]

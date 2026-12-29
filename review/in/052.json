@@ -1,30 +1,32 @@
 {
- "key": "Q2843494|fact|born|wd:Q2385925|",
- "musician": "Amir Khan",
- "musician_qid": "Q2843494",
+ "key": "Q15897|link|performed_work_by|wd:Q272942",
+ "musician": "Amy Winehouse",
+ "musician_qid": "Q15897",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2385925",
-  "reason": "Claude's stage check: database check: The sentence gives Kalanaur as the birthplace, so British India alone is less specific.",
+  "type": "performed_work_by",
+  "artist": "wd:Q272942",
+  "reason": "Claude's stage check: database check: Gore is named as the singer of \"It's My Party\", which was written by other songwriters.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2385925",
+ "matched_to": "Q272942",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "British India"
+    "Lesley Gore"
    ],
-   "matched_label": "presidencies and provinces in British India",
+   "matched_label": "Lesley Gore",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "November 2010"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387448592",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Kalanaur, British India",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
+     "n": 143,
+     "sentence": "Winehouse and Ronson contributed a cover of Lesley Gore's \"It's My Party\" to the Quincy Jones tribute album Q Soul Bossa Nostra, released in November 2010.",
      "status": "settled"
     }
    ]

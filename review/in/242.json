@@ -1,55 +1,30 @@
 {
- "key": "Q11236913|link|has_member|wd:Q16185856",
- "musician": "Kangen Band",
- "musician_qid": "Q11236913",
+ "key": "Q185812|link|work_arranged_by|wd:Q294225",
+ "musician": "Isaac Albéniz",
+ "musician_qid": "Q185812",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q16185856",
-  "reason": "Claude's stage check: database check: Bebe is the band's Indonesian bassist, not the American singer Bebe Rexha.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q294225",
+  "reason": "Claude's stage check: database check: The sentence only says Granados visited Albéniz before his death; it mentions no arrangement.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16185856",
+ "matched_to": "Q294225",
  "facts": [
   {
-   "role": "has_member",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Bebe"
+    "Enrique Granados"
    ],
-   "matched_label": "Bebe Rexha",
-   "how": "searched",
-   "dates": [
-    "2005",
-    "Oktober 2020",
-    "11 Maret 2011"
-   ],
+   "matched_label": "Enrique Granados",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
-     "n": 3,
-     "sentence": "Formasi Cleopatra berbeda dengan personil Kangen Band yang kita ketahui sekarang, yang sama hanyalah basisnya Bebe dan Dodhy sendiri, nama Kangen adalah nama samaran Dodhy ketika berkenalan dengan seseorang.",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
-     "n": 5,
-     "sentence": "Kangen Band dibentuk di Bandar Lampung pada tahun 2005 yang didirikan oleh Dodhy Hardiyanto (gitar sekaligus pencipta lagu), ia mengajak satu persatu teman temanya untuk membuat sebuah grup band, ia mengajak Tama (gitar), Bebe (bass), Izzy (keyboard), dan Baim (drum), sebelum Andika Mahesa bergabung sebagai vokalis, Kangen band vokalnya diisi oleh Dodhy sendiri, ia merangkap sebagai vokalis dan gitaris.",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
-     "n": 53,
-     "sentence": "Namun, perjalanan karier formasi ini kemudian berubah, karena pada bulan Oktober 2020, Kangen Band melakukan reuni dengan formasi awal mereka, yang terdiri dari Andika (vokal), Dodhy (gitar), Izzy (keyboard), Tama (gitar), dan Bebe (bass), dalam acara Synchronize Fest.",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30238577",
-     "n": 66,
-     "sentence": "Pada tanggal 11 Maret 2011 seluruh anggota Kangen Band kecuali Eren (Dodhy, Andika, Tama, Iim, Izzy, dan Bebe) ditangkap atas tuduhan pemakaian narkoba. empat dari enam anggota bebas dari narkoba berdasarkan hasil tes urine.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174828294",
+     "n": 52,
+     "sentence": "Un dato curioso de Isaac Albéniz es que pocos días antes de su muerte, fue a visitarlo su gran amigo y paisano Enrique Granados.",
      "status": "settled"
     }
    ]

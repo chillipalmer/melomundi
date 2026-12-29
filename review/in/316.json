@@ -1,30 +1,64 @@
 {
- "key": "Q2994183|fact|studied|wd:Q28123750|",
- "musician": "Oleg Gazmanov",
- "musician_qid": "Q2994183",
+ "key": "Q8446|link|performed_work_by|wd:Q314310",
+ "musician": "Kurt Cobain",
+ "musician_qid": "Q8446",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q28123750",
-  "reason": "Claude's stage check: database check: The sentence means School No. 8 in Kaliningrad, but the item is a building in Vermont.",
+  "type": "performed_work_by",
+  "artist": "wd:Q314310",
+  "reason": "Claude's stage check: database check: The sentences call the song a folk song he adapted, or songs he also performed, not works he wrote.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q28123750",
+ "matched_to": "Q314310",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Средняя общеобразовательная школа № 8"
+    "Lead Belly"
    ],
-   "matched_label": "District No. 8 School",
+   "matched_label": "Lead Belly",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
-     "n": 16,
-     "sentence": "Учился три года в средней общеобразовательной школе № 8 Калининграда.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 125,
+     "sentence": "Cobain was inspired to record the songs after receiving a copy of Lead Belly's Last Sessions from friend Slim Moon; after hearing it, he \"felt a connection to Leadbelly's almost physical expressions of longing and desire.\"",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 173,
+     "sentence": "Cobain introduced the latter by calling Lead Belly his favorite performer, and in a 1993 interview revealed he had been introduced to him from reading the American author William S. Burroughs, saying: \"I remember [Burroughs] saying in an interview, 'These new rock'n'roll kids should just throw away their guitars and listen to something with real soul, like Leadbelly.' I'd never heard about Leadbelly before so I bought a couple of records, and now he turns out to be my absolute favorite of all time in music.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Lead Belly"
+   ],
+   "matched_label": "Lead Belly",
+   "how": "link",
+   "dates": [
+    "1989"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 124,
+     "sentence": "Over two days of recording sessions, on August 20 and 28, 1989, the band recorded four songs also performed by Lead Belly; \"Where Did You Sleep Last Night?\", an instrumental version of \"Grey Goose\", \"Ain't It a Shame\", and \"They Hung Him on a Cross\", the latter of which featured Cobain performing solo.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 172,
+     "sentence": "Nirvana's Unplugged set includes renditions of \"The Man Who Sold the World\", by David Bowie, and the American folk song, \"Where Did You Sleep Last Night\", as adapted by Lead Belly.",
      "status": "settled"
     }
    ]

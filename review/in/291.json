@@ -1,40 +1,30 @@
 {
- "key": "Q181885|fact|lived|wd:Q382500|",
- "musician": "Mikhail Glinka",
- "musician_qid": "Q181885",
+ "key": "Q1191258|fact|performed|wd:Q1218|",
+ "musician": "Juan del Encina",
+ "musician_qid": "Q1191258",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q382500",
-  "reason": "Claude's stage check: database check: The sentences give the address Nevsky Prospect 49, so the whole avenue is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q1218",
+  "reason": "Claude's stage check: database check: Singing his first mass in Jerusalem is a priest's first celebration of mass, not a musical performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q382500",
+ "matched_to": "Q1218",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Невский проспект, 49"
+    "Jerusalem"
    ],
-   "matched_label": "Nevsky Prospect",
-   "how": "searched",
-   "dates": [
-    "12 мая 1828 — сентябрь 1829 года",
-    "1 декабря 1851 — 23 мая 1852"
-   ],
+   "matched_label": "Jerusalem",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864454",
-     "n": 211,
-     "sentence": "* 12 мая 1828 — сентябрь 1829 года — дом Барбазана — Невский проспект, 49",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864454",
-     "n": 221,
-     "sentence": "* 1 декабря 1851 — 23 мая 1852 — дом Жукова — Невский проспект, 49",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
+     "n": 18,
+     "sentence": "In 1518 he resigned from position at Málaga for a simple benefice at Morón, and the following year he went to Jerusalem, where he sang his first mass.",
      "status": "settled"
     }
    ]

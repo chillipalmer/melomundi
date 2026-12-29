@@ -1,39 +1,48 @@
 {
- "key": "Q496101|link|played_with|wd:Q7088249",
- "musician": "The Lumineers",
- "musician_qid": "Q496101",
+ "key": "Q243837|link|influenced|wd:Q2940029",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7088249",
-  "reason": "Claude's stage check: database check: The sentences name Byron Isaacs, but the item is the band Ollabelle.",
+  "type": "influenced",
+  "artist": "wd:Q2940029",
+  "reason": "Claude's stage check: database check: The sentence only notes similarities of style in his pupils' works, not a stated influence on Pizzini.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7088249",
+ "matched_to": "Q2940029",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced",
    "names_as_read": [
-    "Byron Isaacs"
+    "Carlo Alberto Pizzini"
    ],
-   "matched_label": "Ollabelle",
+   "matched_label": "Carlo Alberto Pizzini",
    "how": "searched",
-   "dates": [
-    "2016–present"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392481871",
-     "n": 87,
-     "sentence": "Band member changes for the Cleopatra tour included bass player Ben Wahamaki, a touring member since 2012, being replaced by Byron Isaacs.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 22,
+     "sentence": "Notevoli assonanze e analogie con la maniera respighiana sono rilevabili nella produzione colta dei suoi allievi, tra i quali spiccarono Ennio Porrino e Carlo Alberto Pizzini.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Carlo Alberto Pizzini"
+   ],
+   "matched_label": "Carlo Alberto Pizzini",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392481871",
-     "n": 164,
-     "sentence": "*Byron Isaacs – bass, guitar, backing vocals (2016–present)",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 22,
+     "sentence": "Notevoli assonanze e analogie con la maniera respighiana sono rilevabili nella produzione colta dei suoi allievi, tra i quali spiccarono Ennio Porrino e Carlo Alberto Pizzini.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q1876803|fact|lived|wd:Q60|",
- "musician": "Luiz Henrique Rosa",
- "musician_qid": "Q1876803",
+ "key": "Q83309|fact|performed|wd:Q177888|",
+ "musician": "Johann Strauss II",
+ "musician_qid": "Q83309",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q60",
-  "reason": "Claude's stage check: database check: The sentence says only that he mixed with musicians in New York, not that he made a home or stayed months there.",
+  "role": "performed",
+  "place": "wd:Q177888",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled to Pavlovsk each summer by invitation, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q60",
+ "matched_to": "Q177888",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Nova York"
+    "Pawlowsk"
    ],
-   "matched_label": "New York City",
+   "matched_label": "Pavlovsk",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1856 bis 1865"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73679084",
-     "n": 13,
-     "sentence": "Em Nova York, conviveu com grandes músicos norte-americanos, como Stan Getz, Oscar Brown Jr., Billy Butterfield, Bobby Hacket e Liza Minnelli, entre outros.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
+     "n": 16,
+     "sentence": "In den Jahren 1856 bis 1865 reiste er jeden Sommer auf Einladung der russischen Eisenbahngesellschaft nach Pawlowsk bei St. Petersburg.",
      "status": "settled"
     }
    ]

@@ -1,40 +1,50 @@
 {
- "key": "Q3499695|fact|lived|wd:Q1863414|",
- "musician": "Stompin' Tom Connors",
- "musician_qid": "Q3499695",
+ "key": "Q63243883|link|influenced_by|wd:Q268160",
+ "musician": "Olivia Rodrigo",
+ "musician_qid": "Q63243883",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1863414",
-  "reason": "Claude's stage check: database check: The item is a village in Sligo, Ireland, but the farm was at Ballinafad near Erin, Ontario.",
+  "type": "influenced_by",
+  "artist": "wd:Q268160",
+  "reason": "Claude's stage check: database check: She only listens to their album and calls Jack White a hero; no influence on her music is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1863414",
+ "matched_to": "Q268160",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Ballinafad"
+    "the White Stripes"
    ],
-   "matched_label": "Ballinafad",
-   "how": "searched",
+   "matched_label": "The White Stripes",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
+     "n": 106,
+     "sentence": "She said the White Stripes' Elephant is the album she listens to most, and called band member Jack White her \"hero of all heroes\" in 2022.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "the White Stripes"
+   ],
+   "matched_label": "The White Stripes",
+   "how": "link",
    "dates": [
-    "1970s",
-    "années 1970"
+    "November 9"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388508928",
-     "n": 100,
-     "sentence": "As the 1970s progressed, he retired to his farm at Ballinafad, near Erin, Ontario, to protest the lack of support given to Canadian stories by the policies of the Federal government, particularly the Canadian Radio-television and Telecommunications Commission (CRTC).",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242061597",
-     "n": 85,
-     "sentence": "Alors que les années 1970 avançaient, il se retira dans sa ferme de Ballinafad, près d'Erin, en Ontario, pour protester contre le manque de soutien accordé aux histoires canadiennes par les politiques du gouvernement fédéral, en particulier le Conseil de la radiodiffusion et des télécommunications canadiennes (CRTC).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
+     "n": 84,
+     "sentence": "On November 9, Rodrigo teamed up with Feist to perform a rendition of \"We're Going to Be Friends\" by the White Stripes at the band's Rock and Roll Hall of Fame induction ceremony.",
      "status": "settled"
     }
    ]

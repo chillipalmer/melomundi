@@ -1,32 +1,30 @@
 {
- "key": "Q6041836|link|played_with|wd:Q6068853",
- "musician": "Nicandro Castillo",
- "musician_qid": "Q6041836",
+ "key": "Q1291653|fact|active|wd:Q166183|",
+ "musician": "Kan'ami",
+ "musician_qid": "Q1291653",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6068853",
-  "reason": "Claude's stage check: database check: He only intended to join the group Galindo led; playing together is not stated.",
+  "role": "active",
+  "place": "wd:Q166183",
+  "reason": "Claude's stage check: database check: The sentence names Obata in Nabari, but the fact gives only the city of Nabari.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6068853",
+ "matched_to": "Q166183",
  "facts": [
   {
-   "role": "played_with",
+   "role": "active",
    "names_as_read": [
-    "Pedro Galindo"
+    "Nabari"
    ],
-   "matched_label": "Pedro Galindo Galarza",
-   "how": "link",
-   "dates": [
-    "1935"
-   ],
+   "matched_label": "Nabari",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=168237000",
-     "n": 6,
-     "sentence": "Su hermano Roque formaba parte del grupo Los Chinacos, y Nicandro tenía intenciones de incorporarse a esa agrupación musical dirigida por Pedro Galindo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362428346",
+     "n": 5,
+     "sentence": "Kan'ami's career began in Obata, Nabari-shi, Mie when he founded a sarugaku theater group in the Kansai region on the main Honshu island.",
      "status": "settled"
     }
    ]

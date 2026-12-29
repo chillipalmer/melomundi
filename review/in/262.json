@@ -1,32 +1,30 @@
 {
- "key": "Q23880|fact|performed|wd:Q327|",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q231345|fact|lived|wd:Q23129|",
+ "musician": "Jenny Lind",
+ "musician_qid": "Q231345",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q327",
-  "reason": "Claude's stage check: database check: The sentence names the more specific port of Paimpol, not just Brittany.",
+  "role": "lived",
+  "place": "wd:Q23129",
+  "reason": "Claude's stage check: database check: The sentence names Wynds Point, Herefordshire, but the fact gives only the county.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q327",
+ "matched_to": "Q23129",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Brittany"
+    "Herefordshire"
    ],
-   "matched_label": "Brittany",
-   "how": "searched",
-   "dates": [
-    "5 August 2023"
-   ],
+   "matched_label": "Herefordshire",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
-     "n": 139,
-     "sentence": "On 5 August 2023, Downs and her band gave a concert at the Festival \"Chant de Marins\" (Songs of Sailors) in the port of Paimpol, Brittany, France in front of 45.000 people.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
+     "n": 106,
+     "sentence": "Lind lived her final years at Wynds Point, Herefordshire, on the Malvern Hills near the British Camp.",
      "status": "settled"
     }
    ]

@@ -1,47 +1,30 @@
 {
- "key": "Q519588|fact|born|wd:Q19129359|",
- "musician": "André Hazes",
- "musician_qid": "Q519588",
+ "key": "Q192529|link|influenced|wd:Q436169",
+ "musician": "Andrés Segovia",
+ "musician_qid": "Q192529",
  "mark": {
-  "role": "born",
-  "place": "wd:Q19129359",
-  "reason": "Claude's stage check: database check: The sentence gives Gerard Doustraat 67-III, but the fact gives only the street.",
+  "type": "influenced",
+  "artist": "wd:Q436169",
+  "reason": "Claude's stage check: database check: The sentence only says Yepes later used the same technique, not that Segovia influenced him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q19129359",
+ "matched_to": "Q436169",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced",
    "names_as_read": [
-    "Amsterdam"
+    "Narciso Yepes"
    ],
-   "matched_label": "Gerard Doustraat",
-   "how": "correction",
-   "dates": [
-    "1951",
-    "30 juni 1951"
-   ],
+   "matched_label": "Narciso Yepes",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392216516",
-     "n": 4,
-     "sentence": "Hazes was born in 1951 in Amsterdam's De Pijp area as the son of Joop Hazes and Miep Hazes (né Botschuiver).",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
-     "n": 0,
-     "sentence": "André Gerardus Hazes (Amsterdam, 30 juni 1951 – Woerden, 23 september 2004), postuum ook wel bekend als André Hazes sr. ter onderscheid van zijn gelijknamige zoon, was een Nederlandse volkszanger en kroegbaas.",
-     "status": "settled"
-    },
-    {
-     "lang": "nl",
-     "url": "https://nl.wikipedia.org/w/index.php?oldid=72446435",
-     "n": 6,
-     "sentence": "[[Bestand:Andre Hazes, zingt \"Droomschip\", met Johnny Kraaijkamp sr. (1959).jpg|thumb|left|AVRO Weekend Show, 8-jarige André Hazes zingt Droomschip met Johnny Kraaijkamp (3 oktober 1959)]] André Hazes werd geboren in de Gerard Doustraat 67-III te Amsterdam en bracht zijn jeugd door in de volkswijk De Pijp.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390048530",
+     "n": 61,
+     "sentence": "That way, he could obtain colour variation but also an especially strong, round and voluminous sound, which was very helpful for giving concerts in big halls (the technique was later used by Narciso Yepes).",
      "status": "settled"
     }
    ]

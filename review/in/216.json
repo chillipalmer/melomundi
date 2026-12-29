@@ -1,38 +1,32 @@
 {
- "key": "Q14755011|link|teacher_of|wd:Q717070",
- "musician": "Jin Tielin",
- "musician_qid": "Q14755011",
+ "key": "Q34624|fact|lived|wd:Q235|",
+ "musician": "Giovanni Gabrieli",
+ "musician_qid": "Q34624",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q717070",
-  "reason": "Claude's stage check: database check: Michelle Reis is an actress and beauty queen, plainly not known as a musician.",
+  "role": "lived",
+  "place": "wd:Q235",
+  "reason": "Claude's stage check: database check: Italian \"Monaco\" here means Munich (Monaco di Baviera), where he served the court, not the Principality of Monaco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q717070",
+ "matched_to": "Q235",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "lived",
    "names_as_read": [
-    "Michelle Reis",
-    "李嘉欣"
+    "Monaco"
    ],
-   "matched_label": "Michelle Reis",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Monaco",
+   "how": "searched",
+   "dates": [
+    "1578"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372409537",
-     "n": 1,
-     "sentence": "His disciples include Peng Liyuan, Li Guyi, Dong Wenhua, Tang Can, Song Zuying, Zhang Ye, Li Danyang, Yan Weiwen, Liu Bin, Lü Jihong, Dai Yuqiang, Zhang Yan, Zu Hai, Wang Lida, Chen Lili, Chang Sisi, Zhu Zhiwen, Leon Lai, and Michelle Reis.",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
-     "n": 18,
-     "sentence": "朱之文（大衣哥）、香港歌星黎明、李嘉欣等也曾拜他为师。",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=149568683",
+     "n": 4,
+     "sentence": "Gabrieli si fermò alcuni anni a Monaco e i registri di corte riportano che nel 1578 egli ricevette livrea e salario.",
      "status": "settled"
     }
    ]

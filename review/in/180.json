@@ -1,32 +1,32 @@
 {
- "key": "Q1575515|fact|performed|wd:Q15103231|",
- "musician": "Hanggai",
- "musician_qid": "Q1575515",
+ "key": "Q950256|fact|active|wd:Q186282|",
+ "musician": "Franchinus Gaffurius",
+ "musician_qid": "Q950256",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q15103231",
-  "reason": "Claude's stage check: database check: The Woodford Folk Festival is in Queensland, Australia, but the item is Woodford in London.",
+  "role": "active",
+  "place": "wd:Q186282",
+  "reason": "Claude's stage check: database check: The sentence means Santa Maria Maggiore in Bergamo, but the item is the basilica in Rome.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q15103231",
+ "matched_to": "Q186282",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Woodford"
+    "Basilica di Santa Maria Maggiore"
    ],
-   "matched_label": "Woodford",
+   "matched_label": "Santa Maria Maggiore",
    "how": "searched",
    "dates": [
-    "December 2011"
+    "1483"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390192071",
-     "n": 38,
-     "sentence": "Hanggai performed at the Woodford Folk Festival in December 2011, drawing huge dancing crowds to each performance.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152946556",
+     "n": 12,
+     "sentence": "Dal 19 maggio al 27 ottobre 1483 fu a Bergamo, dove ricoprì l'incarico di maestro di cappella presso la Basilica di Santa Maria Maggiore (Bergamo), ma lasciò il posto a causa della guerra di Ferrara.",
      "status": "settled"
     }
    ]

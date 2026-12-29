@@ -1,30 +1,32 @@
 {
- "key": "Q2831760|fact|performed|wd:Q102911|",
- "musician": "Alberto Cortez",
- "musician_qid": "Q2831760",
+ "key": "Q23215|fact|lived|wd:Q387047|",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: Holanda beside Germany and Belgium means the Netherlands, but the item is the region of Holland.",
+  "role": "lived",
+  "place": "wd:Q387047",
+  "reason": "Claude's stage check: database check: The sentence only says she bought and sold a vacation mansion in Malibu, not that she lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q387047",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Holanda"
+    "Malibu"
    ],
-   "matched_label": "Holland",
+   "matched_label": "Malibu",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2015"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 24,
-     "sentence": "A partir de ahí aprendió francés, descubrió la figura de Jacques Brel, y siguió grabando y actuando ya en solitario en televisiones de Alemania, Holanda y Bélgica.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 327,
+     "sentence": "In 2015, Adele purchased a $5.2&nbsp;million Mediterranean-style vacation mansion in Malibu, California, and sold it in 2017 for less than its original purchase price, $4.8&nbsp;million.",
      "status": "settled"
     }
    ]

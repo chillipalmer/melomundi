@@ -1,52 +1,37 @@
 {
- "key": "Q12472497|link|played_with|wd:Q60116570",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q263855|link|student_of|wd:Q10324274",
+ "musician": "Antônio Carlos Gomes",
+ "musician_qid": "Q263855",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q60116570",
-  "reason": "Claude's stage check: database check: The sentence is only a name and a year and does not state that Armada played with Ifan Seventeen.",
+  "type": "student_of",
+  "artist": "wd:Q10324274",
+  "reason": "Claude's stage check: database check: His father was a bandmaster and chapel master in Campinas, but the item is a Portuguese businessperson of the same name.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q60116570",
+ "matched_to": "Q10324274",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Ifan Seventeen"
+    "Manuel José Gomes"
    ],
-   "matched_label": "Riefian Fajarsyah",
-   "how": "link",
-   "dates": [
-    "2019"
-   ],
+   "matched_label": "Manuel José Gomes",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 55,
-     "sentence": "Ifan Seventeen (2019)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
+     "n": 3,
+     "sentence": "Nascido em Campinas, na Província de São Paulo, no Império do Brasil, Gomes recebeu sua primeira formação musical de seu pai, Manuel José Gomes, e iniciou sua carreira na vida musical de Campinas, São Paulo e Rio de Janeiro.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Ifan Seventeen"
-   ],
-   "matched_label": "Riefian Fajarsyah",
-   "how": "link",
-   "dates": [
-    "2019"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 55,
-     "sentence": "Ifan Seventeen (2019)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
+     "n": 17,
+     "sentence": "Seu pai, Manuel José Gomes, conhecido como Maneco Músico, era músico e mestre de capela na vila; sua mãe era Fabiana Maria Jaguary Cardoso.",
      "status": "settled"
     }
    ]

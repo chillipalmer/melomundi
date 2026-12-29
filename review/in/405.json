@@ -1,32 +1,32 @@
 {
- "key": "Q1595152|fact|recorded|wd:Q350|",
- "musician": "Throwing Muses",
- "musician_qid": "Q1595152",
+ "key": "Q208537|fact|performed|wd:Q656|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q350",
-  "reason": "Claude's stage check: database check: The studio was in Cambridge, Massachusetts, but the item is Cambridge, England.",
+  "role": "performed",
+  "place": "wd:Q656",
+  "reason": "Claude's stage check: database check: The sentence only says Casals managed to reach Saint Petersburg, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q350",
+ "matched_to": "Q656",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "Cambridge"
+    "Sant Petersburg"
    ],
-   "matched_label": "Cambridge",
+   "matched_label": "Saint Petersburg",
    "how": "searched",
    "dates": [
-    "1988"
+    "1905"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393457438",
-     "n": 15,
-     "sentence": "These were followed in 1988 by their second studio album, House Tornado, produced by Gary Smith and engineered by Paul Kolderie; it was recorded at Fort Apache Studios in Cambridge, Massachusetts.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 227,
+     "sentence": "Enmig del caos revolucionari rus de 1905, Casals aconseguí arribar a Sant Petersburg gràcies a l'ajuda d'un general rus.",
      "status": "settled"
     }
    ]

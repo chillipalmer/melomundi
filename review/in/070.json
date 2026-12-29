@@ -1,32 +1,32 @@
 {
- "key": "Q2445365|fact|lived|wd:Q649|",
- "musician": "Arkady Ostrovsky",
- "musician_qid": "Q2445365",
+ "key": "Q190933|fact|died|wd:Q40|",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q649",
-  "reason": "Claude's stage check: database check: The sentence gives a full street address (Ogaryova Street 13), so Moscow alone is less specific than stated.",
+  "role": "died",
+  "place": "wd:Q40",
+  "reason": "Claude's stage check: database check: The sentence only says he was smoking outside in Austria that night and does not state his death.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q649",
+ "matched_to": "Q40",
  "facts": [
   {
-   "role": "lived",
+   "role": "died",
    "names_as_read": [
-    "Москва"
+    "Austria"
    ],
-   "matched_label": "Moscow",
+   "matched_label": "Austria",
    "how": "searched",
    "dates": [
-    "1956"
+    "15 September 1945"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154924093",
-     "n": 21,
-     "sentence": "В 1956 году переехал с семьёй в новую кооперативную квартиру в Москве по адресу: улица Огарёва, дом 13 — при Центральном доме композитора в Брюсовом переулке.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 289,
+     "sentence": "On the night of 15 September 1945, in Allied-occupied Austria, Webern was smoking outside alone.",
      "status": "settled"
     }
    ]

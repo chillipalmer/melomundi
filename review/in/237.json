@@ -1,32 +1,86 @@
 {
- "key": "Q12488127|link|played_with|wd:Q3244604",
- "musician": "Judika",
- "musician_qid": "Q12488127",
+ "key": "Q114114977|link|influenced_by|wd:Q26876",
+ "musician": "Ice Spice",
+ "musician_qid": "Q114114977",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3244604",
-  "reason": "Claude's stage check: database check: The sentence only lists young performers at an event and does not say Judika performed with Rafael Tan.",
+  "type": "influenced_by",
+  "artist": "wd:Q26876",
+  "reason": "Claude's stage check: database check: She is called an inspiration for a vibe of timeless beauty, not as an influence on the music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3244604",
+ "matched_to": "Q26876",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Rafael Tan"
+    "Taylor Swift"
    ],
-   "matched_label": "Rafael Landry Tanubrata",
+   "matched_label": "Taylor Swift",
    "how": "link",
    "dates": [
-    "Juni, 2015"
+    "2023",
+    "May 24, 2023",
+    "May 27"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
-     "n": 110,
-     "sentence": "Generasi muda diwakili trio kakak beradik The Overtunes dan G.A.C serta penyanyi Rafael Tan, Melly Mono, Isyana Sarasvati dan peniup harmonika Rega Dauna.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 5,
+     "sentence": "She released multiple collaborative single that same year: \"Boy's a Liar Pt. 2\" (with PinkPantheress), \"Karma\" (with Taylor Swift), and \"Barbie World\" (with Nicki Minaj and Aqua), all of which peaked within the top-ten of the Billboard Hot 100.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 47,
+     "sentence": "On May 24, 2023, a remix of Taylor Swift's \"Karma\" featuring Ice Spice, was announced for release on May 26, 2023.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 49,
+     "sentence": "A music video for the remix, featuring Swift and Ice Spice, was released on May 27.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Taylor Swift"
+   ],
+   "matched_label": "Taylor Swift",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 78,
+     "sentence": "She has also called Erykah Badu, Rihanna, Taylor Swift, and Lauryn Hill inspirations because of their \"graceful angelic vibe of timeless beauty\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Taylor Swift"
+   ],
+   "matched_label": "Taylor Swift",
+   "how": "link",
+   "dates": [
+    "2023"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 5,
+     "sentence": "She released multiple collaborative single that same year: \"Boy's a Liar Pt. 2\" (with PinkPantheress), \"Karma\" (with Taylor Swift), and \"Barbie World\" (with Nicki Minaj and Aqua), all of which peaked within the top-ten of the Billboard Hot 100.",
      "status": "settled"
     }
    ]

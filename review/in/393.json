@@ -1,32 +1,32 @@
 {
- "key": "Q7694210|fact|performed|wd:Q948|",
- "musician": "Teejan Bai",
- "musician_qid": "Q7694210",
+ "key": "Q45105|link|work_performed_by|wd:Q560573",
+ "musician": "Oswald von Wolkenstein",
+ "musician_qid": "Q45105",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q948",
-  "reason": "Claude's stage check: database check: The sentence says she travelled there as a cultural ambassador and does not state a performance.",
+  "type": "work_performed_by",
+  "artist": "wd:Q560573",
+  "reason": "Claude's stage check: database check: The performer is the Paul Hofhaimer Consort, an ensemble, not the Renaissance organist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q948",
+ "matched_to": "Q560573",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Tunisia"
+    "Paul Hofhaimer Consort"
    ],
-   "matched_label": "Tunisia",
-   "how": "searched",
+   "matched_label": "Paul Hofhaimer",
+   "how": "link",
    "dates": [
-    "1980s"
+    "1997"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761045",
-     "n": 11,
-     "sentence": "Beginning in the 1980s, Bai travelled all over the world as a cultural ambassador, to countries as far as England, France, Switzerland, Germany, Turkey, Tunisia, Malta, Cyprus, Romania and Mauritius.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
+     "n": 416,
+     "sentence": "* Ich spür ein Tier. Interpreten: Paul Hofhaimer Consort, Michael Seywald (Leitung).",
      "status": "settled"
     }
    ]

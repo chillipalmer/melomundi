@@ -1,32 +1,32 @@
 {
- "key": "Q677426|fact|lived|wd:Q13426199|",
- "musician": "Xian Xinghai",
- "musician_qid": "Q677426",
+ "key": "Q144622|link|performed_work_by|wd:Q1545",
+ "musician": "Phil Collins",
+ "musician_qid": "Q144622",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q13426199",
-  "reason": "Claude's stage check: database check: The sentence says he returned to occupied Manchuria, so the whole Republic of China is less specific than stated.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1545",
+  "reason": "Claude's stage check: database check: Lauper is named as the singer of \"True Colors\", which was written by Billy Steinberg and Tom Kelly.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q13426199",
+ "matched_to": "Q1545",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Republic of China"
+    "Cyndi Lauper"
    ],
-   "matched_label": "Republic of China",
+   "matched_label": "Cyndi Lauper",
    "how": "link",
    "dates": [
-    "1935"
+    "October 1998"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376287733",
-     "n": 16,
-     "sentence": "Xian returned to the Republic of China in 1935 to the Japanese occupied part of the country (known then as Manchuria).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
+     "n": 222,
+     "sentence": "In October 1998, Collins released his first compilation album, ...Hits, which contained a new track, a cover of \"True Colors\" by Cyndi Lauper, produced by Kenneth \"Babyface\" Edmonds.",
      "status": "settled"
     }
    ]

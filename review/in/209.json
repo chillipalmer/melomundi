@@ -1,30 +1,32 @@
 {
- "key": "Q14755011|link|teacher_of|wd:Q707282",
- "musician": "Jin Tielin",
- "musician_qid": "Q14755011",
+ "key": "Q9726|fact|performed|wd:Q2306368|",
+ "musician": "Gioachino Rossini",
+ "musician_qid": "Q9726",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q707282",
-  "reason": "Claude's stage check: database check: The sentence means the singer Wang Lida, but the item is the Hong Kong actor Lo Lieh.",
+  "role": "performed",
+  "place": "wd:Q2306368",
+  "reason": "Claude's stage check: database check: The match is the Teatro Comunale in Bologna, but the sentence says the one in Imola.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q707282",
+ "matched_to": "Q2306368",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "performed",
    "names_as_read": [
-    "Wang Lida"
+    "teatro comunale"
    ],
-   "matched_label": "Lo Lieh",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Teatro Comunale",
+   "how": "searched",
+   "dates": [
+    "1804"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372409537",
-     "n": 1,
-     "sentence": "His disciples include Peng Liyuan, Li Guyi, Dong Wenhua, Tang Can, Song Zuying, Zhang Ye, Li Danyang, Yan Weiwen, Liu Bin, Lü Jihong, Dai Yuqiang, Zhang Yan, Zu Hai, Wang Lida, Chen Lili, Chang Sisi, Zhu Zhiwen, Leon Lai, and Michelle Reis.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153533735",
+     "n": 15,
+     "sentence": "Nel 1804 Rossini, appena dodicenne, si esibì con la madre nel teatro comunale d'Imola.",
      "status": "settled"
     }
    ]

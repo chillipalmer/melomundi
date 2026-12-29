@@ -1,30 +1,32 @@
 {
- "key": "Q2831760|link|set_text_by|wd:Q188848",
- "musician": "Alberto Cortez",
- "musician_qid": "Q2831760",
+ "key": "Q23215|fact|performed|wd:Q3267860|",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q188848",
-  "reason": "Claude's stage check: database check: Los ejecutivos is Walsh's own song, words and music, and the sentence does not say Cortez set a text of hers.",
+  "role": "performed",
+  "place": "wd:Q3267860",
+  "reason": "Claude's stage check: database check: The venue is the Nokia Theatre, but the item is the larger L.A. Live complex.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q188848",
+ "matched_to": "Q3267860",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "performed",
    "names_as_read": [
-    "María Elena Walsh"
+    "Nokia Theatre"
    ],
-   "matched_label": "María Elena Walsh",
+   "matched_label": "L.A. Live",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "6 December"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 72,
-     "sentence": "* María Elena Walsh, con el tema Los ejecutivos, del disco No soy de aquí.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 337,
+     "sentence": "On 6 December, Adele opened with a 40-minute set at John Mayer's 2nd Annual Holiday Charity Revue held at the Nokia Theatre in Los Angeles.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q189164|fact|performed|wd:Q534536|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q179631|fact|lived|wd:Q2241283|",
+ "musician": "Edward Elgar",
+ "musician_qid": "Q179631",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q534536",
-  "reason": "Claude's stage check: database check: The sentence means the Arcadia venue in Saint Petersburg, but the item is a city in California.",
+  "role": "lived",
+  "place": "wd:Q2241283",
+  "reason": "Claude's stage check: database check: The home was the house Brinkwells near Fittleworth, not in Fittleworth itself.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q534536",
+ "matched_to": "Q2241283",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Аркадия"
+    "Fittleworth"
    ],
-   "matched_label": "Arcadia",
-   "how": "searched",
-   "dates": [
-    "1894"
-   ],
+   "matched_label": "Fittleworth",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 37,
-     "sentence": "В 1893 году перебрался в Москву, а в 1894 году — в Санкт-Петербург, где пел в «Аркадии» в оперной труппе Михаила Лентовского.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
+     "n": 193,
+     "sentence": "His wife thought it best for him to move to the countryside, and she rented \"Brinkwells\", a house near Fittleworth in Sussex, from the painter Rex Vicat Cole.",
      "status": "settled"
     }
    ]

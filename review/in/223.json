@@ -1,33 +1,30 @@
 {
- "key": "Q9012072|fact|died|wd:Q60158|",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q200867|fact|performed|wd:Q55019|",
+ "musician": "Gustav Holst",
+ "musician_qid": "Q200867",
  "mark": {
-  "role": "died",
-  "place": "wd:Q60158",
-  "reason": "Claude's stage check: database check: The sentence gives his ranch at Teacalco, but the fact gives only the state of Guerrero.",
+  "role": "performed",
+  "place": "wd:Q55019",
+  "reason": "Claude's stage check: database check: Playing for the conductor Hans Richter at Covent Garden means the opera house, not the London district the item describes.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q60158",
+ "matched_to": "Q55019",
  "facts": [
   {
-   "role": "died",
+   "role": "performed",
    "names_as_read": [
-    "Guerrero"
+    "Covent Garden"
    ],
-   "matched_label": "Guerrero",
-   "how": "link",
-   "dates": [
-    "July 13, 2015",
-    "13 de julio de 2015"
-   ],
+   "matched_label": "Covent Garden",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
-     "n": 47,
-     "sentence": "On July 13, 2015, Joan Sebastian died at 7:15pm (UTC-06:00) at his ranch Cruz de la Sierra, Teacalco Guerrero, Mexico, due to bone cancer.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662609",
+     "n": 81,
+     "sentence": "Though a capable rather than a virtuoso player he won the praise of the leading conductor Hans Richter, for whom he played at Covent Garden.",
      "status": "settled"
     }
    ]

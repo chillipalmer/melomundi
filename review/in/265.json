@@ -1,32 +1,32 @@
 {
- "key": "Q23880|fact|performed|wd:Q613|",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q77212|fact|lived|wd:Q14945|",
+ "musician": "Johann Joachim Quantz",
+ "musician_qid": "Q77212",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q613",
-  "reason": "Claude's stage check: database check: \"Expo 2020 Dubái\" means the city of Dubai, but the item is the Emirate of Dubai.",
+  "role": "lived",
+  "place": "wd:Q14945",
+  "reason": "Claude's stage check: database check: The sentence only says he set out from Merseburg, not that he lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q613",
+ "matched_to": "Q14945",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Dubái"
+    "Merseburg"
    ],
-   "matched_label": "Emirate of Dubai",
+   "matched_label": "Merseburg",
    "how": "searched",
    "dates": [
-    "7 de noviembre de 2021"
+    "1714"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176391074",
-     "n": 112,
-     "sentence": "El 7 de noviembre de 2021 se presentó en el Millenium Amphitheatre de la Expo 2020 Dubái como parte del programa cultural del pabellón de México.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271910196",
+     "n": 9,
+     "sentence": "Quantz begab sich daraufhin von Merseburg zu Fuß nach Dresden und bewarb sich dort im Juni 1714 um eine Musikantenstelle als Stadtpfeifer.",
      "status": "settled"
     }
    ]

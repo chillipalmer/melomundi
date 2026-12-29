@@ -1,30 +1,32 @@
 {
- "key": "Q6968206|fact|lived|wd:Q22647|",
- "musician": "Natalie MacMaster",
- "musician_qid": "Q6968206",
+ "key": "Q34086|fact|performed|wd:Q597|",
+ "musician": "Justin Bieber",
+ "musician_qid": "Q34086",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q22647",
-  "reason": "Claude's stage check: database check: The sentence means Troy, Nova Scotia, but the item is ancient Troy in Turkey.",
+  "role": "performed",
+  "place": "wd:Q597",
+  "reason": "Claude's stage check: database check: The sentence only reports a cancelled Lisbon concert, not one he performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q22647",
+ "matched_to": "Q597",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Troy"
+    "Lisbon"
    ],
-   "matched_label": "Troy",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Lisbon",
+   "how": "link",
+   "dates": [
+    "March 2013"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 0,
-     "sentence": "Natalie MacMaster (born June 13, 1972) is a Canadian fiddler from Troy, Inverness County, Nova Scotia, who plays Cape Breton fiddle music.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
+     "n": 99,
+     "sentence": "Bieber cancelled his second Lisbon, Portugal, concert, which was to be held on March 12, because of low ticket sales.",
      "status": "settled"
     }
    ]

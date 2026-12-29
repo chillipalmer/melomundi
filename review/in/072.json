@@ -1,30 +1,30 @@
 {
- "key": "Q4412230|fact|lived|wd:Q21026960|",
- "musician": "Arkady Severny",
- "musician_qid": "Q4412230",
+ "key": "Q190933|link|played_with|wd:Q4537431",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q21026960",
-  "reason": "Claude's stage check: database check: The sentence names no town, and nothing in it supports the street in Pushkin among several streets of that name.",
+  "type": "played_with",
+  "artist": "wd:Q4537431",
+  "reason": "Claude's stage check: database check: The sentence only says Jalowetz was a friend and fellow student, not that they made music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q21026960",
+ "matched_to": "Q4537431",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Песочная улица"
+    "Heinrich Jalowetz"
    ],
-   "matched_label": "Pesochnaya Street (Pushkin)",
-   "how": "searched",
+   "matched_label": "Heinrich Jalowetz",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
-     "n": 8,
-     "sentence": "Жил в студенческом общежитии на Песочной улице.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 43,
+     "sentence": "By 1902, he had close Jewish friends like fellow student Heinrich Jalowetz, likely altering his views.",
      "status": "settled"
     }
    ]

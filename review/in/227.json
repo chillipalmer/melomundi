@@ -1,32 +1,32 @@
 {
- "key": "Q1336103|link|related|wd:Q3034280",
- "musician": "João Donato",
- "musician_qid": "Q1336103",
+ "key": "Q200867|link|student_of|wd:Q56184085",
+ "musician": "Gustav Holst",
+ "musician_qid": "Q200867",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q3034280",
-  "reason": "Claude's stage check: database check: The sentence only says they dated in 1951, which is not a spouse or family link.",
+  "type": "student_of",
+  "artist": "wd:Q56184085",
+  "reason": "Claude's stage check: database check: The item is George Sims, a novelist and antiquarian bookseller, not the organist of Merton College.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3034280",
+ "matched_to": "Q56184085",
  "facts": [
   {
-   "role": "family",
+   "role": "student_of",
    "names_as_read": [
-    "Dolores Duran"
+    "George Frederick Sims"
    ],
-   "matched_label": "Dolores Duran",
-   "how": "link",
+   "matched_label": "George Sims",
+   "how": "searched",
    "dates": [
-    "1951"
+    "1891"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71876164",
-     "n": 26,
-     "sentence": "Em 1951, aos 17 anos, namorou uma das maiores cantoras da MPB Dolores Duran, que tinha 21.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662609",
+     "n": 40,
+     "sentence": "After Holst left school in 1891, Adolph paid for him to spend four months in Oxford studying counterpoint with George Frederick Sims, organist of Merton College.",
      "status": "settled"
     }
    ]

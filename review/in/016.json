@@ -1,30 +1,30 @@
 {
- "key": "Q1391980|fact|studied|wd:Q181410|",
- "musician": "Alberto Nepomuceno",
- "musician_qid": "Q1391980",
+ "key": "Q23215|link|influenced_by|wd:Q1933051",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q181410",
-  "reason": "Claude's stage check: database check: The Liceo Musicale is the forerunner of the Santa Cecilia conservatory, a different institution from the Accademia matched here.",
+  "type": "influenced_by",
+  "artist": "wd:Q1933051",
+  "reason": "Claude's stage check: database check: The sentence states only admiration for the band, not an influence on her music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q181410",
+ "matched_to": "Q1933051",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Liceo Musicale Santa Cecilia"
+    "Alabama Shakes"
    ],
-   "matched_label": "Accademia Nazionale di Santa Cecilia",
+   "matched_label": "Alabama Shakes",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
-     "n": 30,
-     "sentence": "Em Roma, matriculou-se no Liceo Musicale Santa Cecilia, na classe de Harmonia, de Eugenio Terziani, e na de piano, de Giovanni Sgambati; depois, com a morte de Terziani, prosseguiu os estudos com Cesare De Sanctis.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 259,
+     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
      "status": "settled"
     }
    ]

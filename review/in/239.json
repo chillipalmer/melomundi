@@ -1,40 +1,30 @@
 {
- "key": "Q681634|fact|born|wd:Q25000693|",
- "musician": "Julián Carrillo",
- "musician_qid": "Q681634",
+ "key": "Q114114977|link|influenced_by|wd:Q223875",
+ "musician": "Ice Spice",
+ "musician_qid": "Q114114977",
  "mark": {
-  "role": "born",
-  "place": "wd:Q25000693",
-  "reason": "Claude's stage check: database check: The sentence means the village of Ahualulco, which has its own item, not the whole municipality.",
+  "type": "influenced_by",
+  "artist": "wd:Q223875",
+  "reason": "Claude's stage check: database check: She calls Badu an inspiration for an angelic vibe of timeless beauty, not for her music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q25000693",
+ "matched_to": "Q223875",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced_by",
    "names_as_read": [
-    "Ahualulco"
+    "Erykah Badu"
    ],
-   "matched_label": "Ahualulco Municipality",
+   "matched_label": "Erykah Badu",
    "how": "link",
-   "dates": [
-    "January 28, 1875",
-    "1875"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375675708",
-     "n": 1,
-     "sentence": "Carrillo was born on January 28, 1875, in Ahualulco, a village in the state of San Luis Potosí.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173922149",
-     "n": 77,
-     "sentence": "1875 Nace en Ahualulco.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 78,
+     "sentence": "She has also called Erykah Badu, Rihanna, Taylor Swift, and Lauryn Hill inspirations because of their \"graceful angelic vibe of timeless beauty\".",
      "status": "settled"
     }
    ]

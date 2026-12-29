@@ -1,32 +1,30 @@
 {
- "key": "Q25324673|fact|born|wd:Q6353962|",
- "musician": "Karnail Rana",
- "musician_qid": "Q25324673",
+ "key": "Q41555|fact|performed|wd:Q182625|",
+ "musician": "Jacques Offenbach",
+ "musician_qid": "Q41555",
  "mark": {
-  "role": "born",
-  "place": "wd:Q6353962",
-  "reason": "Claude's stage check: database check: The birthplace is a village in Kangra, Himachal Pradesh, but the match is in Kerala.",
+  "role": "performed",
+  "place": "wd:Q182625",
+  "reason": "Claude's stage check: database check: He played at Windsor in England, but the item is Windsor, Ontario.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6353962",
+ "matched_to": "Q182625",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "கள்ளூர்"
+    "Windsor"
    ],
-   "matched_label": "Kallur",
+   "matched_label": "Windsor",
    "how": "searched",
-   "dates": [
-    "1963 ஆம் ஆண்டு ஏப்ரல் 30"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4461668",
-     "n": 2,
-     "sentence": "கர்னைல் ராணா 1963 ஆம் ஆண்டு ஏப்ரல் 30 ஆம் தேதி இமாச்சலப் பிரதேசத்தின் காங்க்ராவில் உள்ள கள்ளூர் என்ற கிராமத்தில் பிறந்தார்.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
+     "n": 52,
+     "sentence": "LIllustrated London News écrit : « Herr Jacques Offenbach, l'étonnant violoncelliste, s'est produit jeudi soir à Windsor devant l'empereur de Russie, le roi de Saxe, la reine Victoria et le prince Albert avec un grand succès ».",
      "status": "settled"
     }
    ]

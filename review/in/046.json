@@ -1,52 +1,32 @@
 {
- "key": "Q270951|link|played_with|wd:Q7807713",
- "musician": "Alsou",
- "musician_qid": "Q270951",
+ "key": "Q207817|fact|active|wd:Q185453|",
+ "musician": "Amir Khusrow",
+ "musician_qid": "Q207817",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7807713",
-  "reason": "Claude's stage check: database check: The match is an Assyrian American rapper, not the TIMZ of this Russian duet.",
+  "role": "active",
+  "place": "wd:Q185453",
+  "reason": "Claude's stage check: database check: The sentence only says he accompanied someone to Multan and states no post or work there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7807713",
+ "matched_to": "Q185453",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "TIMZ"
+    "Multan"
    ],
-   "matched_label": "Timz",
+   "matched_label": "Multan",
    "how": "searched",
    "dates": [
-    "2024"
+    "1281"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 55,
-     "sentence": "Следующий, 2024 год, стал для певицы периодом активного творчества, отражавшего личные переживания: в июне она выпустила песню «Я учусь не бояться», а осенью представила дуэт «Вместе одни» с TIMZ.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "TIMZ"
-   ],
-   "matched_label": "Timz",
-   "how": "searched",
-   "dates": [
-    "2024"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 55,
-     "sentence": "Следующий, 2024 год, стал для певицы периодом активного творчества, отражавшего личные переживания: в июне она выпустила песню «Я учусь не бояться», а осенью представила дуэт «Вместе одни» с TIMZ.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392880065",
+     "n": 40,
+     "sentence": "Khusrau then accompanied him to Multan in 1281.",
      "status": "settled"
     }
    ]

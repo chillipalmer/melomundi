@@ -1,32 +1,32 @@
 {
- "key": "Q189164|fact|lived|wd:Q4228265|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q179631|fact|lived|wd:Q16103610|",
+ "musician": "Edward Elgar",
+ "musician_qid": "Q179631",
  "mark": {
   "role": "lived",
-  "place": "wd:Q4228265",
-  "reason": "Claude's stage check: database check: The sentence gives Kolokolnaya Street 5; the match is only the street, without the house number.",
+  "place": "wd:Q16103610",
+  "reason": "Claude's stage check: database check: The house was near Hereford, but the item is a village in Anglesey.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4228265",
+ "matched_to": "Q16103610",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Колокольная улица, 5"
+    "Plâs Gwyn"
    ],
-   "matched_label": "Kolokolnaya street",
+   "matched_label": "Plas Gwyn",
    "how": "searched",
    "dates": [
-    "1899"
+    "until 1911"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 199,
-     "sentence": "* 1899 — Колокольная улица, 5",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
+     "n": 144,
+     "sentence": "The following month, he and his family moved to Plâs Gwyn, a large house on the outskirts of Hereford, overlooking the River Wye, where they lived until 1911.",
      "status": "settled"
     }
    ]

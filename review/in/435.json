@@ -1,32 +1,32 @@
 {
- "key": "Q557244|fact|performed|wd:Q123258|",
- "musician": "Yundi Li",
- "musician_qid": "Q557244",
+ "key": "Q207947|link|related|wd:Q2105464",
+ "musician": "Ralph Vaughan Williams",
+ "musician_qid": "Q207947",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q123258",
-  "reason": "Claude's stage check: database check: The sentence lists Fukuoka with the cities Osaka and Nagoya, so it means the city, not the prefecture.",
+  "type": "related",
+  "artist": "wd:Q2105464",
+  "reason": "Claude's stage check: database check: The sentence says only that she wrote the scenario and does not state any family tie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q123258",
+ "matched_to": "Q2105464",
  "facts": [
   {
-   "role": "performed",
+   "role": "family",
    "names_as_read": [
-    "福冈"
+    "Ursula Vaughan Williams"
    ],
-   "matched_label": "Fukuoka Prefecture",
+   "matched_label": "Ursula Vaughan Williams",
    "how": "searched",
    "dates": [
-    "11月"
+    "1938–1939"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95949190",
-     "n": 116,
-     "sentence": "11月，他在日本福冈、大阪、名古屋等地举办了八场独奏及协奏音乐会。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 296,
+     "sentence": "The Bridal Day (1938–1939) is a masque, to a scenario by Ursula, combining voice, mime and dance, first performed in 1953 on BBC television.",
      "status": "settled"
     }
    ]

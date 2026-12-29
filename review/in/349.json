@@ -1,30 +1,32 @@
 {
- "key": "Q60648641|fact|born|wd:Q192379|",
- "musician": "Rokunga",
- "musician_qid": "Q60648641",
+ "key": "Q193283|fact|studied|wd:Q2893783|",
+ "musician": "Manuel de Falla",
+ "musician_qid": "Q193283",
  "mark": {
-  "role": "born",
-  "place": "wd:Q192379",
-  "reason": "Claude's stage check: database check: The infobox names Venghnuai, Aizawl, but the fact gives only the city Aizawl.",
+  "role": "studied",
+  "place": "wd:Q2893783",
+  "reason": "Claude's stage check: database check: Falla attended the music conservatory, now the Madrid Royal Conservatory (Q2062675), not the drama school matched here.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q192379",
+ "matched_to": "Q2893783",
  "facts": [
   {
-   "role": "born",
+   "role": "studied",
    "names_as_read": [
-    "Aizawl"
+    "Real Conservatorio de Música y Declamación"
    ],
-   "matched_label": "Aizawl",
+   "matched_label": "Royal Higher School of Dramatic Art",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1896"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391875970",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Venghnuai, Aizawl, Mizoram, India",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
+     "n": 40,
+     "sentence": "A partir de 1896 comenzó a viajar con asiduidad a Madrid, donde asistió al Real Conservatorio de Música y Declamación.",
      "status": "settled"
     }
    ]

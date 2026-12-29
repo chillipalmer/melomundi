@@ -1,30 +1,48 @@
 {
- "key": "Q2499809|fact|lived|wd:Q4473340|",
- "musician": "Muslim Magomayev (composer)",
- "musician_qid": "Q2499809",
+ "key": "Q194436|link|influenced_by|wd:Q181894",
+ "musician": "Jules Massenet",
+ "musician_qid": "Q194436",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4473340",
-  "reason": "Claude's stage check: database check: The sentence gives house number 41, but the fact is matched only to the whole street.",
+  "type": "influenced_by",
+  "artist": "wd:Q181894",
+  "reason": "Claude's stage check: database check: This is a newspaper reviewer's comparison to the verismo style, not a stated influence of Mascagni.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4473340",
+ "matched_to": "Q181894",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced",
    "names_as_read": [
-    "улица Низами"
+    "Pietro Mascagni"
    ],
-   "matched_label": "Nizami Street",
-   "how": "searched",
+   "matched_label": "Pietro Mascagni",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156729846",
-     "n": 107,
-     "sentence": "На стене дома номер 41 по улице Низами в Баку, где проживал композитор, повешена мемориальная доска.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239959149",
+     "n": 29,
+     "sentence": "[[Fichier:Plaque Jules Massenet, 48 rue de Vaugirard, Paris 6.jpg|vignette|Plaque au 48 rue de Vaugirard.]] L'influence de Massenet se ressent chez de nombreux compositeurs tels que Ruggero Leoncavallo, Pietro Mascagni, Giacomo Puccini ou Claude Debussy dans son Pelléas et Mélisande.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Mascagni"
+   ],
+   "matched_label": "Pietro Mascagni",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391904338",
+     "n": 97,
+     "sentence": "The Times commented that in this piece Massenet had adopted the verismo style of such works as Mascagni's Cavalleria rusticana to great effect.",
      "status": "settled"
     }
    ]

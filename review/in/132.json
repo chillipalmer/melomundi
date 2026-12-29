@@ -1,30 +1,32 @@
 {
- "key": "Q275659|link|teacher_of|wd:Q468942",
- "musician": "Edison Denisov",
- "musician_qid": "Q275659",
+ "key": "Q493688|link|work_performed_by|wd:Q3022888",
+ "musician": "Claude Le Jeune",
+ "musician_qid": "Q493688",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q468942",
-  "reason": "Claude's stage check: database check: The pupil is a composer named Juan Gutiérrez; the item is Pedro Juan Gutiérrez, a Cuban writer.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3022888",
+  "reason": "Claude's stage check: database check: The sentence is a citation of conference proceedings and does not mention Raisin Dadre or a performance.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q468942",
+ "matched_to": "Q3022888",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Хуан Гутьеррес"
+    "Denis Raisin Dadre"
    ],
-   "matched_label": "Pedro Juan Gutiérrez",
+   "matched_label": "Denis Raisin Dadre",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2017"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=149817812",
-     "n": 12,
-     "sentence": "Среди его учеников — композиторы Дмитрий Смирнов, Елена Фирсова, Александр Вустин, Сергей Павленко, Владимир Тарнопольский, Иван Соколов, Божидар Спасов, Хуан Гутьеррес и др.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242312830",
+     "n": 313,
+     "sentence": "Bouquet-Boyer et P. Bonniffet, actes du colloque de Chambéry (4-7 novembre 1991), Berne, P. Lang, 1996, .",
      "status": "settled"
     }
    ]

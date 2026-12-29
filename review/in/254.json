@@ -1,95 +1,32 @@
 {
- "key": "Q7227181|link|played_with|wd:Q11129978",
- "musician": "Li Jian",
- "musician_qid": "Q7227181",
+ "key": "Q1660965|link|work_performed_by|wd:Q71526",
+ "musician": "Jean Mouton",
+ "musician_qid": "Q1660965",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q11129978",
-  "reason": "Claude's stage check: database check: The names read are the persons Lu Gengxu and Miao Jie, but the item is the group Shuimu Nianhua.",
+  "type": "work_performed_by",
+  "artist": "wd:Q71526",
+  "reason": "Claude's stage check: database check: The performer is the Ensemble Clément Janequin, not the Renaissance composer Clément Janequin.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q11129978",
+ "matched_to": "Q71526",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "卢庚戌"
+    "Clément Janequin"
    ],
-   "matched_label": "Shuimu Nianhua",
-   "how": "link",
+   "matched_label": "Clément Janequin",
+   "how": "searched",
    "dates": [
-    "2001年"
+    "2015"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 1,
-     "sentence": "2001年与清華校友卢庚戌組成水木年华組合，以校園民謠曲風出道，2002年组合发行第二张专辑《青春正传》后，李健单飞，曲風轉為抒情和流行。",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 16,
-     "sentence": "2001年与清華校友卢庚戌组成水木年华组合出道并发行首张专辑《一生有你》。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "member_of",
-   "names_as_read": [
-    "水木年华"
-   ],
-   "matched_label": "Shuimu Nianhua",
-   "how": "link",
-   "dates": [
-    "2001年"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 1,
-     "sentence": "2001年与清華校友卢庚戌組成水木年华組合，以校園民謠曲風出道，2002年组合发行第二张专辑《青春正传》后，李健单飞，曲風轉為抒情和流行。",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "卢庚戌",
-    "缪杰"
-   ],
-   "matched_label": "Shuimu Nianhua",
-   "how": "link",
-   "dates": [
-    "2001年",
-    "1994年"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 1,
-     "sentence": "2001年与清華校友卢庚戌組成水木年华組合，以校園民謠曲風出道，2002年组合发行第二张专辑《青春正传》后，李健单飞，曲風轉為抒情和流行。",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 10,
-     "sentence": "1994年与同班同学缪杰组合参加清华大学“第一届校园歌曲大赛”获得第一名。",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 16,
-     "sentence": "2001年与清華校友卢庚戌组成水木年华组合出道并发行首张专辑《一生有你》。",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=238062954",
+     "n": 94,
+     "sentence": "* \"Œuvres sacrées de Jean Mouton\", ensembles Diabolus in Musica & Clément Janequin, Bayard musique 2015, distribution Harmonia Mundi, 1CD S565771 308437.2.",
      "status": "settled"
     }
    ]

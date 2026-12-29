@@ -1,32 +1,30 @@
 {
- "key": "Q367830|fact|studied|wd:Q372040|",
- "musician": "Tikhon Khrennikov",
- "musician_qid": "Q367830",
+ "key": "Q208537|fact|performed|wd:Q10583424|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q372040",
-  "reason": "Claude's stage check: database check: The sentence means the Gnessin State Musical College, which has its own item, not the Academy matched here.",
+  "role": "performed",
+  "place": "wd:Q10583424",
+  "reason": "Claude's stage check: database check: The sentence means the old opera house, but the item is the opera company, placed at Lincoln Center.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q372040",
+ "matched_to": "Q10583424",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Gnessin State Musical College"
+    "Metropolitan Opera House"
    ],
-   "matched_label": "Gnessin Russian Academy of Music",
+   "matched_label": "The Metropolitan Opera",
    "how": "link",
-   "dates": [
-    "1929 to 1932"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378211852",
-     "n": 9,
-     "sentence": "From 1929 to 1932, he studied composition at the Gnessin State Musical College under Mikhail Gnessin and Yefraim Gelman.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 302,
+     "sentence": "Entre altres, actuà al Metropolitan Opera House i amb l'Orquestra Simfònica de Boston.",
      "status": "settled"
     }
    ]

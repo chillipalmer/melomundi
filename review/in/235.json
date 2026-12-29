@@ -1,32 +1,40 @@
 {
- "key": "Q12488127|link|played_with|wd:Q4794037",
- "musician": "Judika",
- "musician_qid": "Q12488127",
+ "key": "Q154895|link|student_of|wd:Q505921",
+ "musician": "Herbert von Karajan",
+ "musician_qid": "Q154895",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4794037",
-  "reason": "Claude's stage check: database check: The sentence only lists senior singers representing their generation, not Judika making music with her.",
+  "type": "student_of",
+  "artist": "wd:Q505921",
+  "reason": "Claude's stage check: database check: The item is the famous pianist (1876-1957), but the teacher was a namesake who lived 1865-1927.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4794037",
+ "matched_to": "Q505921",
  "facts": [
   {
-   "role": "played_with",
+   "role": "student_of",
    "names_as_read": [
-    "Melly Goeslaw"
+    "Josef Hofmann"
    ],
-   "matched_label": "Melly Goeslaw",
+   "matched_label": "Józef Kazimierz Hofmann",
    "how": "link",
    "dates": [
-    "Juni, 2015"
+    "bis 1929",
+    "1926"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
-     "n": 111,
-     "sentence": "Sementara itu penyanyi senior diwakili Candil, Melly Goeslaw, Cakra Khan dan Inka Christie.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273458766",
+     "n": 23,
+     "sentence": "Von 1926 bis 1928 studierte er drei Semester lang Maschinenbau an der Technischen Hochschule in Wien, gleichzeitig Musikwissenschaft an der Universität Wien und bis 1929 an der Wiener Akademie für Musik und darstellende Kunst Klavier bei Josef Hofmann (1865–1927) sowie Dirigieren bei Franz Schalk und Alexander Wunderer.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393857829",
+     "n": 21,
+     "sentence": "In 1926, Karajan graduated from the conservatory and continued his studies at the Vienna Academy, studying piano with Josef Hofmann (a teacher with the same name as the pianist) and conducting with Alexander Wunderer and Franz Schalk.",
      "status": "settled"
     }
    ]

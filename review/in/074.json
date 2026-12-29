@@ -1,52 +1,30 @@
 {
- "key": "Q12472497|link|played_with|wd:Q12472843",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q190933|link|influenced|wd:Q2062832",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q12472843",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not state that Armada played with Aura Kasih.",
+  "type": "influenced",
+  "artist": "wd:Q2062832",
+  "reason": "Claude's stage check: database check: The sentence only compares Karetnikov's practice with Webern's and does not state an influence.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12472843",
+ "matched_to": "Q2062832",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced",
    "names_as_read": [
-    "Aura Kasih"
+    "Nikolai Karetnikov"
    ],
-   "matched_label": "Aura Kasih",
+   "matched_label": "Nikolai Karetnikov",
    "how": "link",
-   "dates": [
-    "2020"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Aura Kasih"
-   ],
-   "matched_label": "Aura Kasih",
-   "how": "same name",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 545,
+     "sentence": "His pupil Nikolai Karetnikov taped Glenn Gould's 1957 Moscow Conservatory performance of Webern's Op. 27. In practice like that of Webern, Karetnikov derived the tone row of his Symphony No. 4 from motives as small as two notes related by semitone.",
      "status": "settled"
     }
    ]

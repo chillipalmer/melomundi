@@ -1,30 +1,32 @@
 {
- "key": "Q14755011|link|teacher_of|wd:Q130570233",
- "musician": "Jin Tielin",
- "musician_qid": "Q14755011",
+ "key": "Q185312|fact|active|wd:Q3657368|",
+ "musician": "Giovanni Battista Pergolesi",
+ "musician_qid": "Q185312",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q130570233",
-  "reason": "Claude's stage check: database check: The pupil is a singer, but the matched item is a Chinese politician of the same name.",
+  "role": "active",
+  "place": "wd:Q3657368",
+  "reason": "Claude's stage check: database check: The item is a church in Monza, not the Royal Chapel where Pergolesi was organist.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q130570233",
+ "matched_to": "Q3657368",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "active",
    "names_as_read": [
-    "周金星"
+    "Cappella Reale"
    ],
-   "matched_label": "Zhou Jinxing",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Villa Reale la Cappella",
+   "how": "searched",
+   "dates": [
+    "27 ottobre 1732"
+   ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
-     "n": 17,
-     "sentence": "主要学生有李谷一、彭丽媛、宋祖英、张也、董文华、阎维文、戴玉强、李丹阳、吴碧霞、铁金、刘玉婉、孙丽英、程桂兰、吕继宏、刘斌、牟玄甫、胡薇、祖海、汤灿、张燕、李晖、王丽达、陈笠笠、张迈、吕薇、黄华丽、阿拉泰、唐佩珠、郭瓦·加毛吉、刘辉、雷岩、金小凤、吴琼、韩延文、董华、高咏梅、周金星、于连华、王绍玫、王世魁、黎光、湘女、于丽红、方琼、王世惠、李海鸥、谢琳、王永春、柏林林、高韵、夏阳、常思思、周燕君、马晓梦等。",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153489863",
+     "n": 23,
+     "sentence": "Il 27 ottobre 1732 Pergolesi ottenne l'incarico di organista soprannumerario presso la Cappella Reale.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q368072|link|influenced_by|wd:Q1976763",
- "musician": "Lidia Ruslanova",
- "musician_qid": "Q368072",
+ "key": "Q231345|fact|born|wd:Q1754|",
+ "musician": "Jenny Lind",
+ "musician_qid": "Q231345",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1976763",
-  "reason": "Claude's stage check: database check: A concert that impressed her is not a stated influence on her music.",
+  "role": "born",
+  "place": "wd:Q1754",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Klara in central Stockholm, while the fact says only Stockholm.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1976763",
+ "matched_to": "Q1754",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Надежда Плевицкая"
+    "Stockholm"
    ],
-   "matched_label": "Nadezhda Plevitskaya",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Stockholm",
+   "how": "link",
+   "dates": [
+    "6 October 1820"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
-     "n": 56,
-     "sentence": "Большое впечатление на неё тогда произвёл концерт Надежды Плевицкой.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
+     "n": 13,
+     "sentence": "Born in Klara in central Stockholm, Sweden, Lind was the illegitimate daughter of Niclas Jonas Lind, a bookkeeper, and Anne-Marie Fellborg, a schoolteacher.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q105992627|fact|born|wd:Q15432|",
- "musician": "Taba Chake",
- "musician_qid": "Q105992627",
+ "key": "Q154792|link|teacher_of|wd:Q217317",
+ "musician": "Orlande de Lassus",
+ "musician_qid": "Q154792",
  "mark": {
-  "role": "born",
-  "place": "wd:Q15432",
-  "reason": "Claude's stage check: database check: The sentence gives Khunglo Village, more specific than the district.",
+  "type": "teacher_of",
+  "artist": "wd:Q217317",
+  "reason": "Claude's stage check: database check: The sentence says only that Gabrieli went there and possibly stayed in the chapel, not that Lassus taught him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15432",
+ "matched_to": "Q217317",
  "facts": [
   {
-   "role": "born",
+   "role": "teacher_of",
    "names_as_read": [
-    "Papum Pare district"
+    "Andrea Gabrieli"
    ],
-   "matched_label": "Papum Pare district",
+   "matched_label": "Andrea Gabrieli",
    "how": "link",
    "dates": [
-    "24 December 1992"
+    "1562"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388076682",
-     "n": 6,
-     "sentence": "Chake was born in Khunglo Village, Papum Pare district, in Arunachal Pradesh.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382990888",
+     "n": 24,
+     "sentence": "Andrea Gabrieli went there in 1562, and possibly remained in the chapel for a year.",
      "status": "settled"
     }
    ]

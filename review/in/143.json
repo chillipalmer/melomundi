@@ -1,30 +1,32 @@
 {
- "key": "Q1303974|link|student_of|wd:Q100389012",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q54800752|fact|active|wd:Q1331922|",
+ "musician": "Denis Le Grant",
+ "musician_qid": "Q54800752",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q100389012",
-  "reason": "Claude's stage check: database check: The Thomas Goff who gave harpsichord lessons is not the item, an Anglo-Irish landowner and politician.",
+  "role": "active",
+  "place": "wd:Q1331922",
+  "reason": "Claude's stage check: database check: The sentence means the church of Saint-Frambourg in Senlis, not the village of Villers-Saint-Frambourg.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q100389012",
+ "matched_to": "Q1331922",
  "facts": [
   {
-   "role": "student_of",
+   "role": "active",
    "names_as_read": [
-    "Thomas Goff"
+    "Saint-Frambourg"
    ],
-   "matched_label": "Thomas Goff",
+   "matched_label": "Villers-Saint-Frambourg",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "before 1350"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 91,
-     "sentence": "She expressed a new-found interest in the harpsichord, receiving lessons from Thomas Goff and, in 1950, she gave the first of a number of harpsichord recitals.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365911330",
+     "n": 4,
+     "sentence": "Some point before 1350 he was the treasurer of Saint-Frambourg in Senlis.",
      "status": "settled"
     }
    ]

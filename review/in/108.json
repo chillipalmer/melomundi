@@ -1,37 +1,30 @@
 {
- "key": "Q4517117|fact|based|wd:Q2390466|",
- "musician": "Cholbon",
- "musician_qid": "Q4517117",
+ "key": "Q44086|link|teacher_of|wd:Q23671259",
+ "musician": "Carl Orff",
+ "musician_qid": "Q44086",
  "mark": {
-  "role": "based",
-  "place": "wd:Q2390466",
-  "reason": "Claude's stage check: database check: The item is Namtsy in Namsky District, but the sentence says Namtsy in Verkhnevilyuysky District.",
+  "type": "teacher_of",
+  "artist": "wd:Q23671259",
+  "reason": "Claude's stage check: database check: The item is an American dentist, not the musician who was Orff's pupil.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2390466",
+ "matched_to": "Q23671259",
  "facts": [
   {
-   "role": "based",
+   "role": "teacher_of",
    "names_as_read": [
-    "Намцы"
+    "Newell Jenkins"
    ],
-   "matched_label": "Namtsy",
+   "matched_label": "Newell Sill Jenkins",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
-     "n": 87,
-     "sentence": "В аннотации к сборнику «Табык: Современная музыка народа саха» он пишет, что «Чолбон из села Намцы — тягучий заполярный Pink Floyd, выгодно отличающийся от оного тем, что подрывает собственную медитативностъ нарастающими неистовыми ритмами».",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
-     "n": 100,
-     "sentence": "«Чолбон» — рок-группа из поселка Намцы Верхне-Вилюйского района Якутии.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273191401",
+     "n": 31,
+     "sentence": "Nach Rücksprache mit seinem ihm zugeteilten amerikanischen Offizier und ehemaligen Schüler, Newell Jenkins, wurde Orff als Mitläufer eingestuft.",
      "status": "settled"
     }
    ]

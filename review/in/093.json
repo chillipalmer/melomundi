@@ -1,30 +1,32 @@
 {
- "key": "Q4075725|fact|active|wd:Q4146658|",
- "musician": "Bolot Bairyshev",
- "musician_qid": "Q4075725",
+ "key": "Q212692|link|work_performed_by|wd:Q140026797",
+ "musician": "Arthur Sullivan",
+ "musician_qid": "Q212692",
  "mark": {
-  "role": "active",
-  "place": "wd:Q4146658",
-  "reason": "Claude's stage check: database check: He works at the Altai Republic philharmonic, but the match is that of Altai Krai in Barnaul.",
+  "type": "work_performed_by",
+  "artist": "wd:Q140026797",
+  "reason": "Claude's stage check: database check: The sentence means the conductor John Andrews, but the item is an American indie rock band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4146658",
+ "matched_to": "Q140026797",
  "facts": [
   {
-   "role": "active",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Государственная филармония Республики Алтай"
+    "John Andrews"
    ],
-   "matched_label": "State Philharmonic of the Altai Krai",
+   "matched_label": "John Andrews & The Yawns",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156366444",
-     "n": 28,
-     "sentence": "В настоящее время работает в Государственной филармонии Республики Алтай (Горно-Алтайск).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386451638",
+     "n": 386,
+     "sentence": "In 2020 Dutton Epoch issued the first professional recording of Haddon Hall, with the BBC Concert Orchestra and BBC Singers conducted by John Andrews.",
      "status": "settled"
     }
    ]

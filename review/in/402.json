@@ -1,32 +1,32 @@
 {
- "key": "Q496101|link|work_performed_by|wd:Q213869",
- "musician": "The Lumineers",
- "musician_qid": "Q496101",
+ "key": "Q243837|link|influenced|wd:Q150767",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q213869",
-  "reason": "Claude's stage check: database check: The sentence says Howard produced and performed the song but nowhere states that the band wrote it.",
+  "type": "influenced",
+  "artist": "wd:Q150767",
+  "reason": "Claude's stage check: database check: The sentence only introduces a remark by Britten and does not state that Respighi influenced him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q213869",
+ "matched_to": "Q150767",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "influenced",
    "names_as_read": [
-    "James Newton Howard"
+    "Benjamin Britten"
    ],
-   "matched_label": "James Newton Howard",
+   "matched_label": "Benjamin Britten",
    "how": "link",
    "dates": [
-    "2014"
+    "1947"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392481871",
-     "n": 75,
-     "sentence": "\"The Hanging Tree\" is a song produced and performed by James Newton Howard featuring vocals from American actress Jennifer Lawrence for the 2014 film The Hunger Games: Mockingjay – Part 1, the third installment of The Hunger Games film series.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 21,
+     "sentence": "Fra i più significativi ricordiamo Benjamin Britten, che nel 1947, in una conversazione pubblicata da Elsa Respighi in \"Cinquant'anni di vita nella musica\" avrebbe detto:",
      "status": "settled"
     }
    ]

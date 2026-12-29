@@ -1,30 +1,32 @@
 {
- "key": "Q1284787|fact|active|wd:Q1761642|",
- "musician": "Edino Krieger",
- "musician_qid": "Q1284787",
+ "key": "Q130759|fact|performed|wd:Q540426|",
+ "musician": "Christoph Willibald Gluck",
+ "musician_qid": "Q130759",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1761642",
-  "reason": "Claude's stage check: database check: He worked at the Hospital do Engenho de Dentro, but the match is only the neighbourhood.",
+  "role": "performed",
+  "place": "wd:Q540426",
+  "reason": "Claude's stage check: database check: The 1746 concert, beside Artamene, was at the King's Theatre in the Haymarket (now His Majesty's), not the Theatre Royal Haymarket.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1761642",
+ "matched_to": "Q540426",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Hospital do Engenho de Dentro"
+    "Haymarket Theatre"
    ],
-   "matched_label": "Engenho de Dentro",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Theatre Royal Haymarket",
+   "how": "link",
+   "dates": [
+    "25 March"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73619717",
-     "n": 15,
-     "sentence": "Trabalhou com terapia musical no Hospital do Engenho de Dentro, e no mesmo ano tornou-se colaborador da Rádio MEC, da Rádio Roquette Pinto e crítico musical do jornal Tribuna da Imprensa.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
+     "n": 79,
+     "sentence": "On 25 March, shortly after the production of Artamene, Handel and Gluck gave a concert in the Haymarket Theatre consisting of works by Gluck and an organ concerto by Handel, played by the composer.",
      "status": "settled"
     }
    ]

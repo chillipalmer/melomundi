@@ -1,30 +1,52 @@
 {
- "key": "Q23880|fact|studied|wd:Q414052|",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q231345|link|related|wd:Q5779792",
+ "musician": "Jenny Lind",
+ "musician_qid": "Q231345",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q414052",
-  "reason": "Claude's stage check: database check: The sentence means the academy in Oaxaca, but the item is the one in Munich.",
+  "type": "related",
+  "artist": "wd:Q5779792",
+  "reason": "Claude's stage check: database check: The sentence only says they became romantically linked, not that he was her spouse or settled partner.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q414052",
+ "matched_to": "Q5779792",
  "facts": [
   {
-   "role": "studied",
+   "role": "family",
    "names_as_read": [
-    "Academia de Bellas Artes"
+    "Julius Günther"
    ],
-   "matched_label": "Academy of Fine Arts, Munich",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Julius Günther",
+   "how": "link",
+   "dates": [
+    "1844"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176391074",
-     "n": 32,
-     "sentence": "Decidió, entonces, regresar a Oaxaca para complementar su formación en la Academia de Bellas Artes para más tarde culminar sus estudios musicales en la Ciudad de Nueva York.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
+     "n": 42,
+     "sentence": "At the Royal Swedish Opera, Lind had been friends with the tenor Julius Günther. They sang together both in opera and on the concert stage and became romantically linked by 1844.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Julius Günther"
+   ],
+   "matched_label": "Julius Günther",
+   "how": "link",
+   "dates": [
+    "1844"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
+     "n": 42,
+     "sentence": "At the Royal Swedish Opera, Lind had been friends with the tenor Julius Günther. They sang together both in opera and on the concert stage and became romantically linked by 1844.",
      "status": "settled"
     }
    ]

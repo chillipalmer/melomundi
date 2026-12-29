@@ -1,32 +1,70 @@
 {
- "key": "Q4920445|link|work_performed_by|wd:Q17277250",
- "musician": "Black Brothers",
- "musician_qid": "Q4920445",
+ "key": "Q151892|link|related|wd:Q367634",
+ "musician": "Ariana Grande",
+ "musician_qid": "Q151892",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q17277250",
-  "reason": "Claude's stage check: database check: The sentence only says Nowela appeared at the event, not that she performed a work by Black Brothers.",
+  "type": "related",
+  "artist": "wd:Q367634",
+  "reason": "Claude's stage check: database check: The sentence says only that they dated for eight months, which is not a family link.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q17277250",
+ "matched_to": "Q367634",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Nowela"
+    "Big Sean"
    ],
-   "matched_label": "Nowela Elizabeth Auparay",
-   "how": "searched",
+   "matched_label": "Big Sean",
+   "how": "link",
    "dates": [
-    "2024"
+    "August 2013"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30106966",
-     "n": 24,
-     "sentence": "Selain Iwan Fals, berbagai penyanyi dari Papua juga tampil di panggung megah tersebut, diantaranya Michel Jakarimilena, Depo D'Phenomeno, Dorkas Waroy, Chea Rumagesan, Frans Sisir Rumbino, Dave Solution Baransano, Joan Idol, Nowela, Sundari Soekotjo, Edo Kondologit, dan Papua Original & Orchestra.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393766290",
+     "n": 63,
+     "sentence": "Its third single, \"Right There\", featuring Detroit rapper Big Sean, was released in August 2013.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Big Sean"
+   ],
+   "matched_label": "Big Sean",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393766290",
+     "n": 525,
+     "sentence": "She briefly dated English singer Nathan Sykes during their separation, and then dated rapper Big Sean for eight months.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Big Sean"
+   ],
+   "matched_label": "Big Sean",
+   "how": "link",
+   "dates": [
+    "August 2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393766290",
+     "n": 63,
+     "sentence": "Its third single, \"Right There\", featuring Detroit rapper Big Sean, was released in August 2013.",
      "status": "settled"
     }
    ]

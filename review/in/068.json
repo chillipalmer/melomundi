@@ -1,32 +1,32 @@
 {
- "key": "Q2445365|fact|studied|wd:Q5061898|",
- "musician": "Arkady Ostrovsky",
- "musician_qid": "Q2445365",
+ "key": "Q81752|link|influenced_by|wd:Q41309",
+ "musician": "Anton Bruckner",
+ "musician_qid": "Q81752",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5061898",
-  "reason": "Claude's stage check: database check: The sentence means a Soviet music college, but the item is a high school in Toronto.",
+  "type": "influenced_by",
+  "artist": "wd:Q41309",
+  "reason": "Claude's stage check: database check: The sentence only says he idolised Liszt as a person he met, not that Liszt influenced his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5061898",
+ "matched_to": "Q41309",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Центральный музыкальный техникум"
+    "Franz Liszt"
    ],
-   "matched_label": "Central Technical School",
-   "how": "searched",
+   "matched_label": "Franz Liszt",
+   "how": "link",
    "dates": [
-    "1930"
+    "1861"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154924093",
-     "n": 11,
-     "sentence": "В 1930 году поступил в Центральный музыкальный техникум.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660602",
+     "n": 60,
+     "sentence": "In 1861, he had already made the acquaintance of Franz Liszt, whom Bruckner idolised.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,55 @@
 {
- "key": "Q13519518|link|played_with|wd:Q104027",
- "musician": "Gordon Tobing",
- "musician_qid": "Q13519518",
+ "key": "Q223744|link|played_with|wd:Q599911",
+ "musician": "Farinelli",
+ "musician_qid": "Q223744",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q104027",
-  "reason": "Claude's stage check: database check: The sentence names only a vocalist called Douglas; nothing points to the actor Kirk Douglas.",
+  "artist": "wd:Q599911",
+  "reason": "Claude's stage check: database check: The sentence only says he met Bernacchi in Bologna, not that they sang together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q104027",
+ "matched_to": "Q599911",
  "facts": [
   {
    "role": "played_with",
    "names_as_read": [
-    "Douglas"
+    "Antonio Bernacchi"
    ],
-   "matched_label": "Kirk Douglas",
-   "how": "searched",
+   "matched_label": "Antonio Bernacchi",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1343086547",
-     "n": 17,
-     "sentence": "Gordon played the bass and ukulele, while Douglas performed the vocals.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391945669",
+     "n": 30,
+     "sentence": "Farinelli sang at Bologna in 1727, where he met the famous castrato Antonio Bernacchi, twenty years his senior.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Antonio Bernacchi"
+   ],
+   "matched_label": "Antonio Bernacchi",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391945669",
+     "n": 30,
+     "sentence": "Farinelli sang at Bologna in 1727, where he met the famous castrato Antonio Bernacchi, twenty years his senior.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153348418",
+     "n": 28,
+     "sentence": "In realtà, oltre alla forzatura spettacolare, non vi fu antagonismo personale fra i due, tanto è vero che lo stesso Bernacchi, di una ventina d'anni più anziano, fu ben prodigo di consigli e suggerimenti verso il giovane andriese.",
      "status": "settled"
     }
    ]

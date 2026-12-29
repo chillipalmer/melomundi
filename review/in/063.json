@@ -1,32 +1,37 @@
 {
- "key": "Q78516|fact|performed|wd:Q2258852|",
- "musician": "Anna Netrebko",
- "musician_qid": "Q78516",
+ "key": "Q455101|link|work_performed_by|wd:Q326937",
+ "musician": "Antoine Brumel",
+ "musician_qid": "Q455101",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2258852",
-  "reason": "Claude's stage check: database check: The concert is at Schönbrunn in Vienna, but the match is a suburb of Wunsiedel in Bavaria.",
+  "type": "work_performed_by",
+  "artist": "wd:Q326937",
+  "reason": "Claude's stage check: database check: The item is James Burton the American guitarist, not the choral conductor who directed the Brumel recording.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2258852",
+ "matched_to": "Q326937",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Schönbrunn"
+    "James Burton"
    ],
-   "matched_label": "Schönbrunn",
+   "matched_label": "James Burton",
    "how": "searched",
-   "dates": [
-    "31 May 2018"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
-     "n": 59,
-     "sentence": "In 2018, she debuted as Tosca at the Metropolitan Opera in April and performed at the Summer Night Concert Schönbrunn on 31 May.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373093671",
+     "n": 58,
+     "sentence": "*Brumel's Lamentations performed by 'i buoni antichi' (The Gentlemen of St John's, College Cambridge and singers from Choralen van de Grote Kerk Breda); Directed by James Burton.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=238604301",
+     "n": 33,
+     "sentence": "*Lamentations, interprétées par 'i buoni antichi' (The Gentlemen of St John's, College Cambridge and singers from Choralen van de Grote Kerk Breda); Dirigés par James Burton.",
      "status": "settled"
     }
    ]

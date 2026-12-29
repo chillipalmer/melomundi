@@ -1,32 +1,30 @@
 {
- "key": "Q332421|fact|active|wd:Q637074|",
- "musician": "Silvestre Revueltas",
- "musician_qid": "Q332421",
+ "key": "Q1771067|link|teacher_of|wd:Q7668433",
+ "musician": "Muthuswami Dikshitar",
+ "musician_qid": "Q1771067",
  "mark": {
-  "role": "active",
-  "place": "wd:Q637074",
-  "reason": "Claude's stage check: database check: Revueltas worked there in 1926, but the item is the Dallas cinema that opened in 1931.",
+  "type": "teacher_of",
+  "artist": "wd:Q7668433",
+  "reason": "Claude's stage check: database check: The match is a Tamil Nadu politician, not Chinnayya of the Tanjore Quartet.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q637074",
+ "matched_to": "Q7668433",
  "facts": [
   {
-   "role": "active",
+   "role": "teacher_of",
    "names_as_read": [
-    "teatro Texas"
+    "Chinnayya"
    ],
-   "matched_label": "Texas Theatre",
+   "matched_label": "T. K. M. Chinnayya",
    "how": "searched",
-   "dates": [
-    "1926"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173554576",
-     "n": 61,
-     "sentence": "En 1926, debido a una reprimenda por abuso del alcohol, se mudó a trabajar al teatro Texas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387726602",
+     "n": 37,
+     "sentence": "Dikshitar had no children, but his disciples included several artists who carried forward his tradition, including the Tanjore quartet brothers, Ponnayya Pillai, Vadivelu, Chinnayya, and Sivanandam; the mridangam player Tambiyappa; the veena player Venkatarama Ayyar of Avudayarkoil; Tiruvarur Kamalam; Vallalarkoil Ammani; Kornad Ramaswamy; Tirukkadeyur Bharati; Thevvoor Subrahmania Ayyar; and the son of Shyama Sastri, Subbaraya Sastri.",
      "status": "settled"
     }
    ]

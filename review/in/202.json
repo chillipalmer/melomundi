@@ -1,32 +1,37 @@
 {
- "key": "Q22133269|fact|born|wd:Q1861|",
- "musician": "Jaroenjai Sundaravadin",
- "musician_qid": "Q22133269",
+ "key": "Q591939|link|related|wd:Q274484",
+ "musician": "Giaches de Wert",
+ "musician_qid": "Q591939",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1861",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as the Khlong Bang Sai Kai neighbourhood in Thonburi, so Bangkok alone is less specific than stated.",
+  "type": "related",
+  "artist": "wd:Q274484",
+  "reason": "Claude's stage check: database check: The sentences describe only being in love and an affair, not a spouse or partner, so it is not a family link.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1861",
+ "matched_to": "Q274484",
  "facts": [
   {
-   "role": "born",
+   "role": "family",
    "names_as_read": [
-    "กรุงเทพมหานคร"
+    "Tarquinia Molza"
    ],
-   "matched_label": "Bangkok",
+   "matched_label": "Tarquinia Molza",
    "how": "link",
-   "dates": [
-    "16 กันยายน พ.ศ. 2458"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13276387",
-     "n": 7,
-     "sentence": "134 เป็นบุตรีคนสุดท้องของพระยาเสนาะดุริยางค์ (แช่ม สุนทรวาทิน) กับคุณหญิงเสนาะดุริยางค์ (เรือน อ๊อกกังวาล) เกิด ณ บ้านย่านคลองบางไส้ไก่ ฝั่งธนบุรี กรุงเทพมหานคร บิดาเป็นนักดนตรีไทยที่มีชื่อเสียงโด่งดังและเป็นเจ้ากรมพิณพาทย์หลวงในรัชสมัยพระบาทสมเด็จพระจุลจอมเกล้าเจ้าอยู่หัว รัชกาลที่ 5 มีพี่น้องร่วมมารดาทั้งหมด 4 คน คือ เลียบ เลื่อน เชื้อ และเจริญ (นามเดิม) และมีพี่น้องต่างมารดา (ทรัพย์) จำนวน 2 คน คือ ช้าและเชื่อง ในจำนวนพี่น้องทั้ง 6 คนนั้น มีพี่สาวคือ นางเลื่อน สุนทรวาทิน (ผลาสินธุ์) เป็นนักร้องเพลงไทยที่มีชื่อเสียง เมื่อแรกเกิดได้ไม่นาน บิดาได้นำทองคำบริสุทธิ์ฝนให้กินวันละหยดเป็นเวลา 3 วัน และได้ตั้งชื่อว่า “เจริญ” ซึ่งต่อมาได้เปลี่ยนมาเป็น “เจริญใจ” ในภายหลัง และมีชื่อเรียกในหมู่พี่น้องว่า “เล็ก” เนื่องจากเป็นลูกคนสุดท้อง",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378629260",
+     "n": 29,
+     "sentence": "Wert, however, had fallen in love with the widowed Tarquinia Molza, the most famous female singer and poet in Italy, who was a lady-in-waiting at the Este court, so he endeavored to spend as much time as possible in Ferrara.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=226824203",
+     "n": 9,
+     "sentence": "Sa femme le quitte, et il a une liaison malheureuse avec Tarquinia Molza, une poétesse, musicienne et chanteuse de la cour de Ferrare.",
      "status": "settled"
     }
    ]

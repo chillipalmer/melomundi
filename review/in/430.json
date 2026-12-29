@@ -1,30 +1,32 @@
 {
- "key": "Q1414578|link|work_performed_by|wd:Q4396168",
- "musician": "Yevgeny Krylatov",
- "musician_qid": "Q1414578",
+ "key": "Q370540|link|member_of|wd:Q5681053",
+ "musician": "Pierre de la Rue",
+ "musician_qid": "Q370540",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4396168",
-  "reason": "Claude's stage check: database check: The sentence is only a song title with a year and does not mention her.",
+  "type": "member_of",
+  "artist": "wd:Q5681053",
+  "reason": "Claude's stage check: database check: The item is a modern Spanish ensemble, not Emperor Maximilian's court chapel.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4396168",
+ "matched_to": "Q5681053",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "member_of",
    "names_as_read": [
-    "Ольга Рождественская"
+    "Grande chapelle"
    ],
-   "matched_label": "Olga Rozhdestvenskaya",
+   "matched_label": "La Grande Chapelle",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1492"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 215,
-     "sentence": "* 1968 — Случилось это зимой",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348550783",
+     "n": 13,
+     "sentence": "He remained at the Confraternity in 's-Hertogenbosch until 1492, at which time he simultaneously became a full member of the Confraternity, and joined the Grande chapelle of Holy Roman Emperor Maxmilian.",
      "status": "settled"
     }
    ]

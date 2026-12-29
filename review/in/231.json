@@ -1,62 +1,30 @@
 {
- "key": "Q6293296|link|collaborated|wd:Q2608238",
- "musician": "José María Napoleón",
- "musician_qid": "Q6293296",
+ "key": "Q1270304|fact|lived|wd:Q8738|",
+ "musician": "Heinrich von Mügeln",
+ "musician_qid": "Q1270304",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2608238",
-  "reason": "Claude's stage check: database check: The sentence names a duet with José María Jr, not José José.",
+  "role": "lived",
+  "place": "wd:Q8738",
+  "reason": "Claude's stage check: database check: The sentence means the land (margraviate) of Meissen, not the town.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2608238",
+ "matched_to": "Q8738",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "José José"
+    "Meissen"
    ],
-   "matched_label": "José José",
+   "matched_label": "Meissen",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176886397",
-     "n": 109,
-     "sentence": "* \"Sin Reservas para Amar\" - a dueto con José María Jr para el álbum Mis Amigos del Bar (2015)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "José José"
-   ],
-   "matched_label": "José José",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374488606",
-     "n": 4,
-     "sentence": "Vicente Fernández, Pepe Aguilar, Pedro Fernández, Yuri, Franck Pourcel, Plácido Domingo and José José, and Rosario De Alba have sung his compositions.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176886397",
-     "n": 85,
-     "sentence": "* \"Y para qué\", interpretada por José José.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176886397",
-     "n": 86,
-     "sentence": "* \"Lo que un día fue no será\", interpretada por José José.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888019",
+     "n": 12,
+     "sentence": "In dieser Widmung schreibt er außerdem über sich selbst „ich Hainreich von Müglein, gesessen pey der Elbe in dem land zü Meissen“, daraus wurde geschlossen, dass er aus einem Ort namens Mügeln in der Markgrafschaft Meißen stammte, wo sich die Angabe auf drei verschiedene Orte beziehen könnte.",
      "status": "settled"
     }
    ]

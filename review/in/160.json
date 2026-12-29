@@ -1,32 +1,30 @@
 {
- "key": "Q189164|fact|lived|wd:Q3447185|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q179631|fact|lived|wd:Q25610|",
+ "musician": "Edward Elgar",
+ "musician_qid": "Q179631",
  "mark": {
   "role": "lived",
-  "place": "wd:Q3447185",
-  "reason": "Claude's stage check: database check: The sentence gives the address as number 16, but the fact gives only the street.",
+  "place": "wd:Q25610",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific street, Netherhall Gardens, and the fact says only Hampstead.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3447185",
+ "matched_to": "Q25610",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Большая Морская улица, 16"
+    "Hampstead"
    ],
-   "matched_label": "Bolshaya Morskaya street",
-   "how": "searched",
-   "dates": [
-    "1901 — конец 1911"
-   ],
+   "matched_label": "Hampstead",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 202,
-     "sentence": "Мухиной, Большая Морская улица, 16",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
+     "n": 180,
+     "sentence": "The following year, the Elgars moved back to London, to a large house in Netherhall Gardens, Hampstead, designed by Norman Shaw.",
      "status": "settled"
     }
    ]

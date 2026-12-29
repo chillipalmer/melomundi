@@ -1,32 +1,30 @@
 {
- "key": "Q998702|link|work_performed_by|wd:Q4057389",
- "musician": "Yanka Dyagileva",
- "musician_qid": "Q998702",
+ "key": "Q144622|link|influenced_by|wd:Q6145931",
+ "musician": "Phil Collins",
+ "musician_qid": "Q144622",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4057389",
-  "reason": "Claude's stage check: database check: The sentence names the singer Yermen Anti in person, but the match is the band Adaptatsiya.",
+  "type": "influenced_by",
+  "artist": "wd:Q6145931",
+  "reason": "Claude's stage check: database check: The item is an American musician of the same name, not the drummer of the London band the Action.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4057389",
+ "matched_to": "Q6145931",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Ермен Анти"
+    "Roger Powell"
    ],
-   "matched_label": "Adaptatsiya",
-   "how": "link",
-   "dates": [
-    "2026"
-   ],
+   "matched_label": "Roger Powell",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156098747",
-     "n": 175,
-     "sentence": "В записи принимали участие: Манагер, Egun Beltzak, Ермен Анти, Александра Херсонская, Leo Shenk feat Blokada, Rock-Сказка, Евгений Алексеев, The Пауки, Джази Джан, Joi Noir, Немного Нервно, Радость Навсегда, Полина Баранкова, Братья Котелки, Нюрыч и Александр Владыкин",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
+     "n": 27,
+     "sentence": "Collins followed the lesser-known London band the Action, whose drummer, Roger Powell, he would copy and whose work introduced him to the soul music of Motown and Stax Records.",
      "status": "settled"
     }
    ]

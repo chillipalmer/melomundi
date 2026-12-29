@@ -1,30 +1,38 @@
 {
- "key": "Q711052|link|teacher_of|wd:Q4731864",
- "musician": "Walter Piston",
- "musician_qid": "Q711052",
+ "key": "Q180026|link|influenced_by|wd:Q1383390",
+ "musician": "Petrus de Cruce",
+ "musician_qid": "Q180026",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q4731864",
-  "reason": "Claude's stage check: database check: The item is Allen Sapp the Canadian painter, not the American composer (Q4731863).",
+  "type": "influenced_by",
+  "artist": "wd:Q1383390",
+  "reason": "Claude's stage check: database check: The sentences say only that Petrus may have been Franco's student, not that there was a musical influence.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4731864",
+ "matched_to": "Q1383390",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "influenced_by",
    "names_as_read": [
-    "Allen Sapp"
+    "Franco of Cologne",
+    "Francon de Cologne"
    ],
-   "matched_label": "Allen Sapp",
+   "matched_label": "Franco of Cologne",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363601571",
-     "n": 20,
-     "sentence": "His students include Samuel Adler, Leroy Anderson, Arthur Berger, Leonard Bernstein, Gordon Binkerd, Elliott Carter, John Davison, Irving Fine, John Harbison, Karl Kohn, Ellis B. Kohs, Gail Kubik, Billy Jim Layton, Noël Lee, Robert Middleton, Robert Moevs, Daniel Pinkham, Mildred Barnes Royse, Frederic Rzewski, Allen Sapp, Harold Shapero, and Claudio Spies, as well as Frank D'Accone, Ann Ronell, Robert Strassburg, Yehudi Wyner, and William P. Perry.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378754068",
+     "n": 4,
+     "sentence": "Given the overlap of their lives and supposed tenures at Paris, Petrus may have been Franco of Cologne's student.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242288685",
+     "n": 7,
+     "sentence": "Étant donné le chevauchement de leurs vies et de leur position sur Paris, Pierre a peut-être été l'élève de Francon de Cologne, théoricien musical allemand.",
      "status": "settled"
     }
    ]

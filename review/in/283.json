@@ -1,32 +1,30 @@
 {
- "key": "Q6723218|fact|born|wd:Q34110|",
- "musician": "Macedonio Alcalá",
- "musician_qid": "Q6723218",
+ "key": "Q636408|fact|performed|wd:Q1939953|",
+ "musician": "José Maurício Nunes Garcia",
+ "musician_qid": "Q636408",
  "mark": {
-  "role": "born",
-  "place": "wd:Q34110",
-  "reason": "Claude's stage check: database check: The sentence means the city of Oaxaca, but the match is the state.",
+  "role": "performed",
+  "place": "wd:Q1939953",
+  "reason": "Claude's stage check: database check: The Capela Real where José Maurício played was the royal chapel in Rio de Janeiro, not the palace in Lisbon.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q34110",
+ "matched_to": "Q1939953",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Oaxaca"
+    "Capela Real"
    ],
-   "matched_label": "Oaxaca",
+   "matched_label": "Ribeira Palace",
    "how": "searched",
-   "dates": [
-    "September 12, 1831"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352765898",
-     "n": 0,
-     "sentence": "Macedonio Alcalá Prieto (September 12, 1831 in Oaxaca, Oaxaca &ndash; August 24, 1869 in Oaxaca, Oaxaca) was a Mexican violinist, pianist and songwriter remembered today especially for his waltz, \"\" (God Never Dies).",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
+     "n": 387,
+     "sentence": "::\"Entrando eu na Capela Real por acaso, ouvi tocar no órgão umas harmonias que me não eram estranhas; pouco a pouco, fui reconhecendo pedaços da minha [...] missa; subi ao coro, e dou com José Maurício, tendo à vista a minha partitura, e a transpô-la de improviso para o seu órgão.",
      "status": "settled"
     }
    ]

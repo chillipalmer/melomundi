@@ -1,30 +1,48 @@
 {
- "key": "Q606879|fact|performed|wd:Q18125|",
- "musician": "Portugal. The Man",
- "musician_qid": "Q606879",
+ "key": "Q550701|link|work_performed_by|wd:Q241494",
+ "musician": "Louis Moreau Gottschalk",
+ "musician_qid": "Q550701",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q18125",
-  "reason": "Claude's stage check: database check: The item is Manchester in England, but the sentence means Manchester, Tennessee.",
+  "type": "work_performed_by",
+  "artist": "wd:Q241494",
+  "reason": "Claude's stage check: database check: The sentence only says she became Gottschalk's student, not that she performed his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18125",
+ "matched_to": "Q241494",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Manchester"
+    "Teresa Carreño"
    ],
-   "matched_label": "Manchester",
-   "how": "searched",
+   "matched_label": "Teresa Carreño",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389350185",
-     "n": 39,
-     "sentence": "The Man played at Bonnaroo in Manchester, Tennessee and at Lollapalooza in Chicago.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
+     "n": 19,
+     "sentence": "There, he continued to rest and took on a very young Venezuelan student, Teresa Carreño.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Teresa Carreño"
+   ],
+   "matched_label": "Teresa Carreño",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
+     "n": 19,
+     "sentence": "There, he continued to rest and took on a very young Venezuelan student, Teresa Carreño.",
      "status": "settled"
     }
    ]

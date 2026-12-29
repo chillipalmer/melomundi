@@ -1,40 +1,32 @@
 {
- "key": "Q429147|link|set_text_by|wd:Q362828",
- "musician": "Valery Gavrilin",
- "musician_qid": "Q429147",
+ "key": "Q2599|fact|performed|wd:Q193639|",
+ "musician": "Paul McCartney",
+ "musician_qid": "Q2599",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q362828",
-  "reason": "Claude's stage check: database check: The work is a ballet with a libretto based on the poem, not a musical setting of Tvardovsky's text.",
+  "role": "performed",
+  "place": "wd:Q193639",
+  "reason": "Claude's stage check: database check: The sentence only says an event was held there, not that McCartney performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q362828",
+ "matched_to": "Q193639",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "performed",
    "names_as_read": [
-    "Aleksandr Tvardovsky",
-    "А. Т. Твардовский"
+    "Royal Albert Hall"
    ],
-   "matched_label": "Aleksandr Tvardovsky",
+   "matched_label": "Royal Albert Hall",
    "how": "link",
    "dates": [
-    "1984"
+    "10 April 1999"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378793290",
-     "n": 15,
-     "sentence": "* House on the Road, ballet in 1 act, libretto by Aleksandr Belinskiy based on texts by the poem by Aleksandr Tvardovsky (Дом у дороги 1984)",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154693340",
-     "n": 55,
-     "sentence": "Белинского по поэме А. Т. Твардовского (1984)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
+     "n": 204,
+     "sentence": "It was held at the Royal Albert Hall in London on 10 April 1999, and was organised by two of her close friends, Chrissie Hynde and Carla Lane.",
      "status": "settled"
     }
    ]

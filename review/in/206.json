@@ -1,30 +1,32 @@
 {
- "key": "Q14755011|link|teacher_of|wd:Q8048496",
- "musician": "Jin Tielin",
- "musician_qid": "Q14755011",
+ "key": "Q7311|link|work_performed_by|wd:Q3707957",
+ "musician": "Giacomo Puccini",
+ "musician_qid": "Q7311",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q8048496",
-  "reason": "Claude's stage check: database check: The matched item is a weightlifter, not the singing student Xia Yang.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3707957",
+  "reason": "Claude's stage check: database check: The match is a composer who died in 1929, not the singer in the 1957 broadcast.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q8048496",
+ "matched_to": "Q3707957",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "夏阳"
+    "Dino Rulli"
    ],
-   "matched_label": "Yang Xia",
+   "matched_label": "Dino Rulli",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "23 gennaio 1957"
+   ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=88811766",
-     "n": 17,
-     "sentence": "主要学生有李谷一、彭丽媛、宋祖英、张也、董文华、阎维文、戴玉强、李丹阳、吴碧霞、铁金、刘玉婉、孙丽英、程桂兰、吕继宏、刘斌、牟玄甫、胡薇、祖海、汤灿、张燕、李晖、王丽达、陈笠笠、张迈、吕薇、黄华丽、阿拉泰、唐佩珠、郭瓦·加毛吉、刘辉、雷岩、金小凤、吴琼、韩延文、董华、高咏梅、周金星、于连华、王绍玫、王世魁、黎光、湘女、于丽红、方琼、王世惠、李海鸥、谢琳、王永春、柏林林、高韵、夏阳、常思思、周燕君、马晓梦等。",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153699209",
+     "n": 309,
+     "sentence": "* Il tabarro (1957), sul Rai 1, in onda il 23 gennaio 1957, Orchestra e Coro di Milano della Radiotelevisione Italiana, con Carlo Tagliabue (Michele), Mirto Picchi (Luigi), Mario Carlin (il \"Tinca\"), Eraldo Coda (il \"Talpa\"), Clara Petrella (Giorgetta), Mafalda Masini (la frugola), Walter Artioli (venditore di canzonette), Elvira Galassi e Dino Rulli (due amanti).",
      "status": "settled"
     }
    ]

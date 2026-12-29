@@ -1,32 +1,32 @@
 {
- "key": "Q2917376|fact|performed|wd:Q3269725|",
- "musician": "Mohit Chauhan",
- "musician_qid": "Q2917376",
+ "key": "Q1191258|link|work_performed_by|wd:Q124294",
+ "musician": "Juan del Encina",
+ "musician_qid": "Q1191258",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3269725",
-  "reason": "Claude's stage check: database check: The sentence only says an event was held there, not that he performed.",
+  "type": "work_performed_by",
+  "artist": "wd:Q124294",
+  "reason": "Claude's stage check: database check: The sentence credits the album to other composers and names no work by Encina.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3269725",
+ "matched_to": "Q124294",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Indira Gandhi Indoor Stadium"
+    "Arianna Savall"
    ],
-   "matched_label": "Indira Gandhi Indoor Stadium",
-   "how": "link",
+   "matched_label": "Arianna Savall",
+   "how": "searched",
    "dates": [
-    "2019"
+    "1999"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378827612",
-     "n": 49,
-     "sentence": "The event was held at Indira Gandhi Indoor Stadium in New Delhi.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
+     "n": 116,
+     "sentence": "* 1999 - La Folia, 1490-1701. Corelli, Marais, Martín y Coll, Ortiz, & Anónimos; Jordi Savall; Rolf Lislevand; Michael Behringer; Arianna Savall; Bruno Cocset; Pedro Estevan; and Adela Gonzalez-Campa.",
      "status": "settled"
     }
    ]

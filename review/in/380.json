@@ -1,30 +1,32 @@
 {
- "key": "Q3499695|fact|lived|wd:Q3448672|",
- "musician": "Stompin' Tom Connors",
- "musician_qid": "Q3499695",
+ "key": "Q63243883|fact|performed|wd:Q49219|",
+ "musician": "Olivia Rodrigo",
+ "musician_qid": "Q63243883",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3448672",
-  "reason": "Claude's stage check: database check: The item is Rue King in Sherbrooke, a searched namesake with nothing in the sentence placing his home there.",
+  "role": "performed",
+  "place": "wd:Q49219",
+  "reason": "Claude's stage check: database check: The sentence says she organized the festival in Irvine, not that she performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3448672",
+ "matched_to": "Q49219",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "rue King"
+    "Irvine"
    ],
-   "matched_label": "Rue King",
+   "matched_label": "Irvine",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "August 29, 2026"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242061597",
-     "n": 27,
-     "sentence": "Leur logement suivant fut un appartement en sous-sol rue King.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
+     "n": 98,
+     "sentence": "Rodrigo organized Daisy Chain Fields, an all-female music festival that took place on August 29, 2026, in Irvine, California, inspired by the 1990s Lilith Fair concerts.",
      "status": "settled"
     }
    ]

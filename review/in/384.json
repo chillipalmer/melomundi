@@ -1,30 +1,30 @@
 {
- "key": "Q6614446|fact|studied|wd:Q3108475|",
- "musician": "Susana Zabaleta",
- "musician_qid": "Q6614446",
+ "key": "Q63243883|link|influenced_by|wd:Q222071",
+ "musician": "Olivia Rodrigo",
+ "musician_qid": "Q63243883",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3108475",
-  "reason": "Claude's stage check: database check: The sentence means the Escuela Superior de Música in Mexico City, not the Reina Sofía school in Madrid.",
+  "type": "influenced_by",
+  "artist": "wd:Q222071",
+  "reason": "Claude's stage check: database check: Calling Courtney Love a hero is admiration of a person, not a stated influence on Rodrigo's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3108475",
+ "matched_to": "Q222071",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Escuela Superior de Música"
+    "Courtney Love"
    ],
-   "matched_label": "Reina Sofía School of Music",
-   "how": "searched",
+   "matched_label": "Courtney Love",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176875075",
-     "n": 4,
-     "sentence": "Estudió ópera en Florencia, Italia, y finalizó posteriormente la carrera de concertista en la Escuela Superior de Música en la Ciudad de México.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
+     "n": 110,
+     "sentence": "Rodrigo has called Kathleen Hanna of Bikini Kill and Courtney Love of Hole her \"heroes\".",
      "status": "settled"
     }
    ]

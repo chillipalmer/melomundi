@@ -1,32 +1,30 @@
 {
- "key": "Q12488127|link|played_with|wd:Q6863762",
- "musician": "Judika",
- "musician_qid": "Q12488127",
+ "key": "Q9695|link|related|wd:Q5343421",
+ "musician": "Henry Purcell",
+ "musician_qid": "Q9695",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6863762",
-  "reason": "Claude's stage check: database check: The sentence only lists senior singers represented and does not say Judika performed with Inka Christie.",
+  "type": "related",
+  "artist": "wd:Q5343421",
+  "reason": "Claude's stage check: database check: The name read, Edward, is Purcell's son, but the item is the grandson Edward Henry Purcell.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6863762",
+ "matched_to": "Q5343421",
  "facts": [
   {
-   "role": "played_with",
+   "role": "family",
    "names_as_read": [
-    "Inka Christie"
+    "Edward"
    ],
-   "matched_label": "Inka Christie",
+   "matched_label": "Edward Henry Purcell",
    "how": "link",
-   "dates": [
-    "Juni, 2015"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
-     "n": 111,
-     "sentence": "Sementara itu penyanyi senior diwakili Candil, Melly Goeslaw, Cakra Khan dan Inka Christie.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391729916",
+     "n": 80,
+     "sentence": "Edward was appointed organist of St Clement's, Eastcheap, London, in 1711 and was succeeded by his son Edward Henry Purcell (died 1765).",
      "status": "settled"
     }
    ]

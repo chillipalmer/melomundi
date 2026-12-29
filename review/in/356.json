@@ -1,59 +1,48 @@
 {
- "key": "Q257889|link|played_with|wd:Q1133600",
- "musician": "Sa Dingding",
- "musician_qid": "Q257889",
+ "key": "Q964746|link|work_performed_by|wd:Q17417916",
+ "musician": "Martin Codax",
+ "musician_qid": "Q964746",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1133600",
-  "reason": "Claude's stage check: database check: The sentence means Éric Mouquet himself, not Deep Forest, and says they composed a song together.",
+  "type": "work_performed_by",
+  "artist": "wd:Q17417916",
+  "reason": "Claude's stage check: database check: The sentences are only a bare name and state no performance of Codax's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1133600",
+ "matched_to": "Q17417916",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Éric Mouquet",
-    "Deep Forest"
+    "Carlos Villanueva Abelairas"
    ],
-   "matched_label": "Deep Forest",
+   "matched_label": "Carlos Villanueva Abelairas",
    "how": "link",
    "dates": [
-    "2008",
-    "1月"
+    "1983",
+    "1980",
+    "1995"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377687447",
-     "n": 12,
-     "sentence": "Sa composed a song with Éric Mouquet of Deep Forest called \"Won't Be Long\" to raise funds for disaster relief after the 2008 Sichuan earthquake.",
+     "lang": "gl",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
+     "n": 45,
+     "sentence": "Carlos Villanueva Abelairas.",
      "status": "settled"
     },
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95774608",
-     "n": 84,
-     "sentence": "*1月，受邀与世界音乐大师Deep Forest合作。",
+     "lang": "gl",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
+     "n": 151,
+     "sentence": "Carlos Villanueva Abelairas.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Éric Mouquet"
-   ],
-   "matched_label": "Deep Forest",
-   "how": "link",
-   "dates": [],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377687447",
-     "n": 12,
-     "sentence": "Sa composed a song with Éric Mouquet of Deep Forest called \"Won't Be Long\" to raise funds for disaster relief after the 2008 Sichuan earthquake.",
+     "lang": "gl",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
+     "n": 214,
+     "sentence": "Carlos Villanueva Abelairas.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q16172851|link|student_of|wd:Q28723972",
- "musician": "Cornel Simanjuntak",
- "musician_qid": "Q16172851",
+ "key": "Q726953|fact|died|wd:Q749573|",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q28723972",
-  "reason": "Claude's stage check: database check: The match is an army officer born in 1943, not Simanjuntak's music teacher.",
+  "role": "died",
+  "place": "wd:Q749573",
+  "reason": "Claude's stage check: database check: The sentence gives Rue de Boucherat 13, so Le Marais alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q28723972",
+ "matched_to": "Q749573",
  "facts": [
   {
-   "role": "student_of",
+   "role": "died",
    "names_as_read": [
-    "Sudjasmin"
+    "Le Marais"
    ],
-   "matched_label": "F. X. Sudjasmin",
+   "matched_label": "Le Marais",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "9 June 1799"
+   ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29562498",
-     "n": 8,
-     "sentence": "Guru musiknya adalah Pater J. Schouten dan Ray serta juga mendiang Sudjasmin.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
+     "n": 319,
+     "sentence": "On 9 June 1799, Saint-Georges died at his friend's Duhemal apartment Rue de Boucherat 13, (Le Marais).",
      "status": "settled"
     }
    ]

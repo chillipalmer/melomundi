@@ -1,32 +1,30 @@
 {
- "key": "Q1391980|fact|studied|wd:Q2979657|",
- "musician": "Alberto Nepomuceno",
- "musician_qid": "Q1391980",
+ "key": "Q23215|link|influenced_by|wd:Q117970",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q2979657",
-  "reason": "Claude's stage check: database check: The sentence means the Royal conservatory in Berlin (now the Universität der Künste), not the one in Toronto.",
+  "type": "influenced_by",
+  "artist": "wd:Q117970",
+  "reason": "Claude's stage check: database check: The sentence states only admiration for Grimes, not an influence on Adele's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2979657",
+ "matched_to": "Q117970",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Real Conservatório da Música"
+    "Grimes"
    ],
-   "matched_label": "The Royal Conservatory of Music",
-   "how": "searched",
-   "dates": [
-    "1890"
-   ],
+   "matched_label": "Grimes",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
-     "n": 31,
-     "sentence": "Em 1890 partiu para Berlim, onde aperfeiçoou seu domínio da língua alemã e ingressou no Real Conservatório da Música (hoje: parte da Universidade das Artes), tornando-se aluno de composição de Heinrich von Herzogenberg, grande amigo de Brahms.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 259,
+     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
      "status": "settled"
     }
    ]

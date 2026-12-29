@@ -1,30 +1,30 @@
 {
- "key": "Q8976714|link|teacher_of|wd:Q24254499",
- "musician": "Hong Xiannu",
- "musician_qid": "Q8976714",
+ "key": "Q15869|fact|lived|wd:Q24826|",
+ "musician": "Freddie Mercury",
+ "musician_qid": "Q15869",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q24254499",
-  "reason": "Claude's stage check: database check: The sentence means her daughter Hong Hong, not the Vietnamese politician Lê Minh Hưng.",
+  "role": "lived",
+  "place": "wd:Q24826",
+  "reason": "Claude's stage check: database check: The sentence states a flat on Penny Lane in Mossley Hill, but the fact says only Liverpool.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q24254499",
+ "matched_to": "Q24826",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "lived",
    "names_as_read": [
-    "红虹"
+    "Liverpool"
    ],
-   "matched_label": "Lê Minh Hưng",
+   "matched_label": "Liverpool",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=94042357",
-     "n": 130,
-     "sentence": "幼子马鼎盛是军事评论家，次女红虹曾是粤剧花旦，红线女一度将其作为接班人栽培。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
+     "n": 46,
+     "sentence": "He briefly lived in a flat above the Dovedale Towers, a pub on Penny Lane in Liverpool's Mossley Hill district.",
      "status": "settled"
     }
    ]

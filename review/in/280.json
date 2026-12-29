@@ -1,32 +1,30 @@
 {
- "key": "Q330201|fact|born|wd:Q11150454|",
- "musician": "Ma Sicong",
- "musician_qid": "Q330201",
+ "key": "Q295935|link|member_of|wd:Q85787845",
+ "musician": "John Philip Sousa",
+ "musician_qid": "Q295935",
  "mark": {
-  "role": "born",
-  "place": "wd:Q11150454",
-  "reason": "Claude's stage check: database check: The sentence gives a street and house number, but the fact gives only the town.",
+  "type": "member_of",
+  "artist": "wd:Q85787845",
+  "reason": "Claude's stage check: database check: The sentence means the US Naval Reserve Band in Illinois, but the item is a Canadian navy band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11150454",
+ "matched_to": "Q85787845",
  "facts": [
   {
-   "role": "born",
+   "role": "member_of",
    "names_as_read": [
-    "海城镇"
+    "Naval Reserve Band"
    ],
-   "matched_label": "Haicheng",
+   "matched_label": "National Band of the Naval Reserve",
    "how": "searched",
-   "dates": [
-    "1912年5月7日"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95963474",
-     "n": 20,
-     "sentence": "1912年5月7日（夏历壬子年三月二十一日），马思聪出生于中国广东省海丰县海城镇幼石街（今中山西路）25号。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663787",
+     "n": 10,
+     "sentence": "Upon the US joining World War I, Sousa was awarded a wartime commission of lieutenant to lead the Naval Reserve Band in Illinois.",
      "status": "settled"
     }
    ]

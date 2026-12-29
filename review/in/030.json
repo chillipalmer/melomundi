@@ -1,32 +1,30 @@
 {
- "key": "Q712094|fact|active|wd:Q36996|",
- "musician": "Alexander Alyabyev",
- "musician_qid": "Q712094",
+ "key": "Q312615|link|influenced|wd:Q464277",
+ "musician": "Adrian Willaert",
+ "musician_qid": "Q312615",
  "mark": {
-  "role": "active",
-  "place": "wd:Q36996",
-  "reason": "Claude's stage check: database check: He served in the Caucasus in 1832-1833, while the matched Tbilisi cathedral was only built around 2000, so it is a namesake.",
+  "type": "influenced",
+  "artist": "wd:Q464277",
+  "reason": "Claude's stage check: database check: The Croce meant is Willaert's Venetian successor Giovanni Croce, not the American singer Jim Croce.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36996",
+ "matched_to": "Q464277",
  "facts": [
   {
-   "role": "active",
+   "role": "influenced",
    "names_as_read": [
-    "Свято-Троицкий собор"
+    "Croce"
    ],
-   "matched_label": "Holy Trinity Cathedral of Tbilisi",
+   "matched_label": "Jim Croce",
    "how": "searched",
-   "dates": [
-    "1832—1833"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156522514",
-     "n": 27,
-     "sentence": "В 1832—1833 годах Алябьев жил на Кавказе, нёс послушание регента Свято-Троицкого собора г.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381884505",
+     "n": 28,
+     "sentence": "De Rore, Zarlino, Andrea Gabrieli, Donato, and Croce, Willaert's successors, all cultivated this style.",
      "status": "settled"
     }
    ]

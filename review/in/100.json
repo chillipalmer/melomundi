@@ -1,30 +1,30 @@
 {
- "key": "Q4200660|link|related|wd:Q16180537",
- "musician": "Broery Marantika",
- "musician_qid": "Q4200660",
+ "key": "Q208338|link|influenced|wd:Q455199",
+ "musician": "Baldassare Galuppi",
+ "musician_qid": "Q208338",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q16180537",
-  "reason": "Claude's stage check: database check: The sentence only says Pesulima is also a singer and states no family relation.",
+  "type": "influenced",
+  "artist": "wd:Q455199",
+  "reason": "Claude's stage check: database check: The sentence says only that Sarti continued a shared style, not that Galuppi influenced him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16180537",
+ "matched_to": "Q455199",
  "facts": [
   {
-   "role": "family",
+   "role": "influenced",
    "names_as_read": [
-    "Hemi Pesulima"
+    "Sarti"
    ],
-   "matched_label": "Helmi Pesulima",
+   "matched_label": "Giuseppe Sarti",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
-     "n": 6,
-     "sentence": "Hemi Pesulima juga dikenal sebagai seorang penyanyi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373517017",
+     "n": 108,
+     "sentence": "Their Italian, light contrapuntal style joined with native melodic idioms was continued by Traetta and Sarti and maintained by, among others, D.S. Bortnyans'ky, his pupil.\" Marina Ritzarev comments that the Italian Vincenzo Manfredini was Galuppi's predecessor as Russian court composer, and may have paved the way for his successor's innovations.",
      "status": "settled"
     }
    ]

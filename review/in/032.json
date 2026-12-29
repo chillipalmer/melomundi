@@ -1,32 +1,30 @@
 {
- "key": "Q1929280|fact|lived|wd:Q4443869|",
- "musician": "Alexander Arkhangelsky",
- "musician_qid": "Q1929280",
+ "key": "Q78475|link|related|wd:Q1424876",
+ "musician": "Alban Berg",
+ "musician_qid": "Q78475",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4443869",
-  "reason": "Claude's stage check: database check: The sentence gives the address Stremyannaya Street 7, so the street alone is less specific than stated.",
+  "type": "related",
+  "artist": "wd:Q1424876",
+  "reason": "Claude's stage check: database check: The sentence names his cousin Erich Alban Berg, but the item is his wife Helene Berg.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4443869",
+ "matched_to": "Q1424876",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Стремянная улица, 7"
+    "Erich Alban Berg"
    ],
-   "matched_label": "Stremyannaya Street",
+   "matched_label": "Helene Berg",
    "how": "searched",
-   "dates": [
-    "1891—1923"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154387628",
-     "n": 23,
-     "sentence": "* 1891—1923 — Стремянная улица, 7.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272166905",
+     "n": 51,
+     "sentence": "Klavierschüler von Alban Berg war sein Cousin Erich Alban Berg (1905–1988).",
      "status": "settled"
     }
    ]

@@ -1,30 +1,40 @@
 {
- "key": "Q1303974|fact|studied|wd:Q3183|",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q670717|fact|performed|wd:Q2749|",
+ "musician": "Conrad Paumann",
+ "musician_qid": "Q670717",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3183",
-  "reason": "Claude's stage check: database check: The sentence places the school in Claremont, Perth, so Perth alone is less specific.",
+  "role": "performed",
+  "place": "wd:Q2749",
+  "reason": "Claude's stage check: database check: The sentences only say he came to Augsburg, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3183",
+ "matched_to": "Q2749",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Perth"
+    "Augsburg"
    ],
-   "matched_label": "Perth",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Augsburg",
+   "how": "link",
+   "dates": [
+    "1451",
+    "1457"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 28,
-     "sentence": "He approached the Roman Catholic Archbishop of Perth and arranged for Eileen to be sent to Loreto Convent in Claremont, Perth, to continue her schooling.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268111171",
+     "n": 19,
+     "sentence": "So kam er 1451 nach Augsburg und 1452 nach Wien.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268111171",
+     "n": 21,
+     "sentence": "Im Jahr 1457 kam er erneut nach Augsburg, 1458 in die Bodensee-Region nach Salem und Überlingen, und 1459 nach Regensburg.",
      "status": "settled"
     }
    ]

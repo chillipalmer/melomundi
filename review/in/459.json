@@ -1,0 +1,33 @@
+{
+ "key": "Q131814|fact|lived|wd:Q365|",
+ "musician": "Tina Turner",
+ "musician_qid": "Q131814",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q365",
+  "reason": "Claude's stage check: database check: The sentence only says she owned property in Cologne, not that she lived there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q365",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Cologne"
+   ],
+   "matched_label": "Cologne",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392095157",
+     "n": 359,
+     "sentence": "She had previously owned property in Cologne, London, and Los Angeles, and a villa on the French Riviera named Anna Fleur.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

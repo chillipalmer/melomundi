@@ -1,66 +1,48 @@
 {
- "key": "Q1391980|link|performed_work_by|wd:Q203514",
- "musician": "Alberto Nepomuceno",
- "musician_qid": "Q1391980",
+ "key": "Q23215|link|influenced_by|wd:Q11975",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q203514",
-  "reason": "Claude's stage check: database check: The sentence says Nepomuceno helped get Villa-Lobos's works published, not that Nepomuceno performed them.",
+  "type": "influenced_by",
+  "artist": "wd:Q11975",
+  "reason": "Claude's stage check: database check: The sentence states only admiration for Britney Spears, not an influence on Adele's music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q203514",
+ "matched_to": "Q11975",
  "facts": [
   {
    "role": "influenced",
    "names_as_read": [
-    "Heitor Villa-Lobos"
+    "Britney Spears"
    ],
-   "matched_label": "Heitor Villa-Lobos",
+   "matched_label": "Britney Spears",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387200486",
-     "n": 20,
-     "sentence": "In addition, Nepomuceno was a significant influence on many early 20th-century Brazilian nationalist composers such as Heitor Villa-Lobos, which became one of his students, Luciano Gallet, and Oscar Lorenzo Fernández.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 362,
+     "sentence": "Adele and her work have influenced numerous singers, including Beyoncé, Britney Spears, Lauren Daigle, Billie Eilish, Rebecca Ferguson, Jess Glynne, Conan Gray, Freya Ridings, Harry Styles, Sigrid, Sam Smith, Tom Walker, Selena Gomez, Lizzo, Celine Dion, and Sabrina Carpenter.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "performed_work_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Heitor Villa-Lobos"
+    "Britney Spears"
    ],
-   "matched_label": "Heitor Villa-Lobos",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
-     "n": 57,
-     "sentence": "Ainda como incentivador dos talentos nacionais, atuou junto a Sampaio Araújo para editar as obras de um controvertido compositor que surgia na época: Heitor Villa-Lobos.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Heitor Villa-Lobos"
-   ],
-   "matched_label": "Heitor Villa-Lobos",
+   "matched_label": "Britney Spears",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387200486",
-     "n": 20,
-     "sentence": "In addition, Nepomuceno was a significant influence on many early 20th-century Brazilian nationalist composers such as Heitor Villa-Lobos, which became one of his students, Luciano Gallet, and Oscar Lorenzo Fernández.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 259,
+     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
      "status": "settled"
     }
    ]

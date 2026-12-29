@@ -1,30 +1,30 @@
 {
- "key": "Q467738|link|student_of|wd:Q4479143",
- "musician": "Georgy Sviridov",
- "musician_qid": "Q467738",
+ "key": "Q364020|link|collaborated|wd:Q27764",
+ "musician": "Étienne Méhul",
+ "musician_qid": "Q364020",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4479143",
-  "reason": "Claude's stage check: database check: The matched item is a Soviet journalist, not Sviridov's music teacher.",
+  "type": "collaborated",
+  "artist": "wd:Q27764",
+  "reason": "Claude's stage check: database check: The item is the revolutionary politician Louis Antoine de Saint-Just, not the librettist Saint-Just who wrote for Méhul.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4479143",
+ "matched_to": "Q27764",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Уфимцева"
+    "Saint-Just"
    ],
-   "matched_label": "Yekaterina Ufimtseva",
-   "how": "searched",
+   "matched_label": "Louis Antoine de Saint-Just",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156416645",
-     "n": 15,
-     "sentence": "Уфимцевой, а также у М.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241960630",
+     "n": 229,
+     "sentence": "*: Opéra en 3 actes sur un livret de Saint-Just (création Paris, théâtre Feydeau, )",
      "status": "settled"
     }
    ]

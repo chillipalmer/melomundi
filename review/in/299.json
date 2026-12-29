@@ -1,32 +1,32 @@
 {
- "key": "Q2499809|link|played_with|wd:Q4131498",
- "musician": "Muslim Magomayev (composer)",
- "musician_qid": "Q2499809",
+ "key": "Q34086|fact|born|wd:Q1904|",
+ "musician": "Justin Bieber",
+ "musician_qid": "Q34086",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4131498",
-  "reason": "Claude's stage check: database check: Hajibababeyov was in the cast of the opera, and nothing says Magomayev performed with him.",
+  "role": "born",
+  "place": "wd:Q1904",
+  "reason": "Claude's stage check: database check: The sentence says London, Ontario, so Ontario alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4131498",
+ "matched_to": "Q1904",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Huseynagha Hajibababeyov"
+    "Ontario"
    ],
-   "matched_label": "Hajibababeyov Huseinaga",
+   "matched_label": "Ontario",
    "how": "searched",
    "dates": [
-    "1919"
+    "March 1, 1994"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387808372",
-     "n": 25,
-     "sentence": "The cast included H.Sarabski as Shah Ismail, M.H.Teregulov as Aslan Shah and Huseynagha Hajibababeyov as Gulzar.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
+     "n": 15,
+     "sentence": "Justin Drew Bieber was born on March 1, 1994, in London, Ontario, and was raised in Stratford.",
      "status": "settled"
     }
    ]

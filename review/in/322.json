@@ -1,32 +1,32 @@
 {
- "key": "Q41508862|fact|born|wd:Q1660454|",
- "musician": "Pat Boy",
- "musician_qid": "Q41508862",
+ "key": "Q11998|link|work_performed_by|wd:Q1235266",
+ "musician": "Kylie Minogue",
+ "musician_qid": "Q11998",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1660454",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Pino Suarez, but the fact gives only the municipality.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1235266",
+  "reason": "Claude's stage check: database check: The songs are described as recorded by Minogue, not written by her.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1660454",
+ "matched_to": "Q1235266",
  "facts": [
   {
-   "role": "born",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Felipe Carrillo Puerto"
+    "Noël Akchoté"
    ],
-   "matched_label": "Felipe Carrillo Puerto Municipality",
+   "matched_label": "Noël Akchoté",
    "how": "link",
    "dates": [
-    "24 December 1991"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390123858",
-     "n": 3,
-     "sentence": "Pat Boy was born in a small village of Pino Suarez in the municipality of Felipe Carrillo Puerto.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
+     "n": 422,
+     "sentence": "French avant-garde guitarist Noël Akchoté released the album So Lucky in 2007, featuring solo guitar versions of songs recorded by Minogue.",
      "status": "settled"
     }
    ]

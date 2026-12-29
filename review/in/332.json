@@ -1,50 +1,30 @@
 {
- "key": "Q921267|link|influenced_by|wd:Q819016",
- "musician": "Phish",
- "musician_qid": "Q921267",
+ "key": "Q550701|fact|lived|wd:Q602939|",
+ "musician": "Louis Moreau Gottschalk",
+ "musician_qid": "Q550701",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q819016",
-  "reason": "Claude's stage check: database check: The sentence only calls Santana as significant as the Grateful Dead and never states an influence on Phish.",
+  "role": "lived",
+  "place": "wd:Q602939",
+  "reason": "Claude's stage check: database check: The sentence gives the corner of Royal and Esplanade, so the French Quarter alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q819016",
+ "matched_to": "Q602939",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Carlos Santana"
+    "Vieux Carré"
    ],
-   "matched_label": "Carlos Santana",
+   "matched_label": "French Quarter",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
-     "n": 307,
-     "sentence": "Some of them – such as Carlos Santana and Frank Zappa – were arguably at least as significant as the Grateful Dead.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Carlos Santana"
-   ],
-   "matched_label": "Carlos Santana",
-   "how": "link",
-   "dates": [
-    "1992"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
-     "n": 84,
-     "sentence": "Throughout the latter tour, Carlos Santana regularly invited some or all of the members of Phish to jam with his band during their headlining performances.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
+     "n": 4,
+     "sentence": "Gottschalk's family lived for a time in a tiny cottage at Royal and Esplanade in the Vieux Carré.",
      "status": "settled"
     }
    ]

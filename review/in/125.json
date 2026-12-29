@@ -1,32 +1,30 @@
 {
- "key": "Q333201|fact|performed|wd:Q1370087|",
- "musician": "Dmitri Hvorostovsky",
- "musician_qid": "Q333201",
+ "key": "Q41594|fact|lived|wd:Q1229470|",
+ "musician": "Christina Aguilera",
+ "musician_qid": "Q41594",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1370087",
-  "reason": "Claude's stage check: database check: An audience of 6,000 means the State Kremlin Palace (Q2033910), not the Grand Kremlin Palace.",
+  "role": "lived",
+  "place": "wd:Q1229470",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Mulholland Estates enclave, not just the mountain range.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1370087",
+ "matched_to": "Q1229470",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Kremlin Palace"
+    "Santa Monica Mountains"
    ],
-   "matched_label": "Grand Kremlin Palace",
+   "matched_label": "Santa Monica Mountains",
    "how": "link",
-   "dates": [
-    "spring of 2003"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387055622",
-     "n": 15,
-     "sentence": "A recital programme of new arrangements of songs from the World War II era, Where Are You My Brothers?, was given in the spring of 2003 in front of an audience of 6,000 at the Kremlin Palace in Moscow, and seen on Russian Television by over 90 million viewers.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 393,
+     "sentence": "Shortly afterward, she acquired a house in the Mulholland Estates' private enclave at the Santa Monica Mountains for $10 million.",
      "status": "settled"
     }
    ]

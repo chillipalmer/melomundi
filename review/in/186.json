@@ -1,30 +1,83 @@
 {
- "key": "Q18275695|link|played_with|wd:Q18708124",
- "musician": "Henrique & Juliano",
- "musician_qid": "Q18275695",
+ "key": "Q191408|link|work_performed_by|wd:Q554188",
+ "musician": "Francis Poulenc",
+ "musician_qid": "Q191408",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q18708124",
-  "reason": "Claude's stage check: database check: The item is another Brazilian musician, Sílvio da Silva Júnior, not the duo's drummer Silvio Júnior.",
+  "type": "work_performed_by",
+  "artist": "wd:Q554188",
+  "reason": "Claude's stage check: database check: The sentence says only that Poulenc became Viñes's pupil, not that Viñes performed his work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q18708124",
+ "matched_to": "Q554188",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced_by",
    "names_as_read": [
-    "Silvio Júnior"
+    "Ricardo Viñes"
    ],
-   "matched_label": "Sílvio da Silva Júnior",
-   "how": "searched",
+   "matched_label": "Ricard Viñes",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72100783",
-     "n": 55,
-     "sentence": "*Silvio Júnior: Bateria (2014 a 2021 | 2023 - atualmente)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
+     "n": 27,
+     "sentence": "In the same year he became the pupil of pianist Ricardo Viñes. The biographer Henri Hell comments that Viñes's influence on his pupil was profound, both as to pianistic technique and the style of Poulenc's keyboard works.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Ricardo Viñes"
+   ],
+   "matched_label": "Ricard Viñes",
+   "how": "link",
+   "dates": [
+    "1916",
+    "1915"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
+     "n": 4,
+     "sentence": "He studied with the pianist Ricardo Viñes, who became his mentor after the composer's parents died.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
+     "n": 27,
+     "sentence": "In the same year he became the pupil of pianist Ricardo Viñes.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920776",
+     "n": 4,
+     "sentence": "À partir de 1915, il se perfectionne auprès de Ricardo Viñes, qui lui fait rencontrer notamment Erik Satie, Claude Debussy et Maurice Ravel.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Ricardo Viñes"
+   ],
+   "matched_label": "Ricard Viñes",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
+     "n": 27,
+     "sentence": "In the same year he became the pupil of pianist Ricardo Viñes.",
      "status": "settled"
     }
    ]

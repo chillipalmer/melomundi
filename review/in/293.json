@@ -1,30 +1,32 @@
 {
- "key": "Q2917376|fact|studied|wd:Q7592186|",
- "musician": "Mohit Chauhan",
- "musician_qid": "Q2917376",
+ "key": "Q1191258|link|work_performed_by|wd:Q571868",
+ "musician": "Juan del Encina",
+ "musician_qid": "Q1191258",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7592186",
-  "reason": "Claude's stage check: database check: The school is St. Xavier's in Delhi, but the item is the one in Patna.",
+  "type": "work_performed_by",
+  "artist": "wd:Q571868",
+  "reason": "Claude's stage check: database check: The composers listed for this album do not include Encina, so the sentence does not show Lislevand performing his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7592186",
+ "matched_to": "Q571868",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "संत जेवियर्स स्कूल"
+    "Rolf Lislevand"
    ],
-   "matched_label": "St. Xavier's High School, Patna",
+   "matched_label": "Rolf Lislevand",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6502438",
-     "n": 4,
-     "sentence": "उनकी शुरुआती पढ़ाई संत जेवियर्स स्कूल, दिल्ली में हुई और आगे कि पढ़ाई हिमाचल प्रदेश से की जहाँ पर धर्मशाला कॉलेज से मास्टर ऑफ़ साइंस इन जियोलॉजी की डिग्री प्राप्त की।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
+     "n": 116,
+     "sentence": "* 1999 - La Folia, 1490-1701. Corelli, Marais, Martín y Coll, Ortiz, & Anónimos; Jordi Savall; Rolf Lislevand; Michael Behringer; Arianna Savall; Bruno Cocset; Pedro Estevan; and Adela Gonzalez-Campa.",
      "status": "settled"
     }
    ]

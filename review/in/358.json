@@ -1,30 +1,32 @@
 {
- "key": "Q3479110|fact|lived|wd:Q4131669|",
- "musician": "Serafim Tulikov",
- "musician_qid": "Q3479110",
+ "key": "Q964746|link|work_performed_by|wd:Q6213319",
+ "musician": "Martin Codax",
+ "musician_qid": "Q964746",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4131669",
-  "reason": "Claude's stage check: database check: The item is a lane in Ryazan, but Tulikov lived on Gazetny Lane in Moscow.",
+  "type": "work_performed_by",
+  "artist": "wd:Q6213319",
+  "reason": "Claude's stage check: database check: The sentence names the ensemble Camerata Mediterranea, but the match is the person Joel Cohen.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4131669",
+ "matched_to": "Q6213319",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Газетный переулок"
+    "Camerata Mediterranea"
    ],
-   "matched_label": "Gazetny Lane (Ryazan)",
+   "matched_label": "Joel Cohen",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1990"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154613282",
-     "n": 1066,
-     "sentence": "* В 2018 году памятная доска Серафиму Туликову установлена в Газетном переулке на доме № 13, где он жил и работал более 40 лет.",
+     "lang": "gl",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
+     "n": 168,
+     "sentence": "Camerata Mediterranea.",
      "status": "settled"
     }
    ]

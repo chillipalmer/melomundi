@@ -1,32 +1,32 @@
 {
- "key": "Q1391980|fact|died|wd:Q41428|",
- "musician": "Alberto Nepomuceno",
- "musician_qid": "Q1391980",
+ "key": "Q23215|fact|performed|wd:Q210891|",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "role": "died",
-  "place": "wd:Q41428",
-  "reason": "Claude's stage check: database check: The item is the state of Rio de Janeiro, while the sentence means the city.",
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The match is the town of Glastonbury, but the sentence means the Glastonbury Festival, held elsewhere at Pilton.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q41428",
+ "matched_to": "Q210891",
  "facts": [
   {
-   "role": "died",
+   "role": "performed",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Glastonbury"
    ],
-   "matched_label": "Rio de Janeiro",
-   "how": "link",
+   "matched_label": "Glastonbury",
+   "how": "searched",
    "dates": [
-    "16 de outubro de 1920"
+    "2016"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
-     "n": 0,
-     "sentence": "Alberto Nepomuceno (Fortaleza, 6 de julho de 1864 — Rio de Janeiro, 16 de outubro de 1920) foi um compositor, pianista, organista e regente brasileiro.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 175,
+     "sentence": "While on stage at London's O 2 Arena on 17 March, Adele announced that she would be headlining on the Pyramid Stage at the 2016 Glastonbury Festival, which was later confirmed by the festival's organisers.",
      "status": "settled"
     }
    ]

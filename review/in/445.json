@@ -1,0 +1,33 @@
+{
+ "key": "Q3479110|fact|lived|wd:Q4131667|",
+ "musician": "Serafim Tulikov",
+ "musician_qid": "Q3479110",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q4131667",
+  "reason": "Claude's stage check: database check: The sentence gives house No. 13 in Gazetny lane, and the fact says only the lane.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4131667",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Газетный переулок"
+   ],
+   "matched_label": "Gazetnyi lane",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154613282",
+     "n": 1066,
+     "sentence": "* В 2018 году памятная доска Серафиму Туликову установлена в Газетном переулке на доме № 13, где он жил и работал более 40 лет.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

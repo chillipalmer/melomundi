@@ -1,30 +1,32 @@
 {
- "key": "Q4750330|link|collaborated|wd:Q3855790",
- "musician": "Ana Bárbara",
- "musician_qid": "Q4750330",
+ "key": "Q217317|fact|active|wd:Q52427|",
+ "musician": "Andrea Gabrieli",
+ "musician_qid": "Q217317",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3855790",
-  "reason": "Claude's stage check: database check: The sentence names Camilo Lara, a person with his own item, not his project Instituto Mexicano del Sonido.",
+  "role": "active",
+  "place": "wd:Q52427",
+  "reason": "Claude's stage check: database check: He was organist at St Mark's Basilica, but the item is the San Marco district of Venice.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3855790",
+ "matched_to": "Q52427",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Camilo Lara"
+    "San Marco"
    ],
-   "matched_label": "Instituto Mexicano del Sonido",
-   "how": "link",
-   "dates": [],
+   "matched_label": "San Marco",
+   "how": "searched",
+   "dates": [
+    "1564"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393185291",
-     "n": 134,
-     "sentence": "She was also one of the collaborators on Compass, Toy Selectah & Camilo Lara's album.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=151167843",
+     "n": 7,
+     "sentence": "Nel 1564 divenne finalmente secondo organista in San Marco e nel 1584 passò al primo organo, mentre lo sostituì al secondo il nipote Giovanni, che curò in seguito la pubblicazione postuma di alcune opere dello zio.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,40 @@
 {
- "key": "Q9012072|fact|active|wd:Q66117|",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q207717|fact|studied|wd:Q1344947|",
+ "musician": "Guillaume Du Fay",
+ "musician_qid": "Q207717",
  "mark": {
-  "role": "active",
-  "place": "wd:Q66117",
-  "reason": "Claude's stage check: database check: The sentence places the job at the Centro Vacacional Oaxtepec, and the fact gives only the state of Morelos.",
+  "role": "studied",
+  "place": "wd:Q1344947",
+  "reason": "Claude's stage check: database check: The match is the present cathedral, but Du Fay trained at the demolished Old Cambrai Cathedral (Q435667).",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q66117",
+ "matched_to": "Q1344947",
  "facts": [
   {
-   "role": "active",
+   "role": "studied",
    "names_as_read": [
-    "Morelos"
+    "Cambrai Cathedral",
+    "cathédrale de Cambrai"
    ],
-   "matched_label": "Morelos",
+   "matched_label": "Cambrai Cathedral",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1409 to 1412"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 14,
-     "sentence": "Debido a la dificultad de ganarse una vida como cantante, se vio obligado a desempeñarse como asistente administrativo en el Centro Vacacional Oaxtepec, un complejo hotelero y turístico en Morelos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360681095",
+     "n": 27,
+     "sentence": "His musical gifts were noticed by the cathedral authorities, who evidently gave him a thorough training in music; he studied with Rogier de Hesdin during the summer of 1409, and he was listed as a choirboy in the cathedral from 1409 to 1412.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=237424555",
+     "n": 2,
+     "sentence": "D'abord formé comme « enfant de chœur » (enfant chantant la partie aiguë dans le chœur), Dufay étudie la musique à la maîtrise attenant à la cathédrale de Cambrai, et chante donc d'abord la musique liturgique nécessaire aux offices de l'Église catholique, au sein de cet ensemble vocal alors renommé (tout comme l'étaient ceux de bien d'autres édifices religieux, en France et en Europe).",
      "status": "settled"
     }
    ]

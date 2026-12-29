@@ -1,30 +1,32 @@
 {
- "key": "Q9012072|fact|active|wd:Q10313|",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q34624|link|work_performed_by|wd:Q1552768",
+ "musician": "Giovanni Gabrieli",
+ "musician_qid": "Q34624",
  "mark": {
-  "role": "active",
-  "place": "wd:Q10313",
-  "reason": "Claude's stage check: database check: The match is the city in Spain, which the sentence about the Mexican singer's former workplace does not support.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1552768",
+  "reason": "Claude's stage check: database check: The sentence names London Brass (Q1239628), not the Philip Jones Brass Ensemble.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q10313",
+ "matched_to": "Q1552768",
  "facts": [
   {
-   "role": "active",
+   "role": "work_performed_by",
    "names_as_read": [
-    "San Sebastian"
+    "London Brass"
    ],
-   "matched_label": "San Sebastián",
+   "matched_label": "Philip Jones Brass Ensemble",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1994"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
-     "n": 21,
-     "sentence": "In 1977, Sebastian decided to stop using his legal name, Jose Manuel Figueroa and took on his artistic name, Joan Sebastian, partly in tribute to San Sebastian, where he previously worked.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=149568683",
+     "n": 29,
+     "sentence": "* Gabrieli In Venice, London Brass Pickett, Teldec 1994",
      "status": "settled"
     }
    ]

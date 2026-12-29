@@ -1,30 +1,32 @@
 {
- "key": "Q4200660|fact|lived|wd:Q3630|",
- "musician": "Broery Marantika",
- "musician_qid": "Q4200660",
+ "key": "Q208338|fact|lived|wd:Q656|",
+ "musician": "Baldassare Galuppi",
+ "musician_qid": "Q208338",
  "mark": {
   "role": "lived",
-  "place": "wd:Q3630",
-  "reason": "Claude's stage check: database check: The sentence names Cinere, Jakarta, but the fact gives only Jakarta.",
+  "place": "wd:Q656",
+  "reason": "Claude's stage check: database check: The sentence says only that he arrived in Saint Petersburg, not that he lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3630",
+ "matched_to": "Q656",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Jakarta"
+    "Saint Petersburg"
    ],
-   "matched_label": "Jakarta",
+   "matched_label": "Saint Petersburg",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "22 September 1765"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376677686",
-     "n": 7,
-     "sentence": "A year after he moved to Cinere, Jakarta and started his career as a professional singer with Remy Leimena.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373517017",
+     "n": 69,
+     "sentence": "He made detours on his journey, visiting C.P.E. Bach in Berlin and encountering Giacomo Casanova by chance outside of Riga, before arriving in Saint Petersburg on 22 September 1765.",
      "status": "settled"
     }
    ]

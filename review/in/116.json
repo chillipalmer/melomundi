@@ -1,32 +1,30 @@
 {
- "key": "Q30073425|fact|recorded|wd:Q7628209|",
- "musician": "Colter Wall",
- "musician_qid": "Q30073425",
+ "key": "Q726953|fact|performed|wd:Q23297|",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q7628209",
-  "reason": "Claude's stage check: database check: The Studio One meant is in Regina, Saskatchewan, not the American facility near Atlanta.",
+  "role": "performed",
+  "place": "wd:Q23297",
+  "reason": "Claude's stage check: database check: The sentence means a hall of the Tuileries, not the Lescot wing of the Louvre.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7628209",
+ "matched_to": "Q23297",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "Studio One"
+    "Salle des Gardes-Suisses"
    ],
-   "matched_label": "Studio One",
-   "how": "searched",
-   "dates": [
-    "2015"
-   ],
+   "matched_label": "Aile Lescot",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387298861",
-     "n": 14,
-     "sentence": "Wall recorded a seven-song EP, Imaginary Appalachia, with Jason Plumb as producer in 2015 at Studio One in Regina, Saskatchewan.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
+     "n": 76,
+     "sentence": "Conducted by Saint-Georges, Haydn's Paris symphonies were first performed at the Salle des Gardes-Suisses of the Tuileries, a much larger hall, in order to accommodate the huge public demand to hear Haydn's new works.",
      "status": "settled"
     }
    ]

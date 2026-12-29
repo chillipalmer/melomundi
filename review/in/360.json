@@ -1,32 +1,30 @@
 {
- "key": "Q972380|fact|recorded|wd:Q1369676|",
- "musician": "Sergei Lemeshev",
- "musician_qid": "Q972380",
+ "key": "Q106434|fact|performed|wd:Q828|",
+ "musician": "Max Bruch",
+ "musician_qid": "Q106434",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1369676",
-  "reason": "Claude's stage check: database check: The sentence means the Maly Theatre in Leningrad, but the item is the one in Moscow.",
+  "role": "performed",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: \"Amerika\" here means the United States, not the Americas (Q828).",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1369676",
+ "matched_to": "Q828",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "Maly Theatre"
+    "Amerika"
    ],
-   "matched_label": "Maly Theatre",
+   "matched_label": "Americas",
    "how": "searched",
-   "dates": [
-    "1954"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389032576",
-     "n": 64,
-     "sentence": "Georgy Doniyakh, Leningrad, Maly Theatre (CD) Label: Aquarius (1954 Live recording)",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
+     "n": 178,
+     "sentence": "Vor seinem Amtsantritt in Breslau unternahm Bruch eine Konzertreise nach Amerika.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q4722026|fact|lived|wd:Q433701|",
- "musician": "Alfonso Esparza Oteo",
- "musician_qid": "Q4722026",
+ "key": "Q185647|fact|lived|wd:Q4092765|",
+ "musician": "Alexander Scriabin",
+ "musician_qid": "Q185647",
  "mark": {
   "role": "lived",
-  "place": "wd:Q433701",
-  "reason": "Claude's stage check: database check: The sentence means a house at Altadena #31, a street address, but the item is Altadena in California.",
+  "place": "wd:Q4092765",
+  "reason": "Claude's stage check: database check: The sentence gives the address as number 11, but the fact gives only the whole lane.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q433701",
+ "matched_to": "Q4092765",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Altadena #31"
+    "Большой Николопесковский переулок, 11"
    ],
-   "matched_label": "Altadena",
+   "matched_label": "Bolshoy Nikolopeskovsky lane",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175786232",
-     "n": 42,
-     "sentence": "La dicha que minutos antes había en su casa de Altadena #31 se tornó en locura y desesperación.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
+     "n": 106,
+     "sentence": "250px|thumb|Могила Скрябина на Новодевичьем кладбище Москвы Последние годы проживал со своей гражданской семьёй в Москве по адресу Большой Николопесковский переулок, 11.",
      "status": "settled"
     }
    ]

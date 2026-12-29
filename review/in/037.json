@@ -1,30 +1,30 @@
 {
- "key": "Q612142|link|student_of|wd:Q927100",
- "musician": "Alexey Verstovsky",
- "musician_qid": "Q612142",
+ "key": "Q314765|link|arranged_work_by|wd:Q2622497",
+ "musician": "Alessandro Stradella",
+ "musician_qid": "Q314765",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q927100",
-  "reason": "Claude's stage check: database check: The sentence means a singing teacher, but the item is Camillo Tarquini, a cardinal and archaeologist born in 1810.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q2622497",
+  "reason": "Claude's stage check: database check: Stradella composed a prologue for Melani's opera, which is his own work and not an arrangement.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q927100",
+ "matched_to": "Q2622497",
  "facts": [
   {
-   "role": "student_of",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Тарквини"
+    "Alessandro Melani"
    ],
-   "matched_label": "Camillo Tarquini",
-   "how": "searched",
+   "matched_label": "Alessandro Melani",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
-     "n": 8,
-     "sentence": "Тем временем продолжал своё музыкальное образование, брал уроки у Дж. Фильда и Д. Штейбельта (фортепиано), Тарквини (пение), Ф.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
+     "n": 18,
+     "sentence": "Collaborò agli allestimenti di opere nel palazzo Colonna in Borgo, componendo i prologhi per Il Girello di Jacopo Melani (1668) e L'empio punito di Alessandro Melani.",
      "status": "settled"
     }
    ]

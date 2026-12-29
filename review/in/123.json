@@ -1,32 +1,30 @@
 {
- "key": "Q2675743|fact|active|wd:Q7946697|",
- "musician": "Dick Curless",
- "musician_qid": "Q2675743",
+ "key": "Q726953|link|work_performed_by|wd:Q314799",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
-  "role": "active",
-  "place": "wd:Q7946697",
-  "reason": "Claude's stage check: database check: The sentence means the town of Ware, Massachusetts, but the item is a radio station.",
+  "type": "work_performed_by",
+  "artist": "wd:Q314799",
+  "reason": "Claude's stage check: database check: The player at a Paris concert is not the Spanish friar-composer Antonio Soler of this item, who lived at El Escorial.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7946697",
+ "matched_to": "Q314799",
  "facts": [
   {
-   "role": "active",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Ware"
+    "Antonio Soler"
    ],
-   "matched_label": "WARE",
-   "how": "searched",
-   "dates": [
-    "1948"
-   ],
+   "matched_label": "Antonio Soler",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390595782",
-     "n": 3,
-     "sentence": "He began his music career in 1948 in Ware, Massachusetts, where he hosted a radio show and toured with a local band called the Trail Blazers.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242590556",
+     "n": 205,
+     "sentence": "À cette liste, on peut ajouter un concerto pour clarinette, créé au Concert Spirituel des Tuileries le , avec Antonio Soler au clavier.",
      "status": "settled"
     }
    ]

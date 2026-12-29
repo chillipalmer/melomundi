@@ -1,30 +1,30 @@
 {
- "key": "Q330201|fact|performed|wd:Q20059788|",
- "musician": "Ma Sicong",
- "musician_qid": "Q330201",
+ "key": "Q295935|link|member_of|wd:Q7890807",
+ "musician": "John Philip Sousa",
+ "musician_qid": "Q295935",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q20059788",
-  "reason": "Claude's stage check: database check: The item is North Korea's broadcaster, but the sentence means the Chinese central radio station in Nanjing.",
+  "type": "member_of",
+  "artist": "wd:Q7890807",
+  "reason": "Claude's stage check: database check: He led the band at Great Lakes Naval Station, not the United States Navy Band, which dates from 1925.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q20059788",
+ "matched_to": "Q7890807",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "中央播音台"
+    "Navy Band"
    ],
-   "matched_label": "Korean Central Broadcasting Committee",
+   "matched_label": "United States Navy Band",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95963474",
-     "n": 60,
-     "sentence": "在宁沪两地驻留时，马思聪先后在南京市政府、励志社之国庆游艺大会、中央播音台和上海市政厅等处演奏小提琴。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663787",
+     "n": 37,
+     "sentence": "During the war, Sousa led the Navy Band at the Great Lakes Naval Station near Chicago, and he donated all of his naval salary except a token $1 per month to the Sailors' and Marines' Relief Fund.",
      "status": "settled"
     }
    ]

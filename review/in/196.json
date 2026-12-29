@@ -1,48 +1,32 @@
 {
- "key": "Q1974797|link|work_performed_by|wd:Q4377453",
- "musician": "Igor Nikolayev",
- "musician_qid": "Q1974797",
+ "key": "Q75854|fact|active|wd:Q198106|",
+ "musician": "Georg Philipp Telemann",
+ "musician_qid": "Q75854",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4377453",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not say Presnyakov performed Nikolayev's work.",
+  "role": "active",
+  "place": "wd:Q198106",
+  "reason": "Claude's stage check: database check: The sentence means the medieval Barfüßerkirche, demolished in 1787 and with its own item (Q131935979), not the later St. Paul's Church built on its site.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4377453",
+ "matched_to": "Q198106",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Владимир Пресняков (младший)"
+    "Barfüßerkirche"
    ],
-   "matched_label": "Vladimir Presnyakov Jr",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 456,
-     "sentence": "Пугачёва, Л. Дербенёв, М. Танич, Л. Козлова, И. Крутой, В. Матецкий, И. Резник, В. Сауткин, В. Пресняков (ст), В. Пресняков (мл), А. Макаревич, И. Кохановский, Е. Евтушенко, А. Вознесенский и другие.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Владимир Пресняков"
-   ],
-   "matched_label": "Vladimir Presnyakov Jr",
+   "matched_label": "St. Paul's Church, Frankfurt am Main",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1712"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 278,
-     "sentence": "Игорь Николаев, Владимир Пресняков, Севара",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273385985",
+     "n": 92,
+     "sentence": "In seiner Autobiographie von 1740 bekundet Telemann, 1712 als Kapellmeister der lutherischen Barfüßerkirche nach Frankfurt am Main gewechselt zu sein, da er „Zeit Lebens fest sitzen“ wollte: Demokratisch organisierte Städte boten Anstellungen auf Lebenszeit im Gegensatz zu Höfen, wo man jederzeit entlassen werden konnte.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q1974797|link|work_performed_by|wd:Q4328146",
- "musician": "Igor Nikolayev",
- "musician_qid": "Q1974797",
+ "key": "Q75854|link|influenced_by|wd:Q313860",
+ "musician": "Georg Philipp Telemann",
+ "musician_qid": "Q75854",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4328146",
-  "reason": "Claude's stage check: database check: The sentence is only a bare name and does not state that she performed a work by Nikolayev.",
+  "type": "influenced_by",
+  "artist": "wd:Q313860",
+  "reason": "Claude's stage check: database check: The sentence only says a count brought Campra's works from France; no influence on Telemann is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4328146",
+ "matched_to": "Q313860",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Наталья Нурмухамедова"
+    "André Campra"
    ],
-   "matched_label": "Q4328146",
+   "matched_label": "André Campra",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 212,
-     "sentence": "Наталья Нурмухамедова",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273385985",
+     "n": 73,
+     "sentence": "Graf Erdmann von Promnitz hatte Werke von Jean-Baptiste Lully und André Campra von einer Frankreich-Reise mitgebracht.",
      "status": "settled"
     }
    ]

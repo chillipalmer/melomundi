@@ -1,32 +1,30 @@
 {
- "key": "Q367830|fact|lived|wd:Q4365383|",
- "musician": "Tikhon Khrennikov",
- "musician_qid": "Q367830",
+ "key": "Q208537|fact|performed|wd:Q2914560|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4365383",
-  "reason": "Claude's stage check: database check: The sentence gives house 10 in Plotnikov Lane, but the fact gives only the street.",
+  "role": "performed",
+  "place": "wd:Q2914560",
+  "reason": "Claude's stage check: database check: He was only taken there after the concert for the broadcast of a recording; he did not perform there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4365383",
+ "matched_to": "Q2914560",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Плотников переулок"
+    "Broadcasting House"
    ],
-   "matched_label": "Plotnikov Lane",
-   "how": "link",
-   "dates": [
-    "с 1981 по 2007"
-   ],
+   "matched_label": "Broadcasting House",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154442129",
-     "n": 474,
-     "sentence": "* В апреле 2015 года в Москве на доме 10 в Плотниковом переулке, где с 1981 по 2007 гг. проживал Т.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 496,
+     "sentence": "Després del concert a l'Albert Hall, Casals fou traslladat a la Broadcasting House, on la interpretació enregistrada aquella mateixa nit s'havia de retransmetre cap a Catalunya a través del servei exterior.",
      "status": "settled"
     }
    ]

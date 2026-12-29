@@ -1,32 +1,101 @@
 {
- "key": "Q181885|fact|lived|wd:Q4212559|",
- "musician": "Mikhail Glinka",
- "musician_qid": "Q181885",
+ "key": "Q7349|link|influenced_by|wd:Q254",
+ "musician": "Joseph Haydn",
+ "musician_qid": "Q7349",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4212559",
-  "reason": "Claude's stage check: database check: The sentence gives house number 2, but the fact is matched only to the whole street.",
+  "type": "influenced_by",
+  "artist": "wd:Q254",
+  "reason": "Claude's stage check: database check: A lively exchange of ideas with Mozart is not a stated influence on Haydn's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4212559",
+ "matched_to": "Q254",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced",
    "names_as_read": [
-    "Канонерская улица, 2"
+    "Mozart"
    ],
-   "matched_label": "Kanonerskaya Street",
+   "matched_label": "Wolfgang Amadeus Mozart",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272216969",
+     "n": 53,
+     "sentence": "Ab etwa 1781 entwickelte sich eine enge Freundschaft zwischen Haydn und Mozart, dessen Werk er schon über Jahre beeinflusst hatte.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272216969",
+     "n": 122,
+     "sentence": "Haydns kompositorische Praxis beeinflusste sowohl Mozart als auch Beethoven.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "W. A. Mozart"
+   ],
+   "matched_label": "Wolfgang Amadeus Mozart",
    "how": "searched",
    "dates": [
-    "лето 1824 — конец лета 1825 года"
+    "1781/1782"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864454",
-     "n": 210,
-     "sentence": "* лето 1824 — конец лета 1825 года — дом Фалеева — Канонерская улица, 2",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272216969",
+     "n": 141,
+     "sentence": "Ab 1781/1782 stand Haydn in regem Gedankenaustausch mit W. A. Mozart.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mozart",
+    "Wolfgang Amadeus Mozart"
+   ],
+   "matched_label": "Wolfgang Amadeus Mozart",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272216969",
+     "n": 53,
+     "sentence": "Ab etwa 1781 entwickelte sich eine enge Freundschaft zwischen Haydn und Mozart, dessen Werk er schon über Jahre beeinflusst hatte. Beide Komponisten genossen es, in Streichquartetten zusammenzuspielen.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
+     "n": 95,
+     "sentence": "Another friend in Vienna was Wolfgang Amadeus Mozart, whom Haydn had met sometime around 1784. According to later testimony by Michael Kelly and others, the two composers occasionally played in string quartets with Carl Ditters von Dittersdorf (second violin) and Johann Baptist Wanhal (cello) for small gatherings attended by Giovanni Paisiello and Giovanni Battista Casti.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Mozart"
+   ],
+   "matched_label": "Wolfgang Amadeus Mozart",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
+     "n": 13,
+     "sentence": "Harold C. Schonberg writes that Haydn \"was the Classic performer par excellence, and in his long life, from 1732 to 1809, he grew up with the new musical ideas and, more than any one man, shaped them.\" He was the elder brother of composer Michael Haydn, a friend and mentor of Mozart, and a teacher of Beethoven.",
      "status": "settled"
     }
    ]

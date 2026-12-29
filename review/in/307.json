@@ -1,32 +1,50 @@
 {
- "key": "Q80424|fact|performed|wd:Q36687|",
- "musician": "Nelly Furtado",
- "musician_qid": "Q80424",
+ "key": "Q43432|link|arranged_work_by|wd:Q2831",
+ "musician": "Justin Timberlake",
+ "musician_qid": "Q43432",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q36687",
-  "reason": "Claude's stage check: database check: Her hometown is Victoria in British Columbia, not the Australian state.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q2831",
+  "reason": "Claude's stage check: database check: Timberlake sang on and co-produced the song; the sentence does not say he arranged a work by Jackson.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36687",
+ "matched_to": "Q2831",
  "facts": [
   {
-   "role": "performed",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Victoria"
+    "Michael Jackson"
    ],
-   "matched_label": "Victoria",
-   "how": "searched",
+   "matched_label": "Michael Jackson",
+   "how": "link",
    "dates": [
-    "March 2007"
+    "2014"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393279917",
-     "n": 72,
-     "sentence": "She returned in March 2007 to her hometown of Victoria to perform a concert at the Save-On Foods Memorial Centre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
+     "n": 159,
+     "sentence": "In 2014, Timberlake appeared on Michael Jackson's second posthumous record, Xscape, on the song \"Love Never Felt So Good\", which was produced by Timbaland, Jerome \"J-Roc\" Harmon, and Timberlake.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Michael Jackson"
+   ],
+   "matched_label": "Michael Jackson",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
+     "n": 301,
+     "sentence": "Timberlake has described it as influenced by Michael Jackson and Stevie Wonder.",
      "status": "settled"
     }
    ]

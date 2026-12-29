@@ -1,33 +1,32 @@
 {
- "key": "Q2849830|fact|performed|wd:Q31|",
- "musician": "Angèle Arsenault",
- "musician_qid": "Q2849830",
+ "key": "Q3536517|link|work_performed_by|wd:Q7499790",
+ "musician": "Annamacharya",
+ "musician_qid": "Q3536517",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q31",
-  "reason": "Claude's stage check: database check: The performance was at the festival in Spa, but the fact gives only the country, Belgium.",
+  "type": "work_performed_by",
+  "artist": "wd:Q7499790",
+  "reason": "Claude's stage check: database check: The item is Rofaiad, a Bangladeshi volunteer group, not the singer Shobha Raju.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q31",
+ "matched_to": "Q7499790",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Belgium",
-    "Belgique"
+    "Shobha Raju"
    ],
-   "matched_label": "Belgium",
+   "matched_label": "Rofaiad",
    "how": "link",
    "dates": [
-    "1980"
+    "1978"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392618457",
-     "n": 20,
-     "sentence": "In 1979, she recorded her fourth album Y'a une étoile pour vous and the following year she received much acclaim at the Festival de Spa in Belgium.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393268758",
+     "n": 35,
+     "sentence": "Shobha Raju is the first recipient of the Tirumala Tirupati Devasthanams scholarship in 1976 to study and set a trend for the propagation of Annamacharya's compositions, and was also chosen as the first exclusive artiste for the propagation of Tallapaka's compositions in 1978.",
      "status": "settled"
     }
    ]

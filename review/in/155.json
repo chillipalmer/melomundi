@@ -1,30 +1,68 @@
 {
- "key": "Q189164|fact|lived|wd:Q4114870|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q47447|link|played_with|wd:Q157041",
+ "musician": "Ed Sheeran",
+ "musician_qid": "Q47447",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4114870",
-  "reason": "Claude's stage check: database check: The sentence gives house No. 9 on the lane, but the fact gives only the lane.",
+  "type": "played_with",
+  "artist": "wd:Q157041",
+  "reason": "Claude's stage check: database check: The sentence only names the Offspring as an influence, not as a band he played with.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4114870",
+ "matched_to": "Q157041",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Большой Чернышевский переулок"
+    "the Offspring"
    ],
-   "matched_label": "Voznesensky Lane",
-   "how": "searched",
+   "matched_label": "The Offspring",
+   "how": "link",
+   "dates": [
+    "2024"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
+     "n": 269,
+     "sentence": "In 2024, Ed Sheeran also confirmed punk band the Offspring as an influence.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "the Offspring"
+   ],
+   "matched_label": "The Offspring",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 219,
-     "sentence": "До 1899 года Шаляпин жил во флигеле дома № 36 на Долгоруковской улице (не сохранился), затем — в доме № 9 по Большому Чернышевскому переулку.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
+     "n": 269,
+     "sentence": "In 2024, Ed Sheeran also confirmed punk band the Offspring as an influence.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "the Offspring"
+   ],
+   "matched_label": "The Offspring",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
+     "n": 269,
+     "sentence": "In 2024, Ed Sheeran also confirmed punk band the Offspring as an influence.",
      "status": "settled"
     }
    ]

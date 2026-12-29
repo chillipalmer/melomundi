@@ -1,48 +1,32 @@
 {
- "key": "Q23880|link|played_with|wd:Q2893072",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q76485|fact|active|wd:Q707357|",
+ "musician": "Johann Pachelbel",
+ "musician_qid": "Q76485",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2893072",
-  "reason": "Claude's stage check: database check: The sentence means the singer Leonel García, but the item is the duo Sin Bandera.",
+  "role": "active",
+  "place": "wd:Q707357",
+  "reason": "Claude's stage check: database check: He was organist of St. Lorenz in Altdorf, but the item is the church in Nuremberg.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2893072",
+ "matched_to": "Q707357",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Leonel García"
+    "St. Lorenz church"
    ],
-   "matched_label": "Sin Bandera",
-   "how": "link",
-   "dates": [],
+   "matched_label": "St. Lawrence",
+   "how": "searched",
+   "dates": [
+    "1669"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
-     "n": 186,
-     "sentence": "She collaborated with the Mexican singer Leonel García on the album \"Todas mías\" on the song \"Sirena\".",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Leonel García"
-   ],
-   "matched_label": "Sin Bandera",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
-     "n": 186,
-     "sentence": "She collaborated with the Mexican singer Leonel García on the album \"Todas mías\" on the song \"Sirena\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
+     "n": 15,
+     "sentence": "He received his primary education in St. Lorenz Hauptschule and the Auditorio Aegediano in Nuremberg, then on 29 June 1669, he became a student at the University of Altdorf, where he was also appointed organist of St. Lorenz church the same year.",
      "status": "settled"
     }
    ]

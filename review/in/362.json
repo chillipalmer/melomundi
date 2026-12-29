@@ -1,52 +1,64 @@
 {
- "key": "Q972380|link|collaborated|wd:Q28359226",
- "musician": "Sergei Lemeshev",
- "musician_qid": "Q972380",
+ "key": "Q106434|link|work_performed_by|wd:Q40331394",
+ "musician": "Max Bruch",
+ "musician_qid": "Q106434",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q28359226",
-  "reason": "Claude's stage check: database check: A cast list only shows singing in the same opera, not a shared credit on a work.",
+  "type": "work_performed_by",
+  "artist": "wd:Q40331394",
+  "reason": "Claude's stage check: database check: The sentences say the Sutro sisters commissioned the concerto and that the score was later found, not that Ottilie performed it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q28359226",
+ "matched_to": "Q40331394",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "В. Н. Попов"
+    "Ottilie Sutro"
    ],
-   "matched_label": "Valentin Popov",
-   "how": "link",
-   "dates": [
-    "1960"
-   ],
+   "matched_label": "Ottilie Sutro",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156416699",
-     "n": 211,
-     "sentence": "Тюремнов (исправник), В. Н. Попов (заседатель), Н. Н. Тимченко (Дефорж, француз), Р.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
+     "n": 284,
+     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
+     "n": 67,
+     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "work_performed_by",
    "names_as_read": [
-    "В. Н. Попов"
+    "Ottilie Sutro"
    ],
-   "matched_label": "Valentin Popov",
-   "how": "link",
+   "matched_label": "Ottilie Sutro",
+   "how": "searched",
    "dates": [
-    "1960"
+    "29. Dezember 1916"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156416699",
-     "n": 211,
-     "sentence": "Тюремнов (исправник), В. Н. Попов (заседатель), Н. Н. Тимченко (Дефорж, француз), Р.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
+     "n": 284,
+     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
+     "n": 67,
+     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
      "status": "settled"
     }
    ]

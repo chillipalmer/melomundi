@@ -1,30 +1,32 @@
 {
- "key": "Q22279357|fact|born|wd:Q1921210|",
- "musician": "Morup Namgyal",
- "musician_qid": "Q22279357",
+ "key": "Q1191258|link|work_performed_by|wd:Q16841950",
+ "musician": "Juan del Encina",
+ "musician_qid": "Q1191258",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1921210",
-  "reason": "Claude's stage check: database check: The sentence names the village of Wanla; the fact gives only the district.",
+  "type": "work_performed_by",
+  "artist": "wd:Q16841950",
+  "reason": "Claude's stage check: database check: The listed album names other composers and anonymous pieces, not Encina, so it does not show Cocset performing his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1921210",
+ "matched_to": "Q16841950",
  "facts": [
   {
-   "role": "born",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Leh district"
+    "Bruno Cocset"
    ],
-   "matched_label": "Leh district",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Bruno Cocset",
+   "how": "searched",
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1354994309",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Wanla Lamyot pa, Leh district, Ladakh, Jammu and Kashmir, India",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
+     "n": 116,
+     "sentence": "* 1999 - La Folia, 1490-1701. Corelli, Marais, Martín y Coll, Ortiz, & Anónimos; Jordi Savall; Rolf Lislevand; Michael Behringer; Arianna Savall; Bruno Cocset; Pedro Estevan; and Adela Gonzalez-Campa.",
      "status": "settled"
     }
    ]

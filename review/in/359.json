@@ -1,30 +1,32 @@
 {
- "key": "Q3479110|link|collaborated|wd:Q381884",
- "musician": "Serafim Tulikov",
- "musician_qid": "Q3479110",
+ "key": "Q106434|fact|performed|wd:Q124234|",
+ "musician": "Max Bruch",
+ "musician_qid": "Q106434",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q381884",
-  "reason": "Claude's stage check: database check: The sentence means the lyricist V. Lazarev, not the pop singer Sergey Lazarev.",
+  "role": "performed",
+  "place": "wd:Q124234",
+  "reason": "Claude's stage check: database check: The sentence means St. James's Hall, a concert hall used by the Liverpool society, but the item is a district of London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q381884",
+ "matched_to": "Q124234",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "В. Лазарев"
+    "St. James’s Hall"
    ],
-   "matched_label": "Sergey Lazarev",
+   "matched_label": "St James's",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "15. März 1883"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154613282",
-     "n": 670,
-     "sentence": "Лазарев), новая редакция.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
+     "n": 149,
+     "sentence": "Sie wurde am 15. März 1883 mit Bruch als Dirigenten und ihrem Widmungsträger Sarasate als Solisten im Konzert der Liverpooler Royal Philharmonic Society in der St. James’s Hall uraufgeführt.",
      "status": "settled"
     }
    ]

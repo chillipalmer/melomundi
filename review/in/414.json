@@ -1,32 +1,32 @@
 {
- "key": "Q429147|fact|lived|wd:Q656|",
- "musician": "Valery Gavrilin",
- "musician_qid": "Q429147",
+ "key": "Q204503|link|played_with|wd:Q320046",
+ "musician": "Pablo de Sarasate",
+ "musician_qid": "Q204503",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q656",
-  "reason": "Claude's stage check: database check: The sentence only reports a memorial plaque on a house and does not say he lived there; it also gives a street address.",
+  "type": "played_with",
+  "artist": "wd:Q320046",
+  "reason": "Claude's stage check: database check: The item is the pianist born in 1829, a namesake of the Otto Goldschmidt whom Sarasate met in 1877 and who became his secretary.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q656",
+ "matched_to": "Q320046",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Санкт-Петербург"
+    "Otto Goldschmidt"
    ],
-   "matched_label": "Saint Petersburg",
+   "matched_label": "Otto Goldschmidt",
    "how": "searched",
    "dates": [
-    "1980—1995"
+    "1877"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154693340",
-     "n": 196,
-     "sentence": "В 2001 году в Санкт-Петербурге, на доме по адресу Пестеля, 12 была установлена мемориальная доска (скульптор Ю.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174798256",
+     "n": 76,
+     "sentence": "El 2 de febrero de 1877 conoció en Frankfurt al pianista Otto Goldschmidt que se convertiría desde entonces en su secretario, su agente y su amigo siendo en numerosas ocasiones su acompañante al piano.",
      "status": "settled"
     }
    ]

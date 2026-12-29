@@ -1,39 +1,30 @@
 {
- "key": "Q7961409|fact|studied|wd:Q20053486|",
- "musician": "Waldemar Henrique",
- "musician_qid": "Q7961409",
+ "key": "Q180026|fact|born|wd:Q142|",
+ "musician": "Petrus de Cruce",
+ "musician_qid": "Q180026",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q20053486",
-  "reason": "Claude's stage check: database check: The item is the school in Campinas, but he studied at the Conservatório Carlos Gomes in Belém (Q48873168).",
+  "role": "born",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The sentence places the birth in or near Amiens, so France alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q20053486",
+ "matched_to": "Q142",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Conservatório Carlos Gomes"
+    "France"
    ],
-   "matched_label": "Conservatório Carlos Gomes",
-   "how": "searched",
-   "dates": [
-    "1929"
-   ],
+   "matched_label": "France",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71186682",
-     "n": 8,
-     "sentence": "Em 1929 estudou no Conservatório Carlos Gomes.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71186682",
-     "n": 22,
-     "sentence": "Em 1929, aos vinte e quatro anos, ingressou no Conservatório Carlos Gomes com forte incentivo do professor e maestro italiano Ettore Bosio.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378754068",
+     "n": 2,
+     "sentence": "13th-century composer, theorist, and scholar, Petrus de Cruce was apparently born in or near Amiens, in north-central France; for dates we know only that he was active in the years around 1290.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q612142|fact|lived|wd:Q4092522|",
- "musician": "Alexey Verstovsky",
- "musician_qid": "Q612142",
+ "key": "Q314765|link|arranged_work_by|wd:Q2897491",
+ "musician": "Alessandro Stradella",
+ "musician_qid": "Q314765",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4092522",
-  "reason": "Claude's stage check: database check: The sentence gives the house number 16/24, so the lane alone is less specific than stated.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q2897491",
+  "reason": "Claude's stage check: database check: Stradella composed a new prologue for Melani's opera; he did not arrange it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4092522",
+ "matched_to": "Q2897491",
  "facts": [
   {
-   "role": "lived",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Большой Афанасьевский переулок"
+    "Jacopo Melani"
    ],
-   "matched_label": "Bolshoy Afanasyevsky Lane",
-   "how": "searched",
+   "matched_label": "Jacopo Melani",
+   "how": "link",
    "dates": [
-    "1836"
+    "1668"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
-     "n": 22,
-     "sentence": "После долгих лет жизни в наёмных домах с супругой, известной актрисой и певицей Н. В. Репиной, в 1836 году Верстовские купили собственный домик на Арбате (в Большом Афанасьевском переулке № 16/24), где жили до переезда в Хлебный переулок в 1860 году (дом был снесён в 1971).",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
+     "n": 18,
+     "sentence": "Collaborò agli allestimenti di opere nel palazzo Colonna in Borgo, componendo i prologhi per Il Girello di Jacopo Melani (1668) e L'empio punito di Alessandro Melani.",
      "status": "settled"
     }
    ]

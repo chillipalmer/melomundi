@@ -1,40 +1,38 @@
 {
- "key": "Q5962116|fact|performed|wd:Q2208978|",
- "musician": "Banda de Tlayacapan",
- "musician_qid": "Q5962116",
+ "key": "Q164475|fact|active|wd:Q1760178|",
+ "musician": "Arcangelo Corelli",
+ "musician_qid": "Q164475",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2208978",
-  "reason": "Claude's stage check: database check: The sentence means modern Germany, but the item is the early medieval territory of Alamannia.",
+  "role": "active",
+  "place": "wd:Q1760178",
+  "reason": "Claude's stage check: database check: The sentence means an academy in Corelli's Rome, but the item is the Florentine academy.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2208978",
+ "matched_to": "Q1760178",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Alemania"
+    "Accademia delle arti del disegno",
+    "Accademia delle Arti del disegno"
    ],
-   "matched_label": "Alamannia",
-   "how": "searched",
-   "dates": [
-    "2000",
-    "2003"
-   ],
+   "matched_label": "Accademia delle Arti del Disegno",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
-     "n": 44,
-     "sentence": "* En la Expo Hannover 2000, Feria que convocó a 194 países del mundo en Alemania, inauguraron el Día Internacional dedicado a México y musicalizaron la película ¡Qué Viva México!",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
+     "n": 58,
+     "sentence": "Pamphili tornò da Bologna tra il 1704 e il 1705, richiedendo al musicista diverse esibizioni, e da questo momento in poi iniziò anche a dirigere l'orchestra dell'Accademia delle arti del disegno.",
      "status": "settled"
     },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
-     "n": 51,
-     "sentence": "Stuttgart en Alemania; en la OMI-Organización Mundial de Iglesias y en la OIT-Organización Internacional del Trabajo con Sede en Ginebra, Suiza; finalmente en Lieja y Bruselas, capital del Parlamento Europeo en Bélgica.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
+     "n": 135,
+     "sentence": "Poco si sa delle sue esibizioni come direttore d'orchestra, tranne del fatto che ha interpretato con successo questo ruolo per molti anni a capo delle orchestre della Chiesa di San Luigi e dell'Accademia delle Arti del disegno e di innumerevoli gruppi formati per occasioni specifiche, come i recital nelle accademie private della nobiltà, le feste civiche e i ricevimenti diplomatici.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q1974797|link|work_performed_by|wd:Q337404",
- "musician": "Igor Nikolayev",
- "musician_qid": "Q1974797",
+ "key": "Q75854|link|influenced_by|wd:Q1192",
+ "musician": "Georg Philipp Telemann",
+ "musician_qid": "Q75854",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q337404",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not say Agutin performed a work by Nikolayev.",
+  "type": "influenced_by",
+  "artist": "wd:Q1192",
+  "reason": "Claude's stage check: database check: The sentence says only that a count brought back works by Lully, not that they influenced Telemann.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q337404",
+ "matched_to": "Q1192",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Леонид Агутин"
+    "Jean-Baptiste Lully"
    ],
-   "matched_label": "Leonid Agutin",
-   "how": "searched",
+   "matched_label": "Jean-Baptiste Lully",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 239,
-     "sentence": "Леонид Агутин и Анжелика Варум, Игорь Николаев, Игорь Крутой",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273385985",
+     "n": 73,
+     "sentence": "Graf Erdmann von Promnitz hatte Werke von Jean-Baptiste Lully und André Campra von einer Frankreich-Reise mitgebracht.",
      "status": "settled"
     }
    ]

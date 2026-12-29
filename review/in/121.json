@@ -1,30 +1,32 @@
 {
- "key": "Q739505|link|performed_work_by|wd:Q522997",
- "musician": "Denis Matsuev",
- "musician_qid": "Q739505",
+ "key": "Q726953|link|work_performed_by|wd:Q159976",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q522997",
-  "reason": "Claude's stage check: database check: The sentence means Pyotr Ilyich Tchaikovsky, not the pianist and composer André Tchaikowsky.",
+  "type": "work_performed_by",
+  "artist": "wd:Q159976",
+  "reason": "Claude's stage check: database check: The item is the violinist Joseph Joachim, who died in 1907, not the Joachim Quartet that recorded in 1996.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q522997",
+ "matched_to": "Q159976",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Tchaikowsky"
+    "Joachim Quartet"
    ],
-   "matched_label": "André Tchaikowsky",
+   "matched_label": "Joseph Joachim",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1996"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388249672",
-     "n": 29,
-     "sentence": "* Beethoven, Tchaikowsky, Liszt, Prokofiev.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
+     "n": 513,
+     "sentence": "* Joachim Quartet, Koch Schwann 1996.",
      "status": "settled"
     }
    ]

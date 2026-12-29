@@ -1,32 +1,37 @@
 {
- "key": "Q502147|fact|studied|wd:Q372040|",
- "musician": "Andrei Eshpai",
- "musician_qid": "Q502147",
+ "key": "Q3536517|fact|lived|wd:Q9375937|",
+ "musician": "Annamacharya",
+ "musician_qid": "Q3536517",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q372040",
-  "reason": "Claude's stage check: database check: The sentence means the Gnessin children's seven-year music school, not the Gnessin Academy.",
+  "role": "lived",
+  "place": "wd:Q9375937",
+  "reason": "Claude's stage check: database check: The sentences say he lived in the town of Tirumala, but the item is the Venkateswara temple.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q372040",
+ "matched_to": "Q9375937",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Музыкальная школа имени Гнесиных"
+    "తిరుమల"
    ],
-   "matched_label": "Gnessin Russian Academy of Music",
+   "matched_label": "Tirumala Venkateswara Temple",
    "how": "searched",
-   "dates": [
-    "1941"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156747492",
-     "n": 6,
-     "sentence": "В 1941 году окончил Детскую музыкальную школу-семилетку имени Гнесиных (класс В.",
+     "lang": "te",
+     "url": "https://te.wikipedia.org/w/index.php?oldid=4972682",
+     "n": 219,
+     "sentence": "గురువుల వద్ద వైష్ణవ తత్వాలను తెలుసుకొంటూ, ఆళ్వారుల దివ్య ప్రబంధాలను అధ్యయనం చేస్తూ, వేంకటేశ్వరుని కీర్తిస్తూ తిరుమలలోనే అన్నమయ్య జీవితం గడప సాగాడు.",
+     "status": "settled"
+    },
+    {
+     "lang": "te",
+     "url": "https://te.wikipedia.org/w/index.php?oldid=4972682",
+     "n": 249,
+     "sentence": "రాజాస్థానం తనకు తగినది కాదని తెలుసుకొని అన్నమయ్య తిరుమల చేరాడు.",
      "status": "settled"
     }
    ]

@@ -1,52 +1,39 @@
 {
- "key": "Q321806|link|played_with|wd:Q216288",
- "musician": "Chris LeDoux",
- "musician_qid": "Q321806",
+ "key": "Q180278|link|work_performed_by|wd:Q122998",
+ "musician": "Charles Gounod",
+ "musician_qid": "Q180278",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q216288",
-  "reason": "Claude's stage check: database check: The sentence only says he was mentioned in Brooks's song, not that they played together.",
+  "type": "work_performed_by",
+  "artist": "wd:Q122998",
+  "reason": "Claude's stage check: database check: The sentences only say that meeting Viardot again helped his career, not that she performed his work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q216288",
+ "matched_to": "Q122998",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Garth Brooks"
+    "Pauline Viardot"
    ],
-   "matched_label": "Garth Brooks",
+   "matched_label": "Pauline Viardot",
    "how": "link",
    "dates": [
-    "1992"
+    "1851"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365986744",
-     "n": 30,
-     "sentence": "In 1989, however, he shot to national prominence when he was mentioned in Garth Brooks' top-10 country hit \"Much Too Young (To Feel This Damn Old)\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389957510",
+     "n": 73,
+     "sentence": "The outset of Gounod's theatrical career was greatly helped by his reacquaintance with Pauline Viardot in Paris in 1849.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Garth Brooks"
-   ],
-   "matched_label": "Garth Brooks",
-   "how": "link",
-   "dates": [
-    "1992"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365986744",
-     "n": 30,
-     "sentence": "In 1989, however, he shot to national prominence when he was mentioned in Garth Brooks' top-10 country hit \"Much Too Young (To Feel This Damn Old)\".",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
+     "n": 79,
+     "sentence": "Il se souvient plus tard :Le début de la carrière théâtrale de Gounod est grandement facilité par ses retrouvailles avec Pauline Viardot à Paris en 1849.",
      "status": "settled"
     }
    ]

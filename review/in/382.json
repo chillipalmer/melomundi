@@ -1,32 +1,30 @@
 {
- "key": "Q3499695|fact|recorded|wd:Q83609|",
- "musician": "Stompin' Tom Connors",
- "musician_qid": "Q3499695",
+ "key": "Q63243883|link|influenced_by|wd:Q242608",
+ "musician": "Olivia Rodrigo",
+ "musician_qid": "Q63243883",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q83609",
-  "reason": "Claude's stage check: database check: The studio is in Acton, Ontario, but the item is Acton in London.",
+  "type": "influenced_by",
+  "artist": "wd:Q242608",
+  "reason": "Claude's stage check: database check: Calling Hanna a \"hero\" expresses admiration for a person, not a stated musical influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q83609",
+ "matched_to": "Q242608",
  "facts": [
   {
-   "role": "recorded",
+   "role": "influenced_by",
    "names_as_read": [
-    "Acton"
+    "Kathleen Hanna"
    ],
-   "matched_label": "Acton",
-   "how": "searched",
-   "dates": [
-    "1991"
-   ],
+   "matched_label": "Kathleen Hanna",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388508928",
-     "n": 152,
-     "sentence": "From 1991, Connors recorded his albums at Escarpment Sound Studio in Acton, Ontario.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
+     "n": 110,
+     "sentence": "Rodrigo has called Kathleen Hanna of Bikini Kill and Courtney Love of Hole her \"heroes\".",
      "status": "settled"
     }
    ]

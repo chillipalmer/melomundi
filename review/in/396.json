@@ -1,30 +1,30 @@
 {
- "key": "Q28001372|fact|formed|wd:Q172438|",
- "musician": "The Jerry Cans",
- "musician_qid": "Q28001372",
+ "key": "Q243837|fact|studied|wd:Q159|",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q172438",
-  "reason": "Claude's stage check: database check: The item is Peterborough in England, but the sentence means Peterborough, Ontario.",
+  "role": "studied",
+  "place": "wd:Q159",
+  "reason": "Claude's stage check: database check: The sentence names Saint Petersburg as where he was when he studied, so Russia is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q172438",
+ "matched_to": "Q159",
  "facts": [
   {
-   "role": "formed",
+   "role": "studied",
    "names_as_read": [
-    "Peterborough"
+    "Russia"
    ],
-   "matched_label": "Peterborough",
-   "how": "searched",
+   "matched_label": "Russia",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387182403",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
      "n": 5,
-     "sentence": "The band originated as a blues rock trio featuring Morrison, Doherty, and Rigby while the three lived in Peterborough, Ontario, attending post secondary education.",
+     "sentence": "Iniziò gli studi musicali di pianoforte e violino sotto la guida del padre Giuseppe, per poi frequentare la classe di composizione di Giuseppe Martucci e la classe di violino di Federico Sarti presso il Conservatorio di Bologna, suonare nell'orchestra del Teatro Comunale di Bologna e recarsi in Russia in qualità di prima viola dell'orchestra del Teatro Imperiale a San Pietroburgo per la stagione d'opera italiana; fu in quel contesto che ebbe modo di studiare, per cinque mesi, con Nikolaj Rimskij-Korsakov, con il quale poté apprendere a fondo l'arte della sinfonia orchestrale e del poema sinfonico.",
      "status": "settled"
     }
    ]

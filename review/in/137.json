@@ -1,30 +1,37 @@
 {
- "key": "Q1303974|fact|studied|wd:Q506398|",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q360184|link|work_performed_by|wd:Q344908",
+ "musician": "Cristóbal de Morales",
+ "musician_qid": "Q360184",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q506398",
-  "reason": "Claude's stage check: database check: The sentence means Claremont in Perth, Australia, but the item is Claremont, California.",
+  "type": "work_performed_by",
+  "artist": "wd:Q344908",
+  "reason": "Claude's stage check: database check: The item is Princess Anne's son, not the choral conductor of the Tallis Scholars (Q4484219).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q506398",
+ "matched_to": "Q344908",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Claremont"
+    "Peter Phillips"
    ],
-   "matched_label": "Claremont",
-   "how": "searched",
+   "matched_label": "Peter Phillips",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 28,
-     "sentence": "He approached the Roman Catholic Archbishop of Perth and arranged for Eileen to be sent to Loreto Convent in Claremont, Perth, to continue her schooling.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392663941",
+     "n": 80,
+     "sentence": "The Tallis Scholars, Peter Phillips.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174387582",
+     "n": 98,
+     "sentence": "The Tallis Scholars, Peter Phillips.",
      "status": "settled"
     }
    ]

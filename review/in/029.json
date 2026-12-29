@@ -1,32 +1,30 @@
 {
- "key": "Q319708|link|member_of|wd:Q58402",
- "musician": "Alexander Alexandrov",
- "musician_qid": "Q319708",
+ "key": "Q312615|link|influenced|wd:Q154792",
+ "musician": "Adrian Willaert",
+ "musician_qid": "Q312615",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q58402",
-  "reason": "Claude's stage check: database check: The sentence means the Moscow capella now named after Yurlov, not the Azerbaijani choir.",
+  "type": "influenced",
+  "artist": "wd:Q154792",
+  "reason": "Claude's stage check: database check: The sentence only sets Lassus apart from the Venetian school and states no influence by Willaert on him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q58402",
+ "matched_to": "Q154792",
  "facts": [
   {
-   "role": "member_of",
+   "role": "influenced",
    "names_as_read": [
-    "Государственная хоровая капелла"
+    "Lassus"
    ],
-   "matched_label": "Azerbaijan State Choir Capella",
+   "matched_label": "Orlande de Lassus",
    "how": "searched",
-   "dates": [
-    "1921—1923"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=153961089",
-     "n": 18,
-     "sentence": "В 1919—1930 годах — преподаватель композиции и хорового пения Музыкального техникума имени А. Н. Скрябина (ныне Академическое музыкальное училище при Московской консерватории), одновременно, с 1919 — помощник руководителя 2-й группы Первого государственного хора, в 1921—1923 (в 1926—1930 — дирижёр) — Государственной хоровой капеллы (ныне Государственная академическая хоровая капелла России имени А. А. Юрлова), хормейстер Камерного театра (1922—1928), консультант Государственного оперного театра имени народного артиста Республики К. С. Станиславского и Музыкального театра имени народного артиста Республики В. И. Немировича-Данченко (ныне Московский академический музыкальный театр имени К. С. Станиславского и Вл. И. Немировича-Данченко) (1928—1930) (все в Москве).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381884505",
+     "n": 47,
+     "sentence": "These composers, except for Lassus, formed the core of what came to be known as the Venetian school, which was decisively influential on the stylistic change that marked the beginning of the Baroque era.",
      "status": "settled"
     }
    ]

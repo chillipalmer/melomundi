@@ -1,49 +1,30 @@
 {
- "key": "Q189164|fact|lived|wd:Q23815619|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q167837|link|work_performed_by|wd:Q6423882",
+ "musician": "Domenico Scarlatti",
+ "musician_qid": "Q167837",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q23815619",
-  "reason": "Claude's stage check: database check: The sentences mean the village of Ametyevo, but the item is a Kazan metro station.",
+  "type": "work_performed_by",
+  "artist": "wd:Q6423882",
+  "reason": "Claude's stage check: database check: The item is a Norwegian film director, not the pianist of the Piano Society recordings.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q23815619",
+ "matched_to": "Q6423882",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Ametyevo",
-    "Ометьево",
-    "Аметьево"
+    "Knut Erik Jensen"
    ],
-   "matched_label": "Ametyevo",
-   "how": "searched",
-   "dates": [
-    "1878",
-    "с 1872 года"
-   ],
+   "matched_label": "Knut Erik Jensen",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380981097",
-     "n": 6,
-     "sentence": "The dwelling was expensive for his father, Ivan Yakovlevich, who served as a clerk in the Zemskaya Uprava (Zemstvo District Council), and in 1878, the Chaliapin family moved to the village of Ametyevo (also Ometyevo, or the Ometyev settlements, now a settlement within Kazan) behind the area of Sukonnaya Sloboda, and settled in a small house.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 9,
-     "sentence": "В поисках заработка Шаляпины часто переезжали и с 1872 года жили в Казани, в селе Ометьево, в Суконной слободе и в Татарской слободе.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 177,
-     "sentence": "Григорьева, Аметьево",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764936",
+     "n": 175,
+     "sentence": "* Piano Society – A short biography and some free recordings in MP3 format, performed by Roberto Carnevale, Chase Coleman, Graziella Concas, and Knut Erik Jensen",
      "status": "settled"
     }
    ]

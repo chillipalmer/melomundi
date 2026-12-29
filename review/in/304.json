@@ -1,68 +1,32 @@
 {
- "key": "Q6968206|link|related|wd:Q6509272",
- "musician": "Natalie MacMaster",
- "musician_qid": "Q6968206",
+ "key": "Q43432|fact|lived|wd:Q766014|",
+ "musician": "Justin Timberlake",
+ "musician_qid": "Q43432",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q6509272",
-  "reason": "Claude's stage check: database check: The sentence means her husband Donnell Leahy, but the item is the band Leahy.",
+  "role": "lived",
+  "place": "wd:Q766014",
+  "reason": "Claude's stage check: database check: The sentence gives the address 443 Greenwich Street, so Tribeca alone is less specific, and it states only a purchase.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6509272",
+ "matched_to": "Q766014",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Donnell Leahy"
+    "Tribeca"
    ],
-   "matched_label": "Leahy",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "family",
-   "names_as_read": [
-    "Donnell Leahy"
-   ],
-   "matched_label": "Leahy",
+   "matched_label": "Tribeca",
    "how": "link",
    "dates": [
-    "2002"
+    "May 2017"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Donnell Leahy"
-   ],
-   "matched_label": "Leahy",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
+     "n": 279,
+     "sentence": "In May 2017, Timberlake and his wife, Jessica Biel, paid $20.2&nbsp;million for a penthouse unit at 443 Greenwich Street in Tribeca, Manhattan.",
      "status": "settled"
     }
    ]

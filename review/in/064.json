@@ -1,32 +1,30 @@
 {
- "key": "Q78516|fact|performed|wd:Q4160870|",
- "musician": "Anna Netrebko",
- "musician_qid": "Q78516",
+ "key": "Q81752|fact|active|wd:Q877841|",
+ "musician": "Anton Bruckner",
+ "musician_qid": "Q81752",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4160870",
-  "reason": "Claude's stage check: database check: She sang in the Dzintari concert hall (Q555767), but the item is the Dzintari neighbourhood.",
+  "role": "active",
+  "place": "wd:Q877841",
+  "reason": "Claude's stage check: database check: Bruckner taught at the old Vienna Conservatory, but the item is a different school established in 1909.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4160870",
+ "matched_to": "Q877841",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Дзинтари"
+    "Wiener Konservatorium"
    ],
-   "matched_label": "Dzintari",
+   "matched_label": "Neues Wiener Konservatorium",
    "how": "searched",
-   "dates": [
-    "август 2010"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
-     "n": 27,
-     "sentence": "В августе 2010 года на конкурсе «Новая волна» в Юрмале в концертном зале «Дзинтари» исполнила вместе с Филиппом Киркоровым песню «Голос» (кавер на песню «La Voix» Малены Эрнман), таким образом открыв новую страницу в своём творчестве — стиль кроссовер.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272107594",
+     "n": 117,
+     "sentence": "Bruckner war als Lehrer für Musiktheorie am Wiener Konservatorium hoch geschätzt.",
      "status": "settled"
     }
    ]

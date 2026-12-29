@@ -1,32 +1,32 @@
 {
- "key": "Q7682067|fact|performed|wd:Q4034|",
- "musician": "Tan Jing",
- "musician_qid": "Q7682067",
+ "key": "Q45105|fact|lived|wd:Q7378773|",
+ "musician": "Oswald von Wolkenstein",
+ "musician_qid": "Q45105",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4034",
-  "reason": "Claude's stage check: database check: The Golden Hall meant is the concert hall in Vienna, not the Wudang Mountains in China.",
+  "role": "lived",
+  "place": "wd:Q7378773",
+  "reason": "Claude's stage check: database check: The match is a castle ruin in Styria, not Wolkenstein's Hauenstein castle in South Tyrol.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4034",
+ "matched_to": "Q7378773",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Golden Hall"
+    "Burg Hauenstein"
    ],
-   "matched_label": "Wudang Mountains",
-   "how": "link",
+   "matched_label": "Ruine Hauenstein",
+   "how": "searched",
    "dates": [
-    "2006"
+    "1420 oder 1421"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381695897",
-     "n": 17,
-     "sentence": "Her international breakthrough came in 2006, when she performed a solo concert at the Golden Hall in Vienna, Austria.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
+     "n": 53,
+     "sentence": "1420 oder 1421 zog das Paar auf die Burg Hauenstein.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q5962116|link|has_member|wd:Q10858245",
- "musician": "Banda de Tlayacapan",
- "musician_qid": "Q5962116",
+ "key": "Q164475|link|influenced|wd:Q315241",
+ "musician": "Arcangelo Corelli",
+ "musician_qid": "Q164475",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q10858245",
-  "reason": "Claude's stage check: database check: The sentence means the person Brígido Santamaría, but the item is a band named after him.",
+  "type": "influenced",
+  "artist": "wd:Q315241",
+  "reason": "Claude's stage check: database check: The sentence only lists Bononcini among composers of sonatas and states no influence from Corelli.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10858245",
+ "matched_to": "Q315241",
  "facts": [
   {
-   "role": "has_member",
+   "role": "influenced",
    "names_as_read": [
-    "Brígido Santamaría"
+    "Giovanni Bononcini"
    ],
-   "matched_label": "Banda Brigido Santamaría",
-   "how": "searched",
+   "matched_label": "Giovanni Bononcini",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
-     "n": 7,
-     "sentence": "Posteriormente el grupo crece y se fortalece con la batuta de su hijo Brígido Santamaría, a quien se debe la notación musical de la danza de Chinelos, de los sones y jarabes para los toros, y de la música fúnebre, tradiciones que se conservan fuertemente en Tlayacapan.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
+     "n": 223,
+     "sentence": "Il genere della sonata barocca — tipicamente la sonata a tre — iniziò ad articolarsi nei primi anni del Seicento e si rivelò estremamente fruttuoso e longevo, con molti maestri che lasciarono importanti raccolte, come François Couperin, Giovanni Bononcini, Antonio Caldara, Giuseppe Torelli e Francesco Antonio Bonporti.",
      "status": "settled"
     }
    ]

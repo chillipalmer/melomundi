@@ -1,39 +1,32 @@
 {
- "key": "Q382748|fact|performed|wd:Q160409|",
- "musician": "Howard Hanson",
- "musician_qid": "Q382748",
+ "key": "Q15869|fact|lived|wd:Q2734390|",
+ "musician": "Freddie Mercury",
+ "musician_qid": "Q15869",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q160409",
-  "reason": "Claude's stage check: database check: The sentence names the more specific Naumburg Bandshell, not just Central Park.",
+  "role": "lived",
+  "place": "wd:Q2734390",
+  "reason": "Claude's stage check: database check: The sentence places his home in Kensington, so West London is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q160409",
+ "matched_to": "Q2734390",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Central Park"
+    "West London"
    ],
-   "matched_label": "Central Park",
+   "matched_label": "West London",
    "how": "searched",
    "dates": [
-    "1955"
+    "June 1991"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392708047",
-     "n": 65,
-     "sentence": "In 1955, he conducted the Naumburg Orchestral Concerts, in the Naumburg Bandshell, Central Park, in the summer series.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392708047",
-     "n": 77,
-     "sentence": "In 1955, he conducted a concert in the Naumburg Orchestral Concerts, in the Naumburg Bandshell, Central Park, in the summer series.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
+     "n": 293,
+     "sentence": "After the conclusion of his work with Queen in June 1991, Mercury retired to his home in Kensington, West London.",
      "status": "settled"
     }
    ]

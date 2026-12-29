@@ -1,30 +1,30 @@
 {
- "key": "Q648366|fact|lived|wd:Q24826|",
- "musician": "Hank Snow",
- "musician_qid": "Q648366",
+ "key": "Q191408|fact|performed|wd:Q83259|",
+ "musician": "Francis Poulenc",
+ "musician_qid": "Q191408",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q24826",
-  "reason": "Claude's stage check: database check: The sentence means nearby Liverpool, Nova Scotia, but the item is Liverpool in England.",
+  "role": "performed",
+  "place": "wd:Q83259",
+  "reason": "Claude's stage check: database check: A recital at the École Normale in Paris points to the École Normale de Musique, not the École Normale Supérieure.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q24826",
+ "matched_to": "Q83259",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Liverpool"
+    "École Normale"
    ],
-   "matched_label": "Liverpool",
-   "how": "searched",
+   "matched_label": "École Normale Supérieure",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388316787",
-     "n": 21,
-     "sentence": "Unwilling to work, Snow began visiting his mother in nearby Liverpool, and eventually, after his grandmother's attempt to send him to reform school failed, he was allowed to rejoin his mother.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
+     "n": 122,
+     "sentence": "At the École Normale in Paris they gave the premiere of Poulenc's Cinq poèmes de Paul Éluard.",
      "status": "settled"
     }
    ]

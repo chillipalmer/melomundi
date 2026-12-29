@@ -1,30 +1,30 @@
 {
- "key": "Q4506907|link|collaborated|wd:Q138005500",
- "musician": "Shirvani Chalaev",
- "musician_qid": "Q4506907",
+ "key": "Q1771067|fact|composed|wd:Q7799552|",
+ "musician": "Muthuswami Dikshitar",
+ "musician_qid": "Q1771067",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q138005500",
-  "reason": "Claude's stage check: database check: The matched Gleb Viktorov is a musician born in 1996, and nothing in the fragment points to him.",
+  "role": "composed",
+  "place": "wd:Q7799552",
+  "reason": "Claude's stage check: database check: He composed in Tiruvarur about the temple's deities; composing at the temple is not stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q138005500",
+ "matched_to": "Q7799552",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "composed",
    "names_as_read": [
-    "Викторов"
+    "Thyagaraja Temple"
    ],
-   "matched_label": "Gleb Viktorov",
-   "how": "searched",
+   "matched_label": "Thyagaraja Temple, Tiruvarur",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156591221",
-     "n": 43,
-     "sentence": "Викторова по произведениям М.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387726602",
+     "n": 28,
+     "sentence": "Back in Tiruvarur he composed on every deity in the Thyagaraja Temple there, including the presiding deity Tyagaraja (a form of Lord Shiva), his consort Nilotpalambal, and the goddess Kamalambal, an independent deity of high tantric significance in the same temple complex.",
      "status": "settled"
     }
    ]

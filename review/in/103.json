@@ -1,30 +1,40 @@
 {
- "key": "Q64741465|fact|formed|wd:Q79918|",
- "musician": "Cardencheros de Sapioriz",
- "musician_qid": "Q64741465",
+ "key": "Q1450|fact|performed|wd:Q240711|",
+ "musician": "Bruno Mars",
+ "musician_qid": "Q1450",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q79918",
-  "reason": "Claude's stage check: database check: The sentence says Sapioriz, Durango, but the fact gives only Durango.",
+  "role": "performed",
+  "place": "wd:Q240711",
+  "reason": "Claude's stage check: database check: The Chelsea is a venue in Las Vegas, but the item is the Hotel Chelsea in New York.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q79918",
+ "matched_to": "Q240711",
  "facts": [
   {
-   "role": "formed",
+   "role": "performed",
    "names_as_read": [
-    "Durango"
+    "the Chelsea",
+    "The Chelsea"
    ],
-   "matched_label": "Durango",
+   "matched_label": "Hotel Chelsea",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2013–2015"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=171103241",
-     "n": 4,
-     "sentence": "Los miembros de Los Cardencheros de Sapioriz se conocieron en su juventud, en Sapioriz, Durango, a partir de la afinidad que poseían por la música mexicana, en especial los géneros de ranchera y corridos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
+     "n": 105,
+     "sentence": "He announced his first concert residency, Bruno Mars at the Chelsea, Las Vegas.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
+     "n": 495,
+     "sentence": "* Bruno Mars at The Chelsea, Las Vegas (2013–2015)",
      "status": "settled"
     }
    ]

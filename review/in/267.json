@@ -1,48 +1,48 @@
 {
- "key": "Q23880|link|collaborated|wd:Q2893072",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q76485|link|teacher_of|wd:Q57829",
+ "musician": "Johann Pachelbel",
+ "musician_qid": "Q76485",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2893072",
-  "reason": "Claude's stage check: database check: The sentence names the singer Leonel García, but the item is his duo Sin Bandera.",
+  "type": "teacher_of",
+  "artist": "wd:Q57829",
+  "reason": "Claude's stage check: database check: Pachelbel's pupil was Johann Christoph Bach of Ohrdruf (Q1862395), not the composer born in 1642.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2893072",
+ "matched_to": "Q57829",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced",
    "names_as_read": [
-    "Leonel García"
+    "Johann Christoph Bach"
    ],
-   "matched_label": "Sin Bandera",
-   "how": "link",
+   "matched_label": "Johann Christoph Bach I",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
-     "n": 186,
-     "sentence": "She collaborated with the Mexican singer Leonel García on the album \"Todas mías\" on the song \"Sirena\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
+     "n": 223,
+     "sentence": "Pachelbel's influence was mostly limited to his pupils, most notably Johann Christoph Bach, Johann Heinrich Buttstett, Andreas Nicolaus Vetter, and two of Pachelbel's sons, Wilhelm Hieronymus and Charles Theodore.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "teacher_of",
    "names_as_read": [
-    "Leonel García"
+    "Johann Christoph Bach"
    ],
-   "matched_label": "Sin Bandera",
-   "how": "link",
+   "matched_label": "Johann Christoph Bach I",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
-     "n": 186,
-     "sentence": "She collaborated with the Mexican singer Leonel García on the album \"Todas mías\" on the song \"Sirena\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
+     "n": 223,
+     "sentence": "Pachelbel's influence was mostly limited to his pupils, most notably Johann Christoph Bach, Johann Heinrich Buttstett, Andreas Nicolaus Vetter, and two of Pachelbel's sons, Wilhelm Hieronymus and Charles Theodore.",
      "status": "settled"
     }
    ]

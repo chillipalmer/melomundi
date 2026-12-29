@@ -1,32 +1,30 @@
 {
- "key": "Q948934|fact|performed|wd:Q2350636|",
- "musician": "Mumiy Troll",
- "musician_qid": "Q948934",
+ "key": "Q194436|link|set_text_by|wd:Q329358",
+ "musician": "Jules Massenet",
+ "musician_qid": "Q194436",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2350636",
-  "reason": "Claude's stage check: database check: The sentence means a cinema in Vladivostok, but the item is a Russian special forces unit.",
+  "type": "set_text_by",
+  "artist": "wd:Q329358",
+  "reason": "Claude's stage check: database check: The text is by the French poet Nicolas Gilbert, not the American songwriter L. Wolfe Gilbert.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2350636",
+ "matched_to": "Q329358",
  "facts": [
   {
-   "role": "performed",
+   "role": "set_text_by",
    "names_as_read": [
-    "Вымпел"
+    "L. Gilbert"
    ],
-   "matched_label": "Vympel",
+   "matched_label": "L. Wolfe Gilbert",
    "how": "searched",
-   "dates": [
-    "27 июня 1987 года"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156213889",
-     "n": 19,
-     "sentence": "27 июня 1987 года состоялся концерт группы на сцене владивостокского кинотеатра «Вымпел».",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239959149",
+     "n": 190,
+     "sentence": "* Stances (Adieux) (L. Gilbert)",
      "status": "settled"
     }
    ]

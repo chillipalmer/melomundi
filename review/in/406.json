@@ -1,32 +1,32 @@
 {
- "key": "Q1595152|link|collaborated|wd:Q5525957",
- "musician": "Throwing Muses",
- "musician_qid": "Q1595152",
+ "key": "Q208537|fact|performed|wd:Q7799924|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5525957",
-  "reason": "Claude's stage check: database check: The item is a British avant-garde guitarist, not the producer of the Throwing Muses album.",
+  "role": "performed",
+  "place": "wd:Q7799924",
+  "reason": "Claude's stage check: database check: The item is the theatre that existed from 1864 to 1881, not the later one where Casals played in 1895.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5525957",
+ "matched_to": "Q7799924",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Gary Smith"
+    "Folies Marigny"
    ],
-   "matched_label": "Gary Smith",
-   "how": "searched",
+   "matched_label": "Théâtre des Folies-Marigny",
+   "how": "link",
    "dates": [
-    "1989"
+    "1895"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393457438",
-     "n": 20,
-     "sentence": "In 1989, the band released their third album, Hunkpapa, which was produced by Gary Smith and engineered by Steve Haigler.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391741458",
+     "n": 40,
+     "sentence": "In 1895, he traveled to Paris, where, having lost his stipend, he earned a living by playing second cello in the theatre orchestra of the Folies Marigny.",
      "status": "settled"
     }
    ]

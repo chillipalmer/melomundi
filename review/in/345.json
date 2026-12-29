@@ -1,30 +1,32 @@
 {
- "key": "Q2091793|link|student_of|wd:Q29033824",
- "musician": "Roberta Sá",
- "musician_qid": "Q2091793",
+ "key": "Q330201|fact|born|wd:Q17033594|",
+ "musician": "Ma Sicong",
+ "musician_qid": "Q330201",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q29033824",
-  "reason": "Claude's stage check: database check: The sentence means the vocal coach Felipe Abreu, but the item is the footballer Felipe Augusto.",
+  "role": "born",
+  "place": "wd:Q17033594",
+  "reason": "Claude's stage check: database check: The sentence gives the exact birthplace, 25 Youshi Street, but the fact gives only the town of Haicheng.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q29033824",
+ "matched_to": "Q17033594",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "Felipe Abreu"
+    "海城镇"
    ],
-   "matched_label": "Felipe Augusto",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Q17033594",
+   "how": "correction",
+   "dates": [
+    "1912年5月7日"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73126497",
-     "n": 11,
-     "sentence": "O grande legado do programa, segundo a própria cantora, foi a oportunidade de ela conhecer Felipe Abreu (irmão da cantora Fernanda Abreu), que se tornou seu preparador vocal e a incentivou a preparar um show — realizado no Mistura Fina alguns meses depois.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95963474",
+     "n": 20,
+     "sentence": "1912年5月7日（夏历壬子年三月二十一日），马思聪出生于中国广东省海丰县海城镇幼石街（今中山西路）25号。",
      "status": "settled"
     }
    ]

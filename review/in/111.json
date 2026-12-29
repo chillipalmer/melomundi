@@ -1,32 +1,37 @@
 {
- "key": "Q4517117|link|collaborated|wd:Q4262658",
- "musician": "Cholbon",
- "musician_qid": "Q4517117",
+ "key": "Q180278|fact|studied|wd:Q220|",
+ "musician": "Charles Gounod",
+ "musician_qid": "Q180278",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4262658",
-  "reason": "Claude's stage check: database check: The sentence fragment states no shared credited work with Lipnitsky.",
+  "role": "studied",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: The sentences only say whom he met in Rome, not that he studied there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4262658",
+ "matched_to": "Q220",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "А. Д. Липницкий"
+    "Rome"
    ],
-   "matched_label": "Aleksandr Lipnitsky",
+   "matched_label": "Rome",
    "how": "searched",
-   "dates": [
-    "1990"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
-     "n": 35,
-     "sentence": "Липницким при поддержке А.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389957510",
+     "n": 41,
+     "sentence": "Among the artistic notables the composer met in Rome were the singer Pauline Viardot and the pianist Fanny Hensel, sister of Felix Mendelssohn.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
+     "n": 45,
+     "sentence": "Parmi les personnalités artistiques que le compositeur rencontre à Rome figurent la chanteuse Pauline Viardot et la pianiste Fanny Hensel, sœur de Felix Mendelssohn.",
      "status": "settled"
     }
    ]

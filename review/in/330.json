@@ -1,32 +1,32 @@
 {
- "key": "Q921267|fact|performed|wd:Q79728|",
- "musician": "Phish",
- "musician_qid": "Q921267",
+ "key": "Q23880|fact|performed|wd:Q108748929|",
+ "musician": "Lila Downs",
+ "musician_qid": "Q23880",
  "mark": {
   "role": "performed",
-  "place": "wd:Q79728",
-  "reason": "Claude's stage check: database check: The concert was in Auburn, Maine, but the item is Auburn, Alabama.",
+  "place": "wd:Q108748929",
+  "reason": "Claude's stage check: database check: The sentence names the Millenium Amphitheatre, and the point given is central Dubai, not the Expo site.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q79728",
+ "matched_to": "Q108748929",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Auburn"
+    "Dubái"
    ],
-   "matched_label": "Auburn",
-   "how": "searched",
+   "matched_label": "Expo 2020 site",
+   "how": "correction",
    "dates": [
-    "August 1991"
+    "7 de noviembre de 2021"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
-     "n": 77,
-     "sentence": "In August of that year, Phish played an outdoor concert at their friend Amy Skelton's horse farm in Auburn, Maine that acted as a prototype for their later all-day festival events.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176391074",
+     "n": 112,
+     "sentence": "El 7 de noviembre de 2021 se presentó en el Millenium Amphitheatre de la Expo 2020 Dubái como parte del programa cultural del pabellón de México.",
      "status": "settled"
     }
    ]

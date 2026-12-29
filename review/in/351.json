@@ -1,60 +1,30 @@
 {
- "key": "Q185151|link|collaborated|wd:Q202733",
- "musician": "Ronnie James Dio",
- "musician_qid": "Q185151",
+ "key": "Q55524|fact|active|wd:Q652981|",
+ "musician": "Marc-Antoine Charpentier",
+ "musician_qid": "Q55524",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q202733",
-  "reason": "Claude's stage check: database check: The sentence only says Dio met Iommi by chance, not that they worked together.",
+  "role": "active",
+  "place": "wd:Q652981",
+  "reason": "Claude's stage check: database check: Listed among Paris convents, this Port-Royal means the Paris abbey (Q2820659), not Port-Royal-des-Champs in Yvelines.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q202733",
+ "matched_to": "Q652981",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Tony Iommi"
+    "Port-Royal"
    ],
-   "matched_label": "Tony Iommi",
+   "matched_label": "Port-Royal-des-Champs",
    "how": "link",
-   "dates": [
-    "1979"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392034881",
-     "n": 65,
-     "sentence": "Dio met Sabbath guitarist Tony Iommi by chance at the Rainbow on Sunset Strip in Los Angeles in 1979.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Tony Iommi"
-   ],
-   "matched_label": "Tony Iommi",
-   "how": "link",
-   "dates": [
-    "2006",
-    "October 2006"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392034881",
-     "n": 8,
-     "sentence": "In 2006, he founded the band Heaven & Hell with his prior Black Sabbath bandmates Tony Iommi, Geezer Butler, and Vinny Appice.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392034881",
-     "n": 89,
-     "sentence": "In October 2006, Dio joined Black Sabbath members Tony Iommi, Geezer Butler and former Black Sabbath drummer Vinny Appice to tour under the moniker Heaven & Hell, the title of the first Dio-era Black Sabbath album.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369220677",
+     "n": 9,
+     "sentence": "He became the composer of the Carmelites of the \"Rue du Bouloir\", Montmartre Abbey, Abbaye-aux-Bois and Port-Royal.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q12488127|link|played_with|wd:Q19655501",
- "musician": "Judika",
- "musician_qid": "Q12488127",
+ "key": "Q114114977|link|influenced_by|wd:Q214226",
+ "musician": "Ice Spice",
+ "musician_qid": "Q114114977",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q19655501",
-  "reason": "Claude's stage check: database check: The sentence only lists young performers and does not say Judika performed with her.",
+  "type": "influenced_by",
+  "artist": "wd:Q214226",
+  "reason": "Claude's stage check: database check: She names Hill as an inspiration for a \"graceful angelic vibe of timeless beauty\", not for her music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q19655501",
+ "matched_to": "Q214226",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced_by",
    "names_as_read": [
-    "Isyana Sarasvati"
+    "Lauryn Hill"
    ],
-   "matched_label": "Isyana Sarasvati",
+   "matched_label": "Lauryn Hill",
    "how": "link",
-   "dates": [
-    "Juni, 2015"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
-     "n": 110,
-     "sentence": "Generasi muda diwakili trio kakak beradik The Overtunes dan G.A.C serta penyanyi Rafael Tan, Melly Mono, Isyana Sarasvati dan peniup harmonika Rega Dauna.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
+     "n": 78,
+     "sentence": "She has also called Erykah Badu, Rihanna, Taylor Swift, and Lauryn Hill inspirations because of their \"graceful angelic vibe of timeless beauty\".",
      "status": "settled"
     }
    ]

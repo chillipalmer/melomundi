@@ -1,30 +1,32 @@
 {
- "key": "Q1303974|fact|lived|wd:Q203327|",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q670717|fact|performed|wd:Q332952|",
+ "musician": "Conrad Paumann",
+ "musician_qid": "Q670717",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q203327",
-  "reason": "Claude's stage check: database check: The sentence names the town of Boulder and a street in it, but the item is the whole Kalgoorlie-Boulder local government area.",
+  "role": "performed",
+  "place": "wd:Q332952",
+  "reason": "Claude's stage check: database check: The sentence only says he came to Überlingen in 1458, not that he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q203327",
+ "matched_to": "Q332952",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Boulder"
+    "Überlingen"
    ],
-   "matched_label": "City of Kalgoorlie–Boulder",
+   "matched_label": "Überlingen",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1458"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 162,
-     "sentence": "The house where she grew up at 113 Wittenoom Terrace, Boulder, has a commemorative plaque.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268111171",
+     "n": 21,
+     "sentence": "Im Jahr 1457 kam er erneut nach Augsburg, 1458 in die Bodensee-Region nach Salem und Überlingen, und 1459 nach Regensburg.",
      "status": "settled"
     }
    ]

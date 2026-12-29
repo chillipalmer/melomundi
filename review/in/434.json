@@ -1,30 +1,32 @@
 {
- "key": "Q1414578|link|work_performed_by|wd:Q4105808",
- "musician": "Yevgeny Krylatov",
- "musician_qid": "Q1414578",
+ "key": "Q207947|fact|lived|wd:Q1162517|",
+ "musician": "Ralph Vaughan Williams",
+ "musician_qid": "Q207947",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4105808",
-  "reason": "Claude's stage check: database check: The sentence only gives a film title and does not mention Vedishcheva.",
+  "role": "lived",
+  "place": "wd:Q1162517",
+  "reason": "Claude's stage check: database check: The sentence means the house Leith Hill Place (Q17547625), but the item is the hill, Leith Hill.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4105808",
+ "matched_to": "Q1162517",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Аида Ведищева"
+    "Leith Hill Place"
    ],
-   "matched_label": "Aida Vedishcheva",
+   "matched_label": "Leith Hill",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1875"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 219,
-     "sentence": "* 1969 — Дед Мороз и лето",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 21,
+     "sentence": "Arthur Vaughan Williams died suddenly in February 1875, and his widow took the children to live in her family home, Leith Hill Place, Wotton, Surrey.",
      "status": "settled"
     }
    ]

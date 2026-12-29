@@ -1,32 +1,32 @@
 {
- "key": "Q78516|fact|performed|wd:Q19908995|",
- "musician": "Anna Netrebko",
- "musician_qid": "Q78516",
+ "key": "Q81752|fact|studied|wd:Q640587|",
+ "musician": "Anton Bruckner",
+ "musician_qid": "Q81752",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q19908995",
-  "reason": "Claude's stage check: database check: The item is Zaryadye Park, while the concert hall has its own item (Q56581148).",
+  "role": "studied",
+  "place": "wd:Q640587",
+  "reason": "Claude's stage check: database check: The sentence says he was sent to the monastery as a choirboy, not that he studied in the town.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q19908995",
+ "matched_to": "Q640587",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Zaryadye Concert Hall"
+    "Sankt Florian"
    ],
-   "matched_label": "Zaryadye Park",
+   "matched_label": "Sankt Florian",
    "how": "link",
    "dates": [
-    "8 September 2018"
+    "1837"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
-     "n": 61,
-     "sentence": "On 8 September 2018 she took part in the inauguration gala concert of Zaryadye Concert Hall in Moscow, which was streamed on Medici.tv.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660602",
+     "n": 27,
+     "sentence": "The teacher's position and house were given to a successor, and Bruckner was sent to the Augustinian monastery in Sankt Florian to become a choirboy.",
      "status": "settled"
     }
    ]

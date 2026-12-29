@@ -1,32 +1,30 @@
 {
- "key": "Q11060513|fact|performed|wd:Q208471|",
- "musician": "Chang Xiangyu",
- "musician_qid": "Q11060513",
+ "key": "Q1450|link|played_with|wd:Q11989370",
+ "musician": "Bruno Mars",
+ "musician_qid": "Q1450",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q208471",
-  "reason": "Claude's stage check: database check: The sentence only says Chang was already well known in Kaifeng at 13, which is fame and not a stated performance.",
+  "type": "played_with",
+  "artist": "wd:Q11989370",
+  "reason": "Claude's stage check: database check: The sentence only calls Bhasker a fellow songwriter; it says nothing of performing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q208471",
+ "matched_to": "Q11989370",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "开封"
+    "Jeff Bhasker"
    ],
-   "matched_label": "Kaifeng",
+   "matched_label": "Jeff Bhasker",
    "how": "link",
-   "dates": [
-    "13岁"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=94872818",
-     "n": 9,
-     "sentence": "10岁登台献唱，13岁在开封就小有名气，在以后的演出生涯中，她注重融合豫剧不同唱腔为“豫西调”所用，并逐渐形成了自己的演唱风格，后来人们将她的演唱风格称为“常派”。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
+     "n": 52,
+     "sentence": "Lindsey showed Mars and fellow songwriters Brody Brown and Jeff Bhasker (whom Mars met through Mike Lynn) the ins and outs of writing pop music and acted as a mentor, helping them hone their craft.",
      "status": "settled"
     }
    ]

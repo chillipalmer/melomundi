@@ -1,52 +1,55 @@
 {
- "key": "Q12472497|link|played_with|wd:Q14917466",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q190933|link|played_with|wd:Q78716",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q14917466",
-  "reason": "Claude's stage check: database check: The sentence is a bare list of names with a year and does not state that the band performed with Shanty.",
+  "artist": "wd:Q78716",
+  "reason": "Claude's stage check: database check: The quartet player is most likely the violinist Oskar Adler, not the musicologist Guido Adler, whom the sentence does not name.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q14917466",
+ "matched_to": "Q78716",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Shanty"
+    "Guido Adler"
    ],
-   "matched_label": "Shanty",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
+   "matched_label": "Guido Adler",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 49,
+     "sentence": "Adler, Jalowetz, and Webern played Schoenberg's quartets under the composer, accompanying Gutheil-Schoder in rehearsals for Op. 10.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "student_of",
    "names_as_read": [
-    "Shanty"
+    "Guido Adler"
    ],
-   "matched_label": "Shanty",
+   "matched_label": "Guido Adler",
    "how": "link",
-   "dates": [
-    "2020"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 1,
+     "sentence": "His approach was typically rigorous, inspired by his studies of the Franco-Flemish School under Guido Adler and by Arnold Schoenberg's emphasis on structure in teaching composition from the music of Johann Sebastian Bach, the First Viennese School, and Johannes Brahms.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 35,
+     "sentence": "At school, he analyzed Beethoven's late quartets at the piano with classmate Egon Wellesz, took a Wagner seminar, and learned the historical development of musical styles and techniques mainly from Guido Adler, an acquaintance of Wagner and Liszt, pupil of Bruckner, and friend of Mahler.",
      "status": "settled"
     }
    ]

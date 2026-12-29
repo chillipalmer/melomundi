@@ -1,30 +1,40 @@
 {
- "key": "Q16337363|fact|performed|wd:Q18483747|",
- "musician": "Dona Onete",
- "musician_qid": "Q16337363",
+ "key": "Q41594|link|played_with|wd:Q43432",
+ "musician": "Christina Aguilera",
+ "musician_qid": "Q41594",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q18483747",
-  "reason": "Claude's stage check: database check: The sentence names the Teatro Margarida Schivasappa, which has its own item; the match is the wider cultural centre.",
+  "type": "played_with",
+  "artist": "wd:Q43432",
+  "reason": "Claude's stage check: database check: Co-headlining a tour is sharing a bill, and neither sentence says they performed together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18483747",
+ "matched_to": "Q43432",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Teatro Margarida Schivasappa"
+    "Justin Timberlake"
    ],
-   "matched_label": "Centro Cultural e Turístico Tancredo Neves",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Justin Timberlake",
+   "how": "link",
+   "dates": [
+    "June 2003",
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73731713",
-     "n": 28,
-     "sentence": "Em 2018 é lançado o documentário Dona Onete - Flor da Lua, do diretor Vladimir Cunha, um filme que mostra o primeiro registro da carreira musical da cantora, entrevistas produzidas especialmente para o DVD e trechos de show no Teatro Margarida Schivasappa.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 105,
+     "sentence": "In June 2003, Aguilera co-headlined The Justified & Stripped Tour alongside Justin Timberlake.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 417,
+     "sentence": "* The Justified & Stripped Tour (with Justin Timberlake) (2003)",
      "status": "settled"
     }
    ]

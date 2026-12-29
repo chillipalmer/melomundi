@@ -1,32 +1,32 @@
 {
- "key": "Q93227|fact|lived|wd:Q32360684|",
- "musician": "Nikolai Rimsky-Korsakov",
- "musician_qid": "Q93227",
+ "key": "Q42493|link|collaborated|wd:Q183508",
+ "musician": "Katy Perry",
+ "musician_qid": "Q42493",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q32360684",
-  "reason": "Claude's stage check: database check: The sentence names the Capella house on the embankment; the match is only the street, less specific and placed away from it.",
+  "type": "collaborated",
+  "artist": "wd:Q183508",
+  "reason": "Claude's stage check: database check: Tiësto only remixed Perry's song; a remix is not work done together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q32360684",
+ "matched_to": "Q183508",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "набережная реки Мойки"
+    "Tiësto"
    ],
-   "matched_label": "Moyka River Embankment",
-   "how": "searched",
+   "matched_label": "Tiësto",
+   "how": "link",
    "dates": [
-    "1889 — 19 сентября 1893"
+    "November 2020"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156493422",
-     "n": 200,
-     "sentence": "* 1889 — 19 сентября 1893 года — дом Капеллы (набережная реки Мойки, д.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393539385",
+     "n": 242,
+     "sentence": "Tiësto remix of \"Resilient\" featuring Aitana was released in November 2020, while Bruno Martini remix of \"Cry About It Later\" featuring Luísa Sonza was released in April 2021.",
      "status": "settled"
     }
    ]

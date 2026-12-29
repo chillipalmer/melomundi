@@ -1,33 +1,30 @@
 {
- "key": "Q921267|fact|performed|wd:Q60|",
- "musician": "Phish",
- "musician_qid": "Q921267",
+ "key": "Q368072|link|student_of|wd:Q116265793",
+ "musician": "Lidia Ruslanova",
+ "musician_qid": "Q368072",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q60",
-  "reason": "Claude's stage check: database check: The sentence only says Anastasio inducted Genesis in New York, not that Phish performed.",
+  "type": "student_of",
+  "artist": "wd:Q116265793",
+  "reason": "Claude's stage check: database check: Her teacher was a conservatory professor, Mikhail Efimovich Medvedev, but the item is a Soviet actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q60",
+ "matched_to": "Q116265793",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "New York City"
+    "Медведев, Михаил Ефимович"
    ],
-   "matched_label": "New York City",
+   "matched_label": "Mikhail Medvedev",
    "how": "searched",
-   "dates": [
-    "March 2010",
-    "July 21 to August 6, 2017"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
-     "n": 216,
-     "sentence": "In March 2010, Anastasio inducted Genesis, one of his favorite bands, into the Rock and Roll Hall of Fame at the museum's annual ceremony in New York City.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
+     "n": 419,
+     "sentence": "Критику своего исполнительского стиля Русланова слышала во время обучения у профессора Медведева со стороны работников консерватории.",
      "status": "settled"
     }
    ]

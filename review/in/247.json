@@ -1,40 +1,32 @@
 {
- "key": "Q2637627|fact|performed|wd:Q198759|",
- "musician": "Kasta",
- "musician_qid": "Q2637627",
+ "key": "Q41555|link|work_arranged_by|wd:Q170300",
+ "musician": "Jacques Offenbach",
+ "musician_qid": "Q41555",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q198759",
-  "reason": "Claude's stage check: database check: The sentence means the Yubileyny Sports Palace in Saint Petersburg, but the item is a microdistrict of Korolyov.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q170300",
+  "reason": "Claude's stage check: database check: The item is a German sprinter and gymnast, not the arranger of Offenbach's works.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q198759",
+ "matched_to": "Q170300",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Юбилейный"
+    "Fritz Hofmann"
    ],
-   "matched_label": "Yubileyny",
-   "how": "searched",
+   "matched_label": "Fritz Hofmann",
+   "how": "link",
    "dates": [
-    "27 мая",
-    "21 мая"
+    "entre 1867 et 1870"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
-     "n": 213,
-     "sentence": "19 мая «Каста» выступила вместе с RZA (Wu-Tang Clan) в клубе «Порт» в Санкт-Петербурге, а 27 мая «Каста» отыграла концерт на малой арене ДС «Юбилейный» на фестивале Hip-Hop All Stars в поддержку рэп-журнала Invox.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
-     "n": 246,
-     "sentence": "21 мая «Каста», «Ю.Г.», Смоки Мо, Samy Deluxe и другие рэп-исполнители выступили во ДС «Юбилейный» в Санкт-Петербурге на заключительном этапе фестиваля Hip-Hop All Stars — «Superfinal’05» от журнала Invox.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
+     "n": 283,
+     "sentence": "** Barbe-Bleue, La Grande-duchesse de Gerolstein, Vert-Vert, arrangées par Fritz Hofmann entre 1867 et 1870",
      "status": "settled"
     }
    ]

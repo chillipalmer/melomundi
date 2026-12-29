@@ -1,30 +1,40 @@
 {
- "key": "Q332421|link|student_of|wd:Q56318610",
- "musician": "Silvestre Revueltas",
- "musician_qid": "Q332421",
+ "key": "Q193673|fact|lived|wd:Q207371|",
+ "musician": "Muzio Clementi",
+ "musician_qid": "Q193673",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q56318610",
-  "reason": "Claude's stage check: database check: The composition teacher Rafael Tello is not the item, an Argentine lawyer born in 1917.",
+  "role": "lived",
+  "place": "wd:Q207371",
+  "reason": "Claude's stage check: database check: He lived at Lincroft House on the outskirts of Lichfield, outside the city, not in Lichfield itself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q56318610",
+ "matched_to": "Q207371",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Rafael Tello"
+    "Lichfield"
    ],
-   "matched_label": "Rafael Tello",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Lichfield",
+   "how": "link",
+   "dates": [
+    "1828",
+    "1830"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173554576",
-     "n": 27,
-     "sentence": "Estudió violín con José Rocabruna y composición con Rafael Tello.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392500874",
+     "n": 70,
+     "sentence": "Clementi moved with his wife Emma (née Gisborne) and his family to the outskirts of Lichfield in Staffordshire and rented Lincroft House on the Earl of Lichfield's Estate from Lady Day 1828 until late 1831.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152395791",
+     "n": 25,
+     "sentence": "Nel 1830 si trasferì fuori Lichfield e poi trascorse i suoi ultimi anni ad Evesham, dove morì all'età di ottant'anni.",
      "status": "settled"
     }
    ]

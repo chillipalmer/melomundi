@@ -1,32 +1,30 @@
 {
- "key": "Q7682067|link|member_of|wd:Q2393247",
- "musician": "Tan Jing",
- "musician_qid": "Q7682067",
+ "key": "Q45105|fact|lived|wd:Q6596|",
+ "musician": "Oswald von Wolkenstein",
+ "musician_qid": "Q45105",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q2393247",
-  "reason": "Claude's stage check: database check: She sang in a Chinese ensemble, but the match is the Polish Śląsk ensemble.",
+  "role": "lived",
+  "place": "wd:Q6596",
+  "reason": "Claude's stage check: database check: The sentence means Neuhaus castle in the County of Görz, not the town of Gorizia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2393247",
+ "matched_to": "Q6596",
  "facts": [
   {
-   "role": "member_of",
+   "role": "lived",
    "names_as_read": [
-    "Song and Dance Ensemble"
+    "Görz"
    ],
-   "matched_label": "Śląsk Song and Dance Ensemble",
+   "matched_label": "Gorizia",
    "how": "searched",
-   "dates": [
-    "1998"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381695897",
-     "n": 13,
-     "sentence": "She began performing as a solo singer in the Song and Dance Ensemble in 1998 and gained further recognition for winning second place at the Voice of Asia Music Competition in Kazakhstan where she represented China the same year.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
+     "n": 86,
+     "sentence": "Oswald zog sich in die Grafschaft Görz zurück, wo er seit 1422 die Burg Neuhaus im Pfandbesitz hatte.",
      "status": "settled"
     }
    ]

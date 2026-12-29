@@ -1,30 +1,32 @@
 {
- "key": "Q1141238|link|collaborated|wd:Q6114826",
- "musician": "The Guess Who",
- "musician_qid": "Q1141238",
+ "key": "Q45105|link|work_performed_by|wd:Q1437784",
+ "musician": "Oswald von Wolkenstein",
+ "musician_qid": "Q45105",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6114826",
-  "reason": "Claude's stage check: database check: The sentence only says he contacted the band about a project, not that they worked together.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1437784",
+  "reason": "Claude's stage check: database check: The sentence is only an author and title and does not state that he performed Oswald's works.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6114826",
+ "matched_to": "Q1437784",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Jack Richardson"
+    "Hans Peter Treichler"
    ],
-   "matched_label": "Jack Richardson",
+   "matched_label": "Hans Peter Treichler",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1979"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392876657",
-     "n": 34,
-     "sentence": "After seeing the Guess Who on Let's Go, record producer and sales executive Jack Richardson contacted the band about participating in an advertising project for Coca-Cola.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
+     "n": 241,
+     "sentence": "* Hans Peter Treichler: Oswald von Wolkenstein.",
      "status": "settled"
     }
    ]

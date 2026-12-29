@@ -1,32 +1,30 @@
 {
- "key": "Q16840946|fact|performed|wd:Q934906|",
- "musician": "Al Hurricane",
- "musician_qid": "Q16840946",
+ "key": "Q192185|link|influenced|wd:Q273171",
+ "musician": "Aaron Copland",
+ "musician_qid": "Q192185",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q934906",
-  "reason": "Claude's stage check: database check: The sentence only says a stage was named after him, not that he performed there.",
+  "type": "influenced",
+  "artist": "wd:Q273171",
+  "reason": "Claude's stage check: database check: The line only lists their version of his Fanfare and states no influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q934906",
+ "matched_to": "Q273171",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Albuquerque Plaza"
+    "Emerson, Lake & Palmer"
    ],
-   "matched_label": "Albuquerque Plaza",
+   "matched_label": "Emerson, Lake & Palmer",
    "how": "link",
-   "dates": [
-    "2017"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
-     "n": 91,
-     "sentence": "In 2017, the city of Albuquerque named the center stage of the Albuquerque Plaza after him, the city council chose to name the stage the \"Al Hurricane Pavilion\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
+     "n": 353,
+     "sentence": "* \"Fanfare for the Common Man\" – Emerson, Lake & Palmer",
      "status": "settled"
     }
    ]

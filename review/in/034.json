@@ -1,30 +1,40 @@
 {
- "key": "Q311384|fact|lived|wd:Q4453180|",
- "musician": "Alexander Dargomyzhsky",
- "musician_qid": "Q311384",
+ "key": "Q314765|link|arranged_work_by|wd:Q108062",
+ "musician": "Alessandro Stradella",
+ "musician_qid": "Q314765",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4453180",
-  "reason": "Claude's stage check: database check: The fragment only names the family estate and does not say that Dargomyzhsky lived there.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q108062",
+  "reason": "Claude's stage check: database check: Stradella composed new prologues, intermedi and substitute arias for Cavalli's operas; he is not said to have arranged or orchestrated Cavalli's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4453180",
+ "matched_to": "Q108062",
  "facts": [
   {
-   "role": "lived",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Твердуново"
+    "Francesco Cavalli"
    ],
-   "matched_label": "Tverdunovo",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Francesco Cavalli",
+   "how": "link",
+   "dates": [
+    "1671–72",
+    "1671"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156684465",
-     "n": 23,
-     "sentence": "В семейном имении Твердуново, восточнее г.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 7,
+     "sentence": "In 1671–72 he collaborated in staging some operas, two by Francesco Cavalli and two by Antonio Cesti, at the Tordinona Theater, composing prologues, intermedios and new arias.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
+     "n": 19,
+     "sentence": "Più tardi collaborò alle stagioni del teatro Tordinona, componendo prologo e due intermedi per lo Scipione africano di Francesco Cavalli (1671); prologo e alcune arie sostitutive per il Giasone di Cavalli (1671); i prologhi per la Dori overo la schiava infedele e il Tito di Antonio Cesti (1672).",
      "status": "settled"
     }
    ]

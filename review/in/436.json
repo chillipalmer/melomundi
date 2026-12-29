@@ -1,30 +1,48 @@
 {
- "key": "Q3595893|fact|studied|wd:Q5043286|",
- "musician": "Zubeen Garg",
- "musician_qid": "Q3595893",
+ "key": "Q207947|link|influenced_by|wd:Q200867",
+ "musician": "Ralph Vaughan Williams",
+ "musician_qid": "Q207947",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5043286",
-  "reason": "Claude's stage check: database check: The Carmel school is in Cinnamara, Jorhat, Assam, not Carmel High School in Indiana.",
+  "type": "influenced_by",
+  "artist": "wd:Q200867",
+  "reason": "Claude's stage check: database check: The sentence only says Holst was a fellow student and lifelong friend; it states no musical influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5043286",
+ "matched_to": "Q200867",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "কাৰ্মেল"
+    "Gustav Holst"
    ],
-   "matched_label": "Carmel High School",
-   "how": "searched",
+   "matched_label": "Gustav Holst",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "as",
-     "url": "https://as.wikipedia.org/w/index.php?oldid=676287",
-     "n": 60,
-     "sentence": "ইয়াৰ পাছত পৰিয়ালটো যোৰহাটলৈ অহাত তেওঁক চিনামৰাৰ ইংৰাজী মাধ্যমৰ স্কুল 'কাৰ্মেল'ত নামভৰ্তি কৰাই দিয়া হ’ল।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 56,
+     "sentence": "In his second spell at the RCM (1895–1896) Vaughan Williams got to know a fellow student, Gustav Holst, who became a lifelong friend.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Gustav Holst"
+   ],
+   "matched_label": "Gustav Holst",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 56,
+     "sentence": "In his second spell at the RCM (1895–1896) Vaughan Williams got to know a fellow student, Gustav Holst, who became a lifelong friend.",
      "status": "settled"
     }
    ]

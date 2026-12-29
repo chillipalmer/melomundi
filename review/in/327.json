@@ -1,32 +1,32 @@
 {
- "key": "Q924162|link|collaborated|wd:Q931528",
- "musician": "Peter Sculthorpe",
- "musician_qid": "Q924162",
+ "key": "Q1397007|fact|lived|wd:Q3450126|",
+ "musician": "Leonid Sobinov",
+ "musician_qid": "Q1397007",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q931528",
-  "reason": "Claude's stage check: database check: The sentence says Sculthorpe's existing Sun Music series was used for Helpmann's ballet, not that they worked on it together.",
+  "role": "lived",
+  "place": "wd:Q3450126",
+  "reason": "Claude's stage check: database check: The sentence gives the house at Sergievskaya 8, but the fact gives only the whole street.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q931528",
+ "matched_to": "Q3450126",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Sir Robert Helpmann"
+    "Сергиевская улица, 8"
    ],
-   "matched_label": "Robert Helpmann",
-   "how": "link",
+   "matched_label": "Tchaikovsky Street",
+   "how": "correction",
    "dates": [
-    "1968"
+    "октябрь 1915—1929"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393494116",
-     "n": 31,
-     "sentence": "In 1968 the Sun Music series was used for the ballet Sun Music, choreographed by Sir Robert Helpmann, which gained wide international attention.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=151732597",
+     "n": 105,
+     "sentence": "* октябрь 1915—1929 — доходный дом Куракиной, Сергиевская улица, 8 (ныне ул.",
      "status": "settled"
     }
    ]

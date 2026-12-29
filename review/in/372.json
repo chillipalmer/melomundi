@@ -1,32 +1,30 @@
 {
- "key": "Q332421|fact|studied|wd:Q609646|",
- "musician": "Silvestre Revueltas",
- "musician_qid": "Q332421",
+ "key": "Q1771067|fact|studied|wd:Q79980|",
+ "musician": "Muthuswami Dikshitar",
+ "musician_qid": "Q1771067",
  "mark": {
   "role": "studied",
-  "place": "wd:Q609646",
-  "reason": "Claude's stage check: database check: The item is an Oxford college, not St. Edward's College in Austin, Texas.",
+  "place": "wd:Q79980",
+  "reason": "Claude's stage check: database check: The sentence says only that he went to Benares with the yogi, not that he studied there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q609646",
+ "matched_to": "Q79980",
  "facts": [
   {
    "role": "studied",
    "names_as_read": [
-    "St. Edward´s College"
+    "Benares"
    ],
-   "matched_label": "St John's College",
+   "matched_label": "Varanasi",
    "how": "searched",
-   "dates": [
-    "1917"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173554576",
-     "n": 32,
-     "sentence": "Su padre decide en 1917 enviar a Fermín y a Silvestre a un colegio de la Congregación de Holy Cross en la ciudad estadounidense de Austin (estado de Texas), el St. Edward´s College, cuando Silvestre contaba con diecisiete&nbsp;años.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387726602",
+     "n": 17,
+     "sentence": "An ascetic named Chidambaranatha Yogi then took Dikshatar under his wing, and they went to Benares (now Varanasi, in Uttar Pradesh).",
      "status": "settled"
     }
    ]

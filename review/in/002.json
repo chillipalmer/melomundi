@@ -1,70 +1,30 @@
 {
- "key": "Q355728|link|played_with|wd:Q241801",
- "musician": "Ademilde Fonseca",
- "musician_qid": "Q355728",
+ "key": "Q192185|link|influenced_by|wd:Q187192",
+ "musician": "Aaron Copland",
+ "musician_qid": "Q192185",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q241801",
-  "reason": "Claude's stage check: database check: The sentence only lists both among the artists on one album and does not say they played together.",
+  "type": "influenced_by",
+  "artist": "wd:Q187192",
+  "reason": "Claude's stage check: database check: He was only excited to be close to this French music; no influence of Satie on his own is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q241801",
+ "matched_to": "Q187192",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Paulinho da Viola"
+    "Satie"
    ],
-   "matched_label": "Paulinho da Viola",
-   "how": "link",
-   "dates": [
-    "2001"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73411507",
-     "n": 76,
-     "sentence": "*2001 — Café Brasil Conjunto Época de Ouro, Paulinho da Viola, Ademilde Fonseca e outros — Teldec",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Paulinho da Viola"
-   ],
-   "matched_label": "Paulinho da Viola",
+   "matched_label": "Erik Satie",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73411507",
-     "n": 16,
-     "sentence": "Nessa fase ela recebeu composições de uma nova geração de músicos, como Paulinho da Viola, Martinho da Vila e a dupla João Bosco e Aldir Blanc.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Paulinho da Viola"
-   ],
-   "matched_label": "Paulinho da Viola",
-   "how": "link",
-   "dates": [
-    "2001"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73411507",
-     "n": 76,
-     "sentence": "*2001 — Café Brasil Conjunto Época de Ouro, Paulinho da Viola, Ademilde Fonseca e outros — Teldec",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
+     "n": 222,
+     "sentence": "During his studies with Boulanger in Paris, Copland was excited to be so close to the new post-Impressionistic French music of Ravel, Roussel, and Satie, as well as Les Six, a group that included Milhaud, Poulenc, and Honegger.",
      "status": "settled"
     }
    ]

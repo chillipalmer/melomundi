@@ -1,30 +1,30 @@
 {
- "key": "Q97222180|link|influenced_by|wd:Q5105",
- "musician": "Lyodra",
- "musician_qid": "Q97222180",
+ "key": "Q654912|fact|born|wd:Q146656|",
+ "musician": "Johannes Pullois",
+ "musician_qid": "Q654912",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q5105",
-  "reason": "Claude's stage check: database check: Being a fan of a singer since school is not a stated influence on her music.",
+  "role": "born",
+  "place": "wd:Q146656",
+  "reason": "Claude's stage check: database check: The sentence says Pulle, which has its own item (Q2021776), but the fact is matched to the wider municipality of Zandhoven.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5105",
+ "matched_to": "Q146656",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Céline Dion"
+    "Pulle"
    ],
-   "matched_label": "Céline Dion",
+   "matched_label": "Zandhoven",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 68,
-     "sentence": "She has said to have been a fan of Mariah Carey, Céline Dion, Whitney Houston and Christina Aguilera since she was in junior high school.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391617853",
+     "n": 2,
+     "sentence": "He was probably born in Pulle, near Antwerp, but nothing is known about his life until he became zangmeester (singing master) at the church of Our Lady in Antwerp in 1443.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q97222180|link|collaborated|wd:Q97211191",
- "musician": "Lyodra",
- "musician_qid": "Q97222180",
+ "key": "Q83309|fact|died|wd:Q268001|",
+ "musician": "Johann Strauss II",
+ "musician_qid": "Q83309",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q97211191",
-  "reason": "Claude's stage check: database check: The sentence only says Weird Genius was entrusted with the song Glorious and does not say Lyodra took part.",
+  "role": "died",
+  "place": "wd:Q268001",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Igelgasse in Wien-Wieden, and the fact says only Wieden.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q97211191",
+ "matched_to": "Q268001",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "Weird Genius"
+    "Wien-Wieden"
    ],
-   "matched_label": "Weird Genius",
-   "how": "link",
+   "matched_label": "Wieden",
+   "how": "searched",
    "dates": [
-    "2023"
+    "3. Juni 1899"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30283498",
-     "n": 94,
-     "sentence": "Dalam rangka Piala Dunia U-20 FIFA 2023 di Indonesia, grup musik Weird Genius dipercaya untuk menggarap lagu tema resmi berjudul \"Glorious\".",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
+     "n": 78,
+     "sentence": "Johann Strauss starb am 3. Juni 1899 im Alter von 73 Jahren in seinem Haus in der Igelgasse in Wien-Wieden an einer Lungenentzündung.",
      "status": "settled"
     }
    ]

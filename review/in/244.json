@@ -1,30 +1,32 @@
 {
- "key": "Q25324673|fact|studied|wd:Q6353962|",
- "musician": "Karnail Rana",
- "musician_qid": "Q25324673",
+ "key": "Q317267|fact|lived|wd:Q3689567|",
+ "musician": "Jacopone da Todi",
+ "musician_qid": "Q317267",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q6353962",
-  "reason": "Claude's stage check: database check: The item is a village in Kerala, while the college at Dharamshala points to a school in Himachal Pradesh.",
+  "role": "lived",
+  "place": "wd:Q3689567",
+  "reason": "Claude's stage check: database check: The convent was San Lorenzo at Collazzone in Umbria, but the item is a building in Bibbiena, Tuscany.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6353962",
+ "matched_to": "Q3689567",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "கள்ளூர்"
+    "convento di San Lorenzo"
    ],
-   "matched_label": "Kallur",
+   "matched_label": "San Lorenzo",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "dicembre 1303"
+   ],
    "sentences": [
     {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4461668",
-     "n": 3,
-     "sentence": "கள்ளூரில் உள்ள அரசு உயர்நிலைப் பள்ளியில் பள்ளிப் படிப்பை முடித்த அவர், தர்மசாலாவில் உள்ள அரசுக் கல்லூரியில் இசையில் பட்டம் பெற்றார்.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153968083",
+     "n": 16,
+     "sentence": "Jacopone fu liberato, sia dalla prigionia sia dalla scomunica, solo nel dicembre 1303 dal nuovo papa Benedetto XI, vivendo poi gli ultimi anni nel convento di San Lorenzo a Collazzone.",
      "status": "settled"
     }
    ]

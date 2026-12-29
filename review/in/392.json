@@ -1,32 +1,32 @@
 {
- "key": "Q7694210|fact|performed|wd:Q39|",
- "musician": "Teejan Bai",
- "musician_qid": "Q7694210",
+ "key": "Q45105|link|work_arranged_by|wd:Q872568",
+ "musician": "Oswald von Wolkenstein",
+ "musician_qid": "Q45105",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q39",
-  "reason": "Claude's stage check: database check: The sentence says she travelled there as a cultural ambassador and does not state a performance.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q872568",
+  "reason": "Claude's stage check: database check: Bresgen wrote his own oratorio about Wolkenstein; no arrangement of a work by him is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q39",
+ "matched_to": "Q872568",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Switzerland"
+    "Cesar Bresgen"
    ],
-   "matched_label": "Switzerland",
-   "how": "searched",
+   "matched_label": "Cesar Bresgen",
+   "how": "link",
    "dates": [
-    "1980s"
+    "1951"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761045",
-     "n": 11,
-     "sentence": "Beginning in the 1980s, Bai travelled all over the world as a cultural ambassador, to countries as far as England, France, Switzerland, Germany, Turkey, Tunisia, Malta, Cyprus, Romania and Mauritius.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
+     "n": 221,
+     "sentence": "Cesar Bresgen schrieb 1951 das Oratorium Visiones amantis (Der Wolkensteiner).",
      "status": "settled"
     }
    ]

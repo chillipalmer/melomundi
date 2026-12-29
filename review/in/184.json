@@ -1,30 +1,32 @@
 {
- "key": "Q5687875|fact|lived|wd:Q496886|",
- "musician": "Hazel Dickens",
- "musician_qid": "Q5687875",
+ "key": "Q191408|fact|composed|wd:Q382628|",
+ "musician": "Francis Poulenc",
+ "musician_qid": "Q191408",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q496886",
-  "reason": "Claude's stage check: database check: The item is Mercer County, New Jersey, but Dickens grew up in Mercer County, West Virginia.",
+  "role": "composed",
+  "place": "wd:Q382628",
+  "reason": "Claude's stage check: database check: He began the Litanies on the evening of his visit to Rocamadour, but the sentence does not say he wrote them there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q496886",
+ "matched_to": "Q382628",
  "facts": [
   {
-   "role": "lived",
+   "role": "composed",
    "names_as_read": [
-    "Mercer County"
+    "Rocamadour"
    ],
-   "matched_label": "Mercer County",
+   "matched_label": "Rocamadour",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1936"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384100272",
-     "n": 11,
-     "sentence": "The group played a mixture of traditional tunes Hazel had learned over the course of her childhood in Mercer County as well as contemporary bluegrass music popularized by groups such as The Stanley Brothers, Flatt & Scruggs, and Bill Monroe.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
+     "n": 115,
+     "sentence": "The same evening of this visit to Rocamadour, I began my Litanies à la Vierge noire for female voices and organ.",
      "status": "settled"
     }
    ]

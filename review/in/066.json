@@ -1,56 +1,30 @@
 {
- "key": "Q78516|fact|performed|wd:Q55019|",
- "musician": "Anna Netrebko",
- "musician_qid": "Q78516",
+ "key": "Q81752|fact|composed|wd:Q2595967|",
+ "musician": "Anton Bruckner",
+ "musician_qid": "Q81752",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q55019",
-  "reason": "Claude's stage check: database check: The sentences mean the opera house at Covent Garden, but the item is the London district.",
+  "role": "composed",
+  "place": "wd:Q2595967",
+  "reason": "Claude's stage check: database check: The item is Währinger Straße as a whole, with a point well along the street, not the house at number 41.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q55019",
+ "matched_to": "Q2595967",
  "facts": [
   {
-   "role": "performed",
+   "role": "composed",
    "names_as_read": [
-    "Covent Garden",
-    "Ковент-Гарден"
+    "Währinger Straße 41"
    ],
-   "matched_label": "Covent Garden",
+   "matched_label": "Währinger Straße 41",
    "how": "searched",
-   "dates": [
-    "January 2008",
-    "2003",
-    "11 сентября 2025"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
-     "n": 32,
-     "sentence": "She then performed Donna Anna at Covent Garden, but withdrew from some performances due to illness.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332266",
-     "n": 36,
-     "sentence": "Also in 2007, Time magazine placed her on its Time 100.In January 2008 she performed Violetta at the Royal Opera House, Covent Garden to triumphant acclaim on the opening night, opposite Jonas Kaufmann and Dmitri Hvorostovsky in performances conducted by Maurizio Benini.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
-     "n": 17,
-     "sentence": "В 2003 году в репертуар Нетребко были включены роли Виолетты в опере Джузеппе Верди «Травиата», которая прошла в Мюнхене, главная роль в «Лючии ди Ламмермур» на представлении в Los Angeles Opera, роль Донны Анны на представлении в Ковент-Гардене.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
-     "n": 133,
-     "sentence": "11 сентября 2025 года Нетребко выступила в театре Ковент-Гарден в постановке оперы «То́ска», исполнив заглавную роль.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272107594",
+     "n": 159,
+     "sentence": "mini|Beethoven und Bruckner. Fenster im Neuen Dom in Linz [[Datei:Währinger41.jpg|mini|Währinger Straße 41. Hier entstand auch ein Teil der nullten Sinfonie.]] mini|3. Sinfonie, 3. Satz (Auszug)",
      "status": "settled"
     }
    ]

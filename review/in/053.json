@@ -1,40 +1,30 @@
 {
- "key": "Q235699|fact|lived|wd:Q642557|",
- "musician": "Amy Beach",
- "musician_qid": "Q235699",
+ "key": "Q210962|fact|studied|wd:Q17531032|",
+ "musician": "André Grétry",
+ "musician_qid": "Q210962",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q642557",
-  "reason": "Claude's stage check: database check: The item is a football stadium in Sheffield, not Hillsborough, New Hampshire.",
+  "role": "studied",
+  "place": "wd:Q17531032",
+  "reason": "Claude's stage check: database check: The sentence means the church of St. Denis in Liège, not one in Otterham, Cornwall.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q642557",
+ "matched_to": "Q17531032",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Hillsborough"
+    "church of St. Denis"
    ],
-   "matched_label": "Hillsborough Stadium",
+   "matched_label": "Church of St Denis, Otterham",
    "how": "searched",
-   "dates": [
-    "1916",
-    "After 1916"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663688",
-     "n": 65,
-     "sentence": "The three women took up residence in Hillsborough, New Hampshire, where Franc and Beach's mother had been born.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663688",
-     "n": 67,
-     "sentence": "After 1916, \"Hillsborough was Beach's official residence: there she voted in presidential elections.\" In 1918, her cousin Ethel \"developed a terminal illness,\" and she spent time taking care of her, as Franc, at age 75, \"could hardly\" do so by herself.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369190537",
+     "n": 4,
+     "sentence": "He was a choirboy at the church of St. Denis (Liège).",
      "status": "settled"
     }
    ]

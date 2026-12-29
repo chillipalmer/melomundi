@@ -1,30 +1,48 @@
 {
- "key": "Q2994183|fact|studied|wd:Q26258573|",
- "musician": "Oleg Gazmanov",
- "musician_qid": "Q2994183",
+ "key": "Q8446|link|influenced_by|wd:Q5928",
+ "musician": "Kurt Cobain",
+ "musician_qid": "Q8446",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q26258573",
-  "reason": "Claude's stage check: database check: The item is a one-room school in Minnesota, not the Russian School No. 44 the sentence means.",
+  "type": "influenced_by",
+  "artist": "wd:Q5928",
+  "reason": "Claude's stage check: database check: The sentence only says he admired Hendrix and states no influence on his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q26258573",
+ "matched_to": "Q5928",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Школа № 44"
+    "Jimi Hendrix"
    ],
-   "matched_label": "District No. 44 School",
-   "how": "searched",
+   "matched_label": "Jimi Hendrix",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
-     "n": 18,
-     "sentence": "Затем продолжил учёбу в школе № 44; 9—10-й классы обучался в школе № 16.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 153,
+     "sentence": "Cobain was an admirer of Jimi Hendrix, and said in reference to the growing media attention on the Seattle scene at the time, \"I mean, we had Jimi Hendrix.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Jimi Hendrix"
+   ],
+   "matched_label": "Jimi Hendrix",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 97,
+     "sentence": "They spent several months rehearsing original material and covers, including songs by the Ramones, Led Zeppelin, and Jimi Hendrix.",
      "status": "settled"
     }
    ]

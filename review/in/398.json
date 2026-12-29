@@ -1,30 +1,96 @@
 {
- "key": "Q220730|fact|recorded|wd:Q1326315|",
- "musician": "The Killers",
- "musician_qid": "Q220730",
+ "key": "Q243837|link|influenced|wd:Q3725498",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1326315",
-  "reason": "Claude's stage check: database check: The band was mixing tracks at Townhouse Studios, not recording there.",
+  "type": "influenced",
+  "artist": "wd:Q3725498",
+  "reason": "Claude's stage check: database check: The sentence only notes similarities in his pupils' music and does not state an influence on Porrino.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1326315",
+ "matched_to": "Q3725498",
  "facts": [
   {
-   "role": "recorded",
+   "role": "influenced",
    "names_as_read": [
-    "Townhouse Studios"
+    "Ennio Porrino"
    ],
-   "matched_label": "Townhouse Studios",
+   "matched_label": "Ennio Porrino",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 22,
+     "sentence": "Notevoli assonanze e analogie con la maniera respighiana sono rilevabili nella produzione colta dei suoi allievi, tra i quali spiccarono Ennio Porrino e Carlo Alberto Pizzini.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Ennio Porrino"
+   ],
+   "matched_label": "Ennio Porrino",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391793013",
-     "n": 59,
-     "sentence": "The band also worked with Alan Moulder at Eden Studios and Townhouse Studios mixing tracks for their upcoming album.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 63,
+     "sentence": "Among his students during this time were composers Vittorio Rieti, Ennio Porrino, and Daniele Amfitheatrof, conductors Antonio Pedrotti and Mario Rossi, pianist Pietro Scarpini, and organist Fernando Germani.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 153,
+     "sentence": "Neither work was completed in Respighi's lifetime; Elsa finished Lucrezia after Respighi's death with Respighi's former pupil Ennio Porrino, in 1937.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 11,
+     "sentence": "Nel 1919 Respighi sposò Elsa Olivieri Sangiacomo, compositrice, cantante e pianista che era stata sua allieva al conservatorio, e che completa assieme a Ennio Porrino (anch'egli suo allievo a Roma) l'ultima opera lirica, Lucrezia, lasciata incompiuta dal maestro che morì infatti per un'endocardite nel 1936, all'età di cinquantasei anni e otto mesi, nella sua villa romana \"I&nbsp;Pini\" in via della Camilluccia (acquistata dai Principi Colonna e risistemata con i consigli dell'architetto Marcello Piacentini, che disegnò fra l'altro il caminetto nello studio).",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 22,
+     "sentence": "Notevoli assonanze e analogie con la maniera respighiana sono rilevabili nella produzione colta dei suoi allievi, tra i quali spiccarono Ennio Porrino e Carlo Alberto Pizzini.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_arranged_by",
+   "names_as_read": [
+    "Ennio Porrino"
+   ],
+   "matched_label": "Ennio Porrino",
+   "how": "link",
+   "dates": [
+    "1937"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 153,
+     "sentence": "Neither work was completed in Respighi's lifetime; Elsa finished Lucrezia after Respighi's death with Respighi's former pupil Ennio Porrino, in 1937.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 11,
+     "sentence": "Nel 1919 Respighi sposò Elsa Olivieri Sangiacomo, compositrice, cantante e pianista che era stata sua allieva al conservatorio, e che completa assieme a Ennio Porrino (anch'egli suo allievo a Roma) l'ultima opera lirica, Lucrezia, lasciata incompiuta dal maestro che morì infatti per un'endocardite nel 1936, all'età di cinquantasei anni e otto mesi, nella sua villa romana \"I&nbsp;Pini\" in via della Camilluccia (acquistata dai Principi Colonna e risistemata con i consigli dell'architetto Marcello Piacentini, che disegnò fra l'altro il caminetto nello studio).",
      "status": "settled"
     }
    ]

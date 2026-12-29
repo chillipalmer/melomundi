@@ -1,32 +1,30 @@
 {
- "key": "Q189164|fact|lived|wd:Q4320839|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q191775|fact|composed|wd:Q461997|",
+ "musician": "Domenico Cimarosa",
+ "musician_qid": "Q191775",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4320839",
-  "reason": "Claude's stage check: database check: The sentence gives the address as number 4, but the fact is matched only to the whole square.",
+  "role": "composed",
+  "place": "wd:Q461997",
+  "reason": "Claude's stage check: database check: The sentence means the school (conservatory) of that name where Cimarosa studied in Naples, but the item is a church in Rome.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4320839",
+ "matched_to": "Q461997",
  "facts": [
   {
-   "role": "lived",
+   "role": "composed",
    "names_as_read": [
-    "Никольская площадь, 4"
+    "Santa Maria di Loreto"
    ],
-   "matched_label": "Nikolskaya Square",
+   "matched_label": "Santa Maria di Loreto",
    "how": "searched",
-   "dates": [
-    "лето 1912 — осень 1914"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 205,
-     "sentence": "* лето 1912 — осень 1914 — Никольская площадь, 4, кв.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153211313",
+     "n": 44,
+     "sentence": "Durante il periodo trascorso presso la scuola di Santa Maria di Loreto compose alcuni mottetti e messe.",
      "status": "settled"
     }
    ]

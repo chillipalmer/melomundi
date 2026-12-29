@@ -1,30 +1,66 @@
 {
- "key": "Q16337363|fact|performed|wd:Q191133|",
- "musician": "Dona Onete",
- "musician_qid": "Q16337363",
+ "key": "Q41594|link|teacher_of|wd:Q1439888",
+ "musician": "Christina Aguilera",
+ "musician_qid": "Q41594",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q191133",
-  "reason": "Claude's stage check: database check: The sentence means the Fátima neighbourhood of Belém, Brazil, not Fátima in Portugal.",
+  "type": "teacher_of",
+  "artist": "wd:Q1439888",
+  "reason": "Claude's stage check: database check: The sentence states a duet with a show finalist, not teaching or mentoring.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q191133",
+ "matched_to": "Q1439888",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Fátima"
+    "Beverly McClellan"
    ],
-   "matched_label": "Fátima",
-   "how": "searched",
+   "matched_label": "Beverly McClellan",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73731713",
-     "n": 7,
-     "sentence": "Além disso, também se apresentava em shows de rua e no Bar Suburbana, no bairro de Fátima, em Belém",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 173,
+     "sentence": "For the show's first season, Aguilera's duet of her song \"Beautiful\" with her finalist, Beverly McClellan, debuted at number 74 on the US Billboard Hot 100 with first-week sales of 42,000 downloads on iTunes.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Beverly McClellan"
+   ],
+   "matched_label": "Beverly McClellan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 173,
+     "sentence": "For the show's first season, Aguilera's duet of her song \"Beautiful\" with her finalist, Beverly McClellan, debuted at number 74 on the US Billboard Hot 100 with first-week sales of 42,000 downloads on iTunes.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Beverly McClellan"
+   ],
+   "matched_label": "Beverly McClellan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 173,
+     "sentence": "For the show's first season, Aguilera's duet of her song \"Beautiful\" with her finalist, Beverly McClellan, debuted at number 74 on the US Billboard Hot 100 with first-week sales of 42,000 downloads on iTunes.",
      "status": "settled"
     }
    ]

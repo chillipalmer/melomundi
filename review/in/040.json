@@ -1,30 +1,32 @@
 {
- "key": "Q4722026|link|work_arranged_by|wd:Q5582203",
- "musician": "Alfonso Esparza Oteo",
- "musician_qid": "Q4722026",
+ "key": "Q185647|fact|active|wd:Q121440419|",
+ "musician": "Alexander Scriabin",
+ "musician_qid": "Q185647",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q5582203",
-  "reason": "Claude's stage check: database check: The arranger is Gonzalo Grau himself, not his group La Clave Secreta.",
+  "role": "active",
+  "place": "wd:Q121440419",
+  "reason": "Claude's stage check: database check: The match is the institute in St Petersburg, but Scriabin taught at the Catherine Institute in Moscow.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5582203",
+ "matched_to": "Q121440419",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "active",
    "names_as_read": [
-    "Gonzalo Grau"
+    "Екатерининский институт"
    ],
-   "matched_label": "Gonzalo Grau y la Clave Secreta",
+   "matched_label": "Catherine Institute",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1901—1902"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1194006182",
-     "n": 4,
-     "sentence": "* Un viejo amor (arranged by Gonzalo Grau on Rolando Villazón: ¡Mexico! DG: 4779234)",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
+     "n": 93,
+     "sentence": "В сентябре 1898 года Скрябин был приглашён на должность профессора Московской консерватории, а в 1901—1902 году преподавал и в женском Екатерининском институте.",
      "status": "settled"
     }
    ]

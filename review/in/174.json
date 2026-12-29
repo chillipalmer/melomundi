@@ -1,32 +1,30 @@
 {
- "key": "Q1537119|link|played_with|wd:Q706933",
- "musician": "Gong Linna",
- "musician_qid": "Q1537119",
+ "key": "Q2711844|link|influenced_by|wd:Q200580",
+ "musician": "F. Andrieu",
+ "musician_qid": "Q2711844",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q706933",
-  "reason": "Claude's stage check: database check: The sentence means 林晨, a partner on a music album; the item is Bolin Chen, a Taiwanese actor.",
+  "type": "influenced_by",
+  "artist": "wd:Q200580",
+  "reason": "Claude's stage check: database check: A lament for Machaut's death is a tribute, not a stated musical influence.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q706933",
+ "matched_to": "Q200580",
  "facts": [
   {
-   "role": "played_with",
+   "role": "influenced_by",
    "names_as_read": [
-    "林晨"
+    "Guillaume de Machaut"
    ],
-   "matched_label": "Bolin Chen",
-   "how": "searched",
-   "dates": [
-    "2009"
-   ],
+   "matched_label": "Guillaume de Machaut",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
-     "n": 49,
-     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382300165",
+     "n": 5,
+     "sentence": "Nothing is known for certain about Andrieu except his authorship of the double ballade for four voices: Armes, amours/O flour des flours (Weapons, loves/O flower of flowers), a déploration tribute for the death of poet-composer Guillaume de Machaut (–1377), the most significant European composer of the 14th century.",
      "status": "settled"
     }
    ]

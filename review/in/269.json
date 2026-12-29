@@ -1,52 +1,32 @@
 {
- "key": "Q20049123|link|played_with|wd:Q10389101",
- "musician": "Los Porongas",
- "musician_qid": "Q20049123",
+ "key": "Q184178|fact|performed|wd:Q257780|",
+ "musician": "Johann Strauss I",
+ "musician_qid": "Q184178",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10389101",
-  "reason": "Claude's stage check: database check: The guest on the record was Hélio Flanders, not his band Vanguart.",
+  "role": "performed",
+  "place": "wd:Q257780",
+  "reason": "Claude's stage check: database check: The sentence means the suburb Roßau, which has its own item (Q631475), not the whole district of Alsergrund.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10389101",
+ "matched_to": "Q257780",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Hélio Flanders"
+    "Roßau"
    ],
-   "matched_label": "Vanguart",
-   "how": "searched",
+   "matched_label": "Alsergrund",
+   "how": "link",
    "dates": [
-    "2011"
+    "1826"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=61418454",
-     "n": 7,
-     "sentence": "O disco tem a participação de Hélio Flanders (Vanguart), Maurício Pereira (Os Mulheres Negras) e teve uma faixa produzida em parceria com o eterno guitarrista da Legião Urbana, Dado Villa-Lobos.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Hélio Flanders"
-   ],
-   "matched_label": "Vanguart",
-   "how": "searched",
-   "dates": [
-    "2011"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=61418454",
-     "n": 7,
-     "sentence": "O disco tem a participação de Hélio Flanders (Vanguart), Maurício Pereira (Os Mulheres Negras) e teve uma faixa produzida em parceria com o eterno guitarrista da Legião Urbana, Dado Villa-Lobos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386204925",
+     "n": 20,
+     "sentence": "During the carnival of 1826, Strauss inaugurated his long line of triumphs by introducing his band to the public of Vienna at the in the suburb of Roßau where his Täuberln-Walzer (Op. 1) at once established his reputation.",
      "status": "settled"
     }
    ]

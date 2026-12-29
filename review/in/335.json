@@ -1,30 +1,32 @@
 {
- "key": "Q606879|link|played_with|wd:Q505971",
- "musician": "Portugal. The Man",
- "musician_qid": "Q606879",
+ "key": "Q57226|fact|performed|wd:Q656|",
+ "musician": "Louis Spohr",
+ "musician_qid": "Q57226",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q505971",
-  "reason": "Claude's stage check: database check: The person is David Marion, but the item is his band Fear Before.",
+  "role": "performed",
+  "place": "wd:Q656",
+  "reason": "Claude's stage check: database check: The sentence says only that he accompanied his teacher Eck on a concert tour, not that Spohr himself performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q505971",
+ "matched_to": "Q656",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "David Marion"
+    "Saint Petersburg"
    ],
-   "matched_label": "Fear Before",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Saint Petersburg",
+   "how": "link",
+   "dates": [
+    "1802"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389350185",
-     "n": 179,
-     "sentence": "* David Marion – backing vocals",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662083",
+     "n": 12,
+     "sentence": "In 1802, through the good offices of the duke, he became the pupil of Franz Eck and accompanied him on a concert tour which took him as far as Saint Petersburg.",
      "status": "settled"
     }
    ]

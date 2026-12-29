@@ -1,30 +1,30 @@
 {
- "key": "Q220730|fact|recorded|wd:Q5336924|",
- "musician": "The Killers",
- "musician_qid": "Q220730",
+ "key": "Q243837|fact|born|osm:way:122227145|",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q5336924",
-  "reason": "Claude's stage check: database check: The sentence says tracks were mixed at Eden Studios, not recorded there.",
+  "role": "born",
+  "place": "osm:way:122227145",
+  "reason": "Claude's stage check: database check: The street matched is in Rome, but the sentence places his birthplace in Bologna.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5336924",
+ "matched_to": "osm:way:122227145",
  "facts": [
   {
-   "role": "recorded",
+   "role": "born",
    "names_as_read": [
-    "Eden Studios"
+    "Via Guido Reni"
    ],
-   "matched_label": "Eden Studios",
-   "how": "link",
+   "matched_label": "Via Guido Reni",
+   "how": "address",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391793013",
-     "n": 59,
-     "sentence": "The band also worked with Alan Moulder at Eden Studios and Townhouse Studios mixing tracks for their upcoming album.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 172,
+     "sentence": "On 4 March 2000, a commemorative plaque was unveiled at Respighi's birthplace on Via Guido Reni in Bologna.",
      "status": "settled"
     }
    ]

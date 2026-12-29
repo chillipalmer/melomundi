@@ -1,30 +1,30 @@
 {
- "key": "Q2831760|fact|performed|wd:Q90|",
- "musician": "Alberto Cortez",
- "musician_qid": "Q2831760",
+ "key": "Q23215|fact|lived|wd:Q288781|",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: París here is the name of a tea room, not the city in France.",
+  "role": "lived",
+  "place": "wd:Q288781",
+  "reason": "Claude's stage check: database check: The sentence only says she bought two houses there intending to combine them, not that she lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q90",
+ "matched_to": "Q288781",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "París"
+    "Kensington"
    ],
-   "matched_label": "Paris",
-   "how": "searched",
+   "matched_label": "Kensington",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 12,
-     "sentence": "Allí había una confitería llamada \"París\" en donde había un piano y algunas tardes Alberto pedía permiso para tocar y amenizar a los clientes.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 324,
+     "sentence": "That same year, she bought two houses built side-by-side in Kensington for $7.7&nbsp;million and $7.3&nbsp;million, respectively, with the intention of combining them.",
      "status": "settled"
     }
    ]

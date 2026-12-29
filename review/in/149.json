@@ -1,30 +1,32 @@
 {
- "key": "Q55687683|link|work_performed_by|wd:Q5241426",
- "musician": "Felipe Valdés Leal",
- "musician_qid": "Q55687683",
+ "key": "Q316505|fact|active|wd:Q7467|",
+ "musician": "Dmitry Bortniansky",
+ "musician_qid": "Q316505",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q5241426",
-  "reason": "Claude's stage check: database check: The sentence names the group Los Hermanos Záizar; the item is only David Záizar.",
+  "role": "active",
+  "place": "wd:Q7467",
+  "reason": "Claude's stage check: database check: The sentence means the imperial court at Gatchina, not the separate Priory Palace in that town.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5241426",
+ "matched_to": "Q7467",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "active",
    "names_as_read": [
-    "Los Hermanos Záizar"
+    "Gatchina"
    ],
-   "matched_label": "David Záizar",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Priory Palace",
+   "how": "link",
+   "dates": [
+    "1779"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1358512736",
-     "n": 21,
-     "sentence": "Songs written by Valdés Leal have been covered by various artists including, Lucha Reyes, Matilde Sánchez, Amalia Mendoza, María de Lourdes, Lola Beltrán, Lucha Villa, Dora María, Flor Silvestre, Enriqueta Jiménez, Irma Serrano, Verónica Loyo, Pedro Infante, Jorge Negrete, Javier Solís, Miguel Aceves Mejía, Vicente Fernández, Pedro Vargas, Avitia, Antonio Aguilar, Luis Pérez Meza, Luis Aguilar, Las Hermanas Padilla, Las Hermanas Huerta, Las Hermanas Águila, Los Hermanos Záizar, and Los Alegres de Terán.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392804589",
+     "n": 28,
+     "sentence": "Bortniansky returned to the Saint Petersburg Court Capella in 1779, where he served at the imperial court of Catherine the Great at Gatchina and the Pavlovsk Palace, working as a harpsichordist and conductor. a staff composer and the choir's assistant director.",
      "status": "settled"
     }
    ]

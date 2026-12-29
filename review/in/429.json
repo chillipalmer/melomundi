@@ -1,30 +1,32 @@
 {
- "key": "Q1414578|link|work_performed_by|wd:Q4163830",
- "musician": "Yevgeny Krylatov",
- "musician_qid": "Q1414578",
+ "key": "Q370540|fact|active|wd:Q2296036|",
+ "musician": "Pierre de la Rue",
+ "musician_qid": "Q370540",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4163830",
-  "reason": "Claude's stage check: database check: The sentence gives only a song title and names no performer.",
+  "role": "active",
+  "place": "wd:Q2296036",
+  "reason": "Claude's stage check: database check: The sentence means a church in Nieuwpoort, not the village Onze-Lieve-Vrouw-Waver.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4163830",
+ "matched_to": "Q2296036",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "active",
    "names_as_read": [
-    "ВИА «Добры молодцы»"
+    "Onze-Lieve-Vrouw"
    ],
-   "matched_label": "Dobry Molodt︠s︡y",
+   "matched_label": "Onze-Lieve-Vrouw-Waver",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1472"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 215,
-     "sentence": "* 1968 — Случилось это зимой",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348550783",
+     "n": 7,
+     "sentence": "Subsequently, he was employed in Nieuwpoort in 1472, at the church of Onze-Lieve-Vrouw, probably initially as a temporary arrangement, but by the end of the year the church authorities hired him on a more permanent basis.",
      "status": "settled"
     }
    ]

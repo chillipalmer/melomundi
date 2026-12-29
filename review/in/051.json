@@ -1,32 +1,32 @@
 {
- "key": "Q2844559|fact|born|wd:Q2420097|",
- "musician": "Ami Koita",
- "musician_qid": "Q2844559",
+ "key": "Q15897|link|performed_work_by|wd:Q189758",
+ "musician": "Amy Winehouse",
+ "musician_qid": "Q15897",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2420097",
-  "reason": "Claude's stage check: database check: The sentence never names Mandé, and the matched point lies north-east of Bamako, not south-west.",
+  "type": "performed_work_by",
+  "artist": "wd:Q189758",
+  "reason": "Claude's stage check: database check: Gaye recorded I Heard It Through the Grapevine but did not write it; Whitfield and Strong did.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2420097",
+ "matched_to": "Q189758",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "French Sudan"
+    "Marvin Gaye"
    ],
-   "matched_label": "Mandé",
-   "how": "correction",
+   "matched_label": "Marvin Gaye",
+   "how": "link",
    "dates": [
-    "1952"
+    "31 December 2006"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390894847",
-     "n": 2,
-     "sentence": "Koita was born in , a village in the center-west of the French Sudan (present-day Mali), southwest of Bamako, in the heart of sent deep in the banks of the Niger River and a few hours walk from Guinea.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
+     "n": 97,
+     "sentence": "On 31 December 2006, Winehouse appeared on Jools Holland's Annual Hootenanny and performed a cover of Marvin Gaye's \"I Heard It Through the Grapevine\" along with Paul Weller and Holland's Rhythm and Blues Orchestra.",
      "status": "settled"
     }
    ]

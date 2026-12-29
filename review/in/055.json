@@ -1,32 +1,30 @@
 {
- "key": "Q235699|fact|composed|wd:Q172438|",
- "musician": "Amy Beach",
- "musician_qid": "Q235699",
+ "key": "Q210962|fact|studied|wd:Q2983853|",
+ "musician": "André Grétry",
+ "musician_qid": "Q210962",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q172438",
-  "reason": "Claude's stage check: database check: The MacDowell Colony is in Peterborough, New Hampshire, but the item is Peterborough in England.",
+  "role": "studied",
+  "place": "wd:Q2983853",
+  "reason": "Claude's stage check: database check: The Collège de Liège was in Rome, but the item is a Jesuit school in Liège.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q172438",
+ "matched_to": "Q2983853",
  "facts": [
   {
-   "role": "composed",
+   "role": "studied",
    "names_as_read": [
-    "Peterborough"
+    "Collège de Liège"
    ],
-   "matched_label": "Peterborough",
+   "matched_label": "Collège en Isle",
    "how": "searched",
-   "dates": [
-    "From 1921"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663688",
-     "n": 74,
-     "sentence": "From 1921 on, she spent part of each summer as a Fellow at the MacDowell Colony in Peterborough, New Hampshire, where she composed several works and encountered other women composers and/or musicians, including Emilie Frances Bauer, Marion Bauer, Mabel Wheeler Daniels, Fannie Charles Dillon, and Ethel Glenn Hier, who \"were or became long-time friends\" of Beach.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369190537",
+     "n": 9,
+     "sentence": "In Rome he went to the Collège de Liège.",
      "status": "settled"
     }
    ]

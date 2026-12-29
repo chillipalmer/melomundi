@@ -1,30 +1,30 @@
 {
- "key": "Q1072220|link|member_of|wd:Q3244395",
- "musician": "Chico Che",
- "musician_qid": "Q1072220",
+ "key": "Q44086|fact|born|osm:way:62140745|",
+ "musician": "Carl Orff",
+ "musician_qid": "Q44086",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q3244395",
-  "reason": "Claude's stage check: database check: Chico Che founded his own group of this name, while the item is the separate Mexican band of the Ángel brothers.",
+  "role": "born",
+  "place": "osm:way:62140745",
+  "reason": "Claude's stage check: database check: The sentence says the house has a different number today, so the geocoded present-day no. 16 is not the birthplace.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3244395",
+ "matched_to": "osm:way:62140745",
  "facts": [
   {
-   "role": "member_of",
+   "role": "born",
    "names_as_read": [
-    "Los Temerarios"
+    "Maillingerstraße 16"
    ],
-   "matched_label": "Los Temerarios",
-   "how": "searched",
+   "matched_label": "Maillingerstraße 16",
+   "how": "address",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1281162480",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273191401",
      "n": 3,
-     "sentence": "Throughout his career, he founded several notable groups including Los 7 Modernistas, Los Temerarios, and La Crisis.",
+     "sentence": "Carl Orff wurde als Sohn des Berufsoffiziers Heinrich von Orff (1869–1949) und dessen Frau Paula, geborene Koestler (1872–1960), in der Maillingerstraße 16 (heute: Hausnr.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q4517117|link|has_member|wd:Q17198200",
- "musician": "Cholbon",
- "musician_qid": "Q4517117",
+ "key": "Q180278|fact|studied|wd:Q295844|",
+ "musician": "Charles Gounod",
+ "musician_qid": "Q180278",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q17198200",
-  "reason": "Claude's stage check: database check: The item is a Belarusian-Russian singer, not the group's drummer of the same name.",
+  "role": "studied",
+  "place": "wd:Q295844",
+  "reason": "Claude's stage check: database check: He took the theology course of the Saint-Sulpice seminary, but the item is the parish church.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17198200",
+ "matched_to": "Q295844",
  "facts": [
   {
-   "role": "has_member",
+   "role": "studied",
    "names_as_read": [
-    "Александр Иванов"
+    "Saint-Sulpice"
    ],
-   "matched_label": "Alexander Ivanov",
+   "matched_label": "Church of Saint-Sulpice",
    "how": "searched",
-   "dates": [
-    "до 2013 года"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
-     "n": 116,
-     "sentence": "* Александр Иванов — ударные (до 2013 года) Участники раннего состава группы:",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
+     "n": 77,
+     "sentence": "Il s'inscrit au cours de théologie de Saint-Sulpice et va écouter les sermons de Lacordaire à Notre-Dame.",
      "status": "settled"
     }
    ]

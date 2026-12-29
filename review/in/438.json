@@ -1,30 +1,30 @@
 {
- "key": "Q3595893|link|student_of|wd:Q7352238",
- "musician": "Zubeen Garg",
- "musician_qid": "Q3595893",
+ "key": "Q6443727|fact|born|wd:Q1518229|",
+ "musician": "Rana Kumbha",
+ "musician_qid": "Q6443727",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q7352238",
-  "reason": "Claude's stage check: database check: The teacher is a tabla player from Karimganj, but the match is a film director.",
+  "role": "born",
+  "place": "wd:Q1518229",
+  "reason": "Claude's stage check: database check: The source gives Madaria, Mewar as the birthplace, so Mewar alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7352238",
+ "matched_to": "Q1518229",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "ৰবীন বেনাৰ্জী"
+    "Mewar"
    ],
-   "matched_label": "Robin Banerjee",
-   "how": "searched",
+   "matched_label": "Mewar",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "as",
-     "url": "https://as.wikipedia.org/w/index.php?oldid=676287",
-     "n": 78,
-     "sentence": "গানৰ প্ৰতি তেওঁৰ ধাউতি দিনক-দিনে বাঢ়ি অহা দেখি জুবিনক কৰিমগঞ্জৰ বিশিষ্ট তবলাবাদক ৰবীন বেনাৰ্জীৰ অধীনত তবলা শিকিবলৈ দিয়া হ’ল।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393379035",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Madaria, Mewar, Rajputana",
      "status": "settled"
     }
    ]

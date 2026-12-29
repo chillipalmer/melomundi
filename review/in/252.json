@@ -1,32 +1,30 @@
 {
- "key": "Q1397007|fact|lived|wd:Q97480120|",
- "musician": "Leonid Sobinov",
- "musician_qid": "Q1397007",
+ "key": "Q357172|link|related|wd:Q1445592",
+ "musician": "Jan Ladislav Dussek",
+ "musician_qid": "Q357172",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q97480120",
-  "reason": "Claude's stage check: database check: The item is a street in Nizhny Novgorod, while Sobinov's Sergievskaya Street 8 is in Saint Petersburg.",
+  "type": "related",
+  "artist": "wd:Q1445592",
+  "reason": "Claude's stage check: database check: The sentence names the grandfather Jan Josef Dusík, but the match is a different relative, František Josef Dusík.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q97480120",
+ "matched_to": "Q1445592",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Сергиевская улица, 8"
+    "Jan Josef Dusík"
    ],
-   "matched_label": "Sergievskaya Street",
+   "matched_label": "František Josef Dusík",
    "how": "searched",
-   "dates": [
-    "октябрь 1915—1929"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=151732597",
-     "n": 105,
-     "sentence": "* октябрь 1915—1929 — доходный дом Куракиной, Сергиевская улица, 8 (ныне ул.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388182610",
+     "n": 14,
+     "sentence": "The Dussek family had a long history as professional musicians, starting at least as early as Jan Ladislav's grandfather Jan Josef Dusík (b.",
      "status": "settled"
     }
    ]

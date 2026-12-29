@@ -1,30 +1,30 @@
 {
- "key": "Q337588|fact|born|wd:Q42479|",
- "musician": "Jyoti Prasad Agarwala",
- "musician_qid": "Q337588",
+ "key": "Q185812|fact|active|wd:Q16572457|",
+ "musician": "Isaac Albéniz",
+ "musician_qid": "Q185812",
  "mark": {
-  "role": "born",
-  "place": "wd:Q42479",
-  "reason": "Claude's stage check: database check: The sentence names Tamulbari Tea Estate, but the fact gives only Dibrugarh district.",
+  "role": "active",
+  "place": "wd:Q16572457",
+  "reason": "Claude's stage check: database check: The match is a theatre in Madrid, but the sentence, beside the Prince of Wales Theatre, means London's Lyric Theatre.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42479",
+ "matched_to": "Q16572457",
  "facts": [
   {
-   "role": "born",
+   "role": "active",
    "names_as_read": [
-    "Dibrugarh district"
+    "Teatro Lírico"
    ],
-   "matched_label": "Dibrugarh district",
-   "how": "link",
+   "matched_label": "Teatro Lírico",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700147",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Tamulbari Tea Estate, Dibrugarh district, Assam, India",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174828294",
+     "n": 32,
+     "sentence": "Trabajando en el Teatro Lírico y más tarde en el Teatro Príncipe de Gales proporcionó números extras, así como adaptaciones de comedias musicales cuando era necesario.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q1594567|link|work_performed_by|wd:Q4767039",
- "musician": "Nikolai Roslavets",
- "musician_qid": "Q1594567",
+ "key": "Q77480|link|influenced_by|wd:Q326403",
+ "musician": "Konrad von Würzburg",
+ "musician_qid": "Q77480",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4767039",
-  "reason": "Claude's stage check: database check: The sentence names the Seraphim Trio, not the pianist Anna Goldsworthy.",
+  "type": "influenced_by",
+  "artist": "wd:Q326403",
+  "reason": "Claude's stage check: database check: The sentence says only that he admired Gottfried, in a remark on social rank; no influence on his work is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4767039",
+ "matched_to": "Q326403",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Серафим Трио"
+    "Gottfried von Strassburg"
    ],
-   "matched_label": "Anna Goldsworthy",
-   "how": "searched",
+   "matched_label": "Gottfried von Strassburg",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154185132",
-     "n": 105,
-     "sentence": "Среди исполнителей Рославца — скрипачи Даниил Австрих, Татьяна Гринденко, Алина Ибрагимова, Марк Лубоцкий; пианисты Алессандра Мариа Амара, Марк Андре Амлен, Юлия Бочковская, Ирина Емельянцева, Анна Засимова, Мария Леттберг; дирижёры Илан Волков, Фёдор Глущенко, Константин Кримец, Юрий Темирканов, Хайнц Холлигер; коллективы «Трио Фонтенэ», «Серафим Трио», «Хаба-квартет», Московский ансамбль современной музыки (МАСМ), Студия Новой музыки и др.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1293869782",
+     "n": 6,
+     "sentence": "Like Gottfried von Strassburg, whom he admired, but unlike most other poets from the time, Konrad did not belong to the nobility.",
      "status": "settled"
     }
    ]

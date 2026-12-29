@@ -1,32 +1,32 @@
 {
- "key": "Q2091793|link|related|wd:Q60999590",
- "musician": "Roberta Sá",
- "musician_qid": "Q2091793",
+ "key": "Q189766|fact|active|wd:Q3657369|",
+ "musician": "Luigi Boccherini",
+ "musician_qid": "Q189766",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q60999590",
-  "reason": "Claude's stage check: database check: The sentence only credits Pedro Luís with a song and states no family relation.",
+  "role": "active",
+  "place": "wd:Q3657369",
+  "reason": "Claude's stage check: database check: The sentence means the palatine chapel in Lucca, but the match is the Royal Palace in Naples.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q60999590",
+ "matched_to": "Q3657369",
  "facts": [
   {
-   "role": "family",
+   "role": "active",
    "names_as_read": [
-    "Pedro Luís"
+    "cappella palatina"
    ],
-   "matched_label": "Pedro Luís",
-   "how": "link",
+   "matched_label": "Royal Palace",
+   "how": "searched",
    "dates": [
-    "2005"
+    "1764"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73126497",
-     "n": 20,
-     "sentence": "Se Eu Vou\"), Rodrigo Maranhão (\"Olho de Boi\") e Pedro Luís (\"No Braseiro\").",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153082988",
+     "n": 7,
+     "sentence": "Tornato a Lucca nel 1764, divenne primo violoncello alla cappella palatina e qualche anno dopo fondò, con i violinisti Filippo Manfredi e Pietro Nardini e il violista Giuseppe Cambini, il primo quartetto stabile di cui si abbia notizia.",
      "status": "settled"
     }
    ]

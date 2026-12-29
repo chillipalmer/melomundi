@@ -1,30 +1,46 @@
 {
- "key": "Q1543041|fact|recorded|wd:Q679366|",
- "musician": "The Osmonds",
- "musician_qid": "Q1543041",
+ "key": "Q208537|fact|performed|wd:Q16868774|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q679366",
-  "reason": "Claude's stage check: database check: Recording at Muscle Shoals with Rick Hall means his FAME Studios, not the separate Muscle Shoals Sound Studio in Sheffield.",
+  "role": "performed",
+  "place": "wd:Q16868774",
+  "reason": "Claude's stage check: database check: The sentences mean the royal palace of the Spanish court in Madrid, not the Palau Reial Menor in Barcelona.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q679366",
+ "matched_to": "Q16868774",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "Muscle Shoals"
+    "palau reial"
    ],
-   "matched_label": "Muscle Shoals Sound Studio",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Palau Reial Menor",
+   "how": "searched",
+   "dates": [
+    "1897"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393730652",
-     "n": 44,
-     "sentence": "He signed the Osmonds to MGM Records and arranged for them to record at Muscle Shoals with R&B producer Rick Hall.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 101,
+     "sentence": "Poc després, Casals actuà davant la infanta Isabel al palau reial, interpretant obres pròpies al piano i al violoncel.",
+     "status": "settled"
+    },
+    {
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 106,
+     "sentence": "La reina regent Maria Cristina mostrà un gran interès per Casals, que sovint tocava al palau reial i fins i tot feia duets amb ella al piano.",
+     "status": "settled"
+    },
+    {
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 147,
+     "sentence": "Tot i el conflicte arran de Brussel·les, el 1897 va visitar el comte de Morphy i la reina regent, que el van tornar a acollir amb honors: va tocar al palau reial, rebé la condecoració de l'Orde de Carles III i ajuda econòmica per comprar el seu primer gran violoncel, un Gagliano.",
      "status": "settled"
     }
    ]

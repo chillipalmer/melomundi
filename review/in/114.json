@@ -1,52 +1,48 @@
 {
- "key": "Q321806|link|collaborated|wd:Q216288",
- "musician": "Chris LeDoux",
- "musician_qid": "Q321806",
+ "key": "Q12003|link|related|wd:Q295153",
+ "musician": "Cher",
+ "musician_qid": "Q12003",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q216288",
-  "reason": "Claude's stage check: database check: The sentence only says Brooks mentioned him in a song, not that they worked together.",
+  "type": "related",
+  "artist": "wd:Q295153",
+  "reason": "Claude's stage check: database check: The sentence only says she dated Sambora, which is not a spouse, partner or relative link.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q216288",
+ "matched_to": "Q295153",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Garth Brooks"
+    "Richie Sambora"
    ],
-   "matched_label": "Garth Brooks",
-   "how": "link",
-   "dates": [
-    "1992"
-   ],
+   "matched_label": "Richie Sambora",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365986744",
-     "n": 30,
-     "sentence": "In 1989, however, he shot to national prominence when he was mentioned in Garth Brooks' top-10 country hit \"Much Too Young (To Feel This Damn Old)\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391519457",
+     "n": 257,
+     "sentence": "Jon Bon Jovi, Michael Bolton, Richie Sambora and Desmond Child produced her first Geffen album, Cher.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "family",
    "names_as_read": [
-    "Garth Brooks"
+    "Richie Sambora"
    ],
-   "matched_label": "Garth Brooks",
+   "matched_label": "Richie Sambora",
    "how": "link",
-   "dates": [
-    "1992"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365986744",
-     "n": 30,
-     "sentence": "In 1989, however, he shot to national prominence when he was mentioned in Garth Brooks' top-10 country hit \"Much Too Young (To Feel This Damn Old)\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391519457",
+     "n": 255,
+     "sentence": "She dated actors Val Kilmer, Eric Stoltz and Tom Cruise, Bon Jovi guitarist Richie Sambora, hockey player Ron Duguay, film producer Joshua Donen and Rob Camilletti, a baker 18 years her junior—dubbed the \"Bagel Boy\" by the media—whom she was with from 1986 to 1989.",
      "status": "settled"
     }
    ]

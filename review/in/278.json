@@ -1,32 +1,30 @@
 {
- "key": "Q330201|fact|studied|wd:Q750950|",
- "musician": "Ma Sicong",
- "musician_qid": "Q330201",
+ "key": "Q1203|fact|lived|wd:Q24826|",
+ "musician": "John Lennon",
+ "musician_qid": "Q1203",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q750950",
-  "reason": "Claude's stage check: database check: The sentence means the conservatory of Nancy, France, not Oberlin in Ohio.",
+  "role": "lived",
+  "place": "wd:Q24826",
+  "reason": "Claude's stage check: database check: The sentence gives the address 9 Newcastle Road, Liverpool, and the fact gives only Liverpool.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q750950",
+ "matched_to": "Q24826",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Music Conservatory of Nancy"
+    "Liverpool"
    ],
-   "matched_label": "Oberlin Conservatory of Music",
+   "matched_label": "Liverpool",
    "how": "searched",
-   "dates": [
-    "1925"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381711697",
-     "n": 28,
-     "sentence": "Ma proved to be a fast learner, and in 1925, he was admitted to the Music Conservatory of Nancy, an affiliate of the Conservatoire de Paris.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484932",
+     "n": 26,
+     "sentence": "His father was often away from home but sent regular pay cheques to 9Newcastle Road, Liverpool, where Lennon lived with his mother; the cheques stopped when he went absent without leave in February 1944.",
      "status": "settled"
     }
    ]

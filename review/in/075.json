@@ -1,52 +1,30 @@
 {
- "key": "Q12472497|link|collaborated|wd:Q12472843",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q190933|link|teacher_of|wd:Q5453517",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q12472843",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not state any work with Armada.",
+  "type": "teacher_of",
+  "artist": "wd:Q5453517",
+  "reason": "Claude's stage check: database check: The sentence means the student George Robert, a person, not the group First Piano Quartet.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12472843",
+ "matched_to": "Q5453517",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "teacher_of",
    "names_as_read": [
-    "Aura Kasih"
+    "George Robert"
    ],
-   "matched_label": "Aura Kasih",
+   "matched_label": "First Piano Quartet",
    "how": "link",
-   "dates": [
-    "2020"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Aura Kasih"
-   ],
-   "matched_label": "Aura Kasih",
-   "how": "same name",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 257,
+     "sentence": "I work a lot.\" He corresponded extensively to maintain relationships, imploring his student George Robert to play Schoenberg in New York and expressing his loneliness and isolation to Schoenberg.",
      "status": "settled"
     }
    ]

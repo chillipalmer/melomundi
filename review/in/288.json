@@ -1,30 +1,30 @@
 {
- "key": "Q4276041|link|influenced_by|wd:Q2450734",
- "musician": "Maria Maksakova Sr.",
- "musician_qid": "Q4276041",
+ "key": "Q7349|fact|studied|wd:Q636259|",
+ "musician": "Joseph Haydn",
+ "musician_qid": "Q7349",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q2450734",
-  "reason": "Claude's stage check: database check: The sentence only says she watched the art of Nezhdanova and states no influence on her own music.",
+  "role": "studied",
+  "place": "wd:Q636259",
+  "reason": "Claude's stage check: database check: The item is Hainburg in Hesse, Germany, but Haydn went to Hainburg an der Donau in Austria.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2450734",
+ "matched_to": "Q636259",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "studied",
    "names_as_read": [
-    "Nezhdanova"
+    "Hainburg"
    ],
-   "matched_label": "Antonina Nezhdanova",
-   "how": "link",
+   "matched_label": "Hainburg",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392509357",
-     "n": 32,
-     "sentence": "\"Watching the art of Nezhdanova and Sobinov ...",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
+     "n": 22,
+     "sentence": "Haydn therefore went off with Frankh to Hainburg; he never again lived with his parents.",
      "status": "settled"
     }
    ]

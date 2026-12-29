@@ -1,30 +1,30 @@
 {
- "key": "Q56550343|fact|born|wd:Q1028101|",
- "musician": "Ablajan Awut Ayup",
- "musician_qid": "Q56550343",
+ "key": "Q192185|link|influenced_by|wd:Q17575",
+ "musician": "Aaron Copland",
+ "musician_qid": "Q192185",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1028101",
-  "reason": "Claude's stage check: database check: The birthplace given is Sanju, but the item is the whole of Guma County, less specific than the sentence.",
+  "type": "influenced_by",
+  "artist": "wd:Q17575",
+  "reason": "Claude's stage check: database check: The sentence says Dallapiccola's pieces strengthened an opinion, not that they influenced Copland's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1028101",
+ "matched_to": "Q17575",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced_by",
    "names_as_read": [
-    "Sanju"
+    "Luigi Dallapiccola"
    ],
-   "matched_label": "Guma County",
+   "matched_label": "Luigi Dallapiccola",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385119154",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Sanju, Xinjiang, China",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
+     "n": 284,
+     "sentence": "Subsequent exposure to the late music of Austrian composer Anton Webern and twelve-tone pieces by Swiss composer Frank Martin and Italian composer Luigi Dallapiccola strengthened this opinion.",
      "status": "settled"
     }
    ]

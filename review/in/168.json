@@ -1,53 +1,50 @@
 {
- "key": "Q51870|fact|active|wd:Q79923|",
- "musician": "Gaspar Fernandes",
- "musician_qid": "Q51870",
+ "key": "Q187192|link|played_with|wd:Q554188",
+ "musician": "Erik Satie",
+ "musician_qid": "Q187192",
  "mark": {
-  "role": "active",
-  "place": "wd:Q79923",
-  "reason": "Claude's stage check: database check: His chapel master post was in the city of Puebla, but the item is the state of Puebla.",
+  "type": "played_with",
+  "artist": "wd:Q554188",
+  "reason": "Claude's stage check: database check: The sentence says only that Viñes gave first performances of Satie's pieces, not that they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q79923",
+ "matched_to": "Q554188",
  "facts": [
   {
-   "role": "active",
+   "role": "played_with",
    "names_as_read": [
-    "Puebla"
+    "Ricardo Viñes"
    ],
-   "matched_label": "Puebla",
+   "matched_label": "Ricard Viñes",
    "how": "link",
    "dates": [
-    "15 September"
+    "1916"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393232776",
-     "n": 3,
-     "sentence": "He left Santiago de Guatemala on 12 July 1606, and began his tenure in Puebla on 15 September.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
+     "n": 97,
+     "sentence": "The press began to write about Satie's music, and a leading pianist, Ricardo Viñes, took him up, giving celebrated first performances of some Satie pieces.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Ricardo Viñes"
+   ],
+   "matched_label": "Ricard Viñes",
+   "how": "link",
+   "dates": [],
+   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393232776",
-     "n": 9,
-     "sentence": "During his Puebla tenure, rather than focusing on the composition of Latin liturgical music, he contributed a sizable amount of vernacular villancicos for matins.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176512925",
-     "n": 7,
-     "sentence": "A la luz de esta información es inequívoco que ambos son personas diferentes y que el cantor Gaspar Fernández «de Évora» no es la persona que desempeñó el oficio de maestro de capilla en Guatemala]] y Puebla.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176512925",
-     "n": 18,
-     "sentence": "Durante su etapa en Puebla, la música autógrafa de Fernández difiere radicalmente de la que aparece en Guatemala, ya que se conservan mayoritariamente composiciones de villancicos para maitines, en idiomas vernáculos.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
+     "n": 97,
+     "sentence": "The press began to write about Satie's music, and a leading pianist, Ricardo Viñes, took him up, giving celebrated first performances of some Satie pieces.",
      "status": "settled"
     }
    ]

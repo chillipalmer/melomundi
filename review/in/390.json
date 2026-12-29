@@ -1,32 +1,41 @@
 {
- "key": "Q7694210|fact|performed|wd:Q43|",
- "musician": "Teejan Bai",
- "musician_qid": "Q7694210",
+ "key": "Q45105|fact|lived|wd:Q385925|",
+ "musician": "Oswald von Wolkenstein",
+ "musician_qid": "Q45105",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q43",
-  "reason": "Claude's stage check: database check: The sentence says she travelled there as a cultural ambassador and does not state a performance.",
+  "role": "lived",
+  "place": "wd:Q385925",
+  "reason": "Claude's stage check: database check: He only acquired a right of residence there, which the source says he probably seldom used.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q43",
+ "matched_to": "Q385925",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Turkey"
+    "Neustift",
+    "Neustift Monastery"
    ],
-   "matched_label": "Turkey",
-   "how": "searched",
+   "matched_label": "Neustift Abbey",
+   "how": "link",
    "dates": [
-    "1980s"
+    "1411",
+    "1410"
    ],
    "sentences": [
     {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
+     "n": 33,
+     "sentence": "Nach seiner Rückkehr (1409/1410) aus dem Heiligen Land erwarb er 1411 das Wohnrecht in einem Pfrundhaus des Augustiner-Chorherrenstifts Neustift bei Brixen, das er aber wohl nur selten nutzte.",
+     "status": "settled"
+    },
+    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761045",
-     "n": 11,
-     "sentence": "Beginning in the 1980s, Bai travelled all over the world as a cultural ambassador, to countries as far as England, France, Switzerland, Germany, Turkey, Tunisia, Malta, Cyprus, Romania and Mauritius.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377307471",
+     "n": 15,
+     "sentence": "After his return in 1410, he acquired the right to take up residence in Neustift Monastery, an Augustiner-Chorherren cloister near Brixen.",
      "status": "settled"
     }
    ]

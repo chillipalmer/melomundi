@@ -1,30 +1,30 @@
 {
- "key": "Q9080922|fact|born|wd:Q14475337|",
- "musician": "Yang Yuying",
- "musician_qid": "Q9080922",
+ "key": "Q144622|link|performed_work_by|wd:Q2261428",
+ "musician": "Phil Collins",
+ "musician_qid": "Q144622",
  "mark": {
-  "role": "born",
-  "place": "wd:Q14475337",
-  "reason": "Claude's stage check: database check: The sentence gives Shigang village, but the match is the less specific town of Shigang.",
+  "type": "performed_work_by",
+  "artist": "wd:Q2261428",
+  "reason": "Claude's stage check: database check: The Mindbenders are named as the song's original performers, not its writers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q14475337",
+ "matched_to": "Q2261428",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "石岗村"
+    "the Mindbenders"
    ],
-   "matched_label": "Shigang",
-   "how": "searched",
+   "matched_label": "The Mindbenders",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96160611",
-     "n": 3,
-     "sentence": "杨钰莹出生于江西省南昌市新建县石岗镇石岗村的一个普通家庭，杨母因此为其取名“杨岗丽”。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
+     "n": 171,
+     "sentence": "Collins contributed four songs to the film's soundtrack; his ballad rendition of \"A Groovy Kind of Love\", originally by the Mindbenders, became his only single to reach No. 1 in the UK and the US.",
      "status": "settled"
     }
    ]

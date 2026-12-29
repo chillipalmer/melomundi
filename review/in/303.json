@@ -1,68 +1,48 @@
 {
- "key": "Q6968206|link|collaborated|wd:Q6509272",
- "musician": "Natalie MacMaster",
- "musician_qid": "Q6968206",
+ "key": "Q34086|link|performed_work_by|wd:Q2831",
+ "musician": "Justin Bieber",
+ "musician_qid": "Q34086",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6509272",
-  "reason": "Claude's stage check: database check: The sentence means Donnell Leahy the fiddler, but the item is the family band Leahy.",
+  "type": "performed_work_by",
+  "artist": "wd:Q2831",
+  "reason": "Claude's stage check: database check: He only grew up listening to Michael Jackson; no performance of his work is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6509272",
+ "matched_to": "Q2831",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Donnell Leahy"
+    "Michael Jackson"
    ],
-   "matched_label": "Leahy",
-   "how": "link",
+   "matched_label": "Michael Jackson",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
+     "n": 221,
+     "sentence": "Bieber grew up listening to artists such as Michael Jackson and Tracy Chapman, and paid attention to their singing styles.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "family",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Donnell Leahy"
+    "Michael Jackson"
    ],
-   "matched_label": "Leahy",
-   "how": "link",
-   "dates": [
-    "2002"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Donnell Leahy"
-   ],
-   "matched_label": "Leahy",
-   "how": "link",
+   "matched_label": "Michael Jackson",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario. They have seven children, and have performed and recorded together as a duo, and occasionally include their children, who also play fiddle, in their performances.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
+     "n": 221,
+     "sentence": "Bieber grew up listening to artists such as Michael Jackson and Tracy Chapman, and paid attention to their singing styles.",
      "status": "settled"
     }
    ]

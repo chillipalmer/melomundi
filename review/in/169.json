@@ -1,37 +1,50 @@
 {
- "key": "Q51870|fact|composed|wd:Q79923|",
- "musician": "Gaspar Fernandes",
- "musician_qid": "Q51870",
+ "key": "Q187192|link|teacher_of|wd:Q1349225",
+ "musician": "Erik Satie",
+ "musician_qid": "Q187192",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q79923",
-  "reason": "Claude's stage check: database check: His Puebla tenure was in the city, but the item is the state of Puebla.",
+  "type": "teacher_of",
+  "artist": "wd:Q1349225",
+  "reason": "Claude's stage check: database check: Satie was the focal point of a set of young composers, and no teaching of Désormière is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q79923",
+ "matched_to": "Q1349225",
  "facts": [
   {
-   "role": "composed",
+   "role": "influenced",
    "names_as_read": [
-    "Puebla"
+    "Roger Désormière"
    ],
-   "matched_label": "Puebla",
-   "how": "searched",
+   "matched_label": "Roger Désormière",
+   "how": "link",
+   "dates": [
+    "1923"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242181880",
+     "n": 57,
+     "sentence": "En 1923, il est l'inspirateur de l'école d'Arcueil, groupe informel composé d'Henri Cliquet-Pleyel, Roger Désormière, Maxime Jacob et Henri Sauguet.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Roger Désormière"
+   ],
+   "matched_label": "Roger Désormière",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393232776",
-     "n": 9,
-     "sentence": "During his Puebla tenure, rather than focusing on the composition of Latin liturgical music, he contributed a sizable amount of vernacular villancicos for matins.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176512925",
-     "n": 18,
-     "sentence": "Durante su etapa en Puebla, la música autógrafa de Fernández difiere radicalmente de la que aparece en Guatemala, ya que se conservan mayoritariamente composiciones de villancicos para maitines, en idiomas vernáculos.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
+     "n": 100,
+     "sentence": "Satie dissociated himself from the second group in 1918, and in the 1920s became the focal point of another set of young composers including Henri Cliquet-Pleyel, Roger Désormière, Maxime Jacob and Henri Sauguet, who became known as the \"Arcueil School\".",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q2994183|link|work_performed_by|wd:Q16693134",
- "musician": "Oleg Gazmanov",
- "musician_qid": "Q2994183",
+ "key": "Q11998|fact|performed|wd:Q434841|",
+ "musician": "Kylie Minogue",
+ "musician_qid": "Q11998",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q16693134",
-  "reason": "Claude's stage check: database check: The sentence credits the group Штар, but the item is the person Rustam Shtar.",
+  "role": "performed",
+  "place": "wd:Q434841",
+  "reason": "Claude's stage check: database check: The sentence means Fox Studios in Sydney, not the 20th Century studio in Los Angeles.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16693134",
+ "matched_to": "Q434841",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Штар"
+    "Fox Studios"
    ],
-   "matched_label": "Rustam Shtar",
+   "matched_label": "20th Century Studios",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156871725",
-     "n": 154,
-     "sentence": "* «Баядера» — группа «Штар».",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
+     "n": 138,
+     "sentence": "She gave several live performances in Australia, including the 1998 Sydney Gay and Lesbian Mardi Gras, and the opening ceremonies of Melbourne's Crown Casino, and Sydney's Fox Studios in 1999 (where she performed Marilyn Monroe's \"Diamonds Are a Girl's Best Friend\") as well as a Christmas concert in Dili, East Timor, in association with the United Nations Peace-Keeping Forces.",
      "status": "settled"
     }
    ]

@@ -1,39 +1,30 @@
 {
- "key": "Q606879|link|has_member|wd:Q5267634",
- "musician": "Portugal. The Man",
- "musician_qid": "Q606879",
+ "key": "Q57226|link|teacher_of|wd:Q683410",
+ "musician": "Louis Spohr",
+ "musician_qid": "Q57226",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q5267634",
-  "reason": "Claude's stage check: database check: The member is Kane Ritchotte, but the item is his former band Devo 2.0.",
+  "type": "teacher_of",
+  "artist": "wd:Q683410",
+  "reason": "Claude's stage check: database check: The sentence is only a name and does not say Spohr taught him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5267634",
+ "matched_to": "Q683410",
  "facts": [
   {
-   "role": "has_member",
+   "role": "teacher_of",
    "names_as_read": [
-    "Kane Ritchotte"
+    "Norbert Burgmüller"
    ],
-   "matched_label": "Devo 2.0",
-   "how": "searched",
-   "dates": [
-    "2012"
-   ],
+   "matched_label": "Norbert Burgmüller",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389350185",
-     "n": 65,
-     "sentence": "Jason Sechrist was replaced by former child actor and drummer Kane Ritchotte from DEV2.0 shortly after Neighbors' departure.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389350185",
-     "n": 192,
-     "sentence": "* Kane Ritchotte – drums, percussion, backing vocals",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268162046",
+     "n": 194,
+     "sentence": "* Norbert Burgmüller",
      "status": "settled"
     }
    ]

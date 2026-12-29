@@ -1,30 +1,32 @@
 {
- "key": "Q14755011|link|teacher_of|wd:Q43176205",
- "musician": "Jin Tielin",
- "musician_qid": "Q14755011",
+ "key": "Q9726|fact|composed|wd:Q11125|",
+ "musician": "Gioachino Rossini",
+ "musician_qid": "Q9726",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q43176205",
-  "reason": "Claude's stage check: database check: The item is a chemistry researcher, not the singer Liu Bin.",
+  "role": "composed",
+  "place": "wd:Q11125",
+  "reason": "Claude's stage check: database check: The match is Lugo in Galicia, Spain, but Rossini wrote the sonatas in Lugo in Romagna, Italy.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q43176205",
+ "matched_to": "Q11125",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "composed",
    "names_as_read": [
-    "Liu Bin"
+    "Lugo"
    ],
-   "matched_label": "Bin Liu",
+   "matched_label": "Lugo",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1804"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372409537",
-     "n": 1,
-     "sentence": "His disciples include Peng Liyuan, Li Guyi, Dong Wenhua, Tang Can, Song Zuying, Zhang Ye, Li Danyang, Yan Weiwen, Liu Bin, Lü Jihong, Dai Yuqiang, Zhang Yan, Zu Hai, Wang Lida, Chen Lili, Chang Sisi, Zhu Zhiwen, Leon Lai, and Michelle Reis.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153533735",
+     "n": 13,
+     "sentence": "Nel 1804 Rossini scrisse a Lugo la sua prima composizione strumentale, le Sei sonate a quattro.",
      "status": "settled"
     }
    ]

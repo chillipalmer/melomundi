@@ -1,32 +1,32 @@
 {
- "key": "Q23880|fact|performed|wd:Q34110|",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q231345|link|performed_work_by|wd:Q7715202",
+ "musician": "Jenny Lind",
+ "musician_qid": "Q231345",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q34110",
-  "reason": "Claude's stage check: database check: The concert was in the city of Oaxaca, named beside Mexico City, but the match is the state.",
+  "type": "performed_work_by",
+  "artist": "wd:Q7715202",
+  "reason": "Claude's stage check: database check: The work is by J. S. Bach, but the match is the Bach Choir.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q34110",
+ "matched_to": "Q7715202",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Oaxaca"
+    "Bach"
    ],
-   "matched_label": "Oaxaca",
+   "matched_label": "The Bach Choir",
    "how": "link",
    "dates": [
-    "May 2007"
+    "April 1876"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391085127",
-     "n": 122,
-     "sentence": "In May 2007, Downs published a DVD collection as a document of that tour in a concert in Oaxaca and Mexico City; this DVD contained thirteen live tracks and a documentary as well as special features like interviews, short films by Allen Downs (Lila's father) and videos.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
+     "n": 98,
+     "sentence": "When Goldschmidt formed the Bach Choir in 1875, Lind trained the soprano choristers for the first English performance of Bach's B minor Mass in April 1876, and performed in the mass.",
      "status": "settled"
     }
    ]

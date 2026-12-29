@@ -1,32 +1,40 @@
 {
- "key": "Q2637627|link|has_member|wd:Q240896",
- "musician": "Kasta",
- "musician_qid": "Q2637627",
+ "key": "Q41555|link|collaborated|wd:Q2835351",
+ "musician": "Jacques Offenbach",
+ "musician_qid": "Q41555",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q240896",
-  "reason": "Claude's stage check: database check: The sentence means the rapper Vladi of Kasta, but the item is the actress Marina Vlady.",
+  "type": "collaborated",
+  "artist": "wd:Q2835351",
+  "reason": "Claude's stage check: database check: The matched Alfred Mortier was born in 1865 and cannot have written librettos in 1875 and 1877; the librettist meant is Arnold Mortier.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q240896",
+ "matched_to": "Q2835351",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Влади"
+    "Alfred Mortier"
    ],
-   "matched_label": "Marina Vlady",
-   "how": "searched",
+   "matched_label": "Alfred Mortier",
+   "how": "link",
    "dates": [
-    "1999"
+    "1875",
+    "1877"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156656507",
-     "n": 80,
-     "sentence": "Участники «Психолирика» решили, что будут участвовать на фестивале под именем «Каста»: Влади, Шими и Хамелеон.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
+     "n": 312,
+     "sentence": "* 1875 : Le Voyage dans la Lune, opéra-féerie (livret d'Eugène Leterrier, Albert Vanloo et Alfred Mortier).",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
+     "n": 313,
+     "sentence": "* 1877 : Le Docteur Ox, opéra bouffe (livret d'Alfred Mortier et Philippe Gille).",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q973228|fact|performed|wd:Q1322074|",
- "musician": "Rudy Vallée",
- "musician_qid": "Q973228",
+ "key": "Q55524|fact|active|wd:Q3449837|",
+ "musician": "Marc-Antoine Charpentier",
+ "musician_qid": "Q55524",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1322074",
-  "reason": "Claude's stage check: database check: The WABC of 1928 is the station now called WCBS, not the 770 kHz station (then WJZ) in this item.",
+  "role": "active",
+  "place": "wd:Q3449837",
+  "reason": "Claude's stage check: database check: The sentence means the rue Saint-Antoine in Paris, not Saint Antoine Street in Montreal.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1322074",
+ "matched_to": "Q3449837",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "WABC"
+    "rue Saint-Antoine"
    ],
-   "matched_label": "WABC",
-   "how": "link",
-   "dates": [
-    "1928"
-   ],
+   "matched_label": "Saint Antoine Street",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388324690",
-     "n": 15,
-     "sentence": "Vallée was given a recording contract, and, in 1928, he started performing on the radio, first at New York station WABC, leading his Yale Collegians Orchestra, and then on WEAF and the NBC Red Network beginning in February 1929.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369220677",
+     "n": 52,
+     "sentence": "From late 1687 to early 1698, Charpentier served as maître de musique (music master) to the Jesuits, working first for their collège of Louis-le-Grand (for which he wrote Celse martyr, David et Jonathas and where he was still employed in April 1691) and then for the church of Saint-Louis adjacent to the order's professed house on the rue Saint-Antoine.",
      "status": "settled"
     }
    ]

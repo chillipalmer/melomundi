@@ -1,30 +1,30 @@
 {
- "key": "Q711052|link|teacher_of|wd:Q181407",
- "musician": "Walter Piston",
- "musician_qid": "Q711052",
+ "key": "Q144622|fact|lived|wd:Q1372583|",
+ "musician": "Phil Collins",
+ "musician_qid": "Q144622",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q181407",
-  "reason": "Claude's stage check: database check: The matched item is an American actor, not the composer who studied with Piston.",
+  "role": "lived",
+  "place": "wd:Q1372583",
+  "reason": "Claude's stage check: database check: The sentence gives the address 453 Hanworth Road, and the fact names only the borough.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q181407",
+ "matched_to": "Q1372583",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "lived",
    "names_as_read": [
-    "Robert Middleton"
+    "Municipal Borough of Brentford and Chiswick"
    ],
-   "matched_label": "Robert Middleton",
-   "how": "searched",
+   "matched_label": "Municipal Borough of Brentford and Chiswick",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363601571",
-     "n": 20,
-     "sentence": "His students include Samuel Adler, Leroy Anderson, Arthur Berger, Leonard Bernstein, Gordon Binkerd, Elliott Carter, John Davison, Irving Fine, John Harbison, Karl Kohn, Ellis B. Kohs, Gail Kubik, Billy Jim Layton, Noël Lee, Robert Middleton, Robert Moevs, Daniel Pinkham, Mildred Barnes Royse, Frederic Rzewski, Allen Sapp, Harold Shapero, and Claudio Spies, as well as Frank D'Accone, Ann Ronell, Robert Strassburg, Yehudi Wyner, and William P. Perry.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
+     "n": 21,
+     "sentence": "The family had moved twice by the time Collins reached the age of three, settling at 453 Hanworth Road in the Municipal Borough of Brentford and Chiswick.",
      "status": "settled"
     }
    ]

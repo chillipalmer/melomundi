@@ -1,30 +1,30 @@
 {
- "key": "Q7565090|fact|studied|wd:Q1227526|",
- "musician": "Sourabhee Debbarma",
- "musician_qid": "Q7565090",
+ "key": "Q549689|link|influenced|wd:Q154792",
+ "musician": "Nicolas Gombert",
+ "musician_qid": "Q549689",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1227526",
-  "reason": "Claude's stage check: database check: Her school is in Agartala, India, but the match is St Paul's School in London.",
+  "type": "influenced",
+  "artist": "wd:Q154792",
+  "reason": "Claude's stage check: database check: Lasso used Gombert's music as source material; no influence on his own music is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1227526",
+ "matched_to": "Q154792",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "St Paul's School"
+    "Orlando di Lasso"
    ],
-   "matched_label": "St Paul's School",
-   "how": "searched",
+   "matched_label": "Orlande de Lassus",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391422079",
-     "n": 5,
-     "sentence": "She had done her education in St Paul's School, Agartala.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347985840",
+     "n": 58,
+     "sentence": "Gombert was one of the most renowned composers in Europe after the death of Josquin des Prez, as can be seen by the wide distribution of his music, the use of his music as source material for compositions by others, including Orlando di Lasso and Claudio Monteverdi.",
      "status": "settled"
     }
    ]

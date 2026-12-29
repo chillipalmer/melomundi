@@ -1,32 +1,30 @@
 {
- "key": "Q4517117|link|played_with|wd:Q951225",
- "musician": "Cholbon",
- "musician_qid": "Q4517117",
+ "key": "Q180278|fact|composed|wd:Q221507|",
+ "musician": "Charles Gounod",
+ "musician_qid": "Q180278",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q951225",
-  "reason": "Claude's stage check: database check: The sentence names Lipnitsky's later project Отзвуки Му, not the band Zvuki Mu.",
+  "role": "composed",
+  "place": "wd:Q221507",
+  "reason": "Claude's stage check: database check: The sentence says he settled there and absorbed the atmosphere, not that he wrote a work there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q951225",
+ "matched_to": "Q221507",
  "facts": [
   {
-   "role": "played_with",
+   "role": "composed",
    "names_as_read": [
-    "Отзвуки Му"
+    "Saint-Rémy-de-Provence"
    ],
-   "matched_label": "Zvuki Mu",
+   "matched_label": "Saint-Rémy-de-Provence",
    "how": "link",
-   "dates": [
-    "ноябре 2011 года"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
-     "n": 75,
-     "sentence": "Липницкого «Отзвуки Му», а также первое за много лет выступление в Москве в 2013 году (в рамках праздника Ысыах) — 13 июня в Московском доме национальностей и 15 июня в Коломенском парке.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
+     "n": 137,
+     "sentence": "Gounod vient s'installer à Saint-Rémy-de-Provence où sa musique s'imprègne de l'atmosphère du Midi et rencontre l'auteur du conte original, Frédéric Mistral.",
      "status": "settled"
     }
    ]

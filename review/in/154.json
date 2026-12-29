@@ -1,32 +1,32 @@
 {
- "key": "Q189164|fact|lived|wd:Q4164749|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q47447|fact|recorded|wd:Q1256786|",
+ "musician": "Ed Sheeran",
+ "musician_qid": "Q47447",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4164749",
-  "reason": "Claude's stage check: database check: The sentence gives house no. 36 on the street, but the fact has only the street.",
+  "role": "recorded",
+  "place": "wd:Q1256786",
+  "reason": "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios in east London.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4164749",
+ "matched_to": "Q1256786",
  "facts": [
   {
-   "role": "lived",
+   "role": "recorded",
    "names_as_read": [
-    "Долгоруковская улица"
+    "Sarm West Studios"
    ],
-   "matched_label": "Dolgorukovskaya Street",
+   "matched_label": "Sarm East Studios",
    "how": "link",
    "dates": [
-    "До 1899 года"
+    "15 November 2014"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 219,
-     "sentence": "До 1899 года Шаляпин жил во флигеле дома № 36 на Долгоруковской улице (не сохранился), затем — в доме № 9 по Большому Чернышевскому переулку.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
+     "n": 293,
+     "sentence": "On 15 November 2014, Sheeran joined the charity supergroup Band Aid 30 along with other British and Irish pop acts, recording the latest version of the track \"Do They Know It's Christmas?\" at Sarm West Studios in Notting Hill, London, to raise money for the West African Ebola virus epidemic.",
      "status": "settled"
     }
    ]

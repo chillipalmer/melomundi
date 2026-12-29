@@ -1,30 +1,37 @@
 {
- "key": "Q18243274|fact|born|wd:Q2184|",
- "musician": "Okna Tsahan Zam",
- "musician_qid": "Q18243274",
+ "key": "Q8446|fact|lived|wd:Q36405|",
+ "musician": "Kurt Cobain",
+ "musician_qid": "Q8446",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2184",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Kalmyk Autonomous Oblast, not just the Russian SFSR.",
+  "role": "lived",
+  "place": "wd:Q36405",
+  "reason": "Claude's stage check: database check: The item is Aberdeen in Scotland, but the sentences mean Aberdeen, Washington.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2184",
+ "matched_to": "Q36405",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Russian SFSR"
+    "Aberdeen"
    ],
-   "matched_label": "Russian Soviet Federative Socialist Republic",
-   "how": "link",
+   "matched_label": "Aberdeen",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1341946485",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Kalmyk Autonomous Oblast, Russian SFSR, USSR (now Republic of Kalmykia, Russia)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 69,
+     "sentence": "During his second year in high school, Cobain began living with his mother in Aberdeen.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
+     "n": 405,
+     "sentence": "In July 2021, the Washington State Department of Archaeology and Historic Preservation confirmed that Cobain's childhood home in Aberdeen would be included on their Heritage Register, and that the owner would be making it into an exhibit for people to visit.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q189164|fact|lived|wd:Q4384779|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q47447|link|work_performed_by|wd:Q41359948",
+ "musician": "Ed Sheeran",
+ "musician_qid": "Q47447",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4384779",
-  "reason": "Claude's stage check: database check: The address is that of the Palais Royal hotel in Saint Petersburg, but the item is a street in Rostov-on-Don.",
+  "type": "work_performed_by",
+  "artist": "wd:Q41359948",
+  "reason": "Claude's stage check: database check: The sentence gives only the song's release and does not say Sheeran wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4384779",
+ "matched_to": "Q41359948",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Пушкинская улица, 20"
+    "PrettyMuch"
    ],
-   "matched_label": "Pushkinskaya Street",
-   "how": "searched",
+   "matched_label": "PrettyMuch",
+   "how": "link",
    "dates": [
-    "1894—1895"
+    "21 June 2018"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 198,
-     "sentence": "* 1894—1895 — гостиница «Пале Ройяль» — Пушкинская улица, 20",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
+     "n": 170,
+     "sentence": "\"Trust Fund Baby\", by Why Don't We, was released on 1 February 2018, and \"Summer On You\", by PrettyMuch, was released on 21 June 2018.",
      "status": "settled"
     }
    ]

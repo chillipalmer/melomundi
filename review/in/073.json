@@ -1,52 +1,30 @@
 {
- "key": "Q4412230|link|collaborated|wd:Q4520041",
- "musician": "Arkady Severny",
- "musician_qid": "Q4412230",
+ "key": "Q190933|link|influenced|wd:Q316427",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4520041",
-  "reason": "Claude's stage check: database check: The sentence describes joint concerts, which is playing together and not a shared credited work.",
+  "type": "influenced",
+  "artist": "wd:Q316427",
+  "reason": "Claude's stage check: database check: The sentence says only that Feldman was ecstatic after a performance of Op. 21, not that it influenced his music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4520041",
+ "matched_to": "Q316427",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced",
    "names_as_read": [
-    "Владимир Шандриков"
+    "Morton Feldman"
    ],
-   "matched_label": "Vladimir Shandrikov",
-   "how": "searched",
-   "dates": [
-    "1977"
-   ],
+   "matched_label": "Morton Feldman",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
-     "n": 59,
-     "sentence": "Сначала в трёх концертах совместно с омским автором-исполнителем Владимиром Шандриковым, а позже, весной и летом 1977 года, — в двух сольных концертах.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Владимир Шандриков"
-   ],
-   "matched_label": "Vladimir Shandrikov",
-   "how": "searched",
-   "dates": [
-    "1977"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
-     "n": 59,
-     "sentence": "Сначала в трёх концертах совместно с омским автором-исполнителем Владимиром Шандриковым, а позже, весной и летом 1977 года, — в двух сольных концертах.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 511,
+     "sentence": "Among the New York School, John Cage and Morton Feldman first met in Carnegie Hall's lobby, ecstatic after a performance of Op. 21 by Dimitri Mitropoulos and the New York Philharmonic.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,48 @@
 {
- "key": "Q3595893|fact|died|wd:Q24947358|",
- "musician": "Zubeen Garg",
- "musician_qid": "Q3595893",
+ "key": "Q207947|link|influenced|wd:Q200867",
+ "musician": "Ralph Vaughan Williams",
+ "musician_qid": "Q207947",
  "mark": {
-  "role": "died",
-  "place": "wd:Q24947358",
-  "reason": "Claude's stage check: database check: He drowned in the sea near the island, and near a place does not count as that place.",
+  "type": "influenced",
+  "artist": "wd:Q200867",
+  "reason": "Claude's stage check: database check: The sentence only says Holst became a lifelong friend, not that he was influenced.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q24947358",
+ "matched_to": "Q200867",
  "facts": [
   {
-   "role": "died",
+   "role": "influenced",
    "names_as_read": [
-    "Lazarus Island"
+    "Gustav Holst"
    ],
-   "matched_label": "Lazarus Island",
+   "matched_label": "Gustav Holst",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392527479",
-     "n": 113,
-     "sentence": "He drowned while swimming in the sea without a life jacket near Lazarus Island, off Singapore.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 56,
+     "sentence": "In his second spell at the RCM (1895–1896) Vaughan Williams got to know a fellow student, Gustav Holst, who became a lifelong friend.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Gustav Holst"
+   ],
+   "matched_label": "Gustav Holst",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 56,
+     "sentence": "In his second spell at the RCM (1895–1896) Vaughan Williams got to know a fellow student, Gustav Holst, who became a lifelong friend.",
      "status": "settled"
     }
    ]

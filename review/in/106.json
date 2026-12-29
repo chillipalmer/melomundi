@@ -1,50 +1,32 @@
 {
- "key": "Q1072220|link|work_performed_by|wd:Q5980433",
- "musician": "Chico Che",
- "musician_qid": "Q1072220",
+ "key": "Q1450|link|played_with|wd:Q5218605",
+ "musician": "Bruno Mars",
+ "musician_qid": "Q1450",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q5980433",
-  "reason": "Claude's stage check: database check: The sentence means his son, the singer Chico Che Chico, not the band Los Temerarios de Chico Ché.",
+  "type": "played_with",
+  "artist": "wd:Q5218605",
+  "reason": "Claude's stage check: database check: The item is Daniel Rodríguez, an American singer, not the conga player and percussionist in Mars's band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5980433",
+ "matched_to": "Q5218605",
  "facts": [
   {
-   "role": "member_of",
+   "role": "played_with",
    "names_as_read": [
-    "Los Temerarios de Chico Che"
+    "Daniel Rodriguez"
    ],
-   "matched_label": "Los Temerarios de Chico Ché",
-   "how": "link",
-   "dates": [
-    "1966"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176430198",
-     "n": 8,
-     "sentence": "En 1966 ingresó a Los Temerarios de Chico Che, también conocido como Los Temerarios de Tabasco, un grupo que tocaba música instrumental, rock and roll y balada.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Chico Che Chico"
-   ],
-   "matched_label": "Los Temerarios de Chico Ché",
+   "matched_label": "Daniel Rodríguez",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2026–present"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176430198",
-     "n": 17,
-     "sentence": "Este último interpreta las canciones de su padre bajo el nombre artístico de Chico Che Chico.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
+     "n": 298,
+     "sentence": "* Daniel Rodriguez&nbsp;– congas, percussion (2026–present)",
      "status": "settled"
     }
    ]

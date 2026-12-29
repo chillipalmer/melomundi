@@ -1,30 +1,32 @@
 {
- "key": "Q335006|link|influenced_by|wd:Q143100",
- "musician": "Sergei Taneyev",
- "musician_qid": "Q335006",
+ "key": "Q108278|fact|performed|wd:Q279402|",
+ "musician": "Michael Praetorius",
+ "musician_qid": "Q108278",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q143100",
-  "reason": "Claude's stage check: database check: He engrossed himself in Josquin's music, but no influence on his own music is stated.",
+  "role": "performed",
+  "place": "wd:Q279402",
+  "reason": "Claude's stage check: database check: The sentence names only the city of Braunschweig, but the match is Brunswick Cathedral.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q143100",
+ "matched_to": "Q279402",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Josquin des Prez"
+    "Braunschweig"
    ],
-   "matched_label": "Josquin des Prez",
+   "matched_label": "Brunswick Cathedral",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1616"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387405434",
-     "n": 94,
-     "sentence": "He engrossed himself in the music of J. S. Bach, Palestrina, and such Flemish masters as Johannes Ockeghem, Josquin des Prez, and Orlande de Lassus.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
+     "n": 50,
+     "sentence": "* 1616: die Erbhuldigung für Herzog Friedrich Ulrich in Braunschweig und eine Taufe in Halle",
      "status": "settled"
     }
    ]

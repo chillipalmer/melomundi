@@ -1,32 +1,32 @@
 {
- "key": "Q915714|link|played_with|wd:Q7752823",
- "musician": "Bright Eyes",
- "musician_qid": "Q915714",
+ "key": "Q13003|link|member_of|wd:Q135486106",
+ "musician": "Arturo Toscanini",
+ "musician_qid": "Q13003",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7752823",
-  "reason": "Claude's stage check: database check: The sentence names Laura Burhenn herself, but the match is her band The Mynabirds.",
+  "type": "member_of",
+  "artist": "wd:Q135486106",
+  "reason": "Claude's stage check: database check: The student Toscanini played in the orchestra of the Teatro Regio in Parma, not the one in Turin.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7752823",
+ "matched_to": "Q135486106",
  "facts": [
   {
-   "role": "played_with",
+   "role": "member_of",
    "names_as_read": [
-    "Laura Burhenn"
+    "orchestra del Teatro Regio"
    ],
-   "matched_label": "The Mynabirds",
+   "matched_label": "Orchestra del Teatro Regio Torino",
    "how": "searched",
    "dates": [
-    "2011"
+    "1880"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378953342",
-     "n": 147,
-     "sentence": "* Laura Burhenn - sampler, keyboards, piano, backing vocals (2011)",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153681760",
+     "n": 9,
+     "sentence": "Nel 1880, studente tredicenne, gli venne concesso per un anno di essere violoncellista nell'orchestra del Teatro Regio.",
      "status": "settled"
     }
    ]

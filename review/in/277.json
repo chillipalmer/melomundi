@@ -1,60 +1,30 @@
 {
- "key": "Q97222180|link|played_with|wd:Q5252640",
- "musician": "Lyodra",
- "musician_qid": "Q97222180",
+ "key": "Q1203|fact|lived|wd:Q205380|",
+ "musician": "John Lennon",
+ "musician_qid": "Q1203",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5252640",
-  "reason": "Claude's stage check: database check: The sentence means Yovie Widianto himself, not the band Yovie & Nuno.",
+  "role": "lived",
+  "place": "wd:Q205380",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Bank Street, and the fact gives only Greenwich Village.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5252640",
+ "matched_to": "Q205380",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Yovie Widianto"
+    "Greenwich Village"
    ],
-   "matched_label": "Yovie & Nuno",
-   "how": "link",
-   "dates": [
-    "2021",
-    "March 3, 2023"
-   ],
+   "matched_label": "Greenwich Village",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 43,
-     "sentence": "In this album, she collaborated with musicians Dipha Barus, Ade Nurulianto, Anji, Yovie Widianto, Mario Gerardus Klau, Tohpati, and Laleilmanino; whom helped composed and produced the album.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 62,
-     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Yovie Widianto"
-   ],
-   "matched_label": "Yovie & Nuno",
-   "how": "link",
-   "dates": [
-    "March 3, 2023"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391686500",
-     "n": 62,
-     "sentence": "Later that year, on March 3, she collaborated with Tiara Andini and Ziva Magnolya to release a song titled \"Menyesal\", produced and accompanied by Yovie Widianto for his album project,Yovie & His Friend.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484932",
+     "n": 379,
+     "sentence": "Ono and Lennon moved to New York, to a flat on Bank Street, Greenwich Village.",
      "status": "settled"
     }
    ]

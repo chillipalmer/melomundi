@@ -1,30 +1,32 @@
 {
- "key": "Q1543041|link|collaborated|wd:Q1562542",
- "musician": "The Osmonds",
- "musician_qid": "Q1543041",
+ "key": "Q208537|fact|performed|wd:Q81398|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1562542",
-  "reason": "Claude's stage check: database check: Barnum only arranged the album, and arranging is not collaboration.",
+  "role": "performed",
+  "place": "wd:Q81398",
+  "reason": "Claude's stage check: database check: The sentence says only that a work was premiered in Acapulco, not that Casals performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1562542",
+ "matched_to": "Q81398",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "H. B. Barnum"
+    "Acapulco"
    ],
-   "matched_label": "H. B. Barnum II",
+   "matched_label": "Acapulco",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1960"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393730652",
-     "n": 105,
-     "sentence": "\"Love Me for a Reason\" was the title track to the album of the same name, which featured a blue-eyed soul format (their fourth style change in less than a decade) arranged by H.&nbsp;B. Barnum.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 759,
+     "sentence": "L'estrena completa tingué lloc a Acapulco el 1960, en homenatge al suport de Mèxic als exiliats republicans.",
      "status": "settled"
     }
    ]

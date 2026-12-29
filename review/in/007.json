@@ -1,30 +1,52 @@
 {
- "key": "Q2831760|fact|lived|wd:Q25118677|",
- "musician": "Alberto Cortez",
- "musician_qid": "Q2831760",
+ "key": "Q4214|link|work_performed_by|wd:Q7398700",
+ "musician": "Adam de la Halle",
+ "musician_qid": "Q4214",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q25118677",
-  "reason": "Claude's stage check: database check: The item is a street in Madrid, but he took the name during his early orchestra days in Argentina.",
+  "type": "work_performed_by",
+  "artist": "wd:Q7398700",
+  "reason": "Claude's stage check: database check: The sentence names Gareth Koch, but the item is the group Saffire.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q25118677",
+ "matched_to": "Q7398700",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "calle Hernán Cortés"
+    "Gareth Koch"
    ],
-   "matched_label": "calle de Hernán Cortés",
+   "matched_label": "Saffire",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1998"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 19,
-     "sentence": "Fue en esta época cuando adoptó el nombre de Alberto Cortez, pues a los miembros de la orquesta no les resultaba muy comercial el apellido García y como vivía en la calle Hernán Cortés alguien sugirió el nombre de Alberto Cortés, que finalmente se remozó terminándolo en zeta y sin tilde.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388923695",
+     "n": 54,
+     "sentence": "* 1998 – \"Robin Loves Me\" arranged for solo guitar (and performed by) Gareth Koch as the final track of his \"Carmina Burana\" CD released by ABC Classics in 2006.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Gareth Koch"
+   ],
+   "matched_label": "Saffire",
+   "how": "searched",
+   "dates": [
+    "1998"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388923695",
+     "n": 54,
+     "sentence": "* 1998 – \"Robin Loves Me\" arranged for solo guitar (and performed by) Gareth Koch as the final track of his \"Carmina Burana\" CD released by ABC Classics in 2006.",
      "status": "settled"
     }
    ]

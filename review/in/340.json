@@ -1,32 +1,30 @@
 {
- "key": "Q5886033|link|student_of|wd:Q4918639",
- "musician": "Raghunath Panigrahi",
- "musician_qid": "Q5886033",
+ "key": "Q57226|link|teacher_of|wd:Q507807",
+ "musician": "Louis Spohr",
+ "musician_qid": "Q57226",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4918639",
-  "reason": "Claude's stage check: database check: The item is a former Chief Minister of Odisha, not the pandit who taught Odissi music.",
+  "type": "teacher_of",
+  "artist": "wd:Q507807",
+  "reason": "Claude's stage check: database check: The sentence is only a bare name in a list and does not state that Spohr taught Hartmann.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4918639",
+ "matched_to": "Q507807",
  "facts": [
   {
-   "role": "student_of",
+   "role": "teacher_of",
    "names_as_read": [
-    "ବିଶ୍ୱନାଥ ଦାସ"
+    "Johann Peter Emilius Hartmann"
    ],
-   "matched_label": "Biswonath Das",
-   "how": "searched",
-   "dates": [
-    "୧୯୪୧ରୁ ୧୯୪୮"
-   ],
+   "matched_label": "Johan Peter Emilius Hartmann",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "or",
-     "url": "https://or.wikipedia.org/w/index.php?oldid=562730",
-     "n": 3,
-     "sentence": "୧୯୪୧ରୁ ୧୯୪୮ ମସିହା ପର୍ଯ୍ୟନ୍ତ ପଣ୍ଡିତ ବିଶ୍ୱନାଥ ଦାସ ଏବଂ ପଣ୍ଡିତ ନରସିଂହ ନନ୍ଦଙ୍କଠାରୁ ପାରମ୍ପରିକ ଓଡ଼ିଶୀ ସଙ୍ଗୀତ ଶିକ୍ଷା କରିଥିଲେ ।",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=268162046",
+     "n": 196,
+     "sentence": "* Johann Peter Emilius Hartmann",
      "status": "settled"
     }
    ]

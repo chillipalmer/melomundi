@@ -1,32 +1,30 @@
 {
- "key": "Q12488127|link|played_with|wd:Q10859808",
- "musician": "Judika",
- "musician_qid": "Q12488127",
+ "key": "Q1270304|fact|born|wd:Q12047|",
+ "musician": "Heinrich von Mügeln",
+ "musician_qid": "Q1270304",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10859808",
-  "reason": "Claude's stage check: database check: The sentence only lists senior singers and does not say Judika performed with Cakra Khan.",
+  "role": "born",
+  "place": "wd:Q12047",
+  "reason": "Claude's stage check: database check: The birthplace is only inferred, and the sentence says the name could mean three different places.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10859808",
+ "matched_to": "Q12047",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Cakra Khan"
+    "Mügeln"
    ],
-   "matched_label": "Cakra Khan",
-   "how": "link",
-   "dates": [
-    "Juni, 2015"
-   ],
+   "matched_label": "Mügeln",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30092196",
-     "n": 111,
-     "sentence": "Sementara itu penyanyi senior diwakili Candil, Melly Goeslaw, Cakra Khan dan Inka Christie.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=270888019",
+     "n": 12,
+     "sentence": "In dieser Widmung schreibt er außerdem über sich selbst „ich Hainreich von Müglein, gesessen pey der Elbe in dem land zü Meissen“, daraus wurde geschlossen, dass er aus einem Ort namens Mügeln in der Markgrafschaft Meißen stammte, wo sich die Angabe auf drei verschiedene Orte beziehen könnte.",
      "status": "settled"
     }
    ]

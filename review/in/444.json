@@ -1,0 +1,35 @@
+{
+ "key": "Q191499|fact|performed|wd:Q189074|",
+ "musician": "Scott Joplin",
+ "musician_qid": "Q191499",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q189074",
+  "reason": "Claude's stage check: database check: The sentence says he invited an audience to hear the work, not that he performed it himself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q189074",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Harlem"
+   ],
+   "matched_label": "Harlem",
+   "how": "link",
+   "dates": [
+    "1915"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663743",
+     "n": 92,
+     "sentence": "In 1915, as a last-ditch effort to see it performed, he invited a small audience to hear it at a rehearsal hall in Harlem.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

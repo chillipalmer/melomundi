@@ -1,30 +1,32 @@
 {
- "key": "Q5904494|fact|lived|wd:Q1335|",
- "musician": "Hugo Giménez Agüero",
- "musician_qid": "Q5904494",
+ "key": "Q15869|link|performed_work_by|wd:Q753905",
+ "musician": "Freddie Mercury",
+ "musician_qid": "Q15869",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1335",
-  "reason": "Claude's stage check: database check: The sentence says Giménez Agüero stopped in Montevideo before Buenos Aires, not that it was a home.",
+  "type": "performed_work_by",
+  "artist": "wd:Q753905",
+  "reason": "Claude's stage check: database check: The Platters had the 1950s hit with the song; the sentence does not say they wrote it, and it was written by Buck Ram.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1335",
+ "matched_to": "Q753905",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Montevideo"
+    "the Platters"
    ],
-   "matched_label": "Montevideo",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "The Platters",
+   "how": "link",
+   "dates": [
+    "1987"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176663698",
-     "n": 7,
-     "sentence": "Recaló en Montevideo y luego en Buenos Aires.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
+     "n": 142,
+     "sentence": "In addition to the two solo albums, Mercury released several singles, including his own version of the 1950s hit \"The Great Pretender\" by the Platters, which peaked at number four in the UK in 1987.",
      "status": "settled"
     }
    ]

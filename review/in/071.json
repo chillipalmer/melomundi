@@ -1,32 +1,30 @@
 {
- "key": "Q4412230|fact|studied|wd:Q10902271|",
- "musician": "Arkady Severny",
- "musician_qid": "Q4412230",
+ "key": "Q190933|link|influenced|wd:Q180727",
+ "musician": "Anton Webern",
+ "musician_qid": "Q190933",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q10902271",
-  "reason": "Claude's stage check: database check: School No. 25 is in Ivanovo, Russia, not Beijing.",
+  "type": "influenced",
+  "artist": "wd:Q180727",
+  "reason": "Claude's stage check: database check: The sentence says only that Cage was ecstatic after hearing Op. 21, not that Webern influenced Cage's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q10902271",
+ "matched_to": "Q180727",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "средняя школа № 25"
+    "John Cage"
    ],
-   "matched_label": "Beijing No. 25 Middle School",
-   "how": "searched",
-   "dates": [
-    "1956"
-   ],
+   "matched_label": "John Cage",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156579278",
-     "n": 6,
-     "sentence": "В 1956 году окончил среднюю школу № 25 города Иваново.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "n": 511,
+     "sentence": "Among the New York School, John Cage and Morton Feldman first met in Carnegie Hall's lobby, ecstatic after a performance of Op. 21 by Dimitri Mitropoulos and the New York Philharmonic.",
      "status": "settled"
     }
    ]

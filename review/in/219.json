@@ -1,30 +1,32 @@
 {
- "key": "Q9012072|fact|studied|wd:Q42533538|",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q215308|link|influenced|wd:Q3619317",
+ "musician": "Giulio Caccini",
+ "musician_qid": "Q215308",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q42533538",
-  "reason": "Claude's stage check: database check: The item is a seminary in Toledo, Spain, but the sentence means San José in Cuernavaca, Mexico.",
+  "type": "influenced",
+  "artist": "wd:Q3619317",
+  "reason": "Claude's stage check: database check: Brunelli's dedication praises Caccini as a pioneer but does not state an influence on his own music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q42533538",
+ "matched_to": "Q3619317",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "Seminario Conciliar de San José"
+    "Antonio Brunelli"
    ],
-   "matched_label": "Conciliar Seminary of San Ildefonso (Toledo)",
+   "matched_label": "Antonio Brunelli",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1612"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 8,
-     "sentence": "A pesar de la negativa de su padre, insistió en emprender una vida sacerdotal y a los catorce años se inscribió como seminarista en el Seminario Conciliar de San José, en Cuernavaca, Morelos.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=149094193",
+     "n": 36,
+     "sentence": "Antonio Brunelli, nel dedicargli i suoi Canoni varii musicali sopra un soggetto solo (Venezia, 1612), lo riconobbe come colui che «aveva sparso i primi semi della vera maniera di comporre madrigali, canzonette e arie in istile rappresentativo».",
      "status": "settled"
     }
    ]

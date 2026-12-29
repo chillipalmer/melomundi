@@ -1,55 +1,30 @@
 {
- "key": "Q1974797|link|work_performed_by|wd:Q4284783",
- "musician": "Igor Nikolayev",
- "musician_qid": "Q1974797",
+ "key": "Q75854|link|student_of|wd:Q1047830",
+ "musician": "Georg Philipp Telemann",
+ "musician_qid": "Q75854",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4284783",
-  "reason": "Claude's stage check: database check: The sentence only names Matetsky and Nikolayev together and does not say Matetsky performed Nikolayev's work.",
+  "type": "student_of",
+  "artist": "wd:Q1047830",
+  "reason": "Claude's stage check: database check: The sentence only says Calvör encouraged Telemann, not that he taught him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4284783",
+ "matched_to": "Q1047830",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Владимир Матецкий"
+    "Caspar Calvör"
    ],
-   "matched_label": "Vladimir Matetsky",
+   "matched_label": "Caspar Calvör",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 331,
-     "sentence": "Владимира Матецкого и Игоря Николаева) — исп.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 456,
-     "sentence": "Пугачёва, Л. Дербенёв, М. Танич, Л. Козлова, И. Крутой, В. Матецкий, И. Резник, В. Сауткин, В. Пресняков (ст), В. Пресняков (мл), А. Макаревич, И. Кохановский, Е. Евтушенко, А. Вознесенский и другие.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Владимир Матецкий"
-   ],
-   "matched_label": "Vladimir Matetsky",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 332,
-     "sentence": "Владимир Матецкий и Игорь Николаев",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273385985",
+     "n": 46,
+     "sentence": "Wahrscheinlich wussten sie nicht, dass der dortige Superintendent Caspar Calvör sich in seinen Schriften intensiv mit Musik beschäftigte und Telemann förderte.",
      "status": "settled"
     }
    ]

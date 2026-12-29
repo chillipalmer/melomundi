@@ -1,39 +1,65 @@
 {
- "key": "Q1929280|fact|performed|wd:Q129846|",
- "musician": "Alexander Arkhangelsky",
- "musician_qid": "Q1929280",
+ "key": "Q314765|link|work_performed_by|wd:Q493738",
+ "musician": "Alessandro Stradella",
+ "musician_qid": "Q314765",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q129846",
-  "reason": "Claude's stage check: database check: He sang in the Pokrovsky Cathedral in Narovchat, but the item is St. Basil's Cathedral in Moscow.",
+  "type": "work_performed_by",
+  "artist": "wd:Q493738",
+  "reason": "Claude's stage check: database check: The item is the Italian novelist born in 1952, not the conductor of Ensemble Mare Nostrum.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q129846",
+ "matched_to": "Q493738",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Покровский собор"
+    "Andrea De Carlo"
    ],
-   "matched_label": "St. Basil's Cathedral",
+   "matched_label": "Andrea De Carlo",
    "how": "searched",
-   "dates": [
-    "1850-х годах"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154387628",
-     "n": 2,
-     "sentence": "[[Файл:Покровский собор Наровчат.JPG|thumb|Покровский собор в Наровчате. Здесь А. А. Архангельский пел отроком в 1850-х годах|left]] Родился в селе Старое Тезиково Наровчатского уезда Пензенской губернии.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 74,
+     "sentence": "*Stradella: La forza delle stelle (serenata) - Nora Tabbush, Claudia Di Carlo, Raffele Pé, Maurizio Dalena & Mauro Borgioni, Ensemble Mare Nostrum, Andrea De Carlo.",
      "status": "settled"
     },
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154387628",
-     "n": 3,
-     "sentence": "В 1850-х годах пел отроком в Покровском соборе в Наровчате.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 76,
+     "sentence": "*Stradella: San Giovanni Crisostomo (oratorio) - Arianna Vendittelli, Matteo Bellotto, Filippo Mineccia, Luca Cervoni & Nora Tabbush Ensemble Mare Nostrum, Andrea De Carlo.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 79,
+     "sentence": "Ensemble Mare Nostrum, Andrea De Carlo.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 82,
+     "sentence": "Ensemble Mare Nostrum, Andrea De Carlo.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 85,
+     "sentence": "Il Pomo d'Oro, Andrea De Carlo.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 88,
+     "sentence": "Ensemble Mare Nostrum, Andrea De Carlo.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q4123831|link|performed_work_by|wd:Q36153",
- "musician": "Gaby Amarantos",
- "musician_qid": "Q4123831",
+ "key": "Q187192|fact|died|wd:Q90|",
+ "musician": "Erik Satie",
+ "musician_qid": "Q187192",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q36153",
-  "reason": "Claude's stage check: database check: Hoje Eu Tô Solteira is a new version of Single Ladies under its own title, which counts as her own work, not a performance of Beyoncé's.",
+  "role": "died",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says only that he was taken to the Hôpital Saint-Joseph and diagnosed, not that he died there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q36153",
+ "matched_to": "Q90",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "died",
    "names_as_read": [
-    "Beyoncé"
+    "Paris"
    ],
-   "matched_label": "Beyoncé",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Paris",
+   "how": "searched",
+   "dates": [
+    "1 July"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73766353",
-     "n": 5,
-     "sentence": "Ficou conhecida nacionalmente após lançar a música \"Hoje Eu Tô Solteira\", uma versão da música \"Single Ladies\", da cantora americana Beyoncé.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
+     "n": 128,
+     "sentence": "He was taken to the Hôpital Saint-Joseph in Paris, diagnosed with cirrhosis of the liver.",
      "status": "settled"
     }
    ]

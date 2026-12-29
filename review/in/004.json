@@ -1,39 +1,30 @@
 {
- "key": "Q16840946|fact|performed|wd:Q3849540|",
- "musician": "Al Hurricane",
- "musician_qid": "Q16840946",
+ "key": "Q192185|link|influenced|wd:Q16246495",
+ "musician": "Aaron Copland",
+ "musician_qid": "Q192185",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3849540",
-  "reason": "Claude's stage check: database check: The item is a ghost town in Missouri, not the club The Far West.",
+  "type": "influenced",
+  "artist": "wd:Q16246495",
+  "reason": "Claude's stage check: database check: The sentence is only a listing of the band's version of \"Hoedown\" and states no influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3849540",
+ "matched_to": "Q16246495",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "The Far West"
+    "Annie Moses Band"
    ],
-   "matched_label": "Far West",
-   "how": "searched",
-   "dates": [
-    "early 1980s"
-   ],
+   "matched_label": "Annie Moses Band",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
-     "n": 48,
-     "sentence": "During the late 1960s, Al Hurricane, Tiny Morrie, and Bennie Sanchez purchased The Sky Line Club and renamed it \"The Far West\" in the early 1970s. From here Al performed with a band billed as Al Hurricane Band.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
-     "n": 52,
-     "sentence": "During Selena's concert in the early 1980s at The Far West, which Bennie Sanchez promoted, Selena met Al Hurricane and heard him perform his song \"Sentimiento\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
+     "n": 352,
+     "sentence": "* \"Hoedown\" – Annie Moses Band",
      "status": "settled"
     }
    ]

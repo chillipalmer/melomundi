@@ -1,37 +1,30 @@
 {
- "key": "Q681634|link|performed_work_by|wd:Q360206",
- "musician": "Julián Carrillo",
- "musician_qid": "Q681634",
+ "key": "Q185812|fact|performed|wd:Q207461|",
+ "musician": "Isaac Albéniz",
+ "musician_qid": "Q185812",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q360206",
-  "reason": "Claude's stage check: database check: The sentences only say he introduced and promoted Ponce's music, not that he performed it.",
+  "role": "performed",
+  "place": "wd:Q207461",
+  "reason": "Claude's stage check: database check: The sentence says northern Spain, but the match is the overview item \"geography of Spain\".",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q360206",
+ "matched_to": "Q207461",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Manuel M. Ponce"
+    "northern Spain"
    ],
-   "matched_label": "Manuel Ponce",
-   "how": "link",
+   "matched_label": "geography of Spain",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375675708",
-     "n": 65,
-     "sentence": "He also introduced Mexican composers Manuel M. Ponce, Antonio Gómezanda, Juan León Mariscal, and himself, among others.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173922149",
-     "n": 44,
-     "sentence": "Carrillo dio importancia a la promoción de música de compositores mexicanos como Manuel M. Ponce, Antonio Gomezanda y Juan León Mariscal.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393535039",
+     "n": 14,
+     "sentence": "Albéniz's concert career began at the age of nine when his father toured both Isaac and his sister, Clementina, throughout northern Spain.",
      "status": "settled"
     }
    ]

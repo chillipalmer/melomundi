@@ -1,48 +1,30 @@
 {
- "key": "Q4200660|link|collaborated|wd:Q4131328",
- "musician": "Broery Marantika",
- "musician_qid": "Q4200660",
+ "key": "Q29564107|fact|recorded|wd:Q2907228|",
+ "musician": "Billie Eilish",
+ "musician_qid": "Q29564107",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4131328",
-  "reason": "Claude's stage check: database check: The sentence is only a song title and does not mention Rossa or any shared work.",
+  "role": "recorded",
+  "place": "wd:Q2907228",
+  "reason": "Claude's stage check: database check: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4131328",
+ "matched_to": "Q2907228",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "Rossa"
+    "Blue Room"
    ],
-   "matched_label": "Rossa",
+   "matched_label": "Blue Room",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
-     "n": 58,
-     "sentence": "* Antara Cinta dan Dusta",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Rossa"
-   ],
-   "matched_label": "Rossa",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
-     "n": 58,
-     "sentence": "* Antara Cinta dan Dusta",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332492",
+     "n": 100,
+     "sentence": "On November 7, 2019, Jack White's Third Man Records announced that the label would release an acoustic live album of Eilish's performance from the record label's Blue Room, exclusively sold on vinyl at Third Man retail locations in Nashville and Detroit.",
      "status": "settled"
     }
    ]

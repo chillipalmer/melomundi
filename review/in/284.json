@@ -1,30 +1,76 @@
 {
- "key": "Q3972370|fact|studied|wd:Q7397107|",
- "musician": "Maria Cordero",
- "musician_qid": "Q3972370",
+ "key": "Q636408|link|influenced|wd:Q504512",
+ "musician": "José Maurício Nunes Garcia",
+ "musician_qid": "Q636408",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7397107",
-  "reason": "Claude's stage check: database check: The item is a school in Hong Kong, while the sentence means a school near her home in Macau.",
+  "type": "influenced",
+  "artist": "wd:Q504512",
+  "reason": "Claude's stage check: database check: The sentence says he was a pupil of Nunes Garcia, not that his music was influenced by him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7397107",
+ "matched_to": "Q504512",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "嘉諾撒聖心中學小學部"
+    "Francisco Manuel da Silva"
    ],
-   "matched_label": "Sacred Heart Canossian College",
-   "how": "searched",
+   "matched_label": "Francisco Manuel da Silva",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96119235",
-     "n": 5,
-     "sentence": "瑪俐亞在葡屬澳門出生，早年在普濟禪院所在地觀音堂街的舊樓生活，曾就讀住所附近美副將大馬路的嘉諾撒聖心中學小學部。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372978582",
+     "n": 249,
+     "sentence": "In 1842 he made the first steps to restore the musical activity at the Imperial Chapel, nominating Francisco Manuel da Silva, a former pupil of Nunes Garcia, as the Chapel Master.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Francisco Manuel da Silva"
+   ],
+   "matched_label": "Francisco Manuel da Silva",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372978582",
+     "n": 249,
+     "sentence": "In 1842 he made the first steps to restore the musical activity at the Imperial Chapel, nominating Francisco Manuel da Silva, a former pupil of Nunes Garcia, as the Chapel Master.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
+     "n": 17,
+     "sentence": "José Maurício manteve ainda uma escola gratuita de música e formou alunos como Francisco Manuel da Silva, Cândido Inácio da Silva e Francisco da Luz Pinto.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
+     "n": 75,
+     "sentence": "Entre seus alunos estiveram Francisco Manuel da Silva, Cândido Inácio da Silva e Francisco da Luz Pinto.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
+     "n": 345,
+     "sentence": "Entre seus alunos estiveram Francisco Manuel da Silva, Cândido Inácio da Silva, Francisco da Luz Pinto, Francisco da Motta e o padre Manoel Alves Carneiro.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
+     "n": 467,
+     "sentence": "Com a reestruturação da Capela Real (renomeada Capela Imperial) no reinado de dom Pedro II, posta sob a direção de Francisco Manuel da Silva, um antigo aluno de José Maurício, Ver nota algumas de suas composições voltaram ao repertório oficial, embora rearranjadas para se conformarem aos gostos românticos então prevalentes.",
      "status": "settled"
     }
    ]

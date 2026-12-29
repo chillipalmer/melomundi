@@ -1,32 +1,32 @@
 {
- "key": "Q915714|link|played_with|wd:Q15052968",
- "musician": "Bright Eyes",
- "musician_qid": "Q915714",
+ "key": "Q13003|fact|performed|wd:Q174|",
+ "musician": "Arturo Toscanini",
+ "musician_qid": "Q13003",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q15052968",
-  "reason": "Claude's stage check: database check: The sentence names Alex Levine, a person, but the match is his band The So So Glos.",
+  "role": "performed",
+  "place": "wd:Q174",
+  "reason": "Claude's stage check: database check: The sentence is about the conductor Miguez and the orchestra in São Paulo and does not say Toscanini performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15052968",
+ "matched_to": "Q174",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Alex \"Orange Drink\" Levine"
+    "São Paulo"
    ],
-   "matched_label": "The So So Glos",
-   "how": "link",
+   "matched_label": "São Paulo",
+   "how": "searched",
    "dates": [
-    "2024–present"
+    "1886"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378953342",
-     "n": 136,
-     "sentence": "* Alex \"Orange Drink\" Levine – bass, backing vocals (2024–present)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393706346",
+     "n": 10,
+     "sentence": "After performing in São Paulo, the locally hired conductor, Leopoldo Miguez relinquished the post a few hours before the performance of Aida in Rio de Janeiro on June 25, telling the newspapers that his decision had been caused by the behavior of the orchestra, who apparently thought that Miguez was inadequate to conduct opera (reviews of his performance in São Paulo reflected the orchestra's sentiment).",
      "status": "settled"
     }
    ]

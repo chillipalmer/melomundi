@@ -1,32 +1,30 @@
 {
- "key": "Q3815411|fact|performed|wd:Q19796625|",
- "musician": "Esperanza Iris",
- "musician_qid": "Q3815411",
+ "key": "Q153637|link|work_performed_by|wd:Q106119760",
+ "musician": "Dieterich Buxtehude",
+ "musician_qid": "Q153637",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q19796625",
-  "reason": "Claude's stage check: database check: The Teatro Principal meant is most likely the Mexico City theatre where Curti's work played, not the one in Guanajuato.",
+  "type": "work_performed_by",
+  "artist": "wd:Q106119760",
+  "reason": "Claude's stage check: database check: The sentence means the counter-tenor, but the item is a Dutch politician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q19796625",
+ "matched_to": "Q106119760",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Teatro Principal"
+    "Peter de Groot"
    ],
-   "matched_label": "Teatro Principal (Guanajuato)",
+   "matched_label": "Peter de Groot",
    "how": "link",
-   "dates": [
-    "1902"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383151538",
-     "n": 3,
-     "sentence": "Then in 1902 in the Teatro Principal she participated in Curti's , for which she won the respect of the public.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392627062",
+     "n": 159,
+     "sentence": "** Membra Jesu Nostri, Netherlands Bach Society, Jos van Veldhoven (cond), vocalists Anne Grimm, Johannette Zomer sopranos, Peter de Groot counter-tenor, Andrew Tortise tenor, Bas Ramselaar bass (the soloists act as the chorus), Channel Classics CCS SA 24006; this SACD also features the Fried- und Freudenreiche Hinfarth (BuxWV 76), a series of 2 aria's, sung by Johannette Zomer",
      "status": "settled"
     }
    ]

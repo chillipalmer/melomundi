@@ -1,30 +1,40 @@
 {
- "key": "Q260885|link|work_performed_by|wd:Q4146749",
- "musician": "Aleksandra Pakhmutova",
- "musician_qid": "Q260885",
+ "key": "Q312615|fact|active|wd:Q754194|",
+ "musician": "Adrian Willaert",
+ "musician_qid": "Q312615",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4146749",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not say the choir performed Pakhmutova's work.",
+  "role": "active",
+  "place": "wd:Q754194",
+  "reason": "Claude's stage check: database check: He was maestro di cappella of St Mark's Basilica, but the item is its bell tower.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4146749",
+ "matched_to": "Q754194",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "active",
    "names_as_read": [
-    "Государственный академический русский народный хор им. М. Е. Пятницкого"
+    "St. Mark's"
    ],
-   "matched_label": "Pyatnitsky Choir",
-   "how": "link",
-   "dates": [],
+   "matched_label": "St Mark's Campanile",
+   "how": "searched",
+   "dates": [
+    "1527",
+    "1527-1562"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156429350",
-     "n": 278,
-     "sentence": "Кристалинская, Государственный академический русский народный хор им. М. Е. Пятницкого.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381884505",
+     "n": 15,
+     "sentence": "Willaert's most significant appointment came with his selection in 1527 as maestro di cappella of St. Mark's at Venice.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381884505",
+     "n": 17,
+     "sentence": "From his appointment in 1527 until his death in 1562, Willaert retained the post at St. Mark's.",
      "status": "settled"
     }
    ]

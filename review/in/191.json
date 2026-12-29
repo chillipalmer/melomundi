@@ -1,32 +1,30 @@
 {
- "key": "Q382748|fact|studied|wd:Q6842463|",
- "musician": "Howard Hanson",
- "musician_qid": "Q382748",
+ "key": "Q15869|fact|lived|wd:Q22890|",
+ "musician": "Freddie Mercury",
+ "musician_qid": "Q15869",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q6842463",
-  "reason": "Claude's stage check: database check: The sentence means Luther College in Wahoo, while the item is Midland University in Fremont, another town.",
+  "role": "lived",
+  "place": "wd:Q22890",
+  "reason": "Claude's stage check: database check: The sentence says only that a bungalow was built in Ireland and that Hutton later moved there, not that Mercury lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6842463",
+ "matched_to": "Q22890",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Luther College"
+    "Ireland"
    ],
-   "matched_label": "Midland University",
-   "how": "link",
-   "dates": [
-    "1911"
-   ],
+   "matched_label": "Ireland",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392708047",
-     "n": 5,
-     "sentence": "Later, he studied at Luther College in Wahoo, receiving a diploma in 1911, then at the Institute of Musical Art, the forerunner of the Juilliard School, in New York City, where he studied with the composer and music theorist Percy Goetschius in 1914.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
+     "n": 185,
+     "sentence": "Hutton later relocated from London to the bungalow he and Mercury had built for themselves in Ireland.",
      "status": "settled"
     }
    ]

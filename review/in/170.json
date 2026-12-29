@@ -1,30 +1,48 @@
 {
- "key": "Q288560|fact|performed|wd:Q25395|",
- "musician": "George Thorogood",
- "musician_qid": "Q288560",
+ "key": "Q187192|link|teacher_of|wd:Q186264",
+ "musician": "Erik Satie",
+ "musician_qid": "Q187192",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q25395",
-  "reason": "Claude's stage check: database check: The item is Newark, New Jersey, but the sentence says Newark, Delaware.",
+  "type": "teacher_of",
+  "artist": "wd:Q186264",
+  "reason": "Claude's stage check: database check: The sentence only places Milhaud in a group of young composers and states no teaching by Satie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q25395",
+ "matched_to": "Q186264",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Newark"
+    "Darius Milhaud"
    ],
-   "matched_label": "Newark",
-   "how": "searched",
+   "matched_label": "Darius Milhaud",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242181880",
+     "n": 123,
+     "sentence": "Il eut une certaine influence sur les musiciens du groupe des six Darius Milhaud, Georges Auric, Francis Poulenc, et dans une moindre mesure sur Stravinsky, Maurice Ravel et Claude Debussy.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Darius Milhaud"
+   ],
+   "matched_label": "Darius Milhaud",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392387101",
-     "n": 18,
-     "sentence": "The band's first shows were in the Rathskeller bar at the University of Delaware and at Deer Park Tavern, both in Newark, Delaware.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
+     "n": 99,
+     "sentence": "First were the \"jeunes\" – those associated with Ravel – and then a group known at first as the \"nouveaux jeunes\", later called Les Six, including Georges Auric, Louis Durey, Arthur Honegger, and Germaine Tailleferre, joined later by Francis Poulenc and Darius Milhaud.",
      "status": "settled"
     }
    ]

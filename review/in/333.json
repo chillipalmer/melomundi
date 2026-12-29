@@ -1,37 +1,30 @@
 {
- "key": "Q111395528|fact|performed|wd:Q1048642|",
- "musician": "Phó Thị Kim Đức",
- "musician_qid": "Q111395528",
+ "key": "Q550701|link|work_performed_by|wd:Q38593392",
+ "musician": "Louis Moreau Gottschalk",
+ "musician_qid": "Q550701",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1048642",
-  "reason": "Claude's stage check: database check: The sentence gives the exact venue and address, 52 Tô Ngọc Vân, so the district alone is less specific.",
+  "type": "work_performed_by",
+  "artist": "wd:Q38593392",
+  "reason": "Claude's stage check: database check: The item is Martin Philip, a baker and banjoist, not the pianist Philip Martin.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1048642",
+ "matched_to": "Q38593392",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Hà Nội"
+    "Philip Martin"
    ],
-   "matched_label": "Tây Hồ",
-   "how": "correction",
+   "matched_label": "Martin Philip",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=74719081",
-     "n": 6,
-     "sentence": "14 tuổi, bà tham gia chương trình nghệ thuật từ thiện tại sân khấu nhà hát lớn Hà Nội ngay trong Tuần lễ vàng để quyên góp ủng hộ Chính phủ cách mạng lâm thời Việt Nam.",
-     "status": "settled"
-    },
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=74719081",
-     "n": 18,
-     "sentence": "Trước đây, giáo phường biểu diễn Kim Đức Ca Quán, 52 Tô Ngọc Vân, Tây Hồ, Hà Nội.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
+     "n": 41,
+     "sentence": "According to an essay by Jeremy Nicholas for the booklet accompanying the recording \"Gottschalk Piano Music\" performed by Philip Martin on the Hyperion label, \"He died&nbsp;... of empyema, the result of a ruptured abscess in the abdomen.\"",
      "status": "settled"
     }
    ]

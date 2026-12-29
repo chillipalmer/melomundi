@@ -1,48 +1,30 @@
 {
- "key": "Q4200660|link|played_with|wd:Q4131328",
- "musician": "Broery Marantika",
- "musician_qid": "Q4200660",
+ "key": "Q208338|link|collaborated|wd:Q312784",
+ "musician": "Baldassare Galuppi",
+ "musician_qid": "Q208338",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4131328",
-  "reason": "Claude's stage check: database check: The sentence gives only a song title and does not name Rossa.",
+  "type": "collaborated",
+  "artist": "wd:Q312784",
+  "reason": "Claude's stage check: database check: Marcello only got Galuppi into Lotti's school; no shared work is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4131328",
+ "matched_to": "Q312784",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Rossa"
+    "Benedetto Marcello"
    ],
-   "matched_label": "Rossa",
-   "how": "searched",
+   "matched_label": "Benedetto Marcello",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
-     "n": 58,
-     "sentence": "* Antara Cinta dan Dusta",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Rossa"
-   ],
-   "matched_label": "Rossa",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30372034",
-     "n": 58,
-     "sentence": "* Antara Cinta dan Dusta",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153042449",
+     "n": 5,
+     "sentence": "Disperato per questa sventura, Galuppi era quasi risoluto ad abbandonare la musica e ad abbracciare la professione di suo padre, quando ebbe la fortuna di suscitare l'interesse del famoso Benedetto Marcello che, avendo notato le felici disposizioni del giovane Baldassare, lo fece entrare nella scuola di Antonio Lotti, dove Galuppi si dedicò con ardore, per ben tre anni, allo studio del contrappunto.",
      "status": "settled"
     }
    ]

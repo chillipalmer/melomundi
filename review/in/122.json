@@ -1,37 +1,30 @@
 {
- "key": "Q739505|link|performed_work_by|wd:Q7349",
- "musician": "Denis Matsuev",
- "musician_qid": "Q739505",
+ "key": "Q726953|link|performed_work_by|wd:Q18736313",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
   "type": "performed_work_by",
-  "artist": "wd:Q7349",
-  "reason": "Claude's stage check: database check: The sentences only list composers' names and do not say he performed them.",
+  "artist": "wd:Q18736313",
+  "reason": "Claude's stage check: database check: The sentence only says Robineau painted a fencing match of Saint-Georges, not that he performed Robineau's music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7349",
+ "matched_to": "Q18736313",
  "facts": [
   {
    "role": "performed_work_by",
    "names_as_read": [
-    "Haydn"
+    "Alexandre-Auguste Robineau"
    ],
-   "matched_label": "Joseph Haydn",
-   "how": "searched",
+   "matched_label": "Alexandre-Auguste Robineau",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388249672",
-     "n": 25,
-     "sentence": "* Haydn, Liszt, Tchaikovsky, Prokofiev.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388249672",
-     "n": 27,
-     "sentence": "* Haydn, Chopin, Liszt, Rachmaninov, Prokofiev.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
+     "n": 142,
+     "sentence": "A painting by Abbé Alexandre-Auguste Robineau, violinist-composer, and painter, showed the Prince and his entourage watching Mlle D'Éon score a hit on Saint-Georges, giving rise to rumors that the Frenchman allowed it out of gallantry for a lady.",
      "status": "settled"
     }
    ]

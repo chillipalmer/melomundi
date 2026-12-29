@@ -1,32 +1,32 @@
 {
- "key": "Q6968206|fact|lived|wd:Q1004211|",
- "musician": "Natalie MacMaster",
- "musician_qid": "Q6968206",
+ "key": "Q34086|fact|performed|wd:Q367149|",
+ "musician": "Justin Bieber",
+ "musician_qid": "Q34086",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1004211",
-  "reason": "Claude's stage check: database check: She moved to Lakefield, Ontario, but the item is Lakefield, Minnesota.",
+  "role": "performed",
+  "place": "wd:Q367149",
+  "reason": "Claude's stage check: database check: The sentence means the Avon Theatre in Stratford, but the item is the Stratford Festival company.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1004211",
+ "matched_to": "Q367149",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Lakefield"
+    "Avon Theatre"
    ],
-   "matched_label": "Lakefield",
-   "how": "searched",
+   "matched_label": "Stratford Festival of Canada",
+   "how": "link",
    "dates": [
-    "2002"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389963161",
-     "n": 6,
-     "sentence": "In 2002, she married fiddler Donnell Leahy of the Leahy family band, and moved to Lakefield, Ontario.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
+     "n": 30,
+     "sentence": "In the same year, Bieber busked in front of the Avon Theatre.",
      "status": "settled"
     }
    ]

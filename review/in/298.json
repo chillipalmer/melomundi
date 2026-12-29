@@ -1,32 +1,32 @@
 {
- "key": "Q2499809|fact|performed|wd:Q9248|",
- "musician": "Muslim Magomayev (composer)",
- "musician_qid": "Q2499809",
+ "key": "Q194436|link|work_performed_by|wd:Q117502",
+ "musician": "Jules Massenet",
+ "musician_qid": "Q194436",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q9248",
-  "reason": "Claude's stage check: database check: The sentence states only the premiere of his opera in Baku, not that he performed there.",
+  "type": "work_performed_by",
+  "artist": "wd:Q117502",
+  "reason": "Claude's stage check: database check: The item is a Swiss politician, not the singer on the Sapho recording.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9248",
+ "matched_to": "Q117502",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Baku"
+    "Gisèle Ory"
    ],
-   "matched_label": "Baku",
-   "how": "searched",
+   "matched_label": "Gisèle Ory",
+   "how": "link",
    "dates": [
-    "March 7, 1919"
+    "1977"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387808372",
-     "n": 23,
-     "sentence": "The opera premiered on March 7, 1919, in Baku as a benefit performance for Huseyngulu Sarabski.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239959149",
+     "n": 226,
+     "sentence": "* Sapho, Renée Doria, Ginès Sirera, Gisèle Ory, Orchestre de l'Opéra de Monte Carlo, Roger Boutry (dir.) - EMI (1977)",
      "status": "settled"
     }
    ]

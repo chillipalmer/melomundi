@@ -1,52 +1,32 @@
 {
- "key": "Q12472497|link|collaborated|wd:Q5995672",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q263855|fact|performed|wd:Q3776871|",
+ "musician": "Antônio Carlos Gomes",
+ "musician_qid": "Q263855",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5995672",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not state any work with Armada.",
+  "role": "performed",
+  "place": "wd:Q3776871",
+  "reason": "Claude's stage check: database check: The Theatro São Pedro de Alcântara was in Rio de Janeiro, but the item is the theatre in Porto Alegre.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5995672",
+ "matched_to": "Q3776871",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Marcell Siahaan"
+    "Theatro São Pedro de Alcântara"
    ],
-   "matched_label": "Marcell Siahaan",
-   "how": "link",
+   "matched_label": "São Pedro Theatre",
+   "how": "searched",
    "dates": [
-    "2020"
+    "dezembro de 1860"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Marcell Siahaan"
-   ],
-   "matched_label": "Marcell Siahaan",
-   "how": "same name",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
+     "n": 39,
+     "sentence": "Em dezembro de 1860, regeu A noite de São João, de Elias Álvares Lobo, no Theatro São Pedro de Alcântara.",
      "status": "settled"
     }
    ]

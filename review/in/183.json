@@ -1,32 +1,32 @@
 {
- "key": "Q5687875|fact|performed|wd:Q47716|",
- "musician": "Hazel Dickens",
- "musician_qid": "Q5687875",
+ "key": "Q191408|fact|lived|wd:Q598410|",
+ "musician": "Francis Poulenc",
+ "musician_qid": "Q191408",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q47716",
-  "reason": "Claude's stage check: database check: The sentence means Charleston, West Virginia; the item is Charleston, South Carolina.",
+  "role": "lived",
+  "place": "wd:Q598410",
+  "reason": "Claude's stage check: database check: The item is a town in Louisiana, not Poulenc's house at Noizay in Touraine.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q47716",
+ "matched_to": "Q598410",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Charleston"
+    "Grand Coteau"
    ],
-   "matched_label": "Charleston",
+   "matched_label": "Grand Coteau",
    "how": "searched",
    "dates": [
-    "1978"
+    "1927"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384100272",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920776",
      "n": 21,
-     "sentence": "In 1978, Dickens performed at the Vandalia Gathering in Charleston, West Virginia, both solo and then with the former coal-miner turned musician, Carl Rutherford.",
+     "sentence": "En 1927, il achète le Grand Coteau, une maison à Noizay, en Touraine, où il se réfugie dès lors pour composer.",
      "status": "settled"
     }
    ]

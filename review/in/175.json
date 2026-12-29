@@ -1,52 +1,47 @@
 {
- "key": "Q1537119|link|collaborated|wd:Q15904813",
- "musician": "Gong Linna",
- "musician_qid": "Q1537119",
+ "key": "Q57286|fact|lived|wd:Q584274|",
+ "musician": "Fanny Mendelssohn",
+ "musician_qid": "Q57286",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q15904813",
-  "reason": "Claude's stage check: database check: The item is an actor named Wang Hsi-Hua, not the musician Wang Hua named in the sentence.",
+  "role": "lived",
+  "place": "wd:Q584274",
+  "reason": "Claude's stage check: database check: The item and its point are the whole Leipziger Straße, not the house at number 3.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15904813",
+ "matched_to": "Q584274",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "王華"
+    "Leipziger Straße 3"
    ],
-   "matched_label": "Wang Hsi-Hua",
+   "matched_label": "Leipziger Straße 3",
    "how": "searched",
    "dates": [
-    "2009"
+    "1825",
+    "1831"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271918299",
      "n": 49,
-     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
+     "sentence": "Im Gartensaal ihres Anwesens in der Leipziger Straße&nbsp;3 in Berlin, das die Familie 1825 erwarb, wurden in einem halböffentlichen Rahmen Werke von Bach, Gluck, Beethoven oder zeitgenössischen Komponisten sowie der Mendelssohn-Geschwister selbst aufgeführt.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "王華"
-   ],
-   "matched_label": "Wang Hsi-Hua",
-   "how": "searched",
-   "dates": [
-    "2009"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
-     "n": 49,
-     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271918299",
+     "n": 54,
+     "sentence": "mini|Mendelssohn Wohnhaus in Berlin, Leipziger Straße&nbsp;3, aus: Adolph Kohut: Berühmte israelitische Männer und Frauen, Vol. 1, Leipzig 1900. Mit ihrem Ehemann Wilhelm Hensel bezog sie die Gartenwohnung in dem Anwesen der Leipziger Straße&nbsp;3 und initiierte 1831 einen Neubeginn der Sonntagsmusiken.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271918299",
+     "n": 100,
+     "sentence": "Nach der Hochzeit bewohnte das Paar den Gartentrakt des Hauses der Familie Mendelssohn in der Leipziger Straße&nbsp;3, der auch ein Atelier für Wilhelm Hensel enthielt.",
      "status": "settled"
     }
    ]

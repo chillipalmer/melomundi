@@ -1,30 +1,30 @@
 {
- "key": "Q590725|fact|based|wd:Q995152|",
- "musician": "Laskovyi Mai",
- "musician_qid": "Q590725",
+ "key": "Q41555|link|work_arranged_by|wd:Q66931",
+ "musician": "Jacques Offenbach",
+ "musician_qid": "Q41555",
  "mark": {
-  "role": "based",
-  "place": "wd:Q995152",
-  "reason": "Claude's stage check: database check: Kakhovka here is a street area in Moscow, not the town in Ukraine.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q66931",
+  "reason": "Claude's stage check: database check: The item is the German media mogul Bernhard Wolff (1811-1879), not the arranger of Offenbach's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q995152",
+ "matched_to": "Q66931",
  "facts": [
   {
-   "role": "based",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Каховка"
+    "Bernhard Wolff"
    ],
-   "matched_label": "Kakhovka",
-   "how": "searched",
+   "matched_label": "Bernhard Wolff",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156523812",
-     "n": 17,
-     "sentence": "Основной состав группы живёт в Московском интернате № 24 на Каховке, там же работает и «Студия „Ласковый май“».",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
+     "n": 286,
+     "sentence": "** La Vie parisienne, arrangée par Antal Doráti puis par Bernhard Wolff.",
      "status": "settled"
     }
    ]

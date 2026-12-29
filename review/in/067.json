@@ -1,32 +1,30 @@
 {
- "key": "Q78516|fact|performed|wd:Q90|",
- "musician": "Anna Netrebko",
- "musician_qid": "Q78516",
+ "key": "Q81752|link|student_of|wd:Q1090017",
+ "musician": "Anton Bruckner",
+ "musician_qid": "Q81752",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence specifies Versailles, but the fact gives only Paris.",
+  "type": "student_of",
+  "artist": "wd:Q1090017",
+  "reason": "Claude's stage check: database check: The item is a German historian born in 1820, not Bruckner's schoolmaster and organist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q1090017",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Париж"
+    "Johann Baptist Weiß"
    ],
-   "matched_label": "Paris",
+   "matched_label": "Johann Baptist Weiss",
    "how": "searched",
-   "dates": [
-    "2015"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156430934",
-     "n": 29,
-     "sentence": "В Париже (Версаль), Вене, Москве, Праге и Барселоне артисты исполнили арии из итальянских опер в сопровождении оркестров под управлением дирижёра Марко Армильято.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660602",
+     "n": 22,
+     "sentence": "The schoolmaster, Johann Baptist Weiß, was a music enthusiast and respected organist.",
      "status": "settled"
     }
    ]

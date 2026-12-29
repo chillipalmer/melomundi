@@ -1,30 +1,32 @@
 {
- "key": "Q7496763|fact|studied|wd:Q6650050|",
- "musician": "Shilpa Rao",
- "musician_qid": "Q7496763",
+ "key": "Q108278|fact|performed|wd:Q2973|",
+ "musician": "Michael Praetorius",
+ "musician_qid": "Q108278",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q6650050",
-  "reason": "Claude's stage check: database check: The sentence means the Little Flower School in Jamshedpur, not the one in Thane, Maharashtra.",
+  "role": "performed",
+  "place": "wd:Q2973",
+  "reason": "Claude's stage check: database check: The line only lists a princely wedding in Darmstadt and does not say he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6650050",
+ "matched_to": "Q2973",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "लिटिल फ्लावर स्कूल"
+    "Darmstadt"
    ],
-   "matched_label": "Little Flower High School Thane",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Darmstadt",
+   "how": "link",
+   "dates": [
+    "1617"
+   ],
    "sentences": [
     {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6645947",
-     "n": 8,
-     "sentence": "राव ने जमशेदपुर के लिटिल फ्लावर स्कूल और लोयोला स्कूल से प्रारम्भिक शिक्षा प्राप्त की, जहाँ वह स्कूल क्वायर में शामिल थी।",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
+     "n": 51,
+     "sentence": "* 1617: die Introduktion des Bischofs Christian von Braunschweig in Halberstadt, der Kaiserbesuch in Dresden („Polyhymnia Heroica“, nicht überliefert) und eine Fürsten-Hochzeit in Darmstadt",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q189164|fact|lived|wd:Q4439808|",
- "musician": "Feodor Chaliapin",
- "musician_qid": "Q189164",
+ "key": "Q191775|fact|active|wd:Q155225|",
+ "musician": "Domenico Cimarosa",
+ "musician_qid": "Q191775",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4439808",
-  "reason": "Claude's stage check: database check: The sentence gives a street address, Moskovskaya 64, but the fact has only the district.",
+  "role": "active",
+  "place": "wd:Q155225",
+  "reason": "Claude's stage check: database check: He taught at the Ospedaletto, a separate institution, but the match is the basilica of Santi Giovanni e Paolo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4439808",
+ "matched_to": "Q155225",
  "facts": [
   {
-   "role": "lived",
+   "role": "active",
    "names_as_read": [
-    "Татарская слобода"
+    "Ospedaletto di Santi Giovanni e Paolo"
    ],
-   "matched_label": "İske Bistä",
-   "how": "link",
+   "matched_label": "Santi Giovanni e Paolo",
+   "how": "searched",
    "dates": [
-    "1881—1882"
+    "early 1780s"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156564170",
-     "n": 186,
-     "sentence": "Усманова, Татарская слобода, улица Московская, 64 (снесён, сохранился двор)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384134961",
+     "n": 23,
+     "sentence": "He was appointed supernumerary organist of the Neapolitan royal court in November 1779, and by the early 1780s he was a visiting maestro at the Ospedaletto di Santi Giovanni e Paolo, Venice.",
      "status": "settled"
     }
    ]

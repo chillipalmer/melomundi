@@ -1,32 +1,52 @@
 {
- "key": "Q16840946|fact|performed|wd:Q5905997|",
- "musician": "Al Hurricane",
- "musician_qid": "Q16840946",
+ "key": "Q4214|link|work_arranged_by|wd:Q7398700",
+ "musician": "Adam de la Halle",
+ "musician_qid": "Q4214",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5905997",
-  "reason": "Claude's stage check: database check: The item is a casino in Cincinnati, not the one in Albuquerque.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q7398700",
+  "reason": "Claude's stage check: database check: The item is the group Saffire, but the sentence names the guitarist Gareth Koch himself.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5905997",
+ "matched_to": "Q7398700",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Albuquerque Hard Rock Casino"
+    "Gareth Koch"
    ],
-   "matched_label": "Hard Rock Casino Cincinnati",
+   "matched_label": "Saffire",
    "how": "searched",
    "dates": [
-    "July 8, 2011"
+    "1998"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
-     "n": 84,
-     "sentence": "Al Hurricane the 75th Birthday Concert recorded on July 8, 2011, at the Albuquerque Hard Rock Casino.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388923695",
+     "n": 54,
+     "sentence": "* 1998 – \"Robin Loves Me\" arranged for solo guitar (and performed by) Gareth Koch as the final track of his \"Carmina Burana\" CD released by ABC Classics in 2006.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Gareth Koch"
+   ],
+   "matched_label": "Saffire",
+   "how": "searched",
+   "dates": [
+    "1998"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388923695",
+     "n": 54,
+     "sentence": "* 1998 – \"Robin Loves Me\" arranged for solo guitar (and performed by) Gareth Koch as the final track of his \"Carmina Burana\" CD released by ABC Classics in 2006.",
      "status": "settled"
     }
    ]

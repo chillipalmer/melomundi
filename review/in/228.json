@@ -1,48 +1,41 @@
 {
- "key": "Q708622|fact|performed|wd:Q55019|",
- "musician": "Jon Vickers",
- "musician_qid": "Q708622",
+ "key": "Q2073149|fact|born|wd:Q406|",
+ "musician": "Hammamizade İsmail Dede Efendi",
+ "musician_qid": "Q2073149",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q55019",
-  "reason": "Claude's stage check: database check: The sentences mean the Royal Opera House, but the item is the Covent Garden district.",
+  "role": "born",
+  "place": "wd:Q406",
+  "reason": "Claude's stage check: database check: The English sentence names the more specific birthplace Şehzadebaşı-Fatih, but the fact gives only Istanbul.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q55019",
+ "matched_to": "Q406",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Covent Garden"
+    "Istanbul",
+    "İstanbul"
    ],
-   "matched_label": "Covent Garden",
-   "how": "searched",
+   "matched_label": "Istanbul",
+   "how": "link",
    "dates": [
-    "1957",
-    "into the 1980s",
-    "June 1959"
+    "9 January 1778",
+    "9 Ocak 1778"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393588546",
-     "n": 16,
-     "sentence": "His international career began with his 1957 Covent Garden Riccardo in Verdi's Un ballo in maschera.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1324556226",
+     "n": 1,
+     "sentence": "He was born on 9 January 1778, at Şehzadebaşı-Fatih in Istanbul, and started studying music with Mehmed Emin Efendi, at the age of eight.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393588546",
-     "n": 17,
-     "sentence": "He continued to appear at Covent Garden into the 1980s, putting his personal stamp on the roles of Énée in Berlioz's Les Troyens, Radamès in Verdi's Aida and the title role in his Don Carlo, Handel's Samson, Florestan in Beethoven's Fidelio, Tristan in Tristan und Isolde, Canio in Leoncavallo's Pagliacci, and the title role in Britten's Peter Grimes.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393588546",
-     "n": 20,
-     "sentence": "Vickers gained major international recognition in both the U.S. and the UK in the role of Giasone in Luigi Cherubini's Medea, with Maria Callas in the title role, at both Dallas Civic Opera in November 1958 and the following season at Covent Garden in June 1959.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38211727",
+     "n": 0,
+     "sentence": "Hammâmîzâde İsmâil Dede Efendi (9 Ocak 1778, İstanbul - 29 Kasım 1846, Mekke), Türk hânende, neyzen ve bestekârdır.",
      "status": "settled"
     }
    ]

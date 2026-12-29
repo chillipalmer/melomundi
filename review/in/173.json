@@ -1,52 +1,32 @@
 {
- "key": "Q1537119|link|played_with|wd:Q15904813",
- "musician": "Gong Linna",
- "musician_qid": "Q1537119",
+ "key": "Q364020|link|collaborated|wd:Q1871411",
+ "musician": "Étienne Méhul",
+ "musician_qid": "Q364020",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q15904813",
-  "reason": "Claude's stage check: database check: The item is an actor, Wang Hsi-Hua, not the musician 王華 named as her partner on the album.",
+  "type": "collaborated",
+  "artist": "wd:Q1871411",
+  "reason": "Claude's stage check: database check: The sentence only says the song sets his poem, which is setting a text, not collaborating.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q15904813",
+ "matched_to": "Q1871411",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "王華"
+    "Louis-François Jauffret"
    ],
-   "matched_label": "Wang Hsi-Hua",
-   "how": "searched",
+   "matched_label": "Louis-François Jauffret",
+   "how": "link",
    "dates": [
-    "2009"
+    "1795"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
-     "n": 49,
-     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "王華"
-   ],
-   "matched_label": "Wang Hsi-Hua",
-   "how": "searched",
-   "dates": [
-    "2009"
-   ],
-   "sentences": [
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=93155630",
-     "n": 49,
-     "sentence": "*《弦歌清韵》(2009)（與林晨、王華合作）",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241960630",
+     "n": 163,
+     "sentence": "* L’infortunée lyonnaise, (\"Au désespoir mon âme s’abandonne\") sur un poème de Louis-François Jauffret (1795)",
      "status": "settled"
     }
    ]

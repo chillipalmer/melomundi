@@ -1,37 +1,30 @@
 {
- "key": "Q368072|link|student_of|wd:Q21106686",
- "musician": "Lidia Ruslanova",
- "musician_qid": "Q368072",
+ "key": "Q3807830|link|collaborated|wd:Q3826298",
+ "musician": "Jehan le Cuvelier d'Arras",
+ "musician_qid": "Q3807830",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q21106686",
-  "reason": "Claude's stage check: database check: The item is a Russian revolutionary, not the singing professor of the Saratov Conservatory.",
+  "type": "collaborated",
+  "artist": "wd:Q3826298",
+  "reason": "Claude's stage check: database check: A song addressed to Lambert Ferri is not a work made together with him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q21106686",
+ "matched_to": "Q3826298",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Михаил Медведев"
+    "Lambert Ferri"
    ],
-   "matched_label": "Mikhail Medvedev-Kudrin",
-   "how": "searched",
+   "matched_label": "Lambert Ferri",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
-     "n": 388,
-     "sentence": "Завершающим эпизодом в её «образовании» были занятия с профессором Саратовской консерватории Михаилом Медведевым.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
-     "n": 389,
-     "sentence": "Педагог-вокалист воспитывал в Лидии Руслановой навыки академического вокала; работал с ней над классическим репертуаром: романсами, ариями из опер.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378320724",
+     "n": 23,
+     "sentence": "* (also addressed to Lambert Ferri)",
      "status": "settled"
     }
    ]

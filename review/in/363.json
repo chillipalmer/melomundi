@@ -1,32 +1,30 @@
 {
- "key": "Q972380|link|collaborated|wd:Q24351327",
- "musician": "Sergei Lemeshev",
- "musician_qid": "Q972380",
+ "key": "Q490381|fact|studied|wd:Q66798|",
+ "musician": "Michael Haydn",
+ "musician_qid": "Q490381",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q24351327",
-  "reason": "Claude's stage check: database check: The sentence means the opera singer cast as Triquet, but the item is an actor.",
+  "role": "studied",
+  "place": "wd:Q66798",
+  "reason": "Claude's stage check: database check: The sentence means St. Stephan in Vienna, but the item is a municipality in the canton of Bern, Switzerland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q24351327",
+ "matched_to": "Q66798",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Н. Я. Чесноков"
+    "St. Stephan"
    ],
-   "matched_label": "Nikolay Chesnokov",
-   "how": "link",
-   "dates": [
-    "1954"
-   ],
+   "matched_label": "St. Stephan",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156416699",
-     "n": 122,
-     "sentence": "Райков (Ротный), Н. Я. Чесноков (Трике, француз), Д.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271957085",
+     "n": 5,
+     "sentence": "[[Datei:DSC01378 Crypt 54 (Petersfriedhof Salzburg) Kommunegruft.jpg|mini|hochkant|Gruft 54 (Petersfriedhof Salzburg): Kommunegruft, in der Michael Haydn bestattet ist ebenso wie Mozarts Schwester Maria Anna]] mini|hochkant|Grabmal in der Stiftskirche St.&nbsp;Peter, Salzburg Johann Michael Haydn war wie sein bekannterer Bruder Joseph Sängerknabe zu St.&nbsp;Stephan in Wien.",
      "status": "settled"
     }
    ]

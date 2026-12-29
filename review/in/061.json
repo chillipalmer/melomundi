@@ -1,30 +1,30 @@
 {
- "key": "Q502147|link|work_performed_by|wd:Q15070925",
- "musician": "Andrei Eshpai",
- "musician_qid": "Q502147",
+ "key": "Q3536517|fact|studied|wd:Q9375937|",
+ "musician": "Annamacharya",
+ "musician_qid": "Q3536517",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q15070925",
-  "reason": "Claude's stage check: database check: The sentence is only a name and does not say Lazarenko performed Eshpai's work.",
+  "role": "studied",
+  "place": "wd:Q9375937",
+  "reason": "Claude's stage check: database check: The sentence means Tirumala, the hill town where he spent his life, but the item is the temple.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15070925",
+ "matched_to": "Q9375937",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "studied",
    "names_as_read": [
-    "Капиталина Лазаренко"
+    "తిరుమల"
    ],
-   "matched_label": "Kapitalina Lazarenko",
-   "how": "link",
+   "matched_label": "Tirumala Venkateswara Temple",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156747492",
-     "n": 192,
-     "sentence": "Капиталина Лазаренко",
+     "lang": "te",
+     "url": "https://te.wikipedia.org/w/index.php?oldid=4972682",
+     "n": 219,
+     "sentence": "గురువుల వద్ద వైష్ణవ తత్వాలను తెలుసుకొంటూ, ఆళ్వారుల దివ్య ప్రబంధాలను అధ్యయనం చేస్తూ, వేంకటేశ్వరుని కీర్తిస్తూ తిరుమలలోనే అన్నమయ్య జీవితం గడప సాగాడు.",
      "status": "settled"
     }
    ]

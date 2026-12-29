@@ -1,32 +1,74 @@
 {
- "key": "Q220730|fact|performed|wd:Q179224|",
- "musician": "The Killers",
- "musician_qid": "Q220730",
+ "key": "Q243837|link|related|wd:Q769966",
+ "musician": "Ottorino Respighi",
+ "musician_qid": "Q243837",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q179224",
-  "reason": "Claude's stage check: database check: The festival was in Dover, Delaware, but the item is Dover in England.",
+  "type": "related",
+  "artist": "wd:Q769966",
+  "reason": "Claude's stage check: database check: The Giuseppe meant as family is his father; Martucci was his composition teacher.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q179224",
+ "matched_to": "Q769966",
  "facts": [
   {
-   "role": "performed",
+   "role": "family",
    "names_as_read": [
-    "Dover"
+    "Giuseppe"
    ],
-   "matched_label": "Dover",
+   "matched_label": "Giuseppe Martucci",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 5,
+     "sentence": "Iniziò gli studi musicali di pianoforte e violino sotto la guida del padre Giuseppe, per poi frequentare la classe di composizione di Giuseppe Martucci e la classe di violino di Federico Sarti presso il Conservatorio di Bologna, suonare nell'orchestra del Teatro Comunale di Bologna e recarsi in Russia in qualità di prima viola dell'orchestra del Teatro Imperiale a San Pietroburgo per la stagione d'opera italiana; fu in quel contesto che ebbe modo di studiare, per cinque mesi, con Nikolaj Rimskij-Korsakov, con il quale poté apprendere a fondo l'arte della sinfonia orchestrale e del poema sinfonico.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Giuseppe Martucci"
+   ],
+   "matched_label": "Giuseppe Martucci",
    "how": "searched",
-   "dates": [
-    "July 2012"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391793013",
-     "n": 139,
-     "sentence": "That same month, they headlined Saturday night at the inaugural Firefly Music Festival in Dover, Delaware.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 33,
+     "sentence": "Martucci, a proponent of Bologna's musical life and composer of non-operatic Italian music, became an influential figure for the young Respighi.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "Giuseppe Martucci",
+    "Giuseppe"
+   ],
+   "matched_label": "Giuseppe Martucci",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
+     "n": 32,
+     "sentence": "Four years into his course, Respighi began classes in composition and music history, firstly with Liceo director Giuseppe Martucci and then Luigi Torchi.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
+     "n": 5,
+     "sentence": "Iniziò gli studi musicali di pianoforte e violino sotto la guida del padre Giuseppe, per poi frequentare la classe di composizione di Giuseppe Martucci e la classe di violino di Federico Sarti presso il Conservatorio di Bologna, suonare nell'orchestra del Teatro Comunale di Bologna e recarsi in Russia in qualità di prima viola dell'orchestra del Teatro Imperiale a San Pietroburgo per la stagione d'opera italiana; fu in quel contesto che ebbe modo di studiare, per cinque mesi, con Nikolaj Rimskij-Korsakov, con il quale poté apprendere a fondo l'arte della sinfonia orchestrale e del poema sinfonico.",
      "status": "settled"
     }
    ]

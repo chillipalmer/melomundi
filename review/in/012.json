@@ -1,39 +1,32 @@
 {
- "key": "Q2831760|link|set_text_by|wd:Q1565005",
- "musician": "Alberto Cortez",
- "musician_qid": "Q2831760",
+ "key": "Q23215|fact|performed|wd:Q868370|",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q1565005",
-  "reason": "Claude's stage check: database check: The sentences only say he performed songs by Dávalos, not that he set his texts to music.",
+  "role": "performed",
+  "place": "wd:Q868370",
+  "reason": "Claude's stage check: database check: The sentence only reports the announcement of a planned residency, not that she performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1565005",
+ "matched_to": "Q868370",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "performed",
    "names_as_read": [
-    "Jaime Dávalos"
+    "Colosseum at Caesars Palace"
    ],
-   "matched_label": "Jaime Dávalos",
-   "how": "link",
+   "matched_label": "The Colosseum at Caesars Palace",
+   "how": "searched",
    "dates": [
-    "22 de abril de 1967"
+    "2022"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 30,
-     "sentence": "El primer concierto se celebró el 22 de abril de 1967 con temas de Atahualpa Yupanqui, Jaime Dávalos, Pablo Neruda o de Óscar Castro, con arreglos de César Gentile y Willy Rubio.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 64,
-     "sentence": "* Jaime Dávalos, con los temas Vidala del nombrador, Albahaca sin carnaval y el Romance del molinero del disco Poemas y Canciones, volumen I.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 222,
+     "sentence": "On 30 November 2021, Adele announced a Las Vegas residency, Weekends with Adele, to run from 21 January 2022 until 16 April 2022 at the Colosseum at Caesars Palace.",
      "status": "settled"
     }
    ]

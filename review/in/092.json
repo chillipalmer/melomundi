@@ -1,32 +1,32 @@
 {
- "key": "Q4920445|link|work_performed_by|wd:Q4023145",
- "musician": "Black Brothers",
- "musician_qid": "Q4920445",
+ "key": "Q212692|fact|born|wd:Q84|",
+ "musician": "Arthur Sullivan",
+ "musician_qid": "Q212692",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q4023145",
-  "reason": "Claude's stage check: database check: The sentence only lists her among singers on a concert stage and does not say she performed a work by Black Brothers.",
+  "role": "born",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence gives Lambeth, London, so London alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4023145",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "born",
    "names_as_read": [
-    "Sundari Soekotjo"
+    "London"
    ],
-   "matched_label": "Sundari Soekotjo",
-   "how": "link",
+   "matched_label": "London",
+   "how": "searched",
    "dates": [
-    "2024"
+    "13 May 1842"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30106966",
-     "n": 24,
-     "sentence": "Selain Iwan Fals, berbagai penyanyi dari Papua juga tampil di panggung megah tersebut, diantaranya Michel Jakarimilena, Depo D'Phenomeno, Dorkas Waroy, Chea Rumagesan, Frans Sisir Rumbino, Dave Solution Baransano, Joan Idol, Nowela, Sundari Soekotjo, Edo Kondologit, dan Papua Original & Orchestra.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386451638",
+     "n": 23,
+     "sentence": "Sullivan was born on 13 May 1842 in Lambeth, London, the younger of the two children, both boys, of Thomas Sullivan (1805–1866) and his wife, Mary Clementina ( Coghlan; 1811–1882).",
      "status": "settled"
     }
    ]

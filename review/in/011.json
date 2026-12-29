@@ -1,30 +1,32 @@
 {
- "key": "Q2831760|fact|studied|wd:Q5854851|",
- "musician": "Alberto Cortez",
- "musician_qid": "Q2831760",
+ "key": "Q23215|fact|born|wd:Q84|",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q5854851",
-  "reason": "Claude's stage check: database check: The item is the law faculty in Córdoba, but he studied in Buenos Aires.",
+  "role": "born",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says she was born in Tottenham; London alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5854851",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Facultad de Derecho y Ciencias Sociales"
+    "London"
    ],
-   "matched_label": "Facultad de Derecho y Ciencias Sociales (Universidad Nacional de Córdoba)",
+   "matched_label": "London",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "5 May 1988"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175379396",
-     "n": 10,
-     "sentence": "A los 18 años ingresa a la Facultad de Derecho y Ciencias Sociales en la ciudad de Buenos Aires, pero meses después abandonó los estudios para dedicarse por completo a su carrera musical.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 19,
+     "sentence": "Adele Laurie Blue Adkins was born on 5 May 1988 in Tottenham, London, to an English mother, Penny Adkins (born 1968), and a Welsh father, Mark Evans (1963–2021).",
      "status": "settled"
     }
    ]

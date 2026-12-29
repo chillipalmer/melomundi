@@ -1,32 +1,30 @@
 {
- "key": "Q367830|link|collaborated|wd:Q6849726",
- "musician": "Tikhon Khrennikov",
- "musician_qid": "Q367830",
+ "key": "Q208537|link|played_with|wd:Q191957",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6849726",
-  "reason": "Claude's stage check: database check: The item is an American opera singer, not the poet Mikhail Svetlov who wrote the words.",
+  "type": "played_with",
+  "artist": "wd:Q191957",
+  "reason": "Claude's stage check: database check: The sentence only lists musicians who ended up in the United States and does not say Casals played with him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6849726",
+ "matched_to": "Q191957",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Михаил Светлов"
+    "Ignacy Jan Paderewski"
    ],
-   "matched_label": "Mikhail Svetlov",
-   "how": "searched",
-   "dates": [
-    "1947"
-   ],
+   "matched_label": "Ignacy Jan Paderewski",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154442129",
-     "n": 279,
-     "sentence": "М. А. Светлова, 1947)",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 298,
+     "sentence": "Jacques Thibaud va servir un temps com a conductor militar a França, però també acabà als Estats Units, igual que Harold Bauer, Leopold Stokowski, Ignacy Jan Paderewski i, més endavant, Eugène Ysaÿe.",
      "status": "settled"
     }
    ]

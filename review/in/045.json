@@ -1,32 +1,30 @@
 {
- "key": "Q270951|link|performed_work_by|wd:Q2732810",
- "musician": "Alsou",
- "musician_qid": "Q270951",
+ "key": "Q453531|fact|born|wd:Q857618|",
+ "musician": "Amannisa Khan",
+ "musician_qid": "Q453531",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q2732810",
-  "reason": "Claude's stage check: database check: The item is the American rock drummer, not the songwriter who co-wrote Solo.",
+  "role": "born",
+  "place": "wd:Q857618",
+  "reason": "Claude's stage check: database check: The sentence names a specific village in the county as the birthplace, so the county alone is too broad.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2732810",
+ "matched_to": "Q857618",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "born",
    "names_as_read": [
-    "Brandon Barnes"
+    "莎车县"
    ],
-   "matched_label": "Brandon Barnes",
-   "how": "searched",
-   "dates": [
-    "2000"
-   ],
+   "matched_label": "Yarkant County",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393142075",
-     "n": 32,
-     "sentence": "In 2000, Alsou recorded her first English language single \"Solo\" and was entered into the Eurovision Song Contest 2000, written by Andrew Lane and Brandon Barnes eventually finishing second overall.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95873739",
+     "n": 5,
+     "sentence": "阿曼尼莎汗出生在提孜那甫河畔的夏河塔塔尔村，即今天的莎车县喀拉苏乡夏甫吐鲁克村（一说提孜那甫河畔的库木西村，即今麦盖提县境内；一说在提孜那甫河畔的刀郎人聚居地，即今塔什库尔干县境内）。",
      "status": "settled"
     }
    ]

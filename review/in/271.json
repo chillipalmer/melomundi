@@ -1,32 +1,32 @@
 {
- "key": "Q97222180|fact|studied|wd:Q25457929|",
- "musician": "Lyodra",
- "musician_qid": "Q97222180",
+ "key": "Q83309|fact|lived|osm:way:272383513|",
+ "musician": "Johann Strauss II",
+ "musician_qid": "Q83309",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q25457929",
-  "reason": "Claude's stage check: database check: The item is a school in Yogyakarta, not SMA Santo Thomas 2 in Medan.",
+  "role": "lived",
+  "place": "osm:way:272383513",
+  "reason": "Claude's stage check: database check: The street in Hietzing has been Maxingstraße since 1894, but the coordinates are on the present Hetzendorfer Straße elsewhere.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q25457929",
+ "matched_to": "osm:way:272383513",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "SMA Santo Thomas 2"
+    "Hetzendorfer Straße 18"
    ],
-   "matched_label": "SMA Santo Thomas",
-   "how": "searched",
+   "matched_label": "Hetzendorfer Straße 18",
+   "how": "address",
    "dates": [
-    "2018 hingga tahun 2021"
+    "1862"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30283498",
-     "n": 14,
-     "sentence": "Setelah lulus SD, Lyodra melanjutkan pendidikan di SMP Santo Ignasius dari tahun 2015 hingga 2018 dan SMA Santo Thomas 2 dari tahun 2018 hingga tahun 2021.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
+     "n": 54,
+     "sentence": "Das Paar heiratete am 27. August 1862 im Wiener Stephansdom und bezog noch im gleichen Jahr in Hietzing, Hetzendorfer Straße 18 (seit 1894 Maxingstraße), ein Sommerquartier und kaufte 1870 das bis 1878 als ständigen Wohnsitz.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q1303974|fact|performed|wd:Q414|",
- "musician": "Eileen Joyce",
- "musician_qid": "Q1303974",
+ "key": "Q157672|fact|lived|wd:Q1937499|",
+ "musician": "Daniel Auber",
+ "musician_qid": "Q157672",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q414",
-  "reason": "Claude's stage check: database check: The sentence only says she visited Argentina in 1952, not that she performed there.",
+  "role": "lived",
+  "place": "wd:Q1937499",
+  "reason": "Claude's stage check: database check: The house was in the Rue Saint-Georges, but the item is the Saint-Georges metro station.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q414",
+ "matched_to": "Q1937499",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Argentina"
+    "Rue Saint-Georges"
    ],
-   "matched_label": "Argentina",
+   "matched_label": "Saint-Georges",
    "how": "searched",
-   "dates": [
-    "1952"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387049476",
-     "n": 85,
-     "sentence": "She did, however, visit Sweden in 1951 and 1954, Yugoslavia in 1951, visiting Belgrade, Zagreb, and Ljubljana, Brazil and Argentina in 1952, Finland in 1952, Spain and Portugal in 1954, the Soviet Union in 1956 and 1958, Denmark and other Scandinavian countries in 1958, and India and Hong Kong in 1960.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660870",
+     "n": 72,
+     "sentence": "In the early hours of 12 May he died at his house in the Rue Saint-Georges, aged 89.",
      "status": "settled"
     }
    ]

@@ -1,46 +1,30 @@
 {
- "key": "Q4123831|fact|born|wd:Q12829733|",
- "musician": "Gaby Amarantos",
- "musician_qid": "Q4123831",
+ "key": "Q57704|link|work_performed_by|wd:Q3236137",
+ "musician": "Élisabeth Jacquet de La Guerre",
+ "musician_qid": "Q57704",
  "mark": {
-  "role": "born",
-  "place": "wd:Q12829733",
-  "reason": "Claude's stage check: database check: The sentences give the more specific Jurunas neighbourhood of Belém.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3236137",
+  "reason": "Claude's stage check: database check: The recording with Christine Payeux is by a French ensemble, but the item is the Canadian viol ensemble of the same name.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q12829733",
+ "matched_to": "Q3236137",
  "facts": [
   {
-   "role": "born",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Belém"
+    "Les Voix humaines"
    ],
-   "matched_label": "Belém",
-   "how": "link",
-   "dates": [
-    "1 de agosto de 1978"
-   ],
+   "matched_label": "Les Voix Humaines",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375127626",
-     "n": 1,
-     "sentence": "Amarantos was born in the low-income neighborhood of Jurunas in Belém, in the state of Pará, Brazil.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73766353",
-     "n": 0,
-     "sentence": "Gabriela Amaral dos Santos (Belém, 1 de agosto de 1978), mais conhecida como Gaby Amarantos, é uma cantora, compositora, apresentadora e atriz brasileira.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73766353",
-     "n": 1,
-     "sentence": "Gabriela Amaral dos Santos nasceu no bairro de Jurunas, na periferia de Belém, Gaby iniciou sua carreira como cantora na Paróquia de Santa Teresinha do Menino Jesus, onde participava do coral.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242209965",
+     "n": 131,
+     "sentence": "* Le Sommeil d'Ulysse, Samson, Isabelle Desrochers, soprano, Christine Payeux, viole de gambe, Les Voix humaines, Alpha 1999 2000.",
      "status": "settled"
     }
    ]

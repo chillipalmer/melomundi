@@ -1,30 +1,46 @@
 {
- "key": "Q1414578|link|work_performed_by|wd:Q302484",
- "musician": "Yevgeny Krylatov",
- "musician_qid": "Q1414578",
+ "key": "Q2350157|fact|born|wd:Q2350142|",
+ "musician": "Purandara Dasa",
+ "musician_qid": "Q2350157",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q302484",
-  "reason": "Claude's stage check: database check: The sentence gives only a song title and year and does not name Valeriya.",
+  "role": "born",
+  "place": "wd:Q2350142",
+  "reason": "Claude's stage check: database check: The sentences give the birthplace more specifically as Araga, a village in Thirthahalli taluk.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q302484",
+ "matched_to": "Q2350142",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "born",
    "names_as_read": [
-    "Валерия"
+    "Tirthahalli",
+    "Thirthahalli",
+    "ತೀರ್ಥಹಳ್ಳಿ"
    ],
-   "matched_label": "Valeriya",
-   "how": "searched",
+   "matched_label": "Thirthahalli",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 219,
-     "sentence": "* 1969 — Дед Мороз и лето",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391115469",
+     "n": 10,
+     "sentence": "In 2018, a five-member committee set up by the Government of Karnataka to ascertain the birthplace of Purandara Dasa has submitted its report asserting Tirthahalli as the likeliest candidate.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391115469",
+     "n": 12,
+     "sentence": "It is now ascertained that Purandharadasa was born in Araga, Vijayanagara Empire (Modern Day Thirthahalli, Shivamogga District, Karnataka, India), Karnataka",
+     "status": "settled"
+    },
+    {
+     "lang": "kn",
+     "url": "https://kn.wikipedia.org/w/index.php?oldid=1439958",
+     "n": 25,
+     "sentence": "ತೀರ್ಥಹಳ್ಳಿ ತಾಲೂಕಿನ ಆರಗ ಊರು ಪುರಂದರ ದಾಸರ ಕುರಿತು ಹಲವು ಐತಿಹಾಸಿಕ ಸಾಕ್ಷ್ಯಗಳನ್ನು ಹೊಂದಿದ್ದು ಆರಗವೇ ಪುರಂದರ ದಾಸರ ಜನ್ಮಸ್ಥಳವೆಂದು ಕರ್ನಾಟಕ ಸರ್ಕಾರಕ್ಕೆ ೨೦೧೮ರಲ್ಲಿ ವರದಿ ಸಲ್ಲಿಸಿದೆ.",
      "status": "settled"
     }
    ]

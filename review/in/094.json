@@ -1,30 +1,32 @@
 {
- "key": "Q915714|fact|recorded|wd:Q1524|",
- "musician": "Bright Eyes",
- "musician_qid": "Q915714",
+ "key": "Q13003|fact|recorded|wd:Q901259|",
+ "musician": "Arturo Toscanini",
+ "musician_qid": "Q13003",
  "mark": {
   "role": "recorded",
-  "place": "wd:Q1524",
-  "reason": "Claude's stage check: database check: The sentence means Athens, Georgia, but the item is Athens in Greece.",
+  "place": "wd:Q901259",
+  "reason": "Claude's stage check: database check: The item is a church in Boston, but the studio was in Camden, New Jersey.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1524",
+ "matched_to": "Q901259",
  "facts": [
   {
    "role": "recorded",
    "names_as_read": [
-    "Athens"
+    "Trinity Church studio"
    ],
-   "matched_label": "Athens",
+   "matched_label": "Trinity Church",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "December 1920"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378953342",
-     "n": 13,
-     "sentence": "It was predominantly recorded in the Oberst family basement in Omaha on an analog eight track reel to reel; with some work also done at keyboardist Andy Lemaster's Athens, Georgia studio.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393706346",
+     "n": 169,
+     "sentence": "Arturo Toscanini made his first recordings in December 1920 with the La Scala Orchestra in the Trinity Church studio of the Victor Talking Machine Company in Camden, New Jersey, and his last with the NBC Symphony Orchestra in June 1954 in Carnegie Hall.",
      "status": "settled"
     }
    ]

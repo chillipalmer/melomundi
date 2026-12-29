@@ -1,52 +1,32 @@
 {
- "key": "Q2091793|link|collaborated|wd:Q7159731",
- "musician": "Roberta Sá",
- "musician_qid": "Q2091793",
+ "key": "Q193283|fact|performed|wd:Q3276621|",
+ "musician": "Manuel de Falla",
+ "musician_qid": "Q193283",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7159731",
-  "reason": "Claude's stage check: database check: The sentence means the Brazilian singer Pedro Luís (Q60999590), but the item is a Portuguese composer.",
+  "role": "performed",
+  "place": "wd:Q3276621",
+  "reason": "Claude's stage check: database check: The Teatro Cómico meant here appears to be the one in Cádiz, but the item is a theatre in San Fernando.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7159731",
+ "matched_to": "Q3276621",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Pedro Luís"
+    "Teatro Cómico"
    ],
-   "matched_label": "Pedro Luís Neves",
-   "how": "searched",
+   "matched_label": "Teatro de las Cortes",
+   "how": "link",
    "dates": [
-    "2012"
+    "1899"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73126497",
-     "n": 44,
-     "sentence": "Das 12 canções do álbum, 7 são inéditas e uma delas \"No Bolso\" foi composta por Roberta em parceria com Pedro Luís.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Pedro Luís"
-   ],
-   "matched_label": "Pedro Luís Neves",
-   "how": "searched",
-   "dates": [
-    "2009"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73126497",
-     "n": 49,
-     "sentence": "Essa não é a primeira vez que a cantora visita o repertório de Carmen, em 2009, no show \"A pequena notável\" feito em parceria com Pedro Luís, Roberta Sá prestou uma homenagem a cantora e atriz no projeto \"Alô...Alô?",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
+     "n": 48,
+     "sentence": "En casa de Viniegra, estrenó en 1899 obras como Romanza, Melodía para violonchelo y piano (dedicada a Viniegra), Cuarteto en sol y Serenata andaluza; en la de Quirell, estrenó Nocturno, y Mireya en el Teatro Cómico.",
      "status": "settled"
     }
    ]

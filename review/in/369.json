@@ -1,39 +1,32 @@
 {
- "key": "Q7496763|fact|studied|wd:Q174461|",
- "musician": "Shilpa Rao",
- "musician_qid": "Q7496763",
+ "key": "Q108278|fact|performed|wd:Q7072|",
+ "musician": "Michael Praetorius",
+ "musician_qid": "Q108278",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q174461",
-  "reason": "Claude's stage check: database check: The sentences place her St. Xavier's College in Mumbai, not Ranchi.",
+  "role": "performed",
+  "place": "wd:Q7072",
+  "reason": "Claude's stage check: database check: The sentence only lists the installation of a bishop in Halberstadt and does not say Praetorius performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q174461",
+ "matched_to": "Q7072",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "सेंट जेवियर्स कॉलेज"
+    "Halberstadt"
    ],
-   "matched_label": "Ranchi",
+   "matched_label": "Halberstadt",
    "how": "searched",
    "dates": [
-    "२००४"
+    "1617"
    ],
    "sentences": [
     {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6645947",
-     "n": 1,
-     "sentence": "जमशेदपुर में जन्मी और पली बढ़ी राव १३ वर्ष की उम्र में मुंबई चली गई, जहाँ उन्होंने सेंट जेवियर्स कॉलेज से एप्लाइड स्टैटिस्टिक्स में मास्टर की पढ़ाई पूरी करने के बाद तीन साल तक जिंगल गायिका के रूप में काम किया।",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6645947",
-     "n": 17,
-     "sentence": "२००४ में, वह मुंबई चली गईं और वहां सेंट जेवियर्स कॉलेज से एप्लाइड स्टैटिस्टिक्स में मास्टर की पढ़ाई पूरी की।",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
+     "n": 51,
+     "sentence": "* 1617: die Introduktion des Bischofs Christian von Braunschweig in Halberstadt, der Kaiserbesuch in Dresden („Polyhymnia Heroica“, nicht überliefert) und eine Fürsten-Hochzeit in Darmstadt",
      "status": "settled"
     }
    ]

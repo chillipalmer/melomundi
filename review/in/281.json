@@ -1,32 +1,30 @@
 {
- "key": "Q330201|link|member_of|wd:Q844090",
- "musician": "Ma Sicong",
- "musician_qid": "Q330201",
+ "key": "Q3809553|fact|active|wd:Q182625|",
+ "musician": "John Plummer",
+ "musician_qid": "Q3809553",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q844090",
-  "reason": "Claude's stage check: database check: The 1940 orchestra he conducted was a different, wartime body from today's China National Symphony Orchestra.",
+  "role": "active",
+  "place": "wd:Q182625",
+  "reason": "Claude's stage check: database check: The item's coordinates are in Windsor, Ontario, not Windsor in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q844090",
+ "matched_to": "Q182625",
  "facts": [
   {
-   "role": "member_of",
+   "role": "active",
    "names_as_read": [
-    "中华交响乐团"
+    "Windsor"
    ],
-   "matched_label": "China National Symphony Orchestra",
+   "matched_label": "Windsor",
    "how": "searched",
-   "dates": [
-    "1940年6月"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95963474",
-     "n": 108,
-     "sentence": "1940年6月，马思聪出任中华交响乐团的指挥。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1259428855",
+     "n": 7,
+     "sentence": "He left the royal household towards the end of his career and moved to St George's Chapel, Windsor, where he held the post of verger, which at the time implied greater responsibility than in more recent times.",
      "status": "settled"
     }
    ]

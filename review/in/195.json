@@ -1,30 +1,30 @@
 {
- "key": "Q1974797|link|work_performed_by|wd:Q4104030",
- "musician": "Igor Nikolayev",
- "musician_qid": "Q1974797",
+ "key": "Q440048|link|work_performed_by|wd:Q131285",
+ "musician": "Gaspar Sanz",
+ "musician_qid": "Q440048",
  "mark": {
   "type": "work_performed_by",
-  "artist": "wd:Q4104030",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not say Varum performed a work of his.",
+  "artist": "wd:Q131285",
+  "reason": "Claude's stage check: database check: The performer of Canarios is the guitarist John Williams, but the item is the American film composer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4104030",
+ "matched_to": "Q131285",
  "facts": [
   {
    "role": "work_performed_by",
    "names_as_read": [
-    "Анжелика Варум"
+    "John Williams"
    ],
-   "matched_label": "Anzhelika Varum",
+   "matched_label": "John Williams",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655086",
-     "n": 239,
-     "sentence": "Леонид Агутин и Анжелика Варум, Игорь Николаев, Игорь Крутой",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176728522",
+     "n": 131,
+     "sentence": "* Vídeo de John Williams interpretando Canarios de Gaspar Sanz",
      "status": "settled"
     }
    ]

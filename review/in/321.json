@@ -1,32 +1,59 @@
 {
- "key": "Q4761956|link|played_with|wd:Q99417293",
- "musician": "Papon",
- "musician_qid": "Q4761956",
+ "key": "Q11998|link|played_with|wd:Q7611794",
+ "musician": "Kylie Minogue",
+ "musician_qid": "Q11998",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q99417293",
-  "reason": "Claude's stage check: database check: The item is a Bengali classical singer and teacher, not the guitarist Krishna of Papon's band.",
+  "artist": "wd:Q7611794",
+  "reason": "Claude's stage check: database check: The sentence makes Anderson her producer and musical director and does not say they performed together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q99417293",
+ "matched_to": "Q7611794",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "কৃষ্ণা"
+    "Steve Anderson"
    ],
-   "matched_label": "Krishna Dasgupta",
-   "how": "searched",
+   "matched_label": "Steve Anderson",
+   "how": "link",
    "dates": [
-    "২০০৭"
+    "1994"
    ],
    "sentences": [
     {
-     "lang": "as",
-     "url": "https://as.wikipedia.org/w/index.php?oldid=538472",
-     "n": 20,
-     "sentence": "২০০৭ চনত স্থাপিত এই বেণ্ডৰ অন্য সদস্য সকল হৈছে: ব্ৰীণ দেচাই (সংগীত ব্যৱস্থাপক), কৃষ্ণা (গিটাৰবাদক), দিপু (বেচ্ গিটাৰবাদক), কীৰ্তি (তবলাবাদক), আৰু পংকজ (গীটাৰবাদক)।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
+     "n": 106,
+     "sentence": "It was produced by dance music producers the Brothers in Rhythm, namely Dave Seaman and Steve Anderson, who had previously produced \"Finer Feelings\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
+     "n": 242,
+     "sentence": "It was produced by British record producer Steve Anderson and Colin Elliot.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Steve Anderson"
+   ],
+   "matched_label": "Steve Anderson",
+   "how": "link",
+   "dates": [
+    "2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
+     "n": 106,
+     "sentence": "It was produced by dance music producers the Brothers in Rhythm, namely Dave Seaman and Steve Anderson, who had previously produced \"Finer Feelings\". As of 2015, Anderson continued to be Minogue's musical director.",
      "status": "settled"
     }
    ]

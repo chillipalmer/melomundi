@@ -1,32 +1,40 @@
 {
- "key": "Q10389101|fact|performed|wd:Q175|",
- "musician": "Vanguart",
- "musician_qid": "Q10389101",
+ "key": "Q2599|fact|performed|wd:Q3268242|",
+ "musician": "Paul McCartney",
+ "musician_qid": "Q2599",
  "mark": {
   "role": "performed",
-  "place": "wd:Q175",
-  "reason": "Claude's stage check: database check: The Virada Cultural takes place in the city of São Paulo, but the item is the state.",
+  "place": "wd:Q3268242",
+  "reason": "Claude's stage check: database check: The sentences mention a taped special and a guest spot but do not say he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q175",
+ "matched_to": "Q3268242",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "São Paulo"
+    "Ed Sullivan Theater"
    ],
-   "matched_label": "São Paulo",
+   "matched_label": "Ed Sullivan Theater",
    "how": "link",
    "dates": [
-    "26 de abril de 2008"
+    "27 January 2014",
+    "21 May 2026"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73334833",
-     "n": 15,
-     "sentence": "Em 26 de abril de 2008, a Vanguart se apresentou na Virada Cultural, evento que ocorre em São Paulo, no Palco Festivais Independentes, junto com bandas como Mundo Livre S/A, Luisa Mandou Um Beijo, Los Porongas, entre diversos outros artistas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
+     "n": 252,
+     "sentence": "A primetime entertainment special was taped on 27 January 2014 at the Ed Sullivan Theater with a 9 February 2014 CBS airing.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
+     "n": 303,
+     "sentence": "On 21 May 2026, McCartney was the final guest on The Late Show with Stephen Colbert, filmed at the Ed Sullivan Theater.",
      "status": "settled"
     }
    ]

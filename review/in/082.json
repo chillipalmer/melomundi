@@ -1,52 +1,30 @@
 {
- "key": "Q12472497|link|played_with|wd:Q56394496",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q314799|link|student_of|wd:Q94960188",
+ "musician": "Antonio Soler",
+ "musician_qid": "Q314799",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q56394496",
-  "reason": "Claude's stage check: database check: The sentence is a bare list of names and does not say the band performed with Nissa Sabyan.",
+  "type": "student_of",
+  "artist": "wd:Q94960188",
+  "reason": "Claude's stage check: database check: The sentence only names Mateu Soler as his father and says nothing of teaching.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q56394496",
+ "matched_to": "Q94960188",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Nissa Sabyan"
+    "Mateu Soler"
    ],
-   "matched_label": "Nissa Sabyan",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
+   "matched_label": "Mateu Soler i Ramos",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Nissa Sabyan"
-   ],
-   "matched_label": "Nissa Sabyan",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39005685",
+     "n": 3,
+     "sentence": "Els seus pares, Mateu Soler i Maria-Teresa Ramos, vivien de feia poc a Olot quan Antoni hi va néixer.",
      "status": "settled"
     }
    ]

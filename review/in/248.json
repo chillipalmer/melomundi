@@ -1,39 +1,39 @@
 {
- "key": "Q2637627|link|has_member|wd:Q242432",
- "musician": "Kasta",
- "musician_qid": "Q2637627",
+ "key": "Q41555|link|work_arranged_by|wd:Q2938875",
+ "musician": "Jacques Offenbach",
+ "musician_qid": "Q41555",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q242432",
-  "reason": "Claude's stage check: database check: Shym is a Russian rapper of Kasta, not the French singer Shy'm.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q2938875",
+  "reason": "Claude's stage check: database check: The match is a Canadian television producer, not the 19th-century Viennese arranger Carl Binder.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q242432",
+ "matched_to": "Q2938875",
  "facts": [
   {
-   "role": "has_member",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Shym"
+    "Carl Binder"
    ],
-   "matched_label": "Shy'm",
-   "how": "searched",
+   "matched_label": "Carl Binder",
+   "how": "link",
    "dates": [
-    "November 20, 1999"
+    "1860"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392717512",
-     "n": 0,
-     "sentence": "Kasta () is a Russian rap group from Rostov-on-Don, formed on November 20, 1999 from three members of the group Psycholyric: Vlady, Shym and Hamil.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386578923",
+     "n": 311,
+     "sentence": "Although the overtures to and are well known and frequently recorded, the scores usually performed and recorded are not by Offenbach, but were arranged from music in the operas by Carl Binder and Eduard Haensch, respectively, for the Vienna premieres of the two works.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392717512",
-     "n": 37,
-     "sentence": "The members of the group (Vlady, Shym, Hamil, Zmey) have emigrated from Russia and have been continuing to work abroad.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
+     "n": 285,
+     "sentence": "** Orphée aux Enfers, arrangée par Carl Binder en 1860",
      "status": "settled"
     }
    ]

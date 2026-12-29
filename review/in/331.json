@@ -1,32 +1,30 @@
 {
- "key": "Q921267|fact|performed|wd:Q179224|",
- "musician": "Phish",
- "musician_qid": "Q921267",
+ "key": "Q50185|link|student_of|wd:Q725685",
+ "musician": "Louis Couperin",
+ "musician_qid": "Q50185",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q179224",
-  "reason": "Claude's stage check: database check: The item is Dover in England, not Dover, Delaware.",
+  "type": "student_of",
+  "artist": "wd:Q725685",
+  "reason": "Claude's stage check: database check: The sentence describes only a visit to Chambonnières, not lessons with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q179224",
+ "matched_to": "Q725685",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Dover"
+    "Jacques Champion de Chambonnières"
    ],
-   "matched_label": "Dover",
-   "how": "searched",
-   "dates": [
-    "August 2024"
-   ],
+   "matched_label": "Jacques Champion de Chambonnières",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
-     "n": 264,
-     "sentence": "Mondegreen, a four-day Phish festival at the Woodlands of Dover Motor Speedway in Dover, Delaware, was held in August 2024.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1363663272",
+     "n": 13,
+     "sentence": "Titon du Tillet writes that Louis, his two younger brothers Charles and François, and some of their friends visited Jacques Champion de Chambonnières on the Feast of Saint James—Chambonnières' name day.",
      "status": "settled"
     }
    ]

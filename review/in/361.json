@@ -1,32 +1,64 @@
 {
- "key": "Q972380|link|student_of|wd:Q49484",
- "musician": "Sergei Lemeshev",
- "musician_qid": "Q972380",
+ "key": "Q106434|link|work_arranged_by|wd:Q40331394",
+ "musician": "Max Bruch",
+ "musician_qid": "Q106434",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q49484",
-  "reason": "Claude's stage check: database check: He sang in a studio directed by Stanislavsky, a theatre director and not a musician or music teacher.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q40331394",
+  "reason": "Claude's stage check: database check: The sentences only say the Sutro sisters commissioned the concerto, not that Ottilie arranged it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q49484",
+ "matched_to": "Q40331394",
  "facts": [
   {
-   "role": "student_of",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Константин Сергеевич Станиславский"
+    "Ottilie Sutro"
    ],
-   "matched_label": "Constantine Stanislavsky",
+   "matched_label": "Ottilie Sutro",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
+     "n": 284,
+     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
+     "n": 67,
+     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Ottilie Sutro"
+   ],
+   "matched_label": "Ottilie Sutro",
    "how": "searched",
    "dates": [
-    "1925"
+    "29. Dezember 1916"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156416699",
-     "n": 11,
-     "sentence": "С 1925 года пел в Оперной студии Большого театра под руководством К. С. Станиславского (ныне Московский музыкальный театр имени К. С. Станиславского и Вл. И. Немировича-Данченко), где, среди других, исполнял партию Ленского (опера П. И. Чайковского «Евгений Онегин»).",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
+     "n": 284,
+     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
+     "n": 67,
+     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
      "status": "settled"
     }
    ]

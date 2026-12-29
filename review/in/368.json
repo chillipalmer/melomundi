@@ -1,30 +1,32 @@
 {
- "key": "Q7496763|fact|studied|wd:Q13057245|",
- "musician": "Shilpa Rao",
- "musician_qid": "Q7496763",
+ "key": "Q108278|fact|lived|wd:Q1784577|",
+ "musician": "Michael Praetorius",
+ "musician_qid": "Q108278",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q13057245",
-  "reason": "Claude's stage check: database check: The item is a school in Dhaka, Bangladesh, not the one in Jamshedpur, India.",
+  "role": "lived",
+  "place": "wd:Q1784577",
+  "reason": "Claude's stage check: database check: The match is the Kornmarkt in Frankfurt, but the house was on the Kornmarkt in Wolfenbüttel.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q13057245",
+ "matched_to": "Q1784577",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Little Flower School"
+    "Kornmarkt"
    ],
-   "matched_label": "Willes Little Flower School",
+   "matched_label": "Kornmarkt",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1605"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390739006",
-     "n": 15,
-     "sentence": "For her education, Rao went to Little Flower School and Loyola School, Jamshedpur, where she was part of the choir group in school.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
+     "n": 41,
+     "sentence": "1605 erwarb er ein Haus am Kornmarkt in Wolfenbüttel, 1612 konnte er ein stattliches Wohnhaus am Großen Zimmerhof bauen lassen.",
      "status": "settled"
     }
    ]

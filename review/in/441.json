@@ -1,0 +1,35 @@
+{
+ "key": "Q191499|fact|performed|wd:Q134674|",
+ "musician": "Scott Joplin",
+ "musician_qid": "Q191499",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q134674",
+  "reason": "Claude's stage check: database check: The item is Bayonne in France, but the sentence says Bayonne, New Jersey.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q134674",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Bayonne"
+   ],
+   "matched_label": "Bayonne",
+   "how": "searched",
+   "dates": [
+    "1913"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663743",
+     "n": 131,
+     "sentence": "As Rick Benjamin, the founder and director of the Paragon Ragtime Orchestra, found out, Joplin succeeded in performing Treemonisha for paying audiences in Bayonne, New Jersey, in 1913.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,32 +1,30 @@
 {
- "key": "Q260885|link|work_performed_by|wd:Q487778",
- "musician": "Aleksandra Pakhmutova",
- "musician_qid": "Q260885",
+ "key": "Q189544|link|collaborated|wd:Q203990",
+ "musician": "Adolphe Adam",
+ "musician_qid": "Q189544",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q487778",
-  "reason": "Claude's stage check: database check: The sentence means a Soviet military band conductor, but the item is the mathematician Anatoly Maltsev.",
+  "type": "collaborated",
+  "artist": "wd:Q203990",
+  "reason": "Claude's stage check: database check: The Taglioni who wrote the scenario of La Fille du Danube is the choreographer Filippo Taglioni, not the dancer Marie Taglioni.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q487778",
+ "matched_to": "Q203990",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Anatoly Maltsev"
+    "Taglioni"
    ],
-   "matched_label": "Anatoly Maltsev",
+   "matched_label": "Marie Taglioni",
    "how": "link",
-   "dates": [
-    "1985"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372551366",
-     "n": 68,
-     "sentence": "# 1985: Marshal Zhukov March (from film \"Battle of Moscow,\" Central Military band of Ministry of Defence of USSR, under Colonel Anatoly Maltsev)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239796962",
+     "n": 95,
+     "sentence": "* La Fille du Danube, livret de Taglioni et Desmares, Opéra de Paris, .",
      "status": "settled"
     }
    ]

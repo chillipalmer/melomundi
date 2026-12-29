@@ -1,30 +1,30 @@
 {
- "key": "Q1391980|link|student_of|wd:Q2947006",
- "musician": "Alberto Nepomuceno",
- "musician_qid": "Q1391980",
+ "key": "Q23215|link|influenced_by|wd:Q15935",
+ "musician": "Adele",
+ "musician_qid": "Q23215",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2947006",
-  "reason": "Claude's stage check: database check: The teacher is the composer Cesare De Sanctis (Q1056802); the item is Verdi's friend of the same name.",
+  "type": "influenced_by",
+  "artist": "wd:Q15935",
+  "reason": "Claude's stage check: database check: The sentence states only admiration for him, not an influence on her music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2947006",
+ "matched_to": "Q15935",
  "facts": [
   {
-   "role": "student_of",
+   "role": "influenced_by",
    "names_as_read": [
-    "Cesare De Sanctis"
+    "Kanye West"
    ],
-   "matched_label": "Cesare De Sanctis",
-   "how": "searched",
+   "matched_label": "Kanye West",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73426949",
-     "n": 30,
-     "sentence": "Em Roma, matriculou-se no Liceo Musicale Santa Cecilia, na classe de Harmonia, de Eugenio Terziani, e na de piano, de Giovanni Sgambati; depois, com a morte de Terziani, prosseguiu os estudos com Cesare De Sanctis.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
+     "n": 259,
+     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
      "status": "settled"
     }
    ]

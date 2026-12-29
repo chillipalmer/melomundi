@@ -1,32 +1,30 @@
 {
- "key": "Q464531|fact|performed|wd:Q7667307|",
- "musician": "Maryla Rodowicz",
- "musician_qid": "Q464531",
+ "key": "Q7349|link|related|wd:Q5476105",
+ "musician": "Joseph Haydn",
+ "musician_qid": "Q7349",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7667307",
-  "reason": "Claude's stage check: database check: The sentence is a fragment naming a place in Słomczyn and does not say she performed there.",
+  "type": "related",
+  "artist": "wd:Q5476105",
+  "reason": "Claude's stage check: database check: The sentence describes the father only as a wheelwright and market supervisor, not as a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7667307",
+ "matched_to": "Q5476105",
  "facts": [
   {
-   "role": "performed",
+   "role": "family",
    "names_as_read": [
-    "Słomczyn"
+    "Mathias Haydn"
    ],
-   "matched_label": "Słomczyn",
-   "how": "correction",
-   "dates": [
-    "2006"
-   ],
+   "matched_label": "Mathias Haydn",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=81522140",
-     "n": 224,
-     "sentence": "Zygmunta w Słomczynie.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
+     "n": 16,
+     "sentence": "His father was Mathias Haydn, a wheelwright who also served as \"Marktrichter\", or marketplace supervisor.",
      "status": "settled"
     }
    ]

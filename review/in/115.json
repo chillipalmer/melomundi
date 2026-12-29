@@ -1,32 +1,32 @@
 {
- "key": "Q1103858|fact|active|wd:Q183|",
- "musician": "Cláudio Santoro",
- "musician_qid": "Q1103858",
+ "key": "Q726953|fact|lived|osm:way:32879219|",
+ "musician": "Chevalier de Saint-Georges",
+ "musician_qid": "Q726953",
  "mark": {
-  "role": "active",
-  "place": "wd:Q183",
-  "reason": "Claude's stage check: database check: The sentence names the Heidelberg-Mannheim music school, so Germany alone is less specific.",
+  "role": "lived",
+  "place": "osm:way:32879219",
+  "reason": "Claude's stage check: database check: The address is in Lille, but the geocoded point is by Ronchin, about 3 km south of the old city.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q183",
+ "matched_to": "osm:way:32879219",
  "facts": [
   {
-   "role": "active",
+   "role": "lived",
    "names_as_read": [
-    "Germany"
+    "550, Rue Notre-Dame"
    ],
-   "matched_label": "Germany",
-   "how": "searched",
+   "matched_label": "550, Rue Notre-Dame",
+   "how": "address",
    "dates": [
-    "1970–1978"
+    "1791"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384464647",
-     "n": 12,
-     "sentence": "Between 1970 and 1978, he was Professor of Conducting and Composition, Director of the Orchestra and the Music Department of Heidelberg-Mannheim's State Superior Music School, in Germany.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
+     "n": 315,
+     "sentence": "In 1791, he lived at 550, Rue Notre-Dame, Lille.",
      "status": "settled"
     }
    ]

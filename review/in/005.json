@@ -1,32 +1,30 @@
 {
- "key": "Q16840946|fact|recorded|wd:Q5905997|",
- "musician": "Al Hurricane",
- "musician_qid": "Q16840946",
+ "key": "Q192185|link|influenced_by|wd:Q123910",
+ "musician": "Aaron Copland",
+ "musician_qid": "Q192185",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q5905997",
-  "reason": "Claude's stage check: database check: The sentence means the Hard Rock Casino in Albuquerque, not the one in Cincinnati.",
+  "type": "influenced_by",
+  "artist": "wd:Q123910",
+  "reason": "Claude's stage check: database check: Hearing Martin's pieces only strengthened an opinion; no influence on Copland's music is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5905997",
+ "matched_to": "Q123910",
  "facts": [
   {
-   "role": "recorded",
+   "role": "influenced_by",
    "names_as_read": [
-    "Albuquerque Hard Rock Casino"
+    "Frank Martin"
    ],
-   "matched_label": "Hard Rock Casino Cincinnati",
-   "how": "searched",
-   "dates": [
-    "July 8, 2011"
-   ],
+   "matched_label": "Frank Martin",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388267702",
-     "n": 84,
-     "sentence": "Al Hurricane the 75th Birthday Concert recorded on July 8, 2011, at the Albuquerque Hard Rock Casino.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
+     "n": 284,
+     "sentence": "Subsequent exposure to the late music of Austrian composer Anton Webern and twelve-tone pieces by Swiss composer Frank Martin and Italian composer Luigi Dallapiccola strengthened this opinion.",
      "status": "settled"
     }
    ]

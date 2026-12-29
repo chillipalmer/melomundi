@@ -1,30 +1,52 @@
 {
- "key": "Q1284787|fact|performed|wd:Q568168|",
- "musician": "Edino Krieger",
- "musician_qid": "Q1284787",
+ "key": "Q41594|link|collaborated|wd:Q296729",
+ "musician": "Christina Aguilera",
+ "musician_qid": "Q41594",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q568168",
-  "reason": "Claude's stage check: database check: The item is a town in Maranhão, Brazil, but the sentence means New York City.",
+  "type": "collaborated",
+  "artist": "wd:Q296729",
+  "reason": "Claude's stage check: database check: The sentence describes only a live duet on a television special, which is played_with, not collaborated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q568168",
+ "matched_to": "Q296729",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Nova Iorque"
+    "Tony Bennett"
    ],
-   "matched_label": "Nova Iorque",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Tony Bennett",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73619717",
-     "n": 11,
-     "sentence": "Estudou também violino e tocou na Mozart Orchestra de Nova Iorque.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 134,
+     "sentence": "In November 2006, Aguilera performed \"Steppin' Out with My Baby\" at NBC's Tony Bennett: An American Classic special as a duet alongside Tony Bennett.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tony Bennett"
+   ],
+   "matched_label": "Tony Bennett",
+   "how": "link",
+   "dates": [
+    "November 2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
+     "n": 134,
+     "sentence": "In November 2006, Aguilera performed \"Steppin' Out with My Baby\" at NBC's Tony Bennett: An American Classic special as a duet alongside Tony Bennett.",
      "status": "settled"
     }
    ]

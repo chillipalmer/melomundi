@@ -1,32 +1,52 @@
 {
- "key": "Q5661337|link|performed_work_by|wd:Q9057651",
- "musician": "Hu Xia",
- "musician_qid": "Q5661337",
+ "key": "Q15869|link|collaborated|wd:Q441600",
+ "musician": "Freddie Mercury",
+ "musician_qid": "Q15869",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q9057651",
-  "reason": "Claude's stage check: database check: Hu covered a song Lao Lang sang; the sentence does not say Lao Lang wrote it, and he is known as its singer, not its author.",
+  "type": "collaborated",
+  "artist": "wd:Q441600",
+  "reason": "Claude's stage check: database check: The sentence places the work with Edney in concert, which is playing together, not a shared credit.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q9057651",
+ "matched_to": "Q441600",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Lao Lang"
+    "Spike Edney"
    ],
-   "matched_label": "Lao Lang",
-   "how": "searched",
+   "matched_label": "Spike Edney",
+   "how": "link",
    "dates": [
-    "April 2014"
+    "1985"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389306089",
-     "n": 21,
-     "sentence": "In April 2014, Hu covered Lao Lang's \"My Old Classmate\" (同桌的你), which was the theme song for the film of the same name.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
+     "n": 120,
+     "sentence": "From 1982 Mercury collaborated with Morgan Fisher (who performed with Queen in concert during the Hot Space leg), and from 1985 onward Mercury collaborated with Mike Moran (in the studio) and Spike Edney (in concert).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Spike Edney"
+   ],
+   "matched_label": "Spike Edney",
+   "how": "link",
+   "dates": [
+    "1985"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
+     "n": 120,
+     "sentence": "From 1982 Mercury collaborated with Morgan Fisher (who performed with Queen in concert during the Hot Space leg), and from 1985 onward Mercury collaborated with Mike Moran (in the studio) and Spike Edney (in concert).",
      "status": "settled"
     }
    ]

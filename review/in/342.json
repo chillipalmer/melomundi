@@ -1,30 +1,32 @@
 {
- "key": "Q7312035|link|played_with|wd:Q15862",
- "musician": "Remo Fernandes",
- "musician_qid": "Q7312035",
+ "key": "Q316532|fact|died|wd:Q550215|",
+ "musician": "Luca Marenzio",
+ "musician_qid": "Q316532",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q15862",
-  "reason": "Claude's stage check: database check: The sentence says he performed with members of Queen, not with the band Queen.",
+  "role": "died",
+  "place": "wd:Q550215",
+  "reason": "Claude's stage check: database check: The sentence gives the garden of the Villa Medici, which is more specific than the Pincian Hill.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15862",
+ "matched_to": "Q550215",
  "facts": [
   {
-   "role": "played_with",
+   "role": "died",
    "names_as_read": [
-    "Queen"
+    "Monte Pincio"
    ],
-   "matched_label": "Queen",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Pincian Hill",
+   "how": "searched",
+   "dates": [
+    "August 22, 1599"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387746886",
-     "n": 8,
-     "sentence": "He has performed with members of international groups such as Jethro Tull, Led Zeppelin and Queen.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393133409",
+     "n": 40,
+     "sentence": "Marenzio did not live long after reaching Rome; he died on August 22, 1599, in the care of his brother at the garden of the Villa Medici on Monte Pincio.",
      "status": "settled"
     }
    ]

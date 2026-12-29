@@ -1,52 +1,32 @@
 {
- "key": "Q270951|link|collaborated|wd:Q102297805",
- "musician": "Alsou",
- "musician_qid": "Q270951",
+ "key": "Q15897|fact|born|wd:Q84|",
+ "musician": "Amy Winehouse",
+ "musician_qid": "Q15897",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q102297805",
-  "reason": "Claude's stage check: database check: The sentence only gives a 2013 song title and does not mention Natan.",
+  "role": "born",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says Enfield, London, so London alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q102297805",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Натан"
+    "London"
    ],
-   "matched_label": "Natan",
+   "matched_label": "London",
    "how": "searched",
    "dates": [
-    "2023"
+    "14 September 1983"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 139,
-     "sentence": "* 2013 — Нет тебя дороже",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Натан"
-   ],
-   "matched_label": "Natan",
-   "how": "searched",
-   "dates": [
-    "2023"
-   ],
-   "sentences": [
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 139,
-     "sentence": "* 2013 — Нет тебя дороже",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
+     "n": 3,
+     "sentence": "Born to a Jewish family in Enfield, London, Winehouse grew up in a jazz-influenced household.",
      "status": "settled"
     }
    ]

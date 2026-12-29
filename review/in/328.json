@@ -1,32 +1,30 @@
 {
- "key": "Q921267|fact|performed|wd:Q6225|",
- "musician": "Phish",
- "musician_qid": "Q921267",
+ "key": "Q368072|fact|born|wd:Q1540303|",
+ "musician": "Lidia Ruslanova",
+ "musician_qid": "Q368072",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6225",
-  "reason": "Claude's stage check: database check: The festival was in Coventry, Vermont, not Coventry in England.",
+  "role": "born",
+  "place": "wd:Q1540303",
+  "reason": "Claude's stage check: database check: The sentence names the village of Chernavka, so the governorate alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6225",
+ "matched_to": "Q1540303",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Coventry"
+    "Saratov Governorate"
    ],
-   "matched_label": "Coventry",
-   "how": "searched",
-   "dates": [
-    "2004"
-   ],
+   "matched_label": "Saratov Governorate",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391818036",
-     "n": 184,
-     "sentence": "The Coventry festival was named for the town in Vermont that hosted the event, which was held at the nearby Newport State Airport.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366934631",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Chernavka, Serdobsky Uyezd, Saratov Governorate, Russian Empire",
      "status": "settled"
     }
    ]

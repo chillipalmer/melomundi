@@ -1,30 +1,30 @@
 {
- "key": "Q1600132|fact|performed|wd:Q102911|",
- "musician": "Roch Voisine",
- "musician_qid": "Q1600132",
+ "key": "Q193283|fact|performed|wd:Q5197077|",
+ "musician": "Manuel de Falla",
+ "musician_qid": "Q193283",
  "mark": {
   "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: Beside France and Belgium, \"Hollande\" means the country, the Netherlands, not the Holland region.",
+  "place": "wd:Q5197077",
+  "reason": "Claude's stage check: database check: The match is a church in Avilés, Asturias, while the sentence means the church of San Francisco in Falla's native Cádiz.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q5197077",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Hollande"
+    "iglesia de San Francisco"
    ],
-   "matched_label": "Holland",
-   "how": "link",
+   "matched_label": "Iglesia de San Francisco",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240676982",
-     "n": 16,
-     "sentence": "Le , c'est le coup d'envoi de son Europe Tour, tournée qu'il inaugure au palais omnisports de Paris-Bercy devant plus de , et qui se poursuivra dans les grandes villes de France, de Belgique et de Hollande, avec plus de soixante spectacles à guichets fermés.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
+     "n": 32,
+     "sentence": "Su primera interpretación pública fue con su madre en el recital para piano de Las siete últimas palabras de Cristo en la cruz de Joseph Haydn en la iglesia de San Francisco.",
      "status": "settled"
     }
    ]

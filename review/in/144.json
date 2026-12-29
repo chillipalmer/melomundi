@@ -1,30 +1,40 @@
 {
- "key": "Q4532365|fact|performed|wd:Q579019|",
- "musician": "Ergyron",
- "musician_qid": "Q4532365",
+ "key": "Q493773|fact|lived|wd:Q2634|",
+ "musician": "Diego Ortiz",
+ "musician_qid": "Q493773",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q579019",
-  "reason": "Claude's stage check: database check: The match is a tiny Hautes-Pyrénées commune, not the festival town of Montignac in Dordogne.",
+  "role": "lived",
+  "place": "wd:Q2634",
+  "reason": "Claude's stage check: database check: The sentences say he lived in the viceroyalty of Naples, but the item is the city.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q579019",
+ "matched_to": "Q2634",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Монтиньяк"
+    "Naples",
+    "Nápoles"
    ],
-   "matched_label": "Montignac",
+   "matched_label": "Naples",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1553"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=149370150",
-     "n": 12,
-     "sentence": "* дипломы Всероссийского конкурса ансамблей песни и танца; Всемирных фестивалей молодежи и студентов, Международного конкурса «Голос Азии», Международных фестивалей фольклорной музыки в Монтере и Монтиньяке (Франция), многочисленных международных фестивалей фольклорной музыки народов Севера.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383943609",
+     "n": 4,
+     "sentence": "In 1553 Ortiz was living in the viceroyalty of Naples.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=167311650",
+     "n": 4,
+     "sentence": "En 1553 residía en el virreinato de Nápoles y cinco años más tarde, en 1558, asume las funciones de maestro de capilla en la capilla napolitana mantenida por el virrey, el tercer duque de Alba, Fernando Álvarez de Toledo.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,48 @@
 {
- "key": "Q4901702|link|performed_work_by|wd:Q62090859",
- "musician": "Bhikari Bal",
- "musician_qid": "Q4901702",
+ "key": "Q164475|link|influenced|wd:Q918530",
+ "musician": "Arcangelo Corelli",
+ "musician_qid": "Q164475",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q62090859",
-  "reason": "Claude's stage check: database check: The item is an Odisha politician, not the old devotional poet Banamali (Q21405810).",
+  "type": "influenced",
+  "artist": "wd:Q918530",
+  "reason": "Claude's stage check: database check: The sentence only lists Bonporti among composers of baroque sonatas and states no influence from Corelli.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q62090859",
+ "matched_to": "Q918530",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "influenced",
    "names_as_read": [
-    "ବନମାଳି"
+    "Francesco Antonio Bonporti"
    ],
-   "matched_label": "Banamali Das",
+   "matched_label": "Francesco Antonio Bonporti",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "or",
-     "url": "https://or.wikipedia.org/w/index.php?oldid=610197",
-     "n": 24,
-     "sentence": "ଗୋପାଳକୃଷ୍ଣ, ଦୀନକୃଷ୍ଣ, ବଳଦେବ, ବନମାଳି ଓ ସାଲବେଗ ଆଦି ପୁରାତନ କବିଙ୍କ ବହୁ ଭଜନରେ ସେ କଣ୍ଠଦାନ କରିଛନ୍ତି ।",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
+     "n": 223,
+     "sentence": "Il genere della sonata barocca — tipicamente la sonata a tre — iniziò ad articolarsi nei primi anni del Seicento e si rivelò estremamente fruttuoso e longevo, con molti maestri che lasciarono importanti raccolte, come François Couperin, Giovanni Bononcini, Antonio Caldara, Giuseppe Torelli e Francesco Antonio Bonporti.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Francesco Antonio Bonporti"
+   ],
+   "matched_label": "Francesco Antonio Bonporti",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393134318",
+     "n": 40,
+     "sentence": "The style of execution introduced by Corelli and preserved by his pupils, such as Francesco Geminiani, Pietro Locatelli, Pietro Castrucci, Francesco Antonio Bonporti, Giovanni Stefano Carbonelli, Francesco Gasparini, and others, was of vital importance for the development of violin playing.",
      "status": "settled"
     }
    ]

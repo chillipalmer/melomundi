@@ -1,32 +1,30 @@
 {
- "key": "Q7227181|link|played_with|wd:Q2547121",
- "musician": "Li Jian",
- "musician_qid": "Q7227181",
+ "key": "Q1145|fact|lived|osm:way:23330506|",
+ "musician": "Jean-Philippe Rameau",
+ "musician_qid": "Q1145",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2547121",
-  "reason": "Claude's stage check: database check: Sun Li is an actress who sang one gala duet, plainly not a musician.",
+  "role": "lived",
+  "place": "osm:way:23330506",
+  "reason": "Claude's stage check: database check: The street is in Paris near the Palais-Royal, but the coordinates are in Dijon.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2547121",
+ "matched_to": "osm:way:23330506",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "孙俪"
+    "Rue des Bons-Enfants"
    ],
-   "matched_label": "Susan Sun",
-   "how": "link",
-   "dates": [
-    "2013年2月9日"
-   ],
+   "matched_label": "Rue des Bons-Enfants",
+   "how": "address",
+   "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95950607",
-     "n": 29,
-     "sentence": "2013年2月9日第二次登上央视春晚，与孙俪合唱歌曲《风吹麦浪》。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381408006",
+     "n": 67,
+     "sentence": "He lived with his wife and two of his children in his large suite of rooms in Rue des Bons-Enfants, which he would leave every day, lost in thought, to take a solitary walk in the nearby gardens of the Palais-Royal or the Tuileries.",
      "status": "settled"
     }
    ]

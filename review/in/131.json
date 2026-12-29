@@ -1,30 +1,30 @@
 {
- "key": "Q275659|link|teacher_of|wd:Q4341367",
- "musician": "Edison Denisov",
- "musician_qid": "Q275659",
+ "key": "Q493688|link|influenced|wd:Q151593",
+ "musician": "Claude Le Jeune",
+ "musician_qid": "Q493688",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q4341367",
-  "reason": "Claude's stage check: database check: The pupil is a composer named Sergey Pavlenko; the item is a portrait painter.",
+  "type": "influenced",
+  "artist": "wd:Q151593",
+  "reason": "Claude's stage check: database check: Messiaen is said to have often referred to Le Jeune's rhythm, not to have been influenced by him in his own music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4341367",
+ "matched_to": "Q151593",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "influenced",
    "names_as_read": [
-    "Sergey Pavlenko"
+    "Olivier Messiaen"
    ],
-   "matched_label": "Sergei Pavlenko",
-   "how": "searched",
+   "matched_label": "Olivier Messiaen",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390468840",
-     "n": 9,
-     "sentence": "His pupils included the composers Dmitri Smirnov, Elena Firsova, Dilorom Saidaminova, Vladimir Tarnopolsky, Sergey Pavlenko, Ivan Sokolov, Yuri Kasparov.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242312830",
+     "n": 126,
+     "sentence": "Enfin, à la suite Vincent d’Indy qui en parle dans son Cours de composition, le compositeur Olivier Messiaen s’est souvent référé à Le Jeune (notamment son Printemps), à propos de la rythmique, qui est comparée aux rythmes grecs ou hindous.",
      "status": "settled"
     }
    ]

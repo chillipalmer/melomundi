@@ -1,32 +1,32 @@
 {
- "key": "Q367830|fact|lived|wd:Q5462|",
- "musician": "Tikhon Khrennikov",
- "musician_qid": "Q367830",
+ "key": "Q208537|fact|performed|wd:Q306121|",
+ "musician": "Pablo Casals",
+ "musician_qid": "Q208537",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q5462",
-  "reason": "Claude's stage check: database check: The sentence means the city of Sverdlovsk (Yekaterinburg), but the item is the whole oblast.",
+  "role": "performed",
+  "place": "wd:Q306121",
+  "reason": "Claude's stage check: database check: The sentence says his work was performed there in 1966 but names him as conductor only for the 1963 UN performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5462",
+ "matched_to": "Q306121",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Sverdlovsk"
+    "Sant Miquel de Cuixà"
    ],
-   "matched_label": "Sverdlovsk Oblast",
-   "how": "searched",
+   "matched_label": "Saint-Michel-de-Cuxa",
+   "how": "link",
    "dates": [
-    "February 1945"
+    "1966"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378211852",
-     "n": 35,
-     "sentence": "In February 1945 Khrennikov was officially posted by the Political Authority (Politupravlenie) of the Red Army from Sverdlovsk, where he and his family had been evacuated, to the First Belorussian Front, and the Army commanded by General (later Marshal) Chuikov.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
+     "n": 770,
+     "sentence": "Dues interpretacions d’El Pessebre destacaren especialment: la de 1963 a l'Assemblea General de l’ONU, dirigida per Casals i convidada per U Thant, que fou la difusió internacional més àmplia de l'obra; i la de 1966 a Sant Miquel de Cuixà, a Prada, poc abans del seu norantè aniversari, en commemoració del mil·lenari de l'assemblea catalana de Toluges.",
      "status": "settled"
     }
    ]

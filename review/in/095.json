@@ -1,30 +1,32 @@
 {
- "key": "Q915714|link|played_with|wd:Q2030965",
- "musician": "Bright Eyes",
- "musician_qid": "Q915714",
+ "key": "Q13003|fact|performed|wd:Q1891|",
+ "musician": "Arturo Toscanini",
+ "musician_qid": "Q13003",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2030965",
-  "reason": "Claude's stage check: database check: The sentence means the singer Neely Jenkins, not the band Tilly and the Wall.",
+  "role": "performed",
+  "place": "wd:Q1891",
+  "reason": "Claude's stage check: database check: The sentence says only that he refused to begin with Giovinezza at the Bologna concert, not that he performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2030965",
+ "matched_to": "Q1891",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Neely Jenkins"
+    "Bologna"
    ],
-   "matched_label": "Tilly and the Wall",
+   "matched_label": "Bologna",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "May 14, 1931"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378953342",
-     "n": 12,
-     "sentence": "Park Ave. bandmate Neely Jenkins also contributed vocals.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393706346",
+     "n": 49,
+     "sentence": "At a memorial concert for Italian composer Giuseppe Martucci on May 14, 1931, at the Teatro Comunale in Bologna, Toscanini was ordered to begin by playing Giovinezza, but he flatly refused, despite the presence of fascist communications minister Costanzo Ciano in the audience.",
      "status": "settled"
     }
    ]

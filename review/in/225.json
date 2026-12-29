@@ -1,84 +1,30 @@
 {
- "key": "Q9012072|link|performed_work_by|wd:Q119069",
- "musician": "Joan Sebastian",
- "musician_qid": "Q9012072",
+ "key": "Q200867|link|student_of|wd:Q116681216",
+ "musician": "Gustav Holst",
+ "musician_qid": "Q200867",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q119069",
-  "reason": "Claude's stage check: database check: The sentences present Vicente Fernández as the singer of the song and single, not as its writer.",
+  "type": "student_of",
+  "artist": "wd:Q116681216",
+  "reason": "Claude's stage check: database check: Holst's piano professor was Frederick Sharpe, but the item is a Canadian aviator.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q119069",
+ "matched_to": "Q116681216",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Vicente Fernández"
+    "Frederick Sharpe"
    ],
-   "matched_label": "Vicente Fernández",
-   "how": "link",
-   "dates": [
-    "2007"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 66,
-     "sentence": "En 2007 produjo un disco de música ranchera para Vicente Fernández con canciones inéditas de su autoría, el título fue Para siempre.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Vicente Fernández"
-   ],
-   "matched_label": "Vicente Fernández",
+   "matched_label": "William Frederick Nelson Sharpe",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 10,
-     "sentence": "La primera canción que Joan Sebastian interpretó en público fue «Tu camino y el mío» de Vicente Fernández.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 12,
-     "sentence": "Escogió aquel tema porque antes del concurso cantó a los organizadores una de sus canciones y le dijeron que cantara algo más popular, es así que optó por interpretar un sencillo de Vicente Fernández que era ídolo de su madre.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Vicente Fernández"
-   ],
-   "matched_label": "Vicente Fernández",
-   "how": "link",
-   "dates": [
-    "2007"
-   ],
-   "sentences": [
-    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375618235",
-     "n": 1,
-     "sentence": "Born in Juliantla, Guerrero, he composed more than 1,000 songs, including compositions for artists such as Bronco, Vicente Fernández, Lucero, Pepe Aguilar, and Rocío Dúrcal.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176917262",
-     "n": 66,
-     "sentence": "En 2007 produjo un disco de música ranchera para Vicente Fernández con canciones inéditas de su autoría, el título fue Para siempre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662609",
+     "n": 52,
+     "sentence": "Holst's professors at the RCM were Frederick Sharpe (piano), William Stephenson Hoyte (organ), George Case (trombone), Georges Jacobi (instrumentation) and the director of the college, Hubert Parry (history).",
      "status": "settled"
     }
    ]

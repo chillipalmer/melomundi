@@ -1,45 +1,32 @@
 {
- "key": "Q1414578|link|work_performed_by|wd:Q2424712",
- "musician": "Yevgeny Krylatov",
- "musician_qid": "Q1414578",
+ "key": "Q207947|fact|lived|wd:Q739341|",
+ "musician": "Ralph Vaughan Williams",
+ "musician_qid": "Q207947",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q2424712",
-  "reason": "Claude's stage check: database check: The sentences are title listings and do not mention the choir.",
+  "role": "lived",
+  "place": "wd:Q739341",
+  "reason": "Claude's stage check: database check: The sentence gives the home as 10 Hanover Terrace, Regent's Park, so the park alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2424712",
+ "matched_to": "Q739341",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Большой детский хор Всесоюзного радио и Центрального телевидения",
-    "Большой детский хор"
+    "Regent's Park"
    ],
-   "matched_label": "Big Children's Choir",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Regent's Park",
+   "how": "link",
+   "dates": [
+    "1953"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 204,
-     "sentence": "* 2019 — Новогодний ремонт",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 206,
-     "sentence": "* 1966 — Я жду птенца (совместно с А.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154902799",
-     "n": 209,
-     "sentence": "* 1967 — Растрёпанный воробей (совместно с А.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
+     "n": 154,
+     "sentence": "He left the Dorking house and they took a lease of 10 Hanover Terrace, Regent's Park, London.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q4517117|fact|performed|wd:Q4146866|",
- "musician": "Cholbon",
- "musician_qid": "Q4517117",
+ "key": "Q192958|link|work_performed_by|wd:Q2849470",
+ "musician": "Carlo Gesualdo",
+ "musician_qid": "Q192958",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4146866",
-  "reason": "Claude's stage check: database check: The sentence says only Молодёжный театр, and nothing in it points to the theatre in Barnaul.",
+  "type": "work_performed_by",
+  "artist": "wd:Q2849470",
+  "reason": "Claude's stage check: database check: The sentence names the Quintetto Vocale Italiano, but the item is the conductor Angelo Ephrikian.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4146866",
+ "matched_to": "Q2849470",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Молодёжный театр"
+    "Quintetto Vocale Italiano"
    ],
-   "matched_label": "Altai Youth Theatre",
+   "matched_label": "Angelo Ephrikian",
    "how": "searched",
-   "dates": [
-    "январе 1991 года"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155634515",
-     "n": 43,
-     "sentence": "Съёмки проводились, в частности, во время концерта в Молодёжном театре.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393133346",
+     "n": 148,
+     "sentence": "Quintetto Vocale Italiano Newton Classics 8802136",
      "status": "settled"
     }
    ]

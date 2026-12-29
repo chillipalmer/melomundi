@@ -1,32 +1,32 @@
 {
- "key": "Q5429355|link|performed_work_by|wd:Q16488871",
- "musician": "Fafá de Belém",
- "musician_qid": "Q5429355",
+ "key": "Q159933|fact|died|wd:Q159|",
+ "musician": "Dimitrie Cantemir",
+ "musician_qid": "Q159933",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q16488871",
-  "reason": "Claude's stage check: database check: The song is by Quico Castro Neves, but the item is the band Almôndegas.",
+  "role": "died",
+  "place": "wd:Q159",
+  "reason": "Claude's stage check: database check: The sentence says he died in his village Dmitrovsk, so Russia alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16488871",
+ "matched_to": "Q159",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "died",
    "names_as_read": [
-    "Quico Castro Neves"
+    "Rusia"
    ],
-   "matched_label": "Almôndegas",
+   "matched_label": "Russia",
    "how": "searched",
    "dates": [
-    "1976"
+    "21 august 1723"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73831253",
-     "n": 22,
-     "sentence": "No repertório, destaque, dentre outras canções para os forrós Haragana (Quico Castro Neves) e Xamego (Luiz Gonzaga e Miguel Lima), as modinhas Pode Entrar (Walter Queiroz), a faixa-título (Waldemar Henrique) e o carimbó Este Rio é Minha Rua (Paulo André e Ruy Barata).",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=18159100",
+     "n": 144,
+     "sentence": "A murit în Rusia, la 21 august 1723, în satul său Dmitrovska (azi Dmitrovsk—Orlovski) după campania lui Petru cel Mare la Marea Caspică în zona Derbent, în urma unui diabet avansat, și a fost înmormântat într-o criptă din biserica Sf.",
      "status": "settled"
     }
    ]

@@ -1,52 +1,30 @@
 {
- "key": "Q12472497|link|played_with|wd:Q47455336",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q263855|fact|lived|wd:Q2416235|",
+ "musician": "Antônio Carlos Gomes",
+ "musician_qid": "Q263855",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q47455336",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names with a year and does not say she made music with Armada.",
+  "role": "lived",
+  "place": "wd:Q2416235",
+  "reason": "Claude's stage check: database check: The match is a neighbourhood of Rio de Janeiro, but the sentence means a street, Rua Quintino Bocaiúva, in Belém.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q47455336",
+ "matched_to": "Q2416235",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Tasya Rosmala"
+    "Rua Quintino Bocaiúva"
    ],
-   "matched_label": "Tasya Rosmala",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
+   "matched_label": "Quintino Bocaiuva",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Tasya Rosmala"
-   ],
-   "matched_label": "Tasya Rosmala",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
+     "n": 196,
+     "sentence": "Lauro Sodré alugou para ele uma casa na Rua Quintino Bocaiúva, e relatos do período descreveram o quarto onde Gomes passou seus últimos dias, com um piano por perto e amigos ainda a visitá-lo.",
      "status": "settled"
     }
    ]

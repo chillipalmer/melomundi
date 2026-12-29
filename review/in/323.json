@@ -1,41 +1,30 @@
 {
- "key": "Q430911|fact|performed|wd:Q181352|",
- "musician": "Peng Liyuan",
- "musician_qid": "Q430911",
+ "key": "Q207951|fact|born|wd:Q343|",
+ "musician": "Léo Delibes",
+ "musician_qid": "Q207951",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q181352",
-  "reason": "Claude's stage check: database check: The sentence means the Laoshan battlefront on the Vietnam border, but the item is a district of Qingdao.",
+  "role": "born",
+  "place": "wd:Q343",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Saint-Germain-du-Val, which has its own item; La Flèche is only the town it now belongs to.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q181352",
+ "matched_to": "Q343",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Laoshan",
-    "老山"
+    "Saint-Germain-du-Val"
    ],
-   "matched_label": "Laoshan",
+   "matched_label": "La Flèche",
    "how": "searched",
-   "dates": [
-    "1980s",
-    "1985年"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390700566",
-     "n": 22,
-     "sentence": "In 1984, she was transferred to the Song and Dance Troupe of the General Political Bureau, visiting and performing to units at the front line of Laoshan in the 1980s.",
-     "status": "settled"
-    },
-    {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95715064",
-     "n": 17,
-     "sentence": "1984年，彭丽媛由济南军区政治部前卫歌舞团调入总政歌舞团，次年赶赴老山战役前线慰问将士。",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239111827",
+     "n": 0,
+     "sentence": "Clément Philibert Léo Delibes, dit Léo Delibes, né le à Saint-Germain-du-Val (aujourd’hui agglomération de La Flèche dans la Sarthe) et mort le à Paris (arrondissement), est un compositeur français.",
      "status": "settled"
     }
    ]

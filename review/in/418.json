@@ -1,40 +1,30 @@
 {
- "key": "Q368147|fact|active|wd:Q1369676|",
- "musician": "Vasily Kalinnikov",
- "musician_qid": "Q368147",
+ "key": "Q2599|link|collaborated|wd:Q239177",
+ "musician": "Paul McCartney",
+ "musician_qid": "Q2599",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1369676",
-  "reason": "Claude's stage check: database check: He was only recommended for the post at the Maly Theatre; the sentences do not say he held it.",
+  "type": "collaborated",
+  "artist": "wd:Q239177",
+  "reason": "Claude's stage check: database check: The sentence means John Lennon the person, but the item is the songwriting partnership.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1369676",
+ "matched_to": "Q239177",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Maly Theatre",
-    "Малый театр"
+    "Lennon"
    ],
-   "matched_label": "Maly Theatre",
+   "matched_label": "Lennon-McCartney",
    "how": "link",
-   "dates": [
-    "1892"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379960638",
-     "n": 10,
-     "sentence": "In 1892, Pyotr Ilyich Tchaikovsky recommended Kalinnikov for the position of main conductor of the Maly Theatre, and later that same year to the Moscow Italian Theatre.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154153090",
-     "n": 8,
-     "sentence": "Поддержку музыканту оказывал музыкальный критик Семён Кругликов, одобрительно отзывался о его таланте Пётр Чайковский, рекомендовавший его на пост дирижёра Малого театра в 1892 году.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
+     "n": 3,
+     "sentence": "His songwriting partnership with Lennon remains the most successful in music history.",
      "status": "settled"
     }
    ]

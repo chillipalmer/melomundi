@@ -1,30 +1,32 @@
 {
- "key": "Q712094|link|student_of|wd:Q1694390",
- "musician": "Alexander Alyabyev",
- "musician_qid": "Q712094",
+ "key": "Q78475|fact|lived|wd:Q565885|",
+ "musician": "Alban Berg",
+ "musician_qid": "Q78475",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q1694390",
-  "reason": "Claude's stage check: database check: The sentence means a music teacher in Petersburg, but the item is a German actor.",
+  "role": "lived",
+  "place": "wd:Q565885",
+  "reason": "Claude's stage check: database check: The sentence means Auen near Schiefling in Carinthia, Austria, but the item is Auen in Germany.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1694390",
+ "matched_to": "Q565885",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Иоганн Генрих Миллер"
+    "Auen"
    ],
-   "matched_label": "Johann Heinrich Friedrich Müller",
+   "matched_label": "Auen",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1932"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156522514",
-     "n": 4,
-     "sentence": "В 1796 году семья переехала в Петербург, где отец получил должность в Берг-коллегии — Горном ведомстве, а Александр Алябьев брал уроки музыки у Иоганна Генриха Миллера.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272166905",
+     "n": 40,
+     "sentence": "Im gleichen Jahr ersteigerte sich der Komponist ein Haus in Auen (Gemeinde Schiefling am Wörthersee) in Kärnten, das „Waldhaus“, in dem er nun den Großteil des Jahres lebte und in Ruhe arbeiten konnte.",
      "status": "settled"
     }
    ]

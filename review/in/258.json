@@ -1,32 +1,30 @@
 {
- "key": "Q368072|fact|performed|wd:Q726541|",
- "musician": "Lidia Ruslanova",
- "musician_qid": "Q368072",
+ "key": "Q1145|fact|performed|wd:Q2970188|",
+ "musician": "Jean-Philippe Rameau",
+ "musician_qid": "Q1145",
  "mark": {
   "role": "performed",
-  "place": "wd:Q726541",
-  "reason": "Claude's stage check: database check: The item is the Nizhny Novgorod cathedral, but Ruslanova sang as a child in the one in Saratov.",
+  "place": "wd:Q2970188",
+  "reason": "Claude's stage check: database check: The match is a château in Yonne, but the sentence means La Pouplinière's château at Passy, by Paris.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q726541",
+ "matched_to": "Q2970188",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Александро-Невский собор"
+    "château de Passy"
    ],
-   "matched_label": "Alexander Nevsky Cathedral, Nizhny Novgorod",
+   "matched_label": "Château de Passy",
    "how": "searched",
-   "dates": [
-    "1908"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
-     "n": 58,
-     "sentence": "Иосиф Прут, слышавший её пение в 1908 году во время страстной недели в Александро-Невском соборе, так впоследствии описывал свои впечатления:",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241665868",
+     "n": 161,
+     "sentence": "Ils passent aussi tous les étés au château de Passy acheté par La Pouplinière ; Rameau y tient l'orgue.",
      "status": "settled"
     }
    ]

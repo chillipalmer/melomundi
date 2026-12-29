@@ -1,32 +1,30 @@
 {
- "key": "Q4276041|fact|performed|wd:Q15260595|",
- "musician": "Maria Maksakova Sr.",
- "musician_qid": "Q4276041",
+ "key": "Q7349|fact|lived|wd:Q636259|",
+ "musician": "Joseph Haydn",
+ "musician_qid": "Q7349",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q15260595",
-  "reason": "Claude's stage check: database check: The item is a small settlement in Primorsky Krai in the Far East, an unsupported namesake; her debut was at the Krasny Yar near Astrakhan.",
+  "role": "lived",
+  "place": "wd:Q636259",
+  "reason": "Claude's stage check: database check: The match is Hainburg in Hesse, not Hainburg an der Donau in Austria.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q15260595",
+ "matched_to": "Q636259",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Красный Яр"
+    "Hainburg"
    ],
-   "matched_label": "Krasny Yar",
+   "matched_label": "Hainburg",
    "how": "searched",
-   "dates": [
-    "1919"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=151359864",
-     "n": 5,
-     "sentence": "В 1919 году в Красном Яру состоялся дебют семнадцатилетней певицы, где она исполнила партию Ольги в опере «Евгений Онегин» П. И. Чайковского.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
+     "n": 22,
+     "sentence": "Haydn therefore went off with Frankh to Hainburg; he never again lived with his parents.",
      "status": "settled"
     }
    ]

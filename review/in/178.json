@@ -1,32 +1,30 @@
 {
- "key": "Q1424576|fact|performed|wd:Q4231899|",
- "musician": "Great Big Sea",
- "musician_qid": "Q1424576",
+ "key": "Q232035|link|collaborated|wd:Q4755263",
+ "musician": "Francesca Caccini",
+ "musician_qid": "Q232035",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4231899",
-  "reason": "Claude's stage check: database check: The sentence means The Centre in Vancouver for Performing Arts (Q139905436), not the Chan Centre at the university.",
+  "type": "collaborated",
+  "artist": "wd:Q4755263",
+  "reason": "Claude's stage check: database check: The sentence only says her music sets his poetry and states no joint work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4231899",
+ "matched_to": "Q4755263",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "The Centre in Vancouver for Performing Arts"
+    "Andrea Salvadori"
    ],
-   "matched_label": "Chan Centre for the Performing Arts",
-   "how": "searched",
-   "dates": [
-    "February 9, 2006"
-   ],
+   "matched_label": "Andrea Salvadori",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393686155",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393119336",
      "n": 36,
-     "sentence": "The band went on to continue their tour including their performance that evening at The Centre in Vancouver for Performing Arts.",
+     "sentence": "There is no evidence to suggest that Caccini composed any of the accompanying poetry, however, which is instead by her contemporaries Michelangelo Buonarroti, Andrea Salvadori and Francesco Gualterotti.",
      "status": "settled"
     }
    ]

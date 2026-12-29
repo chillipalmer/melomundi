@@ -1,30 +1,37 @@
 {
- "key": "Q18275695|link|played_with|wd:Q4655540",
- "musician": "Henrique & Juliano",
- "musician_qid": "Q18275695",
+ "key": "Q470568|link|work_performed_by|wd:Q1930460",
+ "musician": "Francisco Guerrero",
+ "musician_qid": "Q470568",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4655540",
-  "reason": "Claude's stage check: database check: Bolha is the nickname of the duo's drummer, not the Rio rock band A Bolha.",
+  "type": "work_performed_by",
+  "artist": "wd:Q1930460",
+  "reason": "Claude's stage check: database check: The Tallis Scholars' director is Peter Phillips (Q4484219), not the composer Peter Philips (1561-1628).",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4655540",
+ "matched_to": "Q1930460",
  "facts": [
   {
-   "role": "played_with",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Bolha"
+    "Peter Philips"
    ],
-   "matched_label": "A Bolha",
+   "matched_label": "Peter Philips",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72100783",
-     "n": 70,
-     "sentence": "*Bolha: Bateria (2021 - 2023)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1277617887",
+     "n": 33,
+     "sentence": "Peter Philips, Tallis Scholars.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=170976447",
+     "n": 75,
+     "sentence": "Peter Philips, Tallis Scholars.",
      "status": "settled"
     }
    ]

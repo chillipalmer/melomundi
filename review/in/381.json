@@ -1,37 +1,32 @@
 {
- "key": "Q3499695|fact|lived|wd:Q3449945|",
- "musician": "Stompin' Tom Connors",
- "musician_qid": "Q3499695",
+ "key": "Q63243883|fact|performed|wd:Q6682355|",
+ "musician": "Olivia Rodrigo",
+ "musician_qid": "Q63243883",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3449945",
-  "reason": "Claude's stage check: database check: The street is in Saint John, New Brunswick, but the item is a street in Montreal.",
+  "role": "performed",
+  "place": "wd:Q6682355",
+  "reason": "Claude's stage check: database check: The sentence means the theatre at the Ace Hotel, a different building from the Los Angeles Theatre.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3449945",
+ "matched_to": "Q6682355",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "St. Patrick Street"
+    "Los Angeles Theater"
    ],
-   "matched_label": "Saint Patrick Street",
+   "matched_label": "Los Angeles Theatre",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "October 9, 2023"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388508928",
-     "n": 11,
-     "sentence": "Connors' first home was on St. Patrick Street, in the \"poorest and most rundown part of Saint John\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388508928",
-     "n": 21,
-     "sentence": "When they missed paying rent, the family was evicted and moved to a house on St. Patrick Street.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
+     "n": 67,
+     "sentence": "On October 9, 2023, Rodrigo performed songs from Guts in an exclusive concert in partnership with American Express at Los Angeles Theater at Ace Hotel.",
      "status": "settled"
     }
    ]

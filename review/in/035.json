@@ -1,32 +1,40 @@
 {
- "key": "Q612142|fact|lived|wd:Q269373|",
- "musician": "Alexey Verstovsky",
- "musician_qid": "Q612142",
+ "key": "Q314765|link|arranged_work_by|wd:Q350695",
+ "musician": "Alessandro Stradella",
+ "musician_qid": "Q314765",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q269373",
-  "reason": "Claude's stage check: database check: The sentence gives the house as Bolshoy Afanasyevsky Lane 16/24, more specific than Arbat Street.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q350695",
+  "reason": "Claude's stage check: database check: Stradella composed prologues and new arias for stagings of Cesti's operas, which is his own work and not an arrangement.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q269373",
+ "matched_to": "Q350695",
  "facts": [
   {
-   "role": "lived",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Арбат"
+    "Antonio Cesti"
    ],
-   "matched_label": "Arbat Street",
+   "matched_label": "Antonio Cesti",
    "how": "link",
    "dates": [
-    "1836"
+    "1671–72",
+    "1672"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155433821",
-     "n": 22,
-     "sentence": "После долгих лет жизни в наёмных домах с супругой, известной актрисой и певицей Н. В. Репиной, в 1836 году Верстовские купили собственный домик на Арбате (в Большом Афанасьевском переулке № 16/24), где жили до переезда в Хлебный переулок в 1860 году (дом был снесён в 1971).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
+     "n": 7,
+     "sentence": "In 1671–72 he collaborated in staging some operas, two by Francesco Cavalli and two by Antonio Cesti, at the Tordinona Theater, composing prologues, intermedios and new arias.",
+     "status": "settled"
+    },
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
+     "n": 19,
+     "sentence": "Più tardi collaborò alle stagioni del teatro Tordinona, componendo prologo e due intermedi per lo Scipione africano di Francesco Cavalli (1671); prologo e alcune arie sostitutive per il Giasone di Cavalli (1671); i prologhi per la Dori overo la schiava infedele e il Tito di Antonio Cesti (1672).",
      "status": "settled"
     }
    ]

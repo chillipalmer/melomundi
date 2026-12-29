@@ -1,32 +1,30 @@
 {
- "key": "Q527143|fact|lived|wd:Q956|",
- "musician": "Nie Er",
- "musician_qid": "Q527143",
+ "key": "Q42493|fact|studied|wd:Q816|",
+ "musician": "Katy Perry",
+ "musician_qid": "Q42493",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q956",
-  "reason": "Claude's stage check: database check: The sentence only says he arrived and lodged at a guild hall, not that he made a home or stayed for months.",
+  "role": "studied",
+  "place": "wd:Q816",
+  "reason": "Claude's stage check: database check: The sentence names Paradise Valley Christian School, so Arizona alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q956",
+ "matched_to": "Q816",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Beiping"
+    "Arizona"
    ],
-   "matched_label": "Beijing",
+   "matched_label": "Arizona",
    "how": "link",
-   "dates": [
-    "10 August 1932"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390378171",
-     "n": 28,
-     "sentence": "Nie arrived in Beiping on 10 August 1932 and lodged at the Yunnan Guild Hall.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393539385",
+     "n": 25,
+     "sentence": "Growing up, she attended religious schools and camps, including Paradise Valley Christian School in Arizona and Santa Barbara Christian School in California during her elementary years.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q606879|link|collaborated|wd:Q868810",
- "musician": "Portugal. The Man",
- "musician_qid": "Q606879",
+ "key": "Q57226|fact|performed|wd:Q927373|",
+ "musician": "Louis Spohr",
+ "musician_qid": "Q57226",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q868810",
-  "reason": "Claude's stage check: database check: The sentence means Danielle Haim as a guest, but the item is the band Haim.",
+  "role": "performed",
+  "place": "wd:Q927373",
+  "reason": "Claude's stage check: database check: The sentence gives the Conservatorium's anniversary as the occasion, not as the place of the performance.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q868810",
+ "matched_to": "Q927373",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Danielle Haim"
+    "Prague Conservatorium"
    ],
-   "matched_label": "Haim",
-   "how": "link",
-   "dates": [
-    "2013"
-   ],
+   "matched_label": "Prague Conservatory",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389350185",
-     "n": 67,
-     "sentence": "Produced by Danger Mouse and featuring guest appearances from Este and Danielle Haim, the album was influenced by Pink Floyd and specifically by Pink Floyd's album, The Dark Side of the Moon.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662083",
+     "n": 31,
+     "sentence": "Nevertheless, he conducted his opera Jessonda at the fiftieth anniversary of the Prague Conservatorium in the following year.",
      "status": "settled"
     }
    ]

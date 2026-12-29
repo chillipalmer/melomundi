@@ -1,52 +1,38 @@
 {
- "key": "Q270951|link|played_with|wd:Q123750572",
- "musician": "Alsou",
- "musician_qid": "Q270951",
+ "key": "Q185647|link|related|wd:Q4525559",
+ "musician": "Alexander Scriabin",
+ "musician_qid": "Q185647",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q123750572",
-  "reason": "Claude's stage check: database check: The sentence only gives a song title and does not mention Eva Vlasova.",
+  "type": "related",
+  "artist": "wd:Q4525559",
+  "reason": "Claude's stage check: database check: The item is Tatiana Schlözer, but the sentence names his first wife, Vera Isakovich.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q123750572",
+ "matched_to": "Q4525559",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "family",
    "names_as_read": [
-    "Ева Власова"
+    "Вера Исакович",
+    "Всеволод Буюкли"
    ],
-   "matched_label": "Eva Vlasova",
+   "matched_label": "Tatiana Schlözer",
    "how": "searched",
-   "dates": [
-    "2025"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 141,
-     "sentence": "* 2013 — Маленькое облачко",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
+     "n": 127,
+     "sentence": "В первом браке (с известной пианисткой Верой Исакович) из четверых детей (трёх дочерей и одного сына) в раннем возрасте умерли двое.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Ева Власова"
-   ],
-   "matched_label": "Eva Vlasova",
-   "how": "searched",
-   "dates": [
-    "2025"
-   ],
-   "sentences": [
+    },
     {
      "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156864029",
-     "n": 141,
-     "sentence": "* 2013 — Маленькое облачко",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
+     "n": 195,
+     "sentence": "При жизни композитор называл лучшими исполнителями своей музыки пианистов: Марка Мейчика и Всеволода Буюкли.",
      "status": "settled"
     }
    ]

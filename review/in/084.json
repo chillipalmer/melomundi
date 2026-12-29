@@ -1,32 +1,32 @@
 {
- "key": "Q5962116|fact|performed|wd:Q168383|",
- "musician": "Banda de Tlayacapan",
- "musician_qid": "Q5962116",
+ "key": "Q1093593|fact|active|wd:Q1428488|",
+ "musician": "Antonio Zacara da Teramo",
+ "musician_qid": "Q1093593",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q168383",
-  "reason": "Claude's stage check: database check: The sentence means the Universal Studios site in Los Angeles, but the item is the film company Universal Pictures.",
+  "role": "active",
+  "place": "wd:Q1428488",
+  "reason": "Claude's stage check: database check: The sentence means the hospital, where he taught, but the item is the neighbouring church; the hospital has its own item (Q3621743).",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q168383",
+ "matched_to": "Q1428488",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Estudios Universal"
+    "Ospedale di Santo Spirito in Sassia"
    ],
-   "matched_label": "Universal Pictures",
-   "how": "searched",
+   "matched_label": "Santo Spirito in Sassia",
+   "how": "link",
    "dates": [
-    "2000"
+    "1390"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175956617",
-     "n": 43,
-     "sentence": "* En 2000 realizan conciertos en la Universidad Dominicana de San Francisco, CA; en Disneylandia, Anaheim; el Museo de Arte Latinoamericano y en la Plaza Olvera, los Estudios Universal y entrevistas en Canal 22 Foro Hispano, de los Ángeles, CA.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391671435",
+     "n": 8,
+     "sentence": "Nothing is known about his life until he is recorded in Rome, in 1390, as a teacher at the Ospedale di Santo Spirito in Sassia; the document mentions that he was not young at the time of this appointment, but his exact age is not given.",
      "status": "settled"
     }
    ]

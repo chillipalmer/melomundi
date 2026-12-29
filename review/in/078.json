@@ -1,52 +1,32 @@
 {
- "key": "Q12472497|link|collaborated|wd:Q14917466",
- "musician": "Armada",
- "musician_qid": "Q12472497",
+ "key": "Q263855|fact|performed|wd:Q647390|",
+ "musician": "Antônio Carlos Gomes",
+ "musician_qid": "Q263855",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q14917466",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names and a year and states no collaboration with Armada.",
+  "role": "performed",
+  "place": "wd:Q647390",
+  "reason": "Claude's stage check: database check: Gomes died in 1896, so this cannot be London's Royal Festival Hall, opened in 1951.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q14917466",
+ "matched_to": "Q647390",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Shanty"
+    "Festival Hall"
    ],
-   "matched_label": "Shanty",
-   "how": "link",
+   "matched_label": "Royal Festival Hall",
+   "how": "searched",
    "dates": [
-    "2020"
+    "7 de setembro"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Shanty"
-   ],
-   "matched_label": "Shanty",
-   "how": "link",
-   "dates": [
-    "2020"
-   ],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=29930092",
-     "n": 63,
-     "sentence": "Marcell Siahaan, Shanty, Bams, Aura Kasih, Nissa Sabyan, DIAA, Calvyn, Tasya Rosmala, Meidra (2020)",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
+     "n": 178,
+     "sentence": "Sua participação foi limitada, mas ele regeu um concerto com trechos de suas óperas no Festival Hall em 7 de setembro, data do aniversário da independência do Brasil.",
      "status": "settled"
     }
    ]
