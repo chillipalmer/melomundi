@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The genres of the database's musicians: Wikidata's (P136) and those the infobox of the English article links to.
-Writes reports/artist_genres_g3.json.gz; what becomes of them is decided offline."""
+Writes reports/artist_genres_s11.json.gz; what becomes of them is decided offline."""
 import gzip
 import json
 import os
@@ -42,7 +42,7 @@ for _ in range(6):
         genres[q] = {"name": e.get("labels", {}).get("en", {}).get("value"), "up": G.vals(e, "P279"), "p31": G.vals(e, "P31")}
         nxt |= set(genres[q]["up"])
     todo = nxt
-with gzip.open(os.path.join(G.ROOT, "reports", "artist_genres_g3.json.gz"), "wt", encoding="utf-8") as f:
+with gzip.open(os.path.join(G.ROOT, "reports", "artist_genres_s11.json.gz"), "wt", encoding="utf-8") as f:
     json.dump({"artists": art, "genres": genres}, f, ensure_ascii=False)
 print(len(art), "artists,", sum(bool(a["p136"]) for a in art.values()), "with a Wikidata genre,",
       sum(bool(a["box"]) for a in art.values()), "with one in the infobox;", len(genres), "genres")
