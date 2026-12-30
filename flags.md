@@ -1,66 +1,142 @@
 # Flag checks after the build
 
-8196 facts no check has seen; 345 of them flagged, 34 new since the last build.
+10690 facts no check has seen; 451 of them flagged, 107 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
-- **far**: 213
-- **namesake**: 62
-- **musician**: 75
-- **date**: 1
+- **far**: 294
+- **namesake**: 76
+- **musician**: 82
+- **date**: 6
 
 ## New since the last build
 
-- **Adriano Correia de Oliveira** — collaborated — Manuel Alegre (Q737410): musician: the other person is not a musician in Wikidata
-- **Amado Batista** — collaborated — Moacyr Franco (Q10331284): musician: the other person is not a musician in Wikidata
-- **Amado Batista** — played_with — Moacyr Franco (Q10331284): musician: the other person is not a musician in Wikidata
-- **Big Voice Jack Lerole** — died — Soweto (Q217426): far: 12644 km from the musician's other places
-- **Celina González** — performed — Europe (Q46): far: 6299 km from the musician's other places
-- **Celina González** — performed — New York City (Q60): far: 2101 km from the musician's other places
-- **Dan Ar Braz** — performed — North America (Q49): far: 6486 km from the musician's other places
-- **Dan Ar Braz** — performed — Scandinavia (Q21195): far: 1662 km from the musician's other places
-- **Lim Giong** — performed — Cannes (Q39984): far: 7976 km from the musician's other places
-- **Lim Giong** — performed — mainland China (Q19188): far: 1921 km from the musician's other places
-- **Los Huasos Quincheros** — has_member — Gerardo Ríos (Q20016542): musician: the other person is not a musician in Wikidata
-- **Los Huasos Quincheros** — performed — Asia (Q48): far: 3367 km from the musician's other places
-- **Los Huasos Quincheros** — performed — Chilean Antarctic Territory (Q3626): far: 4546 km from the musician's other places
-- **Los Huasos Quincheros** — performed — Hollywood (Q34006): far: 2772 km from the musician's other places
-- **Los Huasos Quincheros** — performed — Oceania (Q55643): far: 5930 km from the musician's other places
-- **Los Huasos Quincheros** — performed — Puerto Rico (Q1183): far: 1639 km from the musician's other places
-- **Los Huasos Quincheros** — performed — Tahiti (Q42000): far: 6633 km from the musician's other places
-- **Los Huasos Quincheros** — performed — The Metropolitan Opera (Q10583424): namesake: this name is matched to Q188031 in 4 other facts
-- **Los Temerarios** — performed — L.A. Live (Q3267860): namesake: this name is matched to Q7048038 in 3 other facts
-- **Los Temerarios** — performed — Nile (Q3392): far: 10204 km from the musician's other places
-- **Los Temerarios** — performed — Radio City Music Hall (Q753437): far: 3328 km from the musician's other places
-- **Los Temerarios** — performed — South America (Q18): far: 1822 km from the musician's other places
-- **Los Temerarios** — performed — Viña del Mar (Q184345): far: 1822 km from the musician's other places
-- **Ma Sze-tsang** — performed — San Francisco (Q62): far: 9503 km from the musician's other places
-- **Mustafa Zaman Abbasi** — active — University of Georgia (Q761534): far: 12765 km from the musician's other places
-- **Mustafa Zaman Abbasi** — born — Cooch Behar (Q509572): namesake: this name is matched to Q313640 in 2 other facts
-- **Nyota Ndogo** — performed — Dubai (Q612): far: 3671 km from the musician's other places
-- **Suntaraporn** — collaborated — Cherd Songsri (Q5091865): musician: the other person is not a musician in Wikidata
-- **Suntaraporn** — has_member — Aranya Namwong (Q4312748): musician: the other person is not a musician in Wikidata
-- **Suntaraporn** — has_member — Juree Ohsiri (Q16433777): musician: the other person is not a musician in Wikidata
-- **Suntaraporn** — has_member — Q16139466 (Q16139466): musician: the other person is not a musician in Wikidata
-- **Vina Panduwinata** — lived — New Delhi (Q987): far: 2917 km from the musician's other places
-- **Vina Panduwinata** — performed — Bangkok (Q1861): far: 2322 km from the musician's other places
-- **Étienne de Crécy** — played_with — Cassius (Q1048429): namesake: this name is matched to Q64736693 in 3 other facts
+- **A Guy Called Gerald** — lived — New York City (Q60): far: 5369 km from the musician's other places
+- **A. L. Lloyd** — lived — New South Wales (Q3224): far: 16572 km from the musician's other places
+- **Abdel Aziz Mohamed Daoud** — collaborated — Abdel Moneim Abdel Hai (Q16119559): musician: the other person is not a musician in Wikidata
+- **Abdel Aziz Mohamed Daoud** — collaborated — Hussein Bazara'a (Q20394331): musician: the other person is not a musician in Wikidata
+- **Abdel Aziz Mohamed Daoud** — collaborated — إسحاق الحلنقي (Q20394385): musician: the other person is not a musician in Wikidata
+- **Ajda Pekkan** — lived — Los Angeles (Q65): far: 8755 km from the musician's other places
+- **Ajda Pekkan** — performed — Olympia (Q38888): namesake: this name is matched to Q915451 in 100 other facts
+- **Ajda Pekkan** — performed — Tokyo (Q1490): far: 7662 km from the musician's other places
+- **Arcángel** — lived — Puerto Rico (Q1183): far: 2598 km from the musician's other places
+- **Ayşe Şan** — lived — Munich (Q1726): far: 1583 km from the musician's other places
+- **Banda Calypso** — collaborated — Leonardo da Vinci (Q762): namesake: this name is matched to Q10317318 in 9 other facts
+- **Banda Calypso** — performed — Africa (Q15): far: 3073 km from the musician's other places
+- **Banda Calypso** — performed — Europe (Q46): far: 3073 km from the musician's other places
+- **Banda Calypso** — performed — New York City (Q60): far: 1756 km from the musician's other places
+- **Banda Calypso** — performed — North America (Q49): far: 2562 km from the musician's other places
+- **Banda Calypso** — played_with — Leonardo da Vinci (Q762): namesake: this name is matched to Q10317318 in 9 other facts
+- **Banda Calypso** — recorded — Miami (Q8652): far: 1756 km from the musician's other places
+- **Bazoumana Sissoko** — collaborated — Seydou Badian Kouyatén (Q3100133): musician: the other person is not a musician in Wikidata
+- **Bert Williams** — born — Nassau (Q2467): far: 1765 km from the musician's other places
+- **Brigada Victor Jara** — has_member — Ricardo Dias (Q7322612): musician: the other person is not a musician in Wikidata
+- **Brigada Victor Jara** — performed — Caracas (Q1533): far: 3567 km from the musician's other places
+- **Brigada Victor Jara** — performed — Macau (Q14773): far: 2201 km from the musician's other places
+- **Brigada Victor Jara** — performed — Maputo (Q3889): far: 7170 km from the musician's other places
+- **Brigada Victor Jara** — performed — Massachusetts (Q771): far: 3567 km from the musician's other places
+- **Brigada Victor Jara** — performed — Mérida (Q14323): namesake: this name is matched to Q165204 in 3 other facts
+- **Brigada Victor Jara** — performed — Pyongyang (Q18808): far: 2201 km from the musician's other places
+- **Brigada Victor Jara** — performed — Vienne (Q12804): namesake: this name is matched to Q1741 in 4 other facts
+- **Chano Pozo** — lived — New York City (Q60): date: 1947–1947 against a life of 1915–1942
+- **Chano Pozo** — lived — United States (Q30): date: 1947–1947 against a life of 1915–1942
+- **Chano Pozo** — performed — Carnegie Hall (Q200959): date: 1947–1947 against a life of 1915–1942
+- **Chano Pozo** — performed — Europe (Q46): far: 6289 km from the musician's other places; date: 1947–1947 against a life of 1915–1942
+- **Chano Pozo** — recorded — New York City (Q60): date: 1947–1947 against a life of 1915–1942
+- **Edwin Ayoung** — born — Maraval Road (osm:way:547513112): far: 3811 km from the musician's other places
+- **Edwin Ayoung** — performed — Blue Hill (Q142486): far: 3811 km from the musician's other places
+- **Edwin Ayoung** — performed — Europe (Q46): far: 5698 km from the musician's other places
+- **Eitetsu Hayashi** — performed — Carnegie Hall (Q200959): far: 10787 km from the musician's other places
+- **Ellie Mannette** — born — Trinidad (Q128323): far: 3733 km from the musician's other places
+- **Fats Waller** — performed — Hollywood (Q34006): far: 2183 km from the musician's other places
+- **Frankie Lymon** — lived — Los Angeles (Q65): far: 3939 km from the musician's other places
+- **G.E.M.** — performed — Auckland (Q37100): far: 8737 km from the musician's other places
+- **G.E.M.** — performed — Toronto (Q172): far: 3357 km from the musician's other places
+- **G.E.M.** — teacher_of — Air (Q60990349): namesake: this name is matched to Q318452 in 5 other facts
+- **Grammacks** — based — Saint Joseph (Q1021646): far: 3109 km from the musician's other places
+- **Grammacks** — performed — Europe (Q46): far: 6205 km from the musician's other places
+- **Grammacks** — performed — Newtown (Q738356): far: 3109 km from the musician's other places
+- **Hotdog** — work_performed_by — Charlie Green (Q5084947): namesake: this name is matched to Q353591 in 2 other facts
+- **Ivana** — performed — Holland (Q102911): far: 1805 km from the musician's other places; namesake: this name is matched to Q55 in 6 other facts
+- **Ivana** — performed — Las Vegas (Q23768): far: 2449 km from the musician's other places
+- **José José** — lived — Claveria (Q49314): far: 10364 km from the musician's other places
+- **José José** — recorded — London (Q84): far: 5565 km from the musician's other places
+- **Le Vent du Nord** — performed — London (Q84): far: 5178 km from the musician's other places
+- **Los Cafres** — performed — Puerto Rico (Q1183): far: 5937 km from the musician's other places
+- **Los Destellos** — performed — CenTRal cENtrAL (Q138783768): far: 19689 km from the musician's other places
+- **Los Hispanos** — performed — Europe (Q46): far: 9097 km from the musician's other places
+- **Los Huasos Quincheros** — performed — Metropolitan Opera House (Q188031): namesake: this name is matched to Q6825160 in 5 other facts
+- **Malini Awasthi** — active — Centre for Independent Studies (Q5062466): far: 8323 km from the musician's other places
+- **Malini Awasthi** — performed — Seoul (Q8684): far: 4037 km from the musician's other places
+- **Manu Chao** — performed — Buenos Aires (Q1486): far: 1513 km from the musician's other places
+- **Manu Chao** — performed — Perm (Q915): far: 3332 km from the musician's other places
+- **Manu Chao** — performed — Tenerife (Q40846): far: 1792 km from the musician's other places
+- **Manu Chao** — performed — Tokyo (Q1490): far: 6343 km from the musician's other places
+- **Manu Chao** — recorded — Central America (Q27611): far: 1546 km from the musician's other places
+- **Maria Farantouri** — collaborated — John Williams (Q370293): namesake: this name is matched to Q131285 in 16 other facts
+- **Maria Farantouri** — played_with — John Williams (Q370293): namesake: this name is matched to Q131285 in 16 other facts
+- **Marian Anderson** — lived — Portland (Q6106): far: 2824 km from the musician's other places
+- **Mario Bauzá** — born — Havana (Q1563): far: 2104 km from the musician's other places
+- **Matisyahu** — performed — Europe (Q46): far: 2826 km from the musician's other places
+- **Matisyahu** — performed — Fairbanks (Q79638): far: 2829 km from the musician's other places
+- **Mayte Martín** — performed — Cartagena (Q162615): namesake: this name is matched to Q657461 in 7 other facts
+- **Mayte Martín** — performed — Córdoba (Q5818): namesake: this name is matched to Q44210 in 24 other facts
+- **Michihiro Sato** — performed — Europe (Q46): far: 6299 km from the musician's other places
+- **Michihiro Sato** — performed — New York City (Q60): far: 6299 km from the musician's other places
+- **Mohamed Ramadan** — performed — Coachella Valley Music and Arts Festival (Q889872): far: 12011 km from the musician's other places
+- **Peret** — collaborated — Cèlia Sànchez-Mústich (Q11916390): musician: the other person is not a musician in Wikidata
+- **Public Enemy** — performed — Wingate Park (Q13036408): far: 9032 km from the musician's other places
+- **Pyatnitsky Choir** — performed — Palestine (Q219060): namesake: this name is matched to Q23792 in 4 other facts
+- **Queen Liliʻuokalani** — lived — Washington, D.C. (Q61): far: 7769 km from the musician's other places
+- **Ramata Diakité** — performed — Cité de la musique (Q111713330): far: 3119 km from the musician's other places
+- **Rampersad Ramkhelawan** — performed — Indira Gandhi Indoor Stadium (Q3269725): far: 6391 km from the musician's other places
+- **Rampersad Ramkhelawan** — performed — Rotterdam (Q34370): far: 6391 km from the musician's other places
+- **Redgum** — performed — Europe (Q46): far: 15041 km from the musician's other places
+- **Scientist** — active — Washington, D.C. (Q61): far: 2323 km from the musician's other places
+- **Sheila Majid** — performed — Okinawa Prefecture (Q766445): far: 1553 km from the musician's other places
+- **Sheila Majid** — performed — Royalty Theatre (Q185184): namesake: this name is matched to Q748557 in 2 other facts
+- **Sheila Majid** — performed — Tokyo (Q1490): far: 1553 km from the musician's other places
+- **Simon "Mahlathini" Nkabinde** — performed — Asia (Q48): far: 5775 km from the musician's other places
+- **Simon "Mahlathini" Nkabinde** — performed — Europe (Q46): far: 5775 km from the musician's other places
+- **Snatam Kaur** — born — Trinidad (Q74198): namesake: this name is matched to Q128323 in 18 other facts
+- **Snatam Kaur** — performed — Europe (Q46): far: 6508 km from the musician's other places
+- **Snatam Kaur** — performed — Pennsylvania (Q1400): far: 2285 km from the musician's other places
+- **Snatam Kaur** — performed — South America (Q18): far: 7154 km from the musician's other places
+- **Sneaky Feelings** — performed — Europe (Q46): far: 18578 km from the musician's other places
+- **Stars of the Lid** — formed — Austin (Q16559): far: 1959 km from the musician's other places
+- **Stars of the Lid** — performed — Europe (Q46): far: 7625 km from the musician's other places
+- **Stars of the Lid** — performed — North America (Q49): far: 1959 km from the musician's other places
+- **The Heptones** — collaborated — Joe Gibbs (Q1254455): musician: the other person is not a musician in Wikidata
+- **The Peanuts** — performed — Olympia (Q915451): far: 9614 km from the musician's other places
+- **Titiek Puspa** — active — Hotel Des Indes (Q1959679): far: 8933 km from the musician's other places
+- **Titiek Puspa** — performed — Los Angeles (Q65): far: 8815 km from the musician's other places
+- **Titiek Puspa** — performed — Tokyo (Q1490): far: 4852 km from the musician's other places
+- **Tony Murena** — performed — Ciro's (Q5121935): far: 8770 km from the musician's other places
+- **Tony Murena** — performed — Java (Q3757): far: 11341 km from the musician's other places
+- **Tony Murena** — performed — South America (Q18): far: 8770 km from the musician's other places
+- **Trio Mocotó** — performed — Europe (Q46): far: 9505 km from the musician's other places
+- **Unleashed** — performed — North America (Q49): far: 7110 km from the musician's other places
+- **Venom** — performed — South America (Q18): far: 9874 km from the musician's other places
+- **Wilson das Neves** — performed — Monte Carlo Casino (Q1779905): far: 9029 km from the musician's other places
 
 ## Flagged earlier
 
 - **Adolphe Adam** — collaborated — Filippo Taglioni (Q704671): musician: the other person is not a musician in Wikidata
 - **Adolphe Adam** — collaborated — Joseph Langlé (Q3185207): musician: the other person is not a musician in Wikidata
+- **Adriano Correia de Oliveira** — collaborated — Manuel Alegre (Q737410): musician: the other person is not a musician in Wikidata
 - **Alan Stivell** — performed — Los Angeles (Q65): far: 1545 km from the musician's other places
 - **Alem** — studied — Academy of Arts (Q4118876): far: 2891 km from the musician's other places
 - **Alexandra Bounxouei** — collaborated — Sukollawat Kanaros (Q6632165): musician: the other person is not a musician in Wikidata
 - **Alexandra Bounxouei** — played_with — Sukollawat Kanaros (Q6632165): musician: the other person is not a musician in Wikidata
+- **Amado Batista** — collaborated — Moacyr Franco (Q10331284): musician: the other person is not a musician in Wikidata
+- **Amado Batista** — played_with — Moacyr Franco (Q10331284): musician: the other person is not a musician in Wikidata
 - **Amon Amarth** — performed — Bengaluru (Q1355): far: 7075 km from the musician's other places
 - **Amon Amarth** — performed — Daytona Beach (Q490595): far: 2861 km from the musician's other places
 - **Amon Amarth** — performed — North America (Q49): far: 2861 km from the musician's other places
 - **Andrea** — performed — Holland (Q102911): far: 1750 km from the musician's other places; namesake: this name is matched to Q55 in 6 other facts
 - **Andrea** — recorded — Miami (Q8652): far: 1756 km from the musician's other places
 - **Andrés Jiménez** — performed — Los Angeles (Q65): far: 2804 km from the musician's other places
-- **Antonia Apodaca** — lived — Las Vegas (Q676171): namesake: this name is matched to Q23768 in 116 other facts
+- **Antonia Apodaca** — lived — Las Vegas (Q676171): namesake: this name is matched to Q23768 in 117 other facts
 - **Antonia Apodaca** — performed — Santa Fe (Q38555): namesake: this name is matched to Q44244 in 5 other facts
 - **Antonia Apodaca** — performed — Washington, D.C. (Q61): far: 2511 km from the musician's other places
 - **Antonio Machín** — performed — Shanghai (Q8686): far: 9196 km from the musician's other places
@@ -70,11 +146,11 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Atalyja** — has_member — Eirimas Velicka (Q25497955): musician: the other person is not a musician in Wikidata
 - **Auguste de Pradines** — born — Paris (Q90): far: 7356 km from the musician's other places
 - **Augustus Pablo** — collaborated — Paul Blackman (Q7149392): musician: the other person is not a musician in Wikidata
-- **Azis** — collaborated — Maria (Q469075): namesake: this name is matched to Q1234845 in 2 other facts
 - **Bacilos** — performed — Viña del Mar (Q184345): far: 6597 km from the musician's other places
 - **Bak Sheut-sin** — lived — Republic of China (Q13426199): far: 1900 km from the musician's other places
 - **Banda Uó** — collaborated — Vanessa Jackson (Q21462339): musician: the other person is not a musician in Wikidata
 - **Banyen Rakgan** — collaborated — Prissana Wongsiri (Q20560640): musician: the other person is not a musician in Wikidata
+- **Big Voice Jack Lerole** — died — Soweto (Q217426): far: 12644 km from the musician's other places
 - **Black Coffee** — performed — Madison Square Garden (Q186125): far: 5829 km from the musician's other places
 - **Blas de Laserna** — collaborated — Luciano Francisco Comella (Q3265210): musician: the other person is not a musician in Wikidata
 - **Blas de Laserna** — collaborated — Ramón de la Cruz (Q920042): musician: the other person is not a musician in Wikidata
@@ -102,11 +178,13 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Carmen Linares** — performed — Ebell of Los Angeles (Q5331589): far: 2493 km from the musician's other places
 - **Carmen Linares** — performed — Sydney Opera House (Q45178): far: 7825 km from the musician's other places
 - **Carmen Linares** — performed — Tokyo (Q1490): far: 7825 km from the musician's other places
+- **Celina González** — performed — Europe (Q46): far: 6299 km from the musician's other places
+- **Celina González** — performed — New York City (Q60): far: 2101 km from the musician's other places
 - **Chacalón** — lived — San Cosme (Q1015239): far: 2571 km from the musician's other places
 - **Charles L. Johnson** — born — Kansas City (Q486472): namesake: this name is matched to Q41819 in 10 other facts
 - **Charles L. Johnson** — lived — Kansas City (Q486472): namesake: this name is matched to Q41819 in 10 other facts
 - **Chico Science** — performed — Europe (Q46): far: 6295 km from the musician's other places
-- **Chico Science** — performed — São Paulo (Q175): namesake: this name is matched to Q174 in 159 other facts
+- **Chico Science** — performed — São Paulo (Q175): namesake: this name is matched to Q174 in 164 other facts
 - **Christafari** — performed — Europe (Q46): far: 9168 km from the musician's other places
 - **Christafari** — performed — Hawaii (Q782): far: 10042 km from the musician's other places
 - **Christafari** — performed — Latin America (Q12585): far: 9168 km from the musician's other places
@@ -119,6 +197,8 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Dallapé** — has_member — Eero Sinikannel (Q11856806): musician: the other person is not a musician in Wikidata
 - **Damas Gratis** — formed — San Fernando (Q2241864): namesake: this name is matched to Q741765 in 3 other facts
 - **Damas Gratis** — performed — Europe (Q46): far: 11409 km from the musician's other places
+- **Dan Ar Braz** — performed — North America (Q49): far: 6486 km from the musician's other places
+- **Dan Ar Braz** — performed — Scandinavia (Q21195): far: 1662 km from the musician's other places
 - **Danny Rivera** — performed — Havana (Q1563): far: 1735 km from the musician's other places
 - **Desi Arnaz** — performed — City Hospital, Birmingham (Q5123230): far: 5419 km from the musician's other places
 - **Desi Arnaz** — performed — New York City (Q60): far: 1756 km from the musician's other places
@@ -176,7 +256,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Ibrahim al-Kashif** — collaborated — Abdel Moneim Abdel Hai (Q16119559): musician: the other person is not a musician in Wikidata
 - **Ichirou Mizuki** — performed — China (Q29520): namesake: this name is matched to Q148 in 38 other facts
 - **Ichirou Mizuki** — performed — Seine (Q1471): far: 9340 km from the musician's other places
-- **Ichirou Mizuki** — performed — Tokyo (Q1490): namesake: this name is matched to Q7473516 in 33 other facts
+- **Ichirou Mizuki** — performed — Tokyo (Q1490): namesake: this name is matched to Q7473516 in 35 other facts
 - **JAM Project** — performed — Abu Dhabi (Q1519): far: 4905 km from the musician's other places
 - **JAM Project** — performed — Los Angeles (Q65): far: 3692 km from the musician's other places
 - **Jacques Offenbach** — collaborated — Arnold Mortier (Q2863360): musician: the other person is not a musician in Wikidata
@@ -226,26 +306,42 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **LiSA** — performed — Asia (Q48): far: 4104 km from the musician's other places
 - **LiSA** — performed — Los Angeles (Q65): far: 1818 km from the musician's other places
 - **LiSA** — performed — North America (Q49): far: 1818 km from the musician's other places
+- **Lim Giong** — performed — Cannes (Q39984): far: 7976 km from the musician's other places
+- **Lim Giong** — performed — mainland China (Q19188): far: 1921 km from the musician's other places
 - **Lords of Acid** — collaborated — Alana Evans (Q432889): musician: the other person is not a musician in Wikidata
 - **Lords of Acid** — collaborated — Zak Bagans (Q17362916): musician: the other person is not a musician in Wikidata
 - **Lords of Acid** — has_member — Virus (Q7935287): namesake: this name is matched to Q6317570 in 3 other facts
 - **Los Bukis** — has_member — Pedro Sánchez (Q6070218): musician: the other person is not a musician in Wikidata
 - **Los Bukis** — performed — Central America (Q27611): far: 1832 km from the musician's other places
+- **Los Huasos Quincheros** — has_member — Gerardo Ríos (Q20016542): musician: the other person is not a musician in Wikidata
+- **Los Huasos Quincheros** — performed — Asia (Q48): far: 3367 km from the musician's other places
+- **Los Huasos Quincheros** — performed — Chilean Antarctic Territory (Q3626): far: 4546 km from the musician's other places
+- **Los Huasos Quincheros** — performed — Hollywood (Q34006): far: 2772 km from the musician's other places
+- **Los Huasos Quincheros** — performed — Oceania (Q55643): far: 5930 km from the musician's other places
+- **Los Huasos Quincheros** — performed — Puerto Rico (Q1183): far: 1639 km from the musician's other places
+- **Los Huasos Quincheros** — performed — Tahiti (Q42000): far: 6633 km from the musician's other places
+- **Los Huasos Quincheros** — performed — The Metropolitan Opera (Q10583424): namesake: this name is matched to Q6825160 in 5 other facts
 - **Los Lobos** — performed — Europe (Q46): far: 6628 km from the musician's other places
 - **Los Lobos** — performed — South Lawn (Q1511154): far: 3653 km from the musician's other places
 - **Los Mirlos** — performed — Coachella Valley Music and Arts Festival (Q889872): far: 5271 km from the musician's other places
 - **Los Shapis** — performed — Paris (Q90): far: 10128 km from the musician's other places
 - **Los Shapis** — performed — Santiago (Q2887): far: 2421 km from the musician's other places
+- **Los Temerarios** — performed — L.A. Live (Q3267860): namesake: this name is matched to Q7048038 in 3 other facts
+- **Los Temerarios** — performed — Nile (Q3392): far: 10204 km from the musician's other places
+- **Los Temerarios** — performed — Radio City Music Hall (Q753437): far: 3328 km from the musician's other places
+- **Los Temerarios** — performed — South America (Q18): far: 1822 km from the musician's other places
+- **Los Temerarios** — performed — Viña del Mar (Q184345): far: 1822 km from the musician's other places
+- **Ma Sze-tsang** — performed — San Francisco (Q62): far: 9503 km from the musician's other places
 - **Madness** — has_member — Dikran Tulaine (Q22964462): musician: the other person is not a musician in Wikidata
 - **Madness** — performed — Asia (Q48): far: 5775 km from the musician's other places
 - **Madness** — performed — Fremantle Arts Centre (Q5501470): far: 8902 km from the musician's other places
-- **Madness** — performed — London Borough of Camden (Q202088): namesake: this name is matched to Q138367 in 7 other facts
+- **Madness** — performed — London Borough of Camden (Q202088): namesake: this name is matched to Q138367 in 8 other facts
 - **Major Lazer** — performed — Verona Arena (Q641556): far: 9655 km from the musician's other places
 - **Malicorne** — performed — North America (Q49): far: 2404 km from the musician's other places
 - **Manolo Sanlúcar** — collaborated — Rafael Alberti (Q118936): musician: the other person is not a musician in Wikidata
 - **Manuel Torre** — performed — Alhambra (Q47476): namesake: this name is matched to Q4724424 in 8 other facts
-- **Mateo Flecha** — active — Guadalajara (Q11953): namesake: this name is matched to Q9022 in 28 other facts
-- **Mateo Flecha** — lived — Guadalajara (Q11953): namesake: this name is matched to Q9022 in 28 other facts
+- **Mateo Flecha** — active — Guadalajara (Q11953): namesake: this name is matched to Q9022 in 29 other facts
+- **Mateo Flecha** — lived — Guadalajara (Q11953): namesake: this name is matched to Q9022 in 29 other facts
 - **Matilde Díaz** — recorded — Buenos Aires (Q1486): far: 4627 km from the musician's other places
 - **Mauricio & Palo de Agua** — performed — Americas (Q828): far: 1789 km from the musician's other places
 - **Mauricio & Palo de Agua** — performed — Holland (Q102911): namesake: this name is matched to Q55 in 6 other facts
@@ -255,10 +351,13 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Momoe Yamaguchi** — recorded — London (Q84): far: 8755 km from the musician's other places
 - **Momoe Yamaguchi** — recorded — Los Angeles (Q65): far: 8755 km from the musician's other places
 - **Moraíto Chico** — born — Santiago (Q6120792): namesake: this name is matched to Q2887 in 41 other facts
-- **Moraíto Chico** — performed — Francia (Q146246): namesake: this name is matched to Q142 in 29 other facts
+- **Moraíto Chico** — performed — Francia (Q146246): namesake: this name is matched to Q142 in 31 other facts
 - **Moğollar** — based — Paris (Q90): far: 2253 km from the musician's other places
+- **Mustafa Zaman Abbasi** — active — University of Georgia (Q761534): far: 12765 km from the musician's other places
+- **Mustafa Zaman Abbasi** — born — Cooch Behar (Q509572): namesake: this name is matched to Q313640 in 2 other facts
 - **Nitin Sawhney** — active — Royal National Theatre (Q511108): namesake: this name is matched to Q1187508 in 3 other facts
 - **Nitin Sawhney** — collaborated — Akram Khan (Q420740): musician: the other person is not a musician in Wikidata
+- **Nyota Ndogo** — performed — Dubai (Q612): far: 3671 km from the musician's other places
 - **Occide Jeanty** — collaborated — Oswald Durand (Q3113256): musician: the other person is not a musician in Wikidata
 - **Odilio González** — performed — Hawaii (Q782): far: 7980 km from the musician's other places
 - **Oreskaband** — performed — Europe (Q46): far: 6296 km from the musician's other places
@@ -271,7 +370,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Paul Simon** — performed — Ramat Gan Stadium (Q261666): far: 2252 km from the musician's other places
 - **Paul Simon** — recorded — Johannesburg (Q34647): far: 6522 km from the musician's other places
 - **Paul Simon** — recorded — Rio de Janeiro (Q8678): far: 7121 km from the musician's other places
-- **Pauline Oliveros** — lived — Kingston (Q202973): namesake: this name is matched to Q34692 in 46 other facts
+- **Pauline Oliveros** — lived — Kingston (Q202973): namesake: this name is matched to Q34692 in 49 other facts
 - **Pepe Marchena** — performed — Córdoba (Q5818): namesake: this name is matched to Q44210 in 24 other facts
 - **Pepe Marchena** — performed — Karachi (Q8660): far: 6127 km from the musician's other places
 - **Pepe Marchena** — performed — Parque de la Bombilla (Q6062723): far: 7387 km from the musician's other places
@@ -316,6 +415,10 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Shiyani Ngcobo** — performed — Carnegie Hall (Q200959): far: 13253 km from the musician's other places
 - **Sundar Popo** — performed — Connecticut (Q779): far: 3186 km from the musician's other places
 - **Sundar Popo** — recorded — Television House (Q7696957): far: 5423 km from the musician's other places
+- **Suntaraporn** — collaborated — Cherd Songsri (Q5091865): musician: the other person is not a musician in Wikidata
+- **Suntaraporn** — has_member — Aranya Namwong (Q4312748): musician: the other person is not a musician in Wikidata
+- **Suntaraporn** — has_member — Juree Ohsiri (Q16433777): musician: the other person is not a musician in Wikidata
+- **Suntaraporn** — has_member — Q16139466 (Q16139466): musician: the other person is not a musician in Wikidata
 - **Suthep Wongkamhaeng** — studied — Nakhon Ratchasima (Q633036): namesake: this name is matched to Q271737 in 2 other facts
 - **Suthep Wongkamhaeng** — studied — Tokyo University of the Arts (Q1153515): far: 4392 km from the musician's other places
 - **Tarkan** — lived — New York (Q1384): namesake: this name is matched to Q60 in 22 other facts
@@ -329,7 +432,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **The Jolly Boys** — performed — New Hampshire (Q759): far: 2901 km from the musician's other places
 - **The Mighty Mighty Bosstones** — has_member — Davey Holmes (Q5230330): musician: the other person is not a musician in Wikidata
 - **The Mighty Mighty Bosstones** — has_member — Dicky Barrett (Q5273833): musician: the other person is not a musician in Wikidata
-- **The Mighty Mighty Bosstones** — performed — Victoria (Q36687): far: 12655 km from the musician's other places; namesake: this name is matched to Q2132 in 3 other facts
+- **The Mighty Mighty Bosstones** — performed — Victoria (Q36687): far: 12655 km from the musician's other places
 - **The Strangers** — has_member — Jussi Itkonen (Q11868009): musician: the other person is not a musician in Wikidata
 - **Theodora** — lived — Brittany (Q12130): namesake: this name is matched to Q327 in 5 other facts
 - **Theodora** — lived — Réunion (Q17070): far: 8932 km from the musician's other places
@@ -342,20 +445,23 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Timbalada** — performed — Montreal (Q340): far: 5533 km from the musician's other places
 - **Titica** — born — Luanda (Q3897): far: 6138 km from the musician's other places
 - **Titica** — performed — Great Britain (Q23666): far: 7120 km from the musician's other places
-- **Titica** — performed — Rio de Janeiro (Q41428): namesake: this name is matched to Q8678 in 290 other facts
-- **Titica** — performed — São Paulo (Q175): namesake: this name is matched to Q174 in 159 other facts
+- **Titica** — performed — Rio de Janeiro (Q41428): namesake: this name is matched to Q8678 in 303 other facts
+- **Titica** — performed — São Paulo (Q175): namesake: this name is matched to Q174 in 164 other facts
 - **Tokyo Ska Paradise Orchestra** — performed — California (Q99): far: 2821 km from the musician's other places
 - **Tokyo Ska Paradise Orchestra** — performed — Europe (Q46): far: 9174 km from the musician's other places
 - **Tokyo Ska Paradise Orchestra** — performed — Mexico City (Q1489): far: 2821 km from the musician's other places
 - **UB40** — has_member — James Brown (Q141683124): namesake: this name is matched to Q5950 in 46 other facts
 - **UB40** — performed — Cradle of Humankind (Q1130112): far: 9033 km from the musician's other places
 - **UB40** — performed — Hollywood Bowl (Q976218): far: 8592 km from the musician's other places
+- **Vina Panduwinata** — lived — New Delhi (Q987): far: 2917 km from the musician's other places
+- **Vina Panduwinata** — performed — Bangkok (Q1861): far: 2322 km from the musician's other places
 - **Yam Kim-fai** — performed — North America (Q49): far: 11286 km from the musician's other places
 - **Yam Kim-fai** — played_with — Bak Sheut-sin (Q4848972): musician: the other person is not a musician in Wikidata
 - **Yerba Brava** — based — San Fernando (Q187807): namesake: this name is matched to Q741765 in 3 other facts
 - **Yodé & Siro** — performed — Europe (Q46): far: 4957 km from the musician's other places
-- **Yvonne George** — performed — Olympia (Q42735): far: 8018 km from the musician's other places; namesake: this name is matched to Q915451 in 99 other facts
+- **Yvonne George** — performed — Olympia (Q42735): far: 8018 km from the musician's other places; namesake: this name is matched to Q915451 in 100 other facts
 - **Zakes Bantwini** — studied — Technikon Natal (Q2799475): far: 6189 km from the musician's other places
 - **Zeca Afonso** — active — Lagos (Q732548): namesake: this name is matched to Q8673 in 50 other facts
 - **Zeca Afonso** — active — Lagos (Q8673): far: 3587 km from the musician's other places
 - **Étienne Méhul** — collaborated — Claude Godard d'Aucour de Saint-Just (Q2977480): musician: the other person is not a musician in Wikidata
+- **Étienne de Crécy** — played_with — Cassius (Q1048429): namesake: this name is matched to Q64736693 in 3 other facts
