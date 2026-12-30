@@ -1,32 +1,32 @@
 {
- "key": "Q263855|fact|performed|wd:Q647390|",
- "musician": "Antônio Carlos Gomes",
- "musician_qid": "Q263855",
+ "key": "Q2157510|fact|lived|wd:Q849524|",
+ "musician": "Cheikh Hamada",
+ "musician_qid": "Q2157510",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q647390",
-  "reason": "Claude's stage check: database check: Gomes died in 1896, so this cannot be London's Royal Festival Hall, opened in 1951.",
+  "role": "lived",
+  "place": "wd:Q849524",
+  "reason": "Claude's stage check: database check: The sentence names the Tijdit quarter of Mostaganem; the fact gives only the city.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q647390",
+ "matched_to": "Q849524",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Festival Hall"
+    "Mostaganem"
    ],
-   "matched_label": "Royal Festival Hall",
-   "how": "searched",
+   "matched_label": "Mostaganem",
+   "how": "link",
    "dates": [
-    "7 de setembro"
+    "Vers 1910"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
-     "n": 178,
-     "sentence": "Sua participação foi limitada, mas ele regeu um concerto com trechos de suas óperas no Festival Hall em 7 de setembro, data do aniversário da independência do Brasil.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240320535",
+     "n": 5,
+     "sentence": "Vers 1910, après avoir été soupçonné du délit de braconnage, Hamada quitte son village avec sa famille et s’installe à Mostaganem, dans le quartier populaire Tijdit, non loin de Kadous El-Meddah, la place des poètes.",
      "status": "settled"
     }
    ]

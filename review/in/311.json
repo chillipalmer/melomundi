@@ -1,32 +1,30 @@
 {
- "key": "Q42493|link|played_with|wd:Q3784965",
- "musician": "Katy Perry",
- "musician_qid": "Q42493",
+ "key": "Q2606502|fact|lived|wd:Q631967|",
+ "musician": "Nicolae Guță",
+ "musician_qid": "Q2606502",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3784965",
-  "reason": "Claude's stage check: database check: She joined Earthsuit and V*Enna on Joel's tour; playing with Joel himself is not stated.",
+  "role": "lived",
+  "place": "wd:Q631967",
+  "reason": "Claude's stage check: database check: The sentence says only that he owns an apartment there among several properties, not that he lived in it.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3784965",
+ "matched_to": "Q631967",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Phil Joel"
+    "Bulevardul Unirii"
    ],
-   "matched_label": "Phil Joel",
+   "matched_label": "Bulevardul Unirii",
    "how": "link",
-   "dates": [
-    "2001"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393539385",
-     "n": 43,
-     "sentence": "She also joined Earthsuit and V*Enna that year to perform as part of Phil Joel's Strangely Normal Tour and embarked on other performances of her own in the United States.",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=17973426",
+     "n": 183,
+     "sentence": "Este proprietarul a două apartamente situate în centrul Bucureștiului (bulevardul Unirii și Piața Alba Iulia), al unei case în Bucureștii Noi și a celor trei vile deja amintite, ridicate în Petroșani (imobilele cântărețului sunt estimate la un total de 1,6 milioane de euro).",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q47447|fact|recorded|wd:Q1256786|",
- "musician": "Ed Sheeran",
- "musician_qid": "Q47447",
+ "key": "Q919666|fact|performed|wd:Q11974|",
+ "musician": "Guillermo Portabales",
+ "musician_qid": "Q919666",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1256786",
-  "reason": "Claude's stage check: database check: The sentence says Sarm West Studios in Notting Hill, but the item is Sarm East Studios in east London.",
+  "role": "performed",
+  "place": "wd:Q11974",
+  "reason": "Claude's stage check: database check: The sentence means the Las Palmas restaurant where he played a gig, not the city in the Canary Islands.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1256786",
+ "matched_to": "Q11974",
  "facts": [
   {
-   "role": "recorded",
+   "role": "performed",
    "names_as_read": [
-    "Sarm West Studios"
+    "Las Palmas"
    ],
-   "matched_label": "Sarm East Studios",
-   "how": "link",
-   "dates": [
-    "15 November 2014"
-   ],
+   "matched_label": "Las Palmas",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
-     "n": 293,
-     "sentence": "On 15 November 2014, Sheeran joined the charity supergroup Band Aid 30 along with other British and Irish pop acts, recording the latest version of the track \"Do They Know It's Christmas?\" at Sarm West Studios in Notting Hill, London, to raise money for the West African Ebola virus epidemic.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380020825",
+     "n": 23,
+     "sentence": "Both agree that he died in a traffic accident; he was apparently hit by a car when leaving a gig at the Las Palmas restaurant.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q189766|fact|studied|wd:Q3585364|",
- "musician": "Luigi Boccherini",
- "musician_qid": "Q189766",
+ "key": "Q4028|link|collaborated|wd:Q24053527",
+ "musician": "Paul Simon",
+ "musician_qid": "Q4028",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3585364",
-  "reason": "Claude's stage check: database check: The match is a church in Venice, but the sentence means San Martino, the cathedral of Boccherini's home town Lucca.",
+  "type": "collaborated",
+  "artist": "wd:Q24053527",
+  "reason": "Claude's stage check: database check: The sentence says only that Simon was introduced to him, not that they worked together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3585364",
+ "matched_to": "Q24053527",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "San Martino"
+    "Clap! Clap!"
    ],
-   "matched_label": "San Martino",
-   "how": "searched",
+   "matched_label": "Clap! Clap!",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392746615",
-     "n": 9,
-     "sentence": "Luigi received his first music lessons at age five from his father, who taught him cello, and then continued his studies at age nine with Abbé Vanucci, music director of a local cathedral, at San Martino.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
+     "n": 240,
+     "sentence": "In 2011, Simon was introduced to Italian electronic dance music artist Clap! Clap! by his son, Adrian, who was a fan of his work.",
      "status": "settled"
     }
    ]

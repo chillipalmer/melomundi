@@ -1,32 +1,30 @@
 {
- "key": "Q1660965|link|work_performed_by|wd:Q71526",
- "musician": "Jean Mouton",
- "musician_qid": "Q1660965",
+ "key": "Q1155712|link|has_member|wd:Q55460286",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q71526",
-  "reason": "Claude's stage check: database check: The performer is the Ensemble Clément Janequin, not the Renaissance composer Clément Janequin.",
+  "type": "has_member",
+  "artist": "wd:Q55460286",
+  "reason": "Claude's stage check: database check: The item is an Argentine singer, not the vocalist who recorded with the band in Cuba.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q71526",
+ "matched_to": "Q55460286",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "has_member",
    "names_as_read": [
-    "Clément Janequin"
+    "Gloria Díaz"
    ],
-   "matched_label": "Clément Janequin",
+   "matched_label": "Gloria Díaz",
    "how": "searched",
-   "dates": [
-    "2015"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=238062954",
-     "n": 94,
-     "sentence": "* \"Œuvres sacrées de Jean Mouton\", ensembles Diabolus in Musica & Clément Janequin, Bayard musique 2015, distribution Harmonia Mundi, 1CD S565771 308437.2.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 67,
+     "sentence": "También ingresa el 25 de marzo Raúl del Castillo, grabando el bolero-mambo \"Luna de Miel\" de Julio Blanco Leonard el 5 de marzo; Gloria Díaz también con el bolero-mambo \"Ay, mi Vida\" de Gabriel Luna de la Fuente.",
      "status": "settled"
     }
    ]

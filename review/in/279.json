@@ -1,30 +1,32 @@
 {
- "key": "Q295935|link|member_of|wd:Q7890807",
- "musician": "John Philip Sousa",
- "musician_qid": "Q295935",
+ "key": "Q4894358|fact|active|wd:Q1131807|",
+ "musician": "Luis de Misón",
+ "musician_qid": "Q4894358",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q7890807",
-  "reason": "Claude's stage check: database check: He led the band at Great Lakes Naval Station, not the United States Navy Band, which dates from 1925.",
+  "role": "active",
+  "place": "wd:Q1131807",
+  "reason": "Claude's stage check: database check: He played in the orchestra at the Buen Retiro royal theatre and palace, not in the present-day park.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7890807",
+ "matched_to": "Q1131807",
  "facts": [
   {
-   "role": "member_of",
+   "role": "active",
    "names_as_read": [
-    "Navy Band"
+    "Buen Retiro"
    ],
-   "matched_label": "United States Navy Band",
+   "matched_label": "Parque del Buen Retiro",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "entre 1747 y 1758"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663787",
-     "n": 37,
-     "sentence": "During the war, Sousa led the Navy Band at the Great Lakes Naval Station near Chicago, and he donated all of his naval salary except a token $1 per month to the Sailors' and Marines' Relief Fund.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176446338",
+     "n": 6,
+     "sentence": "En el del Buen Retiro formó parte de la orquesta al menos entre 1747 y 1758 y también participó en aquellas que se desplazaban esporádicamente a Aranjuez bajo el reinado de Fernando VI.",
      "status": "settled"
     }
    ]

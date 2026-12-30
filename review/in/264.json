@@ -1,32 +1,30 @@
 {
- "key": "Q231345|link|performed_work_by|wd:Q7715202",
- "musician": "Jenny Lind",
- "musician_qid": "Q231345",
+ "key": "Q11762576|link|influenced_by|wd:Q93341",
+ "musician": "Lord Flea",
+ "musician_qid": "Q11762576",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q7715202",
-  "reason": "Claude's stage check: database check: The work is by J. S. Bach, but the match is the Bach Choir.",
+  "type": "influenced_by",
+  "artist": "wd:Q93341",
+  "reason": "Claude's stage check: database check: A song by him only mentions Miles Davis, and no influence on his music is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7715202",
+ "matched_to": "Q93341",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "influenced_by",
    "names_as_read": [
-    "Bach"
+    "Miles Davis"
    ],
-   "matched_label": "The Bach Choir",
+   "matched_label": "Miles Davis",
    "how": "link",
-   "dates": [
-    "April 1876"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
-     "n": 98,
-     "sentence": "When Goldschmidt formed the Bach Choir in 1875, Lind trained the soprano choristers for the first English performance of Bach's B minor Mass in April 1876, and performed in the mass.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371868412",
+     "n": 37,
+     "sentence": "Charlie Parker receives a mention, the song refers to Miles Davis as a 'smasher', and Jazz legend Lionel Hampton is also recommended to the listener:",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q194436|link|work_performed_by|wd:Q117502",
- "musician": "Jules Massenet",
- "musician_qid": "Q194436",
+ "key": "Q6006171|fact|performed|wd:Q6139759|",
+ "musician": "Matilde Díaz",
+ "musician_qid": "Q6006171",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q117502",
-  "reason": "Claude's stage check: database check: The item is a Swiss politician, not the singer on the Sapho recording.",
+  "role": "performed",
+  "place": "wd:Q6139759",
+  "reason": "Claude's stage check: database check: The Teatro Municipal of that era was a separate Bogotá theatre, later demolished, not the Jorge Eliécer Gaitán.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q117502",
+ "matched_to": "Q6139759",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Gisèle Ory"
+    "Teatro Municipal"
    ],
-   "matched_label": "Gisèle Ory",
+   "matched_label": "Teatro Jorge Eliécer Gaitán",
    "how": "link",
-   "dates": [
-    "1977"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239959149",
-     "n": 226,
-     "sentence": "* Sapho, Renée Doria, Ginès Sirera, Gisèle Ory, Orchestre de l'Opéra de Monte Carlo, Roger Boutry (dir.) - EMI (1977)",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
+     "n": 3,
+     "sentence": "Comenzó a cantar junto a su hermana Elvira, con quien formó un dúo que interpretaba bambucos y pasillos en reuniones familiares, mientras escuchaba tangos, rancheras y las rumbas criollas de Emilio Sierra.Tras el traslado de la familia a Bogotá, presentadas como \"Las Hermanas Díaz\", ambas bajo la tutela de Emilio Murillo, famoso exponente del bambuco, cantaron en emisoras como la Radio Mundial, la Voz de Bogotá, la Voz de la Víctor, en la Radio Nacional, así como el Teatro Municipal, con el apoyo de músicos como Wiston Miranda.Cuentan que Murillo sólo les permitía cantar música colombiana en las emisoras.",
      "status": "settled"
     }
    ]

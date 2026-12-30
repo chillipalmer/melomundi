@@ -1,30 +1,37 @@
 {
- "key": "Q190933|link|teacher_of|wd:Q5453517",
- "musician": "Anton Webern",
- "musician_qid": "Q190933",
+ "key": "Q1418687|fact|lived|wd:Q1015239|",
+ "musician": "Chacalón",
+ "musician_qid": "Q1418687",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q5453517",
-  "reason": "Claude's stage check: database check: The sentence means the student George Robert, a person, not the group First Piano Quartet.",
+  "role": "lived",
+  "place": "wd:Q1015239",
+  "reason": "Claude's stage check: database check: The sentence means the San Cosme hill in La Victoria, Lima, not San Cosme in Argentina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5453517",
+ "matched_to": "Q1015239",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "lived",
    "names_as_read": [
-    "George Robert"
+    "San Cosme"
    ],
-   "matched_label": "First Piano Quartet",
-   "how": "link",
+   "matched_label": "San Cosme",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 257,
-     "sentence": "I work a lot.\" He corresponded extensively to maintain relationships, imploring his student George Robert to play Schoenberg in New York and expressing his loneliness and isolation to Schoenberg.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374926231",
+     "n": 4,
+     "sentence": "Lorenzo grew up on the urban hill of San Cosme in the La Victoria district under very poor conditions.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173906733",
+     "n": 7,
+     "sentence": "Desarrolló su infancia en los asentamientos humanos San Pedro y San Cosme, pasó su niñez y su juventud en un callejón del pasaje Carlos Bondy al pie del cerro San Cosme.",
      "status": "settled"
     }
    ]

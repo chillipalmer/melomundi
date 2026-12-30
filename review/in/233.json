@@ -1,32 +1,32 @@
 {
- "key": "Q9695|fact|born|osm:way:4259405|",
- "musician": "Henry Purcell",
- "musician_qid": "Q9695",
+ "key": "Q1738570|fact|performed|wd:Q681144|",
+ "musician": "Kemuri",
+ "musician_qid": "Q1738570",
  "mark": {
-  "role": "born",
-  "place": "osm:way:4259405",
-  "reason": "Claude's stage check: database check: The sentence names the more specific St Ann's Lane, and the fact gives only Old Pye Street.",
+  "role": "performed",
+  "place": "wd:Q681144",
+  "reason": "Claude's stage check: database check: The sentence means the Zepp hall in Tokyo, but the item is the whole chain and is placed in Sapporo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "osm:way:4259405",
+ "matched_to": "Q681144",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Old Pye Street"
+    "Zepp"
    ],
-   "matched_label": "Old Pye Street",
-   "how": "address",
+   "matched_label": "Zepp",
+   "how": "link",
    "dates": [
-    "1659"
+    "9 December 2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391729916",
-     "n": 4,
-     "sentence": "Purcell was born in St Ann's Lane, Old Pye Street, Westminster, in 1659.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390994333",
+     "n": 6,
+     "sentence": "Their last show was on 9 December 2007, at the Zepp in Tokyo also their final show in Oxnard, California.",
      "status": "settled"
     }
    ]

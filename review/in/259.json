@@ -1,44 +1,32 @@
 {
- "key": "Q1145|link|related|wd:Q106216642",
- "musician": "Jean-Philippe Rameau",
- "musician_qid": "Q1145",
+ "key": "Q333333|fact|studied|wd:Q5358331|",
+ "musician": "LiSA",
+ "musician_qid": "Q333333",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q106216642",
-  "reason": "Claude's stage check: database check: The item is Claude-François Rameau, but the sentences are about his wife Marie-Louise Mangot.",
+  "role": "studied",
+  "place": "wd:Q5358331",
+  "reason": "Claude's stage check: database check: The sentence says only that she passed the audition, not that she studied there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q106216642",
+ "matched_to": "Q5358331",
  "facts": [
   {
-   "role": "family",
+   "role": "studied",
    "names_as_read": [
-    "Marie-Louise Mangot"
+    "沖縄アクターズスクール"
    ],
-   "matched_label": "Claude-François Rameau",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Okinawa Actors School",
+   "how": "link",
+   "dates": [
+    "小学5年生の時"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241665868",
-     "n": 69,
-     "sentence": "Le , il épouse en l'église Saint-Germain l'Auxerrois la jeune Marie-Louise Mangot qui a dix-neuf ans (lui-même en a quarante-deux). L'épouse est d'une famille de musiciens lyonnais ; elle est une bonne musicienne et chanteuse, participe à l'interprétation de certaines œuvres de son mari.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241665868",
-     "n": 69,
-     "sentence": "Le , il épouse en l'église Saint-Germain l'Auxerrois la jeune Marie-Louise Mangot qui a dix-neuf ans (lui-même en a quarante-deux). L'épouse est d'une famille de musiciens lyonnais ; elle est une bonne musicienne et chanteuse, participe à l'interprétation de certaines œuvres de son mari.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241665868",
-     "n": 249,
-     "sentence": "En , il épouse Marie-Louise Mangot, fille de Jacques Mangot, « symphoniste du roi » et Françoise Delozier, sœur de Jacques-Simon Mangot &nbsp;« symphoniste, compositeur et directeur d'Opéra ».",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
+     "n": 16,
+     "sentence": "習い事は他にもしていたがミュージカルが一番楽しく、歌うことが好きになり、小学校中学年の頃には、テレビでSPEEDが格好良く歌い踊る姿に憧れを抱き、小学5年生の時に「沖縄アクターズスクール」のオーディションに合格。",
      "status": "settled"
     }
    ]

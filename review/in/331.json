@@ -1,30 +1,52 @@
 {
- "key": "Q50185|link|student_of|wd:Q725685",
- "musician": "Louis Couperin",
- "musician_qid": "Q50185",
+ "key": "Q1969558|link|collaborated|wd:Q11246143",
+ "musician": "Otomo Yoshihide",
+ "musician_qid": "Q1969558",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q725685",
-  "reason": "Claude's stage check: database check: The sentence describes only a visit to Chambonnières, not lessons with him.",
+  "type": "collaborated",
+  "artist": "wd:Q11246143",
+  "reason": "Claude's stage check: database check: The item is the hardcore band SiM, not the Sim of this improvised-music album.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q725685",
+ "matched_to": "Q11246143",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Jacques Champion de Chambonnières"
+    "Sim"
    ],
-   "matched_label": "Jacques Champion de Chambonnières",
-   "how": "link",
-   "dates": [],
+   "matched_label": "SiM",
+   "how": "searched",
+   "dates": [
+    "2009"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363663272",
-     "n": 13,
-     "sentence": "Titon du Tillet writes that Louis, his two younger brothers Charles and François, and some of their friends visited Jacques Champion de Chambonnières on the Feast of Saint James—Chambonnières' name day.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 121,
+     "sentence": "* Monte Alto Estate (2009) with Sim",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sim"
+   ],
+   "matched_label": "SiM",
+   "how": "searched",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 121,
+     "sentence": "* Monte Alto Estate (2009) with Sim",
      "status": "settled"
     }
    ]

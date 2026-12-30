@@ -1,32 +1,52 @@
 {
- "key": "Q215308|link|influenced|wd:Q3619317",
- "musician": "Giulio Caccini",
- "musician_qid": "Q215308",
+ "key": "Q762682|link|collaborated|wd:Q9034881",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q3619317",
-  "reason": "Claude's stage check: database check: Brunelli's dedication praises Caccini as a pioneer but does not state an influence on his own music.",
+  "type": "collaborated",
+  "artist": "wd:Q9034881",
+  "reason": "Claude's stage check: database check: The list is of separate performances on a tribute album, and Montse Cortés's is not with Valderrama.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3619317",
+ "matched_to": "Q9034881",
  "facts": [
   {
-   "role": "influenced",
+   "role": "collaborated",
    "names_as_read": [
-    "Antonio Brunelli"
+    "Montse Cortés"
    ],
-   "matched_label": "Antonio Brunelli",
-   "how": "searched",
+   "matched_label": "Montse Cortés",
+   "how": "link",
    "dates": [
-    "1612"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=149094193",
-     "n": 36,
-     "sentence": "Antonio Brunelli, nel dedicargli i suoi Canoni varii musicali sopra un soggetto solo (Venezia, 1612), lo riconobbe come colui che «aveva sparso i primi semi della vera maniera di comporre madrigali, canzonette e arie in istile rappresentativo».",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Montse Cortés"
+   ],
+   "matched_label": "Montse Cortés",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q190933|link|played_with|wd:Q4537431",
- "musician": "Anton Webern",
- "musician_qid": "Q190933",
+ "key": "Q1053260|fact|lived|wd:Q365|",
+ "musician": "Cem Karaca",
+ "musician_qid": "Q1053260",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4537431",
-  "reason": "Claude's stage check: database check: The sentence only says Jalowetz was a friend and fellow student, not that they made music together.",
+  "role": "lived",
+  "place": "wd:Q365",
+  "reason": "Claude's stage check: database check: The sentence only says he left for Cologne on business, not that he made a home there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4537431",
+ "matched_to": "Q365",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Heinrich Jalowetz"
+    "Cologne"
    ],
-   "matched_label": "Heinrich Jalowetz",
+   "matched_label": "Cologne",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "early 1979"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 43,
-     "sentence": "By 1902, he had close Jewish friends like fellow student Heinrich Jalowetz, likely altering his views.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374047441",
+     "n": 22,
+     "sentence": "In early 1979, Karaca left for Cologne, West Germany for business reasons.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q144622|fact|lived|wd:Q1372583|",
- "musician": "Phil Collins",
- "musician_qid": "Q144622",
+ "key": "Q7639216|fact|recorded|wd:Q7696957|",
+ "musician": "Sundar Popo",
+ "musician_qid": "Q7639216",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1372583",
-  "reason": "Claude's stage check: database check: The sentence gives the address 453 Hanworth Road, and the fact names only the borough.",
+  "role": "recorded",
+  "place": "wd:Q7696957",
+  "reason": "Claude's stage check: database check: The item is a building in London, not the Television House in Trinidad.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1372583",
+ "matched_to": "Q7696957",
  "facts": [
   {
-   "role": "lived",
+   "role": "recorded",
    "names_as_read": [
-    "Municipal Borough of Brentford and Chiswick"
+    "Television House"
    ],
-   "matched_label": "Municipal Borough of Brentford and Chiswick",
-   "how": "link",
+   "matched_label": "Television House",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
-     "n": 21,
-     "sentence": "The family had moved twice by the time Collins reached the age of three, settling at 453 Hanworth Road in the Municipal Borough of Brentford and Chiswick.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
+     "n": 8,
+     "sentence": "After listening to Nani and Nana, a song with lyrics in both Trinidadian Hindustani and Trinidadian English, describing the daily lives of an Indian maternal grandmother (Nani) and maternal grandfather (Nana), Mohammed got maestro Harry Mahabir to record the song at Television House, accompanied by the British West Indies Airways (BWIA) National Indian Orchestra.",
      "status": "settled"
     }
    ]

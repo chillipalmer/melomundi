@@ -1,32 +1,56 @@
 {
- "key": "Q23215|fact|performed|wd:Q868370|",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q192863|link|has_member|wd:Q1692089",
+ "musician": "Amon Amarth",
+ "musician_qid": "Q192863",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q868370",
-  "reason": "Claude's stage check: database check: The sentence only reports the announcement of a planned residency, not that she performed there.",
+  "type": "has_member",
+  "artist": "wd:Q1692089",
+  "reason": "Claude's stage check: database check: The item is a Swedish film director, not the Amon Amarth guitarist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q868370",
+ "matched_to": "Q1692089",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Colosseum at Caesars Palace"
+    "Johan Söderberg",
+    "Johan Soderberg"
    ],
-   "matched_label": "The Colosseum at Caesars Palace",
+   "matched_label": "Johan Söderberg",
    "how": "searched",
    "dates": [
-    "2022"
+    "June 1998",
+    "1998–present",
+    "1998–"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 222,
-     "sentence": "On 30 November 2021, Adele announced a Las Vegas residency, Weekends with Adele, to run from 21 January 2022 until 16 April 2022 at the Colosseum at Caesars Palace.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392225323",
+     "n": 3,
+     "sentence": "Amon Amarth is composed of lead guitarist Olavi Mikkonen, vocalist Johan Hegg, bassist Ted Lundström, rhythm guitarist Johan Söderberg, and drummer Jocke Wallgren.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392225323",
+     "n": 19,
+     "sentence": "In June 1998, as the band was about to begin a tour with Deicide, Six Feet Under and Brutal Truth, guitarist Anders Hansson left and was replaced with Johan Soderberg.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392225323",
+     "n": 118,
+     "sentence": "* Johan Söderberg − rhythm guitar (1998–present)",
+     "status": "settled"
+    },
+    {
+     "lang": "sv",
+     "url": "https://sv.wikipedia.org/w/index.php?oldid=58925677",
+     "n": 18,
+     "sentence": "* Johan Söderberg – gitarr (1998– )",
      "status": "settled"
     }
    ]

@@ -1,40 +1,32 @@
 {
- "key": "Q670717|fact|performed|wd:Q2749|",
- "musician": "Conrad Paumann",
- "musician_qid": "Q670717",
+ "key": "Q1406567|fact|performed|wd:Q6170844|",
+ "musician": "Fernanda de Utrera",
+ "musician_qid": "Q1406567",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2749",
-  "reason": "Claude's stage check: database check: The sentences only say he came to Augsburg, not that he performed there.",
+  "place": "wd:Q6170844",
+  "reason": "Claude's stage check: database check: Zambra here is a flamenco tablao in Madrid, not the village in Córdoba province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2749",
+ "matched_to": "Q6170844",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Augsburg"
+    "Zambra"
    ],
-   "matched_label": "Augsburg",
-   "how": "link",
+   "matched_label": "Zambra",
+   "how": "searched",
    "dates": [
-    "1451",
-    "1457"
+    "1957"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268111171",
-     "n": 19,
-     "sentence": "So kam er 1451 nach Augsburg und 1452 nach Wien.",
-     "status": "settled"
-    },
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268111171",
-     "n": 21,
-     "sentence": "Im Jahr 1457 kam er erneut nach Augsburg, 1458 in die Bodensee-Region nach Salem und Überlingen, und 1459 nach Regensburg.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175798968",
+     "n": 5,
+     "sentence": "Ambas hermanas iniciaron su andadura profesional en 1957 de la mano de Antonio Mairena, quien las llevó a Madrid para actuar en los tablaos Zambra, El Corral de la Morería, Torres Bermejas y Las Brujas.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q193283|fact|performed|wd:Q5197077|",
- "musician": "Manuel de Falla",
- "musician_qid": "Q193283",
+ "key": "Q4028|link|collaborated|wd:Q7772139",
+ "musician": "Paul Simon",
+ "musician_qid": "Q4028",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5197077",
-  "reason": "Claude's stage check: database check: The match is a church in Avilés, Asturias, while the sentence means the church of San Francisco in Falla's native Cádiz.",
+  "type": "collaborated",
+  "artist": "wd:Q7772139",
+  "reason": "Claude's stage check: database check: The item is an American new wave group, not the vocal group recording for Amy Records in 1962.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5197077",
+ "matched_to": "Q7772139",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "iglesia de San Francisco"
+    "the Vels"
    ],
-   "matched_label": "Iglesia de San Francisco",
+   "matched_label": "The Vels",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1962"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
-     "n": 32,
-     "sentence": "Su primera interpretación pública fue con su madre en el recital para piano de Las siete últimas palabras de Cristo en la cruz de Joseph Haydn en la iglesia de San Francisco.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
+     "n": 50,
+     "sentence": "By 1962, working as Jerry Landis, he was a frequent writer/producer for several Amy Records artists, overseeing material released by Dotty Daniels, the Vels and Ritchie Cordell.",
      "status": "settled"
     }
    ]

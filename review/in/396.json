@@ -1,30 +1,30 @@
 {
- "key": "Q243837|fact|studied|wd:Q159|",
- "musician": "Ottorino Respighi",
- "musician_qid": "Q243837",
+ "key": "Q309725|fact|performed|wd:Q816843|",
+ "musician": "Ritchie Valens",
+ "musician_qid": "Q309725",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q159",
-  "reason": "Claude's stage check: database check: The sentence names Saint Petersburg as where he was when he studied, so Russia is less specific.",
+  "role": "performed",
+  "place": "wd:Q816843",
+  "reason": "Claude's stage check: database check: The sentence means the city of San Fernando, but the item is the whole San Fernando Valley.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q159",
+ "matched_to": "Q816843",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Russia"
+    "San Fernando"
    ],
-   "matched_label": "Russia",
-   "how": "link",
+   "matched_label": "San Fernando Valley",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
-     "n": 5,
-     "sentence": "Iniziò gli studi musicali di pianoforte e violino sotto la guida del padre Giuseppe, per poi frequentare la classe di composizione di Giuseppe Martucci e la classe di violino di Federico Sarti presso il Conservatorio di Bologna, suonare nell'orchestra del Teatro Comunale di Bologna e recarsi in Russia in qualità di prima viola dell'orchestra del Teatro Imperiale a San Pietroburgo per la stagione d'opera italiana; fu in quel contesto che ebbe modo di studiare, per cinque mesi, con Nikolaj Rimskij-Korsakov, con il quale poté apprendere a fondo l'arte della sinfonia orchestrale e del poema sinfonico.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393873685",
+     "n": 28,
+     "sentence": "Swayed by the Little Richard comparison, Keane went to see Valenzuela play a Saturday-morning matinée at a movie theater in San Fernando.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q193283|fact|lived|wd:Q9093898|",
- "musician": "Manuel de Falla",
- "musician_qid": "Q193283",
+ "key": "Q4028|link|performed_work_by|wd:Q1173430",
+ "musician": "Paul Simon",
+ "musician_qid": "Q4028",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q9093898",
-  "reason": "Claude's stage check: database check: The sentence says Villa del Lago, and the match is a differently named town, Villa Santa Cruz del Lago.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1173430",
+  "reason": "Claude's stage check: database check: The sentence says only that Simon learned the instrumental, not that he performed or recorded it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9093898",
+ "matched_to": "Q1173430",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Villa del Lago"
+    "Davey Graham"
    ],
-   "matched_label": "Villa Santa Cruz del Lago",
-   "how": "searched",
+   "matched_label": "Davey Graham",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
-     "n": 237,
-     "sentence": "Consideraba que el aire de la ciudad era demasiado húmedo, por lo que se trasladó a una casa en una localidad de Córdoba, Villa Carlos Paz, y posteriormente a Villa del Lago.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
+     "n": 68,
+     "sentence": "I was 21, 22, and emotionally open to everything.\" He wrote \"Homeward Bound\" and \"I Am a Rock\", and learned Davey Graham's guitar instrumental \"Anji\".",
      "status": "settled"
     }
    ]

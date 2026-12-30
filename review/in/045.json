@@ -1,30 +1,32 @@
 {
- "key": "Q453531|fact|born|wd:Q857618|",
- "musician": "Amannisa Khan",
- "musician_qid": "Q453531",
+ "key": "Q4901706|fact|born|wd:Q1755440|",
+ "musician": "Bhikhari Thakur",
+ "musician_qid": "Q4901706",
  "mark": {
   "role": "born",
-  "place": "wd:Q857618",
-  "reason": "Claude's stage check: database check: The sentence names a specific village in the county as the birthplace, so the county alone is too broad.",
+  "place": "wd:Q1755440",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Kutubpur, but the fact says only Chhapra.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q857618",
+ "matched_to": "Q1755440",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "莎车县"
+    "Chhapra"
    ],
-   "matched_label": "Yarkant County",
+   "matched_label": "Chhapra",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "18 December 1887"
+   ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95873739",
-     "n": 5,
-     "sentence": "阿曼尼莎汗出生在提孜那甫河畔的夏河塔塔尔村，即今天的莎车县喀拉苏乡夏甫吐鲁克村（一说提孜那甫河畔的库木西村，即今麦盖提县境内；一说在提孜那甫河畔的刀郎人聚居地，即今塔什库尔干县境内）。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387770984",
+     "n": 14,
+     "sentence": "Thakur was born in a barber family on 18 December 1887 in Kutubpur or Qutubpur diyara village of Chhapra.",
      "status": "settled"
     }
    ]

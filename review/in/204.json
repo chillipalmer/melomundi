@@ -1,30 +1,30 @@
 {
- "key": "Q7311|fact|studied|wd:Q490|",
- "musician": "Giacomo Puccini",
- "musician_qid": "Q7311",
+ "key": "Q581966|link|has_member|wd:Q1708979",
+ "musician": "Juaneco y Su Combo",
+ "musician_qid": "Q581966",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q490",
-  "reason": "Claude's stage check: database check: The one sent on to study in Lucca and Milan reads as another pupil of Cortopassi, named apart from Giacomo Puccini.",
+  "type": "has_member",
+  "artist": "wd:Q1708979",
+  "reason": "Claude's stage check: database check: The sentence means the band's Peruvian bassist, not the Mexican film director José Antonio Zorrilla.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q490",
+ "matched_to": "Q1708979",
  "facts": [
   {
-   "role": "studied",
+   "role": "has_member",
    "names_as_read": [
-    "Milano"
+    "Antonio Zorrilla"
    ],
-   "matched_label": "Milan",
-   "how": "link",
+   "matched_label": "José Antonio Zorrilla",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153699209",
-     "n": 14,
-     "sentence": "Alemanno Cortopassi, discepolo del celebre maestro Michele Puccini, al cui figlio Giacomo impartì le prime nozioni musicali, lo iniziò, ancora adolescente, ai primi studi, facendolo poi proseguire a Lucca e a Milano.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174560863",
+     "n": 23,
+     "sentence": "Para ese entonces Juan Wong Popolizio dirigía la agrupación y convocó a nuevos valores, entre ellos a los hermanos Tangoa, Hugo Tangoa, (primera guitarra) y discípulo del Brujo Noé, y Bruno Tangoa, (segunda guitarra), Antonio Zorrilla (bajo), Jiga (congas), Roger López (timbales), Juan Wong (teclados), Wilindoro Cacique (voz) y Hugo Vargas (presentador).",
      "status": "settled"
     }
    ]

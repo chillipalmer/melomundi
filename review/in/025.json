@@ -1,30 +1,32 @@
 {
- "key": "Q189544|link|collaborated|wd:Q203990",
- "musician": "Adolphe Adam",
- "musician_qid": "Q189544",
+ "key": "Q727394|fact|formed|wd:Q84|",
+ "musician": "Asian Dub Foundation",
+ "musician_qid": "Q727394",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q203990",
-  "reason": "Claude's stage check: database check: The Taglioni who wrote the scenario of La Fille du Danube is the choreographer Filippo Taglioni, not the dancer Marie Taglioni.",
+  "role": "formed",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Farringdon, London, but the fact says only London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q203990",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "formed",
    "names_as_read": [
-    "Taglioni"
+    "London"
    ],
-   "matched_label": "Marie Taglioni",
-   "how": "link",
-   "dates": [],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "summer 1993"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239796962",
-     "n": 95,
-     "sentence": "* La Fille du Danube, livret de Taglioni et Desmares, Opéra de Paris, .",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367696504",
+     "n": 3,
+     "sentence": "Asian Dub Foundation (ADF) was formed in summer 1993 from an education workshop in Farringdon, London, run by Aniruddha Das (bass, programming) and assisted by John Pandit (mixing) which was attended by rapper Deeder Zaman.",
      "status": "settled"
     }
    ]

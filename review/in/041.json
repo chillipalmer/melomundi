@@ -1,30 +1,32 @@
 {
- "key": "Q185647|fact|lived|wd:Q269373|",
- "musician": "Alexander Scriabin",
- "musician_qid": "Q185647",
+ "key": "Q810016|fact|born|wd:Q5465|",
+ "musician": "Basil Coetzee",
+ "musician_qid": "Q810016",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q269373",
-  "reason": "Claude's stage check: database check: The sentence puts his apartment near the Arbat, not on Arbat Street.",
+  "role": "born",
+  "place": "wd:Q5465",
+  "reason": "Claude's stage check: database check: The sentence names the District Six neighbourhood, but the fact gives only Cape Town.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q269373",
+ "matched_to": "Q5465",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Arbat"
+    "Cape Town"
    ],
-   "matched_label": "Arbat Street",
+   "matched_label": "Cape Town",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2 February 1944"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391075446",
-     "n": 148,
-     "sentence": "Scriabin's original colour keyboard, with its associated turntable of coloured lamps, is preserved in his apartment near the Arbat in Moscow, which is now a museum dedicated to his life and works.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368951000",
+     "n": 2,
+     "sentence": "Basil Coetzee was born in the multicultural District Six neighbourhood of Cape Town, South Africa.",
      "status": "settled"
     }
    ]

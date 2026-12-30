@@ -1,30 +1,30 @@
 {
- "key": "Q314765|link|arranged_work_by|wd:Q2622497",
- "musician": "Alessandro Stradella",
- "musician_qid": "Q314765",
+ "key": "Q4848972|fact|lived|wd:Q13426199|",
+ "musician": "Bak Sheut-sin",
+ "musician_qid": "Q4848972",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q2622497",
-  "reason": "Claude's stage check: database check: Stradella composed a prologue for Melani's opera, which is his own work and not an arrangement.",
+  "role": "lived",
+  "place": "wd:Q13426199",
+  "reason": "Claude's stage check: database check: The item is the 1912-1949 Republic of China, but the sentence means present-day China, where she is based.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2622497",
+ "matched_to": "Q13426199",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "lived",
    "names_as_read": [
-    "Alessandro Melani"
+    "China"
    ],
-   "matched_label": "Alessandro Melani",
+   "matched_label": "Republic of China",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
-     "n": 18,
-     "sentence": "Collaborò agli allestimenti di opere nel palazzo Colonna in Borgo, componendo i prologhi per Il Girello di Jacopo Melani (1668) e L'empio punito di Alessandro Melani.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388448362",
+     "n": 0,
+     "sentence": "Pak Suet Sin (born 19 May 1928 in Guangzhou, Guangdong, China), also known as Bai Xuexian, is a retired Cantonese opera actress and singer based in China and Hong Kong.",
      "status": "settled"
     }
    ]

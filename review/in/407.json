@@ -1,30 +1,32 @@
 {
- "key": "Q208537|fact|performed|wd:Q2914560|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q873384|fact|performed|wd:Q7757213|",
+ "musician": "Santana",
+ "musician_qid": "Q873384",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2914560",
-  "reason": "Claude's stage check: database check: He was only taken there after the concert for the broadcast of a recording; he did not perform there.",
+  "place": "wd:Q7757213",
+  "reason": "Claude's stage check: database check: The Pinnacle meant is a venue in Nashville, Tennessee, not the Pinnacle@Duxton in Singapore.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2914560",
+ "matched_to": "Q7757213",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Broadcasting House"
+    "The Pinnacle"
    ],
-   "matched_label": "Broadcasting House",
+   "matched_label": "The Pinnacle@Duxton",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "29 April 2025"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 496,
-     "sentence": "Després del concert a l'Albert Hall, Casals fou traslladat a la Broadcasting House, on la interpretació enregistrada aquella mateixa nit s'havia de retransmetre cap a Catalunya a través del servei exterior.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392689526",
+     "n": 129,
+     "sentence": "On 16 April 2025 in Highland, California at the Yaamava’ Resort & Casino at San Manuel, Santana embarked on the eight-date Oneness North American tour, which ended on 29 April 2025 in Nashville, Tennessee at The Pinnacle.",
      "status": "settled"
     }
    ]

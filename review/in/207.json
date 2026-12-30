@@ -1,32 +1,52 @@
 {
- "key": "Q9726|fact|composed|wd:Q11125|",
- "musician": "Gioachino Rossini",
- "musician_qid": "Q9726",
+ "key": "Q762682|link|played_with|wd:Q5866384",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q11125",
-  "reason": "Claude's stage check: database check: The match is Lugo in Galicia, Spain, but Rossini wrote the sonatas in Lugo in Romagna, Italy.",
+  "type": "played_with",
+  "artist": "wd:Q5866384",
+  "reason": "Claude's stage check: database check: The list gives separate performances on a tribute album; Valderrama is paired with Paco de Lucía, not Arcángel.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11125",
+ "matched_to": "Q5866384",
  "facts": [
   {
-   "role": "composed",
+   "role": "collaborated",
    "names_as_read": [
-    "Lugo"
+    "Arcángel"
    ],
-   "matched_label": "Lugo",
-   "how": "searched",
+   "matched_label": "Francisco José Arcángel Ramos",
+   "how": "link",
    "dates": [
-    "1804"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153533735",
-     "n": 13,
-     "sentence": "Nel 1804 Rossini scrisse a Lugo la sua prima composizione strumentale, le Sei sonate a quattro.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Arcángel"
+   ],
+   "matched_label": "Francisco José Arcángel Ramos",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

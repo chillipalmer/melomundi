@@ -1,32 +1,30 @@
 {
- "key": "Q191408|fact|lived|wd:Q598410|",
- "musician": "Francis Poulenc",
- "musician_qid": "Q191408",
+ "key": "Q61858058|fact|performed|wd:Q102911|",
+ "musician": "Jesús Gracia",
+ "musician_qid": "Q61858058",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q598410",
-  "reason": "Claude's stage check: database check: The item is a town in Louisiana, not Poulenc's house at Noizay in Touraine.",
+  "role": "performed",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: \"Holanda\" in a list of countries means the Netherlands (Q55), not the region of Holland.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q598410",
+ "matched_to": "Q102911",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Grand Coteau"
+    "Holanda"
    ],
-   "matched_label": "Grand Coteau",
+   "matched_label": "Holland",
    "how": "searched",
-   "dates": [
-    "1927"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920776",
-     "n": 21,
-     "sentence": "En 1927, il achète le Grand Coteau, une maison à Noizay, en Touraine, où il se réfugie dès lors pour composer.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174778344",
+     "n": 9,
+     "sentence": "Con su agrupación, Ronda Aragonesa, cantó en gran parte de España y en Francia, Bélgica, Italia, Holanda, Portugal, Cuba y Colombia.",
      "status": "settled"
     }
    ]

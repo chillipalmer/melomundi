@@ -1,48 +1,32 @@
 {
- "key": "Q438141|link|influenced_by|wd:Q208375",
- "musician": "Thomas Morley",
- "musician_qid": "Q438141",
+ "key": "Q2514348|fact|performed|wd:Q175|",
+ "musician": "Titica",
+ "musician_qid": "Q2514348",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q208375",
-  "reason": "Claude's stage check: database check: The sentence says he studied with Byrd, his mentor, but states no influence on his music.",
+  "role": "performed",
+  "place": "wd:Q175",
+  "reason": "Claude's stage check: database check: The sentence lists cities and means the city of São Paulo, but the item is the state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q208375",
+ "matched_to": "Q175",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "William Byrd"
+    "São Paulo"
    ],
-   "matched_label": "William Byrd",
+   "matched_label": "São Paulo",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2015"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375539351",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73479494",
      "n": 13,
-     "sentence": "Around this time, he studied with the composer William Byrd, whom he named as his mentor in his 1597 publication A Plain and Easie Introduction to Practicall Musicke.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "William Byrd"
-   ],
-   "matched_label": "William Byrd",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375539351",
-     "n": 13,
-     "sentence": "Around this time, he studied with the composer William Byrd, whom he named as his mentor in his 1597 publication A Plain and Easie Introduction to Practicall Musicke.",
+     "sentence": "No Brasil, a cantora angolana tem sido presença constante desde 2012, tendo participado de diversos shows e festivais, como no Viradão Carioca (Rio de Janeiro, 2012), 'Mês da Cultura Independente' (São Paulo, 2015), Favela Sounds (Brasília, 2017), e também em programas de TV de grande audiência, como o Mais Você (2012), Esquenta! (2013), Encontro com Fátima Bernardes (2017)",
      "status": "settled"
     }
    ]

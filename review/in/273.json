@@ -1,32 +1,30 @@
 {
- "key": "Q83309|fact|died|wd:Q268001|",
- "musician": "Johann Strauss II",
- "musician_qid": "Q83309",
+ "key": "Q370400|link|influenced_by|wd:Q508202",
+ "musician": "Los Lobos",
+ "musician_qid": "Q370400",
  "mark": {
-  "role": "died",
-  "place": "wd:Q268001",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Igelgasse in Wien-Wieden, and the fact says only Wieden.",
+  "type": "influenced_by",
+  "artist": "wd:Q508202",
+  "reason": "Claude's stage check: database check: The sentence only says the members shared a love of his records, not that he influenced their music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q268001",
+ "matched_to": "Q508202",
  "facts": [
   {
-   "role": "died",
+   "role": "influenced_by",
    "names_as_read": [
-    "Wien-Wieden"
+    "George Jones"
    ],
-   "matched_label": "Wieden",
-   "how": "searched",
-   "dates": [
-    "3. Juni 1899"
-   ],
+   "matched_label": "George Jones",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
-     "n": 78,
-     "sentence": "Johann Strauss starb am 3. Juni 1899 im Alter von 73 Jahren in seinem Haus in der Igelgasse in Wien-Wieden an einer Lungenentzündung.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391507069",
+     "n": 31,
+     "sentence": "When he joined the band, Berlin spoke about his similar record collection to the other members of Los Lobos, where they shared loves for George Jones and Hank Williams.",
      "status": "settled"
     }
    ]

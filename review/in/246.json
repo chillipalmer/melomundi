@@ -1,32 +1,30 @@
 {
- "key": "Q41555|fact|lived|wd:Q15878|",
- "musician": "Jacques Offenbach",
- "musician_qid": "Q41555",
+ "key": "Q1155712|link|has_member|wd:Q16221230",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q15878",
-  "reason": "Claude's stage check: database check: The sentence places his home in Étretat, so Normandy is less specific than stated.",
+  "type": "has_member",
+  "artist": "wd:Q16221230",
+  "reason": "Claude's stage check: database check: An original member from the 1920s cannot be the item, a present-day Cuban jazz pianist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15878",
+ "matched_to": "Q16221230",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Normandy"
+    "José Manuel Valera"
    ],
-   "matched_label": "Normandy",
-   "how": "searched",
-   "dates": [
-    "1870"
-   ],
+   "matched_label": "Manuel Valera",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386578923",
-     "n": 204,
-     "sentence": "He then went to his home in Étretat in Normandy and arranged for his family to move to the safety of San Sebastián in northern Spain, joining them shortly afterwards.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
+     "n": 7,
+     "sentence": "The other original members were Manuel \"Jimagua\" Sánchez (timbales), Ismael Goberna (cornet/trumpet), Domingo Medina, José Manuel Valera, Julio Gobín, Juan Bautista Llopis (guitarists), and Eugenio Pérez, vocalist.",
      "status": "settled"
     }
    ]

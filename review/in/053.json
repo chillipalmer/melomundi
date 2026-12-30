@@ -1,30 +1,52 @@
 {
- "key": "Q210962|fact|studied|wd:Q17531032|",
- "musician": "André Grétry",
- "musician_qid": "Q210962",
+ "key": "Q890110|link|collaborated|wd:Q6896296",
+ "musician": "Bodyslam",
+ "musician_qid": "Q890110",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q17531032",
-  "reason": "Claude's stage check: database check: The sentence means the church of St. Denis in Liège, not one in Otterham, Cornwall.",
+  "type": "collaborated",
+  "artist": "wd:Q6896296",
+  "reason": "Claude's stage check: database check: The song is with Fird, the singer of Slot Machine, not with the band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q17531032",
+ "matched_to": "Q6896296",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "church of St. Denis"
+    "เฟิด Slot Machine"
    ],
-   "matched_label": "Church of St Denis, Otterham",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Slot Machine",
+   "how": "link",
+   "dates": [
+    "2558"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369190537",
-     "n": 4,
-     "sentence": "He was a choirboy at the church of St. Denis (Liège).",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13465675",
+     "n": 119,
+     "sentence": "* \"หากเราไม่คิดมอง 'Til Everyone Can See\" ร่วมกับ เฟิด Slot Machine (2558)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "เฟิด Slot Machine"
+   ],
+   "matched_label": "Slot Machine",
+   "how": "link",
+   "dates": [
+    "2558"
+   ],
+   "sentences": [
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13465675",
+     "n": 119,
+     "sentence": "* \"หากเราไม่คิดมอง 'Til Everyone Can See\" ร่วมกับ เฟิด Slot Machine (2558)",
      "status": "settled"
     }
    ]

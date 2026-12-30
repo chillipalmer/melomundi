@@ -1,40 +1,66 @@
 {
- "key": "Q314765|link|arranged_work_by|wd:Q350695",
- "musician": "Alessandro Stradella",
- "musician_qid": "Q314765",
+ "key": "Q1990992|link|collaborated|wd:Q213844",
+ "musician": "Azis",
+ "musician_qid": "Q1990992",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q350695",
-  "reason": "Claude's stage check: database check: Stradella composed prologues and new arias for stagings of Cesti's operas, which is his own work and not an arrangement.",
+  "type": "collaborated",
+  "artist": "wd:Q213844",
+  "reason": "Claude's stage check: database check: The item is the actress Judith Malina, not the Bulgarian singer Malina.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q350695",
+ "matched_to": "Q213844",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Antonio Cesti"
+    "Малина"
    ],
-   "matched_label": "Antonio Cesti",
-   "how": "link",
+   "matched_label": "Judith Malina",
+   "how": "searched",
    "dates": [
-    "1671–72",
-    "1672"
+    "2006"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 7,
-     "sentence": "In 1671–72 he collaborated in staging some operas, two by Francesco Cavalli and two by Antonio Cesti, at the Tordinona Theater, composing prologues, intermedios and new arias.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
+     "n": 16,
+     "sentence": "Азис издава компилационен албум с дуети, включващ 14 песни, изпълнявани от него с певци като Устата, Деси Слава, Малина, Глория и други.",
      "status": "settled"
     },
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
      "n": 19,
-     "sentence": "Più tardi collaborò alle stagioni del teatro Tordinona, componendo prologo e due intermedi per lo Scipione africano di Francesco Cavalli (1671); prologo e alcune arie sostitutive per il Giasone di Cavalli (1671); i prologhi per la Dori overo la schiava infedele e il Tito di Antonio Cesti (1672).",
+     "sentence": "Малина и Азис представят видеоклип на третия си дует „Черните очи“.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Малина"
+   ],
+   "matched_label": "Judith Malina",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
+     "n": 16,
+     "sentence": "Азис издава компилационен албум с дуети, включващ 14 песни, изпълнявани от него с певци като Устата, Деси Слава, Малина, Глория и други.",
+     "status": "settled"
+    },
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
+     "n": 19,
+     "sentence": "Малина и Азис представят видеоклип на третия си дует „Черните очи“.",
      "status": "settled"
     }
    ]

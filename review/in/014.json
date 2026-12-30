@@ -1,32 +1,30 @@
 {
- "key": "Q23215|fact|performed|wd:Q210891|",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q2296660|fact|performed|wd:Q102911|",
+ "musician": "Andrea",
+ "musician_qid": "Q2296660",
  "mark": {
   "role": "performed",
-  "place": "wd:Q210891",
-  "reason": "Claude's stage check: database check: The match is the town of Glastonbury, but the sentence means the Glastonbury Festival, held elsewhere at Pilton.",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: \"Холандия\" in a list of countries means the Netherlands (Q55), not the region of Holland.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q210891",
+ "matched_to": "Q102911",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Glastonbury"
+    "Холандия"
    ],
-   "matched_label": "Glastonbury",
-   "how": "searched",
-   "dates": [
-    "2016"
-   ],
+   "matched_label": "Holland",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 175,
-     "sentence": "While on stage at London's O 2 Arena on 17 March, Adele announced that she would be headlining on the Pyramid Stage at the 2016 Glastonbury Festival, which was later confirmed by the festival's organisers.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114880",
+     "n": 138,
+     "sentence": "Концерти зад граница – Великобритания, Македония, Сърбия, Турция, Гърция, Холандия, Белгия, Русия, Германия, Румъния, САЩ",
      "status": "settled"
     }
    ]

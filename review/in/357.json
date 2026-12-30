@@ -1,32 +1,30 @@
 {
- "key": "Q964746|link|work_performed_by|wd:Q12383142",
- "musician": "Martin Codax",
- "musician_qid": "Q964746",
+ "key": "Q7161|link|arranged_work_by|wd:Q180278",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q12383142",
-  "reason": "Claude's stage check: database check: The sentence is only a name and does not say he performed Codax's work.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q180278",
+  "reason": "Claude's stage check: database check: Ventura wrote his own sardana on motifs from Faust, which is borrowing a tune and not arranging Gounod's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12383142",
+ "matched_to": "Q180278",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Antón Iglesias Vilarelle"
+    "Charles Gounod"
    ],
-   "matched_label": "Antón Iglesias Vilarelle",
+   "matched_label": "Charles Gounod",
    "how": "link",
-   "dates": [
-    "1945"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "gl",
-     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
-     "n": 137,
-     "sentence": "Antón Iglesias Vilarelle.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 74,
+     "sentence": "També va escriure la Sardana sobre motius del Faust, inspirada en Faust de Charles Gounod, i la Sardana del Barbero de Sevilla, basada en Il barbiere di Siviglia de Gioachino Rossini.",
      "status": "settled"
     }
    ]

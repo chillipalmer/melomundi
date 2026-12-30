@@ -1,32 +1,52 @@
 {
- "key": "Q34624|link|work_performed_by|wd:Q1552768",
- "musician": "Giovanni Gabrieli",
- "musician_qid": "Q34624",
+ "key": "Q762682|link|played_with|wd:Q9034881",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1552768",
-  "reason": "Claude's stage check: database check: The sentence names London Brass (Q1239628), not the Philip Jones Brass Ensemble.",
+  "type": "played_with",
+  "artist": "wd:Q9034881",
+  "reason": "Claude's stage check: database check: The list is of separate performances on a tribute album, and Montse Cortés's is not with Valderrama.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1552768",
+ "matched_to": "Q9034881",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "London Brass"
+    "Montse Cortés"
    ],
-   "matched_label": "Philip Jones Brass Ensemble",
-   "how": "searched",
+   "matched_label": "Montse Cortés",
+   "how": "link",
    "dates": [
-    "1994"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=149568683",
-     "n": 29,
-     "sentence": "* Gabrieli In Venice, London Brass Pickett, Teldec 1994",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Montse Cortés"
+   ],
+   "matched_label": "Montse Cortés",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

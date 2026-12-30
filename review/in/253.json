@@ -1,30 +1,40 @@
 {
- "key": "Q1660965|fact|active|wd:Q2820385|",
- "musician": "Jean Mouton",
- "musician_qid": "Q1660965",
+ "key": "Q1155712|link|has_member|wd:Q5193184",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "role": "active",
-  "place": "wd:Q2820385",
-  "reason": "Claude's stage check: database check: The match is the abbey of Saint-Jean-du-Mont, but the sentence means Thérouanne cathedral.",
+  "type": "has_member",
+  "artist": "wd:Q5193184",
+  "reason": "Claude's stage check: database check: Willy Rodríguez here is a member of La Sonora Matancera, but the item is the band Cultura Profética.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2820385",
+ "matched_to": "Q5193184",
  "facts": [
   {
-   "role": "active",
+   "role": "has_member",
    "names_as_read": [
-    "cathédrale de Thérouanne"
+    "Willy Rodríguez"
    ],
-   "matched_label": "Abbaye Saint-Jean-du-Mont de Thérouanne",
+   "matched_label": "Cultura Profética",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1966",
+    "1993"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=238062954",
-     "n": 6,
-     "sentence": "Il est ensuite chanoine à la cathédrale de Thérouanne, puis il obtient en 1501 une charge à l'église collégiale Saint-André de Grenoble, qu'il abandonne sans permission en 1502.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 122,
+     "sentence": "En 1966 se retiran Willy Rodríguez y el trompetista Pedro Knight en 1967.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 154,
+     "sentence": "En 1993 retorna Willy Rodríguez, y graban su última producción, \"De Nuevo México\", donde participa como invitado Adalberto Santiago.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,30 @@
 {
- "key": "Q207947|link|influenced|wd:Q200867",
- "musician": "Ralph Vaughan Williams",
- "musician_qid": "Q207947",
+ "key": "Q2165980|link|played_with|wd:Q5383",
+ "musician": "The Beat",
+ "musician_qid": "Q2165980",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q200867",
-  "reason": "Claude's stage check: database check: The sentence only says Holst became a lifelong friend, not that he was influenced.",
+  "type": "played_with",
+  "artist": "wd:Q5383",
+  "reason": "Claude's stage check: database check: The sentence only says they toured with Bowie, which is sharing a bill and not making music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q200867",
+ "matched_to": "Q5383",
  "facts": [
   {
-   "role": "influenced",
+   "role": "played_with",
    "names_as_read": [
-    "Gustav Holst"
+    "David Bowie"
    ],
-   "matched_label": "Gustav Holst",
+   "matched_label": "David Bowie",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
-     "n": 56,
-     "sentence": "In his second spell at the RCM (1895–1896) Vaughan Williams got to know a fellow student, Gustav Holst, who became a lifelong friend.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Gustav Holst"
-   ],
-   "matched_label": "Gustav Holst",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
-     "n": 56,
-     "sentence": "In his second spell at the RCM (1895–1896) Vaughan Williams got to know a fellow student, Gustav Holst, who became a lifelong friend.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391673504",
+     "n": 16,
+     "sentence": "The Beat toured the world with well-known artists including David Bowie, the Clash, the Police, the Pretenders, R.E.M., the Specials and Talking Heads.",
      "status": "settled"
     }
    ]

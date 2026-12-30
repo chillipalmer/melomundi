@@ -1,30 +1,30 @@
 {
- "key": "Q157928|fact|lived|wd:Q556115|",
- "musician": "Maria Anna Mozart",
- "musician_qid": "Q157928",
+ "key": "Q7161|link|arranged_work_by|wd:Q7317",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q556115",
-  "reason": "Claude's stage check: database check: The item is a street in Wiesbaden, but the sentence means the Salzburg street now called Sigmund-Haffner-Gasse.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q7317",
+  "reason": "Claude's stage check: database check: A sardana on motifs from La traviata is Ventura's own work on borrowed tunes, not an arrangement of Verdi's work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q556115",
+ "matched_to": "Q7317",
  "facts": [
   {
-   "role": "lived",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Kirchgasse"
+    "Giuseppe Verdi"
    ],
-   "matched_label": "Kirchgasse",
-   "how": "searched",
+   "matched_label": "Giuseppe Verdi",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273451572",
-     "n": 149,
-     "sentence": "Sie wohnte dort bis zu ihrem Tod im Haus des befreundeten Arztes Joseph Barisani (1756–1826) in der Kirchgasse (jetzt Sigmund-Haffner-Gasse) unweit von ihrem und ihres Bruders Geburtshaus.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 73,
+     "sentence": "Entre les obres d'aquest tipus destaca la Sardana sobre motivos de la Traviatta, basada en l'òpera La traviata de Giuseppe Verdi, considerada una de les més antigues que es conserven d'aquest repertori.",
      "status": "settled"
     }
    ]

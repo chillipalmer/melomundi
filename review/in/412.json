@@ -1,57 +1,30 @@
 {
- "key": "Q208537|link|performed_work_by|wd:Q724969",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q2723290|fact|born|wd:Q100139|",
+ "musician": "Sharda Sinha",
+ "musician_qid": "Q2723290",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q724969",
-  "reason": "Claude's stage check: database check: The sentences only report a meeting and a friendship with Tovey, not a performance of his work.",
+  "role": "born",
+  "place": "wd:Q100139",
+  "reason": "Claude's stage check: database check: The birthplace stated is Hulas, a village, not the whole Supaul district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q724969",
+ "matched_to": "Q100139",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "born",
    "names_as_read": [
-    "Donald Francis Tovey"
+    "Hulas"
    ],
-   "matched_label": "Donald Tovey",
-   "how": "searched",
-   "dates": [
-    "1934"
-   ],
-   "sentences": [
-    {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 248,
-     "sentence": "El moment més destacat de la seva primera visita fou la trobada amb el pianista i compositor Donald Francis Tovey.",
-     "status": "settled"
-    },
-    {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 424,
-     "sentence": "Durant aquests anys, Casals també recuperà gradualment l'amistat amb Donald Francis Tovey, després de la ruptura de 1912.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Donald Francis Tovey"
-   ],
-   "matched_label": "Donald Tovey",
-   "how": "searched",
+   "matched_label": "Supaul district",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 248,
-     "sentence": "El moment més destacat de la seva primera visita fou la trobada amb el pianista i compositor Donald Francis Tovey.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388067412",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Hulas, Bihar, India",
      "status": "settled"
     }
    ]

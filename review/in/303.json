@@ -1,48 +1,32 @@
 {
- "key": "Q34086|link|performed_work_by|wd:Q2831",
- "musician": "Justin Bieber",
- "musician_qid": "Q34086",
+ "key": "Q10329026|link|performed_work_by|wd:Q27093742",
+ "musician": "Mestre Marçal",
+ "musician_qid": "Q10329026",
  "mark": {
   "type": "performed_work_by",
-  "artist": "wd:Q2831",
-  "reason": "Claude's stage check: database check: He only grew up listening to Michael Jackson; no performance of his work is stated.",
+  "artist": "wd:Q27093742",
+  "reason": "Claude's stage check: database check: The sentence only says he was the composer's son, not that he performed his works.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2831",
+ "matched_to": "Q27093742",
  "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Michael Jackson"
-   ],
-   "matched_label": "Michael Jackson",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 221,
-     "sentence": "Bieber grew up listening to artists such as Michael Jackson and Tracy Chapman, and paid attention to their singing styles.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "performed_work_by",
    "names_as_read": [
-    "Michael Jackson"
+    "Armando Vieira Marçal"
    ],
-   "matched_label": "Michael Jackson",
+   "matched_label": "Armando Marçal",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1978"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 221,
-     "sentence": "Bieber grew up listening to artists such as Michael Jackson and Tracy Chapman, and paid attention to their singing styles.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71859703",
+     "n": 1,
+     "sentence": "Mestre Marçal era filho do consagrado compositor Armando Vieira Marçal, um dos fundadores da escola de samba Recreio de Ramos (que originaria a atual Imperatriz Leopoldinense) e parceiro de Bide em sambas marcantes como \"Agora é Cinza\" e \"A Primeira Vez\".",
      "status": "settled"
     }
    ]

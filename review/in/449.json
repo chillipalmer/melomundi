@@ -1,32 +1,30 @@
 {
- "key": "Q379571|link|played_with|wd:Q324069",
- "musician": "Sylvius Leopold Weiss",
- "musician_qid": "Q379571",
+ "key": "Q19057|link|played_with|wd:Q1546385",
+ "musician": "The Specials",
+ "musician_qid": "Q19057",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q324069",
-  "reason": "Claude's stage check: database check: The sentence only says they possibly performed together, so it is not stated as fact.",
+  "artist": "wd:Q1546385",
+  "reason": "Claude's stage check: database check: The sentence means the drummer Charley Bembridge as a person, but the item is his band The Selecter.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q324069",
+ "matched_to": "Q1546385",
  "facts": [
   {
    "role": "played_with",
    "names_as_read": [
-    "Pierre-Gabriel Buffardin"
+    "Charley 'Aitch' Bembridge"
    ],
-   "matched_label": "Pierre-Gabriel Buffardin",
-   "how": "link",
-   "dates": [
-    "October 1722"
-   ],
+   "matched_label": "The Selecter",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380480201",
-     "n": 41,
-     "sentence": "Weiss likely performed for the Emperor, Charles VI, possibly also together with the flutist Pierre-Gabriel Buffardin.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136115",
+     "n": 99,
+     "sentence": "They were joined by The Selecter drummer Charley 'Aitch' Bembridge, who had played in the 1970s with soul singer Ray King, a mentor to Dammers, Staple, Golding, and Hutchinson in their days before the Specials.",
      "status": "settled"
     }
    ]

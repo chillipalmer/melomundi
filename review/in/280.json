@@ -1,30 +1,32 @@
 {
- "key": "Q295935|link|member_of|wd:Q85787845",
- "musician": "John Philip Sousa",
- "musician_qid": "Q295935",
+ "key": "Q4894358|link|set_text_by|wd:Q29473",
+ "musician": "Luis de Misón",
+ "musician_qid": "Q4894358",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q85787845",
-  "reason": "Claude's stage check: database check: The sentence means the US Naval Reserve Band in Illinois, but the item is a Canadian navy band.",
+  "type": "set_text_by",
+  "artist": "wd:Q29473",
+  "reason": "Claude's stage check: database check: The sentence only says Metastasio's libretto was translated in 1757, not that Misón set it to music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q85787845",
+ "matched_to": "Q29473",
  "facts": [
   {
-   "role": "member_of",
+   "role": "set_text_by",
    "names_as_read": [
-    "Naval Reserve Band"
+    "Pietro Metastasio"
    ],
-   "matched_label": "National Band of the Naval Reserve",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Pietro Metastasio",
+   "how": "link",
+   "dates": [
+    "1757"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663787",
-     "n": 10,
-     "sentence": "Upon the US joining World War I, Sousa was awarded a wartime commission of lieutenant to lead the Naval Reserve Band in Illinois.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176446338",
+     "n": 21,
+     "sentence": "En 1757 se tradujo al español la obra Le cinese cuyo libreto había escrito Pietro Metastasio (1698-1782), el más famoso de los libretistas italianos del y poeta cesáreo de la corte imperial austríaca.",
      "status": "settled"
     }
    ]

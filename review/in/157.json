@@ -1,32 +1,32 @@
 {
- "key": "Q47447|link|work_performed_by|wd:Q41359948",
- "musician": "Ed Sheeran",
- "musician_qid": "Q47447",
+ "key": "Q214959|fact|performed|wd:Q3921|",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q41359948",
-  "reason": "Claude's stage check: database check: The sentence gives only the song's release and does not say Sheeran wrote it.",
+  "role": "performed",
+  "place": "wd:Q3921",
+  "reason": "Claude's stage check: database check: Belafonte attended a symposium in Harare; no performance is stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q41359948",
+ "matched_to": "Q3921",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "PrettyMuch"
+    "Harare"
    ],
-   "matched_label": "PrettyMuch",
-   "how": "link",
+   "matched_label": "Harare",
+   "how": "searched",
    "dates": [
-    "21 June 2018"
+    "1988"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
-     "n": 170,
-     "sentence": "\"Trust Fund Baby\", by Why Don't We, was released on 1 February 2018, and \"Summer On You\", by PrettyMuch, was released on 21 June 2018.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 80,
+     "sentence": "In the same year Belafonte, as UNICEF Goodwill Ambassador, attended a symposium in Harare, Zimbabwe, to focus attention on child survival and development in Southern African countries.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q364020|fact|active|wd:Q72942|",
- "musician": "Étienne Méhul",
- "musician_qid": "Q364020",
+ "key": "Q34580|fact|performed|wd:Q17192807|",
+ "musician": "Ichirou Mizuki",
+ "musician_qid": "Q34580",
  "mark": {
-  "role": "active",
-  "place": "wd:Q72942",
-  "reason": "Claude's stage check: database check: The match is the Récollets convent in Paris, but the sentence means the one in Givet.",
+  "role": "performed",
+  "place": "wd:Q17192807",
+  "reason": "Claude's stage check: database check: The sentence breaks off after naming an event held at the mall and never says Mizuki performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q72942",
+ "matched_to": "Q17192807",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "couvent des Récollets"
+    "イオンモール石巻"
    ],
-   "matched_label": "couvent des Récollets",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "AEON MALL Ishinomaki",
+   "how": "link",
+   "dates": [
+    "7月10日"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241960630",
-     "n": 8,
-     "sentence": "Ses aptitudes étaient telles que, à dix ans, on le nomma organiste des Franciscains au couvent des Récollets, toujours à Givet.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
+     "n": 120,
+     "sentence": "7月10日、イオンモール石巻で開催された、東日本大震災復興支援イベント「がんばれ東北!",
      "status": "settled"
     }
    ]

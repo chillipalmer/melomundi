@@ -1,50 +1,32 @@
 {
- "key": "Q187192|link|teacher_of|wd:Q1349225",
- "musician": "Erik Satie",
- "musician_qid": "Q187192",
+ "key": "Q34580|fact|performed|wd:Q1471|",
+ "musician": "Ichirou Mizuki",
+ "musician_qid": "Q34580",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q1349225",
-  "reason": "Claude's stage check: database check: Satie was the focal point of a set of young composers, and no teaching of Désormière is stated.",
+  "role": "performed",
+  "place": "wd:Q1471",
+  "reason": "Claude's stage check: database check: The sentence means a jazz café called La Seine in Kabukicho, Tokyo, not the French river.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1349225",
+ "matched_to": "Q1471",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Roger Désormière"
+    "ラ・セーヌ"
    ],
-   "matched_label": "Roger Désormière",
-   "how": "link",
+   "matched_label": "Seine",
+   "how": "searched",
    "dates": [
-    "1923"
+    "1964年"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242181880",
-     "n": 57,
-     "sentence": "En 1923, il est l'inspirateur de l'école d'Arcueil, groupe informel composé d'Henri Cliquet-Pleyel, Roger Désormière, Maxime Jacob et Henri Sauguet.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Roger Désormière"
-   ],
-   "matched_label": "Roger Désormière",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
-     "n": 100,
-     "sentence": "Satie dissociated himself from the second group in 1918, and in the 1920s became the focal point of another set of young composers including Henri Cliquet-Pleyel, Roger Désormière, Maxime Jacob and Henri Sauguet, who became known as the \"Arcueil School\".",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
+     "n": 18,
+     "sentence": "1964年、ジャズ喫茶に入り浸るうちに顔なじみとなった桜井輝夫（ザ・ドリフターズ）の勧めで、新宿区歌舞伎町に当時存在したジャズ喫茶「ラ・セーヌ」で催されたコンクールへ出場。",
      "status": "settled"
     }
    ]

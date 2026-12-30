@@ -1,37 +1,30 @@
 {
- "key": "Q8446|fact|lived|wd:Q36405|",
- "musician": "Kurt Cobain",
- "musician_qid": "Q8446",
+ "key": "Q1396434|link|collaborated|wd:Q323889",
+ "musician": "Nitin Sawhney",
+ "musician_qid": "Q1396434",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q36405",
-  "reason": "Claude's stage check: database check: The item is Aberdeen in Scotland, but the sentences mean Aberdeen, Washington.",
+  "type": "collaborated",
+  "artist": "wd:Q323889",
+  "reason": "Claude's stage check: database check: The sentence names the band One Eskimo, but the item is the singer Kristian Leontiou.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36405",
+ "matched_to": "Q323889",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Aberdeen"
+    "One Eskimo"
    ],
-   "matched_label": "Aberdeen",
-   "how": "searched",
+   "matched_label": "Kristian Leontiou",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 69,
-     "sentence": "During his second year in high school, Cobain began living with his mother in Aberdeen.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 405,
-     "sentence": "In July 2021, the Washington State Department of Archaeology and Historic Preservation confirmed that Cobain's childhood home in Aberdeen would be included on their Heritage Register, and that the owner would be making it into an exhibit for people to visit.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392018431",
+     "n": 76,
+     "sentence": "The series has seen him collaborate with the likes of Joss Stone, Bassekou Koyate, One Eskimo, Diana Yukawa and David Arnold.",
      "status": "settled"
     }
    ]

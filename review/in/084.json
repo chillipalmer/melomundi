@@ -1,32 +1,32 @@
 {
- "key": "Q1093593|fact|active|wd:Q1428488|",
- "musician": "Antonio Zacara da Teramo",
- "musician_qid": "Q1093593",
+ "key": "Q188369|link|student_of|wd:Q62607000",
+ "musician": "Colin McPhee",
+ "musician_qid": "Q188369",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1428488",
-  "reason": "Claude's stage check: database check: The sentence means the hospital, where he taught, but the item is the neighbouring church; the hospital has its own item (Q3621743).",
+  "type": "student_of",
+  "artist": "wd:Q62607000",
+  "reason": "Claude's stage check: database check: The matched item is an American football linebacker born in 1956, not the piano teacher.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1428488",
+ "matched_to": "Q62607000",
  "facts": [
   {
-   "role": "active",
+   "role": "student_of",
    "names_as_read": [
-    "Ospedale di Santo Spirito in Sassia"
+    "Harold Randolph"
    ],
-   "matched_label": "Santo Spirito in Sassia",
-   "how": "link",
+   "matched_label": "Harold Randolph",
+   "how": "searched",
    "dates": [
-    "1390"
+    "1918"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391671435",
-     "n": 8,
-     "sentence": "Nothing is known about his life until he is recorded in Rome, in 1390, as a teacher at the Ospedale di Santo Spirito in Sassia; the document mentions that he was not young at the time of this appointment, but his exact age is not given.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387404302",
+     "n": 6,
+     "sentence": "In 1918 he enrolled in the Peabody Institute at the Johns Hopkins University, studying composition with Gustav Strube and piano with Harold Randolph; subsequently he studied with the avant-garde composer Edgard Varèse before marrying Jane Belo, a disciple of Margaret Mead, in 1931.",
      "status": "settled"
     }
    ]

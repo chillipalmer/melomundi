@@ -1,48 +1,30 @@
 {
- "key": "Q964746|link|work_performed_by|wd:Q17417916",
- "musician": "Martin Codax",
- "musician_qid": "Q964746",
+ "key": "Q7161|link|arranged_work_by|wd:Q2335557",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q17417916",
-  "reason": "Claude's stage check: database check: The sentences are only a bare name and state no performance of Codax's work.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q2335557",
+  "reason": "Claude's stage check: database check: Ventura composed his own sardanes on Clavé's themes, which is not arranging Clavé's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q17417916",
+ "matched_to": "Q2335557",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Carlos Villanueva Abelairas"
+    "Josep Anselm Clavé"
    ],
-   "matched_label": "Carlos Villanueva Abelairas",
-   "how": "link",
-   "dates": [
-    "1983",
-    "1980",
-    "1995"
-   ],
+   "matched_label": "Josep Anselm Clavé",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "gl",
-     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
-     "n": 45,
-     "sentence": "Carlos Villanueva Abelairas.",
-     "status": "settled"
-    },
-    {
-     "lang": "gl",
-     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
-     "n": 151,
-     "sentence": "Carlos Villanueva Abelairas.",
-     "status": "settled"
-    },
-    {
-     "lang": "gl",
-     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
-     "n": 214,
-     "sentence": "Carlos Villanueva Abelairas.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 93,
+     "sentence": "Ventura també va compondre vuit sardanes a partir de temes corals de Josep Anselm Clavé: tres sobre Les nines del Ter i cinc més basades en Lo somni d'una verge, La nina dels ulls blaus, De bon matí, Cap al tard i Les flors de maig.",
      "status": "settled"
     }
    ]

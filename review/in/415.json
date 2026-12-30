@@ -1,32 +1,32 @@
 {
- "key": "Q2599|fact|born|wd:Q7966725|",
- "musician": "Paul McCartney",
- "musician_qid": "Q2599",
+ "key": "Q6544452|fact|performed|wd:Q637555|",
+ "musician": "Stitchie",
+ "musician_qid": "Q6544452",
  "mark": {
-  "role": "born",
-  "place": "wd:Q7966725",
-  "reason": "Claude's stage check: database check: The item is the Walton Centre in Fazakerley, a different hospital from Walton Hospital in the Walton area.",
+  "role": "performed",
+  "place": "wd:Q637555",
+  "reason": "Claude's stage check: database check: Stitchie was hurt in a crash on the way to Montego Bay, and the sentence does not say a performance took place.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7966725",
+ "matched_to": "Q637555",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Walton Hospital"
+    "Montego Bay"
    ],
-   "matched_label": "Walton Centre",
+   "matched_label": "Montego Bay",
    "how": "link",
    "dates": [
-    "18 June 1942"
+    "August 1997"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
-     "n": 21,
-     "sentence": "James Paul McCartney was born on 18 June 1942 at Walton Hospital in the Walton area of Liverpool, where his mother, Mary Patricia (née Mohin), had qualified to practise as a nurse.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391178732",
+     "n": 13,
+     "sentence": "Stitchie was injured in a car crash in August 1997 while driving to Montego Bay to perform at the Reggae Sumfest festival, receiving cuts which required hospital treatment.",
      "status": "settled"
     }
    ]

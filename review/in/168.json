@@ -1,50 +1,30 @@
 {
- "key": "Q187192|link|played_with|wd:Q554188",
- "musician": "Erik Satie",
- "musician_qid": "Q187192",
+ "key": "Q5984781|fact|lived|wd:Q180921|",
+ "musician": "Ibrahim al-Kashif",
+ "musician_qid": "Q5984781",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q554188",
-  "reason": "Claude's stage check: database check: The sentence says only that Viñes gave first performances of Satie's pieces, not that they played together.",
+  "role": "lived",
+  "place": "wd:Q180921",
+  "reason": "Claude's stage check: database check: The sentence says he lived in the Al-Mawrada neighbourhood, but the fact gives only Omdurman.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q554188",
+ "matched_to": "Q180921",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Ricardo Viñes"
+    "أم درمان"
    ],
-   "matched_label": "Ricard Viñes",
-   "how": "link",
-   "dates": [
-    "1916"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
-     "n": 97,
-     "sentence": "The press began to write about Satie's music, and a leading pianist, Ricardo Viñes, took him up, giving celebrated first performances of some Satie pieces.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Ricardo Viñes"
-   ],
-   "matched_label": "Ricard Viñes",
+   "matched_label": "Omdurman",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
-     "n": 97,
-     "sentence": "The press began to write about Satie's music, and a leading pianist, Ricardo Viñes, took him up, giving celebrated first performances of some Satie pieces.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77799076",
+     "n": 8,
+     "sentence": "واصبح يعرف بـلقب «إبراهيم مدني»، ومنها انتقل إلى مدينة أم درمان وأقام في حي الموردة حيث عمل بالتجارة.",
      "status": "settled"
     }
    ]

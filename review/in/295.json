@@ -1,30 +1,30 @@
 {
- "key": "Q194436|link|student_of|wd:Q1384312",
- "musician": "Jules Massenet",
- "musician_qid": "Q194436",
+ "key": "Q1444676|link|has_member|wd:Q3198539",
+ "musician": "Malicorne",
+ "musician_qid": "Q1444676",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q1384312",
-  "reason": "Claude's stage check: database check: The item is a Luxembourgian historian, not the piano teacher at the Conservatoire.",
+  "type": "has_member",
+  "artist": "wd:Q3198539",
+  "reason": "Claude's stage check: database check: The member is Olivier Zdrzalik-Kowalski, while the item is his former band Komintern.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1384312",
+ "matched_to": "Q3198539",
  "facts": [
   {
-   "role": "student_of",
+   "role": "has_member",
    "names_as_read": [
-    "François Laurent"
+    "Olivier Zdrzalik-Kowalski"
    ],
-   "matched_label": "François Laurent",
-   "how": "searched",
+   "matched_label": "Komintern",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391904338",
-     "n": 23,
-     "sentence": "At the Conservatoire Massenet studied solfège with Augustin Savard and the piano with François Laurent.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242016214",
+     "n": 29,
+     "sentence": "Le quatuor aura donc réalisé seul les trois premiers albums studio du groupe avant d'être rejoint durablement en (principalement à la guitare basse et au chant) par Olivier Zdrzalik-Kowalski (présenté à Gabriel par Daniel Bornet qui le connaissait en tant que bassiste du groupe Komintern).",
      "status": "settled"
     }
    ]

@@ -1,30 +1,52 @@
 {
- "key": "Q200867|link|student_of|wd:Q116681216",
- "musician": "Gustav Holst",
- "musician_qid": "Q200867",
+ "key": "Q762682|link|collaborated|wd:Q1362160",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q116681216",
-  "reason": "Claude's stage check: database check: Holst's piano professor was Frederick Sharpe, but the item is a Canadian aviator.",
+  "type": "collaborated",
+  "artist": "wd:Q1362160",
+  "reason": "Claude's stage check: database check: List misread: on this tribute album Pepe de Lucía is paired with El Paquete, not with Valderrama.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q116681216",
+ "matched_to": "Q1362160",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Frederick Sharpe"
+    "Pepe de Lucía"
    ],
-   "matched_label": "William Frederick Nelson Sharpe",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Pepe de Lucía",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662609",
-     "n": 52,
-     "sentence": "Holst's professors at the RCM were Frederick Sharpe (piano), William Stephenson Hoyte (organ), George Case (trombone), Georges Jacobi (instrumentation) and the director of the college, Hubert Parry (history).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Pepe de Lucía"
+   ],
+   "matched_label": "Pepe de Lucía",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,39 @@
 {
- "key": "Q44086|link|teacher_of|wd:Q23671259",
- "musician": "Carl Orff",
- "musician_qid": "Q44086",
+ "key": "Q5288209|link|played_with|wd:Q106203975",
+ "musician": "Dog Murras",
+ "musician_qid": "Q5288209",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q23671259",
-  "reason": "Claude's stage check: database check: The item is an American dentist, not the musician who was Orff's pupil.",
+  "type": "played_with",
+  "artist": "wd:Q106203975",
+  "reason": "Claude's stage check: database check: The sentence means a musician of Eduardo Paím's circle in Angola, but the item is a Brazilian singer called Flay.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q23671259",
+ "matched_to": "Q106203975",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "played_with",
    "names_as_read": [
-    "Newell Jenkins"
+    "Flay"
    ],
-   "matched_label": "Newell Sill Jenkins",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Flay",
+   "how": "link",
+   "dates": [
+    "1998 and 1999"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273191401",
-     "n": 31,
-     "sentence": "Nach Rücksprache mit seinem ihm zugeteilten amerikanischen Offizier und ehemaligen Schüler, Newell Jenkins, wurde Orff als Mitläufer eingestuft.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
+     "n": 7,
+     "sentence": "In his early moves, he would be joined by Eduardo Paím's boys such as Flay, Gabriel Tchiema, Mister Kim, among others.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
+     "n": 11,
+     "sentence": "He provided his expertise in songs such as Luck Seimol's \"Sofro por Ti no Roque\", Mister Kim's \"Girl\", Flay's \"Com Doçura\" as well as in a re-release of Eduardo Paím's \"A Minha Vizinha\".",
      "status": "settled"
     }
    ]

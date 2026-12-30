@@ -1,30 +1,30 @@
 {
- "key": "Q81752|link|work_performed_by|wd:Q60813",
- "musician": "Anton Bruckner",
- "musician_qid": "Q81752",
+ "key": "Q447989|fact|performed|wd:Q286179|",
+ "musician": "Carmen Linares",
+ "musician_qid": "Q447989",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q60813",
-  "reason": "Claude's stage check: database check: The sentence is a bare list of names and does not say they performed Bruckner.",
+  "role": "performed",
+  "place": "wd:Q286179",
+  "reason": "Claude's stage check: database check: The sentence means the Auditorio Nacional in Madrid, but the match is the one in Mexico City.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q60813",
+ "matched_to": "Q286179",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Christian Thielemann"
+    "Auditorio Nacional"
    ],
-   "matched_label": "Christian Thielemann",
-   "how": "link",
+   "matched_label": "Auditorio Nacional",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272107594",
-     "n": 252,
-     "sentence": "Bruno Walter, Volkmar Andreae, Carl Schuricht, Otto Klemperer, Wilhelm Furtwängler, Eugen Jochum, Herbert von Karajan, Kurt Eichhorn, Günter Wand, Sergiu Celibidache, Carlo Maria Giulini, Gennadi Rozhdestvensky, Georg Tintner, Stanisław Skrowaczewski, Bernard Haitink, Nikolaus Harnoncourt, Eliahu Inbal, Hortense von Gelmini, Toshiyuki Kamioka, Takashi Asahina, Simone Young, Gerd Schaller, Mariss Jansons, Daniel Barenboim, Christian Thielemann, Markus Poschner, François-Xavier Roth, Rémy Ballot und Herbert Blomstedt.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175149167",
+     "n": 15,
+     "sentence": "Junto a directores de la talla de Frühbeck de Burgos, Josep Pons y Leo Brouwer se ha presentado cantando «El amor brujo» y «La vida breve» en el Teatro Colón de Buenos Aires, la Ópera de Sídney, Shinjuku Bunka Center de Tokio, Royal Albert Hall de Londres y el Auditorio Nacional de Madrid y Palacio de Euskalduna de Bilbao con el ballet de Víctor Ullate.",
      "status": "settled"
     }
    ]

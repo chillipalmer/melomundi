@@ -1,32 +1,40 @@
 {
- "key": "Q13003|link|member_of|wd:Q135486106",
- "musician": "Arturo Toscanini",
- "musician_qid": "Q13003",
+ "key": "Q2029999|link|performed_work_by|wd:Q154519",
+ "musician": "Danish String Quartet",
+ "musician_qid": "Q2029999",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q135486106",
-  "reason": "Claude's stage check: database check: The student Toscanini played in the orchestra of the Teatro Regio in Parma, not the one in Turin.",
+  "type": "performed_work_by",
+  "artist": "wd:Q154519",
+  "reason": "Claude's stage check: database check: Nielsen of the string quartets is the composer Carl Nielsen, not Brigitte Nielsen.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q135486106",
+ "matched_to": "Q154519",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed_work_by",
    "names_as_read": [
-    "orchestra del Teatro Regio"
+    "Nielsen"
    ],
-   "matched_label": "Orchestra del Teatro Regio Torino",
+   "matched_label": "Brigitte Nielsen",
    "how": "searched",
    "dates": [
-    "1880"
+    "2008",
+    "2007"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153681760",
-     "n": 9,
-     "sentence": "Nel 1880, studente tredicenne, gli venne concesso per un anno di essere violoncellista nell'orchestra del Teatro Regio.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347575520",
+     "n": 41,
+     "sentence": "* Nielsen: String Quartets, Vol. 2 (Dacapo Records, 2008)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347575520",
+     "n": 42,
+     "sentence": "* Nielsen: String Quartets, Vol. 1 (Dacapo Records, 2007)",
      "status": "settled"
     }
    ]

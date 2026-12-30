@@ -1,76 +1,32 @@
 {
- "key": "Q636408|link|influenced|wd:Q504512",
- "musician": "José Maurício Nunes Garcia",
- "musician_qid": "Q636408",
+ "key": "Q745741|fact|performed|wd:Q202088|",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q504512",
-  "reason": "Claude's stage check: database check: The sentence says he was a pupil of Nunes Garcia, not that his music was influenced by him.",
+  "role": "performed",
+  "place": "wd:Q202088",
+  "reason": "Claude's stage check: database check: The band members attended a stone unveiling in Camden; no performance there is stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q504512",
+ "matched_to": "Q202088",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Francisco Manuel da Silva"
+    "Camden"
    ],
-   "matched_label": "Francisco Manuel da Silva",
-   "how": "link",
-   "dates": [],
+   "matched_label": "London Borough of Camden",
+   "how": "searched",
+   "dates": [
+    "November"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372978582",
-     "n": 249,
-     "sentence": "In 1842 he made the first steps to restore the musical activity at the Imperial Chapel, nominating Francisco Manuel da Silva, a former pupil of Nunes Garcia, as the Chapel Master.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Francisco Manuel da Silva"
-   ],
-   "matched_label": "Francisco Manuel da Silva",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372978582",
-     "n": 249,
-     "sentence": "In 1842 he made the first steps to restore the musical activity at the Imperial Chapel, nominating Francisco Manuel da Silva, a former pupil of Nunes Garcia, as the Chapel Master.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
-     "n": 17,
-     "sentence": "José Maurício manteve ainda uma escola gratuita de música e formou alunos como Francisco Manuel da Silva, Cândido Inácio da Silva e Francisco da Luz Pinto.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
-     "n": 75,
-     "sentence": "Entre seus alunos estiveram Francisco Manuel da Silva, Cândido Inácio da Silva e Francisco da Luz Pinto.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
-     "n": 345,
-     "sentence": "Entre seus alunos estiveram Francisco Manuel da Silva, Cândido Inácio da Silva, Francisco da Luz Pinto, Francisco da Motta e o padre Manoel Alves Carneiro.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
-     "n": 467,
-     "sentence": "Com a reestruturação da Capela Real (renomeada Capela Imperial) no reinado de dom Pedro II, posta sob a direção de Francisco Manuel da Silva, um antigo aluno de José Maurício, Ver nota algumas de suas composições voltaram ao repertório oficial, embora rearranjadas para se conformarem aos gostos românticos então prevalentes.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 232,
+     "sentence": "In March 2020, Madness were honoured on the Camden 'Music Walk Of Fame' with a stone unveiling, which saw members Suggs, Mike Barson, Mark Bedford, Dan Woodgate, as well as former member Cathal Smyth, in attendance.",
      "status": "settled"
     }
    ]

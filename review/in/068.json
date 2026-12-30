@@ -1,32 +1,30 @@
 {
- "key": "Q81752|link|influenced_by|wd:Q41309",
- "musician": "Anton Bruckner",
- "musician_qid": "Q81752",
+ "key": "Q727249|fact|lived|wd:Q36947|",
+ "musician": "Carlinhos Brown",
+ "musician_qid": "Q727249",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q41309",
-  "reason": "Claude's stage check: database check: The sentence only says he idolised Liszt as a person he met, not that Liszt influenced his music.",
+  "role": "lived",
+  "place": "wd:Q36947",
+  "reason": "Claude's stage check: database check: The sentence places his childhood in the Candeal Pequeno neighbourhood; the fact gives only Salvador.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q41309",
+ "matched_to": "Q36947",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Franz Liszt"
+    "Salvador"
    ],
-   "matched_label": "Franz Liszt",
-   "how": "link",
-   "dates": [
-    "1861"
-   ],
+   "matched_label": "Salvador",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660602",
-     "n": 60,
-     "sentence": "In 1861, he had already made the acquaintance of Franz Liszt, whom Bruckner idolised.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73584659",
+     "n": 77,
+     "sentence": "Carlinhos Brown teve uma infância pobre em recursos financeiros, no bairro do Candeal Pequeno, em Salvador.",
      "status": "settled"
     }
    ]

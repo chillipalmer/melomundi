@@ -1,32 +1,32 @@
 {
- "key": "Q41555|link|work_arranged_by|wd:Q170300",
- "musician": "Jacques Offenbach",
- "musician_qid": "Q41555",
+ "key": "Q1155712|link|played_with|wd:Q16494683",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q170300",
-  "reason": "Claude's stage check: database check: The item is a German sprinter and gymnast, not the arranger of Offenbach's works.",
+  "type": "played_with",
+  "artist": "wd:Q16494683",
+  "reason": "Claude's stage check: database check: The sentence only lists names and does not say Cortés performed with the ensemble.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q170300",
+ "matched_to": "Q16494683",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "played_with",
    "names_as_read": [
-    "Fritz Hofmann"
+    "Tito Cortés"
    ],
-   "matched_label": "Fritz Hofmann",
+   "matched_label": "Tito Cortés",
    "how": "link",
    "dates": [
-    "entre 1867 et 1870"
+    "década de 1950"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
-     "n": 283,
-     "sentence": "** Barbe-Bleue, La Grande-duchesse de Gerolstein, Vert-Vert, arrangées par Fritz Hofmann entre 1867 et 1870",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 105,
+     "sentence": "Es el caso de Orlando Vallejo, Sarita Arceo, Tito Cortés, Caridad Cuervo, Polito Galíndez y Manolo Barquín, entre otros.",
      "status": "settled"
     }
    ]

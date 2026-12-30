@@ -1,32 +1,52 @@
 {
- "key": "Q185312|fact|active|wd:Q3657368|",
- "musician": "Giovanni Battista Pergolesi",
- "musician_qid": "Q185312",
+ "key": "Q762682|link|collaborated|wd:Q1220625",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3657368",
-  "reason": "Claude's stage check: database check: The item is a church in Monza, not the Royal Chapel where Pergolesi was organist.",
+  "type": "collaborated",
+  "artist": "wd:Q1220625",
+  "reason": "Claude's stage check: database check: The list is of separate performances on a tribute album, and El Cigala's is not with Valderrama.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3657368",
+ "matched_to": "Q1220625",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Cappella Reale"
+    "Diego el Cigala"
    ],
-   "matched_label": "Villa Reale la Cappella",
-   "how": "searched",
+   "matched_label": "Diego El Cigala",
+   "how": "link",
    "dates": [
-    "27 ottobre 1732"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153489863",
-     "n": 23,
-     "sentence": "Il 27 ottobre 1732 Pergolesi ottenne l'incarico di organista soprannumerario presso la Cappella Reale.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Diego el Cigala"
+   ],
+   "matched_label": "Diego El Cigala",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

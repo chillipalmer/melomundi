@@ -1,32 +1,32 @@
 {
- "key": "Q144622|link|performed_work_by|wd:Q1545",
- "musician": "Phil Collins",
- "musician_qid": "Q144622",
+ "key": "Q331450|link|played_with|wd:Q6163488",
+ "musician": "Talvin Singh",
+ "musician_qid": "Q331450",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1545",
-  "reason": "Claude's stage check: database check: Lauper is named as the singer of \"True Colors\", which was written by Billy Steinberg and Tom Kelly.",
+  "type": "played_with",
+  "artist": "wd:Q6163488",
+  "reason": "Claude's stage check: database check: The item is an Australian singer, not the beatbox artist Jason Singh.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1545",
+ "matched_to": "Q6163488",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Cyndi Lauper"
+    "Jason Singh"
    ],
-   "matched_label": "Cyndi Lauper",
-   "how": "link",
+   "matched_label": "Jason Singh",
+   "how": "searched",
    "dates": [
-    "October 1998"
+    "2018"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
-     "n": 222,
-     "sentence": "In October 1998, Collins released his first compilation album, ...Hits, which contained a new track, a cover of \"True Colors\" by Cyndi Lauper, produced by Kenneth \"Babyface\" Edmonds.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393959197",
+     "n": 26,
+     "sentence": "In 2018 he performed at the Royal Festival Hall alongside pianist Guy Sigsworth, with full ensemble including flautist Sriram Sampath, Beat Box artist Jason Singh and a live string section.",
      "status": "settled"
     }
    ]

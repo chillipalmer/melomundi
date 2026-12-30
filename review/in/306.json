@@ -1,32 +1,32 @@
 {
- "key": "Q43432|fact|lived|wd:Q461572|",
- "musician": "Justin Timberlake",
- "musician_qid": "Q43432",
+ "key": "Q12240237|fact|born|wd:Q375630|",
+ "musician": "Mohammed bin Faris",
+ "musician_qid": "Q12240237",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q461572",
-  "reason": "Claude's stage check: database check: The sentence only says he bought a unit, and it gives the address 311 West Broadway, which is more specific than SoHo.",
+  "role": "born",
+  "place": "wd:Q375630",
+  "reason": "Claude's stage check: database check: The sentence says the city of Muharraq (Q270500), but the item is the wider governorate.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q461572",
+ "matched_to": "Q375630",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "SoHo"
+    "المحرق"
    ],
-   "matched_label": "SoHo",
-   "how": "link",
+   "matched_label": "Muharraq Governorate",
+   "how": "searched",
    "dates": [
-    "2010"
+    "1895"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
-     "n": 277,
-     "sentence": "In 2010, Timberlake purchased a unit at 311 West Broadway in SoHo, formerly owned by Oscar de la Renta, for $6.56&nbsp;million.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=71244224",
+     "n": 1,
+     "sentence": "ولد في العام 1312 هـ - 1895 م في مدينة المحرق.",
      "status": "settled"
     }
    ]

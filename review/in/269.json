@@ -1,32 +1,69 @@
 {
- "key": "Q184178|fact|performed|wd:Q257780|",
- "musician": "Johann Strauss I",
- "musician_qid": "Q184178",
+ "key": "Q6682540|link|has_member|wd:Q6070218",
+ "musician": "Los Bukis",
+ "musician_qid": "Q6682540",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q257780",
-  "reason": "Claude's stage check: database check: The sentence means the suburb Roßau, which has its own item (Q631475), not the whole district of Alsergrund.",
+  "type": "has_member",
+  "artist": "wd:Q6070218",
+  "reason": "Claude's stage check: database check: The item is the Prime Minister of Spain, not the band's drummer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q257780",
+ "matched_to": "Q6070218",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Roßau"
+    "Pedro Sánchez"
    ],
-   "matched_label": "Alsergrund",
+   "matched_label": "Pedro Sánchez",
    "how": "link",
    "dates": [
-    "1826"
+    "1982",
+    "1982–1996, 2021–2026",
+    "9 de mayo de 2021"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386204925",
-     "n": 20,
-     "sentence": "During the carnival of 1826, Strauss inaugurated his long line of triumphs by introducing his band to the public of Vienna at the in the suburb of Roßau where his Täuberln-Walzer (Op. 1) at once established his reputation.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385029201",
+     "n": 1,
+     "sentence": "Formed in Ario de Rosales, Michoacán in 1973, the band's best-known lineup consisted of Marco Antonio Solís, Joel Solís, Roberto Guadarrama, Eusebio \"El Chivo\" Cortés, Jose \"Pepe\" Guadarrama, Pedro Sánchez and José Javier Solís.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385029201",
+     "n": 15,
+     "sentence": "In the same year, Jorge Dávila was replaced by Pedro Sánchez as the band's new drummer for 14 years.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385029201",
+     "n": 64,
+     "sentence": "* Pedro Sánchez: Drums (1982–1996, 2021–2026)",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
+     "n": 25,
+     "sentence": "Con el paso de los años, la agrupación fue evolucionando y en ese proceso fueron surgiendo cambios en su estructura y la agrupación quedó conformada con Marco Antonio Solís como director, voz solista y guitarra, Joel Solís con la guitarra y segunda voz, Eusebio \"El Chivo\" Cortés en el bajo eléctrico, Pedro Sánchez en la batería, Roberto Guadarrama en las segundas voces, trompeta y teclado electrónico y José \"Pepe\" Guadarrama en las segundas voces, saxofón y percusiones.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
+     "n": 41,
+     "sentence": "Sus excompañeros Joel Solís, Roberto Guadarrama y Pedro Sánchez reúnen a Eusebio \"El Chivo\" Cortés y a José \"Pepe\" Guadarrama, estos 2 últimos que abandonaron el grupo el 5 de marzo de 1995, formando un nuevo grupo llamado Los Mismos, formado por Roberto Guadarrama.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
+     "n": 43,
+     "sentence": "En 2017, Eusebio \"El Chivo\" Cortés y Pedro Sánchez dejaron Los Mismos para unirse a José Javier Solís y formaron una nueva banda llamada Los BK'S.",
      "status": "settled"
     }
    ]

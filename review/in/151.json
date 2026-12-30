@@ -1,30 +1,52 @@
 {
- "key": "Q191775|fact|composed|wd:Q461997|",
- "musician": "Domenico Cimarosa",
- "musician_qid": "Q191775",
+ "key": "Q3078740|link|played_with|wd:Q1614300",
+ "musician": "Galena",
+ "musician_qid": "Q3078740",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q461997",
-  "reason": "Claude's stage check: database check: The sentence means the school (conservatory) of that name where Cimarosa studied in Naples, but the item is a church in Rome.",
+  "type": "played_with",
+  "artist": "wd:Q1614300",
+  "reason": "Claude's stage check: database check: The item is a Mexican actress and singer, not the Bulgarian pop-folk singer Lorena.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q461997",
+ "matched_to": "Q1614300",
  "facts": [
   {
-   "role": "composed",
+   "role": "collaborated",
    "names_as_read": [
-    "Santa Maria di Loreto"
+    "Лорена"
    ],
-   "matched_label": "Santa Maria di Loreto",
+   "matched_label": "Lorena Herrera",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "25 юли"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153211313",
-     "n": 44,
-     "sentence": "Durante il periodo trascorso presso la scuola di Santa Maria di Loreto compose alcuni mottetti e messe.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 21,
+     "sentence": "На 25 юли Лорена представи дебютния си сингъл „Все ми е тая“, в който участие взема и Галена.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Лорена"
+   ],
+   "matched_label": "Lorena Herrera",
+   "how": "searched",
+   "dates": [
+    "25 юли"
+   ],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 21,
+     "sentence": "На 25 юли Лорена представи дебютния си сингъл „Все ми е тая“, в който участие взема и Галена.",
      "status": "settled"
     }
    ]

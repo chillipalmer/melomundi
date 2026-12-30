@@ -1,32 +1,30 @@
 {
- "key": "Q83309|fact|performed|wd:Q177888|",
- "musician": "Johann Strauss II",
- "musician_qid": "Q83309",
+ "key": "Q6682540|link|has_member|wd:Q198939",
+ "musician": "Los Bukis",
+ "musician_qid": "Q6682540",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q177888",
-  "reason": "Claude's stage check: database check: The sentence only says he travelled to Pavlovsk each summer by invitation, not that he performed there.",
+  "type": "has_member",
+  "artist": "wd:Q198939",
+  "reason": "Claude's stage check: database check: The item is the Mexican bolero singer who died in 1966, not the Los Bukis percussionist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q177888",
+ "matched_to": "Q198939",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Pawlowsk"
+    "Javier Solís"
    ],
-   "matched_label": "Pavlovsk",
-   "how": "link",
-   "dates": [
-    "1856 bis 1865"
-   ],
+   "matched_label": "Javier Solís",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
-     "n": 16,
-     "sentence": "In den Jahren 1856 bis 1865 reiste er jeden Sommer auf Einladung der russischen Eisenbahngesellschaft nach Pawlowsk bei St. Petersburg.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
+     "n": 23,
+     "sentence": "La salida de Javier Solís le abrió las puertas a José \"Pepe\" Guadarrama para incorporarse como integrante de Los Bukis en percusiones tomando su lugar, pero además agregando a la agrupación por primera vez unos segundos teclados.",
      "status": "settled"
     }
    ]

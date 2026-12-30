@@ -1,32 +1,30 @@
 {
- "key": "Q15869|fact|lived|wd:Q2734390|",
- "musician": "Freddie Mercury",
- "musician_qid": "Q15869",
+ "key": "Q10307615|fact|performed|wd:Q841235|",
+ "musician": "Joelma",
+ "musician_qid": "Q10307615",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2734390",
-  "reason": "Claude's stage check: database check: The sentence places his home in Kensington, so West London is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q841235",
+  "reason": "Claude's stage check: database check: The fair is in Almeirim, Pará, Brazil, but the match is the municipality in Portugal.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2734390",
+ "matched_to": "Q841235",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "West London"
+    "Almeirim"
    ],
-   "matched_label": "West London",
+   "matched_label": "Almeirim",
    "how": "searched",
-   "dates": [
-    "June 1991"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
-     "n": 293,
-     "sentence": "After the conclusion of his work with Queen in June 1991, Mercury retired to his home in Kensington, West London.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391940876",
+     "n": 21,
+     "sentence": "At the age of 19, he made his local debut performing for the first time at the Art and Culture Fair of Almeirim (Fearca).",
      "status": "settled"
     }
    ]

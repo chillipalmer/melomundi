@@ -1,30 +1,32 @@
 {
- "key": "Q3809553|fact|active|wd:Q182625|",
- "musician": "John Plummer",
- "musician_qid": "Q3809553",
+ "key": "Q745741|fact|formed|wd:Q84|",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "role": "active",
-  "place": "wd:Q182625",
-  "reason": "Claude's stage check: database check: The item's coordinates are in Windsor, Ontario, not Windsor in England.",
+  "role": "formed",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says the band is from Camden Town in north-west London, so London alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q182625",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "active",
+   "role": "formed",
    "names_as_read": [
-    "Windsor"
+    "London"
    ],
-   "matched_label": "Windsor",
+   "matched_label": "London",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1976"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1259428855",
-     "n": 7,
-     "sentence": "He left the royal household towards the end of his career and moved to St George's Chapel, Windsor, where he held the post of verger, which at the time implied greater responsibility than in more recent times.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 0,
+     "sentence": "Madness are an English ska and pop band from Camden Town, north-west London, who formed in 1976.",
      "status": "settled"
     }
    ]

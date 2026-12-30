@@ -1,32 +1,32 @@
 {
- "key": "Q208537|fact|performed|wd:Q7799924|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q549233|fact|performed|wd:Q15928039|",
+ "musician": "Sam Hui",
+ "musician_qid": "Q549233",
  "mark": {
   "role": "performed",
-  "place": "wd:Q7799924",
-  "reason": "Claude's stage check: database check: The item is the theatre that existed from 1864 to 1881, not the later one where Casals played in 1895.",
+  "place": "wd:Q15928039",
+  "reason": "Claude's stage check: database check: The item is a hotel in Macau, not the President Hotel in Hong Kong where he sang.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7799924",
+ "matched_to": "Q15928039",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Folies Marigny"
+    "總統酒店"
    ],
-   "matched_label": "Théâtre des Folies-Marigny",
-   "how": "link",
+   "matched_label": "Hotel Presidente",
+   "how": "searched",
    "dates": [
-    "1895"
+    "1965年"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391741458",
-     "n": 40,
-     "sentence": "In 1895, he traveled to Paris, where, having lost his stipend, he earned a living by playing second cello in the theatre orchestra of the Folies Marigny.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96004146",
+     "n": 17,
+     "sentence": "1965年「Harmonicks」樂隊解散，他即加入「'Bar Six」，在總統酒店地牢的Fire Cracker酒吧演唱。",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q57226|link|teacher_of|wd:Q507807",
- "musician": "Louis Spohr",
- "musician_qid": "Q57226",
+ "key": "Q4801952|fact|lived|wd:Q3993569|",
+ "musician": "Park Yeon",
+ "musician_qid": "Q4801952",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q507807",
-  "reason": "Claude's stage check: database check: The sentence is only a bare name in a list and does not state that Spohr taught Hartmann.",
+  "role": "lived",
+  "place": "wd:Q3993569",
+  "reason": "Claude's stage check: database check: The sentence means Gosan in Korea, but the item is a village in Poland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q507807",
+ "matched_to": "Q3993569",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "lived",
    "names_as_read": [
-    "Johann Peter Emilius Hartmann"
+    "고산"
    ],
-   "matched_label": "Johan Peter Emilius Hartmann",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Gosań, Świętokrzyskie Voivodeship",
+   "how": "searched",
+   "dates": [
+    "1458년"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268162046",
-     "n": 196,
-     "sentence": "* Johann Peter Emilius Hartmann",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=41679663",
+     "n": 16,
+     "sentence": "1453년10월10일(단종 1) 계유정난 때 집현전 한림학사이었던 셋째 아들 박계우가 교형되었으나 악학도제조인 수양대군이 악학제조인 박연이 4조(三朝)에 걸친 원로임을 인정하여 3족을 멸하는 죽음을 면하였으나 자손들의 안위를 위하여 1458년 2월 2일까지 고산에 자원 안치되었다가 풀려나 49일만인 1458년 3월 23일 죽었다.",
      "status": "settled"
     }
    ]

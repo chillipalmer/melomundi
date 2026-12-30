@@ -1,30 +1,91 @@
 {
- "key": "Q23215|fact|lived|wd:Q288781|",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q2722967|link|performed_work_by|wd:Q612167",
+ "musician": "Alisha Chinai",
+ "musician_qid": "Q2722967",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q288781",
-  "reason": "Claude's stage check: database check: The sentence only says she bought two houses there intending to combine them, not that she lived there.",
+  "type": "performed_work_by",
+  "artist": "wd:Q612167",
+  "reason": "Claude's stage check: database check: The sentences state collaboration with Anu Malik and do not say she performed a work of his.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q288781",
+ "matched_to": "Q612167",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Kensington"
+    "Anu Malik",
+    "अनु मालिक",
+    "अनु मलिक"
    ],
-   "matched_label": "Kensington",
+   "matched_label": "Anu Malik",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1990s"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 324,
-     "sentence": "That same year, she bought two houses built side-by-side in Kensington for $7.7&nbsp;million and $7.3&nbsp;million, respectively, with the intention of combining them.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389931679",
+     "n": 2,
+     "sentence": "Her best known songs were collaborations with producers Anu Malik and Biddu during the 1990s.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389931679",
+     "n": 20,
+     "sentence": "This was also the period when she got embroiled into a major controversy with the man who recorded several hit songs with her, Anu Malik.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389931679",
+     "n": 25,
+     "sentence": "After her controversy with Anu Malik in the 1990s, she patched up with him to record for a number of films, starting with Ishq Vishk, Fida, No Entry, Love Story 2050, Maan Gaye Mughle Azam, Ugly Aur Pagli, Chehraa and Kambakht Ishq.",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6582380",
+     "n": 19,
+     "sentence": "यह एक ऐसा समय भी था जब वह अनु मालिक के साथ भारी विवाद में फंस गई थी, जिनके साथ वह कई हिट गाने रिकॉर्ड कर चुकी थी।",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6582380",
+     "n": 25,
+     "sentence": "90 के दशक के विवाद के बाद, उन्होंने अनु मलिक के साथ कई फिल्म के गाने रिकॉर्ड करने के लिए समझौता किया जिसकी शुरुआत इश्क़ विश्क, फ़िदा, नो एंट्री, लव स्टोरी 2050, मान गए मुगले आज़म, अगली और पगली, चेहरा और कमबख़्त इश्क़ जैसे फिल्मों से हुई।",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Anu Malik",
+    "अनु मलिक"
+   ],
+   "matched_label": "Anu Malik",
+   "how": "link",
+   "dates": [
+    "1990s",
+    "90 के दशक"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389931679",
+     "n": 12,
+     "sentence": "In the 1990s, Chinai took on working in different films, collaborating with other music directors, such as Anu Malik, Anand–Milind, Rajesh Roshan and Nadeem-Shravan.",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6582380",
+     "n": 11,
+     "sentence": "90 के दशक में, अन्य संगीत निर्देशकों जैसे अनु मलिक, आनंद-मिलिंद, राजेश रोशन और नदीम-श्रवण के सहयोग से वह अलग-अलग फिल्मों में काम करने लगी।",
      "status": "settled"
     }
    ]

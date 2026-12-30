@@ -1,30 +1,30 @@
 {
- "key": "Q180278|fact|studied|wd:Q295844|",
- "musician": "Charles Gounod",
- "musician_qid": "Q180278",
+ "key": "Q113948|fact|performed|wd:Q628201|",
+ "musician": "Eduardo Brito",
+ "musician_qid": "Q113948",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q295844",
-  "reason": "Claude's stage check: database check: He took the theology course of the Saint-Sulpice seminary, but the item is the parish church.",
+  "role": "performed",
+  "place": "wd:Q628201",
+  "reason": "Claude's stage check: database check: This Coney Island is a venue in the Dominican capital, not the Brooklyn neighbourhood.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q295844",
+ "matched_to": "Q628201",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Saint-Sulpice"
+    "Coney Island"
    ],
-   "matched_label": "Church of Saint-Sulpice",
+   "matched_label": "Coney Island",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
-     "n": 77,
-     "sentence": "Il s'inscrit au cours de théologie de Saint-Sulpice et va écouter les sermons de Lacordaire à Notre-Dame.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
+     "n": 16,
+     "sentence": "Cuando apenas había cumplido 17 años de edad, la capital de la República lo acogió y, después de debutar en el Coney Island, fue contratado para presentarse en el Hotel Fausto, la plaza más codiciada entonces por los artistas del género; en el Trocadero y en el Café Arriete.",
      "status": "settled"
     }
    ]

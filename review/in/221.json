@@ -1,30 +1,52 @@
 {
- "key": "Q326158|link|influenced_by|wd:Q944773",
- "musician": "Guillaume Costeley",
- "musician_qid": "Q326158",
+ "key": "Q762682|link|collaborated|wd:Q1156342",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q944773",
-  "reason": "Claude's stage check: database check: The sentence only says he probably became interested in Vicentino's theories, not that they influenced his music.",
+  "type": "collaborated",
+  "artist": "wd:Q1156342",
+  "reason": "Claude's stage check: database check: The list of paired tribute performers is misread: Poveda is paired with Juan Carmona, not Valderrama.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q944773",
+ "matched_to": "Q1156342",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Nicola Vicentino"
+    "Miguel Poveda"
    ],
-   "matched_label": "Nicola Vicentino",
+   "matched_label": "Miguel Poveda",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388544814",
-     "n": 6,
-     "sentence": "It was through Sandrin, who had recently worked in Italy, that Costeley probably became interested in the latest trends in Italian scholarship, particularly the theories of Nicola Vicentino, some of which involved composition using microtones.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Miguel Poveda"
+   ],
+   "matched_label": "Miguel Poveda",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q263855|fact|performed|wd:Q174|",
- "musician": "Antônio Carlos Gomes",
- "musician_qid": "Q263855",
+ "key": "Q2321682|fact|performed|wd:Q5964615|",
+ "musician": "Chano Lobato",
+ "musician_qid": "Q2321682",
  "mark": {
   "role": "performed",
-  "place": "wd:Q174",
-  "reason": "Claude's stage check: database check: \"Cidades de São Paulo\" means towns of São Paulo state, but the item is the city of São Paulo.",
+  "place": "wd:Q5964615",
+  "reason": "Claude's stage check: database check: The item is a settlement in Granada province, not the Venta La Palma in Cádiz.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q174",
+ "matched_to": "Q5964615",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "São Paulo"
+    "Venta La Palma"
    ],
-   "matched_label": "São Paulo",
+   "matched_label": "La Palma",
    "how": "searched",
-   "dates": [
-    "1859"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
-     "n": 27,
-     "sentence": "Em 1859, Gomes fez sua primeira apresentação pública ao piano em Campinas, acompanhado por Henrique Luís Levy, e percorreu cidades de São Paulo com seu irmão violinista Pedro Sant'Anna Gomes.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175268756",
+     "n": 1,
+     "sentence": "Nacido en el Barrio de Santa María, se inició en los tablaos de su ciudad natal, en la Venta La Palma, junto a Aurelio Sellés, Servando Roa y Antonio El Herrero.",
      "status": "settled"
     }
    ]

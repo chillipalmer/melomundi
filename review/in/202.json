@@ -1,37 +1,30 @@
 {
- "key": "Q591939|link|related|wd:Q274484",
- "musician": "Giaches de Wert",
- "musician_qid": "Q591939",
+ "key": "Q6301000|fact|lived|wd:Q812|",
+ "musician": "Juan Serrano",
+ "musician_qid": "Q6301000",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q274484",
-  "reason": "Claude's stage check: database check: The sentences describe only being in love and an affair, not a spouse or partner, so it is not a family link.",
+  "role": "lived",
+  "place": "wd:Q812",
+  "reason": "Claude's stage check: database check: The sentence says Longwood, Florida, and the fact gives only Florida.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q274484",
+ "matched_to": "Q812",
  "facts": [
   {
-   "role": "family",
+   "role": "lived",
    "names_as_read": [
-    "Tarquinia Molza"
+    "Florida"
    ],
-   "matched_label": "Tarquinia Molza",
-   "how": "link",
+   "matched_label": "Florida",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378629260",
-     "n": 29,
-     "sentence": "Wert, however, had fallen in love with the widowed Tarquinia Molza, the most famous female singer and poet in Italy, who was a lady-in-waiting at the Este court, so he endeavored to spend as much time as possible in Ferrara.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=226824203",
-     "n": 9,
-     "sentence": "Sa femme le quitte, et il a une liaison malheureuse avec Tarquinia Molza, une poétesse, musicienne et chanteuse de la cour de Ferrare.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382848381",
+     "n": 21,
+     "sentence": "Juan Serrano currently lives in Longwood, Florida",
      "status": "settled"
     }
    ]

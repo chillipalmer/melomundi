@@ -1,30 +1,32 @@
 {
- "key": "Q7349|fact|composed|wd:Q21|",
- "musician": "Joseph Haydn",
- "musician_qid": "Q7349",
+ "key": "Q745741|link|played_with|wd:Q1546385",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q21",
-  "reason": "Claude's stage check: database check: The sentence says the visits generated works, not that Haydn wrote them in England.",
+  "type": "played_with",
+  "artist": "wd:Q1546385",
+  "reason": "Claude's stage check: database check: The sentence names the keyboardist James Mackie, not the band The Selecter.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q21",
+ "matched_to": "Q1546385",
  "facts": [
   {
-   "role": "composed",
+   "role": "played_with",
    "names_as_read": [
-    "England"
+    "James Mackie"
    ],
-   "matched_label": "England",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "The Selecter",
+   "how": "link",
+   "dates": [
+    "1984"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
-     "n": 114,
-     "sentence": "Musically, Haydn's visits to England generated some of his best-known work, including the Surprise, Military, Drumroll and London symphonies; the Rider quartet; and the \"Gypsy Rondo\" piano trio.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 342,
+     "sentence": "* James Mackie&nbsp;– keyboards (1984) (live)",
      "status": "settled"
     }
    ]

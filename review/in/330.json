@@ -1,32 +1,52 @@
 {
- "key": "Q23880|fact|performed|wd:Q108748929|",
- "musician": "Lila Downs",
- "musician_qid": "Q23880",
+ "key": "Q1969558|link|played_with|wd:Q11246143",
+ "musician": "Otomo Yoshihide",
+ "musician_qid": "Q1969558",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q108748929",
-  "reason": "Claude's stage check: database check: The sentence names the Millenium Amphitheatre, and the point given is central Dubai, not the Expo site.",
+  "type": "played_with",
+  "artist": "wd:Q11246143",
+  "reason": "Claude's stage check: database check: The item is the Japanese hardcore band SiM, not the group Sim that recorded with Otomo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q108748929",
+ "matched_to": "Q11246143",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Dubái"
+    "Sim"
    ],
-   "matched_label": "Expo 2020 site",
-   "how": "correction",
+   "matched_label": "SiM",
+   "how": "searched",
    "dates": [
-    "7 de noviembre de 2021"
+    "2009"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176391074",
-     "n": 112,
-     "sentence": "El 7 de noviembre de 2021 se presentó en el Millenium Amphitheatre de la Expo 2020 Dubái como parte del programa cultural del pabellón de México.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 121,
+     "sentence": "* Monte Alto Estate (2009) with Sim",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sim"
+   ],
+   "matched_label": "SiM",
+   "how": "searched",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 121,
+     "sentence": "* Monte Alto Estate (2009) with Sim",
      "status": "settled"
     }
    ]

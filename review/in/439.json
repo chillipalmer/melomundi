@@ -1,32 +1,32 @@
 {
- "key": "Q1973575|fact|born|wd:Q23090|",
- "musician": "Robert Fayrfax",
- "musician_qid": "Q1973575",
+ "key": "Q7720730|link|has_member|wd:Q135185424",
+ "musician": "The Bushwackers",
+ "musician_qid": "Q7720730",
  "mark": {
-  "role": "born",
-  "place": "wd:Q23090",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Deeping Gate, not just Lincolnshire.",
+  "type": "has_member",
+  "artist": "wd:Q135185424",
+  "reason": "Claude's stage check: database check: The item is a composer of Methodist hymns, not the band's bass player.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q23090",
+ "matched_to": "Q135185424",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Lincolnshire"
+    "Mark Miller"
    ],
-   "matched_label": "Lincolnshire",
-   "how": "link",
+   "matched_label": "Mark Miller",
+   "how": "searched",
    "dates": [
-    "23 April 1464"
+    "2006"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369332631",
-     "n": 2,
-     "sentence": "He was born in Deeping Gate, Lincolnshire, to William Fayrfax, Esquire, of Deeping Gate and Ann Tanfield, daughter of Robert Tanfield, Keeper of Arms of St Mary Aldermanbury.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
+     "n": 93,
+     "sentence": "* Mark Miller – Bass (US 2006)",
      "status": "settled"
     }
    ]

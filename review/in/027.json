@@ -1,40 +1,32 @@
 {
- "key": "Q312615|fact|active|wd:Q754194|",
- "musician": "Adrian Willaert",
- "musician_qid": "Q312615",
+ "key": "Q727394|link|has_member|wd:Q11980687",
+ "musician": "Asian Dub Foundation",
+ "musician_qid": "Q727394",
  "mark": {
-  "role": "active",
-  "place": "wd:Q754194",
-  "reason": "Claude's stage check: database check: He was maestro di cappella of St Mark's Basilica, but the item is its bell tower.",
+  "type": "has_member",
+  "artist": "wd:Q11980687",
+  "reason": "Claude's stage check: database check: The member meant is the vocalist Al Rumjen, but the match is his other band King Prawn.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q754194",
+ "matched_to": "Q11980687",
  "facts": [
   {
-   "role": "active",
+   "role": "has_member",
    "names_as_read": [
-    "St. Mark's"
+    "Al Rumjen"
    ],
-   "matched_label": "St Mark's Campanile",
+   "matched_label": "King Prawn",
    "how": "searched",
    "dates": [
-    "1527",
-    "1527-1562"
+    "August 2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381884505",
-     "n": 15,
-     "sentence": "Willaert's most significant appointment came with his selection in 1527 as maestro di cappella of St. Mark's at Venice.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381884505",
-     "n": 17,
-     "sentence": "From his appointment in 1527 until his death in 1562, Willaert retained the post at St. Mark's.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367696504",
+     "n": 36,
+     "sentence": "In August 2007, Asian Dub Foundation played with two new vocalists, Al Rumjen (previously and subsequently with King Prawn) and Aktarv8r, who returned after MC Spex was asked to leave the band due to personal issues.",
      "status": "settled"
     }
    ]

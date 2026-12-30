@@ -1,37 +1,32 @@
 {
- "key": "Q1325652|fact|born|wd:Q19678070|",
- "musician": "Surdas",
- "musician_qid": "Q1325652",
+ "key": "Q1327973|link|has_member|wd:Q927112",
+ "musician": "The Mighty Mighty Bosstones",
+ "musician_qid": "Q1327973",
  "mark": {
-  "role": "born",
-  "place": "wd:Q19678070",
-  "reason": "Claude's stage check: database check: The item lies in the Gurgaon area, about 30 km west of the Sihi in Faridabad district that the sentence means.",
+  "type": "has_member",
+  "artist": "wd:Q927112",
+  "reason": "Claude's stage check: database check: The player is Peter \"JR\" Wasilewski, but the fact is matched to the person's own band, Less Than Jake.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q19678070",
+ "matched_to": "Q927112",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "सीही"
+    "Peter \"JR\" Wasilewski"
    ],
-   "matched_label": "Sihi",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Less Than Jake",
+   "how": "link",
+   "dates": [
+    "2018"
+   ],
    "sentences": [
     {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6666778",
-     "n": 15,
-     "sentence": "* सीही: भावप्रकाश तथा अन्य कुछ पारंपरिक विवरणों में दिल्ली के निकट वर्तमान फ़रीदाबाद जिले के सीही ग्राम को उनका जन्मस्थान बताया गया है।",
-     "status": "settled"
-    },
-    {
-     "lang": "hi",
-     "url": "https://hi.wikipedia.org/w/index.php?oldid=6666778",
-     "n": 47,
-     "sentence": "1 अक्टूबर 1952 को भारतीय डाक विभाग ने उनके सम्मान में एक स्मारक डाक टिकट जारी किया था, तथा उनकी पारंपरिक जन्मस्थली सीही (फ़रीदाबाद) के नाम पर दिल्ली मेट्रो का संत सूरदास (सीही) स्टेशन नामित किया गया है।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
+     "n": 144,
+     "sentence": "To temporarily fill in for Silva, the band brought in Roman Fleysher and Peter \"JR\" Wasilewski of Less Than Jake to play saxophone on select dates.",
      "status": "settled"
     }
    ]

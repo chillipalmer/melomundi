@@ -1,30 +1,30 @@
 {
- "key": "Q55524|fact|active|wd:Q3449837|",
- "musician": "Marc-Antoine Charpentier",
- "musician_qid": "Q55524",
+ "key": "Q7161|link|arranged_work_by|wd:Q157672",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3449837",
-  "reason": "Claude's stage check: database check: The sentence means the rue Saint-Antoine in Paris, not Saint Antoine Street in Montreal.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q157672",
+  "reason": "Claude's stage check: database check: The sentence only says his compositions recall Auber's opera, not that he arranged it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3449837",
+ "matched_to": "Q157672",
  "facts": [
   {
-   "role": "active",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "rue Saint-Antoine"
+    "Daniel Auber"
    ],
-   "matched_label": "Saint Antoine Street",
-   "how": "searched",
+   "matched_label": "Daniel François Esprit Auber",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369220677",
-     "n": 52,
-     "sentence": "From late 1687 to early 1698, Charpentier served as maître de musique (music master) to the Jesuits, working first for their collège of Louis-le-Grand (for which he wrote Celse martyr, David et Jonathas and where he was still employed in April 1691) and then for the church of Saint-Louis adjacent to the order's professed house on the rue Saint-Antoine.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 75,
+     "sentence": "Altres composicions remeten a La sonnambula, de Vincenzo Bellini, La muette de Portici, de Daniel Auber, i Un ballo in maschera, de Verdi.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q208537|link|played_with|wd:Q1065279",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q310763|fact|performed|wd:Q54145|",
+ "musician": "Shaggy",
+ "musician_qid": "Q310763",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1065279",
-  "reason": "Claude's stage check: database check: Casals only auditioned for Lamoureux here; the sentence does not say they made music together.",
+  "role": "performed",
+  "place": "wd:Q54145",
+  "reason": "Claude's stage check: database check: The item is Medford, Massachusetts, while the sentence says Medford, New York.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1065279",
+ "matched_to": "Q54145",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Charles Lamoureux"
+    "Medford"
    ],
-   "matched_label": "Charles Lamoureux",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Medford",
+   "how": "searched",
+   "dates": [
+    "July 17, 2010"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 158,
-     "sentence": "De retorn a París va fer una audició amb el cèlebre director Charles Lamoureux i en acabar, el va abraçar entre llàgrimes i li digué: «Mon petit, estàs predestinat!».",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389929708",
+     "n": 61,
+     "sentence": "On July 17, 2010, he performed at the Party FM Meja Jam Concert in Country Fair Entertainment Park, Medford, New York.",
      "status": "settled"
     }
    ]

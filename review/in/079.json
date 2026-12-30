@@ -1,32 +1,32 @@
 {
- "key": "Q263855|fact|performed|wd:Q3776871|",
- "musician": "Antônio Carlos Gomes",
- "musician_qid": "Q263855",
+ "key": "Q2157510|fact|performed|wd:Q9005|",
+ "musician": "Cheikh Hamada",
+ "musician_qid": "Q2157510",
  "mark": {
   "role": "performed",
-  "place": "wd:Q3776871",
-  "reason": "Claude's stage check: database check: The Theatro São Pedro de Alcântara was in Rio de Janeiro, but the item is the theatre in Porto Alegre.",
+  "place": "wd:Q9005",
+  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the Brussels metropolitan area.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3776871",
+ "matched_to": "Q9005",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Theatro São Pedro de Alcântara"
+    "Bruxelles"
    ],
-   "matched_label": "São Pedro Theatre",
+   "matched_label": "Brussels metropolitan area",
    "how": "searched",
    "dates": [
-    "dezembro de 1860"
+    "1936"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
-     "n": 39,
-     "sentence": "Em dezembro de 1860, regeu A noite de São João, de Elias Álvares Lobo, no Theatro São Pedro de Alcântara.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240320535",
+     "n": 18,
+     "sentence": "Ce qui l'emmènera à se produire à travers toute l’Algérie, au Maroc voisin, il participera également à un festival de la musique folklorique à Bruxelles en 1936 et se produira sur la scène de l’Olympia à Paris.",
      "status": "settled"
     }
    ]

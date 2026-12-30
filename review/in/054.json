@@ -1,30 +1,48 @@
 {
- "key": "Q210962|fact|composed|wd:Q220|",
- "musician": "André Grétry",
- "musician_qid": "Q210962",
+ "key": "Q9178266|link|has_member|wd:Q29829086",
+ "musician": "Boys",
+ "musician_qid": "Q9178266",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q220",
-  "reason": "Claude's stage check: database check: The work was composed for a theatre in Rome; the sentence does not say it was written there.",
+  "type": "has_member",
+  "artist": "wd:Q29829086",
+  "reason": "Claude's stage check: database check: The dancer Rafał Kamiński is matched to a different person, singer Ralph Kaminski.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q220",
+ "matched_to": "Q29829086",
  "facts": [
   {
-   "role": "composed",
+   "role": "has_member",
    "names_as_read": [
-    "Rome"
+    "Rafał Kamiński"
    ],
-   "matched_label": "Rome",
+   "matched_label": "Ralph Kaminski",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "od 2020",
+    "2020–2021",
+    "Od 2021"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369190537",
-     "n": 12,
-     "sentence": "His first great success was achieved by La vendemmiatrice, an Italian intermezzo or operetta, composed for the Aliberti theatre in Rome and received with universal applause.",
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=79374608",
+     "n": 25,
+     "sentence": "* Rafał Kamiński (od 2020) – tancerz, śpiew",
+     "status": "settled"
+    },
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=79374608",
+     "n": 39,
+     "sentence": "* 2020–2021: Marcin Miller, Andrzej Jabłoński, Jan Cieniewicz, Marcin Dardziński, Rafał Kamiński",
+     "status": "settled"
+    },
+    {
+     "lang": "pl",
+     "url": "https://pl.wikipedia.org/w/index.php?oldid=79374608",
+     "n": 40,
+     "sentence": "* Od 2021: Marcin Miller, Jan Cieniewicz, Marcin Dardziński, Rafał Kamiński, Jeremiasz Cieniewicz",
      "status": "settled"
     }
    ]

@@ -1,55 +1,41 @@
 {
- "key": "Q223744|link|played_with|wd:Q599911",
- "musician": "Farinelli",
- "musician_qid": "Q223744",
+ "key": "Q939311|fact|performed|wd:Q681144|",
+ "musician": "JAM Project",
+ "musician_qid": "Q939311",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q599911",
-  "reason": "Claude's stage check: database check: The sentence only says he met Bernacchi in Bologna, not that they sang together.",
+  "role": "performed",
+  "place": "wd:Q681144",
+  "reason": "Claude's stage check: database check: The sentences mean Zepp Osaka Bayside and Zepp Tokyo, but the match is the whole chain, placed in Sapporo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q599911",
+ "matched_to": "Q681144",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Antonio Bernacchi"
+    "Zepp Osaka Bayside",
+    "Zepp Tokyo"
    ],
-   "matched_label": "Antonio Bernacchi",
+   "matched_label": "Zepp",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1月13日、1月14日",
+    "7月17日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391945669",
-     "n": 30,
-     "sentence": "Farinelli sang at Bologna in 1727, where he met the famous castrato Antonio Bernacchi, twenty years his senior.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Antonio Bernacchi"
-   ],
-   "matched_label": "Antonio Bernacchi",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391945669",
-     "n": 30,
-     "sentence": "Farinelli sang at Bologna in 1727, where he met the famous castrato Antonio Bernacchi, twenty years his senior.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
+     "n": 189,
+     "sentence": "* 1月13日、1月14日にZepp Osaka Baysideで、1月25日、1月26日に豊洲PITにて「SPECIAL LIVE 2019 A-ROCK」が行われた。",
      "status": "settled"
     },
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153348418",
-     "n": 28,
-     "sentence": "In realtà, oltre alla forzatura spettacolare, non vi fu antagonismo personale fra i due, tanto è vero che lo stesso Bernacchi, di una ventina d'anni più anziano, fu ben prodigo di consigli e suggerimenti verso il giovane andriese.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
+     "n": 197,
+     "sentence": "* 7月17日、Zepp Tokyoにて結成20周年スペシャルライブ「JAM PARTY 2019 〜20周年に向け「エイエイオー!」を開催。",
      "status": "settled"
     }
    ]

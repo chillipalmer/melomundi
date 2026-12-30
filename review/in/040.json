@@ -1,32 +1,37 @@
 {
- "key": "Q185647|fact|active|wd:Q121440419|",
- "musician": "Alexander Scriabin",
- "musician_qid": "Q185647",
+ "key": "Q2886126|link|work_arranged_by|wd:Q100272557",
+ "musician": "Bartolomé Cárceres",
+ "musician_qid": "Q2886126",
  "mark": {
-  "role": "active",
-  "place": "wd:Q121440419",
-  "reason": "Claude's stage check: database check: The match is the institute in St Petersburg, but Scriabin taught at the Catherine Institute in Moscow.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q100272557",
+  "reason": "Claude's stage check: database check: The sentences only compare salaries and say nothing about arranging.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q121440419",
+ "matched_to": "Q100272557",
  "facts": [
   {
-   "role": "active",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Екатерининский институт"
+    "Juan de Cepa"
    ],
-   "matched_label": "Catherine Institute",
-   "how": "searched",
-   "dates": [
-    "1901—1902"
-   ],
+   "matched_label": "Juan de Cepa",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
-     "n": 93,
-     "sentence": "В сентябре 1898 года Скрябин был приглашён на должность профессора Московской консерватории, а в 1901—1902 году преподавал и в женском Екатерининском институте.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392651776",
+     "n": 2,
+     "sentence": "His salary was half that of the maestro de capilla, Juan de Cepa.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=129969400",
+     "n": 2,
+     "sentence": "Su salario era la mitad de la del maestro de capilla, Juan de Cepa.",
      "status": "settled"
     }
    ]

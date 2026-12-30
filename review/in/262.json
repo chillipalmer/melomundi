@@ -1,30 +1,30 @@
 {
- "key": "Q231345|fact|lived|wd:Q23129|",
- "musician": "Jenny Lind",
- "musician_qid": "Q231345",
+ "key": "Q11762576|link|influenced_by|wd:Q103767",
+ "musician": "Lord Flea",
+ "musician_qid": "Q11762576",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q23129",
-  "reason": "Claude's stage check: database check: The sentence names Wynds Point, Herefordshire, but the fact gives only the county.",
+  "type": "influenced_by",
+  "artist": "wd:Q103767",
+  "reason": "Claude's stage check: database check: Charlie Parker is only mentioned in the lyrics of a song, and no influence is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q23129",
+ "matched_to": "Q103767",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Herefordshire"
+    "Charlie Parker"
    ],
-   "matched_label": "Herefordshire",
+   "matched_label": "Charlie Parker",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
-     "n": 106,
-     "sentence": "Lind lived her final years at Wynds Point, Herefordshire, on the Malvern Hills near the British Camp.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371868412",
+     "n": 37,
+     "sentence": "Charlie Parker receives a mention, the song refers to Miles Davis as a 'smasher', and Jazz legend Lionel Hampton is also recommended to the listener:",
      "status": "settled"
     }
    ]

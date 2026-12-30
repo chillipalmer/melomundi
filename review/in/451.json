@@ -1,30 +1,30 @@
 {
- "key": "Q95129121|link|influenced_by|wd:Q28843759",
- "musician": "Tate McRae",
- "musician_qid": "Q95129121",
+ "key": "Q131577832|link|collaborated|wd:Q713461",
+ "musician": "Theodora",
+ "musician_qid": "Q131577832",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q28843759",
-  "reason": "Claude's stage check: database check: Only admiration for Rosalía is stated, not an influence on her music.",
+  "type": "collaborated",
+  "artist": "wd:Q713461",
+  "reason": "Claude's stage check: database check: The producer MEI on a French EP is not the Taiwanese singer A-Mei.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q28843759",
+ "matched_to": "Q713461",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Rosalía"
+    "MEI"
    ],
-   "matched_label": "Rosalía",
-   "how": "link",
+   "matched_label": "A-Mei",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393704423",
-     "n": 136,
-     "sentence": "McRae has also expressed an admiration for Billie Eilish and Rosalía.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392433252",
+     "n": 56,
+     "sentence": "The EP featured guest appearances from Implaccable and production contributions from Pedro Da Linha, Sutus, Koboi, MEI, Neophron, and Suave.",
      "status": "settled"
     }
    ]

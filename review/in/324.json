@@ -1,30 +1,52 @@
 {
- "key": "Q207951|fact|died|wd:Q141747|",
- "musician": "Léo Delibes",
- "musician_qid": "Q207951",
+ "key": "Q2031558|link|collaborated|wd:Q544283",
+ "musician": "Orquesta Aragón",
+ "musician_qid": "Q2031558",
  "mark": {
-  "role": "died",
-  "place": "wd:Q141747",
-  "reason": "Claude's stage check: database check: The item is the whole rue de Rivoli, pinned near the Hôtel de Ville, far from no. 220 by the Tuileries.",
+  "type": "collaborated",
+  "artist": "wd:Q544283",
+  "reason": "Claude's stage check: database check: The sentence only lists names and states no joint work or shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q141747",
+ "matched_to": "Q544283",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "220 rue de Rivoli"
+    "Carlos Puebla"
    ],
-   "matched_label": "220 rue de Rivoli",
+   "matched_label": "Carlos Puebla",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1976"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239111827",
-     "n": 28,
-     "sentence": "Le , il meurt à son domicile 220 rue de Rivoli (Paris), en laissant un opéra inachevé, Kassya, orchestré par Jules Massenet.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
+     "n": 47,
+     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Carlos Puebla"
+   ],
+   "matched_label": "Carlos Puebla",
+   "how": "searched",
+   "dates": [
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
+     "n": 47,
+     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
      "status": "settled"
     }
    ]

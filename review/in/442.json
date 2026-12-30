@@ -1,30 +1,32 @@
 {
- "key": "Q191499|fact|performed|wd:Q6840793|",
- "musician": "Scott Joplin",
- "musician_qid": "Q191499",
+ "key": "Q7720730|link|has_member|wd:Q342924",
+ "musician": "The Bushwackers",
+ "musician_qid": "Q7720730",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6840793",
-  "reason": "Claude's stage check: database check: The sentence means the mid-South region of the United States, not the Mid-South Coliseum arena in Memphis.",
+  "type": "has_member",
+  "artist": "wd:Q342924",
+  "reason": "Claude's stage check: database check: The item is the American bassist, not the Australian musician of that name.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6840793",
+ "matched_to": "Q342924",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "mid-South"
+    "Hugh McDonald"
    ],
-   "matched_label": "Mid-South Coliseum",
+   "matched_label": "Hugh McDonald",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1978"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663743",
-     "n": 40,
-     "sentence": "Joplin played pre-ragtime \"jig-piano\" in various red-light districts throughout the mid-South, and some claim he was in Sedalia and St. Louis, Missouri, during this time.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
+     "n": 45,
+     "sentence": "* Hugh McDonald – Bass, guitar (1978)",
      "status": "settled"
     }
    ]

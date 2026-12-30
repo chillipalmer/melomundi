@@ -1,32 +1,32 @@
 {
- "key": "Q189766|fact|active|wd:Q3657369|",
- "musician": "Luigi Boccherini",
- "musician_qid": "Q189766",
+ "key": "Q4028|fact|performed|wd:Q909975|",
+ "musician": "Paul Simon",
+ "musician_qid": "Q4028",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3657369",
-  "reason": "Claude's stage check: database check: The sentence means the palatine chapel in Lucca, but the match is the Royal Palace in Naples.",
+  "role": "performed",
+  "place": "wd:Q909975",
+  "reason": "Claude's stage check: database check: The item is Brentwood in Los Angeles, not Brentwood in Essex.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3657369",
+ "matched_to": "Q909975",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "cappella palatina"
+    "Brentwood"
    ],
-   "matched_label": "Royal Palace",
+   "matched_label": "Brentwood",
    "how": "searched",
    "dates": [
-    "1764"
+    "1964"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153082988",
-     "n": 7,
-     "sentence": "Tornato a Lucca nel 1764, divenne primo violoncello alla cappella palatina e qualche anno dopo fondò, con i violinisti Filippo Manfredi e Pietro Nardini e il violista Giuseppe Cambini, il primo quartetto stabile di cui si abbia notizia.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
+     "n": 324,
+     "sentence": "When Simon moved to England in 1964, he met Kathleen Mary \"Kathy\" Chitty at the first English folk club he played, the Railway Inn Folk Club in Brentwood, Essex, where Chitty worked part-time selling tickets.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q1191258|link|work_performed_by|wd:Q16841950",
- "musician": "Juan del Encina",
- "musician_qid": "Q1191258",
+ "key": "Q1444676|link|has_member|wd:Q1398215",
+ "musician": "Malicorne",
+ "musician_qid": "Q1444676",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q16841950",
-  "reason": "Claude's stage check: database check: The listed album names other composers and anonymous pieces, not Encina, so it does not show Cocset performing his work.",
+  "type": "has_member",
+  "artist": "wd:Q1398215",
+  "reason": "Claude's stage check: database check: The member is Brian Gulland, a person, but the item is his band Gryphon.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16841950",
+ "matched_to": "Q1398215",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "has_member",
    "names_as_read": [
-    "Bruno Cocset"
+    "Brian Gulland"
    ],
-   "matched_label": "Bruno Cocset",
-   "how": "searched",
+   "matched_label": "Gryphon",
+   "how": "link",
    "dates": [
-    "1999"
+    "1979–1980"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
-     "n": 116,
-     "sentence": "* 1999 - La Folia, 1490-1701. Corelli, Marais, Martín y Coll, Ortiz, & Anónimos; Jordi Savall; Rolf Lislevand; Michael Behringer; Arianna Savall; Bruno Cocset; Pedro Estevan; and Adela Gonzalez-Campa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1349213409",
+     "n": 78,
+     "sentence": "*Brian Gulland – 1979 (only guest recording musician on En public) , 1979–1980 – bassoon, cromorne, flute, harpsichord, keyboards, saxophone, oboe, vocals",
      "status": "settled"
     }
    ]

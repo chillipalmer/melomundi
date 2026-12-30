@@ -1,30 +1,30 @@
 {
- "key": "Q29564107|fact|performed|wd:Q2907228|",
- "musician": "Billie Eilish",
- "musician_qid": "Q29564107",
+ "key": "Q3424313|link|student_of|wd:Q12976965",
+ "musician": "Deva",
+ "musician_qid": "Q3424313",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2907228",
-  "reason": "Claude's stage check: database check: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records.",
+  "type": "student_of",
+  "artist": "wd:Q12976965",
+  "reason": "Claude's stage check: database check: The music teacher Krishna is matched to an Indian actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2907228",
+ "matched_to": "Q12976965",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Blue Room"
+    "கிருஷ்ணா"
    ],
-   "matched_label": "Blue Room",
+   "matched_label": "Kreshna",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332492",
-     "n": 100,
-     "sentence": "On November 7, 2019, Jack White's Third Man Records announced that the label would release an acoustic live album of Eilish's performance from the record label's Blue Room, exclusively sold on vinyl at Third Man retail locations in Nashville and Detroit.",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4739024",
+     "n": 19,
+     "sentence": "கிருஷ்ணாவிடம் பாரம்பரிய இசையைக் கற்றுக்கொள்ளத் தொடங்கிய இவர், தன்ராஜுடன் தொடர்ந்து இலண்டனிலுள்ள டிரினிட்டி இசைக் கல்லூரியில் மேற்கத்திய இசையில் ஒரு படிப்பை முடித்துள்ளார்.",
      "status": "settled"
     }
    ]

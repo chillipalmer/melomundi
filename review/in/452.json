@@ -1,30 +1,40 @@
 {
- "key": "Q7694210|fact|born|wd:Q1188|",
- "musician": "Teejan Bai",
- "musician_qid": "Q7694210",
+ "key": "Q1365889|fact|performed|wd:Q972334|",
+ "musician": "Thongchai McIntyre",
+ "musician_qid": "Q1365889",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1188",
-  "reason": "Claude's stage check: database check: The sentence gives Ganiyari village in Durg district, and the fact says only Madhya Pradesh.",
+  "role": "performed",
+  "place": "wd:Q972334",
+  "reason": "Claude's stage check: database check: The sentence names Royal Paragon Hall; the item is the whole shopping mall, which is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1188",
+ "matched_to": "Q972334",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Madhya Pradesh"
+    "Royal Paragon Hall",
+    "รอยัล พารากอน ฮอลล์"
    ],
-   "matched_label": "Madhya Pradesh",
+   "matched_label": "Siam Paragon",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2562"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761045",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Ganiyari village, Durg district, Madhya Pradesh, India",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394019708",
+     "n": 172,
+     "sentence": "Additionally, he held three more shows under the Singing Bird concert series, which took place at Royal Paragon Hall.",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13484826",
+     "n": 96,
+     "sentence": "2562 รวมแล้วจำนวน 7 รอบ และในปีเดียวกันมีคอนเสิร์ต Singing Bird จำนวน 3 รอบ ซึ่งจัดที่รอยัล พารากอน ฮอลล์ [[ไฟล์:Celebration event for The Coronation of King Rama X by Trisorn Triboon 09.jpg|thumb|225px|right|ธงไชยในงานมหรสพสมโภช เนื่องในโอกาสมหามงคลพระราชพิธีบรมราชาภิเษก พุทธศักราช 2562]]ในช่วงเดือนพฤษภาคม พ.ศ.",
      "status": "settled"
     }
    ]

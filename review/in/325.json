@@ -1,30 +1,52 @@
 {
- "key": "Q207951|link|influenced_by|wd:Q247293",
- "musician": "Léo Delibes",
- "musician_qid": "Q207951",
+ "key": "Q1969558|link|played_with|wd:Q56259927",
+ "musician": "Otomo Yoshihide",
+ "musician_qid": "Q1969558",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q247293",
-  "reason": "Claude's stage check: database check: Lalo here is the French composer Édouard Lalo, not the twentieth-century Lalo Schifrin.",
+  "type": "played_with",
+  "artist": "wd:Q56259927",
+  "reason": "Claude's stage check: database check: Mi Yeon on the 2003 album is a different musician, not the singer of the K-pop group i-dle.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q247293",
+ "matched_to": "Q56259927",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Lalo"
+    "Mi Yeon"
    ],
-   "matched_label": "Lalo Schifrin",
+   "matched_label": "Cho Mi-yeon",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389828981",
-     "n": 64,
-     "sentence": "The more serious Jean de Nivelle, one of the works showing the influence of Meyerbeer and Lalo, is generally weightier in tone, with some lapses into the composer's lighter style in such pieces as the Act III couplets, \"Moi!",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 88,
+     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mi Yeon"
+   ],
+   "matched_label": "Cho Mi-yeon",
+   "how": "searched",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 88,
+     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
      "status": "settled"
     }
    ]

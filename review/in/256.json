@@ -1,30 +1,32 @@
 {
- "key": "Q1145|fact|lived|osm:way:23330506|",
- "musician": "Jean-Philippe Rameau",
- "musician_qid": "Q1145",
+ "key": "Q85985733|link|collaborated|wd:Q7748538",
+ "musician": "Lakou Mizik",
+ "musician_qid": "Q85985733",
  "mark": {
-  "role": "lived",
-  "place": "osm:way:23330506",
-  "reason": "Claude's stage check: database check: The street is in Paris near the Palais-Royal, but the coordinates are in Dijon.",
+  "type": "collaborated",
+  "artist": "wd:Q7748538",
+  "reason": "Claude's stage check: database check: The sentence names the producer Eric Heigle, not the band Lost Bayou Ramblers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:23330506",
+ "matched_to": "Q7748538",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Rue des Bons-Enfants"
+    "Eric Heigle"
    ],
-   "matched_label": "Rue des Bons-Enfants",
-   "how": "address",
-   "dates": [],
+   "matched_label": "The Lost Bayou Ramblers",
+   "how": "link",
+   "dates": [
+    "2019"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381408006",
-     "n": 67,
-     "sentence": "He lived with his wife and two of his children in his large suite of rooms in Rue des Bons-Enfants, which he would leave every day, lost in thought, to take a solitary walk in the nearby gardens of the Palais-Royal or the Tuileries.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370025186",
+     "n": 10,
+     "sentence": "It was produced by Eric Heigle.",
      "status": "settled"
     }
    ]

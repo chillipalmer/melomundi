@@ -1,30 +1,32 @@
 {
- "key": "Q243837|fact|born|osm:way:122227145|",
- "musician": "Ottorino Respighi",
- "musician_qid": "Q243837",
+ "key": "Q309725|link|played_with|wd:Q7716482",
+ "musician": "Ritchie Valens",
+ "musician_qid": "Q309725",
  "mark": {
-  "role": "born",
-  "place": "osm:way:122227145",
-  "reason": "Claude's stage check: database check: The street matched is in Rome, but the sentence places his birthplace in Bologna.",
+  "type": "played_with",
+  "artist": "wd:Q7716482",
+  "reason": "Claude's stage check: database check: The sentence only bills them as separate acts on the same tour, which is not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:122227145",
+ "matched_to": "Q7716482",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Via Guido Reni"
+    "Dion and the Belmonts"
    ],
-   "matched_label": "Via Guido Reni",
-   "how": "address",
-   "dates": [],
+   "matched_label": "The Belmonts",
+   "how": "link",
+   "dates": [
+    "January 23, 1959"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
-     "n": 172,
-     "sentence": "On 4 March 2000, a commemorative plaque was unveiled at Respighi's birthplace on Via Guido Reni in Bologna.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393873685",
+     "n": 59,
+     "sentence": "Valens was one of the five acts billed for the Winter Dance Party tour, performing with Buddy Holly, \"The Big Bopper\" J. P. Richardson, Dion and the Belmonts, and Frankie Sardo beginning on January 23, 1959, in Milwaukee, Wisconsin.",
      "status": "settled"
     }
    ]

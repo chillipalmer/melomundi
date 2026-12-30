@@ -1,30 +1,62 @@
 {
- "key": "Q57704|link|work_performed_by|wd:Q3236137",
- "musician": "Élisabeth Jacquet de La Guerre",
- "musician_qid": "Q57704",
+ "key": "Q5896813|link|performed_work_by|wd:Q380634",
+ "musician": "Hetty Koes Endang",
+ "musician_qid": "Q5896813",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3236137",
-  "reason": "Claude's stage check: database check: The recording with Christine Payeux is by a French ensemble, but the item is the Canadian viol ensemble of the same name.",
+  "type": "performed_work_by",
+  "artist": "wd:Q380634",
+  "reason": "Claude's stage check: database check: The sentences mean an Indonesian songwriter, not the American rapper Pras Michel.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3236137",
+ "matched_to": "Q380634",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Les Voix humaines"
+    "Pras"
    ],
-   "matched_label": "Les Voix Humaines",
+   "matched_label": "Pras",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1980",
+    "1982",
+    "1978"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242209965",
-     "n": 131,
-     "sentence": "* Le Sommeil d'Ulysse, Samson, Isabelle Desrochers, soprano, Christine Payeux, viole de gambe, Les Voix humaines, Alpha 1999 2000.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 42,
+     "sentence": "* 1980 - membawakan lagu \"Pra\" (Pras) yang menjadi juara ke-2 pada Festival Lagu Tingkat Nasional setelah juara ke-1-nya adalah lagu \"Symphoni Yang Indah\" (Robby Lea) yang dibawakan oleh Bob Tutupoly.",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 45,
+     "sentence": "* 1982 - membawakan lagu \"Tembang Cinta Menjelang Fajar \" (Pras) pada seleksi lagu Indonesia untuk Asean Pop Song Festival 1982, lagu tersebut menduduki tempat ketiga.",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 79,
+     "sentence": "# Waktu (Pras/Baskoro, 1978)",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 80,
+     "sentence": "# Bahana Perdamaian (Pras/Baskoro, 1978)",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 87,
+     "sentence": "# Tembang Cinta Menjelang Fajar (Pras/Baskoro, 1982)",
      "status": "settled"
     }
    ]

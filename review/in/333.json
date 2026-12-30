@@ -1,30 +1,30 @@
 {
- "key": "Q550701|link|work_performed_by|wd:Q38593392",
- "musician": "Louis Moreau Gottschalk",
- "musician_qid": "Q550701",
+ "key": "Q1702125|fact|lived|wd:Q2561304|",
+ "musician": "Pablo Lescano",
+ "musician_qid": "Q1702125",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q38593392",
-  "reason": "Claude's stage check: database check: The item is Martin Philip, a baker and banjoist, not the pianist Philip Martin.",
+  "role": "lived",
+  "place": "wd:Q2561304",
+  "reason": "Claude's stage check: database check: The sentence means a neighbourhood of San Fernando, Argentina, but the item is a city in Honduras.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q38593392",
+ "matched_to": "Q2561304",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Philip Martin"
+    "La Esperanza"
    ],
-   "matched_label": "Martin Philip",
+   "matched_label": "La Esperanza",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
-     "n": 41,
-     "sentence": "According to an essay by Jeremy Nicholas for the booklet accompanying the recording \"Gottschalk Piano Music\" performed by Philip Martin on the Hyperion label, \"He died&nbsp;... of empyema, the result of a ruptured abscess in the abdomen.\"",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176705374",
+     "n": 5,
+     "sentence": "Fue criado en el barrio La Esperanza de San Fernando.",
      "status": "settled"
     }
    ]

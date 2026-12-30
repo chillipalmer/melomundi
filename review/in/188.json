@@ -1,37 +1,30 @@
 {
- "key": "Q470568|link|work_performed_by|wd:Q1930460",
- "musician": "Francisco Guerrero",
- "musician_qid": "Q470568",
+ "key": "Q710257|fact|lived|wd:Q976040|",
+ "musician": "Jody Chiang",
+ "musician_qid": "Q710257",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1930460",
-  "reason": "Claude's stage check: database check: The Tallis Scholars' director is Peter Phillips (Q4484219), not the composer Peter Philips (1561-1628).",
+  "role": "lived",
+  "place": "wd:Q976040",
+  "reason": "Claude's stage check: database check: The sentence means Guandu in Beitou, Taipei, but the item is Guandu District in Kunming, China.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1930460",
+ "matched_to": "Q976040",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Peter Philips"
+    "關渡"
    ],
-   "matched_label": "Peter Philips",
+   "matched_label": "Guandu District",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1277617887",
-     "n": 33,
-     "sentence": "Peter Philips, Tallis Scholars.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=170976447",
-     "n": 75,
-     "sentence": "Peter Philips, Tallis Scholars.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96266556",
+     "n": 166,
+     "sentence": "《台灣蘋果日報》在江淑惠（江蕙本名）告別歌壇後繼續透露她退休後生活，除了維持“夜貓子”本性、脫下護嗓的圍巾，也透露住在北投關渡山區，證實多年傳言，但陳鎮川透露：「她可能會過素人生活一年，卻不會足不出戶。",
      "status": "settled"
     }
    ]

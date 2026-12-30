@@ -1,30 +1,32 @@
 {
- "key": "Q81752|fact|composed|wd:Q2595967|",
- "musician": "Anton Bruckner",
- "musician_qid": "Q81752",
+ "key": "Q5041158|link|collaborated|wd:Q1816034",
+ "musician": "Carlene Davis",
+ "musician_qid": "Q5041158",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q2595967",
-  "reason": "Claude's stage check: database check: The item is Währinger Straße as a whole, with a point well along the street, not the house at number 41.",
+  "type": "collaborated",
+  "artist": "wd:Q1816034",
+  "reason": "Claude's stage check: database check: The sentence names Steven \"Cat\" Coore, not his band Third World.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2595967",
+ "matched_to": "Q1816034",
  "facts": [
   {
-   "role": "composed",
+   "role": "collaborated",
    "names_as_read": [
-    "Währinger Straße 41"
+    "Steven \"Cat\" Coore"
    ],
-   "matched_label": "Währinger Straße 41",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Third World",
+   "how": "link",
+   "dates": [
+    "2018"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272107594",
-     "n": 159,
-     "sentence": "mini|Beethoven und Bruckner. Fenster im Neuen Dom in Linz [[Datei:Währinger41.jpg|mini|Währinger Straße 41. Hier entstand auch ein Teil der nullten Sinfonie.]] mini|3. Sinfonie, 3. Satz (Auszug)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375262736",
+     "n": 24,
+     "sentence": "Her latest album, The Assignment, released in 2018, includes a duet with Marion Hall and features contributions from Tyrone Downie, Steven \"Cat\" Coore, Dean Fraser, and Lloyd Parks.",
      "status": "settled"
     }
    ]

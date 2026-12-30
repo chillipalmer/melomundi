@@ -1,30 +1,88 @@
 {
- "key": "Q131814|link|related|wd:Q16013644",
- "musician": "Tina Turner",
- "musician_qid": "Q131814",
+ "key": "Q610696|link|played_with|wd:Q4803097",
+ "musician": "Tokyo Ska Paradise Orchestra",
+ "musician_qid": "Q610696",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q16013644",
-  "reason": "Claude's stage check: database check: The sentence only says Turner dated Hill, which is not a spouse, partner or relative link.",
+  "type": "played_with",
+  "artist": "wd:Q4803097",
+  "reason": "Claude's stage check: database check: The sentence means the person ASA-CHANG, not his band Asa-Chang & Junray.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16013644",
+ "matched_to": "Q4803097",
  "facts": [
   {
-   "role": "family",
+   "role": "has_member",
    "names_as_read": [
-    "Raymond Hill"
+    "Asa-Chang",
+    "ASA-CHANG"
    ],
-   "matched_label": "Raymond Hill",
+   "matched_label": "Asa-Chang & Junray",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1988",
+    "3/1993",
+    "3月21日"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392095157",
-     "n": 260,
-     "sentence": "Alline soon began dating the band's drummer, Eugene \"Gene\" Washington, and Turner later dated the band's saxophonist, Raymond Hill.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
+     "n": 0,
+     "sentence": "commonly abbreviated by fans as Skapara or TSPO, is a Japanese ska, jazz and Latin band formed in 1988 by the percussionist Asa-Chang, and initially composed of over 10 veterans of Tokyo's underground scene.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
+     "n": 9,
+     "sentence": "At this time the 'classic' lineup of the band included: Asa-Chang (percussions), Tsuyoshi Kawakami (Bass), Tatsuyuki Aoki (drums), Yuichi Oki (keyboards), Marc Hayashi (guitar), Tatsuyuki Hiyamuta (alto sax/agitate man), Gamo (tenor sax), Atsushi Yanaka (baritone sax), Nargo (trumpet), Masahiko Kitahara (trombone) and Cleanhead Gimura (vocals).",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
+     "n": 14,
+     "sentence": "Their third album, Pioneers, marked the last recording of the band with founder Asa-Chang, who decided to pursue a solo career.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
+     "n": 68,
+     "sentence": "*Asa-Chang — percussion (left 3/1993)",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
+     "n": 69,
+     "sentence": "* 創立者でありバンマスのASA-CHANGが脱退。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
+     "n": 245,
+     "sentence": "ASA-CHANG（アサチャン、 1963年7月4日 - ）：パーカッション",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "ASA-CHANG"
+   ],
+   "matched_label": "Asa-Chang & Junray",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
+     "n": 154,
+     "sentence": "ASA-CHANGがゲスト出演、スカパラと21年ぶりの共演を果たす。",
      "status": "settled"
     }
    ]

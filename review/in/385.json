@@ -1,32 +1,30 @@
 {
- "key": "Q154792|link|teacher_of|wd:Q217317",
- "musician": "Orlande de Lassus",
- "musician_qid": "Q154792",
+ "key": "Q1386904|fact|performed|wd:Q5962817|",
+ "musician": "Ramón Montoya",
+ "musician_qid": "Q1386904",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q217317",
-  "reason": "Claude's stage check: database check: The sentence says only that Gabrieli went there and possibly stayed in the chapel, not that Lassus taught him.",
+  "role": "performed",
+  "place": "wd:Q5962817",
+  "reason": "Claude's stage check: database check: La Cebada is a flamenco café in the Spanish city, but the item is a rural community in Chile.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q217317",
+ "matched_to": "Q5962817",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "performed",
    "names_as_read": [
-    "Andrea Gabrieli"
+    "La Cebada"
    ],
-   "matched_label": "Andrea Gabrieli",
-   "how": "link",
-   "dates": [
-    "1562"
-   ],
+   "matched_label": "La Cebada",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382990888",
-     "n": 24,
-     "sentence": "Andrea Gabrieli went there in 1562, and possibly remained in the chapel for a year.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175800956",
+     "n": 18,
+     "sentence": "Continuaría tocando en otros cafés cantantes flamencos de la ciudad: “El Popular”, “El Naranjero”, “La Cebada” “La Magdalena”, “El Maravillas” “El Café del Gato”, etc..",
      "status": "settled"
     }
    ]

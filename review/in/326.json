@@ -1,32 +1,58 @@
 {
- "key": "Q2711953|fact|active|wd:Q29265|",
- "musician": "Leonel Power",
- "musician_qid": "Q2711953",
+ "key": "Q1969558|link|collaborated|wd:Q11221631",
+ "musician": "Otomo Yoshihide",
+ "musician_qid": "Q1969558",
  "mark": {
-  "role": "active",
-  "place": "wd:Q29265",
-  "reason": "Claude's stage check: database check: The sentence only says he joined the fraternity, not that he held a post there.",
+  "type": "collaborated",
+  "artist": "wd:Q11221631",
+  "reason": "Claude's stage check: database check: The sentences name the person Naoko Eto, but the item is the band Giulietta Machine.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q29265",
+ "matched_to": "Q11221631",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Christ Church, Canterbury"
+    "江藤直子"
    ],
-   "matched_label": "Canterbury Cathedral",
-   "how": "link",
+   "matched_label": "Giulietta Machine",
+   "how": "searched",
    "dates": [
-    "14 May 1423"
+    "2015年",
+    "2016年"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1255015542",
-     "n": 9,
-     "sentence": "The duke died in 1421; the next reference to Power is from 1423: on 14 May he joined the fraternity of Christ Church, Canterbury.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
+     "n": 288,
+     "sentence": "* 岸辺の旅（2015年） - 江藤直子と共作",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
+     "n": 342,
+     "sentence": "* トットてれび（2016年4月 - 6月、NHK）Sachiko M、江藤直子と共作",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "江藤直子"
+   ],
+   "matched_label": "Giulietta Machine",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
+     "n": 104,
+     "sentence": "メンバーはPhew(vo)、山本精一(g)（ex.BOREDOMS）、大友良英(tt,g)、江藤直子(key)、西村雄介(b)、植村昌弘(ds)。",
      "status": "settled"
     }
    ]

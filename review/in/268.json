@@ -1,48 +1,32 @@
 {
- "key": "Q76485|link|influenced|wd:Q57829",
- "musician": "Johann Pachelbel",
- "musician_qid": "Q76485",
+ "key": "Q6682540|fact|formed|wd:Q4790739|",
+ "musician": "Los Bukis",
+ "musician_qid": "Q6682540",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q57829",
-  "reason": "Claude's stage check: database check: Pachelbel's pupil was the Ohrdruf organist (Johann Christoph Bach III), not the item's composer of 1642-1703.",
+  "role": "formed",
+  "place": "wd:Q4790739",
+  "reason": "Claude's stage check: database check: The sentence means the town of Ario de Rosales, which has its own item (Q27787637), not the municipality.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q57829",
+ "matched_to": "Q4790739",
  "facts": [
   {
-   "role": "influenced",
+   "role": "formed",
    "names_as_read": [
-    "Johann Christoph Bach"
+    "Ario de Rosales"
    ],
-   "matched_label": "Johann Christoph Bach I",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Ario Municipality",
+   "how": "link",
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
-     "n": 223,
-     "sentence": "Pachelbel's influence was mostly limited to his pupils, most notably Johann Christoph Bach, Johann Heinrich Buttstett, Andreas Nicolaus Vetter, and two of Pachelbel's sons, Wilhelm Hieronymus and Charles Theodore.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Johann Christoph Bach"
-   ],
-   "matched_label": "Johann Christoph Bach I",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
-     "n": 223,
-     "sentence": "Pachelbel's influence was mostly limited to his pupils, most notably Johann Christoph Bach, Johann Heinrich Buttstett, Andreas Nicolaus Vetter, and two of Pachelbel's sons, Wilhelm Hieronymus and Charles Theodore.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385029201",
+     "n": 1,
+     "sentence": "Formed in Ario de Rosales, Michoacán in 1973, the band's best-known lineup consisted of Marco Antonio Solís, Joel Solís, Roberto Guadarrama, Eusebio \"El Chivo\" Cortés, Jose \"Pepe\" Guadarrama, Pedro Sánchez and José Javier Solís.",
      "status": "settled"
     }
    ]

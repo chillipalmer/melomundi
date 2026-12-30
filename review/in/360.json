@@ -1,30 +1,32 @@
 {
- "key": "Q106434|fact|performed|wd:Q828|",
- "musician": "Max Bruch",
- "musician_qid": "Q106434",
+ "key": "Q330159|fact|performed|wd:Q1229996|",
+ "musician": "Pepe Marchena",
+ "musician_qid": "Q330159",
  "mark": {
   "role": "performed",
-  "place": "wd:Q828",
-  "reason": "Claude's stage check: database check: \"Amerika\" here means the United States, not the Americas (Q828).",
+  "place": "wd:Q1229996",
+  "reason": "Claude's stage check: database check: The sentence only points to a website and says nothing about a performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q828",
+ "matched_to": "Q1229996",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Amerika"
+    "University of Seville"
    ],
-   "matched_label": "Americas",
+   "matched_label": "University of Seville",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "February 28, 1972"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
-     "n": 178,
-     "sentence": "Vor seinem Amtsantritt in Breslau unternahm Bruch eine Konzertreise nach Amerika.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1331015753",
+     "n": 77,
+     "sentence": "More information in Elflamencovive.es",
      "status": "settled"
     }
    ]

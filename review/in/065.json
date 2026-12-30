@@ -1,32 +1,30 @@
 {
- "key": "Q81752|fact|studied|wd:Q640587|",
- "musician": "Anton Bruckner",
- "musician_qid": "Q81752",
+ "key": "Q5041158|fact|born|wd:Q1095557|",
+ "musician": "Carlene Davis",
+ "musician_qid": "Q5041158",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q640587",
-  "reason": "Claude's stage check: database check: The sentence says he was sent to the monastery as a choirboy, not that he studied in the town.",
+  "role": "born",
+  "place": "wd:Q1095557",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Colonels Ridge, but the fact says only Clarendon Parish.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q640587",
+ "matched_to": "Q1095557",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Sankt Florian"
+    "Clarendon Parish"
    ],
-   "matched_label": "Sankt Florian",
+   "matched_label": "Clarendon Parish",
    "how": "link",
-   "dates": [
-    "1837"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660602",
-     "n": 27,
-     "sentence": "The teacher's position and house were given to a successor, and Bruckner was sent to the Augustinian monastery in Sankt Florian to become a choirboy.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375262736",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Colonels Ridge, Clarendon Parish, Jamaica",
      "status": "settled"
     }
    ]

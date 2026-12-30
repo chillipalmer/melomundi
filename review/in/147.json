@@ -1,30 +1,48 @@
 {
- "key": "Q153637|link|arranged_work_by|wd:Q9554",
- "musician": "Dieterich Buxtehude",
- "musician_qid": "Q153637",
+ "key": "Q3078740|link|collaborated|wd:Q12284123",
+ "musician": "Galena",
+ "musician_qid": "Q3078740",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q9554",
-  "reason": "Claude's stage check: database check: Chorale fantasias based on Luther's hymns are Buxtehude's own works, not arrangements of Luther's.",
+  "type": "collaborated",
+  "artist": "wd:Q12284123",
+  "reason": "Claude's stage check: database check: The sentence is about a new song by Krum alone and states no work with Galena.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q9554",
+ "matched_to": "Q12284123",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Martin Luther"
+    "Крум"
    ],
-   "matched_label": "Martin Luther",
+   "matched_label": "Krum",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270965959",
-     "n": 136,
-     "sentence": "Die umfangreichsten und vielgestaltigsten seiner Choralfantasien sind Nun freut euch, lieben Christen g’mein (BuxWV&nbsp;210) und Te Deum laudamus (BuxWV&nbsp;218), beide mit Liedern Martin Luthers als Grundlage.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 17,
+     "sentence": "– На 5 януари излиза новата песен на Крум с клип към нея – „Както желаете, мис“.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Крум"
+   ],
+   "matched_label": "Krum",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 17,
+     "sentence": "– На 5 януари излиза новата песен на Крум с клип към нея – „Както желаете, мис“.",
      "status": "settled"
     }
    ]

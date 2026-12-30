@@ -1,30 +1,32 @@
 {
- "key": "Q57704|fact|lived|wd:Q211034|",
- "musician": "Élisabeth Jacquet de La Guerre",
- "musician_qid": "Q57704",
+ "key": "Q214959|link|collaborated|wd:Q217160",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q211034",
-  "reason": "Claude's stage check: database check: The sentence names their street, rue Guillaume, but the fact gives only the island.",
+  "type": "collaborated",
+  "artist": "wd:Q217160",
+  "reason": "Claude's stage check: database check: The sentence only says he enlisted Kenny Rogers for a fundraising project, not that they shared credit on a work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q211034",
+ "matched_to": "Q217160",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "île Saint-Louis"
+    "Kenny Rogers"
    ],
-   "matched_label": "île Saint-Louis",
+   "matched_label": "Kenny Rogers",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1984"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242209965",
-     "n": 20,
-     "sentence": "Après leur mariage, Élisabeth et Marin de La Guerre s'installent rue Guillaume, sur l'île Saint-Louis, là où vivent aussi les parents d'Élisabeth Jacquet de La Guerre.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 76,
+     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
      "status": "settled"
     }
    ]

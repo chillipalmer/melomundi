@@ -1,30 +1,65 @@
 {
- "key": "Q357172|link|related|wd:Q1445592",
- "musician": "Jan Ladislav Dussek",
- "musician_qid": "Q357172",
+ "key": "Q1155712|link|has_member|wd:Q2917758",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q1445592",
-  "reason": "Claude's stage check: database check: The sentence names the grandfather Jan Josef Dusík, but the match is a different relative, František Josef Dusík.",
+  "type": "has_member",
+  "artist": "wd:Q2917758",
+  "reason": "Claude's stage check: database check: The sentence means the Cuban pianist and arranger, but the item is a Spanish journalist.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1445592",
+ "matched_to": "Q2917758",
  "facts": [
   {
-   "role": "family",
+   "role": "has_member",
    "names_as_read": [
-    "Jan Josef Dusík"
+    "Javier Vázquez"
    ],
-   "matched_label": "František Josef Dusík",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Javier Vázquez",
+   "how": "link",
+   "dates": [
+    "1957",
+    "1976"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388182610",
-     "n": 14,
-     "sentence": "The Dussek family had a long history as professional musicians, starting at least as early as Jan Ladislav's grandfather Jan Josef Dusík (b.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
+     "n": 146,
+     "sentence": "Refresquito retired in 1957, and Javier Vázquez, another son of Bubú, then became the principal arranger.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 94,
+     "sentence": "El puesto de arreglista principal fue ocupado por Javier Vázquez, hijo de Pablo \"Bubú\" Vázquez.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 135,
+     "sentence": "En 1976 por problemas de salud abandona el conjunto el mítico pianista Lino Frías y es reemplazado por Javier Vázquez.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Javier Vázquez"
+   ],
+   "matched_label": "Javier Vázquez",
+   "how": "same name",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 116,
+     "sentence": "Luego ingresan a la agrupación Willy Rodríguez, \"El Baby\", grabando su primer tema el 13 de agosto, el bolero de Javier Vázquez \"Estoy Loco\".",
      "status": "settled"
     }
    ]

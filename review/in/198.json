@@ -1,30 +1,37 @@
 {
- "key": "Q75854|link|influenced_by|wd:Q313860",
- "musician": "Georg Philipp Telemann",
- "musician_qid": "Q75854",
+ "key": "Q6298712|fact|lived|wd:Q3870|",
+ "musician": "Jua Cali",
+ "musician_qid": "Q6298712",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q313860",
-  "reason": "Claude's stage check: database check: The sentence only says a count brought Campra's works from France; no influence on Telemann is stated.",
+  "role": "lived",
+  "place": "wd:Q3870",
+  "reason": "Claude's stage check: database check: The sentences say he grew up in California Estate, so Nairobi is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q313860",
+ "matched_to": "Q3870",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "André Campra"
+    "Nairobi"
    ],
-   "matched_label": "André Campra",
+   "matched_label": "Nairobi",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273385985",
-     "n": 73,
-     "sentence": "Graf Erdmann von Promnitz hatte Werke von Jean-Baptiste Lully und André Campra von einer Frankreich-Reise mitgebracht.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392456044",
+     "n": 5,
+     "sentence": "He grew up with a strict Catholic upbringing in California Estate to the east of Nairobi city.",
+     "status": "settled"
+    },
+    {
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1600331",
+     "n": 5,
+     "sentence": "Jua Cali alilelewa katika maadili makali ya Kikatoliki mtaani California Mashariki ya jiji la Nairobi Alianza mtindo wa kufululiza maneno akiwa na umri wa miaka kumi, akitiwa moyo na kaka yake Christopher Sati.",
      "status": "settled"
     }
    ]

@@ -1,50 +1,32 @@
 {
- "key": "Q63243883|link|influenced_by|wd:Q268160",
- "musician": "Olivia Rodrigo",
- "musician_qid": "Q63243883",
+ "key": "Q42889668|fact|born|wd:Q5102046|",
+ "musician": "Raju Pariyar",
+ "musician_qid": "Q42889668",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q268160",
-  "reason": "Claude's stage check: database check: She only listens to their album and calls Jack White a hero; no influence on her music is stated.",
+  "role": "born",
+  "place": "wd:Q5102046",
+  "reason": "Claude's stage check: database check: The sentence means Chisapani in Lamjung district, but the item is a different Chisapani in Bheri.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q268160",
+ "matched_to": "Q5102046",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "the White Stripes"
+    "Chisapani"
    ],
-   "matched_label": "The White Stripes",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
-     "n": 106,
-     "sentence": "She said the White Stripes' Elephant is the album she listens to most, and called band member Jack White her \"hero of all heroes\" in 2022.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "the White Stripes"
-   ],
-   "matched_label": "The White Stripes",
-   "how": "link",
+   "matched_label": "Chisapani, Bheri",
+   "how": "searched",
    "dates": [
-    "November 9"
+    "28 June 1980"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
-     "n": 84,
-     "sentence": "On November 9, Rodrigo teamed up with Feist to perform a rendition of \"We're Going to Be Friends\" by the White Stripes at the band's Rock and Roll Hall of Fame induction ceremony.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390924970",
+     "n": 4,
+     "sentence": "Pariyar was born on 28 June 1980 in a Gurung village in Chisapani, Lamjung district, Nepal, to Mangal Singh Pariyar and Santa Maya Pariyar.",
      "status": "settled"
     }
    ]

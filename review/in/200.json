@@ -1,32 +1,30 @@
 {
- "key": "Q56158|link|work_performed_by|wd:Q4425181",
- "musician": "Georges Bizet",
- "musician_qid": "Q56158",
+ "key": "Q1644784|link|work_performed_by|wd:Q20804532",
+ "musician": "Juan Lockward",
+ "musician_qid": "Q1644784",
  "mark": {
   "type": "work_performed_by",
-  "artist": "wd:Q4425181",
-  "reason": "Claude's stage check: database check: The item is a Lithuanian theatre and film actor, not the opera singer of the same name who sang Escamillo.",
+  "artist": "wd:Q20804532",
+  "reason": "Claude's stage check: database check: The searched item is a Colombian singer, while the sentence lists performers of a Dominican composer and nothing ties it to that namesake.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4425181",
+ "matched_to": "Q20804532",
  "facts": [
   {
    "role": "work_performed_by",
    "names_as_read": [
-    "Kostas Smoriginas"
+    "Rafael Martínez"
    ],
-   "matched_label": "Kostas Smoriginas",
+   "matched_label": "Rafael Martínez",
    "how": "searched",
-   "dates": [
-    "2012"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242712974",
-     "n": 181,
-     "sentence": "* 2012 : Magdalena Kožená (Carmen), Jonas Kaufmann (Don José), Genia Kühmeier (Micaela), Kostas Smoriginas (Escamillo), Chor der Deutschen Staatsoper Berlin, Berliner Philharmoniker, Direction musicale par Sir Simon Rattle, 2 CD EMI.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=269097969",
+     "n": 8,
+     "sentence": "Sie wurden auch von Musikern wie Luis Vázquez, Eladio Peguero, Rafael Martínez, Guarionex Aquino, Rafael Colón, Fausto Rey, Niní Cáffaro und dem Trio Los Panchos interpretiert.",
      "status": "settled"
     }
    ]

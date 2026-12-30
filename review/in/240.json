@@ -1,30 +1,32 @@
 {
- "key": "Q185812|fact|performed|wd:Q207461|",
- "musician": "Isaac Albéniz",
- "musician_qid": "Q185812",
+ "key": "Q5964783|fact|performed|wd:Q16398|",
+ "musician": "La Perla de Cádiz",
+ "musician_qid": "Q5964783",
  "mark": {
   "role": "performed",
-  "place": "wd:Q207461",
-  "reason": "Claude's stage check: database check: The sentence says northern Spain, but the match is the overview item \"geography of Spain\".",
+  "place": "wd:Q16398",
+  "reason": "Claude's stage check: database check: The item is sherry, the wine, not the city of Jerez de la Frontera.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q207461",
+ "matched_to": "Q16398",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "northern Spain"
+    "Jerez"
    ],
-   "matched_label": "geography of Spain",
+   "matched_label": "sherry",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1962"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393535039",
-     "n": 14,
-     "sentence": "Albéniz's concert career began at the age of nine when his father toured both Isaac and his sister, Clementina, throughout northern Spain.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176727036",
+     "n": 4,
+     "sentence": "En 1962 obtuvo el Primer Premio de Bulerías en el Concurso Nacional de Cantes de Jerez.",
      "status": "settled"
     }
    ]

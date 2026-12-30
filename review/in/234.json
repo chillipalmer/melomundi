@@ -1,30 +1,32 @@
 {
- "key": "Q9695|link|related|wd:Q5343421",
- "musician": "Henry Purcell",
- "musician_qid": "Q9695",
+ "key": "Q35366991|fact|born|wd:Q1380487|",
+ "musician": "Khalil Farah",
+ "musician_qid": "Q35366991",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q5343421",
-  "reason": "Claude's stage check: database check: The name read, Edward, is Purcell's son, but the item is the grandson Edward Henry Purcell.",
+  "role": "born",
+  "place": "wd:Q1380487",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific village of Dabrousa on Sai island.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5343421",
+ "matched_to": "Q1380487",
  "facts": [
   {
-   "role": "family",
+   "role": "born",
    "names_as_read": [
-    "Edward"
+    "جزيرة صاي"
    ],
-   "matched_label": "Edward Henry Purcell",
+   "matched_label": "Saï",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1894"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391729916",
-     "n": 80,
-     "sentence": "Edward was appointed organist of St Clement's, Eastcheap, London, in 1711 and was succeeded by his son Edward Henry Purcell (died 1765).",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77481101",
+     "n": 2,
+     "sentence": "ولد خليل فرح في قرية دبروسة بجزيرة صاي بشمال السودان مركز وادي حلفا في عام 1894م",
      "status": "settled"
     }
    ]

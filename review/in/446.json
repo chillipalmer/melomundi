@@ -1,30 +1,32 @@
 {
- "key": "Q631120|link|work_performed_by|wd:Q106614966",
- "musician": "Solage",
- "musician_qid": "Q631120",
+ "key": "Q1327973|fact|recorded|wd:Q350|",
+ "musician": "The Mighty Mighty Bosstones",
+ "musician_qid": "Q1327973",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q106614966",
-  "reason": "Claude's stage check: database check: The sentence means a vielle and citole player, but the item is an American indie rock musician.",
+  "role": "recorded",
+  "place": "wd:Q350",
+  "reason": "Claude's stage check: database check: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q106614966",
+ "matched_to": "Q350",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "recorded",
    "names_as_read": [
-    "Fred Thomas"
+    "Cambridge"
    ],
-   "matched_label": "Fred Thomas",
+   "matched_label": "Cambridge",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1997"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1334913510",
-     "n": 97,
-     "sentence": "Zsuzsi Tóth, Georgia Burashko, Jill Feldman, Carlos Mena: chant; Jasper Snow, Fred Thomas, Kees Boeke, Silvia Tecardi, Baptiste Romain: vielle; Cristina Greco, Claire Piganiol, Kirsty Whatley: harp; Fred Thomas: citole and psalterium; Kees Boeke, fluste.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
+     "n": 70,
+     "sentence": "The album was recorded live in Cambridge, Massachusetts at The Middle East Restaurant and Nightclub during the band's annual end-of-the-year Hometown Throwdown from 1997.",
      "status": "settled"
     }
    ]

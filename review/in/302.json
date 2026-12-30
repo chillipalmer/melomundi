@@ -1,57 +1,32 @@
 {
- "key": "Q34086|link|influenced_by|wd:Q714",
- "musician": "Justin Bieber",
- "musician_qid": "Q34086",
+ "key": "Q10329026|link|performed_work_by|wd:Q9657027",
+ "musician": "Mestre Marçal",
+ "musician_qid": "Q10329026",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q714",
-  "reason": "Claude's stage check: database check: The sentence only says Bieber covered Stevie Wonder songs, not that he was influenced by him.",
+  "type": "performed_work_by",
+  "artist": "wd:Q9657027",
+  "reason": "Claude's stage check: database check: Bide is the samba composer, not the rock band Bidê ou Balde.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q714",
+ "matched_to": "Q9657027",
  "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Stevie Wonder"
-   ],
-   "matched_label": "Stevie Wonder",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 224,
-     "sentence": "The first covers Bieber uploaded to YouTube included songs by Stevie Wonder, Jackson, and Boyz II Men, as well as Usher, Justin Timberlake, and Aretha Franklin.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "performed_work_by",
    "names_as_read": [
-    "Stevie Wonder"
+    "Bide"
    ],
-   "matched_label": "Stevie Wonder",
-   "how": "link",
+   "matched_label": "Bidê ou Balde",
+   "how": "searched",
    "dates": [
-    "2009"
+    "1978"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 52,
-     "sentence": "He performed Stevie Wonder's \"Someday at Christmas\" for US President Barack Obama and First Lady Michelle Obama at the White House for Christmas in Washington, which aired on December 20, 2009.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 224,
-     "sentence": "The first covers Bieber uploaded to YouTube included songs by Stevie Wonder, Jackson, and Boyz II Men, as well as Usher, Justin Timberlake, and Aretha Franklin.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71859703",
+     "n": 6,
+     "sentence": "Em seu álbum de estreia, Marçal Interpreta Bide e Marçal, lançado em 1978, interpretou músicas compostas por seu pai e contou com a participação de diversos nomes da música brasileira, como Chico Buarque, Clara Nunes, Dona Ivone Lara, Gonzaguinha, João Nogueira, Martinho da Vila, Milton Nascimento, Paulinho da Viola, entre outros.",
      "status": "settled"
     }
    ]

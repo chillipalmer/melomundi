@@ -1,48 +1,30 @@
 {
- "key": "Q8446|link|influenced_by|wd:Q124179",
- "musician": "Kurt Cobain",
- "musician_qid": "Q8446",
+ "key": "Q7087487|fact|born|wd:Q7042725|",
+ "musician": "Oliver De Coque",
+ "musician_qid": "Q7087487",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q124179",
-  "reason": "Claude's stage check: database check: The sentence only says Cobain was a fan of Kiss, not that they influenced his music.",
+  "role": "born",
+  "place": "wd:Q7042725",
+  "reason": "Claude's stage check: database check: The infobox names Ezinifite as the birth place, so Nnewi South is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q124179",
+ "matched_to": "Q7042725",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Kiss"
+    "Nnewi South"
    ],
-   "matched_label": "Kiss",
+   "matched_label": "Nnewi South",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 140,
-     "sentence": "Cobain was also a fan of 1970s hard rock and heavy metal bands, including Led Zeppelin, AC/DC, Black Sabbath, Aerosmith, Queen, and Kiss.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Kiss"
-   ],
-   "matched_label": "Kiss",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 141,
-     "sentence": "Nirvana occasionally played cover songs by these bands, including Led Zeppelin's \"Heartbreaker\", \"Moby Dick\" and \"Immigrant Song\", Black Sabbath's \"Hand of Doom\", and Kiss' \"Do You Love Me?\" and wrote the Incesticide song \"Aero Zeppelin\" as a tribute to Led Zeppelin and Aerosmith.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379606902",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Ezinifite, Nnewi South, Anambra State, Nigeria",
      "status": "settled"
     }
    ]

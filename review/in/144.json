@@ -1,40 +1,30 @@
 {
- "key": "Q493773|fact|lived|wd:Q2634|",
- "musician": "Diego Ortiz",
- "musician_qid": "Q493773",
+ "key": "Q711406|fact|performed|wd:Q3436866|",
+ "musician": "Frankie Ruiz",
+ "musician_qid": "Q711406",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2634",
-  "reason": "Claude's stage check: database check: The sentences say he lived in the viceroyalty of Naples, but the item is the city.",
+  "role": "performed",
+  "place": "wd:Q3436866",
+  "reason": "Claude's stage check: database check: The sentence means a park in Trenton, not the state park in the Bronx.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2634",
+ "matched_to": "Q3436866",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Naples",
-    "Nápoles"
+    "Roberto Clemente Park"
    ],
-   "matched_label": "Naples",
+   "matched_label": "Roberto Clemente State Park",
    "how": "searched",
-   "dates": [
-    "1553"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383943609",
-     "n": 4,
-     "sentence": "In 1553 Ortiz was living in the viceroyalty of Naples.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=167311650",
-     "n": 4,
-     "sentence": "En 1553 residía en el virreinato de Nápoles y cinco años más tarde, en 1558, asume las funciones de maestro de capilla en la capilla napolitana mantenida por el virrey, el tercer duque de Alba, Fernando Álvarez de Toledo.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392475883",
+     "n": 14,
+     "sentence": "At the age of 5, Ruiz played percussion instruments at the Roberto Clemente Park in Trenton and at other city venues.",
      "status": "settled"
     }
    ]

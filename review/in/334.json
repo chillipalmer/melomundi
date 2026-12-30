@@ -1,48 +1,32 @@
 {
- "key": "Q550701|link|work_performed_by|wd:Q241494",
- "musician": "Louis Moreau Gottschalk",
- "musician_qid": "Q550701",
+ "key": "Q1702125|link|collaborated|wd:Q5958187",
+ "musician": "Pablo Lescano",
+ "musician_qid": "Q1702125",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q241494",
-  "reason": "Claude's stage check: database check: The sentence only says she became Gottschalk's student, not that she performed his work.",
+  "type": "collaborated",
+  "artist": "wd:Q5958187",
+  "reason": "Claude's stage check: database check: The sentence credits Karina and Pablo Granados and does not mention Lescano.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q241494",
+ "matched_to": "Q5958187",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Teresa Carreño"
+    "Karina"
    ],
-   "matched_label": "Teresa Carreño",
+   "matched_label": "Karina Jésica Tejeda",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
-     "n": 19,
-     "sentence": "There, he continued to rest and took on a very young Venezuelan student, Teresa Carreño.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Teresa Carreño"
-   ],
-   "matched_label": "Teresa Carreño",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389200831",
-     "n": 19,
-     "sentence": "There, he continued to rest and took on a very young Venezuelan student, Teresa Carreño.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176705374",
+     "n": 36,
+     "sentence": "* 2011: Ámame - Karina / Pablo Granados",
      "status": "settled"
     }
    ]

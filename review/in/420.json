@@ -1,38 +1,37 @@
 {
- "key": "Q180026|link|influenced_by|wd:Q1383390",
- "musician": "Petrus de Cruce",
- "musician_qid": "Q180026",
+ "key": "Q7639216|fact|lived|wd:Q6900807|",
+ "musician": "Sundar Popo",
+ "musician_qid": "Q7639216",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1383390",
-  "reason": "Claude's stage check: database check: The sentences say only that Petrus may have been Franco's student, not that there was a musical influence.",
+  "role": "lived",
+  "place": "wd:Q6900807",
+  "reason": "Claude's stage check: database check: The item is a village in Belize, while Popo's Monkey Town is in Trinidad.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1383390",
+ "matched_to": "Q6900807",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Franco of Cologne",
-    "Francon de Cologne"
+    "Monkey Town"
    ],
-   "matched_label": "Franco of Cologne",
-   "how": "link",
+   "matched_label": "Monkey River Town",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378754068",
-     "n": 4,
-     "sentence": "Given the overlap of their lives and supposed tenures at Paris, Petrus may have been Franco of Cologne's student.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
+     "n": 27,
+     "sentence": "On 2 May 2000, he died at the home he had built on Lal Beharry Trace in Monkey Town from heart and kidney ailments relating to diabetes.",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242288685",
-     "n": 7,
-     "sentence": "Étant donné le chevauchement de leurs vies et de leur position sur Paris, Pierre a peut-être été l'élève de Francon de Cologne, théoricien musical allemand.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
+     "n": 37,
+     "sentence": "There are negotiations going on to rename Monkey Town, the small village Popo was from, to Sundar Popo Village and to rename the street he lived on, Lal Beharry Trace to Sundar Popo Road.",
      "status": "settled"
     }
    ]

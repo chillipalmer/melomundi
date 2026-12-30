@@ -1,86 +1,39 @@
 {
- "key": "Q114114977|link|influenced_by|wd:Q26876",
- "musician": "Ice Spice",
- "musician_qid": "Q114114977",
+ "key": "Q451858|fact|active|wd:Q34692|",
+ "musician": "King Tubby",
+ "musician_qid": "Q451858",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q26876",
-  "reason": "Claude's stage check: database check: She is called an inspiration for a vibe of timeless beauty, not as an influence on the music.",
+  "role": "active",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentences name Drumalie Avenue and Waterhouse, so Kingston alone is too broad.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q26876",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Taylor Swift"
+    "Kingston"
    ],
-   "matched_label": "Taylor Swift",
-   "how": "link",
+   "matched_label": "Kingston",
+   "how": "searched",
    "dates": [
-    "2023",
-    "May 24, 2023",
-    "May 27"
+    "1980s"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
-     "n": 5,
-     "sentence": "She released multiple collaborative single that same year: \"Boy's a Liar Pt. 2\" (with PinkPantheress), \"Karma\" (with Taylor Swift), and \"Barbie World\" (with Nicki Minaj and Aqua), all of which peaked within the top-ten of the Billboard Hot 100.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
+     "n": 8,
+     "sentence": "Tubby owned an electrical repair shop on Drumalie Avenue, Kingston, that fixed televisions and radios.",
      "status": "settled"
     },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
-     "n": 47,
-     "sentence": "On May 24, 2023, a remix of Taylor Swift's \"Karma\" featuring Ice Spice, was announced for release on May 26, 2023.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
-     "n": 49,
-     "sentence": "A music video for the remix, featuring Swift and Ice Spice, was released on May 27.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Taylor Swift"
-   ],
-   "matched_label": "Taylor Swift",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
-     "n": 78,
-     "sentence": "She has also called Erykah Badu, Rihanna, Taylor Swift, and Lauryn Hill inspirations because of their \"graceful angelic vibe of timeless beauty\".",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Taylor Swift"
-   ],
-   "matched_label": "Taylor Swift",
-   "how": "link",
-   "dates": [
-    "2023"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
-     "n": 5,
-     "sentence": "She released multiple collaborative single that same year: \"Boy's a Liar Pt. 2\" (with PinkPantheress), \"Karma\" (with Taylor Swift), and \"Barbie World\" (with Nicki Minaj and Aqua), all of which peaked within the top-ten of the Billboard Hot 100.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
+     "n": 51,
+     "sentence": "In the 1980s, he built a new, larger studio in the Waterhouse neighbourhood of Kingston with increased capabilities, and focused on the management of his labels Firehouse, Waterhouse, Kingston 11, and Taurus, which released his productions of Anthony Red Rose, Sugar Minott, Conroy Smith, King Everald and other popular musicians.",
      "status": "settled"
     }
    ]

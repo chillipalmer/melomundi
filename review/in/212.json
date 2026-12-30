@@ -1,32 +1,52 @@
 {
- "key": "Q365805|fact|active|wd:Q52427|",
- "musician": "Gioseffo Zarlino",
- "musician_qid": "Q365805",
+ "key": "Q762682|link|collaborated|wd:Q5641367",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "active",
-  "place": "wd:Q52427",
-  "reason": "Claude's stage check: database check: He was maestro di cappella at St Mark's Basilica, but the item is the San Marco sestiere of Venice.",
+  "type": "collaborated",
+  "artist": "wd:Q5641367",
+  "reason": "Claude's stage check: database check: A tribute album listing separate artists' performances; the sentence does not show a shared work between Valderrama and Juan Carmona.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q52427",
+ "matched_to": "Q5641367",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "San Marco"
+    "Juan Carmona"
    ],
-   "matched_label": "San Marco",
-   "how": "searched",
+   "matched_label": "Juan Habichuela",
+   "how": "link",
    "dates": [
-    "1565"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=149820005",
-     "n": 3,
-     "sentence": "Nel 1565, dopo le dimissioni del successore di Willaert, Cipriano de Rore, divenne egli stesso maestro di cappella a San Marco, uno degli incarichi più prestigiosi in ambito musicale all'epoca, che tenne per ben 25 anni fino alla morte.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Juan Carmona"
+   ],
+   "matched_label": "Juan Habichuela",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

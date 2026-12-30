@@ -1,30 +1,32 @@
 {
- "key": "Q144622|link|performed_work_by|wd:Q2261428",
- "musician": "Phil Collins",
- "musician_qid": "Q144622",
+ "key": "Q253607|link|played_with|wd:Q65280590",
+ "musician": "Tata Young",
+ "musician_qid": "Q253607",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q2261428",
-  "reason": "Claude's stage check: database check: The Mindbenders are named as the song's original performers, not its writers.",
+  "type": "played_with",
+  "artist": "wd:Q65280590",
+  "reason": "Claude's stage check: database check: The guest was Kan, the singer of The Parkinson, not the band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2261428",
+ "matched_to": "Q65280590",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "the Mindbenders"
+    "กานต์ เดอะพาร์กินสัน"
    ],
-   "matched_label": "The Mindbenders",
+   "matched_label": "The Parkinson",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2562"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
-     "n": 171,
-     "sentence": "Collins contributed four songs to the film's soundtrack; his ballad rendition of \"A Groovy Kind of Love\", originally by the Mindbenders, became his only single to reach No. 1 in the UK and the US.",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
+     "n": 153,
+     "sentence": "*2562 : Tata Young My Perfection Concert @ รอยัล พารากอน ฮอลล์ (11-12 ตุลาคม) ศิลปินรับเชิญ กานต์ เดอะพาร์กินสัน",
      "status": "settled"
     }
    ]

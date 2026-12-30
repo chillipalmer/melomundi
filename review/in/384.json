@@ -1,30 +1,30 @@
 {
- "key": "Q63243883|link|influenced_by|wd:Q222071",
- "musician": "Olivia Rodrigo",
- "musician_qid": "Q63243883",
+ "key": "Q1386904|fact|performed|wd:Q6429116|",
+ "musician": "Ramón Montoya",
+ "musician_qid": "Q1386904",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q222071",
-  "reason": "Claude's stage check: database check: Calling Courtney Love a hero is admiration of a person, not a stated influence on Rodrigo's music.",
+  "role": "performed",
+  "place": "wd:Q6429116",
+  "reason": "Claude's stage check: database check: El Naranjero was a flamenco café in the city, not a dam in Valencia province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q222071",
+ "matched_to": "Q6429116",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Courtney Love"
+    "El Naranjero"
    ],
-   "matched_label": "Courtney Love",
-   "how": "link",
+   "matched_label": "El Naranjero Dam",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
-     "n": 110,
-     "sentence": "Rodrigo has called Kathleen Hanna of Bikini Kill and Courtney Love of Hole her \"heroes\".",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175800956",
+     "n": 18,
+     "sentence": "Continuaría tocando en otros cafés cantantes flamencos de la ciudad: “El Popular”, “El Naranjero”, “La Cebada” “La Magdalena”, “El Maravillas” “El Café del Gato”, etc..",
      "status": "settled"
     }
    ]

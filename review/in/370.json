@@ -1,30 +1,30 @@
 {
- "key": "Q56486715|fact|born|wd:Q1165|",
- "musician": "Mukund Nayak",
- "musician_qid": "Q56486715",
+ "key": "Q6073645|link|influenced|wd:Q754549",
+ "musician": "Petrona Martínez",
+ "musician_qid": "Q6073645",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1165",
-  "reason": "Claude's stage check: database check: The sentence gives Bokba, Simdega as the birthplace, and the fact says only Bihar.",
+  "type": "influenced",
+  "artist": "wd:Q754549",
+  "reason": "Claude's stage check: database check: The sentence only lists names and does not state any influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1165",
+ "matched_to": "Q754549",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced",
    "names_as_read": [
-    "Bihar"
+    "Aterciopelados"
    ],
-   "matched_label": "Bihar",
+   "matched_label": "Aterciopelados",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377922182",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Bokba, Simdega, Bihar (now Jharkhand), India",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175253858",
+     "n": 12,
+     "sentence": "Algunos de ellos son los Aterciopelados, el Checo Acosta, Carlos Vives, Bomba Estéreo, entre otros.",
      "status": "settled"
     }
    ]

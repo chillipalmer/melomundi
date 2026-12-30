@@ -1,32 +1,32 @@
 {
- "key": "Q968913|fact|active|wd:Q3463426|",
- "musician": "Nicolas Grenon",
- "musician_qid": "Q968913",
+ "key": "Q7235184|link|has_member|wd:Q11382205",
+ "musician": "Potshot",
+ "musician_qid": "Q7235184",
  "mark": {
-  "role": "active",
-  "place": "wd:Q3463426",
-  "reason": "Claude's stage check: database check: The sentence means the chapter of Saint-Sépulcre in Paris, not the tomb of Jesus in Jerusalem.",
+  "type": "has_member",
+  "artist": "wd:Q11382205",
+  "reason": "Claude's stage check: database check: The support saxophonist YUKIO is not shown to be singer-songwriter Yukio Sasaki.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3463426",
+ "matched_to": "Q11382205",
  "facts": [
   {
-   "role": "active",
+   "role": "has_member",
    "names_as_read": [
-    "Saint-Sépulcre"
+    "YUKIO"
    ],
-   "matched_label": "Holy Sepulchre",
+   "matched_label": "Yukio Sasaki",
    "how": "searched",
    "dates": [
-    "1399"
+    "1996年"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=202369324",
-     "n": 2,
-     "sentence": "Chanoine du chapitre de Saint-Sépulcre à Paris en 1399 où il succède à son frère, il y demeure jusqu'en 1401.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
+     "n": 92,
+     "sentence": "YUKIO（サックス）1996年加入 - 1997年12月脱退 ※サポート",
      "status": "settled"
     }
    ]

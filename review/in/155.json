@@ -1,68 +1,30 @@
 {
- "key": "Q47447|link|played_with|wd:Q157041",
- "musician": "Ed Sheeran",
- "musician_qid": "Q47447",
+ "key": "Q919666|link|played_with|wd:Q2429704",
+ "musician": "Guillermo Portabales",
+ "musician_qid": "Q919666",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q157041",
-  "reason": "Claude's stage check: database check: The sentence only names the Offspring as an influence, not as a band he played with.",
+  "artist": "wd:Q2429704",
+  "reason": "Claude's stage check: database check: The sentence names the Trío Matamoros, but the item is Miguel Matamoros the person.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q157041",
+ "matched_to": "Q2429704",
  "facts": [
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "the Offspring"
-   ],
-   "matched_label": "The Offspring",
-   "how": "link",
-   "dates": [
-    "2024"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
-     "n": 269,
-     "sentence": "In 2024, Ed Sheeran also confirmed punk band the Offspring as an influence.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "the Offspring"
-   ],
-   "matched_label": "The Offspring",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
-     "n": 269,
-     "sentence": "In 2024, Ed Sheeran also confirmed punk band the Offspring as an influence.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "the Offspring"
+    "Trío Matamoros"
    ],
-   "matched_label": "The Offspring",
+   "matched_label": "Miguel Matamoros",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391187496",
-     "n": 269,
-     "sentence": "In 2024, Ed Sheeran also confirmed punk band the Offspring as an influence.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169639482",
+     "n": 12,
+     "sentence": "Ya en La Habana, Portabales realizó presentaciones en vivo con el Trío Matamoros.",
      "status": "settled"
     }
    ]

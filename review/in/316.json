@@ -1,64 +1,30 @@
 {
- "key": "Q8446|link|performed_work_by|wd:Q314310",
- "musician": "Kurt Cobain",
- "musician_qid": "Q8446",
+ "key": "Q1506820|fact|studied|wd:Q273454|",
+ "musician": "Occide Jeanty",
+ "musician_qid": "Q1506820",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q314310",
-  "reason": "Claude's stage check: database check: The sentences call the song a folk song he adapted, or songs he also performed, not works he wrote.",
+  "role": "studied",
+  "place": "wd:Q273454",
+  "reason": "Claude's stage check: database check: His father's music school in Haiti is matched to an engineering school in Marseille.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q314310",
+ "matched_to": "Q273454",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "studied",
    "names_as_read": [
-    "Lead Belly"
+    "école centrale de musique"
    ],
-   "matched_label": "Lead Belly",
+   "matched_label": "École Centrale de Marseille",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 125,
-     "sentence": "Cobain was inspired to record the songs after receiving a copy of Lead Belly's Last Sessions from friend Slim Moon; after hearing it, he \"felt a connection to Leadbelly's almost physical expressions of longing and desire.\"",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 173,
-     "sentence": "Cobain introduced the latter by calling Lead Belly his favorite performer, and in a 1993 interview revealed he had been introduced to him from reading the American author William S. Burroughs, saying: \"I remember [Burroughs] saying in an interview, 'These new rock'n'roll kids should just throw away their guitars and listen to something with real soul, like Leadbelly.' I'd never heard about Leadbelly before so I bought a couple of records, and now he turns out to be my absolute favorite of all time in music.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Lead Belly"
-   ],
-   "matched_label": "Lead Belly",
-   "how": "link",
-   "dates": [
-    "1989"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 124,
-     "sentence": "Over two days of recording sessions, on August 20 and 28, 1989, the band recorded four songs also performed by Lead Belly; \"Where Did You Sleep Last Night?\", an instrumental version of \"Grey Goose\", \"Ain't It a Shame\", and \"They Hung Him on a Cross\", the latter of which featured Cobain performing solo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393228328",
-     "n": 172,
-     "sentence": "Nirvana's Unplugged set includes renditions of \"The Man Who Sold the World\", by David Bowie, and the American folk song, \"Where Did You Sleep Last Night\", as adapted by Lead Belly.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=203601966",
+     "n": 4,
+     "sentence": "Après avoir suivi les cours musicaux de l'école centrale de musique de son père, il obtient une bourse d'études pour aller étudier à Paris avec Jean-Baptiste Arban et Antoine François Marmontel.",
      "status": "settled"
     }
    ]

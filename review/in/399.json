@@ -1,74 +1,32 @@
 {
- "key": "Q243837|link|related|wd:Q769966",
- "musician": "Ottorino Respighi",
- "musician_qid": "Q243837",
+ "key": "Q7351847|fact|performed|wd:Q975|",
+ "musician": "Roberto Parra",
+ "musician_qid": "Q7351847",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q769966",
-  "reason": "Claude's stage check: database check: The Giuseppe meant as family is his father; Martucci was his composition teacher.",
+  "role": "performed",
+  "place": "wd:Q975",
+  "reason": "Claude's stage check: database check: The sentence means the Chilean port of San Antonio, but the match is San Antonio, Texas.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q769966",
+ "matched_to": "Q975",
  "facts": [
   {
-   "role": "family",
+   "role": "performed",
    "names_as_read": [
-    "Giuseppe"
+    "San Antonio"
    ],
-   "matched_label": "Giuseppe Martucci",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
-     "n": 5,
-     "sentence": "Iniziò gli studi musicali di pianoforte e violino sotto la guida del padre Giuseppe, per poi frequentare la classe di composizione di Giuseppe Martucci e la classe di violino di Federico Sarti presso il Conservatorio di Bologna, suonare nell'orchestra del Teatro Comunale di Bologna e recarsi in Russia in qualità di prima viola dell'orchestra del Teatro Imperiale a San Pietroburgo per la stagione d'opera italiana; fu in quel contesto che ebbe modo di studiare, per cinque mesi, con Nikolaj Rimskij-Korsakov, con il quale poté apprendere a fondo l'arte della sinfonia orchestrale e del poema sinfonico.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Giuseppe Martucci"
-   ],
-   "matched_label": "Giuseppe Martucci",
+   "matched_label": "San Antonio",
    "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
-     "n": 33,
-     "sentence": "Martucci, a proponent of Bologna's musical life and composer of non-operatic Italian music, became an influential figure for the young Respighi.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Giuseppe Martucci",
-    "Giuseppe"
+   "dates": [
+    "September 1957"
    ],
-   "matched_label": "Giuseppe Martucci",
-   "how": "link",
-   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
-     "n": 32,
-     "sentence": "Four years into his course, Respighi began classes in composition and music history, firstly with Liceo director Giuseppe Martucci and then Luigi Torchi.",
-     "status": "settled"
-    },
-    {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=152786169",
-     "n": 5,
-     "sentence": "Iniziò gli studi musicali di pianoforte e violino sotto la guida del padre Giuseppe, per poi frequentare la classe di composizione di Giuseppe Martucci e la classe di violino di Federico Sarti presso il Conservatorio di Bologna, suonare nell'orchestra del Teatro Comunale di Bologna e recarsi in Russia in qualità di prima viola dell'orchestra del Teatro Imperiale a San Pietroburgo per la stagione d'opera italiana; fu in quel contesto che ebbe modo di studiare, per cinque mesi, con Nikolaj Rimskij-Korsakov, con il quale poté apprendere a fondo l'arte della sinfonia orchestrale e del poema sinfonico.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374198794",
+     "n": 12,
+     "sentence": "In September 1957, he arrived for the first time in the Chilean port of San Antonio, where he was hired to sing with the orchestra of the cabaret Luces del Puerto.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q131814|fact|studied|wd:Q991279|",
- "musician": "Tina Turner",
- "musician_qid": "Q131814",
+ "key": "Q2514348|fact|performed|wd:Q41428|",
+ "musician": "Titica",
+ "musician_qid": "Q2514348",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q991279",
-  "reason": "Claude's stage check: database check: Carver High School is in Brownsville, Tennessee, but the match is Brownsville in Brooklyn, New York.",
+  "role": "performed",
+  "place": "wd:Q41428",
+  "reason": "Claude's stage check: database check: The sentence means the city (Viradão Carioca), but the item is the state of Rio de Janeiro.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q991279",
+ "matched_to": "Q41428",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Brownsville"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Brownsville",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Rio de Janeiro",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392095157",
-     "n": 41,
-     "sentence": "A self-professed tomboy, Bullock joined both the cheerleading squad and the female basketball team at Carver High School in Brownsville, and \"socialized every chance she got\".",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73479494",
+     "n": 13,
+     "sentence": "No Brasil, a cantora angolana tem sido presença constante desde 2012, tendo participado de diversos shows e festivais, como no Viradão Carioca (Rio de Janeiro, 2012), 'Mês da Cultura Independente' (São Paulo, 2015), Favela Sounds (Brasília, 2017), e também em programas de TV de grande audiência, como o Mais Você (2012), Esquenta! (2013), Encontro com Fátima Bernardes (2017)",
      "status": "settled"
     }
    ]

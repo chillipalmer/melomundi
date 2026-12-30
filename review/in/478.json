@@ -1,0 +1,33 @@
+{
+ "key": "Q2078494|fact|born|wd:Q31|",
+ "musician": "Yvonne George",
+ "musician_qid": "Q2078494",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q31",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Uccle, but the fact says only Belgium.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q31",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Belgique"
+   ],
+   "matched_label": "Belgium",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241591947",
+     "n": 0,
+     "sentence": "Yvonne George, nom de scène d'Yvonne Deknop, est une chanteuse et comédienne belge, née le à Uccle (Belgique) et morte le à Gênes (Italie).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

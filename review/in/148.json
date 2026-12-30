@@ -1,32 +1,52 @@
 {
- "key": "Q159933|fact|died|wd:Q159|",
- "musician": "Dimitrie Cantemir",
- "musician_qid": "Q159933",
+ "key": "Q3078740|link|collaborated|wd:Q19826072",
+ "musician": "Galena",
+ "musician_qid": "Q3078740",
  "mark": {
-  "role": "died",
-  "place": "wd:Q159",
-  "reason": "Claude's stage check: database check: The sentence says he died in his village Dmitrovsk, so Russia alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q19826072",
+  "reason": "Claude's stage check: database check: The sentence only reports a new video by Fiki and does not mention Galena or joint work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q159",
+ "matched_to": "Q19826072",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "Rusia"
+    "Фики"
    ],
-   "matched_label": "Russia",
-   "how": "searched",
+   "matched_label": "Fiki",
+   "how": "link",
    "dates": [
-    "21 august 1723"
+    "21 септември"
    ],
    "sentences": [
     {
-     "lang": "ro",
-     "url": "https://ro.wikipedia.org/w/index.php?oldid=18159100",
-     "n": 144,
-     "sentence": "A murit în Rusia, la 21 august 1723, în satul său Dmitrovska (azi Dmitrovsk—Orlovski) după campania lui Petru cel Mare la Marea Caspică în zona Derbent, în urma unui diabet avansat, și a fost înmormântat într-o criptă din biserica Sf.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 22,
+     "sentence": "На 21 септември излиза новото видео на Фики е към песента – „С друг ме бъркаш“.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Фики"
+   ],
+   "matched_label": "Fiki",
+   "how": "link",
+   "dates": [
+    "21 септември"
+   ],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 22,
+     "sentence": "На 21 септември излиза новото видео на Фики е към песента – „С друг ме бъркаш“.",
      "status": "settled"
     }
    ]

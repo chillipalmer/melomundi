@@ -1,30 +1,30 @@
 {
- "key": "Q144622|link|student_of|wd:Q1443884",
- "musician": "Phil Collins",
- "musician_qid": "Q144622",
+ "key": "Q1325652|fact|born|wd:Q200663|",
+ "musician": "Surdas",
+ "musician_qid": "Q1325652",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q1443884",
-  "reason": "Claude's stage check: database check: The item is an American cartoonist, not the drum teacher Frank King.",
+  "role": "born",
+  "place": "wd:Q200663",
+  "reason": "Claude's stage check: database check: The infobox names the village of Sihi, so Faridabad alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1443884",
+ "matched_to": "Q200663",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "Frank King"
+    "Faridabad"
    ],
-   "matched_label": "Frank King",
-   "how": "searched",
+   "matched_label": "Faridabad",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
-     "n": 30,
-     "sentence": "Collins studied drum rudiments under Lloyd Ryan and later under Frank King, and considered this training \"more helpful than anything else because they're used all the time.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392832145",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Gram Sihi, Faridabad, Delhi Sultanate",
      "status": "settled"
     }
    ]

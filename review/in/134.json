@@ -1,32 +1,32 @@
 {
- "key": "Q670717|fact|performed|wd:Q1741|",
- "musician": "Conrad Paumann",
- "musician_qid": "Q670717",
+ "key": "Q1406567|fact|performed|wd:Q98501260|",
+ "musician": "Fernanda de Utrera",
+ "musician_qid": "Q1406567",
  "mark": {
   "role": "performed",
-  "place": "wd:Q1741",
-  "reason": "Claude's stage check: database check: The sentence says only that he came to Vienna, not that he performed there.",
+  "place": "wd:Q98501260",
+  "reason": "Claude's stage check: database check: The sentence means the Torres Bermejas tablao in Madrid, not the castle in Granada.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1741",
+ "matched_to": "Q98501260",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Wien"
+    "Torres Bermejas"
    ],
-   "matched_label": "Vienna",
-   "how": "link",
+   "matched_label": "Torres Bermejas Castle",
+   "how": "searched",
    "dates": [
-    "1452"
+    "1957"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=268111171",
-     "n": 19,
-     "sentence": "So kam er 1451 nach Augsburg und 1452 nach Wien.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175798968",
+     "n": 5,
+     "sentence": "Ambas hermanas iniciaron su andadura profesional en 1957 de la mano de Antonio Mairena, quien las llevó a Madrid para actuar en los tablaos Zambra, El Corral de la Morería, Torres Bermejas y Las Brujas.",
      "status": "settled"
     }
    ]

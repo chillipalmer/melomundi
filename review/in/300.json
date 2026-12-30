@@ -1,32 +1,66 @@
 {
- "key": "Q34086|fact|performed|wd:Q367149|",
- "musician": "Justin Bieber",
- "musician_qid": "Q34086",
+ "key": "Q6006171|link|collaborated|wd:Q31119370",
+ "musician": "Matilde Díaz",
+ "musician_qid": "Q6006171",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q367149",
-  "reason": "Claude's stage check: database check: The sentence means the Avon Theatre in Stratford, but the item is the Stratford Festival company.",
+  "type": "collaborated",
+  "artist": "wd:Q31119370",
+  "reason": "Claude's stage check: database check: Nobile only played in the orchestra on the recordings, which is played_with rather than a shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q367149",
+ "matched_to": "Q31119370",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Avon Theatre"
+    "Eugenio Nobile"
    ],
-   "matched_label": "Stratford Festival of Canada",
-   "how": "link",
+   "matched_label": "Eugenio Nobile",
+   "how": "same name",
    "dates": [
-    "2007"
+    "1946"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 30,
-     "sentence": "In the same year, Bieber busked in front of the Avon Theatre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392066188",
+     "n": 15,
+     "sentence": "In 1946, Díaz travelled to Buenos Aires, where she recorded for RCA Victor with Lucho Bermúdez and an orchestra of Argentine musicians that included Eduardo Armani and Eugenio Nobile.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
+     "n": 8,
+     "sentence": "En 1946 viajó a Buenos Aires junto con Bermúdez, donde realizó grabaciones con una orquesta de músicos argentinos, incluidos Eduardo Armani y Eugenio Nobile, para la RCA Víctor.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Eugenio Nobile"
+   ],
+   "matched_label": "Eugenio Nobile",
+   "how": "same name",
+   "dates": [
+    "1946"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392066188",
+     "n": 15,
+     "sentence": "In 1946, Díaz travelled to Buenos Aires, where she recorded for RCA Victor with Lucho Bermúdez and an orchestra of Argentine musicians that included Eduardo Armani and Eugenio Nobile.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
+     "n": 8,
+     "sentence": "En 1946 viajó a Buenos Aires junto con Bermúdez, donde realizó grabaciones con una orquesta de músicos argentinos, incluidos Eduardo Armani y Eugenio Nobile, para la RCA Víctor.",
      "status": "settled"
     }
    ]

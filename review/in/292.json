@@ -1,32 +1,70 @@
 {
- "key": "Q1191258|link|work_performed_by|wd:Q124294",
- "musician": "Juan del Encina",
- "musician_qid": "Q1191258",
+ "key": "Q745741|link|influenced_by|wd:Q206939",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q124294",
-  "reason": "Claude's stage check: database check: The sentence credits the album to other composers and names no work by Encina.",
+  "type": "influenced_by",
+  "artist": "wd:Q206939",
+  "reason": "Claude's stage check: database check: The sentence states a collaboration with Elvis Costello, not an influence on the band's music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q124294",
+ "matched_to": "Q206939",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Arianna Savall"
+    "Elvis Costello"
    ],
-   "matched_label": "Arianna Savall",
-   "how": "searched",
+   "matched_label": "Elvis Costello",
+   "how": "link",
    "dates": [
-    "1999"
+    "1983"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
-     "n": 116,
-     "sentence": "* 1999 - La Folia, 1490-1701. Corelli, Marais, Martín y Coll, Ortiz, & Anónimos; Jordi Savall; Rolf Lislevand; Michael Behringer; Arianna Savall; Bruno Cocset; Pedro Estevan; and Adela Gonzalez-Campa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 285,
+     "sentence": "Madness collaborated with Elvis Costello in 1983 on a version of their song \"Tomorrow's (Just Another Day)\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Elvis Costello"
+   ],
+   "matched_label": "Elvis Costello",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 285,
+     "sentence": "Madness collaborated with Elvis Costello in 1983 on a version of their song \"Tomorrow's (Just Another Day)\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Elvis Costello"
+   ],
+   "matched_label": "Elvis Costello",
+   "how": "link",
+   "dates": [
+    "1983"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 285,
+     "sentence": "Madness collaborated with Elvis Costello in 1983 on a version of their song \"Tomorrow's (Just Another Day)\".",
      "status": "settled"
     }
    ]

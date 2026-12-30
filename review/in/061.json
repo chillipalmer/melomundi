@@ -1,30 +1,52 @@
 {
- "key": "Q3536517|fact|studied|wd:Q9375937|",
- "musician": "Annamacharya",
- "musician_qid": "Q3536517",
+ "key": "Q5408744|link|played_with|wd:Q3235400",
+ "musician": "Cantores de Híspalis",
+ "musician_qid": "Q5408744",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q9375937",
-  "reason": "Claude's stage check: database check: The sentence means Tirumala, the hill town where he spent his life, but the item is the temple.",
+  "type": "played_with",
+  "artist": "wd:Q3235400",
+  "reason": "Claude's stage check: database check: The item is a Spanish football manager, not the artist on the album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9375937",
+ "matched_to": "Q3235400",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "తిరుమల"
+    "Paco Herrera"
    ],
-   "matched_label": "Tirumala Venkateswara Temple",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Paco Herrera",
+   "how": "link",
+   "dates": [
+    "noviembre de 2010"
+   ],
    "sentences": [
     {
-     "lang": "te",
-     "url": "https://te.wikipedia.org/w/index.php?oldid=4972682",
-     "n": 219,
-     "sentence": "గురువుల వద్ద వైష్ణవ తత్వాలను తెలుసుకొంటూ, ఆళ్వారుల దివ్య ప్రబంధాలను అధ్యయనం చేస్తూ, వేంకటేశ్వరుని కీర్తిస్తూ తిరుమలలోనే అన్నమయ్య జీవితం గడప సాగాడు.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176863124",
+     "n": 16,
+     "sentence": "Artistas que participaron en La Gran Fiesta de las Sevillanas, 35 años de éxitos, Volumen I: El Koala, María Isabel, Junior Míguez, Los Morancos, India Martínez, Decai, David DeMaría, El Arrebato, Fofito, Javier Ruibal, Manolo Escobar, Coro de Julio Pardo, David Bisbal, El Sevilla, Queco, Falín, Pasión Vega, Los Sabandeños, Juan Valderrama, Pastora Soler, Joana Jiménez, Rosa López, Miguel Poveda, José Manuel Soto, Manuel Carrasco, Paco Herrera, Raimundo Amador y José Antonio Rodríguez.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Paco Herrera"
+   ],
+   "matched_label": "Paco Herrera",
+   "how": "same name",
+   "dates": [
+    "noviembre de 2010"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176863124",
+     "n": 16,
+     "sentence": "Artistas que participaron en La Gran Fiesta de las Sevillanas, 35 años de éxitos, Volumen I: El Koala, María Isabel, Junior Míguez, Los Morancos, India Martínez, Decai, David DeMaría, El Arrebato, Fofito, Javier Ruibal, Manolo Escobar, Coro de Julio Pardo, David Bisbal, El Sevilla, Queco, Falín, Pasión Vega, Los Sabandeños, Juan Valderrama, Pastora Soler, Joana Jiménez, Rosa López, Miguel Poveda, José Manuel Soto, Manuel Carrasco, Paco Herrera, Raimundo Amador y José Antonio Rodríguez.",
      "status": "settled"
     }
    ]

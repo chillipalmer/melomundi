@@ -1,32 +1,32 @@
 {
- "key": "Q314765|link|arranged_work_by|wd:Q2897491",
- "musician": "Alessandro Stradella",
- "musician_qid": "Q314765",
+ "key": "Q4848972|fact|born|wd:Q5926048|",
+ "musician": "Bak Sheut-sin",
+ "musician_qid": "Q4848972",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q2897491",
-  "reason": "Claude's stage check: database check: Stradella composed a new prologue for Melani's opera; he did not arrange it.",
+  "role": "born",
+  "place": "wd:Q5926048",
+  "reason": "Claude's stage check: database check: The sentence means the Huangsha district of Guangzhou, but the item is a metro station.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2897491",
+ "matched_to": "Q5926048",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "born",
    "names_as_read": [
-    "Jacopo Melani"
+    "黃沙區"
    ],
-   "matched_label": "Jacopo Melani",
-   "how": "link",
+   "matched_label": "Huangsha station",
+   "how": "searched",
    "dates": [
-    "1668"
+    "1928年5月19日"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153189604",
-     "n": 18,
-     "sentence": "Collaborò agli allestimenti di opere nel palazzo Colonna in Borgo, componendo i prologhi per Il Girello di Jacopo Melani (1668) e L'empio punito di Alessandro Melani.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96028720",
+     "n": 3,
+     "sentence": "白雪仙，本名陳淑良，廣東順德人，1928年5月19日（農曆四月初一）生於廣東省廣州市黃沙區一個梨園家庭，父陳榮為粵劇名伶「小生王」白駒榮，母親為梁葉銓。",
      "status": "settled"
     }
    ]

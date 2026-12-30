@@ -1,30 +1,41 @@
 {
- "key": "Q1145|fact|performed|wd:Q2970188|",
- "musician": "Jean-Philippe Rameau",
- "musician_qid": "Q1145",
+ "key": "Q333333|fact|performed|wd:Q681144|",
+ "musician": "LiSA",
+ "musician_qid": "Q333333",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2970188",
-  "reason": "Claude's stage check: database check: The match is a château in Yonne, but the sentence means La Pouplinière's château at Passy, by Paris.",
+  "place": "wd:Q681144",
+  "reason": "Claude's stage check: database check: The sentences name Zepp Tokyo, but the match is the whole Zepp chain, placed in Sapporo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2970188",
+ "matched_to": "Q681144",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "château de Passy"
+    "Zepp Tokyo",
+    "ZeppTokyo"
    ],
-   "matched_label": "Château de Passy",
+   "matched_label": "Zepp",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "12月23日",
+    "2016年6月11日"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241665868",
-     "n": 161,
-     "sentence": "Ils passent aussi tous les étés au château de Passy acheté par La Pouplinière ; Rameau y tient l'orgue.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
+     "n": 58,
+     "sentence": ":*12月23日、東京・ Zepp Tokyo でワンマンライブ「LiVE is Smile Always〜LiSANTALAND〜」を開催。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
+     "n": 371,
+     "sentence": "2016年6月11日、ZeppTokyoのライブで「ロックヒロイン」の二つ名を背負う覚悟が出来たと報告。",
      "status": "settled"
     }
    ]

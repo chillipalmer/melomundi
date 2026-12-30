@@ -1,37 +1,30 @@
 {
- "key": "Q1988679|link|arranged_work_by|wd:Q378148",
- "musician": "Arnold de Lantins",
- "musician_qid": "Q1988679",
+ "key": "Q5209124|link|teacher_of|wd:Q11575959",
+ "musician": "Daihachi Oguchi",
+ "musician_qid": "Q5209124",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q378148",
-  "reason": "Claude's stage check: database check: Arnold wrote his own mass movements to complement Ciconia's; he did not arrange Ciconia's work.",
+  "type": "teacher_of",
+  "artist": "wd:Q11575959",
+  "reason": "Claude's stage check: database check: The matched item is a Japanese politician (1926-2003), not the San Francisco Taiko Dojo founder.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q378148",
+ "matched_to": "Q11575959",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "teacher_of",
    "names_as_read": [
-    "Johannes Ciconia"
+    "田中誠一"
    ],
-   "matched_label": "Johannes Ciconia",
-   "how": "link",
+   "matched_label": "Seiichi Tanaka",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379233262",
-     "n": 15,
-     "sentence": "Arnold wrote a complete mass, found in Bologna Q15 (all the movements are found in OX 213 although the last two movements are separated &ndash; only the first three movements are found in Bologna 2216), as well as several parts of a composite mass in Bologna Q15, augmenting movements written by Johannes Ciconia.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242459682",
-     "n": 19,
-     "sentence": "Dans le manuscrit de Bologne se trouvent aussi plusieurs parties d'une messe composite, ', complétant les parties écrites par Johannes Ciconia.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=109533577",
+     "n": 23,
+     "sentence": "アメリカ合衆国での和太鼓奏者育成に貢献した「サンフランシスコ太鼓道場」の創設者・田中誠一も小口の弟子であり、北米の和太鼓チーム数は2011年時で300を超えると言われる。",
      "status": "settled"
     }
    ]

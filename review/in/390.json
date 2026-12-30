@@ -1,41 +1,40 @@
 {
- "key": "Q45105|fact|lived|wd:Q385925|",
- "musician": "Oswald von Wolkenstein",
- "musician_qid": "Q45105",
+ "key": "Q2670911|fact|performed|wd:Q11576098|",
+ "musician": "Raquel Meller",
+ "musician_qid": "Q2670911",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q385925",
-  "reason": "Claude's stage check: database check: He only acquired a right of residence there, which the source says he probably seldom used.",
+  "role": "performed",
+  "place": "wd:Q11576098",
+  "reason": "Claude's stage check: database check: The sentence means a music lounge in 1908, not the Madrid clubhouse building of the Gran Peña society.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q385925",
+ "matched_to": "Q11576098",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Neustift",
-    "Neustift Monastery"
+    "La Gran Peña"
    ],
-   "matched_label": "Neustift Abbey",
+   "matched_label": "Sede de la Gran Peña",
    "how": "link",
    "dates": [
-    "1411",
-    "1410"
+    "February 1908",
+    "febrero de 1908"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
-     "n": 33,
-     "sentence": "Nach seiner Rückkehr (1409/1410) aus dem Heiligen Land erwarb er 1411 das Wohnrecht in einem Pfrundhaus des Augustiner-Chorherrenstifts Neustift bei Brixen, das er aber wohl nur selten nutzte.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389148871",
+     "n": 14,
+     "sentence": "Under the tutelage of Oliver, the young singer made her debut in the lounge La Gran Peña in February 1908 under the name La Bella Rachel.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377307471",
-     "n": 15,
-     "sentence": "After his return in 1410, he acquired the right to take up residence in Neustift Monastery, an Augustiner-Chorherren cloister near Brixen.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176437788",
+     "n": 10,
+     "sentence": "Bajo la tutela de Marta Oliver, Paca debutó en el salón La Gran Peña en febrero de 1908 bajo el nombre de La Bella Raquel.",
      "status": "settled"
     }
    ]

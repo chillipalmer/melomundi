@@ -1,32 +1,96 @@
 {
- "key": "Q23215|fact|lived|wd:Q387047|",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q6653685|link|played_with|wd:Q6632165",
+ "musician": "Alexandra Bounxouei",
+ "musician_qid": "Q6653685",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q387047",
-  "reason": "Claude's stage check: database check: The sentence only says she bought and sold a vacation mansion in Malibu, not that she lived there.",
+  "type": "played_with",
+  "artist": "wd:Q6632165",
+  "reason": "Claude's stage check: database check: Sukollawat is the drama's male lead, an actor singing duets for it, not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q387047",
+ "matched_to": "Q6632165",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Malibu"
+    "Sukollawat Kanarot",
+    "เวียร์ ศุกลวัฒน์ คณารศ"
    ],
-   "matched_label": "Malibu",
-   "how": "searched",
+   "matched_label": "Sukollawat Kanaros",
+   "how": "link",
    "dates": [
-    "2015"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 327,
-     "sentence": "In 2015, Adele purchased a $5.2&nbsp;million Mediterranean-style vacation mansion in Malibu, California, and sold it in 2017 for less than its original purchase price, $4.8&nbsp;million.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375260937",
+     "n": 20,
+     "sentence": "She recorded 3 tracks for the drama, 2 duets with the male leading role Sukollawat Kanarot.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375260937",
+     "n": 37,
+     "sentence": "* Pleng Rak Rim Fang Khong, with Sukollawat Kanarot (2007)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375260937",
+     "n": 38,
+     "sentence": "* Bor Hoo Pen Yang, with Sukollawat Kanarot (2007)",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13315055",
+     "n": 15,
+     "sentence": "* เพลงรักริมฝั่งโขง ร้องคู่กับ เวียร์ ศุกลวัฒน์ คณารศ",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13315055",
+     "n": 16,
+     "sentence": "* เพลงบ่ฮู้เป็นหยัง ร้องคู่กับ เวียร์ ศุกลวัฒน์ คณารศ",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sukollawat Kanarot",
+    "เวียร์ ศุกลวัฒน์ คณารศ"
+   ],
+   "matched_label": "Sukollawat Kanaros",
+   "how": "same name",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375260937",
+     "n": 20,
+     "sentence": "She recorded 3 tracks for the drama, 2 duets with the male leading role Sukollawat Kanarot.",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13315055",
+     "n": 15,
+     "sentence": "* เพลงรักริมฝั่งโขง ร้องคู่กับ เวียร์ ศุกลวัฒน์ คณารศ",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13315055",
+     "n": 16,
+     "sentence": "* เพลงบ่ฮู้เป็นหยัง ร้องคู่กับ เวียร์ ศุกลวัฒน์ คณารศ",
      "status": "settled"
     }
    ]

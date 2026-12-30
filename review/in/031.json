@@ -1,32 +1,33 @@
 {
- "key": "Q78475|fact|lived|wd:Q565885|",
- "musician": "Alban Berg",
- "musician_qid": "Q78475",
+ "key": "Q21014318|fact|born|wd:Q15682|",
+ "musician": "Aurelio Sellés",
+ "musician_qid": "Q21014318",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q565885",
-  "reason": "Claude's stage check: database check: The sentence means Auen near Schiefling in Carinthia, Austria, but the item is Auen in Germany.",
+  "role": "born",
+  "place": "wd:Q15682",
+  "reason": "Claude's stage check: database check: The sentence gives the street, Calle Santa María in Cádiz, and the fact says only Cádiz.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q565885",
+ "matched_to": "Q15682",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Auen"
+    "Cádiz"
    ],
-   "matched_label": "Auen",
-   "how": "searched",
+   "matched_label": "Cádiz",
+   "how": "link",
    "dates": [
-    "1932"
+    "4 de noviembre de 1887",
+    "1887"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272166905",
-     "n": 40,
-     "sentence": "Im gleichen Jahr ersteigerte sich der Komponist ein Haus in Auen (Gemeinde Schiefling am Wörthersee) in Kärnten, das „Waldhaus“, in dem er nun den Großteil des Jahres lebte und in Ruhe arbeiten konnte.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176311192",
+     "n": 1,
+     "sentence": "Aurelio Sellés nació en la Calle Santa María de Cádiz en 1887, hijo de José y Josefa, matrimonio originario de Altea, siendo el menor de veintidós hermanos.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,40 @@
 {
- "key": "Q208537|fact|performed|wd:Q81398|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q6444994|fact|born|wd:Q80051|",
+ "musician": "Şakiro",
+ "musician_qid": "Q6444994",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q81398",
-  "reason": "Claude's stage check: database check: The sentence says only that a work was premiered in Acapulco, not that Casals performed there.",
+  "role": "born",
+  "place": "wd:Q80051",
+  "reason": "Claude's stage check: database check: The sentences name the village of Navik in the Zêtka district, so Ağrı Province alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q81398",
+ "matched_to": "Q80051",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Acapulco"
+    "Agirî"
    ],
-   "matched_label": "Acapulco",
-   "how": "searched",
+   "matched_label": "Ağrı Province",
+   "how": "link",
    "dates": [
-    "1960"
+    "25 Kanûna paşîn 1936",
+    "1936"
    ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 759,
-     "sentence": "L'estrena completa tingué lloc a Acapulco el 1960, en homenatge al suport de Mèxic als exiliats republicans.",
+     "lang": "ku",
+     "url": "https://ku.wikipedia.org/w/index.php?oldid=2038801",
+     "n": 1,
+     "sentence": "25 Kanûna paşîn 1936, Zêtka, Agirî – m.",
+     "status": "settled"
+    },
+    {
+     "lang": "ku",
+     "url": "https://ku.wikipedia.org/w/index.php?oldid=2038801",
+     "n": 8,
+     "sentence": "Şakirê Bedihê Mîr Mihê di sala 1936an de li gunde Navikê ku gundekî navçeya Zêtka ya bi ser parêzgeha Agirîyê ye, ji dayîk bûye.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q114114977|link|influenced_by|wd:Q36844",
- "musician": "Ice Spice",
- "musician_qid": "Q114114977",
+ "key": "Q451858|fact|died|wd:Q34692|",
+ "musician": "King Tubby",
+ "musician_qid": "Q451858",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q36844",
-  "reason": "Claude's stage check: database check: She calls Rihanna an inspiration for a vibe of beauty, not for her music.",
+  "role": "died",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence says Duhaney Park, Kingston, so Kingston alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q36844",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "died",
    "names_as_read": [
-    "Rihanna"
+    "Kingston"
    ],
-   "matched_label": "Rihanna",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Kingston",
+   "how": "searched",
+   "dates": [
+    "6 February 1989"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385425976",
-     "n": 78,
-     "sentence": "She has also called Erykah Badu, Rihanna, Taylor Swift, and Lauryn Hill inspirations because of their \"graceful angelic vibe of timeless beauty\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
+     "n": 52,
+     "sentence": "King Tubby was shot dead on 6 February 1989, outside his home in Duhaney Park, Kingston, upon returning from a session at his Waterhouse studio.",
      "status": "settled"
     }
    ]

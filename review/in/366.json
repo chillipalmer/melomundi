@@ -1,30 +1,30 @@
 {
- "key": "Q108278|fact|born|wd:Q1205|",
- "musician": "Michael Praetorius",
- "musician_qid": "Q108278",
+ "key": "Q175195|link|collaborated|wd:Q1676898",
+ "musician": "Peter Gabriel",
+ "musician_qid": "Q175195",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1205",
-  "reason": "Claude's stage check: database check: The sentence names Creuzburg as the site of his birth house, so Thuringia alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q1676898",
+  "reason": "Claude's stage check: database check: The sentence names the band Bayete, and the item is one person, its singer Jabu Khanyile.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1205",
+ "matched_to": "Q1676898",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Thüringen"
+    "Bayete"
    ],
-   "matched_label": "Thuringia",
+   "matched_label": "Jabu Khanyile",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
-     "n": 2,
-     "sentence": "[[Datei:Creuzburg geburtshaus praetorius 20051009.jpg|mini|Hinweistafel vor dem Grundstück des am 24.&nbsp;September 1634 durch Brand zerstörten Geburtshauses von Praetorius in Creuzburg, die 2025 erneuert wurde]] Michael Praetorius war der in Thüringen geborene jüngste Sohn unter den sechs Kindern des streng lutherischen Pfarrers Michael Schulteis.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 283,
+     "sentence": "Gabriel is known for choosing top-flight collaborators, from co-producers such as Ezrin, Fripp, Lillywhite and Lanois to musicians such as Natalie Merchant, Elizabeth Fraser, L. Shankar, Trent Reznor, Youssou N'Dour, Larry Fast, Nusrat Fateh Ali Khan, Sinéad O'Connor, Kate Bush, Ane Brun, Paula Cole, John Giblin, Dave Gregory, Peter Hammill, Papa Wemba, Manu Katché, Bayete, Milton Nascimento, Phil Collins, Stewart Copeland and OneRepublic.",
      "status": "settled"
     }
    ]

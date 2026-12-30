@@ -1,59 +1,32 @@
 {
- "key": "Q11998|link|played_with|wd:Q7611794",
- "musician": "Kylie Minogue",
- "musician_qid": "Q11998",
+ "key": "Q732505|link|has_member|wd:Q558085",
+ "musician": "Oreskaband",
+ "musician_qid": "Q732505",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7611794",
-  "reason": "Claude's stage check: database check: The sentence makes Anderson her producer and musical director and does not say they performed together.",
+  "type": "has_member",
+  "artist": "wd:Q558085",
+  "reason": "Claude's stage check: database check: The item is an illustrator, not the band's bassist Tomi.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7611794",
+ "matched_to": "Q558085",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Steve Anderson"
+    "Tomi"
    ],
-   "matched_label": "Steve Anderson",
-   "how": "link",
+   "matched_label": "Tomi Ungerer",
+   "how": "searched",
    "dates": [
-    "1994"
+    "2003-2020"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
-     "n": 106,
-     "sentence": "It was produced by dance music producers the Brothers in Rhythm, namely Dave Seaman and Steve Anderson, who had previously produced \"Finer Feelings\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
-     "n": 242,
-     "sentence": "It was produced by British record producer Steve Anderson and Colin Elliot.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Steve Anderson"
-   ],
-   "matched_label": "Steve Anderson",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
-     "n": 106,
-     "sentence": "It was produced by dance music producers the Brothers in Rhythm, namely Dave Seaman and Steve Anderson, who had previously produced \"Finer Feelings\". As of 2015, Anderson continued to be Minogue's musical director.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372516031",
+     "n": 44,
+     "sentence": "*Tomi - bass and vocals (2003-2020)",
      "status": "settled"
     }
    ]

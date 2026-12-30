@@ -1,32 +1,30 @@
 {
- "key": "Q1450|link|played_with|wd:Q5218605",
- "musician": "Bruno Mars",
- "musician_qid": "Q1450",
+ "key": "Q96375829|fact|performed|wd:Q5018060|",
+ "musician": "DJ Lag",
+ "musician_qid": "Q96375829",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5218605",
-  "reason": "Claude's stage check: database check: The item is Daniel Rodríguez, an American singer, not the conga player and percussionist in Mars's band.",
+  "role": "performed",
+  "place": "wd:Q5018060",
+  "reason": "Claude's stage check: database check: The item is a New York club, while the sentence means the Cake Shop in Seoul.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5218605",
+ "matched_to": "Q5018060",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Daniel Rodriguez"
+    "Cake Shop"
    ],
-   "matched_label": "Daniel Rodríguez",
+   "matched_label": "Cake Shop NYC",
    "how": "searched",
-   "dates": [
-    "2026–present"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
-     "n": 298,
-     "sentence": "* Daniel Rodriguez&nbsp;– congas, percussion (2026–present)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386464266",
+     "n": 11,
+     "sentence": "In late 2016 at the age of 21, DJ Lag made his live global debut at the Unsound Festival in Poland and finishing up at Seoul's Cake Shop nearly a month later.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,39 @@
 {
- "key": "Q76485|fact|active|wd:Q707357|",
- "musician": "Johann Pachelbel",
- "musician_qid": "Q76485",
+ "key": "Q1786810|link|collaborated|wd:Q17362916",
+ "musician": "Lords of Acid",
+ "musician_qid": "Q1786810",
  "mark": {
-  "role": "active",
-  "place": "wd:Q707357",
-  "reason": "Claude's stage check: database check: He was organist of St. Lorenz in Altdorf, but the item is the church in Nuremberg.",
+  "type": "collaborated",
+  "artist": "wd:Q17362916",
+  "reason": "Claude's stage check: database check: Zak Bagans is a television host guesting on one track, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q707357",
+ "matched_to": "Q17362916",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "St. Lorenz church"
+    "Zak Bagans"
    ],
-   "matched_label": "St. Lawrence",
-   "how": "searched",
+   "matched_label": "Zak Bagans",
+   "how": "link",
    "dates": [
-    "1669"
+    "2012"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
-     "n": 15,
-     "sentence": "He received his primary education in St. Lorenz Hauptschule and the Auditorio Aegediano in Nuremberg, then on 29 June 1669, he became a student at the University of Altdorf, where he was also appointed organist of St. Lorenz church the same year.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391728347",
+     "n": 9,
+     "sentence": "Tracks on the album included \"Children of Acid\", \"Paranormal Energy\" with Zak Bagans, and \"Pop That Tooshie\" with Alana Evans.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=235847836",
+     "n": 17,
+     "sentence": "Les chansons sur l'album incluent ', ' avec Zak Bagans, et ' avec Alana Evans.",
      "status": "settled"
     }
    ]

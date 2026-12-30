@@ -1,30 +1,32 @@
 {
- "key": "Q726953|link|work_performed_by|wd:Q314799",
- "musician": "Chevalier de Saint-Georges",
- "musician_qid": "Q726953",
+ "key": "Q543737|link|played_with|wd:Q6777689",
+ "musician": "Eric Bogle",
+ "musician_qid": "Q543737",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q314799",
-  "reason": "Claude's stage check: database check: The player at a Paris concert is not the Spanish friar-composer Antonio Soler of this item, who lived at El Escorial.",
+  "type": "played_with",
+  "artist": "wd:Q6777689",
+  "reason": "Claude's stage check: database check: The sentence only puts them on the bill of the same night, not playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q314799",
+ "matched_to": "Q6777689",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "played_with",
    "names_as_read": [
-    "Antonio Soler"
+    "Martyn Wyndham-Read"
    ],
-   "matched_label": "Antonio Soler",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Martyn Wyndham-Read",
+   "how": "searched",
+   "dates": [
+    "27 June"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242590556",
-     "n": 205,
-     "sentence": "À cette liste, on peut ajouter un concerto pour clarinette, créé au Concert Spirituel des Tuileries le , avec Antonio Soler au clavier.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393298400",
+     "n": 42,
+     "sentence": "This featured a Saturday Night Special on 27 June with Martyn Wyndham-Read, Johnny Collins and Les Sullivan in Watford, the closest venue to London.",
      "status": "settled"
     }
    ]

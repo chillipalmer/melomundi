@@ -1,30 +1,32 @@
 {
- "key": "Q192185|link|influenced_by|wd:Q187192",
- "musician": "Aaron Copland",
- "musician_qid": "Q192185",
+ "key": "Q10681|fact|performed|wd:Q7088984|",
+ "musician": "Alan Stivell",
+ "musician_qid": "Q10681",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q187192",
-  "reason": "Claude's stage check: database check: He was only excited to be close to this French music; no influence of Satie on his own is stated.",
+  "role": "performed",
+  "place": "wd:Q7088984",
+  "reason": "Claude's stage check: database check: The concert was at the Olympia in Paris, but the item is the Olympia Theater in Miami.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q187192",
+ "matched_to": "Q7088984",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Satie"
+    "Olympia theater"
    ],
-   "matched_label": "Erik Satie",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Olympia Theater",
+   "how": "searched",
+   "dates": [
+    "28 February 1972"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
-     "n": 222,
-     "sentence": "During his studies with Boulanger in Paris, Copland was excited to be so close to the new post-Impressionistic French music of Ravel, Roussel, and Satie, as well as Les Six, a group that included Milhaud, Poulenc, and Honegger.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364123718",
+     "n": 25,
+     "sentence": "On 28 February 1972, Stivell performed a concert in the Olympia theater, a famous music hall in Paris, where Alan and his band played music combining traditional Celtic music with modern sounds (electric guitar, drums, etc.).",
      "status": "settled"
     }
    ]

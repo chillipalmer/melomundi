@@ -1,57 +1,32 @@
 {
- "key": "Q208537|link|played_with|wd:Q724969",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q720649|link|collaborated|wd:Q18164345",
+ "musician": "Shy FX",
+ "musician_qid": "Q720649",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q724969",
-  "reason": "Claude's stage check: database check: The sentence only reports a meeting with Tovey, not making music together.",
+  "type": "collaborated",
+  "artist": "wd:Q18164345",
+  "reason": "Claude's stage check: database check: The sentence means the vocalist Di (Dianne Joseph), but the item is the trio Truce.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q724969",
+ "matched_to": "Q18164345",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Donald Francis Tovey"
+    "Di"
    ],
-   "matched_label": "Donald Tovey",
-   "how": "searched",
+   "matched_label": "Truce",
+   "how": "link",
    "dates": [
-    "1934"
+    "2001"
    ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 248,
-     "sentence": "El moment més destacat de la seva primera visita fou la trobada amb el pianista i compositor Donald Francis Tovey.",
-     "status": "settled"
-    },
-    {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 424,
-     "sentence": "Durant aquests anys, Casals també recuperà gradualment l'amistat amb Donald Francis Tovey, després de la ruptura de 1912.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Donald Francis Tovey"
-   ],
-   "matched_label": "Donald Tovey",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 248,
-     "sentence": "El moment més destacat de la seva primera visita fou la trobada amb el pianista i compositor Donald Francis Tovey.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375699233",
+     "n": 5,
+     "sentence": "Throughout his career, he has collaborated with T Power, both as Ebony Dubsters and Shy FX and T Power; their 2001 breakthrough track \"Shake Ur Body\" with vocalist Di (real name Dianne Joseph) was a number 7 hit in the UK Singles Chart.",
      "status": "settled"
     }
    ]

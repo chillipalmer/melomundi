@@ -1,56 +1,32 @@
 {
- "key": "Q185647|link|work_performed_by|wd:Q947291",
- "musician": "Alexander Scriabin",
- "musician_qid": "Q185647",
+ "key": "Q810016|link|played_with|wd:Q7148998",
+ "musician": "Basil Coetzee",
+ "musician_qid": "Q810016",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q947291",
-  "reason": "Claude's stage check: database check: The sentence only says Scriabin studied under Safonov, not that Safonov performed his work.",
+  "type": "played_with",
+  "artist": "wd:Q7148998",
+  "reason": "Claude's stage check: database check: The item is an Australian bassist, not the South African who co-founded Sabenza with Coetzee.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q947291",
+ "matched_to": "Q7148998",
  "facts": [
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "Vasily Safonov",
-    "Василий Ильич Сафонов"
+    "Paul Abrahams"
    ],
-   "matched_label": "Vasily Safonov",
+   "matched_label": "Paul Abrahams",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1986"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391075446",
-     "n": 30,
-     "sentence": "Scriabin later studied at the Moscow Conservatory under Anton Arensky, Sergei Taneyev, and Vasily Safonov.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
-     "n": 85,
-     "sentence": "Обучаясь на последнем курсе кадетского корпуса, Скрябин поступил в Московскую консерваторию в классы фортепиано Василия Ильича Сафонова и композиции Антона Степановича Аренского.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Vasily Safonov"
-   ],
-   "matched_label": "Vasily Safonov",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391075446",
-     "n": 30,
-     "sentence": "Scriabin later studied at the Moscow Conservatory under Anton Arensky, Sergei Taneyev, and Vasily Safonov.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368951000",
+     "n": 13,
+     "sentence": "In 1986, he founded the band Sabenza with Paul Abrahams, James Kibby and Vic Higgins.",
      "status": "settled"
     }
    ]

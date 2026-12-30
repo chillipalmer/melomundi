@@ -1,64 +1,30 @@
 {
- "key": "Q106434|link|work_performed_by|wd:Q40331394",
- "musician": "Max Bruch",
- "musician_qid": "Q106434",
+ "key": "Q330159|link|influenced|wd:Q638331",
+ "musician": "Pepe Marchena",
+ "musician_qid": "Q330159",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q40331394",
-  "reason": "Claude's stage check: database check: The sentences say the Sutro sisters commissioned the concerto and that the score was later found, not that Ottilie performed it.",
+  "type": "influenced",
+  "artist": "wd:Q638331",
+  "reason": "Claude's stage check: database check: The sentence means the flamenco singer Arcángel, but the item is an American rapper.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q40331394",
+ "matched_to": "Q638331",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "influenced",
    "names_as_read": [
-    "Ottilie Sutro"
+    "Arcángel"
    ],
-   "matched_label": "Ottilie Sutro",
-   "how": "searched",
+   "matched_label": "Arcángel",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
-     "n": 284,
-     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
-     "status": "settled"
-    },
-    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
-     "n": 67,
-     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Ottilie Sutro"
-   ],
-   "matched_label": "Ottilie Sutro",
-   "how": "searched",
-   "dates": [
-    "29. Dezember 1916"
-   ],
-   "sentences": [
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
-     "n": 284,
-     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
-     "n": 67,
-     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1331015753",
+     "n": 36,
+     "sentence": "His influence was claimed by several outstanding singers, including Enrique Morente, Mayte Martín or Arcángel.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q726953|fact|lived|osm:way:32879219|",
- "musician": "Chevalier de Saint-Georges",
- "musician_qid": "Q726953",
+ "key": "Q5351010|link|has_member|wd:Q1282759",
+ "musician": "El Chicano",
+ "musician_qid": "Q5351010",
  "mark": {
-  "role": "lived",
-  "place": "osm:way:32879219",
-  "reason": "Claude's stage check: database check: The address is in Lille, but the geocoded point is by Ronchin, about 3 km south of the old city.",
+  "type": "has_member",
+  "artist": "wd:Q1282759",
+  "reason": "Claude's stage check: database check: The drummer Eddie Avila of El Chicano is matched to a Puerto Rican rapper.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:32879219",
+ "matched_to": "Q1282759",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "550, Rue Notre-Dame"
+    "Eddie Avila"
    ],
-   "matched_label": "550, Rue Notre-Dame",
-   "how": "address",
+   "matched_label": "Eddie Ávila",
+   "how": "searched",
    "dates": [
-    "1791"
+    "2010–present"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
-     "n": 315,
-     "sentence": "In 1791, he lived at 550, Rue Notre-Dame, Lille.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764076",
+     "n": 17,
+     "sentence": "* Eddie Avila, drums (2010–present)",
      "status": "settled"
     }
    ]

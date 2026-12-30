@@ -1,52 +1,30 @@
 {
- "key": "Q4214|link|work_performed_by|wd:Q7398700",
- "musician": "Adam de la Halle",
- "musician_qid": "Q4214",
+ "key": "Q28598814|fact|studied|wd:Q4118876|",
+ "musician": "Alem",
+ "musician_qid": "Q28598814",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q7398700",
-  "reason": "Claude's stage check: database check: The sentence names Gareth Koch, but the item is the group Saffire.",
+  "role": "studied",
+  "place": "wd:Q4118876",
+  "reason": "Claude's stage check: database check: The academy is in Chelyabinsk, Russia, but the match is the Academy of Arts in Cairo, Egypt.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7398700",
+ "matched_to": "Q4118876",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "studied",
    "names_as_read": [
-    "Gareth Koch"
+    "Мәдениет және өнер академиясы"
    ],
-   "matched_label": "Saffire",
+   "matched_label": "Academy of Arts",
    "how": "searched",
-   "dates": [
-    "1998"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388923695",
-     "n": 54,
-     "sentence": "* 1998 – \"Robin Loves Me\" arranged for solo guitar (and performed by) Gareth Koch as the final track of his \"Carmina Burana\" CD released by ABC Classics in 2006.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Gareth Koch"
-   ],
-   "matched_label": "Saffire",
-   "how": "searched",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388923695",
-     "n": 54,
-     "sentence": "* 1998 – \"Robin Loves Me\" arranged for solo guitar (and performed by) Gareth Koch as the final track of his \"Carmina Burana\" CD released by ABC Classics in 2006.",
+     "lang": "kk",
+     "url": "https://kk.wikipedia.org/w/index.php?oldid=3537566",
+     "n": 43,
+     "sentence": "Ресейдегі Челябі қаласында Мәдениет және өнер академиясын аяқтаған, сонымен қатар музыка мектебінің домбыра классында оқыған.",
      "status": "settled"
     }
    ]

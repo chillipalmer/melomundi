@@ -1,30 +1,47 @@
 {
- "key": "Q1203|fact|lived|wd:Q24826|",
- "musician": "John Lennon",
- "musician_qid": "Q1203",
+ "key": "Q599296|fact|born|wd:Q594405|",
+ "musician": "Luis Alberti",
+ "musician_qid": "Q599296",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q24826",
-  "reason": "Claude's stage check: database check: The sentence gives the address 9 Newcastle Road, Liverpool, and the fact gives only Liverpool.",
+  "role": "born",
+  "place": "wd:Q594405",
+  "reason": "Claude's stage check: database check: The sentences mean the town of La Vega, but the item is La Vega Province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q24826",
+ "matched_to": "Q594405",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Liverpool"
+    "La Vega"
    ],
-   "matched_label": "Liverpool",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "La Vega Province",
+   "how": "link",
+   "dates": [
+    "6 April 1906",
+    "6 de abril de 1906"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393484932",
-     "n": 26,
-     "sentence": "His father was often away from home but sent regular pay cheques to 9Newcastle Road, Liverpool, where Lennon lived with his mother; the cheques stopped when he went absent without leave in February 1944.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376967336",
+     "n": 1,
+     "sentence": "Born Luis Felipe Alberti Mieses in La Vega, Dominican Republic, he is descended from a family full of musicians.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175497532",
+     "n": 0,
+     "sentence": "Luis Felipe Alberti Mieses (La Vega, República Dominicana, 6 de abril de 1906 – Santiago de los Caballeros, 26 de enero de 1976) fue un músico, arreglista, director y compositor dominicano.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175497532",
+     "n": 2,
+     "sentence": "Luis Alberti nació en La Vega, descendiente de una familia donde el oficio de músico no era algo extraño .",
      "status": "settled"
     }
    ]

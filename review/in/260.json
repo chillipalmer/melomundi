@@ -1,30 +1,32 @@
 {
- "key": "Q3807830|link|collaborated|wd:Q3826298",
- "musician": "Jehan le Cuvelier d'Arras",
- "musician_qid": "Q3807830",
+ "key": "Q333333|fact|lived|wd:Q45798|",
+ "musician": "LiSA",
+ "musician_qid": "Q333333",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3826298",
-  "reason": "Claude's stage check: database check: A song addressed to Lambert Ferri is not a work made together with him.",
+  "role": "lived",
+  "place": "wd:Q45798",
+  "reason": "Claude's stage check: database check: The item is Gifu city, but 岐阜 beside 沖縄 here means her home prefecture, not the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3826298",
+ "matched_to": "Q45798",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Lambert Ferri"
+    "岐阜"
    ],
-   "matched_label": "Lambert Ferri",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Gifu",
+   "how": "searched",
+   "dates": [
+    "中2"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378320724",
-     "n": 23,
-     "sentence": "* (also addressed to Lambert Ferri)",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
+     "n": 17,
+     "sentence": "以降、沖縄の母親の知人宅に身を預けてレッスンに励むも、中2で岐阜に帰郷。",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q23215|link|influenced_by|wd:Q1933051",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q2296660|fact|performed|wd:Q60|",
+ "musician": "Andrea",
+ "musician_qid": "Q2296660",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1933051",
-  "reason": "Claude's stage check: database check: The sentence states only admiration for the band, not an influence on her music.",
+  "role": "performed",
+  "place": "wd:Q60",
+  "reason": "Claude's stage check: database check: The sentence only lists cities the singer visited and does not say she performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1933051",
+ "matched_to": "Q60",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Alabama Shakes"
+    "Ню Йорк"
    ],
-   "matched_label": "Alabama Shakes",
+   "matched_label": "New York City",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 259,
-     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114880",
+     "n": 61,
+     "sentence": "Ето някои от градовете, които певицата посети: Ню Йорк, Торонто, Канада.",
      "status": "settled"
     }
    ]

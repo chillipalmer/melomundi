@@ -1,32 +1,42 @@
 {
- "key": "Q15897|fact|performed|wd:Q1133749|",
- "musician": "Amy Winehouse",
- "musician_qid": "Q15897",
+ "key": "Q31766865|fact|born|wd:Q28448|",
+ "musician": "Bishnu Majhi",
+ "musician_qid": "Q31766865",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1133749",
-  "reason": "Claude's stage check: database check: She sang at Rock in Rio Lisboa in Portugal, but the item and coordinates are the festival in Rio de Janeiro.",
+  "role": "born",
+  "place": "wd:Q28448",
+  "reason": "Claude's stage check: database check: The sentence names Ratnapur VDC in Syangja District, but the fact gives only the district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1133749",
+ "matched_to": "Q28448",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Rock in Rio Lisboa"
+    "Syangja",
+    "Syangja District",
+    "स्याङ्जा जिल्ला"
    ],
-   "matched_label": "Rock in Rio",
+   "matched_label": "Syangja District",
    "how": "link",
    "dates": [
-    "May 2008"
+    "26 June 1986",
+    "२०४३ साल असार १२"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
-     "n": 127,
-     "sentence": "Although her father, manager and various members of her touring team reportedly tried to dissuade her, Winehouse performed at the Rock in Rio Lisboa festival in Portugal in May 2008.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373160830",
+     "n": 4,
+     "sentence": "Born to a poor family in rural Syangja, she was educated up to the fifth grade, and started singing at public events aged 13.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373160830",
+     "n": 7,
+     "sentence": "Majhi was born to father, Tara Bahadur Majhi, and mother, Dharma Kumari, on 26 June 1986 (12 Ashad 2043 BS) in Ratnapur VDC of Syangja District in Nepal.",
      "status": "settled"
     }
    ]

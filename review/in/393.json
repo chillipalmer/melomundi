@@ -1,32 +1,30 @@
 {
- "key": "Q45105|link|work_performed_by|wd:Q560573",
- "musician": "Oswald von Wolkenstein",
- "musician_qid": "Q45105",
+ "key": "Q2117780|link|performed_work_by|wd:Q360663",
+ "musician": "Reginaldo Rossi",
+ "musician_qid": "Q2117780",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q560573",
-  "reason": "Claude's stage check: database check: The performer is the Paul Hofhaimer Consort, an ensemble, not the Renaissance organist.",
+  "type": "performed_work_by",
+  "artist": "wd:Q360663",
+  "reason": "Claude's stage check: database check: F. Thomas is a Brazilian songwriting credit, not the American actor Thomas F. Wilson.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q560573",
+ "matched_to": "Q360663",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Paul Hofhaimer Consort"
+    "F. Thomas"
    ],
-   "matched_label": "Paul Hofhaimer",
-   "how": "link",
-   "dates": [
-    "1997"
-   ],
+   "matched_label": "Thomas F. Wilson",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
-     "n": 416,
-     "sentence": "* Ich spür ein Tier. Interpreten: Paul Hofhaimer Consort, Michael Seywald (Leitung).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379485533",
+     "n": 41,
+     "sentence": "* Tô doidão (Picket e F. Thomas)",
      "status": "settled"
     }
    ]

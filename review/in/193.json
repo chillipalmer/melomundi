@@ -1,52 +1,32 @@
 {
- "key": "Q15869|link|collaborated|wd:Q441600",
- "musician": "Freddie Mercury",
- "musician_qid": "Q15869",
+ "key": "Q3186448|fact|performed|wd:Q2807|",
+ "musician": "José María Iparraguirre",
+ "musician_qid": "Q3186448",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q441600",
-  "reason": "Claude's stage check: database check: The sentence places the work with Edney in concert, which is playing together, not a shared credit.",
+  "role": "performed",
+  "place": "wd:Q2807",
+  "reason": "Claude's stage check: database check: The sentence only says he went to Madrid, not that he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q441600",
+ "matched_to": "Q2807",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Spike Edney"
+    "Madril"
    ],
-   "matched_label": "Spike Edney",
-   "how": "link",
+   "matched_label": "Madrid",
+   "how": "searched",
    "dates": [
-    "1985"
+    "1853"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
-     "n": 120,
-     "sentence": "From 1982 Mercury collaborated with Morgan Fisher (who performed with Queen in concert during the Hot Space leg), and from 1985 onward Mercury collaborated with Mike Moran (in the studio) and Spike Edney (in concert).",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Spike Edney"
-   ],
-   "matched_label": "Spike Edney",
-   "how": "link",
-   "dates": [
-    "1985"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
-     "n": 120,
-     "sentence": "From 1982 Mercury collaborated with Morgan Fisher (who performed with Queen in concert during the Hot Space leg), and from 1985 onward Mercury collaborated with Mike Moran (in the studio) and Spike Edney (in concert).",
+     "lang": "eu",
+     "url": "https://eu.wikipedia.org/w/index.php?oldid=12009122",
+     "n": 21,
+     "sentence": "Bilbora iritsi eta Madrila joan zen.",
      "status": "settled"
     }
    ]

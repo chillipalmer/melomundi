@@ -1,30 +1,46 @@
 {
- "key": "Q81752|link|student_of|wd:Q1090017",
- "musician": "Anton Bruckner",
- "musician_qid": "Q81752",
+ "key": "Q727249|fact|active|wd:Q1795769|",
+ "musician": "Carlinhos Brown",
+ "musician_qid": "Q727249",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q1090017",
-  "reason": "Claude's stage check: database check: The item is a German historian born in 1820, not Bruckner's schoolmaster and organist.",
+  "role": "active",
+  "place": "wd:Q1795769",
+  "reason": "Claude's stage check: database check: The item is a municipality in inland Bahia, not the Candeal neighbourhood of Salvador.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1090017",
+ "matched_to": "Q1795769",
  "facts": [
   {
-   "role": "student_of",
+   "role": "active",
    "names_as_read": [
-    "Johann Baptist Weiß"
+    "Candeal"
    ],
-   "matched_label": "Johann Baptist Weiss",
+   "matched_label": "Candeal",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1994"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660602",
-     "n": 22,
-     "sentence": "The schoolmaster, Johann Baptist Weiß, was a music enthusiast and respected organist.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381740585",
+     "n": 33,
+     "sentence": "Carlinhos Brown remains active in the Salvador da Bahía community, founding the Pracatum Music School in the Candeal neighborhood in 1994 as a non-profit organization dedicated to education, cultural, and community development programs in the city, including a professional music school.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73584659",
+     "n": 47,
+     "sentence": "Naquela época, o músico se dividia entre a carreira internacional, que tem uma base sólida principalmente na Europa, seus projetos sociais no bairro do Candeal, em Salvador, além dos projetos culturais, shows, produção de discos e trilhas para espetáculos de dança, filmes, dentre outras produções.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73584659",
+     "n": 82,
+     "sentence": "No Candeal, Carlinhos implementou o projeto \"Tá Rebocado\", de urbanização e saneamento do bairro, que recebeu, em 2002, o Certificado de Melhores Práticas do Programa de Assentamentos Humanos das Nações Unidas/UN-Habitat.",
      "status": "settled"
     }
    ]

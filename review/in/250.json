@@ -1,30 +1,32 @@
 {
- "key": "Q41555|link|work_arranged_by|wd:Q66931",
- "musician": "Jacques Offenbach",
- "musician_qid": "Q41555",
+ "key": "Q1155712|link|has_member|wd:Q6764837",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q66931",
-  "reason": "Claude's stage check: database check: The item is the German media mogul Bernhard Wolff (1811-1879), not the arranger of Offenbach's music.",
+  "type": "has_member",
+  "artist": "wd:Q6764837",
+  "reason": "Claude's stage check: database check: The item is a Colombian footballer, not the percussionist \"Papaíto\".",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q66931",
+ "matched_to": "Q6764837",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "has_member",
    "names_as_read": [
-    "Bernhard Wolff"
+    "Mario Muñoz \"Papaíto\""
    ],
-   "matched_label": "Bernhard Wolff",
+   "matched_label": "Mario Muñoz",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1961"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
-     "n": 286,
-     "sentence": "** La Vie parisienne, arrangée par Antal Doráti puis par Bernhard Wolff.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 118,
+     "sentence": "En 1961, se reincorpora Celio González y se une al grupo Emilio Domínguez \"El Jarocho\", grabando su primer tema el 10 de octubre, el porro-merengue de Lucho Bermúdez \"Nochebuena\". Ingresa a la agrupación como percusionista Mario Muñoz \"Papaíto\".",
      "status": "settled"
     }
    ]

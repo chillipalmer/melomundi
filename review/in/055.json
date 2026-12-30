@@ -1,30 +1,32 @@
 {
- "key": "Q210962|fact|studied|wd:Q2983853|",
- "musician": "André Grétry",
- "musician_qid": "Q210962",
+ "key": "Q4967394|fact|born|wd:Q203301|",
+ "musician": "Bright Chimezie",
+ "musician_qid": "Q4967394",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q2983853",
-  "reason": "Claude's stage check: database check: The Collège de Liège was in Rome, but the item is a Jesuit school in Liège.",
+  "role": "born",
+  "place": "wd:Q203301",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Ekeoba village, Umuahia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2983853",
+ "matched_to": "Q203301",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Collège de Liège"
+    "Umuahia"
    ],
-   "matched_label": "Collège en Isle",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Umuahia",
+   "how": "link",
+   "dates": [
+    "October 1, 1960"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369190537",
-     "n": 9,
-     "sentence": "In Rome he went to the Collège de Liège.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386344050",
+     "n": 4,
+     "sentence": "Bright Chimezie was born into the family of Reverend and Mrs. Ezekiel Iromuoh of Ekeoba village, Umuahia, the capital city of Abia State, southeastern Nigeria on October 1, 1960.",
      "status": "settled"
     }
    ]

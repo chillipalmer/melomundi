@@ -1,30 +1,30 @@
 {
- "key": "Q82890761|link|collaborated|wd:Q4617",
- "musician": "The Kid Laroi",
- "musician_qid": "Q82890761",
+ "key": "Q505384|fact|performed|wd:Q7452231|",
+ "musician": "Timbalada",
+ "musician_qid": "Q505384",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4617",
-  "reason": "Claude's stage check: database check: The match is the actor Corbin Bleu, but the featured artist on Not Fair is the singer Corbin.",
+  "role": "performed",
+  "place": "wd:Q7452231",
+  "reason": "Claude's stage check: database check: The sentence only says where an event was held, at the Solar Cunha Guedes, and does not say the band performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4617",
+ "matched_to": "Q7452231",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Corbin"
+    "Corredor da Vitória"
    ],
-   "matched_label": "Corbin Bleu",
+   "matched_label": "Avenida Sete de Setembro",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393603089",
-     "n": 60,
-     "sentence": "The same day, he released the music video for \"Not Fair\" featuring Corbin.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73287136",
+     "n": 13,
+     "sentence": "O evento foi promovido pelo Núcleo de Decoração da Bahia e aconteceu no Solar Cunha Guedes, no Corredor da Vitória.",
      "status": "settled"
     }
    ]

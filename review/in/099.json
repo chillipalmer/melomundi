@@ -1,30 +1,53 @@
 {
- "key": "Q208338|link|collaborated|wd:Q312784",
- "musician": "Baldassare Galuppi",
- "musician_qid": "Q208338",
+ "key": "Q5226312|link|member_of|wd:Q94461509",
+ "musician": "Darío Gómez",
+ "musician_qid": "Q5226312",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q312784",
-  "reason": "Claude's stage check: database check: Marcello only got Galuppi into Lotti's school; no shared work is stated.",
+  "type": "member_of",
+  "artist": "wd:Q94461509",
+  "reason": "Claude's stage check: database check: The item is a Puerto Rican reggaeton production duo, not the Colombian group of 1977 to 1982.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q312784",
+ "matched_to": "Q94461509",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "member_of",
    "names_as_read": [
-    "Benedetto Marcello"
+    "Los Legendarios"
    ],
-   "matched_label": "Benedetto Marcello",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Los Legendarios",
+   "how": "searched",
+   "dates": [
+    "entre 1977 y 1982"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153042449",
-     "n": 5,
-     "sentence": "Disperato per questa sventura, Galuppi era quasi risoluto ad abbandonare la musica e ad abbracciare la professione di suo padre, quando ebbe la fortuna di suscitare l'interesse del famoso Benedetto Marcello che, avendo notato le felici disposizioni del giovane Baldassare, lo fece entrare nella scuola di Antonio Lotti, dove Galuppi si dedicò con ardore, per ben tre anni, allo studio del contrappunto.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393855263",
+     "n": 1,
+     "sentence": "He began his career with the group Los Legendarios, before setting up his own record label.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393855263",
+     "n": 9,
+     "sentence": "It was then when he decided to integrate with his brother Heriberto Gómez in the group \"Los Legendarios\".",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176287164",
+     "n": 2,
+     "sentence": "Su iniciación en la interpretación ocurrió con un grupo llamado Los Legendarios, hasta lograr conformar su propio sello disquero.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176287164",
+     "n": 20,
+     "sentence": "Fue entonces cuando decidió integrar a su hermano Heriberto Gómez con el grupo Los Legendarios, entre 1977 y 1982.",
      "status": "settled"
     }
    ]

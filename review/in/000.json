@@ -1,32 +1,30 @@
 {
- "key": "Q192185|fact|composed|wd:Q6783|",
- "musician": "Aaron Copland",
- "musician_qid": "Q192185",
+ "key": "Q20412721|fact|studied|wd:Q753906|",
+ "musician": "Abdel Karim Karouma",
+ "musician_qid": "Q20412721",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q6783",
-  "reason": "Claude's stage check: database check: Copland's 1927 stay was most likely in Königstein im Taunus near Frankfurt, but the match is the town in Saxony.",
+  "role": "studied",
+  "place": "wd:Q753906",
+  "reason": "Claude's stage check: database check: He went to Atbarah to learn carpentry at a railway workshop, not to study music or attend a school.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6783",
+ "matched_to": "Q753906",
  "facts": [
   {
-   "role": "composed",
+   "role": "studied",
    "names_as_read": [
-    "Königstein"
+    "عطبرة"
    ],
-   "matched_label": "Königstein",
-   "how": "searched",
-   "dates": [
-    "August 1927"
-   ],
+   "matched_label": "Atbarah",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
-     "n": 244,
-     "sentence": "In August 1927, while staying in Königstein, Copland wrote Poet's Song, a setting of a text by E. E. Cummings and his first composition using Schoenberg's twelve-tone technique.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75263325",
+     "n": 8,
+     "sentence": "تلقى كرومة تعليمه الأولي في خلوة الفكي عبد الرحمن بمسقط رأسه لتعلم مباديء الكتابة وحفظ آيات القرآن وبعد بلوغه السن القانونية للتعليم الحكومي العام التحق بمدرسة الهجرة الأولية، ثم نقل إلى مدينة عطبرة لتعلم مهنة النجارة بقسم النجارين التابع لورشة السكة الحديدية هناك، لكنه سرعان ما غادر عطبرة عائدا إلى أم درمان حيث فتح محلاً لغسيل الملابس وكيّها، كذلك عمل في طلاء جدران المباني لفترة من الزمن قبل أن يتفرغ نهائيا لفن الطرب والغناء وامتهانه.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q1348460|link|work_performed_by|wd:Q7620555",
- "musician": "William Billings",
- "musician_qid": "Q1348460",
+ "key": "Q48778115|fact|formed|wd:Q493643|",
+ "musician": "Yodé & Siro",
+ "musician_qid": "Q48778115",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q7620555",
-  "reason": "Claude's stage check: database check: The sentence says the society printed Billings tunes in a collection, not that it performed them.",
+  "role": "formed",
+  "place": "wd:Q493643",
+  "reason": "Claude's stage check: database check: The group formed in Treichville was Poussins Choc, a different group from Yodé & Siro.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7620555",
+ "matched_to": "Q493643",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "formed",
    "names_as_read": [
-    "The Stoughton Musical Society"
+    "Treichville"
    ],
-   "matched_label": "Stoughton Musical Society",
+   "matched_label": "Treichville",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382610605",
-     "n": 49,
-     "sentence": "*The Stoughton Musical Society, formed by former students of Billings, has carried on his tradition for over 200 years, and included twenty-seven Billings tunes in their 1878 music collection, The Stoughton Musical Society's Centennial Collection of Sacred Music.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=238088937",
+     "n": 8,
+     "sentence": "Quelque temps plus tard, Yodé et Siro se retrouvent à Treichville et forment un autre groupe nommé \"Poussins Choc\" avec Petit Denis, Bedel et Fifi Django.",
      "status": "settled"
     }
    ]

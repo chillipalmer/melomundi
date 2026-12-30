@@ -1,30 +1,48 @@
 {
- "key": "Q1360874|fact|lived|wd:Q406|",
- "musician": "Ali Ufki",
- "musician_qid": "Q1360874",
+ "key": "Q4901706|fact|born|wd:Q100146|",
+ "musician": "Bhikhari Thakur",
+ "musician_qid": "Q4901706",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q406",
-  "reason": "Claude's stage check: database check: The sentence names the district of Pera (Beyoğlu) as his home, and the fact says only Istanbul.",
+  "role": "born",
+  "place": "wd:Q100146",
+  "reason": "Claude's stage check: database check: The sentences name Kutubpur village, but the fact gives only the district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q406",
+ "matched_to": "Q100146",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Stambuł"
+    "Saran",
+    "सारण",
+    "सारन"
    ],
-   "matched_label": "Istanbul",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Saran District",
+   "how": "link",
+   "dates": [
+    "१८ दिसम्बर १८८७"
+   ],
    "sentences": [
     {
-     "lang": "pl",
-     "url": "https://pl.wikipedia.org/w/index.php?oldid=80150393",
-     "n": 12,
-     "sentence": "Po około 20 latach pobytu w pałacu uzyskał wolność i zamieszkał w Stambule, w dzielnicy Pera (dziś: Beyoğlu).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387770984",
+     "n": 8,
+     "sentence": "Thakur was born and raised in Kutubpur village of Saran.",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6147196",
+     "n": 1,
+     "sentence": "भिखारी ठाकुर (१८ दिसम्बर १८८७ - १० जुलाई सन १९७१) का जन्म सारण जिला के कुतुबपुर दियारा जो की सारण जिला के मुख्यालय छपरा से 13 km की दूरी पर है बिहार राज्य मे स्थित है l भिखारी ठाकुर भोजपुरी के समर्थ लोक कलाकार, रंगकर्मी लोक जागरण के सन्देश वाहक, लोक गीत तथा भजन कीर्तन के अनन्य साधक थे।",
+     "status": "settled"
+    },
+    {
+     "lang": "hi",
+     "url": "https://hi.wikipedia.org/w/index.php?oldid=6147196",
+     "n": 9,
+     "sentence": "right|thumb|300px|भिखारी ठाकुर का जवानी के समय का छायाचित्र भिखारी ठाकुर का जन्म १८ दिसम्बर १८८७ को बिहार के सारन जिले के कुतुबपुर (दियारा) गाँव में एक नाई (ठाकुर)परिवार में हुआ था।",
      "status": "settled"
     }
    ]

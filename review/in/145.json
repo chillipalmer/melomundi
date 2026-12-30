@@ -1,32 +1,52 @@
 {
- "key": "Q153637|fact|active|wd:Q678926|",
- "musician": "Dieterich Buxtehude",
- "musician_qid": "Q153637",
+ "key": "Q3078740|link|collaborated|wd:Q137427819",
+ "musician": "Galena",
+ "musician_qid": "Q3078740",
  "mark": {
-  "role": "active",
-  "place": "wd:Q678926",
-  "reason": "Claude's stage check: database check: The sentence means the church of St. Marien in Lübeck, but the item is the municipality of Sankt Marien in Upper Austria.",
+  "type": "collaborated",
+  "artist": "wd:Q137427819",
+  "reason": "Claude's stage check: database check: The duet partner of a Bulgarian pop-folk singer is matched to a Russian-Azerbaijani namesake.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q678926",
+ "matched_to": "Q137427819",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "St. Marien"
+    "Саби"
    ],
-   "matched_label": "Sankt Marien",
+   "matched_label": "Sabi",
    "how": "searched",
    "dates": [
-    "ab 1668"
+    "2022"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270965959",
-     "n": 3,
-     "sentence": "Als Sohn eines Organisten wirkte er in derselben Funktion in Helsingborg und Helsingør, sowie schließlich ab 1668 an St.&nbsp;Marien in Lübeck.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 37,
+     "sentence": "През 2022 година издава 3 песни – „Еуфория“ на 31 май, „Честит рожден ден“ на 12 декември и „Не си ме давай“ в дует със Саби в края на годината.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Саби"
+   ],
+   "matched_label": "Sabi",
+   "how": "searched",
+   "dates": [
+    "2022"
+   ],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 37,
+     "sentence": "През 2022 година издава 3 песни – „Еуфория“ на 31 май, „Честит рожден ден“ на 12 декември и „Не си ме давай“ в дует със Саби в края на годината.",
      "status": "settled"
     }
    ]

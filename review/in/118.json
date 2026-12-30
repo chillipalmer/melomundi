@@ -1,30 +1,32 @@
 {
- "key": "Q726953|fact|composed|wd:Q648|",
- "musician": "Chevalier de Saint-Georges",
- "musician_qid": "Q726953",
+ "key": "Q18645729|fact|active|wd:Q15228724|",
+ "musician": "Elly Wamala",
+ "musician_qid": "Q18645729",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q648",
-  "reason": "Claude's stage check: database check: The opera was written for Lille's theatre company; the sentence does not say he composed it in Lille.",
+  "role": "active",
+  "place": "wd:Q15228724",
+  "reason": "Claude's stage check: database check: The sentence means the institute in Uganda, not the one in Ireland.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q648",
+ "matched_to": "Q15228724",
  "facts": [
   {
-   "role": "composed",
+   "role": "active",
    "names_as_read": [
-    "Lille"
+    "Institute of Public Administration"
    ],
-   "matched_label": "Lille",
+   "matched_label": "Institute of Public Administration (Ireland)",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "Between 1980 and 1981"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
-     "n": 190,
-     "sentence": "While still bedridden Saint-Georges began to compose an opera for Lille's theater company.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348415729",
+     "n": 33,
+     "sentence": "Between 1980 and 1981, Wamala taught television production at the Institute of Public Administration (now Uganda Management Institute).",
      "status": "settled"
     }
    ]

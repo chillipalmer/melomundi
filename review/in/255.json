@@ -1,30 +1,30 @@
 {
- "key": "Q1145|fact|active|wd:Q19966932|",
- "musician": "Jean-Philippe Rameau",
- "musician_qid": "Q1145",
+ "key": "Q85985733|link|collaborated|wd:Q30593184",
+ "musician": "Lakou Mizik",
+ "musician_qid": "Q85985733",
  "mark": {
-  "role": "active",
-  "place": "wd:Q19966932",
-  "reason": "Claude's stage check: database check: The sentence means the Jacobins church in Lyon, but the item is the one in Agen.",
+  "type": "collaborated",
+  "artist": "wd:Q30593184",
+  "reason": "Claude's stage check: database check: The sentence names the singer Tarriona \"Tank\" Ball, not the group Tank and the Bangas.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q19966932",
+ "matched_to": "Q30593184",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "église des Jacobins"
+    "Tarriona \"Tank\" Ball"
    ],
-   "matched_label": "Notre-Dame des Jacobins (Agen)",
-   "how": "searched",
+   "matched_label": "Tank and the Bangas",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241665868",
-     "n": 54,
-     "sentence": "En , Rameau est à Lyon, comme organiste de l'église des Jacobins.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370025186",
+     "n": 11,
+     "sentence": "Several musicians from New Orleans festure on the album, including the Preservation Hall Jazz Band, Trombone Shorty, Tarriona \"Tank\" Ball, and Leyla McCalla.",
      "status": "settled"
     }
    ]

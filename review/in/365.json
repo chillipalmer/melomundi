@@ -1,32 +1,30 @@
 {
- "key": "Q108278|fact|performed|wd:Q279402|",
- "musician": "Michael Praetorius",
- "musician_qid": "Q108278",
+ "key": "Q175195|fact|lived|wd:Q22889|",
+ "musician": "Peter Gabriel",
+ "musician_qid": "Q175195",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q279402",
-  "reason": "Claude's stage check: database check: The sentence names only the city of Braunschweig, but the match is Brunswick Cathedral.",
+  "role": "lived",
+  "place": "wd:Q22889",
+  "reason": "Claude's stage check: database check: The sentence places his home in the Woolley Valley near Bath, not in Bath.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q279402",
+ "matched_to": "Q22889",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Braunschweig"
+    "Bath"
    ],
-   "matched_label": "Brunswick Cathedral",
-   "how": "link",
-   "dates": [
-    "1616"
-   ],
+   "matched_label": "Bath",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
-     "n": 50,
-     "sentence": "* 1616: die Erbhuldigung für Herzog Friedrich Ulrich in Braunschweig und eine Taufe in Halle",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 388,
+     "sentence": "He previously lived in the Woolley Valley near Bath, Somerset.",
      "status": "settled"
     }
    ]

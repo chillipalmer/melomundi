@@ -1,30 +1,30 @@
 {
- "key": "Q7349|link|related|wd:Q5476105",
- "musician": "Joseph Haydn",
- "musician_qid": "Q7349",
+ "key": "Q745741|link|played_with|wd:Q350139",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q5476105",
-  "reason": "Claude's stage check: database check: The sentence describes the father only as a wheelwright and market supervisor, not as a musician.",
+  "type": "played_with",
+  "artist": "wd:Q350139",
+  "reason": "Claude's stage check: database check: Phill Jupitus is a comedian and broadcaster who sang one guest vocal, not a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5476105",
+ "matched_to": "Q350139",
  "facts": [
   {
-   "role": "family",
+   "role": "played_with",
    "names_as_read": [
-    "Mathias Haydn"
+    "Phill Jupitus"
    ],
-   "matched_label": "Mathias Haydn",
+   "matched_label": "Phill Jupitus",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
-     "n": 16,
-     "sentence": "His father was Mathias Haydn, a wheelwright who also served as \"Marktrichter\", or marketplace supervisor.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 300,
+     "sentence": "For a later performance on TFI Friday, the song was reworked to incorporate Phill Jupitus on vocals.",
      "status": "settled"
     }
    ]

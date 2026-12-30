@@ -1,30 +1,30 @@
 {
- "key": "Q15869|fact|lived|wd:Q22890|",
- "musician": "Freddie Mercury",
- "musician_qid": "Q15869",
+ "key": "Q16583155|link|played_with|wd:Q6021832",
+ "musician": "José Luis García Cossío",
+ "musician_qid": "Q16583155",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q22890",
-  "reason": "Claude's stage check: database check: The sentence says only that a bungalow was built in Ireland and that Hutton later moved there, not that Mercury lived there.",
+  "type": "played_with",
+  "artist": "wd:Q6021832",
+  "reason": "Claude's stage check: database check: The item is an Argentine pianist, not the Cádiz carnival author Enrique Villegas.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q22890",
+ "matched_to": "Q6021832",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Ireland"
+    "Enrique Villegas"
    ],
-   "matched_label": "Ireland",
+   "matched_label": "Enrique Villegas",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
-     "n": 185,
-     "sentence": "Hutton later relocated from London to the bungalow he and Mercury had built for themselves in Ireland.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175646742",
+     "n": 5,
+     "sentence": "Como comparsista formó parte del grupo de Enrique Villegas y fue autor de música en comparsas como De un cuento.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q2599|link|collaborated|wd:Q239177",
- "musician": "Paul McCartney",
- "musician_qid": "Q2599",
+ "key": "Q5048299|fact|died|wd:Q1348|",
+ "musician": "Sunanda Patnaik",
+ "musician_qid": "Q5048299",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q239177",
-  "reason": "Claude's stage check: database check: The sentence means John Lennon the person, but the item is the songwriting partnership.",
+  "role": "died",
+  "place": "wd:Q1348",
+  "reason": "Claude's stage check: database check: The sentence says she performed in Kolkata in 1957, not that she died there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q239177",
+ "matched_to": "Q1348",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "Lennon"
+    "କଲିକତା"
    ],
-   "matched_label": "Lennon-McCartney",
+   "matched_label": "Kolkata",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "୨୦୨୦ ମସିହା ଜାନୁଆରୀ ୧୯"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
-     "n": 3,
-     "sentence": "His songwriting partnership with Lennon remains the most successful in music history.",
+     "lang": "or",
+     "url": "https://or.wikipedia.org/w/index.php?oldid=579496",
+     "n": 35,
+     "sentence": "୧୯୫୭ ମସିହାରେ କଲିକତାଠାରେ ସେ 'ଅଖିଳ ଭାରତୀୟ ସଦରଙ୍ଗ ସଙ୍ଗୀତ ସମ୍ମୀଳନୀ'ରେ ସଙ୍ଗୀତ ପରିବେଷଣ କରିବାର ସୁଯୋଗ ପାଇଥିଲା ।",
      "status": "settled"
     }
    ]

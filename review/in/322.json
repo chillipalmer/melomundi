@@ -1,32 +1,30 @@
 {
- "key": "Q11998|link|work_performed_by|wd:Q1235266",
- "musician": "Kylie Minogue",
- "musician_qid": "Q11998",
+ "key": "Q2031558|link|has_member|wd:Q12399120",
+ "musician": "Orquesta Aragón",
+ "musician_qid": "Q2031558",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1235266",
-  "reason": "Claude's stage check: database check: The songs are described as recorded by Minogue, not written by her.",
+  "type": "has_member",
+  "artist": "wd:Q12399120",
+  "reason": "Claude's stage check: database check: The matched item is a Cuban footballer, not the band's double bass player.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1235266",
+ "matched_to": "Q12399120",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "has_member",
    "names_as_read": [
-    "Noël Akchoté"
+    "Roberto Espinosa"
    ],
-   "matched_label": "Noël Akchoté",
-   "how": "link",
-   "dates": [
-    "2007"
-   ],
+   "matched_label": "Roberto Espinosa",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
-     "n": 422,
-     "sentence": "French avant-garde guitarist Noël Akchoté released the album So Lucky in 2007, featuring solo guitar versions of songs recorded by Minogue.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
+     "n": 20,
+     "sentence": "*Roberto Espinosa - Contrabajo",
      "status": "settled"
     }
    ]

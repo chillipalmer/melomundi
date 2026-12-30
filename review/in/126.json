@@ -1,66 +1,32 @@
 {
- "key": "Q41594|link|teacher_of|wd:Q1439888",
- "musician": "Christina Aguilera",
- "musician_qid": "Q41594",
+ "key": "Q4342319|link|played_with|wd:Q2719292",
+ "musician": "Esa Pakarinen",
+ "musician_qid": "Q4342319",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q1439888",
-  "reason": "Claude's stage check: database check: The sentence states a duet with a show finalist, not teaching or mentoring.",
+  "type": "played_with",
+  "artist": "wd:Q2719292",
+  "reason": "Claude's stage check: database check: The sentence only lists artists on union tours and does not say Pakarinen played with Vesterinen.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1439888",
+ "matched_to": "Q2719292",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Beverly McClellan"
-   ],
-   "matched_label": "Beverly McClellan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 173,
-     "sentence": "For the show's first season, Aguilera's duet of her song \"Beautiful\" with her finalist, Beverly McClellan, debuted at number 74 on the US Billboard Hot 100 with first-week sales of 42,000 downloads on iTunes.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Beverly McClellan"
+    "Viljo Vesterinen"
    ],
-   "matched_label": "Beverly McClellan",
+   "matched_label": "Viljo Vesterinen",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1946"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 173,
-     "sentence": "For the show's first season, Aguilera's duet of her song \"Beautiful\" with her finalist, Beverly McClellan, debuted at number 74 on the US Billboard Hot 100 with first-week sales of 42,000 downloads on iTunes.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Beverly McClellan"
-   ],
-   "matched_label": "Beverly McClellan",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 173,
-     "sentence": "For the show's first season, Aguilera's duet of her song \"Beautiful\" with her finalist, Beverly McClellan, debuted at number 74 on the US Billboard Hot 100 with first-week sales of 42,000 downloads on iTunes.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389491956",
+     "n": 25,
+     "sentence": "In 1946, SAK (\"Finnish Federation of Trade Unions\") began organizing program tours featuring renowned artists such as Siiri Angerkoski, Eugen Malmstén and Viljo Vesterinen.",
      "status": "settled"
     }
    ]

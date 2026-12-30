@@ -1,30 +1,32 @@
 {
- "key": "Q179631|fact|lived|wd:Q25610|",
- "musician": "Edward Elgar",
- "musician_qid": "Q179631",
+ "key": "Q214959|link|collaborated|wd:Q193645",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q25610",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific street, Netherhall Gardens, and the fact says only Hampstead.",
+  "type": "collaborated",
+  "artist": "wd:Q193645",
+  "reason": "Claude's stage check: database check: The sentence only says Belafonte enlisted Quincy Jones for a fundraising project, not that they shared credit on a work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q25610",
+ "matched_to": "Q193645",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Hampstead"
+    "Quincy Jones"
    ],
-   "matched_label": "Hampstead",
+   "matched_label": "Quincy Jones",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1984"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 180,
-     "sentence": "The following year, the Elgars moved back to London, to a large house in Netherhall Gardens, Hampstead, designed by Norman Shaw.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 76,
+     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
      "status": "settled"
     }
    ]

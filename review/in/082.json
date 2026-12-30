@@ -1,30 +1,30 @@
 {
- "key": "Q314799|link|student_of|wd:Q94960188",
- "musician": "Antonio Soler",
- "musician_qid": "Q314799",
+ "key": "Q5096937|fact|performed|wd:Q8673|",
+ "musician": "Chief Stephen Osita Osadebe",
+ "musician_qid": "Q5096937",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q94960188",
-  "reason": "Claude's stage check: database check: The sentence only names Mateu Soler as his father and says nothing of teaching.",
+  "role": "performed",
+  "place": "wd:Q8673",
+  "reason": "Claude's stage check: database check: The sentence says Lagos State, but the item is the city of Lagos.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q94960188",
+ "matched_to": "Q8673",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "Mateu Soler"
+    "Lagos State"
    ],
-   "matched_label": "Mateu Soler i Ramos",
-   "how": "searched",
+   "matched_label": "Lagos",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39005685",
-     "n": 3,
-     "sentence": "Els seus pares, Mateu Soler i Maria-Teresa Ramos, vivien de feia poc a Olot quan Antoni hi va néixer.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378420542",
+     "n": 8,
+     "sentence": "Osadebe started his career singing at nightclubs in Lagos State in the southwestern region of Nigeria, with Trumpeter Zeal Onyia as his mentor.",
      "status": "settled"
     }
    ]

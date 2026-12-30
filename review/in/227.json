@@ -1,32 +1,52 @@
 {
- "key": "Q200867|link|student_of|wd:Q56184085",
- "musician": "Gustav Holst",
- "musician_qid": "Q200867",
+ "key": "Q762682|link|collaborated|wd:Q447989",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q56184085",
-  "reason": "Claude's stage check: database check: The item is George Sims, a novelist and antiquarian bookseller, not the organist of Merton College.",
+  "type": "collaborated",
+  "artist": "wd:Q447989",
+  "reason": "Claude's stage check: database check: Carmen Linares is listed as a separate performer on a tribute album, not working with Valderrama.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q56184085",
+ "matched_to": "Q447989",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "George Frederick Sims"
+    "Carmen Linares"
    ],
-   "matched_label": "George Sims",
-   "how": "searched",
+   "matched_label": "Carmen Linares",
+   "how": "link",
    "dates": [
-    "1891"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662609",
-     "n": 40,
-     "sentence": "After Holst left school in 1891, Adolph paid for him to spend four months in Oxford studying counterpoint with George Frederick Sims, organist of Merton College.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Carmen Linares"
+   ],
+   "matched_label": "Carmen Linares",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

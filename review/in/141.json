@@ -1,30 +1,30 @@
 {
- "key": "Q157672|link|work_performed_by|wd:Q11293223",
- "musician": "Daniel Auber",
- "musician_qid": "Q157672",
+ "key": "Q5484003|fact|lived|wd:Q786|",
+ "musician": "Francisco Ulloa",
+ "musician_qid": "Q5484003",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q11293223",
-  "reason": "Claude's stage check: database check: Salvi's Naxos Auber recordings are with the Czech Chamber Philharmonic of Pardubice, not this string orchestra.",
+  "role": "lived",
+  "place": "wd:Q786",
+  "reason": "Claude's stage check: database check: The sentence says he resides in Santiago, but the fact gives only the country.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11293223",
+ "matched_to": "Q786",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "orchestre de chambre tchèque"
+    "Dominican Republic"
    ],
-   "matched_label": "Czech Chamber Orchestra",
+   "matched_label": "Dominican Republic",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920801",
-     "n": 219,
-     "sentence": "* Concerto pour violon en ré majeur, orchestre de chambre tchèque, Dario Salvi - Naxos",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1350008012",
+     "n": 2,
+     "sentence": "He currently resides in Santiago, Dominican Republic.",
      "status": "settled"
     }
    ]

@@ -1,38 +1,52 @@
 {
- "key": "Q164475|fact|active|wd:Q1760178|",
- "musician": "Arcangelo Corelli",
- "musician_qid": "Q164475",
+ "key": "Q1337319|link|played_with|wd:Q1251487",
+ "musician": "Congo Natty",
+ "musician_qid": "Q1337319",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1760178",
-  "reason": "Claude's stage check: database check: The sentence means an academy in Corelli's Rome, but the item is the Florentine academy.",
+  "type": "played_with",
+  "artist": "wd:Q1251487",
+  "reason": "Claude's stage check: database check: The sentence names the person Michael Menson, but the match is the group Double Trouble.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1760178",
+ "matched_to": "Q1251487",
  "facts": [
   {
-   "role": "active",
+   "role": "member_of",
    "names_as_read": [
-    "Accademia delle arti del disegno",
-    "Accademia delle Arti del disegno"
+    "Double Trouble"
    ],
-   "matched_label": "Accademia delle Arti del Disegno",
+   "matched_label": "Double Trouble",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "late 1980s"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
-     "n": 58,
-     "sentence": "Pamphili tornò da Bologna tra il 1704 e il 1705, richiedendo al musicista diverse esibizioni, e da questo momento in poi iniziò anche a dirigere l'orchestra dell'Accademia delle arti del disegno.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
+     "n": 3,
+     "sentence": "In the late 1980s, West formed the group Double Trouble with Michael Menson, Karl Brown (more commonly known as the UK garage DJ Karl 'Tuff Enuff' Brown), and Leigh Guest.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Michael Menson"
+   ],
+   "matched_label": "Double Trouble",
+   "how": "searched",
+   "dates": [
+    "late 1980s"
+   ],
+   "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
-     "n": 135,
-     "sentence": "Poco si sa delle sue esibizioni come direttore d'orchestra, tranne del fatto che ha interpretato con successo questo ruolo per molti anni a capo delle orchestre della Chiesa di San Luigi e dell'Accademia delle Arti del disegno e di innumerevoli gruppi formati per occasioni specifiche, come i recital nelle accademie private della nobiltà, le feste civiche e i ricevimenti diplomatici.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
+     "n": 3,
+     "sentence": "In the late 1980s, West formed the group Double Trouble with Michael Menson, Karl Brown (more commonly known as the UK garage DJ Karl 'Tuff Enuff' Brown), and Leigh Guest.",
      "status": "settled"
     }
    ]

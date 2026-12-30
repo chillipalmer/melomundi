@@ -1,32 +1,30 @@
 {
- "key": "Q193283|fact|performed|wd:Q3276621|",
- "musician": "Manuel de Falla",
- "musician_qid": "Q193283",
+ "key": "Q4028|link|played_with|wd:Q2805314",
+ "musician": "Paul Simon",
+ "musician_qid": "Q4028",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3276621",
-  "reason": "Claude's stage check: database check: The Teatro Cómico meant here appears to be the one in Cádiz, but the item is a theatre in San Fernando.",
+  "type": "played_with",
+  "artist": "wd:Q2805314",
+  "reason": "Claude's stage check: database check: The item appears to be a namesake songwriter, not the Tico who sang with Simon's early group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3276621",
+ "matched_to": "Q2805314",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Teatro Cómico"
+    "Marty Cooper"
    ],
-   "matched_label": "Teatro de las Cortes",
-   "how": "link",
-   "dates": [
-    "1899"
-   ],
+   "matched_label": "Marty Cooper",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
-     "n": 48,
-     "sentence": "En casa de Viniegra, estrenó en 1899 obras como Romanza, Melodía para violonchelo y piano (dedicada a Viniegra), Cuarteto en sol y Serenata andaluza; en la de Quirell, estrenó Nocturno, y Mireya en el Teatro Cómico.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
+     "n": 54,
+     "sentence": "Marty Cooper, known as Tico, sang lead on several of these releases, but \"Motorcycle\" featured Simon's vocal.",
      "status": "settled"
     }
    ]

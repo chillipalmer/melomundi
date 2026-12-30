@@ -1,32 +1,30 @@
 {
- "key": "Q189544|fact|active|wd:Q2053705|",
- "musician": "Adolphe Adam",
- "musician_qid": "Q189544",
+ "key": "Q26690130|link|collaborated|wd:Q910354",
+ "musician": "Anuel AA",
+ "musician_qid": "Q26690130",
  "mark": {
-  "role": "active",
-  "place": "wd:Q2053705",
-  "reason": "Claude's stage check: database check: The match is an older theatre on the rue de Richelieu, not Adam's 1847 theatre in the Cirque-Olympique hall.",
+  "type": "collaborated",
+  "artist": "wd:Q910354",
+  "reason": "Claude's stage check: database check: The sentence means Wisin alone, but the item is the duo Wisin & Yandel.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2053705",
+ "matched_to": "Q910354",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Théâtre-National"
+    "Wisin"
    ],
-   "matched_label": "Théâtre National",
-   "how": "searched",
-   "dates": [
-    "1847"
-   ],
+   "matched_label": "Wisin & Yandel",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239796962",
-     "n": 18,
-     "sentence": "En 1847, à la suite d'une dispute avec la direction de l'Opéra-Comique, il fut l'instigateur de la création du Théâtre-National, installé dans la salle du Cirque-Olympique ; ce théâtre avait pour premier but, fort louable, d'accueillir les jeunes compositeurs ne parvenant pas à faire jouer leurs ouvrages ailleurs.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393615962",
+     "n": 100,
+     "sentence": "Later he released \"Mi Exxx\", a collaboration with Wisin.",
      "status": "settled"
     }
    ]

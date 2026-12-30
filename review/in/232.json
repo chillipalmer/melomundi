@@ -1,30 +1,30 @@
 {
- "key": "Q1270304|fact|born|wd:Q12047|",
- "musician": "Heinrich von Mügeln",
- "musician_qid": "Q1270304",
+ "key": "Q2194551|fact|lived|wd:Q338844|",
+ "musician": "Katchou",
+ "musician_qid": "Q2194551",
  "mark": {
-  "role": "born",
-  "place": "wd:Q12047",
-  "reason": "Claude's stage check: database check: The birthplace is only inferred, and the sentence says the name could mean three different places.",
+  "role": "lived",
+  "place": "wd:Q338844",
+  "reason": "Claude's stage check: database check: The sentence places his house in the cité Kéchida of Batna; the fact gives only the city.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q12047",
+ "matched_to": "Q338844",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Mügeln"
+    "Batna"
    ],
-   "matched_label": "Mügeln",
+   "matched_label": "Batna",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888019",
-     "n": 12,
-     "sentence": "In dieser Widmung schreibt er außerdem über sich selbst „ich Hainreich von Müglein, gesessen pey der Elbe in dem land zü Meissen“, daraus wurde geschlossen, dass er aus einem Ort namens Mügeln in der Markgrafschaft Meißen stammte, wo sich die Angabe auf drei verschiedene Orte beziehen könnte.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241813023",
+     "n": 10,
+     "sentence": "Le , il a été transporté dans la matinée vers sa maison à la cité Kéchida de Batna, pour être ensuite enterré après midi au cimetière du Hamla, situé à à l'ouest de la ville de Batna en la présence d'une grande foule.",
      "status": "settled"
     }
    ]

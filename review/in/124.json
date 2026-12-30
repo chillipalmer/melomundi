@@ -1,30 +1,32 @@
 {
- "key": "Q41594|fact|lived|wd:Q812|",
- "musician": "Christina Aguilera",
- "musician_qid": "Q41594",
+ "key": "Q259405|fact|performed|wd:Q7855290|",
+ "musician": "Erkin Koray",
+ "musician_qid": "Q259405",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q812",
-  "reason": "Claude's stage check: database check: The sentence says Orlando, Florida, so Florida alone is less specific than what is stated.",
+  "role": "performed",
+  "place": "wd:Q7855290",
+  "reason": "Claude's stage check: database check: The concert was in Harbiye, the Istanbul district, not at the Military Academy in Ankara.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q812",
+ "matched_to": "Q7855290",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Florida"
+    "Harbiye"
    ],
-   "matched_label": "Florida",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Turkish Military Academy",
+   "how": "link",
+   "dates": [
+    "30 Temmuz 2007"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 41,
-     "sentence": "During the show recordings—which included Aguilera performing musical numbers and comedy sketches—she moved with her family to Orlando, Florida.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38622724",
+     "n": 105,
+     "sentence": "Koray 30 Temmuz 2007'de 50. sanat yılını kutladığı Harbiye'deki konserine başlarken bu duruma açıklık getirmeye çalıştı.",
      "status": "settled"
     }
    ]

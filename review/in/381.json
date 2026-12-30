@@ -1,32 +1,32 @@
 {
- "key": "Q63243883|fact|performed|wd:Q6682355|",
- "musician": "Olivia Rodrigo",
- "musician_qid": "Q63243883",
+ "key": "Q984122|link|played_with|wd:Q5336399",
+ "musician": "Rafael Cortijo",
+ "musician_qid": "Q984122",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6682355",
-  "reason": "Claude's stage check: database check: The sentence means the theatre at the Ace Hotel, a different building from the Los Angeles Theatre.",
+  "type": "played_with",
+  "artist": "wd:Q5336399",
+  "reason": "Claude's stage check: database check: The item is a country guitarist born in 1968, not the chorus singer of Cortijo's 1954 combo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6682355",
+ "matched_to": "Q5336399",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Los Angeles Theater"
+    "Eddie Pérez"
    ],
-   "matched_label": "Los Angeles Theatre",
+   "matched_label": "Eddie Perez",
    "how": "searched",
    "dates": [
-    "October 9, 2023"
+    "1954"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
-     "n": 67,
-     "sentence": "On October 9, 2023, Rodrigo performed songs from Guts in an exclusive concert in partnership with American Express at Los Angeles Theater at Ace Hotel.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1351609713",
+     "n": 26,
+     "sentence": "In 1954, Cortijo y su Combo was composed of Rafael Ithier on piano, Cortijo on timbal, Roberto Roena on bongó, Martín Quiñones on congas, Miguel Cruz on bass, Kito Vélez and Mario Cora on trumpets, Eddie Pérez (the \"female\" voice of the coros, i.e., chorus) and as lead singer Ismael Rivera.",
      "status": "settled"
     }
    ]

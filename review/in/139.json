@@ -1,32 +1,48 @@
 {
- "key": "Q157672|fact|died|wd:Q1937499|",
- "musician": "Daniel Auber",
- "musician_qid": "Q157672",
+ "key": "Q943904|link|collaborated|wd:Q3576985",
+ "musician": "Fonseca",
+ "musician_qid": "Q943904",
  "mark": {
-  "role": "died",
-  "place": "wd:Q1937499",
-  "reason": "Claude's stage check: database check: He died in the Rue Saint-Georges, but the item is the Saint-Georges metro station.",
+  "type": "collaborated",
+  "artist": "wd:Q3576985",
+  "reason": "Claude's stage check: database check: The item is a Chilean singer and guitarist, not the Colombian vallenato accordionist the sentence means.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1937499",
+ "matched_to": "Q3576985",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "Rue Saint-Georges"
+    "Álvaro López"
    ],
-   "matched_label": "Saint-Georges",
+   "matched_label": "Álvaro López",
    "how": "searched",
-   "dates": [
-    "12 May"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393660870",
-     "n": 72,
-     "sentence": "In the early hours of 12 May he died at his house in the Rue Saint-Georges, aged 89.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176591324",
+     "n": 42,
+     "sentence": "En el CD \"Homenaje\" de Fonseca contó con la participación de varios íconos de la música vallenata como Álvaro López (acordeón en Homenaje al Maestro), Cocha Molina (acordeón en Tres canciones, La ventana marroncita) y las voces de Chabuco (Brindo Con El Alma), Martín Elías (Mi primera cana) y Rafael Santos (Mi muchacho), fue ganador del Grammy Latino en 2016 como “Mejor álbum de Cumbia/Vallenato”.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Álvaro López"
+   ],
+   "matched_label": "Álvaro López",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176591324",
+     "n": 42,
+     "sentence": "En el CD \"Homenaje\" de Fonseca contó con la participación de varios íconos de la música vallenata como Álvaro López (acordeón en Homenaje al Maestro), Cocha Molina (acordeón en Tres canciones, La ventana marroncita) y las voces de Chabuco (Brindo Con El Alma), Martín Elías (Mi primera cana) y Rafael Santos (Mi muchacho), fue ganador del Grammy Latino en 2016 como “Mejor álbum de Cumbia/Vallenato”.",
      "status": "settled"
     }
    ]

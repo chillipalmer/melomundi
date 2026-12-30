@@ -1,48 +1,30 @@
 {
- "key": "Q23215|link|influenced_by|wd:Q11975",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q2296660|link|collaborated|wd:Q18216843",
+ "musician": "Andrea",
+ "musician_qid": "Q2296660",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q11975",
-  "reason": "Claude's stage check: database check: The sentence states only admiration for Britney Spears, not an influence on Adele's music.",
+  "type": "collaborated",
+  "artist": "wd:Q18216843",
+  "reason": "Claude's stage check: database check: The sentence names Buppy, not the Canadian duo Dzeko & Torres.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q11975",
+ "matched_to": "Q18216843",
  "facts": [
   {
-   "role": "influenced",
+   "role": "collaborated",
    "names_as_read": [
-    "Britney Spears"
+    "Buppy"
    ],
-   "matched_label": "Britney Spears",
-   "how": "link",
+   "matched_label": "Dzeko & Torres",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 362,
-     "sentence": "Adele and her work have influenced numerous singers, including Beyoncé, Britney Spears, Lauren Daigle, Billie Eilish, Rebecca Ferguson, Jess Glynne, Conan Gray, Freya Ridings, Harry Styles, Sigrid, Sam Smith, Tom Walker, Selena Gomez, Lizzo, Celine Dion, and Sabrina Carpenter.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Britney Spears"
-   ],
-   "matched_label": "Britney Spears",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 259,
-     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391592780",
+     "n": 13,
+     "sentence": "Sahara released another single called \"\" with Buppy and Geo Da Silva.",
      "status": "settled"
     }
    ]

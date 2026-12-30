@@ -1,32 +1,30 @@
 {
- "key": "Q63243883|fact|performed|wd:Q49219|",
- "musician": "Olivia Rodrigo",
- "musician_qid": "Q63243883",
+ "key": "Q710574|fact|performed|wd:Q2500784|",
+ "musician": "Praga Khan",
+ "musician_qid": "Q710574",
  "mark": {
   "role": "performed",
-  "place": "wd:Q49219",
-  "reason": "Claude's stage check: database check: The sentence says she organized the festival in Irvine, not that she performed there.",
+  "place": "wd:Q2500784",
+  "reason": "Claude's stage check: database check: The sentence means the opera house in Ghent, but the item is the opera company placed in Antwerp.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q49219",
+ "matched_to": "Q2500784",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Irvine"
+    "Opéra flamand"
    ],
-   "matched_label": "Irvine",
-   "how": "searched",
-   "dates": [
-    "August 29, 2026"
-   ],
+   "matched_label": "Vlaamse Opera",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
-     "n": 98,
-     "sentence": "Rodrigo organized Daisy Chain Fields, an all-female music festival that took place on August 29, 2026, in Irvine, California, inspired by the 1990s Lilith Fair concerts.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=222680510",
+     "n": 18,
+     "sentence": "Ces tournées se produisent dans des théâtres belges, jusqu'à l'Opéra flamand à Gand en .",
      "status": "settled"
     }
    ]

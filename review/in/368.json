@@ -1,32 +1,30 @@
 {
- "key": "Q108278|fact|lived|wd:Q1784577|",
- "musician": "Michael Praetorius",
- "musician_qid": "Q108278",
+ "key": "Q6073645|link|influenced|wd:Q965888",
+ "musician": "Petrona Martínez",
+ "musician_qid": "Q6073645",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1784577",
-  "reason": "Claude's stage check: database check: The match is the Kornmarkt in Frankfurt, but the house was on the Kornmarkt in Wolfenbüttel.",
+  "type": "influenced",
+  "artist": "wd:Q965888",
+  "reason": "Claude's stage check: database check: The sentence only lists names and states no influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1784577",
+ "matched_to": "Q965888",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced",
    "names_as_read": [
-    "Kornmarkt"
+    "Carlos Vives"
    ],
-   "matched_label": "Kornmarkt",
-   "how": "searched",
-   "dates": [
-    "1605"
-   ],
+   "matched_label": "Carlos Vives",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
-     "n": 41,
-     "sentence": "1605 erwarb er ein Haus am Kornmarkt in Wolfenbüttel, 1612 konnte er ein stattliches Wohnhaus am Großen Zimmerhof bauen lassen.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175253858",
+     "n": 12,
+     "sentence": "Algunos de ellos son los Aterciopelados, el Checo Acosta, Carlos Vives, Bomba Estéreo, entre otros.",
      "status": "settled"
     }
    ]

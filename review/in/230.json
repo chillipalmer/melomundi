@@ -1,32 +1,30 @@
 {
- "key": "Q316668|fact|lived|wd:Q217527|",
- "musician": "Heinrich Isaac",
- "musician_qid": "Q316668",
+ "key": "Q1712332|link|member_of|wd:Q3487427",
+ "musician": "Julio Alberto Hernández",
+ "musician_qid": "Q1712332",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q217527",
-  "reason": "Claude's stage check: database check: The sentence means the San Marco quarter of Florence, not Piazza San Marco in Venice.",
+  "type": "member_of",
+  "artist": "wd:Q3487427",
+  "reason": "Claude's stage check: database check: The sentence means a society in Santo Domingo, but the item is the Sociedad de Conciertos de Madrid.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q217527",
+ "matched_to": "Q3487427",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "San-Marco"
+    "Sociedad de Conciertos"
    ],
-   "matched_label": "Piazza San Marco",
+   "matched_label": "Sociedad de Conciertos de Madrid",
    "how": "searched",
-   "dates": [
-    "4. Januar 1512"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272700386",
-     "n": 42,
-     "sentence": "Spätestens ab Ende 1511 lebte er wieder in Florenz, verkaufte dort am 4. Januar 1512 sein Haus in der Via dell’Ariento und kaufte sich ein anderes in der Via del Cocomero (heute Via Ricasoli) im Quartier San-Marco.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364420480",
+     "n": 4,
+     "sentence": "Moving to Santo Domingo, he was a founding member of the Sociedad de Conciertos and the Orquesta Sinfonica; he directed the latter until 1937.",
      "status": "settled"
     }
    ]

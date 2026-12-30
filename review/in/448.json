@@ -1,30 +1,40 @@
 {
- "key": "Q2283372|link|student_of|wd:Q53870613",
- "musician": "Swathi Thirunal",
- "musician_qid": "Q2283372",
+ "key": "Q1546385|link|has_member|wd:Q798739",
+ "musician": "The Selecter",
+ "musician_qid": "Q1546385",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q53870613",
-  "reason": "Claude's stage check: database check: The match is a modern Indian film actor, not the Haridas from Bengal who taught Swathi Thirunal.",
+  "type": "has_member",
+  "artist": "wd:Q798739",
+  "reason": "Claude's stage check: database check: The sentences mean the person Martin Stewart; the item is the band Bad Manners.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q53870613",
+ "matched_to": "Q798739",
  "facts": [
   {
-   "role": "student_of",
+   "role": "has_member",
    "names_as_read": [
-    "ഹരിദാസ്"
+    "Martin Stewart"
    ],
-   "matched_label": "Rahul Haridas",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Bad Manners",
+   "how": "link",
+   "dates": [
+    "1991",
+    "1991–2006"
+   ],
    "sentences": [
     {
-     "lang": "ml",
-     "url": "https://ml.wikipedia.org/w/index.php?oldid=4424555",
-     "n": 118,
-     "sentence": "അവരിൽ ചിലരായിരുന്നു ഉസ്താദ് അലാവുദ്ദീൻ ഖാൻ, പഞ്ചാബിൽ നിന്നുള്ള രാമാർജ്ജുൻ, ബംഗാളിൽ നിന്നുള്ള ഹരിദാസ്, ബനാറസിൽ നിന്നുള്ള വാസുദേവശാസ്തി എന്നിവർ. ഇവരിൽ നിന്നും അദ്ദേഹം ഹിന്ദുസ്ഥാനി സംഗീതരൂപങ്ങളായ ദ്രുപദ്, ഖ്യാൽ, ഇമ്രി, തപ്പ, ഭജൻ എന്നിവ അഭ്യസിച്ചു.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385184167",
+     "n": 6,
+     "sentence": "The Selecter reformed in 1991 with original members Neol Davies and Pauline Black, along with Bad Manners members Martin Stewart, Nick Welsh and Perry Melius.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385184167",
+     "n": 108,
+     "sentence": "* Martin Stewart – keyboards (1991–2006)",
      "status": "settled"
     }
    ]

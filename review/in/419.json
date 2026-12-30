@@ -1,30 +1,32 @@
 {
- "key": "Q180026|fact|born|wd:Q142|",
- "musician": "Petrus de Cruce",
- "musician_qid": "Q180026",
+ "key": "Q7639216|fact|born|wd:Q6900807|",
+ "musician": "Sundar Popo",
+ "musician_qid": "Q7639216",
  "mark": {
   "role": "born",
-  "place": "wd:Q142",
-  "reason": "Claude's stage check: database check: The sentence places the birth in or near Amiens, so France alone is less specific than stated.",
+  "place": "wd:Q6900807",
+  "reason": "Claude's stage check: database check: Monkey Town in Barrackpore, Trinidad, is matched to Monkey River Town in Belize.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q142",
+ "matched_to": "Q6900807",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "France"
+    "Monkey Town"
    ],
-   "matched_label": "France",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Monkey River Town",
+   "how": "searched",
+   "dates": [
+    "4 November 1943"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378754068",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
      "n": 2,
-     "sentence": "13th-century composer, theorist, and scholar, Petrus de Cruce was apparently born in or near Amiens, in north-central France; for dates we know only that he was active in the years around 1290.",
+     "sentence": "Popo was born on 4 November 1943 in Monkey Town, Barrackpore, Trinidad and Tobago.",
      "status": "settled"
     }
    ]

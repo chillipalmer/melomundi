@@ -1,32 +1,32 @@
 {
- "key": "Q208537|fact|performed|wd:Q656|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q6444994|fact|born|wd:Q199575|",
+ "musician": "Şakiro",
+ "musician_qid": "Q6444994",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q656",
-  "reason": "Claude's stage check: database check: The sentence only says Casals managed to reach Saint Petersburg, not that he performed there.",
+  "role": "born",
+  "place": "wd:Q199575",
+  "reason": "Claude's stage check: database check: The sentence says Eleşkirt, Ağrı, and the fact gives only Ağrı.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q656",
+ "matched_to": "Q199575",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Sant Petersburg"
+    "Ağrı"
    ],
-   "matched_label": "Saint Petersburg",
-   "how": "searched",
+   "matched_label": "Ağrı",
+   "how": "link",
    "dates": [
-    "1905"
+    "December 25, 1936"
    ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 227,
-     "sentence": "Enmig del caos revolucionari rus de 1905, Casals aconseguí arribar a Sant Petersburg gràcies a l'ajuda d'un general rus.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368211433",
+     "n": 0,
+     "sentence": "Şakir Deniz, also known as Şakiro (December 25, 1936, Eleşkirt, Ağrı — June 5, 1996, İzmir), was a Kurdish Dengbêj singer.",
      "status": "settled"
     }
    ]

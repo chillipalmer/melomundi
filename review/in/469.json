@@ -1,32 +1,30 @@
 {
- "key": "Q107277|fact|performed|wd:Q616790|",
- "musician": "Wilhelm Friedemann Bach",
- "musician_qid": "Q107277",
+ "key": "Q8047558|link|student_of|wd:Q4451367",
+ "musician": "Yam Kim-fai",
+ "musician_qid": "Q8047558",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q616790",
-  "reason": "Claude's stage check: database check: The audition was at St. Katharinen in Braunschweig, but the item is the church in Hamburg.",
+  "type": "student_of",
+  "artist": "wd:Q4451367",
+  "reason": "Claude's stage check: database check: The item is a Peking opera actor, but the sentence means her aunt, a Cantonese opera actress using the name.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q616790",
+ "matched_to": "Q4451367",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "St. Katharinen"
+    "小叫天"
    ],
-   "matched_label": "St. Catherine's Church, Hamburg",
+   "matched_label": "Tan Xinpei",
    "how": "searched",
-   "dates": [
-    "18. Juni 1771"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=271005259",
-     "n": 133,
-     "sentence": "In der Braunschweiger Zeit setzte der Komponist seine Bemühungen um eine Anstellung fort: Er bewarb sich 1771 an der Stadtkirche Wolfenbüttel und an St. Katharinen in Braunschweig, hier mit Probespiel am 18. Juni 1771, jeweils um die Organistenstellen.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95658462",
+     "n": 4,
+     "sentence": "任劍輝於廣州出生，自小跟隨姨母小叫天（粵劇女小武）學習粵劇，畢業於已停辦的廣州市第三十九小學。",
      "status": "settled"
     }
    ]

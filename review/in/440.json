@@ -1,30 +1,39 @@
 {
- "key": "Q60648641|fact|born|wd:Q1502|",
- "musician": "Rokunga",
- "musician_qid": "Q60648641",
+ "key": "Q7720730|link|has_member|wd:Q7823087",
+ "musician": "The Bushwackers",
+ "musician_qid": "Q7720730",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1502",
-  "reason": "Claude's stage check: database check: The infobox gives Venghnuai, Aizawl, so Mizoram alone is less specific than stated.",
+  "type": "has_member",
+  "artist": "wd:Q7823087",
+  "reason": "Claude's stage check: database check: The item is the British writer Tony O'Neill, not the mandolin player of this Australian band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1502",
+ "matched_to": "Q7823087",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Mizoram"
+    "Tony O'Neill"
    ],
-   "matched_label": "Mizoram",
+   "matched_label": "Tony O'Neill",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1983"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391875970",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Venghnuai, Aizawl, Mizoram, India",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
+     "n": 20,
+     "sentence": "McManus was replaced by Tony O'Neill on mandolin, guitar and vocals and Harris rejoined in 1983 while Strauks was replaced on drums by Robbie Ross (ex-Goanna).",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
+     "n": 56,
+     "sentence": "* Tony O'Neill&nbsp;– mandolin, guitar, vocals",
      "status": "settled"
     }
    ]

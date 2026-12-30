@@ -1,30 +1,55 @@
 {
- "key": "Q193283|fact|performed|wd:Q2208978|",
- "musician": "Manuel de Falla",
- "musician_qid": "Q193283",
+ "key": "Q444857|link|played_with|wd:Q5250235",
+ "musician": "Pauline Oliveros",
+ "musician_qid": "Q444857",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2208978",
-  "reason": "Claude's stage check: database check: \"Alemania\" means modern Germany, not the ancient territory of Alamannia.",
+  "type": "played_with",
+  "artist": "wd:Q5250235",
+  "reason": "Claude's stage check: database check: The name read is David Gamper, a person, but the match is the band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2208978",
+ "matched_to": "Q5250235",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "Alemania"
+    "Deep Listening Band"
    ],
-   "matched_label": "Alamannia",
-   "how": "searched",
+   "matched_label": "Deep Listening Band",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176681181",
-     "n": 72,
-     "sentence": "Empezó ganándose la vida como pianista y director de una pequeña compañía de pantomima que interpretaba L'enfant prodigue de André Wormser, y realizó una gira por Francia, Bélgica, Alemania y Suiza.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392310084",
+     "n": 32,
+     "sentence": "Stuart Dempster, Oliveros and Panaiotis then formed the Deep Listening Band, and deep listening became a program of the Pauline Oliveros Foundation, founded in 1985.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392310084",
+     "n": 35,
+     "sentence": "The Deep Listening Band, which included Oliveros, David Gamper (1947–2011) and Dempster, specialized in performing and recording in resonant or reverberant spaces such as caves, cathedrals and huge underground cisterns.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "David Gamper"
+   ],
+   "matched_label": "Deep Listening Band",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392310084",
+     "n": 35,
+     "sentence": "The Deep Listening Band, which included Oliveros, David Gamper (1947–2011) and Dempster, specialized in performing and recording in resonant or reverberant spaces such as caves, cathedrals and huge underground cisterns.",
      "status": "settled"
     }
    ]

@@ -1,40 +1,32 @@
 {
- "key": "Q2599|fact|performed|wd:Q3268242|",
- "musician": "Paul McCartney",
- "musician_qid": "Q2599",
+ "key": "Q7636490|link|performed_work_by|wd:Q104154066",
+ "musician": "Sulochana Chavan",
+ "musician_qid": "Q7636490",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3268242",
-  "reason": "Claude's stage check: database check: The sentences mention a taped special and a guest spot but do not say he performed there.",
+  "type": "performed_work_by",
+  "artist": "wd:Q104154066",
+  "reason": "Claude's stage check: database check: The matched item is an Indian politician, not the film composer Vasant Pawar.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3268242",
+ "matched_to": "Q104154066",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Ed Sullivan Theater"
+    "Vasant Pawar"
    ],
-   "matched_label": "Ed Sullivan Theater",
+   "matched_label": "Vasant Pawar",
    "how": "link",
    "dates": [
-    "27 January 2014",
-    "21 May 2026"
+    "1962"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
-     "n": 252,
-     "sentence": "A primetime entertainment special was taped on 27 January 2014 at the Ed Sullivan Theater with a 9 February 2014 CBS airing.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
-     "n": 303,
-     "sentence": "On 21 May 2026, McCartney was the final guest on The Late Show with Stephen Colbert, filmed at the Ed Sullivan Theater.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387451862",
+     "n": 13,
+     "sentence": "Aaho Me Aahe Kolhapurchi, Mala Ho Mhantat Lavangi Mirchi\" for the 1962 film Rangalya Raatri Asha where the music was composed by Vasant Pawar and the lyrics were penned by Jagdish Khebudkar.",
      "status": "settled"
     }
    ]

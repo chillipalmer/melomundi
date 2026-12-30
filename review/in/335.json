@@ -1,32 +1,52 @@
 {
- "key": "Q57226|fact|performed|wd:Q656|",
- "musician": "Louis Spohr",
- "musician_qid": "Q57226",
+ "key": "Q530413|link|collaborated|wd:Q1225141",
+ "musician": "Palmy",
+ "musician_qid": "Q530413",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q656",
-  "reason": "Claude's stage check: database check: The sentence says only that he accompanied his teacher Eck on a concert tour, not that Spohr himself performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q1225141",
+  "reason": "Claude's stage check: database check: T-Bone here is a Thai reggae band, not the American producer T Bone Burnett.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q656",
+ "matched_to": "Q1225141",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Saint Petersburg"
+    "T-Bone"
    ],
-   "matched_label": "Saint Petersburg",
-   "how": "link",
+   "matched_label": "T Bone Burnett",
+   "how": "searched",
    "dates": [
-    "1802"
+    "July 24, 2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662083",
-     "n": 12,
-     "sentence": "In 1802, through the good offices of the duke, he became the pupil of Franz Eck and accompanied him on a concert tour which took him as far as Saint Petersburg.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388488243",
+     "n": 49,
+     "sentence": "This acoustic album released on July 24, 2007 is a collaboration between Palmy and T-Bone, a Thai reggae band.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "T-Bone"
+   ],
+   "matched_label": "T Bone Burnett",
+   "how": "searched",
+   "dates": [
+    "July 24, 2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388488243",
+     "n": 49,
+     "sentence": "This acoustic album released on July 24, 2007 is a collaboration between Palmy and T-Bone, a Thai reggae band.",
      "status": "settled"
     }
    ]

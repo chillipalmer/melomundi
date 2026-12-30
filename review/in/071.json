@@ -1,30 +1,32 @@
 {
- "key": "Q190933|link|influenced|wd:Q180727",
- "musician": "Anton Webern",
- "musician_qid": "Q190933",
+ "key": "Q447989|link|played_with|wd:Q638331",
+ "musician": "Carmen Linares",
+ "musician_qid": "Q447989",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q180727",
-  "reason": "Claude's stage check: database check: The sentence says only that Cage was ecstatic after hearing Op. 21, not that Webern influenced Cage's music.",
+  "type": "played_with",
+  "artist": "wd:Q638331",
+  "reason": "Claude's stage check: database check: The item is the American rapper Arcángel, not the Spanish flamenco singer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q180727",
+ "matched_to": "Q638331",
  "facts": [
   {
-   "role": "influenced",
+   "role": "played_with",
    "names_as_read": [
-    "John Cage"
+    "Arcángel"
    ],
-   "matched_label": "John Cage",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Arcángel",
+   "how": "searched",
+   "dates": [
+    "2021/2022"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 511,
-     "sentence": "Among the New York School, John Cage and Morton Feldman first met in Carnegie Hall's lobby, ecstatic after a performance of Op. 21 by Dimitri Mitropoulos and the New York Philharmonic.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347600103",
+     "n": 20,
+     "sentence": "This shows has an setlist with women styles, Federico García Lorca lyrics, a tribute to Paco de Lucía and Enrique Morente and guest artists in every shows as Estrella Morente, Luz Casal, Miguel Poveda, Arcángel, Joan Manuel Serrat, and Silvia Pérez Cruz.",
      "status": "settled"
     }
    ]

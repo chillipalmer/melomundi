@@ -1,40 +1,30 @@
 {
- "key": "Q154895|link|student_of|wd:Q505921",
- "musician": "Herbert von Karajan",
- "musician_qid": "Q154895",
+ "key": "Q451858|fact|lived|wd:Q34692|",
+ "musician": "King Tubby",
+ "musician_qid": "Q451858",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q505921",
-  "reason": "Claude's stage check: database check: The item is the famous pianist (1876-1957), but the teacher was a namesake who lived 1865-1927.",
+  "role": "lived",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence places his home in Duhaney Park, Kingston, so Kingston alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q505921",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Josef Hofmann"
+    "Kingston"
    ],
-   "matched_label": "Józef Kazimierz Hofmann",
-   "how": "link",
-   "dates": [
-    "bis 1929",
-    "1926"
-   ],
+   "matched_label": "Kingston",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273458766",
-     "n": 23,
-     "sentence": "Von 1926 bis 1928 studierte er drei Semester lang Maschinenbau an der Technischen Hochschule in Wien, gleichzeitig Musikwissenschaft an der Universität Wien und bis 1929 an der Wiener Akademie für Musik und darstellende Kunst Klavier bei Josef Hofmann (1865–1927) sowie Dirigieren bei Franz Schalk und Alexander Wunderer.",
-     "status": "settled"
-    },
-    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393857829",
-     "n": 21,
-     "sentence": "In 1926, Karajan graduated from the conservatory and continued his studies at the Vienna Academy, studying piano with Josef Hofmann (a teacher with the same name as the pianist) and conducting with Alexander Wunderer and Franz Schalk.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
+     "n": 52,
+     "sentence": "King Tubby was shot dead on 6 February 1989, outside his home in Duhaney Park, Kingston, upon returning from a session at his Waterhouse studio.",
      "status": "settled"
     }
    ]

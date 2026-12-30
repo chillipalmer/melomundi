@@ -1,30 +1,32 @@
 {
- "key": "Q187192|fact|active|wd:Q2961487|",
- "musician": "Erik Satie",
- "musician_qid": "Q187192",
+ "key": "Q3141331|fact|studied|wd:Q90|",
+ "musician": "Houria Aïchi",
+ "musician_qid": "Q3141331",
  "mark": {
-  "role": "active",
-  "place": "wd:Q2961487",
-  "reason": "Claude's stage check: database check: The item is the Chat Noir in Oslo; Satie worked at the cabaret in Paris.",
+  "role": "studied",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says she performed in Paris, not that she studied there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2961487",
+ "matched_to": "Q90",
  "facts": [
   {
-   "role": "active",
+   "role": "studied",
    "names_as_read": [
-    "Chat Noir"
+    "Paris"
    ],
-   "matched_label": "Chat Noir",
+   "matched_label": "Paris",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1970s"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
-     "n": 54,
-     "sentence": "He earned a modest living as a pianist and conductor at the Chat Noir, before falling out with the proprietor and moving to become second pianist at the nearby Auberge du Clou.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389837778",
+     "n": 7,
+     "sentence": "She performed regularly in Paris from the 1990s.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,32 @@
 {
- "key": "Q12003|link|related|wd:Q295153",
- "musician": "Cher",
- "musician_qid": "Q12003",
+ "key": "Q5351010|link|has_member|wd:Q7801099",
+ "musician": "El Chicano",
+ "musician_qid": "Q5351010",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q295153",
-  "reason": "Claude's stage check: database check: The sentence only says she dated Sambora, which is not a spouse, partner or relative link.",
+  "type": "has_member",
+  "artist": "wd:Q7801099",
+  "reason": "Claude's stage check: database check: The member is Steve Salas, a person, but the item is the band Tierra.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q295153",
+ "matched_to": "Q7801099",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Richie Sambora"
+    "Steve Salas"
    ],
-   "matched_label": "Richie Sambora",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391519457",
-     "n": 257,
-     "sentence": "Jon Bon Jovi, Michael Bolton, Richie Sambora and Desmond Child produced her first Geffen album, Cher.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "family",
-   "names_as_read": [
-    "Richie Sambora"
-   ],
-   "matched_label": "Richie Sambora",
+   "matched_label": "Tierra",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1970"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391519457",
-     "n": 255,
-     "sentence": "She dated actors Val Kilmer, Eric Stoltz and Tom Cruise, Bon Jovi guitarist Richie Sambora, hockey player Ron Duguay, film producer Joshua Donen and Rob Camilletti, a baker 18 years her junior—dubbed the \"Bagel Boy\" by the media—whom she was with from 1986 to 1989.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764076",
+     "n": 34,
+     "sentence": "* Steve Salas, vocals – 1970; died February 10, 2022",
      "status": "settled"
     }
    ]

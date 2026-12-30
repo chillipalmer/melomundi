@@ -1,32 +1,32 @@
 {
- "key": "Q15897|link|played_with|wd:Q264114",
- "musician": "Amy Winehouse",
- "musician_qid": "Q15897",
+ "key": "Q890110|fact|performed|wd:Q1856401|",
+ "musician": "Bodyslam",
+ "musician_qid": "Q890110",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q264114",
-  "reason": "Claude's stage check: database check: The sentence only says Bromfield was signed to Winehouse's label, not that they performed together.",
+  "role": "performed",
+  "place": "wd:Q1856401",
+  "reason": "Claude's stage check: database check: The sentence names the amphitheatre at Siam Square One; the item is the whole Siam Square area.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q264114",
+ "matched_to": "Q1856401",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Dionne Bromfield"
+    "ลานอัฒจันทร์สยามสแควร์วัน"
    ],
-   "matched_label": "Dionne Bromfield",
+   "matched_label": "Siam Square",
    "how": "searched",
    "dates": [
-    "10 October"
+    "พ.ศ. 2561"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
-     "n": 191,
-     "sentence": "The first act on her Lioness Records was her 13-year-old goddaughter Dionne Bromfield.",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13465675",
+     "n": 51,
+     "sentence": "2561 บอดี้สแลมได้เผยแพร่เพลง \"ใครคือเรา\" เพลงแรกจากสตูดิโออัลบั้มชุดที่ 7 วิชาตัวเบา โดยแสดงสดครั้งแรกที่ลานอัฒจันทร์สยามสแควร์วัน กรุงเทพมหานคร เวลา 18.00 นาฬิกา พร้อมเผยแพร่มิวสิกวิดีโอในเวลาเดียวกัน ต่อมาในวันที่ 18 กรกฎาคม พ.ศ.",
      "status": "settled"
     }
    ]

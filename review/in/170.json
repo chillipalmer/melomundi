@@ -1,48 +1,32 @@
 {
- "key": "Q187192|link|teacher_of|wd:Q186264",
- "musician": "Erik Satie",
- "musician_qid": "Q187192",
+ "key": "Q34580|fact|performed|wd:Q29520|",
+ "musician": "Ichirou Mizuki",
+ "musician_qid": "Q34580",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q186264",
-  "reason": "Claude's stage check: database check: The sentence only places Milhaud in a group of young composers and states no teaching by Satie.",
+  "role": "performed",
+  "place": "wd:Q29520",
+  "reason": "Claude's stage check: database check: He sang at the Shanghai Expo, so China is less specific than stated, and the item is the cultural region rather than the country.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q186264",
+ "matched_to": "Q29520",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Darius Milhaud"
+    "中国"
    ],
-   "matched_label": "Darius Milhaud",
+   "matched_label": "China",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "6月"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242181880",
-     "n": 123,
-     "sentence": "Il eut une certaine influence sur les musiciens du groupe des six Darius Milhaud, Georges Auric, Francis Poulenc, et dans une moindre mesure sur Stravinsky, Maurice Ravel et Claude Debussy.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Darius Milhaud"
-   ],
-   "matched_label": "Darius Milhaud",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
-     "n": 99,
-     "sentence": "First were the \"jeunes\" – those associated with Ravel – and then a group known at first as the \"nouveaux jeunes\", later called Les Six, including Georges Auric, Louis Durey, Arthur Honegger, and Germaine Tailleferre, joined later by Francis Poulenc and Darius Milhaud.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
+     "n": 116,
+     "sentence": "また6月には中国で行われる上海万博のジャパンウィークにて、中国でも広く浸透するアニメソングを歌唱した。",
      "status": "settled"
     }
    ]

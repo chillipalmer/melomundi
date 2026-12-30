@@ -1,30 +1,52 @@
 {
- "key": "Q207951|fact|born|wd:Q343|",
- "musician": "Léo Delibes",
- "musician_qid": "Q207951",
+ "key": "Q2031558|link|played_with|wd:Q544283",
+ "musician": "Orquesta Aragón",
+ "musician_qid": "Q2031558",
  "mark": {
-  "role": "born",
-  "place": "wd:Q343",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Saint-Germain-du-Val, which has its own item; La Flèche is only the town it now belongs to.",
+  "type": "played_with",
+  "artist": "wd:Q544283",
+  "reason": "Claude's stage check: database check: The sentence only lists acts side by side and does not say they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q343",
+ "matched_to": "Q544283",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Saint-Germain-du-Val"
+    "Carlos Puebla"
    ],
-   "matched_label": "La Flèche",
+   "matched_label": "Carlos Puebla",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1976"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239111827",
-     "n": 0,
-     "sentence": "Clément Philibert Léo Delibes, dit Léo Delibes, né le à Saint-Germain-du-Val (aujourd’hui agglomération de La Flèche dans la Sarthe) et mort le à Paris (arrondissement), est un compositeur français.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
+     "n": 47,
+     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Carlos Puebla"
+   ],
+   "matched_label": "Carlos Puebla",
+   "how": "searched",
+   "dates": [
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
+     "n": 47,
+     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
      "status": "settled"
     }
    ]

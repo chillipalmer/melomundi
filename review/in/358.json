@@ -1,32 +1,32 @@
 {
- "key": "Q964746|link|work_performed_by|wd:Q6213319",
- "musician": "Martin Codax",
- "musician_qid": "Q964746",
+ "key": "Q330159|fact|performed|wd:Q6062723|",
+ "musician": "Pepe Marchena",
+ "musician_qid": "Q330159",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q6213319",
-  "reason": "Claude's stage check: database check: The sentence names the ensemble Camerata Mediterranea, but the match is the person Joel Cohen.",
+  "role": "performed",
+  "place": "wd:Q6062723",
+  "reason": "Claude's stage check: database check: La Bombilla here is in Madrid, but the item is a park in Mexico City.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6213319",
+ "matched_to": "Q6062723",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Camerata Mediterranea"
+    "La Bombilla"
    ],
-   "matched_label": "Joel Cohen",
+   "matched_label": "Parque de la Bombilla",
    "how": "searched",
    "dates": [
-    "1990"
+    "1921"
    ],
    "sentences": [
     {
-     "lang": "gl",
-     "url": "https://gl.wikipedia.org/w/index.php?oldid=7392001",
-     "n": 168,
-     "sentence": "Camerata Mediterranea.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176094670",
+     "n": 27,
+     "sentence": "El propio Rafael Pareja recomienda a Marchena para que debute en Madrid, acontecimiento que sucede en el año 1921 en el merendero \"Casa Juan\", sito en La Bombilla.",
      "status": "settled"
     }
    ]

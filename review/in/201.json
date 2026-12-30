@@ -1,32 +1,30 @@
 {
- "key": "Q591939|fact|active|wd:Q159288|",
- "musician": "Giaches de Wert",
- "musician_qid": "Q591939",
+ "key": "Q6301000|fact|lived|wd:Q222213|",
+ "musician": "Juan Serrano",
+ "musician_qid": "Q6301000",
  "mark": {
-  "role": "active",
-  "place": "wd:Q159288",
-  "reason": "Claude's stage check: database check: The sentence means the chapel of Santa Barbara in Mantua, not the city in California.",
+  "role": "lived",
+  "place": "wd:Q222213",
+  "reason": "Claude's stage check: database check: The sentence means Longwood, Florida, but the item is Longwood on Saint Helena.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q159288",
+ "matched_to": "Q222213",
  "facts": [
   {
-   "role": "active",
+   "role": "lived",
    "names_as_read": [
-    "Santa Barbara"
+    "Longwood"
    ],
-   "matched_label": "Santa Barbara",
+   "matched_label": "Longwood",
    "how": "searched",
-   "dates": [
-    "1565"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378629260",
-     "n": 14,
-     "sentence": "Wert stayed in Novellara until the early 1560s, at which time he accepted the position of maestro di cappella for the main Gonzaga chapel in Milan; however, he did not stay long there, moving in 1565 to Mantua where he became maestro di cappella at the chapel of Santa Barbara.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382848381",
+     "n": 21,
+     "sentence": "Juan Serrano currently lives in Longwood, Florida",
      "status": "settled"
     }
    ]

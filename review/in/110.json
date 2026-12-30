@@ -1,30 +1,39 @@
 {
- "key": "Q180278|fact|composed|wd:Q221507|",
- "musician": "Charles Gounod",
- "musician_qid": "Q180278",
+ "key": "Q113948|fact|born|wd:Q988413|",
+ "musician": "Eduardo Brito",
+ "musician_qid": "Q113948",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q221507",
-  "reason": "Claude's stage check: database check: The sentence says he settled there and absorbed the atmosphere, not that he wrote a work there.",
+  "role": "born",
+  "place": "wd:Q988413",
+  "reason": "Claude's stage check: database check: The Spanish sentence names El Higo in Luperón, Puerto Plata, but the fact gives only the city of Puerto Plata.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q221507",
+ "matched_to": "Q988413",
  "facts": [
   {
-   "role": "composed",
+   "role": "born",
    "names_as_read": [
-    "Saint-Rémy-de-Provence"
+    "Puerto Plata"
    ],
-   "matched_label": "Saint-Rémy-de-Provence",
+   "matched_label": "Puerto Plata",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "22 de enero de 1906"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
-     "n": 137,
-     "sentence": "Gounod vient s'installer à Saint-Rémy-de-Provence où sa musique s'imprègne de l'atmosphère du Midi et rencontre l'auteur du conte original, Frédéric Mistral.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348896908",
+     "n": 3,
+     "sentence": "Brito was born Eleuterio Brito in Puerto Plata, Dominican Republic.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
+     "n": 2,
+     "sentence": "Nació el 22 de enero de 1906 en la sección El higo de Luperón, Puerto Plata.",
      "status": "settled"
     }
    ]

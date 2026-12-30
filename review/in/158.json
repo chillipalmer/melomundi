@@ -1,32 +1,32 @@
 {
- "key": "Q179631|fact|lived|wd:Q16103610|",
- "musician": "Edward Elgar",
- "musician_qid": "Q179631",
+ "key": "Q214959|link|collaborated|wd:Q2831",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q16103610",
-  "reason": "Claude's stage check: database check: The house was near Hereford, but the item is a village in Anglesey.",
+  "type": "collaborated",
+  "artist": "wd:Q2831",
+  "reason": "Claude's stage check: database check: The sentence only says Belafonte enlisted Jackson for a fundraising project, not that they shared credit on a work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q16103610",
+ "matched_to": "Q2831",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Plâs Gwyn"
+    "Michael Jackson"
    ],
-   "matched_label": "Plas Gwyn",
-   "how": "searched",
+   "matched_label": "Michael Jackson",
+   "how": "link",
    "dates": [
-    "until 1911"
+    "1984"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 144,
-     "sentence": "The following month, he and his family moved to Plâs Gwyn, a large house on the outskirts of Hereford, overlooking the River Wye, where they lived until 1911.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 76,
+     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
      "status": "settled"
     }
    ]

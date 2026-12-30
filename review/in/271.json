@@ -1,32 +1,32 @@
 {
- "key": "Q83309|fact|lived|osm:way:272383513|",
- "musician": "Johann Strauss II",
- "musician_qid": "Q83309",
+ "key": "Q6682540|link|performed_work_by|wd:Q3067901",
+ "musician": "Los Bukis",
+ "musician_qid": "Q6682540",
  "mark": {
-  "role": "lived",
-  "place": "osm:way:272383513",
-  "reason": "Claude's stage check: database check: The street in Hietzing has been Maxingstraße since 1894, but the coordinates are on the present Hetzendorfer Straße elsewhere.",
+  "type": "performed_work_by",
+  "artist": "wd:Q3067901",
+  "reason": "Claude's stage check: database check: The sentence says the band appeared in a film with a theme by Curiel, not that they performed his work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:272383513",
+ "matched_to": "Q3067901",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Hetzendorfer Straße 18"
+    "Federico Curiel"
    ],
-   "matched_label": "Hetzendorfer Straße 18",
-   "how": "address",
+   "matched_label": "Federico Curiel",
+   "how": "link",
    "dates": [
-    "1862"
+    "1983"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272113925",
-     "n": 54,
-     "sentence": "Das Paar heiratete am 27. August 1862 im Wiener Stephansdom und bezog noch im gleichen Jahr in Hietzing, Hetzendorfer Straße 18 (seit 1894 Maxingstraße), ein Sommerquartier und kaufte 1870 das bis 1878 als ständigen Wohnsitz.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
+     "n": 16,
+     "sentence": "En 1983, junto a otras agrupaciones como Los Potros y Los Solitarios, incursionan en el cine con la película Las Musiqueras, tema del cantautor mexicano Federico Curiel.",
      "status": "settled"
     }
    ]

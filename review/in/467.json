@@ -1,30 +1,30 @@
 {
- "key": "Q215128|link|work_performed_by|wd:Q74931",
- "musician": "Tomás Luis de Victoria",
- "musician_qid": "Q215128",
+ "key": "Q2719292|fact|lived|wd:Q2387342|",
+ "musician": "Viljo Vesterinen",
+ "musician_qid": "Q2719292",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q74931",
-  "reason": "Claude's stage check: database check: The sentence names the ensemble La Stagione, but the item is the person Michael Schneider.",
+  "role": "lived",
+  "place": "wd:Q2387342",
+  "reason": "Claude's stage check: database check: He only stayed with his godfather there and left after a few weeks, so it was not a home.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q74931",
+ "matched_to": "Q2387342",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "La Stagione"
+    "Uusikirkko"
    ],
-   "matched_label": "Michael Schneider",
+   "matched_label": "Polyany",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176700083",
-     "n": 233,
-     "sentence": "Sergio Ballestracci; La Stagione.",
+     "lang": "fi",
+     "url": "https://fi.wikipedia.org/w/index.php?oldid=24339746",
+     "n": 20,
+     "sentence": "Hän asui aluksi kummisetänsä luona Uudellakirkolla, ja kerättyään soittamalla rahaa matkalippuun hän matkusti muutaman viikon kuluttua Viipuriin, jossa hänen Rudolf-veljensä oli jo suorittamassa asepalvelusta.",
      "status": "settled"
     }
    ]

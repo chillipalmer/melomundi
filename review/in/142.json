@@ -1,32 +1,30 @@
 {
- "key": "Q157672|link|work_performed_by|wd:Q15944903",
- "musician": "Daniel Auber",
- "musician_qid": "Q157672",
+ "key": "Q711406|fact|lived|wd:Q138391|",
+ "musician": "Frankie Ruiz",
+ "musician_qid": "Q711406",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q15944903",
-  "reason": "Claude's stage check: database check: The item is the 19th-century French singer, who cannot be on a 1950 recording.",
+  "role": "lived",
+  "place": "wd:Q138391",
+  "reason": "Claude's stage check: database check: The sentence places his house at Grove Street in Paterson; the fact gives only the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15944903",
+ "matched_to": "Q138391",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Jenny Colon"
+    "Paterson"
    ],
-   "matched_label": "Jenny Colon",
+   "matched_label": "Paterson",
    "how": "searched",
-   "dates": [
-    "1950"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920801",
-     "n": 193,
-     "sentence": "*Le Maçon (Maurer und Schlosser), avec Maria Salten, Hilde Rychling, Hilde Rössel-Majdan, Jenny Colon, Erich Kuchar, Walter Anton Dotzer, Peter Lagger, Franz Fuchs, Herakles Politi, Tonkünstler Orchestra, Tonkünstlerchor, Kurt Tenner (dir.) - 1950, en allemand ; rééd Orfeo 2019",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392475883",
+     "n": 129,
+     "sentence": "A large ribbon was placed on Ruiz's former house at Grove Street in Paterson.",
      "status": "settled"
     }
    ]

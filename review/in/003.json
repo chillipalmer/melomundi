@@ -1,30 +1,32 @@
 {
- "key": "Q192185|link|influenced|wd:Q273171",
- "musician": "Aaron Copland",
- "musician_qid": "Q192185",
+ "key": "Q10681|fact|performed|wd:Q463677|",
+ "musician": "Alan Stivell",
+ "musician_qid": "Q10681",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q273171",
-  "reason": "Claude's stage check: database check: The line only lists their version of his Fanfare and states no influence.",
+  "role": "performed",
+  "place": "wd:Q463677",
+  "reason": "Claude's stage check: database check: The matched item is a building in Southfield, Michigan, not the American Center in Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q273171",
+ "matched_to": "Q463677",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Emerson, Lake & Palmer"
+    "American Center"
    ],
-   "matched_label": "Emerson, Lake & Palmer",
-   "how": "link",
-   "dates": [],
+   "matched_label": "American Center",
+   "how": "searched",
+   "dates": [
+    "janvier 1966"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
-     "n": 353,
-     "sentence": "* \"Fanfare for the Common Man\" – Emerson, Lake & Palmer",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
+     "n": 97,
+     "sentence": "thumb|left|alt=Entrée historique de l'American Center (avant sa reconstruction)|L, où Alan Stivell se produit pour la première fois devant le public parisien, en janvier 1966. Il devient penn-soner (« chef d'orchestre ») du Bagad Bleimor en 1961.",
      "status": "settled"
     }
    ]

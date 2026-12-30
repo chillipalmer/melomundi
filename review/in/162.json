@@ -1,39 +1,32 @@
 {
- "key": "Q179631|link|played_with|wd:Q40912",
- "musician": "Edward Elgar",
- "musician_qid": "Q179631",
+ "key": "Q214959|link|collaborated|wd:Q26695",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q40912",
-  "reason": "Claude's stage check: database check: The sentence means Elgar's brother Frank, not Frank Sinatra.",
+  "type": "collaborated",
+  "artist": "wd:Q26695",
+  "reason": "Claude's stage check: database check: The sentence says only that he enlisted Richie, not that they shared credit on a work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q40912",
+ "matched_to": "Q26695",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Frank"
+    "Lionel Richie"
    ],
-   "matched_label": "Frank Sinatra",
-   "how": "searched",
+   "matched_label": "Lionel Richie",
+   "how": "link",
    "dates": [
-    "between 1878 and 1881"
+    "1984"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 54,
-     "sentence": "Elgar regularly played the bassoon in a wind quintet, alongside his brother Frank, an oboist (and conductor who ran his own wind band).",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 259,
-     "sentence": "His early adult works included violin and piano pieces, music for the wind quintet in which he and his brother played between 1878 and 1881, and music of many types for the Powick Asylum band.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 76,
+     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
      "status": "settled"
     }
    ]

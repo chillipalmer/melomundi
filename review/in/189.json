@@ -1,30 +1,30 @@
 {
- "key": "Q15869|fact|lived|wd:Q24826|",
- "musician": "Freddie Mercury",
- "musician_qid": "Q15869",
+ "key": "Q710257|link|related|wd:Q8970492",
+ "musician": "Jody Chiang",
+ "musician_qid": "Q710257",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q24826",
-  "reason": "Claude's stage check: database check: The sentence states a flat on Penny Lane in Mossley Hill, but the fact says only Liverpool.",
+  "type": "related",
+  "artist": "wd:Q8970492",
+  "reason": "Claude's stage check: database check: He was only a former boyfriend from her youth, not a spouse, partner or relative.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q24826",
+ "matched_to": "Q8970492",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Liverpool"
+    "洪榮宏"
    ],
-   "matched_label": "Liverpool",
-   "how": "searched",
+   "matched_label": "Chris Hung",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
-     "n": 46,
-     "sentence": "He briefly lived in a flat above the Dovedale Towers, a pub on Penny Lane in Liverpool's Mossley Hill district.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96266556",
+     "n": 134,
+     "sentence": "江蕙唯一承認過的一段戀情，為其在夜總會駐唱時認識的比自己小2歲的初戀男友洪榮宏，二人苦戀3年最後因男友母親反對而分手。",
      "status": "settled"
     }
    ]

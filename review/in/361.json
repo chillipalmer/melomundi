@@ -1,64 +1,32 @@
 {
- "key": "Q106434|link|work_arranged_by|wd:Q40331394",
- "musician": "Max Bruch",
- "musician_qid": "Q106434",
+ "key": "Q330159|fact|performed|wd:Q10378947|",
+ "musician": "Pepe Marchena",
+ "musician_qid": "Q330159",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q40331394",
-  "reason": "Claude's stage check: database check: The sentences only say the Sutro sisters commissioned the concerto, not that Ottilie arranged it.",
+  "role": "performed",
+  "place": "wd:Q10378947",
+  "reason": "Claude's stage check: database check: The Teatro Avenida meant is in Buenos Aires (Q545741), not the Lisbon theatre matched.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q40331394",
+ "matched_to": "Q10378947",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "performed",
    "names_as_read": [
-    "Ottilie Sutro"
+    "Teatro Avenida"
    ],
-   "matched_label": "Ottilie Sutro",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
-     "n": 284,
-     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
-     "n": 67,
-     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Ottilie Sutro"
-   ],
-   "matched_label": "Ottilie Sutro",
+   "matched_label": "Teatro da Avenida",
    "how": "searched",
    "dates": [
-    "29. Dezember 1916"
+    "1945"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
-     "n": 284,
-     "sentence": "Zu dieser Zeit beauftragten die Schwestern Rose und Ottilie Sutro aus Baltimore Bruch mit der Komposition eines Doppelkonzerts für zwei Klaviere.",
-     "status": "settled"
-    },
-    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393661055",
-     "n": 67,
-     "sentence": "The score was withdrawn in 1917 and rediscovered only after Ottilie Sutro's death in 1970.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1331015753",
+     "n": 15,
+     "sentence": "In 1945 he visited Buenos Aires with the show Feria de Sevilla, together with Carmen Amaya, which stayed in the Teatro Avenida for three months, and finished his Latin American tour in Montevideo and Rio de Janeiro.",
      "status": "settled"
     }
    ]

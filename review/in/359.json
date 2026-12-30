@@ -1,32 +1,32 @@
 {
- "key": "Q106434|fact|performed|wd:Q124234|",
- "musician": "Max Bruch",
- "musician_qid": "Q106434",
+ "key": "Q330159|fact|died|wd:Q95088|",
+ "musician": "Pepe Marchena",
+ "musician_qid": "Q330159",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q124234",
-  "reason": "Claude's stage check: database check: The sentence means St. James's Hall, a concert hall used by the Liverpool society, but the item is a district of London.",
+  "role": "died",
+  "place": "wd:Q95088",
+  "reason": "Claude's stage check: database check: He died in Sevilla, meaning the city, but the match is the province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q124234",
+ "matched_to": "Q95088",
  "facts": [
   {
-   "role": "performed",
+   "role": "died",
    "names_as_read": [
-    "St. James’s Hall"
+    "Sevilla"
    ],
-   "matched_label": "St James's",
-   "how": "searched",
+   "matched_label": "Province of Seville",
+   "how": "link",
    "dates": [
-    "15. März 1883"
+    "4 de diciembre de 1976"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=272572649",
-     "n": 149,
-     "sentence": "Sie wurde am 15. März 1883 mit Bruch als Dirigenten und ihrem Widmungsträger Sarasate als Solisten im Konzert der Liverpooler Royal Philharmonic Society in der St. James’s Hall uraufgeführt.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176094670",
+     "n": 0,
+     "sentence": "José Tejada Martín (Marchena, Sevilla, 7 de noviembre de 1903-Sevilla, 4 de diciembre de 1976), conocido como Pepe Marchena o el Niño de Marchena, fue un cantaor flamenco español.",
      "status": "settled"
     }
    ]

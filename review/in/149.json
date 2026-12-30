@@ -1,32 +1,48 @@
 {
- "key": "Q316505|fact|active|wd:Q7467|",
- "musician": "Dmitry Bortniansky",
- "musician_qid": "Q316505",
+ "key": "Q3078740|link|played_with|wd:Q12284123",
+ "musician": "Galena",
+ "musician_qid": "Q3078740",
  "mark": {
-  "role": "active",
-  "place": "wd:Q7467",
-  "reason": "Claude's stage check: database check: The sentence means the imperial court at Gatchina, not the separate Priory Palace in that town.",
+  "type": "played_with",
+  "artist": "wd:Q12284123",
+  "reason": "Claude's stage check: database check: The sentence only reports a new song by Krum and does not say Galena took part.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7467",
+ "matched_to": "Q12284123",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Gatchina"
+    "Крум"
    ],
-   "matched_label": "Priory Palace",
+   "matched_label": "Krum",
    "how": "link",
-   "dates": [
-    "1779"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392804589",
-     "n": 28,
-     "sentence": "Bortniansky returned to the Saint Petersburg Court Capella in 1779, where he served at the imperial court of Catherine the Great at Gatchina and the Pavlovsk Palace, working as a harpsichordist and conductor. a staff composer and the choir's assistant director.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 17,
+     "sentence": "– На 5 януари излиза новата песен на Крум с клип към нея – „Както желаете, мис“.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Крум"
+   ],
+   "matched_label": "Krum",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 17,
+     "sentence": "– На 5 януари излиза новата песен на Крум с клип към нея – „Както желаете, мис“.",
      "status": "settled"
     }
    ]

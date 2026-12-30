@@ -1,32 +1,61 @@
 {
- "key": "Q23215|fact|performed|wd:Q3267860|",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q192863|link|has_member|wd:Q5788939",
+ "musician": "Amon Amarth",
+ "musician_qid": "Q192863",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3267860",
-  "reason": "Claude's stage check: database check: The venue is the Nokia Theatre, but the item is the larger L.A. Live complex.",
+  "type": "has_member",
+  "artist": "wd:Q5788939",
+  "reason": "Claude's stage check: database check: The item is described as a singer and was matched by name only; the sentences mean Amon Amarth's rhythm guitarist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3267860",
+ "matched_to": "Q5788939",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Nokia Theatre"
+    "Anders Hansson"
    ],
-   "matched_label": "L.A. Live",
-   "how": "link",
+   "matched_label": "Anders Hansson",
+   "how": "same name",
    "dates": [
-    "6 December"
+    "June 1998",
+    "1992–1998"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 337,
-     "sentence": "On 6 December, Adele opened with a 40-minute set at John Mayer's 2nd Annual Holiday Charity Revue held at the Nokia Theatre in Los Angeles.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392225323",
+     "n": 11,
+     "sentence": "Hegg replaced Mäkitalo on vocals, Anders Hansson replaced Meriläinen on rhythm guitar, and Ted Lundström replaced Tarvainen on bass, before recording its first demo, Thor Arise, in 1993.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392225323",
+     "n": 19,
+     "sentence": "In June 1998, as the band was about to begin a tour with Deicide, Six Feet Under and Brutal Truth, guitarist Anders Hansson left and was replaced with Johan Soderberg.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392225323",
+     "n": 122,
+     "sentence": "* Anders Hansson − rhythm guitar (1992–1998)",
+     "status": "settled"
+    },
+    {
+     "lang": "sv",
+     "url": "https://sv.wikipedia.org/w/index.php?oldid=58925677",
+     "n": 10,
+     "sentence": "I samband med inspelningen av andra albumet The Avenger gjordes också de senaste förändringarna i gruppens sättning då Martin Lopez och Anders Hansson lämnade bandet .",
+     "status": "settled"
+    },
+    {
+     "lang": "sv",
+     "url": "https://sv.wikipedia.org/w/index.php?oldid=58925677",
+     "n": 21,
+     "sentence": "* Anders Hansson – gitarr (1992–1998)",
      "status": "settled"
     }
    ]

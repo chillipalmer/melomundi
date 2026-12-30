@@ -1,30 +1,32 @@
 {
- "key": "Q7349|fact|lived|wd:Q636259|",
- "musician": "Joseph Haydn",
- "musician_qid": "Q7349",
+ "key": "Q745741|link|played_with|wd:Q110442670",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q636259",
-  "reason": "Claude's stage check: database check: The match is Hainburg in Hesse, not Hainburg an der Donau in Austria.",
+  "type": "played_with",
+  "artist": "wd:Q110442670",
+  "reason": "Claude's stage check: database check: The sentence means the trombonist Paul Burton, not the Paul McCartney Band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q636259",
+ "matched_to": "Q110442670",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Hainburg"
+    "Paul Burton"
    ],
-   "matched_label": "Hainburg",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Paul McCartney Band",
+   "how": "link",
+   "dates": [
+    "2019"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
-     "n": 22,
-     "sentence": "Haydn therefore went off with Frankh to Hainburg; he never again lived with his parents.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 358,
+     "sentence": "* Paul Burton&nbsp;– trombone (2019) (live)",
      "status": "settled"
     }
    ]

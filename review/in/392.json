@@ -1,32 +1,52 @@
 {
- "key": "Q45105|link|work_arranged_by|wd:Q872568",
- "musician": "Oswald von Wolkenstein",
- "musician_qid": "Q45105",
+ "key": "Q665979|link|played_with|wd:Q218814",
+ "musician": "Reel Big Fish",
+ "musician_qid": "Q665979",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q872568",
-  "reason": "Claude's stage check: database check: Bresgen wrote his own oratorio about Wolkenstein; no arrangement of a work by him is stated.",
+  "type": "played_with",
+  "artist": "wd:Q218814",
+  "reason": "Claude's stage check: database check: The sentence states only a split EP, which does not show them playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q872568",
+ "matched_to": "Q218814",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Cesar Bresgen"
+    "Zolof the Rock & Roll Destroyer"
    ],
-   "matched_label": "Cesar Bresgen",
+   "matched_label": "Zolof the Rock & Roll Destroyer",
    "how": "link",
    "dates": [
-    "1951"
+    "February 20, 2007"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
-     "n": 221,
-     "sentence": "Cesar Bresgen schrieb 1951 das Oratorium Visiones amantis (Der Wolkensteiner).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394081450",
+     "n": 36,
+     "sentence": "On February 20, 2007, the band released Duet All Night Long, which is a split EP with power pop punk band Zolof the Rock & Roll Destroyer.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Zolof the Rock & Roll Destroyer"
+   ],
+   "matched_label": "Zolof the Rock & Roll Destroyer",
+   "how": "link",
+   "dates": [
+    "February 20, 2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394081450",
+     "n": 36,
+     "sentence": "On February 20, 2007, the band released Duet All Night Long, which is a split EP with power pop punk band Zolof the Rock & Roll Destroyer.",
      "status": "settled"
     }
    ]

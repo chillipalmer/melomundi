@@ -1,39 +1,32 @@
 {
- "key": "Q180278|link|work_performed_by|wd:Q122998",
- "musician": "Charles Gounod",
- "musician_qid": "Q180278",
+ "key": "Q113948|fact|died|wd:Q1366107|",
+ "musician": "Eduardo Brito",
+ "musician_qid": "Q113948",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q122998",
-  "reason": "Claude's stage check: database check: The sentences only say that meeting Viardot again helped his career, not that she performed his work.",
+  "role": "died",
+  "place": "wd:Q1366107",
+  "reason": "Claude's stage check: database check: The sentence gives the asylum at Nigua as the place of death, but the fact gives only the province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q122998",
+ "matched_to": "Q1366107",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "died",
    "names_as_read": [
-    "Pauline Viardot"
+    "San Cristóbal"
    ],
-   "matched_label": "Pauline Viardot",
-   "how": "link",
+   "matched_label": "San Cristóbal Province",
+   "how": "searched",
    "dates": [
-    "1851"
+    "5 de enero de 1946"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389957510",
-     "n": 73,
-     "sentence": "The outset of Gounod's theatrical career was greatly helped by his reacquaintance with Pauline Viardot in Paris in 1849.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
-     "n": 79,
-     "sentence": "Il se souvient plus tard :Le début de la carrière théâtrale de Gounod est grandement facilité par ses retrouvailles avec Pauline Viardot à Paris en 1849.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
+     "n": 37,
+     "sentence": "Es una etapa muy penosa de su existencia que solo terminaría con su muerte, que se produjo el 5 de enero de 1946 en el manicomio de Nigua, provincia San Cristóbal.",
      "status": "settled"
     }
    ]

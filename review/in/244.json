@@ -1,32 +1,40 @@
 {
- "key": "Q317267|fact|lived|wd:Q3689567|",
- "musician": "Jacopone da Todi",
- "musician_qid": "Q317267",
+ "key": "Q1155712|fact|formed|wd:Q272471|",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3689567",
-  "reason": "Claude's stage check: database check: The convent was San Lorenzo at Collazzone in Umbria, but the item is a building in Bibbiena, Tuscany.",
+  "role": "formed",
+  "place": "wd:Q272471",
+  "reason": "Claude's stage check: database check: Sentence names the neighbourhood Barrio Ojo de Agua in Matanzas; the fact gives only the city.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3689567",
+ "matched_to": "Q272471",
  "facts": [
   {
-   "role": "lived",
+   "role": "formed",
    "names_as_read": [
-    "convento di San Lorenzo"
+    "Matanzas"
    ],
-   "matched_label": "San Lorenzo",
-   "how": "searched",
+   "matched_label": "Matanzas",
+   "how": "link",
    "dates": [
-    "dicembre 1303"
+    "January 12, 1924",
+    "década de 1920"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153968083",
-     "n": 16,
-     "sentence": "Jacopone fu liberato, sia dalla prigionia sia dalla scomunica, solo nel dicembre 1303 dal nuovo papa Benedetto XI, vivendo poi gli ultimi anni nel convento di San Lorenzo a Collazzone.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
+     "n": 3,
+     "sentence": "The group was founded on January 12, 1924 in Barrio Ojo de Agua, a neighborhood in the city of Matanzas.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 0,
+     "sentence": "La Sonora Matancera es una agrupación musical cubana fundada en la década de 1920 en la ciudad de Matanzas.",
      "status": "settled"
     }
    ]

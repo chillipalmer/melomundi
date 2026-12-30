@@ -1,32 +1,30 @@
 {
- "key": "Q15897|fact|performed|wd:Q1780197|",
- "musician": "Amy Winehouse",
- "musician_qid": "Q15897",
+ "key": "Q16215736|link|collaborated|wd:Q197471",
+ "musician": "Black Coffee",
+ "musician_qid": "Q16215736",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1780197",
-  "reason": "Claude's stage check: database check: The sentence says only that she came on stage to support Bromfield, who was singing, not that she performed.",
+  "type": "collaborated",
+  "artist": "wd:Q197471",
+  "reason": "Claude's stage check: database check: Zhao is a featured artist on a South African EP, not the Chinese actress Zhao Wei.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1780197",
+ "matched_to": "Q197471",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Roundhouse"
+    "Zhao"
    ],
-   "matched_label": "Roundhouse",
-   "how": "link",
-   "dates": [
-    "20 July 2011"
-   ],
+   "matched_label": "Zhao Wei",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
-     "n": 170,
-     "sentence": "Winehouse's last public appearance took place at Camden's Roundhouse on 20 July 2011, when she made a surprise appearance on stage to support her goddaughter Dionne Bromfield, who was singing \"Mama Said\" with the Wanted.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393393806",
+     "n": 52,
+     "sentence": "The EP features Msaki, Samthing Soweto, Mondli Ngcobo, Karyendasoul, and Zhao.",
      "status": "settled"
     }
    ]

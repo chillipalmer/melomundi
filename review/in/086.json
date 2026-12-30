@@ -1,30 +1,52 @@
 {
- "key": "Q164475|fact|active|wd:Q270920|",
- "musician": "Arcangelo Corelli",
- "musician_qid": "Q164475",
+ "key": "Q1337319|link|collaborated|wd:Q6648818",
+ "musician": "Congo Natty",
+ "musician_qid": "Q1337319",
  "mark": {
-  "role": "active",
-  "place": "wd:Q270920",
-  "reason": "Claude's stage check: database check: The sentence means a drawing academy whose orchestra Corelli led in Rome, not the Royal Academy of Arts in London.",
+  "type": "collaborated",
+  "artist": "wd:Q6648818",
+  "reason": "Claude's stage check: database check: Little T is a vocalist on a British jungle album, but the item is the American duo Little-T and One Track Mike.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q270920",
+ "matched_to": "Q6648818",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Academy of Drawing Arts"
+    "Little T"
    ],
-   "matched_label": "Royal Academy of Arts",
+   "matched_label": "Little-T and One Track Mike",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1992"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393134318",
-     "n": 100,
-     "sentence": "Little is known about his performances as a conductor, except that he successfully played this role for many years at the head of the orchestras of the church of San Luis and the Academy of Drawing Arts and of countless groups formed for specific occasions, such as recitals in the private academies of the aristocracy, civic festivals and diplomatic receptions.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
+     "n": 10,
+     "sentence": "His third album Word, Sound and Power (released in 1992, also featuring vocals from Spikey T and Little T ) represented further exploration of increasingly politicised awareness, breakbeat hardcore, house, conscious spiritual roots reggae, dubwise, and hip hop, with two singles \"Rich Ah Getting Richer\" and \"I Can't Get No Sleep\" released from it.The album opens with Rebel's version of Lincoln Thompson’s \"Humanity (Love the Way It Should Be)\", whilst the track \"African Descendent\" opens with a sample from Lloyd Coxsone's iconic King of the Dub Rock ( pt 2 ) Tribesman label album track, “Black Wars Reggae”, spliced with a vocal refrain chant from Johnny Clarke.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Little T"
+   ],
+   "matched_label": "Little-T and One Track Mike",
+   "how": "searched",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
+     "n": 10,
+     "sentence": "His third album Word, Sound and Power (released in 1992, also featuring vocals from Spikey T and Little T ) represented further exploration of increasingly politicised awareness, breakbeat hardcore, house, conscious spiritual roots reggae, dubwise, and hip hop, with two singles \"Rich Ah Getting Richer\" and \"I Can't Get No Sleep\" released from it.The album opens with Rebel's version of Lincoln Thompson’s \"Humanity (Love the Way It Should Be)\", whilst the track \"African Descendent\" opens with a sample from Lloyd Coxsone's iconic King of the Dub Rock ( pt 2 ) Tribesman label album track, “Black Wars Reggae”, spliced with a vocal refrain chant from Johnny Clarke.",
      "status": "settled"
     }
    ]

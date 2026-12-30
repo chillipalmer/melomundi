@@ -1,32 +1,30 @@
 {
- "key": "Q190933|fact|died|wd:Q40|",
- "musician": "Anton Webern",
- "musician_qid": "Q190933",
+ "key": "Q447989|fact|studied|wd:Q98501260|",
+ "musician": "Carmen Linares",
+ "musician_qid": "Q447989",
  "mark": {
-  "role": "died",
-  "place": "wd:Q40",
-  "reason": "Claude's stage check: database check: The sentence only says he was smoking outside in Austria that night and does not state his death.",
+  "role": "studied",
+  "place": "wd:Q98501260",
+  "reason": "Claude's stage check: database check: Torres Bermejas here is a flamenco tablao in Madrid, not the castle in Granada.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q40",
+ "matched_to": "Q98501260",
  "facts": [
   {
-   "role": "died",
+   "role": "studied",
    "names_as_read": [
-    "Austria"
+    "Torres Bermejas"
    ],
-   "matched_label": "Austria",
+   "matched_label": "Torres Bermejas Castle",
    "how": "searched",
-   "dates": [
-    "15 September 1945"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 289,
-     "sentence": "On the night of 15 September 1945, in Allied-occupied Austria, Webern was smoking outside alone.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175149167",
+     "n": 7,
+     "sentence": "Se formó con artistas veteranos como Pepe Matrona, Fosforito y Juan Varea en los tablaos madrileños de café de Chinitas y Torres Bermejas.",
      "status": "settled"
     }
    ]

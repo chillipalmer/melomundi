@@ -1,30 +1,30 @@
 {
- "key": "Q208338|link|influenced|wd:Q455199",
- "musician": "Baldassare Galuppi",
- "musician_qid": "Q208338",
+ "key": "Q472535|fact|performed|wd:Q5123230|",
+ "musician": "Desi Arnaz",
+ "musician_qid": "Q472535",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q455199",
-  "reason": "Claude's stage check: database check: The sentence says only that Sarti continued a shared style, not that Galuppi influenced him.",
+  "role": "performed",
+  "place": "wd:Q5123230",
+  "reason": "Claude's stage check: database check: The sentence means the Birmingham army hospital in California, not City Hospital in Birmingham, England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q455199",
+ "matched_to": "Q5123230",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Sarti"
+    "Birmingham Hospital"
    ],
-   "matched_label": "Giuseppe Sarti",
-   "how": "link",
+   "matched_label": "City Hospital, Birmingham",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373517017",
-     "n": 108,
-     "sentence": "Their Italian, light contrapuntal style joined with native melodic idioms was continued by Traetta and Sarti and maintained by, among others, D.S. Bortnyans'ky, his pupil.\" Marina Ritzarev comments that the Italian Vincenzo Manfredini was Galuppi's predecessor as Russian court composer, and may have paved the way for his successor's innovations.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391998005",
+     "n": 49,
+     "sentence": "He sang for troops in Birmingham Hospital with John Macchia and hired his childhood friend Marco Rizo to play piano and arrange for the orchestra.",
      "status": "settled"
     }
    ]

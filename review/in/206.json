@@ -1,32 +1,52 @@
 {
- "key": "Q7311|link|work_performed_by|wd:Q3707957",
- "musician": "Giacomo Puccini",
- "musician_qid": "Q7311",
+ "key": "Q762682|link|played_with|wd:Q1362160",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3707957",
-  "reason": "Claude's stage check: database check: The match is a composer who died in 1929, not the singer in the 1957 broadcast.",
+  "type": "played_with",
+  "artist": "wd:Q1362160",
+  "reason": "Claude's stage check: database check: The sentence lists separate performances on a tribute album, and Pepe de Lucía's is with El Paquete.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3707957",
+ "matched_to": "Q1362160",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Dino Rulli"
+    "Pepe de Lucía"
    ],
-   "matched_label": "Dino Rulli",
-   "how": "searched",
+   "matched_label": "Pepe de Lucía",
+   "how": "link",
    "dates": [
-    "23 gennaio 1957"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153699209",
-     "n": 309,
-     "sentence": "* Il tabarro (1957), sul Rai 1, in onda il 23 gennaio 1957, Orchestra e Coro di Milano della Radiotelevisione Italiana, con Carlo Tagliabue (Michele), Mirto Picchi (Luigi), Mario Carlin (il \"Tinca\"), Eraldo Coda (il \"Talpa\"), Clara Petrella (Giorgetta), Mafalda Masini (la frugola), Walter Artioli (venditore di canzonette), Elvira Galassi e Dino Rulli (due amanti).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Pepe de Lucía"
+   ],
+   "matched_label": "Pepe de Lucía",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

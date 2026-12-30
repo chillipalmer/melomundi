@@ -1,30 +1,32 @@
 {
- "key": "Q263855|fact|lived|wd:Q2416235|",
- "musician": "Antônio Carlos Gomes",
- "musician_qid": "Q263855",
+ "key": "Q716196|fact|performed|wd:Q175|",
+ "musician": "Chico Science",
+ "musician_qid": "Q716196",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2416235",
-  "reason": "Claude's stage check: database check: The match is a neighbourhood of Rio de Janeiro, but the sentence means a street, Rua Quintino Bocaiúva, in Belém.",
+  "role": "performed",
+  "place": "wd:Q175",
+  "reason": "Claude's stage check: database check: A tour of \"São Paulo e Belo Horizonte\" pairs two cities, but the item is the state of São Paulo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2416235",
+ "matched_to": "Q175",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Rua Quintino Bocaiúva"
+    "São Paulo"
    ],
-   "matched_label": "Quintino Bocaiuva",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "São Paulo",
+   "how": "link",
+   "dates": [
+    "1993"
+   ],
    "sentences": [
     {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
-     "n": 196,
-     "sentence": "Lauro Sodré alugou para ele uma casa na Rua Quintino Bocaiúva, e relatos do período descreveram o quarto onde Gomes passou seus últimos dias, com um piano por perto e amigos ainda a visitá-lo.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73809704",
+     "n": 12,
+     "sentence": "Em 1993, uma rápida turnê por São Paulo e Belo Horizonte chamou a atenção da mídia.",
      "status": "settled"
     }
    ]

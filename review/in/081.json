@@ -1,37 +1,30 @@
 {
- "key": "Q263855|link|student_of|wd:Q10324274",
- "musician": "Antônio Carlos Gomes",
- "musician_qid": "Q263855",
+ "key": "Q716196|fact|lived|wd:Q48344|",
+ "musician": "Chico Science",
+ "musician_qid": "Q716196",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q10324274",
-  "reason": "Claude's stage check: database check: His father was a bandmaster and chapel master in Campinas, but the item is a Portuguese businessperson of the same name.",
+  "role": "lived",
+  "place": "wd:Q48344",
+  "reason": "Claude's stage check: database check: The sentence says he lived on Rua da Aurora, and the fact gives only Recife.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10324274",
+ "matched_to": "Q48344",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Manuel José Gomes"
+    "Rua da Aurora"
    ],
-   "matched_label": "Manuel José Gomes",
+   "matched_label": "Recife",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
-     "n": 3,
-     "sentence": "Nascido em Campinas, na Província de São Paulo, no Império do Brasil, Gomes recebeu sua primeira formação musical de seu pai, Manuel José Gomes, e iniciou sua carreira na vida musical de Campinas, São Paulo e Rio de Janeiro.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73728797",
-     "n": 17,
-     "sentence": "Seu pai, Manuel José Gomes, conhecido como Maneco Músico, era músico e mestre de capela na vila; sua mãe era Fabiana Maria Jaguary Cardoso.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73809704",
+     "n": 29,
+     "sentence": "A cidade de Recife criou três tributos a Chico Science: um Memorial Chico Science, no bairro São José; uma estátua de caranguejo, símbolo do Mangue Beat, na Rua da Aurora, onde o músico morou; e uma estátua de Science sobre um caranguejo na Rua da Moeda.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q34624|link|work_performed_by|wd:Q876984",
- "musician": "Giovanni Gabrieli",
- "musician_qid": "Q34624",
+ "key": "Q762682|link|played_with|wd:Q117862",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q876984",
-  "reason": "Claude's stage check: database check: The sentence names the Edward Tarr Ensemble, but the item is Tarr the person and not the group.",
+  "type": "played_with",
+  "artist": "wd:Q117862",
+  "reason": "Claude's stage check: database check: The sentence only says he worked in the company Valderrama ran as an impresario, not that they played together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q876984",
+ "matched_to": "Q117862",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "played_with",
    "names_as_read": [
-    "Edward Tarr Ensemble"
+    "Ramón de Algeciras"
    ],
-   "matched_label": "Edward Tarr",
+   "matched_label": "Ramón de Algeciras",
    "how": "link",
-   "dates": [
-    "1969"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392125906",
-     "n": 185,
-     "sentence": "**Vittorio Negri (conductor), George Bragg, Gregg Smith, (choir directors), E. Power Biggs, the Edward Tarr Ensemble, the Gregg Smith Singers & the Texas Boys Choir for The Glory of Gabrieli",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 18,
+     "sentence": "Como empresario contaba con una compañía de artistas en las que trabajaron, entre otros, José Blanco Ruíz, Ramón de Algeciras, La niña de Antequera, El Perro de Paterna, Luis Calderito, Melchor de Marchena, La niña de Huelva, Pepa Montes, Antonio González Antúnez, Macarena del Río, Rafael Talens Pelló o Juan Santiago May a.",
      "status": "settled"
     }
    ]

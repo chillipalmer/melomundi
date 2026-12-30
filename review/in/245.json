@@ -1,30 +1,65 @@
 {
- "key": "Q41555|fact|performed|wd:Q182625|",
- "musician": "Jacques Offenbach",
- "musician_qid": "Q41555",
+ "key": "Q1155712|link|performed_work_by|wd:Q2917758",
+ "musician": "La Sonora Matancera",
+ "musician_qid": "Q1155712",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q182625",
-  "reason": "Claude's stage check: database check: He played at Windsor in England, but the item is Windsor, Ontario.",
+  "type": "performed_work_by",
+  "artist": "wd:Q2917758",
+  "reason": "Claude's stage check: database check: The sentence means the composer of a bolero; the item is a Spanish journalist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q182625",
+ "matched_to": "Q2917758",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Windsor"
+    "Javier Vázquez"
    ],
-   "matched_label": "Windsor",
-   "how": "searched",
+   "matched_label": "Javier Vázquez",
+   "how": "link",
+   "dates": [
+    "1957",
+    "1976"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
+     "n": 146,
+     "sentence": "Refresquito retired in 1957, and Javier Vázquez, another son of Bubú, then became the principal arranger.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 94,
+     "sentence": "El puesto de arreglista principal fue ocupado por Javier Vázquez, hijo de Pablo \"Bubú\" Vázquez.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 135,
+     "sentence": "En 1976 por problemas de salud abandona el conjunto el mítico pianista Lino Frías y es reemplazado por Javier Vázquez.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Javier Vázquez"
+   ],
+   "matched_label": "Javier Vázquez",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242096230",
-     "n": 52,
-     "sentence": "LIllustrated London News écrit : « Herr Jacques Offenbach, l'étonnant violoncelliste, s'est produit jeudi soir à Windsor devant l'empereur de Russie, le roi de Saxe, la reine Victoria et le prince Albert avec un grand succès ».",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
+     "n": 116,
+     "sentence": "Luego ingresan a la agrupación Willy Rodríguez, \"El Baby\", grabando su primer tema el 13 de agosto, el bolero de Javier Vázquez \"Estoy Loco\".",
      "status": "settled"
     }
    ]

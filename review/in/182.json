@@ -1,30 +1,32 @@
 {
- "key": "Q191408|fact|performed|wd:Q83259|",
- "musician": "Francis Poulenc",
- "musician_qid": "Q191408",
+ "key": "Q231345|fact|born|wd:Q34|",
+ "musician": "Jenny Lind",
+ "musician_qid": "Q231345",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q83259",
-  "reason": "Claude's stage check: database check: A recital at the École Normale in Paris points to the École Normale de Musique, not the École Normale Supérieure.",
+  "role": "born",
+  "place": "wd:Q34",
+  "reason": "Claude's stage check: database check: The sentence says Klara in central Stockholm, and the fact gives only Sweden.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q83259",
+ "matched_to": "Q34",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "École Normale"
+    "Sweden"
    ],
-   "matched_label": "École Normale Supérieure",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Sweden",
+   "how": "searched",
+   "dates": [
+    "6 October 1820"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
-     "n": 122,
-     "sentence": "At the École Normale in Paris they gave the premiere of Poulenc's Cinq poèmes de Paul Éluard.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
+     "n": 13,
+     "sentence": "Born in Klara in central Stockholm, Sweden, Lind was the illegitimate daughter of Niclas Jonas Lind, a bookkeeper, and Anne-Marie Fellborg, a schoolteacher.",
      "status": "settled"
     }
    ]

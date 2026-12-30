@@ -1,32 +1,32 @@
 {
- "key": "Q493688|link|work_performed_by|wd:Q3022888",
- "musician": "Claude Le Jeune",
- "musician_qid": "Q493688",
+ "key": "Q5195799|fact|performed|wd:Q5789792|",
+ "musician": "Felpeyu",
+ "musician_qid": "Q5195799",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3022888",
-  "reason": "Claude's stage check: database check: The sentence is a citation of conference proceedings and does not mention Raisin Dadre or a performance.",
+  "role": "performed",
+  "place": "wd:Q5789792",
+  "reason": "Claude's stage check: database check: Felpeyu is an Asturian band and Corvera most likely means Corvera de Asturias, not the village in Murcia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3022888",
+ "matched_to": "Q5789792",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Denis Raisin Dadre"
+    "Corvera"
    ],
-   "matched_label": "Denis Raisin Dadre",
+   "matched_label": "Corvera",
    "how": "searched",
    "dates": [
-    "2017"
+    "24 June 2006"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242312830",
-     "n": 313,
-     "sentence": "Bouquet-Boyer et P. Bonniffet, actes du colloque de Chambéry (4-7 novembre 1991), Berne, P. Lang, 1996, .",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362594401",
+     "n": 16,
+     "sentence": "On 24 June 2006, as Felpeyu was travelling from a performance in Corvera to another venue in Barcelona, the group's van overturned on the road.",
      "status": "settled"
     }
    ]

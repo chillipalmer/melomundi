@@ -1,30 +1,32 @@
 {
- "key": "Q1771067|link|teacher_of|wd:Q7668433",
- "musician": "Muthuswami Dikshitar",
- "musician_qid": "Q1771067",
+ "key": "Q7235184|link|has_member|wd:Q2528827",
+ "musician": "Potshot",
+ "musician_qid": "Q7235184",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q7668433",
-  "reason": "Claude's stage check: database check: The match is a Tamil Nadu politician, not Chinnayya of the Tanjore Quartet.",
+  "type": "has_member",
+  "artist": "wd:Q2528827",
+  "reason": "Claude's stage check: database check: The item is a house producer and DJ, not the band's guitarist SATOSHI.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7668433",
+ "matched_to": "Q2528827",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "has_member",
    "names_as_read": [
-    "Chinnayya"
+    "SATOSHI"
    ],
-   "matched_label": "T. K. M. Chinnayya",
+   "matched_label": "Satoshi Tomiie",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1997年5月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387726602",
-     "n": 37,
-     "sentence": "Dikshitar had no children, but his disciples included several artists who carried forward his tradition, including the Tanjore quartet brothers, Ponnayya Pillai, Vadivelu, Chinnayya, and Sivanandam; the mridangam player Tambiyappa; the veena player Venkatarama Ayyar of Avudayarkoil; Tiruvarur Kamalam; Vallalarkoil Ammani; Kornad Ramaswamy; Tirukkadeyur Bharati; Thevvoor Subrahmania Ayyar; and the son of Shyama Sastri, Subbaraya Sastri.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
+     "n": 17,
+     "sentence": "SATOSHI（ギター）1997年5月加入",
      "status": "settled"
     }
    ]

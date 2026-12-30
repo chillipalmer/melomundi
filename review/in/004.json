@@ -1,30 +1,30 @@
 {
- "key": "Q192185|link|influenced|wd:Q16246495",
- "musician": "Aaron Copland",
- "musician_qid": "Q192185",
+ "key": "Q10681|fact|performed|wd:Q42295243|",
+ "musician": "Alan Stivell",
+ "musician_qid": "Q10681",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q16246495",
-  "reason": "Claude's stage check: database check: The sentence is only a listing of the band's version of \"Hoedown\" and states no influence.",
+  "role": "performed",
+  "place": "wd:Q42295243",
+  "reason": "Claude's stage check: database check: The item is a cinema in Rouen, while the sentence means the Omnia in Brest.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16246495",
+ "matched_to": "Q42295243",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Annie Moses Band"
+    "cinéma Omnia"
    ],
-   "matched_label": "Annie Moses Band",
-   "how": "link",
+   "matched_label": "Cinéma Omnia République",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
-     "n": 352,
-     "sentence": "* \"Hoedown\" – Annie Moses Band",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
+     "n": 123,
+     "sentence": "Auparavant, il s'était produit au Centre Élysée-Bretagne, dans le cadre des soirées de ' celtique retransmises à la télévision, où il rencontre sa future épouse, et au cinéma Omnia de Brest accompagné par des musiciens dont Dan Ar Braz.",
      "status": "settled"
     }
    ]

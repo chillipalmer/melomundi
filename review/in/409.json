@@ -1,32 +1,32 @@
 {
- "key": "Q208537|fact|performed|wd:Q306121|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q873384|link|has_member|wd:Q56253122",
+ "musician": "Santana",
+ "musician_qid": "Q873384",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q306121",
-  "reason": "Claude's stage check: database check: The sentence says his work was performed there in 1966 but names him as conductor only for the 1963 UN performance.",
+  "type": "has_member",
+  "artist": "wd:Q56253122",
+  "reason": "Claude's stage check: database check: The item is the British YouTuber Boyinaband, not Santana's bassist David Brown.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q306121",
+ "matched_to": "Q56253122",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Sant Miquel de Cuixà"
+    "David Brown"
    ],
-   "matched_label": "Saint-Michel-de-Cuxa",
-   "how": "link",
+   "matched_label": "Boyinaband",
+   "how": "searched",
    "dates": [
-    "1966"
+    "1971"
    ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 770,
-     "sentence": "Dues interpretacions d’El Pessebre destacaren especialment: la de 1963 a l'Assemblea General de l’ONU, dirigida per Casals i convidada per U Thant, que fou la difusió internacional més àmplia de l'obra; i la de 1966 a Sant Miquel de Cuixà, a Prada, poc abans del seu norantè aniversari, en commemoració del mil·lenari de l'assemblea catalana de Toluges.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392689526",
+     "n": 55,
+     "sentence": "The fourth album, Caravanserai (1972), marked a number of line-up changes; bassist David Brown left in 1971 before recording started and was replaced by Doug Rauch and Tom Rutley.",
      "status": "settled"
     }
    ]

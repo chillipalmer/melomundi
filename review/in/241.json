@@ -1,30 +1,32 @@
 {
- "key": "Q185812|fact|active|wd:Q16572457|",
- "musician": "Isaac Albéniz",
- "musician_qid": "Q185812",
+ "key": "Q5964783|fact|performed|wd:Q6170844|",
+ "musician": "La Perla de Cádiz",
+ "musician_qid": "Q5964783",
  "mark": {
-  "role": "active",
-  "place": "wd:Q16572457",
-  "reason": "Claude's stage check: database check: The match is a theatre in Madrid, but the sentence, beside the Prince of Wales Theatre, means London's Lyric Theatre.",
+  "role": "performed",
+  "place": "wd:Q6170844",
+  "reason": "Claude's stage check: database check: The sentence means the Zambra tablao in Madrid, not the village in Córdoba province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16572457",
+ "matched_to": "Q6170844",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Teatro Lírico"
+    "Zambra"
    ],
-   "matched_label": "Teatro Lírico",
+   "matched_label": "Zambra",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1960"
+   ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174828294",
-     "n": 32,
-     "sentence": "Trabajando en el Teatro Lírico y más tarde en el Teatro Príncipe de Gales proporcionó números extras, así como adaptaciones de comedias musicales cuando era necesario.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176727036",
+     "n": 3,
+     "sentence": "En el año 1960 debutó en el tablao Zambra de Madrid.",
      "status": "settled"
     }
    ]

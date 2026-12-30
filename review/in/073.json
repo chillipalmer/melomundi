@@ -1,30 +1,52 @@
 {
- "key": "Q190933|link|influenced|wd:Q316427",
- "musician": "Anton Webern",
- "musician_qid": "Q190933",
+ "key": "Q1053260|link|collaborated|wd:Q7116769",
+ "musician": "Cem Karaca",
+ "musician_qid": "Q1053260",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q316427",
-  "reason": "Claude's stage check: database check: The sentence says only that Feldman was ecstatic after a performance of Op. 21, not that it influenced his music.",
+  "type": "collaborated",
+  "artist": "wd:Q7116769",
+  "reason": "Claude's stage check: database check: The sentence names the Oğuz Abadan Orchestra, but the item is the person.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q316427",
+ "matched_to": "Q7116769",
  "facts": [
   {
-   "role": "influenced",
+   "role": "collaborated",
    "names_as_read": [
-    "Morton Feldman"
+    "Oğuz Abadan Orchestra"
    ],
-   "matched_label": "Morton Feldman",
+   "matched_label": "Oğuz Abadan",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1988"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 511,
-     "sentence": "Among the New York School, John Cage and Morton Feldman first met in Carnegie Hall's lobby, ecstatic after a performance of Op. 21 by Dimitri Mitropoulos and the New York Philharmonic.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374047441",
+     "n": 86,
+     "sentence": "* Töre (1988) (It was sold as CD) by Oğuz Abadan Orchestra",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Oğuz Abadan Orchestra"
+   ],
+   "matched_label": "Oğuz Abadan",
+   "how": "link",
+   "dates": [
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1374047441",
+     "n": 86,
+     "sentence": "* Töre (1988) (It was sold as CD) by Oğuz Abadan Orchestra",
      "status": "settled"
     }
    ]

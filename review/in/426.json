@@ -1,30 +1,30 @@
 {
- "key": "Q144622|link|performed_work_by|wd:Q218837",
- "musician": "Phil Collins",
- "musician_qid": "Q144622",
+ "key": "Q253607|fact|performed|wd:Q123258|",
+ "musician": "Tata Young",
+ "musician_qid": "Q253607",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q218837",
-  "reason": "Claude's stage check: database check: Collins covered a song known from the Supremes, who are its performers and not its writers.",
+  "role": "performed",
+  "place": "wd:Q123258",
+  "reason": "Claude's stage check: database check: The sentence lists Fukuoka among six cities on the tour, but the item is Fukuoka Prefecture.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q218837",
+ "matched_to": "Q123258",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "the Supremes"
+    "ฟูกุโอกะ"
    ],
-   "matched_label": "The Supremes",
-   "how": "link",
+   "matched_label": "Fukuoka Prefecture",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
-     "n": 122,
-     "sentence": "Its second single, a cover of \"You Can't Hurry Love\" by the Supremes, became Collins's first UK number one single and went to number ten in the US.",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
+     "n": 44,
+     "sentence": "ในประเทศไต้หวัน ทาทาได้เกียรติให้แสดงในงานประกาศรางวัล โกลเดนเมโลดี และได้ทำงานร่วมกับศิลปินชั้นนำของไต้หวันอย่างแวนเนส วู (จากวงเอฟโฟร์), เจย์ โจว, หวัง ลี่หง จากความสำเร็จในงานดนตรีของเธอ เธอจึงขยายฐานแฟนเพลงสู่ประเทศญี่ปุ่น ในเพลง \"เซ็กซี, นอร์ตี, บิชชี\" เป็นเพลงแรกที่ขึ้นชาร์ตออริกอนของญี่ปุ่น มิวสิกวิดีโอของเธอได้ฉายทุกๆ 10 นาทีในจอยักษ์เขตชิบูยาของญี่ปุ่น ยอดขายอัลบั้มในญี่ปุ่นในอัลบั้มนี้มากกว่า 3 แสนชุด และจัดคอนเสิร์ตทัวร์ในญี่ปุ่นไปยังเมืองสำคัญ 6 เมืองได้แก่ ฟูกุโอกะ โอซากา โยโกฮามา นาโกยา เซ็นได และโตเกียว และระหว่างการจัดคอนเสิร์ตในประเทศเนปาล เธอได้รับแจ้งข่าวการเสียชีวิตของมารดาของเธอ จึงทำให้เธอยกเลิกการจัดคอนเสิร์ตและกลับประเทศไทยทันที",
      "status": "settled"
     }
    ]

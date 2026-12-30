@@ -1,46 +1,30 @@
 {
- "key": "Q208537|fact|performed|wd:Q16868774|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q48784634|link|collaborated|wd:Q7063989",
+ "musician": "Rudeboyz",
+ "musician_qid": "Q48784634",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q16868774",
-  "reason": "Claude's stage check: database check: The sentences mean the royal palace of the Spanish court in Madrid, not the Palau Reial Menor in Barcelona.",
+  "type": "collaborated",
+  "artist": "wd:Q7063989",
+  "reason": "Claude's stage check: database check: The sentence names the singer Jory alone, but the item is the duo Nova & Jory.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q16868774",
+ "matched_to": "Q7063989",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "palau reial"
+    "Jory"
    ],
-   "matched_label": "Palau Reial Menor",
+   "matched_label": "Nova & Jory",
    "how": "searched",
-   "dates": [
-    "1897"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 101,
-     "sentence": "Poc després, Casals actuà davant la infanta Isabel al palau reial, interpretant obres pròpies al piano i al violoncel.",
-     "status": "settled"
-    },
-    {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 106,
-     "sentence": "La reina regent Maria Cristina mostrà un gran interès per Casals, que sovint tocava al palau reial i fins i tot feia duets amb ella al piano.",
-     "status": "settled"
-    },
-    {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 147,
-     "sentence": "Tot i el conflicte arran de Brussel·les, el 1897 va visitar el comte de Morphy i la reina regent, que el van tornar a acollir amb honors: va tocar al palau reial, rebé la condecoració de l'Orde de Carles III i ajuda econòmica per comprar el seu primer gran violoncel, un Gagliano.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=162351600",
+     "n": 9,
+     "sentence": "Su catálogo de artistas cuenta con nombres como Jennifer Lopez, Shakira, Prince Royce, Yandel, Maluma, Reykon, Arcángel, Lali, Jory, J Alvarez, Cosculluela, Luigi 21 Plus, Andy Rivera, Sebastian Yatra, Feid, Kimberly Loaiza, Golpe a Golpe, Pipe Calderon, Mau y Ricky, )entre muchos otros.",
      "status": "settled"
     }
    ]

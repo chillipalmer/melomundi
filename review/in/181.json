@@ -1,30 +1,32 @@
 {
- "key": "Q950256|link|influenced_by|wd:Q143100",
- "musician": "Franchinus Gaffurius",
- "musician_qid": "Q950256",
+ "key": "Q6153427|fact|born|wd:Q734547|",
+ "musician": "Janet Kay",
+ "musician_qid": "Q6153427",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q143100",
-  "reason": "Claude's stage check: database check: The sentence only says he knew Josquin in Milan, not that he was influenced by his music.",
+  "role": "born",
+  "place": "wd:Q734547",
+  "reason": "Claude's stage check: database check: The sentence says Willesden, North West London, so North London is less specific than the stated birthplace.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q143100",
+ "matched_to": "Q734547",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Josquin des Prez"
+    "North West London"
    ],
-   "matched_label": "Josquin des Prez",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "North London",
+   "how": "link",
+   "dates": [
+    "17 January 1958"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1221084564",
-     "n": 6,
-     "sentence": "Gaffurius retained the post at the cathedral for the rest of his life, and it was in Milan that he knew both Josquin des Prez and Leonardo da Vinci.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356445184",
+     "n": 1,
+     "sentence": "Janet Kay Bogle was born in Willesden, North West London.",
      "status": "settled"
     }
    ]

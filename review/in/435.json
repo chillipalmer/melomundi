@@ -1,32 +1,30 @@
 {
- "key": "Q207947|link|related|wd:Q2105464",
- "musician": "Ralph Vaughan Williams",
- "musician_qid": "Q207947",
+ "key": "Q2165980|link|has_member|wd:Q6838582",
+ "musician": "The Beat",
+ "musician_qid": "Q2165980",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q2105464",
-  "reason": "Claude's stage check: database check: The sentence says only that she wrote the scenario and does not state any family tie.",
+  "type": "has_member",
+  "artist": "wd:Q6838582",
+  "reason": "Claude's stage check: database check: A band that \"also featured\" the Beat's own drummer Everett Morton reads as the later offshoot band, not the Beat itself.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2105464",
+ "matched_to": "Q6838582",
  "facts": [
   {
-   "role": "family",
+   "role": "has_member",
    "names_as_read": [
-    "Ursula Vaughan Williams"
+    "Mickey Billingham"
    ],
-   "matched_label": "Ursula Vaughan Williams",
-   "how": "searched",
-   "dates": [
-    "1938–1939"
-   ],
+   "matched_label": "Mickey Billingham",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662648",
-     "n": 296,
-     "sentence": "The Bridal Day (1938–1939) is a masque, to a scenario by Ursula, combining voice, mime and dance, first performed in 1953 on BBC television.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391673504",
+     "n": 47,
+     "sentence": "The band also featured Everett Morton and Mickey Billingham on keyboards, formerly a member of Dexys Midnight Runners and General Public.",
      "status": "settled"
     }
    ]

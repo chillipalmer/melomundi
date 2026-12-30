@@ -1,30 +1,52 @@
 {
- "key": "Q368072|fact|born|wd:Q1540303|",
- "musician": "Lidia Ruslanova",
- "musician_qid": "Q368072",
+ "key": "Q1969558|link|collaborated|wd:Q6243136",
+ "musician": "Otomo Yoshihide",
+ "musician_qid": "Q1969558",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1540303",
-  "reason": "Claude's stage check: database check: The sentence names the village of Chernavka, so the governorate alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q6243136",
+  "reason": "Claude's stage check: database check: The item appears to be a namesake musician, and nothing ties it to the John King on this 1994 album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1540303",
+ "matched_to": "Q6243136",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Saratov Governorate"
+    "John King"
    ],
-   "matched_label": "Saratov Governorate",
-   "how": "link",
-   "dates": [],
+   "matched_label": "John King",
+   "how": "searched",
+   "dates": [
+    "1994"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1366934631",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Chernavka, Serdobsky Uyezd, Saratov Governorate, Russian Empire",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 33,
+     "sentence": "* All at Once at Any Time (1994) with David Moss and John King",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "John King"
+   ],
+   "matched_label": "John King",
+   "how": "searched",
+   "dates": [
+    "1994"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 33,
+     "sentence": "* All at Once at Any Time (1994) with David Moss and John King",
      "status": "settled"
     }
    ]

@@ -1,65 +1,30 @@
 {
- "key": "Q314765|link|work_performed_by|wd:Q493738",
- "musician": "Alessandro Stradella",
- "musician_qid": "Q314765",
+ "key": "Q97483826|fact|lived|wd:Q206484|",
+ "musician": "Ayinla Omowura",
+ "musician_qid": "Q97483826",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q493738",
-  "reason": "Claude's stage check: database check: The item is the Italian novelist born in 1952, not the conductor of Ensemble Mare Nostrum.",
+  "role": "lived",
+  "place": "wd:Q206484",
+  "reason": "Claude's stage check: database check: The sentence places the residence in Itoko, Abeokuta, and the fact gives only Abeokuta.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q493738",
+ "matched_to": "Q206484",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Andrea De Carlo"
+    "Abeokuta"
    ],
-   "matched_label": "Andrea De Carlo",
+   "matched_label": "Abeokuta",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 74,
-     "sentence": "*Stradella: La forza delle stelle (serenata) - Nora Tabbush, Claudia Di Carlo, Raffele Pé, Maurizio Dalena & Mauro Borgioni, Ensemble Mare Nostrum, Andrea De Carlo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 76,
-     "sentence": "*Stradella: San Giovanni Crisostomo (oratorio) - Arianna Vendittelli, Matteo Bellotto, Filippo Mineccia, Luca Cervoni & Nora Tabbush Ensemble Mare Nostrum, Andrea De Carlo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 79,
-     "sentence": "Ensemble Mare Nostrum, Andrea De Carlo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 82,
-     "sentence": "Ensemble Mare Nostrum, Andrea De Carlo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 85,
-     "sentence": "Il Pomo d'Oro, Andrea De Carlo.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392451936",
-     "n": 88,
-     "sentence": "Ensemble Mare Nostrum, Andrea De Carlo.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380211416",
+     "n": 40,
+     "sentence": "Ibikunle Amosun, a former governor of Ogun State renovated Omowura's Itoko, Abeokuta residence in anticipation of the 40th year anniversary of his death.",
      "status": "settled"
     }
    ]

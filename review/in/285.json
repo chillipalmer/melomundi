@@ -1,32 +1,32 @@
 {
- "key": "Q7349|fact|lived|wd:Q5599814|",
- "musician": "Joseph Haydn",
- "musician_qid": "Q7349",
+ "key": "Q745741|link|played_with|wd:Q477080",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q5599814",
-  "reason": "Claude's stage check: database check: The item is the street in Bath, but the sentence means the one in London near Piccadilly Circus.",
+  "type": "played_with",
+  "artist": "wd:Q477080",
+  "reason": "Claude's stage check: database check: The matched item is an American guitarist, not the saxophonist who played with Madness.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5599814",
+ "matched_to": "Q477080",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Great Pulteney Street"
+    "Steve Turner"
    ],
-   "matched_label": "Great Pulteney Street",
+   "matched_label": "Steve Turner",
    "how": "searched",
    "dates": [
-    "1791"
+    "2003, 2005 – c. 2016"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393480118",
-     "n": 110,
-     "sentence": "Arriving in London, Haydn stayed with Salomon in Great Pulteney Street (near Piccadilly Circus) working in a borrowed studio at the Broadwood piano firm nearby.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 352,
+     "sentence": "* Steve Turner&nbsp;– saxophone (2003, 2005 – c. 2016) (live and studio)",
      "status": "settled"
     }
    ]

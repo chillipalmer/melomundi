@@ -1,47 +1,62 @@
 {
- "key": "Q57286|fact|lived|wd:Q584274|",
- "musician": "Fanny Mendelssohn",
- "musician_qid": "Q57286",
+ "key": "Q5922934|link|played_with|wd:Q4935112",
+ "musician": "Issa El Saieh",
+ "musician_qid": "Q5922934",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q584274",
-  "reason": "Claude's stage check: database check: The item and its point are the whole Leipziger Straße, not the house at number 3.",
+  "type": "played_with",
+  "artist": "wd:Q4935112",
+  "reason": "Claude's stage check: database check: The arranger who worked with El-Saieh's Haitian orchestra does not fit the matched American bluegrass fiddler.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q584274",
+ "matched_to": "Q4935112",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Leipziger Straße 3"
+    "Bobby Hicks"
    ],
-   "matched_label": "Leipziger Straße 3",
+   "matched_label": "Bobby Hicks",
    "how": "searched",
-   "dates": [
-    "1825",
-    "1831"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=271918299",
-     "n": 49,
-     "sentence": "Im Gartensaal ihres Anwesens in der Leipziger Straße&nbsp;3 in Berlin, das die Familie 1825 erwarb, wurden in einem halböffentlichen Rahmen Werke von Bach, Gluck, Beethoven oder zeitgenössischen Komponisten sowie der Mendelssohn-Geschwister selbst aufgeführt.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386410013",
+     "n": 33,
+     "sentence": "El-Saieh ordered original scores from foreign arrangers such as: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado and Bebo Valdés, and invited these musicians, as well as American pianist Billy Taylor, to participate in rehearsal sessions as well as recordings with the Orchestre Saieh.",
      "status": "settled"
     },
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=271918299",
-     "n": 54,
-     "sentence": "mini|Mendelssohn Wohnhaus in Berlin, Leipziger Straße&nbsp;3, aus: Adolph Kohut: Berühmte israelitische Männer und Frauen, Vol. 1, Leipzig 1900. Mit ihrem Ehemann Wilhelm Hensel bezog sie die Gartenwohnung in dem Anwesen der Leipziger Straße&nbsp;3 und initiierte 1831 einen Neubeginn der Sonntagsmusiken.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242136804",
+     "n": 33,
+     "sentence": "El-Saieh commanda diverses partitions originales à des arrangeurs étrangers tels que: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado et Bebo Valdés.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bobby Hicks"
+   ],
+   "matched_label": "Bobby Hicks",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386410013",
+     "n": 33,
+     "sentence": "El-Saieh ordered original scores from foreign arrangers such as: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado and Bebo Valdés, and invited these musicians, as well as American pianist Billy Taylor, to participate in rehearsal sessions as well as recordings with the Orchestre Saieh.",
      "status": "settled"
     },
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=271918299",
-     "n": 100,
-     "sentence": "Nach der Hochzeit bewohnte das Paar den Gartentrakt des Hauses der Familie Mendelssohn in der Leipziger Straße&nbsp;3, der auch ein Atelier für Wilhelm Hensel enthielt.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242136804",
+     "n": 33,
+     "sentence": "El-Saieh commanda diverses partitions originales à des arrangeurs étrangers tels que: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado et Bebo Valdés. De plus, il invitait régulièrement ces musiciens, ainsi que le pianiste américain Billy Taylor à participer à des séances de répétition et enregistrements avec lOrchestre Saieh.",
      "status": "settled"
     }
    ]

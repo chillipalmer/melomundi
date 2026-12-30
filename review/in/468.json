@@ -1,30 +1,32 @@
 {
- "key": "Q335838|link|work_performed_by|wd:Q131285",
- "musician": "Turlough O'Carolan",
- "musician_qid": "Q335838",
+ "key": "Q334180|fact|lived|wd:Q3145654|",
+ "musician": "Xavier Cugat",
+ "musician_qid": "Q334180",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q131285",
-  "reason": "Claude's stage check: database check: The item is the American film composer, not the guitarist John Williams who recorded \"Mrs. Maxwell\".",
+  "role": "lived",
+  "place": "wd:Q3145654",
+  "reason": "Claude's stage check: database check: The sentence means the Ritz in Barcelona, not the Ritz in Madrid.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q131285",
+ "matched_to": "Q3145654",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "John Williams"
+    "Ritz Barcelona hotel"
    ],
-   "matched_label": "John Williams",
+   "matched_label": "Mandarin Oriental Ritz, Madrid",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1972"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386758797",
-     "n": 59,
-     "sentence": "Occasionally, an artist who is popular in another area will record a single Carolan song for the sake of variety, such as Steeleye Span's \"Sheebeg and Sheemore\", John Renbourn's \"Lament for Owen Roe O'Neill\", Richard Thompson's \"Morgan Mawgan\" , Stefan Grossman's \"Blind Mary\", John Williams' \"Mrs. Maxwell\", and many others.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380896094",
+     "n": 76,
+     "sentence": "After a stroke left him partially paralyzed in 1969, in 1972 Cugat returned to Catalonia, living in a suite at the Ritz Barcelona hotel.",
      "status": "settled"
     }
    ]

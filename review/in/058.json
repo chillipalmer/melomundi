@@ -1,30 +1,66 @@
 {
- "key": "Q192529|link|performed_work_by|wd:Q193283",
- "musician": "Andrés Segovia",
- "musician_qid": "Q192529",
+ "key": "Q1010243|link|collaborated|wd:Q311655",
+ "musician": "Buraka Som Sistema",
+ "musician_qid": "Q1010243",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q193283",
-  "reason": "Claude's stage check: database check: The sentence only links Segovia to a contest Falla promoted, not to performing a work by Falla.",
+  "type": "collaborated",
+  "artist": "wd:Q311655",
+  "reason": "Claude's stage check: database check: The Petty on Yah! is a vocalist of the kuduro group, not the American rocker Tom Petty.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q193283",
+ "matched_to": "Q311655",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Manuel de Falla"
+    "Petty"
    ],
-   "matched_label": "Manuel de Falla",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Tom Petty",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390048530",
-     "n": 21,
-     "sentence": "At Granada in 1922, he became associated with the Concurso de Cante Jondo, promoted by the Spanish composer Manuel de Falla.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73553901",
+     "n": 0,
+     "sentence": "Buraka Som Sistema é uma banda portuguesa, com integrantes portugueses e angolanos, cuja sonoridade se integra no género musical Kuduro; O seu primeiro grande sucesso foi a música \"Yah!\", em 2006, com a participação de Petty, seguindo-se novo sucesso com \"Wawaba\".",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73553901",
+     "n": 10,
+     "sentence": "Depois de Petty e Pongo Love (as únicas vocalistas a participarem em projetos da banda), Blaya integra a formação dos Buraka Som Sistema, inicialmente como bailaria.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Petty"
+   ],
+   "matched_label": "Tom Petty",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73553901",
+     "n": 0,
+     "sentence": "Buraka Som Sistema é uma banda portuguesa, com integrantes portugueses e angolanos, cuja sonoridade se integra no género musical Kuduro; O seu primeiro grande sucesso foi a música \"Yah!\", em 2006, com a participação de Petty, seguindo-se novo sucesso com \"Wawaba\".",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73553901",
+     "n": 10,
+     "sentence": "Depois de Petty e Pongo Love (as únicas vocalistas a participarem em projetos da banda), Blaya integra a formação dos Buraka Som Sistema, inicialmente como bailaria.",
      "status": "settled"
     }
    ]

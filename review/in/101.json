@@ -1,30 +1,30 @@
 {
- "key": "Q29564107|fact|recorded|wd:Q2907228|",
- "musician": "Billie Eilish",
- "musician_qid": "Q29564107",
+ "key": "Q11856039|link|collaborated|wd:Q15613281",
+ "musician": "Detty Kurnia",
+ "musician_qid": "Q11856039",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q2907228",
-  "reason": "Claude's stage check: database check: The match is the Blue Room of the White House, but the sentence means the one at Third Man Records.",
+  "type": "collaborated",
+  "artist": "wd:Q15613281",
+  "reason": "Claude's stage check: database check: The item is the band Sandii & The Sunsetz, not the producer Makoto Kubota himself.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2907228",
+ "matched_to": "Q15613281",
  "facts": [
   {
-   "role": "recorded",
+   "role": "collaborated",
    "names_as_read": [
-    "Blue Room"
+    "Makoto Kubota"
    ],
-   "matched_label": "Blue Room",
+   "matched_label": "Sandii & The Sunsetz",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393332492",
-     "n": 100,
-     "sentence": "On November 7, 2019, Jack White's Third Man Records announced that the label would release an acoustic live album of Eilish's performance from the record label's Blue Room, exclusively sold on vinyl at Third Man retail locations in Nashville and Detroit.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1342391544",
+     "n": 11,
+     "sentence": "For her international singing assignments she collaborated with Makoto Kubota, producer in Japan and released the album Rayungan, which was a remix released in Japan.",
      "status": "settled"
     }
    ]

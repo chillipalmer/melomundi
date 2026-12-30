@@ -1,30 +1,52 @@
 {
- "key": "Q9726|link|member_of|wd:Q3603932",
- "musician": "Gioachino Rossini",
- "musician_qid": "Q9726",
+ "key": "Q762682|link|played_with|wd:Q3050176",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q3603932",
-  "reason": "Claude's stage check: database check: The sentence means the Accademia Filarmonica in Bologna, not the one in Rome.",
+  "type": "played_with",
+  "artist": "wd:Q3050176",
+  "reason": "Claude's stage check: database check: The list is misread: El Pele is paired with Vicente Amigo on a tribute album, not with Valderrama.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3603932",
+ "matched_to": "Q3050176",
  "facts": [
   {
-   "role": "member_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Accademia filarmonica"
+    "El Pele"
    ],
-   "matched_label": "Accademia Filarmonica Romana",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Manuel Moreno \"El Pele\"",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153533735",
-     "n": 22,
-     "sentence": "A Bologna Rossini fu cantore all'Accademia filarmonica.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "El Pele"
+   ],
+   "matched_label": "Manuel Moreno \"El Pele\"",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

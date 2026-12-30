@@ -1,30 +1,32 @@
 {
- "key": "Q591939|link|influenced_by|wd:Q312615",
- "musician": "Giaches de Wert",
- "musician_qid": "Q591939",
+ "key": "Q581966|fact|performed|wd:Q781245|",
+ "musician": "Juaneco y Su Combo",
+ "musician_qid": "Q581966",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q312615",
-  "reason": "Claude's stage check: database check: The sentence only compares his tonal exploration to the manner of Willaert's madrigals and states no influence.",
+  "role": "performed",
+  "place": "wd:Q781245",
+  "reason": "Claude's stage check: database check: The tour was in the San Martín area of Peru, but the match is a city in Buenos Aires Province, Argentina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q312615",
+ "matched_to": "Q781245",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Adrian Willaert"
+    "San Martín"
    ],
-   "matched_label": "Adrian Willaert",
-   "how": "link",
-   "dates": [],
+   "matched_label": "General San Martín",
+   "how": "searched",
+   "dates": [
+    "1983"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378629260",
-     "n": 42,
-     "sentence": "[a] striving for the most intense expression.\" In the manner of Adrian Willaert's madrigals, he also explored distant tonal regions, while avoiding jarring harmonic progressions.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174560863",
+     "n": 20,
+     "sentence": "En los años de 1983, Juan Wong (hijo) y Guillermo Wong, en una gira por la zona de San Martín , se separan, para tomar rumbos diferentes, dejando a la agrupación sin instrumentos.",
      "status": "settled"
     }
    ]

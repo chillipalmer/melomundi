@@ -1,32 +1,32 @@
 {
- "key": "Q45105|fact|performed|wd:Q90|",
- "musician": "Oswald von Wolkenstein",
- "musician_qid": "Q45105",
+ "key": "Q665979|link|has_member|wd:Q7632353",
+ "musician": "Reel Big Fish",
+ "musician_qid": "Q665979",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence only says he stayed in Paris, not that he performed there.",
+  "type": "has_member",
+  "artist": "wd:Q7632353",
+  "reason": "Claude's stage check: database check: The member is Brian Robertson, but the fact is matched to the person's other band, Suburban Legends.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q7632353",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Paris"
+    "Brian Robertson"
    ],
-   "matched_label": "Paris",
+   "matched_label": "Suburban Legends",
    "how": "link",
    "dates": [
-    "1. März bis Ende April 1416"
+    "June 2019"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
-     "n": 45,
-     "sentence": "Sigismunds Weiterreise führte auch den Tiroler Sänger nach Paris, wo Oswald vom 1. März bis Ende April 1416 verweilte.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394081450",
+     "n": 66,
+     "sentence": "Brian Robertson of Suburban Legends played with the band from June 2019 until their touring hiatus starting in 2020.",
      "status": "settled"
     }
    ]

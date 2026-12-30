@@ -1,30 +1,52 @@
 {
- "key": "Q368072|link|student_of|wd:Q116265793",
- "musician": "Lidia Ruslanova",
- "musician_qid": "Q368072",
+ "key": "Q1969558|link|collaborated|wd:Q56259927",
+ "musician": "Otomo Yoshihide",
+ "musician_qid": "Q1969558",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q116265793",
-  "reason": "Claude's stage check: database check: Her teacher was a conservatory professor, Mikhail Efimovich Medvedev, but the item is a Soviet actor.",
+  "type": "collaborated",
+  "artist": "wd:Q56259927",
+  "reason": "Claude's stage check: database check: The sentence means the pianist Mi Yeon who works with Park Je Chun, not the K-pop singer Cho Mi-yeon of i-dle.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q116265793",
+ "matched_to": "Q56259927",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Медведев, Михаил Ефимович"
+    "Mi Yeon"
    ],
-   "matched_label": "Mikhail Medvedev",
+   "matched_label": "Cho Mi-yeon",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=155273185",
-     "n": 419,
-     "sentence": "Критику своего исполнительского стиля Русланова слышала во время обучения у профессора Медведева со стороны работников консерватории.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 88,
+     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mi Yeon"
+   ],
+   "matched_label": "Cho Mi-yeon",
+   "how": "searched",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
+     "n": 88,
+     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
      "status": "settled"
     }
    ]

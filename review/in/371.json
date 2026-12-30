@@ -1,30 +1,32 @@
 {
- "key": "Q1771067|fact|composed|wd:Q7799552|",
- "musician": "Muthuswami Dikshitar",
- "musician_qid": "Q1771067",
+ "key": "Q7235184|link|has_member|wd:Q27917817",
+ "musician": "Potshot",
+ "musician_qid": "Q7235184",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q7799552",
-  "reason": "Claude's stage check: database check: He composed in Tiruvarur about the temple's deities; composing at the temple is not stated.",
+  "type": "has_member",
+  "artist": "wd:Q27917817",
+  "reason": "Claude's stage check: database check: The drummer KOBAYASHI is not shown to be composer Shingo Kobayashi, born 1958.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7799552",
+ "matched_to": "Q27917817",
  "facts": [
   {
-   "role": "composed",
+   "role": "has_member",
    "names_as_read": [
-    "Thyagaraja Temple"
+    "KOBAYASHI"
    ],
-   "matched_label": "Thyagaraja Temple, Tiruvarur",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Shingo Kobayashi",
+   "how": "searched",
+   "dates": [
+    "1998年4月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387726602",
-     "n": 28,
-     "sentence": "Back in Tiruvarur he composed on every deity in the Thyagaraja Temple there, including the presiding deity Tyagaraja (a form of Lord Shiva), his consort Nilotpalambal, and the goddess Kamalambal, an independent deity of high tantric significance in the same temple complex.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
+     "n": 64,
+     "sentence": "KOBAYASHI（ドラム）1998年4月にサポートで参加 - 1998年6月に正式に加入",
      "status": "settled"
     }
    ]

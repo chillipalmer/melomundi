@@ -1,52 +1,32 @@
 {
- "key": "Q179631|link|played_with|wd:Q78517",
- "musician": "Edward Elgar",
- "musician_qid": "Q179631",
+ "key": "Q214959|link|collaborated|wd:Q714",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q78517",
-  "reason": "Claude's stage check: database check: The sentence only says Kreisler commissioned the Violin Concerto, not that they played together.",
+  "type": "collaborated",
+  "artist": "wd:Q714",
+  "reason": "Claude's stage check: database check: The sentence only says Belafonte enlisted Stevie Wonder, not that they shared credit on a work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q78517",
+ "matched_to": "Q714",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Fritz Kreisler"
+    "Stevie Wonder"
    ],
-   "matched_label": "Fritz Kreisler",
+   "matched_label": "Stevie Wonder",
    "how": "link",
    "dates": [
-    "1910"
+    "1984"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 167,
-     "sentence": "The Violin Concerto (1910) was commissioned by Fritz Kreisler, one of the leading international violinists of the time.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Fritz Kreisler"
-   ],
-   "matched_label": "Fritz Kreisler",
-   "how": "link",
-   "dates": [
-    "1910"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 167,
-     "sentence": "The Violin Concerto (1910) was commissioned by Fritz Kreisler, one of the leading international violinists of the time.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 76,
+     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
      "status": "settled"
     }
    ]

@@ -1,50 +1,30 @@
 {
- "key": "Q130759|link|performed_work_by|wd:Q7302",
- "musician": "Christoph Willibald Gluck",
- "musician_qid": "Q130759",
+ "key": "Q4262957|link|played_with|wd:Q12497093",
+ "musician": "Fariz RM",
+ "musician_qid": "Q4262957",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q7302",
-  "reason": "Claude's stage check: database check: The Handel concerto was played by Handel himself, not by Gluck.",
+  "type": "played_with",
+  "artist": "wd:Q12497093",
+  "reason": "Claude's stage check: database check: Marissa Haque is an actress who sang one duet, plainly not a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7302",
+ "matched_to": "Q12497093",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Handel"
+    "Marissa Haque"
    ],
-   "matched_label": "George Frideric Handel",
+   "matched_label": "Marissa Haque",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
-     "n": 78,
-     "sentence": "A more long-term benefit was exposure to the music of Handel – whom he later credited as a great influence on his style – and the naturalistic acting style of David Garrick, an English theatrical reformer.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Handel"
-   ],
-   "matched_label": "George Frideric Handel",
-   "how": "searched",
-   "dates": [
-    "25 March"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
-     "n": 79,
-     "sentence": "On 25 March, shortly after the production of Artamene, Handel and Gluck gave a concert in the Haymarket Theatre consisting of works by Gluck and an organ concerto by Handel, played by the composer.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30301216",
+     "n": 39,
+     "sentence": "Di antara lagu-lagu ciptaannya yang terkenal hingga sekarang adalah \"Barcelona\", \"Nada Kasih\" (duet dengan Neno Warisman), \"Susie Bhelel\", \"Menggapai Bintang\" (Symphony), \"Selamat Untukmu\" (Jakarta Rhythm Section), dan \"Renungan\" (Dibayang Dewasa) yang menampilkan duet Fariz RM dengan Marissa Haque.",
      "status": "settled"
     }
    ]
@@ -52,19 +32,17 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Handel"
+    "Marissa Haque"
    ],
-   "matched_label": "George Frideric Handel",
-   "how": "searched",
-   "dates": [
-    "25 March"
-   ],
+   "matched_label": "Marissa Haque",
+   "how": "same name",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388111276",
-     "n": 79,
-     "sentence": "On 25 March, shortly after the production of Artamene, Handel and Gluck gave a concert in the Haymarket Theatre consisting of works by Gluck and an organ concerto by Handel, played by the composer.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30301216",
+     "n": 39,
+     "sentence": "Di antara lagu-lagu ciptaannya yang terkenal hingga sekarang adalah \"Barcelona\", \"Nada Kasih\" (duet dengan Neno Warisman), \"Susie Bhelel\", \"Menggapai Bintang\" (Symphony), \"Selamat Untukmu\" (Jakarta Rhythm Section), dan \"Renungan\" (Dibayang Dewasa) yang menampilkan duet Fariz RM dengan Marissa Haque.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q144622|link|member_of|wd:Q458284",
- "musician": "Phil Collins",
- "musician_qid": "Q144622",
+ "key": "Q7639216|fact|died|wd:Q6900807|",
+ "musician": "Sundar Popo",
+ "musician_qid": "Q7639216",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q458284",
-  "reason": "Claude's stage check: database check: The item is the British soul group, not Collins's school band of the same name.",
+  "role": "died",
+  "place": "wd:Q6900807",
+  "reason": "Claude's stage check: database check: The item is a village in Belize, not the Monkey Town in Trinidad where he died.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q458284",
+ "matched_to": "Q6900807",
  "facts": [
   {
-   "role": "member_of",
+   "role": "died",
    "names_as_read": [
-    "the Real Thing"
+    "Monkey Town"
    ],
-   "matched_label": "The Real Thing",
+   "matched_label": "Monkey River Town",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2 May 2000"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393774860",
-     "n": 35,
-     "sentence": "There, Collins took to football and formed the Real Thing, a school band that had his future wife Andrea Bertorelli and friend Lavinia Lang as backup singers; both women would have an impact on Collins's personal life in later years.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
+     "n": 27,
+     "sentence": "On 2 May 2000, he died at the home he had built on Lal Beharry Trace in Monkey Town from heart and kidney ailments relating to diabetes.",
      "status": "settled"
     }
    ]

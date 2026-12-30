@@ -1,40 +1,32 @@
 {
- "key": "Q1450|fact|performed|wd:Q240711|",
- "musician": "Bruno Mars",
- "musician_qid": "Q1450",
+ "key": "Q5276931|link|played_with|wd:Q459955",
+ "musician": "Dillon Francis",
+ "musician_qid": "Q5276931",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q240711",
-  "reason": "Claude's stage check: database check: The Chelsea is a venue in Las Vegas, but the item is the Hotel Chelsea in New York.",
+  "type": "played_with",
+  "artist": "wd:Q459955",
+  "reason": "Claude's stage check: database check: They only appeared at the same event, which is sharing a bill, not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q240711",
+ "matched_to": "Q459955",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "the Chelsea",
-    "The Chelsea"
+    "Steve Aoki"
    ],
-   "matched_label": "Hotel Chelsea",
-   "how": "searched",
+   "matched_label": "Steve Aoki",
+   "how": "link",
    "dates": [
-    "2013–2015"
+    "May 2020"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
-     "n": 105,
-     "sentence": "He announced his first concert residency, Bruno Mars at the Chelsea, Las Vegas.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391766601",
-     "n": 495,
-     "sentence": "* Bruno Mars at The Chelsea, Las Vegas (2013–2015)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761994",
+     "n": 36,
+     "sentence": "Francis performed at the Fortnite Party Royale premiere in May 2020 alongside Steve Aoki and Deadmau5.",
      "status": "settled"
     }
    ]

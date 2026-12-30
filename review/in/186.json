@@ -1,83 +1,32 @@
 {
- "key": "Q191408|link|work_performed_by|wd:Q554188",
- "musician": "Francis Poulenc",
- "musician_qid": "Q191408",
+ "key": "Q3179415|fact|born|wd:Q90|",
+ "musician": "Jo Privat",
+ "musician_qid": "Q3179415",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q554188",
-  "reason": "Claude's stage check: database check: The sentence says only that Poulenc became Viñes's pupil, not that Viñes performed his work.",
+  "role": "born",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says he was born at Ménilmontant, Paris, so Paris alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q554188",
+ "matched_to": "Q90",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Ricardo Viñes"
+    "Paris"
    ],
-   "matched_label": "Ricard Viñes",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
-     "n": 27,
-     "sentence": "In the same year he became the pupil of pianist Ricardo Viñes. The biographer Henri Hell comments that Viñes's influence on his pupil was profound, both as to pianistic technique and the style of Poulenc's keyboard works.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Ricardo Viñes"
-   ],
-   "matched_label": "Ricard Viñes",
-   "how": "link",
+   "matched_label": "Paris",
+   "how": "searched",
    "dates": [
-    "1916",
-    "1915"
+    "15 April 1919"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
-     "n": 4,
-     "sentence": "He studied with the pianist Ricardo Viñes, who became his mentor after the composer's parents died.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
-     "n": 27,
-     "sentence": "In the same year he became the pupil of pianist Ricardo Viñes.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920776",
-     "n": 4,
-     "sentence": "À partir de 1915, il se perfectionne auprès de Ricardo Viñes, qui lui fait rencontrer notamment Erik Satie, Claude Debussy et Maurice Ravel.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Ricardo Viñes"
-   ],
-   "matched_label": "Ricard Viñes",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393622403",
-     "n": 27,
-     "sentence": "In the same year he became the pupil of pianist Ricardo Viñes.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1339378889",
+     "n": 1,
+     "sentence": "Privat was born at Ménilmontant, Paris.",
      "status": "settled"
     }
    ]

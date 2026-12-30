@@ -1,38 +1,30 @@
 {
- "key": "Q185647|link|related|wd:Q4525559",
- "musician": "Alexander Scriabin",
- "musician_qid": "Q185647",
+ "key": "Q109678955|fact|studied|wd:Q171632|",
+ "musician": "Betulio Medina",
+ "musician_qid": "Q109678955",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q4525559",
-  "reason": "Claude's stage check: database check: The item is Tatiana Schlözer, but the sentence names his first wife, Vera Isakovich.",
+  "role": "studied",
+  "place": "wd:Q171632",
+  "reason": "Claude's stage check: database check: The sentence names the Santa Rosa de Agua neighbourhood, which is more specific than Maracaibo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4525559",
+ "matched_to": "Q171632",
  "facts": [
   {
-   "role": "family",
+   "role": "studied",
    "names_as_read": [
-    "Вера Исакович",
-    "Всеволод Буюкли"
+    "Maracaibo"
    ],
-   "matched_label": "Tatiana Schlözer",
+   "matched_label": "Maracaibo",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
-     "n": 127,
-     "sentence": "В первом браке (с известной пианисткой Верой Исакович) из четверых детей (трёх дочерей и одного сына) в раннем возрасте умерли двое.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
-     "n": 195,
-     "sentence": "При жизни композитор называл лучшими исполнителями своей музыки пианистов: Марка Мейчика и Всеволода Буюкли.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176548205",
+     "n": 14,
+     "sentence": "«Los Inolvidables» fue su primera agrupación que nació como proyecto cultural mientras estudiaba en Maracaibo, en el barrio Santa Rosa de agua, lo que influyó para que posteriormente creará un grupo llamado «Venezulia» con el apoyo y conformado por sus hermanos en el año 1960.",
      "status": "settled"
     }
    ]

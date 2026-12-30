@@ -1,32 +1,74 @@
 {
- "key": "Q108278|fact|performed|wd:Q2973|",
- "musician": "Michael Praetorius",
- "musician_qid": "Q108278",
+ "key": "Q175195|link|related|wd:Q193982",
+ "musician": "Peter Gabriel",
+ "musician_qid": "Q175195",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2973",
-  "reason": "Claude's stage check: database check: The line only lists a princely wedding in Darmstadt and does not say he performed there.",
+  "type": "related",
+  "artist": "wd:Q193982",
+  "reason": "Claude's stage check: database check: An on-and-off relationship is a love affair, not a spouse or settled partner.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2973",
+ "matched_to": "Q193982",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Darmstadt"
+    "Sinéad O'Connor"
    ],
-   "matched_label": "Darmstadt",
+   "matched_label": "Sinéad O'Connor",
    "how": "link",
-   "dates": [
-    "1617"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
-     "n": 51,
-     "sentence": "* 1617: die Introduktion des Bischofs Christian von Braunschweig in Halberstadt, der Kaiserbesuch in Dresden („Polyhymnia Heroica“, nicht überliefert) und eine Fürsten-Hochzeit in Darmstadt",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 283,
+     "sentence": "Gabriel is known for choosing top-flight collaborators, from co-producers such as Ezrin, Fripp, Lillywhite and Lanois to musicians such as Natalie Merchant, Elizabeth Fraser, L. Shankar, Trent Reznor, Youssou N'Dour, Larry Fast, Nusrat Fateh Ali Khan, Sinéad O'Connor, Kate Bush, Ane Brun, Paula Cole, John Giblin, Dave Gregory, Peter Hammill, Papa Wemba, Manu Katché, Bayete, Milton Nascimento, Phil Collins, Stewart Copeland and OneRepublic.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Sinéad O'Connor"
+   ],
+   "matched_label": "Sinéad O'Connor",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 384,
+     "sentence": "In 2021, Irish singer Sinéad O'Connor said that she maintained an on-and-off relationship with Gabriel in the wake of his divorce.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sinéad O'Connor",
+    "O'Connor"
+   ],
+   "matched_label": "Sinéad O'Connor",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 172,
+     "sentence": "Gabriel describes his struggle to get through to his daughter in \"Come Talk to Me\" directed by Matt Mahurin, which featured backing vocals by Sinéad O'Connor.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 173,
+     "sentence": "O'Connor also lent vocals to \"Blood of Eden\", directed by Nichola Bruce and Michael Coulson, the third single to be released from the album, and once again dealing with relationship struggles, this time going right back to Adam's rib for inspiration.",
      "status": "settled"
     }
    ]

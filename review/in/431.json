@@ -1,46 +1,30 @@
 {
- "key": "Q2350157|fact|born|wd:Q2350142|",
- "musician": "Purandara Dasa",
- "musician_qid": "Q2350157",
+ "key": "Q7688132|link|played_with|wd:Q465189",
+ "musician": "Tatico Henríquez",
+ "musician_qid": "Q7688132",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2350142",
-  "reason": "Claude's stage check: database check: The sentences give the birthplace more specifically as Araga, a village in Thirthahalli taluk.",
+  "type": "played_with",
+  "artist": "wd:Q465189",
+  "reason": "Claude's stage check: database check: The sentence means a saxophonist called Félix, not the Mexican actress María Félix.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2350142",
+ "matched_to": "Q465189",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Tirthahalli",
-    "Thirthahalli",
-    "ತೀರ್ಥಹಳ್ಳಿ"
+    "Félix"
    ],
-   "matched_label": "Thirthahalli",
-   "how": "link",
+   "matched_label": "María Félix",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391115469",
-     "n": 10,
-     "sentence": "In 2018, a five-member committee set up by the Government of Karnataka to ascertain the birthplace of Purandara Dasa has submitted its report asserting Tirthahalli as the likeliest candidate.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391115469",
-     "n": 12,
-     "sentence": "It is now ascertained that Purandharadasa was born in Araga, Vijayanagara Empire (Modern Day Thirthahalli, Shivamogga District, Karnataka, India), Karnataka",
-     "status": "settled"
-    },
-    {
-     "lang": "kn",
-     "url": "https://kn.wikipedia.org/w/index.php?oldid=1439958",
-     "n": 25,
-     "sentence": "ತೀರ್ಥಹಳ್ಳಿ ತಾಲೂಕಿನ ಆರಗ ಊರು ಪುರಂದರ ದಾಸರ ಕುರಿತು ಹಲವು ಐತಿಹಾಸಿಕ ಸಾಕ್ಷ್ಯಗಳನ್ನು ಹೊಂದಿದ್ದು ಆರಗವೇ ಪುರಂದರ ದಾಸರ ಜನ್ಮಸ್ಥಳವೆಂದು ಕರ್ನಾಟಕ ಸರ್ಕಾರಕ್ಕೆ ೨೦೧೮ರಲ್ಲಿ ವರದಿ ಸಲ್ಲಿಸಿದೆ.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174718394",
+     "n": 22,
+     "sentence": "*Saxofón – Félix; Miro Francisco; Danny Cabrera.",
      "status": "settled"
     }
    ]

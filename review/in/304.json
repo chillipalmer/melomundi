@@ -1,32 +1,32 @@
 {
- "key": "Q43432|fact|lived|wd:Q766014|",
- "musician": "Justin Timberlake",
- "musician_qid": "Q43432",
+ "key": "Q1355084|fact|performed|wd:Q127513|",
+ "musician": "Mitsuko Horie",
+ "musician_qid": "Q1355084",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q766014",
-  "reason": "Claude's stage check: database check: The sentence gives the address 443 Greenwich Street, so Tribeca alone is less specific, and it states only a purchase.",
+  "role": "performed",
+  "place": "wd:Q127513",
+  "reason": "Claude's stage check: database check: The sentence names Hadano City Cultural Hall, so the prefecture alone is too broad.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q766014",
+ "matched_to": "Q127513",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Tribeca"
+    "神奈川県"
    ],
-   "matched_label": "Tribeca",
-   "how": "link",
+   "matched_label": "Kanagawa Prefecture",
+   "how": "searched",
    "dates": [
-    "May 2017"
+    "2012年4月15日"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
-     "n": 279,
-     "sentence": "In May 2017, Timberlake and his wife, Jessica Biel, paid $20.2&nbsp;million for a penthouse unit at 443 Greenwich Street in Tribeca, Manhattan.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112111249",
+     "n": 265,
+     "sentence": "*BS日本のうた（NHK BSプレミアム、2012年4月15日）（神奈川県・秦野市文化会館で公開収録）",
      "status": "settled"
     }
    ]

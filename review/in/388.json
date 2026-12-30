@@ -1,32 +1,30 @@
 {
- "key": "Q45105|fact|lived|wd:Q7378773|",
- "musician": "Oswald von Wolkenstein",
- "musician_qid": "Q45105",
+ "key": "Q1386904|link|influenced|wd:Q2354365",
+ "musician": "Ramón Montoya",
+ "musician_qid": "Q1386904",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q7378773",
-  "reason": "Claude's stage check: database check: The match is a castle ruin in Styria, not Wolkenstein's Hauenstein castle in South Tyrol.",
+  "type": "influenced",
+  "artist": "wd:Q2354365",
+  "reason": "Claude's stage check: database check: The item is a singer-songwriter, not the flamenco guitarist Luis Pastor the sentence lists.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7378773",
+ "matched_to": "Q2354365",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced",
    "names_as_read": [
-    "Burg Hauenstein"
+    "Luis Pastor"
    ],
-   "matched_label": "Ruine Hauenstein",
+   "matched_label": "Luis Pastor",
    "how": "searched",
-   "dates": [
-    "1420 oder 1421"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888003",
-     "n": 53,
-     "sentence": "1420 oder 1421 zog das Paar auf die Burg Hauenstein.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175800956",
+     "n": 71,
+     "sentence": "Aquí una lista de grandes guitarristas; nombres de los más grandes solistas que parten de su escuela: Agustín Castellón “Sabicas”, “Luis Yance\", “Luis Maravillas”, “Perico del Lunar”, “Niño Ricardo”, Justo de Badajoz, Mario Escudero, Esteban de Sanlúcar, Pepe Martínez, Juan Serrano, Paco Peña, Manuel Cano, Luis Pastor, Locadio Tello, Paco de Lucía, Manolo Sanlúcar, Víctor Monge “Serranito”, Niño Miguel, Juan Habichuela, Rafael Riqueni, Gerardo Nuñez, hasta otros más…",
      "status": "settled"
     }
    ]

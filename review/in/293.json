@@ -1,32 +1,32 @@
 {
- "key": "Q1191258|link|work_performed_by|wd:Q571868",
- "musician": "Juan del Encina",
- "musician_qid": "Q1191258",
+ "key": "Q1444676|fact|performed|wd:Q29999|",
+ "musician": "Malicorne",
+ "musician_qid": "Q1444676",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q571868",
-  "reason": "Claude's stage check: database check: The composers listed for this album do not include Encina, so the sentence does not show Lislevand performing his work.",
+  "role": "performed",
+  "place": "wd:Q29999",
+  "reason": "Claude's stage check: database check: Pays-Bas is the country Netherlands, and the item is the wider Kingdom of the Netherlands.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q571868",
+ "matched_to": "Q29999",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Rolf Lislevand"
+    "Pays-Bas"
    ],
-   "matched_label": "Rolf Lislevand",
+   "matched_label": "Kingdom of the Netherlands",
    "how": "searched",
    "dates": [
-    "1999"
+    "2014"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384642413",
-     "n": 116,
-     "sentence": "* 1999 - La Folia, 1490-1701. Corelli, Marais, Martín y Coll, Ortiz, & Anónimos; Jordi Savall; Rolf Lislevand; Michael Behringer; Arianna Savall; Bruno Cocset; Pedro Estevan; and Adela Gonzalez-Campa.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242016214",
+     "n": 70,
+     "sentence": "La tournée ' se poursuit dans toute la France mais passe aussi dans trois pays limitrophes ou proches : en Belgique en 2013, aux Pays-Bas en 2014 et en Suisse en 2015.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q950256|fact|active|wd:Q186282|",
- "musician": "Franchinus Gaffurius",
- "musician_qid": "Q950256",
+ "key": "Q550541|fact|performed|wd:Q4681690|",
+ "musician": "James P. Johnson",
+ "musician_qid": "Q550541",
  "mark": {
-  "role": "active",
-  "place": "wd:Q186282",
-  "reason": "Claude's stage check: database check: The sentence means Santa Maria Maggiore in Bergamo, but the item is the basilica in Rome.",
+  "role": "performed",
+  "place": "wd:Q4681690",
+  "reason": "Claude's stage check: database check: The item is a shopping centre in Adelaide, not the Central Plaza venue in New York.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q186282",
+ "matched_to": "Q4681690",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Basilica di Santa Maria Maggiore"
+    "Central Plaza"
    ],
-   "matched_label": "Santa Maria Maggiore",
+   "matched_label": "Adelaide Central Plaza",
    "how": "searched",
    "dates": [
-    "1483"
+    "late 1940s"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=152946556",
-     "n": 12,
-     "sentence": "Dal 19 maggio al 27 ottobre 1483 fu a Bergamo, dove ricoprì l'incarico di maestro di cappella presso la Basilica di Santa Maria Maggiore (Bergamo), ma lasciò il posto a causa della guerra di Ferrara.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390393965",
+     "n": 47,
+     "sentence": "In the late 1940s, Johnson had a variety of jobs, including jam sessions at Stuyvesant Casino and Central Plaza, as well as becoming a regular on Rudi Blesh's radio show.",
      "status": "settled"
     }
    ]

@@ -1,50 +1,32 @@
 {
- "key": "Q43432|link|arranged_work_by|wd:Q2831",
- "musician": "Justin Timberlake",
- "musician_qid": "Q43432",
+ "key": "Q3860333|link|has_member|wd:Q29621524",
+ "musician": "Mombasa Roots",
+ "musician_qid": "Q3860333",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q2831",
-  "reason": "Claude's stage check: database check: Timberlake sang on and co-produced the song; the sentence does not say he arranged a work by Jackson.",
+  "type": "has_member",
+  "artist": "wd:Q29621524",
+  "reason": "Claude's stage check: database check: The item is an association football player, not the band's co-founder and manager.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2831",
+ "matched_to": "Q29621524",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "has_member",
    "names_as_read": [
-    "Michael Jackson"
+    "Saeed Juma"
    ],
-   "matched_label": "Michael Jackson",
+   "matched_label": "Saeed Juma",
    "how": "link",
    "dates": [
-    "2014"
+    "1977"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
-     "n": 159,
-     "sentence": "In 2014, Timberlake appeared on Michael Jackson's second posthumous record, Xscape, on the song \"Love Never Felt So Good\", which was produced by Timbaland, Jerome \"J-Roc\" Harmon, and Timberlake.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Michael Jackson"
-   ],
-   "matched_label": "Michael Jackson",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
-     "n": 301,
-     "sentence": "Timberlake has described it as influenced by Michael Jackson and Stevie Wonder.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1292910088",
+     "n": 3,
+     "sentence": "The band was founded in 1977 by the \"Juma Brothers\" from Mombasa, i.e., Suleiman Juma (keyboards, vocals), Saeed Juma (band manager) and Ebrahim Juma (guitar).",
      "status": "settled"
     }
    ]

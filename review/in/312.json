@@ -1,32 +1,32 @@
 {
- "key": "Q42493|link|collaborated|wd:Q183508",
- "musician": "Katy Perry",
- "musician_qid": "Q42493",
+ "key": "Q2606502|fact|lived|wd:Q19660|",
+ "musician": "Nicolae Guță",
+ "musician_qid": "Q2606502",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q183508",
-  "reason": "Claude's stage check: database check: Tiësto only remixed Perry's song; a remix is not work done together.",
+  "role": "lived",
+  "place": "wd:Q19660",
+  "reason": "Claude's stage check: database check: The sentence names the Piața Alba Iulia for his apartment, so Bucharest is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q183508",
+ "matched_to": "Q19660",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Tiësto"
+    "București"
    ],
-   "matched_label": "Tiësto",
-   "how": "link",
+   "matched_label": "Bucharest",
+   "how": "searched",
    "dates": [
-    "November 2020"
+    "2007"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393539385",
-     "n": 242,
-     "sentence": "Tiësto remix of \"Resilient\" featuring Aitana was released in November 2020, while Bruno Martini remix of \"Cry About It Later\" featuring Luísa Sonza was released in April 2021.",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=17973426",
+     "n": 136,
+     "sentence": "Sediul companiei a fost instalat în apartamentul cântărețului din Piața Alba Iulia, București.",
      "status": "settled"
     }
    ]

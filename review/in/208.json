@@ -1,41 +1,52 @@
 {
- "key": "Q9726|fact|active|wd:Q1581237|",
- "musician": "Gioachino Rossini",
- "musician_qid": "Q9726",
+ "key": "Q762682|link|collaborated|wd:Q5492371",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1581237",
-  "reason": "Claude's stage check: database check: The item is the Comédie-Italienne, placed at a theatre in Montparnasse, not the Théâtre-Italien Rossini directed.",
+  "type": "collaborated",
+  "artist": "wd:Q5492371",
+  "reason": "Claude's stage check: database check: Potito is a different flamenco singer from Nyno Vargas, and the list gives separate performances on a tribute album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1581237",
+ "matched_to": "Q5492371",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Théâtre-Italien",
-    "Théâtre de la comédie italienne"
+    "Potito"
    ],
-   "matched_label": "Comédie-Italienne",
+   "matched_label": "Nyno Vargas",
    "how": "link",
    "dates": [
-    "1824",
-    "1º dicembre 1824"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393662935",
-     "n": 238,
-     "sentence": "In 1824 Rossini, under a contract with the French government, became director of the Théâtre-Italien in Paris, where he introduced Meyerbeer's opera Il crociato in Egitto, and for which he wrote Il viaggio a Reims to celebrate the coronation of Charles X (1825).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Potito"
+   ],
+   "matched_label": "Nyno Vargas",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153533735",
-     "n": 33,
-     "sentence": "Il 1º dicembre 1824 Rossini diventò directeur de la musique et de la scène al Théâtre de la comédie italienne, con l'obbligo di comporre anche per lOpéra.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

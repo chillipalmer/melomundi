@@ -1,37 +1,30 @@
 {
- "key": "Q3536517|fact|lived|wd:Q9375937|",
- "musician": "Annamacharya",
- "musician_qid": "Q3536517",
+ "key": "Q1027200|link|influenced_by|wd:Q611466",
+ "musician": "Calle 13",
+ "musician_qid": "Q1027200",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q9375937",
-  "reason": "Claude's stage check: database check: The sentences say he lived in the town of Tirumala, but the item is the Venkateswara temple.",
+  "type": "influenced_by",
+  "artist": "wd:Q611466",
+  "reason": "Claude's stage check: database check: The sentence says they admired him when choosing a label, not that his music influenced theirs.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9375937",
+ "matched_to": "Q611466",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "తిరుమల"
+    "Tego Calderón"
    ],
-   "matched_label": "Tirumala Venkateswara Temple",
-   "how": "searched",
+   "matched_label": "Tego Calderón",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "te",
-     "url": "https://te.wikipedia.org/w/index.php?oldid=4972682",
-     "n": 219,
-     "sentence": "గురువుల వద్ద వైష్ణవ తత్వాలను తెలుసుకొంటూ, ఆళ్వారుల దివ్య ప్రబంధాలను అధ్యయనం చేస్తూ, వేంకటేశ్వరుని కీర్తిస్తూ తిరుమలలోనే అన్నమయ్య జీవితం గడప సాగాడు.",
-     "status": "settled"
-    },
-    {
-     "lang": "te",
-     "url": "https://te.wikipedia.org/w/index.php?oldid=4972682",
-     "n": 249,
-     "sentence": "రాజాస్థానం తనకు తగినది కాదని తెలుసుకొని అన్నమయ్య తిరుమల చేరాడు.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393646837",
+     "n": 32,
+     "sentence": "They decided to pursue a deal at White Lion Records, because Tego Calderón was on the label, whom the two admired.",
      "status": "settled"
     }
    ]

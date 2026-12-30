@@ -1,30 +1,30 @@
 {
- "key": "Q23215|link|influenced_by|wd:Q234691",
- "musician": "Adele",
- "musician_qid": "Q23215",
+ "key": "Q17385586|fact|performed|wd:Q1214|",
+ "musician": "Antonia Apodaca",
+ "musician_qid": "Q17385586",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q234691",
-  "reason": "Claude's stage check: database check: The sentence states only admiration for Stevie Nicks, not an influence on Adele's music.",
+  "role": "performed",
+  "place": "wd:Q1214",
+  "reason": "Claude's stage check: database check: The sentence says Max played with a band in Wyoming, not that Antonia performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q234691",
+ "matched_to": "Q1214",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Stevie Nicks"
+    "Wyoming"
    ],
-   "matched_label": "Stevie Nicks",
-   "how": "link",
+   "matched_label": "Wyoming",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392273765",
-     "n": 259,
-     "sentence": "Adele has also expressed admiration for Lana Del Rey, Grimes, Chvrches, FKA Twigs, Alabama Shakes, Kanye West, Rihanna, Britney Spears, Frank Ocean, Queen, and Stevie Nicks.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348825142",
+     "n": 12,
+     "sentence": "Max played with a band of German musicians in Wyoming for several years, and he and Antonia continued to perform together for both the Hispanic and Anglo communities at dances and local events.",
      "status": "settled"
     }
    ]

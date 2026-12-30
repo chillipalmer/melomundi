@@ -1,30 +1,32 @@
 {
- "key": "Q208537|fact|performed|wd:Q10583424|",
- "musician": "Pablo Casals",
- "musician_qid": "Q208537",
+ "key": "Q873384|fact|performed|wd:Q858513|",
+ "musician": "Santana",
+ "musician_qid": "Q873384",
  "mark": {
   "role": "performed",
-  "place": "wd:Q10583424",
-  "reason": "Claude's stage check: database check: The sentence means the old opera house, but the item is the opera company, placed at Lincoln Center.",
+  "place": "wd:Q858513",
+  "reason": "Claude's stage check: database check: The sentence means New Providence, New Jersey, but the item is the island in the Bahamas.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10583424",
+ "matched_to": "Q858513",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Metropolitan Opera House"
+    "New Providence"
    ],
-   "matched_label": "The Metropolitan Opera",
-   "how": "link",
-   "dates": [],
+   "matched_label": "New Providence",
+   "how": "searched",
+   "dates": [
+    "November 1969"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39392564",
-     "n": 302,
-     "sentence": "Entre altres, actuà al Metropolitan Opera House i amb l'Orquestra Simfònica de Boston.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392689526",
+     "n": 38,
+     "sentence": "In November 1969, Santana performed at New Providence High School in New Providence, NJ.",
      "status": "settled"
     }
    ]

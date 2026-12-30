@@ -1,40 +1,32 @@
 {
- "key": "Q41594|link|played_with|wd:Q43432",
- "musician": "Christina Aguilera",
- "musician_qid": "Q41594",
+ "key": "Q137212360|fact|born|wd:Q49244|",
+ "musician": "Etelvina Maldonado",
+ "musician_qid": "Q137212360",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q43432",
-  "reason": "Claude's stage check: database check: Co-headlining a tour is sharing a bill, and neither sentence says they performed together.",
+  "role": "born",
+  "place": "wd:Q49244",
+  "reason": "Claude's stage check: database check: The sentence means Santa Ana in Bolívar, Colombia, but the item is Santa Ana, California.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q43432",
+ "matched_to": "Q49244",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Justin Timberlake"
+    "Santa Ana"
    ],
-   "matched_label": "Justin Timberlake",
-   "how": "link",
+   "matched_label": "Santa Ana",
+   "how": "searched",
    "dates": [
-    "June 2003",
-    "2003"
+    "25 April 1932"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 105,
-     "sentence": "In June 2003, Aguilera co-headlined The Justified & Stripped Tour alongside Justin Timberlake.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 417,
-     "sentence": "* The Justified & Stripped Tour (with Justin Timberlake) (2003)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1329933512",
+     "n": 2,
+     "sentence": "Etelvina Maldonado de la Hoz was born on 25 April 1932 in Santa Ana, in the Colombian department of Bolívar.",
      "status": "settled"
     }
    ]

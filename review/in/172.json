@@ -1,30 +1,70 @@
 {
- "key": "Q364020|link|collaborated|wd:Q27764",
- "musician": "Étienne Méhul",
- "musician_qid": "Q364020",
+ "key": "Q34580|link|played_with|wd:Q3544710",
+ "musician": "Ichirou Mizuki",
+ "musician_qid": "Q34580",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q27764",
-  "reason": "Claude's stage check: database check: The item is the revolutionary politician Louis Antoine de Saint-Just, not the librettist Saint-Just who wrote for Méhul.",
+  "type": "played_with",
+  "artist": "wd:Q3544710",
+  "reason": "Claude's stage check: database check: Yamamoto wrote the songs and asked Mizuki to sing them; they did not perform together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q27764",
+ "matched_to": "Q3544710",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Saint-Just"
+    "山本正之"
    ],
-   "matched_label": "Louis Antoine de Saint-Just",
+   "matched_label": "Masayuki Yamamoto",
+   "how": "link",
+   "dates": [
+    "2022年8月"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
+     "n": 171,
+     "sentence": "野茂英雄、福岡ダイエーホークス、中日ドラゴンズの応援歌は楽曲制作した山本正之から直々に依頼され2002年以降も歌っている。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "山本正之"
+   ],
+   "matched_label": "Masayuki Yamamoto",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241960630",
-     "n": 229,
-     "sentence": "*: Opéra en 3 actes sur un livret de Saint-Just (création Paris, théâtre Feydeau, )",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
+     "n": 171,
+     "sentence": "野茂英雄、福岡ダイエーホークス、中日ドラゴンズの応援歌は楽曲制作した山本正之から直々に依頼され2002年以降も歌っている。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "山本正之"
+   ],
+   "matched_label": "Masayuki Yamamoto",
+   "how": "link",
+   "dates": [
+    "2022年8月"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
+     "n": 171,
+     "sentence": "野茂英雄、福岡ダイエーホークス、中日ドラゴンズの応援歌は楽曲制作した山本正之から直々に依頼され2002年以降も歌っている。",
      "status": "settled"
     }
    ]

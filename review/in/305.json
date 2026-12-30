@@ -1,32 +1,30 @@
 {
- "key": "Q43432|fact|performed|wd:Q7103961|",
- "musician": "Justin Timberlake",
- "musician_qid": "Q43432",
+ "key": "Q477644|link|performed_work_by|wd:Q72839",
+ "musician": "Moğollar",
+ "musician_qid": "Q477644",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7103961",
-  "reason": "Claude's stage check: database check: The concert was at the Orpheum in Memphis, but the item is the one in Vancouver.",
+  "type": "performed_work_by",
+  "artist": "wd:Q72839",
+  "reason": "Claude's stage check: database check: The Box Tops only recorded the original of \"The Letter\"; the sentence does not say they wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7103961",
+ "matched_to": "Q72839",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Orpheum"
+    "The Box Tops"
    ],
-   "matched_label": "Orpheum",
+   "matched_label": "The Box Tops",
    "how": "searched",
-   "dates": [
-    "January 19, 2024"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728374",
-     "n": 211,
-     "sentence": "On January 19, 2024, Timberlake performed a free one-night-only concert at the Orpheum in Memphis, where he live-debuted his new single \"Selfish\" after teasing a new project on social media in previous days.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38611609",
+     "n": 23,
+     "sentence": "\"Mektup\", orijinali The Box Tops'a ait \"The Letter\" şarkısının o dönem Ajda Pekkan ile çalışan Fecri Ebcioğlu tarafından yapılmış Türkçe aranjmanıydı.",
      "status": "settled"
     }
    ]

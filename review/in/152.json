@@ -1,32 +1,52 @@
 {
- "key": "Q191775|fact|active|wd:Q155225|",
- "musician": "Domenico Cimarosa",
- "musician_qid": "Q191775",
+ "key": "Q3078740|link|played_with|wd:Q137427819",
+ "musician": "Galena",
+ "musician_qid": "Q3078740",
  "mark": {
-  "role": "active",
-  "place": "wd:Q155225",
-  "reason": "Claude's stage check: database check: He taught at the Ospedaletto, a separate institution, but the match is the basilica of Santi Giovanni e Paolo.",
+  "type": "played_with",
+  "artist": "wd:Q137427819",
+  "reason": "Claude's stage check: database check: The searched item is a Russian-Azerbaijani singer, a namesake that nothing ties to the Bulgarian duet partner Саби.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q155225",
+ "matched_to": "Q137427819",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Ospedaletto di Santi Giovanni e Paolo"
+    "Саби"
    ],
-   "matched_label": "Santi Giovanni e Paolo",
+   "matched_label": "Sabi",
    "how": "searched",
    "dates": [
-    "early 1780s"
+    "2022"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384134961",
-     "n": 23,
-     "sentence": "He was appointed supernumerary organist of the Neapolitan royal court in November 1779, and by the early 1780s he was a visiting maestro at the Ospedaletto di Santi Giovanni e Paolo, Venice.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 37,
+     "sentence": "През 2022 година издава 3 песни – „Еуфория“ на 31 май, „Честит рожден ден“ на 12 декември и „Не си ме давай“ в дует със Саби в края на годината.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Саби"
+   ],
+   "matched_label": "Sabi",
+   "how": "searched",
+   "dates": [
+    "2022"
+   ],
+   "sentences": [
+    {
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13048441",
+     "n": 37,
+     "sentence": "През 2022 година издава 3 песни – „Еуфория“ на 31 май, „Честит рожден ден“ на 12 декември и „Не си ме давай“ в дует със Саби в края на годината.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,32 @@
 {
- "key": "Q76485|link|teacher_of|wd:Q57829",
- "musician": "Johann Pachelbel",
- "musician_qid": "Q76485",
+ "key": "Q1786810|link|has_member|wd:Q538634",
+ "musician": "Lords of Acid",
+ "musician_qid": "Q1786810",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q57829",
-  "reason": "Claude's stage check: database check: Pachelbel's pupil was Johann Christoph Bach of Ohrdruf (Q1862395), not the composer born in 1642.",
+  "type": "has_member",
+  "artist": "wd:Q538634",
+  "reason": "Claude's stage check: database check: The sentence names Jack Tankersley, but the item is the singer Wednesday 13.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q57829",
+ "matched_to": "Q538634",
  "facts": [
   {
-   "role": "influenced",
+   "role": "has_member",
    "names_as_read": [
-    "Johann Christoph Bach"
+    "Jack Tankersley"
    ],
-   "matched_label": "Johann Christoph Bach I",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Wednesday 13",
+   "how": "link",
+   "dates": [
+    "2026"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
-     "n": 223,
-     "sentence": "Pachelbel's influence was mostly limited to his pupils, most notably Johann Christoph Bach, Johann Heinrich Buttstett, Andreas Nicolaus Vetter, and two of Pachelbel's sons, Wilhelm Hieronymus and Charles Theodore.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Johann Christoph Bach"
-   ],
-   "matched_label": "Johann Christoph Bach I",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393525786",
-     "n": 223,
-     "sentence": "Pachelbel's influence was mostly limited to his pupils, most notably Johann Christoph Bach, Johann Heinrich Buttstett, Andreas Nicolaus Vetter, and two of Pachelbel's sons, Wilhelm Hieronymus and Charles Theodore.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391728347",
+     "n": 63,
+     "sentence": "*Jack Tankersley - live guitars (2026)",
      "status": "settled"
     }
    ]

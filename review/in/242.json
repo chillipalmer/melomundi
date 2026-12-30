@@ -1,30 +1,37 @@
 {
- "key": "Q185812|link|work_arranged_by|wd:Q294225",
- "musician": "Isaac Albéniz",
- "musician_qid": "Q185812",
+ "key": "Q5964783|link|played_with|wd:Q2251527",
+ "musician": "La Perla de Cádiz",
+ "musician_qid": "Q5964783",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q294225",
-  "reason": "Claude's stage check: database check: The sentence only says Granados visited Albéniz before his death; it mentions no arrangement.",
+  "type": "played_with",
+  "artist": "wd:Q2251527",
+  "reason": "Claude's stage check: database check: The guitarist meant is most likely the elder Moraíto Chico, not his son born in 1956.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q294225",
+ "matched_to": "Q2251527",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "played_with",
    "names_as_read": [
-    "Enrique Granados"
+    "Moraito Chico"
    ],
-   "matched_label": "Enrique Granados",
+   "matched_label": "Moraíto Chico II",
    "how": "link",
    "dates": [],
    "sentences": [
     {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1271993781",
+     "n": 19,
+     "sentence": "Accompanied on guitar by Paco Aguilera, Moraito Chico, Félix de Utrera, Antonio Arenas, Melchor de Marchena, Enrique de Melchor, Eugenio Salas and Paco Cepero.",
+     "status": "settled"
+    },
+    {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174828294",
-     "n": 52,
-     "sentence": "Un dato curioso de Isaac Albéniz es que pocos días antes de su muerte, fue a visitarlo su gran amigo y paisano Enrique Granados.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176727036",
+     "n": 14,
+     "sentence": "Acompañada a la guitarra por Paco Aguilera, Paco Cepero, Moraito Chico, Félix de Utrera, Antonio Arenas, Melchor de Marchena, Enrique de Melchor y Eugenio Salas.",
      "status": "settled"
     }
    ]

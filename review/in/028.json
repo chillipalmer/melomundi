@@ -1,32 +1,30 @@
 {
- "key": "Q312615|fact|active|wd:Q52427|",
- "musician": "Adrian Willaert",
- "musician_qid": "Q312615",
+ "key": "Q727394|link|played_with|wd:Q214039",
+ "musician": "Asian Dub Foundation",
+ "musician_qid": "Q727394",
  "mark": {
-  "role": "active",
-  "place": "wd:Q52427",
-  "reason": "Claude's stage check: database check: The item is the San Marco district of Venice, but the sentence means his post at St Mark's Basilica.",
+  "type": "played_with",
+  "artist": "wd:Q214039",
+  "reason": "Claude's stage check: database check: The sentence only describes a tour with the Beastie Boys, a shared bill rather than playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q52427",
+ "matched_to": "Q214039",
  "facts": [
   {
-   "role": "active",
+   "role": "played_with",
    "names_as_read": [
-    "San Marco"
+    "Beastie Boys"
    ],
-   "matched_label": "San Marco",
-   "how": "searched",
-   "dates": [
-    "1527-1562"
-   ],
+   "matched_label": "Beastie Boys",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=147990646",
-     "n": 16,
-     "sentence": "Dalla sua elezione il 12 dicembre 1527 fino alla morte il 7 dicembre 1562 egli mantenne il suo incarico a San Marco, godendo di stipendi crescenti e vari permessi per tornare nelle Fiandre, prova della fiducia nei suoi confronti.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367696504",
+     "n": 13,
+     "sentence": "Tours to the United States (with the Beastie Boys) and Japan followed.",
      "status": "settled"
     }
    ]

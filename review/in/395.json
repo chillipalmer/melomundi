@@ -1,32 +1,30 @@
 {
- "key": "Q243837|fact|active|wd:Q181410|",
- "musician": "Ottorino Respighi",
- "musician_qid": "Q243837",
+ "key": "Q7334080|fact|born|wd:Q2056273|",
+ "musician": "Rikki Jai",
+ "musician_qid": "Q7334080",
  "mark": {
-  "role": "active",
-  "place": "wd:Q181410",
-  "reason": "Claude's stage check: database check: The Liceo Musicale is the school that is now the Conservatorio Santa Cecilia, not the Accademia, and the location differs.",
+  "role": "born",
+  "place": "wd:Q2056273",
+  "reason": "Claude's stage check: database check: The infobox names Friendship Village as the birth place, so Penal-Debe is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q181410",
+ "matched_to": "Q2056273",
  "facts": [
   {
-   "role": "active",
+   "role": "born",
    "names_as_read": [
-    "Liceo Musicale di Santa Cecilia"
+    "Penal-Debe"
    ],
-   "matched_label": "Accademia Nazionale di Santa Cecilia",
+   "matched_label": "Penal-Debe Regional Corporation",
    "how": "link",
-   "dates": [
-    "January 1913"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389168563",
-     "n": 62,
-     "sentence": "In January 1913, Respighi left Bologna to become professor of composition at the Liceo Musicale di Santa Cecilia in Rome.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389589001",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Friendship Village, Penal-Debe, Trinidad and Tobago",
      "status": "settled"
     }
    ]

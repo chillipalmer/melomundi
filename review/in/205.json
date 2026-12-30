@@ -1,32 +1,52 @@
 {
- "key": "Q7311|fact|composed|wd:Q597527|",
- "musician": "Giacomo Puccini",
- "musician_qid": "Q7311",
+ "key": "Q762682|link|collaborated|wd:Q505159",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q597527",
-  "reason": "Claude's stage check: database check: The sentence means the Villa Mansi at Monsagrati in the Val Freddana, not the one at Segromigno in Monte.",
+  "type": "collaborated",
+  "artist": "wd:Q505159",
+  "reason": "Claude's stage check: database check: The list pairs Vicente Amigo with El Pele on a separate track, not with Valderrama.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q597527",
+ "matched_to": "Q505159",
  "facts": [
   {
-   "role": "composed",
+   "role": "collaborated",
    "names_as_read": [
-    "Villa Mansi"
+    "Vicente Amigo"
    ],
-   "matched_label": "Villa Mansi, Segromigno in Monte",
-   "how": "searched",
+   "matched_label": "Vicente Amigo",
+   "how": "link",
    "dates": [
-    "1898"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153699209",
-     "n": 102,
-     "sentence": "Il primo atto di Tosca fu composto, nel 1898, nella seicentesca Villa Mansi di Monsagrati, ove Puccini, ospite dell'antica famiglia patrizia, lavorava essenzialmente durante le fresche notti estive che caratterizzano quella località della Val Freddana posta a una decina di chilometri da Lucca.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Vicente Amigo"
+   ],
+   "matched_label": "Vicente Amigo",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

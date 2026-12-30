@@ -1,55 +1,40 @@
 {
- "key": "Q190933|link|played_with|wd:Q78716",
- "musician": "Anton Webern",
- "musician_qid": "Q190933",
+ "key": "Q2321682|fact|born|wd:Q15682|",
+ "musician": "Chano Lobato",
+ "musician_qid": "Q2321682",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q78716",
-  "reason": "Claude's stage check: database check: The quartet player is most likely the violinist Oskar Adler, not the musicologist Guido Adler, whom the sentence does not name.",
+  "role": "born",
+  "place": "wd:Q15682",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Santa María neighborhood of Cádiz.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q78716",
+ "matched_to": "Q15682",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Guido Adler"
+    "Cádiz"
    ],
-   "matched_label": "Guido Adler",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 49,
-     "sentence": "Adler, Jalowetz, and Webern played Schoenberg's quartets under the composer, accompanying Gutheil-Schoder in rehearsals for Op. 10.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "Guido Adler"
-   ],
-   "matched_label": "Guido Adler",
+   "matched_label": "Cádiz",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "December 1927",
+    "7 de diciembre de 1927"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393886921",
      "n": 1,
-     "sentence": "His approach was typically rigorous, inspired by his studies of the Franco-Flemish School under Guido Adler and by Arnold Schoenberg's emphasis on structure in teaching composition from the music of Johann Sebastian Bach, the First Viennese School, and Johannes Brahms.",
+     "sentence": "Born in the Santa María neighborhood of Cádiz, he began performing at nightclubs in his hometown and later moved to Madrid, where he joined Alejandro Vega's Flamenco dance group.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389978141",
-     "n": 35,
-     "sentence": "At school, he analyzed Beethoven's late quartets at the piano with classmate Egon Wellesz, took a Wagner seminar, and learned the historical development of musical styles and techniques mainly from Guido Adler, an acquaintance of Wagner and Liszt, pupil of Bruckner, and friend of Mahler.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175268756",
+     "n": 0,
+     "sentence": "Chano Lobato (Juan Miguel Ramírez Sarabia: Cádiz, 7 de diciembre de 1927 - Sevilla, 5 de abril de 2009) fue un cantaor español de flamenco.",
      "status": "settled"
     }
    ]

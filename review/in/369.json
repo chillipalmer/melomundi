@@ -1,32 +1,30 @@
 {
- "key": "Q108278|fact|performed|wd:Q7072|",
- "musician": "Michael Praetorius",
- "musician_qid": "Q108278",
+ "key": "Q6073645|link|influenced|wd:Q887911",
+ "musician": "Petrona Martínez",
+ "musician_qid": "Q6073645",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7072",
-  "reason": "Claude's stage check: database check: The sentence only lists the installation of a bishop in Halberstadt and does not say Praetorius performed.",
+  "type": "influenced",
+  "artist": "wd:Q887911",
+  "reason": "Claude's stage check: database check: The sentence only lists names and does not state that she influenced them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7072",
+ "matched_to": "Q887911",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Halberstadt"
+    "Bomba Estéreo"
    ],
-   "matched_label": "Halberstadt",
-   "how": "searched",
-   "dates": [
-    "1617"
-   ],
+   "matched_label": "Bomba Estéreo",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273400609",
-     "n": 51,
-     "sentence": "* 1617: die Introduktion des Bischofs Christian von Braunschweig in Halberstadt, der Kaiserbesuch in Dresden („Polyhymnia Heroica“, nicht überliefert) und eine Fürsten-Hochzeit in Darmstadt",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175253858",
+     "n": 12,
+     "sentence": "Algunos de ellos son los Aterciopelados, el Checo Acosta, Carlos Vives, Bomba Estéreo, entre otros.",
      "status": "settled"
     }
    ]

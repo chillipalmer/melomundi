@@ -1,30 +1,30 @@
 {
- "key": "Q55524|fact|lived|wd:Q1710376|",
- "musician": "Marc-Antoine Charpentier",
- "musician_qid": "Q55524",
+ "key": "Q7161|link|arranged_work_by|wd:Q170209",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1710376",
-  "reason": "Claude's stage check: database check: The match is the church of Saint-Séverin, but the sentence means the quarter of that name.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q170209",
+  "reason": "Claude's stage check: database check: The compositions only recall La sonnambula; the sentence does not say Ventura arranged Bellini's work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1710376",
+ "matched_to": "Q170209",
  "facts": [
   {
-   "role": "lived",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "quartier Saint-Séverin"
+    "Vincenzo Bellini"
    ],
-   "matched_label": "Saint-Séverin",
-   "how": "searched",
+   "matched_label": "Vincenzo Bellini",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241674781",
-     "n": 13,
-     "sentence": "Marc-Antoine Charpentier passe son enfance à Paris dans le quartier Saint-Séverin.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 75,
+     "sentence": "Altres composicions remeten a La sonnambula, de Vincenzo Bellini, La muette de Portici, de Daniel Auber, i Un ballo in maschera, de Verdi.",
      "status": "settled"
     }
    ]

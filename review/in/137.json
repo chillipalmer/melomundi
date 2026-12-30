@@ -1,37 +1,32 @@
 {
- "key": "Q360184|link|work_performed_by|wd:Q344908",
- "musician": "Cristóbal de Morales",
- "musician_qid": "Q360184",
+ "key": "Q8961801|fact|lived|wd:Q2868|",
+ "musician": "Flor Pucarina",
+ "musician_qid": "Q8961801",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q344908",
-  "reason": "Claude's stage check: database check: The item is Princess Anne's son, not the choral conductor of the Tallis Scholars (Q4484219).",
+  "role": "lived",
+  "place": "wd:Q2868",
+  "reason": "Claude's stage check: database check: The sentence says she settled in La Parada in La Victoria, so Lima alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q344908",
+ "matched_to": "Q2868",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Peter Phillips"
+    "Lima"
    ],
-   "matched_label": "Peter Phillips",
+   "matched_label": "Lima",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1944"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392663941",
-     "n": 80,
-     "sentence": "The Tallis Scholars, Peter Phillips.",
-     "status": "settled"
-    },
-    {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174387582",
-     "n": 98,
-     "sentence": "The Tallis Scholars, Peter Phillips.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175369670",
+     "n": 3,
+     "sentence": "Fue hija de Félix Chávez Tello y Alejandra Rojas Iparraguirre, con quien Leonor llegara a Lima en 1944, radicándose en La Parada, un barrio comercial y dinámico asentamiento de los provincianos marginados de ese entonces en el distrito de La Victoria, la recibió como a una de sus hijas predilectas.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q63243883|link|influenced_by|wd:Q242608",
- "musician": "Olivia Rodrigo",
- "musician_qid": "Q63243883",
+ "key": "Q984122|link|member_of|wd:Q913059",
+ "musician": "Rafael Cortijo",
+ "musician_qid": "Q984122",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q242608",
-  "reason": "Claude's stage check: database check: Calling Hanna a \"hero\" expresses admiration for a person, not a stated musical influence.",
+  "type": "member_of",
+  "artist": "wd:Q913059",
+  "reason": "Claude's stage check: database check: El Combo in 1954 was Cortijo's own group, not El Gran Combo de Puerto Rico, a later band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q242608",
+ "matched_to": "Q913059",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "member_of",
    "names_as_read": [
-    "Kathleen Hanna"
+    "El Combo"
    ],
-   "matched_label": "Kathleen Hanna",
-   "how": "link",
-   "dates": [],
+   "matched_label": "El Gran Combo de Puerto Rico",
+   "how": "searched",
+   "dates": [
+    "1954"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393792733",
-     "n": 110,
-     "sentence": "Rodrigo has called Kathleen Hanna of Bikini Kill and Courtney Love of Hole her \"heroes\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1351609713",
+     "n": 8,
+     "sentence": "By 1954, Cortijo was a member of \"El Combo\".",
      "status": "settled"
     }
    ]

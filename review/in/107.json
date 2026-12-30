@@ -1,30 +1,52 @@
 {
- "key": "Q44086|fact|born|osm:way:62140745|",
- "musician": "Carl Orff",
- "musician_qid": "Q44086",
+ "key": "Q5288209|link|played_with|wd:Q16939983",
+ "musician": "Dog Murras",
+ "musician_qid": "Q5288209",
  "mark": {
-  "role": "born",
-  "place": "osm:way:62140745",
-  "reason": "Claude's stage check: database check: The sentence says the house has a different number today, so the geocoded present-day no. 16 is not the birthplace.",
+  "type": "played_with",
+  "artist": "wd:Q16939983",
+  "reason": "Claude's stage check: database check: He only lent expertise to a re-release of Paím's song, which does not state playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:62140745",
+ "matched_to": "Q16939983",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Maillingerstraße 16"
+    "Eduardo Paím"
    ],
-   "matched_label": "Maillingerstraße 16",
-   "how": "address",
-   "dates": [],
+   "matched_label": "Eduardo Paím",
+   "how": "searched",
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273191401",
-     "n": 3,
-     "sentence": "Carl Orff wurde als Sohn des Berufsoffiziers Heinrich von Orff (1869–1949) und dessen Frau Paula, geborene Koestler (1872–1960), in der Maillingerstraße 16 (heute: Hausnr.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
+     "n": 12,
+     "sentence": "In 1999, Dog Murras recorded his debut album Sui Generis, having Nelo Paím as instrumentalist and co-producer and Eduardo Paím, the owner of EP Estúdios, as the album's executive producer.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Eduardo Paím"
+   ],
+   "matched_label": "Eduardo Paím",
+   "how": "searched",
+   "dates": [
+    "1998 and 1999"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
+     "n": 11,
+     "sentence": "He provided his expertise in songs such as Luck Seimol's \"Sofro por Ti no Roque\", Mister Kim's \"Girl\", Flay's \"Com Doçura\" as well as in a re-release of Eduardo Paím's \"A Minha Vizinha\".",
      "status": "settled"
     }
    ]

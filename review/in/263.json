@@ -1,52 +1,30 @@
 {
- "key": "Q231345|link|related|wd:Q5779792",
- "musician": "Jenny Lind",
- "musician_qid": "Q231345",
+ "key": "Q11762576|link|influenced_by|wd:Q313525",
+ "musician": "Lord Flea",
+ "musician_qid": "Q11762576",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q5779792",
-  "reason": "Claude's stage check: database check: The sentence only says they became romantically linked, not that he was her spouse or settled partner.",
+  "type": "influenced_by",
+  "artist": "wd:Q313525",
+  "reason": "Claude's stage check: database check: A song only mentions and recommends Hampton; no influence on the music is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5779792",
+ "matched_to": "Q313525",
  "facts": [
   {
-   "role": "family",
+   "role": "influenced_by",
    "names_as_read": [
-    "Julius Günther"
+    "Lionel Hampton"
    ],
-   "matched_label": "Julius Günther",
+   "matched_label": "Lionel Hampton",
    "how": "link",
-   "dates": [
-    "1844"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
-     "n": 42,
-     "sentence": "At the Royal Swedish Opera, Lind had been friends with the tenor Julius Günther. They sang together both in opera and on the concert stage and became romantically linked by 1844.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Julius Günther"
-   ],
-   "matched_label": "Julius Günther",
-   "how": "link",
-   "dates": [
-    "1844"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
-     "n": 42,
-     "sentence": "At the Royal Swedish Opera, Lind had been friends with the tenor Julius Günther. They sang together both in opera and on the concert stage and became romantically linked by 1844.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371868412",
+     "n": 37,
+     "sentence": "Charlie Parker receives a mention, the song refers to Miles Davis as a 'smasher', and Jazz legend Lionel Hampton is also recommended to the listener:",
      "status": "settled"
     }
    ]

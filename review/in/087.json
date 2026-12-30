@@ -1,30 +1,52 @@
 {
- "key": "Q164475|link|influenced|wd:Q315241",
- "musician": "Arcangelo Corelli",
- "musician_qid": "Q164475",
+ "key": "Q1337319|link|played_with|wd:Q6648818",
+ "musician": "Congo Natty",
+ "musician_qid": "Q1337319",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q315241",
-  "reason": "Claude's stage check: database check: The sentence only lists Bononcini among composers of sonatas and states no influence from Corelli.",
+  "type": "played_with",
+  "artist": "wd:Q6648818",
+  "reason": "Claude's stage check: database check: The item is an American hip-hop duo, not the vocalist Little T on this British album.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q315241",
+ "matched_to": "Q6648818",
  "facts": [
   {
-   "role": "influenced",
+   "role": "collaborated",
    "names_as_read": [
-    "Giovanni Bononcini"
+    "Little T"
    ],
-   "matched_label": "Giovanni Bononcini",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Little-T and One Track Mike",
+   "how": "searched",
+   "dates": [
+    "1992"
+   ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153866974",
-     "n": 223,
-     "sentence": "Il genere della sonata barocca — tipicamente la sonata a tre — iniziò ad articolarsi nei primi anni del Seicento e si rivelò estremamente fruttuoso e longevo, con molti maestri che lasciarono importanti raccolte, come François Couperin, Giovanni Bononcini, Antonio Caldara, Giuseppe Torelli e Francesco Antonio Bonporti.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
+     "n": 10,
+     "sentence": "His third album Word, Sound and Power (released in 1992, also featuring vocals from Spikey T and Little T ) represented further exploration of increasingly politicised awareness, breakbeat hardcore, house, conscious spiritual roots reggae, dubwise, and hip hop, with two singles \"Rich Ah Getting Richer\" and \"I Can't Get No Sleep\" released from it.The album opens with Rebel's version of Lincoln Thompson’s \"Humanity (Love the Way It Should Be)\", whilst the track \"African Descendent\" opens with a sample from Lloyd Coxsone's iconic King of the Dub Rock ( pt 2 ) Tribesman label album track, “Black Wars Reggae”, spliced with a vocal refrain chant from Johnny Clarke.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Little T"
+   ],
+   "matched_label": "Little-T and One Track Mike",
+   "how": "searched",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
+     "n": 10,
+     "sentence": "His third album Word, Sound and Power (released in 1992, also featuring vocals from Spikey T and Little T ) represented further exploration of increasingly politicised awareness, breakbeat hardcore, house, conscious spiritual roots reggae, dubwise, and hip hop, with two singles \"Rich Ah Getting Richer\" and \"I Can't Get No Sleep\" released from it.The album opens with Rebel's version of Lincoln Thompson’s \"Humanity (Love the Way It Should Be)\", whilst the track \"African Descendent\" opens with a sample from Lloyd Coxsone's iconic King of the Dub Rock ( pt 2 ) Tribesman label album track, “Black Wars Reggae”, spliced with a vocal refrain chant from Johnny Clarke.",
      "status": "settled"
     }
    ]

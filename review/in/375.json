@@ -1,40 +1,30 @@
 {
- "key": "Q193673|fact|lived|wd:Q207371|",
- "musician": "Muzio Clementi",
- "musician_qid": "Q193673",
+ "key": "Q7235184|link|has_member|wd:Q11248066",
+ "musician": "Potshot",
+ "musician_qid": "Q7235184",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q207371",
-  "reason": "Claude's stage check: database check: He lived at Lincroft House on the outskirts of Lichfield, outside the city, not in Lichfield itself.",
+  "type": "has_member",
+  "artist": "wd:Q11248066",
+  "reason": "Claude's stage check: database check: The item is an actor and singer-songwriter, not the guitarist TAKA of the ska band Potshot.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q207371",
+ "matched_to": "Q11248066",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Lichfield"
+    "TAKA"
    ],
-   "matched_label": "Lichfield",
-   "how": "link",
-   "dates": [
-    "1828",
-    "1830"
-   ],
+   "matched_label": "Taka",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392500874",
-     "n": 70,
-     "sentence": "Clementi moved with his wife Emma (née Gisborne) and his family to the outskirts of Lichfield in Staffordshire and rented Lincroft House on the Earl of Lichfield's Estate from Lady Day 1828 until late 1831.",
-     "status": "settled"
-    },
-    {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=152395791",
-     "n": 25,
-     "sentence": "Nel 1830 si trasferì fuori Lichfield e poi trascorse i suoi ultimi anni ad Evesham, dove morì all'età di ottant'anni.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
+     "n": 83,
+     "sentence": "TAKA（ギター）結成時から参加 - 1997年（1st ALBUMレコーディング後）脱退",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q55524|fact|active|wd:Q652981|",
- "musician": "Marc-Antoine Charpentier",
- "musician_qid": "Q55524",
+ "key": "Q7161|fact|performed|wd:Q822881|",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "role": "active",
-  "place": "wd:Q652981",
-  "reason": "Claude's stage check: database check: Listed among Paris convents, this Port-Royal means the Paris abbey (Q2820659), not Port-Royal-des-Champs in Yvelines.",
+  "role": "performed",
+  "place": "wd:Q822881",
+  "reason": "Claude's stage check: database check: The sentence says his work was premiered there by a cobla, not that he performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q652981",
+ "matched_to": "Q822881",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Port-Royal"
+    "Plaça de Catalunya"
    ],
-   "matched_label": "Port-Royal-des-Champs",
+   "matched_label": "Plaça de Catalunya",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "29 de setembre"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369220677",
-     "n": 9,
-     "sentence": "He became the composer of the Carmelites of the \"Rue du Bouloir\", Montmartre Abbey, Abbaye-aux-Bois and Port-Royal.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 45,
+     "sentence": "El repertori d'aquelles ballades va incloure la sardana Una mirada i, segons la datació tradicional, el 29 de setembre es va estrenar Per tu ploro a la plaça de Catalunya, interpretada per una cobla ampliada de vint-i-un músics.",
      "status": "settled"
     }
    ]

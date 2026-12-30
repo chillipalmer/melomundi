@@ -1,30 +1,32 @@
 {
- "key": "Q1270304|fact|lived|wd:Q8738|",
- "musician": "Heinrich von Mügeln",
- "musician_qid": "Q1270304",
+ "key": "Q1712332|link|member_of|wd:Q2443296",
+ "musician": "Julio Alberto Hernández",
+ "musician_qid": "Q1712332",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q8738",
-  "reason": "Claude's stage check: database check: The sentence means the land (margraviate) of Meissen, not the town.",
+  "type": "member_of",
+  "artist": "wd:Q2443296",
+  "reason": "Claude's stage check: database check: The Orquesta Sinfonica in Santo Domingo is matched to the Madrid Symphony Orchestra.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8738",
+ "matched_to": "Q2443296",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "Meissen"
+    "Orquesta Sinfonica"
    ],
-   "matched_label": "Meissen",
+   "matched_label": "Madrid Symphony Orchestra",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1937"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=270888019",
-     "n": 12,
-     "sentence": "In dieser Widmung schreibt er außerdem über sich selbst „ich Hainreich von Müglein, gesessen pey der Elbe in dem land zü Meissen“, daraus wurde geschlossen, dass er aus einem Ort namens Mügeln in der Markgrafschaft Meißen stammte, wo sich die Angabe auf drei verschiedene Orte beziehen könnte.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364420480",
+     "n": 4,
+     "sentence": "Moving to Santo Domingo, he was a founding member of the Sociedad de Conciertos and the Orquesta Sinfonica; he directed the latter until 1937.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,48 @@
 {
- "key": "Q11998|fact|performed|wd:Q434841|",
- "musician": "Kylie Minogue",
- "musician_qid": "Q11998",
+ "key": "Q165846|link|influenced|wd:Q390590",
+ "musician": "Operation Ivy",
+ "musician_qid": "Q165846",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q434841",
-  "reason": "Claude's stage check: database check: The sentence means Fox Studios in Sydney, not the 20th Century studio in Los Angeles.",
+  "type": "influenced",
+  "artist": "wd:Q390590",
+  "reason": "Claude's stage check: database check: The sentence calls the band Rancid's direct antecedent and states a stylistic influence only on other bands.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q434841",
+ "matched_to": "Q390590",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Fox Studios"
+    "Rancid"
    ],
-   "matched_label": "20th Century Studios",
+   "matched_label": "Rancid",
    "how": "link",
-   "dates": [
-    "1999"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393397372",
-     "n": 138,
-     "sentence": "She gave several live performances in Australia, including the 1998 Sydney Gay and Lesbian Mardi Gras, and the opening ceremonies of Melbourne's Crown Casino, and Sydney's Fox Studios in 1999 (where she performed Marilyn Monroe's \"Diamonds Are a Girl's Best Friend\") as well as a Christmas concert in Dili, East Timor, in association with the United Nations Peace-Keeping Forces.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388480197",
+     "n": 3,
+     "sentence": "Although the band released just one full-length album (Energy) before breaking up in May 1989, Operation Ivy is well remembered as the direct antecedent of popular band Rancid and for wielding a lasting stylistic influence over numerous other bands in what became the third wave ska movement.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Rancid"
+   ],
+   "matched_label": "Rancid",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388480197",
+     "n": 36,
+     "sentence": "Additionally, Rancid have played Operation Ivy songs at its live performances.",
      "status": "settled"
     }
    ]

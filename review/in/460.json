@@ -1,32 +1,30 @@
 {
- "key": "Q131814|link|performed_work_by|wd:Q44809",
- "musician": "Tina Turner",
- "musician_qid": "Q131814",
+ "key": "Q610696|link|collaborated|wd:Q516603",
+ "musician": "Tokyo Ska Paradise Orchestra",
+ "musician_qid": "Q610696",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q44809",
-  "reason": "Claude's stage check: database check: Albert King recorded \"The Hunter\" but did not write it; Booker T. & the M.G.'s and Carl Wells did.",
+  "type": "collaborated",
+  "artist": "wd:Q516603",
+  "reason": "Claude's stage check: database check: The sentence names the singer Yoshie Nakano, not the group Ego-Wrappin'.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q44809",
+ "matched_to": "Q516603",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Albert King"
+    "Yoshie Nakano"
    ],
-   "matched_label": "Albert King",
+   "matched_label": "Ego-Wrappin'",
    "how": "link",
-   "dates": [
-    "1969"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392095157",
-     "n": 99,
-     "sentence": "The title track, Albert King's \"The Hunter\", earned Turner a Grammy nomination for Best Female R&B Vocal Performance.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
+     "n": 5,
+     "sentence": "They have collaborated with several vocalists outside of their band, including Shiina Ringo, Yoohei Kawakami, Akira Kobayashi, Kyōko Koizumi, Schadaraparr, Puffy, Yoshie Nakano, and Tamio Okuda.",
      "status": "settled"
     }
    ]

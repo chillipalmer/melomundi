@@ -1,30 +1,32 @@
 {
- "key": "Q192185|link|influenced_by|wd:Q17575",
- "musician": "Aaron Copland",
- "musician_qid": "Q192185",
+ "key": "Q10681|fact|performed|wd:Q115805566|",
+ "musician": "Alan Stivell",
+ "musician_qid": "Q10681",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q17575",
-  "reason": "Claude's stage check: database check: The sentence says Dallapiccola's pieces strengthened an opinion, not that they influenced Copland's music.",
+  "role": "performed",
+  "place": "wd:Q115805566",
+  "reason": "Claude's stage check: database check: The matched item is a restaurant in Seattle, not the cabaret where he played in France in 1956.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17575",
+ "matched_to": "Q115805566",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Luigi Dallapiccola"
+    "Le Pichet"
    ],
-   "matched_label": "Luigi Dallapiccola",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Le Pichet",
+   "how": "searched",
+   "dates": [
+    "1956"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393207745",
-     "n": 284,
-     "sentence": "Subsequent exposure to the late music of Austrian composer Anton Webern and twelve-tone pieces by Swiss composer Frank Martin and Italian composer Luigi Dallapiccola strengthened this opinion.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
+     "n": 69,
+     "sentence": "En 1956, à douze ans, il se produit à l'académie de musique Raymond-Duncan, au cabaret Le Pichet, au Festival des cornemuses à Brest et, à l'automne, il réalise son premier passage à la télévision nationale, avec Sylvie Raynaud-Zurfluh, se qualifiant pour le grand concours national du « Royaume de la musique ».",
      "status": "settled"
     }
    ]

@@ -1,41 +1,52 @@
 {
- "key": "Q2073149|fact|born|wd:Q406|",
- "musician": "Hammamizade İsmail Dede Efendi",
- "musician_qid": "Q2073149",
+ "key": "Q762682|link|collaborated|wd:Q3050176",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "born",
-  "place": "wd:Q406",
-  "reason": "Claude's stage check: database check: The English sentence names the more specific birthplace Şehzadebaşı-Fatih, but the fact gives only Istanbul.",
+  "type": "collaborated",
+  "artist": "wd:Q3050176",
+  "reason": "Claude's stage check: database check: El Pele is paired with Vicente Amigo on a separate track of a tribute album, not with Valderrama.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q406",
+ "matched_to": "Q3050176",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Istanbul",
-    "İstanbul"
+    "El Pele"
    ],
-   "matched_label": "Istanbul",
+   "matched_label": "Manuel Moreno \"El Pele\"",
    "how": "link",
    "dates": [
-    "9 January 1778",
-    "9 Ocak 1778"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1324556226",
-     "n": 1,
-     "sentence": "He was born on 9 January 1778, at Şehzadebaşı-Fatih in Istanbul, and started studying music with Mehmed Emin Efendi, at the age of eight.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "El Pele"
+   ],
+   "matched_label": "Manuel Moreno \"El Pele\"",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38211727",
-     "n": 0,
-     "sentence": "Hammâmîzâde İsmâil Dede Efendi (9 Ocak 1778, İstanbul - 29 Kasım 1846, Mekke), Türk hânende, neyzen ve bestekârdır.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

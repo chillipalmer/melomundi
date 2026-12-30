@@ -1,30 +1,30 @@
 {
- "key": "Q215128|fact|lived|wd:Q42763|",
- "musician": "Tomás Luis de Victoria",
- "musician_qid": "Q215128",
+ "key": "Q2719292|fact|lived|wd:Q14657|",
+ "musician": "Viljo Vesterinen",
+ "musician_qid": "Q2719292",
  "mark": {
   "role": "lived",
-  "place": "wd:Q42763",
-  "reason": "Claude's stage check: database check: The sentence means a street, Calle de los Caballeros, in Victoria's home city, not Santiago in the Dominican Republic.",
+  "place": "wd:Q14657",
+  "reason": "Claude's stage check: database check: The sentence only says he travelled to Viipuri, where his brother was in the army, not that he lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42763",
+ "matched_to": "Q14657",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Calle de los Caballeros"
+    "Viipuri"
    ],
-   "matched_label": "Santiago de los Caballeros",
-   "how": "searched",
+   "matched_label": "Vyborg",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392651843",
-     "n": 15,
-     "sentence": "The Victorias lived on Calle de los Caballeros, which was then lined with wool and silk shops, across from San Juan Bautista, their parish church, and just steps away from the main market square of the city.",
+     "lang": "fi",
+     "url": "https://fi.wikipedia.org/w/index.php?oldid=24339746",
+     "n": 20,
+     "sentence": "Hän asui aluksi kummisetänsä luona Uudellakirkolla, ja kerättyään soittamalla rahaa matkalippuun hän matkusti muutaman viikon kuluttua Viipuriin, jossa hänen Rudolf-veljensä oli jo suorittamassa asepalvelusta.",
      "status": "settled"
     }
    ]

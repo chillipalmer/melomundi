@@ -1,32 +1,30 @@
 {
- "key": "Q191499|fact|performed|wd:Q134674|",
- "musician": "Scott Joplin",
- "musician_qid": "Q191499",
+ "key": "Q7720730|link|has_member|wd:Q7174751",
+ "musician": "The Bushwackers",
+ "musician_qid": "Q7720730",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q134674",
-  "reason": "Claude's stage check: database check: The item is Bayonne in France, but the sentence says Bayonne, New Jersey.",
+  "type": "has_member",
+  "artist": "wd:Q7174751",
+  "reason": "Claude's stage check: database check: The item is the British composer Peter Howell, not the bass guitarist of this Australian band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q134674",
+ "matched_to": "Q7174751",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Bayonne"
+    "Peter Howell"
    ],
-   "matched_label": "Bayonne",
+   "matched_label": "Peter Howell",
    "how": "searched",
-   "dates": [
-    "1913"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393663743",
-     "n": 131,
-     "sentence": "As Rick Benjamin, the founder and director of the Paragon Ragtime Orchestra, found out, Joplin succeeded in performing Treemonisha for paying audiences in Bayonne, New Jersey, in 1913.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
+     "n": 38,
+     "sentence": "* Peter Howell&nbsp;– bass guitar",
      "status": "settled"
     }
    ]

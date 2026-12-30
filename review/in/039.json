@@ -1,30 +1,53 @@
 {
- "key": "Q185647|fact|lived|wd:Q4092765|",
- "musician": "Alexander Scriabin",
- "musician_qid": "Q185647",
+ "key": "Q9645980|link|performed_work_by|wd:Q298209",
+ "musician": "Banda Uó",
+ "musician_qid": "Q9645980",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4092765",
-  "reason": "Claude's stage check: database check: The sentence gives the address as number 11, but the fact gives only the whole lane.",
+  "type": "performed_work_by",
+  "artist": "wd:Q298209",
+  "reason": "Claude's stage check: database check: The band wrote its own new version of a song tied to Willow Smith as singer, and she is not named as its writer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4092765",
+ "matched_to": "Q298209",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Большой Николопесковский переулок, 11"
+    "Willow Smith"
    ],
-   "matched_label": "Bolshoy Nikolopeskovsky lane",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Willow Smith",
+   "how": "link",
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156805407",
-     "n": 106,
-     "sentence": "250px|thumb|Могила Скрябина на Новодевичьем кладбище Москвы Последние годы проживал со своей гражданской семьёй в Москве по адресу Большой Николопесковский переулок, 11.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393414053",
+     "n": 6,
+     "sentence": "They released another cover–this time of Willow Smith's \"Whip My Hair\", called \"Shake de Amor\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393414053",
+     "n": 24,
+     "sentence": "The band eventually released the music video for \"Shake de Amor,\" a cover of Willow Smith's Whip My Hair, which ended up winning \"Best Music Video\" at the 2011 MTV Video Music Brasil (VMBs).",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73377972",
+     "n": 1,
+     "sentence": "Composta pelos vocalistas Davi Sabbag, Mateus Carrilho e Candy Mel, a banda ganhou destaque na internet com uma versão da canção \"Whip My Hair\", da cantora americana Willow Smith, intitulada \"Shake de Amor\".",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73377972",
+     "n": 21,
+     "sentence": "A banda acabou lançando posteriormente o videoclipe da canção \"Shake de Amor\", baseada na música \"Whip My Hair\", da cantora Willow Smith, que acabou tornou-os conhecidos nacionalmente e vencendo a categoria Webclipe pelo MTV Video Music Brasil 2011.",
      "status": "settled"
     }
    ]

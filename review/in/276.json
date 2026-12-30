@@ -1,30 +1,37 @@
 {
- "key": "Q654912|fact|born|wd:Q146656|",
- "musician": "Johannes Pullois",
- "musician_qid": "Q654912",
+ "key": "Q5980318|link|has_member|wd:Q5651212",
+ "musician": "Los Romeros de la Puebla",
+ "musician_qid": "Q5980318",
  "mark": {
-  "role": "born",
-  "place": "wd:Q146656",
-  "reason": "Claude's stage check: database check: The sentence says Pulle, which has its own item (Q2021776), but the fact is matched to the wider municipality of Zandhoven.",
+  "type": "has_member",
+  "artist": "wd:Q5651212",
+  "reason": "Claude's stage check: database check: The item is a Spanish football player, not the group's singer and songwriter.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q146656",
+ "matched_to": "Q5651212",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Pulle"
+    "José Manuel Moya"
    ],
-   "matched_label": "Zandhoven",
+   "matched_label": "José Manuel Moya",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391617853",
-     "n": 2,
-     "sentence": "He was probably born in Pulle, near Antwerp, but nothing is known about his life until he became zangmeester (singing master) at the church of Our Lady in Antwerp in 1443.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=163061325",
+     "n": 6,
+     "sentence": "Sus integrantes son José Manuel Moya, Juan Díaz, José Angulo y los hermanos Faustino y Manuel Cabello, vecinos del pueblo sevillano de Puebla del Río”.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=163061325",
+     "n": 13,
+     "sentence": "La gran mayoría de composiciones musicales son efectuadas por José Manuel Moya y Juan Díaz, ambos componentes del grupo.",
      "status": "settled"
     }
    ]

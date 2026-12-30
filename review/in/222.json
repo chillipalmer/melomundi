@@ -1,40 +1,52 @@
 {
- "key": "Q207717|fact|studied|wd:Q1344947|",
- "musician": "Guillaume Du Fay",
- "musician_qid": "Q207717",
+ "key": "Q762682|link|collaborated|wd:Q5946501",
+ "musician": "Juanito Valderrama",
+ "musician_qid": "Q762682",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1344947",
-  "reason": "Claude's stage check: database check: The match is the present cathedral, but Du Fay trained at the demolished Old Cambrai Cathedral (Q435667).",
+  "type": "collaborated",
+  "artist": "wd:Q5946501",
+  "reason": "Claude's stage check: database check: José el Francés performs with Niño Josele on a separate track of a tribute album, not with Valderrama.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1344947",
+ "matched_to": "Q5946501",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Cambrai Cathedral",
-    "cathédrale de Cambrai"
+    "José el Francés"
    ],
-   "matched_label": "Cambrai Cathedral",
-   "how": "searched",
+   "matched_label": "José el Francés",
+   "how": "link",
    "dates": [
-    "1409 to 1412"
+    "2003"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360681095",
-     "n": 27,
-     "sentence": "His musical gifts were noticed by the cathedral authorities, who evidently gave him a thorough training in music; he studied with Rogier de Hesdin during the summer of 1409, and he was listed as a choirboy in the cathedral from 1409 to 1412.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "José el Francés"
+   ],
+   "matched_label": "José el Francés",
+   "how": "link",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=237424555",
-     "n": 2,
-     "sentence": "D'abord formé comme « enfant de chœur » (enfant chantant la partie aiguë dans le chœur), Dufay étudie la musique à la maîtrise attenant à la cathédrale de Cambrai, et chante donc d'abord la musique liturgique nécessaire aux offices de l'Église catholique, au sein de cet ensemble vocal alors renommé (tout comme l'étaient ceux de bien d'autres édifices religieux, en France et en Europe).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
+     "n": 34,
+     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
      "status": "settled"
     }
    ]

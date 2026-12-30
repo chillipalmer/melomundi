@@ -1,32 +1,30 @@
 {
- "key": "Q208338|fact|lived|wd:Q656|",
- "musician": "Baldassare Galuppi",
- "musician_qid": "Q208338",
+ "key": "Q5220773|fact|born|wd:Q1183|",
+ "musician": "Danny Rivera",
+ "musician_qid": "Q5220773",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q656",
-  "reason": "Claude's stage check: database check: The sentence says only that he arrived in Saint Petersburg, not that he lived there.",
+  "role": "born",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentence says Santurce, Puerto Rico, and the fact gives only Puerto Rico.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q656",
+ "matched_to": "Q1183",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Saint Petersburg"
+    "Puerto Rico"
    ],
-   "matched_label": "Saint Petersburg",
+   "matched_label": "Puerto Rico",
    "how": "searched",
-   "dates": [
-    "22 September 1765"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373517017",
-     "n": 69,
-     "sentence": "He made detours on his journey, visiting C.P.E. Bach in Berlin and encountering Giacomo Casanova by chance outside of Riga, before arriving in Saint Petersburg on 22 September 1765.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371317271",
+     "n": 8,
+     "sentence": "He was born of humble origins in one of the deepest Afro-Rican culture zones—Santurce, Puerto Rico, the home of many of the island's most popular musicians and now part of the modern metropolitan area of San Juan.",
      "status": "settled"
     }
    ]

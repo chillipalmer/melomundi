@@ -1,32 +1,39 @@
 {
- "key": "Q77212|fact|lived|wd:Q14945|",
- "musician": "Johann Joachim Quantz",
- "musician_qid": "Q77212",
+ "key": "Q1786810|link|collaborated|wd:Q432889",
+ "musician": "Lords of Acid",
+ "musician_qid": "Q1786810",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q14945",
-  "reason": "Claude's stage check: database check: The sentence only says he set out from Merseburg, not that he lived there.",
+  "type": "collaborated",
+  "artist": "wd:Q432889",
+  "reason": "Claude's stage check: database check: Alana Evans is a pornographic actress guesting on one track, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q14945",
+ "matched_to": "Q432889",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Merseburg"
+    "Alana Evans"
    ],
-   "matched_label": "Merseburg",
-   "how": "searched",
+   "matched_label": "Alana Evans",
+   "how": "link",
    "dates": [
-    "1714"
+    "2012"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=271910196",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391728347",
      "n": 9,
-     "sentence": "Quantz begab sich daraufhin von Merseburg zu Fuß nach Dresden und bewarb sich dort im Juni 1714 um eine Musikantenstelle als Stadtpfeifer.",
+     "sentence": "Tracks on the album included \"Children of Acid\", \"Paranormal Energy\" with Zak Bagans, and \"Pop That Tooshie\" with Alana Evans.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=235847836",
+     "n": 17,
+     "sentence": "Les chansons sur l'album incluent ', ' avec Zak Bagans, et ' avec Alana Evans.",
      "status": "settled"
     }
    ]

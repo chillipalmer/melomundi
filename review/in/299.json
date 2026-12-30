@@ -1,32 +1,66 @@
 {
- "key": "Q34086|fact|born|wd:Q1904|",
- "musician": "Justin Bieber",
- "musician_qid": "Q34086",
+ "key": "Q6006171|link|collaborated|wd:Q17274531",
+ "musician": "Matilde Díaz",
+ "musician_qid": "Q6006171",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1904",
-  "reason": "Claude's stage check: database check: The sentence says London, Ontario, so Ontario alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q17274531",
+  "reason": "Claude's stage check: database check: Armani only played in the backing orchestra, which is played_with and not shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1904",
+ "matched_to": "Q17274531",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Ontario"
+    "Eduardo Armani"
    ],
-   "matched_label": "Ontario",
+   "matched_label": "Eduardo Armani",
    "how": "searched",
    "dates": [
-    "March 1, 1994"
+    "1946"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392066188",
      "n": 15,
-     "sentence": "Justin Drew Bieber was born on March 1, 1994, in London, Ontario, and was raised in Stratford.",
+     "sentence": "In 1946, Díaz travelled to Buenos Aires, where she recorded for RCA Victor with Lucho Bermúdez and an orchestra of Argentine musicians that included Eduardo Armani and Eugenio Nobile.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
+     "n": 8,
+     "sentence": "En 1946 viajó a Buenos Aires junto con Bermúdez, donde realizó grabaciones con una orquesta de músicos argentinos, incluidos Eduardo Armani y Eugenio Nobile, para la RCA Víctor.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Eduardo Armani"
+   ],
+   "matched_label": "Eduardo Armani",
+   "how": "searched",
+   "dates": [
+    "1946"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392066188",
+     "n": 15,
+     "sentence": "In 1946, Díaz travelled to Buenos Aires, where she recorded for RCA Victor with Lucho Bermúdez and an orchestra of Argentine musicians that included Eduardo Armani and Eugenio Nobile.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
+     "n": 8,
+     "sentence": "En 1946 viajó a Buenos Aires junto con Bermúdez, donde realizó grabaciones con una orquesta de músicos argentinos, incluidos Eduardo Armani y Eugenio Nobile, para la RCA Víctor.",
      "status": "settled"
     }
    ]

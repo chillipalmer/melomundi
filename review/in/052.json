@@ -1,32 +1,52 @@
 {
- "key": "Q15897|link|performed_work_by|wd:Q272942",
- "musician": "Amy Winehouse",
- "musician_qid": "Q15897",
+ "key": "Q890110|link|played_with|wd:Q6896296",
+ "musician": "Bodyslam",
+ "musician_qid": "Q890110",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q272942",
-  "reason": "Claude's stage check: database check: Gore is named as the singer of \"It's My Party\", which was written by other songwriters.",
+  "type": "played_with",
+  "artist": "wd:Q6896296",
+  "reason": "Claude's stage check: database check: The sentence means the singer Foet of Slot Machine, not the whole band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q272942",
+ "matched_to": "Q6896296",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Lesley Gore"
+    "เฟิด Slot Machine"
    ],
-   "matched_label": "Lesley Gore",
+   "matched_label": "Slot Machine",
    "how": "link",
    "dates": [
-    "November 2010"
+    "2558"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391145563",
-     "n": 143,
-     "sentence": "Winehouse and Ronson contributed a cover of Lesley Gore's \"It's My Party\" to the Quincy Jones tribute album Q Soul Bossa Nostra, released in November 2010.",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13465675",
+     "n": 119,
+     "sentence": "* \"หากเราไม่คิดมอง 'Til Everyone Can See\" ร่วมกับ เฟิด Slot Machine (2558)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "เฟิด Slot Machine"
+   ],
+   "matched_label": "Slot Machine",
+   "how": "link",
+   "dates": [
+    "2558"
+   ],
+   "sentences": [
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13465675",
+     "n": 119,
+     "sentence": "* \"หากเราไม่คิดมอง 'Til Everyone Can See\" ร่วมกับ เฟิด Slot Machine (2558)",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q107277|link|related|wd:Q57212",
- "musician": "Wilhelm Friedemann Bach",
- "musician_qid": "Q107277",
+ "key": "Q935401|fact|formed|wd:Q998798|",
+ "musician": "Yerba Brava",
+ "musician_qid": "Q935401",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q57212",
-  "reason": "Claude's stage check: database check: The sentence only says Bach engaged her as a court singer and states no family tie to Wilhelm Friedemann.",
+  "role": "formed",
+  "place": "wd:Q998798",
+  "reason": "Claude's stage check: database check: The sentence says San Fernando, and the fact gives only Greater Buenos Aires.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q57212",
+ "matched_to": "Q998798",
  "facts": [
   {
-   "role": "family",
+   "role": "formed",
    "names_as_read": [
-    "Anna Magdalena Wilcke"
+    "Gran Buenos Aires"
    ],
-   "matched_label": "Anna Magdalena Bach",
+   "matched_label": "Greater Buenos Aires",
    "how": "link",
    "dates": [
-    "1721"
+    "1998"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=271005259",
-     "n": 36,
-     "sentence": "Bach engagierte im Frühsommer 1721 Anna Magdalena Wilcke (1701–1760), eine gute Sängerin und Tochter des Trompeters der Köthener Hofkapelle, als Fürstliche Köthener Kammermusikerin.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175759153",
+     "n": 0,
+     "sentence": "Yerba Brava es un grupo musical argentino de cumbia villera, formado en 1998 en San Fernando, localidad del Gran Buenos Aires.",
      "status": "settled"
     }
    ]

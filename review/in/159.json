@@ -1,30 +1,52 @@
 {
- "key": "Q179631|fact|lived|wd:Q2241283|",
- "musician": "Edward Elgar",
- "musician_qid": "Q179631",
+ "key": "Q214959|link|collaborated|wd:Q146256",
+ "musician": "Harry Belafonte",
+ "musician_qid": "Q214959",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2241283",
-  "reason": "Claude's stage check: database check: The home was the house Brinkwells near Fittleworth, not in Fittleworth itself.",
+  "type": "collaborated",
+  "artist": "wd:Q146256",
+  "reason": "Claude's stage check: database check: The sentence only says he introduced Makeba to U.S. audiences, not that they made a work together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2241283",
+ "matched_to": "Q146256",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Fittleworth"
+    "Miriam Makeba"
    ],
-   "matched_label": "Fittleworth",
+   "matched_label": "Miriam Makeba",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1965"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389618499",
-     "n": 193,
-     "sentence": "His wife thought it best for him to move to the countryside, and she rented \"Brinkwells\", a house near Fittleworth in Sussex, from the painter Rex Vicat Cole.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 54,
+     "sentence": "During the 1960s he introduced several artists to U.S. audiences, most notably South African singer Miriam Makeba and Greek singer Nana Mouskouri.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Miriam Makeba"
+   ],
+   "matched_label": "Miriam Makeba",
+   "how": "link",
+   "dates": [
+    "1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
+     "n": 54,
+     "sentence": "During the 1960s he introduced several artists to U.S. audiences, most notably South African singer Miriam Makeba and Greek singer Nana Mouskouri.",
      "status": "settled"
     }
    ]

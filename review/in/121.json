@@ -1,32 +1,30 @@
 {
- "key": "Q726953|link|work_performed_by|wd:Q159976",
- "musician": "Chevalier de Saint-Georges",
- "musician_qid": "Q726953",
+ "key": "Q602486|fact|lived|wd:Q18004562|",
+ "musician": "Enric Morera",
+ "musician_qid": "Q602486",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q159976",
-  "reason": "Claude's stage check: database check: The item is the violinist Joseph Joachim, who died in 1907, not the Joachim Quartet that recorded in 1996.",
+  "role": "lived",
+  "place": "wd:Q18004562",
+  "reason": "Claude's stage check: database check: The item is a farmhouse in Roses, not the one by Sant Sebastià beach in Sitges.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q159976",
+ "matched_to": "Q18004562",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Joachim Quartet"
+    "Mas d'en Puig"
    ],
-   "matched_label": "Joseph Joachim",
+   "matched_label": "Mas Puig",
    "how": "searched",
-   "dates": [
-    "1996"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
-     "n": 513,
-     "sentence": "* Joachim Quartet, Koch Schwann 1996.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39432632",
+     "n": 53,
+     "sentence": "Durant diversos períodes va residir a la vila, en habitatges propers a la platja de Sant Sebastià, al Mas d'en Puig i a la propietat coneguda com la Sínia Morera.",
      "status": "settled"
     }
    ]

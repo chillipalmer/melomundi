@@ -1,32 +1,30 @@
 {
- "key": "Q2599|fact|performed|wd:Q193639|",
- "musician": "Paul McCartney",
- "musician_qid": "Q2599",
+ "key": "Q6544452|fact|active|wd:Q846939|",
+ "musician": "Stitchie",
+ "musician_qid": "Q6544452",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q193639",
-  "reason": "Claude's stage check: database check: The sentence only says an event was held there, not that McCartney performed.",
+  "role": "active",
+  "place": "wd:Q846939",
+  "reason": "Claude's stage check: database check: He taught at Spanish Town School, so the town alone is less specific than the sentence.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q193639",
+ "matched_to": "Q846939",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Royal Albert Hall"
+    "Spanish Town School"
    ],
-   "matched_label": "Royal Albert Hall",
-   "how": "link",
-   "dates": [
-    "10 April 1999"
-   ],
+   "matched_label": "Spanish Town",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921128",
-     "n": 204,
-     "sentence": "It was held at the Royal Albert Hall in London on 10 April 1999, and was organised by two of her close friends, Chrissie Hynde and Carla Lane.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391178732",
+     "n": 2,
+     "sentence": "He worked as a biology teacher at Spanish Town School before embarking on a career in music, for a time pursuing both.",
      "status": "settled"
     }
    ]

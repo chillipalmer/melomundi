@@ -1,32 +1,30 @@
 {
- "key": "Q34086|fact|performed|wd:Q597|",
- "musician": "Justin Bieber",
- "musician_qid": "Q34086",
+ "key": "Q6793578|fact|performed|wd:Q102911|",
+ "musician": "Mauricio & Palo de Agua",
+ "musician_qid": "Q6793578",
  "mark": {
   "role": "performed",
-  "place": "wd:Q597",
-  "reason": "Claude's stage check: database check: The sentence only reports a cancelled Lisbon concert, not one he performed.",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: The sentence lists countries and means the Netherlands, but the item is only the Holland region.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q597",
+ "matched_to": "Q102911",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Lisbon"
+    "Holanda"
    ],
-   "matched_label": "Lisbon",
+   "matched_label": "Holland",
    "how": "link",
-   "dates": [
-    "March 2013"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764137",
-     "n": 99,
-     "sentence": "Bieber cancelled his second Lisbon, Portugal, concert, which was to be held on March 12, because of low ticket sales.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=165578181",
+     "n": 18,
+     "sentence": "Luego de su exitoso comienzo, la banda se propone lograr la consolidación en el ámbito internacional concretando múltiples conciertos en escenarios nacionales e internacionales, exhibiendo su música en los Estados Unidos, España, Italia, Suiza, Alemania, Holanda, Inglaterra, Polonia, Argentina, Perú, Ecuador, Venezuela, Puerto Rico y Panamá.",
      "status": "settled"
     }
    ]

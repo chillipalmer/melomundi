@@ -1,30 +1,30 @@
 {
- "key": "Q2073149|fact|lived|wd:Q5032507|",
- "musician": "Hammamizade İsmail Dede Efendi",
- "musician_qid": "Q2073149",
+ "key": "Q1712332|link|student_of|wd:Q5600785",
+ "musician": "Julio Alberto Hernández",
+ "musician_qid": "Q1712332",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q5032507",
-  "reason": "Claude's stage check: database check: The item is a railway station, but the sentence means the Istanbul neighbourhood of Cankurtaran.",
+  "type": "student_of",
+  "artist": "wd:Q5600785",
+  "reason": "Claude's stage check: database check: The matched item is a dancer known as El Cachafaz, not the music teacher José Ovidio.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5032507",
+ "matched_to": "Q5600785",
  "facts": [
   {
-   "role": "lived",
+   "role": "student_of",
    "names_as_read": [
-    "Cankurtaran"
+    "José Ovidio"
    ],
-   "matched_label": "Cankurtaran railway station",
+   "matched_label": "El Cachafaz",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1324556226",
-     "n": 15,
-     "sentence": "His house and music salon in the Istanbul neighbourhood of Cankurtaran has been preserved and is now a museum.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=156763040",
+     "n": 1,
+     "sentence": "A muy corta edad inició sus estudios de música.Sus primeros maestros fueron, Pedro Camejo, Ramón Emilio Peralta y José Ovidio, quienes le enseñaron solfeo, saxofón y piano, respectivamente.",
      "status": "settled"
     }
    ]

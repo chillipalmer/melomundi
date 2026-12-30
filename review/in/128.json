@@ -1,52 +1,30 @@
 {
- "key": "Q41594|link|collaborated|wd:Q296729",
- "musician": "Christina Aguilera",
- "musician_qid": "Q41594",
+ "key": "Q137212360|fact|lived|wd:Q1441140|",
+ "musician": "Etelvina Maldonado",
+ "musician_qid": "Q137212360",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q296729",
-  "reason": "Claude's stage check: database check: The sentence describes only a live duet on a television special, which is played_with, not collaborated.",
+  "role": "lived",
+  "place": "wd:Q1441140",
+  "reason": "Claude's stage check: database check: The item is a municipality in Nariño, while the sentence means the Olaya Herrera area of Cartagena.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q296729",
+ "matched_to": "Q1441140",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Tony Bennett"
+    "Olaya Herrera"
    ],
-   "matched_label": "Tony Bennett",
+   "matched_label": "Olaya Herrera",
    "how": "link",
-   "dates": [
-    "2012"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 134,
-     "sentence": "In November 2006, Aguilera performed \"Steppin' Out with My Baby\" at NBC's Tony Bennett: An American Classic special as a duet alongside Tony Bennett.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Tony Bennett"
-   ],
-   "matched_label": "Tony Bennett",
-   "how": "link",
-   "dates": [
-    "November 2006"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393467403",
-     "n": 134,
-     "sentence": "In November 2006, Aguilera performed \"Steppin' Out with My Baby\" at NBC's Tony Bennett: An American Classic special as a duet alongside Tony Bennett.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1329933512",
+     "n": 4,
+     "sentence": "At the age of 15, Maldonado moved with her mother to Cartagena, and later they moved again to Olaya Herrera.",
      "status": "settled"
     }
    ]

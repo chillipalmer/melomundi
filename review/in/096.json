@@ -1,32 +1,30 @@
 {
- "key": "Q13003|fact|performed|wd:Q174|",
- "musician": "Arturo Toscanini",
- "musician_qid": "Q13003",
+ "key": "Q2029999|fact|studied|wd:Q1144673|",
+ "musician": "Danish String Quartet",
+ "musician_qid": "Q2029999",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q174",
-  "reason": "Claude's stage check: database check: The sentence is about the conductor Miguez and the orchestra in São Paulo and does not say Toscanini performed there.",
+  "role": "studied",
+  "place": "wd:Q1144673",
+  "reason": "Claude's stage check: database check: The sentence means the academy in Copenhagen, not the Royal Academy of Music in London.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q174",
+ "matched_to": "Q1144673",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "São Paulo"
+    "Royal Academy of Music"
    ],
-   "matched_label": "São Paulo",
+   "matched_label": "Royal Academy of Music",
    "how": "searched",
-   "dates": [
-    "1886"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393706346",
-     "n": 10,
-     "sentence": "After performing in São Paulo, the locally hired conductor, Leopoldo Miguez relinquished the post a few hours before the performance of Aida in Rio de Janeiro on June 25, telling the newspapers that his decision had been caused by the behavior of the orchestra, who apparently thought that Miguez was inadequate to conduct opera (reviews of his performance in São Paulo reflected the orchestra's sentiment).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1347575520",
+     "n": 8,
+     "sentence": "They later formed a serious string quartet during their teens while studying at the Royal Academy of Music, Copenhagen.",
      "status": "settled"
     }
    ]

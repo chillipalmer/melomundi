@@ -1,30 +1,32 @@
 {
- "key": "Q636408|fact|performed|wd:Q1939953|",
- "musician": "José Maurício Nunes Garcia",
- "musician_qid": "Q636408",
+ "key": "Q745741|fact|performed|wd:Q597906|",
+ "musician": "Madness",
+ "musician_qid": "Q745741",
  "mark": {
   "role": "performed",
-  "place": "wd:Q1939953",
-  "reason": "Claude's stage check: database check: The Capela Real where José Maurício played was the royal chapel in Rio de Janeiro, not the palace in Lisbon.",
+  "place": "wd:Q597906",
+  "reason": "Claude's stage check: database check: The show was at the Earl's Court venue, but the item is the London district of that name.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1939953",
+ "matched_to": "Q597906",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Capela Real"
+    "Earl's Court"
    ],
-   "matched_label": "Ribeira Palace",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Earl's Court",
+   "how": "link",
+   "dates": [
+    "December 2010"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73821259",
-     "n": 387,
-     "sentence": "::\"Entrando eu na Capela Real por acaso, ouvi tocar no órgão umas harmonias que me não eram estranhas; pouco a pouco, fui reconhecendo pedaços da minha [...] missa; subi ao coro, e dou com José Maurício, tendo à vista a minha partitura, e a transpô-la de improviso para o seu órgão.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
+     "n": 184,
+     "sentence": "Madness toured the UK throughout November and December 2010 with their final show at London's Earl's Court, where they played a new song from their upcoming album.",
      "status": "settled"
     }
    ]

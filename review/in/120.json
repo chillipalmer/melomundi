@@ -1,30 +1,30 @@
 {
- "key": "Q726953|fact|lived|wd:Q937773|",
- "musician": "Chevalier de Saint-Georges",
- "musician_qid": "Q726953",
+ "key": "Q3588776|fact|performed|wd:Q12694|",
+ "musician": "Émile Vacher",
+ "musician_qid": "Q3588776",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q937773",
-  "reason": "Claude's stage check: database check: The sentence places the apartment in the 6th Arrondissement, and the fact gives only the wider Rive Gauche.",
+  "role": "performed",
+  "place": "wd:Q12694",
+  "reason": "Claude's stage check: database check: Au Puy-de-Dôme is the name of a café, not the French department.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q937773",
+ "matched_to": "Q12694",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Rive Gauche"
+    "Au Puy-de-Dôme"
    ],
-   "matched_label": "Rive Gauche",
-   "how": "link",
+   "matched_label": "Puy-de-Dôme",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386546634",
-     "n": 27,
-     "sentence": "Reunited with their son Joseph, they moved into a spacious apartment in the 6th Arrondissement (Rive Gauche).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=228185830",
+     "n": 11,
+     "sentence": "Au café Au Puy-de-Dôme, il fait danser Casque d'Or, que le cinéma immortalisera dans le film homonyme de Jacques Becker.",
      "status": "settled"
     }
    ]

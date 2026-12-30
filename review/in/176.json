@@ -1,39 +1,32 @@
 {
- "key": "Q223744|fact|performed|wd:Q2736153|",
- "musician": "Farinelli",
- "musician_qid": "Q223744",
+ "key": "Q939311|fact|performed|wd:Q58294|",
+ "musician": "JAM Project",
+ "musician_qid": "Q939311",
  "mark": {
   "role": "performed",
-  "place": "wd:Q2736153",
-  "reason": "Claude's stage check: database check: The sentences mean the theatre at Lincoln's Inn Fields, but the item is the public square.",
+  "place": "wd:Q58294",
+  "reason": "Claude's stage check: database check: 麗水 here is Yeosu in South Korea, not Lishui in China.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2736153",
+ "matched_to": "Q58294",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Lincoln's Inn Fields"
+    "麗水"
    ],
-   "matched_label": "Lincoln's Inn Fields",
-   "how": "link",
+   "matched_label": "Lishui",
+   "how": "searched",
    "dates": [
-    "1734"
+    "6月2日"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153348418",
-     "n": 32,
-     "sentence": "Nel 1734, Carlo Broschi si trasferì a Londra e cantò presso l'Opera della Nobiltà al Lincoln's Inn Fields, che era diretta da Porpora e vedeva Francesco Bernardi, detto il Senesino, come cantante principale.",
-     "status": "settled"
-    },
-    {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153348418",
-     "n": 35,
-     "sentence": "La prima apparizione al teatro Lincoln's Inn Fields fu in Artaserse, di cui la maggior parte delle musiche erano state scritte dal fratello, Riccardo Broschi.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
+     "n": 111,
+     "sentence": "* 6月2日 韓国・麗水国際博覧会「ジャパン・アニメーション・ステージ」に出演した。",
      "status": "settled"
     }
    ]

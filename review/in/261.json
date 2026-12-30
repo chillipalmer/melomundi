@@ -1,32 +1,32 @@
 {
- "key": "Q231345|fact|born|wd:Q1754|",
- "musician": "Jenny Lind",
- "musician_qid": "Q231345",
+ "key": "Q333333|link|played_with|wd:Q11236870",
+ "musician": "LiSA",
+ "musician_qid": "Q333333",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1754",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Klara in central Stockholm, while the fact says only Stockholm.",
+  "type": "played_with",
+  "artist": "wd:Q11236870",
+  "reason": "Claude's stage check: database check: The item is a voice actress and disc jockey, not the backing singer *Nona.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1754",
+ "matched_to": "Q11236870",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Stockholm"
+    "Nona"
    ],
-   "matched_label": "Stockholm",
-   "how": "link",
+   "matched_label": "Nona",
+   "how": "searched",
    "dates": [
-    "6 October 1820"
+    "2020年"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
-     "n": 13,
-     "sentence": "Born in Klara in central Stockholm, Sweden, Lind was the illegitimate daughter of Niclas Jonas Lind, a bookkeeper, and Anne-Marie Fellborg, a schoolteacher.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
+     "n": 355,
+     "sentence": "2020年よりアコースティックライブから参加していた、*Nonaがコーラスに加入",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q15869|fact|lived|wd:Q16974235|",
- "musician": "Freddie Mercury",
- "musician_qid": "Q15869",
+ "key": "Q3186448|fact|studied|wd:Q142|",
+ "musician": "José María Iparraguirre",
+ "musician_qid": "Q3186448",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q16974235",
-  "reason": "Claude's stage check: database check: The sentence means a lake cabin on Lake Geneva, not the Duck House in Georgia, United States.",
+  "role": "studied",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The sentence only says he wandered through France, with nothing about studying there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16974235",
+ "matched_to": "Q142",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Duck House"
+    "Frantzia"
    ],
-   "matched_label": "Duck House",
-   "how": "searched",
+   "matched_label": "France",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391465431",
-     "n": 336,
-     "sentence": "The album cover features the Freddie Mercury statue that overlooks Lake Geneva superimposed with Mercury's Duck House lake cabin that he had rented.",
+     "lang": "eu",
+     "url": "https://eu.wikipedia.org/w/index.php?oldid=12009122",
+     "n": 19,
+     "sentence": "Frantzia, Italia, Suitza eta Alemanian barrena ibili ondoren, Londresen azaldu zen 1851n, abeslari. Mazarredo jeneralak abesten entzun zion, eta zigorrik gabe sorterrira itzultzea proposatu.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q55524|fact|active|wd:Q273779|",
- "musician": "Marc-Antoine Charpentier",
- "musician_qid": "Q55524",
+ "key": "Q7161|link|arranged_work_by|wd:Q9726",
+ "musician": "Pep Ventura",
+ "musician_qid": "Q7161",
  "mark": {
-  "role": "active",
-  "place": "wd:Q273779",
-  "reason": "Claude's stage check: database check: The item is the city in Senegal, not the church of Saint-Louis in Paris that is meant.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q9726",
+  "reason": "Claude's stage check: database check: He wrote his own sardana based on Rossini's opera, which is borrowing its themes, not arranging the work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q273779",
+ "matched_to": "Q9726",
  "facts": [
   {
-   "role": "active",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Saint-Louis"
+    "Gioachino Rossini"
    ],
-   "matched_label": "Saint-Louis",
-   "how": "searched",
+   "matched_label": "Gioachino Rossini",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369220677",
-     "n": 53,
-     "sentence": "Once he moved to Saint-Louis, Charpentier virtually ceased writing oratorios and instead primarily wrote musical settings of psalms and other liturgical texts such as the Litanies of Loreto.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
+     "n": 74,
+     "sentence": "També va escriure la Sardana sobre motius del Faust, inspirada en Faust de Charles Gounod, i la Sardana del Barbero de Sevilla, basada en Il barbiere di Siviglia de Gioachino Rossini.",
      "status": "settled"
     }
    ]

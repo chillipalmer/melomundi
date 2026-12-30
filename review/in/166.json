@@ -1,32 +1,47 @@
 {
- "key": "Q187192|fact|died|wd:Q90|",
- "musician": "Erik Satie",
- "musician_qid": "Q187192",
+ "key": "Q5896813|link|performed_work_by|wd:Q5857457",
+ "musician": "Hetty Koes Endang",
+ "musician_qid": "Q5896813",
  "mark": {
-  "role": "died",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says only that he was taken to the Hôpital Saint-Joseph and diagnosed, not that he died there.",
+  "type": "performed_work_by",
+  "artist": "wd:Q5857457",
+  "reason": "Claude's stage check: database check: The 1978 songwriter Baskoro cannot be Anindyo Baskoro, a singer of a much later generation.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q5857457",
  "facts": [
   {
-   "role": "died",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Paris"
+    "Baskoro"
    ],
-   "matched_label": "Paris",
+   "matched_label": "Anindyo Baskoro",
    "how": "searched",
    "dates": [
-    "1 July"
+    "1978",
+    "1982"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384077329",
-     "n": 128,
-     "sentence": "He was taken to the Hôpital Saint-Joseph in Paris, diagnosed with cirrhosis of the liver.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 79,
+     "sentence": "# Waktu (Pras/Baskoro, 1978)",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 80,
+     "sentence": "# Bahana Perdamaian (Pras/Baskoro, 1978)",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
+     "n": 87,
+     "sentence": "# Tembang Cinta Menjelang Fajar (Pras/Baskoro, 1982)",
      "status": "settled"
     }
    ]

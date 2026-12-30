@@ -1,30 +1,30 @@
 {
- "key": "Q75854|link|influenced_by|wd:Q1192",
- "musician": "Georg Philipp Telemann",
- "musician_qid": "Q75854",
+ "key": "Q6298712|fact|lived|wd:Q99|",
+ "musician": "Jua Cali",
+ "musician_qid": "Q6298712",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1192",
-  "reason": "Claude's stage check: database check: The sentence says only that a count brought back works by Lully, not that they influenced Telemann.",
+  "role": "lived",
+  "place": "wd:Q99",
+  "reason": "Claude's stage check: database check: The sentence means the California neighbourhood of Nairobi, not the US state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1192",
+ "matched_to": "Q99",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Jean-Baptiste Lully"
+    "California"
    ],
-   "matched_label": "Jean-Baptiste Lully",
+   "matched_label": "California",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273385985",
-     "n": 73,
-     "sentence": "Graf Erdmann von Promnitz hatte Werke von Jean-Baptiste Lully und André Campra von einer Frankreich-Reise mitgebracht.",
+     "lang": "sw",
+     "url": "https://sw.wikipedia.org/w/index.php?oldid=1600331",
+     "n": 5,
+     "sentence": "Jua Cali alilelewa katika maadili makali ya Kikatoliki mtaani California Mashariki ya jiji la Nairobi Alianza mtindo wa kufululiza maneno akiwa na umri wa miaka kumi, akitiwa moyo na kaka yake Christopher Sati.",
      "status": "settled"
     }
    ]

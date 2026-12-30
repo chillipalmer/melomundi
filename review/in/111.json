@@ -1,37 +1,30 @@
 {
- "key": "Q180278|fact|studied|wd:Q220|",
- "musician": "Charles Gounod",
- "musician_qid": "Q180278",
+ "key": "Q113948|fact|performed|wd:Q1683459|",
+ "musician": "Eduardo Brito",
+ "musician_qid": "Q113948",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q220",
-  "reason": "Claude's stage check: database check: The sentences only say whom he met in Rome, not that he studied there.",
+  "role": "performed",
+  "place": "wd:Q1683459",
+  "reason": "Claude's stage check: database check: The sentence means a venue in the Dominican capital, not the gardens in Paris.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q220",
+ "matched_to": "Q1683459",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Rome"
+    "Trocadero"
    ],
-   "matched_label": "Rome",
+   "matched_label": "jardins du Trocadéro",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389957510",
-     "n": 41,
-     "sentence": "Among the artistic notables the composer met in Rome were the singer Pauline Viardot and the pianist Fanny Hensel, sister of Felix Mendelssohn.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241920531",
-     "n": 45,
-     "sentence": "Parmi les personnalités artistiques que le compositeur rencontre à Rome figurent la chanteuse Pauline Viardot et la pianiste Fanny Hensel, sœur de Felix Mendelssohn.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
+     "n": 16,
+     "sentence": "Cuando apenas había cumplido 17 años de edad, la capital de la República lo acogió y, después de debutar en el Coney Island, fue contratado para presentarse en el Hotel Fausto, la plaza más codiciada entonces por los artistas del género; en el Trocadero y en el Café Arriete.",
      "status": "settled"
     }
    ]
