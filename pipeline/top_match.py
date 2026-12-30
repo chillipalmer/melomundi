@@ -8,7 +8,7 @@ P, NP = int(os.environ["PART"]), int(os.environ["PARTS"]); D = json.load(open("p
 ROWS = D["rows"][P::NP]; t0 = time.time()
 LANG = "en|fr|de|es|pt|it|ru|ja|zh|ar|tr|id|th|pl|sv|fi|nl|ca|gl|eu|el|bg|sr|mk|uk|ro|cs|hu|da|no|lt|ko|vi|hi|bn|ta|te|mr|ne|fa|ku|ckb|he|hy|az|kk|kab|sw|mul"
 def key(s): return re.sub(r"[\W_]+", " ", "".join(c for c in unicodedata.normalize("NFKD", (s or "").lower()) if not unicodedata.combining(c))).strip()
-MU = re.compile(r"music|singer|compos|conduct|pianist|violin|guitar|rapper|band|songwrit|dj|disc jockey|drum|cell|instrument|orchestra|ensemble|duo|player|lute|poet|dancer|performer|vocal|opera|saxo|trumpet|oud|trio|group|griot|producer|choir|chorus|lyric|entertain|cantaor|bandura|musicolog|folklor", re.I)
+MU = re.compile(r"music|singer|fiddl|bagpip|qawwal|chant|performing|artist|noh |gagaku|dombra|compos|conduct|pianist|violin|guitar|rapper|band|songwrit|dj|disc jockey|drum|cell|instrument|orchestra|ensemble|duo|player|lute|poet|dancer|performer|vocal|opera|saxo|trumpet|oud|trio|group|griot|producer|choir|chorus|lyric|entertain|cantaor|bandura|musicolog|folklor|fiddl|bagpip|qawwal|chant|performing|artist|reciter|noh|gagaku|tanbur|kobyz|dombra|zither|poet|baul", re.I)
 def wiki(l): return f"https://{l}.wikipedia.org/w/api.php?"
 def text(l, t):
     try:
@@ -61,4 +61,20 @@ for k in range(0, len(ROWS), 40):
             tx = " " + " ".join(text(l, w[l]) for l in ls) + " "; r["read"] = [ls, len(tx)]
             r["ev"] = {g: [sum(tx.count(f" {t} ") if re.search(r"[a-z]", t) else tx.count(t) for t in term[g]), int(D["gwd"].get(g) in r["p136"]), sum(gtext[g].count(f" {a} ") for a in nm if len(a) > 4)] for g in gs}
         out.append({"name": name, "given": given, "genres": gs, "cand": [r for r, _ in cs[:4]]})
-    json.dump(out, open(f"reports/top_{P}.json", "w"), ensure_ascii=False); print(k, int(time.time() - t0), flush=True)
+    json.dump(out, open(f"reports/topb_{P}.json", "w"), ensure_ascii=False); print(k, int(time.time() - t0), flush=True)
+
+# musicians that Wikidata itself puts under the genre
+tags = {}
+for g in D["tags"][P::NP]:
+    q = D["gwd"].get(g)
+    if not q: continue
+    ids = [x["title"] for x in G.q(G.WD, action="query", list="search", srsearch=f"haswbstatement:P136={q}", srlimit=50, srsort="incoming_links_desc").get("query", {}).get("search", [])]
+    E = {}
+    for i in range(0, len(ids), 50): E.update(G.q(G.WD, action="wbgetentities", ids="|".join(ids[i:i + 50]), props="claims|labels|descriptions|sitelinks", languages="en|es|fr|pt|mul").get("entities", {}))
+    tags[g] = []
+    for x, e in E.items():
+        w = [s for s in e.get("sitelinks", {}) if s.endswith("wiki") and s != "commonswiki"]; hum = "Q5" in G.vals(e, "P31"); L = e.get("labels", {})
+        d = (e.get("descriptions", {}).get("en") or {}).get("value") or ""
+        if w and (hum or re.search("band|group|ensemble|duo|orchestra|trio|musical act|choir", d, re.I)): tags[g].append([x, next((v["value"] for v in L.values()), None), d, len(w), w[:4]])
+    tags[g].sort(key=lambda r: -r[3])
+json.dump(tags, open(f"reports/toptag_{P}.json", "w"), ensure_ascii=False)
