@@ -2,25 +2,20 @@ name: Genre split lookups
 on:
   push:
     branches: [tools/genre-split]
-    paths: [pipeline/name_match.py, pipeline/artist_genres.py, pipeline/genre_text.py, pipeline/genre_list.py, .github/workflows/genre-split.yml]
+    paths: [pipeline/top_match.py, .github/workflows/genre-split.yml]
 permissions:
   contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
+    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3, 4] } }
+    env: { PART: "${{ matrix.k }}", PARTS: "5", WIKIMEDIA_TOKEN: "${{ secrets.WIKIMEDIA_TOKEN }}" }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 1 }
-      - name: Look up genres on Wikidata and Wikipedia
-        env:
-          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+      - run: timeout 8000 python3 pipeline/top_match.py
+      - if: always()
         run: |
-          python3 pipeline/wiki_search.py; python3 pipeline/artist_genres.py
-      - name: Keep the result
-        run: |
-          git config user.name chillipalmer
-          git config user.email chillipalmer@users.noreply.github.com
-          git add reports/
-          git commit -qm "Genre split lookups"
-          git push -q origin HEAD:tools/genre-split
+          git config user.name chillipalmer; git config user.email chillipalmer@users.noreply.github.com
+          git add reports; git commit -qm "Leading artists, part $PART"
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin tools/genre-split && git push -q origin HEAD:tools/genre-split && break; sleep $((RANDOM % 15 + 3)); done
