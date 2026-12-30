@@ -76,3 +76,4 @@ for i, (q, name) in enumerate(ALL):
 json.dump(out, open(f"reports/listen_dz_s11_{P}.json", "w"), ensure_ascii=False, indent=0); json.dump({q: M[q] for q, _ in ALL if q in M}, open(f"reports/listen_more_s11_{P}.json", "w"), ensure_ascii=False, indent=0)
 def ok(r): return any(x[3] for x in r["top"]) or "album" in r
 print("done", bad, "sure", sum("sure" in o for o in out.values()), "that play", sum(any(map(ok, o.get("sure", []))) for o in out.values()), "maybe", sum("maybe" in o for o in out.values()), "that play", sum(any(map(ok, o.get("maybe", []))) for o in out.values()))
+# 801 leading artists, 31 Dec 2026
