@@ -539,7 +539,8 @@ function listen(id) {
     : `https://widget.deezer.com/widget/dark/${k === "b" ? "album" : "artist"}/${e}${k === "b" ? "" : "/top_tracks"}?autoplay=true&radius=true&tracklist=true`;
   $("#listen").innerHTML = `<div class="now"><button class="link" data-back="${esc(id)}" title="Show ${esc(nameOf(id))}">♪ ${esc(nameOf(id))}</button><button id="hush" class="icon" aria-label="Stop" title="Stop">×</button></div>
     <iframe src="${src}" title="${yt ? "YouTube" : "Deezer"} player: ${esc(nameOf(id))}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write" allowfullscreen></iframe>
-    <p>${yt ? `YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> apply.` : "Deezer plays 30 seconds of each piece, or all of it if you are logged in there."}</p>`;
+    <p>${yt ? `YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> apply.` : "Deezer plays 30 seconds of each piece, or all of it if you are logged in there."}
+      Nothing playing? <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(nameOf(id) + " music")}" target="_blank" rel="noopener">Search YouTube</a></p>`;
   $("#listen").hidden = false;
 }
 function hush() { $("#listen").hidden = true; $("#listen").innerHTML = ""; }
